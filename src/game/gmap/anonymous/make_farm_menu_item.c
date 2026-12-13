@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_89b900(_QWORD, _QWORD);
+__int64 GameHr_89b900(_QWORD, _QWORD);
 extern __int64 GameData_212d750;
 extern __int64 GameData_21c99b8;
 extern __int64 GameData_22416c0;
@@ -22,7 +22,7 @@ extern __int64 (*GameData_2094268[])();
 extern __int64* GameData_212c878[6];
 extern __int64 GameData_21c96e8;
 __int64 game_gmap_anonymous_MakeFarmMenuItem_ACall(__int64 a1);
-void GameRoutine_89b900_alt1(__int64) __asm__("GameRoutine_89b900");
+void GameRoutine_89b900_alt1(__int64) __asm__("GameHr_89b900");
 __int64 game_gmap_anonymous_MakeFarmMenuItem_ACall_closure_Invoke(__int64 a1);
 
 __int64 game_gmap_anonymous_MakeFarmMenuItem_ACall(__int64 a1)

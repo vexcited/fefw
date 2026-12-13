@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1a06510(_QWORD, _QWORD);
-__int64 GameRoutine_1a071f0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_80e330(_QWORD, _QWORD);
+__int64 GameHr_1a06510(_QWORD, _QWORD);
+__int64 GameHr_1a071f0(_QWORD, _QWORD, _QWORD);
+__int64 Se_80e330(_QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 __int64 game_VariableManager_SetFlag(_QWORD, _QWORD);
 extern __int64 game_GameModeData_instance_;
@@ -16,7 +16,7 @@ __int64 Alignment_56b600(__int64 result);
 __int64 GameHr_1562680(__int64 result, const char*, float);
 __int64 GameHr_16eb610(_QWORD*, unsigned int, const char*, __int64, __int64,
                        unsigned int, int);
-__int64 GameRoutine_174d580(__int64, const char*, __int64, float);
+__int64 GameHr_174d580(__int64, const char*, __int64, float);
 __int64 LayoutAccessor_155e830(__int64 result, char);
 __int64 LayoutAccessor_1562cf0(__int64 result, const char*);
 __int64 Manager_136a920(__int64, __int64, int, unsigned int, _BYTE*);
@@ -30,7 +30,7 @@ __int64 ui_LayoutAccessor_FindAlignment(__int64*, __int64);
 __int64 ui_LayoutAccessor_FindPane(__int64*, __int64);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, __int64, char);
-char* GameRoutine_a4dbe0(__int64, _BYTE*, char, void*);
+char* task_a4dbe0(__int64, _BYTE*, char, void*);
 extern __int64* GameData_212d670[3];
 extern __int64* GameData_212d678[2];
 extern __int64* GameData_212e348;
@@ -41,7 +41,7 @@ extern __int64 ui_Manager_instance_;
 extern char* GameData_2116648[6];
 extern char GameData_1a9f09e;
 void GameHr_a51e10(__int64, unsigned int, unsigned int, int);
-void GameRoutine_156c5d0(__int64, __int64, char);
+void game_156c5d0(__int64, __int64, char);
 void game_gameui_157cff0(__int64*, __int64, int, char);
 void game_gameui_157d1a0(__int64*, __int64, unsigned int);
 __int64 ObeliskDestinyMenuItem_OnSelect(__int64 a1);
@@ -247,9 +247,9 @@ __int64 ObeliskDestinyMenuItem_ACall(_QWORD* a1)
   else {
     v8 = a1[1];
   }
-  v9 = GameRoutine_1a071f0(v8, "MID_AchieveMenu_Receive_Result", a1[11]);
-  GameRoutine_1a06510(v9 + 824, *(unsigned __int16*)(a1[11] + 64LL));
-  GameRoutine_80e330(v9, "FF_Positive1");
+  v9 = GameHr_1a071f0(v8, "MID_AchieveMenu_Receive_Result", a1[11]);
+  GameHr_1a06510(v9 + 824, *(unsigned __int16*)(a1[11] + 64LL));
+  Se_80e330(v9, "FF_Positive1");
   return 12;
 }
 
@@ -365,12 +365,12 @@ __int64 ObeliskDestinyMenuItem_DrawText(__int64 result)
           v49_.v67 = 8;
           v49_.v53 = -65529;
           v49_.v54 = -65528;
-          v9 = GameRoutine_a4dbe0(v8, v7, 0, &v49_.v49);
+          v9 = task_a4dbe0(v8, v7, 0, &v49_.v49);
           if (v9 != nullptr) {
             v10 = (__int64)v9;
             v11 = ui_LayoutAccessor_FindTextBox(v2, (__int64)"T_Txt");
             if (v11 != 0) {
-              GameRoutine_156c5d0(v11, v10, 0);
+              game_156c5d0(v11, v10, 0);
             }
           }
         }
@@ -533,7 +533,7 @@ __int64 ObeliskDestinyMenuItem_DrawText(__int64 result)
         if (v31 >= 1 && v31 >= v29) {
           v30 = (float)v29 / (float)(unsigned int)v31;
         }
-        GameRoutine_174d580((__int64)v48, "GaugeUp", 7, v30);
+        GameHr_174d580((__int64)v48, "GaugeUp", 7, v30);
         if (v26 != 0) {
           std___1___shared_weak_count___release_weak(v26);
           atomic_fetch_add_explicit((atomic_ullong* volatile)(v26 + 16), 1u,

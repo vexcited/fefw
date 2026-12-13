@@ -6,7 +6,8 @@ __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 (*GameData_20f3a48[])();
 extern __int64 GameData_20f20a0;
 extern __int64* GameData_212e008[9];
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD);
 _QWORD* EmptyShopMenuItem_Buy_186b2c0(__int64* a1);
 __int64 snd_Fade_Destroy_Fade(_QWORD*);
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, __int64, __int64,
@@ -87,7 +88,7 @@ _QWORD* EmptyShopMenuItem_Buy_186b2c0(__int64* a1)
       }
       v12 = v8;
       if (v10_.v11 == nullptr) {
-        GameRoutine_60a310(0);
+        _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0);
       }
       if (((*(__int64 (**)(_QWORD*, __int64*))(*v10_.v11 + 48LL))(v10_.v11,
                                                                   &v12) &

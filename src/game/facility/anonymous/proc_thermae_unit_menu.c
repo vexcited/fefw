@@ -3,7 +3,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_a51e10(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64* GameData_212e348;
 extern __int64* msg_MessageManager_instance__ptr[2];
@@ -19,14 +19,14 @@ ProcThermaeUnitMenu_Unknown6_alt1() __asm__("ProcThermaeUnitMenu_Unknown6");
 __int64 game_facility_anonymous_ProcThermaeUnitMenu_CreateBind_closure_Invoke(
     __int64 a1, __int64* a2);
 char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("GameRoutine_a4dbe0");
+                              void*) __asm__("task_a4dbe0");
 void GameHr_a51e10(__int64, unsigned int, unsigned int, int);
 char* ProcThermaeUnitMenu_Unknown160();
 char* ProcThermaeUnitMenu_Unknown6();
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __attribute__((swiftcall)) void ThermaeFile_950ec0(PSEUDO_X8, __int16*);
-__int64 GameRoutine_94b1e0(__int64);
+__int64 GameHr_94b1e0(__int64);
 __int64 LayoutAccessor_1562cf0(__int64 result, const char*);
 __int64 game_facility_15e8430(__int64);
 __int64 std___1___shared_weak_count___release_weak(__int64);
@@ -85,21 +85,21 @@ __int64 ProcThermaeUnitMenu_Unknown84(__int64 a1)
         if (v8 != 0 && v9 != nullptr) {
           LayoutAccessor_1562060(v9, (__int64)"T_Txt",
                                  *(const char**)(v6 + 32));
-          if ((unsigned int)GameRoutine_94b1e0(v6) >= 0x10000) {
+          if ((unsigned int)GameHr_94b1e0(v6) >= 0x10000) {
             v10 = "Disable";
           }
           else {
             v10 = "Enable";
           }
           LayoutAccessor_1562cf0((__int64)v9, v10);
-          if ((unsigned int)GameRoutine_94b1e0(v6) >= 0x10000) {
+          if ((unsigned int)GameHr_94b1e0(v6) >= 0x10000) {
             v11 = "Icon_Disable";
           }
           else {
             v11 = "Icon_Default";
           }
           LayoutAccessor_1562cf0((__int64)v9, v11);
-          if ((GameRoutine_94b1e0(v6) & 0x20) != 0) {
+          if ((GameHr_94b1e0(v6) & 0x20) != 0) {
             LayoutAccessor_1562cf0((__int64)v9, "Disable");
           }
         LABEL_21:

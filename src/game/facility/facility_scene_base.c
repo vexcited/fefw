@@ -10,9 +10,9 @@ game_facility_FacilitySceneBase_PushState_lambda0_Invoke(__int64 a1,
 __int64 game_facility_FacilitySceneBase_CreateBindInitialLoad_lambda0_Invoke(
     __int64 a1);
 __int16* game_8697c0(__int16* result, char, float);
-__int64 GameRoutine_1486de0();
-__int64 GameRoutine_1553220(__int64 result);
-__int64 GameRoutine_15e2a60();
+__int64 GameHr_1486de0();
+__int64 GameHr_1553220(__int64 result);
+__int64 game_gameui_anonymous_15e2a60();
 __int64 ProcRegistry_65a640(_QWORD*);
 __int64 game_GameView_Update();
 __int64 std___1___shared_weak_count___release_weak(__int64);
@@ -30,8 +30,8 @@ void SceneManager_138a380(_QWORD*);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void FacilitySceneBase_1958ed0(__int64 a1, _QWORD* a2);
 bool game_facility_FacilitySceneBase_PushState_lambda1_Invoke();
-__int64 GameRoutine_13892a0(__int64);
-__int64 GameRoutine_1959b80();
+__int64 game_facility_SceneManager_SceneManager(__int64);
+__int64 _Z16GameStub_1959b80m();
 __int64 ProcInst_657850(__int64, __int64, __int64, char, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_ProcInst_Register(__int64);
@@ -93,7 +93,7 @@ extern int GameData_226d0b8;
 extern int GameData_226d0e8;
 extern int GameData_226d0f8;
 int __cxa_guard_acquire(__int64);
-void GameRoutine_1418aa0();
+void GameHr_1418aa0();
 void __cxa_guard_release(__int64);
 __int64 game_facility_FacilitySceneBase_CreateBindInitialLoad(__int64 a1,
                                                               __int64 a2);
@@ -135,11 +135,11 @@ void FacilitySceneBase_1958ed0(__int64 a1, _QWORD* a2)
 
   if (a2 != nullptr && *(_BYTE*)(a1 + 12) == 1 &&
       (*(_DWORD*)(a1 + 8) & 0x80000000) == 0) {
-    GameRoutine_15e2a60();
+    game_gameui_anonymous_15e2a60();
     *(_DWORD*)(*(_QWORD*)game_script_hub_g_frame_counter_ptr[0] + 156LL) =
         1065353216;
     if (*(_BYTE*)(a1 + 28) == 1) {
-      GameRoutine_1553220(*(unsigned int*)(a1 + 24));
+      GameHr_1553220(*(unsigned int*)(a1 + 24));
       if (*(_BYTE*)(a1 + 28) == 1) {
         *(_BYTE*)(a1 + 28) = 0;
       }
@@ -149,7 +149,7 @@ void FacilitySceneBase_1958ed0(__int64 a1, _QWORD* a2)
     *(_DWORD*)(a1 + 8) = -1;
     *(_BYTE*)(a1 + 12) = 1;
     (*(void (**)(__int64))(*(_QWORD*)a1 + 24LL))(a1);
-    GameRoutine_1486de0();
+    GameHr_1486de0();
     v4 = --GameData_21d92dc;
     *GameData_212d168 = GameData_21d925c[v4];
     game_GameView_Update();
@@ -277,7 +277,7 @@ __int64 game_facility_FacilitySceneBase_CreateBindInitialLoad(__int64 a1,
     GameData_226d0e0 = 0;
     GameData_226d0e8 = 0;
     GameData_226d010 = 0;
-    GameData_226d018 = (__int64)GameRoutine_1959b80;
+    GameData_226d018 = (__int64)_Z16GameStub_1959b80m;
     GameData_226d048 = 10;
     GameData_226d050 = 0;
     GameData_226d058 = (__int64)game_facility_19595c0;
@@ -316,14 +316,14 @@ __int64 game_facility_FacilitySceneBase_CreateBindInitialLoad(__int64 a1,
   *(_BYTE*)(v4 + 176) = 0;
   *(_BYTE*)(v4 + 180) = 0;
   *(_QWORD*)(v4 + 168) = v6 + 2;
-  GameRoutine_1418aa0();
+  GameHr_1418aa0();
   v7 = (__int64**)GameData_212dce8;
   if (*(_QWORD*)GameData_212dce8 != 0) {
     ++*GameData_2130fb8;
   }
   else {
     v8 = (__int64*)fw_memory_HeapManager_Allocate(*v3, 336, 16, 0);
-    GameRoutine_13892a0((__int64)v8);
+    game_facility_SceneManager_SceneManager((__int64)v8);
     v9 = *v8;
     *v7 = v8;
     (*(void (**)(__int64*))(v9 + 16))(v8);

@@ -2,16 +2,18 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_70e760(_QWORD, _QWORD);
+__int64 Dir_70e760(_QWORD, _QWORD);
 extern __int64 game_gmap_GmapClock_instance_;
 extern __int64 game_gmap_GmapClock_kDefaultTime_ptr;
 __int64 ProcSideStorySeq_Unknown18(__int64 result);
-_QWORD* GameRoutine_658c00(_QWORD* result);
+_QWORD*
+_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+    _QWORD* result);
 _QWORD* RouteMenuItem_166e340(__int64, char**, __int64*, __int64*, __int64*,
                               __int64, __int64, __int64, __int64);
-__attribute__((swiftcall)) void GameRoutine_17d8b50(PSEUDO_X8, int, __int64);
-__attribute__((swiftcall)) void GameRoutine_17d8c30(PSEUDO_X8, int, __int64);
-__attribute__((swiftcall)) void GameRoutine_17d8d20(PSEUDO_X8, int, __int64);
+__attribute__((swiftcall)) void task_17d8b50(PSEUDO_X8, int, __int64);
+__attribute__((swiftcall)) void task_17d8c30(PSEUDO_X8, int, __int64);
+__attribute__((swiftcall)) void task_17d8d20(PSEUDO_X8, int, __int64);
 __attribute__((swiftcall)) void game_1603f20(PSEUDO_X8, _QWORD*);
 __int64 GameRoutine_60a020(__int64, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -19,7 +21,7 @@ __int64 game_ProcInst_Unregister(__int64 result);
 __int64 memmove(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 strlen(_QWORD);
-char* GameRoutine_a4dbe0(__int64, _BYTE*, char, void*);
+char* task_a4dbe0(__int64, _BYTE*, char, void*);
 extern __int64 (*GameData_208b2f0[])();
 extern __int64 (*game_ProcInst_vtable[])();
 extern __int64 (*game_menu_anonymous_ProcNextSeq_vtable)();
@@ -41,7 +43,7 @@ __int64 GameRoutine_60a020_alt1(__int64,
                                 const char*) __asm__("GameRoutine_60a020");
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
 char* GameRoutine_a4dbe0_alt1(__int64, const char*, char,
-                              void*) __asm__("GameRoutine_a4dbe0");
+                              void*) __asm__("task_a4dbe0");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -49,7 +51,9 @@ _QWORD* RouteMenuItem_166e340_alt1(__int64, const char**, const char**,
                                    const char**, const char**, __int64, __int64,
                                    __int64,
                                    __int64) __asm__("RouteMenuItem_166e340");
-void GameRoutine_658c00_alt1(__int64*) __asm__("GameRoutine_658c00");
+void GameRoutine_658c00_alt1(__int64*) __asm__(
+    "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
+    "EEED2B8nn210108Ev");
 void ProcSideStorySeq_Destructor(__int64 a1);
 
 void ProcSideStorySeq_Destructor(__int64 a1)
@@ -153,7 +157,7 @@ __int64 ProcSideStorySeq_Unknown18(__int64 result)
   else {
     v2 = game_gmap_GmapClock_kDefaultTime_ptr;
   }
-  result = GameRoutine_70e760(v2, result + 264);
+  result = Dir_70e760(v2, result + 264);
   v3 = (int*)(v1 + 152);
   if ((int)result < 1) {
     goto LABEL_11;
@@ -402,24 +406,21 @@ _QWORD* ProcSideStorySeq_Unknown20(__int64 a1, __int64 a2, __int64 a3,
   }
   v10 = v4[2];
   v11 = v4[3];
-  GameRoutine_17d8b50((void*)((__int64*)v42_.v42), v4[1],
-                      (__int64)&GameData_21759e0);
+  task_17d8b50((void*)((__int64*)v42_.v42), v4[1], (__int64)&GameData_21759e0);
   if (((__int64)v42_.v42[0] & 1) != 0) {
     v12 = v42_.v43;
   }
   else {
     v12 = (char*)v42_.v42 + 1;
   }
-  GameRoutine_17d8c30((void*)((__int64*)v40_.v40), v10,
-                      (__int64)&GameData_21759e0);
+  task_17d8c30((void*)((__int64*)v40_.v40), v10, (__int64)&GameData_21759e0);
   if (((__int64)v40_.v40[0] & 1) != 0) {
     v13 = v40_.v41;
   }
   else {
     v13 = (char*)v40_.v40 + 1;
   }
-  GameRoutine_17d8d20((void*)((__int64*)v38_.v38), v11,
-                      (__int64)&GameData_21759e0);
+  task_17d8d20((void*)((__int64*)v38_.v38), v11, (__int64)&GameData_21759e0);
   v14 = msg_MessageManager_instance__ptr[0];
   if (((__int64)v38_.v38[0] & 1) != 0) {
     v15 = v38_.v39;

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_e51940(_QWORD, _QWORD);
+__int64 GameHr_e51940(_QWORD, _QWORD);
 __n128 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 (*GameData_1fe6370[])();
 extern __int64 (*game_combat_GambitSetPosition_vtable[])();
@@ -29,7 +29,7 @@ __int64 game_combat_GambitSetPosition_Run(__int64 a1)
   v3_.v3[0] = GameData_1fe6370;
   v3_.v3[1] = a1;
   v3_.v4 = v3_.v3;
-  GameRoutine_e51940(a1, v3_.v3);
+  GameHr_e51940(a1, v3_.v3);
   result = (__int64)v3_.v4;
   if (v3_.v4 == v3_.v3) {
     v2 = 32;

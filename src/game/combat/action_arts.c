@@ -5,7 +5,7 @@
 struct PseudoSret {
   _QWORD words[3];
 };
-__int64 GameRoutine_1079e10(__int64);
+__int64 CharacterAnimator_1079e10(__int64);
 __int64 GameRoutine_1098db0(_QWORD);
 extern __int64 (*game_combat_ActionArts_vtable[])();
 __int64 ActionArts_Unknown6(__int64 a1);
@@ -22,12 +22,12 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_script_hub_g_frame_counter_ptr[3];
 extern __int64* GameData_212d448[9];
 extern int* GameData_212ff10;
-__attribute__((swiftcall)) void GameRoutine_108d740(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void GameHr_108d740(PSEUDO_X8, _QWORD, _QWORD);
 void CharacterSelfie_10a6ac0(__int64);
 float ActionArts_Unknown7(__int64 a1);
 __int64 ActionArts_Unknown2_alt1(_QWORD* a1) __asm__("ActionArts_Unknown2");
 __n128 game_combat_ActionArts_OnEnter_lambda0_Invoke(__int64 a1);
-_DWORD* GameRoutine_10de8e0(_DWORD* result);
+_DWORD* GameHr_10de8e0(_DWORD* result);
 __int64 CharacterModel_1071880(__int64, int);
 __int64 Signal_d30a60(__int64**, const char*, __int64, __int64);
 __int64 game_character_CharacterSelfie_Start(__int64 result, char, __int64*);
@@ -115,7 +115,7 @@ _DWORD* game_combat_ActionArts_OnEnter(__int64 a1)
   if (result != nullptr &&
           *(_BYTE*)((v5 = *((_QWORD*)result + 1)) + 104) == 2 &&
           (*(_WORD*)(v5 + 754) & 1) != 0 &&
-          (result = GameRoutine_10de8e0(result), v3 = *v2, *v2 == 0) ||
+          (result = GameHr_10de8e0(result), v3 = *v2, *v2 == 0) ||
       (v6 = *(_QWORD*)(v3 + 8)) == 0 || (*(_BYTE*)(v6 + 113) & 0x80) == 0) {
     v7 = *(_QWORD*)(a1 + 8);
     *(_DWORD*)(v7 + 648) = 0;
@@ -305,7 +305,7 @@ __int64 ActionArts_Unknown6(__int64 a1)
   int v3;
   int v5;
 
-  result = GameRoutine_1079e10(*(_QWORD*)(*(_QWORD*)(a1 + 8) + 368LL));
+  result = CharacterAnimator_1079e10(*(_QWORD*)(*(_QWORD*)(a1 + 8) + 368LL));
   if ((result & 1) != 0) {
     v3 = *(_DWORD*)(a1 + 16);
     if (v3 != 1 && v3 != 3) {
@@ -532,9 +532,9 @@ __n128 game_combat_ActionArts_OnEnter_lambda0_Invoke(__int64 a1)
     __int64 v4;
   } v3_;
 
-  GameRoutine_108d740((void*)(&v3_.v3),
-                      *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(a1 + 8) + 8LL) + 376LL),
-                      "Btl_Charge_Smoke");
+  GameHr_108d740((void*)(&v3_.v3),
+                 *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(a1 + 8) + 8LL) + 376LL),
+                 "Btl_Charge_Smoke");
   v2 = v3_.v4;
   if (v3_.v4 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v3_.v4 + 8),
                                   0xFFFFFFFFFFFFFFFFLL) == 0) {

@@ -3,11 +3,11 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_e41cc0(__int64, long double, long double);
-__int64 GameRoutine_e51940(_QWORD, _QWORD);
+__int64 GameHr_e51940(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak();
 __n128 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
-char* GameRoutine_e37f80(signed __int64*, char*, char*);
+char* GameHr_e37f80(signed __int64*, char*, char*);
 extern __int64 (*GameData_1fe65c0[])();
 extern __int64 (*game_combat_GambitAttack_vtable[])();
 extern __int64 (*game_combat_IGambitKey_vtable)();
@@ -29,8 +29,7 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
-char* GameRoutine_e37f80_alt1(__int64*, char*,
-                              char*) __asm__("GameRoutine_e37f80");
+char* GameRoutine_e37f80_alt1(__int64*, char*, char*) __asm__("GameHr_e37f80");
 __int64 game_combat_GambitAttack_Run_lambda0_Invoke(__int64 a1, __int64* a2,
                                                     _DWORD* a3);
 
@@ -46,7 +45,7 @@ __int64 game_combat_GambitAttack_Run(__int64 a1)
   v3_.v3[0] = GameData_1fe65c0;
   v3_.v3[1] = a1;
   v3_.v4 = v3_.v3;
-  GameRoutine_e51940(a1, v3_.v3);
+  GameHr_e51940(a1, v3_.v3);
   result = (__int64)v3_.v4;
   if (v3_.v4 == v3_.v3) {
     v2 = 32;

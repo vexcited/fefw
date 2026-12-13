@@ -5,9 +5,9 @@
 
 extern __int64 (*GameData_210fe18[])();
 __attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
-__int64 GameRoutine_156c5d0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_19ef8e0(_QWORD, _QWORD);
-__int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_19ef8e0(_QWORD, _QWORD);
+__int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_menu_PageTab_SetupImage(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                                      _QWORD);
@@ -20,7 +20,8 @@ extern __int64 GameData_20f7088;
 extern __int64* GameData_212e008[9];
 extern __int64* msg_MessageManager_instance__ptr[2];
 extern char* GameData_20f7830[12];
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD);
 __int64 ItemShopSelectMenu_1873c90_alt1(_BYTE* a1) __asm__(
     "ItemShopSelectMenu_1873c90");
 __int64 ItemShopSelectMenu_1873d80(_QWORD* a1);
@@ -37,13 +38,12 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
-bool GameRoutine_19ef8e0_alt1(_QWORD*, _QWORD*) __asm__("GameRoutine_19ef8e0");
+bool GameRoutine_19ef8e0_alt1(_QWORD*, _QWORD*) __asm__("GameHr_19ef8e0");
 char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("GameRoutine_a4dbe0");
-void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("GameRoutine_156c5d0");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+                              void*) __asm__("task_a4dbe0");
+void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64 ItemShopSelectMenu_1873c90(int* a1);
 void ItemShopSelectMenu_1873eb0(__int64* a1);
 bool ItemShopSelectMenu_18742d0(__int64 a1, __int64 a2, __int64 a3);

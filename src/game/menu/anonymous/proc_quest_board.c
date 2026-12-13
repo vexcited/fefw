@@ -4,8 +4,9 @@
 #pragma GCC visibility push(hidden)
 
 extern __int64 (*GameData_210fe18[])();
-__int64 GameRoutine_16e0c00(_QWORD, _QWORD);
-__int64 GameRoutine_1847710(__int64, int, __int64);
+__int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
+__int64 llvm_libcxx_21_libcxx_include___functional_1847710(__int64, int,
+                                                           __int64);
 __int64 GameSubquestData_125a000(_QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_gmap_SpotMgr_FindSpot(_QWORD);
@@ -19,7 +20,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 void ProcQuestBoard_18485e0();
 __int64 ProcQuestBoard_Unknown128(__int64 a1);
 bool ProcQuestBoard_Unknown144(__int64 a1);
-__int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memmove(_QWORD, _QWORD, _QWORD);
 __int64 strlen(_QWORD);
 extern __int64 (*msg_TagSelector_vtable[])();
@@ -35,7 +36,7 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
 char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("GameRoutine_a4dbe0");
+                              void*) __asm__("task_a4dbe0");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void __attribute__((noreturn)) String_60a1d0_alt1() __asm__("String_60a1d0");
 _BYTE* ProcInst_657a50(__int64, char);
@@ -442,11 +443,11 @@ __int64 ProcQuestBoard_Unknown128(__int64 a1)
     do {
       v8 = *v6++;
       v9 = fw_memory_HeapManager_Allocate(*v2, 176, 16, 0);
-      GameRoutine_1847710(v9, 1, v8);
+      llvm_libcxx_21_libcxx_include___functional_1847710(v9, 1, v8);
       *(_QWORD*)v9 = game_menu_anonymous_QuestBoardMenuItem_vtable;
       *(_BYTE*)(v9 + 160) = 0;
       *(_QWORD*)(v9 + 144) = GameData_20e5c58;
-      result = GameRoutine_16e0c00(a1, v9);
+      result = BasicMenuCursor_16e0c00(a1, v9);
     } while (v6 != v7);
     v6 = v12_.v12;
   }

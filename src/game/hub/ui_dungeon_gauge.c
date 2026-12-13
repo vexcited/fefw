@@ -10,10 +10,9 @@ extern __int64* GameData_212f0b8[5];
 _QWORD* UIDungeonGauge_Destructor(_QWORD* result);
 __int64 UIDungeonGauge_DeletingDestructor(_QWORD* a1);
 __attribute__((swiftcall)) void GameRoutine_eb68e0(PSEUDO_X8, int);
-__int64 GameRoutine_16247c0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_16249f0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                            _QWORD);
-__int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_16247c0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_16249f0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 UIBase_da1870(void);
 __int64 Unit_6c8300(_QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free_alt1(_QWORD) __asm__(
@@ -27,19 +26,19 @@ extern char GameData_1a9f09e;
 __int64 UIDungeonGauge_Unknown2_alt1() __asm__("UIDungeonGauge_Unknown2");
 __attribute__((swiftcall)) void game_eb68e0(PSEUDO_X8, int);
 __int64 GameRoutine_16247c0_alt1(__int64 result, int,
-                                 char) __asm__("GameRoutine_16247c0");
+                                 char) __asm__("GameHr_16247c0");
 __int64 Unit_6c8300_alt1(_QWORD*, char) __asm__("Unit_6c8300");
 char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("GameRoutine_a4dbe0");
+                              void*) __asm__("task_a4dbe0");
 void GameRoutine_16249f0_alt1(__int64, __int64, unsigned int, unsigned int,
                               unsigned int, unsigned int,
-                              unsigned int) __asm__("GameRoutine_16249f0");
+                              unsigned int) __asm__("GameHr_16249f0");
 void UIBase_da1870_alt1(float*) __asm__("UIBase_da1870");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void UIDungeonGauge_Unknown2(float* a1);
 char* GameRoutine_a4dbe0_alt2(__int64, const char*, char,
-                              void*) __asm__("GameRoutine_a4dbe0");
+                              void*) __asm__("task_a4dbe0");
 
 _QWORD* UIDungeonGauge_Destructor(_QWORD* result)
 {

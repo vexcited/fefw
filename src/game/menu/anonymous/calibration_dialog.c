@@ -15,7 +15,9 @@ __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
 __int64 BasicMenuCursor_16ddaa0(_QWORD, _QWORD);
 __int64 BasicMenuCursor_16ddbe0(_QWORD);
 __int64 GameRoutine_16df7a0(__int64 result);
-__int64 GameRoutine_6680e0(_QWORD, _QWORD);
+__int64
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
+        _QWORD, _QWORD);
 __int64 LayoutAccessor_1562680(_QWORD, _QWORD, long double);
 __int64 LayoutAccessor_1563280(_QWORD, _QWORD, _QWORD);
 __int64 game_1552980(void);
@@ -33,20 +35,21 @@ extern __int64 GameData_2258178;
 extern __int64 game_GameModeData_instance_;
 void game_menu_anonymous_CalibrationDialog_Tick_alt1(__int64 a1) __asm__(
     "game_menu_anonymous_CalibrationDialog_Tick");
-__int64 GameRoutine_155da20(__int64 result, float);
-__int64 GameRoutine_156bee0(__int64 result, __int64, __int64, __int64, char,
-                            float, float);
+__int64 GameHr_155da20(__int64 result, float);
+__int64 GameHr_156bee0(__int64 result, __int64, __int64, __int64, char, float,
+                       float);
 __int64 LayoutAccessor_155c910(__int64, __int64*);
 __int64 LayoutAccessor_155cda0(__int64 result, __int64, char*);
 __int64 ui_LayoutAccessor_FindPane(__int64*, __int64, long double);
 __int64 ui_LayoutAccessor_SetPaneSize(__int64 result, __int64, float, float);
 float ui_LayoutAccessor_GetPaneSize(__int64*, __int64);
-void GameRoutine_1648c60(__int64, long double);
+void Dialog_1648c60(__int64, long double);
 __int64 CalibrationDialog_Unknown135(__int64 a1, long double a2);
 _QWORD*
 BasicMenuCursor_16ddbe0_alt1(_QWORD* result) __asm__("BasicMenuCursor_16ddbe0");
-_QWORD* GameRoutine_6680e0_alt1(_QWORD* result,
-                                _QWORD*) __asm__("GameRoutine_6680e0");
+_QWORD* GameRoutine_6680e0_alt1(_QWORD* result, _QWORD*) __asm__(
+    "_ZNSt3__110__function12__value_"
+    "funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_");
 __attribute__((swiftcall)) void
 LayoutAccessor_1560070_alt1(PSEUDO_X8, __int64*,
                             const char*) __asm__("LayoutAccessor_1560070");
@@ -456,12 +459,12 @@ __int64 CalibrationDialog_Unknown135(__int64 a1, long double a2)
   unsigned __int64 v14;
   _BYTE v15[4];
 
-  GameRoutine_1648c60(a1, a2);
+  Dialog_1648c60(a1, a2);
   LayoutAccessor_155c910(a1 + 1504, (__int64*)(a1 + 848));
   LayoutAccessor_155cda0(a1 + 1504, (__int64)"Gauge", nullptr);
   v4 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
   v5 = 0x0.0p+0f;
-  GameRoutine_155da20(a1 + 1504, COERCE_AS(float, v4));
+  GameHr_155da20(a1 + 1504, COERCE_AS(float, v4));
   v7 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
       unsigned int, (float)(ui_LayoutAccessor_GetPaneSize((__int64*)(a1 + 848),
                                                           (__int64)"A_Txt"))));
@@ -474,7 +477,7 @@ __int64 CalibrationDialog_Unknown135(__int64 a1, long double a2)
     v11 = LANES128_OF(
               vmulq_f32(*(float32x4_t*)(v9 + 128), *(float32x4_t*)(v9 + 128)))
               .n128_u64[0];
-    GameRoutine_156bee0(
+    GameHr_156bee0(
         v9, (__int64)&v14, (__int64)&v13, (__int64)v15, 0,
         sqrtf((float)(*(float*)&v11 +
                       (float)(COERCE_FLOAT(*(_OWORD*)(v9 + 112)) *

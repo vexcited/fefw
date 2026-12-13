@@ -11,14 +11,15 @@ __int64 TelopRideSkillLearn_Unknown56(__int64 a1);
 __int64 TelopRideSkillLearn_Destructor(__int64 a1);
 __int64 TelopRideSkillLearn_DeletingDestructor(__int64 a1);
 __int64 LayoutAccessor_1562cf0(__int64 result, const char*);
-__attribute__((swiftcall)) void GameRoutine_9b8fe0(PSEUDO_X8, __int64*,
-                                                   const char**);
+__attribute__((swiftcall)) void
+_ZN2ui14LayoutAccessor10GetControlINS_7control9TextBoxExEEENSt3__18weak_ptrIT_EERKNS4_17basic_string_viewIcNS4_11char_traitsIcEEEE(
+    PSEUDO_X8, __int64*, const char**);
 __attribute__((swiftcall)) void TextBoxEx_188aa00(PSEUDO_X8, __int64, int);
-__int64* GameRoutine_1760e40(__int64, unsigned int);
+__int64* game_telop_1760e40(__int64, unsigned int);
 __int64* LayoutAccessor_155fbe0(__int64*, const char*);
 __int64 EmbeddedImage_1889bf0(__int64, __int64);
-__int64 GameRoutine_17644e0(__int64*, __int64, __int64, __int64);
-__int64 GameRoutine_1842180(__int64, int);
+__int64 game_telop_17644e0(__int64*, __int64, __int64, __int64);
+__int64 GameHr_1842180(__int64, int);
 __int64
 LayoutAccessor_1562cf0_alt1(__int64 result,
                             unsigned int*) __asm__("LayoutAccessor_1562cf0");
@@ -29,7 +30,7 @@ __int64 ui_LayoutAccessor_FindPane(__int64*, const char*);
 extern __int64 (*GameData_20c2520[])();
 extern __int64* GameData_212d670[3];
 extern __int64* GameData_212d678[2];
-void GameRoutine_1768ea0(__int64, __int64*);
+void game_telop_1768ea0(__int64, __int64*);
 __int64 game_telop_TelopRideSkillLearn_BuildContents(__int64 a1);
 
 __int64 TelopRideSkillLearn_Unknown56(__int64 a1)
@@ -87,7 +88,7 @@ __int64 game_telop_TelopRideSkillLearn_BuildContents(__int64 a1)
     __int64 (***v17)();
   } v15_;
 
-  v2 = GameRoutine_1760e40(a1, 0x13u);
+  v2 = game_telop_1760e40(a1, 0x13u);
   LayoutAccessor_1562cf0_alt1((__int64)v2, (unsigned int*)"Reliance");
   v3 = LayoutAccessor_155fbe0(v2, "L_RelianceLv");
   v4 = *(_DWORD*)(a1 + 1216);
@@ -95,13 +96,13 @@ __int64 game_telop_TelopRideSkillLearn_BuildContents(__int64 a1)
   if (v5 != 0) {
     v5 = __dynamic_cast(v5, GameData_212d670[0], GameData_212d678[0], 0);
   }
-  GameRoutine_1842180(v5, v4);
+  GameHr_1842180(v5, v4);
   v6 = *(_QWORD*)(a1 + 1168);
   v7 = *(_QWORD*)(a1 + 1208);
   v15_.v15 = GameData_20c2520;
   v15_.v16 = a1;
   v15_.v17 = &v15_.v15;
-  GameRoutine_17644e0(v2, v6, v7, (__int64)&v15_.v15);
+  game_telop_17644e0(v2, v6, v7, (__int64)&v15_.v15);
   if (v15_.v17 == &v15_.v15) {
     v8 = 4;
   }
@@ -115,7 +116,8 @@ __int64 game_telop_TelopRideSkillLearn_BuildContents(__int64 a1)
 LABEL_8:
   v14[0] = "L_Txt";
   v14[1] = (_BYTE*)((_UNKNOWN*)0x5LL);
-  GameRoutine_9b8fe0((void*)(&v15_.v15), v2, v14);
+  _ZN2ui14LayoutAccessor10GetControlINS_7control9TextBoxExEEENSt3__18weak_ptrIT_EERKNS4_17basic_string_viewIcNS4_11char_traitsIcEEEE(
+      (void*)(&v15_.v15), v2, v14);
   result = v15_.v16;
   if (v15_.v16 == 0) {
     return result;
@@ -132,7 +134,7 @@ LABEL_8:
     }
     goto LABEL_24;
   }
-  GameRoutine_1768ea0(a1, v2);
+  game_telop_1768ea0(a1, v2);
   TextBoxEx_188aa00((void*)(&v15_.v15), v11, 0);
   result = v15_.v16;
   if (v15_.v16 != 0) {

@@ -2,15 +2,15 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_639910(char*, _QWORD*);
-unsigned __int128
-GameRoutine_639910_pair(char*, _QWORD*) __asm__("GameRoutine_639910");
+__int64 GameHr_639910(char*, _QWORD*);
+unsigned __int128 GameRoutine_639910_pair(char*,
+                                          _QWORD*) __asm__("GameHr_639910");
 // The value, the context and the 16 bytes of parsed specifications.
 __int64 GameRoutine_63f060(_BYTE*, __int64, __int64, float);
 __int64 GameRoutine_640a40(_BYTE*, __int64, __int64, double);
 __int64 GameRoutine_642060(_BYTE*, __int64, __int64, long double);
 __int64 GameRoutine_642ea0(__int64, char*, __int64, __int64*);
-__int64 GameRoutine_642fe0(__int64**, __int64*);
+__int64 GameHr_642fe0(__int64**, __int64*);
 __int64 fs_638a60(__int64**, char);
 __int64 fs_63cc30(__int64, unsigned __int8);
 __int64 fs_63cd90(__int64, unsigned int);
@@ -19,9 +19,9 @@ __int64 fs_63dab0(__int64, __int64, unsigned __int64, __int64);
 __int64 fs_63ec50(__int64, unsigned int);
 __int64 fs_63eda0(__int64, unsigned __int64);
 __int64 fs_63eef0(__int64, __int64, unsigned __int64, unsigned __int64);
-unsigned __int64 GameRoutine_1a09c70(const char*);
-unsigned __int8* GameRoutine_638b90(char*, unsigned __int8**, __int16);
-void __attribute__((noreturn)) GameRoutine_638240(const char*);
+unsigned __int64 strlen_plt(const char*);
+unsigned __int8* GameHr_638b90(char*, unsigned __int8**, __int16);
+void __attribute__((noreturn)) GameHr_638240(const char*);
 void __attribute__((noreturn)) fs_639520(__int64);
 __int64 fs_638520(__int64** a1, __int64* a2);
 unsigned __int64 fs_63b370(__int64 a1, unsigned int* a2);
@@ -69,8 +69,8 @@ __int64 fs_638520(__int64** a1, __int64* a2)
 
   switch (*((_BYTE*)a2 + 16)) {
   case 0:
-    GameRoutine_638240("The argument index value is too large for the number "
-                       "of arguments supplied");
+    GameHr_638240("The argument index value is too large for the number "
+                  "of arguments supplied");
   case 1:
     return fs_638a60(a1, *(_BYTE*)a2);
   case 2:
@@ -97,7 +97,7 @@ __int64 fs_638520(__int64** a1, __int64* a2)
     if (*(_BYTE*)a1[2] == 1) {
       v11 = *a1;
       v12 = a1;
-      v13 = GameRoutine_638b90((char*)&v41_.v41, (unsigned __int8**)*a1, 319);
+      v13 = GameHr_638b90((char*)&v41_.v41, (unsigned __int8**)*a1, 319);
       if ((unsigned int)BYTE1(v41_.v41) - 13 < 6) {
         if ((SWORD1(v41_.v41) & 0x80000000) == 0 && v41_.v42 == -1) {
           v41_.v42 = 6;
@@ -130,7 +130,7 @@ __int64 fs_638520(__int64** a1, __int64* a2)
     }
     v19 = *a1;
     v20 = a1;
-    v21 = GameRoutine_638b90((char*)&v41_.v41, (unsigned __int8**)*a1, 319);
+    v21 = GameHr_638b90((char*)&v41_.v41, (unsigned __int8**)*a1, 319);
     if ((unsigned int)BYTE1(v41_.v41) - 13 < 6) {
       if ((SWORD1(v41_.v41) & 0x80000000) == 0 && v41_.v42 == -1) {
         v41_.v42 = 6;
@@ -159,7 +159,7 @@ __int64 fs_638520(__int64** a1, __int64* a2)
     if (*(_BYTE*)a1[2] == 1) {
       v15 = *a1;
       v16 = a1;
-      v17 = GameRoutine_638b90((char*)&v41_.v41, (unsigned __int8**)*a1, 319);
+      v17 = GameHr_638b90((char*)&v41_.v41, (unsigned __int8**)*a1, 319);
       if ((unsigned int)BYTE1(v41_.v41) - 13 >= 6) {
         if (BYTE1(v41_.v41) > 0xCu || ((1 << SBYTE1(v41_.v41)) & 0x1801) == 0) {
         LABEL_65:
@@ -186,7 +186,7 @@ __int64 fs_638520(__int64** a1, __int64* a2)
     if (*(_BYTE*)a1[2] == 1) {
       v23 = *a1;
       v24 = a1;
-      v25 = GameRoutine_638b90((char*)&v41_.v41, (unsigned __int8**)*a1, 296);
+      v25 = GameHr_638b90((char*)&v41_.v41, (unsigned __int8**)*a1, 296);
       if (BYTE1(v41_.v41) >= 2u && BYTE1(v41_.v41) != 19) {
         goto LABEL_64;
       }
@@ -194,7 +194,7 @@ __int64 fs_638520(__int64** a1, __int64* a2)
       a1 = v24;
     }
     v27 = a1[1];
-    v28 = GameRoutine_1a09c70(v22);
+    v28 = strlen_plt(v22);
     result = GameRoutine_642ea0((__int64)&v41_.v41, v22, v28, v27);
     *v27 = result;
     return result;
@@ -209,11 +209,11 @@ __int64 fs_638520(__int64** a1, __int64* a2)
     if (*(_BYTE*)a1[2] == 1) {
       v5 = *a1;
       v6 = a1;
-      v7 = GameRoutine_638b90((char*)&v41_.v41, (unsigned __int8**)*a1, 296);
+      v7 = GameHr_638b90((char*)&v41_.v41, (unsigned __int8**)*a1, 296);
       if (BYTE1(v41_.v41) >= 2u && BYTE1(v41_.v41) != 19) {
       LABEL_64:
-        GameRoutine_638240("The type option contains an invalid value for a "
-                           "string formatting argument");
+        GameHr_638240("The type option contains an invalid value for a "
+                      "string formatting argument");
       }
       *v5 = (__int64)v7;
       a1 = v6;
@@ -223,7 +223,7 @@ __int64 fs_638520(__int64** a1, __int64* a2)
     *v9 = result;
     return result;
   case 0xE:
-    return GameRoutine_642fe0(a1, a2);
+    return GameHr_642fe0(a1, a2);
   case 0xF:
     return ((__int64 (*)(__int64*, __int64*, __int64))a2[1])(*a1, a1[1], *a2);
   default:
@@ -237,8 +237,8 @@ unsigned __int64 fs_63b370(__int64 a1, unsigned int* a2)
 
   switch (*((_BYTE*)a2 + 16)) {
   case 0:
-    GameRoutine_638240("The argument index value is too large for the number "
-                       "of arguments supplied");
+    GameHr_638240("The argument index value is too large for the number "
+                  "of arguments supplied");
   case 1:
   case 2:
   case 5:
@@ -250,8 +250,8 @@ unsigned __int64 fs_63b370(__int64 a1, unsigned int* a2)
   case 0xD:
   case 0xE:
   case 0xF:
-    GameRoutine_638240("Replacement argument isn't a standard signed or "
-                       "unsigned integer type");
+    GameHr_638240("Replacement argument isn't a standard signed or "
+                  "unsigned integer type");
   case 3:
     result = *a2;
     if ((result & 0x80000000) != 0) {
@@ -262,7 +262,7 @@ unsigned __int64 fs_63b370(__int64 a1, unsigned int* a2)
     result = *(_QWORD*)a2;
     if ((*(_QWORD*)a2 & 0x8000000000000000LL) != 0) {
     LABEL_13:
-      GameRoutine_638240("An argument index may not have a negative value");
+      GameHr_638240("An argument index may not have a negative value");
     }
     if (result >> 31 != 0) {
       goto LABEL_11;
@@ -278,7 +278,7 @@ unsigned __int64 fs_63b370(__int64 a1, unsigned int* a2)
     result = *(_QWORD*)a2;
     if (*(_QWORD*)a2 >> 31 != 0) {
     LABEL_11:
-      GameRoutine_638240(
+      GameHr_638240(
           "The value of the argument index exceeds its maximum value");
     }
     return result;

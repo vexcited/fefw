@@ -8,7 +8,8 @@ extern __int64 (*GameData_1fa8688[])();
 extern __int64 GameData_21c6980;
 extern __int64 GameData_21ca018;
 extern __int64 game_GameModeData_instance_;
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 __int64 game_ShopFile_Supply(__int64 result, __int64 a2);
 __int64 game_ShopFile_Supply_lambda0_Invoke(__int64 result, __int64* a2);
 __int64 game_GameVariableTable_Find_alt1(_QWORD*, unsigned __int64*) __asm__(
@@ -101,7 +102,7 @@ __int64 game_ShopFile_Supply(__int64 result, __int64 a2)
         }
       LABEL_22:
         if (v19_.v20 == nullptr) {
-          GameRoutine_60a310(0, a2);
+          _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, a2);
         }
         LOBYTE(result) = (*(__int64 (**)(_QWORD*, __int64*))(*v19_.v20 + 48LL))(
             v19_.v20, v7);

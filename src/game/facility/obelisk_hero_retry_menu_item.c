@@ -4,15 +4,15 @@
 #pragma GCC visibility push(hidden)
 
 extern __int64 (*GameData_210fe18[])();
-__int64 GameRoutine_1723840(_QWORD, _QWORD, _QWORD);
+__int64 game_facility_anonymous_1723840(_QWORD, _QWORD, _QWORD);
 __int64 ObeliskHeroRetryMenuItem_Unknown25(__int64 a1);
 __int64 LayoutAccessor_1562cf0(__int64 result, unsigned int*);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 std___1___shared_weak_count_lock(__int64);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, const char*);
-char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
+char* task_a4dbe0(__int64, const char*, char, void*);
 extern __int64 msg_MessageManager_instance_;
-void GameRoutine_156c5d0(__int64, __int64, char);
+void game_156c5d0(__int64, __int64, char);
 void game_menu_GameMenuItem_DrawText(_QWORD*);
 __int64 ObeliskHeroRetryMenuItem_Unknown55(__int64 a1);
 
@@ -42,12 +42,12 @@ __int64 ObeliskHeroRetryMenuItem_Unknown55(__int64 a1)
         else {
           v5 = "MID_HeroMenu_Restart";
         }
-        v6 = GameRoutine_a4dbe0(msg_MessageManager_instance_, v5, 0, &tag_);
+        v6 = task_a4dbe0(msg_MessageManager_instance_, v5, 0, &tag_);
         if (v6 != nullptr) {
           v7 = (__int64)v6;
           v8 = ui_LayoutAccessor_FindTextBox(v3, "T_Txt");
           if (v8 != 0) {
-            GameRoutine_156c5d0(v8, v7, 0);
+            game_156c5d0(v8, v7, 0);
           }
         }
         result = LayoutAccessor_1562cf0((__int64)v3,
@@ -71,8 +71,8 @@ __int64 ObeliskHeroRetryMenuItem_Unknown25(__int64 a1)
   if (*(_QWORD*)(v1 + 152) != 0) {
     v1 = *(_QWORD*)(v1 + 152);
   }
-  GameRoutine_1723840(v1, *(unsigned __int8*)(a1 + 83),
-                      *(unsigned int*)(a1 + 84));
+  game_facility_anonymous_1723840(v1, *(unsigned __int8*)(a1 + 83),
+                                  *(unsigned int*)(a1 + 84));
   return 10;
 }
 

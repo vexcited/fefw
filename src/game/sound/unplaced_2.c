@@ -5,7 +5,7 @@
 __attribute__((swiftcall)) void snd_1190b0(PSEUDO_X8, __int64 result, __int64,
                                            __int64, unsigned __int8*, __int64,
                                            __int64, __int64);
-__int64 GameRoutine_10d050(__int64, __int64);
+__int64 _ZN3snd4FadeaSERKS0_(__int64, __int64);
 __int64 snd_Fade_Destroy_Fade(_QWORD*);
 extern __int64* snd_g_manager_ptr[4];
 void snd_Fade_Fade_10c830(__int64, float);
@@ -48,7 +48,7 @@ __attribute__((swiftcall)) void game_sound_80e590(PSEUDO_X8 x8_, __int64 result,
     v12_.v13 = 0x3F80000000000000LL;
     v12_.v14 = 0x1000100000000LL;
     *(_DWORD*)((char*)v12_.v15 + 7) = 0;
-    GameRoutine_10d050((__int64)v12_.v12, (__int64)&v10_.v10);
+    _ZN3snd4FadeaSERKS0_((__int64)v12_.v12, (__int64)&v10_.v10);
     v12_.v13 = a4 | 0x3F80000000000000LL;
     BYTE4(v12_.v15[0]) = 0;
     v12_.v14 = 0x1000100000000LL;

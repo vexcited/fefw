@@ -2,8 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_111ed70(_QWORD);
-__int64 GameRoutine_111f3e0(_QWORD, _QWORD);
+__int64 GameHr_111ed70(_QWORD);
+__int64
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj33EEEEE4swapB8nn210108ERS7_(
+        _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 (*GameData_2008160[])();
 extern __int64 (*game_combat_MagicCatalog_vtable[])();
@@ -20,18 +22,18 @@ void MagicCatalog_109c060_alt2(__int64*) __asm__("MagicCatalog_109c060");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void MagicCatalog_109bf60(__int64 a1, __int64 a2);
-__int64 GameRoutine_111ef70(__int64, const char*, ...);
-__int64 GameRoutine_111f040(__int64, const char*, int*, unsigned int);
-__int64 GameRoutine_111f130(__int64, const char*, int*, unsigned int);
-__int64 GameRoutine_65f9a0(_QWORD*, unsigned int*, unsigned int);
+__int64 game_111ef70(__int64, const char*, ...);
+__int64 GameHr_111f040(__int64, const char*, int*, unsigned int);
+__int64 GameHr_111f130(__int64, const char*, int*, unsigned int);
+__int64 GameHr_65f9a0(_QWORD*, unsigned int*, unsigned int);
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 game_6616e0(float*, unsigned int*);
-const char* GameRoutine_111f310(__int64, const char*, __int64, char*);
+const char* GameHr_111f310(__int64, const char*, __int64, char*);
 const char* game_HashString32(const char* result);
 extern __int64 fw_memory_g_heap_manager;
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void game_109b6a0(__int64, __int64*);
 void game_combat_MagicCatalog_MagicCatalog_lambda0_Invoke(__int64 a1,
                                                           __int64 a2);
@@ -82,7 +84,8 @@ __int64 game_combat_MagicCatalog_MagicCatalog(__int64 a1)
   v8_.v8[1] = a1;
   v10_.v10[0] = GameData_2008160;
   v10_.v10[1] = a1;
-  GameRoutine_111f3e0(v10_.v10, v4 + 16);
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj33EEEEE4swapB8nn210108ERS7_(
+      v10_.v10, v4 + 16);
   if (v10_.v11 == v10_.v10) {
     v5 = 32;
   }
@@ -94,7 +97,7 @@ __int64 game_combat_MagicCatalog_MagicCatalog(__int64 a1)
   }
   (*(void (**)(__int64))(*v10_.v11 + v5))((__int64)v10_.v11);
 LABEL_8:
-  GameRoutine_111ed70(v4);
+  GameHr_111ed70(v4);
   result = (__int64)v8_.v9;
   if (v8_.v9 == v8_.v8) {
     v7 = 32;
@@ -498,7 +501,7 @@ void game_combat_MagicCatalog_MagicCatalog_lambda0_Invoke(__int64 a1,
   if (*(_BYTE*)(a2 + 64) == 1) {
     v4 = *(_QWORD**)(a2 + 8);
     LODWORD(v76_.v76) = (unsigned int)game_HashString32("Item");
-    v5 = GameRoutine_65f9a0(v4, (unsigned int*)&v76_.v76, 0);
+    v5 = GameHr_65f9a0(v4, (unsigned int*)&v76_.v76, 0);
     v6 = v2[1];
     v7 = v2[2];
     v8 = v5;
@@ -565,7 +568,7 @@ void game_combat_MagicCatalog_MagicCatalog_lambda0_Invoke(__int64 a1,
           v8 = 0x12F684BDA12F684LL;
         }
         if (v8 > 0x12F684BDA12F684LL) {
-          GameRoutine_60a210();
+          _ZSt28__throw_bad_array_new_lengthB8nn210108v();
         }
         v72 = v8;
         v14 = 216LL * (unsigned int)v11;
@@ -752,13 +755,13 @@ void game_combat_MagicCatalog_MagicCatalog_lambda0_Invoke(__int64 a1,
   if (v2[2] != v2[1]) {
     v41 = 0;
     while (1) {
-      GameRoutine_111ef70(a2, "%s[%d]", "Item", v41);
+      game_111ef70(a2, "%s[%d]", "Item", v41);
       v44 = v2[1];
       v76_.v77 = 0;
       v76_.v78 = 0;
       v76_.v76 = 0;
       v45 = v44 + 216 * v41;
-      GameRoutine_111f310(a2, "Name", v45, (char*)&v76_.v76);
+      GameHr_111f310(a2, "Name", v45, (char*)&v76_.v76);
       if ((v76_.v76 & 1) != 0 && v76_.v78 != 0) {
         v46 = 128;
         if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
@@ -770,7 +773,7 @@ void game_combat_MagicCatalog_MagicCatalog_lambda0_Invoke(__int64 a1,
       v76_.v77 = 0;
       v76_.v78 = 0;
       v76_.v76 = 0;
-      GameRoutine_111f310(a2, "LaunchBoneName", v45 + 32, (char*)&v76_.v76);
+      GameHr_111f310(a2, "LaunchBoneName", v45 + 32, (char*)&v76_.v76);
       if ((v76_.v76 & 1) != 0 && v76_.v78 != 0) {
         v47 = 128;
         if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
@@ -782,7 +785,7 @@ void game_combat_MagicCatalog_MagicCatalog_lambda0_Invoke(__int64 a1,
       v76_.v77 = 0;
       v76_.v78 = 0;
       v76_.v76 = 0;
-      GameRoutine_111f310(a2, "TargetBoneName", v45 + 56, (char*)&v76_.v76);
+      GameHr_111f310(a2, "TargetBoneName", v45 + 56, (char*)&v76_.v76);
       if ((v76_.v76 & 1) != 0 && v76_.v78 != 0) {
         v48 = 128;
         if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
@@ -792,11 +795,11 @@ void game_combat_MagicCatalog_MagicCatalog_lambda0_Invoke(__int64 a1,
             *(_QWORD*)fw_memory_g_heap_manager_ptr + v48, v76_.v78);
       }
       LODWORD(v76_.v76) = *(_DWORD*)(v45 + 84);
-      GameRoutine_111f130(a2, "Trajectory", (int*)&v76_.v76, 0);
+      GameHr_111f130(a2, "Trajectory", (int*)&v76_.v76, 0);
       *(_DWORD*)(v45 + 84) = v76_.v76;
-      GameRoutine_111f130(a2, "Speed", (int*)(v45 + 88), 0);
+      GameHr_111f130(a2, "Speed", (int*)(v45 + 88), 0);
       v75 = *(unsigned __int16*)(v45 + 80);
-      GameRoutine_111f040(a2, "Flags", &v75, 0);
+      GameHr_111f040(a2, "Flags", &v75, 0);
       if ((*(_BYTE*)(a2 + 64) & 1) == 0) {
         break;
       }

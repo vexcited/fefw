@@ -6,8 +6,8 @@
 
 __int64 CharacterAppearance_10735d0(_QWORD);
 __int64 GameRoutine_1015950(__int64);
-__int64 GameRoutine_1072580(_QWORD, _QWORD);
-__int64 GameRoutine_10784f0(_QWORD, _QWORD, _QWORD);
+__int64 game_character_CharacterAppearance_Setup(_QWORD, _QWORD);
+__int64 GameHr_10784f0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_a867a0(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __n128 nn_mem_StandardAllocator_Free(_QWORD);
@@ -25,7 +25,7 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void FieldUnit_Destructor(__int64 a1);
-__int64 GameRoutine_10adb80(_DWORD*, _BYTE*);
+__int64 GameHr_10adb80(_DWORD*, _BYTE*);
 double cos(double);
 double sin(double);
 float CharacterAnimator_1079580(__int64, int, long double, float, float);
@@ -100,7 +100,7 @@ __int64 game_cmdbtl_FieldUnit_Build(_QWORD* a1, __int64 a2)
   *v4 = GameData_212d3c8[0] + 2;
   v4[1] = 0;
   CharacterAppearance_10735d0(v4 + 3);
-  GameRoutine_1072580(v5, a2);
+  game_character_CharacterAppearance_Setup(v5, a2);
   a1[1] = v5;
   v7 = a1 + 1;
   v8 = a1[2];
@@ -114,7 +114,7 @@ __int64 game_cmdbtl_FieldUnit_Build(_QWORD* a1, __int64 a2)
   v11_.v11[0] = GameData_2001e18;
   v11_.v11[1] = a1;
   v11_.v12 = v11_.v11;
-  a1[3] = GameRoutine_10784f0(v7, 0, v11_.v11);
+  a1[3] = GameHr_10784f0(v7, 0, v11_.v11);
   result = (__int64)v11_.v12;
   if (v11_.v12 == v11_.v11) {
     v10 = 32;
@@ -258,7 +258,7 @@ void FieldUnit_1015950(__int64 a1, long double a2)
               v23 = v29;
             }
           }
-          v30 = GameRoutine_10adb80((_DWORD*)(v28 + 1432), v23);
+          v30 = GameHr_10adb80((_DWORD*)(v28 + 1432), v23);
           if ((v30 & 0x80000000) == 0) {
             CharacterFacialController_10b2280(v21, v30, -0x1.0000000000000p+0f);
           }

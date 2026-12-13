@@ -4,13 +4,14 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_155fbe0(_QWORD, _QWORD);
-__int64 GameRoutine_156c5d0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_16ed000(_QWORD*);
-__int64 GameRoutine_16ed430(_QWORD, _QWORD, _QWORD);
+__int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
+__int64 game_menu_16ed000(_QWORD*);
+__int64 game_menu_16ed430(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_16ef100(_QWORD, _QWORD);
 __int64 GameRoutine_871860(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_94e9c0(_QWORD, _QWORD);
-__int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_facility_FacilityUtil_IsTrainingDiscountDay_lambda0_Invoke(_QWORD,
+                                                                        _QWORD);
+__int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 ui_LayoutAccessor_FindTextBox(_QWORD, _QWORD);
 __int64 ui_LayoutAccessor_SetPaneVisible(_QWORD, _QWORD, _QWORD);
@@ -40,9 +41,8 @@ __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
 __int64 ui_LayoutAccessor_SetPaneVisible_alt1(
     __int64 result, __int64, char) __asm__("ui_LayoutAccessor_SetPaneVisible");
 char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("GameRoutine_a4dbe0");
-void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("GameRoutine_156c5d0");
+                              void*) __asm__("task_a4dbe0");
+void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 __int64 TrainingMenuItem_Unknown76(__int64 a1, _QWORD* a2, int a3);
 
 __int64 TrainingMenuItem_ACall(__int64 a1)
@@ -157,7 +157,7 @@ __int64 TrainingMenuItem_Unknown55(__int64 a1)
   } v13_;
   __int64 v15;
 
-  GameRoutine_16ed000(a1);
+  game_menu_16ed000(a1);
   v2 = v13_.v13;
   v13_.v13[0] = GameData_1faf558;
   v13_.v14 = v13_.v13;
@@ -198,7 +198,8 @@ __int64 TrainingMenuItem_Unknown55(__int64 a1)
     goto LABEL_18;
   }
   v15 = v5;
-  v11 = GameRoutine_94e9c0(v13_.v13, &v15);
+  v11 = game_facility_FacilityUtil_IsTrainingDiscountDay_lambda0_Invoke(
+      v13_.v13, &v15);
   v2 = v13_.v14;
   if (v13_.v14 == v13_.v13) {
     v10 = 32;
@@ -209,7 +210,7 @@ __int64 TrainingMenuItem_Unknown55(__int64 a1)
   LABEL_18:
     (*(void (**)(_QWORD*))(*v2 + v10))(v2);
   }
-  return GameRoutine_16ed430(a1, v11 & 1, 0);
+  return game_menu_16ed430(a1, v11 & 1, 0);
 }
 
 __int64 TrainingMenuItem_Unknown73_15f65b0(_QWORD* a1)

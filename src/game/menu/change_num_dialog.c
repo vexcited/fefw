@@ -6,8 +6,8 @@ _QWORD* BasicMenuCursor_16e0c00(_QWORD* result, __int64);
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
                                                float, float);
-__int64 GameRoutine_16477d0(__int64, __int64, __int64, __int64);
-__int64 GameRoutine_1711fe0(__int64, char**);
+__int64 GameHr_16477d0(__int64, __int64, __int64, __int64);
+__int64 game_menu_1711fe0(__int64, char**);
 __int64 _ZN4game4menu9BasicMenu13Unknown16dea40Ebbb(__int64 result, char,
                                                     unsigned __int8,
                                                     unsigned __int8);
@@ -46,7 +46,7 @@ _QWORD* game_menu_ChangeNumDialog_CreateBindYesNo(__int64 a1, int a2, int a3,
     _QWORD* v29;
   } v28_;
 
-  v17 = GameRoutine_1711fe0(a1, a5);
+  v17 = game_menu_1711fe0(a1, a5);
   v18 = (_QWORD*)v17;
   if (v17 != 0) {
     *(_DWORD*)(v17 + 1492) = a2;
@@ -56,8 +56,7 @@ _QWORD* game_menu_ChangeNumDialog_CreateBindYesNo(__int64 a1, int a2, int a3,
     v28_.v28[0] = GameData_20acde8;
     v28_.v28[1] = v18;
     v28_.v29 = v28_.v28;
-    GameRoutine_16477d0(v20, (__int64)&GameData_1a9f09e, (__int64)v28_.v28,
-                        a11);
+    GameHr_16477d0(v20, (__int64)&GameData_1a9f09e, (__int64)v28_.v28, a11);
     v21 = *(_QWORD*)(a8 + 32);
     *(_DWORD*)(v20 + 192) = a3;
     *(_DWORD*)(v20 + 196) = a4;
@@ -94,10 +93,10 @@ _QWORD* game_menu_ChangeNumDialog_CreateBindYesNo(__int64 a1, int a2, int a3,
       if (v28_.v29 == nullptr) {
       LABEL_12:
         v25 = fw_memory_HeapManager_Allocate(*v19, 192, 16, 0);
-        GameRoutine_16477d0(v25, *a6, a9, a11);
+        GameHr_16477d0(v25, *a6, a9, a11);
         BasicMenuCursor_16e0c00(v18, v25);
         v26 = fw_memory_HeapManager_Allocate(*v19, 192, 16, 0);
-        GameRoutine_16477d0(v26, *a7, a10, a11);
+        GameHr_16477d0(v26, *a7, a10, a11);
         BasicMenuCursor_16e0c00(v18, v26);
         return v18;
       }

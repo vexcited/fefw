@@ -3,8 +3,8 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_16e0c00(_QWORD, _QWORD);
-__int64 GameRoutine_16eb960(_QWORD, _QWORD);
-__int64 GameRoutine_1855a20(void);
+__int64 GameHr_16eb960(_QWORD, _QWORD);
+__int64 game_menu_InfoSubMenuItem_Miracle_InfoSubMenuItem_Miracle(void);
 __int64 GameRoutine_820d50(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
@@ -19,9 +19,9 @@ extern __int64 game_GameModeData_instance_;
 __int64 SystemMenuItem_Info_Unknown25(__int64 a1);
 __int64 SystemMenuItem_Info_1855170(__int64 a1);
 __int64* game_820d50(int);
-__int64 GameRoutine_16eb960_alt1(__int64,
-                                 _QWORD*) __asm__("GameRoutine_16eb960");
-__int64 GameRoutine_1855a20_alt1(__int64) __asm__("GameRoutine_1855a20");
+__int64 GameRoutine_16eb960_alt1(__int64, _QWORD*) __asm__("GameHr_16eb960");
+__int64 GameRoutine_1855a20_alt1(__int64) __asm__(
+    "game_menu_InfoSubMenuItem_Miracle_InfoSubMenuItem_Miracle");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");

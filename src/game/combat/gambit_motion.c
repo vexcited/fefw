@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_e51940(_QWORD, _QWORD);
+__int64 GameHr_e51940(_QWORD, _QWORD);
 __n128 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 (*GameData_1fe6640[])();
 extern __int64 (*game_combat_GambitMotion_vtable[])();
@@ -14,7 +14,7 @@ GambitMotion_Destructor_alt1(__int64 a1) __asm__("GambitMotion_Destructor");
 __n128 GambitMotion_DeletingDestructor(__int64 a1);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
-char* GameRoutine_e37f80(signed __int64*, char*, char*);
+char* GameHr_e37f80(signed __int64*, char*, char*);
 extern __int64 (*game_combat_LegionStackDelay_vtable[])();
 extern __int64 (*game_combat_LegionStackMotion_vtable[])();
 extern __int64* GameData_212f3d0[5];
@@ -38,7 +38,7 @@ __int64 game_combat_GambitMotion_Run(__int64 a1)
   v3_.v3[0] = GameData_1fe6640;
   v3_.v3[1] = a1;
   v3_.v4 = v3_.v3;
-  GameRoutine_e51940(a1, v3_.v3);
+  GameHr_e51940(a1, v3_.v3);
   result = (__int64)v3_.v4;
   if (v3_.v4 == v3_.v3) {
     v2 = 32;
@@ -273,8 +273,8 @@ LABEL_4:
   v33_.v33 = v17;
   v33_.v34 = v15;
   atomic_fetch_add_explicit(v14, 1u, memory_order_relaxed);
-  GameRoutine_e37f80((signed __int64*)(v22 + 136), *(char**)(v22 + 136),
-                     (char*)&v33_.v33),
+  GameHr_e37f80((signed __int64*)(v22 + 136), *(char**)(v22 + 136),
+                (char*)&v33_.v33),
       v23 = COERCE_AS(__typeof__(v23), PSEUDO_REGISTER(__n128, "v0", "=w")),
       v31 = COERCE_AS(__typeof__(v31), PSEUDO_REGISTER(__n128, "v0", "=w"));
   v24 = v33_.v34;
@@ -323,8 +323,8 @@ LABEL_4:
   v33_.v33 = v29;
   v33_.v34 = v27;
   atomic_fetch_add_explicit(v26, 1u, memory_order_relaxed);
-  GameRoutine_e37f80((signed __int64*)(v30 + 136), *(char**)(v30 + 136),
-                     (char*)&v33_.v33),
+  GameHr_e37f80((signed __int64*)(v30 + 136), *(char**)(v30 + 136),
+                (char*)&v33_.v33),
       v23 = COERCE_AS(__typeof__(v23), PSEUDO_REGISTER(__n128, "v0", "=w")),
       v31 = COERCE_AS(__typeof__(v31), PSEUDO_REGISTER(__n128, "v0", "=w"));
   v32 = v33_.v34;

@@ -5,7 +5,7 @@
 
 extern __int64 (*GameData_210fe18[])();
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
-__int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 (*msg_TagSelector_vtable[])();
 extern __int64* GameData_212e348;
 extern __int64* msg_MessageManager_instance__ptr[2];
@@ -20,7 +20,7 @@ __int64 HistoryLogInfo_1239980(__int64 result, __int64 a2);
 __int64 GameRoutine_60a020_alt1(__int64,
                                 const char*) __asm__("GameRoutine_60a020");
 char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("GameRoutine_a4dbe0");
+                              void*) __asm__("task_a4dbe0");
 char* HistoryLogInfo_68e240(__int64 a1);
 char* HistoryLogInfo_6fb810(__int64 a1);
 char* HistoryLogInfo_6fc2d0(__int64 a1);

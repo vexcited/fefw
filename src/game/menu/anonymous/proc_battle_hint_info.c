@@ -5,12 +5,12 @@
 
 __attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
 __int64 BasicMenuCursor_16e0e00(_QWORD*);
-__int64 GameRoutine_1593d90(_QWORD, _QWORD);
+__int64 game_gameui_1593d90(_QWORD, _QWORD);
 __int64 GameRoutine_159a5c0(_QWORD, _QWORD);
-__int64 GameRoutine_163c120(_QWORD, _QWORD);
+__int64 GameHr_163c120(_QWORD, _QWORD);
 __int64 GameRoutine_16a5f40(_QWORD, _QWORD);
-__int64 GameRoutine_1713a00(_QWORD, _QWORD);
-__int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_menu_anonymous_ProcGuideMenu_CreateBindMenuImpl(_QWORD, _QWORD);
+__int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_155fbe0(_QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -55,7 +55,7 @@ __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 fw_memory_g_heap_manager;
 extern char GameData_1a9f09e;
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_874520();
 __int64 ProcBattleHintInfo_Unknown142_alt1(__int64 result, __int64* a2) __asm__(
     "ProcBattleHintInfo_Unknown142");
@@ -71,7 +71,7 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
 __int64* LayoutAccessor_155fbe0_alt1(__int64*,
                                      __int64) __asm__("LayoutAccessor_155fbe0");
 __int64 GameRoutine_1593d90_alt1(__int64*,
-                                 __int64) __asm__("GameRoutine_1593d90");
+                                 __int64) __asm__("game_gameui_1593d90");
 __int64 GameRoutine_16a5f40_alt1(__int64,
                                  _QWORD*) __asm__("GameRoutine_16a5f40");
 __int64 game_gameui_159a5c0(__int64 result, char);
@@ -81,15 +81,15 @@ __int64 game_menu_PageTab_SetupLabel_alt1(
 __int64 game_menu_anonymous_ProcBattleHintInfo_OnBuild(__int64 a1);
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
 char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("GameRoutine_a4dbe0");
+                              void*) __asm__("task_a4dbe0");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void __attribute__((noreturn)) String_60a1d0_alt1() __asm__("String_60a1d0");
 __attribute__((swiftcall)) void
 LayoutAccessor_1560070_alt1(PSEUDO_X8, __int64*,
                             const char*) __asm__("LayoutAccessor_1560070");
 __int64 Alignment_56b600(__int64 result);
-__int64 GameRoutine_19fc5c0(__int64, __int64, float);
-__int64 GameRoutine_85ee30(__int64 result, __int64);
+__int64 GameHr_19fc5c0(__int64, __int64, float);
+__int64 GameHr_85ee30(__int64 result, __int64);
 __int64 LayoutAccessor_155e830(__int64 result, char);
 __int64 Manager_136a920(__int64, __int64, int, unsigned int, _BYTE*);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
@@ -100,9 +100,9 @@ __int64 ui_LayoutAccessor_FindPane(__int64*, const char*);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, const char*);
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, const char*, char);
 bool GameHr_6b3be0(const char*, const char*);
-bool GameRoutine_6bebe0(_QWORD*);
+bool _ZN4game8DataFileINS_11DisposGroupENS_10DisposDataEE6UnloadEv(_QWORD*);
 char* GameRoutine_a4dbe0_alt2(__int64, const char*, char,
-                              void*) __asm__("GameRoutine_a4dbe0");
+                              void*) __asm__("task_a4dbe0");
 extern __int64* GameData_212c770[3];
 extern __int64* GameData_212ce40;
 extern __int64* GameData_212ce58;
@@ -110,7 +110,7 @@ extern __int64* GameData_212d670[3];
 extern __int64* GameData_212d678[2];
 extern __int64 ui_Manager_instance_;
 extern char* GameData_2088840[22];
-void GameRoutine_156c5d0(__int64, __int64, char);
+void game_156c5d0(__int64, __int64, char);
 void LayoutAccessor_1562060(__int64*, const char*, const char*);
 void MapTerrainFile_6b38a0();
 void game_6b98c0(const char*, char);
@@ -122,7 +122,7 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
 void ProcBattleHintInfo_Unknown142(__int64 a1, __int64* a2);
 extern _DWORD GameData_1b0b98c[3];
 extern __int64 game_script_hub_g_frame_counter;
-float GameRoutine_16df380(__int64);
+float game_menu_16df380(__int64);
 void GameHr_1a006e0(__int64, __int64, __int64*, __int64*, float);
 void GameHr_1a00ae0(__int64, __int64, int);
 __int64 ProcBattleHintInfo_Unknown3_16a52a0(__int64 a1);
@@ -206,7 +206,7 @@ __int64 ProcBattleHintInfo_Unknown3_16a52a0(__int64 a1)
     std___1___shared_weak_count___release_weak_alt1(v2);
   }
 LABEL_21:
-  v6 = GameRoutine_16df380(a1);
+  v6 = game_menu_16df380(a1);
   (*(void (**)(__int64, float))(*(_QWORD*)a1 + 712LL))(a1, v6);
   v7 = *(_QWORD**)(a1 + 232);
   v8 = *(_QWORD**)(a1 + 240);
@@ -446,8 +446,8 @@ __int64 ProcBattleHintInfo_Unknown104(__int64 a1, char a2)
         if (v7 < (*(_QWORD*)(v5 + 1096) - v6) >> 2) {
           v7 = *(int*)(v6 + 4 * v7);
         }
-        GameRoutine_1713a00(v5,
-                            *(unsigned int*)(*(_QWORD*)(v5 + 1200) + 4 * v7));
+        game_menu_anonymous_ProcGuideMenu_CreateBindMenuImpl(
+            v5, *(unsigned int*)(*(_QWORD*)(v5 + 1200) + 4 * v7));
         return 2;
       }
       else {
@@ -484,8 +484,8 @@ __int64 ProcBattleHintInfo_Unknown106(__int64 a1, char a2)
         if (v7 < (*(_QWORD*)(v5 + 1096) - v6) >> 2) {
           v7 = *(int*)(v6 + 4 * v7);
         }
-        GameRoutine_1713a00(v5,
-                            *(unsigned int*)(*(_QWORD*)(v5 + 1200) + 4 * v7));
+        game_menu_anonymous_ProcGuideMenu_CreateBindMenuImpl(
+            v5, *(unsigned int*)(*(_QWORD*)(v5 + 1200) + 4 * v7));
         return 2;
       }
       else {
@@ -501,7 +501,7 @@ __int64 ProcBattleHintInfo_Unknown114(__int64 a1)
   if (*(_DWORD*)(a1 + 1224) != 0) {
     return BasicMenuCursor_16e0e00((_QWORD*)a1);
   }
-  GameRoutine_163c120(a1, 1);
+  GameHr_163c120(a1, 1);
   return 11;
 }
 
@@ -684,7 +684,7 @@ void ProcBattleHintInfo_Unknown142(__int64 a1, __int64* a2)
         goto LABEL_32;
       }
     LABEL_39:
-      GameRoutine_60a210();
+      _ZSt28__throw_bad_array_new_lengthB8nn210108v();
     }
   LABEL_38:
     GameRoutine_874520();
@@ -819,14 +819,15 @@ void ProcBattleHintInfo_16a5f40(__int64 a1, __int64 a2)
   } v33_;
 
   v2 = *(_QWORD*)a2;
-  GameRoutine_85ee30((__int64)v32, *(_QWORD*)a2);
+  GameHr_85ee30((__int64)v32, *(_QWORD*)a2);
   v5 = game_GameModeData_instance_;
   if (game_GameModeData_instance_ != 0) {
     v5 = *(_QWORD*)(game_GameModeData_instance_ + 16);
   }
   if (v5 == v2) {
     MapTerrainFile_6b38a0();
-    GameRoutine_6bebe0((_QWORD*)(*GameData_212ce58 + 8));
+    _ZN4game8DataFileINS_11DisposGroupENS_10DisposDataEE6UnloadEv(
+        (_QWORD*)(*GameData_212ce58 + 8));
     if (*(_QWORD*)a2 != 0) {
       GameHr_6b3be0(*(const char**)(*(_QWORD*)a2 + 32LL),
                     *(const char**)(*(_QWORD*)a2 + 48LL));
@@ -905,7 +906,7 @@ LABEL_13:
     }
     v12 = ui_LayoutAccessor_FindTextBox((__int64*)(a1 + 848), "T_Title");
     if (v12 != 0) {
-      GameRoutine_156c5d0(v12, v11, 0);
+      game_156c5d0(v12, v11, 0);
     }
   }
 LABEL_28:
@@ -964,7 +965,7 @@ LABEL_28:
                                     memory_order_relaxed);
         }
         v24 = (unsigned __int16)(*(_WORD*)(v2 + 134));
-        GameRoutine_19fc5c0(a1 + 1232, (__int64)&v30_.v30, (float)v24);
+        GameHr_19fc5c0(a1 + 1232, (__int64)&v30_.v30, (float)v24);
         if (v30_.v31 != 0) {
           std___1___shared_weak_count___release_weak_alt1(v30_.v31);
         }
@@ -982,7 +983,8 @@ LABEL_28:
   }
   if (v25 == v2) {
     MapTerrainFile_6b38a0();
-    GameRoutine_6bebe0((_QWORD*)(*GameData_212ce58 + 8));
+    _ZN4game8DataFileINS_11DisposGroupENS_10DisposDataEE6UnloadEv(
+        (_QWORD*)(*GameData_212ce58 + 8));
     if (*(_QWORD*)a2 != 0) {
       GameHr_6b3be0(*(const char**)(*(_QWORD*)a2 + 32LL),
                     *(const char**)(*(_QWORD*)a2 + 40LL));
@@ -1008,7 +1010,8 @@ LABEL_28:
 LABEL_67:
   if (v32[16] == 1) {
     v28 = GameData_212ce58;
-    GameRoutine_6bebe0((_QWORD*)(*GameData_212ce58 + 8));
+    _ZN4game8DataFileINS_11DisposGroupENS_10DisposDataEE6UnloadEv(
+        (_QWORD*)(*GameData_212ce58 + 8));
     MapTerrainFile_6b38a0();
     (*(void (**)(__int64))(*(_QWORD*)*v28 + 24LL))(*v28);
     if (*v28 != 0) {

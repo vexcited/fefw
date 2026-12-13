@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64* GameRoutine_6380e0(__int64, __int64**);
+__int64* GameHr_6380e0(__int64, __int64**);
 __int64 nn_fs_GetEntryType(__int64, const char*);
 void __attribute__((noreturn)) fs_638220();
 void std___1_locale_Destroy_locale(__int64);
@@ -79,7 +79,7 @@ __int64 fs_637ec0(__int64 a1, __int64 a2, __int64 a3)
     v19_.v21 = 429;
     v19_.v19[0] = (__int64*)&v28_.v28;
     v19_.v19[1] = (_QWORD*)(((_UNKNOWN*)((char*)0x0LL + 2)));
-    GameRoutine_6380e0((__int64)v24_.v24, v19_.v19);
+    GameHr_6380e0((__int64)v24_.v24, v19_.v19);
     if (v22_.v23 == 1) {
       std___1_locale_Destroy_locale((__int64)v22_.v22);
     }
@@ -118,7 +118,7 @@ __int64 fs_637ec0(__int64 a1, __int64 a2, __int64 a3)
     v19_.v21 = 429;
     v19_.v19[0] = (__int64*)&v28_.v28;
     v19_.v19[1] = (_QWORD*)(((_UNKNOWN*)((char*)0x0LL + 2)));
-    GameRoutine_6380e0((__int64)v24_.v24, v19_.v19);
+    GameHr_6380e0((__int64)v24_.v24, v19_.v19);
     if (v22_.v23 == 1) {
       std___1_locale_Destroy_locale((__int64)v22_.v22);
     }

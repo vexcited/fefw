@@ -4,8 +4,8 @@
 #pragma GCC visibility push(hidden)
 
 extern __int64 (*GameData_210fe18[])();
-__int64 GameRoutine_156c5d0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
+__int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_menu_BasicMenu_Unknown16de4d0(_QWORD);
 __int64 game_menu_PageTab_Move(_QWORD, _QWORD, _QWORD);
 __int64 ui_LayoutAccessor_FindTextBox(_QWORD, _QWORD);
@@ -23,9 +23,8 @@ __int64 game_menu_PageTab_Move_alt1(int*, int,
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
 char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("GameRoutine_a4dbe0");
-void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("GameRoutine_156c5d0");
+                              void*) __asm__("task_a4dbe0");
+void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 __int64 ProcFastTravelMenu_1698300(__int64 a1, int a2, char a3);
 
 __int64 ProcFastTravelMenu_1698300(__int64 a1, int a2, char a3)

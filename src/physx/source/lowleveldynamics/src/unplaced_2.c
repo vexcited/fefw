@@ -11,7 +11,7 @@ void physx_source_lowleveldynamics_src_327da0(__int64 a1, __int64 a2,
                                               unsigned int a3, float* a4,
                                               float32x4_t* a5, unsigned int a6,
                                               float* a7, float* a8);
-__int64 GameRoutine_1a0ba50(__int64, int, unsigned __int64);
+__int64 memset_plt(__int64, int, unsigned __int64);
 
 void physx_source_lowleveldynamics_src_327da0(__int64 a1, __int64 a2,
                                               unsigned int a3, float* a4,
@@ -463,7 +463,7 @@ void physx_source_lowleveldynamics_src_327da0(__int64 a1, __int64 a2,
           v147 = v144;
           v148 = v137;
           f_.v390 = v138;
-          GameRoutine_1a0ba50((__int64)f_.v397, 0, v146);
+          memset_plt((__int64)f_.v397, 0, v146);
           v138 = f_.v390;
           v142 = f_.v391;
           v137 = v148;

@@ -3,16 +3,16 @@
 #pragma GCC visibility push(hidden)
 
 extern __int64 (*GameData_1fe28f8[])();
-void GameRoutine_dfd280(__int64, __int64);
+void game_hub_Object_EnableHitAttack(__int64, __int64);
 __int64 game_hub_ObjectControllerWall_InitializeImpl(__int64 a1);
 __int64 GameHr_dbc2c0(_QWORD*, __int64);
-__int64 GameRoutine_e02b70(__int64, __int64*);
+__int64 GameHr_e02b70(__int64, __int64*);
 __int64 game_989ea0(__int64 result, int, __int64);
 __int64 game_hub_dfc000(__int64 result);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 strtol(const char*, __int64, int);
 extern __int64 GameData_212c6a0[3];
-void GameRoutine_e03080(__int64, __int64*);
+void GameHr_e03080(__int64, __int64*);
 void game_hub_e02d20(__int64, __int64*);
 __int64
 game_hub_ObjectControllerWall_InitializeImpl_lambda0_Invoke(__int64 a1,
@@ -32,7 +32,7 @@ __int64 game_hub_ObjectControllerWall_InitializeImpl(__int64 a1)
   v4_.v4[0] = GameData_1fe28f8;
   v4_.v4[1] = a1;
   v4_.v5 = v4_.v4;
-  GameRoutine_dfd280(v1, (__int64)v4_.v4);
+  game_hub_Object_EnableHitAttack(v1, (__int64)v4_.v4);
   result = (__int64)v4_.v5;
   if (v4_.v5 == v4_.v4) {
     v3 = 32;
@@ -83,7 +83,7 @@ __int64 game_hub_ObjectControllerWall_InitializeImpl_lambda0_Invoke(__int64 a1,
   if (v2 != 0) {
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v2 + 16), 1u,
                               memory_order_relaxed);
-    v5 = GameRoutine_e02b70(v4, v21);
+    v5 = GameHr_e02b70(v4, v21);
     std___1___shared_weak_count___release_weak(v2);
     if ((v5 & 1) == 0) {
       return std___1___shared_weak_count___release_weak(v2);
@@ -94,7 +94,7 @@ __int64 game_hub_ObjectControllerWall_InitializeImpl_lambda0_Invoke(__int64 a1,
                               memory_order_relaxed);
   }
   else {
-    result = GameRoutine_e02b70(v4, v21);
+    result = GameHr_e02b70(v4, v21);
     if ((result & 1) == 0) {
       return result;
     }
@@ -110,11 +110,11 @@ __int64 game_hub_ObjectControllerWall_InitializeImpl_lambda0_Invoke(__int64 a1,
   if (v2 != 0) {
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v2 + 16), 1u,
                               memory_order_relaxed);
-    GameRoutine_e03080(v4, v18);
+    GameHr_e03080(v4, v18);
     std___1___shared_weak_count___release_weak(v2);
   }
   else {
-    GameRoutine_e03080(v4, v18);
+    GameHr_e03080(v4, v18);
   }
   v7 = (_QWORD**)GameData_212c6a0[0];
   result = GameHr_dbc2c0(*(_QWORD**)GameData_212c6a0[0], *(_QWORD*)(v4 + 8));

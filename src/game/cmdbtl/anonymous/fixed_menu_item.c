@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_e774a0(_QWORD, _QWORD);
+__int64 CmdBtlParty_e774a0(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 extern __int64 GameData_2203490;
@@ -127,7 +127,7 @@ LABEL_17:
     v22_.v22 = 0;
     v22_.v23 = 0;
   }
-  v18 = GameRoutine_e774a0(v8, &v22_.v22);
+  v18 = CmdBtlParty_e774a0(v8, &v22_.v22);
   v19 = v22_.v23;
   if (v22_.v23 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v22_.v23 + 8),
                                    0xFFFFFFFFFFFFFFFFLL) == 0) {

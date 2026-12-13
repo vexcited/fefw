@@ -10,7 +10,7 @@ __int64 GambitEffectLegion_Destructor_alt1(__int64 result) __asm__(
     "GambitEffectLegion_Destructor");
 __int64 GambitEffectLegion_DeletingDestructor_alt1(__int64 a1) __asm__(
     "GambitEffectLegion_DeletingDestructor");
-__int64 GameRoutine_e51940(_QWORD, _QWORD);
+__int64 GameHr_e51940(_QWORD, _QWORD);
 extern __int64 (*GameData_1fe66c0[])();
 __int64 game_combat_GambitEffectLegion_Run(__int64 a1);
 __attribute__((swiftcall)) void GambitEffectLegion_Unknown3(PSEUDO_X8 x8_);
@@ -31,7 +31,7 @@ __int64 game_combat_GambitEffectLegion_Run(__int64 a1)
   v3_.v3[0] = GameData_1fe66c0;
   v3_.v3[1] = a1;
   v3_.v4 = v3_.v3;
-  GameRoutine_e51940(a1, v3_.v3);
+  GameHr_e51940(a1, v3_.v3);
   result = (__int64)v3_.v4;
   if (v3_.v4 == v3_.v3) {
     v2 = 32;

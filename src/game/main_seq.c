@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_809dc0(_QWORD, _QWORD, float);
+__int64 game_809dc0(_QWORD, _QWORD, float);
 __int64 ProcList_9bd480(__int64);
 __int64 game_ProcList_Call_9bce00(_QWORD, _QWORD);
 __int64 game_ProcList_Tick_9bd140(_QWORD, _QWORD);
@@ -106,8 +106,7 @@ __int64 game_MainSeq_Shutdown_lambda0_Invoke()
 
   result = game_ProcFadeView_instance_;
   if (game_ProcFadeView_instance_ != 0) {
-    return GameRoutine_809dc0(game_ProcFadeView_instance_, GameData_212c960,
-                              0.5);
+    return game_809dc0(game_ProcFadeView_instance_, GameData_212c960, 0.5);
   }
   return result;
 }

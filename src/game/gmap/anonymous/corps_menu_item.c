@@ -12,7 +12,7 @@ __int64 game_gmap_anonymous_CorpsMenuItem_ACall_closure1_Invoke(__int64 a1);
 _QWORD* BasicMenuCursor_16e0c00(_QWORD* result, __int64);
 __int64 (**game_gmap_GmapCorpsMenu_ExchangeImpl(__int64, char, _QWORD*, _QWORD*,
                                                 char))();
-__int64 GameRoutine_16eb960(__int64, _QWORD*);
+__int64 GameHr_16eb960(__int64, _QWORD*);
 __int64 GmapCorpsMenu_172a480_alt1(__int64, char,
                                    __int64) __asm__("GmapCorpsMenu_172a480");
 unsigned __int128
@@ -37,7 +37,8 @@ extern __int64* GameData_21319f0[9];
 extern __int64 GameData_20b33d8;
 extern __int64 GameData_20b3af0;
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 void snd_Fade_Fade_10c830_alt1(__int64, float) __asm__("snd_Fade_Fade_10c830");
 __int64 CorpsMenuItem_172d980(__int64 a1);
 
@@ -331,7 +332,7 @@ __int64 CorpsMenuItem_172d980(__int64 a1)
                 v71 = v48;
                 if (v75_.v76 == nullptr) {
                 LABEL_119:
-                  GameRoutine_60a310(),
+                  _ZNSt3__125__throw_bad_function_callB8nn210108Ev(),
                       v59 = COERCE_AS(
                           __typeof__(v59),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
@@ -547,7 +548,7 @@ LABEL_92:
     else {
       v54 = v52;
     }
-    v55 = (_QWORD*)GameRoutine_16eb960(v54, &v71),
+    v55 = (_QWORD*)GameHr_16eb960(v54, &v71),
     v59 = COERCE_AS(__typeof__(v59),
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
     v60 = COERCE_AS(__typeof__(v60),

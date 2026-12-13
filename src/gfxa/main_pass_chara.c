@@ -9,15 +9,17 @@ extern __int64 (*GameData_1fc9390[])();
 extern __int64 (*GameData_1fc9420[])();
 extern __int64 (*GameData_1fc94b0[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_b32f30(_QWORD);
 __int64 gfxa_MainPassChara_SetupSceneBuffersPass(__int64 a1, __int64* a2,
                                                  __int64 a3, __int64 a4,
                                                  __int64 a5);
-__int64* GameRoutine_b3f6c0(_QWORD*, __int64);
-__int64* GameRoutine_b3f800(_QWORD*, __int64);
-__int64 GameRoutine_ad6000(__int64, unsigned __int64);
-__int64 GameRoutine_b4fad0(_DWORD*, _QWORD*, _QWORD*, __int64*, __int64);
+__int64* GameHr_b3f6c0(_QWORD*, __int64);
+__int64* GameHr_b3f800(_QWORD*, __int64);
+__int64 GameHr_ad6000(__int64, unsigned __int64);
+__int64 gfxa_TaskCharacter_Impl_draw(_DWORD*, _QWORD*, _QWORD*, __int64*,
+                                     __int64);
 __int64 ResourceBuilder_b52130(int*, _QWORD*, _QWORD*, __int64*, __int64);
 __int64 TaskCharaSceneBuffers_bfcea0(__int64 result, _QWORD*, int8x16_t*);
 __int64 gfxa_MainPassChara_SetupOutlinePass_lambda1_Invoke(__int64 a1,
@@ -35,8 +37,8 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 nn_mem_StandardAllocator_Free_alt1(_QWORD, _QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_b32f30_alt1() __asm__("GameRoutine_b32f30");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
@@ -1288,7 +1290,7 @@ __int64 gfxa_MainPassChara_SetupOutlinePass_lambda1_Invoke(__int64 a1,
     v8 = 572;
   }
   v20_.v21 = *(_DWORD*)(v7 + v8) != 1;
-  v9 = GameRoutine_ad6000((__int64)"CharaOutline", 0xCu);
+  v9 = GameHr_ad6000((__int64)"CharaOutline", 0xCu);
   v10 = v3 + 128;
   v11 = *(int8x16_t**)(v3 + 80);
   v20_.v24 = v9;
@@ -1369,8 +1371,7 @@ __int64 gfxa_MainPassChara_SetupMainPass_lambda3_Invoke(__int64 a1, __int64 a2,
   v28_.v29 = *(float*)(v11 + v12) > 0x0.0p+0f;
   v28_.v32 = *(_QWORD*)(v10 + 8);
   v13 = v3[1];
-  v14 = GameRoutine_b3f6c0((_QWORD*)(*(_QWORD*)(v13 + 288) + 592LL),
-                           (__int64)"Sun");
+  v14 = GameHr_b3f6c0((_QWORD*)(*(_QWORD*)(v13 + 288) + 592LL), (__int64)"Sun");
   v16 = *((int8x16_t*)v14 + 3);
   v15 = (int8x16_t*)(v14 + 6);
   v17 = v16;
@@ -1382,8 +1383,8 @@ __int64 gfxa_MainPassChara_SetupMainPass_lambda3_Invoke(__int64 a1, __int64 a2,
   }
   if (LANES128_OF(vbslq_s8(vdupq_n_s32(v18), v15[3], v17)).n128_f32[1] >
       0x0.0p+0f) {
-    v19 = GameRoutine_b3f800((_QWORD*)(*(_QWORD*)(v13 + 288) + 592LL),
-                             (__int64)"Moon");
+    v19 = GameHr_b3f800((_QWORD*)(*(_QWORD*)(v13 + 288) + 592LL),
+                        (__int64)"Moon");
     v20 = *((int8x16_t*)v19 + 3);
     v15 = (int8x16_t*)(v19 + 6);
     v17 = v20;
@@ -1402,7 +1403,7 @@ __int64 gfxa_MainPassChara_SetupMainPass_lambda3_Invoke(__int64 a1, __int64 a2,
   v26 = (_DWORD*)v3[8];
   v28_.v31 = v24;
   v28_.v30 = v25;
-  return GameRoutine_b4fad0(v26, v21, v22, a3, (__int64)v28_.v28);
+  return gfxa_TaskCharacter_Impl_draw(v26, v21, v22, a3, (__int64)v28_.v28);
 }
 
 __int64 gfxa_MainPassChara_SetupTransparentPass_lambda3_Invoke(__int64 a1,
@@ -1440,7 +1441,7 @@ __int64 gfxa_MainPassChara_SetupTransparentPass_lambda3_Invoke(__int64 a1,
     v8 = 572;
   }
   v19_.v20 = *(_DWORD*)(v7 + v8) != 1;
-  v19_.v23 = GameRoutine_ad6000((__int64)"CharaTransparentOutline", 0x17u);
+  v19_.v23 = GameHr_ad6000((__int64)"CharaTransparentOutline", 0x17u);
   v10 = *(_QWORD**)a2;
   v9 = *(_QWORD**)(a2 + 8);
   v19_.v21 = 1;
@@ -1546,7 +1547,7 @@ __int64 gfxa_MainPassChara_SetupSceneBuffersPass_lambda1_Invoke(__int64 a1,
   v38_.v53 = v11;
   v38_.v41 = v12;
   v38_.v42 = *(_DWORD*)(v8 + 1016);
-  v13 = GameRoutine_b3f6c0((_QWORD*)(v8 + 592), (__int64)"Sun");
+  v13 = GameHr_b3f6c0((_QWORD*)(v8 + 592), (__int64)"Sun");
   v15 = *((int8x16_t*)v13 + 3);
   v14 = (int8x16_t*)(v13 + 6);
   v16 = v15;
@@ -1558,8 +1559,8 @@ __int64 gfxa_MainPassChara_SetupSceneBuffersPass_lambda1_Invoke(__int64 a1,
   }
   if (!(LANES128_OF(vbslq_s8(vdupq_n_s32(v17), v14[3], v16)).n128_f32[1] <=
         0x0.0p+0f)) {
-    v18 = GameRoutine_b3f800((_QWORD*)(*(_QWORD*)(v6 + 288) + 592LL),
-                             (__int64)"Moon");
+    v18 =
+        GameHr_b3f800((_QWORD*)(*(_QWORD*)(v6 + 288) + 592LL), (__int64)"Moon");
     v19 = *((int8x16_t*)v18 + 3);
     v14 = (int8x16_t*)(v18 + 6);
     v16 = v19;
@@ -1574,14 +1575,14 @@ __int64 gfxa_MainPassChara_SetupSceneBuffersPass_lambda1_Invoke(__int64 a1,
   }
   v23 = (_QWORD*)(*(_QWORD*)(v21 + 288) + 592LL);
   v38_.v44 = vbslq_s8(vdupq_n_s32(v22), v20, v16);
-  v24 = GameRoutine_b3f6c0(v23, (__int64)"Sun");
+  v24 = GameHr_b3f6c0(v23, (__int64)"Sun");
   v25 = 6;
   if (*((_BYTE*)v24 + 112) != 0) {
     v25 = 12;
   }
   if (!(*((float*)&v24[v25] + 1) <= 0x0.0p+0f)) {
-    v24 = GameRoutine_b3f800((_QWORD*)(*(_QWORD*)(v21 + 288) + 592LL),
-                             (__int64)"Moon");
+    v24 = GameHr_b3f800((_QWORD*)(*(_QWORD*)(v21 + 288) + 592LL),
+                        (__int64)"Moon");
   }
   v26 = *(_QWORD*)(a1 + 16);
   v27 = *((_OWORD*)v24 + 4);

@@ -5,7 +5,7 @@
 
 __int64 GameRoutine_1603e30(void);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
-__int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_util_Format(const char*, ...);
 extern __int64* GameData_212e348;
 extern __int64* msg_MessageManager_instance__ptr[2];
@@ -15,15 +15,15 @@ __int64 RetireRouteMenuItem_Unknown77_alt1(__int64 a1) __asm__(
 __int64 GameRoutine_60a020_alt1(__int64,
                                 const char*) __asm__("GameRoutine_60a020");
 char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("GameRoutine_a4dbe0");
+                              void*) __asm__("task_a4dbe0");
 char* game_1603e30();
 char* game_util_Format_alt1(const char*, ...) __asm__("game_util_Format");
 char* RetireRouteMenuItem_Unknown77(__int64 a1);
-__int64 GameRoutine_877930(char, __int64, __int64, __int64, __int64, __int64,
-                           __int64, __int64, char*, unsigned __int64, __int64,
-                           int, __int64, __int64, __int64, __int64, __int64,
-                           int, __int64, __int64, __int64, __int64, __int64,
-                           __int64, __int64, __int64);
+__int64 GameHr_877930(char, __int64, __int64, __int64, __int64, __int64,
+                      __int64, __int64, char*, unsigned __int64, __int64, int,
+                      __int64, __int64, __int64, __int64, __int64, int, __int64,
+                      __int64, __int64, __int64, __int64, __int64, __int64,
+                      __int64);
 extern __int64 game_GameModeData_instance_;
 __int64 RetireRouteMenuItem_Unknown76(
     __int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5, __int64 a6,
@@ -47,9 +47,9 @@ __int64 RetireRouteMenuItem_Unknown76(
   else {
     v26 = 0;
   }
-  return GameRoutine_877930(v26, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12,
-                            a13, a14, a15, a16, a17, a18, a19, a20, a21, a22,
-                            a23, a24, a25, a26);
+  return GameHr_877930(v26, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13,
+                       a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24,
+                       a25, a26);
 }
 
 char* RetireRouteMenuItem_Unknown77(__int64 a1)

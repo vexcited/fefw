@@ -5,9 +5,10 @@
 __int64 GameRoutine_1562cf0(_QWORD, _QWORD);
 __int64 TelopGrowCapability_Unknown56(__int64 a1);
 __int64 LayoutAccessor_1562cf0(__int64 result, const char*);
-__attribute__((swiftcall)) void GameRoutine_9d5180(PSEUDO_X8, __int64*,
-                                                   _QWORD*);
-__int64* GameRoutine_1760e40(__int64, unsigned int);
+__attribute__((swiftcall)) void
+_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control9StatusNumEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+    PSEUDO_X8, __int64*, _QWORD*);
+__int64* game_telop_1760e40(__int64, unsigned int);
 __int64 GameHr_1840740(__int64, unsigned int, __int64, unsigned __int8, char);
 __int64 GameRoutine_60a020(__int64, const char*);
 __int64 StatusNum_1890220(__int64, unsigned int, unsigned int, unsigned int,
@@ -19,7 +20,7 @@ __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 std___1___shared_weak_count_lock(__int64);
 __int64 ui_LayoutAccessor_FindPane(__int64*, const char*);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, const char*);
-char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
+char* task_a4dbe0(__int64, const char*, char, void*);
 extern __int64* GameData_212d670[3];
 extern __int64* GameData_212d678[2];
 extern __int64* GameData_212e348;
@@ -28,7 +29,7 @@ extern char* GameData_20c2790[11];
 extern char** msg_MessageManager_empty_text__ptr;
 void* GameHr_67ed20(_QWORD*);
 void* game_97b2f0(__int64);
-void GameRoutine_156c5d0(__int64, __int64, char);
+void game_156c5d0(__int64, __int64, char);
 void LayoutAccessor_1562060(__int64*, const char*, const char*);
 void TelopGrowCapability_Unknown57(__int64 a1);
 
@@ -114,7 +115,7 @@ void TelopGrowCapability_Unknown57(__int64 a1)
     __int64 v45;
   } v27_;
 
-  v2 = GameRoutine_1760e40(a1, 0xCu);
+  v2 = game_telop_1760e40(a1, 0xCu);
   v3 = *(_QWORD*)(a1 + 1168);
   v4 = v2;
   if (*(_BYTE*)(v3 + 2136) != 0) {
@@ -151,12 +152,12 @@ void TelopGrowCapability_Unknown57(__int64 a1)
   v27_.v45 = 8;
   v27_.v31 = -65529;
   v27_.v32 = -65528;
-  v9 = GameRoutine_a4dbe0(v8, "MID_Sys_Result_Msg_Status_Up", 0, &v27_.v27);
+  v9 = task_a4dbe0(v8, "MID_Sys_Result_Msg_Status_Up", 0, &v27_.v27);
   if (v9 != nullptr) {
     v10 = (__int64)v9;
     v11 = ui_LayoutAccessor_FindTextBox(v4, "T_Txt");
     if (v11 != 0) {
-      GameRoutine_156c5d0(v11, v10, 0);
+      game_156c5d0(v11, v10, 0);
     }
   }
   v12 = ui_LayoutAccessor_FindPane(v4, "Face");
@@ -168,7 +169,8 @@ void TelopGrowCapability_Unknown57(__int64 a1)
   }
   v26[0] = "L_NumStatusBefor";
   v26[1] = 16;
-  GameRoutine_9d5180((void*)(&v27_.v27), v4, v26);
+  _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control9StatusNumEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+      (void*)(&v27_.v27), v4, v26);
   if (v27_.v28 != 0) {
     v14 = std___1___shared_weak_count_lock(v27_.v28);
     v15 = (__int64)v27_.v27;
@@ -192,7 +194,8 @@ void TelopGrowCapability_Unknown57(__int64 a1)
 LABEL_22:
   v26[0] = "L_NumStatusAfter";
   v26[1] = 16;
-  GameRoutine_9d5180((void*)(&v27_.v27), v4, v26);
+  _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control9StatusNumEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+      (void*)(&v27_.v27), v4, v26);
   if (v27_.v28 == 0) {
     goto LABEL_31;
   }

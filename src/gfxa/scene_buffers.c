@@ -5,14 +5,13 @@
 void gfxa_SceneBuffers_SceneBuffers_lambda0_Invoke(__int64 a1, _WORD* a2);
 void gfxa_SceneBuffers_SceneBuffers_lambda1_Invoke(__int64 a1, _WORD* a2);
 void gfxa_SceneBuffers_SceneBuffers_lambda2_Invoke(__int64 a1, __int64 a2);
-_QWORD* GameRoutine_604020(_QWORD* result);
-__attribute__((swiftcall)) void GameRoutine_53c20(PSEUDO_X8, __int64);
-__attribute__((swiftcall)) void GameRoutine_b34420(PSEUDO_X8, __int64, __int64,
-                                                   unsigned __int64, __int64,
-                                                   __int64, __int64);
+_QWORD* GameHr_604020(_QWORD* result);
+__attribute__((swiftcall)) void spine_cpp_src_spine_53c20(PSEUDO_X8, __int64);
+__attribute__((swiftcall)) void llvm_libcxx_21_libcxx_include___vector_b34420(
+    PSEUDO_X8, __int64, __int64, unsigned __int64, __int64, __int64, __int64);
 __int64 DecalObject_a91100(__int64*, __int64, __int64, __int64);
-__int64 GameRoutine_5fc230(__int64 result);
-__int64 GameRoutine_604060(__int64, __int64*, __int64);
+__int64 GameHr_5fc230(__int64 result);
+__int64 game_604060(__int64, __int64*, __int64);
 __int64 Model_a636e0(__int64*, __int64, __int64, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_615760(__int64, __int64);
@@ -252,11 +251,11 @@ __int64 gfxa_SceneBuffers_SceneBuffers(__int64* a1, __int64 a2)
   v5 = a1 + 26;
   a1[5] = 0;
   v6 = a1 + 5;
-  GameRoutine_604020(a1 + 69);
+  GameHr_604020(a1 + 69);
   a1[84] = -1;
-  GameRoutine_604020(a1 + 85);
+  GameHr_604020(a1 + 85);
   a1[100] = -1;
-  GameRoutine_604020(a1 + 101);
+  GameHr_604020(a1 + 101);
   a1[116] = -1;
   v7 = GameData_212c2b0;
   v8 = *(_QWORD*)((char*)((__int128*)0x10LL) + (_QWORD)GameData_212c2b0 + 8);
@@ -827,24 +826,28 @@ __int64 gfxa_SceneBuffers_SceneBuffers(__int64* a1, __int64 a2)
   (*(void (**)(__int64))(*(_QWORD*)v87 + 64LL))(v87);
   DecalObject_a91100(a1 + 47, *(_QWORD*)(*a1 + 312),
                      *(_QWORD*)(*(_QWORD*)(*a1 + 552) + 16LL), 56);
-  GameRoutine_b34420((void*)((__int64)&v116_.v116), *(_QWORD*)(*a1 + 13424),
-                     (__int64)"Graphics/Textures/common_default", 0x20u,
-                     (__int64)"PreDFG", 6, 0);
+  llvm_libcxx_21_libcxx_include___vector_b34420(
+      (void*)((__int64)&v116_.v116), *(_QWORD*)(*a1 + 13424),
+      (__int64)"Graphics/Textures/common_default", 0x20u, (__int64)"PreDFG", 6,
+      0);
   a1[61] = v116_.v116;
   *((_DWORD*)a1 + 124) = v116_.v117;
-  GameRoutine_b34420((void*)((__int64)&v114_.v114), *(_QWORD*)(*a1 + 13424),
-                     (__int64)"Graphics/Textures/common_default", 0x20u,
-                     (__int64)"CloudShape_AO", 13, 0);
+  llvm_libcxx_21_libcxx_include___vector_b34420(
+      (void*)((__int64)&v114_.v114), *(_QWORD*)(*a1 + 13424),
+      (__int64)"Graphics/Textures/common_default", 0x20u,
+      (__int64)"CloudShape_AO", 13, 0);
   a1[63] = v114_.v114;
   *((_DWORD*)a1 + 128) = v114_.v115;
-  GameRoutine_b34420((void*)((__int64)&v112_.v112), *(_QWORD*)(*a1 + 13424),
-                     (__int64)"Graphics/Textures/common_default", 0x20u,
-                     (__int64)"CloudShape2_AO", 14, 0);
+  llvm_libcxx_21_libcxx_include___vector_b34420(
+      (void*)((__int64)&v112_.v112), *(_QWORD*)(*a1 + 13424),
+      (__int64)"Graphics/Textures/common_default", 0x20u,
+      (__int64)"CloudShape2_AO", 14, 0);
   a1[65] = v112_.v112;
   *((_DWORD*)a1 + 132) = v112_.v113;
-  GameRoutine_b34420((void*)((__int64)&v110_.v110), *(_QWORD*)(*a1 + 13424),
-                     (__int64)"Graphics/Textures/common_default", 0x20u,
-                     (__int64)"Cmn_Default_BC", 14, 0);
+  llvm_libcxx_21_libcxx_include___vector_b34420(
+      (void*)((__int64)&v110_.v110), *(_QWORD*)(*a1 + 13424),
+      (__int64)"Graphics/Textures/common_default", 0x20u,
+      (__int64)"Cmn_Default_BC", 14, 0);
   v118_.v120 = 0;
   v118_.v121 = 0;
   v118_.v118 = 0;
@@ -853,15 +856,14 @@ __int64 gfxa_SceneBuffers_SceneBuffers(__int64* a1, __int64 a2)
   a1[67] = v110_.v110;
   *((_DWORD*)a1 + 136) = v110_.v111;
   v103_.v103[0] = GameData_1fc1520;
-  GameRoutine_5fc230((__int64)&v118_.v118);
+  GameHr_5fc230((__int64)&v118_.v118);
   if (v103_.v108 != nullptr) {
     (*(void (**)(_QWORD*, __int64*))(*v103_.v108 + 48LL))(v103_.v108,
                                                           &v118_.v118);
   }
   v92 = game_g_frame_clock_ptr[0];
-  GameRoutine_604060((__int64)(a1 + 69),
-                     (__int64*)(*game_g_frame_clock_ptr[0] + 568),
-                     (__int64)&v118_.v118);
+  game_604060((__int64)(a1 + 69), (__int64*)(*game_g_frame_clock_ptr[0] + 568),
+              (__int64)&v118_.v118);
   a1[84] = game_615760(*(_QWORD*)(*v92 + 552), (__int64)(a1 + 69));
   if (v103_.v108 == v103_.v103) {
     v93 = 32;
@@ -880,13 +882,12 @@ LABEL_8:
   v118_.v119 = 0;
   v103_.v103[0] = GameData_1fc15a0;
   v103_.v108 = v103_.v103;
-  GameRoutine_5fc230((__int64)&v118_.v118);
+  GameHr_5fc230((__int64)&v118_.v118);
   if (v103_.v108 != nullptr) {
     (*(void (**)(_QWORD*, __int64*))(*v103_.v108 + 48LL))(v103_.v108,
                                                           &v118_.v118);
   }
-  GameRoutine_604060((__int64)(a1 + 85), (__int64*)(*v92 + 568),
-                     (__int64)&v118_.v118);
+  game_604060((__int64)(a1 + 85), (__int64*)(*v92 + 568), (__int64)&v118_.v118);
   a1[100] = game_615760(*(_QWORD*)(*v92 + 552), (__int64)(a1 + 85));
   if (v103_.v108 == v103_.v103) {
     v94 = 32;
@@ -905,13 +906,13 @@ LABEL_15:
   v118_.v119 = 0;
   v103_.v103[0] = GameData_1fc1620;
   v103_.v108 = v103_.v103;
-  GameRoutine_5fc230((__int64)&v118_.v118);
+  GameHr_5fc230((__int64)&v118_.v118);
   if (v103_.v108 != nullptr) {
     (*(void (**)(_QWORD*, __int64*))(*v103_.v108 + 48LL))(v103_.v108,
                                                           &v118_.v118);
   }
-  GameRoutine_604060((__int64)(a1 + 101), (__int64*)(*v92 + 568),
-                     (__int64)&v118_.v118);
+  game_604060((__int64)(a1 + 101), (__int64*)(*v92 + 568),
+              (__int64)&v118_.v118);
   a1[116] = game_615760(*(_QWORD*)(*v92 + 552), (__int64)(a1 + 101));
   if (v103_.v108 == v103_.v103) {
     v95 = 32;
@@ -934,7 +935,7 @@ LABEL_22:
   v97 = *(_QWORD*)(v96 + 552);
   v103_.v108 = *(_QWORD**)(v96 + 360);
   v103_.v109 = *(_QWORD*)(v97 + 16);
-  GameRoutine_53c20((void*)(&v118_.v118), (__int64)v103_.v103);
+  spine_cpp_src_spine_53c20((void*)(&v118_.v118), (__int64)v103_.v103);
   v98 = v118_.v118;
   if (v118_.v118 != 0) {
     v99 = (_QWORD*)fw_memory_HeapManager_Allocate(

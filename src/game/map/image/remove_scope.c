@@ -5,8 +5,9 @@
 extern __int64 (*GameData_1f94210[])();
 extern __int64 (*game_map_Image_RemoveScope_vtable[])();
 extern __int64* GameData_212ce98[2];
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD, _QWORD,
-                                                  _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD, _QWORD,
+                                                 _QWORD);
 _QWORD* RemoveScope_Destructor(_QWORD* result, __int64 a2, __int64 a3,
                                __int64 a4);
 _QWORD* RemoveScope_Destructor(_QWORD* result, __int64 a2, __int64 a3,
@@ -48,7 +49,7 @@ _QWORD* RemoveScope_Destructor(_QWORD* result, __int64 a2, __int64 a3,
       v14 = v7[1] + v5;
       v15 = v10;
       if (v12_.v13 == nullptr) {
-        GameRoutine_60a310(0, a2, a3, a4);
+        _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, a2, a3, a4);
       }
       (*(void (**)(_QWORD*, int*, int*))(*v12_.v13 + 48LL))(v12_.v13, &v15,
                                                             &v14);

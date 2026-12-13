@@ -8,9 +8,9 @@ struct PseudoSret {
 __int64 Alignment_56b600(void);
 __int64 ControlCreator_13633c0(void);
 __int64 GameRoutine_1562cf0(_QWORD, _QWORD);
-__int64 GameRoutine_156c910(_QWORD, const char*, ...);
-__int64 GameRoutine_1585290(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_190a0c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_156c910(_QWORD, const char*, ...);
+__int64 game_gameui_1585290(_QWORD, _QWORD, _QWORD);
+__int64 ui_text_190a0c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_da1870(void);
 __int64 GameRoutine_e00880(_QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -35,7 +35,8 @@ __int64 UITreasureCounter_Unknown2_alt1() __asm__("UITreasureCounter_Unknown2");
 __n128 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212f0b8[5];
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 __int64 UiTreasureCounter_e00880(__int64 result, __int64 a2);
 __n128
 UiTreasureCounter_f630e0_alt1(_QWORD* a1) __asm__("UiTreasureCounter_f630e0");
@@ -45,9 +46,9 @@ __int64 Alignment_56b600_alt1(__int64 result) __asm__("Alignment_56b600");
 __int64
 ControlCreator_13633c0_alt1(__int64 result) __asm__("ControlCreator_13633c0");
 __int64 GameRoutine_156c910_alt1(__int64 result, const char*, int,
-                                 ...) __asm__("GameRoutine_156c910");
+                                 ...) __asm__("game_156c910");
 __int64 GameRoutine_1585290_alt1(__int64*, __int64,
-                                 __int64) __asm__("GameRoutine_1585290");
+                                 __int64) __asm__("game_gameui_1585290");
 __int64 LayoutAccessor_1562cf0(__int64 result, const char*);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
@@ -63,7 +64,7 @@ __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
 __int64 ui_LayoutAccessor_SetPaneVisible_alt1(
     __int64 result, __int64, char) __asm__("ui_LayoutAccessor_SetPaneVisible");
 void GameRoutine_190a0c0_alt1(float*, __int64, float*, _QWORD*,
-                              __int64) __asm__("GameRoutine_190a0c0");
+                              __int64) __asm__("ui_text_190a0c0");
 void UIBase_da1870(float*);
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -118,7 +119,7 @@ __int64 UiTreasureCounter_e00880(__int64 result, __int64 a2)
       }
     }
   LABEL_20:
-    GameRoutine_60a310(v7, a2);
+    _ZNSt3__125__throw_bad_function_callB8nn210108Ev(v7, a2);
   }
 
 LABEL_10:

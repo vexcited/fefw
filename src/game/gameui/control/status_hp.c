@@ -5,9 +5,9 @@
 
 _QWORD* GameRoutine_1890220(__int64, int, int, int, char, char, int);
 _QWORD* StatusNum_1890080(__int64);
-__int64 GameRoutine_156c5d0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_156c910(_QWORD, const char*, ...);
-__int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
+__int64 game_156c910(_QWORD, const char*, ...);
+__int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_Unit_GetParam(_QWORD, _QWORD, _QWORD);
 __int64 game_Unit_GetParamLimit(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -19,8 +19,8 @@ _QWORD* StatusHP_18920d0_alt1(_QWORD* a1, __int64 a2,
 _QWORD* StatusHP_18922b0_alt1(_QWORD* a1) __asm__("StatusHP_18922b0");
 __int64* GameRoutine_1891a80(_QWORD*);
 __int64 GameRoutine_1888c80(__int64, __int64, __int64);
-__int64 GameRoutine_18b26a0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_576600(_QWORD, _QWORD);
+__int64 GameHr_18b26a0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_576600(_QWORD, _QWORD);
 __int64 LayoutEx_579160(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
@@ -47,17 +47,15 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
 char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("GameRoutine_a4dbe0");
-void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("GameRoutine_156c5d0");
+                              void*) __asm__("task_a4dbe0");
+void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void GameRoutine_156c910_alt1(__int64, const char*, int,
-                              ...) __asm__("GameRoutine_156c910");
+                              ...) __asm__("game_156c910");
 __int64 StatusHP_18920d0(_QWORD* a1, __int64 a2, char a3);
 __int64 StatusHP_18922b0(_QWORD* a1);
 __int64 GameRoutine_18b26a0_alt1(__int64, __int64, __int64,
-                                 __int64) __asm__("GameRoutine_18b26a0");
-__int64 GameRoutine_576600_alt1(__int64,
-                                const char*) __asm__("GameRoutine_576600");
+                                 __int64) __asm__("GameHr_18b26a0");
+__int64 GameRoutine_576600_alt1(__int64, const char*) __asm__("GameHr_576600");
 __int64 LayoutEx_579160_alt1(__int64, __int64) __asm__("LayoutEx_579160");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,

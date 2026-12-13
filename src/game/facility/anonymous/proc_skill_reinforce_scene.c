@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1487cc0(_QWORD, _QWORD);
+__int64 GameHr_1487cc0(_QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 ProcSkillReinforceScene_StartFade_alt1() __asm__(
@@ -13,8 +13,7 @@ __int64 ProcSkillReinforceScene_Unknown2_alt1() __asm__(
     "ProcSkillReinforceScene_Unknown2");
 __int64 ProcSkillReinforceScene_Unknown4_alt1() __asm__(
     "ProcSkillReinforceScene_Unknown4");
-__int64 GameRoutine_1487cc0_alt1(__int64,
-                                 __int64) __asm__("GameRoutine_1487cc0");
+__int64 GameRoutine_1487cc0_alt1(__int64, __int64) __asm__("GameHr_1487cc0");
 void game_facility_anonymous_1475b00(__int64, unsigned __int8*);
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");

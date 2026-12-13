@@ -2,13 +2,13 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_10a04e0(__int64*, float*, float*, __int64);
+__int64 GameHr_10a04e0(__int64*, float*, float*, __int64);
 extern __int64 (*GameData_200dee8[])();
 extern __int64 (*GameData_200df68[])();
 __int64 DirectOut_Unknown18(__int64* a1);
-__int64 GameRoutine_758bc0(_QWORD, float);
-__int64 GameRoutine_7a96a0(float);
-__int64 GameRoutine_809ba0(__int64, float);
+__int64 GameHr_758bc0(_QWORD, float);
+__int64 BattleUtil_7a96a0(float);
+__int64 game_809ba0(__int64, float);
 __int64 game_GameView_Update(_QWORD);
 __n128 CombatLegionManager_e2cca0(_QWORD);
 extern __int64 GameData_21c96a8;
@@ -40,8 +40,7 @@ __int64 DirectOut_Unknown18(__int64* a1)
   v12 = 0.0;
   v2 = (_QWORD*)a1[20];
   if ((unsigned __int64)v2 >= a1[21]) {
-    v3 = (_QWORD*)GameRoutine_10a04e0(a1 + 19, &v12, (float*)&v11,
-                                      (__int64)v9_.v9);
+    v3 = (_QWORD*)GameHr_10a04e0(a1 + 19, &v12, (float*)&v11, (__int64)v9_.v9);
   }
   else {
     v2[2] = GameData_200dee8;
@@ -69,7 +68,7 @@ LABEL_9:
   v11 = -1082130432;
   v12 = 1.0;
   if ((unsigned __int64)v3 >= a1[21]) {
-    v6 = GameRoutine_10a04e0(a1 + 19, &v12, (float*)&v11, (__int64)v9_.v9);
+    v6 = GameHr_10a04e0(a1 + 19, &v12, (float*)&v11, (__int64)v9_.v9);
   }
   else {
     v3[2] = GameData_200df68;
@@ -112,21 +111,21 @@ __int64 game_combat_transition_DirectOut_Schedule_closure_Invoke(__int64 a1)
       }
     }
   }
-  v3 = GameRoutine_7a96a0(0.0f);
-  v4 = GameRoutine_758bc0(v3, 0.0f);
+  v3 = BattleUtil_7a96a0(0.0f);
+  v4 = GameHr_758bc0(v3, 0.0f);
   if (GameData_21c96a8 != 0) {
     *(_DWORD*)(*(_QWORD*)(GameData_21c96a8 + 8) + 32LL) = 0;
   }
   CombatLegionManager_e2cca0(v4);
   result = game_ProcFadeView_instance_;
   if (game_ProcFadeView_instance_ != 0) {
-    result = GameRoutine_809ba0(result, 0.2f);
+    result = game_809ba0(result, 0.2f);
     if (game_ProcFadeView_instance_ != 0) {
       v6 = *(_BYTE*)(game_ProcFadeView_instance_ + 480);
       *(_BYTE*)(game_ProcFadeView_instance_ + 480) = 2;
       result = game_ProcFadeView_instance_;
       if (game_ProcFadeView_instance_ != 0) {
-        result = GameRoutine_809ba0(result, 0.2f);
+        result = game_809ba0(result, 0.2f);
         if (game_ProcFadeView_instance_ != 0) {
           *(_BYTE*)(game_ProcFadeView_instance_ + 480) = v6;
         }

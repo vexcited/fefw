@@ -8,7 +8,8 @@ extern __int64 (
     *game_cmdbtl_anonymous_CmdBtlSystemTroopMenu_CmdBtlSystemSortieMenuItem_vtable
         [])();
 extern __int64 (*game_cmdbtl_anonymous_CmdBtlSystemTroopMenu_vtable[])();
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD);
 bool CmdBtlSystemSortieMenuItem_Unknown89(__int64 a1, __int64 a2);
 
 bool CmdBtlSystemSortieMenuItem_Unknown89(__int64 a1, __int64 a2)
@@ -49,7 +50,7 @@ bool CmdBtlSystemSortieMenuItem_Unknown89(__int64 a1, __int64 a2)
     }
     v13 = *(_QWORD*)(v5 + 8 * i);
     if (v11 == nullptr) {
-      GameRoutine_60a310(0);
+      _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0);
     }
     if (((*(__int64 (**)(_QWORD*, __int64*))(*v11 + 48LL))(v11, &v13) & 1) !=
         0) {

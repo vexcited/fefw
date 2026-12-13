@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_b15000(_QWORD, _QWORD);
+__int64
+    _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj29EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm(
+        _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, long double);
 __int64 std___1___next_prime(_QWORD);
@@ -19,7 +21,8 @@ extern int GameData_21fe050;
 void GmapDisposFile_Unknown4(long double a1);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 extern __int64 GameData_21c9e50;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_af2ab0(void);
 __attribute__((swiftcall)) void GmapDisposFile_ae35a0(PSEUDO_X8 x8_,
                                                       __int64 result);
@@ -30,8 +33,8 @@ __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 __int64 strchr_alt1(const char*, int) __asm__("strchr");
 extern char GameData_1aedbbd_alt1[] __asm__("GameData_1aedbbd");
 int strcmp_alt1(const char*, const char*) __asm__("strcmp");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_af2ab0_alt1() __asm__("GameRoutine_af2ab0");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -325,7 +328,8 @@ void GmapDisposFile_Unknown4(long double a1)
                   }
                   if (v70 < v56) {
                   LABEL_150:
-                    GameRoutine_b15000(&v82_.v82, v70);
+                    _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj29EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm(
+                        &v82_.v82, v70);
                   }
                 }
                 v56 = v82_.v83;
@@ -571,7 +575,8 @@ void GmapDisposFile_Unknown4(long double a1)
           }
           if (v38 < v14) {
           LABEL_74:
-            GameRoutine_b15000(&GameData_21fe030, v38);
+            _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj29EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm(
+                &GameData_21fe030, v38);
           }
         }
         v14 = GameData_21fe038;

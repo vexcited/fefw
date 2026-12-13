@@ -20,8 +20,8 @@ __attribute__((swiftcall)) void Quat_624bc0(PSEUDO_X8, __int64);
 __int64* Manager_bc6460(_QWORD*, float32x4_t*, char);
 unsigned __int128 Manager_bc6460_pair(_QWORD*, float32x4_t*,
                                       char) __asm__("Manager_bc6460");
-__int64 GameRoutine_10e94e0(_QWORD*, _QWORD*, _QWORD*);
-__int64 GameRoutine_14a10d0(_QWORD*, __int64, __int64, __int64);
+__int64 GameHr_10e94e0(_QWORD*, _QWORD*, _QWORD*);
+__int64 GameHr_14a10d0(_QWORD*, __int64, __int64, __int64);
 __int64 GroundAttributeFile_60b080(int);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_HashString(__int64 result);
@@ -32,7 +32,7 @@ extern __int64 (*GameData_2044668[])();
 extern __int64* eft_g_effectSystem_ptr[3];
 extern char GameData_1a9f09e;
 extern int GameData_21d92e0;
-float GameRoutine_9e1800(unsigned __int64*);
+float GameHr_9e1800(unsigned __int64*);
 double asin(double);
 long double atan2(double, double);
 __int64 game_character_FootprintModule2_Start_lambda0_Invoke(__int64 a1,
@@ -48,7 +48,7 @@ __int64 memcpy(__int64, __int64, unsigned __int64);
 extern __int64 (*GameData_2010f40[])();
 extern int GameData_2235744;
 void __attribute__((noreturn)) GameRoutine_112a300();
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void game_character_FootprintModule2_Start(_QWORD* a1, _QWORD* a2);
 void game_10e91c0_alt1(_QWORD*, float32x4_t*,
                        float32x4_t*) __asm__("game_10e91c0");
@@ -335,7 +335,7 @@ LABEL_27:
           }
           if (v48 != 0) {
             if (v48 > 0x333333333333333LL) {
-              GameRoutine_60a210();
+              _ZSt28__throw_bad_array_new_lengthB8nn210108v();
             }
             v49 = 5 * v48;
             v50 = fw_memory_HeapManager_Allocate(
@@ -935,7 +935,7 @@ __int64 game_character_FootprintModule2_Start_lambda0_Invoke(__int64 a1,
       LANES128(v50_.v50).n128_u64[0] = game_HashString(v31),
       v38 = COERCE_AS(__typeof__(v38),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-      v33 = GameRoutine_9e1800(LANES128(v50_.v50).n128_u64),
+      v33 = GameHr_9e1800(LANES128(v50_.v50).n128_u64),
       v38 = COERCE_AS(__typeof__(v38),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       v50_.v50 = (__typeof__(v50_.v50)){0};
@@ -953,8 +953,7 @@ __int64 game_character_FootprintModule2_Start_lambda0_Invoke(__int64 a1,
         v38 = COERCE_AS(__typeof__(v38), (unsigned long long)(r_ >> 64));
         (__int64*)(unsigned long long)r_;
       });
-      GameRoutine_14a10d0(&v50_.v50, (__int64)v37, v38,
-                          (__int64)&GameData_1a9f09e),
+      GameHr_14a10d0(&v50_.v50, (__int64)v37, v38, (__int64)&GameData_1a9f09e),
           v38 = COERCE_AS(__typeof__(v38),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       v39 = v50_.v50;
@@ -1004,7 +1003,7 @@ __int64 game_character_FootprintModule2_Start_lambda0_Invoke(__int64 a1,
       nn_os_UnlockMutex(&GameData_216dc48),
           v38 = COERCE_AS(__typeof__(v38),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-      result = GameRoutine_10e94e0(v4 + 11, v9, &v47),
+      result = GameHr_10e94e0(v4 + 11, v9, &v47),
       v38 = COERCE_AS(__typeof__(v38),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       v41 = LANES128(v47).n128_u64[1];

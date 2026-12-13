@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_70cdd0(_QWORD);
-__int64 GameRoutine_9a28e0(_QWORD);
+__int64 GameHr_70cdd0(_QWORD);
+__int64 game_9a28e0(_QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 extern __int64 (*GameData_1faa628[])();
 extern __int64 GameData_21d9968;
@@ -38,7 +38,7 @@ __int64 game_UnitGrow_Clamp(__int64 result)
     v2 = *(_DWORD*)(result + 8);
     v3 = result;
     if (v2 >= 1) {
-      v4 = GameRoutine_9a28e0(64);
+      v4 = game_9a28e0(64);
       if (game_GameModeData_instance_ != 0) {
         v5 = game_GameVariableTable_Find(
             *(_QWORD*)(game_GameModeData_instance_ + 48), v4);
@@ -69,7 +69,7 @@ __int64 game_UnitGrow_Clamp(__int64 result)
     v13_.v13[0] = GameData_1faa628;
     v13_.v13[1] = v3;
     v13_.v14 = v13_.v13;
-    GameRoutine_70cdd0(v13_.v13);
+    GameHr_70cdd0(v13_.v13);
     result = (__int64)v13_.v14;
     if (v13_.v14 == v13_.v13) {
       v12 = 32;
@@ -105,7 +105,7 @@ __int64 game_UnitGrow_Clamp_lambda0_Invoke(__int64 result, unsigned __int8* a2)
   v5 = v6;
   v7 = *(_DWORD*)&v4[4 * v3];
   if (v7 >= 1) {
-    result = GameRoutine_9a28e0(65);
+    result = game_9a28e0(65);
     if (game_GameModeData_instance_ != 0) {
       result = game_GameVariableTable_Find(
           *(_QWORD*)(game_GameModeData_instance_ + 48), result);

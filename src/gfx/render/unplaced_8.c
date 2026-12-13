@@ -12,8 +12,8 @@ extern __int128 GameData_1a82fb0;
 extern __int128 GameData_1a83510;
 extern __int128 GameData_1a837f0;
 extern char* GameData_2132408;
-int8x16_t* GameRoutine_194ae50(int8x16_t* result, unsigned __int64*,
-                               float32x2_t*, float);
+int8x16_t* memory_194ae50(int8x16_t* result, unsigned __int64*, float32x2_t*,
+                          float);
 int8x16_t* gfx_render_b7ea80(__int64 a1, float32x4_t* a2);
 bool gfx_render_19443a0(float32x4_t* a1, float32x2_t* a2);
 
@@ -1486,9 +1486,8 @@ int8x16_t* gfx_render_b7ea80(__int64 a1, float32x4_t* a2)
     v300 -= 24;
     v299 -= 24;
   } while (*(char**)(v301 + 8) != GameData_2132408);
-  return GameRoutine_194ae50(*(int8x16_t**)(v299 + 16),
-                             (unsigned __int64*)(a1 + 16),
-                             (float32x2_t*)&v319_.v319, v221);
+  return memory_194ae50(*(int8x16_t**)(v299 + 16), (unsigned __int64*)(a1 + 16),
+                        (float32x2_t*)&v319_.v319, v221);
 }
 
 bool gfx_render_19443a0(float32x4_t* a1, float32x2_t* a2)

@@ -4,8 +4,8 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_1562cf0(_QWORD, _QWORD);
-__int64 GameRoutine_156c5d0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
+__int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_menu_GameMenuItem_DrawText(void);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
@@ -14,7 +14,7 @@ extern __int64* GameData_212e348;
 extern __int64* msg_MessageManager_instance__ptr[2];
 __int64 ObeliskHeroPart2SkipMenuItem_Unknown55_alt1(__int64 a1) __asm__(
     "ObeliskHeroPart2SkipMenuItem_Unknown55");
-__int64 GameRoutine_8799d0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_8799d0(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 GameData_2212268;
 __int64
 game_facility_ObeliskHeroPart2SkipMenuItem_CreateConfirmDialog_lambda0_Invoke(
@@ -27,9 +27,8 @@ __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
 char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("GameRoutine_a4dbe0");
-void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("GameRoutine_156c5d0");
+                              void*) __asm__("task_a4dbe0");
+void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void game_menu_GameMenuItem_DrawText_alt1(_QWORD*) __asm__(
     "game_menu_GameMenuItem_DrawText");
 __int64 ObeliskHeroPart2SkipMenuItem_Unknown55(_QWORD* a1);
@@ -38,7 +37,7 @@ __int64 Dialog_1649e50(__int64 result, const char*, char, char);
 __int64 GameRoutine_60a020(__int64, const char*);
 __int64 MapSortieMenu_871860(__int64, __int64, __int64, __int64, __int64);
 char* GameRoutine_a4dbe0_alt2(__int64, const char*, char,
-                              void*) __asm__("GameRoutine_a4dbe0");
+                              void*) __asm__("task_a4dbe0");
 extern __int64 (*GameData_2077560[])();
 extern __int64 (*GameData_20775e0[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
@@ -232,8 +231,8 @@ game_facility_ObeliskHeroPart2SkipMenuItem_CreateConfirmDialog_lambda0_Invoke(
     else {
       v3 = *(_QWORD*)(v1 + 8);
     }
-    GameRoutine_8799d0(v3, (unsigned int)*(unsigned __int8*)(v1 + 89) + 5,
-                       *(unsigned __int8*)(v1 + 83), 2);
+    game_8799d0(v3, (unsigned int)*(unsigned __int8*)(v1 + 89) + 5,
+                *(unsigned __int8*)(v1 + 83), 2);
   }
   return 4;
 }

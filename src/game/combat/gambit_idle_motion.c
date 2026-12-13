@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_e51940(_QWORD, _QWORD);
+__int64 GameHr_e51940(_QWORD, _QWORD);
 extern __int64 (*GameData_1fe62f0[])();
 __int64 game_combat_GambitIdleMotion_Run(__int64 a1);
 __attribute__((swiftcall)) void GambitIdleMotion_Unknown3(PSEUDO_X8 x8_);
@@ -18,7 +18,7 @@ __int64 game_combat_GambitIdleMotion_Run(__int64 a1)
 
   v3_.v3[0] = GameData_1fe62f0;
   v3_.v4 = v3_.v3;
-  GameRoutine_e51940(a1, v3_.v3);
+  GameHr_e51940(a1, v3_.v3);
   result = (__int64)v3_.v4;
   if (v3_.v4 == v3_.v3) {
     v2 = 32;

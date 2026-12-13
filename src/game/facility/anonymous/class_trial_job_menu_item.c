@@ -4,10 +4,11 @@
 
 __attribute__((swiftcall)) void game_95e2c0(PSEUDO_X8, __int64 result, __int64);
 bool ClassTrialJobMenuItem_IsActive(__int64 a1);
-__attribute__((swiftcall)) void GameRoutine_1587740(PSEUDO_X8, __int64*,
-                                                    const char**);
+__attribute__((swiftcall)) void
+_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control7JobIconEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+    PSEUDO_X8, __int64*, const char**);
 __int64 ClassChangeJobMenuItem_DrawText(_QWORD*);
-__int64 GameRoutine_95e0e0(__int64, __int64);
+__int64 GameHr_95e0e0(__int64, __int64);
 __int64 JobIcon_19a9be0(__int64, __int64, __int64);
 __int64 LayoutAccessor_1562cf0(__int64 result, unsigned int*);
 __int64 Pane_58f8a0(__int64);
@@ -16,14 +17,14 @@ __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 std___1___shared_weak_count_lock(__int64);
 __int64 ui_LayoutAccessor_FindPane(__int64*, const char*);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, const char*);
-char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
+char* task_a4dbe0(__int64, const char*, char, void*);
 extern _UNKNOWN* GameData_212da30;
 extern __int64* GameData_212d670[3];
 extern __int64* GameData_212e348;
 extern __int64* msg_MessageManager_instance__ptr[2];
 extern __int64 GameData_212d690;
-void GameRoutine_156c5d0(__int64, __int64, char);
-void GameRoutine_156c910(__int64 result, const char*, int, ...);
+void game_156c5d0(__int64, __int64, char);
+void game_156c910(__int64 result, const char*, int, ...);
 __int64 ClassTrialJobMenuItem_DrawText(_QWORD* a1);
 
 __int64 ClassTrialJobMenuItem_DrawText(_QWORD* a1)
@@ -90,14 +91,14 @@ __int64 ClassTrialJobMenuItem_DrawText(_QWORD* a1)
                 LayoutAccessor_1562cf0((__int64)v3, (unsigned int*)"Check_On");
           }
           else {
-            v18 = GameRoutine_95e0e0(a1[11], a1[12]);
+            v18 = GameHr_95e0e0(a1[11], a1[12]);
             LayoutAccessor_1562cf0((__int64)v3, (unsigned int*)"Percent_On");
             v19 = ui_LayoutAccessor_FindPane(v3, "T_Num");
             if (v19 != 0) {
               v20 =
                   __dynamic_cast(v19, GameData_212d670[0], GameData_212d690, 0);
               if (v20 != 0) {
-                GameRoutine_156c910(v20, "%d", 1, (unsigned int)v18);
+                game_156c910(v20, "%d", 1, (unsigned int)v18);
               }
             }
             if (*(_BYTE*)(a1[12] + 505LL) != 0) {
@@ -150,12 +151,12 @@ __int64 ClassTrialJobMenuItem_DrawText(_QWORD* a1)
         v27_.v45 = 8;
         v27_.v31 = -65529;
         v27_.v32 = -65528;
-        v6 = GameRoutine_a4dbe0(v5, "MID_Sys_Unknown", 0, &v27_.v27);
+        v6 = task_a4dbe0(v5, "MID_Sys_Unknown", 0, &v27_.v27);
         if (v6 != nullptr) {
           v7 = (__int64)v6;
           v8 = ui_LayoutAccessor_FindTextBox(v3, "T_Txt");
           if (v8 != 0) {
-            GameRoutine_156c5d0(v8, v7, 0);
+            game_156c5d0(v8, v7, 0);
           }
         }
         LayoutAccessor_1562cf0((__int64)v3, (unsigned int*)"All_Off");
@@ -163,7 +164,7 @@ __int64 ClassTrialJobMenuItem_DrawText(_QWORD* a1)
         if (v9 != 0) {
           v10 = __dynamic_cast(v9, GameData_212d670[0], GameData_212d690, 0);
           if (v10 != 0) {
-            GameRoutine_156c910(v10, "%d", 1, 0);
+            game_156c910(v10, "%d", 1, 0);
           }
         }
         v11 = *(_DWORD*)((char*)((char*)0x40LL) + (_QWORD)GameData_212da30);
@@ -183,7 +184,8 @@ __int64 ClassTrialJobMenuItem_DrawText(_QWORD* a1)
         }
         v26[0] = "L_JobIcon";
         v26[1] = (_BYTE*)(((_UNKNOWN**)((char*)0x8LL + 1)));
-        GameRoutine_1587740((void*)(&v27_.v27), v3, v26);
+        _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control7JobIconEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+            (void*)(&v27_.v27), v3, v26);
         result = v27_.v28;
         if (v27_.v28 != 0) {
           v16 = std___1___shared_weak_count_lock(v27_.v28);

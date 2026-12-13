@@ -7,7 +7,7 @@ extern __int64 (*GameData_210fe18[])();
 struct PseudoSret {
   _QWORD words[3];
 };
-__int64 GameRoutine_14a1390(_QWORD, _QWORD);
+__int64 GameHr_14a1390(_QWORD, _QWORD);
 __int64 GameRoutine_174e4e0(__int64, int);
 __int64 GameRoutine_174f600(__int64, int);
 __int64 LayoutAccessor_155cda0(_QWORD, _QWORD, _QWORD);
@@ -28,7 +28,9 @@ __int64 TelopResult_1760380(_QWORD* a1);
 __int64 TelopResult_1760680(__int64 a1);
 __int64 TelopResult_17609c0(_QWORD* a1);
 __int64 TelopResult_1760aa0(__int64 a1);
-__attribute__((swiftcall)) void GameRoutine_9b8fe0(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void
+    _ZN2ui14LayoutAccessor10GetControlINS_7control9TextBoxExEEENSt3__18weak_ptrIT_EERKNS4_17basic_string_viewIcNS4_11char_traitsIcEEEE(
+        PSEUDO_X8, _QWORD, _QWORD);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, _QWORD,
                                                        _QWORD);
 __attribute__((swiftcall)) void TextBoxEx_188aa00(PSEUDO_X8, _QWORD, _QWORD,
@@ -36,16 +38,16 @@ __attribute__((swiftcall)) void TextBoxEx_188aa00(PSEUDO_X8, _QWORD, _QWORD,
 __int64 Alignment_56b600(_QWORD);
 __int64 ControlCreator_13633c0(_QWORD);
 __int64 EmbeddedImage_1889bf0(_QWORD, _QWORD, long double);
-__int64 GameRoutine_156c5d0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1760e40(_QWORD, _QWORD);
-__int64 GameRoutine_17633b0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1842180(_QWORD, _QWORD);
-__int64 GameRoutine_18899f0(_QWORD);
-__int64 GameRoutine_190a0c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
+__int64 game_telop_1760e40(_QWORD, _QWORD);
+__int64 game_telop_17633b0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_1842180(_QWORD, _QWORD);
+__int64 ui_control_18899f0(_QWORD);
+__int64 ui_text_190a0c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
 __int64 GameRoutine_6ed030(_QWORD);
-__int64 GameRoutine_92b880(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_92b880(_QWORD, _QWORD, _QWORD);
+__int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_155e830(_QWORD, _QWORD);
 __int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
 __int64 Manager_136a920(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -82,7 +84,7 @@ __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
                                                double, float);
 void GameRoutine_17356e0(_QWORD*, __int64);
-void GameRoutine_174f240(_QWORD*, __int64*, signed int, unsigned int);
+void GaugeUtil_174f240(_QWORD*, __int64*, signed int, unsigned int);
 void GameRoutine_175ff40(__int64);
 void __attribute__((noreturn)) String_60a1d0(_QWORD);
 void TelopResult_17604a0(__int64 a1);
@@ -108,9 +110,9 @@ __int64 TelopSequence_1374cc0_alt1(__int64,
                                    char) __asm__("TelopSequence_1374cc0");
 float LayoutAccessor_155d940_alt1(__int64*) __asm__("LayoutAccessor_155d940");
 __int64* GameRoutine_1760e40_alt1(__int64,
-                                  unsigned int) __asm__("GameRoutine_1760e40");
+                                  unsigned int) __asm__("game_telop_1760e40");
 __int64 GameRoutine_174f240_alt1(__int64*, __int64*, signed int,
-                                 unsigned int) __asm__("GameRoutine_174f240");
+                                 unsigned int) __asm__("GaugeUtil_174f240");
 __int64
 LayoutAccessor_1562cf0_alt1(__int64 result,
                             const char*) __asm__("LayoutAccessor_1562cf0");
@@ -119,9 +121,8 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
 char* GameRoutine_a4dbe0_alt1(__int64, const char*, char,
-                              void*) __asm__("GameRoutine_a4dbe0");
-void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("GameRoutine_156c5d0");
+                              void*) __asm__("task_a4dbe0");
+void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 __int64 TelopResult_1763ac0(__int64 a1, signed int a2, unsigned int a3);
 __int64*
 LayoutAccessor_155fbe0_alt1(__int64*,
@@ -137,16 +138,17 @@ double ui_LayoutAccessor_GetPaneTranslate(__int64*, const char*);
 float ui_LayoutAccessor_SetPaneTranslate(__int64*, const char*, __int64);
 void TelopResult_175ff40(__int64 a1);
 __attribute__((swiftcall)) void
-GameRoutine_9b8fe0_alt1(PSEUDO_X8, __int64*,
-                        _QWORD*) __asm__("GameRoutine_9b8fe0");
+GameRoutine_9b8fe0_alt1(PSEUDO_X8, __int64*, _QWORD*) __asm__(
+    "_ZN2ui14LayoutAccessor10GetControlINS_7control9TextBoxExEEENSt3__18weak_"
+    "ptrIT_EERKNS4_17basic_string_viewIcNS4_11char_traitsIcEEEE");
 __attribute__((swiftcall)) void
 TextBoxEx_188aa00_alt1(PSEUDO_X8, __int64, int) __asm__("TextBoxEx_188aa00");
 __int64 Alignment_56b600_alt1(__int64 result) __asm__("Alignment_56b600");
 __int64 EmbeddedImage_1889bf0_alt1(__int64,
                                    __int64) __asm__("EmbeddedImage_1889bf0");
 __int64 GameHr_17633b0(__int64*, const char*, __int64);
-__int64 GameRoutine_1842180_alt1(__int64, int) __asm__("GameRoutine_1842180");
-__int64 GameRoutine_18899f0_alt1(__int64) __asm__("GameRoutine_18899f0");
+__int64 GameRoutine_1842180_alt1(__int64, int) __asm__("GameHr_1842180");
+__int64 GameRoutine_18899f0_alt1(__int64) __asm__("ui_control_18899f0");
 __int64 GameRoutine_60a020_alt1(__int64,
                                 const char*) __asm__("GameRoutine_60a020");
 __int64
@@ -163,11 +165,11 @@ __int64 ui_LayoutAccessor_FindTextBox_alt2(__int64*, const char*) __asm__(
     "ui_LayoutAccessor_FindTextBox");
 char* GameHr_6ed030(__int64);
 int* GameRoutine_92b880_alt1(__int64, int,
-                             unsigned __int8) __asm__("GameRoutine_92b880");
+                             unsigned __int8) __asm__("GameHr_92b880");
 unsigned __int8* Unit_931120_alt1(unsigned __int8*) __asm__("Unit_931120");
 void GameHr_a51e10(__int64, unsigned int, int, int);
 void GameRoutine_190a0c0_alt1(float*, __int64, float*, _QWORD*,
-                              __int64) __asm__("GameRoutine_190a0c0");
+                              __int64) __asm__("ui_text_190a0c0");
 void TextBoxEx_188ab20_alt1(__int64, const char*) __asm__("TextBoxEx_188ab20");
 void game_gameui_1592340_alt1(__int64*, __int64,
                               int) __asm__("game_gameui_1592340");
@@ -188,7 +190,7 @@ snd_play_ff2d0_alt1(PSEUDO_X8, __int64, __int64, __int64, unsigned int,
 const char* game_HashString32(const char* result);
 extern _UNKNOWN GameData_216de68;
 extern __int64* GameData_212d460[6];
-unsigned __int64 GameRoutine_1130770(__int64, const char*, __int64*);
+unsigned __int64 GameHr_1130770(__int64, const char*, __int64*);
 void snd_Fade_Fade_10c830_alt1(__int64, float) __asm__("snd_Fade_Fade_10c830");
 __int64 TelopResult_1760100(__int64 a1);
 __int64 TelopResult_1760c40(__int64 a1);
@@ -569,7 +571,7 @@ __int64 TelopResult_1760380(_QWORD* a1)
 
   v1 = (_DWORD*)a1[106];
   if (*(_QWORD*)v1 != 0 && *(_DWORD*)(*(_QWORD*)v1 + 16LL) == v1[2]) {
-    GameRoutine_14a1390(a1 + 106, 1);
+    GameHr_14a1390(a1 + 106, 1);
   }
   v3 = a1[118];
   if (v3 != 0) {
@@ -963,7 +965,7 @@ __int64 TelopResult_1760c40(__int64 a1)
     if (*GameData_212d460[0] == 0 && v5 != nullptr) {
       v7 = fw_memory_HeapManager_Allocate_alt1(
           *(_QWORD*)fw_memory_g_heap_manager_ptr, 1376, 16, 0);
-      GameRoutine_1130770(v7, v5, nullptr);
+      GameHr_1130770(v7, v5, nullptr);
       v8 = *(_QWORD*)(a1 + 40);
       if (v8 != 0) {
         *(_QWORD*)(v8 + 48) = v7;

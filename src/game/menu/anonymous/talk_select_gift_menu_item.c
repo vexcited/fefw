@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1a06650(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_6ed030(_QWORD);
-__int64 GameRoutine_e92660(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_menu_1a06650(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_6ed030(_QWORD);
+__int64 GameHr_e92660(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_1566d90(_QWORD, _QWORD);
 __int64 LayoutAccessor_1567000(_QWORD, _QWORD);
 extern __int64 (*GameData_1fe9888[])();
@@ -72,7 +72,7 @@ __int64 game_menu_anonymous_TalkSelectGiftMenuItem_ACall(__int64 a1)
     v7 = *(unsigned __int16*)game_g_empty_item_ptr;
   }
   v8 = GameData_212c878[0];
-  v9 = GameRoutine_6ed030(
+  v9 = GameHr_6ed030(
       *(_QWORD*)(*(_QWORD*)(*GameData_212c878[0] + 64) + 8LL * v7));
   v21_.v21[0] = GameData_1fe9888;
   v21_.v21[1] = a1;
@@ -81,7 +81,7 @@ __int64 game_menu_anonymous_TalkSelectGiftMenuItem_ACall(__int64 a1)
   v21_.v22 = v21_.v21;
   v19_.v19[0] = GameData_1fe9908;
   v17_.v17[0] = GameData_1fe9908;
-  v10 = GameRoutine_e92660(v3, &v23, v9, v21_.v21, v19_.v19, v17_.v17);
+  v10 = GameHr_e92660(v3, &v23, v9, v21_.v21, v19_.v19, v17_.v17);
   if (v17_.v18 == v17_.v17) {
     v11 = 32;
   }
@@ -120,8 +120,8 @@ LABEL_17:
                               12LL * v14 + 4)) == 0) {
     v15 = *(unsigned __int16*)v5;
   }
-  GameRoutine_1a06650(v10 + 1496, *(_QWORD*)(*(_QWORD*)(*v8 + 64) + 8LL * v15),
-                      1);
+  game_menu_1a06650(v10 + 1496, *(_QWORD*)(*(_QWORD*)(*v8 + 64) + 8LL * v15),
+                    1);
   return 12;
 }
 

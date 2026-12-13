@@ -2,14 +2,14 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_713120(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_84efa0(_QWORD, _QWORD);
+__int64 UnitItemList_713120(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_UnitSkillList_GetUseFactorImpl(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_UnitItemList_EachItem(_QWORD, _QWORD);
 __int64 game_UnitItemList_Sort(_QWORD, _QWORD, _QWORD);
 __int64 game_Unit_GetAttack(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_Unit_GetJob(_QWORD);
-bool GameRoutine_6ed370(__int64);
+bool game_6ed370(__int64);
 bool UnitItem_6e8bc0(unsigned __int16*, __int64);
 extern _UNKNOWN* GameData_212c8a8;
 extern __int64 (*GameData_1f92f08[])();
@@ -320,7 +320,7 @@ __int64 UnitItemList_710300(unsigned __int16* a1, __int64 a2)
           (*((_BYTE*)v5 + 3) & 0x20) == 0 && UnitItem_6e8bc0(v5, a2)) {
         v22 = *(_QWORD*)(*(_QWORD*)(*v6 + 64) + 8LL * *v5);
         if (*(unsigned __int8*)(v22 + 72) <= 7u && *(_BYTE*)(v22 + 73) == 1) {
-          v17 = GameRoutine_6ed370(v22);
+          v17 = game_6ed370(v22);
           v18 = game_Unit_GetAttack(
               a2, v17,
               *(unsigned __int8*)(*(_QWORD*)(*(_QWORD*)(*v6 + 64) + 8LL * *v5) +
@@ -2630,8 +2630,8 @@ __int64 UnitItemList_712d40(__int64 (**a1)(), __int64 a2)
       v11 = 8;
       v12 = 0;
       do {
-        v13 = GameRoutine_713120(a1, *(_QWORD*)(*(_QWORD*)(v5 + 192) + v11),
-                                 v10, 0);
+        v13 = UnitItemList_713120(a1, *(_QWORD*)(*(_QWORD*)(v5 + 192) + v11),
+                                  v10, 0);
         --v8;
         v11 += 16;
         v12 |= v13 & 1;
@@ -2645,8 +2645,8 @@ __int64 UnitItemList_712d40(__int64 (**a1)(), __int64 a2)
     if (*(_WORD*)(v9 + 128) != 0) {
       v16 = 8;
       do {
-        v17 = GameRoutine_713120(a1, *(_QWORD*)(*(_QWORD*)(v9 + 136) + v16),
-                                 v10, 0);
+        v17 = UnitItemList_713120(a1, *(_QWORD*)(*(_QWORD*)(v9 + 136) + v16),
+                                  v10, 0);
         --v14;
         v16 += 16;
         v12 |= v17 & 1;
@@ -2656,8 +2656,8 @@ __int64 UnitItemList_712d40(__int64 (**a1)(), __int64 a2)
     if (*(_WORD*)(v7 + 128) != 0) {
       v19 = 8;
       do {
-        v20 = GameRoutine_713120(a1, *(_QWORD*)(*(_QWORD*)(v7 + 136) + v19),
-                                 v10, v9 != v7);
+        v20 = UnitItemList_713120(a1, *(_QWORD*)(*(_QWORD*)(v7 + 136) + v19),
+                                  v10, v9 != v7);
         --v18;
         v19 += 16;
         v12 |= v20 & 1;
@@ -2711,7 +2711,7 @@ __int64 UnitItemList_712d40(__int64 (**a1)(), __int64 a2)
       else {
         v34 = *((unsigned __int16*)v33 + 24);
         if (v34 != 0) {
-          v35 = GameRoutine_84efa0(
+          v35 = game_UnitSkillList_GetUseFactorImpl(
               v15,
               *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(*v32 + 64) + 8 * v34) + 24LL) +
                   8LL);

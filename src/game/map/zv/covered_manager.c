@@ -10,8 +10,8 @@ _QWORD* CoveredManager_Destructor_alt1(_QWORD* result) __asm__(
     "CoveredManager_Destructor");
 __int64 CoveredManager_DeletingDestructor_alt1(_QWORD* a1) __asm__(
     "CoveredManager_DeletingDestructor");
-__int64 GameRoutine_ced9f0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_cf1500(_QWORD, _QWORD);
+__int64 GameHr_ced9f0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_cf1500(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_map_Trick_Impl_EachCoveredCharacter(_QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
@@ -21,7 +21,8 @@ extern __int64 (*game_map_zv_CoveredCharacter_vtable[])();
 extern __int64 GameData_220b6f0;
 extern __int64* GameData_212cfb8[11];
 void __attribute__((noreturn)) GameRoutine_1031560(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64 game_map_zv_CoveredManager_TryBuild(__int64 a1);
 __int64 game_map_zv_CoveredManager_TryBuild_lambda0_Invoke(__int64 a1,
                                                            __int64 a2);
@@ -186,8 +187,8 @@ __int64 game_map_zv_CoveredManager_TryBuild_lambda0_Invoke(__int64 a1,
   v5[3] = game_map_zv_CoveredCharacter_vtable;
   v8 = v5 + 3;
   v9 = GameData_220b6f0;
-  v10 = GameRoutine_cf1500(GameData_220b6f0, 0x1000010000LL);
-  result = GameRoutine_ced9f0(v10, a2, *(unsigned int*)(v9 + 80));
+  v10 = GameHr_cf1500(GameData_220b6f0, 0x1000010000LL);
+  result = GameHr_ced9f0(v10, a2, *(unsigned int*)(v9 + 80));
   ++*(_DWORD*)(v9 + 80);
   v7[4] = v10;
   v12 = (_QWORD*)v2[2];
@@ -211,7 +212,7 @@ __int64 game_map_zv_CoveredManager_TryBuild_lambda0_Invoke(__int64 a1,
       v20 = v18;
     }
     if (v20 >> 60 != 0) {
-      GameRoutine_60a210(result);
+      _ZSt28__throw_bad_array_new_lengthB8nn210108v(result);
     }
     v21 = fw_memory_HeapManager_Allocate(*v4, 16 * v20, 16, 0);
     v22 = &v16[v21];

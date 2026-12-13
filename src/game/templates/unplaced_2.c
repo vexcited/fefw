@@ -23,7 +23,7 @@ __int64 std___1___hash_memory(__int64, unsigned __int64);
 __int64 std___1___next_prime(unsigned __int64);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 strstr(const char*, const char*);
-bool GameRoutine_811200(const char*);
+bool GameHr_811200(const char*);
 extern _UNKNOWN* GameData_212c540;
 extern __int128 GameData_1a837a0;
 extern __int64 (*GameData_20dd480[])();
@@ -37,8 +37,8 @@ extern char GameData_1a9f09e;
 int memcmp(__int64, __int64, unsigned __int64);
 int strcmp(const char*, const char*);
 unsigned __int64 strlen(const char*);
-void GameRoutine_14a20b0(__int64);
-void __attribute__((noreturn)) GameRoutine_60a210();
+void game_14a20b0(__int64);
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) String_60a1d0();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void game_templates_a93d00(__int64 a1, __int64 a2, unsigned __int64 a3,
@@ -378,7 +378,7 @@ LABEL_41:
       }
     }
     if (primeEm >> 61 != 0) {
-      GameRoutine_60a210();
+      _ZSt28__throw_bad_array_new_lengthB8nn210108v();
     }
     v37 = fw_memory_HeapManager_Allocate(*v25, 8 * primeEm, 16, 0);
     v38 = *(_QWORD*)a1;
@@ -634,7 +634,7 @@ void game_templates_be1ba0(__int64 a1, __int64 a2)
     if (v12 != 0) {
     LABEL_13:
       if (v12 >> 61 != 0) {
-        GameRoutine_60a210();
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v();
       }
       v14 = fw_memory_g_heap_manager_ptr;
       v15 = fw_memory_HeapManager_Allocate(
@@ -1078,7 +1078,7 @@ LABEL_23:
       }
     }
     if (primeEm >> 61 != 0) {
-      GameRoutine_60a210();
+      _ZSt28__throw_bad_array_new_lengthB8nn210108v();
     }
     v27 = result;
     v28 = fw_memory_HeapManager_Allocate(*v13, 8 * primeEm, 16, 0);
@@ -1295,7 +1295,7 @@ void game_templates_14a3de0(__int64 a1, __int64 a2, __int64 a3, const char* a4)
             ((v9 = *(_QWORD*)a1, *(_QWORD*)a1 == 0) ||
              *(_DWORD*)(v9 + 16) != *(_DWORD*)(a1 + 8) ||
              (v10 = *(const char**)(*(_QWORD*)(v9 + 24) + 96LL)) == nullptr ||
-             !GameRoutine_811200(v10)) &&
+             !GameHr_811200(v10)) &&
                 (int)GameData_224b6d8 >= 1) {
           *(_BYTE*)(a1 + 92) = 1;
         }
@@ -1318,7 +1318,7 @@ void game_templates_14a3de0(__int64 a1, __int64 a2, __int64 a3, const char* a4)
         }
       }
       *(_BYTE*)(a1 + 84) = 1;
-      GameRoutine_14a20b0(a1);
+      game_14a20b0(a1);
     LABEL_25:
       if (a4 != nullptr) {
         v15 = strlen(a4);

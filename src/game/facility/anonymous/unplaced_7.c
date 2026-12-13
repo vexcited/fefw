@@ -4,7 +4,7 @@
 
 __attribute__((swiftcall)) void
 FacilityDialogueFile_196e9e0(PSEUDO_X8, unsigned __int64 result, __int64, int);
-__int64 GameRoutine_1466080(__int64, __int64);
+__int64 GameHr_1466080(__int64, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_facility_SortiePlanVolunteerArgs_Clear(__int64*);
 const char* game_HashString32(const char* result);
@@ -15,7 +15,7 @@ extern __int64 GameData_21ca080;
 extern __int64 GameData_21ec7b8;
 extern __int64 GameData_21f3ff8;
 extern __int64 fw_memory_g_heap_manager_ptr;
-unsigned __int64 GameRoutine_1130770(__int64, const char*, __int64*);
+unsigned __int64 GameHr_1130770(__int64, const char*, __int64*);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __int64 game_facility_anonymous_14655a0(__int64 a1);
 void game_facility_anonymous_196c3c0(__int64 a1, int a2);
@@ -53,7 +53,7 @@ __int64 game_facility_anonymous_14655a0(__int64 a1)
     __asm__ volatile("" ::"r"(v3));
   }
   v5_.v6 = v3;
-  return GameRoutine_1466080(a1 + 16, (__int64)&v5_.v5);
+  return GameHr_1466080(a1 + 16, (__int64)&v5_.v5);
 }
 
 void game_facility_anonymous_196c3c0(__int64 a1, int a2)
@@ -84,7 +84,7 @@ void game_facility_anonymous_196c3c0(__int64 a1, int a2)
   if (GameData_21ec7b8 == 0 && v4 != nullptr) {
     v6 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                         1376, 16, 0);
-    GameRoutine_1130770(v6, v4, nullptr);
+    GameHr_1130770(v6, v4, nullptr);
     v7 = *(_QWORD*)(a1 + 40);
     if (v7 != 0) {
       *(_QWORD*)(v7 + 48) = v6;

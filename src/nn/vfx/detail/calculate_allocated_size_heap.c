@@ -2,11 +2,11 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_5b93c0(__int64 result, __int64);
-__int64 GameRoutine_5c04f0(const char*, ...);
+__int64 GameHr_5b93c0(__int64 result, __int64);
+__int64 _Z15GameStub_5c04f0v(const char*, ...);
 __int64 GameRoutine_5c71a0(_QWORD, _QWORD, _QWORD);
 __int64 strcmp(_QWORD, _QWORD);
-long double GameRoutine_5b6970(__int64);
+long double GameHr_5b6970(__int64);
 __int64 CalculateAllocatedSizeHeap_Unknown2(__int64 a1, __int64 a2,
                                             __int64 a3);
 __int64 CalculateAllocatedSizeHeap_Unknown3(__int64 a1, __int64 a2);
@@ -476,7 +476,7 @@ __int64 CalculateAllocatedSizeHeap_5c7840(__int64 a1, __int64 a2)
     if (result != 0) {
       result = CalculateAllocatedSizeHeap_5c7840(result, a2);
       if (result == 0) {
-        GameRoutine_5c04f0(
+        _Z15GameStub_5c04f0v(
             "Appointed Primitive is not found from Resident Resource.\n");
         return 0;
       }

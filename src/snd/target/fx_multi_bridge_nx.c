@@ -4,7 +4,7 @@
 
 __int64 FxMultiBridge_Unknown24(_QWORD, _QWORD);
 __int64 FxMultiBridge_Unknown25(_QWORD, _QWORD);
-__int64 GameRoutine_112180(_QWORD, _QWORD);
+__int64 _ZN3snd3fnd10WeakHandleaSERKS1_(_QWORD, _QWORD);
 __int64 GameRoutine_1794c0(_QWORD, _QWORD);
 __int64 GameRoutine_179540(_QWORD, _QWORD);
 __int64 snd_fnd_WeakHandle_get(_QWORD, float);
@@ -20,7 +20,9 @@ __int64 FxMultiBridgeNx_179540(__int64 a1, __int64 a2);
 __int64
 FxMultiBridge_Unknown24_alt1(_QWORD*,
                              __int64) __asm__("FxMultiBridge_Unknown24");
-__int64 GameRoutine_112180_alt1(__int64, __int64) __asm__("GameRoutine_112180");
+__int64
+GameRoutine_112180_alt1(__int64,
+                        __int64) __asm__("_ZN3snd3fnd10WeakHandleaSERKS1_");
 __int64 snd_fnd_WeakHandle_get_alt1(__int64) __asm__("snd_fnd_WeakHandle_get");
 __int64
 snd_fnd_WeakHandle_isValid_alt1(__int64*) __asm__("snd_fnd_WeakHandle_isValid");
@@ -83,7 +85,7 @@ __int64 FxMultiBridgeNX_Unknown25(__int64 a1, __int64 a2)
   }
   v11_.v11 = 0;
   v11_.v12 = 0x2000;
-  GameRoutine_112180(&v11_.v11, a2);
+  _ZN3snd3fnd10WeakHandleaSERKS1_(&v11_.v11, a2);
   if ((FxMultiBridge_Unknown25(a1, &v11_.v11) & 1) == 0) {
     return 0;
   }

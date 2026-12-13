@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_15e7650(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_16ee370(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_16ee520(_QWORD);
+__int64 game_facility_15e7650(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_16ee370(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_16ee520(_QWORD);
 __int64 GameRoutine_16ef100(_QWORD, _QWORD);
 __int64 GameRoutine_871860(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -121,12 +121,12 @@ __int64 BottomUpMenuItem_9bb710(__int64 a1)
     v4 = v1 + 848;
   }
   v5 = (*(__int64 (**)(__int64))(*(_QWORD*)a1 + 592LL))(a1);
-  GameRoutine_16ee370(v11, v4, v5);
+  GameHr_16ee370(v11, v4, v5);
   v6 = *(unsigned int*)(a1 + 84);
   v9_.v9[0] = GameData_1fb4668;
   v9_.v9[1] = a1;
   v9_.v10 = v9_.v9;
-  GameRoutine_15e7650(v11, v6, v9_.v9);
+  game_facility_15e7650(v11, v6, v9_.v9);
   if (v9_.v10 == v9_.v9) {
     v7 = 32;
     goto LABEL_9;
@@ -137,7 +137,7 @@ __int64 BottomUpMenuItem_9bb710(__int64 a1)
     (*(void (**)(__int64))(*v9_.v10 + v7))((__int64)v9_.v10);
   }
   (*(void (**)(__int64, _BYTE*))(*(_QWORD*)a1 + 600LL))(a1, v11);
-  return GameRoutine_16ee520(v11);
+  return GameHr_16ee520(v11);
 }
 
 __int64 BottomUpMenuItem_Unknown76(__int64 a1, _QWORD* a2, int a3)

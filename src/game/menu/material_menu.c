@@ -5,10 +5,10 @@
 
 extern __int64 (*GameData_210fe18[])();
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
-__int64 GameRoutine_156c5d0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_15d2910(_QWORD, _QWORD);
-__int64 GameRoutine_1843070(_QWORD, _QWORD);
-__int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
+__int64 game_gameui_15d2910(_QWORD, _QWORD);
+__int64 game_1843070(_QWORD, _QWORD);
+__int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_155fbe0(_QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -34,9 +34,8 @@ __int64 game_menu_MaterialMenu_SortAndFilter_lambda1_Invoke(__int64 a1,
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
 char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("GameRoutine_a4dbe0");
-void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("GameRoutine_156c5d0");
+                              void*) __asm__("task_a4dbe0");
+void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void MaterialMenu_18706d0(__int64 a1);
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
@@ -105,7 +104,7 @@ __int64 MaterialMenu_1870800(_QWORD* a1)
       v4 = (*(__int64 (**)(_QWORD*))(*a1 + 1112LL))(a1);
       v5 = LayoutAccessor_155fbe0(a1 + 106, v4);
       v6 = (*(__int64 (**)(__int64))(*(_QWORD*)v3 + 560LL))(v3);
-      return GameRoutine_15d2910(v5, v6);
+      return game_gameui_15d2910(v5, v6);
     }
   }
   return result;
@@ -233,7 +232,7 @@ __int64 game_menu_MaterialMenu_OnInit_lambda0_Invoke(__int64 a1, __int64* a2,
   else {
     v6 = v5;
   }
-  return GameRoutine_1843070(v4, v6);
+  return game_1843070(v4, v6);
 }
 
 __int64 game_menu_MaterialMenu_AddItemList_lambda0_Invoke(__int64 a1, int* a2)

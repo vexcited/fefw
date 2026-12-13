@@ -4,10 +4,12 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_7bb6c0(_QWORD);
-__int64 GameRoutine_7c2820(_QWORD);
-__int64 GameRoutine_7c2a10(_QWORD);
-__int64 GameRoutine_7c1bb0(__int64, __int64);
+__int64
+    _ZNSt3__15dequeIN4game16UnrecoveredValueILj1ELm4ELm4EEENS_9allocatorIS3_EEE19__add_back_capacityEv(
+        _QWORD);
+__int64 GameHr_7c2820(_QWORD);
+__int64 llvm_libcxx_21_libcxx_include___functional_7c2a10(_QWORD);
+__int64 game_map_camera_7c1bb0(__int64, __int64);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
 __int64 snd_fnd_WeakHandle_isValid(_QWORD);
@@ -34,9 +36,9 @@ __int64 Camera_7bfee0(__int64 a1, float a2);
 float Camera_7c0c90(__int64 a1);
 __int64 Camera_7c0d80(__int64 a1);
 __int64 Camera_Unknown9(__int64 a1, __int64 a2);
-__int64 GameRoutine_15e1e60(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_734a80(_QWORD, _QWORD);
-__int64 GameRoutine_8232c0(_QWORD);
+__int64 ProcGameUIFade_15e1e60(_QWORD, _QWORD, _QWORD);
+__int64 Cursor_734a80(_QWORD, _QWORD);
+__int64 GameHr_8232c0(_QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 extern _UNKNOWN GameData_21a6130;
@@ -48,7 +50,7 @@ extern __int64 (*GameData_1f9a1d8[])();
 extern __int64 (*game_map_Camera_Impl_vtable[])();
 extern __int64 GameData_212d0b8[5];
 extern __int64* GameData_212d1d0[4];
-float GameRoutine_7c2010(void);
+float game_7c2010(void);
 __int64 Camera_7be4c0(__int64 a1, __int64 a2);
 __int64 GameRoutine_7c23c0(_QWORD);
 extern __int64 GameData_21c9648;
@@ -61,8 +63,9 @@ __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                float, float);
 __int64 Camera_7bfd40(_QWORD, _QWORD, float);
 __int64 Camera_7c23c0_alt1(_QWORD) __asm__("Camera_7c23c0");
-__int64 GameRoutine_112180(_QWORD, _QWORD);
-__int64 GameRoutine_7c2a10_alt1(__int64) __asm__("GameRoutine_7c2a10");
+__int64 _ZN3snd3fnd10WeakHandleaSERKS1_(_QWORD, _QWORD);
+__int64 GameRoutine_7c2a10_alt1(__int64) __asm__(
+    "llvm_libcxx_21_libcxx_include___functional_7c2a10");
 __int64 ProcInst_657850(__int64, __int64, __int64, char, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_8224a0(_QWORD);
@@ -142,7 +145,7 @@ __int64 Camera_7c16d0(__int64 a1, unsigned int a2);
 __int64 Camera_Unknown8(__int64 result, __int64 a2);
 __int64 Camera_Unknown2_7c1a10(__int64 result, __int64 a2);
 __int64 Camera_7c23c0(__int64 a1);
-float GameRoutine_1a0a6a0(float, float);
+float fmodf_plt(float, float);
 float Camera_7c13a0_alt2();
 __attribute__((swiftcall)) void Camera_7c13a0_alt3(PSEUDO_X8 x8_, __int64 a1,
                                                    int8x16_t* a2);
@@ -267,7 +270,7 @@ __int64 Camera_7be4c0(__int64 a1, __int64 a2)
   *(_QWORD*)(a1 + 24) = 0;
   *(_QWORD*)(a1 + 32) = 0x500000002LL;
   *(_WORD*)(a1 + 40) = 256;
-  v12 = GameRoutine_7c2010();
+  v12 = game_7c2010();
   v13 = *(unsigned __int8*)(a1 + 80);
   *(float*)v38_.v38 = v12;
   if (v13 == 1) {
@@ -363,7 +366,7 @@ LABEL_12:
     __cxa_guard_release(&GameData_21a6130);
   }
   v42 = GameData_21a6120;
-  GameRoutine_734a80(v5, &v42);
+  Cursor_734a80(v5, &v42);
   if ((atomic_load_explicit((atomic_uchar* volatile)&GameData_21a6130,
                             memory_order_acquire) &
        1) == 0 &&
@@ -374,7 +377,7 @@ LABEL_12:
     __cxa_guard_release(&GameData_21a6130);
   }
   v41 = GameData_21a6120;
-  GameRoutine_734a80(v6, &v41);
+  Cursor_734a80(v6, &v41);
   if ((atomic_load_explicit((atomic_uchar* volatile)&GameData_21a6130,
                             memory_order_acquire) &
        1) == 0 &&
@@ -385,7 +388,7 @@ LABEL_12:
     __cxa_guard_release(&GameData_21a6130);
   }
   v40 = GameData_21a6120;
-  GameRoutine_734a80(v7, &v40);
+  Cursor_734a80(v7, &v40);
   *(_QWORD*)v11 = 0;
   *(_QWORD*)(v11 + 8) = 0;
   *(_BYTE*)(v11 + 16) = 0;
@@ -405,7 +408,7 @@ LABEL_12:
   v26 = *(_OWORD*)(a1 + 368);
   *((_QWORD*)&v26 + 1) = DWORD2(v24);
   *(_OWORD*)(a1 + 368) = v26;
-  GameRoutine_8232c0(v25);
+  GameHr_8232c0(v25);
   v38_.v39 = v38_.v38;
   v38_.v38[0] = GameData_1f9a0c8;
   v38_.v38[1] = a1;
@@ -415,7 +418,7 @@ LABEL_12:
   v34_.v34[0] = GameData_1f9a1d8;
   v34_.v34[1] = a1;
   v34_.v35 = v34_.v34;
-  GameRoutine_15e1e60(v38_.v38, v36_.v36, v34_.v34);
+  ProcGameUIFade_15e1e60(v38_.v38, v36_.v36, v34_.v34);
   if (v34_.v35 == v34_.v34) {
     v27 = 32;
   }
@@ -1240,7 +1243,7 @@ LABEL_161:
           snd_Fade_Fade_10c830(v68, COERCE_AS(float, v66));
           snd_startVolume_ffe30(v67, v68, 0x1.3333340000000p-2);
           snd_Fade_Destroy_Fade(v68);
-          result = GameRoutine_112180(a1 + 416, v67);
+          result = _ZN3snd3fnd10WeakHandleaSERKS1_(a1 + 416, v67);
         }
       }
       else {
@@ -1251,7 +1254,7 @@ LABEL_161:
     return result;
   }
 LABEL_169:
-  result = GameRoutine_7c2820(a1);
+  result = GameHr_7c2820(a1);
   v47 = *(float*)(a1 + 412);
   *(_QWORD*)(a1 + 404) = 0;
   if (v47 != v35) {
@@ -1933,7 +1936,8 @@ float Camera_7c0c90(__int64 a1)
   }
   v10 = *(_QWORD*)(a1 + 472) + *(_QWORD*)(a1 + 464);
   if (v9 == v10) {
-    GameRoutine_7bb6c0(a1 + 432);
+    _ZNSt3__15dequeIN4game16UnrecoveredValueILj1ELm4ELm4EEENS_9allocatorIS3_EEE19__add_back_capacityEv(
+        a1 + 432);
     v7 = *(_QWORD*)(a1 + 440);
     v10 = *(_QWORD*)(a1 + 472) + *(_QWORD*)(a1 + 464);
   }
@@ -1959,7 +1963,7 @@ __int64 Camera_7c0d80(__int64 a1)
   float v13;
   _BYTE v15[200];
 
-  GameRoutine_7c2820(a1);
+  GameHr_7c2820(a1);
   v2 = *(float*)(a1 + 24);
   v3 = *(float*)(a1 + 28);
   *(_BYTE*)(a1 + 41) = 0;
@@ -2007,7 +2011,7 @@ __int64 Camera_7c0d80(__int64 a1)
   *(_BYTE*)(a1 + 400) = 0;
   *(_QWORD*)(a1 + 384) = 0;
   *(_QWORD*)(a1 + 392) = 0;
-  return GameRoutine_7c2a10(a1);
+  return llvm_libcxx_21_libcxx_include___functional_7c2a10(a1);
 }
 
 void Camera_7c0e80(__int64 a1, __int64 a2, char a3)
@@ -2346,7 +2350,7 @@ __attribute__((swiftcall)) void Camera_7c13a0(PSEUDO_X8 x8_, __int64 a1,
   (*(void (**)(__int64))(*v3 + 16LL))((__int64)v3),
       v7 = COERCE_AS(__typeof__(v7), PSEUDO_REGISTER(float, "s0", "=w")),
       v9 = COERCE_AS(__typeof__(v9), PSEUDO_REGISTER(float, "s0", "=w"));
-  v10 = GameRoutine_1a0a6a0(v9, 0x1.6800000000000p+8f),
+  v10 = fmodf_plt(v9, 0x1.6800000000000p+8f),
   v7 = COERCE_AS(__typeof__(v7), PSEUDO_REGISTER(float, "s0", "=w")),
   v9 = COERCE_AS(__typeof__(v9), PSEUDO_REGISTER(float, "s0", "=w"));
   if (v8 < 0x0.0p+0f) {
@@ -2796,7 +2800,7 @@ __int64 Camera_Unknown9(__int64 a1, __int64 a2)
 {
   long double a3;
   long double a4;
-  return GameRoutine_7c1bb0(*(_QWORD*)(a1 + 432), a2);
+  return game_map_camera_7c1bb0(*(_QWORD*)(a1 + 432), a2);
 }
 
 __int64 game_map_Camera_Impl_Impl_closure0_Invoke(__int64 a1, char* a2)

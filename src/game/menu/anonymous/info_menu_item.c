@@ -15,15 +15,15 @@ __int64 std___1___shared_weak_count_lock(__int64);
 __int64 ui_LayoutAccessor_FindPane(__int64*, const char*);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, const char*);
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, const char*, char);
-char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
+char* task_a4dbe0(__int64, const char*, char, void*);
 extern __int64* GameData_212d670[3];
 extern __int64* msg_MessageManager_instance__ptr[2];
 extern __int64 GameData_212d690;
 extern __int64 game_GameModeData_instance_;
 extern __int64 ui_LayoutAccessor_empty_;
 void GameHr_157e0f0(__int64*, const char*, const char*);
-void GameRoutine_156c5d0(__int64, __int64, char);
-void GameRoutine_156c910(__int64 result, const char*, int, ...);
+void game_156c5d0(__int64, __int64, char);
+void game_156c910(__int64 result, const char*, int, ...);
 void InfoMenuItem_Unknown17(_QWORD* a1);
 __int64 InfoMenuItem_DrawText(__int64 a1);
 
@@ -183,13 +183,12 @@ __int64 InfoMenuItem_DrawText(__int64 a1)
             *(_DWORD*)(game_GameModeData_instance_ + 60) == 3) {
           v5 = "MID_Sys_HonorLV_Part3";
         }
-        v6 = GameRoutine_a4dbe0(*msg_MessageManager_instance__ptr[0], v5, 0,
-                                &tag_);
+        v6 = task_a4dbe0(*msg_MessageManager_instance__ptr[0], v5, 0, &tag_);
         if (v6 != nullptr) {
           v7 = (__int64)v6;
           v8 = ui_LayoutAccessor_FindTextBox(v3, "T_Lv");
           if (v8 != 0) {
-            GameRoutine_156c5d0(v8, v7, 0);
+            game_156c5d0(v8, v7, 0);
           }
         }
         v9 = *(_DWORD*)(a1 + 84);
@@ -197,7 +196,7 @@ __int64 InfoMenuItem_DrawText(__int64 a1)
         if (v10 != 0) {
           v11 = __dynamic_cast(v10, GameData_212d670[0], GameData_212d690, 0);
           if (v11 != 0) {
-            GameRoutine_156c910(v11, "%d", 1, v9);
+            game_156c910(v11, "%d", 1, v9);
           }
         }
         v12 = (*(__int64 (**)(__int64))(*(_QWORD*)a1 + 464LL))(a1);

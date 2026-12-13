@@ -3,12 +3,12 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_13261c0(_QWORD);
-__int64 GameRoutine_1328300(_QWORD);
-__int64 GameRoutine_1328460(_QWORD);
-__int64 GameRoutine_156c5d0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_ae0560(void);
+__int64 GameHr_13261c0(_QWORD);
+__int64 GameHr_1328300(_QWORD);
+__int64 GameHr_1328460(_QWORD);
+__int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
+__int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_ae0560(void);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 __int64 ui_LayoutAccessor_FindTextBox(_QWORD, _QWORD);
@@ -28,9 +28,8 @@ __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
 char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("GameRoutine_a4dbe0");
-void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("GameRoutine_156c5d0");
+                              void*) __asm__("task_a4dbe0");
+void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void GmapSpotWarpMenuItem_Unknown70(__int64 a1);
 
 __int64 GmapSpotWarpMenuItem_IsActive(__int64 a1)
@@ -42,14 +41,14 @@ __int64 GmapSpotWarpMenuItem_IsActive(__int64 a1)
   __int64 v6;
 
   v1 = *(_QWORD*)(a1 + 88);
-  if ((unsigned __int8)GameRoutine_13261c0(v1) == 2) {
+  if ((unsigned __int8)GameHr_13261c0(v1) == 2) {
     goto LABEL_2;
   }
   v3 = *(_QWORD*)(v1 + 120);
-  if (v3 != GameRoutine_ae0560()) {
+  if (v3 != GameHr_ae0560()) {
     if (*(_QWORD*)(v1 + 120) == 0 ||
-        (unsigned __int8)GameRoutine_13261c0(v1) != 2 &&
-            (unsigned __int8)GameRoutine_13261c0(v1) != 0) {
+        (unsigned __int8)GameHr_13261c0(v1) != 2 &&
+            (unsigned __int8)GameHr_13261c0(v1) != 0) {
       return 0;
     }
     v4 = *(__int64**)(GameData_21ca080 + 64);
@@ -69,8 +68,8 @@ __int64 GmapSpotWarpMenuItem_IsActive(__int64 a1)
   LABEL_2:
     if (((*(_BYTE*)(v1 + 178) & 4) == 0 || game_GameModeData_instance_ == 0 ||
          *(_DWORD*)(game_GameModeData_instance_ + 60) != 3) &&
-        (GameRoutine_1328300(v1) & 1) != 0) {
-      return GameRoutine_1328460(v1);
+        (GameHr_1328300(v1) & 1) != 0) {
+      return GameHr_1328460(v1);
     }
     return 0;
   }

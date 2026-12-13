@@ -5,7 +5,7 @@
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 std___1___next_prime(unsigned __int64);
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void game_cutscene_18190a0(__int64 a1, unsigned int* a2, int* a3);
 
@@ -195,7 +195,7 @@ LABEL_22:
       }
     }
     if (primeEm >> 61 != 0) {
-      GameRoutine_60a210();
+      _ZSt28__throw_bad_array_new_lengthB8nn210108v();
     }
     v26 = fw_memory_HeapManager_Allocate(*v13, 8 * primeEm, 16, 0);
     v27 = *(_QWORD*)a1;

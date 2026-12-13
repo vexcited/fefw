@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_871860(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 MapSortieMenu_871860(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 (*GameData_1fb4f78[])();
 extern __int64 (*GameData_1fb4ff8[])();
 extern char GameData_1a9f09e;
@@ -65,7 +65,7 @@ __int64 VolunteerSubMenuItem_ACall(_QWORD* a1)
   v8_.v9 = v8_.v8;
   v10_.v10[0] = GameData_1fb4ff8;
   v8_.v8[0] = GameData_1fb4ff8;
-  GameRoutine_871860(v3, &v14, v12_.v12, v10_.v10, v8_.v8);
+  MapSortieMenu_871860(v3, &v14, v12_.v12, v10_.v10, v8_.v8);
   if (v8_.v9 == v8_.v8) {
     v4 = 32;
   }

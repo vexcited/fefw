@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_16e0c00(_QWORD, _QWORD);
-__int64 GameRoutine_16eb960(_QWORD, _QWORD);
+__int64 GameHr_16eb960(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 __int64* GameRoutine_820d50(int);
@@ -15,8 +15,7 @@ extern __int64* GameData_212d650[7];
 extern __int64* GameData_212d658[6];
 __int64 SystemMenuItem_Info_Map_Unknown25(__int64 a1);
 __int64* game_820d50(int);
-__int64 GameRoutine_16eb960_alt1(__int64,
-                                 _QWORD*) __asm__("GameRoutine_16eb960");
+__int64 GameRoutine_16eb960_alt1(__int64, _QWORD*) __asm__("GameHr_16eb960");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");

@@ -2,15 +2,29 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_18e3c20(__int64*, _QWORD*, _QWORD*, _QWORD*, __int64);
-__int64 GameRoutine_b48e70(__int64, __int64);
-__int64 GameRoutine_b48f90(__int64, __int64);
-__int64 GameRoutine_b4a3f0(__int64, __int64);
-__int64 GameRoutine_b4f220(__int64, __int64);
-__int64 GameRoutine_b50c60(__int64, __int64, __int64*);
-__int64 GameRoutine_b5acb0(__int64, __int64, __int64*);
-__int64 GameRoutine_b60f30(__int64*, __int64, __int64);
-__int64 GameRoutine_b79fc0(_DWORD*, __int64, __int64, __int64);
+__int64 TaskContactShadow_18e3c20(__int64*, _QWORD*, _QWORD*, _QWORD*, __int64);
+__int64
+_ZN3gfx4flow15ResourceBuilder3UseINS0_19UnrecoveredResourceILj0EEEEEPT_S6_(
+    __int64, __int64);
+__int64
+_ZN3gfx4flow15ResourceBuilder3UseINS0_19UnrecoveredResourceILj1EEEEEPT_S6_(
+    __int64, __int64);
+__int64
+_ZN3gfx4flow15ResourceBuilder3UseINS0_19UnrecoveredResourceILj2EEEEEPT_S6_(
+    __int64, __int64);
+__int64
+_ZN3gfx4flow15ResourceBuilder3UseINS0_19UnrecoveredResourceILj5EEEEEPT_S6_(
+    __int64, __int64);
+__int64
+_ZN3gfx4flow15ResourceBuilder6CreateINS0_19UnrecoveredResourceILj106EEENS0_15UnrecoveredDescILj106EEEEEPT_PKcRKT0_(
+    __int64, __int64, __int64*);
+__int64
+_ZN3gfx4flow15ResourceBuilder6CreateINS0_19UnrecoveredResourceILj112EEENS0_15UnrecoveredDescILj112EEEEEPT_PKcRKT0_(
+    __int64, __int64, __int64*);
+__int64
+_ZN3gfx4flow15ResourceBuilder6CreateINS0_19UnrecoveredResourceILj114EEENS0_15UnrecoveredDescILj114EEEEEPT_PKcRKT0_(
+    __int64*, __int64, __int64);
+__int64 TaskSSAO_b79fc0(_DWORD*, __int64, __int64, __int64);
 __int64 ResourceBuilder_b5a4b0(__int64, __int64);
 __int64 TaskDeferredLit_b57f50(unsigned int*, _QWORD*, __int64);
 __int64 TaskDeferredLit_b58ad0(__int64, _QWORD**, _QWORD*, __int64*, __int64);
@@ -37,7 +51,9 @@ __int64 gfxa_MainPassLighting_SetupLocalShadowPass_lambda1_Invoke(__int64 a1,
                                                                   _QWORD* a3);
 __attribute__((swiftcall)) void std___1_to_string_1a0a790(PSEUDO_X8, _QWORD);
 __attribute__((swiftcall)) void std___1_to_string_1a0ab70(PSEUDO_X8, _QWORD);
-__int64 GameRoutine_1a09ce0(__int64, const char*, unsigned __int64);
+__int64
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+    __int64, const char*, unsigned __int64);
 __int64 ResourceBuilder_b528e0(__int64*, unsigned __int8*, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memcpy(__int64, __int64, unsigned __int64);
@@ -69,7 +85,7 @@ extern __int64 (*GameData_1fce860[])();
 extern __int64 (*GameData_1fce8f0[])();
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_b32f30();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __int64 gfxa_MainPassLighting_SetupAOPass1(__int64* a1, __int64 a2, __int64 a3,
@@ -450,7 +466,7 @@ __int64 gfxa_MainPassLighting_SetupAOPass1(__int64* a1, __int64 a2, __int64 a3,
           goto LABEL_57;
         }
       LABEL_63:
-        GameRoutine_60a210();
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v();
       }
       v67 = 0;
     LABEL_57:
@@ -911,7 +927,7 @@ __int64 gfxa_MainPassLighting_SetupMainShadowPass(__int64 a1, __int64 a2,
         goto LABEL_53;
       }
     LABEL_60:
-      GameRoutine_60a210();
+      _ZSt28__throw_bad_array_new_lengthB8nn210108v();
     }
   LABEL_59:
     GameRoutine_b32f30();
@@ -1234,7 +1250,7 @@ __int64 gfxa_MainPassLighting_SetupCharaShadowPass(__int64 result, __int64 a2,
         goto LABEL_37;
       }
     LABEL_44:
-      GameRoutine_60a210();
+      _ZSt28__throw_bad_array_new_lengthB8nn210108v();
     }
   LABEL_43:
     GameRoutine_b32f30();
@@ -1350,7 +1366,7 @@ __int64 gfxa_MainPassLighting_SetupAOPass1_lambda1_Invoke(__int64 a1,
     v18 = 564;
   }
   v20_.v24 = *(_DWORD*)&v10[v18];
-  GameRoutine_b79fc0(v7, v4, (__int64)v5, (__int64)v20_.v20);
+  TaskSSAO_b79fc0(v7, v4, (__int64)v5, (__int64)v20_.v20);
   return TaskSSAO_b7a910((__int64)v7, v4, v5, a3);
 }
 
@@ -1392,7 +1408,9 @@ __int64 gfxa_MainPassLighting_SetupAOPass1_lambda2_Invoke(__int64 a1,
     v9_.v10 = v7;
   }
   v9_.v11 = v5;
-  result = GameRoutine_b50c60(a3, (__int64)"OcclusionDst", &v9_.v9);
+  result =
+      _ZN3gfx4flow15ResourceBuilder6CreateINS0_19UnrecoveredResourceILj106EEENS0_15UnrecoveredDescILj106EEEEEPT_PKcRKT0_(
+          a3, (__int64)"OcclusionDst", &v9_.v9);
   *v4 = result;
   return result;
 }
@@ -1536,7 +1554,7 @@ __int64 gfxa_MainPassLighting_SetupAOPass1_lambda5_Invoke(__int64 a1,
   v33 = *(_DWORD*)&v13[v32];
   v35_.v50 = 1;
   v35_.v49 = v33;
-  return GameRoutine_18e3c20(v7, v11, v8, a3, (__int64)v35_.v35);
+  return TaskContactShadow_18e3c20(v7, v11, v8, a3, (__int64)v35_.v35);
 }
 
 __int64 gfxa_MainPassLighting_SetupAOPass2_lambda0_Invoke(__int64 a1,
@@ -1568,19 +1586,26 @@ __int64 gfxa_MainPassLighting_SetupAOPass2_lambda0_Invoke(__int64 a1,
   v3 = *(__int64**)(a1 + 8);
   v5 = *a2;
   *v5 =
-      GameRoutine_b48f90((__int64)a3, *(_QWORD*)(**(_QWORD**)(a1 + 16) + 48LL));
+      _ZN3gfx4flow15ResourceBuilder3UseINS0_19UnrecoveredResourceILj1EEEEEPT_S6_(
+          (__int64)a3, *(_QWORD*)(**(_QWORD**)(a1 + 16) + 48LL));
   v5[1] = ResourceBuilder_b5a4b0((__int64)a3,
                                  *(_QWORD*)(**(_QWORD**)(a1 + 16) + 8LL));
-  v5[2] = GameRoutine_b48f90((__int64)a3,
-                             *(_QWORD*)(**(_QWORD**)(a1 + 16) + 104LL));
-  v5[3] = GameRoutine_b4a3f0((__int64)a3,
-                             *(_QWORD*)(**(_QWORD**)(a1 + 16) + 504LL));
-  v5[4] = GameRoutine_b4a3f0((__int64)a3,
-                             *(_QWORD*)(**(_QWORD**)(a1 + 16) + 520LL));
-  v5[5] = GameRoutine_b4f220((__int64)a3,
-                             *(_QWORD*)(**(_QWORD**)(a1 + 16) + 656LL));
+  v5[2] =
+      _ZN3gfx4flow15ResourceBuilder3UseINS0_19UnrecoveredResourceILj1EEEEEPT_S6_(
+          (__int64)a3, *(_QWORD*)(**(_QWORD**)(a1 + 16) + 104LL));
+  v5[3] =
+      _ZN3gfx4flow15ResourceBuilder3UseINS0_19UnrecoveredResourceILj2EEEEEPT_S6_(
+          (__int64)a3, *(_QWORD*)(**(_QWORD**)(a1 + 16) + 504LL));
+  v5[4] =
+      _ZN3gfx4flow15ResourceBuilder3UseINS0_19UnrecoveredResourceILj2EEEEEPT_S6_(
+          (__int64)a3, *(_QWORD*)(**(_QWORD**)(a1 + 16) + 520LL));
+  v5[5] =
+      _ZN3gfx4flow15ResourceBuilder3UseINS0_19UnrecoveredResourceILj5EEEEEPT_S6_(
+          (__int64)a3, *(_QWORD*)(**(_QWORD**)(a1 + 16) + 656LL));
   v8 = a2[1];
-  *v8 = GameRoutine_b48e70((__int64)a3, **(_QWORD**)(a1 + 24));
+  *v8 =
+      _ZN3gfx4flow15ResourceBuilder3UseINS0_19UnrecoveredResourceILj0EEEEEPT_S6_(
+          (__int64)a3, **(_QWORD**)(a1 + 24));
   v18_.v23 = 0;
   v18_.v22 = 1;
   v18_.v21 = 0x100000001LL;
@@ -1597,7 +1622,9 @@ __int64 gfxa_MainPassLighting_SetupAOPass2_lambda0_Invoke(__int64 a1,
   }
   v18_.v19 = v12 / 2;
   v18_.v20 = v11 / 2;
-  v8[2] = GameRoutine_b5acb0((__int64)a3, (__int64)"HalfAO", &v18_.v18);
+  v8[2] =
+      _ZN3gfx4flow15ResourceBuilder6CreateINS0_19UnrecoveredResourceILj112EEENS0_15UnrecoveredDescILj112EEEEEPT_PKcRKT0_(
+          (__int64)a3, (__int64)"HalfAO", &v18_.v18);
   v18_.v23 = 0;
   v18_.v22 = 1;
   v18_.v21 = 0x100000001LL;
@@ -1614,7 +1641,9 @@ __int64 gfxa_MainPassLighting_SetupAOPass2_lambda0_Invoke(__int64 a1,
   }
   v18_.v19 = v16 / 2;
   v18_.v20 = v15 / 2;
-  result = GameRoutine_b60f30(a3, (__int64)"HalfDepth", (__int64)&v18_.v18);
+  result =
+      _ZN3gfx4flow15ResourceBuilder6CreateINS0_19UnrecoveredResourceILj114EEENS0_15UnrecoveredDescILj114EEEEEPT_PKcRKT0_(
+          a3, (__int64)"HalfDepth", (__int64)&v18_.v18);
   v8[1] = result;
   return result;
 }
@@ -1895,7 +1924,9 @@ void gfxa_MainPassLighting_SetupMainShadowPass_lambda2_Invoke(__int64 a1,
   else {
     v12 = (unsigned __int64)(unsigned __int8)v30_.v30 >> 1;
   }
-  v13 = (__int64*)GameRoutine_1a09ce0((__int64)v33, v11, v12);
+  v13 = (__int64*)
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          (__int64)v33, v11, v12);
   v15 = v13[1];
   v14 = v13[2];
   v34_.v34 = *v13;
@@ -1958,7 +1989,9 @@ void gfxa_MainPassLighting_SetupMainShadowPass_lambda2_Invoke(__int64 a1,
   else {
     v23 = (unsigned __int64)(unsigned __int8)v30_.v30 >> 1;
   }
-  v24 = (__int64*)GameRoutine_1a09ce0((__int64)v33, v22, v23);
+  v24 = (__int64*)
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          (__int64)v33, v22, v23);
   v26 = v24[1];
   v25 = v24[2];
   v34_.v34 = *v24;
@@ -2065,7 +2098,9 @@ void gfxa_MainPassLighting_SetupMainShadowPass_lambda4_Invoke(__int64 a1,
     else {
       v5 = (unsigned __int64)(unsigned __int8)v30_.v30 >> 1;
     }
-    v6 = (__int64*)GameRoutine_1a09ce0((__int64)v33, v4, v5);
+    v6 = (__int64*)
+        _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+            (__int64)v33, v4, v5);
     v8 = v6[1];
     v7 = v6[2];
     v34_.v34 = *v6;
@@ -2124,7 +2159,9 @@ void gfxa_MainPassLighting_SetupMainShadowPass_lambda4_Invoke(__int64 a1,
   else {
     v13 = (unsigned __int64)(unsigned __int8)v30_.v30 >> 1;
   }
-  v14 = (__int64*)GameRoutine_1a09ce0((__int64)v33, v12, v13);
+  v14 = (__int64*)
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          (__int64)v33, v12, v13);
   v16 = v14[1];
   v15 = v14[2];
   v34_.v34 = *v14;
@@ -2178,7 +2215,9 @@ void gfxa_MainPassLighting_SetupMainShadowPass_lambda4_Invoke(__int64 a1,
   else {
     v21 = (unsigned __int64)(unsigned __int8)v30_.v30 >> 1;
   }
-  v22 = (__int64*)GameRoutine_1a09ce0((__int64)v33, v20, v21);
+  v22 = (__int64*)
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          (__int64)v33, v20, v21);
   v24 = v22[1];
   v23 = v22[2];
   v34_.v34 = *v22;

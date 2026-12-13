@@ -4,11 +4,11 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_17d7840(PSEUDO_X8, __int64, int,
-                                                    unsigned __int8*);
-__int64* GameRoutine_6380e0(__int64, __int64**);
-__int64 GameRoutine_17d70b0(unsigned __int8*);
-__int64 GameRoutine_64be60();
+__attribute__((swiftcall)) void task_17d7840(PSEUDO_X8, __int64, int,
+                                             unsigned __int8*);
+__int64* GameHr_6380e0(__int64, __int64**);
+__int64 GameHr_17d70b0(unsigned __int8*);
+__int64 GameHr_64be60();
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memmove(__int64, __int64, unsigned __int64);
 extern __int128 GameData_1a83620;
@@ -92,7 +92,7 @@ __attribute__((swiftcall)) void task_17d8560(PSEUDO_X8 x8_, int a1,
     __int64 v38;
   } v35_;
 
-  v7 = GameRoutine_17d70b0(a2);
+  v7 = GameHr_17d70b0(a2);
   v24[12] = 0;
   v24[0] = 2;
   *(_QWORD*)&v24[4] = 0x200000000LL;
@@ -135,7 +135,7 @@ LABEL_12:
   else {
     v11 = "-";
   }
-  GameRoutine_17d7840((void*)(v22_.v22), v10, v7, v24);
+  task_17d7840((void*)(v22_.v22), v10, v7, v24);
   v25[0] = &GameData_1a9f09e;
   v25[1] = 0;
   v26_.v29 = 0;
@@ -144,7 +144,7 @@ LABEL_12:
   v26_.v26[0] = v30_.v30;
   v26_.v26[1] = 256;
   v26_.v27 = 0;
-  v26_.v28 = GameRoutine_64be60;
+  v26_.v28 = GameHr_64be60;
   v35_.v35[0] = "{}{}{}";
   v35_.v35[1] = (__typeof__(v35_.v35[1]))((const char*)v35_.v35[0] + 6);
   v12 = v22_.v23;
@@ -167,7 +167,7 @@ LABEL_12:
   v32[3] = (_QWORD*)0x358D;
   v32[0] = v26_.v26;
   v32[1] = (_QWORD*)(((_UNKNOWN*)0x0LL) + 3);
-  GameRoutine_6380e0((__int64)v35_.v35, v32);
+  GameHr_6380e0((__int64)v35_.v35, v32);
   if (v33_.v34 == 1) {
     std___1_locale_Destroy_locale((__int64)v33_.v33);
   }

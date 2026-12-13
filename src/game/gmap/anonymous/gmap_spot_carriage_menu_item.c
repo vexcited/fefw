@@ -3,13 +3,13 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_155fbe0(_QWORD, _QWORD);
-__int64 GameRoutine_1562cf0(_QWORD, _QWORD);
-__int64 GameRoutine_156c5d0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_157d280(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1679510(void);
-__int64 GameRoutine_9db9e0(_QWORD, _QWORD);
-__int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 LayoutAccessor_155fbe0(_QWORD, _QWORD);
+__int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
+__int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
+__int64 Util_157d280(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_1679510(void);
+__int64 GameHr_9db9e0(_QWORD, _QWORD);
+__int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 __int64 ui_LayoutAccessor_FindTextBox(_QWORD, _QWORD);
@@ -21,7 +21,7 @@ extern __int64* ui_LayoutAccessor_empty__ptr[3];
 __int64 GmapSpotCarriageMenuItem_DrawText_alt1(__int64 a1) __asm__(
     "GmapSpotCarriageMenuItem_DrawText");
 __int64 GmapSpotCarriageMenuItem_Unknown70(__int64 result);
-__int64 GameRoutine_1679510_alt1(_QWORD*) __asm__("GameRoutine_1679510");
+__int64 GameRoutine_1679510_alt1(_QWORD*) __asm__("game_1679510");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
@@ -29,12 +29,11 @@ __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
 char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("GameRoutine_a4dbe0");
-void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("GameRoutine_156c5d0");
+                              void*) __asm__("task_a4dbe0");
+void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void GmapSpotCarriageMenuItem_DrawText(__int64 a1);
-__int64 GameRoutine_167ad50(__int64, _BYTE*);
-bool GameRoutine_ae2330(__int64);
+__int64 game_gmap_167ad50(__int64, _BYTE*);
+bool GameHr_ae2330(__int64);
 __int64 GmapSpotCarriageMenuItem_Unknown72(__int64 a1);
 
 void GmapSpotCarriageMenuItem_DrawText(__int64 a1)
@@ -139,7 +138,7 @@ __int64 GmapSpotCarriageMenuItem_Unknown70(__int64 result)
   }
 
 LABEL_7:
-  GameRoutine_1562cf0(v6, "Info_Cost");
+  LayoutAccessor_1562cf0(v6, "Info_Cost");
   v7 = *(_QWORD*)(v1 + 56);
   if (v7 == 0) {
     goto LABEL_11;
@@ -167,19 +166,16 @@ LABEL_7:
   }
 
 LABEL_12:
-  v12 = GameRoutine_155fbe0(v11, "L_CostGold");
-  v13 =
-      GameRoutine_9db9e0(23, *(unsigned __int16*)(*(_QWORD*)(v1 + 288) + 64LL));
+  v12 = LayoutAccessor_155fbe0(v11, "L_CostGold");
+  v13 = GameHr_9db9e0(23, *(unsigned __int16*)(*(_QWORD*)(v1 + 288) + 64LL));
   if (game_GameModeData_instance_ != 0) {
     v14 = *(_DWORD*)(game_GameModeData_instance_ + 72);
   }
   else {
     v14 = 0;
   }
-  v15 =
-      GameRoutine_9db9e0(23, *(unsigned __int16*)(*(_QWORD*)(v1 + 288) + 64LL));
-  return GameRoutine_157d280(v12, 0, v13, v14 < v15, 0,
-                             *(_DWORD*)(v1 + 296) == 0);
+  v15 = GameHr_9db9e0(23, *(unsigned __int16*)(*(_QWORD*)(v1 + 288) + 64LL));
+  return Util_157d280(v12, 0, v13, v14 < v15, 0, *(_DWORD*)(v1 + 296) == 0);
 }
 
 __int64 GmapSpotCarriageMenuItem_Unknown72(__int64 a1)
@@ -191,13 +187,13 @@ __int64 GmapSpotCarriageMenuItem_Unknown72(__int64 a1)
       *(_DWORD*)(game_GameModeData_instance_ + 60) == 3) {
     v2 = "IconState_Broken";
   }
-  else if (GameRoutine_ae2330(*(_QWORD*)(a1 + 288))) {
+  else if (GameHr_ae2330(*(_QWORD*)(a1 + 288))) {
     v2 = nullptr;
   }
   else {
     v2 = "IconState_Disable";
   }
-  return GameRoutine_167ad50(a1, v2);
+  return game_gmap_167ad50(a1, v2);
 }
 
 #pragma GCC visibility pop

@@ -16,7 +16,7 @@ extern __int64 (*game_character_WeaponHoldModule_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern int GameData_21f4d44;
 extern int* GameData_212df08;
-void GameRoutine_109d2e0(__int64, __int64, __int64, __int64, unsigned int);
+void game_109d2e0(__int64, __int64, __int64, __int64, unsigned int);
 __n128 WeaponHoldModule_Destructor_alt1(_QWORD* a1) __asm__(
     "WeaponHoldModule_Destructor");
 __int64 WeaponHoldModule_DeletingDestructor_alt1(_QWORD* a1) __asm__(
@@ -135,8 +135,7 @@ __int64 game_character_WeaponHoldModule_Start(_QWORD* a1, __int64 a2,
             a1[8] = v16 + 32;
             v20_.v20[0] = GameData_2011050;
             v20_.v20[1] = a1;
-            GameRoutine_109d2e0((__int64)(a1 + 3), v17, v15, (__int64)v20_.v20,
-                                0);
+            game_109d2e0((__int64)(a1 + 3), v17, v15, (__int64)v20_.v20, 0);
             result = (__int64)v20_.v21;
             if (v20_.v21 == v20_.v20) {
               v18 = 32;

@@ -8,14 +8,15 @@ __int64 game_IsVibrationEnabled(_QWORD);
 __int64 game_menu_BasicMenu_Unknown16dd9a0(_QWORD);
 extern __int64 (*GameData_20edfd0[])();
 extern __int64 game_g_game_setting;
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD);
 __int64 game_menu_DeployPoolMenu_Apply(_QWORD* a1);
 __int64 game_menu_DeployPoolMenu_Apply_lambda0_Invoke(__int64 a1, _QWORD* a2);
 __int64 game_menu_DeployPoolMenu_LCall_lambda0_Invoke(__int64 a1, _QWORD* a2);
 __int64 game_menu_DeployPoolMenu_RCall_lambda0_Invoke(__int64 a1, _QWORD* a2);
 __int64 game_menu_DeployPoolMenu_SetSelectEquipItem_lambda0_Invoke(__int64 a1,
                                                                    _QWORD* a2);
-__int64 GameRoutine_15dff80(__int64, char, __int64, char);
+__int64 game_gameui_15dff80(__int64, char, __int64, char);
 __int64 game_gameui_UnitUtil_GetNext(__int64, char, __int64, char);
 extern __int64 (*GameData_20ee050[])();
 extern __int64 (*GameData_20ee0d0[])();
@@ -52,7 +53,7 @@ __int64 game_menu_DeployPoolMenu_Apply(_QWORD* a1)
   }
   v10 = *(_QWORD*)(v4 + 8 * v5);
   if (v8_.v9 == nullptr) {
-    GameRoutine_60a310(0);
+    _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0);
   }
   if (((*(__int64 (**)(_QWORD*, __int64*))(*v8_.v9 + 48LL))(v8_.v9, &v10) &
        1) == 0) {
@@ -96,7 +97,7 @@ __int64 game_menu_DeployPoolMenu_LCall(_QWORD* a1)
   v6_.v6[0] = GameData_20ee050;
   v6_.v6[1] = a1;
   v6_.v7 = v6_.v6;
-  v3 = GameRoutine_15dff80(v2, 0, (__int64)v6_.v6, 0);
+  v3 = game_gameui_15dff80(v2, 0, (__int64)v6_.v6, 0);
   if (v6_.v7 == v6_.v6) {
     v4 = 32;
   }

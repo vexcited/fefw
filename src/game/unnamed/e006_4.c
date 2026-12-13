@@ -12,24 +12,26 @@ extern _UNKNOWN* GameData_212df28;
 extern _UNKNOWN GameData_2167580;
 extern int GameData_2236590;
 extern _UNKNOWN GameData_2236598;
-__int64 GameRoutine_10adb80(_QWORD, _QWORD, long double);
+__int64 GameHr_10adb80(_QWORD, _QWORD, long double);
 void GameRoutine_10b2280(__int64, unsigned int, float);
 __int64 GameRoutine_1129780(_QWORD, _QWORD, long double);
-__int64 GameRoutine_1a09b70(_QWORD);
-__n128 GameRoutine_1a09b80(_QWORD);
-__n128 GameRoutine_1a09c50(_QWORD);
-__int64 GameRoutine_1a09fd0(_QWORD);
-__int64 GameRoutine_1a09fe0(_QWORD);
-__int64 GameRoutine_1a0a4e0(_QWORD);
-__int64 GameRoutine_1a0b950(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_540(_QWORD, _QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+__int64 _ZN2nn2os9LockMutexEPNS0_9MutexTypeE_plt(_QWORD);
+__n128 _ZN2nn2os11UnlockMutexEPNS0_9MutexTypeE_plt(_QWORD);
+__n128 _ZNSt3__119__shared_weak_count14__release_weakEv_plt(_QWORD);
+__int64 __cxa_guard_acquire_plt(_QWORD);
+__int64 __cxa_guard_release_plt(_QWORD);
+__int64 _ZN2nn3mem17StandardAllocator4FreeEPv_plt(_QWORD);
+__int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
+__int64 _ZN3wld5Crc32EjPKcm(_QWORD, _QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_98f140(_QWORD, _QWORD);
+__int64
+    _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm16ELm8EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+        _QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_98f290(_QWORD);
-__int64 GameRoutine_a8c0c0(_QWORD);
-__int64 GameRoutine_10adb80_alt1(_DWORD*,
-                                 _BYTE*) __asm__("GameRoutine_10adb80");
+__int64 GameHr_a8c0c0(_QWORD);
+__int64 GameRoutine_10adb80_alt1(_DWORD*, _BYTE*) __asm__("GameHr_10adb80");
 __int64 std___1___shared_weak_count___release_weak(__int64);
 void CharacterFacialController_10b2280(__int64, unsigned int, float);
 void GameHr_10c0490(__int64 a1, __int64 a2);
@@ -42,10 +44,12 @@ __int64 wld_Crc32(int, unsigned __int8*, unsigned __int64);
 extern __int64 (*game_character_FootprintModule2_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 int __cxa_guard_acquire(__int64);
-void GameRoutine_98f140_alt1(__int64*, _QWORD*) __asm__("GameRoutine_98f140");
-void GameRoutine_a8c0c0_alt1(__int64) __asm__("GameRoutine_a8c0c0");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void GameRoutine_98f140_alt1(__int64*, _QWORD*) __asm__(
+    "_ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm16ELm8EEENS_9allocatorIS3_"
+    "EEE9push_backB8nn210108ERKS3_");
+void GameRoutine_a8c0c0_alt1(__int64) __asm__("GameHr_a8c0c0");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_98f290_alt1() __asm__("GameRoutine_98f290");
 void __cxa_guard_release(__int64);

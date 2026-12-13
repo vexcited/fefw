@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_7fb7c0(_QWORD);
+__int64
+    _ZNSt3__16vectorIN4game16UnrecoveredValueILj0ELm4ELm4EEENS_9allocatorIS3_EEE18__assign_with_sizeB8nn210108IPS3_S8_EEvT_T0_l(
+        _QWORD);
 __int64 UnitConst_8f8560_alt1(_QWORD, _QWORD) __asm__("UnitConst_8f8560");
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_HasActiveSkill_843420(_QWORD, _QWORD);
@@ -15,7 +17,8 @@ extern __int64 (*GameData_1facb60[])();
 extern __int64 (*GameData_1facbe0[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212c880[5];
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_6e3e20(_QWORD);
 _QWORD* game_UnitConst_BattleEnhance_Commit(_QWORD* result, __int64 a2,
                                             __int64 a3);
@@ -48,15 +51,22 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 nn_mem_StandardAllocator_Free_alt1(_QWORD, _QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
-char** GameRoutine_7fb7c0_alt1(char** result, __int64, __int64,
-                               unsigned __int64) __asm__("GameRoutine_7fb7c0");
+char** GameRoutine_7fb7c0_alt1(
+    char** result, __int64, __int64,
+    unsigned __int64) __asm__("_ZNSt3__"
+                              "16vectorIN4game16UnrecoveredValueILj0ELm4ELm4EEE"
+                              "NS_9allocatorIS3_EEE18__assign_with_"
+                              "sizeB8nn210108IPS3_S8_EEvT_T0_l");
 extern __int64 (*game_UnitConst_TalentList_Commit_lambda0_Destructor_ptr[])();
 void __attribute__((noreturn))
 GameRoutine_6e3e20_alt1() __asm__("GameRoutine_6e3e20");
 __int64 UnitConst_8f7920(__int64 a1, __int64 a2);
-__int64*
-GameRoutine_7fb7c0_alt2(__int64* result, __int64, __int64,
-                        unsigned __int64) __asm__("GameRoutine_7fb7c0");
+__int64* GameRoutine_7fb7c0_alt2(
+    __int64* result, __int64, __int64,
+    unsigned __int64) __asm__("_ZNSt3__"
+                              "16vectorIN4game16UnrecoveredValueILj0ELm4ELm4EEE"
+                              "NS_9allocatorIS3_EEE18__assign_with_"
+                              "sizeB8nn210108IPS3_S8_EEvT_T0_l");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -329,7 +339,7 @@ _QWORD* game_UnitConst_BattleEnhance_Commit(_QWORD* result, __int64 a2,
                                8LL * (*(_DWORD*)(v4 + v6) & 0xFFF)) +
                     115LL) == 2) {
         if (v11_.v12 == nullptr) {
-          GameRoutine_60a310(0, a2);
+          _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, a2);
         }
         (*(void (**)(_QWORD*, __int64))(*v11_.v12 + 48LL))(v11_.v12, v4 + v6);
         v9 = *v8;
@@ -394,7 +404,7 @@ _QWORD* game_UnitConst_BattleInternal_Commit(_QWORD* result, __int64 a2,
                                8LL * (*(_DWORD*)(v4 + v6) & 0xFFF)) +
                     115LL) == 1) {
         if (v11_.v12 == nullptr) {
-          GameRoutine_60a310(0, a2);
+          _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, a2);
         }
         (*(void (**)(_QWORD*, __int64))(*v11_.v12 + 48LL))(v11_.v12, v4 + v6);
         v9 = *v8;
@@ -467,7 +477,7 @@ _QWORD* game_UnitConst_CapabilityEnhance_Commit(_QWORD* result, __int64 a2,
                                8LL * (*(_DWORD*)(v4 + v6) & 0xFFF)) +
                     115LL) == 2) {
         if (v11_.v12 == nullptr) {
-          GameRoutine_60a310(0, a2);
+          _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, a2);
         }
         (*(void (**)(_QWORD*, __int64))(*v11_.v12 + 48LL))(v11_.v12, v4 + v6);
         v9 = *v8;
@@ -793,7 +803,7 @@ __int64 game_UnitConst_RageTarget_EachTarget_lambda0_Invoke(__int64 a1,
 
   v2 = *(_QWORD*)(a1 + 48);
   if (v2 == 0) {
-    GameRoutine_60a310((unsigned __int8)v2, a2);
+    _ZNSt3__125__throw_bad_function_callB8nn210108Ev((unsigned __int8)v2, a2);
   }
   return (*(__int64 (**)(__int64, __int64))(*(_QWORD*)v2 + 48LL))(v2, a2);
 }

@@ -3,13 +3,12 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_16e0c00(_QWORD, _QWORD);
-__int64 GameRoutine_16eb960(_QWORD, _QWORD);
+__int64 GameHr_16eb960(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 (*game_menu_AssistMenuItem_NextTimeline_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 SystemMenuItem_Assist_Gmap_Unknown25(__int64 a1);
-__int64 GameRoutine_16eb960_alt1(__int64,
-                                 _QWORD*) __asm__("GameRoutine_16eb960");
+__int64 GameRoutine_16eb960_alt1(__int64, _QWORD*) __asm__("GameHr_16eb960");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");

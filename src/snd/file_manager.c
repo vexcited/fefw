@@ -5,7 +5,7 @@
 __int64 nn_os_FinalizeMutex(_QWORD);
 extern __int64 (*snd_FileManager_vtable[])();
 __int64 FileManager_Destructor(_QWORD* a1);
-__int64 GameRoutine_10de50(__int64, __int64);
+__int64 GameHr_10de50(__int64, __int64);
 __int64 nn_os_LockMutex(_QWORD);
 __int64 nn_os_UnlockMutex(_QWORD);
 __int64 snd_fnd_WeakHandle_get(_QWORD, float);
@@ -14,7 +14,8 @@ extern __int64 GameData_2178e68;
 extern __int64 snd_g_proxy;
 extern __int64 snd_s_target;
 extern __int64* snd_g_memory_ptr[2];
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD, _QWORD);
 __int64 FileManager_10def0(__int64 a1);
 __int64 FileManager_10e120_alt1(__int64 a1, __int64 a2,
                                 float a3) __asm__("FileManager_10e120");
@@ -30,8 +31,8 @@ __attribute__((swiftcall)) void FileManager_10e040(PSEUDO_X8 x8_, __int64 a1,
 __int64 nn_os_LockMutex_alt1(__int64) __asm__("nn_os_LockMutex");
 __int64 nn_os_UnlockMutex_alt1(__int64) __asm__("nn_os_UnlockMutex");
 __int64 snd_fnd_WeakHandle_get_alt1(__int64) __asm__("snd_fnd_WeakHandle_get");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64 FileManager_10e120(__int64 a1, __int64 a2);
 
 __int64 FileManager_Destructor(_QWORD* a1)
@@ -46,7 +47,7 @@ __int64 FileManager_10def0(__int64 a1)
 
   v2 = (*(__int64 (**)(_QWORD, __int64, __int64))(
       **(_QWORD**)snd_g_memory_ptr[0] + 16LL))(*snd_g_memory_ptr[0], 88, 32);
-  GameRoutine_10de50(v2, a1);
+  GameHr_10de50(v2, a1);
   GameData_2178e68 = v2;
   return v2;
 }

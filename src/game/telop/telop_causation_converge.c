@@ -3,20 +3,20 @@
 #pragma GCC visibility push(hidden)
 
 __attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
-__int64 GameRoutine_13755a0(__int64*);
-__int64 GameRoutine_1375790(__int64 result);
+__int64 TelopSequence_13755a0(__int64*);
+__int64 TelopSequence_1375790(__int64 result);
 __int64 GameRoutine_1386f80(__int64);
 __int64 GameRoutine_14a10d0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_1562680(_QWORD, _QWORD, float);
-__int64 GameRoutine_1563280(_QWORD, _QWORD, _QWORD);
+__int64 LayoutAccessor_1563280(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_156c5d0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_173f310(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, float);
-__int64 GameRoutine_173fac0(_QWORD, _QWORD);
-__int64 GameRoutine_173fe30(void);
-__int64 GameRoutine_19a35b0(_QWORD, _QWORD);
-__int64 GameRoutine_5fc1f0(_QWORD);
+__int64 ProcInOutAnim_173fac0(_QWORD, _QWORD);
+__int64 GameHr_173fe30(void);
+__int64 GameHr_19a35b0(_QWORD, _QWORD);
+__int64 GameHr_5fc1f0(_QWORD);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
-__int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_bc6460(_QWORD, _QWORD, _QWORD);
 __int64 Pane_58f8a0(_QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -67,7 +67,7 @@ unsigned __int128 Manager_bc6460_pair(_QWORD*, __int64,
 __int64 GameHr_1562680(__int64 result, const char*, float);
 __int64 GameRoutine_173f310_alt1(__int64, __int64*, char, __int64, __int64,
                                  float) __asm__("GameRoutine_173f310");
-__int64 GameRoutine_5fc1f0_alt1(__int64) __asm__("GameRoutine_5fc1f0");
+__int64 GameRoutine_5fc1f0_alt1(__int64) __asm__("GameHr_5fc1f0");
 __int64 Pane_58f8a0_alt1(__int64) __asm__("Pane_58f8a0");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
@@ -81,8 +81,7 @@ ui_LayoutAccessor_FindPane_alt1(__int64*,
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
 char* GameRoutine_60a020_alt1(char*, const char*) __asm__("GameRoutine_60a020");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*,
-                              char) __asm__("GameRoutine_a4dbe0");
+char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char) __asm__("task_a4dbe0");
 char* game_util_Format_alt1(const char*, ...) __asm__("game_util_Format");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void GameRoutine_156c5d0_alt1(__int64, __int64,
@@ -106,8 +105,8 @@ __int64* Manager_bc6460_alt1(_QWORD*, float32x4_t*, char);
 __int64 GameRoutine_14a10d0_alt1(_QWORD*, __int64, __int64, __int64);
 __int64 GameRoutine_173f310_alt2(__int64, __int64*, char, __int64, __int64,
                                  float);
-__int64 GameRoutine_1a09c70(_QWORD);
-__int64 GameRoutine_1a0b940(_QWORD, _QWORD, _QWORD);
+__int64 strlen_plt(_QWORD);
+__int64 memmove_plt(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_5fc1f0_alt2(__int64);
 __int64 GameRoutine_60a020_alt3(__int64, __int64);
 __int64 LayoutAccessor_1562680(__int64 result, __int64, float);
@@ -146,7 +145,7 @@ __int64 TelopCausationConverge_Unknown30(__int64 a1)
   char* v8;
   __int64 v9;
 
-  GameRoutine_13755a0((__int64*)a1);
+  TelopSequence_13755a0((__int64*)a1);
   v2 = (_QWORD*)fw_memory_HeapManager_Allocate(
       *(_QWORD*)fw_memory_g_heap_manager_ptr, 40, 16, 0);
   v3 = GameData_2130fa8[0];
@@ -174,7 +173,7 @@ __int64 TelopCausationConverge_Unknown30(__int64 a1)
     v8 = &GameData_1a9f09e;
   }
   v9 = game_util_Format("Layout/Textures/Pub/Pub_%s%s.bntx", v6, v8);
-  return GameRoutine_19a35b0(*(_QWORD*)(a1 + 840), v9);
+  return GameHr_19a35b0(*(_QWORD*)(a1 + 840), v9);
 }
 
 __int64 TelopCausationConverge_Unknown31(__int64 result)
@@ -185,7 +184,7 @@ __int64 TelopCausationConverge_Unknown31(__int64 result)
 
   v1 = *(_QWORD*)(*(_QWORD*)(result + 840) + 8LL);
   if (v1 == 0) {
-    return GameRoutine_1375790(result);
+    return TelopSequence_1375790(result);
   }
   v2 = result;
   nn_os_AcquireReadLock(v1 + 696);
@@ -193,7 +192,7 @@ __int64 TelopCausationConverge_Unknown31(__int64 result)
   nn_os_ReleaseReadLock(v1 + 696);
   result = v2;
   if ((v3 & 0x40) != 0) {
-    return GameRoutine_1375790(result);
+    return TelopSequence_1375790(result);
   }
   return result;
 }
@@ -498,7 +497,7 @@ __int64 TelopCausationConverge_Unknown39(__int64 a1)
 
   result = *(_QWORD*)(a1 + 832);
   if (result != 0) {
-    return GameRoutine_173fac0(result, 0);
+    return ProcInOutAnim_173fac0(result, 0);
   }
   return result;
 }
@@ -508,9 +507,9 @@ bool TelopCausationConverge_Unknown37(_QWORD* a1)
   __int64 v2;
 
   v2 = (*(__int64 (**)(_QWORD*))(*a1 + 208LL))(a1);
-  return (a1[99] == 0 || (GameRoutine_173fe30() & 1) == 0) &&
-         (GameRoutine_1563280(a1 + 21, v2, 0) & 1) == 0 &&
-         (a1[104] == 0 || (GameRoutine_173fe30() & 1) == 0);
+  return (a1[99] == 0 || (GameHr_173fe30() & 1) == 0) &&
+         (LayoutAccessor_1563280(a1 + 21, v2, 0) & 1) == 0 &&
+         (a1[104] == 0 || (GameHr_173fe30() & 1) == 0);
 }
 
 bool TelopCausationConverge_Unknown41(_QWORD* a1)
@@ -579,9 +578,9 @@ LABEL_11:
 
 LABEL_18:
   v11 = (*(__int64 (**)(_QWORD*))(*a1 + 216LL))(a1);
-  return (a1[99] == 0 || (GameRoutine_173fe30() & 1) == 0) &&
-         (GameRoutine_1563280(a1 + 21, v11, 0) & 1) == 0 &&
-         (a1[104] == 0 || (GameRoutine_173fe30() & 1) == 0);
+  return (a1[99] == 0 || (GameHr_173fe30() & 1) == 0) &&
+         (LayoutAccessor_1563280(a1 + 21, v11, 0) & 1) == 0 &&
+         (a1[104] == 0 || (GameHr_173fe30() & 1) == 0);
 }
 
 __int64 TelopCausationConverge_Destructor(_QWORD* a1)

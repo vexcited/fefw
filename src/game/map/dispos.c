@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_742cc0(void);
-__int64 GameRoutine_74d660(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_742cc0(void);
+__int64 GameHr_74d660(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_containers_BalanceAfterInsert(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_UnitPool_GetFirst(_QWORD);
@@ -14,13 +14,14 @@ extern __int64 GameData_21ca240;
 extern __int64 GameData_21ca248;
 extern __int64 GameData_21ca310;
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD);
 __int64 game_map_Dispos_GetSortiePos_alt1(_DWORD* a1, _DWORD* a2) __asm__(
     "game_map_Dispos_GetSortiePos");
 __int64 game_map_Dispos_GetSortiePos_lambda0_Invoke(__int64 a1, _DWORD* a2,
                                                     _DWORD* a3);
-__int64 GameRoutine_6c47b0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_73bf60(_QWORD, _QWORD);
+__int64 GameHr_6c47b0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_73bf60(_QWORD, _QWORD);
 __int64 game_HasSkill(_QWORD, _QWORD);
 __int64 game_map_73c7c0(__int64 result, int, int, long double);
 extern _QWORD game_g_shared_system_skills_ptr;
@@ -31,12 +32,12 @@ long double UnitActor_8194d0(_QWORD);
 __int64 game_map_Dispos_DeploySortie_lambda0_Invoke(__int64 a1, int* a2,
                                                     int* a3);
 __int64 GameRoutine_74d660_alt1(__int64, int, char,
-                                char) __asm__("GameRoutine_74d660");
+                                char) __asm__("GameHr_74d660");
 __int64 game_UnitPool_GetFirst_alt1(int*) __asm__("game_UnitPool_GetFirst");
 bool game_Unit_CanSwitchMount_alt1(__int64) __asm__("game_Unit_CanSwitchMount");
-void GameRoutine_742cc0_alt1(_QWORD*) __asm__("GameRoutine_742cc0");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void GameRoutine_742cc0_alt1(_QWORD*) __asm__("GameHr_742cc0");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void game_map_Dispos_GetSortiePos(_DWORD* a1, _DWORD* a2);
@@ -406,7 +407,7 @@ __int64 game_map_Dispos_DeploySortie_lambda0_Invoke(__int64 a1, int* a2,
   v19_.v19[0] = GameData_1f94d58;
   v19_.v19[1] = v8 - 2224;
   v19_.v20 = v19_.v19;
-  v10 = GameRoutine_73bf60(v8 - 2224, v19_.v19);
+  v10 = GameHr_73bf60(v8 - 2224, v19_.v19);
   result = (__int64)v19_.v20;
   if (v19_.v20 == v19_.v19) {
     v12 = 32;
@@ -442,7 +443,7 @@ LABEL_18:
     v17 = game_HasSkill(v14 + 1744, v19_.v19) ^ 1;
     v14 = v16;
   }
-  GameRoutine_6c47b0(v14, v21, v17 & 1, 0);
+  GameHr_6c47b0(v14, v21, v17 & 1, 0);
   v18 = UnitActor_8194d0(*(_QWORD*)(a1 + 16));
   return game_map_73c7c0(*(_QWORD*)(a1 + 16), v3, v4, v18);
 }

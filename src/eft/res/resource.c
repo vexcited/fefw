@@ -2,10 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_17d4db0(_QWORD, _QWORD);
-__int64 GameRoutine_631500(_QWORD, _QWORD);
-__int64 GameRoutine_634d80(_QWORD, _QWORD);
-__int64 GameRoutine_635a60(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_17d4db0(_QWORD, _QWORD);
+__int64 GameHr_631500(_QWORD, _QWORD);
+__int64 GameHr_634d80(_QWORD, _QWORD);
+__int64 fs_635a60(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 nn_os_AcquireReadLock(_QWORD);
@@ -28,16 +28,15 @@ _QWORD* Resource_Destructor_bcdae0(_QWORD* result);
 __int64 Resource_DeletingDestructor_alt1(_QWORD* a1) __asm__(
     "Resource_DeletingDestructor");
 __int64 Resource_Unknown2(__int64 a1);
-__int64 GameRoutine_17d4db0_alt1(__int64,
-                                 __int64) __asm__("GameRoutine_17d4db0");
+__int64 GameRoutine_17d4db0_alt1(__int64, __int64) __asm__("GameHr_17d4db0");
 __int64 GameRoutine_631500_alt1(__int64 result,
-                                _QWORD*) __asm__("GameRoutine_631500");
-__int64 GameRoutine_634d80_alt1(__int64, __int64) __asm__("GameRoutine_634d80");
+                                _QWORD*) __asm__("GameHr_631500");
+__int64 GameRoutine_634d80_alt1(__int64, __int64) __asm__("GameHr_634d80");
 __int64 GameRoutine_635a60_alt1(__int64, __int64*, char, char, __int64,
-                                __int64) __asm__("GameRoutine_635a60");
-unsigned __int128
-GameRoutine_635a60_alt1_pair(__int64, __int64*, char, char, __int64,
-                             __int64) __asm__("GameRoutine_635a60");
+                                __int64) __asm__("fs_635a60");
+unsigned __int128 GameRoutine_635a60_alt1_pair(__int64, __int64*, char, char,
+                                               __int64,
+                                               __int64) __asm__("fs_635a60");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -61,7 +60,7 @@ _QWORD* Resource_Destructor_bcdae0(_QWORD* result)
   v1 = result[5];
   *result = eft_res_Resource_vtable;
   if (v1 != 0) {
-    return (_QWORD*)GameRoutine_634d80(*(_QWORD*)(v1 + 8), v1);
+    return (_QWORD*)GameHr_634d80(*(_QWORD*)(v1 + 8), v1);
   }
   return result;
 }

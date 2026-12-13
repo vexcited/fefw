@@ -3,24 +3,27 @@
 #pragma GCC visibility push(hidden)
 
 _QWORD* GameRoutine_17d59a0(_QWORD*);
-__int64 GameRoutine_17d57c0(__int64, __int64**);
+__int64 game_templates_17d57c0(__int64, __int64**);
 __int64 fw_compression_GetFrameContentSize(_QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64* GameRoutine_17d5f20(__int64* result, __int64);
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 __int64* DecompressContext_17d62a0(__int64 a1, __int64** a2);
 __int64 CreateDecoder(void);
 __int64 DecompressBuffer(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 DecompressStream(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_60a340(_QWORD, _QWORD);
+__int64
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj0EEEEE4swapB8nn210108ERS7_(
+        _QWORD, _QWORD);
 __int64 ResetStream(_QWORD);
 extern __int64 (*GameData_20d9a50[])();
 extern __int64 (*GameData_20d9ad0[])();
 extern __int64 (*GameData_20d9b60[])();
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1(_QWORD) __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1(_QWORD) __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 _QWORD* fs_detail_DecompressContext__decompressMulti(_QWORD* a1);
 __int64* fs_detail_DecompressContext__decompress(__int64* result, char a2);
 
@@ -126,7 +129,8 @@ _QWORD* fs_detail_DecompressContext__decompressMulti(_QWORD* a1)
   v56_.v56[0] = GameData_20d9b60;
   v56_.v56[1] = v1;
   v56_.v57 = v56_.v56;
-  GameRoutine_60a340(v56_.v56, v7 + 608);
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj0EEEEE4swapB8nn210108ERS7_(
+      v56_.v56, v7 + 608);
   result = v56_.v57;
   if (v56_.v57 == v56_.v56) {
     v11 = 32;
@@ -448,7 +452,8 @@ __int64* fs_detail_DecompressContext__decompress(__int64* result, char a2)
     v38_.v38 = GameData_20d9a50;
     v38_.v39 = v3;
     v38_.v41 = &v38_.v38;
-    GameRoutine_60a340(&v38_.v38, v9 + 608);
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj0EEEEE4swapB8nn210108ERS7_(
+        &v38_.v38, v9 + 608);
     if (v38_.v41 == &v38_.v38) {
       v12 = 4;
     }
@@ -715,7 +720,7 @@ __int64* DecompressContext_17d62a0(__int64 a1, __int64** a2)
   memcpy(v37_.v37, v6, v8);
   v9 = fw_compression_GetFrameContentSize(v37_.v37, 18);
   v24_.v32 = a1;
-  GameRoutine_17d57c0((__int64)&v24_.v24, a2);
+  game_templates_17d57c0((__int64)&v24_.v24, a2);
   v24_.v30 = v9;
   v24_.v31 = 0;
   if (0xCCCCCCCCCCCCCCCDLL * ((v24_.v25 - v24_.v24) >> 4) < 2) {
@@ -754,7 +759,7 @@ LABEL_18:
   v37_.v37[0] = v14;
   if (v24_.v29 == nullptr) {
   LABEL_43:
-    GameRoutine_60a310(v12, v10);
+    _ZNSt3__125__throw_bad_function_callB8nn210108Ev(v12, v10);
   }
   (*(void (**)(__int64*, _QWORD*))(*v24_.v29 + 48))(v24_.v29, v37_.v37);
 LABEL_21:

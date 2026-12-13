@@ -5,7 +5,7 @@
 
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
 __int64 GameRoutine_6fbd80(void);
-__int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_a51e10(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 extern __int64 game_GameModeData_instance_;
@@ -20,7 +20,7 @@ __int64 game_GameVariableTable_Find_alt1(_QWORD*, unsigned __int64*) __asm__(
     "game_GameVariableTable_Find");
 char* GameHr_6fbd80(__int64, int);
 char* GameRoutine_a4dbe0_alt1(__int64, const char*, char,
-                              void*) __asm__("GameRoutine_a4dbe0");
+                              void*) __asm__("task_a4dbe0");
 void GameHr_a51e10(__int64, unsigned int, unsigned int, int);
 
 __int64 DirectSkillMenuItem_Unknown70(__int64 result, __int64 a2)

@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
-__int64 GameRoutine_15d32c0(_QWORD, _QWORD, _QWORD);
+__int64 game_gameui_Help_SetLegion(_QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_155fbe0(_QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -26,7 +26,8 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212ceb0;
 extern __int64* GameData_212e008[9];
 extern char* GameData_211e868[14];
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 __int64 ProcObeliskDepositoryLegionMenu_Destructor_alt1(__int64 a1) __asm__(
     "ProcObeliskDepositoryLegionMenu_Destructor");
 const char* ProcObeliskDepositoryLegionMenu_Unknown43(__int64 a1, char a2);
@@ -42,7 +43,7 @@ game_facility_anonymous_ProcObeliskDepositoryLegionMenu_AddItemList_closure_Invo
     __int64 result, unsigned int* a2);
 bool game_facility_anonymous_ProcObeliskDepositoryLegionMenu_SortAndFilter_closure_Invoke(
     __int64 a1, _QWORD* a2);
-__int64 GameRoutine_20();
+__int64 _Z11GameStub_20v();
 extern __int64 GameData_212cf98[2];
 __int64 ProcObeliskDepositoryLegionMenu_DeletingDestructor_alt1(
     __int64 a1) __asm__("ProcObeliskDepositoryLegionMenu_DeletingDestructor");
@@ -79,12 +80,12 @@ bool game_facility_anonymous_ProcObeliskDepositoryLegionMenu_SortAndFilter_closu
 __int64 LayoutAccessor_155e830(__int64 result, char);
 __int64 std___1___shared_weak_count_lock(__int64);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
-char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
+char* task_a4dbe0(__int64, const char*, char, void*);
 extern __int64* GameData_212e348;
 extern __int64* msg_MessageManager_instance__ptr[2];
 extern char* GameData_211e8b8[4];
 extern char GameData_1a9f09e;
-void GameRoutine_156c5d0(__int64, __int64, char);
+void game_156c5d0(__int64, __int64, char);
 __int64 ProcObeliskDepositoryLegionMenu_Unknown85(__int64 a1);
 
 void ProcObeliskDepositoryLegionMenu_Destructor(__int64 a1)
@@ -319,13 +320,13 @@ __int64 ProcObeliskDepositoryLegionMenu_Unknown85(__int64 a1)
   v23_.v23 = GameData_212e348 + 2;
   v23_.v24 = 0xFFFF0001FFFF0000LL;
   v23_.v41 = 8;
-  v9 = GameRoutine_a4dbe0(v7, v5, 0, &v23_.v23);
+  v9 = task_a4dbe0(v7, v5, 0, &v23_.v23);
   if (v9 != nullptr) {
     v10 = (__int64)v9;
     v11 =
         ui_LayoutAccessor_FindTextBox((__int64*)(a1 + 952), (__int64)"T_Type");
     if (v11 != 0) {
-      GameRoutine_156c5d0(v11, v10, 0);
+      game_156c5d0(v11, v10, 0);
     }
   }
   v12 = *v6;
@@ -348,13 +349,13 @@ __int64 ProcObeliskDepositoryLegionMenu_Unknown85(__int64 a1)
   v23_.v41 = 8;
   v23_.v27 = -65529;
   v23_.v28 = -65528;
-  v13 = GameRoutine_a4dbe0(v12, &GameData_1a9f09e, 0, &v23_.v23);
+  v13 = task_a4dbe0(v12, &GameData_1a9f09e, 0, &v23_.v23);
   if (v13 != nullptr) {
     v14 = (__int64)v13;
     v15 =
         ui_LayoutAccessor_FindTextBox((__int64*)(a1 + 952), (__int64)"T_Unit");
     if (v15 != 0) {
-      GameRoutine_156c5d0(v15, v14, 0);
+      game_156c5d0(v15, v14, 0);
     }
   }
   v16 = *v6;
@@ -377,13 +378,13 @@ __int64 ProcObeliskDepositoryLegionMenu_Unknown85(__int64 a1)
   v23_.v41 = 8;
   v23_.v27 = -65529;
   v23_.v28 = -65528;
-  v17 = GameRoutine_a4dbe0(v16, "MID_Sys_Fragment", 0, &v23_.v23);
+  v17 = task_a4dbe0(v16, "MID_Sys_Fragment", 0, &v23_.v23);
   if (v17 != nullptr) {
     v18 = (__int64)v17;
     v19 =
         ui_LayoutAccessor_FindTextBox((__int64*)(a1 + 848), (__int64)"T_Award");
     if (v19 != 0) {
-      GameRoutine_156c5d0(v19, v18, 0);
+      game_156c5d0(v19, v18, 0);
     }
   }
   LayoutAccessor_1560070((void*)(&v23_.v23), (__int64*)(a1 + 952), "L_Num");
@@ -424,7 +425,7 @@ __int64 ProcObeliskDepositoryLegionMenu_Unknown88(__int64 a1)
       v3 = result;
       v4 = LayoutAccessor_155fbe0(a1 + 848, "L_InfoDetail");
       v5 = (*(__int64 (**)(__int64))(*(_QWORD*)v3 + 560LL))(v3);
-      return GameRoutine_15d32c0(v4, v5, 0);
+      return game_gameui_Help_SetLegion(v4, v5, 0);
     }
   }
   return result;
@@ -469,7 +470,7 @@ game_facility_anonymous_ProcObeliskDepositoryLegionMenu_OnUnbindImpl(_QWORD* a1)
       }
       v14 = v8;
       if (v12_.v13 == nullptr) {
-        GameRoutine_60a310(0, v9);
+        _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, v9);
       }
       if (((*(__int64 (**)(_QWORD*, __int64*))(*v12_.v13 + 48LL))(v12_.v13,
                                                                   &v14) &
@@ -575,7 +576,7 @@ __int64 ProcObeliskDepositoryLegionMenu_Unknown140(__int64 a1)
       v3 = result;
       v4 = LayoutAccessor_155fbe0(a1 + 848, "L_InfoDetail");
       v5 = (*(__int64 (**)(__int64))(*(_QWORD*)v3 + 560LL))(v3);
-      return GameRoutine_15d32c0(v4, v5, 0);
+      return game_gameui_Help_SetLegion(v4, v5, 0);
     }
   }
   return result;

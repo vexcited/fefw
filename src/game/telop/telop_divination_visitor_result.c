@@ -2,11 +2,11 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64* GameRoutine_1760e40(__int64, unsigned int);
-__int64* GameRoutine_17618b0(__int64);
+__int64* game_telop_1760e40(__int64, unsigned int);
+__int64* GameHr_17618b0(__int64);
 __int64 GameHr_1562680(__int64 result, const char*, float);
 __int64 GameHr_1840a20(__int64, unsigned int, __int64, unsigned __int8, char);
-__int64 GameRoutine_94b9a0();
+__int64 GameHr_94b9a0();
 __int64 LayoutAccessor_1562cf0(__int64 result, const char*);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -14,7 +14,7 @@ __int64 game_17356e0(__int64*, __int64);
 __int64 ui_LayoutAccessor_FindPane(__int64*, __int64);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, __int64, char);
-char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
+char* task_a4dbe0(__int64, const char*, char, void*);
 char* game_util_Format(const char*, ...);
 extern __int64* GameData_212d670[3];
 extern __int64* GameData_212d678[2];
@@ -23,7 +23,7 @@ extern __int64* msg_MessageManager_instance__ptr[2];
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_GameModeData_instance_;
 void GameHr_1763e20(__int64*, _QWORD*, __int64, __int64, const char*);
-void GameRoutine_156c5d0(__int64, __int64, char);
+void game_156c5d0(__int64, __int64, char);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void ui_text_190a0c0(float*, __int64, float*, _QWORD*, __int64);
 void TelopDivinationVisitorResult_Unknown57(_QWORD* a1);
@@ -95,20 +95,20 @@ void TelopDivinationVisitorResult_Unknown57(_QWORD* a1)
 
   if (game_GameModeData_instance_ != 0) {
     v2 = *(_QWORD*)(game_GameModeData_instance_ + 96);
-    v3 = GameRoutine_94b9a0();
+    v3 = GameHr_94b9a0();
     if (v3 != 0) {
       goto LABEL_3;
     }
   }
   else {
     v2 = 0;
-    v3 = GameRoutine_94b9a0();
+    v3 = GameHr_94b9a0();
     if (v3 != 0) {
     LABEL_3:
       v4 = v3;
       if (*(_QWORD*)(*(_QWORD*)(v2 + 24) + 1672LL) !=
           *(_QWORD*)(*(_QWORD*)(v3 + 24) + 1672LL)) {
-        v15 = GameRoutine_1760e40((__int64)a1, 0x12u);
+        v15 = game_telop_1760e40((__int64)a1, 0x12u);
         v40_.v45 = -1;
         v40_.v46 = -1;
         v40_.v47 = -1;
@@ -129,13 +129,13 @@ void TelopDivinationVisitorResult_Unknown57(_QWORD* a1)
         v40_.v57 = 8;
         v40_.v43 = -65529;
         v40_.v44 = -65528;
-        v17 = GameRoutine_a4dbe0(
-            v16, "MID_Sys_Result_Msg_Reliance_EXP_Up_Divination", 0, v40_.v40);
+        v17 = task_a4dbe0(v16, "MID_Sys_Result_Msg_Reliance_EXP_Up_Divination",
+                          0, v40_.v40);
         if (v17 != nullptr) {
           v18 = (__int64)v17;
           v19 = ui_LayoutAccessor_FindTextBox(v15, (__int64)"T_Txt");
           if (v19 != 0) {
-            GameRoutine_156c5d0(v19, v18, 0);
+            game_156c5d0(v19, v18, 0);
           }
         }
         v20 = (__int64*)fw_memory_g_heap_manager_ptr;
@@ -189,7 +189,7 @@ void TelopDivinationVisitorResult_Unknown57(_QWORD* a1)
           v36 = 56;
         }
         nn_mem_StandardAllocator_Free(*v20 + v36, (__int64)v24);
-        v37 = GameRoutine_17618b0((__int64)a1);
+        v37 = GameHr_17618b0((__int64)a1);
         GameHr_1763e20(v37, a1, v2, v4, "L_RelianceAB");
         if (*(_QWORD*)(*v20 + 200) != 0) {
           v38 = 128;
@@ -222,14 +222,14 @@ void TelopDivinationVisitorResult_Unknown57(_QWORD* a1)
   v40_.v57 = 8;
   v40_.v43 = -65529;
   v40_.v44 = -65528;
-  v6 = GameRoutine_a4dbe0(v5, "MID_Sys_Result_Msg_Reliance_EXP_Up_Divination",
-                          0, v40_.v40);
-  v7 = GameRoutine_1760e40((__int64)a1, 0);
+  v6 = task_a4dbe0(v5, "MID_Sys_Result_Msg_Reliance_EXP_Up_Divination", 0,
+                   v40_.v40);
+  v7 = game_telop_1760e40((__int64)a1, 0);
   v8 = v7;
   if (v6 != nullptr) {
     v9 = ui_LayoutAccessor_FindTextBox(v7, (__int64)"L_Txt/T_Txt");
     if (v9 != 0) {
-      GameRoutine_156c5d0(v9, (__int64)v6, 0);
+      game_156c5d0(v9, (__int64)v6, 0);
     }
   }
   v10 = ui_LayoutAccessor_FindTextBox(v8, (__int64)"L_Txt/T_Txt");

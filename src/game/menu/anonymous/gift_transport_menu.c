@@ -2,17 +2,18 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_170b4c0(__int64);
+__int64 TransportMenu_170b4c0(__int64);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 ui_LayoutAccessor_SetPaneVisible(_QWORD, _QWORD, _QWORD);
 extern __int64 (*GameData_1fff858[])();
 extern __int64 (*game_menu_EmptyTransportMenuItem_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_TransporterConst_List_instance_;
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 __int64 GiftTransportMenu_Unknown85(__int64 a1);
 _QWORD* GiftTransportMenu_Unknown128(__int64 a1);
-__int64 GameRoutine_1a06650(_QWORD, _QWORD, _QWORD);
+__int64 game_menu_1a06650(_QWORD, _QWORD, _QWORD);
 __int64 ProcObeliskDepositoryRideMenu_9d0620(_QWORD, _QWORD, _QWORD, _QWORD,
                                              _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -31,12 +32,12 @@ __int64 game_menu_anonymous_GiftTransportMenu_AddItemList_closure_Invoke(
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 
 __int64 GiftTransportMenu_Unknown85(__int64 a1)
 {
-  GameRoutine_170b4c0(a1);
+  TransportMenu_170b4c0(a1);
   return ui_LayoutAccessor_SetPaneVisible(a1 + 848, "L_EquipPool/L_Num", 0);
 }
 
@@ -122,7 +123,7 @@ LABEL_16:
     (*(void (**)(__int64))(*v16_.v17 + v10))((__int64)v16_.v17);
   }
   v11 = (unsigned __int16*)(*(__int64 (**)(__int64))(*(_QWORD*)v5 + 560LL))(v5);
-  GameRoutine_1a06650(
+  game_menu_1a06650(
       v7 + 1496, *(_QWORD*)(*(_QWORD*)(*GameData_212c878[0] + 64) + 8LL * *v11),
       1);
   return 12;

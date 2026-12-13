@@ -3,9 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
-__int64 GameRoutine_682fb0(_QWORD);
-__int64 GameRoutine_70cdd0(_QWORD);
-__int64 GameRoutine_9b11a0(_QWORD*, unsigned __int64*, unsigned int);
+__int64 GameHr_682fb0(_QWORD);
+__int64 GameHr_70cdd0(_QWORD);
+__int64 GameHr_9b11a0(_QWORD*, unsigned __int64*, unsigned int);
 __int64 GameRoutine_9b2000(_QWORD, _QWORD, _QWORD);
 __int64 game_HashString(_QWORD);
 __int64 game_util_Format(const char*, ...);
@@ -30,7 +30,7 @@ __int64
 game_anonymous_AchieveMap_GetMasteryCount_closure_Invoke(__int64 result,
                                                          unsigned __int8* a2);
 __int64 game_HashString_alt1(_QWORD, _QWORD) __asm__("game_HashString");
-__int64 GameRoutine_70cdd0_alt1(__int64) __asm__("GameRoutine_70cdd0");
+__int64 GameRoutine_70cdd0_alt1(__int64) __asm__("GameHr_70cdd0");
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 game_GameVariableTable_Find(_QWORD*, unsigned __int64*);
@@ -91,8 +91,8 @@ extern __int64 GameData_21f61b0;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern int GameData_21f6190;
 extern int GameData_21f61b8;
-unsigned __int64 GameRoutine_9aef80(unsigned __int64 result);
-unsigned __int64 GameRoutine_9af520(unsigned __int64 result);
+unsigned __int64 GameHr_9aef80(unsigned __int64 result);
+unsigned __int64 GameHr_9af520(unsigned __int64 result);
 unsigned __int64 AchieveMap_9aec80(unsigned __int64 result, int* a2, int* a3);
 unsigned __int64 AchieveMap_9af240(unsigned __int64 result, int* a2, int* a3);
 __int64 GameRoutine_60a020_alt1(__int64,
@@ -238,7 +238,7 @@ LABEL_22:
       }
       if (result < v7) {
       LABEL_34:
-        result = GameRoutine_9aef80(result);
+        result = GameHr_9aef80(result);
       }
     }
     v7 = GameData_21f6178;
@@ -420,7 +420,7 @@ LABEL_22:
       }
       if (result < v7) {
       LABEL_34:
-        result = GameRoutine_9af520(result);
+        result = GameHr_9af520(result);
       }
     }
     v7 = GameData_21f61a0;
@@ -766,7 +766,7 @@ __int64 game_anonymous_AchieveMap_Build_closure_Invoke_9b2a00(__int64 a1)
                   if ((v25 & 0x80000000) == 0) {
                     v26 = v1[18];
                     if (v26 != 0) {
-                      v4 += GameRoutine_682fb0(v26 + (v25 << 8));
+                      v4 += GameHr_682fb0(v26 + (v25 << 8));
                     }
                   }
                   break;
@@ -789,7 +789,7 @@ __int64 game_anonymous_AchieveMap_Build_closure_Invoke_9b2a00(__int64 a1)
       ++v2;
     } while (v2 != (unsigned __int64**)v3);
   }
-  return GameRoutine_9b11a0(v1, v28, v4);
+  return GameHr_9b11a0(v1, v28, v4);
 }
 
 __int64 game_anonymous_AchieveMap_Build_closure_Invoke_9b2db0(__int64 a1,
@@ -812,7 +812,7 @@ __int64 game_anonymous_AchieveMap_Build_closure_Invoke_9b2db0(__int64 a1,
   v6_.v6[0] = GameData_1fb3608;
   v6_.v6[1] = v3;
   v6_.v6[2] = &v8;
-  GameRoutine_70cdd0(v6_.v6);
+  GameHr_70cdd0(v6_.v6);
   result = (__int64)v6_.v7;
   if (v6_.v7 == v6_.v6) {
     v5 = 32;
@@ -988,8 +988,7 @@ __int64 game_anonymous_AchieveMap_GetMasteryCount(__int64 a1)
   LABEL_6:
     (*(void (**)(__int64))(*v19_.v20 + v4))((__int64)v19_.v20);
   }
-  return GameRoutine_9b11a0(v1, (unsigned __int64*)&GameData_21f7d20[2 * v2],
-                            v21);
+  return GameHr_9b11a0(v1, (unsigned __int64*)&GameData_21f7d20[2 * v2], v21);
 }
 
 __int64
@@ -1063,7 +1062,7 @@ game_anonymous_AchieveMap_GetMasteryCount_closure_Invoke(__int64 result,
                   v15 = v2[18];
                   if (v15 != 0) {
                     v16 = result;
-                    result = GameRoutine_682fb0(v15 + (v14 << 8));
+                    result = GameHr_682fb0(v15 + (v14 << 8));
                     **(_DWORD**)(v16 + 24) += result;
                   }
                 }

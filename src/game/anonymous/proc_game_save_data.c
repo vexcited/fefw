@@ -2,15 +2,15 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_8768e0(_QWORD* result);
+_QWORD* GameHr_8768e0(_QWORD* result);
 __int64 GameRoutine_18d3b00(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_18d3e20(_QWORD);
-__int64 GameRoutine_18d4020(_QWORD, _QWORD);
-__int64 GameRoutine_18d4350(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_66aae0(_QWORD);
-__int64 GameRoutine_715780(_QWORD, _QWORD);
-__int64 GameRoutine_877520(__int64, unsigned __int8*);
-__int64 GameRoutine_8a9d70(_QWORD);
+__int64 save_Task_CloseNoCommit(_QWORD);
+__int64 save_Task_SetSize(_QWORD, _QWORD);
+__int64 save_Task_Write(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_templates_66aae0(_QWORD);
+__int64 GameHr_715780(_QWORD, _QWORD);
+__int64 GameHr_877520(__int64, unsigned __int8*);
+__int64 GameHr_8a9d70(_QWORD);
 __int64 Stream_6604e0(_QWORD, _QWORD);
 __int64 Stream_DeletingDestructor(_QWORD, _QWORD);
 __int64 Stream_Destructor(_QWORD, _QWORD);
@@ -24,7 +24,7 @@ __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 nn_oe_GetProgramTotalActiveTime(_QWORD);
 __int64 nn_os_ConvertToTick(_QWORD);
 __int64 strlen(_QWORD);
-bool GameRoutine_8759f0(unsigned __int8*, __int64);
+bool GameHr_8759f0(unsigned __int8*, __int64);
 bool GameRoutine_8789c0(_QWORD*);
 extern _UNKNOWN GameData_1abf89f;
 extern __int64 (*GameData_1fa5d80[])();
@@ -42,8 +42,9 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_GameModeData_instance_;
 extern int GameData_21d87f8;
 extern int GameData_21d8828;
-int* GameRoutine_8767a0(int* result);
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+int* GameHr_8767a0(int* result);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 void __attribute__((noreturn)) String_60a1d0(_QWORD);
 __int64 game_anonymous_ProcGameSaveData_SaveTask(__int64 result);
 __int64 game_anonymous_ProcGameSaveData_DeleteTask(__int64 result, __int64 a2);
@@ -60,9 +61,11 @@ __int64 game_anonymous_ProcGameSaveData_StatusTask_closure_Clone(__int64 a1);
 __int64
 game_anonymous_ProcGameSaveData_StatusTask_closure_CloneInto(__int64 result,
                                                              __int64 a2);
-_QWORD* GameRoutine_658c00(_QWORD* result);
-__int64 GameRoutine_18d3a00(__int64);
-__int64 GameRoutine_18d4880(__int64, __int64);
+_QWORD*
+_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+    _QWORD* result);
+__int64 save_18d3a00(__int64);
+__int64 save_18d4880(__int64, __int64);
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -86,32 +89,33 @@ __int64 game_anonymous_ProcGameSaveData_StatusTask_alt1(__int64 result,
                                                         _QWORD* a2, int a3);
 _QWORD* ProcGameSaveData_Destructor_alt1(__int64 a1) __asm__(
     "ProcGameSaveData_Destructor");
-__int64 GameRoutine_18d3e20_alt1(__int64) __asm__("GameRoutine_18d3e20");
-__int64 GameRoutine_18d4020_alt1(__int64,
-                                 __int64) __asm__("GameRoutine_18d4020");
+__int64 GameRoutine_18d3e20_alt1(__int64) __asm__("save_Task_CloseNoCommit");
+__int64 GameRoutine_18d4020_alt1(__int64, __int64) __asm__("save_Task_SetSize");
 __int64 GameRoutine_18d4350_alt1(__int64, __int64, __int64,
-                                 __int64) __asm__("GameRoutine_18d4350");
-__int64 GameRoutine_8a9d70_alt1(__int64 result) __asm__("GameRoutine_8a9d70");
+                                 __int64) __asm__("save_Task_Write");
+__int64 GameRoutine_8a9d70_alt1(__int64 result) __asm__("GameHr_8a9d70");
 __int64 Stream_Destructor_alt1(__int64, _DWORD*) __asm__("Stream_Destructor");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 char* game_util_Format_alt1(const char*, ...) __asm__("game_util_Format");
 extern __int64 GameData_21f61c0_alt1 __asm__("GameData_21f61c0");
 void GameHr_6604e0(__int64, __int64);
-void GameRoutine_658c00_alt1(__int64*) __asm__("GameRoutine_658c00");
+void GameRoutine_658c00_alt1(__int64*) __asm__(
+    "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
+    "EEED2B8nn210108Ev");
 void ProcGameSaveData_87b6b0_alt1(__int64, const char*) __asm__(
     "ProcGameSaveData_87b6b0");
 void Stream_DeletingDestructor_alt1(__int64,
                                     int) __asm__("Stream_DeletingDestructor");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void nn_os_YieldThread_alt1() __asm__("nn_os_YieldThread");
 void ProcGameSaveData_Destructor(__int64 a1);
-__int64 GameRoutine_66aae0_alt1() __asm__("GameRoutine_66aae0");
+__int64 GameRoutine_66aae0_alt1() __asm__("game_templates_66aae0");
 __int64 GameRoutine_715780_alt1(__int64 result,
-                                __int64) __asm__("GameRoutine_715780");
+                                __int64) __asm__("GameHr_715780");
 __int64 TimelineFile_890160_alt1(const char*) __asm__("TimelineFile_890160");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 __int64 nn_oe_GetProgramTotalActiveTime_alt1() __asm__(
@@ -187,8 +191,8 @@ __int64 game_anonymous_ProcGameSaveData_SaveTask(__int64 result)
     Stream_DeletingDestructor_alt1(v5 + 464, 0);
     v10 = GameData_21eea58;
     game_GameSaveConst_Header_Commit(GameData_21eea58 + 96);
-    GameRoutine_8759f0((unsigned __int8*)(v10 + 96), v10 + 208);
-    GameRoutine_877520(v10 + 336, (unsigned __int8*)(v10 + 96));
+    GameHr_8759f0((unsigned __int8*)(v10 + 96), v10 + 208);
+    GameHr_877520(v10 + 336, (unsigned __int8*)(v10 + 96));
     GameHr_6604e0(GameData_21eea58 + 336, GameData_21eea58 + 336);
     v11 = GameData_21eea58;
     v12 = game_util_Format_alt1("%s/%s", "000", "Global");
@@ -272,7 +276,7 @@ __int64 game_anonymous_ProcGameSaveData_DeleteTask(__int64 result, __int64 a2)
     do {
       if (*v2 == 6) {
         if (v7_.v8 == nullptr) {
-          GameRoutine_60a310(0, a2);
+          _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, a2);
         }
         (*(void (**)(_QWORD*, unsigned __int8*))(*v7_.v8 + 48LL))(v7_.v8, v2);
       }
@@ -325,7 +329,7 @@ __int64 game_anonymous_ProcGameSaveData_DisposeTask(__int64 result, __int64 a2)
     do {
       if (*v2 == 7) {
         if (v7_.v8 == nullptr) {
-          GameRoutine_60a310(0, a2);
+          _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, a2);
         }
         (*(void (**)(_QWORD*, unsigned __int8*))(*v7_.v8 + 48LL))(v7_.v8, v2);
       }
@@ -378,7 +382,7 @@ __int64 game_anonymous_ProcGameSaveData_SkippedTask(__int64 result, __int64 a2)
     do {
       if (*v2 == 8) {
         if (v7_.v8 == nullptr) {
-          GameRoutine_60a310(0, a2);
+          _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, a2);
         }
         (*(void (**)(_QWORD*, unsigned __int8*))(*v7_.v8 + 48LL))(v7_.v8, v2);
       }
@@ -499,12 +503,12 @@ LABEL_10:
         }
         v17 = GameData_21d87f8;
         v18 = GameData_21d8828;
-        GameRoutine_8767a0((int*)(GameData_21eea58 + 592));
+        GameHr_8767a0((int*)(GameData_21eea58 + 592));
         GameRoutine_66aae0_alt1();
         if (game_GameModeData_instance_ != 0) {
           GameRoutine_715780_alt1(game_GameModeData_instance_, v13);
         }
-        GameRoutine_8768e0((_QWORD*)(GameData_21eea58 + 592));
+        GameHr_8768e0((_QWORD*)(GameData_21eea58 + 592));
         v19 = game_GameModeData_instance_;
         if (game_GameModeData_instance_ != 0) {
           v20 = *(unsigned __int8*)(game_GameModeData_instance_ + 15);
@@ -619,23 +623,23 @@ __int64 game_anonymous_ProcGameSaveData_SaveTask_closure_Invoke(__int64 a1,
     v4 = a2 + 9;
   }
   ProcGameSaveData_87b6b0_alt2(v2, v4);
-  GameRoutine_18d4350(*(_QWORD*)(v2 + 304), *(_QWORD*)(v3 + 216),
-                      *(int*)(v2 + 320), 256);
+  save_Task_Write(*(_QWORD*)(v2 + 304), *(_QWORD*)(v3 + 216), *(int*)(v2 + 320),
+                  256);
   v5 = *(int*)(v2 + 320);
   v6 = *(_QWORD*)(v2 + 304);
   *(_DWORD*)(v2 + 320) = v5 + 256;
-  GameRoutine_18d4350(v6, v3 + 356, v5 + 256, 4);
+  save_Task_Write(v6, v3 + 356, v5 + 256, 4);
   v7 = *(int*)(v2 + 320);
   v8 = *(_QWORD*)(v2 + 304);
   *(_DWORD*)(v2 + 320) = v7 + 4;
   v9 = *(_QWORD*)(v3 + 344);
   v10 = *(int*)(v3 + 356);
-  GameRoutine_18d4350(v8, v9, v7 + 4, v10);
+  save_Task_Write(v8, v9, v7 + 4, v10);
   v11 = *(int*)(v2 + 320);
   v12 = *(_QWORD*)(v2 + 304);
   *(_DWORD*)(v2 + 320) = v11 + v10;
-  GameRoutine_18d4020(v12, v11 + v10);
-  return GameRoutine_18d3e20(*(_QWORD*)(v2 + 304));
+  save_Task_SetSize(v12, v11 + v10);
+  return save_Task_CloseNoCommit(*(_QWORD*)(v2 + 304));
 }
 
 void game_anonymous_ProcGameSaveData_StatusTask(__int64 a1, _QWORD* a2, int a3)
@@ -707,7 +711,7 @@ void game_anonymous_ProcGameSaveData_StatusTask(__int64 a1, _QWORD* a2, int a3)
     v13 = f_.v19;
     f_.v19 = 0;
     *(_QWORD*)(v10 + 32) = v13;
-    GameRoutine_18d4880(v9, (__int64)f_.v20);
+    save_18d4880(v9, (__int64)f_.v20);
     if (f_.v21 == f_.v20) {
       v14 = 32;
     }
@@ -828,7 +832,7 @@ void ProcGameSaveData_Destructor(__int64 a1)
                            (_QWORD)game_anonymous_MountBind_vtable_ptr))(
         (__int64)&game_anonymous_MountBind_vtable_ptr);
     v8 = (_QWORD*)GameData_2265e90;
-    GameRoutine_18d3a00(*(_QWORD*)GameData_2265e90);
+    save_18d3a00(*(_QWORD*)GameData_2265e90);
     v9 = (unsigned int*)(*v8 + 804LL);
     v10 = atomic_load(v9);
     if (v10 != 0) {

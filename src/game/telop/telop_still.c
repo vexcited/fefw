@@ -4,8 +4,8 @@
 
 __int64 GameRoutine_155e830(_QWORD, _QWORD);
 __int64 GameRoutine_1562680(_QWORD, _QWORD, float);
-__int64 GameRoutine_1562cf0(_QWORD, _QWORD);
-__int64 GameRoutine_5fc1f0(_QWORD);
+__int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
+__int64 GameHr_5fc1f0(_QWORD);
 __int64 Pane_58f8a0(_QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memchr(_QWORD, _QWORD, _QWORD);
@@ -19,7 +19,7 @@ extern __int64* GameData_212d670[3];
 extern __int64* GameData_212d678[2];
 __int64 TelopStill_Unknown31(__int64 result);
 __int64 TelopStill_Unknown33(__int64 a1);
-__int64 GameRoutine_634d80(_QWORD, _QWORD);
+__int64 GameHr_634d80(_QWORD, _QWORD);
 __int64 TelopReliance_1386f80(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 (*game_telop_TelopStill_vtable[])();
@@ -36,7 +36,7 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 ui_LayoutAccessor_SetPriority_alt1(__int64 result, int) __asm__(
     "ui_LayoutAccessor_SetPriority");
-__int64 GameRoutine_634d80_alt1(__int64, __int64) __asm__("GameRoutine_634d80");
+__int64 GameRoutine_634d80_alt1(__int64, __int64) __asm__("GameHr_634d80");
 __int64 Pane_58f8a0_alt1(__int64) __asm__("Pane_58f8a0");
 __int64
 ui_LayoutAccessor_FindPane_alt1(__int64*,
@@ -274,8 +274,7 @@ __int64 TelopStill_Unknown33(__int64 a1)
       v3 = 0;
     }
     *(_QWORD*)(a1 + 912) = *(_QWORD*)(*(_QWORD*)(Pane_58f8a0(v3) + 24) + 8LL);
-    v4 = *(__int64**)(GameRoutine_5fc1f0(
-                          *(_QWORD*)(*(_QWORD*)(a1 + 880) + 592LL)) +
+    v4 = *(__int64**)(GameHr_5fc1f0(*(_QWORD*)(*(_QWORD*)(a1 + 880) + 592LL)) +
                       40);
     v5 = *v4;
     *(_QWORD*)(a1 + 896) = *(_QWORD*)(*v4 + 144);
@@ -305,7 +304,7 @@ __int64 TelopStill_Unknown33(__int64 a1)
             if (v13 == v10) {
               strcpy(v16, "Item");
             }
-            return GameRoutine_1562cf0(a1 + 168, v16);
+            return LayoutAccessor_1562cf0(a1 + 168, v16);
           }
           v12 = v13 + 1;
           v9 = v11 - v12;
@@ -313,7 +312,7 @@ __int64 TelopStill_Unknown33(__int64 a1)
       }
     }
   }
-  return GameRoutine_1562cf0(a1 + 168, v16);
+  return LayoutAccessor_1562cf0(a1 + 168, v16);
 }
 
 #pragma GCC visibility pop

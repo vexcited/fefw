@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64* GameRoutine_6380e0(__int64, __int64**);
-__int64 GameRoutine_64be60();
+__int64* GameHr_6380e0(__int64, __int64**);
+__int64 GameHr_64be60();
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memchr(__int64, int, unsigned __int64);
 __int64 memmove(__int64, __int64, unsigned __int64);
@@ -12,8 +12,8 @@ extern __int64* eft_g_effectSystem_ptr[3];
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
 float task_618640(int, float result, float, float, float);
-unsigned __int8* GameRoutine_a539c0(unsigned __int8* result, __int64,
-                                    unsigned __int64);
+unsigned __int8* GameHr_a539c0(unsigned __int8* result, __int64,
+                               unsigned __int64);
 void __attribute__((noreturn)) String_60a1d0();
 void __attribute__((noreturn)) fs_60a230();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -140,7 +140,7 @@ void game_cutscene_17fcd20(__int64 a1, __int64 a2, __int64 a3, char a4)
   v48[0] = a2;
   v49_.v52 = 0;
   v49_.v50 = 0;
-  v49_.v51 = GameRoutine_64be60;
+  v49_.v51 = GameHr_64be60;
   *(_QWORD*)(a1 + 4) = -1;
   v61_.v62 = 0;
   v59_.v59[0] = 0;
@@ -158,7 +158,7 @@ void game_cutscene_17fcd20(__int64 a1, __int64 a2, __int64 a3, char a4)
   v55_.v58 = 13;
   v55_.v55 = v49_.v49;
   v55_.v56 = 1;
-  GameRoutine_6380e0((__int64)v61_.v61, &v55_.v55);
+  GameHr_6380e0((__int64)v61_.v61, &v55_.v55);
   if (v59_.v60 == 1) {
     std___1_locale_Destroy_locale((__int64)v59_.v59);
   }
@@ -230,7 +230,7 @@ LABEL_12:
             if (v21 > v16) {
               fs_60a230();
             }
-            GameRoutine_a539c0((unsigned __int8*)&v55_.v55, v21, 1u);
+            GameHr_a539c0((unsigned __int8*)&v55_.v55, v21, 1u);
             v12 = (char)v55_.v55;
             v13 = (__int64)v55_.v57;
             v14 = (unsigned __int8)v55_.v55 & 1;

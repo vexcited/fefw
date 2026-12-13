@@ -2,10 +2,12 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_1573280(PSEUDO_X8, __int64*,
-                                                    _QWORD*);
-__attribute__((swiftcall)) void GameRoutine_159e180(PSEUDO_X8, __int64*,
-                                                    _QWORD*);
+__attribute__((swiftcall)) void
+_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control10BlazeGaugeEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+    PSEUDO_X8, __int64*, _QWORD*);
+__attribute__((swiftcall)) void
+_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control8KeyArrowEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+    PSEUDO_X8, __int64*, _QWORD*);
 __int64 Alignment_56b600(__int64 result);
 __int64 GameHr_1840740(__int64, unsigned int, __int64, unsigned __int8, char);
 __int64 GameHr_67ed20(_QWORD*);
@@ -17,13 +19,13 @@ __int64 ui_LayoutAccessor_FindAlignment(__int64*, __int64);
 __int64 ui_LayoutAccessor_FindPane(__int64*, __int64);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, __int64, char);
-char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
+char* task_a4dbe0(__int64, const char*, char, void*);
 extern __int64* GameData_212d670[3];
 extern __int64* GameData_212d678[2];
 extern __int64* GameData_212e348;
 extern __int64* msg_MessageManager_instance__ptr[2];
 void* game_97b2f0(__int64);
-void GameRoutine_156c5d0(__int64, __int64, char);
+void game_156c5d0(__int64, __int64, char);
 void game_18c9b10(__int64*, __int64, int);
 __int64 ui_game_15740c0(__int64* a1, __int64 a2, char a3, const char* a4,
                         char a5);
@@ -77,7 +79,8 @@ __int64 ui_game_15740c0(__int64* a1, __int64 a2, char a3, const char* a4,
   }
   v27[0] = "L_ArrowL";
   v27[1] = 8;
-  GameRoutine_159e180((void*)(&v28_.v28), a1, v27);
+  _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control8KeyArrowEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+      (void*)(&v28_.v28), a1, v27);
   if (v28_.v29 != 0) {
     v10 = std___1___shared_weak_count_lock(v28_.v29);
     v11 = v28_.v28;
@@ -99,7 +102,8 @@ __int64 ui_game_15740c0(__int64* a1, __int64 a2, char a3, const char* a4,
 LABEL_11:
   v27[0] = "L_ArrowR";
   v27[1] = 8;
-  GameRoutine_159e180((void*)(&v28_.v28), a1, v27);
+  _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control8KeyArrowEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+      (void*)(&v28_.v28), a1, v27);
   if (v28_.v29 == 0) {
     goto LABEL_19;
   }
@@ -143,12 +147,12 @@ LABEL_11:
       v28_.v46 = 8;
       v28_.v32 = -65529;
       v28_.v33 = -65528;
-      v18 = GameRoutine_a4dbe0(v17, a4, 0, &v28_.v28);
+      v18 = task_a4dbe0(v17, a4, 0, &v28_.v28);
       if (v18 != nullptr) {
         v19 = (__int64)v18;
         v20 = ui_LayoutAccessor_FindTextBox(a1, (__int64)"T_Txt");
         if (v20 != 0) {
-          GameRoutine_156c5d0(v20, v19, 0);
+          game_156c5d0(v20, v19, 0);
         }
       }
     }
@@ -183,7 +187,7 @@ LABEL_20:
     v28_.v46 = 8;
     v28_.v32 = -65529;
     v28_.v33 = -65528;
-    v15 = GameRoutine_a4dbe0(v14, a4, 0, &v28_.v28);
+    v15 = task_a4dbe0(v14, a4, 0, &v28_.v28);
     if (v15 == nullptr) {
       goto LABEL_35;
     }
@@ -203,7 +207,7 @@ LABEL_20:
   }
   v21 = ui_LayoutAccessor_FindTextBox(a1, (__int64)"T_Txt");
   if (v21 != 0) {
-    GameRoutine_156c5d0(v21, v16, 0);
+    game_156c5d0(v21, v16, 0);
   }
 LABEL_35:
   v22 = ui_LayoutAccessor_FindPane(a1, (__int64)"Face");
@@ -214,7 +218,8 @@ LABEL_35:
   ui_LayoutAccessor_SetPaneVisible((__int64)a1, (__int64)"Face", v23 & 1);
   v27[0] = "L_OverBlaze";
   v27[1] = 11;
-  GameRoutine_1573280((void*)(&v28_.v28), a1, v27);
+  _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control10BlazeGaugeEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+      (void*)(&v28_.v28), a1, v27);
   if (v28_.v29 != 0) {
     v24 = std___1___shared_weak_count_lock(v28_.v29);
     v25 = v28_.v28;

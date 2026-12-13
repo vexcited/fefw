@@ -7,7 +7,8 @@ extern __int64 (*GameData_1fe9a18[])();
 extern __int64 GameData_21c99b8;
 extern __int64 game_TransporterConst_List_instance_;
 extern __int64 game_TransporterConst_List_instance__ptr[6];
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 __int64 game_menu_TalkSelectGiftMenu_HasListItem(__int64 a1, __int64 a2,
                                                  __int64 a3);
 __int64 game_menu_TalkSelectGiftMenu_HasListItem_lambda0_Invoke(__int64 result,
@@ -54,7 +55,7 @@ __int64 game_menu_TalkSelectGiftMenu_HasListItem(__int64 a1, __int64 a2,
     a2 = *(_QWORD*)(v4 + 8) + v6;
     if (*(_WORD*)(a2 + 2) != 0) {
       if (v13_.v14 == nullptr) {
-        GameRoutine_60a310(0, a2);
+        _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, a2);
       }
       (*(void (**)(_QWORD*, __int64))(*v13_.v14 + 48LL))(v13_.v14, a2);
     }

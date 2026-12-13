@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_658c00(_QWORD);
+__int64
+    _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+        _QWORD);
 __int64 game_ProcInst_Unregister(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 (*game_ProcInst_vtable[])();
@@ -10,11 +12,12 @@ extern __int64 (*game_gmap_ProcBeforeEncountSeq_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 ProcBeforeEncountSeq_Destructor(__int64 a1);
 __int64 ProcBeforeEncountSeq_DeletingDestructor(__int64 a1);
-__int64 GameRoutine_1340560(_QWORD, _QWORD);
+__int64 game_gmap_1340560(_QWORD, _QWORD);
 extern __int64 (*GameData_204c138[])();
 extern __int64 GameData_21c96e8;
 extern __int64 GameData_22566d8;
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 _QWORD* game_gmap_ProcBeforeEncountSeq_HideAnimal(__int64 a1, __int64 a2);
 void ProcBeforeEncountSeq_154f0e0();
 __int64 game_gmap_ProcBeforeEncountSeq_HideAnimal_closure_Invoke(__int64 a1,
@@ -23,7 +26,7 @@ void game_gmap_ProcBeforeEncountSeq_EndStartBattle_closure_Invoke(__int64 a1,
                                                                   __int64 a2);
 __int64 game_gmap_TroopMgr_EachEncountTroop(__int64 (*)(), __int64);
 extern __int64 (*GameData_204c238[])();
-float GameRoutine_135bea0();
+float GameHr_135bea0();
 __int64 game_gmap_ProcBeforeEncountSeq_EndStartBattle(__int64 a1);
 void game_gmap_ProcBeforeEncountSeq_WaitEncountMotionTick_closure_Invoke(
     __int64 a1, __int64* a2);
@@ -73,7 +76,7 @@ _QWORD* game_gmap_ProcBeforeEncountSeq_HideAnimal(__int64 a1, __int64 a2)
     if (*(_QWORD*)*v5 == v2) {
       v10 = (_QWORD*)*v5;
       if (v8_.v9 == nullptr) {
-        GameRoutine_60a310(0, a2);
+        _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, a2);
       }
       (*(void (**)(_QWORD*, _QWORD**))(*v8_.v9 + 48LL))(v8_.v9, &v10);
     }
@@ -169,7 +172,7 @@ void game_gmap_ProcBeforeEncountSeq_WaitEncountMotionTick(__int64 a1)
     }
   }
   v8 = *(float*)(game_script_hub_g_frame_counter + 160);
-  v9 = GameRoutine_135bea0();
+  v9 = GameHr_135bea0();
   v10 = *(float*)(a1 + 208);
   v11 = *(_QWORD*)(a1 + 152);
   v20_.v20[0] = GameData_204c1b8;
@@ -249,7 +252,7 @@ __int64 game_gmap_ProcBeforeEncountSeq_HideAnimal_closure_Invoke(__int64 a1,
                 *(__int16*)(result + 644) ==
             0 &&
         *(_QWORD*)(v3 + 352) != 0) {
-      return GameRoutine_1340560(result, 4);
+      return game_gmap_1340560(result, 4);
     }
   }
   return result;
@@ -270,7 +273,7 @@ void game_gmap_ProcBeforeEncountSeq_WaitEncountMotionTick_closure_Invoke(
   if (v3 != 0) {
     v4 = *(_DWORD*)(*(_QWORD*)(v3 + 72) + 120LL);
     if (v4 == 2017201876 || v4 == -1193575777) {
-      v6 = GameRoutine_135bea0();
+      v6 = GameHr_135bea0();
       v3 = *(_QWORD*)(v2 + 376);
       if (v3 == 0) {
         return;
@@ -331,7 +334,8 @@ __int64 ProcBeforeEncountSeq_Destructor(__int64 a1)
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister(a1);
-  return GameRoutine_658c00(a1 + 88);
+  return _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+      a1 + 88);
 }
 
 __int64 ProcBeforeEncountSeq_DeletingDestructor(__int64 a1)
@@ -372,7 +376,8 @@ __int64 ProcBeforeEncountSeq_DeletingDestructor(__int64 a1)
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister(a1);
-  GameRoutine_658c00(a1 + 88);
+  _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+      a1 + 88);
   v9 = 128;
   if (*(_QWORD*)(*(_QWORD*)v3 + 200LL) == 0) {
     v9 = 56;

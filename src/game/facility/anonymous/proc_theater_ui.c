@@ -5,11 +5,17 @@
 struct PseudoSret {
   _QWORD words[3];
 };
-__int64 GameRoutine_155ca60(_QWORD);
+__int64 GameHr_155ca60(_QWORD);
 __int64 GameRoutine_155e140(_QWORD);
-__int64 GameRoutine_1563f90(_QWORD, _QWORD);
-__int64 GameRoutine_1564060(_QWORD);
-__int64 GameRoutine_658c00(_QWORD);
+__int64
+    _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrIN2ui14LayoutAccessor9AnimationEEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SC_EENS_4lessIS7_EELb1EEENS5_ISH_EEE7destroyEPNS_11__tree_nodeISD_PvEE(
+        _QWORD, _QWORD);
+__int64
+    _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrIN2ui14LayoutAccessorEEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENSA_8NameHashENS_8equal_toIvEELb1EEENS_21__unordered_map_equalIS7_SG_SJ_SH_Lb1EEENS5_ISG_EEED2Ev(
+        _QWORD);
+__int64
+    _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+        _QWORD);
 __int64 game_ProcInst_Unregister(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*game_ProcInst_vtable[])();
@@ -22,7 +28,7 @@ __int64 game_facility_anonymous_ProcTheaterUI_CreateBindChoice_closure_Invoke(
     __int64 result, _DWORD* a2);
 __attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
-__int64 GameRoutine_16dcd30(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_menu_16dcd30(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_155c910(_QWORD, _QWORD);
 __int64 LayoutAccessor_155cda0(_QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_155d940(_QWORD);
@@ -60,8 +66,9 @@ _QWORD* game_facility_anonymous_ProcTheaterUI_CreateBindChoice_alt1(
 __int64 ProcTheaterUI_1113db0();
 void ProcTheaterUI_1113ee0(__int64 a1);
 __int64 ProcTheaterUI_1114070(__int64 result);
-__attribute__((swiftcall)) void GameRoutine_1114920(PSEUDO_X8, __int64*,
-                                                    _QWORD*);
+__attribute__((swiftcall)) void
+_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control8BlnPopupEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+    PSEUDO_X8, __int64*, _QWORD*);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        __int64);
 __int64 GameRoutine_1840740(__int64, unsigned int, __int64, unsigned __int8,
@@ -73,14 +80,14 @@ __int64 ui_LayoutAccessor_FindPane(__int64*, __int64);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
 __n128 std___1___shared_weak_count___release_weak_alt2() __asm__(
     "std___1___shared_weak_count___release_weak");
-char* GameRoutine_a4dbe0(__int64, _BYTE*, char, void*);
+char* task_a4dbe0(__int64, _BYTE*, char, void*);
 extern __int64* GameData_212d670[3];
 extern __int64* GameData_212d678[2];
 extern __int64* GameData_212e348;
 extern __int64* msg_MessageManager_instance__ptr[2];
 extern char** msg_MessageManager_empty_text__ptr;
 void* game_97b2f0(__int64);
-void GameRoutine_156c5d0(__int64, __int64, char);
+void game_156c5d0(__int64, __int64, char);
 void LayoutAccessor_155cda0_alt1(__int64*, __int64,
                                  char*) __asm__("LayoutAccessor_155cda0");
 void ProcTheaterUI_1113400_alt1(char a1,
@@ -137,7 +144,7 @@ __int64 GameHr_1840740(__int64, unsigned int, __int64, unsigned __int8, char);
 char* GameHr_67ed20(_QWORD*);
 char* GameRoutine_60a020_alt1(char*, const char*) __asm__("GameRoutine_60a020");
 char* GameRoutine_a4dbe0_alt1(__int64, const char*, char,
-                              void*) __asm__("GameRoutine_a4dbe0");
+                              void*) __asm__("task_a4dbe0");
 __int64 ProcTheaterUI_1113400(__int64 result, __int64 a2);
 
 __int64 ProcTheaterUI_1113400(__int64 result, __int64 a2)
@@ -233,7 +240,7 @@ __int64 ProcTheaterUI_1113400(__int64 result, __int64 a2)
           v11 = (__int64)v10;
           v12 = ui_LayoutAccessor_FindTextBox(v5, (__int64)"T_Txt");
           if (v12 != 0) {
-            GameRoutine_156c5d0(v12, v11, 0);
+            game_156c5d0(v12, v11, 0);
           }
         }
         v13 = ui_LayoutAccessor_FindPane(v5, (__int64)"Face");
@@ -255,7 +262,8 @@ __int64 ProcTheaterUI_1113400(__int64 result, __int64 a2)
       LayoutAccessor_155cda0_alt2(v2 + 624, "In", nullptr);
       v16[0] = "L_Tlp/L_PopUp";
       v16[1] = 13;
-      GameRoutine_1114920((void*)(&v17_.v17), (__int64*)(v2 + 168), v16);
+      _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control8BlnPopupEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+          (void*)(&v17_.v17), (__int64*)(v2 + 168), v16);
       result = v17_.v18;
       if (v17_.v18 != 0) {
         v14 = std___1___shared_weak_count_lock_alt2(v17_.v18);
@@ -1050,9 +1058,9 @@ __int64 ProcTheaterUI_Destructor(__int64 a1)
   if (v5 != 0) {
     std___1___shared_weak_count___release_weak(v5);
   }
-  GameRoutine_155ca60(a1 + 624);
-  GameRoutine_155ca60(a1 + 448);
-  GameRoutine_155ca60(a1 + 272);
+  GameHr_155ca60(a1 + 624);
+  GameHr_155ca60(a1 + 448);
+  GameHr_155ca60(a1 + 272);
   GameRoutine_155e140(a1 + 168);
   v6 = *(_QWORD*)(a1 + 264);
   if (v6 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v6 + 8),
@@ -1060,8 +1068,10 @@ __int64 ProcTheaterUI_Destructor(__int64 a1)
     (*(void (**)(__int64))(*(_QWORD*)v6 + 16LL))(v6);
     std___1___shared_weak_count___release_weak(v6);
   }
-  GameRoutine_1564060(a1 + 216);
-  GameRoutine_1563f90(a1 + 192, *(_QWORD*)(a1 + 200));
+  _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrIN2ui14LayoutAccessorEEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENSA_8NameHashENS_8equal_toIvEELb1EEENS_21__unordered_map_equalIS7_SG_SJ_SH_Lb1EEENS5_ISG_EEED2Ev(
+      a1 + 216);
+  _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrIN2ui14LayoutAccessor9AnimationEEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SC_EENS_4lessIS7_EELb1EEENS5_ISH_EEE7destroyEPNS_11__tree_nodeISD_PvEE(
+      a1 + 192, *(_QWORD*)(a1 + 200));
   v7 = *(_QWORD*)(a1 + 176);
   if (v7 != 0) {
     std___1___shared_weak_count___release_weak(v7);
@@ -1078,7 +1088,8 @@ __int64 ProcTheaterUI_Destructor(__int64 a1)
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister(a1);
-  return GameRoutine_658c00(a1 + 88);
+  return _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+      a1 + 88);
 }
 
 __int64 game_facility_anonymous_ProcTheaterUI_CreateBindChoice_closure_Invoke(

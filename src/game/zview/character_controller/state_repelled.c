@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_d477c0(_QWORD, _QWORD);
+__int64 StateActionBase_d477c0(_QWORD, _QWORD);
 __int64 StateActionBase_Unknown5(__int64);
 __int64 StateActionBase_d48970(_QWORD, float);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -57,7 +57,7 @@ __int64 StateRepelled_Unknown5_f50a60(_QWORD* a1)
       atomic_fetch_add_explicit((atomic_ullong* volatile)(v2 + 8), 1u,
                                 memory_order_relaxed);
     }
-    GameRoutine_d477c0(v3 + 8, &v17_.v17);
+    StateActionBase_d477c0(v3 + 8, &v17_.v17);
     v4 = v17_.v18;
     if (v17_.v18 != 0 &&
         atomic_fetch_add((atomic_ullong* volatile)(v17_.v18 + 8),
@@ -83,7 +83,7 @@ __int64 StateRepelled_Unknown5_f50a60(_QWORD* a1)
       atomic_fetch_add_explicit((atomic_ullong* volatile)(v6 + 8), 1u,
                                 memory_order_relaxed);
     }
-    GameRoutine_d477c0(v7 + 8, &v15_.v15);
+    StateActionBase_d477c0(v7 + 8, &v15_.v15);
     v8 = v15_.v16;
     if (v15_.v16 != 0 &&
         atomic_fetch_add((atomic_ullong* volatile)(v15_.v16 + 8),

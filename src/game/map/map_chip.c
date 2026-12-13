@@ -3,7 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 __attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
-__int64 GameRoutine_19fc190(_QWORD, _QWORD);
+__int64
+    _ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj12EEEEENS_9allocatorIS5_EEE9push_backB8nn210108EOS5_(
+        _QWORD, _QWORD);
 __int64 LayoutAccessor_155e830(_QWORD, _QWORD);
 __int64 fw_text_String_CopyTerminated(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
@@ -73,7 +75,8 @@ LABEL_5:
       v9_.v9 = *a2;
     }
   }
-  GameRoutine_19fc190(a1, &v9_.v9);
+  _ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj12EEEEENS_9allocatorIS5_EEE9push_backB8nn210108EOS5_(
+      a1, &v9_.v9);
   v7 = v9_.v10;
   if (v9_.v10 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v9_.v10 + 8),
                                    0xFFFFFFFFFFFFFFFFLL) == 0) {

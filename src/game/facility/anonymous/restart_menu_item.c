@@ -3,10 +3,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_10098a0(_QWORD);
+__int64 GameHr_10098a0(_QWORD);
 __int64 GameRoutine_1562680(_QWORD, _QWORD, long double);
-__int64 GameRoutine_156c5d0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
+__int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_menu_GameMenuItem_DrawText(void);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -19,9 +19,9 @@ extern __int64* msg_MessageManager_instance__ptr[2];
 __int64 RestartMenuItem_XCall(__int64 a1);
 __int64
 RestartMenuItem_Unknown55_alt1(__int64 a1) __asm__("RestartMenuItem_Unknown55");
-__int64 GameRoutine_16ee370(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_16ee520(_QWORD);
-__int64 GameRoutine_f8a870(_QWORD, _QWORD);
+__int64 GameHr_16ee370(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_16ee520(_QWORD);
+__int64 game_hub_f8a870(_QWORD, _QWORD);
 extern __int64 GameData_212efc0;
 extern __int64* GameData_212dff0[12];
 extern __int64* GameData_212e030[4];
@@ -34,7 +34,7 @@ __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                float, float);
 __int64 Dialog_16499c0(__int64 result);
 __int64 Dialog_1649e50(__int64 result, __int64, char, char);
-__int64 GameRoutine_65a020(_QWORD);
+__int64 GameHr_65a020(_QWORD);
 __int64 MapSortieMenu_871860(__int64, __int64, __int64, __int64, __int64);
 __int64 TelopParts_17ccc20(_QWORD, _QWORD, _QWORD);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
@@ -56,9 +56,8 @@ __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
 char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("GameRoutine_a4dbe0");
-void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("GameRoutine_156c5d0");
+                              void*) __asm__("task_a4dbe0");
+void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void game_menu_GameMenuItem_DrawText_alt1(_QWORD*) __asm__(
     "game_menu_GameMenuItem_DrawText");
 __int64 RestartMenuItem_Unknown55(_QWORD* a1);
@@ -194,8 +193,8 @@ __int64 RestartMenuItem_Unknown73(__int64 a1)
       *(_DWORD*)(game_GameModeData_instance_ + 60) == 3) {
     v4 = "MID_PerchMenu_ResetChapter_Part3_Help";
   }
-  GameRoutine_16ee370(v6, v3, v4);
-  return GameRoutine_16ee520(v6);
+  GameHr_16ee370(v6, v3, v4);
+  return GameHr_16ee520(v6);
 }
 
 __int64 game_facility_anonymous_RestartMenuItem_ACall_closure_Invoke(__int64 a1)
@@ -220,7 +219,7 @@ __int64 game_facility_anonymous_RestartMenuItem_ACall_closure_Invoke(__int64 a1)
   else {
     v2 = *(_QWORD*)(*(_QWORD*)(a1 + 8) + 8LL);
   }
-  GameRoutine_65a020(v2);
+  GameHr_65a020(v2);
   v3 = game_GameRestartData_unknown_;
   if (*(_DWORD*)(game_GameRestartData_unknown_ + 652) != 0) {
     *(_BYTE*)(game_GameRestartData_unknown_ + 16) = 0;
@@ -251,7 +250,7 @@ __int64 RestartMenuItem_XCall(__int64 a1)
   else {
     v2 = *(_QWORD*)(a1 + 8);
   }
-  GameRoutine_10098a0(v2);
+  GameHr_10098a0(v2);
   return 10;
 }
 

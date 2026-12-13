@@ -10,7 +10,7 @@ __int64 GambitCreateLegion_Destructor_alt1(__int64 result) __asm__(
     "GambitCreateLegion_Destructor");
 __int64 GambitCreateLegion_DeletingDestructor_alt1(__int64 a1) __asm__(
     "GambitCreateLegion_DeletingDestructor");
-__int64 GameRoutine_e51940(_QWORD, _QWORD);
+__int64 GameHr_e51940(_QWORD, _QWORD);
 extern __int64 (*GameData_1fe61f0[])();
 __int64 game_combat_GambitCreateLegion_Run(__int64 a1);
 __int64 game_character_1084940(__int64 result, char, float);
@@ -33,7 +33,7 @@ __int64 game_combat_GambitCreateLegion_Run(__int64 a1)
 
   v3_.v3[0] = GameData_1fe61f0;
   v3_.v4 = v3_.v3;
-  GameRoutine_e51940(a1, v3_.v3);
+  GameHr_e51940(a1, v3_.v3);
   result = (__int64)v3_.v4;
   if (v3_.v4 == v3_.v3) {
     v2 = 32;

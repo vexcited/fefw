@@ -13,16 +13,16 @@ __int64 EffectModule_Unknown5(__int64 result);
 _QWORD* EffectModule_bd3360(_QWORD* result, __int64* a2);
 __int64 EffectModule_bd37c0(__int64 result);
 __int64 wld_Crc32(int, unsigned __int8*, unsigned __int64);
-__int64 GameRoutine_bd2320(_QWORD, _QWORD, long double, long double);
-_QWORD* GameRoutine_bd34c0(__int64, _QWORD*);
+__int64 wld_bd2320(_QWORD, _QWORD, long double, long double);
+_QWORD* wld_bd34c0(__int64, _QWORD*);
 unsigned int __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 extern _UNKNOWN* GameData_212df10;
 extern _UNKNOWN* GameData_212ea18;
 extern int* GameData_212df08;
 extern int* GameData_212ea10;
-long double GameRoutine_14a1a30(_QWORD, long double, long double);
-long double GameRoutine_14a3920(__int64);
+long double GameHr_14a1a30(_QWORD, long double, long double);
+long double game_14a3920(__int64);
 void EffectModule_Unknown7(__int64 a1, long double a2, long double a3);
 __int64 GameHr_14a1390(__int64*, char);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
@@ -985,7 +985,7 @@ LABEL_23:
       v73 = v18;
       v74 = v72 == 0 || v19;
       if ((v74 & 1) == 0) {
-        GameRoutine_bd2320(a1, v20, a2, a3);
+        wld_bd2320(a1, v20, a2, a3);
         v79 = *(__int64**)(v20 + 8);
         v80 = *v79;
         if (*v79 != 0 && *(_DWORD*)(v80 + 16) == *((_DWORD*)v79 + 2)) {
@@ -1006,12 +1006,11 @@ LABEL_23:
             }
           }
         }
-        a2 = GameRoutine_14a3920((__int64)v79);
+        a2 = game_14a3920((__int64)v79);
       }
-      v108 = GameRoutine_14a1a30(v20 + 8, a2, a3);
-      v85 =
-          vsubq_f32(COERCE_FLOAT32X4_T(GameRoutine_14a1a30(v20 + 8, v108, v84)),
-                    *(float32x4_t*)&v108);
+      v108 = GameHr_14a1a30(v20 + 8, a2, a3);
+      v85 = vsubq_f32(COERCE_FLOAT32X4_T(GameHr_14a1a30(v20 + 8, v108, v84)),
+                      *(float32x4_t*)&v108);
       a2 = COERCE_LONG_DOUBLE(vmulq_f32(v85, v85));
       a3 = COERCE_LONG_DOUBLE(vextq_s8(*(int8x16_t*)&a2, *(int8x16_t*)&a2, 8u));
       *(float32x2_t*)&a2 = vadd_f32(*(float32x2_t*)&a3, *(float32x2_t*)&a2);
@@ -1209,7 +1208,7 @@ _QWORD* EffectModule_bd3360(_QWORD* result, __int64* a2)
       (*(void (**)(__int64))(*(_QWORD*)v9 + 16LL))(v9);
       std___1___shared_weak_count___release_weak(v9);
     }
-    return GameRoutine_bd34c0((__int64)v3, v4);
+    return wld_bd34c0((__int64)v3, v4);
   }
   return result;
 }

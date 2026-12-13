@@ -3,10 +3,10 @@
 #pragma GCC visibility push(hidden)
 
 __int64 ConstructString_1901f0(_QWORD);
-__int64 GameRoutine_190240(_QWORD);
-__int64 GameRoutine_634d80(_QWORD, _QWORD);
+__int64 GameHr_190240(_QWORD);
+__int64 GameHr_634d80(_QWORD, _QWORD);
 __int64 GameRoutine_6542d0(_QWORD, _QWORD);
-__int64 GameRoutine_6544c0(_QWORD, _QWORD);
+__int64 as_6544c0(_QWORD, _QWORD);
 __int64 GameRoutine_a392e0(_QWORD, const char*, ...);
 __int64 GameRoutine_a392e0_alt1(__int64, const char*,
                                 ...) __asm__("GameRoutine_a392e0");
@@ -38,12 +38,16 @@ __int64 TargetFile_Unknown9(__int64 a1);
 __int64 TargetFile_Unknown10(__int64 a1);
 __int64 TargetFile_Unknown12(__int64 a1, __int64 a2, __int64 a3, __int64 a4);
 __int64 TargetFile_Unknown13(__int64 result);
-_BYTE* GameRoutine_190120(_BYTE* result, unsigned __int8*);
+_BYTE* GameHr_190120(_BYTE* result, unsigned __int8*);
 _QWORD*
 ConstructString_1901f0_alt1(_QWORD* result) __asm__("ConstructString_1901f0");
-_QWORD* GameRoutine_a3a3a0(_QWORD*, __int64, unsigned __int64);
-__int64* GameRoutine_a3a260(__int64*, __int64, unsigned __int64);
-__int64 GameRoutine_190240_alt1(__int64) __asm__("GameRoutine_190240");
+_QWORD*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEEN3snd3fnd9AllocatorIcEEE17__assign_no_aliasILb1EEERS7_PKcm(
+    _QWORD*, __int64, unsigned __int64);
+__int64*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEEN3snd3fnd9AllocatorIcEEE17__assign_no_aliasILb0EEERS7_PKcm(
+    __int64*, __int64, unsigned __int64);
+__int64 GameRoutine_190240_alt1(__int64) __asm__("GameHr_190240");
 __int64 GameRoutine_a392e0_alt2(__int64, __int64,
                                 ...) __asm__("GameRoutine_a392e0");
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -54,7 +58,7 @@ __int64 strlen(_QWORD);
 extern __int64 fw_memory_g_heap_manager;
 void __attribute__((noreturn)) String_60a1d0();
 __int64 TargetFile_Unknown11(__int64 a1);
-_DWORD* GameRoutine_6544c0_alt1(__int64, __int64) __asm__("GameRoutine_6544c0");
+_DWORD* GameRoutine_6544c0_alt1(__int64, __int64) __asm__("as_6544c0");
 __int64 fs_Manager_createFileAsync_fs_File(__int64, __int64);
 __int64 nn_os_AcquireWriteLock_alt1(__int64) __asm__("nn_os_AcquireWriteLock");
 __int64 nn_os_LockMutex_alt1(__int64) __asm__("nn_os_LockMutex");
@@ -62,7 +66,7 @@ __int64 nn_os_ReleaseWriteLock_alt1(__int64) __asm__("nn_os_ReleaseWriteLock");
 __int64 nn_os_UnlockMutex_alt1(__int64) __asm__("nn_os_UnlockMutex");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
-__int64 GameRoutine_190200(__int64, char*);
+__int64 GameHr_190200(__int64, char*);
 __int64 vsnprintf(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 TargetFile_a392e0(__int64 a1, __int64 a2, ...);
 
@@ -73,7 +77,7 @@ __int64 TargetFile_Destructor(__int64 a1)
   v1 = *(_QWORD*)(a1 + 72);
   *(_QWORD*)a1 = GameData_1fbe808;
   if (v1 != 0) {
-    GameRoutine_634d80(*(_QWORD*)(v1 + 8), v1);
+    GameHr_634d80(*(_QWORD*)(v1 + 8), v1);
     *(_QWORD*)(a1 + 72) = 0;
   }
   if (*(_BYTE*)(a1 + 92) == 1) {
@@ -96,7 +100,7 @@ __int64 TargetFile_DeletingDestructor(__int64 a1)
   v1 = *(_QWORD*)(a1 + 72);
   *(_QWORD*)a1 = GameData_1fbe808;
   if (v1 != 0) {
-    GameRoutine_634d80(*(_QWORD*)(v1 + 8), v1);
+    GameHr_634d80(*(_QWORD*)(v1 + 8), v1);
     *(_QWORD*)(a1 + 72) = 0;
   }
   if (*(_BYTE*)(a1 + 92) == 1) {
@@ -202,7 +206,7 @@ __int64 TargetFile_a392e0(__int64 a1, __int64 a2, ...)
   __builtin_va_start(va, a2);
   __builtin_va_start(va1, a2);
   v3 = vsnprintf(v7, 1024, a2, (__int64)&va);
-  GameRoutine_190200(a1, v7);
+  GameHr_190200(a1, v7);
   return v3;
 }
 
@@ -308,7 +312,7 @@ __int64 TargetFile_Unknown7(__int64 a1)
         v9 = *(_QWORD*)(a1 + 72);
         v5 = a1;
         if (v9 != 0) {
-          GameRoutine_634d80(*(_QWORD*)(v9 + 8), v9);
+          GameHr_634d80(*(_QWORD*)(v9 + 8), v9);
           v5 = a1;
           *(_QWORD*)(a1 + 72) = 0;
         }
@@ -426,7 +430,7 @@ __int64 TargetFile_Unknown11(__int64 a1)
   v8[v7] = 0;
   (*(__attribute__((swiftcall)) void (**)(PSEUDO_X8, __int64, _QWORD*))(
       *(_QWORD*)v4 + 184LL))((void*)(v24), v4, v22_.v22);
-  GameRoutine_190120(&v25_.v25, (unsigned __int8*)v24);
+  GameHr_190120(&v25_.v25, (unsigned __int8*)v24);
   if ((v28_.v28[0] & 1) != 0) {
     if ((v25_.v25 & 1) != 0) {
       v10 = v25_.v27;
@@ -440,10 +444,12 @@ __int64 TargetFile_Unknown11(__int64 a1)
     else {
       v11 = (unsigned __int64)(unsigned __int8)v25_.v25 >> 1;
     }
-    GameRoutine_a3a260(v28_.v28, (__int64)v10, v11);
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEEN3snd3fnd9AllocatorIcEEE17__assign_no_aliasILb0EEERS7_PKcm(
+        v28_.v28, (__int64)v10, v11);
   }
   else if ((v25_.v25 & 1) != 0) {
-    GameRoutine_a3a3a0(v28_.v28, (__int64)v25_.v27, v25_.v26);
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEEN3snd3fnd9AllocatorIcEEE17__assign_no_aliasILb1EEERS7_PKcm(
+        v28_.v28, (__int64)v25_.v27, v25_.v26);
   }
   else {
     v28_.v28[0] = v25_.v25;

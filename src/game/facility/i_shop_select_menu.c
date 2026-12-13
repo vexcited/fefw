@@ -7,7 +7,8 @@ __int64 game_menu_BasicMenu_Unknown96(_QWORD);
 extern __int64 (*GameData_20f74c0[])();
 extern __int64 GameData_20f7088;
 extern __int64* GameData_212e008[9];
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD);
 __int64 game_facility_IShopSelectMenu_OnUnbindImpl(_QWORD* a1);
 __int64 game_facility_IShopSelectMenu_OnUnbindImpl_lambda0_Invoke(__int64 a1,
                                                                   __int64 a2);
@@ -47,7 +48,7 @@ __int64 game_facility_IShopSelectMenu_OnUnbindImpl(_QWORD* a1)
       }
       v13 = v8;
       if (v11_.v12 == nullptr) {
-        GameRoutine_60a310(0);
+        _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0);
       }
       if (((*(__int64 (**)(_QWORD*, __int64*))(*v11_.v12 + 48LL))(v11_.v12,
                                                                   &v13) &

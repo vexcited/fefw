@@ -3,8 +3,8 @@
 #pragma GCC visibility push(hidden)
 
 __int64 CmdbtlPartyNatives_e9a800(_QWORD, _QWORD, long double);
-__int64 GameRoutine_9b11a0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_ebd860(_QWORD);
+__int64 GameHr_9b11a0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_ebd860(_QWORD);
 __int64 Unit_6cef00(_QWORD, _QWORD);
 __int64 game_HashString(_QWORD);
 __int64 std___1___shared_weak_count___release_weak();
@@ -26,14 +26,14 @@ __int64 game_cmdbtl_anonymous_ProcCmdBtlSeqMind_FixedCycleSkill_closure_Invoke(
     __int64 a1, __int64* a2);
 __n128 std___1___shared_weak_count___release_weak_alt1(_QWORD) __asm__(
     "std___1___shared_weak_count___release_weak");
-void GameRoutine_ed99a0(__int64);
+void GameHr_ed99a0(__int64);
 void ProcCmdBtlSeqMind_e6f050();
 __n128
 game_cmdbtl_anonymous_ProcCmdBtlSeqMind_EndShowControlMind_closure_Invoke(
     __int64 a1, __int64* a2);
 __int64 GameRoutine_9b11a0_alt1(_QWORD*, unsigned __int64*,
-                                int) __asm__("GameRoutine_9b11a0");
-__int64 GameRoutine_ebd860_alt1(__int64 result) __asm__("GameRoutine_ebd860");
+                                int) __asm__("GameHr_9b11a0");
+__int64 GameRoutine_ebd860_alt1(__int64 result) __asm__("GameHr_ebd860");
 __int64 Unit_6cef00_alt1(__int64, __int64) __asm__("Unit_6cef00");
 __int64 game_HashString_alt1(__int64 result) __asm__("game_HashString");
 __int64 std___1___shared_weak_count___release_weak_alt2(__int64) __asm__(
@@ -159,7 +159,7 @@ void ProcCmdBtlSeqMind_e6f050()
     }
   }
 LABEL_9:
-  GameRoutine_ed99a0(v1);
+  GameHr_ed99a0(v1);
 }
 
 __int64

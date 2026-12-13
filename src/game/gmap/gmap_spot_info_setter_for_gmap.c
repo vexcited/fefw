@@ -16,12 +16,12 @@ extern __int64* GameData_212fc70[2];
 __int64 GmapSpotInfoSetterForGmap_Unknown6(__int64 a1);
 __int64 GmapSpotInfoSetterForGmap_DeletingDestructor(_QWORD* a1);
 _QWORD* GmapSpotInfoSetterForGmap_1657240(_QWORD* result);
-__int64 GameRoutine_14ded40(_QWORD);
-__int64 GameRoutine_156c5d0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_165dad0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1841470(_QWORD, _QWORD);
+__int64 GameHr_14ded40(_QWORD);
+__int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_165dad0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_1841470(_QWORD, _QWORD);
 __int64 GameRoutine_1841930(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_155e830(_QWORD, _QWORD);
 __int64 LayoutAccessor_155fbe0(_QWORD, _QWORD);
 __int64 LayoutAccessor_1562680(_QWORD, _QWORD, long double);
@@ -38,17 +38,17 @@ extern __int64* GameData_212d678[2];
 extern __int64* GameData_212e348;
 extern __int64* msg_MessageManager_instance__ptr[2];
 void __attribute__((noreturn)) GameRoutine_165dd60(void);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64 GmapSpotInfoSetterForGmap_165b440_alt1(
     __int64** a1, unsigned int a2,
     unsigned int a3) __asm__("GmapSpotInfoSetterForGmap_165b440");
 __int64*
 LayoutAccessor_155fbe0_alt1(__int64*,
                             const char*) __asm__("LayoutAccessor_155fbe0");
-__int64 GameRoutine_14ded40_alt1(__int64) __asm__("GameRoutine_14ded40");
-__int64
-GameRoutine_1841470_alt1(__int64,
-                         unsigned __int8) __asm__("GameRoutine_1841470");
+__int64 GameRoutine_14ded40_alt1(__int64) __asm__("GameHr_14ded40");
+__int64 GameRoutine_1841470_alt1(__int64,
+                                 unsigned __int8) __asm__("GameHr_1841470");
 __int64 LayoutAccessor_155e830_alt1(__int64 result,
                                     char) __asm__("LayoutAccessor_155e830");
 __int64
@@ -67,17 +67,16 @@ __int64 ui_LayoutAccessor_FindPane_alt1(__int64*, const char*) __asm__(
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, const char*) __asm__(
     "ui_LayoutAccessor_FindTextBox");
 char* GameRoutine_a4dbe0_alt1(__int64, const char*, char,
-                              void*) __asm__("GameRoutine_a4dbe0");
+                              void*) __asm__("task_a4dbe0");
 char* game_util_Format_alt1(const char*, ...) __asm__("game_util_Format");
 unsigned __int64 GameHr_1562680(unsigned __int64 result, char*, float);
-void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("GameRoutine_156c5d0");
+void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void GameRoutine_165dad0_alt1(_QWORD*, __int64*,
-                              __int64) __asm__("GameRoutine_165dad0");
+                              __int64) __asm__("GameHr_165dad0");
 void __attribute__((noreturn))
 GameRoutine_165dd60_alt1() __asm__("GameRoutine_165dd60");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void GmapSpotInfoSetterForGmap_165b440(__int64*** a1, unsigned int a2, char a3);

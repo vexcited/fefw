@@ -6,7 +6,7 @@ __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 GameData_2071168;
 extern __int64* GameData_212e008[9];
 __int64 BanqueUserMenuItem_IsEnable(_QWORD* a1);
-__int64 GameRoutine_1567590(_QWORD, _QWORD);
+__int64 ui_1567590(_QWORD, _QWORD);
 __int64 GmapBanquetMenu_16415a0(__int64 result, __int64);
 __int64 GmapBanquetMenu_16416e0(__int64);
 __int64 MultiMenuSequence_17871c0(_QWORD, _QWORD, _QWORD);
@@ -22,7 +22,7 @@ __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
                                                float, float);
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
-__int64 GameRoutine_16eb960(_QWORD, _QWORD);
+__int64 GameHr_16eb960(_QWORD, _QWORD);
 __int64 GmapBanquetMenu_16420e0(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
@@ -205,8 +205,8 @@ __int64 game_gmap_anonymous_BanqueUserMenuItem_ACall(_QWORD* a1)
         *(_DWORD*)(*(_QWORD*)(v3 + 304 + 8LL * *(unsigned int*)(v3 + 352)) +
                    1064LL) == 0,
         0);
-    GameRoutine_1567590("Tutorial", 1);
-    GameRoutine_1567590("TroopList", 1);
+    ui_1567590("Tutorial", 1);
+    ui_1567590("TroopList", 1);
     v4 = *(_QWORD*)(v3 + 320);
     (*(void (**)(__int64, _QWORD))(*(_QWORD*)v4 + 240LL))(v4, 0);
     (*(void (**)(__int64, _QWORD))(*(_QWORD*)v4 + 248LL))(v4, 0);
@@ -229,7 +229,7 @@ __int64 game_gmap_anonymous_BanqueUserMenuItem_ACall(_QWORD* a1)
   else {
     v9 = v7;
   }
-  v10 = GameRoutine_16eb960(v9, v18_.v18);
+  v10 = GameHr_16eb960(v9, v18_.v18);
   v11 = (_QWORD*)fw_memory_g_heap_manager_ptr;
   v12 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                        144, 16, 0);
@@ -584,8 +584,8 @@ __int64 game_gmap_anonymous_BanqueUserMenuItem_ACall_closure0_Invoke(__int64 a1)
       *(_DWORD*)(*(_QWORD*)(v2 + 304 + 8LL * *(unsigned int*)(v2 + 352)) +
                  1064LL) == 0,
       0);
-  GameRoutine_1567590("Tutorial", 1);
-  GameRoutine_1567590("TroopList", 1);
+  ui_1567590("Tutorial", 1);
+  ui_1567590("TroopList", 1);
   v3 = *(_QWORD*)(v2 + 320);
   (*(void (**)(__int64, _QWORD))(*(_QWORD*)v3 + 240LL))(v3, 0);
   (*(void (**)(__int64, _QWORD))(*(_QWORD*)v3 + 248LL))(v3, 0);

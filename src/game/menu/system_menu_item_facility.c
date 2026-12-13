@@ -3,8 +3,8 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_16e0c00(_QWORD, _QWORD);
-__int64 GameRoutine_16eb960(_QWORD, _QWORD);
-__int64 GameRoutine_18560c0(int);
+__int64 GameHr_16eb960(_QWORD, _QWORD);
+__int64 game_menu_anonymous_FacilityTempleMenuItem_CheckVisible(int);
 __int64 GameRoutine_820d50(_QWORD);
 __int64 GameRoutine_821090(_QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -25,8 +25,7 @@ extern __int64* GameData_212e030[4];
 __int64 SystemMenuItem_Facility_Unknown25(__int64 a1);
 __int64* game_820d50(int);
 __int64* game_821090(int);
-__int64 GameRoutine_16eb960_alt1(__int64,
-                                 _QWORD*) __asm__("GameRoutine_16eb960");
+__int64 GameRoutine_16eb960_alt1(__int64, _QWORD*) __asm__("GameHr_16eb960");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -373,7 +372,8 @@ LABEL_40:
       *(_BYTE*)(v45 + 82) = 1;
       *(_QWORD*)v45 = game_menu_anonymous_FacilityTempleMenuItem_vtable;
       *(_QWORD*)(v45 + 8) = 0;
-      *(_BYTE*)(v45 + 81) = GameRoutine_18560c0(v46) & 1;
+      *(_BYTE*)(v45 + 81) =
+          game_menu_anonymous_FacilityTempleMenuItem_CheckVisible(v46) & 1;
       BasicMenuCursor_16e0c00(v7, v45);
       return 10;
     }

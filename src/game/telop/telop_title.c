@@ -3,9 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameManager_a2f490(_QWORD);
-__int64 GameRoutine_13755a0(__int64*);
+__int64 TelopSequence_13755a0(__int64*);
 __int64 GameRoutine_155e830(_QWORD, _QWORD);
-__int64 GameRoutine_17ccc20(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_17ccc20(_QWORD, _QWORD, _QWORD);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
 __int64 snd_Fade_Fade_10c910(_QWORD, _QWORD);
 __int64 snd_Fade_Fade_10cb00(_QWORD, _QWORD);
@@ -26,15 +26,17 @@ __attribute__((swiftcall)) void snd_a30960(PSEUDO_X8, _QWORD, _QWORD);
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
                                                float, float);
-__int64 GameRoutine_112180(_QWORD, _QWORD);
+__int64 _ZN3snd3fnd10WeakHandleaSERKS1_(_QWORD, _QWORD);
 __int64 game_util_Format(const char*, ...);
 __n128 snd_Fade_Fade_10c830(_QWORD, double);
 extern __int64* game_sound_g_game_sound_ptr[5];
 extern __int64* game_vstring_kEmpty_ptr[2];
 __int64 TelopTitle_Unknown35(__int64 result);
-_QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
+_QWORD*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+    _QWORD*, __int64, unsigned __int64);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
-__int64 GameRoutine_14a1520(__int64*, char);
+__int64 GameHr_14a1520(__int64*, char);
 __int64 snd_Fade_Destroy_Fade_alt1(_QWORD*) __asm__("snd_Fade_Destroy_Fade");
 __int64
 snd_fnd_WeakHandle_isValid_alt1(__int64*) __asm__("snd_fnd_WeakHandle_isValid");
@@ -57,8 +59,8 @@ unsigned __int128 Manager_bc6460_pair(_QWORD*, __int64,
                                       char) __asm__("Manager_bc6460");
 __int64 GameHr_14a10d0(_QWORD*, __int64, __int64, __int64);
 __int64 GameHr_1562680(__int64 result, const char*, float);
-__int64 GameRoutine_158a7c0(unsigned __int8);
-__int64 GameRoutine_1840e20(__int64, __int64);
+__int64 GameHr_158a7c0(unsigned __int8);
+__int64 GameHr_1840e20(__int64, __int64);
 __int64 GameRoutine_60a020(__int64, const char*);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count_lock(__int64);
@@ -73,9 +75,9 @@ extern __int64* eft_g_effectSystem_ptr[3];
 extern __int64 GameData_21ca000;
 extern __int64 game_GameModeData_instance_;
 extern char GameData_1a9f09e;
-void GameRoutine_156c5d0(__int64, __int64, char);
-void GameRoutine_1592690(__int64*, _BYTE*, _BYTE*, char*);
-void GameRoutine_15930b0(__int64*, unsigned __int8, char);
+void game_156c5d0(__int64, __int64, char);
+void game_gameui_1592690(__int64*, _BYTE*, _BYTE*, char*);
+void GameHr_15930b0(__int64*, unsigned __int8, char);
 void LayoutAccessor_1562060(__int64*, __int64, const char*);
 void TelopTitle_Unknown33(__int64 a1);
 
@@ -121,7 +123,7 @@ void TelopTitle_Destructor(__int64 a1)
       v20_.v21 = 0;
     }
     v20_.v20 = v2;
-    GameRoutine_14a1520((__int64*)&v20_.v20, 1);
+    GameHr_14a1520((__int64*)&v20_.v20, 1);
     v4 = v20_.v21;
     if (v20_.v21 != 0 &&
         atomic_fetch_add((atomic_ullong* volatile)(v20_.v21 + 8),
@@ -166,8 +168,9 @@ void TelopTitle_Destructor(__int64 a1)
     }
   }
   else if ((v6 & 1) != 0) {
-    GameRoutine_64df20(v8, *(_QWORD*)(game_sound_g_game_sound + 2776),
-                       *(_QWORD*)(game_sound_g_game_sound + 2768));
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+        v8, *(_QWORD*)(game_sound_g_game_sound + 2776),
+        *(_QWORD*)(game_sound_g_game_sound + 2768));
     if ((*(_BYTE*)v7 & 1) != 0) {
     LABEL_28:
       v14 = *(_BYTE**)(v5 + 2776);
@@ -226,9 +229,9 @@ LABEL_42:
 
 __int64 TelopTitle_Unknown30(__int64 a1)
 {
-  GameRoutine_13755a0(a1);
+  TelopSequence_13755a0(a1);
   if (GameData_2241720 != 0) {
-    GameRoutine_17ccc20(GameData_2241720, 0, 0);
+    GameHr_17ccc20(GameData_2241720, 0, 0);
   }
   return GameManager_a2f490(game_sound_g_game_sound);
 }
@@ -446,7 +449,7 @@ void TelopTitle_Unknown33(__int64 a1)
         v7 = *(_QWORD*)(game_GameModeData_instance_ + 24);
         if (v7 != 0) {
           LOBYTE(v46_.v46[0]) = *(_BYTE*)(*(_QWORD*)(v7 + 24) + 33LL);
-          GameRoutine_1592690((__int64*)(a1 + 168), v46_.v46, (_BYTE*)(v7 + 88),
+          game_gameui_1592690((__int64*)(a1 + 168), v46_.v46, (_BYTE*)(v7 + 88),
                               (char*)(v7 + 89)),
               v28 = COERCE_AS(__typeof__(v28),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
@@ -469,7 +472,7 @@ void TelopTitle_Unknown33(__int64 a1)
     }
   }
   else {
-    GameRoutine_15930b0((__int64*)(a1 + 168), *(_BYTE*)(a1 + 824), v3 == 2),
+    GameHr_15930b0((__int64*)(a1 + 168), *(_BYTE*)(a1 + 824), v3 == 2),
         v28 = COERCE_AS(__typeof__(v28),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     v4 = *(_QWORD*)(a1 + 832);
@@ -496,7 +499,7 @@ void TelopTitle_Unknown33(__int64 a1)
           v28 = COERCE_AS(__typeof__(v28),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
           if (v13 != 0) {
-            GameRoutine_156c5d0(v13, v12, 0),
+            game_156c5d0(v13, v12, 0),
                 v28 =
                     COERCE_AS(__typeof__(v28),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
@@ -538,10 +541,10 @@ void TelopTitle_Unknown33(__int64 a1)
 LABEL_25:
   v18 = *(_BYTE*)(v17 + 15);
 LABEL_28:
-  v19 = GameRoutine_158a7c0(v18),
+  v19 = GameHr_158a7c0(v18),
   v28 = COERCE_AS(__typeof__(v28),
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  if ((GameRoutine_1840e20(v16, v19) & 1) != 0) {
+  if ((GameHr_1840e20(v16, v19) & 1) != 0) {
     v20 = "StoryOn";
   }
   else {
@@ -729,7 +732,7 @@ __int64 TelopTitle_Unknown35(__int64 result)
     snd_play_ff2d0((void*)(v8), "AMB_BattleTitle", "AMB_BattleTitle", &v9_.v9,
                    0, 65537, 0, 0.0f, 1.0f);
     snd_Fade_Destroy_Fade(&v9_.v9);
-    return GameRoutine_112180(v1 + 912, v8);
+    return _ZN3snd3fnd10WeakHandleaSERKS1_(v1 + 912, v8);
   }
   else {
     v2 = *(_QWORD*)(result + 832);
@@ -763,7 +766,7 @@ __int64 TelopTitle_Unknown35(__int64 result)
       v9_.v9 = 0;
       v9_.v10 = 0x2000;
     }
-    GameRoutine_112180(v1 + 888, &v9_.v9);
+    _ZN3snd3fnd10WeakHandleaSERKS1_(v1 + 888, &v9_.v9);
     result = snd_fnd_WeakHandle_isValid(v1 + 888);
     if ((result & 1) != 0) {
       *(_BYTE*)(v1 + 904) = 1;

@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_16e0c00(_QWORD, _QWORD);
-__int64 GameRoutine_19350e0(__int64);
+__int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
+__int64 game_facility_19350e0(__int64);
 __int64 GameRoutine_1935e90(_QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -21,9 +21,11 @@ const char* IndividualListMenu_Unknown43(__int64 a1, char a2);
 __int64 IndividualListMenu_1935950(__int64 a1);
 __int64 IndividualListMenu_1935980(__int64 a1);
 __int64 IndividualListMenu_Unknown128(__int64 a1);
-__int64 GameRoutine_19f0540(_QWORD, _QWORD);
-__int64 GameRoutine_7d6200(_QWORD, _QWORD);
-__int64 GameRoutine_928b80(_QWORD, _QWORD);
+__int64 game_19f0540(_QWORD, _QWORD);
+__int64
+    _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm4ELm4EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+        _QWORD, _QWORD);
+__int64 GameHr_928b80(_QWORD, _QWORD);
 extern __int64 GameData_21f3ff8;
 __int64
 game_facility_anonymous_IndividualListMenu_IndividualListMenu_closure_Invoke(
@@ -32,7 +34,7 @@ bool game_facility_anonymous_IndividualListMenu_SortAndFilter_closure_Invoke(
     __int64 a1, __int64 a2, __int64 a3);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
-__int64 GameRoutine_159dda0(__int64, char, char);
+__int64 GameHr_159dda0(__int64, char, char);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 std___1___shared_weak_count_lock(__int64);
 extern __int64 (*GameData_2117850[])();
@@ -94,7 +96,7 @@ __int64 IndividualListMenu_Unknown30(__int64 result, char a2)
           if (v14 != nullptr) {
           LABEL_7:
             LayoutAccessor_1560070((void*)(&v18_.v18), v8, "L_Change/L_ArrowL");
-            GameRoutine_159dda0((__int64)&v18_.v18, a2 & 1, 0);
+            GameHr_159dda0((__int64)&v18_.v18, a2 & 1, 0);
             if (v18_.v19 != 0) {
               std___1___shared_weak_count___release_weak(v18_.v19);
             }
@@ -119,7 +121,7 @@ __int64 IndividualListMenu_Unknown30(__int64 result, char a2)
                   LABEL_14:
                     LayoutAccessor_1560070((void*)(&v16_.v16), v13,
                                            "L_Change/L_ArrowR");
-                    GameRoutine_159dda0((__int64)&v16_.v16, a2 & 1, 0);
+                    GameHr_159dda0((__int64)&v16_.v16, a2 & 1, 0);
                     result = v16_.v17;
                     if (v16_.v17 != 0) {
                       return std___1___shared_weak_count___release_weak(
@@ -254,7 +256,7 @@ __int64 IndividualListMenu_1935980(__int64 a1)
 
   v2 = __dynamic_cast(*(_QWORD*)(a1 + 1056), GameData_21319e8[0],
                       &GameData_21168b8, 0);
-  GameRoutine_19350e0(v2);
+  game_facility_19350e0(v2);
   GameRoutine_1935e90(*(_QWORD*)(a1 + 1056), 1);
   return 12;
 }
@@ -355,7 +357,7 @@ __int64 IndividualListMenu_Unknown128(__int64 a1)
     LABEL_9:
       *(_DWORD*)(*(_QWORD*)(*v8 + 72) + 4LL * *(int*)(v12 + 40)) =
           (unsigned __int8)v15;
-      result = GameRoutine_16e0c00(a1, v12);
+      result = BasicMenuCursor_16e0c00(a1, v12);
       if (++v9 >= (int)((*(_QWORD*)(*v8 + 56) - *(_QWORD*)(*v8 + 48)) >> 3)) {
         return result;
       }
@@ -434,11 +436,12 @@ game_facility_anonymous_IndividualListMenu_IndividualListMenu_closure_Invoke(
   int v5;
 
   v2 = GameData_212dcd0;
-  result = GameRoutine_928b80(*GameData_212dcd0, *a2);
+  result = GameHr_928b80(*GameData_212dcd0, *a2);
   if ((result & 1) != 0) {
     v4 = *v2;
     v5 = 1;
-    return GameRoutine_7d6200(v4 + 72, &v5);
+    return _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm4ELm4EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+        v4 + 72, &v5);
   }
   return result;
 }
@@ -527,7 +530,7 @@ bool game_facility_anonymous_IndividualListMenu_SortAndFilter_closure_Invoke(
       v24_.v28 = v15;
       v19_.v22 = v11;
       v19_.v23 = v15;
-      return GameRoutine_19f0540(&v24_.v24, &v19_.v19) & 1;
+      return game_19f0540(&v24_.v24, &v19_.v19) & 1;
     }
   }
   else {

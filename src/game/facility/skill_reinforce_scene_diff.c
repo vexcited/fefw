@@ -2,12 +2,15 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_64dde0(__int64* a1, __int64 a2, unsigned __int64 a3);
-__int64 GameRoutine_64df20(_QWORD, _QWORD, _QWORD);
+__int64 SpineModel_64dde0(__int64* a1, __int64 a2, unsigned __int64 a3);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+        _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
 _BYTE* SkillReinforceSceneDiff_1476ca0(_QWORD* a1, __int64* a2, __int64* a3);
-__int64 GameRoutine_1462640(_QWORD, _QWORD, _QWORD);
+__int64 _ZNK3wld6search12ModuleFinderINS0_9LODModuleEEclERKS3_PKNS0_4NodeE(
+    _QWORD, _QWORD, _QWORD);
 __int64
 game_facility_SkillReinforceSceneDiff_LoadCharacter_Reinforce_lambda0_Invoke(
     __int64 a1, __int64* a2);
@@ -23,7 +26,9 @@ game_facility_SkillReinforceSceneDiff_LoadCharacter_Educate_lambda1_Invoke(
 __int64
 game_facility_SkillReinforceSceneDiff_LoadCharacter_Educate_lambda2_Invoke(
     __int64 a1, __int64* a2);
-_QWORD* GameRoutine_138ff80(_QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj44EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
 _QWORD* GameRoutine_1413d00(float*, unsigned __int8*, __int64, __int64**,
                             __int64*);
 _QWORD* SceneManager_138a920(__int64, __int64);
@@ -34,17 +39,17 @@ SceneCharacterAppearance_140fb60(PSEUDO_X8, _QWORD*, __int64);
 __attribute__((swiftcall)) void game_facility_anonymous_1475e80(PSEUDO_X8,
                                                                 __int64);
 __int64 GameRoutine_60a020(__int64, __int64);
-__int64 GameRoutine_94cee0();
+__int64 GameHr_94cee0();
 __int64 SceneManager_138c000(_QWORD*, __int64*, __int64, __int64*);
 __int64 SceneManager_138c360(_QWORD*, __int64*, __int64*, __int64*);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memmove(_QWORD, _QWORD, _QWORD);
 __int64 strlen(_QWORD);
-__n128 GameRoutine_a0d9a0(__int64);
+__n128 GameHr_a0d9a0(__int64);
 __n128 nn_mem_StandardAllocator_Free_alt1(_QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
 __n128 std___1___shared_weak_count___release_weak();
-bool GameRoutine_1389160(__int64, __int64, __int64);
+bool GameHr_1389160(__int64, __int64, __int64);
 char* game_util_Format(__int64, __int64, __int64, __int64, __int64, __int64,
                        __int64, __int64, char);
 extern _UNKNOWN* std___1_piecewise_construct_ptr;
@@ -66,7 +71,7 @@ extern __int64 GameData_1ab17e0;
 extern __int64 GameData_1ac483f;
 extern __int64 GameData_212dce8;
 extern __int64 GameData_2131338[2];
-unsigned __int64 GameRoutine_682bc0(_QWORD*, __int64);
+unsigned __int64 GameHr_682bc0(_QWORD*, __int64);
 void SkillReinforceSceneDiff_1476ca0_alt1(_QWORD*, __int64*, __int64*) __asm__(
     "SkillReinforceSceneDiff_1476ca0");
 void __attribute__((noreturn)) String_60a1d0();
@@ -103,7 +108,7 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
 char* game_util_Format_alt1(const char*, ...) __asm__("game_util_Format");
 extern char GameData_1aa5e95_alt1[] __asm__("GameData_1aa5e95");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
-void GameRoutine_a0d9a0_alt1(__int64) __asm__("GameRoutine_a0d9a0");
+void GameRoutine_a0d9a0_alt1(__int64) __asm__("GameHr_a0d9a0");
 void game_facility_SkillReinforceSceneDiff_Initialize_1476990(float* a1,
                                                               __int64 a2);
 void game_facility_SkillReinforceSceneDiff_Initialize_1476f00(float* a1,
@@ -287,13 +292,14 @@ _BYTE* SkillReinforceSceneDiff_1476ca0(_QWORD* a1, __int64* a2, __int64* a3)
   v4 = a1 + 1;
   if (v4 != a2) {
     if ((*(_BYTE*)v4 & 1) != 0) {
-      GameRoutine_64dde0(v4, (*(_BYTE*)a2 & 1) != 0 ? a2[2] : (__int64)a2 + 1,
-                         (*(_BYTE*)a2 & 1) != 0
-                             ? a2[1]
-                             : (unsigned __int64)*(unsigned __int8*)a2 >> 1);
+      SpineModel_64dde0(v4, (*(_BYTE*)a2 & 1) != 0 ? a2[2] : (__int64)a2 + 1,
+                        (*(_BYTE*)a2 & 1) != 0
+                            ? a2[1]
+                            : (unsigned __int64)*(unsigned __int8*)a2 >> 1);
     }
     else if ((*(_BYTE*)a2 & 1) != 0) {
-      GameRoutine_64df20(v4, a2[2], a2[1]);
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+          v4, a2[2], a2[1]);
     }
     else {
       v6 = *a2;
@@ -312,14 +318,16 @@ _BYTE* SkillReinforceSceneDiff_1476ca0(_QWORD* a1, __int64* a2, __int64* a3)
     goto LABEL_14;
   }
   if ((*result & 1) != 0) {
-    result = (_BYTE*)GameRoutine_64dde0(
+    result = (_BYTE*)SpineModel_64dde0(
         (__int64*)result, (*(_BYTE*)a3 & 1) != 0 ? a3[2] : (__int64)a3 + 1,
         (*(_BYTE*)a3 & 1) != 0 ? a3[1]
                                : (unsigned __int64)*(unsigned __int8*)a3 >> 1);
     goto LABEL_13;
   }
   if ((*(_BYTE*)a3 & 1) != 0) {
-    result = (_BYTE*)GameRoutine_64df20(result, a3[2], a3[1]);
+    result = (_BYTE*)
+        _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+            result, a3[2], a3[1]);
     if (a1[10] == 0) {
       return result;
     }
@@ -587,7 +595,7 @@ __int64 SkillReinforceSceneDiff_14771f0(__int64 a1)
   else {
     v2 = (unsigned __int64)LOBYTE(v6_.v6[0]) >> 1;
   }
-  GameRoutine_1389160((__int64)v8_.v8, (__int64)v1, v2);
+  GameHr_1389160((__int64)v8_.v8, (__int64)v1, v2);
   if ((v6_.v6[0] & 1) != 0 && v6_.v7 != nullptr) {
     v3 = 128;
     if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
@@ -706,7 +714,8 @@ void game_facility_SkillReinforceSceneDiff_LoadCharacter_Reinforce(__int64 a1)
   v38_.v41 = &v38_.v38;
   v38_.v38 = (__int64)GameData_20420e8;
   v32_.v35 |= 2u;
-  GameRoutine_138ff80(&v38_.v38, v36_.v36);
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj44EEEEE4swapB8nn210108ERS7_(
+      &v38_.v38, v36_.v36);
   if (v38_.v41 == &v38_.v38) {
     v6 = 32;
   }
@@ -773,7 +782,7 @@ LABEL_22:
   v32_.v35 = 0;
   v36_.v37 = 0;
   strcpy(v32_.v32, "_D");
-  GameRoutine_682bc0(v26_.v26, (__int64)&GameData_1ac483f);
+  GameHr_682bc0(v26_.v26, (__int64)&GameData_1ac483f);
   SceneCharacterAppearance_140f320_alt1((void*)(&v38_.v38), (__int64*)v26_.v26,
                                         (__int64)&GameData_1aa5f37);
   v29[0] = v38_.v38;
@@ -781,7 +790,8 @@ LABEL_22:
   GameRoutine_60a020_alt1((__int64)&v30_.v30, (const char*)&GameData_1aa9e97);
   v38_.v41 = &v38_.v38;
   v38_.v38 = (__int64)GameData_2042168;
-  GameRoutine_138ff80(&v38_.v38, v36_.v36);
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj44EEEEE4swapB8nn210108ERS7_(
+      &v38_.v38, v36_.v36);
   if (v38_.v41 == &v38_.v38) {
     v17 = 32;
   }
@@ -989,7 +999,8 @@ LABEL_17:
   strcpy(v10 + 13, "ット_0");
   v57_.v60 = &v57_.v57;
   v57_.v57 = GameData_20421e8;
-  GameRoutine_138ff80(&v57_.v57, v55_.v55);
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj44EEEEE4swapB8nn210108ERS7_(
+      &v57_.v57, v55_.v55);
   if (v57_.v60 == &v57_.v57) {
     v11 = 4;
   }
@@ -1055,7 +1066,7 @@ LABEL_31:
   v46_.v53 = 0;
   v46_.v54 = 0;
   v55_.v56 = 0;
-  GameRoutine_682bc0(&v46_.v46, (__int64)&GameData_1ac483f_alt1);
+  GameHr_682bc0(&v46_.v46, (__int64)&GameData_1ac483f_alt1);
   SceneCharacterAppearance_140f320((void*)(&v57_.v57), (__int64)&v46_.v46,
                                    (__int64)&GameData_1aa5f37);
   v46_.v51[21] = 0;
@@ -1067,7 +1078,8 @@ LABEL_31:
   *(_QWORD*)&v46_.v51[8] = 0x8383E38B83E3A683LL;
   *(_QWORD*)&v46_.v51[13] = 0x315F8883E38383E3LL;
   v57_.v57 = GameData_2042268;
-  GameRoutine_138ff80(&v57_.v57, v55_.v55);
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj44EEEEE4swapB8nn210108ERS7_(
+      &v57_.v57, v55_.v55);
   if (v57_.v60 == &v57_.v57) {
     v22 = 4;
   }
@@ -1133,7 +1145,7 @@ LABEL_53:
         *(_QWORD*)fw_memory_g_heap_manager_ptr + v30, (__int64)v57_.v59);
   }
   GameRoutine_a0d9a0_alt1((__int64)&v46_.v48);
-  v31 = GameRoutine_94cee0();
+  v31 = GameHr_94cee0();
   v46_.v48 = nullptr;
   v46_.v49 = 0;
   v46_.v52 = 0;
@@ -1147,7 +1159,8 @@ LABEL_53:
   *(_QWORD*)&v46_.v51[13] = 0x325F8883E38383E3LL;
   *(_QWORD*)v46_.v51 = 0xE35F888EE69DBCE4LL;
   v57_.v57 = GameData_20422e8;
-  GameRoutine_138ff80(&v57_.v57, v55_.v55);
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj44EEEEE4swapB8nn210108ERS7_(
+      &v57_.v57, v55_.v55);
   if (v57_.v60 == &v57_.v57) {
     v32 = 4;
   }
@@ -1266,7 +1279,8 @@ game_facility_SkillReinforceSceneDiff_LoadCharacter_Reinforce_lambda0_Invoke(
   v2 = *a2;
   v19 = 0;
   v20 = &v19;
-  result = GameRoutine_1462640(&v20, &v20, *(_QWORD*)(v2 + 8));
+  result = _ZNK3wld6search12ModuleFinderINS0_9LODModuleEEclERKS3_PKNS0_4NodeE(
+      &v20, &v20, *(_QWORD*)(v2 + 8));
   v4 = v19;
   if (v19 != 0) {
     v6 = *(_QWORD*)(v19 + 48);
@@ -1362,7 +1376,8 @@ game_facility_SkillReinforceSceneDiff_LoadCharacter_Reinforce_lambda1_Invoke(
   v2 = *a2;
   v19 = 0;
   v20 = &v19;
-  result = GameRoutine_1462640(&v20, &v20, *(_QWORD*)(v2 + 8));
+  result = _ZNK3wld6search12ModuleFinderINS0_9LODModuleEEclERKS3_PKNS0_4NodeE(
+      &v20, &v20, *(_QWORD*)(v2 + 8));
   v4 = v19;
   if (v19 != 0) {
     v6 = *(_QWORD*)(v19 + 48);
@@ -1458,7 +1473,8 @@ game_facility_SkillReinforceSceneDiff_LoadCharacter_Educate_lambda0_Invoke(
   v2 = *a2;
   v19 = 0;
   v20 = &v19;
-  result = GameRoutine_1462640(&v20, &v20, *(_QWORD*)(v2 + 8));
+  result = _ZNK3wld6search12ModuleFinderINS0_9LODModuleEEclERKS3_PKNS0_4NodeE(
+      &v20, &v20, *(_QWORD*)(v2 + 8));
   v4 = v19;
   if (v19 != 0) {
     v6 = *(_QWORD*)(v19 + 48);
@@ -1554,7 +1570,8 @@ game_facility_SkillReinforceSceneDiff_LoadCharacter_Educate_lambda1_Invoke(
   v2 = *a2;
   v19 = 0;
   v20 = &v19;
-  result = GameRoutine_1462640(&v20, &v20, *(_QWORD*)(v2 + 8));
+  result = _ZNK3wld6search12ModuleFinderINS0_9LODModuleEEclERKS3_PKNS0_4NodeE(
+      &v20, &v20, *(_QWORD*)(v2 + 8));
   v4 = v19;
   if (v19 != 0) {
     v6 = *(_QWORD*)(v19 + 48);
@@ -1650,7 +1667,8 @@ game_facility_SkillReinforceSceneDiff_LoadCharacter_Educate_lambda2_Invoke(
   v2 = *a2;
   v19 = 0;
   v20 = &v19;
-  result = GameRoutine_1462640(&v20, &v20, *(_QWORD*)(v2 + 8));
+  result = _ZNK3wld6search12ModuleFinderINS0_9LODModuleEEclERKS3_PKNS0_4NodeE(
+      &v20, &v20, *(_QWORD*)(v2 + 8));
   v4 = v19;
   if (v19 != 0) {
     v6 = *(_QWORD*)(v19 + 48);

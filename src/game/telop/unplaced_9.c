@@ -7,8 +7,8 @@ __attribute__((swiftcall)) void game_telop_1376180(PSEUDO_X8, __int64*,
 __int64 Alignment_56b600(__int64 result);
 __int64 ControlCreator_13633c0(__int64 result);
 __int64 GameHr_1562680(__int64 result, const char*, float);
-__int64 GameRoutine_156bee0(__int64 result, __int64, __int64, __int64, char,
-                            float, float);
+__int64 GameHr_156bee0(__int64 result, __int64, __int64, __int64, char, float,
+                       float);
 __int64 GameRoutine_60a020(__int64, const char*);
 __int64 LayoutAccessor_15636c0(__int64 result, __int64, char, float);
 __int64 Registration_a51f10(__int64, unsigned int, const char*);
@@ -23,7 +23,7 @@ __int64 ui_LayoutAccessor_FindAlignment(__int64*, __int64);
 __int64 ui_LayoutAccessor_FindPane(__int64*, __int64);
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, __int64, char);
 char* GameHr_67ed20(_QWORD*);
-char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
+char* task_a4dbe0(__int64, const char*, char, void*);
 char* game_util_Format(const char*, ...);
 extern _UNKNOWN* game_g_hero_ids;
 extern __int64* GameData_212e348;
@@ -150,7 +150,7 @@ void game_telop_137ab20(__int64 a1, __int64 a2, int a3)
     v25 = LANES128_OF(
               vmulq_f32(*(float32x4_t*)(v23 + 128), *(float32x4_t*)(v23 + 128)))
               .n128_u64[0];
-    GameRoutine_156bee0(
+    GameHr_156bee0(
         v23, (__int64)v37, (__int64)&v39, (__int64)v40, 0,
         sqrtf((float)(*(float*)&v25 +
                       (float)(COERCE_FLOAT(*(_OWORD*)(v23 + 112)) *
@@ -460,7 +460,7 @@ __int64 game_telop_1380b90(__int64 a1)
       v55_.v73 = 8;
       v55_.v59 = -65529;
       v55_.v60 = -65528;
-      v20 = GameRoutine_a4dbe0(msg_MessageManager_instance_, v19, 0, &v55_.v55);
+      v20 = task_a4dbe0(msg_MessageManager_instance_, v19, 0, &v55_.v55);
     }
     else {
       v20 = *msg_MessageManager_empty_text__ptr;

@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_18a7ae0(__int64, unsigned int*, __int64, char, int, __int64,
-                            char);
-__int64 GameRoutine_18ab530(_QWORD, __int64);
+__int64 game_gameui_control_18a7ae0(__int64, unsigned int*, __int64, char, int,
+                                    __int64, char);
+__int64 GameHr_18ab530(_QWORD, __int64);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 extern __int64 GameData_21f1e08;
@@ -18,14 +18,14 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
-char* GameRoutine_a4dbe0(__int64, _BYTE*, char, void*);
+char* task_a4dbe0(__int64, _BYTE*, char, void*);
 extern _QWORD game_g_shared_system_skills_ptr;
 extern __int64* GameData_212c880[5];
 extern __int64* GameData_212d890[2];
 extern __int64* GameData_212e348;
 extern __int64* msg_MessageManager_instance__ptr[2];
 extern char GameData_1a9f09e;
-void GameRoutine_156c5d0(__int64, __int64, char);
+void game_156c5d0(__int64, __int64, char);
 void MenuItemSkill_1899480(__int64, unsigned int, char, char);
 _QWORD* MenuItemMorphName_18bb1d0(__int64 a1);
 
@@ -172,7 +172,7 @@ _QWORD* MenuItemMorphName_18bb1d0(__int64 a1)
         v23_.v40 = 8;
         v23_.v26 = -65529;
         v23_.v27 = -65528;
-        v16 = GameRoutine_a4dbe0(v15, v14, 0, v23_.v23);
+        v16 = task_a4dbe0(v15, v14, 0, v23_.v23);
         v17 = *(_QWORD*)(v3 + 1032);
         if (v17 == 0) {
           goto LABEL_26;
@@ -196,7 +196,7 @@ _QWORD* MenuItemMorphName_18bb1d0(__int64 a1)
           return result;
         }
       }
-      GameRoutine_156c5d0(v17, (__int64)v16, 0);
+      game_156c5d0(v17, (__int64)v16, 0);
       v21 = *(_QWORD*)(v3 + 1032);
       if (v21 != 0) {
         *(_BYTE*)(v21 + 88) |= 1u;
@@ -243,14 +243,14 @@ MenuItemMorphName_Unknown2(PSEUDO_X8 x8_, __int64 result, __int64 a2)
     if (v4 != 0) {
       if ((*(_WORD*)(v5 + 24) & 0xFFF) != 0 &&
           (v9 = *(_QWORD*)(v5 + 40)) != 0) {
-        result =
-            GameRoutine_18a7ae0(v4, (unsigned int*)(v5 + 24), v9, 0, 0, 0, 0);
+        result = game_gameui_control_18a7ae0(v4, (unsigned int*)(v5 + 24), v9,
+                                             0, 0, 0, 0);
       }
       else {
         if (*(_QWORD*)(v5 + 32) == 0) {
           goto LABEL_12;
         }
-        result = GameRoutine_18ab530(v4, *(_QWORD*)(v5 + 32));
+        result = GameHr_18ab530(v4, *(_QWORD*)(v5 + 32));
       }
       a3 = v7;
     }

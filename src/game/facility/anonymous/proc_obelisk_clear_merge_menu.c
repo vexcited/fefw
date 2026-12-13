@@ -5,21 +5,22 @@
 struct PseudoSret {
   _QWORD words[3];
 };
-__int64 GameRoutine_178a2c0(void);
+__int64 GameHr_178a2c0(void);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern char GameData_1a9f09e;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_874520(_QWORD);
 __int64 ProcObeliskClearMergeMenu_Unknown139_alt1(
     __int64 a1, __int64* a2) __asm__("ProcObeliskClearMergeMenu_Unknown139");
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
-__int64 GameRoutine_158c7c0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_158cbc0(_QWORD, _QWORD);
-__int64 GameRoutine_6c2b50(_QWORD, long double);
-__int64 GameRoutine_6c3980(_QWORD, _QWORD);
+__int64 GameHr_158c7c0(_QWORD, _QWORD, _QWORD);
+__int64 game_gameui_158cbc0(_QWORD, _QWORD);
+__int64 GameHr_6c2b50(_QWORD, long double);
+__int64 GameHr_6c3980(_QWORD, _QWORD);
 __int64 MapSortieMenu_871860(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 ProcObeliskUnitMergeRouteSelectMenu_158c260(_QWORD, _QWORD, _QWORD,
                                                     _QWORD, _QWORD);
@@ -48,10 +49,10 @@ __int64 std___1___shared_weak_count___release_weak_alt1(_QWORD) __asm__(
 __int64 std___1___shared_weak_count_lock(_QWORD);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, __int64, char);
-char* GameRoutine_a4dbe0(__int64, _BYTE*, char, void*);
+char* task_a4dbe0(__int64, _BYTE*, char, void*);
 extern __int64* GameData_212e348;
 extern __int64* msg_MessageManager_instance__ptr[2];
-void GameRoutine_156c5d0(__int64, __int64, char);
+void game_156c5d0(__int64, __int64, char);
 __int64 ProcObeliskClearMergeMenu_Unknown85(__int64 a1);
 __int64 ProcObeliskUnitMergeRouteSelectMenu_158ca00_alt1(
     _QWORD*, __int64,
@@ -59,23 +60,22 @@ __int64 ProcObeliskUnitMergeRouteSelectMenu_158ca00_alt1(
 __n128 ProcObeliskUnitMergeRouteSelectMenu_158c260_alt1(
     __int64**, __int64, __int64, unsigned int,
     char) __asm__("ProcObeliskUnitMergeRouteSelectMenu_158c260");
-__int64 GameRoutine_6c2b50_alt1(__int64) __asm__("GameRoutine_6c2b50");
+__int64 GameRoutine_6c2b50_alt1(__int64) __asm__("GameHr_6c2b50");
 __int64 GameRoutine_6c3980_alt1(__int64 result,
-                                __int64) __asm__("GameRoutine_6c3980");
+                                __int64) __asm__("GameHr_6c3980");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
-bool GameRoutine_158c7c0_alt1(char, __int64,
-                              __int64) __asm__("GameRoutine_158c7c0");
-int* GameRoutine_158cbc0_alt1(__int64, __int64) __asm__("GameRoutine_158cbc0");
+bool GameRoutine_158c7c0_alt1(char, __int64, __int64) __asm__("GameHr_158c7c0");
+int* GameRoutine_158cbc0_alt1(__int64, __int64) __asm__("game_gameui_158cbc0");
 void BasicMenuCursor_16e0c00_alt1(_QWORD*,
                                   __int64) __asm__("BasicMenuCursor_16e0c00");
 void game_facility_anonymous_ProcObeliskClearMergeMenu_CreateBind_closure_Invoke(
     __int64 a1, __int64 a2);
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
-void GameRoutine_178a2c0_alt1(__int64, __int64*) __asm__("GameRoutine_178a2c0");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void GameRoutine_178a2c0_alt1(__int64, __int64*) __asm__("GameHr_178a2c0");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_874520_alt1() __asm__("GameRoutine_874520");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -149,12 +149,12 @@ __int64 ProcObeliskClearMergeMenu_Unknown85(__int64 a1)
       v9_.v27 = 8;
       v9_.v13 = -65529;
       v9_.v14 = -65528;
-      v6 = GameRoutine_a4dbe0(v5, "MID_Sys_SkillLv", 0, &v9_.v9);
+      v6 = task_a4dbe0(v5, "MID_Sys_SkillLv", 0, &v9_.v9);
       if (v6 != nullptr) {
         v7 = (__int64)v6;
         v8 = ui_LayoutAccessor_FindTextBox(v3, (__int64)"T_Title");
         if (v8 != 0) {
-          GameRoutine_156c5d0(v8, v7, 0);
+          game_156c5d0(v8, v7, 0);
         }
       }
       result = ui_LayoutAccessor_SetPaneVisible((__int64)v3,

@@ -6,9 +6,9 @@ __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 (*game_map_MapHeightMap_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 _QWORD* MapHeightMap_Destructor(_QWORD* result);
-__int64 GameRoutine_1002b40(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1003260(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_74e080(_QWORD, _QWORD);
+__int64 HeightCellMap_1002b40(_QWORD, _QWORD, _QWORD);
+__int64 HeightCellMap_1003260(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_74e080(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_world_JobContext_Drain(_QWORD);
 __int64 fw_world_JobContext_Wait(_QWORD, _QWORD);
@@ -29,8 +29,10 @@ extern __int64* GameData_212ce80[5];
 extern __int64* GameData_212ce98[2];
 extern __int64* GameData_212cfb8[11];
 extern __int64* GameData_212f878;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_74e1f0(_QWORD);
 __int64 MapHeightMap_f0f740(__int64 a1);
 __int64 game_map_MapHeightMap_TryRefreshBmap_lambda0_Invoke_f10200(__int64 a1,
@@ -42,7 +44,7 @@ __int64 game_map_MapHeightMap_TryRefreshBmap_lambda0_Invoke_f10370_alt1(
 __int64 game_map_MapHeightMap_TryRefreshBmap_lambda1_Invoke(__int64 result,
                                                             __int64 a2,
                                                             atomic_uint* a3);
-_BYTE* GameRoutine_74e080_alt1(__int64*, __int64) __asm__("GameRoutine_74e080");
+_BYTE* GameRoutine_74e080_alt1(__int64*, __int64) __asm__("GameHr_74e080");
 _BYTE* game_map_MapHeightMap_TryRefreshBmap_lambda0_Invoke_f10370(__int64 a1,
                                                                   _DWORD* a2,
                                                                   _DWORD* a3);
@@ -480,7 +482,7 @@ __int64 MapHeightMap_f0f740(__int64 a1)
               }
               if (v49 >> 62 != 0) {
               LABEL_99:
-                GameRoutine_60a210(v2);
+                _ZSt28__throw_bad_array_new_lengthB8nn210108v(v2);
               }
               v2 = fw_memory_HeapManager_Allocate(
                   *(_QWORD*)fw_memory_g_heap_manager_ptr, 4 * v49, 16, 0);
@@ -531,7 +533,7 @@ __int64 MapHeightMap_f0f740(__int64 a1)
         v60 = v56[1];
         v115_.v115[0] = &v118;
         v118 = v60 + (v59 << 8);
-        v61 = GameRoutine_1003260(a1 + 16, &v118, v58, v115_.v115, &v117);
+        v61 = HeightCellMap_1003260(a1 + 16, &v118, v58, v115_.v115, &v117);
         *(_QWORD*)(v61 + 128) = 0;
         *(_QWORD*)(v61 + 144) = 0;
         v62 = *(_OWORD*)(v61 + 128);
@@ -557,7 +559,7 @@ __int64 MapHeightMap_f0f740(__int64 a1)
         *(_OWORD*)(v61 + 160) = *(unsigned __int64*)(v61 + 160);
         *(_OWORD*)(v61 + 176) = (unsigned __int64)v64;
         *(_OWORD*)(v61 + 192) = *(unsigned __int64*)(v61 + 192);
-        v65 = GameRoutine_1003260(a1 + 16, &v118, v58, v115_.v115, &v117);
+        v65 = HeightCellMap_1003260(a1 + 16, &v118, v58, v115_.v115, &v117);
         *(_QWORD*)(v65 + 32) = a1 + 16;
         v66 = *(_DWORD*)v56;
         v56 += 4;
@@ -576,7 +578,7 @@ __int64 MapHeightMap_f0f740(__int64 a1)
         v69 = v56[1];
         v115_.v115[0] = &v118;
         v118 = v69 + (v68 << 8);
-        v70 = GameRoutine_1003260(a1 + 72, &v118, v67, v115_.v115, &v117);
+        v70 = HeightCellMap_1003260(a1 + 72, &v118, v67, v115_.v115, &v117);
         *(_QWORD*)(v70 + 128) = 0;
         *(_QWORD*)(v70 + 144) = 0;
         v71 = *(_OWORD*)(v70 + 128);
@@ -602,7 +604,7 @@ __int64 MapHeightMap_f0f740(__int64 a1)
         *(_OWORD*)(v70 + 160) = *(unsigned __int64*)(v70 + 160);
         *(_OWORD*)(v70 + 176) = (unsigned __int64)v73;
         *(_OWORD*)(v70 + 192) = *(unsigned __int64*)(v70 + 192);
-        v74 = GameRoutine_1003260(a1 + 72, &v118, v67, v115_.v115, &v117);
+        v74 = HeightCellMap_1003260(a1 + 72, &v118, v67, v115_.v115, &v117);
         *(_QWORD*)(v74 + 32) = a1 + 72;
         v75 = *(_DWORD*)v56;
         v56 += 4;
@@ -621,7 +623,7 @@ __int64 MapHeightMap_f0f740(__int64 a1)
         v80 = v76[1];
         v115_.v115[0] = &v118;
         v118 = v80 + (v79 << 8);
-        v81 = GameRoutine_1003260(a1 + 128, &v118, v78, v115_.v115, &v117);
+        v81 = HeightCellMap_1003260(a1 + 128, &v118, v78, v115_.v115, &v117);
         *(_QWORD*)(v81 + 128) = 0;
         *(_QWORD*)(v81 + 144) = 0;
         v82 = *(_OWORD*)(v81 + 128);
@@ -647,7 +649,7 @@ __int64 MapHeightMap_f0f740(__int64 a1)
         *(_OWORD*)(v81 + 160) = *(unsigned __int64*)(v81 + 160);
         *(_OWORD*)(v81 + 176) = (unsigned __int64)v84;
         *(_OWORD*)(v81 + 192) = *(unsigned __int64*)(v81 + 192);
-        v85 = GameRoutine_1003260(a1 + 128, &v118, v78, v115_.v115, &v117);
+        v85 = HeightCellMap_1003260(a1 + 128, &v118, v78, v115_.v115, &v117);
         *(_QWORD*)(v85 + 32) = a1 + 128;
         v86 = *(_DWORD*)v76;
         v76 += 4;
@@ -676,7 +678,7 @@ __int64 MapHeightMap_f0f740(__int64 a1)
       v94 = *v93++;
       v118 = v94;
       if (v115_.v116 == nullptr) {
-        GameRoutine_60a310(0, v3, v4);
+        _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, v3, v4);
       }
       (*(void (**)(_QWORD*, __int64*))(*v115_.v116 + 48LL))(v115_.v116, &v118);
     } while (v93 != v92);
@@ -948,7 +950,7 @@ __int64 game_map_MapHeightMap_TryRefreshBmap_lambda1_Invoke(__int64 result,
           if (v18 >= 0x400) {
             v18 = 0;
           }
-          result = GameRoutine_1002b40(v9 + 72, v17, v11 + 20LL * v18);
+          result = HeightCellMap_1002b40(v9 + 72, v17, v11 + 20LL * v18);
           if ((result & 1) != 0) {
             break;
           }
@@ -966,7 +968,7 @@ __int64 game_map_MapHeightMap_TryRefreshBmap_lambda1_Invoke(__int64 result,
           if (v15 >= 0x400) {
             v15 = 0;
           }
-          result = GameRoutine_1002b40(v9 + 128, v14, v11 + 20LL * v15);
+          result = HeightCellMap_1002b40(v9 + 128, v14, v11 + 20LL * v15);
           if ((result & 1) != 0) {
             break;
           }
@@ -987,7 +989,7 @@ __int64 game_map_MapHeightMap_TryRefreshBmap_lambda1_Invoke(__int64 result,
           if (v22 >= 0x400) {
             v22 = 0;
           }
-          result = GameRoutine_1002b40(v21 + 16, v20, v12 + 20LL * v22);
+          result = HeightCellMap_1002b40(v21 + 16, v20, v12 + 20LL * v22);
           if ((result & 1) != 0) {
             break;
           }
@@ -1067,7 +1069,7 @@ __int64 game_map_MapHeightMap_TryRefreshBmap_lambda1_Invoke(__int64 result,
             }
             v80 = v47;
             v49 = (_DWORD*)(v48 + 20LL * v46);
-            v50 = GameRoutine_1003260(v9 + 72, &v80, v4, &v82, &v81);
+            v50 = HeightCellMap_1003260(v9 + 72, &v80, v4, &v82, &v81);
             *(_QWORD*)(v50 + 128) = 0;
             *(_QWORD*)(v50 + 144) = 0;
             v44 += 4;
@@ -1132,8 +1134,8 @@ __int64 game_map_MapHeightMap_TryRefreshBmap_lambda1_Invoke(__int64 result,
           }
           v80 = v65;
           v66 = (_DWORD*)(v12 + 20LL * v64);
-          v67 = GameRoutine_1003260(v9 + 56LL * (int)v79 + 16, &v80, v4, &v82,
-                                    &v81);
+          v67 = HeightCellMap_1003260(v9 + 56LL * (int)v79 + 16, &v80, v4, &v82,
+                                      &v81);
           *(_QWORD*)(v67 + 128) = 0;
           *(_QWORD*)(v67 + 144) = 0;
           v60 += 4;
@@ -1216,7 +1218,7 @@ __int64 game_map_MapHeightMap_TryRefreshBmap_lambda1_Invoke(__int64 result,
         }
         v80 = v33;
         v35 = (_DWORD*)(v34 + 20LL * v32);
-        v36 = GameRoutine_1003260(v9 + 128, &v80, v4, &v82, &v81);
+        v36 = HeightCellMap_1003260(v9 + 128, &v80, v4, &v82, &v81);
         *(_QWORD*)(v36 + 128) = 0;
         *(_QWORD*)(v36 + 144) = 0;
         v29 += 4;

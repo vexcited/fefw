@@ -5,22 +5,22 @@
 _QWORD* LayoutAccessor_1560520(__int64*, const char*, const char*, const char*);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
-__int64* GameRoutine_6380e0(__int64, __int64**);
+__int64* GameHr_6380e0(__int64, __int64**);
 __int64 GameHr_1562680(__int64 result, const char*, float);
-__int64 GameRoutine_64be60();
+__int64 GameHr_64be60();
 __int64 LayoutAccessor_155e830(__int64 result, char);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memmove(__int64, __int64, unsigned __int64);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 std___1___shared_weak_count_lock(__int64);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
-char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
+char* task_a4dbe0(__int64, const char*, char, void*);
 extern __int64* GameData_212e348;
 extern __int64* msg_MessageManager_instance__ptr[2];
 extern __int64* ui_LayoutAccessor_empty__ptr[3];
 extern __int64 fw_memory_g_heap_manager_ptr;
 void GameHr_157e0f0(__int64, const char*, const char*);
-void GameRoutine_156c5d0(__int64, __int64, char);
+void game_156c5d0(__int64, __int64, char);
 void __attribute__((noreturn)) String_60a1d0();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void std___1_locale_Destroy_locale(__int64);
@@ -144,7 +144,7 @@ LABEL_6:
   v68_.v69 = 0;
   v66_.v66[0] = 0;
   v55_.v57 = 0;
-  v55_.v58 = GameRoutine_64be60;
+  v55_.v58 = GameHr_64be60;
   v66_.v67 = 0;
   v55_.v55 = v60_.v60;
   v55_.v56 = 256;
@@ -160,7 +160,7 @@ LABEL_6:
   v62_.v65 = 108;
   v62_.v62 = &v55_.v55;
   v62_.v63 = 2;
-  GameRoutine_6380e0((__int64)v68_.v68, (__int64**)&v62_.v62);
+  GameHr_6380e0((__int64)v68_.v68, (__int64**)&v62_.v62);
   if (v66_.v67 == 1) {
     std___1_locale_Destroy_locale((__int64)v66_.v66);
   }
@@ -365,12 +365,12 @@ LABEL_62:
   v55_.v58 = (__int64 (*)())0xFFFF0006FFFF0005LL;
   v60_.v60[12] = 8;
   v55_.v59 = 0xFFFF0008FFFF0007LL;
-  v45 = GameRoutine_a4dbe0(v44, "MID_Menu_Own", 0, &v55_.v55);
+  v45 = task_a4dbe0(v44, "MID_Menu_Own", 0, &v55_.v55);
   if (v45 != nullptr) {
     v46 = (__int64)v45;
     v47 = ui_LayoutAccessor_FindTextBox(v43, (__int64)"T_State");
     if (v47 != 0) {
-      GameRoutine_156c5d0(v47, v46, 0);
+      game_156c5d0(v47, v46, 0);
     }
   }
 LABEL_65:

@@ -2,10 +2,16 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_155e140(_QWORD);
-__int64 GameRoutine_1563f90(_QWORD, _QWORD);
-__int64 GameRoutine_1564060(_QWORD);
-__int64 GameRoutine_658c00(_QWORD);
+__int64 LayoutAccessor_155e140(_QWORD);
+__int64
+    _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrIN2ui14LayoutAccessor9AnimationEEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SC_EENS_4lessIS7_EELb1EEENS5_ISH_EEE7destroyEPNS_11__tree_nodeISD_PvEE(
+        _QWORD, _QWORD);
+__int64
+    _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrIN2ui14LayoutAccessorEEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENSA_8NameHashENS_8equal_toIvEELb1EEENS_21__unordered_map_equalIS7_SG_SJ_SH_Lb1EEENS5_ISG_EEED2Ev(
+        _QWORD);
+__int64
+    _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+        _QWORD);
 __int64 game_ProcInst_Unregister(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*game_ProcInst_vtable[])();
@@ -17,12 +23,12 @@ __int64 Pane_58dee0(_QWORD, _QWORD);
 __int64 Pane_58df60(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 __int64 ProcPopup_Unknown2_alt1(_QWORD* a1) __asm__("ProcPopup_Unknown2");
-__int64 GameRoutine_156c5d0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_157cff0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_17372e0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
+__int64 game_gameui_157cff0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_17372e0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_1737960(_QWORD);
-__int64 GameRoutine_1737ae0(_QWORD, _QWORD, _QWORD, long double);
-__int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_1737ae0(_QWORD, _QWORD, _QWORD, long double);
+__int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
 __int64 ProcBindInOut_1737bc0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_util_Format(const char*, ...);
@@ -40,7 +46,7 @@ __n128 ProcPopup_1736c50_alt1(int a1, __int64* a2, __int64 a3,
                               int* a4) __asm__("ProcPopup_1736c50");
 __int64 GameHr_1737960(__int64);
 __int64 GameRoutine_1737ae0_alt1(__int64*, int,
-                                 float*) __asm__("GameRoutine_1737ae0");
+                                 float*) __asm__("GameHr_1737ae0");
 __int64
 LayoutAccessor_1562cf0_alt1(__int64 result,
                             const char*) __asm__("LayoutAccessor_1562cf0");
@@ -53,16 +59,15 @@ __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
 char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("GameRoutine_a4dbe0");
+                              void*) __asm__("task_a4dbe0");
 char* game_util_Format_alt1(const char*, ...) __asm__("game_util_Format");
 float ui_LayoutAccessor_SetTranslate_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_SetTranslate");
-void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("GameRoutine_156c5d0");
+void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void GameRoutine_157cff0_alt1(__int64*, __int64, int,
-                              char) __asm__("GameRoutine_157cff0");
+                              char) __asm__("game_gameui_157cff0");
 void GameRoutine_17372e0_alt1(_QWORD*, __int64, int, __int64*,
-                              __int64) __asm__("GameRoutine_17372e0");
+                              __int64) __asm__("GameHr_17372e0");
 void ProcPopup_1735f10(int a1, __int64* a2, __int64 a3, int a4, float* a5);
 void ProcPopup_17361d0(int a1, __int64* a2, __int64 a3, int a4, float* a5);
 void ProcPopup_1736c50(int a1, __int64* a2, __int64 a3, int* a4);
@@ -81,7 +86,7 @@ void game_gameui_anonymous_1737ed0(__int64*, __int64*, __int64, _QWORD*,
                                    __int64);
 void LayoutAccessor_1562060(__int64*, __int64, const char*);
 __int64 GameRoutine_a4dbe0_alt2(__int64, const char*, char,
-                                void*) __asm__("GameRoutine_a4dbe0");
+                                void*) __asm__("task_a4dbe0");
 void ui_text_190a0c0(float*, __int64, float*, _QWORD*, __int64);
 __int64 ui_LayoutAccessor_FindAlignment(__int64*, __int64);
 __int64 Alignment_56b600(__int64 result);
@@ -1002,7 +1007,7 @@ __int64 ProcPopup_Destructor(__int64 a1)
     (*(void (**)(__int64))(*(_QWORD*)v3 + 16LL))(v3);
     std___1___shared_weak_count___release_weak(v3);
   }
-  GameRoutine_155e140(a1 + 168);
+  LayoutAccessor_155e140(a1 + 168);
   v4 = *(_QWORD*)(a1 + 328);
   if (v4 != 0) {
     std___1___shared_weak_count___release_weak(v4);
@@ -1015,15 +1020,17 @@ __int64 ProcPopup_Destructor(__int64 a1)
   if (v6 != 0) {
     std___1___shared_weak_count___release_weak(v6);
   }
-  GameRoutine_155e140(a1 + 168);
+  LayoutAccessor_155e140(a1 + 168);
   v7 = *(_QWORD*)(a1 + 264);
   if (v7 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v7 + 8),
                                   0xFFFFFFFFFFFFFFFFLL) == 0) {
     (*(void (**)(__int64))(*(_QWORD*)v7 + 16LL))(v7);
     std___1___shared_weak_count___release_weak(v7);
   }
-  GameRoutine_1564060(a1 + 216);
-  GameRoutine_1563f90(a1 + 192, *(_QWORD*)(a1 + 200));
+  _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrIN2ui14LayoutAccessorEEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENSA_8NameHashENS_8equal_toIvEELb1EEENS_21__unordered_map_equalIS7_SG_SJ_SH_Lb1EEENS5_ISG_EEED2Ev(
+      a1 + 216);
+  _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrIN2ui14LayoutAccessor9AnimationEEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SC_EENS_4lessIS7_EELb1EEENS5_ISH_EEE7destroyEPNS_11__tree_nodeISD_PvEE(
+      a1 + 192, *(_QWORD*)(a1 + 200));
   v8 = *(_QWORD*)(a1 + 176);
   if (v8 != 0) {
     std___1___shared_weak_count___release_weak(v8);
@@ -1040,7 +1047,8 @@ __int64 ProcPopup_Destructor(__int64 a1)
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister(a1);
-  return GameRoutine_658c00(a1 + 88);
+  return _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+      a1 + 88);
 }
 
 __int64 ProcPopup_Unknown2(__int64 a1)

@@ -2,8 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_a9afa0(_QWORD* result, __int64, double, double, double,
-                           long double, long double);
+_QWORD* llvm_libcxx_21_libcxx_include___vector_a9afa0(_QWORD* result, __int64,
+                                                      double, double, double,
+                                                      long double, long double);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_world_JobContext_Wait(_QWORD, _QWORD);
 __int64 fw_world_JobQueue_Submit(_QWORD, _QWORD);
@@ -23,15 +24,16 @@ _QWORD* gfx_render_LODAdjuster_ExecuteMultiCore_lambda0_Invoke(
 __int64 nn_mem_StandardAllocator_Free_alt1(_QWORD, long double) __asm__(
     "nn_mem_StandardAllocator_Free");
 extern _UNKNOWN GameData_1c20018;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_a9bcb0(void);
 char** LODAdjuster_a9b980(char** result, unsigned __int64 a2, long double a3);
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 memcpy(__int64, __int64, unsigned __int64);
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn)) GameRoutine_a9c040();
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -296,7 +298,7 @@ char** LODAdjuster_a9b980(char** result, unsigned __int64 a2, long double a3)
     }
     if (v10 != 0) {
       if (v10 >> 59 != 0) {
-        GameRoutine_60a210(result);
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v(result);
       }
       v11 = a2;
       result = (char**)fw_memory_HeapManager_Allocate(
@@ -703,7 +705,8 @@ _QWORD* gfx_render_LODAdjuster_ExecuteMultiCore_lambda0_Invoke(
       }
       if (v16 > v14) {
         do {
-          result = GameRoutine_a9afa0(v8, v14++, a2, a3, a4, a5, a6);
+          result = llvm_libcxx_21_libcxx_include___vector_a9afa0(
+              v8, v14++, a2, a3, a4, a5, a6);
         } while (v16 != v14);
         v14 = v16;
       }

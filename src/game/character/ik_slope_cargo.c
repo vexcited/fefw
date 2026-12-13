@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_109d5e0(_QWORD);
+__int64 GameHr_109d5e0(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*game_character_IKSlopeCargo_vtable[])();
@@ -11,15 +11,15 @@ __int64 IKSlopeCargo_Destructor(_QWORD* a1);
 __int64 IKSlopeCargo_DeletingDestructor(_QWORD* a1);
 extern __int128 GameData_1a83610;
 extern __int64 (*GameData_200f3e8[])();
-void GameRoutine_109d2e0(__int64, __int64, __int64, __int64, unsigned int);
+void game_109d2e0(__int64, __int64, __int64, __int64, unsigned int);
 void game_character_IKSlopeCargo_IKSlopeCargo(__int64 a1, _QWORD* a2,
                                               __int64 a3);
-__attribute__((swiftcall)) void GameRoutine_1085a10(PSEUDO_X8, _QWORD, _QWORD,
-                                                    _QWORD, _QWORD);
-__attribute__((swiftcall)) void
-GameRoutine_109da60(PSEUDO_X8, float32x4_t*, float32x4_t*, float t);
-__int64 GameRoutine_10fdef0(float32x4_t*, float32x4_t*, float32x4_t*,
-                            float32x4_t*, _DWORD*);
+__attribute__((swiftcall)) void game_character_1085a10(PSEUDO_X8, _QWORD,
+                                                       _QWORD, _QWORD, _QWORD);
+__attribute__((swiftcall)) void game_109da60(PSEUDO_X8, float32x4_t*,
+                                             float32x4_t*, float t);
+__int64 game_10fdef0(float32x4_t*, float32x4_t*, float32x4_t*, float32x4_t*,
+                     _DWORD*);
 extern _UNKNOWN* GameData_212c558;
 extern _UNKNOWN GameData_21a6190;
 extern __int128 GameData_1a82dd0;
@@ -59,8 +59,7 @@ void game_character_IKSlopeCargo_IKSlopeCargo(__int64 a1, _QWORD* a2,
   v8_.v8[0] = GameData_200f3e8;
   v8_.v8[1] = a1;
   *(_OWORD*)(a1 + 96) = GameData_1a83610;
-  GameRoutine_109d2e0(a1 + 40, a2[51], (__int64)"Loc_C_Trans", (__int64)v8_.v8,
-                      1u);
+  game_109d2e0(a1 + 40, a2[51], (__int64)"Loc_C_Trans", (__int64)v8_.v8, 1u);
   if (v8_.v9 == v8_.v8) {
     v5 = 32;
   }
@@ -95,7 +94,7 @@ __int64 IKSlopeCargo_Destructor(_QWORD* a1)
   __int64 result;
 
   *a1 = game_character_IKSlopeCargo_vtable;
-  GameRoutine_109d5e0(a1 + 5);
+  GameHr_109d5e0(a1 + 5);
   result = a1[8];
   if (result != 0) {
     return std___1___shared_weak_count___release_weak(result);
@@ -109,7 +108,7 @@ __int64 IKSlopeCargo_DeletingDestructor(_QWORD* a1)
   __int64 v3;
 
   *a1 = game_character_IKSlopeCargo_vtable;
-  GameRoutine_109d5e0(a1 + 5);
+  GameHr_109d5e0(a1 + 5);
   v2 = a1[8];
   if (v2 != 0) {
     std___1___shared_weak_count___release_weak(v2);
@@ -284,7 +283,7 @@ void game_character_IKSlopeCargo_IKSlopeCargo_lambda0_Invoke(__int64 a1,
     v94 = v13;
     LANES128(v21).n128_u64[1] = LANES128(v13).n128_u64[1];
     v93 = v21;
-    GameRoutine_1085a10((void*)(&v87), v4 + 160, &v94, &v93, 0);
+    game_character_1085a10((void*)(&v87), v4 + 160, &v94, &v93, 0);
     v23 = vaddq_f32(v79, v83);
     v24 = LANES128(v87).n128_f32[1];
     LANES128(v89).n128_u32[1] = LANES128(v87).n128_u32[1];
@@ -298,7 +297,7 @@ void game_character_IKSlopeCargo_IKSlopeCargo_lambda0_Invoke(__int64 a1,
     v94 = v26;
     LANES128(v25).n128_u64[1] = LANES128(v26).n128_u64[1];
     v93 = v25;
-    GameRoutine_1085a10((void*)(&v87), v4 + 160, &v94, &v93, 0);
+    game_character_1085a10((void*)(&v87), v4 + 160, &v94, &v93, 0);
     v27 = vsubq_f32(v85, v80);
     v28 = LANES128(v87).n128_f32[1];
     LANES128(v90).n128_u32[1] = LANES128(v87).n128_u32[1];
@@ -314,7 +313,7 @@ void game_character_IKSlopeCargo_IKSlopeCargo_lambda0_Invoke(__int64 a1,
     v94 = v30;
     LANES128(v27).n128_u64[1] = LANES128(v30).n128_u64[1];
     v93 = v27;
-    GameRoutine_1085a10((void*)(&v87), v4 + 160, &v94, &v93, 0);
+    game_character_1085a10((void*)(&v87), v4 + 160, &v94, &v93, 0);
     v31 = vaddq_f32(v81, v83);
     v32 = LANES128(v87).n128_f32[1];
     LANES128(v91).n128_u32[1] = LANES128(v87).n128_u32[1];
@@ -328,7 +327,7 @@ void game_character_IKSlopeCargo_IKSlopeCargo_lambda0_Invoke(__int64 a1,
     v94 = v34;
     LANES128(v33).n128_u64[1] = LANES128(v34).n128_u64[1];
     v93 = v33;
-    GameRoutine_1085a10((void*)(&v87), v4 + 160, &v94, &v93, 0);
+    game_character_1085a10((void*)(&v87), v4 + 160, &v94, &v93, 0);
     v35 = *(_QWORD*)(v3 + 104);
     LANES128(v86).n128_u64[0] = *(_QWORD*)(v3 + 96);
     LANES128(v86).n128_u64[1] = v35;
@@ -385,7 +384,7 @@ void game_character_IKSlopeCargo_IKSlopeCargo_lambda0_Invoke(__int64 a1,
     v42 = *((_QWORD*)v41 + 1);
     LANES128(v93).n128_u64[0] = v43;
     LANES128(v93).n128_u64[1] = v42;
-    GameRoutine_10fdef0(&v89, &v90, &v91, &v92, &v93);
+    game_10fdef0(&v89, &v90, &v91, &v92, &v93);
     LANES128(v45).n128_u64[1] = LANES128(v82).n128_u64[1];
     v44 = *(float*)(v3 + 32);
     v87 = v82;
@@ -405,8 +404,8 @@ void game_character_IKSlopeCargo_IKSlopeCargo_lambda0_Invoke(__int64 a1,
     v47 = *(_OWORD*)(v3 + 80);
     *((_QWORD*)&v47 + 1) = LANES128(v85).n128_u32[2];
     *(_OWORD*)(v3 + 80) = v47;
-    GameRoutine_109da60((void*)(&v94), (float32x4_t*)(v3 + 96), &v88,
-                        LANES128(v45).n128_f32[0]);
+    game_109da60((void*)(&v94), (float32x4_t*)(v3 + 96), &v88,
+                 LANES128(v45).n128_f32[0]);
     v48 = LANES128(v94).n128_u32[2];
     *(_QWORD*)(v3 + 96) = LANES128(v94).n128_u64[0];
     v49 = *(float32x4_t*)(v3 + 96);

@@ -4,7 +4,7 @@
 
 __int64 GameReliance_8e0520(_QWORD, _QWORD);
 __int64 GameReliance_8e05a0(_QWORD, _QWORD);
-__int64 GameRoutine_8c7640(_QWORD);
+__int64 GameHr_8c7640(_QWORD);
 __int64 ProcMapSeqResult_8c4680_alt1(_QWORD,
                                      _QWORD) __asm__("ProcMapSeqResult_8c4680");
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -17,7 +17,8 @@ extern __int64 GameData_21d99c8;
 extern __int64 GameData_21d99d0;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_GameModeData_instance_;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_8c4390(void);
 void __attribute__((noreturn)) GameRoutine_8c47e0(void);
 __int64 game_map_anonymous_ProcMapSeqResult_Reliance(__int64 a1);
@@ -34,7 +35,7 @@ ProcMapSeqResult_8c4680_alt3(__int64* result,
                              _QWORD* a2) __asm__("ProcMapSeqResult_8c4680");
 __int64 GameReliance_8e0520_alt1(__int64, int) __asm__("GameReliance_8e0520");
 __int64 GameReliance_8e05a0_alt1(__int64, int) __asm__("GameReliance_8e05a0");
-__int64 GameRoutine_8c7640_alt1(__int64) __asm__("GameRoutine_8c7640");
+__int64 GameRoutine_8c7640_alt1(__int64) __asm__("GameHr_8c7640");
 __int64 game_GameVariableTable_Find_alt1(_QWORD*, unsigned __int64*) __asm__(
     "game_GameVariableTable_Find");
 void ProcMapSeqResult_8c4680_alt2(__int64*,
@@ -46,8 +47,8 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_8c4390_alt1() __asm__("GameRoutine_8c4390");
 void __attribute__((noreturn))

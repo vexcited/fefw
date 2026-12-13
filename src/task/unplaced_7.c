@@ -2,14 +2,16 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_17d7840(PSEUDO_X8, __int64, int,
-                                                    unsigned __int8*);
+__attribute__((swiftcall)) void task_17d7840(PSEUDO_X8, __int64, int,
+                                             unsigned __int8*);
 __attribute__((swiftcall)) void task_17d8560(PSEUDO_X8, int, unsigned __int8*,
                                              _QWORD*);
-__int64* GameRoutine_6380e0(__int64, __int64**);
-__int64 GameRoutine_17d70b0(unsigned __int8*);
-__int64 GameRoutine_1a09ce0(__int64, const char*, unsigned __int64);
-__int64 GameRoutine_64be60();
+__int64* GameHr_6380e0(__int64, __int64**);
+__int64 GameHr_17d70b0(unsigned __int8*);
+__int64
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+    __int64, const char*, unsigned __int64);
+__int64 GameHr_64be60();
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memcpy(__int64, __int64, unsigned __int64);
 __int64 memmove(__int64, __int64, unsigned __int64);
@@ -255,7 +257,7 @@ LABEL_11:
       nn_mem_StandardAllocator_Free(
           *(_QWORD*)fw_memory_g_heap_manager_ptr + v21, v100_.v102);
     }
-    v22 = GameRoutine_17d70b0(a3);
+    v22 = GameHr_17d70b0(a3);
     qmemcpy(v93, v89, 13);
     if (SHIDWORD(v89[0]) <= 8) {
       if ((v89[0] & 0x8000000000000000LL) == 0) {
@@ -317,8 +319,8 @@ LABEL_11:
     v90_.v91 = 0;
     v90_.v92 = 0;
     v90_.v90 = 0;
-    GameRoutine_17d7840((void*)(&v100_.v107), (unsigned int)(int)v35, v22,
-                        (unsigned __int8*)v93);
+    task_17d7840((void*)(&v100_.v107), (unsigned int)(int)v35, v22,
+                 (unsigned __int8*)v93);
     if ((v100_.v107 & 1) != 0) {
       v40 = v100_.v108;
       v39 = (v100_.v107 & 0xFFFFFFFFFFFFFFFELL) - 1;
@@ -417,7 +419,9 @@ LABEL_11:
             else {
               v70 = (unsigned __int64)(unsigned __int8)v100_.v113 >> 1;
             }
-            v71 = (__int64*)GameRoutine_1a09ce0((__int64)&v94_.v94, v69, v70);
+            v71 = (__int64*)
+                _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+                    (__int64)&v94_.v94, v69, v70);
             v72 = *v71;
             v73 = v71[1];
             v74 = v71[2];
@@ -470,7 +474,7 @@ LABEL_11:
             v100_.v101 = 256;
             v100_.v106 = v100_.v105;
             v100_.v102 = 0;
-            v100_.v103 = GameRoutine_64be60;
+            v100_.v103 = GameHr_64be60;
             v79 = (unsigned __int8)v72 >> 1;
             if ((v72 & 1) != 0) {
               v80 = (char*)v74;
@@ -493,7 +497,7 @@ LABEL_11:
             v100_.v110 = 13709;
             v100_.v107 = (__int64)&v100_.v100;
             v100_.v108 = 3;
-            GameRoutine_6380e0((__int64)&v100_.v113, (__int64**)&v100_.v107);
+            GameHr_6380e0((__int64)&v100_.v113, (__int64**)&v100_.v107);
             if (v100_.v112 == 1) {
               std___1_locale_Destroy_locale((__int64)v100_.v111);
             }

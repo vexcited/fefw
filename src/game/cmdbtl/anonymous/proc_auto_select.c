@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_15e5e00(__int64);
+_QWORD* GameHr_15e5e00(__int64);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*game_cmdbtl_anonymous_ProcAutoSelect_vtable[])();
@@ -13,7 +13,7 @@ __int64 ProcAutoSelect_DeletingDestructor_alt1(_QWORD* a1) __asm__(
     "ProcAutoSelect_DeletingDestructor");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
-void GameRoutine_15e5e00_alt1(__int64) __asm__("GameRoutine_15e5e00");
+void GameRoutine_15e5e00_alt1(__int64) __asm__("GameHr_15e5e00");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void ProcAutoSelect_Destructor(_QWORD* a1);
@@ -34,7 +34,7 @@ __int64* LayoutAccessor_155fbe0(__int64*, const char*);
 __int64 LayoutAccessor_15636c0(__int64 result, __int64, char, float);
 __int64 game_gameui_1593d90(__int64*, __int64);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
-char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
+char* task_a4dbe0(__int64, const char*, char, void*);
 extern _UNKNOWN GameData_2259070;
 extern _UNKNOWN GameData_22590a0;
 extern _UNKNOWN GameData_22590d0;
@@ -64,7 +64,7 @@ typedef __int64 GameAlign_225908c __attribute__((aligned(4)));
 extern GameAlign_225908c GameData_225908c;
 typedef __int64 GameAlign_22590bc __attribute__((aligned(4)));
 extern GameAlign_22590bc GameData_22590bc;
-void GameRoutine_156c5d0(__int64, __int64, char);
+void game_156c5d0(__int64, __int64, char);
 void __cxa_guard_release(__int64);
 __int64 ProcAutoSelect_Unknown28(_QWORD* a1);
 
@@ -622,12 +622,12 @@ LABEL_33:
   v36_.v56 = 8;
   v36_.v42 = -65529;
   v36_.v43 = -65528;
-  v26 = GameRoutine_a4dbe0(v25, "MID_CmdBtl_NextUnit", 0, &v36_.v38);
+  v26 = task_a4dbe0(v25, "MID_CmdBtl_NextUnit", 0, &v36_.v38);
   if (v26 != nullptr) {
     v27 = (__int64)v26;
     v28 = ui_LayoutAccessor_FindTextBox(v24, (__int64)"T_Next");
     if (v28 != 0) {
-      GameRoutine_156c5d0(v28, v27, 0);
+      game_156c5d0(v28, v27, 0);
     }
   }
   if ((v19 & 1) == 0 && atomic_fetch_add((atomic_ullong* volatile)(v17 + 8),

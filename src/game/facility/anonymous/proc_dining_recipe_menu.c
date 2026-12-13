@@ -2,20 +2,23 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_13fa520(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void
+    _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control9InfoTitleEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+        PSEUDO_X8, _QWORD, _QWORD);
 __attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
 __int64 GameRoutine_136a920(__int64, __int64, int, unsigned int, _BYTE*);
-__int64 GameRoutine_13fa3e0(_QWORD, _QWORD);
+__int64 game_facility_13fa3e0(_QWORD, _QWORD);
 __int64 GameRoutine_15753b0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1597c00(_QWORD, _QWORD);
-__int64 GameRoutine_15e77c0(_QWORD);
+__int64 game_gameui_1597c00(_QWORD, _QWORD);
+__int64 game_facility_FacilityMenu_SetSelectedNotUsedItem(_QWORD);
 __int64 GameRoutine_1840740(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_18b7f20(_QWORD, _QWORD);
-__int64 GameRoutine_18b83a0(_QWORD, _QWORD, _QWORD);
+__int64 InfoTitle_18b83a0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_18b8e80(_QWORD, _QWORD);
 __int64 GameRoutine_18b90a0(_QWORD);
-__int64 GameRoutine_9244a0(_QWORD, _QWORD);
-__int64 GameRoutine_94eea0(_QWORD, _QWORD);
+__int64 GameHr_9244a0(_QWORD, _QWORD);
+__int64 game_facility_FacilityUtil_IsCookingDiscountDay_lambda0_Invoke(_QWORD,
+                                                                       _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_util_Format(const char*, ...);
@@ -40,13 +43,12 @@ extern char GameData_1a9f09e;
 void __attribute__((noreturn)) GameRoutine_60a1d0(_QWORD);
 __int64 ProcDiningRecipeMenu_Unknown84(__int64 a1);
 __int64 ProcDiningRecipeMenu_Unknown88(__int64 a1);
-__int64 GameRoutine_15758f0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                            _QWORD);
+__int64 Util_15758f0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
 __int64 ProcDiningRecipeMenu_13fa3e0(__int64 a1, unsigned int a2);
 __int64 BasicMenuCursor_16ddaa0(_QWORD, _QWORD);
-__int64 GameRoutine_928e80(_QWORD);
-__int64 GameRoutine_929c90(_QWORD, _QWORD);
+__int64 GameHr_928e80(_QWORD);
+__int64 GameHr_929c90(_QWORD, _QWORD);
 extern __int64 (*game_facility_DiningArgs_vtable)();
 extern __int64 GameData_21f3ff8;
 extern __int64 GameData_2243960;
@@ -58,12 +60,14 @@ game_facility_anonymous_ProcDiningRecipeMenu_ACall_closure_Invoke_13fad90_alt1(
 __int64
 game_facility_anonymous_ProcDiningRecipeMenu_ACall_closure_Invoke_13faf40(
     __int64 a1);
-_QWORD* GameRoutine_13fa790(__int64, __int64, __int64, __int64, __int64);
-_QWORD* GameRoutine_654050(_QWORD* result, _QWORD*);
+_QWORD* GameHr_13fa790(__int64, __int64, __int64, __int64, __int64);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
 __int64 GameRoutine_60a020(__int64, __int64);
-__int64 GameRoutine_67ed20(_QWORD*);
-__int64 GameRoutine_9244a0_alt1(__int64, __int64) __asm__("GameRoutine_9244a0");
-__int64 GameRoutine_94a700(__int16*);
+__int64 GameHr_67ed20(_QWORD*);
+__int64 GameRoutine_9244a0_alt1(__int64, __int64) __asm__("GameHr_9244a0");
+__int64 GameHr_94a700(__int16*);
 __n128 game_16ad210(__int64, __int64, char, __int64);
 extern __int64 (*GameData_2037950[])();
 extern __int64 (*GameData_2037ad0[])();
@@ -73,12 +77,13 @@ extern __int64* GameData_212d2b8;
 void* game_97b2f0(__int64);
 __int64 game_facility_anonymous_ProcDiningRecipeMenu_ACall(__int64 a1);
 __attribute__((swiftcall)) void
-GameRoutine_13fa520_alt1(PSEUDO_X8, __int64*,
-                         _QWORD*) __asm__("GameRoutine_13fa520");
+GameRoutine_13fa520_alt1(PSEUDO_X8, __int64*, _QWORD*) __asm__(
+    "_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control9InfoTitleEEENSt3_"
+    "_18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE");
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __int64 GameHr_1840740(__int64, unsigned int, __int64, unsigned __int8, char);
-__int64 GameRoutine_929c90_alt1(__int64, _QWORD*) __asm__("GameRoutine_929c90");
+__int64 GameRoutine_929c90_alt1(__int64, _QWORD*) __asm__("GameHr_929c90");
 __int64 Manager_136a920(__int64, __int64, int, unsigned int, _BYTE*);
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
@@ -94,8 +99,8 @@ ui_LayoutAccessor_FindPane_alt1(__int64*,
 char* game_util_Format_alt1(const char*, ...) __asm__("game_util_Format");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void GameRoutine_18b83a0_alt1(__int64, __int64,
-                              char) __asm__("GameRoutine_18b83a0");
-void GameRoutine_928e80_alt1(__int64) __asm__("GameRoutine_928e80");
+                              char) __asm__("InfoTitle_18b83a0");
+void GameRoutine_928e80_alt1(__int64) __asm__("GameHr_928e80");
 void InfoTitle_18b7f20(__int64, _BYTE*);
 void InfoTitle_18b8e80(__int64, _BYTE*);
 void InfoTitle_18b90a0(__int64);
@@ -125,9 +130,9 @@ __int64 ProcDiningRecipeMenu_Unknown84(__int64 a1)
   } v13_;
   __int64 v15;
 
-  GameRoutine_13fa3e0(a1, 0);
-  GameRoutine_13fa3e0(a1, 1);
-  GameRoutine_13fa3e0(a1, 2);
+  game_facility_13fa3e0(a1, 0);
+  game_facility_13fa3e0(a1, 1);
+  game_facility_13fa3e0(a1, 2);
   v2 = v13_.v13;
   v13_.v13[0] = GameData_1faf778;
   v13_.v14 = v13_.v13;
@@ -168,7 +173,8 @@ __int64 ProcDiningRecipeMenu_Unknown84(__int64 a1)
     goto LABEL_18;
   }
   v15 = v5;
-  v11 = GameRoutine_94eea0(v13_.v13, &v15);
+  v11 = game_facility_FacilityUtil_IsCookingDiscountDay_lambda0_Invoke(v13_.v13,
+                                                                       &v15);
   v2 = v13_.v14;
   if (v13_.v14 == v13_.v13) {
     v10 = 32;
@@ -179,8 +185,8 @@ __int64 ProcDiningRecipeMenu_Unknown84(__int64 a1)
   LABEL_18:
     (*(void (**)(_QWORD*))(*v2 + v10))(v2);
   }
-  GameRoutine_1597c00(a1 + 848, v11 & 1);
-  return GameRoutine_15e77c0(a1);
+  game_gameui_1597c00(a1 + 848, v11 & 1);
+  return game_facility_FacilityMenu_SetSelectedNotUsedItem(a1);
 }
 
 __int64 ProcDiningRecipeMenu_Unknown88(__int64 a1)
@@ -503,8 +509,8 @@ __int64 game_facility_anonymous_ProcDiningRecipeMenu_ACall(__int64 a1)
   f_.v35 = f_.v34;
   f_.v36[0] = (__int64 (*)())GameData_2037ad0;
   f_.v34[0] = GameData_2037ad0;
-  v10 = GameRoutine_13fa790(v3, (__int64)&v40, (__int64)f_.v38, (__int64)f_.v36,
-                            (__int64)f_.v34);
+  v10 = GameHr_13fa790(v3, (__int64)&v40, (__int64)f_.v38, (__int64)f_.v36,
+                       (__int64)f_.v34);
   if (f_.v35 == f_.v34) {
     v11 = 32;
   }
@@ -544,7 +550,8 @@ LABEL_24:
   f_.v36[1] = game_sound_PlayDecideLightSe_ptr[0];
   f_.v38[0] = (__int64 (*)())(GameData_212d2b8 + 2);
   f_.v38[1] = game_sound_PlayDecideLightSe_ptr[0];
-  GameRoutine_654050(f_.v38, v10 + 144);
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+      f_.v38, v10 + 144);
   if (f_.v39 == f_.v38) {
     v15 = 32;
   }
@@ -583,7 +590,7 @@ LABEL_34:
       }
       LOWORD(v14) = *(_WORD*)(v18 + 52);
       v21 = (double)v14;
-      v22 = GameRoutine_94a700(v20);
+      v22 = GameHr_94a700(v20);
       v23 = 0x1.0000000000000p+0;
       v24 = (double)v22 / -0x1.9000000000000p+6 + 0x1.0000000000000p+0;
       if (v24 <= 0x1.0000000000000p+0) {
@@ -617,7 +624,7 @@ LABEL_34:
                 v33 = (__int64)game_97b2f0(v30 + 2104);
               }
               else {
-                v33 = GameRoutine_67ed20(*(_QWORD**)(v30 + 392));
+                v33 = GameHr_67ed20(*(_QWORD**)(v30 + 392));
               }
               game_16ad210((__int64)v10, *(_QWORD*)(v30 + 392), v32, v33);
             }
@@ -660,7 +667,7 @@ __int64 ProcDiningRecipeMenu_13fa3e0(__int64 a1, unsigned int a2)
   }
   v6 = game_util_Format("L_UnitInfo%02d", a2);
   GameRoutine_1560070((void*)&v13_.v13, a1 + 848, v6);
-  GameRoutine_15758f0(&v13_.v13, v5, 0xFFFFFFFFLL, 0, 6, 0, 1);
+  Util_15758f0(&v13_.v13, v5, 0xFFFFFFFFLL, 0, 6, 0, 1);
   if (v13_.v14 != 0) {
     std___1___shared_weak_count___release_weak(v13_.v14);
   }

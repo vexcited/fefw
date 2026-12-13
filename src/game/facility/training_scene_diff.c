@@ -2,12 +2,11 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_138a920(__int64, __int64, __int64, __int64, __int64,
-                            __int64);
+__int64 GameHr_138a920(__int64, __int64, __int64, __int64, __int64, __int64);
 __int64 GameRoutine_14299d0(__int64 result, unsigned int, __int64);
 __int64 game_util_Format(const char*, ...);
 __int64 strlen(_QWORD);
-bool GameRoutine_1389160(__int64, __int64, __int64);
+bool GameHr_1389160(__int64, __int64, __int64);
 extern _UNKNOWN** GameData_2131430[2];
 extern _UNKNOWN** GameData_2131438;
 extern __int64 (*game_facility_SceneManager_FacilityMapArgs_vtable[])();
@@ -18,13 +17,17 @@ __int64 game_facility_TrainingSceneDiff_Initialize_lambda0_Invoke(__int64 a1);
 __int64 game_facility_TrainingSceneDiff_Initialize_lambda1_Invoke(__int64 a1);
 _QWORD* GameRoutine_1413d00(float*, unsigned __int8*, __int64, __int64**,
                             __int64*);
-_QWORD* GameRoutine_64df20(_QWORD*, __int64, unsigned __int64);
+_QWORD*
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+    _QWORD*, __int64, unsigned __int64);
 __attribute__((swiftcall)) void TrainingArgs_14261c0(PSEUDO_X8, __int64,
                                                      __int64, int);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
-__int64 GameRoutine_1a0a8e0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7replaceEmmPKcm_plt(
+        _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
-__int64 GameRoutine_a0d9a0(_QWORD);
+__int64 GameHr_a0d9a0(_QWORD);
 __int64 SceneManager_138c000(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 fw_memory_HeapManager_Allocate_alt1(
@@ -59,16 +62,16 @@ __int64 SceneManager_138c000_alt1(_QWORD*, unsigned __int8*, __int64,
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
 char* game_util_Format_alt1(const char*, ...) __asm__("game_util_Format");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
-void GameRoutine_a0d9a0_alt1(__int64) __asm__("GameRoutine_a0d9a0");
+void GameRoutine_a0d9a0_alt1(__int64) __asm__("GameHr_a0d9a0");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void TrainingSceneDiff_14299d0(__int64 a1, unsigned int a2, const char* a3);
 _QWORD* DiningSceneDiff_1413d00(float*, unsigned __int8*, __int64, __int64**,
                                 __int64*);
-__int64
-GameRoutine_1a0a8e0_alt1(__int64, unsigned __int64, unsigned __int64,
-                         const char*,
-                         unsigned __int64) __asm__("GameRoutine_1a0a8e0");
+__int64 GameRoutine_1a0a8e0_alt1(
+    __int64, unsigned __int64, unsigned __int64, const char*,
+    unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
+                              "9allocatorIcEEE7replaceEmmPKcm_plt");
 __int64 memchr_alt1(__int64, int, unsigned __int64) __asm__("memchr");
 void game_facility_TrainingSceneDiff_Initialize(unsigned __int64 a1,
                                                 __int64 a2);
@@ -251,7 +254,8 @@ void game_facility_TrainingSceneDiff_Initialize(unsigned __int64 a1, __int64 a2)
       SpineModel_64dde0(v19, (__int64)v21, v22);
     }
     else if (((unsigned __int8)v47_.v47 & 1) != 0) {
-      GameRoutine_64df20(v19, (__int64)v47_.v49, v47_.v48);
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+          v19, (__int64)v47_.v49, v47_.v48);
     }
     else {
       v20 = v47_.v48;
@@ -285,7 +289,8 @@ void game_facility_TrainingSceneDiff_Initialize(unsigned __int64 a1, __int64 a2)
     goto LABEL_67;
   }
   if ((v51[0] & 1) != 0) {
-    GameRoutine_64df20(v23, *(__int64*)&v51[16], *(unsigned __int64*)&v51[8]);
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+        v23, *(__int64*)&v51[16], *(unsigned __int64*)&v51[8]);
     if (*(_QWORD*)(a1 + 80) == 0) {
       goto LABEL_94;
     }
@@ -603,7 +608,7 @@ __int64 game_facility_TrainingSceneDiff_Initialize_lambda0_Invoke(__int64 a1)
                  PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
   v9 = COERCE_AS(__typeof__(v9),
                  PSEUDO_REGISTER(unsigned long long, "x2", "=r"));
-  GameRoutine_1389160((__int64)v15_.v15, (__int64)v6, v7),
+  GameHr_1389160((__int64)v15_.v15, (__int64)v6, v7),
       v10 = COERCE_AS(__typeof__(v10),
                       PSEUDO_REGISTER(unsigned long long, "x3", "=r")),
       v11 = COERCE_AS(__typeof__(v11),

@@ -2,10 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_62bec0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_cb2640(_QWORD);
-__int64 GameRoutine_d6aa20(_QWORD);
-__int64 GameRoutine_d80dc0(_QWORD, _QWORD);
+__int64 GameHr_62bec0(_QWORD, _QWORD, _QWORD);
+__int64 util_cb2640(_QWORD);
+__int64 GameHr_d6aa20(_QWORD);
+__int64 GameHr_d80dc0(_QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern _QWORD GameData_212c350;
@@ -43,9 +43,10 @@ extern __int64 GameData_21f3d10;
 extern __int64 GameData_22127a8;
 extern __int64 game_ProcGameSkipView_instance_;
 extern __int64 game_hub_ProcHubSeqView_instance_;
-void GameRoutine_d9bc80(__int64, __int64*, __int64*);
-void __attribute__((noreturn)) GameRoutine_60a310();
-void __attribute__((noreturn)) GameRoutine_8123d0(_QWORD, long double);
+void as_d9bc80(__int64, __int64*, __int64*);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
+void __attribute__((noreturn)) GameHr_8123d0(_QWORD, long double);
 void __attribute__((noreturn)) GameRoutine_919020();
 void snd_Fade_Fade_10c830(__int64, float);
 __attribute__((swiftcall)) void
@@ -53,21 +54,19 @@ AreaEvent_d59720_alt2(PSEUDO_X8 x8_, __int64 result,
                       int a2) __asm__("AreaEvent_d59720");
 _QWORD* AreaEvent_d5a220(_QWORD* result, float32x4_t* a2, float32x4_t* a3);
 __int64 GameRoutine_62bec0_alt1(__int64 result, __int64,
-                                unsigned __int8) __asm__("GameRoutine_62bec0");
-__int64 GameRoutine_d6aa20_alt1(__int64) __asm__("GameRoutine_d6aa20");
+                                unsigned __int8) __asm__("GameHr_62bec0");
+__int64 GameRoutine_d6aa20_alt1(__int64) __asm__("GameHr_d6aa20");
 __int64 GameRoutine_d80dc0_alt1(__int64 result,
-                                __int64*) __asm__("GameRoutine_d80dc0");
+                                __int64*) __asm__("GameHr_d80dc0");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
-void GameRoutine_cb2640_alt1(__int64**) __asm__("GameRoutine_cb2640");
+void GameRoutine_cb2640_alt1(__int64**) __asm__("util_cb2640");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
-void GameRoutine_d9bc80_alt1(__int64, __int64,
-                             __int64*) __asm__("GameRoutine_d9bc80");
+void GameRoutine_d9bc80_alt1(__int64, __int64, __int64*) __asm__("as_d9bc80");
 __int64 GameHr_cb3e60(__int64*, __int64);
 __int64 GameHr_cb3e60_alt1(_QWORD, _QWORD) __asm__("GameHr_cb3e60");
-__int64 GameRoutine_d9bc80_alt2(_QWORD, _QWORD,
-                                _QWORD) __asm__("GameRoutine_d9bc80");
+__int64 GameRoutine_d9bc80_alt2(_QWORD, _QWORD, _QWORD) __asm__("as_d9bc80");
 bool as_d9af70(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate_alt1(
     _QWORD, _QWORD, _QWORD, _QWORD) __asm__("fw_memory_HeapManager_Allocate");
@@ -80,8 +79,8 @@ __attribute__((swiftcall)) void
 __attribute__((swiftcall)) void
 snd_play_ff2d0_alt1(PSEUDO_X8, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                     float, float) __asm__("snd_play_ff2d0");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1(void) __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1(void) __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void __attribute__((noreturn))
 GameRoutine_919020_alt1(_QWORD) __asm__("GameRoutine_919020");
 __attribute__((swiftcall)) void
@@ -1093,7 +1092,7 @@ _QWORD* AreaEvent_d5a220(_QWORD* result, float32x4_t* a2, float32x4_t* a3)
                     v34 = *(float32x4_t*)&v23;
                     while (1) {
                       if ((LANES128(v13[1]).n128_u8[0] & 1) == 0) {
-                        GameRoutine_8123d0(result, v23);
+                        GameHr_8123d0(result, v23);
                       }
                       v36 = v24;
                       v37_.v40 = vaddq_f32(

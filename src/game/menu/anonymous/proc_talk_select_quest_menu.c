@@ -28,7 +28,7 @@ extern __int64 GameData_225e7a0;
 extern __int64 fw_memory_g_heap_manager_ptr;
 unsigned int* game_gmap_SpotMgr_FindSpot(unsigned int* result);
 void __attribute__((noreturn)) GameRoutine_12680d0();
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void game_gameui_15d4ba0(__int64, __int64*, char, unsigned __int8, char);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void snd_Fade_Fade_10c830(__int64, float);
@@ -154,7 +154,7 @@ LABEL_12:
         }
         if (v17 != 0) {
           if (v17 >> 61 != 0) {
-            GameRoutine_60a210();
+            _ZSt28__throw_bad_array_new_lengthB8nn210108v();
           }
           v18 = v11;
           v19 = fw_memory_HeapManager_Allocate(

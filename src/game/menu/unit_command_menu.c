@@ -15,7 +15,8 @@ extern __int64 GameData_209f548;
 extern __int64 game_g_game_setting;
 extern __int64 game_g_game_setting_ptr;
 extern __int64* GameData_212e008[9];
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 __int64 game_menu_UnitCommandMenu_MoveToLR(__int64 a1, int a2);
 __int64 UnitCommandMenu_16f02d0(__int64 a1, __int64 a2);
 _QWORD* game_menu_UnitCommandMenu_SetFirstItemVisibleAndEnable(__int64 a1,
@@ -25,8 +26,8 @@ __int64 game_menu_UnitCommandMenu_MoveToLR_lambda0_Invoke(__int64 a1,
 __int64 game_menu_UnitCommandMenu_SetFirstItemVisibleAndEnable_lambda0_Invoke(
     __int64 a1, _QWORD* a2);
 __int64 game_IsVibrationEnabled_alt1(_BYTE*) __asm__("game_IsVibrationEnabled");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 
 __int64 game_menu_UnitCommandMenu_MoveToLR(__int64 a1, int a2)
 {
@@ -268,7 +269,7 @@ _QWORD* game_menu_UnitCommandMenu_SetFirstItemVisibleAndEnable(__int64 a1,
       }
       v13 = v9;
       if (v11_.v12 == nullptr) {
-        GameRoutine_60a310(0, a2);
+        _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, a2);
       }
       if (((*(__int64 (**)(_QWORD*, __int64*))(*v11_.v12 + 48LL))(v11_.v12,
                                                                   &v13) &

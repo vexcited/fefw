@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1464830(_QWORD);
-__int64 GameRoutine_90c9e0(_QWORD);
+__int64 game_menu_anonymous_1464830(_QWORD);
+__int64 GameHr_90c9e0(_QWORD);
 extern __int64 game_GameModeData_instance_;
 __int64 TempleMiracleMenuItem_OnSelect(__int64 a1);
 __int64 TempleMiracleMenuItem_OnDeselect(__int64 a1);
@@ -13,9 +13,10 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
 __int64 GameHr_1562680(__int64 result, const char*, float);
 __int64 GameHr_174d580(__int64*, const char*, __int64, float);
 __int64 GameHr_957180(__int64);
-__int64 GameRoutine_1464830_alt1(__int64 result) __asm__("GameRoutine_1464830");
-__int64 GameRoutine_157bfb0(__int64*, __int64);
-__int64 GameRoutine_159d0c0(__int64 result, char, char);
+__int64
+GameRoutine_1464830_alt1(__int64 result) __asm__("game_menu_anonymous_1464830");
+__int64 GameHr_157bfb0(__int64*, __int64);
+__int64 GameHr_159d0c0(__int64 result, char, char);
 __int64 Manager_136a920(__int64, __int64, int, unsigned int, _BYTE*);
 __int64 Pane_58f8a0(__int64);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -25,8 +26,8 @@ __int64 std___1___shared_weak_count_lock(__int64);
 __int64 ui_LayoutAccessor_FindPane(__int64*, __int64);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, __int64, char);
-bool GameRoutine_90c9e0_alt1(__int64) __asm__("GameRoutine_90c9e0");
-char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
+bool GameRoutine_90c9e0_alt1(__int64) __asm__("GameHr_90c9e0");
+char* task_a4dbe0(__int64, const char*, char, void*);
 extern _UNKNOWN* GameData_212da30;
 extern __int64* GameData_212d670[3];
 extern __int64* GameData_212d678[2];
@@ -34,7 +35,7 @@ extern __int64* GameData_212e348;
 extern __int64* msg_MessageManager_instance__ptr[2];
 extern __int64* ui_LayoutAccessor_empty__ptr[3];
 extern __int64 ui_Manager_instance_;
-void GameRoutine_156c5d0(__int64, __int64, char);
+void game_156c5d0(__int64, __int64, char);
 __int64 TempleMiracleMenuItem_DrawText(_QWORD* a1);
 
 __int64 TempleMiracleMenuItem_OnSelect(__int64 a1)
@@ -46,7 +47,7 @@ __int64 TempleMiracleMenuItem_OnSelect(__int64 a1)
     v2 = 520;
   }
   (*(void (**)(void*))(*(_QWORD*)a1 + v2))((void*)a1);
-  return GameRoutine_1464830(a1);
+  return game_menu_anonymous_1464830(a1);
 }
 
 __int64 TempleMiracleMenuItem_OnDeselect(__int64 a1)
@@ -58,7 +59,7 @@ __int64 TempleMiracleMenuItem_OnDeselect(__int64 a1)
     v2 = 520;
   }
   (*(void (**)(void*))(*(_QWORD*)a1 + v2))((void*)a1);
-  return GameRoutine_1464830(a1);
+  return game_menu_anonymous_1464830(a1);
 }
 
 __int64 TempleMiracleMenuItem_DrawText(_QWORD* a1)
@@ -217,12 +218,12 @@ LABEL_6:
   v86_.v104 = 8;
   v86_.v90 = -65529;
   v86_.v91 = -65528;
-  v7 = GameRoutine_a4dbe0(v6, v5, 0, &v86_.v86);
+  v7 = task_a4dbe0(v6, v5, 0, &v86_.v86);
   if (v7 != nullptr) {
     v8 = (__int64)v7;
     v9 = ui_LayoutAccessor_FindTextBox(v4, (__int64)"T_Txt");
     if (v9 != 0) {
-      GameRoutine_156c5d0(v9, v8, 0);
+      game_156c5d0(v9, v8, 0);
     }
   }
   v10 = a1[7];
@@ -251,7 +252,7 @@ LABEL_6:
     v14 = ui_LayoutAccessor_empty__ptr[0];
   }
 LABEL_14:
-  GameRoutine_157bfb0(v14, a1[12]);
+  GameHr_157bfb0(v14, a1[12]);
   GameRoutine_1464830_alt1((__int64)a1);
   v15 = a1[7];
   if (v15 == 0) {
@@ -532,7 +533,7 @@ LABEL_80:
     if (v105) {
       (void)*(volatile __int64*)(v59[1] + 8);
     }
-    result = GameRoutine_159d0c0(*(_QWORD*)(v59[2] + 24) + 32LL, 0, 1);
+    result = GameHr_159d0c0(*(_QWORD*)(v59[2] + 24) + 32LL, 0, 1);
   }
 LABEL_131:
   if (atomic_fetch_add((atomic_ullong* volatile)(v58 + 8),
@@ -565,7 +566,7 @@ bool TempleMiracleMenuItem_IsActive(__int64 a1)
   char* v22;
   char v23;
 
-  if ((GameRoutine_90c9e0(*(_QWORD*)(a1 + 96)) & 1) != 0) {
+  if ((GameHr_90c9e0(*(_QWORD*)(a1 + 96)) & 1) != 0) {
     return false;
   }
   v3 = *(_QWORD*)(a1 + 96);

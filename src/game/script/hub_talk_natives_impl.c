@@ -2,9 +2,11 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1647b80(_QWORD, _QWORD);
-__int64 GameRoutine_654050(_QWORD, _QWORD);
-__int64 GameRoutine_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_1647b80(_QWORD, _QWORD);
+__int64
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+        _QWORD, _QWORD);
+__int64 ProcInst_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern _UNKNOWN GameData_1a89034;
@@ -118,13 +120,14 @@ __int64 HubTalkNatives_e14270(__int64 a1, __int64 a2)
   if (a1 != 0) {
     v4 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                         1504, 16, 0);
-    GameRoutine_1647b80(v4, a2);
-    GameRoutine_657850(v4, GameData_212c730, &GameData_1a89034, 1, a1);
+    GameHr_1647b80(v4, a2);
+    ProcInst_657850(v4, GameData_212c730, &GameData_1a89034, 1, a1);
     v8_.v8[0] = GameData_1fe2b80;
     v8_.v9 = v8_.v8;
     v10_.v11 = v10_.v10;
     v10_.v10[0] = GameData_1fe2b80;
-    GameRoutine_654050(v10_.v10, v4 + 1200);
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+        v10_.v10, v4 + 1200);
     if (v10_.v11 == v10_.v10) {
       v5 = 32;
     }

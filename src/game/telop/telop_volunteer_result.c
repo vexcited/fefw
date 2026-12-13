@@ -4,13 +4,13 @@
 
 __attribute__((swiftcall)) void TelopResult_17619f0(PSEUDO_X8, __int64, int);
 __attribute__((swiftcall)) void game_9591b0(PSEUDO_X8, _QWORD);
-__int64 GameRoutine_156c5d0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1760e40(_QWORD, _QWORD);
-__int64 GameRoutine_17618b0(_QWORD, long double);
+__int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
+__int64 game_telop_1760e40(_QWORD, _QWORD);
+__int64 GameHr_17618b0(_QWORD, long double);
 __int64 GameRoutine_1763740(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_1763e20(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
-__int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 Manager_136a920(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 Manager_a51e10(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -34,7 +34,8 @@ extern __int64 ui_Manager_instance_;
 extern char** msg_MessageManager_empty_text__ptr;
 void GameRoutine_1751050(_QWORD*, __int64*, __int64, unsigned int,
                          unsigned int);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_688200(_QWORD);
 void __attribute__((noreturn)) GameRoutine_6c1f60(_QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_740050(_QWORD);
@@ -43,8 +44,8 @@ __int64 TelopVolunteerResult_1772a20_alt1(__int64 a1) __asm__(
 __attribute__((swiftcall)) void
 game_9591b0_alt1(PSEUDO_X8, __int64) __asm__("game_9591b0");
 __int64* GameRoutine_1760e40_alt1(__int64,
-                                  unsigned int) __asm__("GameRoutine_1760e40");
-__int64* GameRoutine_17618b0_alt1(__int64) __asm__("GameRoutine_17618b0");
+                                  unsigned int) __asm__("game_telop_1760e40");
+__int64* GameRoutine_17618b0_alt1(__int64) __asm__("GameHr_17618b0");
 __int64 GameRoutine_1751050_alt1(_QWORD*, __int64*, __int64, unsigned int,
                                  unsigned int) __asm__("GameRoutine_1751050");
 __int64 GameRoutine_1763740_alt1(_QWORD*, __int64**,
@@ -69,14 +70,13 @@ __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
 char* GameRoutine_60a020_alt1(char*, const char*) __asm__("GameRoutine_60a020");
 char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("GameRoutine_a4dbe0");
+                              void*) __asm__("task_a4dbe0");
 void GameHr_a51e10(__int64, unsigned int, unsigned int, int);
-void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("GameRoutine_156c5d0");
+void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void GameRoutine_1763e20_alt1(__int64*, _QWORD*, __int64, __int64,
                               const char*) __asm__("GameRoutine_1763e20");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_688200_alt1() __asm__("GameRoutine_688200");
 void __attribute__((noreturn))
@@ -96,7 +96,7 @@ __int64 ui_LayoutAccessor_FindPane_alt2(__int64*, const char*) __asm__(
 __int64 ui_LayoutAccessor_FindTextBox_alt2(__int64*, const char*) __asm__(
     "ui_LayoutAccessor_FindTextBox");
 char* GameRoutine_a4dbe0_alt2(__int64, const char*, char,
-                              void*) __asm__("GameRoutine_a4dbe0");
+                              void*) __asm__("task_a4dbe0");
 void GameHr_1763e20(__int64*, _QWORD*, __int64, __int64, const char*);
 void GameHr_a51e10_alt1(__int64, unsigned int, int,
                         int) __asm__("GameHr_a51e10");

@@ -4,7 +4,8 @@
 
 extern __int64 (*GameData_1fba308[])();
 extern __int64 game_GameModeData_instance_;
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD);
 bool game_anonymous_RuntimeLabelBuffer_EachSaveFlag(__int64 a1, __int64 a2);
 __int64 game_anonymous_RuntimeLabelBuffer_EachSaveFlag_closure_Invoke(
     __int64 a1, __int64 a2);
@@ -95,7 +96,7 @@ bool game_anonymous_RuntimeLabelBuffer_EachSaveFlag(__int64 a1, __int64 a2)
                 LABEL_30:
                   if (v14[3] != 0) {
                     if (v20_.v21 == nullptr) {
-                      GameRoutine_60a310(0);
+                      _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0);
                     }
                     (*(void (**)(_QWORD*, __int64, _QWORD))(*v20_.v21 +
                         48LL))(v20_.v21,
@@ -143,7 +144,7 @@ __int64 game_anonymous_RuntimeLabelBuffer_EachSaveFlag_closure_Invoke(
 
   v1 = *(_QWORD*)(*(_QWORD*)(a1 + 8) + 32LL);
   if (v1 == 0) {
-    GameRoutine_60a310((unsigned __int8)v1);
+    _ZNSt3__125__throw_bad_function_callB8nn210108Ev((unsigned __int8)v1);
   }
   return (*(__int64 (**)(__int64, __int64))(*(_QWORD*)v1 + 48LL))(v1, a2);
 }

@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1467a30(_QWORD);
-__int64 GameRoutine_16babb0(__int64, __int64, char);
+__int64 game_facility_1467a30(_QWORD);
+__int64 GameHr_16babb0(__int64, __int64, char);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_Unit_IsUnlocked(_QWORD);
@@ -14,7 +14,8 @@ extern __int64 GameData_208e578;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_UnitListSet_instance_;
 extern __int64* GameData_212e008[9];
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 __int64 ProcClassUnitMenu_16bdb80(__int64 a1);
 _QWORD* ProcClassUnitMenu_16bdc20(__int64 a1, __int64 a2);
 __int64 ProcClassUnitMenu_Unknown153(__int64 a1, __int64 a2);
@@ -39,8 +40,8 @@ __int64 ProcClassUnitMenu_16bdb80(__int64 a1)
   if (((*(__int64 (**)(__int64))(*(_QWORD*)v4 + 464LL))(v4) & 1) == 0) {
     return 1;
   }
-  GameRoutine_1467a30(*(_QWORD*)(v5 + 88));
-  GameRoutine_16babb0(v3, *(_QWORD*)(v5 + 88), *(_BYTE*)(v3 + 1384));
+  game_facility_1467a30(*(_QWORD*)(v5 + 88));
+  GameHr_16babb0(v3, *(_QWORD*)(v5 + 88), *(_BYTE*)(v3 + 1384));
   return 9;
 }
 
@@ -103,7 +104,7 @@ _QWORD* ProcClassUnitMenu_16bdc20(__int64 a1, __int64 a2)
     LABEL_12:
       v12 = **v4;
       if (v10_.v11 == nullptr) {
-        GameRoutine_60a310(0, a2);
+        _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, a2);
       }
       (*(void (**)(_QWORD*, __int64*))(*v10_.v11 + 48LL))(v10_.v11, &v12);
     }

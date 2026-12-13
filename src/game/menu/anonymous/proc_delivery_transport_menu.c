@@ -13,13 +13,14 @@ extern __int64 GameData_21ca310;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_TransporterConst_List_instance__ptr[6];
 extern __int64* GameData_212c878[6];
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD, _QWORD);
 const char* ProcDeliveryTransportMenu_Unknown3(__int64 a1);
 const char* ProcDeliveryTransportMenu_Unknown5(__int64 a1);
 __int64 game_menu_anonymous_ProcDeliveryTransportMenu_AddItemList(__int64 a1,
                                                                   __int64 a2,
                                                                   __int64 a3);
-__int64 GameRoutine_187dc60(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_187dc60(_QWORD, _QWORD, _QWORD);
 __int64 GameSubquestData_125ec20(_QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 GameData_212c610;
@@ -50,7 +51,9 @@ __int64 ProcDeliveryTransportMenu_Unknown85(__int64* a1);
 __int64 game_menu_anonymous_ProcDeliveryTransportMenu_BCall(_QWORD* a1);
 _QWORD* ProcObeliskDepositoryRideMenu_9d0620(__int64, __int64, __int64, __int64,
                                              __int64);
-__int64* GameRoutine_171e690(__int64* result, _QWORD*);
+__int64*
+_ZNSt3__16vectorIN4game16UnrecoveredValueILj9ELm16ELm8EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+    __int64* result, _QWORD*);
 __int64 game_menu_1a06650(__int64, __int64, int);
 __int64 memmove(_QWORD, _QWORD, _QWORD);
 extern __int64 (*GameData_20b0970[])();
@@ -75,7 +78,7 @@ __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
 char* game_util_Format(const char*, ...);
 extern int GameData_22593d4;
 extern int GameData_22593ec;
-void GameRoutine_156c5d0(__int64, __int64, char);
+void game_156c5d0(__int64, __int64, char);
 __int64 ProcDeliveryTransportMenu_171fd50(__int64 a1);
 
 __int64 ProcDeliveryTransportMenu_Unknown85(__int64* a1)
@@ -230,7 +233,8 @@ __int64 game_menu_anonymous_ProcDeliveryTransportMenu_ACall(__int64* a1)
     (*v9)(v5);
     v32_.v32 = v3;
     v32_.v33 = v4 | 0x100000000LL;
-    GameRoutine_171e690(a1 + 135, &v32_.v32);
+    _ZNSt3__16vectorIN4game16UnrecoveredValueILj9ELm16ELm8EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+        a1 + 135, &v32_.v32);
     GameRoutine_171fd50((__int64)a1);
     v15 = a1[133];
     if (v15 != 0) {
@@ -514,7 +518,7 @@ __int64 ProcDeliveryTransportMenu_171fd50(__int64 a1)
           "%d", (*(_QWORD*)(a1 + 1088) - *(_QWORD*)(a1 + 1080)) >> 4);
       v9 = ui_LayoutAccessor_FindTextBox(v4, (__int64)"T_TotalNum");
       if (v9 != 0) {
-        GameRoutine_156c5d0(v9, (__int64)v8, 0);
+        game_156c5d0(v9, (__int64)v8, 0);
       }
       if (v7 <= (__int64)(*(_QWORD*)(a1 + 1088) - *(_QWORD*)(a1 + 1080)) >> 4) {
         v10 = &GameData_22593d4;
@@ -572,7 +576,7 @@ game_menu_anonymous_ProcDeliveryTransportMenu_ACall_closure0_Invoke(__int64 a1)
     if (v8 == nullptr) {
       v8 = v3;
     }
-    GameRoutine_187dc60(v8[4], v2, v1 + 135);
+    GameHr_187dc60(v8[4], v2, v1 + 135);
   }
   else {
     GameSubquestData_125ec20(v1[135], v1[136]);
@@ -652,7 +656,7 @@ __int64 game_menu_anonymous_ProcDeliveryTransportMenu_AddItemList(__int64 a1,
     a2 = *(_QWORD*)(v6 + 8) + v8;
     if (*(_WORD*)(a2 + 2) != 0) {
       if (v31_.v32 == nullptr) {
-        GameRoutine_60a310(0, a2, a3);
+        _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, a2, a3);
       }
       (*(void (**)(_QWORD*))(*v31_.v32 + 48LL))(v31_.v32);
     }

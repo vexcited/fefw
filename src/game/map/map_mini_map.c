@@ -21,7 +21,9 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, _QWORD,
                                                        _QWORD);
 __int64 GameRoutine_1125f00(_QWORD, _QWORD, _QWORD, long double);
 __int64 GameRoutine_18ecc60(_QWORD, _QWORD);
-__int64 GameRoutine_64df20(_QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
+        _QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_1560520(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_1562680(_QWORD, _QWORD, double);
 __int64 Manager_136ac50(_QWORD, _QWORD, _QWORD);
@@ -93,11 +95,13 @@ extern __int64 ui_Manager_instance_;
 extern float GameData_1a83720[4];
 extern float GameData_1b01608[8];
 void __attribute__((noreturn)) GameRoutine_18ece80(long double);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) String_60a1d0(_QWORD);
 void MapMiniMap_18e9a40_alt1(__int64 a1) __asm__("MapMiniMap_18e9a40");
-_QWORD* GameRoutine_64df20_alt1(_QWORD*, __int64,
-                                unsigned __int64) __asm__("GameRoutine_64df20");
+_QWORD* GameRoutine_64df20_alt1(_QWORD*, __int64, unsigned __int64) __asm__(
+    "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_"
+    "no_aliasILb1EEERS5_PKcm");
 _QWORD* LayoutAccessor_1560520_alt1(__int64*, __int64, __int64,
                                     __int64) __asm__("LayoutAccessor_1560520");
 __attribute__((swiftcall)) void
@@ -136,8 +140,8 @@ unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void MapChip_19fc2e0_alt1(__int64*, __int64) __asm__("MapChip_19fc2e0");
 void __attribute__((noreturn))
 GameRoutine_18ece80_alt1() __asm__("GameRoutine_18ece80");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn)) String_60a1d0_alt1() __asm__("String_60a1d0");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");

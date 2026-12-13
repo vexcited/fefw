@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_e51940(_QWORD, _QWORD);
+__int64 GameHr_e51940(_QWORD, _QWORD);
 __int64 GameRoutine_ea3620(_QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak();
 extern __int64 (*GameData_1fe6540[])();
@@ -30,7 +30,7 @@ __int64 game_combat_GambitVisibitlity_Run(__int64 a1)
   v3_.v3[0] = GameData_1fe6540;
   v3_.v3[1] = a1;
   v3_.v4 = v3_.v3;
-  GameRoutine_e51940(a1, v3_.v3);
+  GameHr_e51940(a1, v3_.v3);
   result = (__int64)v3_.v4;
   if (v3_.v4 == v3_.v3) {
     v2 = 32;

@@ -4,10 +4,10 @@
 #pragma GCC visibility push(hidden)
 
 extern __int64 (*GameData_210fe18[])();
-__int64 GameRoutine_156c5d0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_162aea0(_QWORD, _QWORD);
-__int64 GameRoutine_887920(_QWORD, _QWORD);
-__int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_162aea0(_QWORD, _QWORD);
+__int64 GameHr_887920(_QWORD, _QWORD);
+__int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GuideBaseMenu_Unknown139(__int64, __int64);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
@@ -19,7 +19,8 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_GameModeData_instance_;
 extern __int64* msg_MessageManager_instance__ptr[2];
 extern char GameData_1a9f09e;
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameRoutine_874520(_QWORD);
 __int64
 ProcHonorMenu_Unknown85_alt1(__int64 a1) __asm__("ProcHonorMenu_Unknown85");
@@ -28,9 +29,8 @@ __int64 ProcHonorMenu_Unknown139(_BYTE* a1, __int64* a2);
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
 char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("GameRoutine_a4dbe0");
-void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("GameRoutine_156c5d0");
+                              void*) __asm__("task_a4dbe0");
+void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void ProcHonorMenu_Unknown85(__int64 a1);
 
 void ProcHonorMenu_Unknown85(__int64 a1)
@@ -67,8 +67,8 @@ __int64 ProcHonorMenu_Unknown93(__int64 result)
   if (game_GameModeData_instance_ != 0 &&
       *(_DWORD*)(game_GameModeData_instance_ + 60) == 3) {
     v1 = result;
-    GameRoutine_887920(&v2, &GameData_1abbb9c);
-    return GameRoutine_162aea0(v1, &v2);
+    GameHr_887920(&v2, &GameData_1abbb9c);
+    return GameHr_162aea0(v1, &v2);
   }
   return result;
 }
@@ -116,7 +116,7 @@ __int64 ProcHonorMenu_Unknown139(_BYTE* a1, __int64* a2)
       }
       if (v13 != 0) {
         if (v13 > 0x666666666666666LL) {
-          GameRoutine_60a210(result);
+          _ZSt28__throw_bad_array_new_lengthB8nn210108v(result);
         }
         v14 = result;
         v15 = fw_memory_HeapManager_Allocate(

@@ -5,7 +5,7 @@
 _QWORD* BasicMenuCursor_16e0c00(_QWORD* result, __int64);
 __int64 Dialog_16499c0(__int64 result);
 __int64 Dialog_1649e50(__int64 result, __int64, char, char);
-__int64 GameRoutine_16477d0(__int64, __int64, __int64, __int64);
+__int64 GameHr_16477d0(__int64, __int64, __int64, __int64);
 __int64 MapSortieMenu_871860(__int64, __int64, __int64, __int64, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_menu_Dialog__CreateBind_game_menu_Dialog(__int64, __int64);
@@ -17,7 +17,9 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 game_menu_anonymous_ExtraSaveDeleteMenuItem_ACall_16a31b0(__int64 a1);
 __int64 game_menu_anonymous_ExtraSaveDeleteMenuItem_ACall_16a3380(__int64 a1,
                                                                   __int64 a2);
-_QWORD* GameRoutine_6680e0(_QWORD* result, _QWORD*);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
 extern __int64 (*GameData_20869d8[])();
 extern __int64 GameData_21f5fc0;
 __int64 game_menu_anonymous_ExtraSaveDeleteMenuItem_ACall(__int64 a1,
@@ -140,12 +142,12 @@ __int64 game_menu_anonymous_ExtraSaveDeleteMenuItem_ACall_16a3380(__int64 a1,
     v5 = (__int64*)fw_memory_g_heap_manager_ptr;
     v6 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                         192, 16, 0);
-    GameRoutine_16477d0(v6, (__int64)"MID_Sys_Yes", (__int64)v16_.v16,
-                        (__int64)v12_.v12);
+    GameHr_16477d0(v6, (__int64)"MID_Sys_Yes", (__int64)v16_.v16,
+                   (__int64)v12_.v12);
     BasicMenuCursor_16e0c00(v4, v6);
     v7 = fw_memory_HeapManager_Allocate(*v5, 192, 16, 0);
-    GameRoutine_16477d0(v7, (__int64)"MID_Sys_No", (__int64)v14_.v14,
-                        (__int64)v12_.v12);
+    GameHr_16477d0(v7, (__int64)"MID_Sys_No", (__int64)v14_.v14,
+                   (__int64)v12_.v12);
     BasicMenuCursor_16e0c00(v4, v7);
   }
   if (v12_.v13 == v12_.v12) {
@@ -241,7 +243,8 @@ __int64 game_menu_anonymous_ExtraSaveDeleteMenuItem_ACall(__int64 a1,
     else {
       v12_.v13 = nullptr;
     }
-    GameRoutine_6680e0(v12_.v12, (_QWORD*)(v6 + 1248));
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
+        v12_.v12, (_QWORD*)(v6 + 1248));
     if (v12_.v13 == v12_.v12) {
       v7 = 32;
     }

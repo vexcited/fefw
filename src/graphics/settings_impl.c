@@ -2,10 +2,12 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1a09ce0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_634d80(_QWORD, _QWORD);
-__int64 GameRoutine_6b4ef0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_6b50a0(_QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+        _QWORD, _QWORD, _QWORD);
+__int64 GameHr_634d80(_QWORD, _QWORD);
+__int64 GameHr_6b4ef0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_6b50a0(_QWORD);
 __int64 fw_graphics_ReadSettings(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memmove(_QWORD, _QWORD, _QWORD);
@@ -117,7 +119,9 @@ __int64 Settings_aa1690(__int64 a1, __int64 a2, unsigned __int64 a3)
   else {
     v13 = (unsigned __int64)(unsigned __int8)v34_.v51 >> 1;
   }
-  v14 = (__int64**)GameRoutine_1a09ce0(v34_.v35, v12, v13);
+  v14 = (__int64**)
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          v34_.v35, v12, v13);
   v16 = v14[1];
   v15 = v14[2];
   v34_.v40 = *v14;
@@ -126,7 +130,9 @@ __int64 Settings_aa1690(__int64 a1, __int64 a2, unsigned __int64 a3)
   v14[1] = nullptr;
   v14[2] = nullptr;
   *v14 = nullptr;
-  v17 = (__int64*)GameRoutine_1a09ce0(&v34_.v40, ".set", 4);
+  v17 = (__int64*)
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+          &v34_.v40, ".set", 4);
   v19 = v17[1];
   v18 = (char*)v17[2];
   v34_.v54 = *v17;
@@ -208,17 +214,17 @@ __int64 Settings_aa1690(__int64 a1, __int64 a2, unsigned __int64 a3)
       v34_.v34[1] = 256;
       v34_.v34[2] = 2048;
       v34_.v34[3] = 16;
-      GameRoutine_6b4ef0(v34_.v35, &v34_.v40, v34_.v34);
+      GameHr_6b4ef0(v34_.v35, &v34_.v40, v34_.v34);
       if (*(_QWORD*)(*(_QWORD*)(v34_.v37 +
                                 8 * ((unsigned __int64)(v34_.v39 + v34_.v38 -
                                                         1) >> 9)) +
                      8 * ((v34_.v39 + v34_.v38 - 1) & 0x1FF)) != 0) {
         fw_graphics_ReadSettings(a1, v34_.v35);
       }
-      GameRoutine_6b50a0(v34_.v35);
+      GameHr_6b50a0(v34_.v35);
       ((void (*)(__int64**))v34_.v40[3])(&v34_.v40);
     }
-    result = GameRoutine_634d80(*(_QWORD*)(v31 + 8), v31);
+    result = GameHr_634d80(*(_QWORD*)(v31 + 8), v31);
   }
   if ((v34_.v54 & 1) != 0 && v34_.v56 != nullptr) {
     v33 = 128;

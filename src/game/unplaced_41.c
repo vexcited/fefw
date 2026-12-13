@@ -7,8 +7,8 @@
 __attribute__((swiftcall)) void math_Quat_FromYawPitchRoll(PSEUDO_X8, float,
                                                            float, float);
 __int64 std___1___shared_weak_count___release_weak(__int64);
-double GameRoutine_1a09f70(double);
-double GameRoutine_1a09f80(double);
+double sin_plt(double);
+double cos_plt(double);
 extern _UNKNOWN* GameData_212c188;
 extern _UNKNOWN* GameData_212c190;
 extern _UNKNOWN* GameData_212c540;
@@ -1110,10 +1110,10 @@ LABEL_38:
     v109 = v109 + v110;
   }
   v111 = (float)(v109 * 0x1.1df46a0000000p-6f) * 0x1.0000000000000p-1;
-  v112 = GameRoutine_1a09f80(v111),
+  v112 = cos_plt(v111),
   v260 = COERCE_AS(__typeof__(v260),
                    PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
-  v113 = GameRoutine_1a09f70(v111),
+  v113 = sin_plt(v111),
   v260 = COERCE_AS(__typeof__(v260),
                    PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
   *(float*)&v114 = v113 + PSEUDO_UNFUSED(v112 * 0x0.0p+0);
@@ -1199,10 +1199,10 @@ LABEL_38:
   *(int8x8_t*)&LANES128(v126).n128_i8[8] =
       vqtbl1_s8(v125, COERCE_AS(int8x8_t, 0xB0A090803020100LL));
   f_.v314 = vmlsq_f32(v131, v126, v128);
-  v132 = GameRoutine_1a09f80(v111),
+  v132 = cos_plt(v111),
   v260 = COERCE_AS(__typeof__(v260),
                    PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
-  v133 = GameRoutine_1a09f70(v111),
+  v133 = sin_plt(v111),
   v260 = COERCE_AS(__typeof__(v260),
                    PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
   v134 = *(float*)(v1 + 4);

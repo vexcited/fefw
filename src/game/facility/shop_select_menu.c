@@ -9,7 +9,7 @@ __int64 game_facility_ShopSelectMenu_RCall_lambda0_Invoke(__int64 a1,
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
                                                float, float);
-__int64 GameRoutine_15dff80(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_gameui_15dff80(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_gameui_UnitUtil_GetNext(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
 __n128 snd_Fade_Fade_10c830(_QWORD, float);
@@ -56,7 +56,7 @@ __int64 game_facility_ShopSelectMenu_LCall(_QWORD* a1)
   v5 = *a1;
   v9_.v10 = v9_.v9;
   v6 = (*(__int64 (**)(_QWORD*))(v5 + 1192))(a1);
-  v7 = GameRoutine_15dff80(v3, 0, v9_.v9, v6 & 1);
+  v7 = game_gameui_15dff80(v3, 0, v9_.v9, v6 & 1);
   if (v9_.v10 == v9_.v9) {
     v8 = 32;
   }

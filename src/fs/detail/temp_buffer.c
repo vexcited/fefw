@@ -4,7 +4,7 @@
 
 __int64 fs_detail_TempBuffer_CreateBuffer_closure_Invoke(__int64 a1,
                                                          _QWORD* a2);
-__int64 GameRoutine_637b00(__int64 result, _QWORD*);
+__int64 GameHr_637b00(__int64 result, _QWORD*);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memset(__int64, int, unsigned __int64);
 __int64 nn_fs_CloseFile(_QWORD);
@@ -17,8 +17,9 @@ extern __int64 (*GameData_20d9d60[])();
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern char GameData_1a9f09e;
-void __attribute__((noreturn)) GameRoutine_60a210();
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 void __attribute__((noreturn)) GameRoutine_637c90();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __int64 fs_detail_TempBuffer_CreateBuffer(__int64* a1, unsigned __int64* a2,
@@ -200,7 +201,7 @@ __int64 fs_detail_TempBuffer_CreateBuffer(__int64* a1, unsigned __int64* a2,
   }
   if (v31 != 0) {
     if (v31 > 0x333333333333333LL) {
-      GameRoutine_60a210();
+      _ZSt28__throw_bad_array_new_lengthB8nn210108v();
     }
     v32 = v23;
     v33 = fw_memory_HeapManager_Allocate(fw_memory_g_heap_manager, 80 * v31, 16,
@@ -220,7 +221,7 @@ __int64 fs_detail_TempBuffer_CreateBuffer(__int64* a1, unsigned __int64* a2,
   v34[6] = (__int64)(v34 + 2);
   v46_.v47 = v33 + v28 + 80;
   v46_.v48 = v33 + 80 * v31;
-  GameRoutine_637b00((__int64)a1, (_QWORD*)&v46_.v45);
+  GameHr_637b00((__int64)a1, (_QWORD*)&v46_.v45);
   v35 = a1[1];
   v36 = v46_.v46;
   while (1) {
@@ -235,7 +236,7 @@ __int64 fs_detail_TempBuffer_CreateBuffer(__int64* a1, unsigned __int64* a2,
       v64 = v39;
       v40 = *(_QWORD*)(v38 - 32);
       if (v40 == 0) {
-        GameRoutine_60a310();
+        _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
       }
       (*(void (**)(__int64, __int64*))(*(_QWORD*)v40 + 48LL))(v40, &v64);
     }

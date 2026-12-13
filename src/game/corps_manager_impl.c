@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_972290(__int64 result);
+__int64 CorpsManager_972290(__int64 result);
 __int64 game_CorpsManager_EachUnit(_QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 __int64 game_HasSkill(_QWORD, _QWORD);
@@ -17,7 +17,8 @@ extern __int64 (*GameData_1fb0f30[])();
 extern __int64 (*GameData_1fb1030[])();
 extern __int64 GameData_21ca310;
 extern __int64 game_GameModeData_instance_;
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD);
 __int64 CorpsManager_971ee0(__int64 a1);
 __int64 CorpsManager_9721d0();
 __int64 CorpsManager_9723f0(__int64 a1);
@@ -110,15 +111,15 @@ __int64 CorpsManager_9723f0(__int64 a1)
   LABEL_5:
     (*(void (**)(__int64))(*v3_.v4 + v1))((__int64)v3_.v4);
   }
-  GameRoutine_972290(0);
-  GameRoutine_972290(1);
-  GameRoutine_972290(2);
-  GameRoutine_972290(3);
-  GameRoutine_972290(4);
-  GameRoutine_972290(5);
-  GameRoutine_972290(6);
-  GameRoutine_972290(7);
-  return GameRoutine_972290(8);
+  CorpsManager_972290(0);
+  CorpsManager_972290(1);
+  CorpsManager_972290(2);
+  CorpsManager_972290(3);
+  CorpsManager_972290(4);
+  CorpsManager_972290(5);
+  CorpsManager_972290(6);
+  CorpsManager_972290(7);
+  return CorpsManager_972290(8);
 }
 
 __int64 CorpsManager_972680()
@@ -204,7 +205,7 @@ __int64 CorpsManager_9726e0(__int64 a1)
           v11 = *(_QWORD*)(a1 + 32);
           v16 = v4;
           if (v11 == 0) {
-            GameRoutine_60a310(0);
+            _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0);
           }
           result = (*(__int64 (**)(__int64, __int64*))(*(_QWORD*)v11 + 48LL))(
               v11, &v16);
@@ -266,15 +267,15 @@ __int64 CorpsManager_9728b0()
   LABEL_5:
     (*(void (**)(__int64))(*v2_.v3 + v0))((__int64)v2_.v3);
   }
-  GameRoutine_972290(0);
-  GameRoutine_972290(1);
-  GameRoutine_972290(2);
-  GameRoutine_972290(3);
-  GameRoutine_972290(4);
-  GameRoutine_972290(5);
-  GameRoutine_972290(6);
-  GameRoutine_972290(7);
-  return GameRoutine_972290(8);
+  CorpsManager_972290(0);
+  CorpsManager_972290(1);
+  CorpsManager_972290(2);
+  CorpsManager_972290(3);
+  CorpsManager_972290(4);
+  CorpsManager_972290(5);
+  CorpsManager_972290(6);
+  CorpsManager_972290(7);
+  return CorpsManager_972290(8);
 }
 
 __int64 CorpsManager_972b20(unsigned int a1)

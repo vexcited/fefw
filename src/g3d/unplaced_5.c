@@ -3,15 +3,17 @@
 #pragma GCC visibility push(hidden)
 
 _QWORD* g3d_ResFile_prepareAsyncLoading(_QWORD* result, _QWORD*);
-__int64 GameRoutine_1a09ce0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1a09d20(unsigned __int64, __int64);
-__int64 GameRoutine_1a0b940(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_a69c80(__int64 result, __int64, unsigned __int64, __int64,
-                           signed __int64);
-__int64 GameRoutine_ad6d20(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_ad7390(_QWORD);
-__int64 GameRoutine_ad8640(_QWORD);
-__int64 GameRoutine_ad8980(__int64 result);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+        _QWORD, _QWORD, _QWORD);
+__int64 _ZnwmRKSt9nothrow_t_plt(unsigned __int64, __int64);
+__int64 memmove_plt(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_a69c80(__int64 result, __int64, unsigned __int64, __int64,
+                      signed __int64);
+__int64 GameHr_ad6d20(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_ad7390(_QWORD);
+__int64 GameHr_ad8640(_QWORD);
+__int64 GameHr_ad8980(__int64 result);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 fw_memory_HeapManager_Allocate_alt1(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free_alt1(_QWORD, long double);
@@ -21,7 +23,7 @@ extern __int64* game_g_frame_clock_ptr[3];
 extern __int64 GameData_212c060;
 extern __int64 fw_memory_g_heap_manager_ptr;
 unsigned __int64 ResFile_ad7640(_QWORD*);
-void __attribute__((noreturn)) GameRoutine_60a210();
+void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_a67b90();
 void __attribute__((noreturn)) String_60a1d0(_QWORD);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -213,7 +215,7 @@ LABEL_11:
     v18 = v16;
   }
   if (v18 >> 58 != 0) {
-    GameRoutine_60a210();
+    _ZSt28__throw_bad_array_new_lengthB8nn210108v();
   }
   v19 = v18 << 6;
   v20 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
@@ -326,13 +328,13 @@ LABEL_56:
   if ((v11 - v36) >> 6 < 1) {
     v40 = 0;
   LABEL_62:
-    GameRoutine_a69c80(v36, v11, (v11 - v36) >> 6, 0, v40);
+    GameHr_a69c80(v36, v11, (v11 - v36) >> 6, 0, v40);
   }
   else {
     v37 = (v11 - v36) >> 6;
     v38 = GameData_212c060;
     while (1) {
-      v39 = GameRoutine_1a09d20(v37 << 6, v38);
+      v39 = _ZnwmRKSt9nothrow_t_plt(v37 << 6, v38);
       if (v39 != 0) {
         break;
       }
@@ -344,7 +346,7 @@ LABEL_56:
       }
     }
     v42 = v39;
-    GameRoutine_a69c80(v36, v11, (v11 - v36) >> 6, v39, v37);
+    GameHr_a69c80(v36, v11, (v11 - v36) >> 6, v39, v37);
     v43 = 128;
     if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
       v43 = 56;
@@ -768,7 +770,7 @@ __attribute__((swiftcall)) void g3d_ada270(PSEUDO_X8 x8_, __int64 a1,
             *(_BYTE*)(v13 + 164) = 1;
             v63 = atomic_load((unsigned int*)(v13 + 160));
             if (v63 == 0) {
-              GameRoutine_ad8980(v13);
+              GameHr_ad8980(v13);
             }
           }
           if ((f_.v81 & 1) != 0 && f_.v83 != nullptr) {
@@ -811,7 +813,7 @@ __attribute__((swiftcall)) void g3d_ada270(PSEUDO_X8 x8_, __int64 a1,
     String_60a1d0_alt1();
   }
   f_.v68 = nullptr;
-  GameRoutine_ad6d20(v13, a1, a2, (_QWORD)f_.v67);
+  GameHr_ad6d20(v13, a1, a2, (_QWORD)f_.v67);
   result = f_.v68;
   if (result == f_.v67) {
     goto LABEL_5;

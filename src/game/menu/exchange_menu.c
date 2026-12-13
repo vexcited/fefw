@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_6c51e0(_QWORD);
-__int64 GameRoutine_6c6da0(_QWORD);
+__int64 GameHr_6c6da0(_QWORD);
 __int64 GameRoutine_6c6ec0(_QWORD);
 __int64 _ZN4game4menu9BasicMenu13Unknown16dea40Ebbb(_QWORD, _QWORD, _QWORD,
                                                     _QWORD);
@@ -18,7 +18,8 @@ extern __int64 GameData_20577e0;
 extern __int64 game_g_game_setting;
 extern __int64* GameData_212e008[9];
 extern __int64* GameData_21319f0[9];
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 __int64 ExchangeMenu_Unknown39(__int64 result, __int64 a2);
 __int64 ExchangeMenu_Unknown5(__int64 result);
 __int64 ExchangeMenu_15c7680(__int64 a1);
@@ -32,7 +33,7 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        __int64);
 __int64 GameRoutine_1571860(__int64*, __int64, char, char, char, char);
 __int64 GameRoutine_1572370(_QWORD, _QWORD);
-__int64 GameRoutine_15bd460(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_15bd460(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_6c51e0(_QWORD);
@@ -54,7 +55,7 @@ __int64 game_menu_ExchangeMenu_OnPageActive(__int64 a1);
 __attribute__((swiftcall)) void
 LayoutAccessor_1560070_alt1(PSEUDO_X8, __int64*,
                             const char*) __asm__("LayoutAccessor_1560070");
-__int64 GameRoutine_6c6da0_alt1(__int64) __asm__("GameRoutine_6c6da0");
+__int64 GameRoutine_6c6da0_alt1(__int64) __asm__("GameHr_6c6da0");
 __int64 LayoutAccessor_1571860(__int64*, __int64, char, char, char, char);
 __int64 game_6c51e0_alt1(__int64 result) __asm__("game_6c51e0");
 __int64 game_6c6ec0_alt1(__int64) __asm__("game_6c6ec0");
@@ -64,8 +65,8 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
-void __attribute__((noreturn))
-GameRoutine_60a310_alt1() __asm__("GameRoutine_60a310");
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __attribute__((swiftcall)) void LayoutAccessor_1560070_alt2(PSEUDO_X8, __int64*,
                                                             const char*);
 __int64 BasicMenu_16dea40(__int64 result, char, unsigned __int8,
@@ -510,7 +511,7 @@ __int64 ExchangeMenu_Unknown39(__int64 result, __int64 a2)
       v25 = *v5;
       if (v23_.v24 == nullptr) {
       LABEL_53:
-        GameRoutine_60a310(v8, a2);
+        _ZNSt3__125__throw_bad_function_callB8nn210108Ev(v8, a2);
       }
       if (((*(__int64 (**)(_QWORD*, __int64*))(*v23_.v24 + 48LL))(v23_.v24,
                                                                   &v25) &
@@ -804,7 +805,7 @@ __int64 ExchangeMenu_Unknown5(__int64 result)
       if ((v4 & 0x10000000) == 0) {
         *(_DWORD*)(v1 + 416) = v4 | 0x10000000;
         GameRoutine_6c51e0(v1);
-        GameRoutine_6c6da0(v1);
+        GameHr_6c6da0(v1);
         result = GameRoutine_6c6ec0(v1);
         *(_DWORD*)(v1 + 416) &= ~0x10000000u;
       }
@@ -819,7 +820,7 @@ __int64 ExchangeMenu_Unknown5(__int64 result)
       if ((v7 & 0x10000000) == 0) {
         *(_DWORD*)(v5 + 416) = v7 | 0x10000000;
         GameRoutine_6c51e0(v5);
-        GameRoutine_6c6da0(v5);
+        GameHr_6c6da0(v5);
         result = GameRoutine_6c6ec0(v5);
         *(_DWORD*)(v5 + 416) &= ~0x10000000u;
       }

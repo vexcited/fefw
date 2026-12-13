@@ -4,10 +4,12 @@
 #pragma GCC visibility push(hidden)
 
 __int64 Format_7a7fc0(_QWORD);
-__int64 GameRoutine_156c5d0(_QWORD, _QWORD, _QWORD);
+__int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
-__int64 GameRoutine_7a7e90(_QWORD, _QWORD);
-__int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__16vectorIN4game16UnrecoveredValueILj0ELm16ELm8EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+        _QWORD, _QWORD);
+__int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 Manager_a51e10(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 Registration_a4da40(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
@@ -22,10 +24,11 @@ __int64
 TextBoxEx_188ac20_alt1(__int64 result, __int64 a2,
                        unsigned __int16* a3) __asm__("TextBoxEx_188ac20");
 __int64 TextBoxEx_188aec0_alt1(__int64 result) __asm__("TextBoxEx_188aec0");
-__int64 GameRoutine_188a3a0(_QWORD);
-__attribute__((swiftcall)) void GameRoutine_188a480(PSEUDO_X8, __int64,
-                                                  __int64*);
-__int64 GameRoutine_576600(_QWORD, _QWORD);
+__int64 GameHr_188a3a0(_QWORD);
+__attribute__((swiftcall)) void
+_ZN2ui6Layout10GetControlINS_7control13EmbeddedImageEEENSt3__18weak_ptrIT_EEPN2nn4ui2d4PaneE(
+    PSEUDO_X8, __int64, __int64*);
+__int64 GameHr_576600(_QWORD, _QWORD);
 __int64 LayoutEx_579160(_QWORD, _QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
@@ -52,9 +55,8 @@ __attribute__((swiftcall)) void TextBoxEx_188aa00(PSEUDO_X8 x8_,
 __int64 Registration_a4da40_alt1(__int64,
                                  __int64) __asm__("Registration_a4da40");
 char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("GameRoutine_a4dbe0");
-void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("GameRoutine_156c5d0");
+                              void*) __asm__("task_a4dbe0");
+void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void TextBoxEx_188ab20(__int64 a1, _BYTE* a2);
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -62,7 +64,9 @@ void TextBoxEx_188aec0(__int64 a1);
 char* Format_7a7fc0_alt1(char**) __asm__("Format_7a7fc0");
 char* GameRoutine_60a020_alt1(char*, const char*) __asm__("GameRoutine_60a020");
 void GameHr_a51e10(__int64, unsigned int, int, int);
-void GameRoutine_7a7e90_alt1(__int64*, _QWORD*) __asm__("GameRoutine_7a7e90");
+void GameRoutine_7a7e90_alt1(__int64*, _QWORD*) __asm__(
+    "_ZNSt3__16vectorIN4game16UnrecoveredValueILj0ELm16ELm8EEENS_9allocatorIS3_"
+    "EEE9push_backB8nn210108ERKS3_");
 void TextBoxEx_188ac20(__int64 a1, _BYTE* a2, unsigned __int16* a3);
 
 __attribute__((swiftcall)) void TextBoxEx_188a640(PSEUDO_X8 x8_, __int64 a1,
@@ -109,7 +113,7 @@ __attribute__((swiftcall)) void TextBoxEx_188a640(PSEUDO_X8 x8_, __int64 a1,
   v9[12] = a3;
   v9[13] = 0;
   *v10 = ui_control_TextBoxEx_vtable;
-  v15 = GameRoutine_576600(a1, "Text");
+  v15 = GameHr_576600(a1, "Text");
   v17 = 0;
   if (a2 != 0) {
     v16 = v15;
@@ -140,7 +144,7 @@ __attribute__((swiftcall)) void TextBoxEx_188a640(PSEUDO_X8 x8_, __int64 a1,
     }
   }
   v9[13] = v17;
-  result = GameRoutine_188a3a0(v10);
+  result = GameHr_188a3a0(v10);
   *a4 = v10;
   a4[1] = v9;
   v9[3] = TextBoxEx_188aec0_ptr;
@@ -219,7 +223,7 @@ __attribute__((swiftcall)) void TextBoxEx_188a7e0(PSEUDO_X8 x8_, __int64 a1,
     }
     v7[13] = v14;
   }
-  result = GameRoutine_188a3a0(v8);
+  result = GameHr_188a3a0(v8);
   *a3 = v8;
   a3[1] = v7;
   v7[3] = TextBoxEx_188aec0_ptr;
@@ -262,14 +266,16 @@ __attribute__((swiftcall)) void TextBoxEx_188aa00(PSEUDO_X8 x8_,
           result = (__int64*)(*(__int64 (**)(__int64*))(*v6 + 16))(v6);
           a3 = v5;
           if (result == GameData_212dfc8) {
-            GameRoutine_188a480(a3, v4[9], v6);
+            _ZN2ui6Layout10GetControlINS_7control13EmbeddedImageEEENSt3__18weak_ptrIT_EEPN2nn4ui2d4PaneE(
+                a3, v4[9], v6);
             return;
           }
           do {
             result = (__int64*)*result;
           } while (result != GameData_212dfc8 && result != nullptr);
           if (result != nullptr) {
-            GameRoutine_188a480(a3, v4[9], v6);
+            _ZN2ui6Layout10GetControlINS_7control13EmbeddedImageEEENSt3__18weak_ptrIT_EEPN2nn4ui2d4PaneE(
+                a3, v4[9], v6);
             return;
           }
         }

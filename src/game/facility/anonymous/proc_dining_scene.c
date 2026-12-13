@@ -7,7 +7,7 @@ extern __int64 game_script_hub_g_frame_counter_ptr[3];
 void ProcDiningScene_92a210();
 __attribute__((swiftcall)) void
 ForceContinueBGMBinder_1487fc0(PSEUDO_X8, __int64, unsigned __int8);
-__int64 GameRoutine_14877f0(__int64, __int64);
+__int64 GameHr_14877f0(__int64, __int64);
 __int64 game_HashString(__int64 result);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern _UNKNOWN GameData_1acee59;
@@ -15,7 +15,7 @@ extern __int64 GameData_21f4010;
 extern __int64 fw_memory_g_heap_manager_ptr;
 unsigned __int64
 ProcDiningScene_StartFade_alt1() __asm__("ProcDiningScene_StartFade");
-void GameRoutine_14877f0_alt1(__int64, __int64) __asm__("GameRoutine_14877f0");
+void GameRoutine_14877f0_alt1(__int64, __int64) __asm__("GameHr_14877f0");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void ProcDiningScene_StartFade();

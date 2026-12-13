@@ -2,12 +2,12 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_155fbe0(_QWORD, _QWORD);
-__int64 GameRoutine_1572370(_QWORD, _QWORD);
-__int64 GameRoutine_159da00(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_159e540(_QWORD);
-__int64 GameRoutine_16ef9a0(__int64*);
-__int64 GameRoutine_16efdf0(_QWORD, _QWORD);
+__int64 LayoutAccessor_155fbe0(_QWORD, _QWORD);
+__int64 ui_1572370(_QWORD, _QWORD);
+__int64 game_159da00(_QWORD, _QWORD, _QWORD);
+__int64 game_159e540(_QWORD);
+__int64 game_menu_16ef9a0(__int64*);
+__int64 game_menu_16efdf0(_QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_menu_GameMenu_Unknown135(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -18,7 +18,8 @@ extern __int64 GameData_2203490;
 extern __int64* GameData_212e008[9];
 extern char GameData_225c920;
 extern int GameData_2174ef4;
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 __int64 CmdBtlCommandMenu_Unknown85(__int64 a1);
 __int64 CmdBtlCommandMenu_Unknown122(__int64 a1);
 __int64 CmdBtlCommandMenu_161ac20(__int64 a1);
@@ -34,7 +35,7 @@ extern _QWORD GameData_1b01768[4];
 extern __int64* GameData_212ea58;
 extern __int64 GameData_221a540;
 __int64 CmdBtlCommandMenu_Unknown139(__int64 a1, int a2, char a3);
-_QWORD* GameRoutine_159e540_alt1(__int64) __asm__("GameRoutine_159e540");
+_QWORD* GameRoutine_159e540_alt1(__int64) __asm__("game_159e540");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 
@@ -65,7 +66,7 @@ __int64 CmdBtlCommandMenu_Unknown85(__int64 a1)
   __int64 v24;
   unsigned int v25;
 
-  GameRoutine_16ef9a0(a1);
+  game_menu_16ef9a0(a1);
   v2 = GameData_2203490;
   v3 = *(_QWORD*)(GameData_2203490 + 640);
   v4 = *(_QWORD*)(GameData_2203490 + 648);
@@ -129,7 +130,7 @@ LABEL_9:
   else {
     v13 = 0;
   }
-  GameRoutine_16efdf0(a1, v13);
+  game_menu_16efdf0(a1, v13);
   v15 = GameData_2203490;
   v16 = *(_QWORD*)(GameData_2203490 + 640);
   v17 = *(_QWORD*)(GameData_2203490 + 648);
@@ -164,14 +165,14 @@ LABEL_9:
 
 LABEL_26:
   v21 = (*(__int64 (**)(__int64))(*(_QWORD*)v16 + 16LL))(v16);
-  GameRoutine_1572370(
-      a1 + 848, (int)((*(_QWORD*)(v21 + 48) - *(_QWORD*)(v21 + 40)) >> 4) > 1);
-  v22 = GameRoutine_155fbe0(a1 + 848, "L_ArrowL");
+  ui_1572370(a1 + 848,
+             (int)((*(_QWORD*)(v21 + 48) - *(_QWORD*)(v21 + 40)) >> 4) > 1);
+  v22 = LayoutAccessor_155fbe0(a1 + 848, "L_ArrowL");
   v23 = (*(__int64 (**)(__int64))(*(_QWORD*)a1 + 192LL))(a1);
-  GameRoutine_159da00(v22, v23, 14);
-  v24 = GameRoutine_155fbe0(a1 + 848, "L_ArrowR");
+  game_159da00(v22, v23, 14);
+  v24 = LayoutAccessor_155fbe0(a1 + 848, "L_ArrowR");
   v25 = (*(__int64 (**)(__int64))(*(_QWORD*)a1 + 192LL))(a1);
-  return GameRoutine_159da00(v24, v25, 15);
+  return game_159da00(v24, v25, 15);
 }
 
 __int64 CmdBtlCommandMenu_Unknown139(__int64 a1, int a2, char a3)
@@ -621,7 +622,7 @@ __int64 CmdBtlCommandMenu_Unknown135(__int64 a1, __int64 a2)
         v8 = v6;
         v14 = v6;
         if (v12_.v13 == nullptr) {
-          GameRoutine_60a310(0, v7);
+          _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, v7);
         }
         if (((*(__int64 (**)(_QWORD*, __int64*))(*v12_.v13 + 48LL))(v12_.v13,
                                                                     &v14) &

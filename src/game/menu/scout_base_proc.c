@@ -3,10 +3,10 @@
 #pragma GCC visibility push(hidden)
 
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
-__int64 GameRoutine_16477d0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_16477d0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_60a020(_QWORD, _QWORD);
 __int64 GameRoutine_67ed20(_QWORD);
-__int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_f6c320(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 HubTalkNatives_e14270(_QWORD, _QWORD);
 __int64 ScoutBaseProc_f6c060_alt1(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
@@ -36,7 +36,7 @@ __attribute__((swiftcall)) void GameSituation_906320(PSEUDO_X8, __int64,
                                                      __int64*);
 __attribute__((swiftcall)) void TransporterConst_89b3d0(PSEUDO_X8, _QWORD*,
                                                         _QWORD*, int);
-__int64 GameRoutine_171ef60(__int64, __int64);
+__int64 GameHr_171ef60(__int64, __int64);
 __int64 UnitUtil_1212be0(__int64, __int64);
 __n128 nn_os_LockMutex(_QWORD);
 __n128 nn_os_UnlockMutex(_QWORD);
@@ -46,14 +46,15 @@ extern __int64* GameData_212c878[6];
 extern __int64* game_map_MapRandom_instance__ptr[3];
 extern __int64 game_GameModeData_instance_;
 extern __int64 game_TransporterConst_List_instance__ptr[6];
-void __attribute__((noreturn)) GameRoutine_60a310();
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 __int64 game_menu_ScoutBaseProc_ShowItemDialog_lambda0_Invoke(__int64 a1);
 _QWORD* GameHr_f6c320(__int64, _BYTE**, const char*, __int64, __int64, __int64);
 _QWORD* ScoutBaseProc_f6c060_alt3(__int64, const char**, const char*, __int64,
                                   __int64,
                                   __int64) __asm__("ScoutBaseProc_f6c060");
 __int64 GameRoutine_16477d0_alt1(__int64, const char*, __int64,
-                                 __int64) __asm__("GameRoutine_16477d0");
+                                 __int64) __asm__("GameHr_16477d0");
 __int64 GameRoutine_60a020_alt1(__int64,
                                 const char*) __asm__("GameRoutine_60a020");
 __int64 HubTalkNatives_e14270_alt1(__int64,
@@ -63,7 +64,7 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 char* GameHr_67ed20(_QWORD*);
 char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("GameRoutine_a4dbe0");
+                              void*) __asm__("task_a4dbe0");
 void BasicMenuCursor_16e0c00_alt1(_QWORD*,
                                   __int64) __asm__("BasicMenuCursor_16e0c00");
 _QWORD* ScoutBaseProc_f6c060(__int64 a1, _BYTE** a2, const char* a3, __int64 a4,
@@ -409,7 +410,7 @@ __int64 game_menu_ScoutBaseProc_ShowItemDialog_lambda0_Invoke(__int64 a1)
     v45_.v46 = v2;
     GameSituation_906320((void*)(v47_.v47), game_GameModeData_instance_ + 136,
                          &v45_.v45);
-    GameRoutine_171ef60(v3, v47_.v49);
+    GameHr_171ef60(v3, v47_.v49);
     return 2;
   }
   v4 = *v1;
@@ -508,7 +509,7 @@ __int64 game_menu_ScoutBaseProc_ShowItemDialog_lambda0_Invoke(__int64 a1)
     do {
       if (*(_WORD*)(*(_QWORD*)(v30 + 8) + v32 + 2) != 0) {
         if (v47_.v48 == nullptr) {
-          GameRoutine_60a310();
+          _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
         }
         (*(void (**)(_QWORD*))(*v47_.v48 + 48LL))(v47_.v48);
       }

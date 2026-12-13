@@ -2,13 +2,17 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1a09ce0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1a0a680(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+        _QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt(
+        _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_60a060(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_634d80(_QWORD, _QWORD);
+__int64 GameHr_634d80(_QWORD, _QWORD);
 __int64 GameRoutine_6b7f00(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_c48320(_QWORD, _QWORD);
-__int64 GameRoutine_c6a240(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_c6a240(_QWORD, _QWORD, _QWORD);
 __int64 LightingAnimModule_c65df0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                                   _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                                   _QWORD, _QWORD);
@@ -27,8 +31,8 @@ extern __int128 GameData_1a82c50;
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern char GameData_1a9f09e;
-unsigned __int64 GameRoutine_c3fae0(unsigned __int64 result, __int64, __int64,
-                                    __int64, __int64, char);
+unsigned __int64 wld_GfxLoader_loadFogTexture(unsigned __int64 result, __int64,
+                                              __int64, __int64, __int64, char);
 void __attribute__((noreturn)) GameRoutine_c47570(void);
 void __attribute__((noreturn)) String_60a1d0(_QWORD);
 __int64 Manager_c439a0(_QWORD* a1);
@@ -51,12 +55,14 @@ __int64* Manager_c475a0_alt1(__int64* result,
 __int64 Manager_c477c0_alt1(__int64 result) __asm__("Manager_c477c0");
 _QWORD* Manager_c47c80_alt1(_QWORD* result,
                             char** a2) __asm__("Manager_c47c80");
-__int64
-GameRoutine_1a09ce0_alt1(__int64, const char*,
-                         unsigned __int64) __asm__("GameRoutine_1a09ce0");
-__int64
-GameRoutine_1a0a680_alt1(__int64, unsigned __int64, const char*,
-                         unsigned __int64) __asm__("GameRoutine_1a0a680");
+__int64 GameRoutine_1a09ce0_alt1(
+    __int64, const char*,
+    unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
+                              "9allocatorIcEEE6appendEPKcm_plt");
+__int64 GameRoutine_1a0a680_alt1(
+    __int64, unsigned __int64, const char*,
+    unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
+                              "9allocatorIcEEE6insertEmPKcm_plt");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -79,7 +85,7 @@ void GfxLoader_c48320(_QWORD*, __int64*);
 void Manager_c47290_alt1(__int64) __asm__("Manager_c47290");
 void Manager_c475a0(__int64* a1, _QWORD* a2);
 void Manager_c47c80(_QWORD* a1, __int64* a2);
-__int64 GameRoutine_634d80_alt1(__int64, __int64) __asm__("GameRoutine_634d80");
+__int64 GameRoutine_634d80_alt1(__int64, __int64) __asm__("GameHr_634d80");
 void Manager_c46910(__int64 a1);
 void Manager_c46bf0(_QWORD* a1, __int64 a2, unsigned __int64 a3);
 void Manager_c47290(__int64 a1);
@@ -202,7 +208,7 @@ unsigned __int64 Manager_c444d0(unsigned __int64 result, int a2)
     else {
       v12 = *(_QWORD*)(result + 56);
     }
-    return GameRoutine_c3fae0(result, v8, v6, v11, v12, 0);
+    return wld_GfxLoader_loadFogTexture(result, v8, v6, v11, v12, 0);
   }
   return result;
 }
@@ -264,7 +270,7 @@ unsigned __int64 Manager_c44560(unsigned __int64 result, int a2)
     else {
       v12 = *(_QWORD*)(result + 56);
     }
-    return GameRoutine_c3fae0(result, v8, v6, v11, v12, 1);
+    return wld_GfxLoader_loadFogTexture(result, v8, v6, v11, v12, 1);
   }
   return result;
 }
@@ -867,7 +873,9 @@ LABEL_85:
   }
   memmove(v62, v45, v46);
   v62[v46] = 0;
-  a1 = GameRoutine_1a0a680(&v94_.v94, 0, "Preset/", 7);
+  a1 =
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt(
+          &v94_.v94, 0, "Preset/", 7);
   v40 = *(_QWORD*)(a1 + 8);
   v72 = *(char**)(a1 + 16);
   v38 = *(char**)a1;
@@ -915,7 +923,9 @@ LABEL_99:
   }
   memmove(v74, v50, v51);
   v74[v51] = 0;
-  v77 = (__int64*)GameRoutine_1a0a680(v92, 0, "Preset/", 7);
+  v77 = (__int64*)
+      _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_plt(
+          v92, 0, "Preset/", 7);
   v79 = v77[1];
   v78 = (char*)v77[2];
   v94_.v94 = *v77;
@@ -961,7 +971,7 @@ LABEL_114:
       LightingAnimModule_c65df0(*(_QWORD*)(*(_QWORD*)v19 + 392LL), v88, v89,
                                 v90, v91, v81, v82, v37, v38, v84, v55, v56);
   if (v61 != 0) {
-    result = GameRoutine_c6a240(*(_QWORD*)(*(_QWORD*)v19 + 392LL), v60, v61);
+    result = GameHr_c6a240(*(_QWORD*)(*(_QWORD*)v19 + 392LL), v60, v61);
   }
   if ((v94_.v94 & 1) != 0 && v94_.v96 != nullptr) {
     v86 = 128;

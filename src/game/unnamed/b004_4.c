@@ -3,13 +3,14 @@
 #pragma GCC visibility push(hidden)
 
 extern __int64 GameData_212bf68;
-__int64 GameRoutine_1a0a4e0(_QWORD, _QWORD);
-__int64 GameRoutine_1a0b950(_QWORD, _QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
-unsigned __int8* GameRoutine_638b90(char*, unsigned __int8**, __int16);
+__int64 _ZN2nn3mem17StandardAllocator4FreeEPv_plt(_QWORD, _QWORD);
+__int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
+unsigned __int8* GameHr_638b90(char*, unsigned __int8**, __int16);
 void __attribute__((noreturn)) GameRoutine_639520(__int64);
 __int64 GameRoutine_639910(char*, _QWORD*);
-__int64 GameRoutine_63d030(__int64, __int64, __int64, __int64, __int64);
+__int64 GameHr_63d030(__int64, __int64, __int64, __int64, __int64);
 __int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_67afd0(_QWORD);
 unsigned __int128 GameHr_639910(char*, _QWORD*);
@@ -41,7 +42,7 @@ __int64 GameHr_642fe0(__int64 a1, __int64* a2)
   v9_.v11 = 32;
   if (**(_BYTE**)(a1 + 16) == 1) {
     v4 = *(unsigned __int8***)a1;
-    v5 = GameRoutine_638b90((char*)&v9_.v9, *(unsigned __int8***)a1, 292);
+    v5 = GameHr_638b90((char*)&v9_.v9, *(unsigned __int8***)a1, 292);
     if ((unsigned int)BYTE1(v9_.v9) - 8 >= 2 && BYTE1(v9_.v9) != 0) {
       fs_639520((__int64)"a pointer");
     }
@@ -49,7 +50,7 @@ __int64 GameHr_642fe0(__int64 a1, __int64* a2)
   }
   v7 = *(__int64**)(a1 + 8);
   v8 = GameHr_639910((char*)&v9_.v9, v7);
-  result = GameRoutine_63d030(
+  result = GameHr_63d030(
       v2, (__int64)v7,
       ((unsigned __int64)v8 & 0xFFFFFFFFFFFF00FFLL) |
           (((unsigned __int64)v8 & 0xFF00) == 0x900 ? 0x700 : 0x600) | 0x20,
@@ -159,7 +160,7 @@ LABEL_19:
     }
     if (v15 != 0) {
       if (v15 >> 61 != 0) {
-        GameRoutine_60a210(result);
+        _ZSt28__throw_bad_array_new_lengthB8nn210108v(result);
       }
       v16 = result;
       v17 = a2;
@@ -174,7 +175,7 @@ LABEL_19:
     v20 = (__int64)&v10[v18 + -8 * v11];
     *(_QWORD*)&v10[v18] = a2;
     v9 = (__int64)&v10[v18 + 8];
-    GameRoutine_1a0b950(v20, v2, v10);
+    memcpy_plt(v20, v2, v10);
     result = v16;
     *v16 = v20;
     v16[1] = v9;
@@ -184,7 +185,7 @@ LABEL_19:
       if (*(_QWORD*)(*(_QWORD*)v14 + 200LL) == 0) {
         v21 = 56;
       }
-      GameRoutine_1a0a4e0(*(_QWORD*)v14 + v21, v2);
+      _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v14 + v21, v2);
       result = v16;
     }
   }

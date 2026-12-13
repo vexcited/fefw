@@ -3,15 +3,15 @@
 #pragma GCC visibility push(hidden)
 
 __int64 ConstructString_1901f0(_QWORD);
-__int64 GameRoutine_14a650(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_14ab40(_QWORD, const char*);
-__int64 GameRoutine_14ad40(_QWORD, const char*);
-__int64 GameRoutine_179810(_QWORD);
-__int64 GameRoutine_190240(_QWORD);
-__int64 GameRoutine_634d80(_QWORD, _QWORD);
+__int64 llvm_libcxx_21_libcxx_include___vector_14a650(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_14ab40(_QWORD, const char*);
+__int64 snd_14ad40(_QWORD, const char*);
+__int64 GameHr_179810(_QWORD);
+__int64 GameHr_190240(_QWORD);
+__int64 GameHr_634d80(_QWORD, _QWORD);
 __int64 GameRoutine_6542d0(_QWORD, _QWORD);
-__int64 GameRoutine_6544c0(_QWORD, _QWORD);
-__int64 GameRoutine_a392e0(__int64, const char*, ...);
+__int64 as_6544c0(_QWORD, _QWORD);
+__int64 TargetFile_a392e0(__int64, const char*, ...);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 nn_os_AcquireReadLock(_QWORD);
@@ -37,12 +37,12 @@ __int64 TargetElfFile_Unknown9(__int64 a1);
 __int64 TargetElfFile_Unknown10(__int64 a1);
 __int64 TargetElfFile_Unknown14(_QWORD* a1, const char* a2);
 __int64 TargetElfFile_Unknown15(_QWORD* a1, const char* a2);
-_DWORD* GameRoutine_6544c0_alt1(__int64, __int64) __asm__("GameRoutine_6544c0");
+_DWORD* GameRoutine_6544c0_alt1(__int64, __int64) __asm__("as_6544c0");
 _QWORD*
 ConstructString_1901f0_alt1(_QWORD* result) __asm__("ConstructString_1901f0");
-__int64 GameRoutine_190240_alt1(__int64) __asm__("GameRoutine_190240");
+__int64 GameRoutine_190240_alt1(__int64) __asm__("GameHr_190240");
 __int64 GameRoutine_a392e0_alt1(__int64, __int64,
-                                ...) __asm__("GameRoutine_a392e0");
+                                ...) __asm__("TargetFile_a392e0");
 __int64 fs_Manager_createFileAsync_fs_File(__int64, __int64);
 __int64 nn_os_AcquireWriteLock_alt1(__int64) __asm__("nn_os_AcquireWriteLock");
 __int64 nn_os_LockMutex_alt1(__int64) __asm__("nn_os_LockMutex");
@@ -50,7 +50,7 @@ __int64 nn_os_ReleaseWriteLock_alt1(__int64) __asm__("nn_os_ReleaseWriteLock");
 __int64 nn_os_UnlockMutex_alt1(__int64) __asm__("nn_os_UnlockMutex");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
-__int64 GameRoutine_634d80_alt1(__int64, __int64) __asm__("GameRoutine_634d80");
+__int64 GameRoutine_634d80_alt1(__int64, __int64) __asm__("GameHr_634d80");
 __int64 ProxySnd_179810(__int64);
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -71,7 +71,7 @@ __int64 TargetElfFile_Destructor(_QWORD* a1)
   }
   v4 = a1[9];
   if (v4 != 0) {
-    GameRoutine_634d80(*(_QWORD*)(v4 + 8), v4);
+    GameHr_634d80(*(_QWORD*)(v4 + 8), v4);
     a1[9] = 0;
   }
   if (a1[12] != 0) {
@@ -79,7 +79,7 @@ __int64 TargetElfFile_Destructor(_QWORD* a1)
                                                          a1[12]);
     a1[12] = 0;
   }
-  return GameRoutine_179810(a1);
+  return GameHr_179810(a1);
 }
 
 void TargetElfFile_DeletingDestructor(_QWORD* a1)
@@ -292,7 +292,7 @@ __int64 TargetElfFile_Unknown7(__int64 a1)
         v9 = *(_QWORD*)(a1 + 72);
         v5 = a1;
         if (v9 != 0) {
-          GameRoutine_634d80(*(_QWORD*)(v9 + 8), v9);
+          GameHr_634d80(*(_QWORD*)(v9 + 8), v9);
           v5 = a1;
           *(_QWORD*)(a1 + 72) = 0;
         }
@@ -352,11 +352,11 @@ __int64 TargetElfFile_Unknown14(_QWORD* a1, const char* a2)
     v4 = (*(__int64 (**)(_QWORD*))(*a1 + 80LL))(a1);
     v5 = (*(__int64 (**)(_QWORD, __int64, __int64))(
         **(_QWORD**)snd_g_memory_ptr[0] + 16LL))(*snd_g_memory_ptr[0], 120, 32);
-    GameRoutine_14a650(v5, v3, v4);
+    llvm_libcxx_21_libcxx_include___vector_14a650(v5, v3, v4);
     v2 = v5;
     a1[11] = v5;
   }
-  return GameRoutine_14ab40(v2, a2);
+  return GameHr_14ab40(v2, a2);
 }
 
 __int64 TargetElfFile_Unknown15(_QWORD* a1, const char* a2)
@@ -372,11 +372,11 @@ __int64 TargetElfFile_Unknown15(_QWORD* a1, const char* a2)
     v4 = (*(__int64 (**)(_QWORD*))(*a1 + 80LL))(a1);
     v5 = (*(__int64 (**)(_QWORD, __int64, __int64))(
         **(_QWORD**)snd_g_memory_ptr[0] + 16LL))(*snd_g_memory_ptr[0], 120, 32);
-    GameRoutine_14a650(v5, v3, v4);
+    llvm_libcxx_21_libcxx_include___vector_14a650(v5, v3, v4);
     v2 = v5;
     a1[11] = v5;
   }
-  return GameRoutine_14ad40(v2, a2);
+  return snd_14ad40(v2, a2);
 }
 
 #pragma GCC visibility pop

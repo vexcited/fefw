@@ -3,17 +3,16 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_16e0c00(_QWORD, _QWORD);
-__int64 GameRoutine_16eb960(_QWORD, _QWORD);
+__int64 GameHr_16eb960(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
-__int64* GameRoutine_820d50(int);
+__int64* game_820d50(int);
 extern __int64 (*game_map_anonymous_EntrustKindMenuItem_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_GameModeData_instance_;
 bool EntrustMenuItem_Unknown6();
 __int64 EntrustMenuItem_Unknown25(__int64 a1);
-__int64 GameRoutine_16eb960_alt1(__int64,
-                                 _QWORD*) __asm__("GameRoutine_16eb960");
+__int64 GameRoutine_16eb960_alt1(__int64, _QWORD*) __asm__("GameHr_16eb960");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -24,7 +23,7 @@ bool EntrustMenuItem_Unknown6()
   __int64* v0;
   __int64 v1;
 
-  v0 = GameRoutine_820d50(4);
+  v0 = game_820d50(4);
   return game_GameModeData_instance_ == 0 ||
          (v1 = game_GameVariableTable_Find(
               *(_QWORD*)(game_GameModeData_instance_ + 48), v0)) == 0 ||

@@ -3,11 +3,11 @@
 #pragma GCC visibility push(hidden)
 
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
-double GameRoutine_dcd0(unsigned __int8, __int64);
+double GameHr_dcd0(unsigned __int8, __int64);
 extern _UNKNOWN* GameData_212ce38;
 extern __int64 fw_memory_g_heap_manager_ptr;
-unsigned __int64 GameRoutine_1a09c70(const char*);
-unsigned __int64 GameRoutine_dc10(unsigned __int8, __int64);
+unsigned __int64 strlen_plt(const char*);
+unsigned __int64 GameHr_dc10(unsigned __int8, __int64);
 unsigned int* game_6b7f00(unsigned int*, unsigned __int64, unsigned int*,
                           __int64, __int64*);
 unsigned __int128 game_6b7f00_pair(unsigned int*, unsigned __int64,
@@ -134,7 +134,7 @@ float world_c47a00(_QWORD* a1, __int64 a2)
     }
     if ((*(_BYTE*)v11 & 0x7F) == 8 &&
         ((v29_.v29 & 1) == 0 ? (v13 = (char*)&v29_.v29 + 1) : (v13 = v29_.v31),
-         v14 = GameRoutine_1a09c70(v13), v15 = *(unsigned int**)(v11 + 1),
+         v14 = strlen_plt(v13), v15 = *(unsigned int**)(v11 + 1),
          v32[0] = (__int64)v13, v32[1] = v14,
          v16 = ({
            unsigned __int128 r_ = game_6b7f00_pair(v15, 0, v15, v15[1], v32);
@@ -189,7 +189,7 @@ float world_c47a00(_QWORD* a1, __int64 a2)
   }
   v23 = *v4;
   if ((v23 & 0x7F) == 5) {
-    v2 = GameRoutine_dcd0(v23, *((_QWORD*)v4 + 1)),
+    v2 = GameHr_dcd0(v23, *((_QWORD*)v4 + 1)),
     v0 = COERCE_AS(__typeof__(v0),
                    PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
     v1 = COERCE_AS(__typeof__(v1),
@@ -210,7 +210,7 @@ float world_c47a00(_QWORD* a1, __int64 a2)
   }
   if ((v23 & 0x7F) == 4) {
     v24 = *(_DWORD**)(v5 + 24);
-    *(_DWORD*)v24 = GameRoutine_dc10(v23, *((_QWORD*)v4 + 1)) >> 32,
+    *(_DWORD*)v24 = GameHr_dc10(v23, *((_QWORD*)v4 + 1)) >> 32,
     v0 = COERCE_AS(__typeof__(v0),
                    PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
     v1 = COERCE_AS(__typeof__(v1),

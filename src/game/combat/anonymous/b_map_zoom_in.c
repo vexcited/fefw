@@ -2,20 +2,20 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_10a04e0(__int64*, float*, float*, __int64);
-__int64 GameRoutine_10a0720(__int64*, float*, float*, __int64);
+__int64 GameHr_10a04e0(__int64*, float*, float*, __int64);
+__int64 GameHr_10a0720(__int64*, float*, float*, __int64);
 extern __int64 (*GameData_200cbe8[])();
 extern __int64 (*GameData_200cc68[])();
 __int64 BMapZoomIn_Unknown18(__int64* a1);
 __int64 CombatLegionManager_e2cca0(_QWORD);
-__int64 GameRoutine_10ecb60(long double);
+__int64 GameHr_10ecb60(long double);
 __int64 game_GameView_Update(void);
-__n128 GameRoutine_106e1a0(__int64);
+__n128 GameHr_106e1a0(__int64);
 extern __int64 GameData_21cd0d0;
 extern __int64 GameData_21ec7b0;
 extern int GameData_21d92e0;
 __int64 game_combat_anonymous_BMapZoomIn_Schedule_closure_Invoke();
-__int64 GameRoutine_758bc0(float);
+__int64 GameHr_758bc0(float);
 extern __int64 GameData_21c96a8;
 void BattleUtil_7a96a0(float);
 __int64 game_combat_anonymous_BMapZoomIn_Schedule_closure0_Invoke(__int64 a1,
@@ -43,8 +43,7 @@ __int64 BMapZoomIn_Unknown18(__int64* a1)
   v12 = 0.5;
   v2 = (_QWORD*)a1[20];
   if ((unsigned __int64)v2 >= a1[21]) {
-    v3 = (_QWORD*)GameRoutine_10a04e0(a1 + 19, &v12, (float*)&v11,
-                                      (__int64)v9_.v9);
+    v3 = (_QWORD*)GameHr_10a04e0(a1 + 19, &v12, (float*)&v11, (__int64)v9_.v9);
   }
   else {
     v2[2] = GameData_200cbe8;
@@ -72,7 +71,7 @@ LABEL_9:
   v11 = 1065353216;
   v12 = 0.0;
   if ((unsigned __int64)v3 >= a1[21]) {
-    v6 = GameRoutine_10a0720(a1 + 19, &v12, (float*)&v11, (__int64)v9_.v9);
+    v6 = GameHr_10a0720(a1 + 19, &v12, (float*)&v11, (__int64)v9_.v9);
   }
   else {
     v3[2] = GameData_200cc68;
@@ -113,8 +112,8 @@ __int64 game_combat_anonymous_BMapZoomIn_Schedule_closure_Invoke()
       }
     }
   }
-  *(__n128*)&v2 = GameRoutine_106e1a0(GameData_21ec7b0);
-  v3 = GameRoutine_10ecb60(v2);
+  *(__n128*)&v2 = GameHr_106e1a0(GameData_21ec7b0);
+  v3 = GameHr_10ecb60(v2);
   return CombatLegionManager_e2cca0(v3);
 }
 
@@ -149,7 +148,7 @@ __int64 game_combat_anonymous_BMapZoomIn_Schedule_closure0_Invoke(__int64 a1,
                 0x1.0000000000000p+3f) +
         0x1.0000000000000p+0f;
   }
-  result = GameRoutine_758bc0(v3);
+  result = GameHr_758bc0(v3);
   if (GameData_21c96a8 != 0) {
     *(float*)(*(_QWORD*)(GameData_21c96a8 + 8) + 32LL) = v3;
   }

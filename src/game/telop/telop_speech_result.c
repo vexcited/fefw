@@ -4,20 +4,20 @@
 #pragma GCC visibility push(hidden)
 
 extern __int64* GameData_212e348;
-__int64* GameRoutine_1760e40(__int64, unsigned int);
+__int64* game_telop_1760e40(__int64, unsigned int);
 __int64 GameHr_1840740(__int64, unsigned int, __int64, unsigned __int8, char);
 __int64 GameRoutine_60a020(__int64, const char*);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 ui_LayoutAccessor_FindPane(__int64*, const char*);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, const char*);
-char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
+char* task_a4dbe0(__int64, const char*, char, void*);
 extern __int64* GameData_212d670[3];
 extern __int64* GameData_212d678[2];
 extern __int64* msg_MessageManager_instance__ptr[2];
 extern char** msg_MessageManager_empty_text__ptr;
 void* GameHr_67ed20(_QWORD*);
 void* game_97b2f0(__int64);
-void GameRoutine_156c5d0(__int64, __int64, char);
+void game_156c5d0(__int64, __int64, char);
 __int64 TelopSpeechResult_Unknown57(__int64* a1);
 
 __int64 TelopSpeechResult_Unknown57(__int64* a1)
@@ -35,7 +35,7 @@ __int64 TelopSpeechResult_Unknown57(__int64* a1)
   msg_TagSelector tag_;
 
   msg_TagSelector_Construct(&tag_, GameData_212e348 + 2);
-  v2 = GameRoutine_1760e40((__int64)a1, 0xBu);
+  v2 = game_telop_1760e40((__int64)a1, 0xBu);
   if ((*(unsigned int (**)(__int64*))(*a1 + 464))(a1) != 0) {
     v3 = "MID_Sys_Result_Msg_Recruit_Boost";
   }
@@ -57,12 +57,12 @@ __int64 TelopSpeechResult_Unknown57(__int64* a1)
     v7 = *msg_MessageManager_empty_text__ptr;
   }
   GameRoutine_60a020(*msg_MessageManager_instance__ptr[0] + 14704, v7);
-  v8 = GameRoutine_a4dbe0(*v6, v3, 0, &tag_);
+  v8 = task_a4dbe0(*v6, v3, 0, &tag_);
   if (v8 != nullptr) {
     v9 = (__int64)v8;
     v10 = ui_LayoutAccessor_FindTextBox(v2, "T_Txt");
     if (v10 != 0) {
-      GameRoutine_156c5d0(v10, v9, 0);
+      game_156c5d0(v10, v9, 0);
     }
   }
   v11 = ui_LayoutAccessor_FindPane(v2, "Face");

@@ -20,11 +20,11 @@ __int64 TelopGrowMastery_DeletingDestructor_alt1(__int64 a1) __asm__(
 __int64 LayoutAccessor_1562cf0(__int64 result, const char*);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
-__int64* GameRoutine_1760e40(__int64, unsigned int);
+__int64* game_telop_1760e40(__int64, unsigned int);
 __int64 Alignment_56b600(__int64 result);
 __int64 GameHr_1840740(__int64, unsigned int, __int64, unsigned __int8, char);
-__int64 GameRoutine_1750020(__int64, __int64*, __int64, char, signed int,
-                            unsigned int);
+__int64 GaugeUtil_1750020(__int64, __int64*, __int64, char, signed int,
+                          unsigned int);
 __int64 GameRoutine_60a020(__int64, const char*);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
@@ -34,7 +34,7 @@ __int64 ui_LayoutAccessor_FindAlignment(__int64*, const char*);
 __int64 ui_LayoutAccessor_FindPane(__int64*, const char*);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, const char*);
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, const char*, char);
-char* GameRoutine_a4dbe0(__int64, const char*, char, void*);
+char* task_a4dbe0(__int64, const char*, char, void*);
 char* game_util_Format(const char*, ...);
 extern __int64* GameData_212d670[3];
 extern __int64* GameData_212d678[2];
@@ -43,7 +43,7 @@ extern __int64* msg_MessageManager_instance__ptr[2];
 extern char** msg_MessageManager_empty_text__ptr;
 void* GameHr_67ed20(_QWORD*);
 void* game_97b2f0(__int64);
-void GameRoutine_156c5d0(__int64, __int64, char);
+void game_156c5d0(__int64, __int64, char);
 __int64 TelopGrowMastery_Unknown57(__int64 a1);
 void game_telop_TelopResult_Destroy_TelopResult_alt1(__int64) __asm__(
     "game_telop_TelopResult_Destroy_TelopResult");
@@ -132,7 +132,7 @@ __int64 TelopGrowMastery_Unknown57(__int64 a1)
     __int64 v41;
   } v23_;
 
-  v2 = GameRoutine_1760e40(a1, 8u);
+  v2 = game_telop_1760e40(a1, 8u);
   v3 = *(_QWORD*)(a1 + 1168);
   v4 = v2;
   if (*(_BYTE*)(v3 + 2136) != 0) {
@@ -169,12 +169,12 @@ __int64 TelopGrowMastery_Unknown57(__int64 a1)
   v23_.v41 = 8;
   v23_.v27 = -65529;
   v23_.v28 = -65528;
-  v9 = GameRoutine_a4dbe0(v8, "MID_Sys_Result_Msg_Skill_EXP_Up", 0, &v23_.v23);
+  v9 = task_a4dbe0(v8, "MID_Sys_Result_Msg_Skill_EXP_Up", 0, &v23_.v23);
   if (v9 != nullptr) {
     v10 = (__int64)v9;
     v11 = ui_LayoutAccessor_FindTextBox(v4, "T_Txt");
     if (v11 != 0) {
-      GameRoutine_156c5d0(v11, v10, 0);
+      game_156c5d0(v11, v10, 0);
     }
   }
   v12 = ui_LayoutAccessor_FindPane(v4, "Face");
@@ -200,12 +200,12 @@ __int64 TelopGrowMastery_Unknown57(__int64 a1)
     v21_.v22 = 0;
     v16 = 1;
   }
-  GameRoutine_1750020(
-      a1 + 1184, (__int64*)&v21_.v21, *(_QWORD*)(a1 + 1168),
-      *(_BYTE*)(a1 + 1176),
-      *(unsigned __int16*)(*(_QWORD*)(a1 + 1168) +
-                           2LL * *(unsigned __int8*)(a1 + 1176) + 514),
-      *(_DWORD*)(a1 + 1180));
+  GaugeUtil_1750020(a1 + 1184, (__int64*)&v21_.v21, *(_QWORD*)(a1 + 1168),
+                    *(_BYTE*)(a1 + 1176),
+                    *(unsigned __int16*)(*(_QWORD*)(a1 + 1168) +
+                                         2LL * *(unsigned __int8*)(a1 + 1176) +
+                                         514),
+                    *(_DWORD*)(a1 + 1180));
   if (v21_.v22 != 0) {
     std___1___shared_weak_count___release_weak_alt1(v21_.v22);
   }

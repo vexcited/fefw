@@ -2,10 +2,16 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_155e140(_QWORD);
-__int64 GameRoutine_1563f90(_QWORD, _QWORD);
-__int64 GameRoutine_1564060(_QWORD);
-__int64 GameRoutine_658c00(_QWORD);
+__int64 LayoutAccessor_155e140(_QWORD);
+__int64
+    _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrIN2ui14LayoutAccessor9AnimationEEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SC_EENS_4lessIS7_EELb1EEENS5_ISH_EEE7destroyEPNS_11__tree_nodeISD_PvEE(
+        _QWORD, _QWORD);
+__int64
+    _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrIN2ui14LayoutAccessorEEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENSA_8NameHashENS_8equal_toIvEELb1EEENS_21__unordered_map_equalIS7_SG_SJ_SH_Lb1EEENS5_ISG_EEED2Ev(
+        _QWORD);
+__int64
+    _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+        _QWORD);
 __int64 game_ProcInst_Unregister(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -22,12 +28,12 @@ __int64 ProcHubUI_1635300_alt1(__int64 a1) __asm__("ProcHubUI_1635300");
 __int64 memmove(_QWORD, _QWORD, _QWORD);
 char* ProcHubUI_1635cc0(char* result, char* a2, char* a3, __int64 a4,
                         __int64 a5, __int64 a6, __int64 a7);
-__int64 GameRoutine_156c5d0(__int64, __int64, char);
+__int64 game_156c5d0(__int64, __int64, char);
 __int64 GameRoutine_1636200(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_1636f50(_QWORD, _QWORD);
 __int64 GameRoutine_1637270(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_1637670(_QWORD, _QWORD);
-__int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_155e830(_QWORD, _QWORD);
 __int64 LayoutAccessor_155fbe0(_QWORD, _QWORD);
 __int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
@@ -71,7 +77,7 @@ __int64 ui_LayoutAccessor_SetPaneVisible_alt1(__int64 result, const char*,
                                               char);
 __int64 ui_LayoutAccessor_SetScale_alt1(__int64 result, _QWORD*);
 char* GameRoutine_a4dbe0_alt1(__int64, const char*, char);
-int GameRoutine_1a09cf0(__int64, __int64, unsigned __int64);
+int memcmp_plt(__int64, __int64, unsigned __int64);
 void GameRoutine_156c5d0_alt1(__int64, __int64, char);
 void Manager_a51e10_alt1(__int64, unsigned int, unsigned int, int);
 __int64 ProcHubUI_16340d0(__int64 result);
@@ -270,12 +276,12 @@ __int64 ProcHubUI_16340d0(__int64 result)
               if (*(_DWORD*)(v10 + 40) == *(_DWORD*)(v14 + 8)) {
                 v24 = *(_QWORD*)(v10 + 56);
                 if (v24 == *(_QWORD*)(v14 + 24) &&
-                    GameRoutine_1a09cf0(*(_QWORD*)(v10 + 48),
-                                        *(_QWORD*)(v14 + 16), v24) == 0) {
+                    memcmp_plt(*(_QWORD*)(v10 + 48), *(_QWORD*)(v14 + 16),
+                               v24) == 0) {
                   v25 = *(_QWORD*)(v10 + 72);
                   if (v25 == *(_QWORD*)(v14 + 40) &&
-                      GameRoutine_1a09cf0(*(_QWORD*)(v10 + 64),
-                                          *(_QWORD*)(v14 + 32), v25) == 0 &&
+                      memcmp_plt(*(_QWORD*)(v10 + 64), *(_QWORD*)(v14 + 32),
+                                 v25) == 0 &&
                       *(unsigned __int8*)(v10 + 80) ==
                           *(unsigned __int8*)(v14 + 48) &&
                       *(unsigned __int8*)(v10 + 81) ==
@@ -439,7 +445,7 @@ __int64 ProcHubUI_Destructor(__int64 a1)
     (*(void (**)(__int64))(*(_QWORD*)v3 + 16LL))(v3);
     std___1___shared_weak_count___release_weak(v3);
   }
-  GameRoutine_155e140(a1 + 168);
+  LayoutAccessor_155e140(a1 + 168);
   v4 = *(_QWORD*)(a1 + 272);
   if (v4 != 0) {
     v5 = *(_QWORD*)(a1 + 280);
@@ -468,15 +474,17 @@ __int64 ProcHubUI_Destructor(__int64 a1)
                                     v4);
     }
   }
-  GameRoutine_155e140(a1 + 168);
+  LayoutAccessor_155e140(a1 + 168);
   v9 = *(_QWORD*)(a1 + 264);
   if (v9 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v9 + 8),
                                   0xFFFFFFFFFFFFFFFFLL) == 0) {
     (*(void (**)(__int64))(*(_QWORD*)v9 + 16LL))(v9);
     std___1___shared_weak_count___release_weak(v9);
   }
-  GameRoutine_1564060(a1 + 216);
-  GameRoutine_1563f90(a1 + 192, *(_QWORD*)(a1 + 200));
+  _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrIN2ui14LayoutAccessorEEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENSA_8NameHashENS_8equal_toIvEELb1EEENS_21__unordered_map_equalIS7_SG_SJ_SH_Lb1EEENS5_ISG_EEED2Ev(
+      a1 + 216);
+  _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrIN2ui14LayoutAccessor9AnimationEEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SC_EENS_4lessIS7_EELb1EEENS5_ISH_EEE7destroyEPNS_11__tree_nodeISD_PvEE(
+      a1 + 192, *(_QWORD*)(a1 + 200));
   v10 = *(_QWORD*)(a1 + 176);
   if (v10 != 0) {
     std___1___shared_weak_count___release_weak(v10);
@@ -493,7 +501,8 @@ __int64 ProcHubUI_Destructor(__int64 a1)
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister(a1);
-  return GameRoutine_658c00(a1 + 88);
+  return _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+      a1 + 88);
 }
 
 char* ProcHubUI_1635cc0(char* result, char* a2, char* a3, __int64 a4,

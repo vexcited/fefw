@@ -19,7 +19,8 @@ GmapTargetLine_Unknown6_alt1(__int64 result) __asm__("GmapTargetLine_Unknown6");
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn)) GameRoutine_19b0930(void);
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64 game_gmap_GmapTargetLine_Impl_TryAdd_closure_Invoke_alt1(
     __int64 result,
     _QWORD* a2) __asm__("game_gmap_GmapTargetLine_Impl_TryAdd_closure_Invoke");
@@ -35,8 +36,8 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 void __attribute__((noreturn))
 GameRoutine_19b0930_alt1() __asm__("GameRoutine_19b0930");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void GmapTargetLine_Destructor(_QWORD* a1);
 void game_gmap_GmapTargetLine_Impl_TryAdd_closure_Invoke(__int64 a1,
                                                          _QWORD* a2);
@@ -44,7 +45,7 @@ _QWORD* PrimitiveDrawManager_19935e0(_QWORD*, __int64, __int64, unsigned int);
 __attribute__((swiftcall)) void game_gmap_13408e0(PSEUDO_X8, _QWORD);
 __attribute__((swiftcall)) void math_Quat_FromYawPitchRoll(PSEUDO_X8, float,
                                                            float, float);
-__int64* GameRoutine_1993840(__int64);
+__int64* gfxa_1993840(__int64);
 __int64* PrimitiveDrawManager_1994180(__int64* result);
 extern _UNKNOWN* GameData_212ea30;
 extern _UNKNOWN GameData_21a60e8;
@@ -56,7 +57,7 @@ extern __int64 GameData_21a60e0;
 extern __int64 game_map_MapColorPalette_g_texture_archives;
 float powf(float, float);
 float sinf(float);
-float32x4_t* GameRoutine_1994460(float32x4_t* result);
+float32x4_t* gfxa_1994460(float32x4_t* result);
 int __cxa_guard_acquire(__int64);
 void __cxa_guard_release(__int64);
 __int64* GmapTargetLine_Unknown4(__int64* result);
@@ -521,8 +522,7 @@ __int64* GmapTargetLine_Unknown4(__int64* result)
 
   v1 = (__int64**)result[1];
   if (v1[1] != *v1) {
-    GameRoutine_1993840(
-        **(_QWORD**)game_map_MapColorPalette_g_texture_archives);
+    gfxa_1993840(**(_QWORD**)game_map_MapColorPalette_g_texture_archives);
     v2 = **(__int64*****)game_map_MapColorPalette_g_texture_archives;
     *((_DWORD*)v2 + 4330) = 0;
     v3 = *v2;
@@ -546,7 +546,7 @@ __int64* GmapTargetLine_Unknown4(__int64* result)
     v12 = *v11;
     v13 = *(float32x4_t**)v12;
     *(_DWORD*)(v12 + 17296) = 0;
-    GameRoutine_1994460(v13);
+    gfxa_1994460(v13);
     v14 = *v1;
     v300 = v1[1];
     if (*v1 != v300) {
@@ -1217,13 +1217,12 @@ __int64* GmapTargetLine_Unknown4(__int64* result)
             }
             ++v32;
           } while (v32 != 25);
-          GameRoutine_1993840(
-              **(_QWORD**)game_map_MapColorPalette_g_texture_archives);
+          gfxa_1993840(**(_QWORD**)game_map_MapColorPalette_g_texture_archives);
           v155 = 1;
           v156 = **(_QWORD**)game_map_MapColorPalette_g_texture_archives;
           v157 = *(float32x4_t**)v156;
           *(_DWORD*)(v156 + 17296) = 1;
-          GameRoutine_1994460(v157);
+          gfxa_1994460(v157);
           v158 = *(float*)(*v16 + 600);
           v314 = vmulq_n_f32(v301, v158);
           v316 = vmulq_n_f32(COERCE_AS(float32x4_t, GameData_1a83610), v158);

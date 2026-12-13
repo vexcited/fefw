@@ -3,12 +3,14 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_156c5d0(_QWORD, _QWORD, _QWORD);
+__int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_1874730(_QWORD, _QWORD);
-__int64 GameRoutine_667ea0(_QWORD, _QWORD);
-__int64 GameRoutine_6680e0(_QWORD, _QWORD);
-__int64 GameRoutine_9c0680(_QWORD);
-__int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_menu_Dialog__CreateBind_game_menu_Dialog(_QWORD, _QWORD);
+__int64
+    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
+        _QWORD, _QWORD);
+__int64 GameHr_9c0680(_QWORD);
+__int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_menu_BasicMenu_Unknown16dd9a0(_QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
@@ -20,8 +22,10 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_TransporterConst_List_instance_;
 extern __int64* GameData_212e348;
 extern __int64* msg_MessageManager_instance__ptr[2];
-void __attribute__((noreturn)) GameRoutine_60a210(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a310(_QWORD);
+void __attribute__((noreturn))
+_ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
+void __attribute__((noreturn))
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD);
 void __attribute__((noreturn)) GameRoutine_874520(_QWORD);
 __int64 ProcObeliskDepositoryMaterialMenu_Unknown85(__int64 a1);
 __int64 ProcObeliskDepositoryMaterialMenu_Unknown109(_QWORD* a1);
@@ -39,11 +43,13 @@ game_facility_anonymous_ProcObeliskDepositoryMaterialMenu_AddItemList_closure_In
 bool game_facility_anonymous_ProcObeliskDepositoryMaterialMenu_SortAndFilter_closure_Invoke(
     __int64 a1, _QWORD* a2);
 __int64* LayoutAccessor_155fbe0(__int64*, __int64);
-__int64 GameRoutine_71fb20(__int64*);
+__int64
+_ZNSt3__15dequeIPN4game11UnrecoveredILj103EEENS_9allocatorIS4_EEE19__add_back_capacityEv(
+    __int64*);
 __int64 LayoutAccessor_1572ac0(__int64*, __int64, unsigned int, unsigned int);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_gameui_15d2a40(__int64*, _WORD*);
-bool GameRoutine_19ef8e0(_QWORD*, _QWORD*);
+bool GameHr_19ef8e0(_QWORD*, _QWORD*);
 extern __int64* GameData_212cd68[26];
 extern __int64* GameData_212e008[9];
 extern __int64* GameData_212e010[8];
@@ -68,10 +74,9 @@ game_facility_anonymous_ProcObeliskDepositoryMaterialMenu_OnInit(__int64 a1);
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
 char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("GameRoutine_a4dbe0");
+                              void*) __asm__("task_a4dbe0");
 void GameHr_1874730(__int64*, char);
-void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("GameRoutine_156c5d0");
+void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 __int64*
 LayoutAccessor_155fbe0_alt1(__int64*,
                             const char*) __asm__("LayoutAccessor_155fbe0");
@@ -80,12 +85,12 @@ LayoutAccessor_1562cf0_alt1(__int64 result,
                             const char*) __asm__("LayoutAccessor_1562cf0");
 __int64 ui_LayoutAccessor_FindPane(__int64*, __int64);
 char* GameRoutine_a4dbe0_alt2(__int64, const char*, char,
-                              void*) __asm__("GameRoutine_a4dbe0");
+                              void*) __asm__("task_a4dbe0");
 extern __int64* GameData_212d670[3];
 extern __int64* GameData_212e028[5];
 extern __int64 GameData_212d690;
-void GameRoutine_156c910(__int64, const char*, int, ...);
-void GameRoutine_157cb40(__int64*, int, __int64, __int64, unsigned int, char);
+void game_156c910(__int64, const char*, int, ...);
+void game_gameui_157cb40(__int64*, int, __int64, __int64, unsigned int, char);
 void ProcObeliskDepositoryMaterialMenu_Unknown141(__int64* a1);
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
@@ -93,12 +98,14 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
 __int64 game_gameui_15d2a40_alt1(__int64,
                                  _WORD*) __asm__("game_gameui_15d2a40");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
-void GameRoutine_71fb20_alt1(__int64*) __asm__("GameRoutine_71fb20");
+void GameRoutine_71fb20_alt1(__int64*) __asm__(
+    "_ZNSt3__15dequeIPN4game11UnrecoveredILj103EEENS_9allocatorIS4_EEE19__add_"
+    "back_capacityEv");
 void LayoutAccessor_1572ac0_alt1(
     __int64, __int64, unsigned int,
     unsigned int) __asm__("LayoutAccessor_1572ac0");
-void __attribute__((noreturn))
-GameRoutine_60a210_alt1() __asm__("GameRoutine_60a210");
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_874520_alt1() __asm__("GameRoutine_874520");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -301,13 +308,14 @@ __int64 ProcObeliskDepositoryMaterialMenu_Unknown109(_QWORD* a1)
   } v6_;
   const char* v8;
 
-  v2 = GameRoutine_9c0680(a1 + 133);
+  v2 = GameHr_9c0680(a1 + 133);
   if (v2 == 2) {
     v8 = "MID_Shop_FullItem_Material_Message";
-    v4 = GameRoutine_667ea0(a1, &v8);
+    v4 = game_menu_Dialog__CreateBind_game_menu_Dialog(a1, &v8);
     if (v4 != 0) {
       v6_.v7 = nullptr;
-      GameRoutine_6680e0(v6_.v6, v4 + 1248);
+      _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
+          v6_.v6, v4 + 1248);
       if (v6_.v7 == v6_.v6) {
         v5 = 32;
         goto LABEL_10;
@@ -589,7 +597,7 @@ void ProcObeliskDepositoryMaterialMenu_Unknown141(__int64* a1)
       ++v17;
     } while (v17 != v18);
   }
-  GameRoutine_157cb40(v19, 3, (__int64)"Icon", (__int64)"T_Num", v20, 1);
+  game_gameui_157cb40(v19, 3, (__int64)"Icon", (__int64)"T_Num", v20, 1);
   v28 = (_QWORD*)a1[134];
   v29 = (_QWORD*)a1[135];
   if (v28 == v29) {
@@ -613,7 +621,7 @@ void ProcObeliskDepositoryMaterialMenu_Unknown141(__int64* a1)
   if (v34 != 0) {
     v35 = __dynamic_cast(v34, GameData_212d670[0], GameData_212d690, 0);
     if (v35 != 0) {
-      GameRoutine_156c910(v35, "%d", 1, v30);
+      game_156c910(v35, "%d", 1, v30);
     }
   }
 }
@@ -933,7 +941,7 @@ bool game_facility_anonymous_ProcObeliskDepositoryMaterialMenu_SortAndFilter_clo
   v19_.v20 = 0;
   v19_.v21 = v12;
   v19_.v22 = v11;
-  return GameRoutine_19ef8e0(v23_.v23, v19_.v19);
+  return GameHr_19ef8e0(v23_.v23, v19_.v19);
 }
 
 #pragma GCC visibility pop

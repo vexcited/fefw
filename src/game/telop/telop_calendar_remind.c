@@ -6,11 +6,11 @@ __attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
 __int64 Alignment_56b600(void);
 __int64 ControlCreator_13633c0(__int64 result);
 __int64 GameRoutine_1374cc0(_BYTE*, char);
-__int64 GameRoutine_1374ee0(_QWORD*, __int64);
+__int64 TelopSequence_1374ee0(_QWORD*, __int64);
 __int64 GameRoutine_1386f80(__int64);
-__int64 GameRoutine_1553130(_QWORD);
-__int64 GameRoutine_155ca60(_QWORD);
-__int64 GameRoutine_155cda0(_QWORD, _QWORD, _QWORD);
+__int64 GameHr_1553130(_QWORD);
+__int64 GameHr_155ca60(_QWORD);
+__int64 GameHr_155cda0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_155d940(_QWORD);
 __int64 GameRoutine_1712520(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
@@ -27,9 +27,9 @@ __int64 TelopCalendarRemind_Destructor(__int64 a1);
 __int64 TelopCalendarRemind_DeletingDestructor_alt1(__int64 a1) __asm__(
     "TelopCalendarRemind_DeletingDestructor");
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, _QWORD);
-__int64 GameRoutine_156c5d0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1593d90(_QWORD, _QWORD);
-__int64 GameRoutine_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
+__int64 game_gameui_1593d90(_QWORD, _QWORD);
+__int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_155c910(_QWORD, _QWORD);
 __int64 LayoutAccessor_155cda0(_QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_155d940(_QWORD);
@@ -63,7 +63,7 @@ __int64 Alignment_56b600_alt1(__int64 result) __asm__("Alignment_56b600");
 __int64 GameHr_1562680(__int64 result, const char*, float);
 __int64 GameHr_1712520(__int64, int, char);
 __int64 GameRoutine_1593d90_alt1(__int64*,
-                                 __int64) __asm__("GameRoutine_1593d90");
+                                 __int64) __asm__("game_gameui_1593d90");
 __int64 LayoutAccessor_155c910_alt1(__int64,
                                     __int64*) __asm__("LayoutAccessor_155c910");
 __int64
@@ -91,14 +91,13 @@ __int64 ui_LayoutAccessor_IsPaneVisible_alt1(__int64*, __int64) __asm__(
 __int64 ui_LayoutAccessor_SetPaneVisible_alt2(
     __int64 result, __int64, char) __asm__("ui_LayoutAccessor_SetPaneVisible");
 char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("GameRoutine_a4dbe0");
+                              void*) __asm__("task_a4dbe0");
 char* game_util_Format_alt1(const char*, ...) __asm__("game_util_Format");
 float LayoutAccessor_155d940_alt1(__int64*) __asm__("LayoutAccessor_155d940");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 void GameRoutine_1374ee0_alt1(__int64*,
-                              const char*) __asm__("GameRoutine_1374ee0");
-void GameRoutine_156c5d0_alt1(__int64, __int64,
-                              char) __asm__("GameRoutine_156c5d0");
+                              const char*) __asm__("TelopSequence_1374ee0");
+void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 __int64 LayoutAccessor_155ca60(__int64);
 void TelopReliance_1386f80(__int64);
@@ -320,7 +319,7 @@ __int64 TelopCalendarRemind_Unknown35(__int64 result)
 
   if ((*(_BYTE*)(result + 820) & 1) == 0) {
     v1 = result;
-    result = GameRoutine_1553130(10);
+    result = GameHr_1553130(10);
     *(_DWORD*)(v1 + 816) = 10;
     *(_BYTE*)(v1 + 820) = 1;
   }
@@ -456,8 +455,8 @@ LABEL_37:
 
 __int64 TelopCalendarRemind_Destructor(__int64 a1)
 {
-  GameRoutine_155ca60(a1 + 1008);
-  GameRoutine_155ca60(a1 + 832);
+  GameHr_155ca60(a1 + 1008);
+  GameHr_155ca60(a1 + 832);
   return GameRoutine_1386f80(a1);
 }
 
