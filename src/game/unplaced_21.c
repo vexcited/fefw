@@ -5001,11 +5001,12 @@ bool game_1216b80(__int64 a1, __int64 a2, __int64 a3)
               v87 = *(_DWORD*)(a3 + 24);
               __asm__ volatile("" ::"r"(v87));
             }
-            if (v87 < *(_DWORD*)v109_.v110 || (v88 = *(_DWORD*)(a3 + 28)) < 0 ||
-                v87 <= *(_DWORD*)v109_.v110 &&
-                    (v88 | (*(_DWORD*)(a3 + 32) << 16)) >
-                        (*(_DWORD*)&v109_.v110[4] |
-                         (*(_DWORD*)&v109_.v110[8] << 16))) {
+            if ((unsigned int)v87 < *(unsigned int*)v109_.v110 ||
+                (v88 = *(_DWORD*)(a3 + 28)) < 0 ||
+                (unsigned int)v87 <= *(unsigned int*)v109_.v110 &&
+                    (int)(v88 | (*(_DWORD*)(a3 + 32) << 16)) >
+                        (int)(*(_DWORD*)&v109_.v110[4] |
+                              (*(_DWORD*)&v109_.v110[8] << 16))) {
             LABEL_19:
               *(_QWORD*)a3 = v108;
               v20 = HIDWORD(v109_.v109);

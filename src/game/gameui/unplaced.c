@@ -1723,46 +1723,46 @@ __int64 game_gameui_1589ce0(__int64 result, __int64 a2, __int64 a3, char a4,
   __int64* v78;
   __int64 v79;
   __int64 v80;
-  struct {
-    __int64 v81;
-    __int64 v82;
-  } v81_;
-  __int64 v83;
-  __int64 v84;
-  _QWORD v85[3];
-  _QWORD v86[3];
-  struct {
-    __int64 v87;
-    __int64 v88;
-  } v87_;
-  struct {
-    __int64 v89;
-    __int64 v90;
-  } v89_;
-  struct {
-    __int64 v91;
-    __int64 v92;
-  } v91_;
-  struct {
-    __int64 v93;
-    __int64 v94;
-  } v93_;
-  __int64* v95;
-  __int64 v96;
-  _BYTE v97[4];
-  _BYTE v98[4];
-  __int64 v99;
-  __int64 v100;
-  int v101;
   // One slot the original reuses for a weak pointer, a Unit and a
   // std::function, its self pointer at +0x20.
-  struct {
+  struct __attribute__((aligned(16))) {
     __int64 v102;
     __int64 v103;
     char gap16_[16];
     __int64* v104;
     char gap40_[2200];
   } v102_;
+  int v101;
+  __int64 v100;
+  __int64 v99;
+  _BYTE v98[4];
+  _BYTE v97[4];
+  __int64 v96;
+  __int64* v95;
+  struct {
+    __int64 v93;
+    __int64 v94;
+  } v93_;
+  struct {
+    __int64 v91;
+    __int64 v92;
+  } v91_;
+  struct {
+    __int64 v89;
+    __int64 v90;
+  } v89_;
+  struct {
+    __int64 v87;
+    __int64 v88;
+  } v87_;
+  _QWORD v86[3];
+  _QWORD v85[3];
+  __int64 v84;
+  __int64 v83;
+  struct {
+    __int64 v81;
+    __int64 v82;
+  } v81_;
 
   v99 = a3;
   v100 = a2;
@@ -1885,7 +1885,7 @@ __int64 game_gameui_1589ce0(__int64 result, __int64 a2, __int64 a3, char a4,
             std___1___shared_weak_count___release_weak_alt1(v93_.v94);
           }
         LABEL_79:
-          if (*(_DWORD*)(v21 + 504) >= *(_DWORD*)(v14 + 504)) {
+          if (*(int*)(v21 + 504) >= *(int*)(v14 + 504)) {
             v38 = 1;
           }
           else {

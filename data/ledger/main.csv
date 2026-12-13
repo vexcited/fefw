@@ -6710,7 +6710,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 1bb520,520,verified,src/angelscript/fork/angelscript/source/as_callfunc.cpp,_ZN8asCArrayIN26asSSystemFunctionInterface6SCleanEE8PushLastERKS1_
 1bb740,1376,verified,src/angelscript/fork/angelscript/source/as_callfunc.cpp,_Z21PrepareSystemFunctionP17asCScriptFunctionP26asSSystemFunctionInterfaceP15asCScriptEngine
 1bbd00,940,verified,src/angelscript/fork/angelscript/source/as_callfunc.cpp,_Z18CallSystemFunctioniP10asCContextb
-1bc0e0,2440,disputed,src/angelscript/angelscript/source/unplaced_3.c,angelscript_angelscript_source_1bc0e0
+1bc0e0,2880,verified,src/angelscript/angelscript/source/unplaced_3.c,angelscript_angelscript_source_1bc0e0
 1bcc50,24,verified,src/angelscript/angelscript/source/as_datatype.cpp,_ZN11asCDataTypeC2Ev
 1bcc70,136,verified,src/angelscript/angelscript/source/as_datatype.cpp,_ZN11asCDataTypeC2ERKS_
 1bcd00,4,verified,src/angelscript/angelscript/source/as_datatype.cpp,_ZN11asCDataTypeD2Ev
@@ -56044,7 +56044,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 12169b0,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::UnitUtil::EachFlagUnit(game::IdentKey const&, std::__1::function<void (game::Unit*)> const&)::$_0, void (game::SkillData const*)>::target_type()"
 12169c0,24,verified,src/llvm-libcxx-21/libcxx/include/__functional/unplaced_27.c,llvm_libcxx_21_libcxx_include___functional_12169c0
 12169e0,344,verified,src/game/unnamed/b017_0.c,GameHr_12169e0
-1216b80,2480,disputed,src/game/unplaced_21.c,game_1216b80
+1216b80,2480,verified,src/game/unplaced_21.c,game_1216b80
 12176c0,2056,verified,src/game/ai_think.c,game_AIThink_GetMagicHealScoreForSingle
 1217f30,320,verified,src/game/ai_think.c,AIThink_1217f30
 1218070,184,verified,src/game/ai_think.c,AIThink_1218070
@@ -67551,7 +67551,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1589460,716,verified,src/game/gameui/util.c,game_gameui_Util_SetGrowthRateForUnitInfo
 1589740,708,verified,src/game/gameui/unplaced_3.c,game_gameui_1589740
 1589a10,704,verified,src/game/gameui/unplaced_3.c,game_gameui_1589a10
-1589ce0,2552,disputed,src/game/gameui/unplaced.c,game_gameui_1589ce0
+1589ce0,2752,verified,src/game/gameui/unplaced.c,game_gameui_1589ce0
 158a7c0,880,verified,src/game/unnamed/b020_2.c,GameHr_158a7c0
 158ab40,256,verified,src/game/facility/anonymous/proc_obelisk_unit_merge_route_select_menu.c,ProcObeliskUnitMergeRouteSelectMenu_158ab40
 158ac40,552,verified,src/game/gameui/util.c,game_gameui_Util_GetNewSkillList

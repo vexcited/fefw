@@ -166,7 +166,7 @@ __int64 angelscript_angelscript_source_1bc0e0(__int64 a1, __int64 a2, int* a3,
     int v110;
     int v111;
     __int64 v112[42];
-    int v113[237];
+    int v113[235];
   } v106_;
 
   v81 = COERCE_AS(__typeof__(v81),
