@@ -49515,7 +49515,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 10118b0,424,verified,src/game/cmdbtl/unplaced_10.c,game_cmdbtl_10118b0
 1011a60,476,verified,src/game/cmdbtl/field.c,Field_Destructor
 1011c40,80,verified,src/memory/new_delete.cpp,deleting destructor at 0x1011c40
-1011ca0,176,verified,src/memory/unplaced_7.c,memory_1011ca0
+1011ca0,2980,verified,src/memory/unplaced_7.c,memory_1011ca0
 1012ce0,236,verified,src/game/cmdbtl/field.c,Field_1012ce0
 1012de0,264,verified,src/game/cmdbtl/field.c,Field_1012de0
 1012f40,316,verified,src/game/cmdbtl/field.c,Field_1012f40
