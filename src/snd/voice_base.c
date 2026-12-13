@@ -11,6 +11,8 @@ extern __int64* GameData_21346b8[4];
 extern __int64* snd_g_memory_ptr[2];
 __int64 VoiceBase_Destructor(_QWORD* a1);
 
+void __attribute__((noreturn)) VoiceBase_Unknown1();
+
 __int64 VoiceBase_Destructor(_QWORD* a1)
 {
   _BYTE* v1;
@@ -82,5 +84,7 @@ LABEL_12:
   Param_Destructor(v5);
   return snd_Obj_Destroy_Obj_126190(a1);
 }
+
+void __attribute__((noreturn)) VoiceBase_Unknown1() { __udf(0x8002u); }
 
 #pragma GCC visibility pop

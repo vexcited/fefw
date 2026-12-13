@@ -89,7 +89,6 @@ __int64 nn_g3d_5eec20(__int64 result, __int64 a2, __int64 a3, __int64 a4,
 float nn_g3d_5eee60(__int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5,
                     __int64 a6, float result, __int64 a8, int a9);
 extern _UNKNOWN* nn_g3d_5f09e0_ptr_ptr;
-__int64 nn_g3d_5f1f20(__int64 a1, __int64 a2);
 
 __int64 nn_g3d_5e2c00(__int64 result)
 {
@@ -1912,17 +1911,6 @@ float nn_g3d_5eee60(__int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5,
     }
   }
   return result;
-}
-
-__int64 nn_g3d_5f1f20(__int64 a1, __int64 a2)
-{
-  __int64 (*v2)(__int64, __int64, void*);
-
-  v2 = *((__int64 (**)(__int64, __int64, void*))nn_g3d_5f09e0_ptr_ptr +
-         2 * (((unsigned __int64)*(unsigned int*)(*(_QWORD*)(a1 + 104) + 4LL) >>
-               12) &
-              7));
-  return v2(a1, *(_QWORD*)(a2 + 32), v2);
 }
 
 void nn_g3d_5f1f50(__int64* a1, __int64 a2, float a3)

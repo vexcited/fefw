@@ -179,7 +179,7 @@ unsigned __int64 BaseNx_2b6650(unsigned int, unsigned int, unsigned int,
                                unsigned int, char);
 void BaseNx_2a8b80(_DWORD*, __int64, __int64, __int64, int, __int64);
 void BaseNx_2a9140(__int64, __int64, char, float*, __int64, __int64, __int64);
-unsigned int* nn_atk_detail_288140(_QWORD* a1, __int64 a2, __int64 a3);
+
 __int64 nn_atk_detail_289600(__int64 a1, __int64 a2);
 unsigned __int64 nn_atk_detail_289ff0(__int64 a1, __int64 a2);
 __int64 nn_atk_detail_28a040(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
@@ -389,68 +389,6 @@ __int64 nn_atk_detail_286700(_QWORD* a1, __int64 a2, __int64 a3, char a4,
         }
         ++v25;
       } while (v25 - 1 < (unsigned __int64)*v24);
-    }
-  }
-  return result;
-}
-
-unsigned int* nn_atk_detail_288140(_QWORD* a1, __int64 a2, __int64 a3)
-{
-  unsigned int* result;
-  unsigned int* v6;
-  unsigned int* v7;
-  __int64 v8;
-  unsigned int v9;
-  unsigned int v10;
-  __int64 v11;
-  unsigned int v12;
-  _QWORD v13[3];
-  struct {
-    char gap32_[4];
-    int v14;
-    __int64 v15;
-  } v14_;
-
-  if (a2 == 0) {
-    return nullptr;
-  }
-  __builtin_memset(v13, 0, sizeof(v13));
-  SequenceNoteOnCallback_28bb40((__int64)v13, a2);
-  result = (unsigned int*)SequenceNoteOnCallback_28be40((__int64)v13);
-  if (result != nullptr) {
-    v6 = result;
-    if (*result != 0) {
-      v7 = result + 2;
-      v8 = 0;
-      while (1) {
-        v9 = *(v7 - 1);
-        v10 = *v7;
-        v11 = a1[1];
-        v14_.v15 = 0;
-        v14_.v14 = -1;
-        if ((BaseNx_278e00(v11, v9, (__int64)&v14_.v14) & 1) == 0) {
-          break;
-        }
-        if (BYTE4(v14_.v15) == 1) {
-          if ((BaseNx_286d50(a1, v9, v10, a3, 0) & 1) == 0) {
-            return nullptr;
-          }
-        }
-        else {
-          v12 = BaseNx_278770(a1[1], v9);
-          if (BaseNx_286c40(a1, v12, a3, 0, 1) == 0) {
-            return nullptr;
-          }
-        }
-        v7 += 2;
-        if (++v8 >= (unsigned __int64)*v6) {
-          return (_DWORD*)(((_UNKNOWN*)0x0LL) + 1);
-        }
-      }
-      return nullptr;
-    }
-    else {
-      return (_DWORD*)(((_UNKNOWN*)0x0LL) + 1);
     }
   }
   return result;

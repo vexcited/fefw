@@ -9,6 +9,8 @@ __int64 FxSpectrum_Destructor_16f0e0(_QWORD* a1);
 __int64 FxSpectrum_16f2b0(__int64 a1);
 __int64 FxSpectrum_16f2e0(__int64 result, __int64 a2, unsigned __int64 a3);
 
+void __attribute__((noreturn)) FxSpectrum_Unknown1();
+
 __int64 FxSpectrum_Destructor_16f0e0(_QWORD* a1)
 {
   __int64* v2;
@@ -201,5 +203,7 @@ __int64 FxSpectrum_16f2e0(__int64 result, __int64 a2, unsigned __int64 a3)
   }
   return result;
 }
+
+void __attribute__((noreturn)) FxSpectrum_Unknown1() { __udf(0x8002u); }
 
 #pragma GCC visibility pop

@@ -97,7 +97,7 @@ void game_facility_138b860(__int64 a1, __int64 a2);
 __int64 game_facility_1700e60(__int64 a1, __int64 a2, char a3, __int64 a4);
 void game_facility_17018c0(_QWORD* a1);
 __int64 game_facility_17078c0(__int64 a1, __int64 a2);
-__int64 game_facility_1934710(__int64 a1);
+
 void game_facility_19e97b0(_QWORD* a1);
 void game_facility_19e9950(_QWORD* a1);
 __int64 BasicMenu_16dcd30(__int64, __int64, _QWORD*, __int64);
@@ -1538,109 +1538,6 @@ LABEL_41:
 LABEL_44:
   *(_QWORD*)v7 = v17;
   return v7;
-}
-
-__int64 game_facility_1934710(__int64 a1)
-{
-  __int64* v2;
-  __int64 v3;
-  __int64 v4;
-  __int64 v5;
-  __int64 v6;
-  __int64 v7;
-  __int64 v8;
-  char v9;
-  __int64 v10;
-  __int64 v11;
-  __int64 v12;
-  struct {
-    __int64 v14;
-    __int64 v15;
-  } v14_;
-
-  v2 = (__int64*)fw_memory_g_heap_manager_ptr;
-  v3 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
-                                      1072, 16, 0);
-  v4 = *(_QWORD*)(a1 + 208);
-  if (v4 != 0 && (v5 = std___1___shared_weak_count_lock(v4)) != 0) {
-    v6 = *(_QWORD*)(a1 + 200);
-    v7 = v5;
-    v8 = ui_LayoutAccessor_FindPartsLayout((__int64*)(a1 + 200),
-                                           (__int64)"L_Decide");
-    v9 = 0;
-    atomic_fetch_add_explicit((atomic_ullong* volatile)(v7 + 8), 1u,
-                              memory_order_relaxed);
-    atomic_fetch_add_explicit((atomic_ullong* volatile)(v7 + 8), 1u,
-                              memory_order_relaxed);
-    v14_.v14 = v6;
-    v14_.v15 = v7;
-    atomic_fetch_add_explicit((atomic_ullong* volatile)(v7 + 8), 1u,
-                              memory_order_relaxed);
-  }
-  else {
-    v8 = ui_LayoutAccessor_FindPartsLayout((__int64*)(a1 + 200),
-                                           (__int64)"L_Decide");
-    v7 = 0;
-    v14_.v14 = 0;
-    v14_.v15 = 0;
-    v9 = 1;
-  }
-  BasicMenu_16dcd30(v3, (__int64)"IndividualDecideMenu", &v14_.v14, v8);
-  v10 = v14_.v15;
-  if (v14_.v15 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v14_.v15 + 8),
-                                        0xFFFFFFFFFFFFFFFFLL) == 0) {
-    (*(void (**)(__int64))(*(_QWORD*)v10 + 16LL))(v10);
-    std___1___shared_weak_count___release_weak(v10);
-  }
-  *(_QWORD*)(v3 + 1056) = a1;
-  *(_DWORD*)(v3 + 1064) = 0;
-  *(_QWORD*)v3 = &game_menu_MultiMenu_vtable;
-  *(_QWORD*)(v3 + 176) = game_menu_MenuInput_InputUnknown00_ptr_20c54c8;
-  if ((v9 & 1) != 0) {
-    *(_QWORD*)v3 = game_facility_anonymous_IndividualMultiMenu_vtable;
-    *(_QWORD*)(v3 + 176) = game_menu_MenuInput_InputUnknown00_ptr_2117468;
-    BasicMenuCursor_16de1f0((__int64*)v3, 3, 0);
-  }
-  else {
-    if (atomic_fetch_add((atomic_ullong* volatile)(v7 + 8),
-                         0xFFFFFFFFFFFFFFFFLL) == 0) {
-      (*(void (**)(__int64))(*(_QWORD*)v7 + 16LL))(v7);
-      std___1___shared_weak_count___release_weak(v7);
-    }
-    *(_QWORD*)v3 = game_facility_anonymous_IndividualMultiMenu_vtable;
-    *(_QWORD*)(v3 + 176) = game_menu_MenuInput_InputUnknown00_ptr_2117468;
-    BasicMenuCursor_16de1f0((__int64*)v3, 3, 0);
-    if (atomic_fetch_add((atomic_ullong* volatile)(v7 + 8),
-                         0xFFFFFFFFFFFFFFFFLL) == 0) {
-      (*(void (**)(__int64))(*(_QWORD*)v7 + 16LL))(v7);
-      std___1___shared_weak_count___release_weak(v7);
-    }
-  }
-  v11 = *v2;
-  *(_QWORD*)v3 = game_facility_anonymous_IndividualDecideMenu_vtable;
-  *(_QWORD*)(v3 + 176) = game_menu_MenuInput_InputUnknown00_ptr_2117de8;
-  v12 = fw_memory_HeapManager_Allocate(v11, 88, 16, 0);
-  *(_QWORD*)(v12 + 72) = 0;
-  *(_QWORD*)(v12 + 80) = 0;
-  *(_QWORD*)(v12 + 16) = 0;
-  *(_QWORD*)(v12 + 24) = 0;
-  *(_QWORD*)(v12 + 32) = 0;
-  *(_QWORD*)(v12 + 40) = 0;
-  *(_BYTE*)(v12 + 17) = 0;
-  *(_QWORD*)(v12 + 48) = 0;
-  *(_QWORD*)(v12 + 56) = 0;
-  *(_QWORD*)(v12 + 64) = 0;
-  *(_WORD*)(v12 + 80) = 257;
-  *(_BYTE*)(v12 + 82) = 1;
-  *(_QWORD*)v12 = game_facility_anonymous_DecideMenuItem_vtable;
-  *(_QWORD*)(v12 + 8) = 0;
-  BasicMenuCursor_16e0c00((_QWORD*)v3, v12);
-  if ((v9 & 1) == 0 && atomic_fetch_add((atomic_ullong* volatile)(v7 + 8),
-                                        0xFFFFFFFFFFFFFFFFLL) == 0) {
-    (*(void (**)(__int64))(*(_QWORD*)v7 + 16LL))(v7);
-    std___1___shared_weak_count___release_weak(v7);
-  }
-  return v3;
 }
 
 void game_facility_19e97b0(_QWORD* a1)

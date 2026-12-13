@@ -26,6 +26,11 @@ extern __int64 GameData_2135540;
 void operator_delete_sized(void*, unsigned __int64);
 void HardwareOpusDecoderManager_2b9580(_QWORD* a1);
 
+extern __int64 (*nn_atk_detail_driver_HardwareOpusDecoder_vtable[])();
+extern __int64 (*nn_atk_detail_driver_OpusDecoderImpl_vtable[])();
+extern __int64 (*nn_codec_HardwareOpusDecoder_vtable[])();
+__int64 HardwareOpusDecoderManager_2b9130(__int64 a1);
+
 __int64 HardwareOpusDecoderManager_Destructor(_QWORD* a1)
 {
   *a1 = nn_atk_detail_driver_HardwareOpusDecoderManager_vtable;
@@ -126,6 +131,33 @@ void HardwareOpusDecoderManager_2b9580(_QWORD* a1)
   a1[6] = GameData_1f809d8;
   GameHr_2b97b0(a1 + 6);
   operator_delete_sized(a1, 0x78u);
+}
+
+__int64 HardwareOpusDecoderManager_2b9130(__int64 a1)
+{
+  __int64 result;
+
+  *(_QWORD*)a1 = nn_atk_detail_driver_HardwareOpusDecoder_vtable;
+  *(_QWORD*)(a1 + 8) = 0;
+  *(_QWORD*)(a1 + 32) = 0;
+  *(_QWORD*)(a1 + 40) = 0;
+  *(_QWORD*)(a1 + 48) = 0;
+  *(_QWORD*)(a1 + 56) = 0;
+  *(_QWORD*)(a1 + 64) = 0;
+  *(_DWORD*)(a1 + 72) = 0;
+  *(_QWORD*)(a1 + 16) = nn_codec_HardwareOpusDecoder_vtable;
+  *(_QWORD*)(a1 + 24) = 0;
+  result = a1 + 80;
+  *(_QWORD*)(result + 72) = 0;
+  *(_QWORD*)(result + 16) = 0;
+  *(_QWORD*)(result + 24) = 0;
+  *(_QWORD*)(result + 32) = 0;
+  *(_DWORD*)(result + 40) = 0;
+  *(_QWORD*)(result + 48) = 0;
+  *(_QWORD*)(result + 56) = 0;
+  *(_QWORD*)result = nn_atk_detail_driver_OpusDecoderImpl_vtable;
+  *(_QWORD*)(result + 8) = 0;
+  return result;
 }
 
 #pragma GCC visibility pop

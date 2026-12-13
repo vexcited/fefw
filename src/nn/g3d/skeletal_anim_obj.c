@@ -42,6 +42,9 @@ __int64 SkeletalAnimObj_5f1900(__int64 a1, __int64 a2, __int64 a3);
 int memcmp_plt(__int64, __int64, unsigned __int64);
 unsigned __int64 strlen_plt(const char*);
 
+extern _UNKNOWN* nn_g3d_5f09e0_ptr_ptr;
+__int64 SkeletalAnimObj_Unknown7(__int64 a1, __int64 a2);
+
 __int64 SkeletalAnimObj_5f1520(__int64 a1, __int64 a2)
 {
   __int64 v4;
@@ -1259,6 +1262,17 @@ float SkeletalAnimObj_5f7690(float* a1, float a2, float a3, float a4)
   a1[2] = v43;
   a1[3] = result;
   return result;
+}
+
+__int64 SkeletalAnimObj_Unknown7(__int64 a1, __int64 a2)
+{
+  __int64 (*v2)(__int64, __int64, void*);
+
+  v2 = *((__int64 (**)(__int64, __int64, void*))nn_g3d_5f09e0_ptr_ptr +
+         2 * (((unsigned __int64)*(unsigned int*)(*(_QWORD*)(a1 + 104) + 4LL) >>
+               12) &
+              7));
+  return v2(a1, *(_QWORD*)(a2 + 32), v2);
 }
 
 #pragma GCC visibility pop

@@ -14,6 +14,14 @@ __int64 SoundArchivePlayer_288010(_QWORD*, __int64);
 __int64 SoundArchivePlayer_2a5520(__int64, _BYTE*, __int64, __int64, __int64);
 unsigned int* nn_atk_detail_288140(__int64, __int64, __int64);
 
+__int64 BaseNx_278770(_QWORD, _QWORD);
+__int64 BaseNx_278e00(__int64, unsigned int, __int64);
+__int64 BaseNx_286c40(_QWORD*, unsigned int, __int64, __int64, char);
+__int64 BaseNx_286d50(_QWORD*, __int64, unsigned int, __int64, __int64);
+__int64 SequenceNoteOnCallback_28bb40(__int64 result, __int64);
+__int64 SequenceNoteOnCallback_28be40(__int64);
+unsigned int* DataLoadTask_Unknown2_288140(_QWORD* a1, __int64 a2, __int64 a3);
+
 __int64 DataLoadTask_Unknown2_290b20(__int64 a1)
 {
   __int64 result;
@@ -274,6 +282,68 @@ __int64 DataLoadTask_Unknown2_290b20(__int64 a1)
   }
   *(_BYTE*)(*(_QWORD*)(a1 + 256) + 40LL) = 2;
   *(_BYTE*)(a1 + 272) = 0;
+  return result;
+}
+
+unsigned int* DataLoadTask_Unknown2_288140(_QWORD* a1, __int64 a2, __int64 a3)
+{
+  unsigned int* result;
+  unsigned int* v6;
+  unsigned int* v7;
+  __int64 v8;
+  unsigned int v9;
+  unsigned int v10;
+  __int64 v11;
+  unsigned int v12;
+  _QWORD v13[3];
+  struct {
+    char gap32_[4];
+    int v14;
+    __int64 v15;
+  } v14_;
+
+  if (a2 == 0) {
+    return nullptr;
+  }
+  __builtin_memset(v13, 0, sizeof(v13));
+  SequenceNoteOnCallback_28bb40((__int64)v13, a2);
+  result = (unsigned int*)SequenceNoteOnCallback_28be40((__int64)v13);
+  if (result != nullptr) {
+    v6 = result;
+    if (*result != 0) {
+      v7 = result + 2;
+      v8 = 0;
+      while (1) {
+        v9 = *(v7 - 1);
+        v10 = *v7;
+        v11 = a1[1];
+        v14_.v15 = 0;
+        v14_.v14 = -1;
+        if ((BaseNx_278e00(v11, v9, (__int64)&v14_.v14) & 1) == 0) {
+          break;
+        }
+        if (BYTE4(v14_.v15) == 1) {
+          if ((BaseNx_286d50(a1, v9, v10, a3, 0) & 1) == 0) {
+            return nullptr;
+          }
+        }
+        else {
+          v12 = BaseNx_278770(a1[1], v9);
+          if (BaseNx_286c40(a1, v12, a3, 0, 1) == 0) {
+            return nullptr;
+          }
+        }
+        v7 += 2;
+        if (++v8 >= (unsigned __int64)*v6) {
+          return (_DWORD*)(((_UNKNOWN*)0x0LL) + 1);
+        }
+      }
+      return nullptr;
+    }
+    else {
+      return (_DWORD*)(((_UNKNOWN*)0x0LL) + 1);
+    }
+  }
   return result;
 }
 

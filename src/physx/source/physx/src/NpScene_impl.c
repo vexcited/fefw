@@ -90,6 +90,10 @@ __int64
 __int64 physx_NpScene_2dfa60(__int64 a1, __int64 a2, char a3, __int64 a4,
                              __int64 a5);
 
+__int64 GameHr_2d8750(unsigned int, __int64);
+__int64 physx_NpScene_2df680(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
+                             unsigned int a5, __int64 a6, __int64 a7);
+
 void __attribute__((noreturn)) physx_source_physx_src_2d61a0()
 {
   __udf(0x8002u);
@@ -1288,6 +1292,41 @@ __int64 physx_NpScene_2dfa60(__int64 a1, __int64 a2, char a3, __int64 a4,
     } while (v9 != 0);
   }
   return result;
+}
+
+__int64 physx_NpScene_2df680(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
+                             unsigned int a5, __int64 a6, __int64 a7)
+{
+  __int64 v4;
+
+  if (*(_BYTE*)(a1 + 1002) == 1) {
+    v4 = PxGetFoundation();
+    return (*(__int64 (**)(__int64, __int64, const char*, __int64,
+                           const char*))(*(_QWORD*)v4 + 88LL))(
+        v4, 8, "/Inside/Lib/PhysX/O/physx/source/physx/src/NpScene.cpp", 3718,
+        "PxScene::applyParticleBufferData() not allowed while simulation is "
+        "running. Call will be ignored.");
+  }
+  else if (a2 != 0 && a4 != 0) {
+    if ((*(_BYTE*)(a1 + 6009) & 1) != 0) {
+      return (*(__int64 (**)(_QWORD, __int64, __int64, __int64, unsigned int,
+                             __int64, __int64))(**(_QWORD**)(a1 + 1488) +
+                                                416LL))(*(_QWORD*)(a1 + 1488),
+                                                        a2, a3, a4, a5, a6, a7);
+    }
+    else {
+      return GameHr_2d8750(
+          0xE90u, (__int64)"PxScene::applyParticleBufferData(): it is illegal "
+                           "to call this function if the scene is not conf"
+                           "igured for direct-GPU access or the direct-GPU API "
+                           "has not been initialized yet.");
+    }
+  }
+  else {
+    return GameHr_2d8750(
+        0xE8Au, (__int64)"PxScene::applyParticleBufferData, indices and/or "
+                         "flags has to be valid pointer.");
+  }
 }
 
 #pragma GCC visibility pop

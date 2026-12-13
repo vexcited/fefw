@@ -8,7 +8,6 @@ extern __int64 (*nn_atk_detail_driver_OpusDecoderImpl_vtable[])();
 extern __int64 (*nn_atk_detail_driver_OpusDecoder_vtable[])();
 extern __int64 (*nn_codec_OpusDecoder_vtable[])();
 __int64 nn_atk_detail_2a9ac0(__int64 a1, __int64 a2);
-_QWORD* nn_atk_detail_2b9a20(_QWORD* a1);
 
 __int64 nn_atk_detail_2a9ac0(__int64 a1, __int64 a2)
 {
@@ -270,31 +269,6 @@ LABEL_28:
       }
     }
   }
-  return result;
-}
-
-_QWORD* nn_atk_detail_2b9a20(_QWORD* a1)
-{
-  _QWORD* result;
-
-  *a1 = nn_atk_detail_driver_OpusDecoder_vtable;
-  a1[1] = 0;
-  a1[4] = 0;
-  a1[5] = 0;
-  a1[6] = 0;
-  a1[7] = 0;
-  a1[2] = nn_codec_OpusDecoder_vtable;
-  a1[3] = 0;
-  result = a1 + 8;
-  result[9] = 0;
-  result[2] = 0;
-  result[3] = 0;
-  result[4] = 0;
-  *((_DWORD*)result + 10) = 0;
-  result[6] = 0;
-  result[7] = 0;
-  *result = nn_atk_detail_driver_OpusDecoderImpl_vtable;
-  result[1] = 0;
   return result;
 }
 

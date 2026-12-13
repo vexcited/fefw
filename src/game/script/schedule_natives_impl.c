@@ -133,6 +133,10 @@ __int64 ScheduleNatives_86a070(__int64 a1, int a2);
 _QWORD* ScheduleNatives_11c0b80(unsigned __int8* a1, __int64 a2, char a3,
                                 char a4, __int64 a5);
 
+unsigned __int64 Dir_70eb90(__int16*);
+extern __int64 GameData_21c6978;
+__int16* ScheduleNatives_8697c0(__int16* result, char a2, float a3);
+
 __int64 ScheduleNatives_869280(__int64 result, __int16* a2)
 {
   __int64 v2;
@@ -1274,6 +1278,91 @@ _QWORD* ScheduleNatives_11c0b80(unsigned __int8* a1, __int64 a2, char a3,
   if (result != nullptr) {
     v20 = 40;
     return (_QWORD*)(*(__int64 (**)(__int64))(*result + v20))((__int64)result);
+  }
+  return result;
+}
+
+__int16* ScheduleNatives_8697c0(__int16* result, char a2, float a3)
+{
+
+#pragma clang fp contract(off)
+  int v3;
+  int v4;
+  int v5;
+  int v6;
+  float v8;
+  __int16* v9;
+  unsigned __int64 v10;
+  __int128 v11;
+  _BOOL4 v12;
+  __int64 v13;
+  _DWORD* v14;
+  _DWORD* v15;
+  __int64 v16;
+  int v17;
+  float v18;
+
+  if (GameData_21c6978 != 0) {
+    v3 = result[1];
+    v4 = result[2];
+    if (v3 * *result * v4 != 0) {
+      v5 = result[3];
+      v6 = result[4];
+      v8 = a3 + (float)result[5];
+      if (game_ProcFadeView_instance_ != 0) {
+        v9 = result;
+        v10 = game_ProcFadeView_instance_ +
+              ((unsigned __int64)*(
+                   unsigned __int8*)(game_ProcFadeView_instance_ + 480)
+               << 6);
+        if (*(float*)(v10 + 172) == *(float*)(v10 + 168)) {
+          v11 = COERCE_AS(__typeof__(v11),
+                          (*(__n128(**)(unsigned __int64))(
+                              *(_QWORD*)(v10 + 160) + 16LL))(v10 + 160));
+        }
+        else {
+          v11 = *(_OWORD*)(v10 + 208);
+        }
+        v12 = *((float*)&v11 + 3) == 0x1.0000000000000p+0f &&
+              LANES128_OF(((__n128 (*)(unsigned __int64, float)) *
+                           (_QWORD*)(*(_QWORD*)(v10 + 160) + 16LL))(
+                              v10 + 160, *((float*)&v11 + 3)))
+                      .n128_f32[3] == 0x1.0000000000000p+0f;
+        result = v9;
+      }
+      else {
+        v12 = false;
+      }
+      v13 = GameData_21c6978;
+      v14 = *(_DWORD**)(*(_QWORD*)(*(_QWORD*)(GameData_21c6978 + 32) - 8LL) +
+                        40LL);
+      v14[68] = 23;
+      v14[69] = v3;
+      v14[70] = v4;
+      v15 = *(_DWORD**)(*(_QWORD*)(*(_QWORD*)(v13 + 32) - 8LL) + 40LL);
+      v15[71] = v5;
+      v15[72] = v6;
+      v15[73] = (int)v8;
+      v16 =
+          *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(*(_QWORD*)(v13 + 32) - 8LL) + 40LL) +
+                     360LL);
+      result = (__int16*)Dir_70eb90(result);
+      if ((int)result >= 0) {
+        v17 = (int)result;
+      }
+      else {
+        v17 = -(int)result;
+      }
+      v18 = (float)(1000 * v17 % 0x733Cu) / 0x1.ccf0000000000p+14f;
+      if ((int)result < 0) {
+        v18 = 0x1.0000000000000p+0f - v18;
+      }
+      *(float*)(v16 + 196) = v18;
+      if ((a2 & 1) != 0 || v12) {
+        *(_BYTE*)(*(_QWORD*)(*(_QWORD*)(*(_QWORD*)(v13 + 32) - 8LL) + 40LL) +
+                  225LL) = 1;
+      }
+    }
   }
   return result;
 }

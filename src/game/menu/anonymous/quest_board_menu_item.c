@@ -150,6 +150,9 @@ char* HelpQuestInfo_12568a0(__int64*);
 void game_156c5d0(__int64, __int64, char);
 void QuestBoardMenuItem_1849a70(__int64 a1);
 
+__int64 game_menu_anonymous_QuestBoardMenuItem_ACall_closure1_Invoke_1849fe0(
+    __int64 a1, __int64 a2);
+
 __int64 QuestBoardMenuItem_DeletingDestructor(__int64 a1)
 {
   __int64 v2;
@@ -1156,6 +1159,20 @@ LABEL_11:
     }
     nn_mem_StandardAllocator_Free_alt1(
         *(_QWORD*)fw_memory_g_heap_manager_ptr + v9, v12_.v12);
+  }
+}
+
+__int64
+game_menu_anonymous_QuestBoardMenuItem_ACall_closure1_Invoke_1849fe0(__int64 a1,
+                                                                     __int64 a2)
+{
+  if (*(char**)(a2 + 8) ==
+      "ZZN4game4menu12_GLOBAL__N_118QuestBoardMenuItem5ACallEvENKUlT_E_clIPNS0_"
+      "14DialogMenuItemEEEDaS3_EUlS3_E2_") {
+    return a1 + 8;
+  }
+  else {
+    return 0;
   }
 }
 

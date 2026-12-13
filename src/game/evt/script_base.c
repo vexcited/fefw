@@ -1,5 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "decomp/pseudo_float.h"
+
 #pragma GCC visibility push(hidden)
 
 __int64 ScriptBase_1196740_rt(_QWORD);
@@ -9,6 +11,15 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 ScriptBase_Destructor(_QWORD* a1);
 _QWORD* ScriptBase_1196740(_QWORD* result);
 void __attribute__((noreturn)) game_evt_1195690();
+
+void GameHr_1196940(_QWORD*);
+__int64 GameHr_6298c0(__int64, __int64, char);
+__attribute__((swiftcall)) void Manager_628460(PSEUDO_X8, __int64, const char*,
+                                               char, char);
+extern _QWORD as_g_context_slots_alt1[16384] __asm__("as_g_context_slots");
+extern __int64* as_g_script_manager_ptr;
+void nn_mem_StandardAllocator_Free_alt1(__int64, __int64);
+void ScriptBase_11956a0(__int64 a1);
 
 __int64 ScriptBase_Destructor(_QWORD* a1)
 {
@@ -169,6 +180,136 @@ _QWORD* ScriptBase_1196740(_QWORD* result)
   }
   v3[4] = v18;
   return result;
+}
+
+void ScriptBase_11956a0(__int64 a1)
+{
+  __int64* v2;
+  const char* v3;
+  __int64 v4;
+  __int64 v5;
+  _QWORD* v6;
+  _QWORD* v7;
+  __int64 v8;
+  unsigned __int64 v9;
+  __int64 v10;
+  __int64 v11;
+  const char* v12;
+  __int64 v13;
+  __int64 v14;
+  _QWORD* v15;
+  __int64 v16;
+  __int64 v17;
+  __int64 v18;
+  struct {
+    _QWORD v19[2];
+    const char* v20;
+  } v19_;
+  struct {
+    __int64 v21;
+    unsigned __int64 v22;
+    __int64 v23;
+  } v21_;
+  struct {
+    _QWORD v24[2];
+    const char* v25;
+  } v24_;
+
+  (*(__attribute__((swiftcall)) void (**)(PSEUDO_X8, __int64))(
+      *(_QWORD*)a1 + 24LL))((void*)(v24_.v24), (__int64)a1);
+  while (*(_QWORD*)(a1 + 72) != 0) {
+    GameHr_1196940((_QWORD*)(a1 + 32));
+  }
+  v2 = as_g_script_manager_ptr;
+  if ((v24_.v24[0] & 1) != 0) {
+    v3 = v24_.v25;
+  }
+  else {
+    v3 = (char*)v24_.v24 + 1;
+  }
+  Manager_628460((void*)((__int64)&v21_.v21), *as_g_script_manager_ptr, v3, 0,
+                 1);
+  v4 = v21_.v21;
+  v5 = (unsigned int)v21_.v22;
+  *(_QWORD*)(a1 + 8) = v21_.v21;
+  *(_DWORD*)(a1 + 16) = v5;
+  if ((_DWORD)v5 == 0x2000) {
+    *(_QWORD*)(a1 + 24) = 0;
+    v6 = (_QWORD*)(a1 + 24);
+  }
+  else {
+    v7 = &as_g_context_slots_alt1[2 * v5];
+    v8 = v7[1];
+    if (v8 != 0 && *v7 != v4) {
+      v8 = 0;
+    }
+    *(_QWORD*)(a1 + 24) = v8;
+    v6 = (_QWORD*)(a1 + 24);
+    if (v7[1] != 0 && *v7 == v4) {
+      goto LABEL_36;
+    }
+  }
+  (*(__attribute__((swiftcall)) void (**)(PSEUDO_X8, __int64))(
+      *(_QWORD*)a1 + 32LL))((void*)(&v21_.v21), a1);
+  if ((v21_.v21 & 1) != 0) {
+    v9 = v21_.v22;
+  }
+  else {
+    v9 = (unsigned __int64)(unsigned __int8)v21_.v21 >> 1;
+  }
+  if ((v21_.v21 & 1) != 0 && v21_.v23 != 0) {
+    v10 = 128;
+    if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
+      v10 = 56;
+    }
+    nn_mem_StandardAllocator_Free_alt1(
+        *(_QWORD*)fw_memory_g_heap_manager_ptr + v10, v21_.v23);
+  }
+  if (v9 != 0) {
+    v11 = *v2;
+    (*(__attribute__((swiftcall)) void (**)(PSEUDO_X8, __int64))(
+        *(_QWORD*)a1 + 32LL))((void*)(v19_.v19), a1);
+    if ((v19_.v19[0] & 1) != 0) {
+      v12 = v19_.v20;
+    }
+    else {
+      v12 = (char*)v19_.v19 + 1;
+    }
+    Manager_628460((void*)((__int64)&v21_.v21), v11, v12, 0, 1);
+    v13 = v21_.v21;
+    v14 = (unsigned int)v21_.v22;
+    *(_QWORD*)(a1 + 8) = v21_.v21;
+    *(_DWORD*)(a1 + 16) = v14;
+    if ((_DWORD)v14 == 0x2000 ||
+        (v15 = &as_g_context_slots_alt1[2 * v14])[1] == 0) {
+      v16 = 0;
+    }
+    else if (*v15 == v13) {
+      v16 = v15[1];
+    }
+    else {
+      v16 = 0;
+    }
+    *v6 = v16;
+    if ((v19_.v19[0] & 1) != 0 && v19_.v20 != nullptr) {
+      v17 = 128;
+      if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
+        v17 = 56;
+      }
+      nn_mem_StandardAllocator_Free_alt1(
+          *(_QWORD*)fw_memory_g_heap_manager_ptr + v17, (__int64)v19_.v20);
+    }
+  LABEL_36:
+    GameHr_6298c0(*v2, a1 + 8, 1);
+  }
+  if ((v24_.v24[0] & 1) != 0 && v24_.v25 != nullptr) {
+    v18 = 128;
+    if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
+      v18 = 56;
+    }
+    nn_mem_StandardAllocator_Free_alt1(
+        *(_QWORD*)fw_memory_g_heap_manager_ptr + v18, (__int64)v24_.v25);
+  }
 }
 
 #pragma GCC visibility pop
