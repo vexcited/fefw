@@ -65456,7 +65456,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 14c7eb0,36,verified,src/game/gmap/proc_gmap_phase_seq.c,ProcGmapPhaseSeq_14c7eb0
 14c7ee0,56,verified,src/game/gmap/unplaced_17.c,game_gmap_14c7ee0
 14c7f20,252,verified,src/game/gmap/unplaced_17.c,game_gmap_14c7f20
-14c8020,1964,disputed,src/game/gmap/proc_gmap_phase_seq.c,game_gmap_ProcGmapPhaseSeq_FreeCursorTick
+14c8020,2200,verified,src/game/gmap/proc_gmap_phase_seq.c,game_gmap_ProcGmapPhaseSeq_FreeCursorTick
 14c8ac0,76,verified,src/game/gmap/proc_gmap_phase_seq.c,ProcGmapPhaseSeq_14c8ac0
 14c8b10,8,verified,src/game/game_trivial_wrappers.cpp,_Z16GameStub_14c8b10m
 14c8b20,112,verified,src/game/gmap/unplaced_17.c,game_gmap_14c8b20
@@ -69822,7 +69822,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 15f8610,8,verified,src/game/facility/proc_training_unit_menu.cpp,_ZN4game8facility12_GLOBAL__N_120ProcTrainingUnitMenu9Unknown40Ev
 15f8620,12,verified,src/game/facility/proc_training_unit_menu.cpp,_ZN4game8facility12_GLOBAL__N_120ProcTrainingUnitMenu9Unknown65Ev
 15f8630,12,verified,src/game/facility/proc_training_unit_menu.cpp,_ZN4game8facility12_GLOBAL__N_120ProcTrainingUnitMenu9Unknown67Ev
-15f8640,1868,disputed,src/game/facility/anonymous/proc_training_unit_menu.c,ProcTrainingUnitMenu_Unknown84
+15f8640,1932,verified,src/game/facility/anonymous/proc_training_unit_menu.c,ProcTrainingUnitMenu_Unknown84
 15f9190,116,verified,src/game/facility/proc_training_unit_menu.cpp,_ZN4game8facility12_GLOBAL__N_120ProcTrainingUnitMenu10Unknown101Ev
 15f9210,8,verified,src/game/facility/proc_training_unit_menu.cpp,_ZN4game8facility12_GLOBAL__N_120ProcTrainingUnitMenu10Unknown145Ev
 15f9220,108,verified,src/game/facility/proc_training_unit_menu.cpp,_ZN4game8facility12_GLOBAL__N_120ProcTrainingUnitMenu10Unknown158Ev
@@ -73289,7 +73289,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 16b56e0,264,verified,src/game/unnamed/b022_1.c,GameHr_16b56e0
 16b57f0,1440,verified,src/game/facility/class_change_job_menu.c,ClassChangeJobMenu_Unknown88
 16b5db0,448,verified,src/game/facility/class_change_job_menu.c,ClassChangeJobMenu_16b5db0
-16b5f70,1580,disputed,src/game/facility/class_change_job_menu.c,ClassChangeJobMenu_Unknown100
+16b5f70,1652,verified,src/game/facility/class_change_job_menu.c,ClassChangeJobMenu_Unknown100
 16b6620,80,verified,src/game/facility/class_change_job_menu.cpp,_ZN4game8facility18ClassChangeJobMenu10Unknown101Ev
 16b6670,56,verified,src/game/facility/class_change_job_menu.c,ClassChangeJobMenu_16b6670
 16b66b0,24,verified,src/game/facility/class_change_job_menu.cpp,_ZN4game8facility18ClassChangeJobMenu10Unknown131Ev

@@ -132,18 +132,19 @@ void ProcTrainingUnitMenu_Unknown84(__int64* a1)
   __int64 v46;
   _BYTE* v47;
   __int64 v48;
-  struct {
-    __int64 (**v49)();
-    __int64 v50;
-  } v49_;
-  struct {
+  int v56;
+  struct __attribute__((aligned(16))) {
     __int64 (**v51)();
     __int64 (***v52)();
     __int64 v53;
     int* v54;
     __int64** v55;
+    char gap40_[8];
   } v51_;
-  int v56;
+  struct {
+    __int64 (**v49)();
+    __int64 v50;
+  } v49_;
 
   game_facility_15e8430((__int64)a1);
   v2 = game_util_Format_alt2("L_HelpItem%02d", 0);

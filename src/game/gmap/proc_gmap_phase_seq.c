@@ -1121,20 +1121,20 @@ void game_gmap_ProcGmapPhaseSeq_FreeCursorTick(__int64 a1)
   __int64 v49;
   __int64 v50;
   __int64 v51;
-  __int64 v52;
+  unsigned int* v60;
   struct {
+    char* v57;
+    _QWORD* v58;
+    unsigned __int64 v59;
+  } v57_;
+  struct __attribute__((aligned(16))) {
     __int64 (**v53)();
     _QWORD* v54;
     __int64* v55;
     char gap40_[8];
     unsigned __int64* v56;
   } v53_;
-  struct {
-    char* v57;
-    _QWORD* v58;
-    unsigned __int64 v59;
-  } v57_;
-  unsigned int* v60;
+  __int64 v52;
 
   v2 = GameData_212d708;
   v3 = *(float32x4_t**)(*GameData_212d708 + 16);
