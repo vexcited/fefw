@@ -261,9 +261,8 @@ void game_cutscene_AnimPlayer_PlayMaterialAnim(__int64* a1, __int64 a2,
     __int64 v132;
     unsigned __int64 v133;
     char* v134;
-    char gap112_[8];
-    unsigned __int64 v135;
   } v132_;
+  unsigned __int64 v135;
 
   v41 = COERCE_AS(__typeof__(v41), PSEUDO_REGISTER(float, "s0", "=w"));
   explicit = atomic_load_explicit((atomic_uchar* volatile)GameData_212ed90,
@@ -849,7 +848,7 @@ LABEL_52:
                                   PSEUDO_REGISTER(float, "s0", "=w"));
             }
             v96 = v88 - v92;
-            v132_.v135 = v67;
+            v135 = v67;
             if (v96 >> 2 > v95) {
               v95 = v96 >> 2;
             }
@@ -897,7 +896,7 @@ LABEL_52:
                   v41 = COERCE_AS(__typeof__(v41),
                                   PSEUDO_REGISTER(float, "s0", "=w"));
             }
-            v67 = v132_.v135;
+            v67 = v135;
             v90 = v50;
           }
           else {

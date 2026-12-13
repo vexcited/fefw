@@ -268,9 +268,8 @@ __int64* game_ObjectInfoConst_CreateEffect_lambda0_Invoke(__int64* result,
     __int128 v67;
     __int128 v68;
     __int128 v69;
-    char gap144_[8];
-    __int64 v70;
   } v64_;
+  __int64 v70;
 
   v16 = COERCE_AS(__typeof__(v16),
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
@@ -604,7 +603,7 @@ __int64* game_ObjectInfoConst_CreateEffect_lambda0_Invoke(__int64* result,
         }
       LABEL_67:
         *(_BYTE*)(v34 + v33) = 0;
-        v64_.v70 = v5;
+        v70 = v5;
         v37 = (__int64**)(v29 + 8);
         v36 = *(__int64**)(v29 + 8);
         if (v36 != nullptr) {
@@ -709,8 +708,8 @@ __int64* game_ObjectInfoConst_CreateEffect_lambda0_Invoke(__int64* result,
         ++*(_QWORD*)(v29 + 16);
       LABEL_8:
         v2 = v58;
-        v5 = v64_.v70 + 1;
-      } while (v64_.v70 + 1 != v59);
+        v5 = v70 + 1;
+      } while (v70 + 1 != v59);
     }
   }
   return result;
