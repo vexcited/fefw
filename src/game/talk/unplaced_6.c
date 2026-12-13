@@ -5,7 +5,7 @@
 __int64 GameHr_170c1a0(__int64 result, __int64*);
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, __int64, char);
 extern __int64* game_talk_g_window_layout_ptr[5];
-__int64 game_talk_1135940(__int64 result);
+
 _QWORD* GameHr_163b8a0(__int64);
 _QWORD*
 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
@@ -55,25 +55,6 @@ void Seq_1132580(__int64*, _QWORD*);
 void __attribute__((noreturn)) String_60a1d0();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void game_talk_1135ee0(__int64 a1);
-
-__int64 game_talk_1135940(__int64 result)
-{
-  __int64* v1;
-  __int64 v2;
-
-  if (*(_DWORD*)(result + 200) == 2) {
-    v1 = *(__int64**)(result + 1328);
-    if (v1 != nullptr) {
-      v2 = result;
-      result = GameHr_170c1a0(result, v1);
-      if (*(_BYTE*)(v2 + 289) == 1) {
-        return ui_LayoutAccessor_SetPaneVisible(
-            (__int64)game_talk_g_window_layout_ptr[0], (__int64)"N_Auto", 0);
-      }
-    }
-  }
-  return result;
-}
 
 void game_talk_1135ee0(__int64 a1)
 {

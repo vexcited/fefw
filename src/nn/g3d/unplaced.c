@@ -28,7 +28,7 @@ float32x4_t* GameRoutine_5f80f0_alt1(float32x4_t*, float32x4_t*, float, double,
                                      double) __asm__("GameRoutine_5f80f0");
 __int64 nn_g3d_5e2c00(__int64 result);
 _QWORD* nn_g3d_5e3ab0(__int64 a1, int a2);
-float nn_g3d_5e3d00(__int64* a1, __int64 a2, float a3);
+
 __int64 nn_g3d_5e9f40(__int64 a1, __int64 a2);
 bool nn_g3d_5eb5c0(__int64 a1, float32x4_t* a2);
 float32x4_t nn_g3d_5ed500(_QWORD* a1, __int64 a2, int a3);
@@ -630,57 +630,6 @@ _QWORD* nn_g3d_5e3ab0(__int64 a1, int a2)
       } while (v42 != 0);
     }
     goto LABEL_14;
-  }
-  return result;
-}
-
-float nn_g3d_5e3d00(__int64* a1, __int64 a2, float a3)
-{
-
-#pragma clang fp contract(off)
-  __int64 v3;
-  __int64 v4;
-  signed int v5;
-  __int64 v6;
-  signed int v7;
-  int v8;
-  float v9;
-  float result;
-  __int16* v11;
-  signed int v12;
-  __int16* v13;
-
-  v3 = *a1;
-  v4 = *((unsigned __int16*)a1 + 9) - 1LL;
-  v5 = vcvtms_s32_f32(a3 * 0x1.0000000000000p+5f);
-  if (*(__int16*)(*a1 + 2 * v4) <= v5) {
-    *(_DWORD*)(a2 + 8) = (unsigned __int16)(*((_WORD*)a1 + 9) - 1);
-    v9 = vcvts_n_f32_s32(*(__int16*)(v3 + 2LL * (unsigned __int16)v4), 5u);
-    *(float*)a2 = v9;
-    result = v9 + 0x1.0000000000000p+0f;
-    *(float*)(a2 + 4) = result;
-  }
-  else {
-    v6 = *(int*)(a2 + 8);
-    if (*(__int16*)(v3 + 2 * v6) <= v5) {
-      v8 = v6 - 1;
-      v11 = (__int16*)(v3 + 2 * v6 + 2);
-      do {
-        v12 = *v11++;
-        ++v8;
-      } while (v12 <= v5);
-    }
-    else {
-      do {
-        v7 = *(__int16*)(v3 - 2 + 2 * v6);
-        v8 = --v6;
-      } while (v7 > v5);
-    }
-    *(_DWORD*)(a2 + 8) = v8;
-    v13 = (__int16*)(v3 + 2LL * v8);
-    *(float*)a2 = vcvts_n_f32_s32(*v13, 5u);
-    result = vcvts_n_f32_s32(v13[1], 5u);
-    *(float*)(a2 + 4) = result;
   }
   return result;
 }

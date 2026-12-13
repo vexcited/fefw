@@ -20,29 +20,9 @@ extern char GameData_1a9f09e;
 void __attribute__((noreturn)) String_60a1d0();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void std___1_locale_Destroy_locale(__int64);
-float32x4_t task_649cd0(__int64 a1, float32x4_t* a2);
+
 __attribute__((swiftcall)) void task_17d8560(PSEUDO_X8 x8_, int a1,
                                              unsigned __int8* a2, _QWORD* a3);
-
-float32x4_t task_649cd0(__int64 a1, float32x4_t* a2)
-{
-  float32x4_t v2;
-  float32x4_t v3;
-  float32x4_t v4;
-  float32x4_t v5;
-
-  v2 = *a2;
-  if ((unsigned int)(*(_DWORD*)(a1 + 13240) - 3) <= 3) {
-    v3 = vmulq_f32(v2, COERCE_AS(float32x4_t, GameData_1a83620));
-    v4 = vmulq_f32(v2, COERCE_AS(float32x4_t, GameData_1a834b0));
-    v5 = vmulq_f32(v2, COERCE_AS(float32x4_t, GameData_1a82d20));
-    v2 = (float32x4_t){
-        vpadds_f32(vadd_f32(vget_high_f32(v3), vget_low_f32(v3))),
-        vpadds_f32(vadd_f32(vget_high_f32(v4), vget_low_f32(v4))),
-        vpadds_f32(vadd_f32(vget_high_f32(v5), vget_low_f32(v5))), 0.0f};
-  }
-  return v2;
-}
 
 __attribute__((swiftcall)) void task_17d8560(PSEUDO_X8 x8_, int a1,
                                              unsigned __int8* a2, _QWORD* a3)

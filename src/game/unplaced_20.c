@@ -208,7 +208,7 @@ void nn_mem_StandardAllocator_Free(__int64, __int64);
 void nn_oe_LeaveExitRequestHandlingSection();
 void nn_vi_Initialize();
 void snd_Fade_Fade_10c830(__int64, float);
-__int64 game_5c5380();
+
 void game_82eee0(__int64 a1);
 __attribute__((swiftcall)) void game_a3aba0(PSEUDO_X8 x8_, __int64 unused_int0,
                                             float* a1, float* a2);
@@ -231,99 +231,6 @@ __int64 game_17e3cc0();
 void __attribute__((noreturn)) game_17e3de0();
 __int64** GameRoutine_d5e9a0_alt1(__int64** result, __int64*, __int64*);
 __attribute__((swiftcall)) void game_edf510(PSEUDO_X8, __int64);
-
-__int64 game_5c5380()
-{
-  __int64 v0;
-  __int64* v1;
-  __int64 v2;
-  __int64 v3;
-  __int64 result;
-  __int64 v5;
-  unsigned int v6;
-  unsigned int v7;
-  unsigned int v8;
-  unsigned int v9;
-  unsigned int v10;
-  unsigned int v11;
-  __int128 v12;
-  float32x4_t v13;
-  int8x16_t v14;
-  float32x4_t v15;
-  float32x4_t v16;
-
-  v0 = GameHr_5c01e0(0x2000, 128);
-  v1 = GameData_2136408;
-  *GameData_2136408 = v0;
-  v2 = GameHr_5c01e0(0x2000, 128);
-  v3 = *v1;
-  *GameData_2136400[0] = v2;
-  memset(v3, 0, 0x2000u);
-  result = memset(v2, 0, 0x2000u);
-  v5 = 0;
-  v6 = 395225900;
-  v7 = -484961186;
-  v8 = 1173409204;
-  v9 = 1913259373;
-  do {
-    v10 = ((v6 ^ (v6 << 11)) >> 8) ^ (v9 >> 19) ^ v6 ^ (v6 << 11) ^ v9;
-    v11 = ((v7 ^ (v7 << 11)) >> 8) ^ (v10 >> 19) ^ v7 ^ (v7 << 11) ^ v10;
-    v6 = ((v8 ^ (v8 << 11)) >> 8) ^ (v11 >> 19) ^ v8 ^ (v8 << 11) ^ v11;
-    DWORD3(v12) = 0;
-    v7 = ((v9 ^ (v9 << 11)) >> 8) ^ (v6 >> 19) ^ v9 ^ (v9 << 11) ^ v6;
-    *(float*)&v12 = (float)((float)(COERCE_FLOAT((v10 >> 9) | 0x3F800000) +
-                                    -0x1.0000000000000p+0f) *
-                            0x1.0000000000000p+1f) +
-                    -0x1.0000000000000p+0f;
-    *((float*)&v12 + 1) =
-        (float)((float)(COERCE_FLOAT((v11 >> 9) | 0x3F800000) +
-                        -0x1.0000000000000p+0f) *
-                0x1.0000000000000p+1f) +
-        -0x1.0000000000000p+0f;
-    v8 = ((v10 ^ (v10 << 11)) >> 8) ^ (v7 >> 19) ^ v10 ^ (v10 << 11) ^ v7;
-    LANES128(v13).n128_u32[3] = 0;
-    LANES128(v13).n128_f32[0] =
-        (float)((float)(COERCE_FLOAT((v7 >> 9) | 0x3F800000) +
-                        -0x1.0000000000000p+0f) *
-                0x1.0000000000000p+1f) +
-        -0x1.0000000000000p+0f;
-    *((float*)&v12 + 2) = (float)((float)(COERCE_FLOAT((v6 >> 9) | 0x3F800000) +
-                                          -0x1.0000000000000p+0f) *
-                                  0x1.0000000000000p+1f) +
-                          -0x1.0000000000000p+0f;
-    v9 = ((v11 ^ (v11 << 11)) >> 8) ^ (v8 >> 19) ^ v11 ^ (v11 << 11) ^ v8;
-    *(_OWORD*)(v3 + v5) = v12;
-    LANES128(v13).n128_f32[1] =
-        (float)((float)(COERCE_FLOAT((v8 >> 9) | 0x3F800000) +
-                        -0x1.0000000000000p+0f) *
-                0x1.0000000000000p+1f) +
-        -0x1.0000000000000p+0f;
-    LANES128(v13).n128_f32[2] =
-        (float)((float)(COERCE_FLOAT((v9 >> 9) | 0x3F800000) +
-                        -0x1.0000000000000p+0f) *
-                0x1.0000000000000p+1f) +
-        -0x1.0000000000000p+0f;
-    v14 = vmulq_f32(v13, v13);
-    LANES128(v14).n128_u64[0] =
-        LANES64_OF(
-            vadd_f32(COERCE_AS(float32x2_t,
-                               LANES128_OF(vextq_s8(v14, v14, 8u)).n128_u64[0]),
-                     COERCE_AS(float32x2_t, LANES128(v14).n128_u64[0])))
-            .n64_u64[0];
-    LANES128(v14).n128_u64[0] =
-        LANES64_OF(vpadd_f32(COERCE_AS(float32x2_t, LANES128(v14).n128_u64[0]),
-                             COERCE_AS(float32x2_t, LANES128(v14).n128_u64[0])))
-            .n64_u64[0];
-    LANES128(v14).n128_u64[1] = LANES128(v14).n128_u64[0];
-    v15 = vrsqrteq_f32(v14);
-    v16 = vmulq_f32(v15, vrsqrtsq_f32(v15, vmulq_f32(v14, v15)));
-    *(int8x16_t*)(v2 + v5) = vbicq_s8(
-        vmulq_f32(v13, vmulq_f32(v16, vrsqrtsq_f32(v16, vmulq_f32(v14, v16)))),
-        vceqzq_f32(v14));
-    v5 += 16;
-  } while (v5 != 0x2000);
-  return result;
-}
 
 __int64 game_ce5d20(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
                     unsigned __int64 a5, char a6)

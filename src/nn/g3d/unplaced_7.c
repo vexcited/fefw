@@ -8,76 +8,9 @@ extern _UNKNOWN* GameData_212c188;
 extern _UNKNOWN* GameData_212c190;
 extern _UNKNOWN* nn_g3d_5f9420_ptr_ptr;
 extern __int64 (**nn_g3d_5f8720_ptr_ptr)();
-float nn_g3d_5e3dc0(__int64* a1, __int64 a2, float a3);
+
 __int64 nn_g3d_5f8490(_OWORD* a1, float* a2);
 __int64 nn_g3d_5faea0(__int64 a1, __int64 a2);
-
-float nn_g3d_5e3dc0(__int64* a1, __int64 a2, float a3)
-{
-
-#pragma clang fp contract(off)
-  __int64 v3;
-  unsigned int v4;
-  __int64 v5;
-  __int64 v6;
-  unsigned int v7;
-  int v8;
-  float v9;
-  float result;
-  unsigned int v11;
-  int v12;
-  _BYTE* v13;
-  float v14;
-
-  v3 = *a1;
-  v4 = (int)a3;
-  v5 = *((unsigned __int16*)a1 + 9) - 1LL;
-  if (*(unsigned __int8*)(*a1 + v5) <= (unsigned int)(int)a3) {
-    *(_DWORD*)(a2 + 8) = (unsigned __int16)(*((_WORD*)a1 + 9) - 1);
-    {
-      __typeof__(a3) z_ = (__typeof__(a3)){0};
-      LOBYTE(z_) = *(_BYTE*)(v3 + (unsigned __int16)v5);
-      a3 = z_;
-    }
-    v9 = (float)LODWORD(a3);
-    *(float*)a2 = v9;
-    result = v9 + 0x1.0000000000000p+0f;
-    *(float*)(a2 + 4) = result;
-  }
-  else {
-    v6 = *(int*)(a2 + 8);
-    if (*(unsigned __int8*)(v3 + v6) <= v4) {
-      do {
-        v11 = *(unsigned __int8*)(v3 + 1 + v6);
-        v12 = ++v6;
-      } while (v11 <= v4);
-      v8 = v12 - 1;
-    }
-    else {
-      do {
-        v7 = *(unsigned __int8*)(v3 - 1 + v6);
-        v8 = --v6;
-      } while (v7 > v4);
-    }
-    v13 = (_BYTE*)(v3 + v8);
-    *(_DWORD*)(a2 + 8) = v8;
-    {
-      __typeof__(a3) z_ = (__typeof__(a3)){0};
-      LOBYTE(z_) = *v13;
-      a3 = z_;
-    }
-    v14 = (float)LODWORD(a3);
-    *(float*)a2 = v14;
-    {
-      __typeof__(v14) z_ = (__typeof__(v14)){0};
-      LOBYTE(z_) = v13[1];
-      v14 = z_;
-    }
-    result = (float)LODWORD(v14);
-    *(float*)(a2 + 4) = result;
-  }
-  return result;
-}
 
 __int64 nn_g3d_5f8490(_OWORD* a1, float* a2)
 {

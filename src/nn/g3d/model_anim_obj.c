@@ -43,6 +43,9 @@ void CameraAnimObj_5e9680(__int64, __int64, long double);
 void CameraAnimObj_5e9780(__int64, __int64, __int64, long double);
 void ModelAnimObj_Unknown17(__int64 a1);
 
+float ModelAnimObj_5e3d00(__int64* a1, __int64 a2, float a3);
+float ModelAnimObj_5e3dc0(__int64* a1, __int64 a2, float a3);
+
 float ModelAnimObj_Destructor(__int64* a1, __int64 a2, float a3)
 {
   __int64 v3;
@@ -1033,6 +1036,124 @@ float ModelAnimObj_Unknown7(__int64 a1, int a2)
   }
   result = -*(float*)(a1 + v5);
   *(float*)(a1 + v5) = result;
+  return result;
+}
+
+float ModelAnimObj_5e3d00(__int64* a1, __int64 a2, float a3)
+{
+
+#pragma clang fp contract(off)
+  __int64 v3;
+  __int64 v4;
+  signed int v5;
+  __int64 v6;
+  signed int v7;
+  int v8;
+  float v9;
+  float result;
+  __int16* v11;
+  signed int v12;
+  __int16* v13;
+
+  v3 = *a1;
+  v4 = *((unsigned __int16*)a1 + 9) - 1LL;
+  v5 = vcvtms_s32_f32(a3 * 0x1.0000000000000p+5f);
+  if (*(__int16*)(*a1 + 2 * v4) <= v5) {
+    *(_DWORD*)(a2 + 8) = (unsigned __int16)(*((_WORD*)a1 + 9) - 1);
+    v9 = vcvts_n_f32_s32(*(__int16*)(v3 + 2LL * (unsigned __int16)v4), 5u);
+    *(float*)a2 = v9;
+    result = v9 + 0x1.0000000000000p+0f;
+    *(float*)(a2 + 4) = result;
+  }
+  else {
+    v6 = *(int*)(a2 + 8);
+    if (*(__int16*)(v3 + 2 * v6) <= v5) {
+      v8 = v6 - 1;
+      v11 = (__int16*)(v3 + 2 * v6 + 2);
+      do {
+        v12 = *v11++;
+        ++v8;
+      } while (v12 <= v5);
+    }
+    else {
+      do {
+        v7 = *(__int16*)(v3 - 2 + 2 * v6);
+        v8 = --v6;
+      } while (v7 > v5);
+    }
+    *(_DWORD*)(a2 + 8) = v8;
+    v13 = (__int16*)(v3 + 2LL * v8);
+    *(float*)a2 = vcvts_n_f32_s32(*v13, 5u);
+    result = vcvts_n_f32_s32(v13[1], 5u);
+    *(float*)(a2 + 4) = result;
+  }
+  return result;
+}
+
+float ModelAnimObj_5e3dc0(__int64* a1, __int64 a2, float a3)
+{
+
+#pragma clang fp contract(off)
+  __int64 v3;
+  unsigned int v4;
+  __int64 v5;
+  __int64 v6;
+  unsigned int v7;
+  int v8;
+  float v9;
+  float result;
+  unsigned int v11;
+  int v12;
+  _BYTE* v13;
+  float v14;
+
+  v3 = *a1;
+  v4 = (int)a3;
+  v5 = *((unsigned __int16*)a1 + 9) - 1LL;
+  if (*(unsigned __int8*)(*a1 + v5) <= (unsigned int)(int)a3) {
+    *(_DWORD*)(a2 + 8) = (unsigned __int16)(*((_WORD*)a1 + 9) - 1);
+    {
+      __typeof__(a3) z_ = (__typeof__(a3)){0};
+      LOBYTE(z_) = *(_BYTE*)(v3 + (unsigned __int16)v5);
+      a3 = z_;
+    }
+    v9 = (float)LODWORD(a3);
+    *(float*)a2 = v9;
+    result = v9 + 0x1.0000000000000p+0f;
+    *(float*)(a2 + 4) = result;
+  }
+  else {
+    v6 = *(int*)(a2 + 8);
+    if (*(unsigned __int8*)(v3 + v6) <= v4) {
+      do {
+        v11 = *(unsigned __int8*)(v3 + 1 + v6);
+        v12 = ++v6;
+      } while (v11 <= v4);
+      v8 = v12 - 1;
+    }
+    else {
+      do {
+        v7 = *(unsigned __int8*)(v3 - 1 + v6);
+        v8 = --v6;
+      } while (v7 > v4);
+    }
+    v13 = (_BYTE*)(v3 + v8);
+    *(_DWORD*)(a2 + 8) = v8;
+    {
+      __typeof__(a3) z_ = (__typeof__(a3)){0};
+      LOBYTE(z_) = *v13;
+      a3 = z_;
+    }
+    v14 = (float)LODWORD(a3);
+    *(float*)a2 = v14;
+    {
+      __typeof__(v14) z_ = (__typeof__(v14)){0};
+      LOBYTE(z_) = v13[1];
+      v14 = z_;
+    }
+    result = (float)LODWORD(v14);
+    *(float*)(a2 + 4) = result;
+  }
   return result;
 }
 

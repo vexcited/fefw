@@ -93,59 +93,6 @@ __int64 nn_hid_InitializeVibrationDevice(_QWORD);
 __int64 nn_hid_VibrationNodeConnection_Connect(_QWORD, _QWORD, _QWORD);
 __int64 nn_hid_VibrationNodeConnection_Disconnect(_QWORD);
 __int64 nn_hid_VibrationTarget_SetVibrationDeviceHandle(_QWORD, _QWORD);
-_DWORD* task_617b80(_DWORD* result, int a2, unsigned int a3);
-
-_DWORD* task_617b80(_DWORD* result, int a2, unsigned int a3)
-{
-  _DWORD* v4;
-  _DWORD* v5;
-  __int64 v6;
-  __int64 i;
-  _DWORD* v8;
-  _DWORD* v9;
-  _DWORD* v10;
-  _DWORD v11[2];
-
-  if (a2 != *(_DWORD*)result | result[1] != a3) {
-    *(_DWORD*)result = a2;
-    result[1] = a3;
-    v4 = result + 2;
-    v5 = result;
-    result =
-        (_DWORD*)nn_hid_GetVibrationDeviceHandles(result + 2, 2, result, a3);
-    v5[4] = (_DWORD)result;
-    if ((int)result >= 1) {
-      v6 = 0;
-      for (i = 0; i < (int)v5[4]; ++i) {
-        nn_hid_InitializeVibrationDevice(&v4[v6]);
-        result = (_DWORD*)nn_hid_GetVibrationDeviceInfo(v11, &v4[v6]);
-        if (v11[1] == 2) {
-          v5[72] = v4[i];
-          nn_hid_VibrationNodeConnection_Disconnect(v5 + 112);
-          nn_hid_VibrationTarget_SetVibrationDeviceHandle(v5 + 92, v5 + 72);
-          v8 = v5 + 112;
-          v9 = v5 + 74;
-          v10 = v5 + 92;
-        }
-        else {
-          if (v11[1] != 1) {
-            goto LABEL_9;
-          }
-          v5[6] = v4[i];
-          nn_hid_VibrationNodeConnection_Disconnect(v5 + 46);
-          nn_hid_VibrationTarget_SetVibrationDeviceHandle(v5 + 26, v5 + 6);
-          v8 = v5 + 46;
-          v9 = v5 + 8;
-          v10 = v5 + 26;
-        }
-        result = (_DWORD*)nn_hid_VibrationNodeConnection_Connect(v8, v9, v10);
-      LABEL_9:
-        ++v6;
-      }
-    }
-  }
-  return result;
-}
 
 float32x4_t task_618040(float32x4_t*** a1)
 {
