@@ -18778,7 +18778,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 6830c0,348,verified,src/game/unnamed/b004_2.c,GameHr_6830c0
 683220,4,verified,src/game/singleton/singleton_data_file.cpp,_ZN4game9SingletonINS_10PersonFileELb0EE10InitializeEv
 683230,4,verified,src/game/singleton/singleton_data_file.cpp,_ZN4game9SingletonINS_10PersonFileELb0EE8FinalizeEv
-683240,13484,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_10PersonDataES1_E5BuildEv
+683240,14544,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_10PersonDataES1_E5BuildEv
 6871a0,2692,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_10PersonDataES1_E7UnbuildEv
 687c40,856,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_10PersonDataES1_E7RebuildEv
 687fa0,4,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_10PersonDataES1_E9OnRebuildEv
