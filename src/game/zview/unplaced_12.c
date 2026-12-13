@@ -24,9 +24,8 @@ __int64 GameHr_d78880(__int64 result, _QWORD*);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 bool game_zview_d13480(__int64, float);
 __int64 game_zview_d148e0(float32x4_t*, char);
-bool game_zview_d16b40(float, float, float, float, float, float,
-                          long double, __int64, __int64, __int128*,
-                          unsigned __int64*, __int64);
+bool game_zview_d16b40(float, __int64, __int64, __int128*, unsigned __int64*,
+                       __int64);
 bool game_zview_d17160(float, __int64, __int64, float32x4_t*, float32x4_t*);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 bool CharacterController_d42740(_QWORD*, float32x4_t**, int*);
@@ -2593,10 +2592,7 @@ LABEL_423:
   DWORDn(f_.v550, sizeof(f_.v550) / 4 - 1) = v300;
   v301 = *v295;
   v544 = v545;
-  if ((game_zview_d16b40(v275, COERCE_FLOAT(v273), LANES128(v226).n128_f32[0],
-                         LANES128(v22).n128_f32[0], LANES128(v23).n128_f32[0],
-                         LANES128(v24).n128_f32[0], v25, v301,
-                         (__int64)&f_.v548, (__int128*)&v544,
+  if ((game_zview_d16b40(v275, v301, (__int64)&f_.v548, (__int128*)&v544,
                          LANES128(f_.v546).n128_u64, (__int64)&v545) &
        1) != 0) {
     if ((*(_BYTE*)(*(_QWORD*)(a1 + 8) + 387LL) & 0x40) != 0) {

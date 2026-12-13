@@ -51,9 +51,8 @@ extern char GameData_1a9f09e;
 __int64 Cursor_f57960(__int64 a1);
 __attribute__((swiftcall)) void game_d74a00(PSEUDO_X8, float*);
 __int64 game_zview_cf22c0(__int64, __int64, char);
-__int64 game_zview_d16b40(float, float, float, float, float, float,
-                          long double, __int64, __int64, __int128*,
-                          unsigned __int64*, __int64);
+__int64 game_zview_d16b40(float, __int64, __int64, __int128*, unsigned __int64*,
+                          __int64);
 extern _UNKNOWN* GameData_212c188;
 extern _UNKNOWN* GameData_212c190;
 extern _UNKNOWN* GameData_212c558;
@@ -428,10 +427,7 @@ void Cursor_f56980(int8x16_t* a1)
                                   sizeof(LANES128(a1[18]).n128_u64[0]) / 4 - 1);
     f_.v55 = v31;
     f_.v56[0] = v30;
-    game_zview_d16b40(0x1.cccccc0000000p-2f, LANES128(v30).n128_f32[2],
-                      LANES128(v30).n128_f32[0], *(float*)&v31,
-                      COERCE_FLOAT(v32), COERCE_FLOAT(v11), v6,
-                      *GameData_212ebd0[0],
+    game_zview_d16b40(0x1.cccccc0000000p-2f, *GameData_212ebd0[0],
                       (__int64)&LANES128(a1[21]).n128_i64[1], (__int128*)f_.v56,
                       (unsigned __int64*)&f_.v55, (__int64)f_.v56),
         v3 = COERCE_AS(__typeof__(v3), PSEUDO_REGISTER(float, "s1", "=w"));
