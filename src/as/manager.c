@@ -220,6 +220,10 @@ __attribute__((swiftcall)) void as_d9b900_alt1(PSEUDO_X8, __int64, const char*,
 __int64 Manager_d9cfa0(__int64 a1, const char* a2, __int64 a3, __int64* a4,
                        int a5);
 
+extern _QWORD GameData_21a65c8_alt1[16384];
+__int64 Registration_629e60_alt1(__int64 result);
+__int64 as_Manager_629740(__int64 a1, __int64 a2);
+
 __int64 Manager_626d20(__int64 a1, __int64 a2)
 {
 
@@ -4486,6 +4490,27 @@ LABEL_11:
   }
   v5 = v18;
   return v5 & 1;
+}
+
+__int64 as_Manager_629740(__int64 a1, __int64 a2)
+{
+  __int64 i;
+  __int64 v3;
+  _QWORD* v4;
+  __int64 v5;
+
+  for (i = *(_QWORD*)(a1 + 16); i != 0; i = *(_QWORD*)(i + 48)) {
+    *(_BYTE*)(i + 325) = 1;
+  }
+  v3 = *(unsigned int*)(a2 + 8);
+  if ((_DWORD)v3 != 0x2000 &&
+      (v4 = &GameData_21a65c8_alt1[2 * v3], (v5 = v4[1]) != 0) &&
+      *v4 == *(_QWORD*)a2) {
+    return Registration_629e60_alt1(v5);
+  }
+  else {
+    return Registration_629e60_alt1(0);
+  }
 }
 
 #pragma GCC visibility pop

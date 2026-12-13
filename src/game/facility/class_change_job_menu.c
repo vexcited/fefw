@@ -212,6 +212,13 @@ void snd_Fade_Fade_10c830_alt1(__int64, float) __asm__("snd_Fade_Fade_10c830");
 void ClassChangeJobMenu_16b5120(__int64 a1);
 __int64 ClassChangeJobMenu_Unknown88(__int64* a1);
 
+extern __int64 (*GameData_208d0f8[])();
+__int64
+    _ZN4game4menu7PageTab10SetupLabelERKNSt3__18weak_ptrIN2ui14LayoutAccessorEEERKNS2_8functionIFNS_6gameui7Message9StringArgEiEEEiii(
+        _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 _ZNSt3__119__shared_weak_count14__release_weakEv_plt(_QWORD);
+__int64 ClassChangeJobMenu_16b9be0(__int64* a1);
+
 void game_facility_ClassChangeJobMenu_CopyUnitAndPergeSkill(
     __int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5, __int64 a6)
 {
@@ -2625,6 +2632,47 @@ __int64 game_facility_ClassChangeJobMenu_CopyUnitAndPergeSkill_lambda0_Invoke(
     v6 = (__int64)(v5 + 1);
   }
   v2[1] = v6;
+  return result;
+}
+
+__int64 ClassChangeJobMenu_16b9be0(__int64* a1)
+{
+  __int64 v2;
+  unsigned int v3;
+  __int64 v4;
+  __int64 result;
+  struct {
+    _QWORD v6[4];
+    _QWORD* v7;
+  } v6_;
+  struct {
+    __int64 v8;
+    __int64 v9;
+  } v8_;
+
+  GameRoutine_1560070((void*)&v8_.v8, a1 + 106, "L_PageTab");
+  v6_.v6[0] = GameData_208d0f8;
+  v6_.v6[1] = a1;
+  v2 = *a1;
+  v6_.v7 = v6_.v6;
+  v3 = (*(__int64 (**)(__int64*))(v2 + 192))(a1);
+  _ZN4game4menu7PageTab10SetupLabelERKNSt3__18weak_ptrIN2ui14LayoutAccessorEEERKNS2_8functionIFNS_6gameui7Message9StringArgEiEEEiii(
+      a1 + 82, &v8_.v8, v6_.v6, v3, 14, 15);
+  if (v6_.v7 == v6_.v6) {
+    v4 = 32;
+  }
+  else {
+    if (v6_.v7 == nullptr) {
+      goto LABEL_6;
+    }
+    v4 = 40;
+  }
+  (*(void (**)(void*))(*v6_.v7 + v4))(v6_.v7);
+LABEL_6:
+  result = v8_.v9;
+  if (v8_.v9 != 0) {
+    return _ZNSt3__119__shared_weak_count14__release_weakEv_plt(v8_.v9);
+  }
   return result;
 }
 

@@ -118,6 +118,9 @@ unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void GameHr_ee3be0(char*, char*, __int64, char);
 void game_hub_FastTravelManager_RefreshTravelList(__int64 a1);
 
+__int64 _ZNSt3__119__shared_weak_count14__release_weakEv_plt(_QWORD);
+__int64 FastTravelManager_ee23a0(__int64 a1);
+
 void FastTravelManager_ee0380(__int64 a1)
 {
   unsigned __int64 v1;
@@ -3161,6 +3164,103 @@ void game_hub_FastTravelManager_RefreshTravelList_lambda2_Invoke(__int64 a1,
     (*(void (**)(__int64))(*(_QWORD*)v4 + 16LL))(v4);
     std___1___shared_weak_count___release_weak_alt2(v4);
   }
+}
+
+__int64 FastTravelManager_ee23a0(__int64 a1)
+{
+  __int64 v1;
+  __int64 v2;
+  __int64* v3;
+  __int64* v4;
+  __int64 v5;
+  __int64* v6;
+  __int64* v7;
+  __int64 v8;
+  __int64 v9;
+  __int64 v10;
+  __int64 v11;
+  char v12;
+  bool v13;
+  char v14;
+
+  v2 = *(_QWORD*)(a1 + 40);
+  v1 = *(_QWORD*)(a1 + 48);
+  if (v1 != 0) {
+    atomic_fetch_add_explicit((atomic_ullong* volatile)(v1 + 8), 1u,
+                              memory_order_relaxed);
+  }
+  if (v2 == 0) {
+    goto LABEL_16;
+  }
+  v3 = *(__int64**)v2;
+  v4 = *(__int64**)(v2 + 8);
+  if (*(__int64**)v2 == v4) {
+  LABEL_7:
+    v6 = *(__int64**)(v2 + 24);
+    v7 = *(__int64**)(v2 + 32);
+    if (v6 != v7) {
+      while (1) {
+        v8 = *v6;
+        v6 += 2;
+        if (((*(__int64 (**)(__int64))(*(_QWORD*)v8 + 16LL))(v8) & 1) != 0) {
+          break;
+        }
+        if (v6 == v7) {
+          goto LABEL_10;
+        }
+      }
+      v12 = 1;
+    LABEL_21:
+      if (v1 == 0) {
+        return v12 & 1;
+      }
+      goto LABEL_22;
+    }
+  LABEL_10:
+    v9 = *(_QWORD*)(v2 + 48);
+    v10 = *(_QWORD*)(v2 + 56);
+    if (v9 != v10) {
+      v11 = v9 + 16;
+      do {
+        v12 = (*(__int64 (**)(_QWORD))(**(_QWORD**)(v11 - 16) + 16LL))(
+            *(_QWORD*)(v11 - 16));
+        if ((v12 & 1) != 0) {
+          break;
+        }
+        v13 = v11 == v10;
+        v11 += 16;
+      } while (!v13);
+      goto LABEL_21;
+    }
+  LABEL_16:
+    v12 = 0;
+    if (v1 == 0) {
+      return v12 & 1;
+    }
+    goto LABEL_22;
+  }
+  while (1) {
+    v5 = *v3;
+    v3 += 2;
+    if (((*(__int64 (**)(__int64))(*(_QWORD*)v5 + 16LL))(v5) & 1) != 0) {
+      break;
+    }
+    if (v3 == v4) {
+      goto LABEL_7;
+    }
+  }
+  v12 = 1;
+  if (v1 != 0) {
+  LABEL_22:
+    if (atomic_fetch_add((atomic_ullong* volatile)(v1 + 8),
+                         0xFFFFFFFFFFFFFFFFLL) == 0) {
+      v14 = v12;
+      (*(void (**)(__int64))(*(_QWORD*)v1 + 16LL))(v1);
+      _ZNSt3__119__shared_weak_count14__release_weakEv_plt(v1);
+      v12 = v14;
+    }
+  }
+  return v12 & 1;
 }
 
 #pragma GCC visibility pop

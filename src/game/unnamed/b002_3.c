@@ -281,61 +281,6 @@ bool GameHr_55fa90(__int64 a1, unsigned int a2)
   return (unsigned __int16)GameHr_55f460(a1, a2) != 0xFFFF;
 }
 
-__int64 GameHr_563780(__int64 a1, unsigned __int16* a2, unsigned int a3,
-                      unsigned int a4, __int16 a5, int a6, char a7)
-{
-  unsigned int v13;
-  __int64 i;
-  unsigned int v15;
-  unsigned int v16;
-
-  if (a3 != 0) {
-    v13 = 0;
-    for (i = a3; i != 0; --i) {
-      v16 = *a2++;
-      v15 = v16;
-      if (v16 == 0) {
-        break;
-      }
-      v13 += GameHr_5634c0(a1, v15, a4, a5, a6, a7 & 1);
-    }
-  }
-  else {
-    return 0;
-  }
-  return v13;
-}
-
-__int64 GameHr_563820(__int64 a1, __int64 a2, int a3, unsigned int a4,
-                      __int16 a5, int a6, char a7)
-{
-  int v12;
-  unsigned int v14;
-  int v16;
-  __int64 v17;
-  unsigned int v18;
-
-  v17 = a2;
-  if (a3 != 0) {
-    v12 = a2;
-    v14 = 0;
-    do {
-      v16 = 0;
-      _ZN2nn4util30PickOutCharacterFromUtf8StringEPcPPKc_plt(&v16, &v17);
-      if ((_BYTE)v16 == 0) {
-        break;
-      }
-      v18 = 0;
-      _ZN2nn4util27ConvertCharacterUtf8ToUtf32EPjPKc_plt(&v18, &v16);
-      v14 += GameHr_5634c0(a1, v18, a4, a5, a6, a7 & 1);
-    } while (a3 != (_DWORD)v17 - v12);
-  }
-  else {
-    return 0;
-  }
-  return v14;
-}
-
 __int64 GameHr_564f80(__int64 a1, unsigned int a2, unsigned int a3,
                       unsigned int a4, unsigned __int16 a5)
 {

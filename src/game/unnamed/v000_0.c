@@ -35,9 +35,6 @@ __int64 GameHr_d5b0(int, int, int, unsigned __int64);
 __int64 GameHr_f30();
 void __attribute__((noreturn)) GameHr_4c20(__int64);
 void __attribute__((noreturn)) GameHr_d5ac(__int64 a1);
-__int64 GameHr_f20() { return at_quick_exit_plt(GameHr_f30); }
-
-__int64 GameHr_10c0() { return at_quick_exit_plt(GameHr_1050); }
 
 void __attribute__((noreturn)) GameHr_d5ac(__int64 a1) { GameHr_4c20(a1); }
 

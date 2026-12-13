@@ -281,6 +281,17 @@ void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64 CmdbtlPartyNatives_eb9b60(__int64 a1, __int64* a2);
 
+_QWORD* CmdbtlPartyNatives_eba910_alt1(_QWORD*, __int64*);
+void CmdbtlPartyNatives_ebaa20_alt1(_QWORD*, _QWORD*);
+void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
+void __attribute__((noreturn))
+GameRoutine_e67c30_alt1() __asm__("GameRoutine_e67c30");
+__int64 fw_memory_HeapManager_Allocate_alt2(__int64, __int64, __int64,
+                                            unsigned int);
+void nn_mem_StandardAllocator_Free_alt4(__int64, __int64);
+__int64 CmdbtlPartyNatives_eba740(__int64* a1, __int64* a2);
+
 bool CmdbtlPartyNatives_e73070(_QWORD* a1, __int64* a2)
 {
   __int64 v2;
@@ -7202,6 +7213,107 @@ LABEL_13:
     *(_DWORD*)(a1 + 64) = v27 | (*(unsigned __int8*)(v26 + v25 + 1) << 8);
   }
   goto LABEL_22;
+}
+
+__int64 CmdbtlPartyNatives_eba740(__int64* a1, __int64* a2)
+{
+  __int64 v2;
+  __int64 v3;
+  unsigned __int64 v4;
+  __int64 v5;
+  __int64 v7;
+  unsigned __int64 v8;
+  unsigned __int64 v9;
+  __int64* v10;
+  __int64 v11;
+  __int64 v12;
+  __int64 v13;
+  __int64 i;
+  __int64 v15;
+  __int64 v16;
+  __int64 v17;
+  __int64 v18;
+  __int64 v19;
+  struct {
+    __int64 v21;
+    __int64 v22;
+    __int64 v23;
+    unsigned __int64 v24;
+    __int64* v25;
+  } v21_;
+
+  v2 = *a1;
+  v3 = a1[1] - *a1;
+  v4 = 0x2E8BA2E8BA2E8BA3LL * (v3 >> 3) + 1;
+  if (v4 > 0x2E8BA2E8BA2E8BALL) {
+    GameRoutine_e67c30_alt1();
+  }
+  v5 = a1[2];
+  v21_.v25 = a1 + 2;
+  v7 = fw_memory_g_heap_manager_ptr;
+  v8 = 0x2E8BA2E8BA2E8BA3LL * ((v5 - v2) >> 3);
+  if (2 * v8 > v4) {
+    v4 = 2 * v8;
+  }
+  if (v8 >= 0x1745D1745D1745DLL) {
+    v9 = 0x2E8BA2E8BA2E8BALL;
+  }
+  else {
+    v9 = v4;
+  }
+  if (v9 != 0) {
+    if (v9 > 0x2E8BA2E8BA2E8BALL) {
+      GameRoutine_60a210_alt1();
+    }
+    v10 = a2;
+    v11 = fw_memory_HeapManager_Allocate_alt2(
+        *(_QWORD*)fw_memory_g_heap_manager_ptr, 88 * v9, 16, 0);
+    a2 = v10;
+  }
+  else {
+    v11 = 0;
+  }
+  v21_.v21 = v11;
+  v21_.v22 = v11 + v3;
+  v21_.v24 = v11 + 88 * v9;
+  CmdbtlPartyNatives_eba910_alt1((_QWORD*)(v11 + v3), a2);
+  v21_.v23 = v21_.v22 + 88;
+  CmdbtlPartyNatives_ebaa20_alt1(a1, &v21_.v21);
+  v12 = a1[1];
+  v13 = v21_.v22;
+  for (i = v21_.v23; v13 != v21_.v23; i = v21_.v23) {
+    v21_.v23 = i - 88;
+    v15 = *(_QWORD*)(i - 56);
+    if (v15 != 0) {
+      *(_QWORD*)(i - 48) = v15;
+      if (*(_QWORD*)(*(_QWORD*)v7 + 200LL) != 0) {
+        v16 = 128;
+      }
+      else {
+        v16 = 56;
+      }
+      nn_mem_StandardAllocator_Free_alt4(*(_QWORD*)v7 + v16, v15);
+    }
+    v17 = *(_QWORD*)(i - 80);
+    if (v17 != 0) {
+      *(_QWORD*)(i - 72) = v17;
+      if (*(_QWORD*)(*(_QWORD*)v7 + 200LL) != 0) {
+        v18 = 128;
+      }
+      else {
+        v18 = 56;
+      }
+      nn_mem_StandardAllocator_Free_alt4(*(_QWORD*)v7 + v18, v17);
+    }
+  }
+  if (v21_.v21 != 0) {
+    v19 = 128;
+    if (*(_QWORD*)(*(_QWORD*)v7 + 200LL) == 0) {
+      v19 = 56;
+    }
+    nn_mem_StandardAllocator_Free_alt4(*(_QWORD*)v7 + v19, v21_.v21);
+  }
+  return v12;
 }
 
 #pragma GCC visibility pop

@@ -111,6 +111,13 @@ __int64 ProcGameUIFade_15e1b80(__int64 result, unsigned int, unsigned int,
 __int64 TelopSequence_1374920(_QWORD* a1);
 const char* TelopSequence_1375430(__int64* a1);
 
+extern __int64* GameData_212c010[3];
+extern __int64 GameData_212c470;
+extern __int64 GameData_2265ed8;
+__int64 GameHr_155cda0(_QWORD, _QWORD, _QWORD);
+__int64 TelopSequence_1374cc0_alt2(_BYTE*, char);
+__int64 TelopSequence_1375d10(_DWORD* a1);
+
 __int64 TelopSequence_1374920(_QWORD* a1)
 {
   _QWORD handle[2];
@@ -1056,6 +1063,91 @@ LABEL_18:
 LABEL_20:
   v12 = 0;
   return v12 & 1;
+}
+
+__int64 TelopSequence_1375d10(_DWORD* a1)
+{
+  __int64 result;
+  int v3;
+  float v4;
+  float v5;
+  float v6;
+  float v7;
+  __int64 v8;
+  int v9;
+  unsigned __int8* v10;
+  unsigned int v11;
+  bool v12;
+  int v13;
+
+  result = (*(__int64 (**)(_DWORD*))(*(_QWORD*)a1 + 344LL))(a1);
+  if ((result & 1) == 0) {
+    goto LABEL_17;
+  }
+  v3 = a1[80];
+  if (v3 > 1) {
+    if (v3 != 2) {
+      if (v3 == 3) {
+        (*(void (**)(_DWORD*))(*(_QWORD*)a1 + 352LL))(a1);
+      }
+      goto LABEL_17;
+    }
+    TelopSequence_1374cc0_alt2(a1, 1);
+    v9 = *(_DWORD*)(GameData_2265ed8 + 952);
+    if ((v9 & 1) != 0 || (v9 & 2) != 0 && (a1[83] & 1) != 0 ||
+        *((_BYTE*)a1 + 336) == 1 &&
+            ((v9 & 2) != 0 || (*(_BYTE*)(GameData_2265ed8 + 944) & 8) != 0)) {
+      LayoutAccessor_155d940(a1 + 110);
+      result = GameHr_155cda0(a1 + 110, "Out", 0);
+      goto LABEL_25;
+    }
+  LABEL_17:
+    if (*((_BYTE*)a1 + 335) == 1 &&
+        (*(_BYTE*)(*(_QWORD*)GameData_212c470 + 944LL) & 0xB) != 0) {
+      (*(void (**)(_DWORD*))(*(_QWORD*)a1 + 360LL))(a1);
+    }
+    return (*(__int64 (**)(_DWORD*))(*(_QWORD*)a1 + 400LL))(a1);
+  }
+  if (v3 == 0) {
+    v8 = (*(__int64 (**)(_DWORD*))(*(_QWORD*)a1 + 224LL))(a1);
+    result = LayoutAccessor_1563280(a1 + 42, v8, 0);
+    if ((result & 1) == 0) {
+      goto LABEL_25;
+    }
+    goto LABEL_17;
+  }
+  if (v3 != 1) {
+    goto LABEL_17;
+  }
+  v4 = *((float*)a1 + 81);
+  v5 = *((float*)a1 + 104);
+  if (v5 < v4) {
+    v6 = 60.0 / (float)*(int*)(*GameData_212c010[0] + 476);
+    if (v6 <= 0.0) {
+      v6 = 1.0;
+    }
+    if ((*(_DWORD*)(GameData_2265ed8 + 944) & 0xB) != 0) {
+      v6 = v6 * 8.0;
+    }
+    v7 = v5 + v6;
+    if (v4 >= v7) {
+      v4 = v7;
+    }
+    *((float*)a1 + 104) = v4;
+    goto LABEL_17;
+  }
+LABEL_25:
+  v10 = *((unsigned __int8**)a1 + 2);
+  if (v10 != nullptr) {
+    v11 = *v10;
+    v12 = v11 > 0x10;
+    v13 = (1 << v11) & 0x1CE00;
+    if (!v12 && v13 != 0) {
+      *((_WORD*)a1 + 68) |= 0x80u;
+    }
+  }
+  *((_WORD*)a1 + 68) |= 8u;
+  return result;
 }
 
 #pragma GCC visibility pop

@@ -308,7 +308,7 @@ void GameRoutine_191bab0_alt1(__int64, char,
 void SpineCaptureProcessor_1921e00(__int64);
 void TrickEntity_7d1480(__int64);
 __int64 GameHr_111adc0(__int64 a1);
-__int64 GameHr_1125f00(__int64 a1, __int64 a2, __int64 a3);
+
 __int64* GameHr_1126110(__int64 a1, __int64** a2);
 __int64* GameHr_1126210(__int64 a1, __int64** a2);
 void GameHr_112f550(__int64* a1, __int64* a2);
@@ -1962,88 +1962,6 @@ _BYTE* GameHr_111f310(__int64 a1, __int64 a2, char* a3, char* a4)
       v15 = a3 + 1;
     }
     return (_BYTE*)GameHr_65f630(v4, &v16, v15);
-  }
-  return result;
-}
-
-__int64 GameHr_1125f00(__int64 a1, __int64 a2, __int64 a3)
-{
-  __int64 v5;
-  __int64* v6;
-  __int64 v7;
-  __int64 v8;
-  __int64 v9;
-  __int64 v10;
-  __int64 v11;
-  __int64 result;
-  __int64 v13;
-  __int64* v14;
-  __int64 v15;
-  __int64 v16;
-  __int64 v17;
-  __int64 v18;
-  __int64 v19;
-
-  if ((*(unsigned __int8 (**)(__int64))(*(_QWORD*)a3 + 184LL))(a3) == 1) {
-    v5 = *(_QWORD*)(a2 + 8);
-    if (v5 != 0) {
-      v6 = *(__int64**)a2;
-      v7 = *(_QWORD*)(a2 + 8);
-      atomic_fetch_add_explicit((atomic_ullong* volatile)(v5 + 16), 1u,
-                                memory_order_relaxed);
-      v8 = std___1___shared_weak_count_lock(v7);
-      if (v8 != 0) {
-        v9 = v8;
-        if (v6 != nullptr) {
-          v10 = ui_LayoutAccessor_FindPane(v6, (__int64)"MapChip_Object");
-          if (v10 != 0) {
-            v11 = __dynamic_cast(v10, GameData_212d670[0], GameData_212d678[0],
-                                 0);
-            if (v11 != 0) {
-              Manager_136a920(ui_Manager_instance_ + 1264, v11, 0, 8u,
-                              "Battle_MiniMap_Object_Device_Red");
-            }
-          }
-        }
-        if (atomic_fetch_add((atomic_ullong* volatile)(v9 + 8),
-                             0xFFFFFFFFFFFFFFFFLL) == 0) {
-          (*(void (**)(__int64))(*(_QWORD*)v9 + 16LL))(v9);
-          std___1___shared_weak_count___release_weak(v9);
-        }
-      }
-      std___1___shared_weak_count___release_weak(v5);
-    }
-  }
-  result = (*(__int64 (**)(__int64))(*(_QWORD*)a3 + 184LL))(a3);
-  if ((_BYTE)result == 0) {
-    v13 = *(_QWORD*)(a2 + 8);
-    if (v13 != 0) {
-      v14 = *(__int64**)a2;
-      v15 = *(_QWORD*)(a2 + 8);
-      atomic_fetch_add_explicit((atomic_ullong* volatile)(v13 + 16), 1u,
-                                memory_order_relaxed);
-      v16 = std___1___shared_weak_count_lock(v15);
-      if (v16 != 0) {
-        v17 = v16;
-        if (v14 != nullptr) {
-          v18 = ui_LayoutAccessor_FindPane(v14, (__int64)"MapChip_Object");
-          if (v18 != 0) {
-            v19 = __dynamic_cast(v18, GameData_212d670[0], GameData_212d678[0],
-                                 0);
-            if (v19 != 0) {
-              Manager_136a920(ui_Manager_instance_ + 1264, v19, 0, 8u,
-                              "Battle_MiniMap_Object_Device_Blue");
-            }
-          }
-        }
-        if (atomic_fetch_add((atomic_ullong* volatile)(v17 + 8),
-                             0xFFFFFFFFFFFFFFFFLL) == 0) {
-          (*(void (**)(__int64))(*(_QWORD*)v17 + 16LL))(v17);
-          std___1___shared_weak_count___release_weak(v17);
-        }
-      }
-      return std___1___shared_weak_count___release_weak(v13);
-    }
   }
   return result;
 }
