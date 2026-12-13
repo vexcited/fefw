@@ -130,6 +130,19 @@ void GameRoutine_156c910_alt1(__int64 result, const char*, int,
 void TelopLevelUp_Unknown33(__int64 a1);
 __int64 TelopLevelUp_Unknown46(__int64 result);
 
+extern char* GameData_20b94b0_alt1[2];
+_QWORD* GameRoutine_93eed0_alt1(_QWORD* result) __asm__("GameHr_93eed0");
+__int64 GameRoutine_93f040_alt1(__int64 result, __int64,
+                                int) __asm__("GameHr_93f040");
+__int64 game_Unit_GetJob(__int64);
+__int64 game_Unit_GetParamLimit_alt1(_QWORD*, unsigned __int8*);
+__int64 std___1___shared_weak_count___release_weak_alt3(__int64);
+__int64 TelopLevelUp_1748c20(_QWORD* a1, _QWORD* a2, __int64* a3, __int64 a4,
+                             __int64 a5, __int64 a6, __int64 a7, __int64 a8);
+__int64 LayoutAccessor_155e140(__int64*);
+__int64 std___1___shared_weak_count_lock_alt2(__int64);
+__int64 TelopLevelUp_1749800(__int64 a1);
+
 void TelopLevelUp_Unknown33(__int64 a1)
 {
   int v1;
@@ -2938,6 +2951,146 @@ void TelopLevelUp_1749970(__int64 a1, long double a2)
     }
     *(_DWORD*)(a1 + 16) = 4;
   }
+}
+
+__int64 TelopLevelUp_1748c20(_QWORD* a1, _QWORD* a2, __int64* a3, __int64 a4,
+                             __int64 a5, __int64 a6, __int64 a7, __int64 a8)
+{
+  __int64 v13;
+  __int64 v14;
+  __int64 v15;
+  _DWORD* v16;
+  __int64 i;
+  __int64 v18;
+  __int64 v19;
+  int v20;
+  __int64 result;
+  _QWORD v24[4];
+  _QWORD v25[4];
+
+  a1[3] = a2;
+  v14 = *a3;
+  v13 = a3[1];
+  if (v13 != 0) {
+    atomic_fetch_add_explicit((atomic_ullong* volatile)(v13 + 16), 1u,
+                              memory_order_relaxed);
+  }
+  v15 = a1[1];
+  *a1 = v14;
+  a1[1] = v13;
+  if (v15 != 0) {
+    std___1___shared_weak_count___release_weak_alt3(v15);
+  }
+  v16 = (_DWORD*)a1 + 23;
+  for (i = 4; i != 54; i += 5) {
+    LOBYTE(v25[0]) = GameData_20b94b0_alt1[i];
+    v18 = LOBYTE(v25[0]);
+    *(v16 - 10) = *(__int16*)(a5 + 2LL * LOBYTE(v25[0]));
+    *v16 = *(__int16*)(a4 + 2 * v18);
+    v16[10] = game_Unit_GetParamLimit_alt1(a2, (unsigned __int8*)v25);
+    v16[20] = *(__int16*)(a6 + 2 * v18);
+    v19 = a1[3];
+    if (*(_BYTE*)(*(_QWORD*)(v19 + 400) + 96LL) == 2) {
+      LOBYTE(v25[0]) = v18;
+      v20 = game_Unit_GetParam(v19, (_QWORD)v25, 0);
+      GameRoutine_93f040_alt1((__int64)v25, (__int64)a2, 0);
+      GameRoutine_93f040_alt1((__int64)v24, (__int64)a2, 2);
+      v16[10] +=
+          game_Unit_GetParam(a1[3], (_QWORD) & (unsigned char){v18}, 1) - v20;
+      GameRoutine_93eed0_alt1(v24);
+      GameRoutine_93eed0_alt1(v25);
+    }
+    ++v16;
+  }
+  result = a8;
+  a1[4] = a7;
+  if (a8 == 0) {
+    result = game_Unit_GetJob(a1[3]);
+  }
+  a1[5] = result;
+  return result;
+}
+
+__int64 TelopLevelUp_1749800(__int64 a1)
+{
+  __int64 v2;
+  __int64 v3;
+  __int64* v4;
+  __int64* v5;
+  __int64 result;
+  __int64** v7;
+  __int64 v8;
+  __int64* v9;
+  __int64 v10;
+  __int64 v11;
+  atomic_ullong* v12;
+  __int64 v13[2];
+
+  v2 = *(_QWORD*)(a1 + 8);
+  if (v2 != 0) {
+    v3 = std___1___shared_weak_count_lock_alt2(v2);
+    v4 = &ui_LayoutAccessor_empty_;
+    if (v3 != 0) {
+      if (*(_QWORD*)a1 != 0) {
+        v4 = *(__int64**)a1;
+      }
+      if (atomic_fetch_add((atomic_ullong* volatile)(v3 + 8),
+                           0xFFFFFFFFFFFFFFFFLL) == 0) {
+        v5 = v4;
+        (*(void (**)(__int64))(*(_QWORD*)v3 + 16LL))(v3);
+        std___1___shared_weak_count___release_weak_alt3(v3);
+        v4 = v5;
+      }
+    }
+  }
+  else {
+    v4 = &ui_LayoutAccessor_empty_;
+  }
+  result = LayoutAccessor_155e140(v4);
+  v7 = (__int64**)(a1 + 224);
+  v8 = 10;
+  *(_QWORD*)(a1 + 24) = 0;
+  do {
+    v9 = *v7;
+    v10 = **v7;
+    if (v10 != 0 && *(_DWORD*)(v10 + 16) == *((_DWORD*)v9 + 2)) {
+      v11 = (__int64)v7[1];
+      if (v11 != 0) {
+        v12 = (atomic_ullong*)(v11 + 8);
+        atomic_fetch_add_explicit((atomic_ullong* volatile)(v11 + 8), 1u,
+                                  memory_order_relaxed);
+        v13[0] = (__int64)v9;
+        v13[1] = v11;
+        atomic_fetch_add_explicit((atomic_ullong* volatile)(v11 + 8), 1u,
+                                  memory_order_relaxed);
+        result = GameHr_14a1390(v13, 1);
+        if (atomic_fetch_add((atomic_ullong* volatile)(v11 + 8),
+                             0xFFFFFFFFFFFFFFFFLL) != 0) {
+          if (atomic_fetch_add(v12, 0xFFFFFFFFFFFFFFFFLL) == 0) {
+            goto LABEL_19;
+          }
+        }
+        else {
+          (*(void (**)(__int64))(*(_QWORD*)v11 + 16LL))(v11);
+          result = std___1___shared_weak_count___release_weak_alt3(v11);
+          if (atomic_fetch_add(v12, 0xFFFFFFFFFFFFFFFFLL) == 0) {
+          LABEL_19:
+            (*(void (**)(__int64))(*(_QWORD*)v11 + 16LL))(v11);
+            result = std___1___shared_weak_count___release_weak_alt3(v11);
+          }
+        }
+      }
+      else {
+        v13[0] = (__int64)*v7;
+        v13[1] = 0;
+        result = GameHr_14a1390(v13, 1);
+      }
+      **v7 = 0;
+    }
+    --v8;
+    v7 += 2;
+  } while (v8 != 0);
+  return result;
 }
 
 #pragma GCC visibility pop

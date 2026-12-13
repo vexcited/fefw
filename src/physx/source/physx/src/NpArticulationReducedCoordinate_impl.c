@@ -1,5 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "decomp/pseudo_float.h"
+
 #pragma GCC visibility push(hidden)
 
 __int64 PxGetFoundation(_QWORD, _QWORD);
@@ -10,6 +12,17 @@ physx_NpArticulationReducedCoordinate_computeArticulationCOM(PSEUDO_X8 x8_,
                                                              __int64 a2);
 _QWORD* physx_NpArticulationReducedCoordinate_computeCentroidalMomentumMatrix(
     __int64 a1, __int64 a2);
+extern __int64* GameData_21355a8;
+extern _UNKNOWN* GameData_21356b8;
+__int64 _Z23PxGetBroadcastAllocatorPb(_QWORD);
+__int64
+_ZN5physx31NpDestroyArticulationMimicJointEPNS_24PxArticulationMimicJointE(
+    __int64);
+__int64
+    _ZN5physx9NpFactory21onArticulationReleaseEPNS_31PxArticulationReducedCoordinateE(
+        _QWORD, _QWORD);
+__int64 physx_NpArticulationReducedCoordinate_2f5a20(__int64 a1);
+
 __attribute__((swiftcall)) void
 
 physx_NpArticulationReducedCoordinate_computeArticulationCOM(PSEUDO_X8 x8_,
@@ -215,6 +228,127 @@ _QWORD* physx_NpArticulationReducedCoordinate_computeCentroidalMomentumMatrix(
     }
   }
   return result;
+}
+
+__int64 physx_NpArticulationReducedCoordinate_2f5a20(__int64 a1)
+{
+  unsigned __int64 v2;
+  __int64 v3;
+  __int64 v4;
+  __int64 v5;
+  unsigned __int64 v6;
+  __int64 v7;
+  __int64 v8;
+  __int64 v9;
+  unsigned __int64 v10;
+  unsigned __int64 i;
+  int v12;
+  __int64 v13;
+  __int64 v14;
+  int v15;
+  __int64 v16;
+  __int64 v17;
+  int v18;
+  __int64 v19;
+  __int64 v20;
+  int v21;
+  __int64 v22;
+  __int64 v23;
+  int v24;
+  __int64 v25;
+  __int64 v26;
+
+  *(_QWORD*)a1 = (char*)GameData_21356b8 + 16;
+  if (*(_DWORD*)(a1 + 184) != 0) {
+    v2 = 0;
+    do {
+      v3 = *(_QWORD*)(*(_QWORD*)(a1 + 176) + 8 * v2);
+      if (v3 != 0) {
+        (*(void (**)(__int64))(*(_QWORD*)v3 + 24LL))(v3);
+        v4 = *(_QWORD*)(*(_QWORD*)(a1 + 176) + 8 * v2);
+        if ((*(_WORD*)(v4 + 10) & 1) != 0) {
+          v5 = _Z23PxGetBroadcastAllocatorPb(0);
+          (*(void (**)(__int64, __int64))(*(_QWORD*)v5 + 24LL))(v5, v4);
+          *(_QWORD*)(*(_QWORD*)(a1 + 176) + 8 * v2) = 0;
+        }
+      }
+      ++v2;
+    } while (v2 < *(unsigned int*)(a1 + 184));
+  }
+  if (*(_DWORD*)(a1 + 200) != 0) {
+    v6 = 0;
+    do {
+      v7 = *(_QWORD*)(*(_QWORD*)(a1 + 192) + 8 * v6);
+      if (v7 != 0) {
+        (*(void (**)(__int64))(*(_QWORD*)v7 + 24LL))(v7);
+        v8 = *(_QWORD*)(*(_QWORD*)(a1 + 192) + 8 * v6);
+        if ((*(_WORD*)(v8 + 10) & 1) != 0) {
+          v9 = _Z23PxGetBroadcastAllocatorPb(0);
+          (*(void (**)(__int64, __int64))(*(_QWORD*)v9 + 24LL))(v9, v8);
+          *(_QWORD*)(*(_QWORD*)(a1 + 192) + 8 * v6) = 0;
+        }
+      }
+      ++v6;
+    } while (v6 < *(unsigned int*)(a1 + 200));
+  }
+  v10 = *(unsigned int*)(a1 + 216);
+  if ((_DWORD)v10 != 0) {
+    for (i = 0; i < v10; ++i) {
+      if (*(_QWORD*)(*(_QWORD*)(a1 + 208) + 8 * i) != 0) {
+        _ZN5physx31NpDestroyArticulationMimicJointEPNS_24PxArticulationMimicJointE(
+            *(_QWORD*)(*(_QWORD*)(a1 + 208) + 8 * i));
+        v10 = *(unsigned int*)(a1 + 216);
+      }
+    }
+  }
+  _ZN5physx9NpFactory21onArticulationReleaseEPNS_31PxArticulationReducedCoordinateE(
+      *GameData_21355a8, a1);
+  v12 = *(_DWORD*)(a1 + 220);
+  if ((v12 & 0x80000000) == 0 && (v12 & 0x7FFFFFFF) != 0) {
+    v13 = *(_QWORD*)(a1 + 208);
+    if (v13 != 0) {
+      v14 = _Z23PxGetBroadcastAllocatorPb(0);
+      (*(void (**)(__int64, __int64))(*(_QWORD*)v14 + 24LL))(v14, v13);
+    }
+  }
+  v15 = *(_DWORD*)(a1 + 204);
+  if ((v15 & 0x80000000) == 0 && (v15 & 0x7FFFFFFF) != 0) {
+    v16 = *(_QWORD*)(a1 + 192);
+    if (v16 != 0) {
+      v17 = _Z23PxGetBroadcastAllocatorPb(0);
+      (*(void (**)(__int64, __int64))(*(_QWORD*)v17 + 24LL))(v17, v16);
+    }
+  }
+  v18 = *(_DWORD*)(a1 + 188);
+  if ((v18 & 0x80000000) == 0 && (v18 & 0x7FFFFFFF) != 0) {
+    v19 = *(_QWORD*)(a1 + 176);
+    if (v19 != 0) {
+      v20 = _Z23PxGetBroadcastAllocatorPb(0);
+      (*(void (**)(__int64, __int64))(*(_QWORD*)v20 + 24LL))(v20, v19);
+    }
+  }
+  v21 = *(_DWORD*)(a1 + 172);
+  if ((v21 & 0x80000000) == 0 && (v21 & 0x7FFFFFFF) != 0) {
+    v22 = *(_QWORD*)(a1 + 160);
+    if (v22 != 0) {
+      v23 = _Z23PxGetBroadcastAllocatorPb(0);
+      (*(void (**)(__int64, __int64))(*(_QWORD*)v23 + 24LL))(v23, v22);
+    }
+  }
+  v24 = *(_DWORD*)(a1 + 124);
+  if (v24 < 0 || (v24 & 0x7FFFFFFF) == 0) {
+    return a1 + 40;
+  }
+  v25 = *(_QWORD*)(a1 + 112);
+  if (v25 != a1 + 72) {
+    if (v25 != 0) {
+      v26 = _Z23PxGetBroadcastAllocatorPb(0);
+      (*(void (**)(__int64, __int64))(*(_QWORD*)v26 + 24LL))(v26, v25);
+    }
+    return a1 + 40;
+  }
+  *(_BYTE*)(a1 + 104) = 0;
+  return a1 + 40;
 }
 
 #pragma GCC visibility pop

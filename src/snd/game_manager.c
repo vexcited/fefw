@@ -428,6 +428,14 @@ _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_ali
 void snd_a290c0_alt1(__int64, __int64, __int64, int, char, float);
 void GameManager_fn_a2c6e0(__int64 a1, __int64 a2, _BYTE* a3, long double a4);
 
+extern __int64* GameData_212d468[5];
+__int64 GameManager_a201c0_alt1();
+__int64 _ZN3snd4Game11unloadGroupEPKc(_QWORD, _QWORD);
+__int64 GameManager_a2af90();
+int GameRoutine_1a09cf0_alt1(__int64, __int64, unsigned __int64);
+__int64 snd_a2c9c0_alt1(__int64 result, __int64);
+void GameManager_a2d1c0(__int64 result, __int64 a2, char a3);
+
 __int64 GameManager_Destructor(__int64 a1)
 {
   __int64 v2;
@@ -10088,6 +10096,127 @@ void GameManager_fn_a2c6e0(__int64 a1, __int64 a2, _BYTE* a3, long double a4)
     _ZN3snd4FadeD2Ev(v20);
   }
   *(_BYTE*)(a1 + 3076) = 0;
+}
+
+__int64 GameManager_a2af90()
+{
+  __int64* v0;
+  _BYTE v2[256];
+
+  snd_a2af20((__int64)v2, 256, (__int64)"voiceJP_%d", 0);
+  v0 = GameData_212d468[0];
+  _ZN3snd4Game11unloadGroupEPKc(*GameData_212d468[0], v2);
+  snd_a2af20((__int64)v2, 256, (__int64)"voiceEN_%d", 0);
+  _ZN3snd4Game11unloadGroupEPKc(*v0, v2);
+  snd_a2af20((__int64)v2, 256, (__int64)"voiceJP_%d", 1);
+  _ZN3snd4Game11unloadGroupEPKc(*v0, v2);
+  snd_a2af20((__int64)v2, 256, (__int64)"voiceEN_%d", 1);
+  _ZN3snd4Game11unloadGroupEPKc(*v0, v2);
+  snd_a2af20((__int64)v2, 256, (__int64)"voiceJP_%d", 2);
+  _ZN3snd4Game11unloadGroupEPKc(*v0, v2);
+  snd_a2af20((__int64)v2, 256, (__int64)"voiceEN_%d", 2);
+  _ZN3snd4Game11unloadGroupEPKc(*v0, v2);
+  snd_a2af20((__int64)v2, 256, (__int64)"voiceJP_%d", 3);
+  _ZN3snd4Game11unloadGroupEPKc(*v0, v2);
+  snd_a2af20((__int64)v2, 256, (__int64)"voiceEN_%d", 3);
+  _ZN3snd4Game11unloadGroupEPKc(*v0, v2);
+  snd_a2af20((__int64)v2, 256, (__int64)"voiceJP_%d", 4);
+  _ZN3snd4Game11unloadGroupEPKc(*v0, v2);
+  snd_a2af20((__int64)v2, 256, (__int64)"voiceEN_%d", 4);
+  _ZN3snd4Game11unloadGroupEPKc(*v0, v2);
+  snd_a2af20((__int64)v2, 256, (__int64)"voiceJP_%d", 5);
+  _ZN3snd4Game11unloadGroupEPKc(*v0, v2);
+  snd_a2af20((__int64)v2, 256, (__int64)"voiceEN_%d", 5);
+  _ZN3snd4Game11unloadGroupEPKc(*v0, v2);
+  snd_a2af20((__int64)v2, 256, (__int64)"voiceJP_%d", 6);
+  _ZN3snd4Game11unloadGroupEPKc(*v0, v2);
+  snd_a2af20((__int64)v2, 256, (__int64)"voiceEN_%d", 6);
+  _ZN3snd4Game11unloadGroupEPKc(*v0, v2);
+  snd_a2af20((__int64)v2, 256, (__int64)"voiceJP_%d", 7);
+  _ZN3snd4Game11unloadGroupEPKc(*v0, v2);
+  snd_a2af20((__int64)v2, 256, (__int64)"voiceEN_%d", 7);
+  _ZN3snd4Game11unloadGroupEPKc(*v0, v2);
+  snd_a2af20((__int64)v2, 256, (__int64)"voiceJP_%d", 8);
+  _ZN3snd4Game11unloadGroupEPKc(*v0, v2);
+  snd_a2af20((__int64)v2, 256, (__int64)"voiceEN_%d", 8);
+  _ZN3snd4Game11unloadGroupEPKc(*v0, v2);
+  snd_a2af20((__int64)v2, 256, (__int64)"voiceJP_%d", 9);
+  _ZN3snd4Game11unloadGroupEPKc(*v0, v2);
+  snd_a2af20((__int64)v2, 256, (__int64)"voiceEN_%d", 9);
+  _ZN3snd4Game11unloadGroupEPKc(*v0, v2);
+  return GameManager_a201c0_alt1();
+}
+
+void GameManager_a2d1c0(__int64 result, __int64 a2, char a3)
+{
+
+#pragma clang fp contract(on)
+
+  int v3;
+  __int64 v4;
+  unsigned __int64 v5;
+  unsigned __int64 v6;
+  unsigned __int64 v7;
+  unsigned __int64 v8;
+  _BYTE* v9;
+  __int64 v10;
+  __int64 v11;
+  _BYTE* v12;
+
+  v3 = *(_DWORD*)(result + 624);
+  if (v3 != 0) {
+    v4 = result;
+    *(_DWORD*)(result + 624) = v3 - 1;
+    if ((a3 & 1) == 0) {
+    LABEL_24:
+      *(_BYTE*)(v4 + 2848) = 0;
+      return;
+    }
+    result = snd_a2c9c0_alt1(result, a2);
+    v5 = *(unsigned __int8*)(v4 + 712);
+    v6 = *(unsigned __int8*)(v4 + 2456);
+    if ((v5 & 1) != 0) {
+      v7 = *(_QWORD*)(v4 + 720);
+    }
+    else {
+      v7 = v5 >> 1;
+    }
+    v8 = *(_QWORD*)(v4 + 2464);
+    if ((v6 & 1) == 0) {
+      v8 = v6 >> 1;
+    }
+    if (v7 == v8 &&
+        ((v9 = *(_BYTE**)(v4 + 728), (v5 & 1) != 0)
+             ? (v10 = *(_QWORD*)(v4 + 728))
+             : (v10 = v4 + 713),
+         (v6 & 1) != 0 ? (v11 = *(_QWORD*)(v4 + 2472)) : (v11 = v4 + 2457),
+         (_DWORD)(result = GameRoutine_1a09cf0_alt1(v10, v11, v7)) == 0)) {
+      if ((v5 & 1) != 0) {
+        *(_QWORD*)(v4 + 720) = 0;
+      }
+      else {
+        *(_BYTE*)(v4 + 712) = 0;
+        v9 = (_BYTE*)(v4 + 713);
+      }
+      *v9 = 0;
+      if ((*(_BYTE*)(v4 + 2456) & 1) == 0) {
+        goto LABEL_17;
+      }
+    }
+    else if ((v6 & 1) == 0) {
+    LABEL_17:
+      v12 = (_BYTE*)(v4 + 2457);
+      *(_BYTE*)(v4 + 2456) = 0;
+    LABEL_23:
+      *v12 = 0;
+      *(_DWORD*)(v4 + 2192) = -1;
+      goto LABEL_24;
+    }
+    v12 = *(_BYTE**)(v4 + 2472);
+    *(_QWORD*)(v4 + 2464) = 0;
+    goto LABEL_23;
+  }
+  return;
 }
 
 #pragma GCC visibility pop

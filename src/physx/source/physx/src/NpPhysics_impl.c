@@ -1,5 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "decomp/pseudo_float.h"
+
 #pragma GCC visibility push(hidden)
 
 __int64* physx_NpFactory_createMaterial(__int64, float, float, float);
@@ -13,6 +15,11 @@ __int64 physx_NpPhysics_addMaterial(__int64 a1, float a2, float a3, float a4);
 __int64 physx_PxGeometryQuery_computeGeomBounds_alt1(__int64);
 __int64 physx_Pxstrnicmp_alt1(__int64);
 __int64 physx_source_physx_src_2bb600(__int64 a1, __int64 a2);
+
+__int64 GameHr_55b740(_QWORD);
+__int64 GameHr_55b750(_QWORD);
+__int64 physx_NpPhysics_2bc200(__int64 result, __int64 a2, __int64 a3,
+                               unsigned int a4);
 
 __int64 physx_NpPhysics_addMaterial(__int64 a1, float a2, float a3, float a4)
 {
@@ -82,6 +89,68 @@ __int64 physx_source_physx_src_2bb600(__int64 a1, __int64 a2)
     physx_PxGeometryQuery_computeGeomBounds_alt1(*(_QWORD*)(a1 + 160));
   }
   return v2;
+}
+
+__int64 physx_NpPhysics_2bc200(__int64 result, __int64 a2, __int64 a3,
+                               unsigned int a4)
+{
+  __int64 v4;
+  __int64 v8;
+  __int64 v9;
+  __int64 v10;
+  unsigned __int64 v11;
+  unsigned __int64 v12;
+  unsigned __int64 v13;
+  unsigned int v14;
+  _QWORD* v15;
+  __int64 v16;
+  __int64 v17;
+  __int64 v18;
+  __int64 v19;
+
+  if (*(_BYTE*)(result + 152) == 1) {
+    v4 = result;
+    GameHr_55b740(*(_QWORD*)(result + 80));
+    v8 = *(unsigned int*)(v4 + 140);
+    if ((_DWORD)v8 != 0) {
+      v9 = *(_QWORD*)(v4 + 96);
+      v10 = 0;
+      v11 = (~(a2 << 32) + a2) ^ ((unsigned __int64)(~(a2 << 32) + a2) >> 22);
+      v12 = 9 * ((v11 + ~(v11 << 13)) ^ ((v11 + ~(v11 << 13)) >> 8));
+      v13 = (v12 ^ (v12 >> 15)) + ~((v12 ^ (v12 >> 15)) << 27);
+      v14 = (v13 >> 31) ^ v13;
+      do {
+        v15 = (_QWORD*)(v9 + 16 * v10);
+        v16 = v15[1];
+        if ((*(_BYTE*)(v16 + 56) & (unsigned __int8)a4) != 0) {
+          if (*(_BYTE*)(v16 + 57) == 1) {
+            if (*(_DWORD*)(v16 + 52) == 0) {
+              goto LABEL_5;
+            }
+            v17 = *(unsigned int*)(*(_QWORD*)(v16 + 24) +
+                                   4LL * ((*(_DWORD*)(v16 + 36) - 1) & v14));
+            if ((_DWORD)v17 == -1) {
+              goto LABEL_5;
+            }
+            v19 = *(_QWORD*)(v16 + 8);
+            v18 = *(_QWORD*)(v16 + 16);
+            while (*(_QWORD*)(v19 + 8 * v17) != a2) {
+              v17 = *(unsigned int*)(v18 + 4 * v17);
+              if ((_DWORD)v17 == -1) {
+                goto LABEL_5;
+              }
+            }
+          }
+          (**(void (***)(_QWORD, __int64, __int64, _QWORD))*v15)(*v15, a2, a3,
+                                                                 a4);
+        }
+      LABEL_5:
+        ++v10;
+      } while (v10 != v8);
+    }
+    return GameHr_55b750(*(_QWORD*)(v4 + 80));
+  }
+  return result;
 }
 
 #pragma GCC visibility pop

@@ -100,79 +100,6 @@ __int64 GameHr_b71cc0(__int64 result, __int64* a2, __int64 a3);
 _QWORD* GameRoutine_bf1600_alt1(_QWORD*, _QWORD*) __asm__("GameHr_bf1600");
 __int64 GameHr_bf1300(_QWORD* a1, _QWORD* a2);
 int GameRoutine_1a09cf0_alt1(__int64, __int64, unsigned __int64);
-void GameHr_a2d1c0(__int64 result, __int64 a2, char a3);
-
-void GameHr_a2d1c0(__int64 result, __int64 a2, char a3)
-{
-
-#pragma clang fp contract(on)
-
-  int v3;
-  __int64 v4;
-  unsigned __int64 v5;
-  unsigned __int64 v6;
-  unsigned __int64 v7;
-  unsigned __int64 v8;
-  _BYTE* v9;
-  __int64 v10;
-  __int64 v11;
-  _BYTE* v12;
-
-  v3 = *(_DWORD*)(result + 624);
-  if (v3 != 0) {
-    v4 = result;
-    *(_DWORD*)(result + 624) = v3 - 1;
-    if ((a3 & 1) == 0) {
-    LABEL_24:
-      *(_BYTE*)(v4 + 2848) = 0;
-      return;
-    }
-    result = snd_a2c9c0(result, a2);
-    v5 = *(unsigned __int8*)(v4 + 712);
-    v6 = *(unsigned __int8*)(v4 + 2456);
-    if ((v5 & 1) != 0) {
-      v7 = *(_QWORD*)(v4 + 720);
-    }
-    else {
-      v7 = v5 >> 1;
-    }
-    v8 = *(_QWORD*)(v4 + 2464);
-    if ((v6 & 1) == 0) {
-      v8 = v6 >> 1;
-    }
-    if (v7 == v8 &&
-        ((v9 = *(_BYTE**)(v4 + 728), (v5 & 1) != 0)
-             ? (v10 = *(_QWORD*)(v4 + 728))
-             : (v10 = v4 + 713),
-         (v6 & 1) != 0 ? (v11 = *(_QWORD*)(v4 + 2472)) : (v11 = v4 + 2457),
-         (_DWORD)(result = GameRoutine_1a09cf0_alt1(v10, v11, v7)) == 0)) {
-      if ((v5 & 1) != 0) {
-        *(_QWORD*)(v4 + 720) = 0;
-      }
-      else {
-        *(_BYTE*)(v4 + 712) = 0;
-        v9 = (_BYTE*)(v4 + 713);
-      }
-      *v9 = 0;
-      if ((*(_BYTE*)(v4 + 2456) & 1) == 0) {
-        goto LABEL_17;
-      }
-    }
-    else if ((v6 & 1) == 0) {
-    LABEL_17:
-      v12 = (_BYTE*)(v4 + 2457);
-      *(_BYTE*)(v4 + 2456) = 0;
-    LABEL_23:
-      *v12 = 0;
-      *(_DWORD*)(v4 + 2192) = -1;
-      goto LABEL_24;
-    }
-    v12 = *(_BYTE**)(v4 + 2472);
-    *(_QWORD*)(v4 + 2464) = 0;
-    goto LABEL_23;
-  }
-  return;
-}
 
 __int64 GameHr_a31610(__int64 a1, __int64 a2)
 {
@@ -244,58 +171,6 @@ __int64 GameHr_a31610(__int64 a1, __int64 a2)
   }
   *v14 = 0;
   return result;
-}
-
-__int64 GameHr_a50100(__int64* a1, __int64 a2, __int64 a3)
-{
-  __int64 v5;
-  int v6;
-  int v7;
-  _DWORD* v8;
-  __int64 v9;
-  __int64 v10;
-  __int64 v11;
-  __int64 v12;
-  __int64 v13;
-  int v14;
-  __int64 v15;
-  __int64 v17;
-
-  v5 = *(_QWORD*)(*(_QWORD*)(*a1 + 14600) + 800LL);
-  v6 = Registration_a4ac60(v5, a3);
-  if (v6 < 0) {
-    return 0xFFFFFFFFLL;
-  }
-  v7 = *(_DWORD*)(v5 + 44);
-  if (v7 == -1) {
-    return 0xFFFFFFFFLL;
-  }
-  v8 = *(_DWORD**)(*(_QWORD*)(v5 + 24) + 24LL * v7);
-  if ((int)(*v8) <= v6) {
-    return 0xFFFFFFFFLL;
-  }
-  v9 = (unsigned int)v8[2 * v6 + 2];
-  if ((v9 & 0x80000000) != 0) {
-    return 0xFFFFFFFFLL;
-  }
-  v10 = *a1;
-  v17 = a2;
-  v11 = GameHr_a542c0(v10 + 14648, &v17);
-  if (v11 == 0) {
-    return 0xFFFFFFFFLL;
-  }
-  v12 = *(_QWORD*)(v11 + 40);
-  if (v12 == 0) {
-    return 0xFFFFFFFFLL;
-  }
-  v13 = *(_QWORD*)(v12 + 800);
-  v14 = GameHr_a4a400(v13, a2);
-  if (v14 < 0) {
-    return 0xFFFFFFFFLL;
-  }
-  v15 = *(_QWORD*)(*(_QWORD*)(v13 + 24) + 24LL * *(int*)(v13 + 40));
-  return *(unsigned __int8*)(v15 + v9 +
-                             (unsigned int)(*(_DWORD*)(v15 + 4) * v14) + 8);
 }
 
 void GameHr_a51e10(__int64 a1, unsigned int a2, int a3, int a4)

@@ -11006,56 +11006,6 @@ bool GameHr_154e8a0()
              *(float*)(*(_QWORD*)(GameData_21f1628 + 16) + 792LL);
 }
 
-__int64 GameHr_154e9c0(__int64 result)
-{
-  __int64* v1;
-  __int64* v2;
-
-  v1 = *(__int64**)(result + 160);
-  v2 = *(__int64**)(result + 168);
-  while (v1 != v2) {
-    result = *v1;
-    if ((*(_DWORD*)(*v1 + 84) & 0x80000000) == 0) {
-      result = game_gmap_1341ed0(result);
-    }
-    ++v1;
-  }
-  return result;
-}
-
-__int64 GameHr_154ea40(__int64 result)
-{
-  __int64* v1;
-  __int64* v2;
-
-  v1 = *(__int64**)(result + 184);
-  v2 = *(__int64**)(result + 192);
-  while (v1 != v2) {
-    result = *v1;
-    if ((*(_BYTE*)(*v1 + 546) & 0x20) != 0) {
-      result = Troop_1342fe0(result);
-    }
-    ++v1;
-  }
-  return result;
-}
-
-__int64 GameHr_154ee80(__int64 result)
-{
-  int v1;
-  int v2;
-
-  if (GameData_21ee240 == 0 || *(_BYTE*)(GameData_21ee240 + 152) != 3) {
-    return GameRoutine_153a540(GameData_21f1650, result);
-  }
-  v1 = *(_DWORD*)(GameData_21ee240 + 156);
-  v2 = (v1 & 8) != 0 ? 2 : 3;
-  if ((v2 & v1) != 0) {
-    return GameRoutine_153a540(GameData_21f1650, result);
-  }
-  return result;
-}
-
 __int64 GameHr_154f660(__int64 result)
 {
   int v1;

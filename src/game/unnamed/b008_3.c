@@ -84,55 +84,6 @@ void game_66f9a0(__int64);
 __int64 GameHr_a49540(_QWORD* a1, _QWORD* a2, __int64 a3);
 void GameHr_a5d040(_QWORD* a1);
 
-__int64 GameHr_a2af90()
-{
-  __int64* v0;
-  _BYTE v2[256];
-
-  snd_a2af20((__int64)v2, 256, (__int64)"voiceJP_%d", 0);
-  v0 = GameData_212d468[0];
-  _ZN3snd4Game11unloadGroupEPKc(*GameData_212d468[0], v2);
-  snd_a2af20((__int64)v2, 256, (__int64)"voiceEN_%d", 0);
-  _ZN3snd4Game11unloadGroupEPKc(*v0, v2);
-  snd_a2af20((__int64)v2, 256, (__int64)"voiceJP_%d", 1);
-  _ZN3snd4Game11unloadGroupEPKc(*v0, v2);
-  snd_a2af20((__int64)v2, 256, (__int64)"voiceEN_%d", 1);
-  _ZN3snd4Game11unloadGroupEPKc(*v0, v2);
-  snd_a2af20((__int64)v2, 256, (__int64)"voiceJP_%d", 2);
-  _ZN3snd4Game11unloadGroupEPKc(*v0, v2);
-  snd_a2af20((__int64)v2, 256, (__int64)"voiceEN_%d", 2);
-  _ZN3snd4Game11unloadGroupEPKc(*v0, v2);
-  snd_a2af20((__int64)v2, 256, (__int64)"voiceJP_%d", 3);
-  _ZN3snd4Game11unloadGroupEPKc(*v0, v2);
-  snd_a2af20((__int64)v2, 256, (__int64)"voiceEN_%d", 3);
-  _ZN3snd4Game11unloadGroupEPKc(*v0, v2);
-  snd_a2af20((__int64)v2, 256, (__int64)"voiceJP_%d", 4);
-  _ZN3snd4Game11unloadGroupEPKc(*v0, v2);
-  snd_a2af20((__int64)v2, 256, (__int64)"voiceEN_%d", 4);
-  _ZN3snd4Game11unloadGroupEPKc(*v0, v2);
-  snd_a2af20((__int64)v2, 256, (__int64)"voiceJP_%d", 5);
-  _ZN3snd4Game11unloadGroupEPKc(*v0, v2);
-  snd_a2af20((__int64)v2, 256, (__int64)"voiceEN_%d", 5);
-  _ZN3snd4Game11unloadGroupEPKc(*v0, v2);
-  snd_a2af20((__int64)v2, 256, (__int64)"voiceJP_%d", 6);
-  _ZN3snd4Game11unloadGroupEPKc(*v0, v2);
-  snd_a2af20((__int64)v2, 256, (__int64)"voiceEN_%d", 6);
-  _ZN3snd4Game11unloadGroupEPKc(*v0, v2);
-  snd_a2af20((__int64)v2, 256, (__int64)"voiceJP_%d", 7);
-  _ZN3snd4Game11unloadGroupEPKc(*v0, v2);
-  snd_a2af20((__int64)v2, 256, (__int64)"voiceEN_%d", 7);
-  _ZN3snd4Game11unloadGroupEPKc(*v0, v2);
-  snd_a2af20((__int64)v2, 256, (__int64)"voiceJP_%d", 8);
-  _ZN3snd4Game11unloadGroupEPKc(*v0, v2);
-  snd_a2af20((__int64)v2, 256, (__int64)"voiceEN_%d", 8);
-  _ZN3snd4Game11unloadGroupEPKc(*v0, v2);
-  snd_a2af20((__int64)v2, 256, (__int64)"voiceJP_%d", 9);
-  _ZN3snd4Game11unloadGroupEPKc(*v0, v2);
-  snd_a2af20((__int64)v2, 256, (__int64)"voiceEN_%d", 9);
-  _ZN3snd4Game11unloadGroupEPKc(*v0, v2);
-  return GameManager_a201c0();
-}
-
 __int64 GameHr_a49540(_QWORD* a1, _QWORD* a2, __int64 a3)
 {
   __int64 v4;

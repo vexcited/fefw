@@ -2204,44 +2204,6 @@ void GameHr_1798dd0(__int64 a1)
   UnitMakeSelectBody_179a880(a1, (__int64)v1_.v1);
 }
 
-double GameHr_1799ce0(_QWORD* a1)
-{
-  __int128 v1;
-  int v2;
-  __int64 v3;
-  double result;
-  _QWORD* v5;
-
-  *(_BYTE*)(a1[19] + 289LL) = 0;
-  *(_BYTE*)(a1[20] + 289LL) = 1;
-  if ((atomic_load_explicit((atomic_uchar* volatile)&GameData_21a6130,
-                            memory_order_acquire) &
-       1) == 0) {
-    v5 = a1;
-    v2 = __cxa_guard_acquire_plt(&GameData_21a6130);
-    a1 = v5;
-    if (v2 != 0) {
-      v3 = *((_QWORD*)GameData_212c540 + 1);
-      *(_QWORD*)&GameData_21a6120 = *(_QWORD*)GameData_212c540;
-      *((_QWORD*)&GameData_21a6120 + 1) = v3;
-      __cxa_guard_release_plt(&GameData_21a6130);
-      a1 = v5;
-    }
-  }
-  v1 = GameData_21a6120;
-  DWORD1(v1) = 1116995584;
-  *(_OWORD*)(a1[21] + 64LL) = v1;
-  *(_QWORD*)&result = v1;
-  return result;
-}
-
-__int64 GameHr_179a220(__int64 result)
-{
-  *(_BYTE*)(*(_QWORD*)(result + 152) + 289LL) = 1;
-  *(_BYTE*)(*(_QWORD*)(result + 160) + 289LL) = 1;
-  return result;
-}
-
 __int64 GameHr_179c0a0(__int64 result, unsigned __int8* a2, int a3)
 {
   __int64 v4;
