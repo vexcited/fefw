@@ -25189,8 +25189,8 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 87f820,2028,verified,src/game/gmap/proc_gmap_seq.c,game_gmap_ProcGmapSeq_Initialize
 8800c0,472,verified,src/game/gmap/proc_gmap_seq.c,game_gmap_ProcGmapSeq_LoadMap
 8802a0,544,verified,src/game/gmap/proc_gmap_seq.c,ProcGmapSeq_8802a0
-8804e0,16,verified,src/game/gmap/proc_gmap_seq.c,ProcGmapSeq_8804e0
-8808c0,208,verified,src/game/gmap/proc_gmap_seq.c,game_gmap_ProcGmapSeq_PreExeCommand
+8804e0,968,verified,src/game/gmap/proc_gmap_seq.c,ProcGmapSeq_8804e0
+8808c0,2928,verified,src/game/gmap/proc_gmap_seq.c,game_gmap_ProcGmapSeq_PreExeCommand
 8814e0,120,verified,src/game/gmap/proc_gmap_seq.c,ProcGmapSeq_8814e0
 881560,400,verified,src/game/gmap/proc_gmap_seq.c,ProcGmapSeq_881560
 8818a0,428,verified,src/game/gmap/proc_gmap_seq.c,ProcGmapSeq_8818a0
@@ -25247,7 +25247,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 886a80,4,verified,src/game/game_trivial.cpp,_Z15GameStub_886a80v
 886a90,316,verified,src/game/gmap/proc_gmap_seq.c,ProcGmapSeq_886a90
 886c20,72,verified,src/game/gmap/proc_gmap_seq.c,ProcGmapSeq_886c20
-886c80,72,verified,src/game/gmap/proc_gmap_seq.c,ProcGmapSeq_886c80
+886c80,956,verified,src/game/gmap/proc_gmap_seq.c,ProcGmapSeq_886c80
 887050,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::gmap::ProcGmapSeq::Initialize()::'lambda0'(bool), void (bool)>::deleting destructor"
 887080,76,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::gmap::ProcGmapSeq::Initialize()::'lambda0'(bool), void (bool)>::__clone()"
 8870d0,24,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::gmap::ProcGmapSeq::Initialize()::'lambda0'(bool), void (bool)>::__clone(__base*)"
