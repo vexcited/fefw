@@ -50,13 +50,15 @@ void game_character_10cd6a0(_QWORD* a1, char* a2, float a3, float a4)
   __int64 v34;
   __int64 v35;
   __int64 v36;
+  struct {
+    __int64 v47;
+    __int64 v48;
+    __int64 v49;
+  } v47_;
   struct __attribute__((aligned(16))) {
-    _BYTE v37[32];
-    _BYTE* v38;
-    char gap40_[8];
-    _QWORD* v39;
-    unsigned __int64 v40;
-  } v37_;
+    _QWORD v45[4];
+    _QWORD* v46;
+  } v45_;
   struct {
     __int64 v41;
     unsigned __int64 v42;
@@ -65,14 +67,12 @@ void game_character_10cd6a0(_QWORD* a1, char* a2, float a3, float a4)
     float v44;
   } v41_;
   struct __attribute__((aligned(16))) {
-    _QWORD v45[4];
-    _QWORD* v46;
-  } v45_;
-  struct {
-    __int64 v47;
-    __int64 v48;
-    __int64 v49;
-  } v47_;
+    _BYTE v37[32];
+    _BYTE* v38;
+    char gap40_[8];
+    _QWORD* v39;
+    unsigned __int64 v40;
+  } v37_;
 
   v41_.v44 = 0x1.fffffe0000000p+127f;
   v7 = (_QWORD*)a1[5];

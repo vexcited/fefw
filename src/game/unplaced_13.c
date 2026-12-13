@@ -6921,26 +6921,26 @@ void game_8c3c80(__int64 a1)
   __int64 v18;
   __int64 v19;
   __int64 v20;
+  int v31;
   struct __attribute__((aligned(16))) {
-    _BYTE v21[32];
-    _BYTE* v22;
-  } v21_;
-  struct __attribute__((aligned(16))) {
-    _QWORD v23[4];
-    _QWORD* v24;
-  } v23_;
-  struct __attribute__((aligned(16))) {
-    _QWORD v25[4];
-    _QWORD* v26;
-  } v25_;
-  struct {
     __int64 (**v27)();
     __int64 (**v28)();
     __int64* v29;
     char gap184_[8];
     __int64** v30;
   } v27_;
-  int v31;
+  struct __attribute__((aligned(16))) {
+    _QWORD v25[4];
+    _QWORD* v26;
+  } v25_;
+  struct __attribute__((aligned(16))) {
+    _QWORD v23[4];
+    _QWORD* v24;
+  } v23_;
+  struct __attribute__((aligned(16))) {
+    _BYTE v21[32];
+    _BYTE* v22;
+  } v21_;
 
   *(_QWORD*)(a1 + 160) = *(_QWORD*)(a1 + 152);
   if (GameData_21ca2f8 == 0) {

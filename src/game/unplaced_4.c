@@ -5646,18 +5646,18 @@ __int64 game_f87cd0(__int64 a1, __int64 a2)
   __int64 v16;
   __int64 v17;
   __int64 v18;
-  struct {
-    _QWORD* v19;
-    __int64 v20;
-  } v19_;
-  struct {
+  __int64 v26;
+  struct __attribute__((aligned(16))) {
     __int64 (**v21)();
     __int64* v22;
     __int64* v23;
     __int64 v24;
     __int64* v25;
   } v21_;
-  __int64 v26;
+  struct {
+    _QWORD* v19;
+    __int64 v20;
+  } v19_;
 
   if (GameData_2203490 != 0) {
     if (!GameHr_f875c0(a1, a2, (__int64*)(a1 + 24))) {

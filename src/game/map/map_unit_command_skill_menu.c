@@ -1060,8 +1060,12 @@ game_map_MapUnitCommandSkillMenu_CreateBindSpecial_lambda0_Invoke(__int64 a1,
   unsigned int v9;
   __int64 v10;
   __int64 v11;
-  struct __attribute__((packed, aligned(16))) {
-    char gap0_[8];
+  unsigned __int8 v25;
+  struct __attribute__((aligned(16))) {
+    _QWORD v23[4];
+    _QWORD* v24;
+  } v23_;
+  struct __attribute__((packed, aligned(8))) {
     __int64* v13;
     char v14;
     char gap17_[3];
@@ -1074,11 +1078,6 @@ game_map_MapUnitCommandSkillMenu_CreateBindSpecial_lambda0_Invoke(__int64 a1,
     int v20;
     int v21;
     char v22;
-    char gap57_[7];
-    _QWORD v23[4];
-    _QWORD* v24;
-    char gap104_[36];
-    unsigned __int8 v25;
   } f_;
 
   {
@@ -1132,21 +1131,21 @@ game_map_MapUnitCommandSkillMenu_CreateBindSpecial_lambda0_Invoke(__int64 a1,
     LODWORD(v10) = *(_WORD*)(v10 + 16) & 0xFFF;
   }
   f_.v20 = v10;
-  f_.v25 = 0;
-  f_.v23[0] = GameData_1f97c90;
-  f_.v23[1] = &f_.v25;
-  f_.v24 = f_.v23;
-  game_map_ITarget_EachSelectable((__int64)&f_.v13, (__int64)f_.v23);
-  if (f_.v24 == f_.v23) {
+  v25 = 0;
+  v23_.v23[0] = GameData_1f97c90;
+  v23_.v23[1] = &v25;
+  v23_.v24 = v23_.v23;
+  game_map_ITarget_EachSelectable((__int64)&f_.v13, (__int64)v23_.v23);
+  if (v23_.v24 == v23_.v23) {
     v11 = 32;
     goto LABEL_9;
   }
-  if (f_.v24 != nullptr) {
+  if (v23_.v24 != nullptr) {
     v11 = 40;
   LABEL_9:
-    (*(void (**)(__int64))(*f_.v24 + v11))((__int64)f_.v24);
+    (*(void (**)(__int64))(*v23_.v24 + v11))((__int64)v23_.v24);
   }
-  return f_.v25;
+  return v25;
 }
 
 __int64 MapUnitCommandSkillMenu_fn_15bd960(__int64 a1, char a2, __int64 a3)

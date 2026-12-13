@@ -22,16 +22,15 @@ float32x4_t* game_gmap_ProcFinishReconstruction_SetCursorAtPlayer()
 #pragma clang fp contract(off)
   float32x4_t* result;
   __int64 v1;
+  char v4;
   struct __attribute__((aligned(16))) {
     _QWORD v2[4];
     float32x4_t* v3;
-    char gap40_[36];
-    char v4;
   } v2_;
 
-  v2_.v4 = 0;
+  v4 = 0;
   v2_.v2[0] = GameData_204a9c0;
-  v2_.v2[1] = &v2_.v4;
+  v2_.v2[1] = &v4;
   v2_.v3 = (float32x4_t*)v2_.v2;
   game_gmap_SpotMgr_EachSpotAttachment(5, (__int64)v2_.v2);
   result = v2_.v3;
@@ -47,7 +46,7 @@ float32x4_t* game_gmap_ProcFinishReconstruction_SetCursorAtPlayer()
   result = (float32x4_t*)(*(__int64 (**)(void*))(
       LANES128(*(v2_.v3)).n128_u64[0] + v1))((void*)v2_.v3);
 LABEL_6:
-  if ((v2_.v4 & 1) == 0) {
+  if ((v4 & 1) == 0) {
     result = (float32x4_t*)TroopMgr_1345be0();
     if (result != nullptr) {
       return (float32x4_t*)game_gmap_1317f10(

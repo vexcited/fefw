@@ -199,7 +199,12 @@ bool game_cmdbtl_anonymous_ProcMapSeqResultExp_Open_closure_Invoke(__int64 a1,
   __int64 v10;
   __int64 v11;
   __int64 v13;
+  __int64 v26;
   struct {
+    __int64 (**v24)();
+    __int64 v25;
+  } v24_;
+  struct __attribute__((aligned(16))) {
     __int64 (**v14)();
     __int64* v15;
     __int64 (***v16)();
@@ -215,11 +220,6 @@ bool game_cmdbtl_anonymous_ProcMapSeqResultExp_Open_closure_Invoke(__int64 a1,
     int v22;
     char v23;
   } v14_;
-  struct {
-    __int64 (**v24)();
-    __int64 v25;
-  } v24_;
-  __int64 v26;
 
   v5 = COERCE_AS(__typeof__(v5), PSEUDO_REGISTER(__n128, "v0", "=w"));
   v2 = *a2;

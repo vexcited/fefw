@@ -19,10 +19,9 @@ __int64 game_map_anonymous_19f3ea0(__int64 a1, __int64 a2, int a3, char a4)
   __int64* v10;
   __int16 v11;
   __int64 v12;
-  struct __attribute__((aligned(16))) {
-    _QWORD v14[4];
-    _QWORD* v15;
-  } v14_;
+  __int64 v28;
+  int v27;
+  unsigned __int8 v26;
   struct {
     __int64* v16;
     _BYTE v17[4];
@@ -36,9 +35,10 @@ __int64 game_map_anonymous_19f3ea0(__int64 a1, __int64 a2, int a3, char a4)
     unsigned __int64 v24;
     char v25;
   } v16_;
-  unsigned __int8 v26;
-  int v27;
-  __int64 v28;
+  struct __attribute__((aligned(16))) {
+    _QWORD v14[4];
+    _QWORD* v15;
+  } v14_;
 
   v28 = a2;
   v27 = a3;

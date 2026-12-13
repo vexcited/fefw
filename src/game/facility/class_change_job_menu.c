@@ -231,14 +231,14 @@ void game_facility_ClassChangeJobMenu_CopyUnitAndPergeSkill(
   __int64 v6;
   __int64 v7;
   struct {
-    _QWORD v8[4];
-    _QWORD* v9;
-  } v8_;
-  struct {
     _QWORD* v10;
     _QWORD* v11;
     __int64 v12;
   } v10_;
+  struct __attribute__((aligned(16))) {
+    _QWORD v8[4];
+    _QWORD* v9;
+  } v8_;
 
   GameRoutine_6c3980_alt1(a1 + 1072, a2, a3, a4, a5, a6);
   v10_.v11 = nullptr;
