@@ -234,6 +234,11 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
 __int64 TelopBattleExp_Unknown36(__int64 result);
 void TelopBattleExp_Destructor(__int64 a1);
 
+extern __int64 GameData_2265ae0;
+extern __int64 GameData_2265ed8;
+float task_618640(_QWORD, float, float, float, float);
+__int64 TelopBattleExp_174da00(__int64 a1, int a2);
+
 __int64 TelopBattleExp_1742270(__int64 a1, __int64* a2)
 {
   __int64 v4;
@@ -2963,6 +2968,138 @@ void TelopBattleExp_Destructor(__int64 a1)
     }
   }
   TelopReliance_1386f80(a1);
+}
+
+__int64 TelopBattleExp_174da00(__int64 a1, int a2)
+{
+  char v4;
+  float v5;
+  float v6;
+  float v7;
+  float v8;
+  float v9;
+  float v10;
+  float v11;
+  int v12;
+  float v13;
+  float v14;
+  float v15;
+  float v16;
+  int v17;
+  float v18;
+  float* v19;
+  float v20;
+  float v21;
+  int v22;
+  int v23;
+  float v24;
+  float v25;
+  int v26;
+  int v27;
+  __int64 v28;
+  __int64 v29;
+  __int64 v30;
+  int v31;
+  int v33;
+  int v34;
+
+  v4 = (**(__int64 (***)(__int64))a1)(a1);
+  v5 = 0.0f;
+  if ((v4 & 1) != 0) {
+    if (a2 == 1) {
+      v6 = *(float*)(a1 + 40);
+      v7 = *(float*)(a1 + 44);
+      v8 = (float)(*(float*)(GameData_2265ae0 + 104) * 0x1.0aefp+4f) / 1000.0f;
+      if ((*(_DWORD*)(GameData_2265ed8 + 944) & 0xB) != 0) {
+        v8 = v8 * 8.0f;
+      }
+      v9 = v7 + v8;
+      if (!(v6 < v9)) {
+        v10 = v9;
+      }
+      else {
+        v10 = *(float*)(a1 + 40);
+      }
+      if (!(v9 < 0.0f)) {
+        v11 = v10;
+      }
+      else {
+        v11 = 0.0f;
+      }
+      v13 = *(float*)(a1 + 16);
+      v12 = *(_DWORD*)(a1 + 20);
+      *(float*)(a1 + 44) = v11;
+      v14 = (float)v12;
+      v15 = task_618640(4, 0.0f, (float)v12, v11, v6);
+      v16 = *(float*)(a1 + 16);
+      v17 = *(unsigned __int8*)(a1 + 48);
+      *(float*)(a1 + 44) = v7;
+      v5 = v15 - (float)(v14 - v16);
+      if (!(v5 < v13)) {
+        v18 = v5;
+      }
+      else {
+        v18 = v13;
+      }
+      if (v13 < v5) {
+        v5 = v13;
+      }
+      if (v17 != 0) {
+        v5 = v18;
+      }
+    }
+    else if (a2 == 2) {
+      v5 = *(float*)(a1 + 16);
+    }
+  }
+  v19 = (float*)(a1 + 16);
+  v20 = *(float*)(a1 + 16);
+  v21 = *(float*)(a1 + 32);
+  v22 = *(_DWORD*)(a1 + 8);
+  v23 = *(unsigned __int8*)(a1 + 48);
+  v24 = v20 - v5;
+  *(float*)(a1 + 16) = v20 - v5;
+  if (v23 == 1) {
+    v34 = 0;
+    if (!(v24 < 0.0f)) {
+      v19 = (float*)&v34;
+    }
+  }
+  else {
+    v33 = 0;
+    if (!(v24 > 0.0f)) {
+      v19 = (float*)&v33;
+    }
+  }
+  v25 = *v19;
+  v26 = *(_DWORD*)(a1 + 36);
+  v27 = (int)(float)(v5 + v21);
+  if (v25 == 0.0f) {
+    v27 = *(_DWORD*)(a1 + 36);
+  }
+  *(_DWORD*)(a1 + 8) = v27;
+  if (!(v27 < v26)) {
+    v28 = 8;
+  }
+  else {
+    v28 = 36;
+  }
+  if (!(v26 < v27)) {
+    v29 = 8;
+  }
+  else {
+    v29 = 36;
+  }
+  if (v23 != 0) {
+    v30 = v28;
+  }
+  else {
+    v30 = v29;
+  }
+  v31 = *(_DWORD*)(a1 + v30);
+  *(float*)(a1 + 16) = v20;
+  *(_DWORD*)(a1 + 8) = v22;
+  return (unsigned int)(v31 - v22);
 }
 
 #pragma GCC visibility pop

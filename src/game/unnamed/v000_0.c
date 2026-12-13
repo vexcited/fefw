@@ -59,14 +59,6 @@ void __attribute__((noreturn)) GameHr_53010() { __udf(0x8002u); }
 
 __int64 GameHr_5d210(int a1) { return GameData_1b00670[a1]; }
 
-__int64 GameHr_1043f0(__int64 result)
-{
-  if ((*(_BYTE*)(result + 40) & 1) == 0) {
-    *(_BYTE*)(result + 40) = 1;
-  }
-  return result;
-}
-
 __int64 GameHr_10e800() { return GameData_2178e90; }
 
 __attribute__((swiftcall)) void GameHr_11d8b0(PSEUDO_X8 x8_, __int64 a1,
@@ -482,13 +474,6 @@ __int64 GameHr_2ac030(__int64 a1, __int64 a2, int a3)
   if (result != 0) {
     return nn_atk_detail_2aae00(result, a2, a3);
   }
-  return result;
-}
-
-__int64 GameHr_2af880(__int64 result, __int64 a2, __int64 a3)
-{
-  *(_QWORD*)(result + 56) = a2;
-  *(_QWORD*)(result + 64) = a3;
   return result;
 }
 

@@ -357,6 +357,8 @@ __int64 _ZN2nn2os9LockMutexEPNS0_9MutexTypeE_plt(_QWORD);
 __int64 Manager_120520(_QWORD* a1, __int64 a2);
 __n128 Manager_1206a0(_QWORD* a1, _QWORD* a2);
 
+__int64 Manager_1043f0(__int64 result);
+
 __int64 Manager_113100(__int64 a1)
 {
   __int64* v2;
@@ -5792,6 +5794,14 @@ __n128 Manager_1206a0(_QWORD* a1, _QWORD* a2)
   a1[398] = v6;
   a1[397] = v5;
   return _ZN2nn2os11UnlockMutexEPNS0_9MutexTypeE_plt(v4);
+}
+
+__int64 Manager_1043f0(__int64 result)
+{
+  if ((*(_BYTE*)(result + 40) & 1) == 0) {
+    *(_BYTE*)(result + 40) = 1;
+  }
+  return result;
 }
 
 #pragma GCC visibility pop

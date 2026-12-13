@@ -25,6 +25,30 @@ void nn_detail_UnexpectedDefaultImpl_alt1() __asm__(
     "nn_detail_UnexpectedDefaultImpl");
 __int64 EffectReverb_Unknown2(__int64 a1);
 
+extern unsigned int GameData_1a83730_alt1[4] __asm__("GameData_1a83730");
+void* SoundVoiceNX_14e360_alt2();
+__int64 GameHr_2b2140(__int64 a1, __int64 a2, __int64 (***a3)(_QWORD));
+__int64 nn_audio_AddReverb_1a0cad0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+                                   _QWORD);
+__int64 nn_audio_AddReverb_1a0cba0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+                                   _QWORD);
+__int64 nn_audio_SetReverbColoration(_QWORD, float);
+__int64 nn_audio_SetReverbDecayTime(_QWORD, _QWORD);
+__int64 nn_audio_SetReverbDryGain(_QWORD, float);
+__int64 nn_audio_SetReverbEarlyGain(_QWORD, float);
+__int64 nn_audio_SetReverbEarlyMode(_QWORD, unsigned int);
+__int64 nn_audio_SetReverbEnabled(_QWORD, _QWORD);
+__int64 nn_audio_SetReverbHighFrequencyDecayRatio(_QWORD, float);
+__int64 nn_audio_SetReverbLateGain(_QWORD, float);
+__int64 nn_audio_SetReverbLateMode(_QWORD, unsigned int);
+__int64 nn_audio_SetReverbOutGain(_QWORD, float);
+__int64 nn_audio_SetReverbPredelayTime(_QWORD, _QWORD);
+__int64 nn_audio_SetReverbReverbGain(_QWORD, float);
+void nn_detail_UnexpectedDefaultImpl_alt2();
+__int64 nn_os_LockMutex_alt2(__int64);
+__int64 nn_os_UnlockMutex_alt2(__int64);
+__int64 EffectReverb_Unknown3(__int64 a1, __int64 a2, __int64 (***a3)(_QWORD));
+
 __int64 EffectReverb_Unknown2(__int64 a1)
 {
   __int64 v1;
@@ -233,6 +257,73 @@ __int64 EffectReverb_2b2ca0(__int64 result)
   *(_QWORD*)(result + 40) = 0x3F8000003E4CCCCDLL;
   strcpy((char*)(result + 48), "333?");
   return result;
+}
+
+__int64 EffectReverb_Unknown3(__int64 a1, __int64 a2, __int64 (***a3)(_QWORD))
+{
+
+#pragma clang fp contract(off)
+  __int64 v4;
+  unsigned int v8;
+  unsigned __int64 v9;
+  int v10;
+  void* v11;
+  void* v12;
+
+  if ((*(_BYTE*)(a1 + 24) & 1) != 0) {
+    return 0;
+  }
+  v4 = *(unsigned int*)(a1 + 120);
+  if ((unsigned int)v4 >= 4 || *(_DWORD*)(a1 + 28) >= 2u) {
+    goto LABEL_13;
+  }
+  v8 = GameData_1a83730_alt1[v4];
+  v9 = atomic_load((unsigned __int64*)SoundVoiceNX_14e360_alt2() + 25);
+  atomic_store(v9, (unsigned __int64*)(a1 + 104));
+  v10 = (**a3)(a3);
+  if (v10 == 1) {
+    if ((unsigned int)nn_audio_AddReverb_1a0cba0(
+            a2, a1 + 112, *(_QWORD*)(a1 + 32), *(_QWORD*)(a1 + 40), a3 + 9,
+            v8) == 0) {
+    LABEL_8:
+      *(_BYTE*)(a1 + 24) = 1;
+      v11 = SoundVoiceNX_14e360_alt2();
+      nn_os_LockMutex_alt2((__int64)v11 + 1720);
+      if (*(_DWORD*)(a1 + 48) < 5u) {
+        nn_audio_SetReverbEarlyMode(a1 + 112, *(unsigned int*)(a1 + 48));
+        nn_audio_SetReverbEarlyGain(a1 + 112, *(float*)(a1 + 52));
+        nn_audio_SetReverbPredelayTime(a1 + 112, *(_QWORD*)(a1 + 56));
+        if (*(_DWORD*)(a1 + 64) < 5u) {
+          nn_audio_SetReverbLateMode(a1 + 112, *(unsigned int*)(a1 + 64));
+          nn_audio_SetReverbLateGain(a1 + 112, *(float*)(a1 + 68));
+          nn_audio_SetReverbDecayTime(a1 + 112, *(_QWORD*)(a1 + 72));
+          nn_audio_SetReverbHighFrequencyDecayRatio(a1 + 112,
+                                                    *(float*)(a1 + 80));
+          nn_audio_SetReverbColoration(a1 + 112, *(float*)(a1 + 84));
+          nn_audio_SetReverbReverbGain(a1 + 112, *(float*)(a1 + 88));
+          nn_audio_SetReverbOutGain(a1 + 112, *(float*)(a1 + 92));
+          nn_audio_SetReverbDryGain(a1 + 112, *(float*)(a1 + 96));
+          nn_audio_SetReverbEnabled(a1 + 112, *(unsigned __int8*)(a1 + 100));
+          v12 = SoundVoiceNX_14e360_alt2();
+          nn_os_UnlockMutex_alt2((__int64)v12 + 1720);
+          return 1;
+        }
+      }
+    LABEL_13:
+      nn_detail_UnexpectedDefaultImpl_alt2();
+    }
+  }
+  else {
+    if (v10 != 0) {
+      goto LABEL_13;
+    }
+    if ((unsigned int)nn_audio_AddReverb_1a0cad0(
+            a2, a1 + 112, *(_QWORD*)(a1 + 32), *(_QWORD*)(a1 + 40), a3 + 11,
+            v8) == 0) {
+      goto LABEL_8;
+    }
+  }
+  return 0;
 }
 
 #pragma GCC visibility pop

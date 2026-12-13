@@ -85,6 +85,8 @@ __int64 StripeSystem_5ca4a0(__int64 result);
 __int64 StripeSystem_5caeb0(__int64 a1);
 __int64 StripeSystem_5caee0(__int64 a1);
 
+__int64 StripeSystem_5ca740(__int64 a1, __int64 a2);
+
 __int64 StripeSystem_5c9d00(__int64* a1)
 {
 
@@ -1966,6 +1968,161 @@ __int64 StripeSystem_5caee0(__int64 a1)
   for (i = *(_QWORD*)(v1 + 24); i != 0; result = (unsigned int)(result + 1)) {
     i = *(_QWORD*)(i + 104);
   }
+  return result;
+}
+
+__int64 StripeSystem_5ca740(__int64 a1, __int64 a2)
+{
+  int v2;
+  __int64 v3;
+  int v4;
+  int v5;
+  __int64 result;
+  __int64 v8;
+  __int64 v10;
+  __int64 v11;
+  __int64 v12;
+  __int64 v13;
+  __int64 v14;
+  __int64 v15;
+  __int64 v16;
+  __int64 v17;
+  _QWORD* v18;
+  __int64 v19;
+  __int64 v20;
+  __int64 v21;
+  __int64 v22;
+  __int64 v23;
+  _QWORD* v24;
+  __int64 v25;
+  __int64 v26;
+  __int64 v27;
+
+  v2 = *(_DWORD*)(a1 + 28);
+  if (v2 < 1) {
+  LABEL_8:
+    _Z15GameStub_5c02b0v(a2, 0x2000);
+    _Z15GameStub_5c02c0v("There is no available Stripe instance.\n");
+    return 0;
+  }
+  v3 = *(_QWORD*)(a1 + 48);
+  v4 = *(_DWORD*)(a1 + 40);
+  v5 = *(_DWORD*)(a1 + 28);
+  while ((*(_BYTE*)(v3 + 144LL * v4 + 132) & 1) != 0) {
+    if (v4 + 1 < v2) {
+      ++v4;
+    }
+    else {
+      v4 = 0;
+    }
+    --v5;
+    *(_DWORD*)(a1 + 40) = v4;
+    if (v5 == 0) {
+      goto LABEL_8;
+    }
+  }
+  v8 = v3 + 144LL * v4;
+  v10 =
+      (unsigned int)*(float*)(*(_QWORD*)(*(_QWORD*)(a2 + 568) + 824LL) + 20LL);
+  v11 = (*(__int64 (**)(__int64, __int64, __int64))(
+      *(_QWORD*)(a2 + 2088) + 16LL))(a2 + 2088, v10 << 6, 128);
+  *(_QWORD*)(v8 + 80) = v11;
+  if (v11 == 0) {
+    _Z15GameStub_5c02b0v(a2, 0x4000);
+    _Z15GameStub_5c02c0v("Buffer for stripe history is not enough\n");
+    return 0;
+  }
+  v12 = (unsigned int)(v10 - 1);
+  result = v8;
+  if ((_DWORD)v10 != 1) {
+    v13 = ((_BYTE)v10 - 1) & 7;
+    if ((unsigned int)v12 >= 8) {
+      v15 = 256;
+      v14 = 0;
+      do {
+        v14 += 8;
+        *(_QWORD*)(*(_QWORD*)(v8 + 80) + v15 - 208) =
+            *(_QWORD*)(v8 + 80) + v15 - 192;
+        *(_QWORD*)(*(_QWORD*)(v8 + 80) + v15 - 144) =
+            *(_QWORD*)(v8 + 80) + v15 - 128;
+        *(_QWORD*)(*(_QWORD*)(v8 + 80) + v15 - 80) =
+            *(_QWORD*)(v8 + 80) + v15 - 64;
+        *(_QWORD*)(*(_QWORD*)(v8 + 80) + v15 - 16) = *(_QWORD*)(v8 + 80) + v15;
+        *(_QWORD*)(*(_QWORD*)(v8 + 80) + v15 + 48) =
+            *(_QWORD*)(v8 + 80) + v15 + 64;
+        *(_QWORD*)(*(_QWORD*)(v8 + 80) + v15 + 112) =
+            *(_QWORD*)(v8 + 80) + v15 + 128;
+        *(_QWORD*)(*(_QWORD*)(v8 + 80) + v15 + 176) =
+            *(_QWORD*)(v8 + 80) + v15 + 192;
+        v16 = *(_QWORD*)(v8 + 80) + v15;
+        v15 += 512;
+        *(_QWORD*)(v16 + 240) = v16 + 256;
+      } while ((v12 & 0xFFFFFFF8) != v14);
+    }
+    else {
+      v14 = 0;
+    }
+    if ((((_BYTE)v10 - 1) & 7) != 0) {
+      v17 = (v14 << 6) | 0x30;
+      do {
+        --v13;
+        v18 = (_QWORD*)(*(_QWORD*)(v8 + 80) + v17);
+        v17 += 64;
+        *v18 = v18 + 2;
+      } while (v13 != 0);
+    }
+    if ((unsigned int)v10 >= 2) {
+      v19 = (v10 - 1) & 7;
+      if ((unsigned int)(v10 - 2) >= 7) {
+        v21 = 0;
+        v20 = 1;
+        do {
+          v20 += 8;
+          *(_QWORD*)(*(_QWORD*)(v8 + 80) + v21 + 120) =
+              *(_QWORD*)(v8 + 80) + v21;
+          *(_QWORD*)(*(_QWORD*)(v8 + 80) + v21 + 184) =
+              *(_QWORD*)(v8 + 80) + v21 + 64;
+          *(_QWORD*)(*(_QWORD*)(v8 + 80) + v21 + 248) =
+              *(_QWORD*)(v8 + 80) + v21 + 128;
+          *(_QWORD*)(*(_QWORD*)(v8 + 80) + v21 + 312) =
+              *(_QWORD*)(v8 + 80) + v21 + 192;
+          *(_QWORD*)(*(_QWORD*)(v8 + 80) + v21 + 376) =
+              *(_QWORD*)(v8 + 80) + v21 + 256;
+          *(_QWORD*)(*(_QWORD*)(v8 + 80) + v21 + 440) =
+              *(_QWORD*)(v8 + 80) + v21 + 320;
+          *(_QWORD*)(*(_QWORD*)(v8 + 80) + v21 + 504) =
+              *(_QWORD*)(v8 + 80) + v21 + 384;
+          v22 = *(_QWORD*)(v8 + 80) + v21;
+          v21 += 512;
+          *(_QWORD*)(v22 + 568) = v22 + 448;
+        } while (v20 - ((v10 - 1) & 0xFFFFFFFFFFFFFFF8LL) != 1);
+      }
+      else {
+        v20 = 1;
+      }
+      if (v19 != 0) {
+        v23 = (v20 << 6) | 0x38;
+        do {
+          --v19;
+          v24 = (_QWORD*)(*(_QWORD*)(v8 + 80) + v23);
+          v23 += 64;
+          *v24 = v24 - 15;
+        } while (v19 != 0);
+      }
+    }
+  }
+  v25 = *(_QWORD*)(v8 + 80);
+  v26 = v25 + (v12 << 6);
+  *(_QWORD*)(v26 + 48) = v25;
+  *(_QWORD*)(v25 + 56) = v26;
+  *(_DWORD*)(v8 + 112) = 0;
+  *(_QWORD*)(v8 + 120) = 0;
+  *(_QWORD*)(v8 + 104) = 0;
+  v27 = *(_QWORD*)(v8 + 80);
+  *(_QWORD*)(v8 + 88) = v27;
+  *(_QWORD*)(v8 + 96) = v27;
+  *(_BYTE*)(v8 + 132) = 1;
+  ++*(_DWORD*)(a1 + 44);
   return result;
 }
 

@@ -62,6 +62,8 @@ void nn_detail_UnexpectedDefaultImpl_alt1() __asm__(
     "nn_detail_UnexpectedDefaultImpl");
 __int64 FinalMix_Unknown10(__int64 a1, int a2);
 
+__int64 FinalMix_fn_2af880(__int64 result, __int64 a2, __int64 a3);
+
 __int64 FinalMix_DeletingDestructor(__int64 a1)
 {
   return (*(__int64 (**)(__int64, _QWORD))(*(_QWORD*)a1 + 48LL))(a1, 0);
@@ -907,6 +909,13 @@ __int64 FinalMix_Unknown14(__int64 a1, _QWORD* a2, unsigned int a3, __int64 a4,
       return nn_os_UnlockMutex_alt1(a1 + 8);
     }
   }
+  return result;
+}
+
+__int64 FinalMix_fn_2af880(__int64 result, __int64 a2, __int64 a3)
+{
+  *(_QWORD*)(result + 56) = a2;
+  *(_QWORD*)(result + 64) = a3;
   return result;
 }
 

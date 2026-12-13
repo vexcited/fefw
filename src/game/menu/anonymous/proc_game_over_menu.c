@@ -183,6 +183,10 @@ __int64 ui_LayoutAccessor_SetPaneAlpha_alt2(
     __int64 result, __int64, char) __asm__("ui_LayoutAccessor_SetPaneAlpha");
 float game_menu_16df380(__int64);
 
+extern __int64 GameData_21caab0;
+extern __int64 GameData_21f17e0;
+__int64 ProcGameOverMenu_173afe0(int a1, int a2);
+
 __int64 ProcGameOverMenu_1738fa0(__int64 a1)
 {
 
@@ -1609,6 +1613,77 @@ game_menu_anonymous_ProcGameOverMenu_SortAndFilter_closure_Invoke_173de20(
     v12 = 1;
   }
   return (v3 | v12) & 1;
+}
+
+__int64 ProcGameOverMenu_173afe0(int a1, int a2)
+{
+  unsigned __int8 v3;
+  int v4;
+  int v5;
+  __int64 result;
+  __int64 v7;
+  __int64 v8;
+
+  if (a1 > 4) {
+    if (a1 == 5) {
+      if (*(_DWORD*)(GameData_21f17e0 + 2124) != 0 &&
+          (a2 == 1 || a2 == 0 && GameData_21caab0 != 0 &&
+                          (*(_BYTE*)(GameData_21caab0 + 92) & 2) != 0)) {
+        return 1;
+      }
+    }
+    else {
+      result = 1;
+      if (a1 == 6 || a1 == 8) {
+        return result;
+      }
+    }
+    return 0;
+  }
+  if ((unsigned int)(a1 - 2) < 2) {
+    v5 = *(_DWORD*)(GameData_21f17e0 + 368LL * (unsigned int)a1 + 284);
+    return v5 != 0;
+  }
+  if (a1 == 1) {
+    if (GameData_21caab0 != 0) {
+      v5 = *(_DWORD*)(GameData_21caab0 + 60);
+      return v5 != 0;
+    }
+    return 0;
+  }
+  if (a1 != 4) {
+    return 0;
+  }
+  if (a2 != 0) {
+    return 0;
+  }
+  v3 = GameData_21caab0;
+  if (GameData_21caab0 == 0) {
+    return 0;
+  }
+  v4 = *(_DWORD*)(GameData_21caab0 + 60);
+  if ((unsigned int)(v4 - 2) < 2) {
+    v5 = *(_DWORD*)(GameData_21f17e0 + 1756);
+    return v5 != 0;
+  }
+  if (v4 != 1) {
+    return 0;
+  }
+  v7 = *(_QWORD*)(GameData_21caab0 + 24);
+  if (v7 != 0) {
+    v8 = *(_QWORD*)(GameData_21caab0 + 24);
+    do {
+      v8 = *(_QWORD*)(*(_QWORD*)(v8 + 24) + 8LL);
+      if (v8 == 0 ||
+          *(unsigned __int8*)(v8 + 89) != *(unsigned __int8*)(v7 + 89)) {
+        v3 = 0;
+        return (v7 != 0) & v3;
+      }
+    } while (*(_BYTE*)(v8 + 33) != 17);
+    v3 = (*(_DWORD*)(GameData_21caab0 + 92) & 0x202) == 0 &&
+         (*(_DWORD*)(GameData_21caab0 + 92) & 0x80) == 0;
+  }
+  return (v7 != 0) & v3;
 }
 
 #pragma GCC visibility pop

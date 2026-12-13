@@ -1,5 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "msg/tag_selector.h"
+
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_5fb840(_QWORD, _QWORD);
@@ -54,6 +56,11 @@ std_vector_throw_length_error_adf370_alt1() __asm__(
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void Material_addcc0(_QWORD* a1, __int64 a2, __int64* a3);
+
+__int64 GameHr_5fb950(_QWORD, _QWORD, _QWORD);
+__int64 _ZNSt3__113__hash_memoryEPKvm_plt(_QWORD, _QWORD);
+void gfx_ad57c0(__int64*, unsigned __int64, _QWORD*);
+void Material_ad5500(_QWORD* a1, __int64 a2, __int64 a3, unsigned int a4);
 
 __int64 Material_add560(__int64 result)
 {
@@ -839,6 +846,48 @@ __int64 Material_ade2c0(__int64 result)
         }
         v4[39] |= 1LL << v30;
       }
+    }
+  }
+  return result;
+}
+
+void Material_ad5500(_QWORD* a1, __int64 a2, __int64 a3, unsigned int a4)
+{
+  __int64 result;
+  __int64 v7;
+  __int64 i;
+  __int64 v9;
+  __int64 v10;
+  __int64 v11;
+  __int64 v12;
+  _QWORD v13;
+
+  result = _ZNSt3__113__hash_memoryEPKvm_plt(a2, a3);
+  v7 = a1[29];
+  for (i = v7; i != a1[28]; i -= 16) {
+    v9 = *(_QWORD*)(i - 16);
+    v7 -= 16;
+    if (v9 == result) {
+      if (a1[29] != v7) {
+        v10 = *(int*)(v7 + 8);
+        v11 = a1[22];
+        if (v11 == a1[23] && *(_WORD*)(a1[15] + 228LL) != 0) {
+          v13 = 0;
+          gfx_ad57c0((__int64*)(a1 + 22), *(unsigned __int16*)(a1[15] + 228LL),
+                     &v13);
+          v11 = a1[22];
+        }
+        v12 = v11 + 8 * v10;
+        *(_DWORD*)v12 = a4;
+        *(_BYTE*)(v12 + 4) = 1;
+        if ((a4 & 0x80000000) == 0) {
+          result = *(_QWORD*)(a1[15] + 8LL) + 40LL * (int)v10;
+          if (a4 < *(unsigned __int8*)(result + 24)) {
+            GameHr_5fb950(result, a1[25], a4);
+          }
+        }
+      }
+      return;
     }
   }
   return result;

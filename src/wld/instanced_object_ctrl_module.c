@@ -44,6 +44,15 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void InstancedObjectCtrlModule_193b8a0(__int64 a1, __int64 a2);
 
+__int64 fw_memory_HeapManager_Allocate_alt2(__int64, __int64, __int64,
+                                            unsigned int);
+__int64 memcpy_alt2(__int64, __int64, unsigned __int64);
+void nn_mem_StandardAllocator_Free_alt2(__int64, __int64);
+void __attribute__((noreturn))
+std_vector_throw_length_error_193b220_alt1() __asm__(
+    "std_vector_throw_length_error_193b220");
+__int64 InstancedObjectCtrlModule_193b020(__int64* a1, __int64 a2, int a3);
+
 void InstancedObjectCtrlModule_Unknown7(_QWORD* a1, long double a2)
 {
 
@@ -413,6 +422,135 @@ void InstancedObjectCtrlModule_193bb40(__int64 a1)
       }
     }
   }
+}
+
+__int64 InstancedObjectCtrlModule_193b020(__int64* a1, __int64 a2, int a3)
+{
+  __int64 v3;
+  char* v4;
+  char* v5;
+  bool v8;
+  __int64 result;
+  __int64 v10;
+  __int64 v11;
+  __int64 v12;
+  __int64 v13;
+  unsigned __int64 v14;
+  unsigned __int64 v15;
+  __int64 v16;
+  __int64 v17;
+  unsigned __int64 v18;
+  __int64 v19;
+  unsigned __int64 v20;
+  __int64 v21;
+  __int64 v22;
+  unsigned __int64 v23;
+  unsigned int v24;
+  __int64 v25;
+  int v26;
+  __int64 v27;
+  unsigned __int64 v28;
+  unsigned __int64 v29;
+  __int64 v30;
+  __int64 v31;
+
+  v3 = *a1;
+  v4 = (char*)a1[1];
+  v5 = (char*)a1[2];
+  v8 = *a1 != 0 && v5 != v4 && v5 - v4 == 8;
+  result = v8;
+  if (v8) {
+    if (*(int*)(v3 + 16) >= 1) {
+      v10 = 0;
+      v11 = 0;
+      v12 = *(_QWORD*)(v3 + 56) + 224LL * *(_QWORD*)v4;
+      do {
+        if ((a3 & 0x80000000) == 0) {
+          v13 = *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(v3 + 80) + v10) +
+                           32LL * (unsigned int)a2 + 8);
+          if (a3 <
+              (int)((unsigned __int64)(*(_QWORD*)(*(_QWORD*)(*(_QWORD*)(v3 +
+                                                                        80) +
+                                                             v10) +
+                                                  32LL * (unsigned int)a2 +
+                                                  16) -
+                                       v13) >>
+                    3)) {
+            *(_QWORD*)(v13 + 8LL * (unsigned int)a3) =
+                *(_QWORD*)(v12 + 192) + v10;
+            v3 = *a1;
+          }
+        }
+        ++v11;
+        v10 += 24;
+      } while (v11 < *(int*)(v3 + 16));
+    }
+    v14 = a1[5];
+    v15 = a1[6];
+    if (v14 >= v15) {
+      v17 = a1[4];
+      v18 = v14 - v17;
+      v19 = (__int64)(v14 - v17) >> 4;
+      v20 = v19 + 1;
+      if ((unsigned __int64)(v19 + 1) >> 60 != 0) {
+        std_vector_throw_length_error_193b220_alt1();
+      }
+      v21 = v15 - v17;
+      v22 = fw_memory_g_heap_manager_ptr;
+      if (v21 >> 3 > v20) {
+        v20 = v21 >> 3;
+      }
+      if ((unsigned __int64)v21 >= 0x7FFFFFFFFFFFFFF0LL) {
+        v23 = 0xFFFFFFFFFFFFFFFLL;
+      }
+      else {
+        v23 = v20;
+      }
+      if (v23 != 0) {
+        if (v23 >> 60 != 0) {
+          std_throw_bad_array_new_length_alt1();
+        }
+        v24 = result;
+        v25 = a2;
+        v26 = a3;
+        v27 = fw_memory_HeapManager_Allocate_alt2(
+            *(_QWORD*)fw_memory_g_heap_manager_ptr, 16 * v23, 16, 0);
+        a3 = v26;
+        a2 = v25;
+      }
+      else {
+        v24 = result;
+        v27 = 0;
+      }
+      v28 = v27 + v18;
+      v29 = v27 + 16 * v23;
+      v30 = v27 + v18 - 16 * v19;
+      *(_QWORD*)v28 = a2;
+      *(_DWORD*)(v28 + 8) = a3;
+      *(_BYTE*)(v28 + 12) = 1;
+      v16 = v27 + v18 + 16;
+      memcpy_alt2(v30, v17, v18);
+      a1[4] = v30;
+      a1[5] = v16;
+      a1[6] = v29;
+      if (v17 != 0) {
+        v31 = 128;
+        if (*(_QWORD*)(*(_QWORD*)v22 + 200LL) == 0) {
+          v31 = 56;
+        }
+        nn_mem_StandardAllocator_Free_alt2(*(_QWORD*)v22 + v31, v17);
+      }
+      result = v24;
+    }
+    else {
+      *(_QWORD*)v14 = a2;
+      *(_DWORD*)(v14 + 8) = a3;
+      v16 = v14 + 16;
+      *(_BYTE*)(v14 + 12) = 1;
+    }
+    a1[5] = v16;
+  }
+  return result;
 }
 
 #pragma GCC visibility pop

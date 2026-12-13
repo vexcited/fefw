@@ -1370,22 +1370,6 @@ __int64 GameHr_2aa8a0(__int64 result, __int64 a2)
   return result;
 }
 
-void GameHr_2b9580(_QWORD* a1)
-{
-  *a1 = GameData_2135540 + 16;
-  a1[6] = GameData_1f809d8;
-  GameHr_2b97b0(a1 + 6);
-  operator_delete_sized(a1, 0x78u);
-}
-
-void GameHr_2b9e60(_QWORD* a1)
-{
-  *a1 = GameData_2135560 + 16;
-  a1[6] = GameData_1f809d8;
-  GameHr_2b97b0(a1 + 6);
-  operator_delete_sized(a1, 0x78u);
-}
-
 bool GameHr_55be90(__int64 a1)
 {
   int v1;

@@ -68,6 +68,17 @@ std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void Config_bc56a0(__int64 a1, int a2, __int64* a3);
 void Config_bc5b80(__int64 a1, __int64* a2, unsigned int a3);
 
+extern __int64 (*GameData_1fd04f0[])();
+extern __int64 GameData_212bf68;
+extern __int64 GameData_212e9b8[7];
+extern __int64 GameData_2265ae0;
+__int64 _ZNSt3__119__shared_weak_count14__release_weakEv_plt(_QWORD);
+__int64
+    _ZNSt3__16vectorINS_8weak_ptrIN4game11UnrecoveredILj6EEEEENS_9allocatorIS5_EEE12emplace_backIJRKS5_EEERS5_DpOT_(
+        _QWORD, _QWORD);
+__int64 fw_memory_HeapManager_Allocate_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 Config_fn_bcb8e0(__int64 a1, int a2, _QWORD* a3, __int64 a4);
+
 __int64 Config_bc4f00(__int64 a1, unsigned int a2, unsigned int a3)
 {
   _QWORD* v3;
@@ -1068,6 +1079,59 @@ unsigned __int64 Config_bc7c20(__int64 a1)
     ++v2;
   } while (v2 != 63);
   return v4 | ((unsigned __int64)v3 << 8) | ((unsigned __int64)v5 << 32);
+}
+
+__int64 Config_fn_bcb8e0(__int64 a1, int a2, _QWORD* a3, __int64 a4)
+{
+  __int64 v6;
+  __int64 v7;
+  __int64 v8;
+  __int64 result;
+  struct {
+    __int64 v10;
+    __int64 v11;
+  } v10_;
+
+  *(_BYTE*)a1 = 0;
+  *(_DWORD*)(a1 + 4) = a2;
+  *(_QWORD*)(a1 + 8) = *a3;
+  v6 = a3[1];
+  *(_QWORD*)(a1 + 16) = v6;
+  if (v6 != 0) {
+    atomic_fetch_add_explicit((atomic_ullong* volatile)(v6 + 16), 1u,
+                              memory_order_relaxed);
+  }
+  *(_QWORD*)(a1 + 24) = 0;
+  *(_QWORD*)(a1 + 32) = 0;
+  *(_BYTE*)(a1 + 96) = 0;
+  *(_QWORD*)(a1 + 40) = 0;
+  *(_QWORD*)(a1 + 48) = a1 + 48;
+  *(_QWORD*)(a1 + 56) = a1 + 48;
+  *(_QWORD*)(a1 + 64) = a1 + 64;
+  *(_QWORD*)(a1 + 72) = a1 + 64;
+  v7 = fw_memory_HeapManager_Allocate_651b90(*(_QWORD*)GameData_212bf68, 56, 16,
+                                             0);
+  *(_QWORD*)v7 = GameData_212e9b8[0] + 16;
+  *(_QWORD*)(v7 + 8) = 0;
+  *(_DWORD*)(v7 + 32) = 0;
+  *(_QWORD*)(v7 + 48) = a4;
+  *(_QWORD*)(v7 + 24) = GameData_1fd04f0;
+  *(_QWORD*)(v7 + 36) = 0x3F8000003F800000LL;
+  *(_QWORD*)(a1 + 80) = v7 + 24;
+  *(_QWORD*)(a1 + 88) = v7;
+  v10_.v10 = v7 + 24;
+  v10_.v11 = v7;
+  *(_QWORD*)(v7 + 16) = 0;
+  v8 = GameData_2265ae0;
+  atomic_fetch_add_explicit((atomic_ullong* volatile)(v7 + 16), 1u,
+                            memory_order_relaxed);
+  _ZNSt3__16vectorINS_8weak_ptrIN4game11UnrecoveredILj6EEEEENS_9allocatorIS5_EEE12emplace_backIJRKS5_EEERS5_DpOT_(
+      v8 + 224, &v10_.v10);
+  result = v10_.v11;
+  if (v10_.v11 != 0) {
+    return _ZNSt3__119__shared_weak_count14__release_weakEv_plt(v10_.v11);
+  }
+  return result;
 }
 
 #pragma GCC visibility pop

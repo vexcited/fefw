@@ -20,6 +20,11 @@ _QWORD* OpusDecoderManager_2b9cc0(__int64 a1);
 __int64 OpusDecoderManager_Unknown3(__int64 a1, __int64 a2);
 __int64 OpusDecoderManager_2b9dc0(__int64 a1, __int64 a2);
 
+extern __int64 (*GameData_1f809d8[])();
+extern __int64 GameData_2135560;
+void operator_delete_sized(void*, unsigned __int64);
+void OpusDecoderManager_2b9e60(_QWORD* a1);
+
 __int64 OpusDecoderManager_Destructor(_QWORD* a1)
 {
   *a1 = nn_atk_detail_driver_OpusDecoderManager_vtable;
@@ -107,6 +112,14 @@ __int64 OpusDecoderManager_2b9dc0(__int64 a1, __int64 a2)
   UnitHeap_Unknown3(a1 + 48, v4);
   (**(void (***)(__int64))a2)(a2);
   return GameHr_2a4dc0(a1 + 24, a2);
+}
+
+void OpusDecoderManager_2b9e60(_QWORD* a1)
+{
+  *a1 = GameData_2135560 + 16;
+  a1[6] = GameData_1f809d8;
+  GameHr_2b97b0(a1 + 6);
+  operator_delete_sized(a1, 0x78u);
 }
 
 #pragma GCC visibility pop

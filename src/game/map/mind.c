@@ -1,5 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "msg/tag_selector.h"
+
 #pragma GCC visibility push(hidden)
 
 struct PseudoSret {
@@ -150,6 +152,14 @@ __int64 game_HashString_alt1(__int64 result) __asm__("game_HashString");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void game_map_Mind_UpdateSubTarget(__int64 a1);
+
+extern __int64 GameData_212bf68;
+__int64 _ZN2nn3mem17StandardAllocator4FreeEPv_plt(_QWORD, _QWORD);
+__int64
+    _ZNSt3__15dequeIPN4game11UnrecoveredILj106EEENS_9allocatorIS4_EEE19__add_back_capacityEv(
+        _QWORD);
+__int64 game_map_748f80(__int64, __int64, int, int, int, unsigned int*);
+__int64 Mind_74b220(_QWORD* a1, __int64 a2, int a3, int a4, int a5);
 
 _QWORD* Mind_Destructor_743c00(_QWORD* result)
 {
@@ -3113,6 +3123,96 @@ __int64 Mind_747180(__int64 a1)
     return 1;
   }
   return result;
+}
+
+__int64 Mind_74b220(_QWORD* a1, __int64 a2, int a3, int a4, int a5)
+{
+  __int64 v5;
+  __int64 v6;
+  __int64 v8;
+  unsigned __int64 v9;
+  int v10;
+  int v11;
+  int v12;
+  __int64 v13;
+  char v14;
+  __int64 v15;
+  __int64 v16;
+  __int64 v17;
+  __int64 v18;
+  bool v19;
+  unsigned __int64 v20;
+  unsigned __int64 v21;
+  __int64 v22;
+  __int64 v23;
+  __int64 v24;
+  __int64 v25;
+  __int64 v26;
+  char v27;
+  __int64 v28;
+  unsigned int v30;
+
+  if (a5 < 1) {
+    return 0;
+  }
+  v5 = a1[1344];
+  v6 = a1[1343];
+  v8 = ((v5 - v6) << 6) - 1;
+  if (v5 == v6) {
+    v8 = 0;
+  }
+  v9 = a1[1347] + a1[1346];
+  if (v8 == v9) {
+    v10 = a5;
+    v11 = a4;
+    v12 = a3;
+    v13 = a2;
+    _ZNSt3__15dequeIPN4game11UnrecoveredILj106EEENS_9allocatorIS4_EEE19__add_back_capacityEv(
+        a1 + 1342);
+    v6 = a1[1343];
+    a2 = v13;
+    a3 = v12;
+    a4 = v11;
+    a5 = v10;
+    v9 = a1[1347] + a1[1346];
+  }
+  *(_QWORD*)(*(_QWORD*)(v6 + 8 * (v9 >> 9)) + 8 * (v9 & 0x1FF)) = a1[1];
+  a1[1] = a1 + 337;
+  ++a1[1347];
+  v30 = 2;
+  v14 = game_map_748f80((__int64)a1, a2, a3, a4, a5, &v30);
+  v15 = a1[1347];
+  v16 = a1[1346];
+  v17 = a1[1343];
+  v18 = a1[1344];
+  v19 = v18 == v17;
+  v20 = v15 - 1 + v16;
+  v21 = v20 >> 9;
+  v22 = v20 & 0x1FF;
+  v23 = ((v18 - v17) << 6) - 1;
+  v24 = *(_QWORD*)(v17 + 8 * v21);
+  if (v19) {
+    v23 = 0;
+  }
+  v25 = *(_QWORD*)(v24 + 8 * v22);
+  a1[1347] = v15 - 1;
+  a1[1] = v25;
+  if ((unsigned __int64)(v23 - (v15 + v16) + 1) >= 0x400) {
+    v26 = *(_QWORD*)(v18 - 8);
+    if (v26 != 0) {
+      v27 = v14;
+      v28 = 128;
+      if (*(_QWORD*)(*(_QWORD*)GameData_212bf68 + 200LL) == 0) {
+        v28 = 56;
+      }
+      _ZN2nn3mem17StandardAllocator4FreeEPv_plt(
+          *(_QWORD*)GameData_212bf68 + v28, v26);
+      v18 = a1[1344];
+      v14 = v27;
+    }
+    a1[1344] = v18 - 8;
+  }
+  return v14 & 1;
 }
 
 #pragma GCC visibility pop

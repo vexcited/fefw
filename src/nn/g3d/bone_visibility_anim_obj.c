@@ -24,6 +24,10 @@ __int64 BoneVisibilityAnimObj_Unknown3(__int64 result);
 int memcmp_alt1(__int64, __int64, unsigned __int64) __asm__("memcmp");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 
+__int64 BoneVisibilityAnimObj_5e0360_alt1(__int64, __int64);
+__int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
+__int64 BoneVisibilityAnimObj_Unknown4(__int64 a1, __int64 a2);
+
 __int64 BoneVisibilityAnimObj_5e0360(__int64 a1, __int64 a2)
 {
   __int64 v2;
@@ -298,6 +302,20 @@ __int64 BoneVisibilityAnimObj_Unknown7(__int64 result, __int64 a2)
     } while (v2 != v6);
   }
   return result;
+}
+
+__int64 BoneVisibilityAnimObj_Unknown4(__int64 a1, __int64 a2)
+{
+  unsigned int v2;
+  __int64 v3;
+
+  v3 = *(_QWORD*)(a2 + 24);
+  *(_WORD*)(a1 + 114) &= ~1u;
+  v2 = BoneVisibilityAnimObj_5e0360_alt1(a1, v3);
+  memcpy_plt(*(_QWORD*)(a1 + 72), *(_QWORD*)(*(_QWORD*)(a1 + 104) + 48LL),
+             (((unsigned int)*(unsigned __int16*)(a1 + 100) + 31) >> 3) &
+                 0x3FFCLL);
+  return v2;
 }
 
 #pragma GCC visibility pop

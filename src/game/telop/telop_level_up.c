@@ -143,6 +143,9 @@ __int64 LayoutAccessor_155e140(__int64*);
 __int64 std___1___shared_weak_count_lock_alt2(__int64);
 __int64 TelopLevelUp_1749800(__int64 a1);
 
+__int64 _ZNK4game4Unit13GetParamLimitERKh(_QWORD, _QWORD);
+__int64 TelopLevelUp_174a910(__int64 a1);
+
 void TelopLevelUp_Unknown33(__int64 a1)
 {
   int v1;
@@ -3091,6 +3094,104 @@ __int64 TelopLevelUp_1749800(__int64 a1)
     v7 += 2;
   } while (v8 != 0);
   return result;
+}
+
+__int64 TelopLevelUp_174a910(__int64 a1)
+{
+  int v2;
+  __int64 v3;
+  bool v4;
+  __int64 v5;
+  int v6;
+  unsigned int v7;
+  __int64 v8;
+  int v9;
+  __int64 v10;
+  int v11;
+  __int64 v12;
+  int v13;
+  __int64 v14;
+  int v15;
+  __int64 v16;
+  int v17;
+  __int64 v18;
+  int v19;
+  __int64 v20;
+  int v21;
+  __int64 v22;
+  int v23;
+  _BYTE v25[4];
+
+  v2 = *(_DWORD*)(a1 + 92);
+  v3 = *(_QWORD*)(a1 + 24);
+  v25[0] = 0;
+  v4 = v2 == (unsigned int)_ZNK4game4Unit13GetParamLimitERKh(v3, v25);
+  v5 = *(_QWORD*)(a1 + 24);
+  v6 = *(_DWORD*)(a1 + 96);
+  v7 = v4;
+  v25[0] = 1;
+  v4 = v6 == (unsigned int)_ZNK4game4Unit13GetParamLimitERKh(v5, v25);
+  v8 = *(_QWORD*)(a1 + 24);
+  v9 = *(_DWORD*)(a1 + 100);
+  if (v4) {
+    ++v7;
+  }
+  v25[0] = 2;
+  v4 = v9 == (unsigned int)_ZNK4game4Unit13GetParamLimitERKh(v8, v25);
+  v10 = *(_QWORD*)(a1 + 24);
+  v11 = *(_DWORD*)(a1 + 104);
+  if (v4) {
+    ++v7;
+  }
+  v25[0] = 4;
+  v4 = v11 == (unsigned int)_ZNK4game4Unit13GetParamLimitERKh(v10, v25);
+  v12 = *(_QWORD*)(a1 + 24);
+  v13 = *(_DWORD*)(a1 + 108);
+  if (v4) {
+    ++v7;
+  }
+  v25[0] = 3;
+  v4 = v13 == (unsigned int)_ZNK4game4Unit13GetParamLimitERKh(v12, v25);
+  v14 = *(_QWORD*)(a1 + 24);
+  v15 = *(_DWORD*)(a1 + 112);
+  if (v4) {
+    ++v7;
+  }
+  v25[0] = 10;
+  v4 = v15 == (unsigned int)_ZNK4game4Unit13GetParamLimitERKh(v14, v25);
+  v16 = *(_QWORD*)(a1 + 24);
+  v17 = *(_DWORD*)(a1 + 116);
+  if (v4) {
+    ++v7;
+  }
+  v25[0] = 6;
+  v4 = v17 == (unsigned int)_ZNK4game4Unit13GetParamLimitERKh(v16, v25);
+  v18 = *(_QWORD*)(a1 + 24);
+  v19 = *(_DWORD*)(a1 + 120);
+  if (v4) {
+    ++v7;
+  }
+  v25[0] = 7;
+  v4 = v19 == (unsigned int)_ZNK4game4Unit13GetParamLimitERKh(v18, v25);
+  v20 = *(_QWORD*)(a1 + 24);
+  v21 = *(_DWORD*)(a1 + 124);
+  if (v4) {
+    ++v7;
+  }
+  v25[0] = 5;
+  v4 = v21 == (unsigned int)_ZNK4game4Unit13GetParamLimitERKh(v20, v25);
+  v22 = *(_QWORD*)(a1 + 24);
+  v23 = *(_DWORD*)(a1 + 128);
+  if (v4) {
+    ++v7;
+  }
+  v25[0] = 8;
+  if (v23 == (unsigned int)_ZNK4game4Unit13GetParamLimitERKh(v22, v25)) {
+    return v7 + 1;
+  }
+  else {
+    return v7;
+  }
 }
 
 #pragma GCC visibility pop
