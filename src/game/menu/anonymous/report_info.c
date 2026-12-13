@@ -257,7 +257,7 @@ __int64 game_menu_anonymous_ReportInfo_SetClearState(
   __int64 v82;
   unsigned __int64 v83;
   float v84;
-  float v87;
+  _QWORD v103[3];
   struct {
     __int64 v88[4];
     __int64* v89;
@@ -275,7 +275,7 @@ __int64 game_menu_anonymous_ReportInfo_SetClearState(
     __int64 v101;
     __int64 v102;
   } v88_;
-  _QWORD v103[3];
+  float v87;
 
   v80 = COERCE_AS(__typeof__(v80), PSEUDO_REGISTER(float, "s1", "=w"));
   v11 = *a8;

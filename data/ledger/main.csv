@@ -47880,7 +47880,7 @@ fa2790,52,verified,src/game/singleton/singletons.cpp,_ZN4game9SingletonINS_3hub1
 fa27d0,88,verified,src/game/singleton/singletons.cpp,_ZN4game9SingletonINS_3hub12PlayStartPosELb0EED0Ev
 fa2830,132,verified,src/game/map/sortie_mesh_data.c,SortieMeshData_ResetMatrix
 fa28c0,4,verified,src/game/map/map_draw.cpp,_ZN4game3map14MapPanelSortie10InitializeEv
-fa28e0,2564,disputed,src/game/map/map_panel_sortie.c,game_map_MapPanelSortie_UpdateSortie
+fa28e0,2748,verified,src/game/map/map_panel_sortie.c,game_map_MapPanelSortie_UpdateSortie
 fa36d0,604,verified,src/game/map/map_panel_sortie.c,MapPanelSortie_Unknown4
 fa3940,896,verified,src/game/map/map_panel_sortie.c,MapPanelSortie_fa3940
 fa3d40,848,verified,src/game/map/unplaced_4.c,game_map_fa3d40
@@ -72888,7 +72888,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 16a7560,40,verified,src/game/menu/anonymous/report_info.c,ReportInfo_16a7560
 16a7590,68,verified,src/game/menu/anonymous/report_info.c,ReportInfo_16a7590
 16a75e0,772,verified,src/game/menu/anonymous/unplaced_14.c,game_menu_anonymous_16a75e0
-16a7920,2620,disputed,src/game/menu/anonymous/report_info.c,game_menu_anonymous_ReportInfo_SetClearState
+16a7920,2620,verified,src/game/menu/anonymous/report_info.c,game_menu_anonymous_ReportInfo_SetClearState
 16a8360,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::menu::(anonymous namespace)::ReportInfo::SetClearState(ui::LayoutAccessor&)::$_0, void (game::GameRoute)>::deleting destructor"
 16a8390,80,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::menu::(anonymous namespace)::ReportInfo::SetClearState(ui::LayoutAccessor&)::$_0, void (game::GameRoute)>::__clone()"
 16a83e0,24,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::menu::(anonymous namespace)::ReportInfo::SetClearState(ui::LayoutAccessor&)::$_0, void (game::GameRoute)>::__clone(__base*)"

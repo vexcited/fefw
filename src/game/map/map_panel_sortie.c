@@ -200,6 +200,16 @@ void game_map_MapPanelSortie_UpdateSortie(__int64 a1)
   __int64* v112;
   __int64 v113;
   __int64 v114;
+  int v128;
+  int v129;
+  int v130;
+  struct __attribute__((aligned(16))) {
+    _QWORD v124[2];
+    int* v125;
+    int* v126;
+    _QWORD* v127;
+  } v124_;
+  _QWORD v123[5];
   struct __attribute__((aligned(16))) {
     _QWORD v115[4];
     _QWORD* v116;
@@ -214,16 +224,6 @@ void game_map_MapPanelSortie_UpdateSortie(__int64 a1)
     char gap192_[52];
     char v122;
   } v115_;
-  _QWORD v123[5];
-  struct __attribute__((aligned(16))) {
-    _QWORD v124[2];
-    int* v125;
-    int* v126;
-    _QWORD* v127;
-  } v124_;
-  int v128;
-  int v129;
-  int v130;
 
   if (*(_BYTE*)(a1 + 8) == 1) {
     v2 = *(_QWORD**)(a1 + 16);
