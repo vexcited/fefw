@@ -48685,7 +48685,7 @@ fcd1e0,124,verified,src/game/hub/hub_procs.cpp,_ZN4game3hub12_GLOBAL__N_117ProcE
 fcd260,488,verified,src/game/hub/drop_item_calculator_hub.c,DropItemCalculatorHub_Destructor
 fcd450,80,verified,src/memory/new_delete.cpp,deleting destructor at 0xfcd450
 fcd4a0,196,verified,src/game/unnamed/e005_4.c,GameHr_fcd4a0
-fcd580,1340,verified,src/game/hub/drop_item_calculator_hub.c,DropItemCalculatorHub_fcd580
+fcd580,4724,verified,src/game/hub/drop_item_calculator_hub.c,DropItemCalculatorHub_fcd580
 fce960,464,verified,src/game/hub/drop_item_calculator_hub.c,DropItemCalculatorHub_fce960
 fced00,1048,verified,src/game/unnamed/b014_0.c,GameHr_fced00
 fcf140,1684,verified,src/game/unnamed/b014_1.c,GameHr_fcf140
