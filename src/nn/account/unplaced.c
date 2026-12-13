@@ -4,9 +4,9 @@
 
 __attribute__((swiftcall)) void
     nn_account_detail_MakeUserHandle_plt(PSEUDO_X8, _QWORD, _QWORD);
-__int64 SdkRoutine_1ad590(__int64*, _QWORD**);
-__int64 SdkRoutine_1ae100();
-__int64 SdkRoutine_857220(_QWORD, _QWORD);
+__int64 SdkHr_1ad590(__int64*, _QWORD**);
+__int64 SdkHr_1ae100();
+__int64 operator_delete_sized_plt(_QWORD, _QWORD);
 __int64 nn_account_IsUserRegistrationRequestPermitted_plt(_QWORD);
 __int64 nn_account_ListAllUsers_plt(_QWORD, _QWORD, _QWORD);
 __int64 nn_account_ListPushedOpenUsers_plt(_QWORD, _QWORD);
@@ -669,7 +669,7 @@ __int64 nn_account_1a8b30(_QWORD* a1)
         (void*)v1, a1[3]);
     a1 = v2;
   }
-  return SdkRoutine_857220(a1, 32);
+  return operator_delete_sized_plt(a1, 32);
 }
 
 __int64 nn_account_PopOpenUsers(_DWORD* a1, __int64** a2, int a3)
@@ -953,14 +953,14 @@ __int64 nn_account_InitializeBaasAccessTokenAccessor(void* this_)
   nn_os_SdkMutexType_Lock_plt(&SdkData_ebb0c8);
   if (SdkData_ebb0cc != 0) {
     if (SdkData_ebb0d0 == nullptr) {
-      SdkData_ebb0d0 = SdkRoutine_1ae100;
+      SdkData_ebb0d0 = SdkHr_1ae100;
       SdkData_ebb0d8 = (__int64)&SdkData_ebb0e0;
     }
     ++SdkData_ebb0cc;
   }
   else {
     v5 = nullptr;
-    v1 = SdkRoutine_1ad590(v4, &v5);
+    v1 = SdkHr_1ad590(v4, &v5);
     if (v1 != 0) {
       v3 = v1;
       if (v5 != nullptr) {
@@ -972,7 +972,7 @@ __int64 nn_account_InitializeBaasAccessTokenAccessor(void* this_)
     }
     SdkData_ebb0cc = 1;
     nn_account_detail_g_BaasAccessTokenAccessor = (__int64)v5;
-    SdkData_ebb0d0 = SdkRoutine_1ae100;
+    SdkData_ebb0d0 = SdkHr_1ae100;
     SdkData_ebb0d8 = (__int64)&SdkData_ebb0e0;
   }
   return nn_os_SdkMutexType_Unlock_plt(&SdkData_ebb0c8);
@@ -1100,7 +1100,7 @@ __int64 nn_account_1b16c0(_QWORD* a1)
         (void*)v1, a1[3]);
     a1 = v2;
   }
-  return SdkRoutine_857220(a1, 32);
+  return operator_delete_sized_plt(a1, 32);
 }
 
 #pragma GCC visibility pop

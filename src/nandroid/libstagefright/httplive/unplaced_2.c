@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 SdkRoutine_4c3860(__int64, __int64, _QWORD**);
-__int64 SdkRoutine_86f350(__int64, __int64);
+__int64 nandroid_AString_op_eq_plt(__int64, __int64);
 __int64 nandroid_AMessage_AMessage_plt_86ddc0(__int64, unsigned int, __int64);
 __int64 nandroid_AMessage_post_plt(__int64, __int64);
 __int64 nandroid_AMessage_setInt32_plt(__int64, const char*, int);
@@ -146,7 +146,8 @@ __int64 nandroid_libstagefright_httplive_524680(void* this_, __int64 a2,
         goto LABEL_13;
       }
       v19 = nandroid_VectorImpl_editItemLocation_plt((__int64)this_ + 592, v16);
-      if ((v14 & 1) != 0 && (SdkRoutine_86f350(v18, (__int64)v59) & 1) != 0) {
+      if ((v14 & 1) != 0 &&
+          (nandroid_AString_op_eq_plt(v18, (__int64)v59) & 1) != 0) {
         v17 |= 1u;
         v14 &= ~1u;
         v21 = 0;
@@ -158,14 +159,15 @@ __int64 nandroid_libstagefright_httplive_524680(void* this_, __int64 a2,
         v21 = 1;
         if ((v14 & 2) != 0) {
         LABEL_20:
-          if ((SdkRoutine_86f350(v18, (__int64)v60) & 1) != 0) {
+          if ((nandroid_AString_op_eq_plt(v18, (__int64)v60) & 1) != 0) {
             v17 |= 2u;
             v14 &= ~2u;
             v21 = 0;
           }
         }
       }
-      if ((v14 & 4) != 0 && (SdkRoutine_86f350(v18, (__int64)v61) & 1) != 0) {
+      if ((v14 & 4) != 0 &&
+          (nandroid_AString_op_eq_plt(v18, (__int64)v61) & 1) != 0) {
         v17 |= 4u;
         v14 &= ~4u;
         v20 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));

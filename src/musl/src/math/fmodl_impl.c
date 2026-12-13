@@ -7,8 +7,8 @@ __int64 __netf2();
 extern __int128 SdkData_bb3280;
 extern __int128 SdkData_bb4110;
 extern __int128 SdkData_bb4540;
-long double SdkRoutine_853f10(long double, long double);
-long double SdkRoutine_854fd0(long double, long double);
+long double divtf3(long double, long double);
+long double multf3(long double, long double);
 long double fmodl(long double a1, long double a2);
 
 long double fmodl(long double a1, long double a2)
@@ -47,8 +47,8 @@ long double fmodl(long double a1, long double a2)
   if ((unsigned int)__netf2() == 0 ||
       (unsigned int)__fpclassifyl_plt(a2) == 0 ||
       (_DWORD)(v8 = HIWORD(v3) & 0x7FFF) == 0x7FFF) {
-    v6 = SdkRoutine_854fd0(a1, a2);
-    return SdkRoutine_853f10(v6, v6);
+    v6 = multf3(a1, a2);
+    return divtf3(v6, v6);
   }
   v9 = v3 & 0x7FFFFFFFFFFFFFFFLL;
   v10 = v5 & 0x7FFFFFFFFFFFFFFFLL;
@@ -60,7 +60,7 @@ long double fmodl(long double a1, long double a2)
       return a1;
     }
     v12 = a1;
-    return SdkRoutine_854fd0(v12, *(long double*)&SdkData_bb4110);
+    return multf3(v12, *(long double*)&SdkData_bb4110);
   }
   v11 = HIWORD(v5) & 0x7FFF;
   if ((_DWORD)v8 != 0) {
@@ -72,7 +72,7 @@ long double fmodl(long double a1, long double a2)
   }
   else {
     *((_QWORD*)&v28 + 1) = v3 & 0x7FFFFFFFFFFFFFFFLL;
-    v17 = SdkRoutine_854fd0(v28, *(long double*)&SdkData_bb3280);
+    v17 = multf3(v28, *(long double*)&SdkData_bb3280);
     v9 = *((_QWORD*)&v17 + 1);
     v2 = *(_QWORD*)&v17;
     LODWORD(v8) = HIWORD(*((_QWORD*)&v17 + 1)) - 120;
@@ -88,7 +88,7 @@ long double fmodl(long double a1, long double a2)
       goto LABEL_9;
     }
   }
-  v26 = SdkRoutine_854fd0(v13, *(long double*)&SdkData_bb3280);
+  v26 = multf3(v13, *(long double*)&SdkData_bb3280);
   v12 = a1;
   v4 = *(_QWORD*)&v26;
   LODWORD(v11) = HIWORD(*((_QWORD*)&v26 + 1)) - 120;
@@ -112,7 +112,7 @@ long double fmodl(long double a1, long double a2)
         }
       }
       if (v19 == 0) {
-        return SdkRoutine_854fd0(v12, *(long double*)&SdkData_bb4110);
+        return multf3(v12, *(long double*)&SdkData_bb4110);
       }
       v14 = (__int128)(__PAIR128__(v14 - v15, v2) - v4) >> 63;
       v2 = 2 * v19;
@@ -131,7 +131,7 @@ LABEL_9:
   if (v16 >= 0) {
   LABEL_21:
     if (v16 == 0) {
-      return SdkRoutine_854fd0(v12, *(long double*)&SdkData_bb4110);
+      return multf3(v12, *(long double*)&SdkData_bb4110);
     }
     v14 = *((_QWORD*)&v16 + 1);
     v2 = v16;
@@ -150,7 +150,7 @@ LABEL_23:
     *((_QWORD*)&v24 + 1) =
         v14 & 0xFFFFFFFFFFFFLL |
         ((unsigned __int64)(unsigned __int16)((v8 + 120) | v21) << 48);
-    return SdkRoutine_854fd0(v24, *(long double*)&SdkData_bb4540);
+    return multf3(v24, *(long double*)&SdkData_bb4540);
   }
   else {
     *(_QWORD*)&v25 = v2;

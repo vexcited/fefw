@@ -5,7 +5,7 @@
 __attribute__((swiftcall)) void
     nandroid_NuCachedSource2_Create_plt(PSEUDO_X8, _QWORD, _QWORD, _QWORD);
 __int64 SdkRoutine_4c3860(__int64, __int64, _QWORD**);
-__int64 SdkRoutine_86f010(_QWORD, _QWORD);
+__int64 nandroid_SortedVectorImpl_op_assign_plt(_QWORD, _QWORD);
 __int64 __cxa_guard_acquire_plt(_QWORD);
 __int64 __cxa_guard_release_plt(_QWORD);
 __int64 nandroid_FileSource_FileSource_plt(_QWORD, _QWORD);
@@ -85,7 +85,7 @@ nandroid_DataSourceFactory_CreateFromURI(PSEUDO_X8 x8_, __int64 unused_int0,
   v7 = SdkData_e88420;
   v40[0] = SdkData_e88420 + 16;
   if (a2 != 0) {
-    SdkRoutine_86f010(v40, a2);
+    nandroid_SortedVectorImpl_op_assign_plt(v40, a2);
     nandroid_NuCachedSource2_RemoveCacheSpecificHeaders_plt(v40, &v42, v41);
   }
   v38_.v39 = 0;

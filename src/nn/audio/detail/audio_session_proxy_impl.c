@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_1e58c0(_QWORD);
+__int64 SdkHr_1e58c0(_QWORD);
 __int64 nn_sf_cmif_client_1e6580(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                                  _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _DWORD,
                                  _QWORD);
@@ -26,7 +26,7 @@ __int64 audio_session_proxy_1e52b0(__int64 a1, __int64* a2, __int64* a3,
   v24 = 0;
   v22 = 0;
   v23 = &v24;
-  SdkRoutine_1e58c0(&v22);
+  SdkHr_1e58c0(&v22);
   if (v23 == nullptr) {
     v19 = 5642;
     v20 = v24;

@@ -94,11 +94,11 @@ __int64* nn_applet_1e4100();
 __int64 nn_applet_1e4460();
 extern _UNKNOWN* SdkData_e4c300;
 extern char SdkData_f01038;
-__int64 SdkRoutine_1e1060();
-__int64 SdkRoutine_1e1160();
-__int64 SdkRoutine_1e2110();
-__int64 SdkRoutine_1e26b0();
-__int64 SdkRoutine_1e29f0();
+__int64 applet_gpu_error_1e1060();
+__int64 nn_applet_1e1160_1e1160();
+__int64 applet_notification_receiver_api_1e2110();
+__int64 nn_applet_1e26b0_1e26b0();
+__int64 nn_applet_1e29f0_1e29f0();
 
 __int64 nn_applet_RestartProgram(_QWORD* a1)
 {
@@ -304,7 +304,7 @@ LABEL_14:
 
 __int64 nn_applet_1e1140()
 {
-  return fw_rtld_RegisterCrtDestructor((__int64)SdkRoutine_1e1060,
+  return fw_rtld_RegisterCrtDestructor((__int64)applet_gpu_error_1e1060,
                                        (__int64)&SdkData_f01038,
                                        (__int64)&SdkData_e4c300);
 }
@@ -484,7 +484,7 @@ __int64 nn_applet_1e1680()
   SdkData_f010e8 = 0;
   SdkData_f01128 = 0;
   SdkData_f01168 = 0;
-  return fw_rtld_RegisterCrtDestructor((__int64)SdkRoutine_1e1160,
+  return fw_rtld_RegisterCrtDestructor((__int64)nn_applet_1e1160_1e1160,
                                        (__int64)&SdkData_f01070,
                                        (__int64)&SdkData_e4c300);
 }
@@ -500,9 +500,9 @@ __int64 nn_applet_1e22f0()
       &SdkData_f01218);
   nn_applet_NotificationReceiver_NotificationReceiver_plt_860bb0(
       &SdkData_f01260);
-  return fw_rtld_RegisterCrtDestructor((__int64)SdkRoutine_1e2110,
-                                       (__int64)&SdkData_f01180,
-                                       (__int64)&SdkData_e4c300);
+  return fw_rtld_RegisterCrtDestructor(
+      (__int64)applet_notification_receiver_api_1e2110,
+      (__int64)&SdkData_f01180, (__int64)&SdkData_e4c300);
 }
 
 __int64 nn_applet_1e26b0(__int64 a1)
@@ -520,7 +520,7 @@ __int64 nn_applet_1e2990()
   nn_applet_NotificationSender_NotificationSender_plt_860c40(&SdkData_f012d0);
   nn_applet_NotificationSender_NotificationSender_plt_860c40(&SdkData_f012e8);
   nn_applet_NotificationSender_NotificationSender_plt_860c40(&SdkData_f01300);
-  return fw_rtld_RegisterCrtDestructor((__int64)SdkRoutine_1e26b0,
+  return fw_rtld_RegisterCrtDestructor((__int64)nn_applet_1e26b0_1e26b0,
                                        (__int64)&SdkData_f012b0,
                                        (__int64)&SdkData_e4c300);
 }
@@ -713,7 +713,7 @@ __int64* nn_applet_1e4100()
 
 __int64 nn_applet_1e4460()
 {
-  return fw_rtld_RegisterCrtDestructor((__int64)SdkRoutine_1e29f0,
+  return fw_rtld_RegisterCrtDestructor((__int64)nn_applet_1e29f0_1e29f0,
                                        (__int64)&SdkData_f01338,
                                        (__int64)&SdkData_e4c300);
 }

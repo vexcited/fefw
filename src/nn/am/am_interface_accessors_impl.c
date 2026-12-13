@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_1db500();
+__int64 SdkHr_1db500();
 __int64 am_interface_accessors_1c6580(__int64);
 __int64 am_interface_accessors_1c6b88_alt1(_QWORD) __asm__(
     "am_interface_accessors_1c6b88");
@@ -161,8 +161,7 @@ bool nn_am_InitializeApplicationInterfaces()
   v12[0] = (__int64)SdkData_efd3a0;
   v12[1] = (__int64)"appletOE";
   v0 = am_service_proxy_1d6804((__int64)&SdkData_efeed0, v12,
-                               (__int64)SdkRoutine_1db500,
-                               (__int64)SdkData_efd3a0);
+                               (__int64)SdkHr_1db500, (__int64)SdkData_efd3a0);
   if (v0 == 0) {
     v1 = nn_os_SdkMutexType_Lock_plt(&SdkData_efd020);
     if (SdkData_efd024 != 0) {

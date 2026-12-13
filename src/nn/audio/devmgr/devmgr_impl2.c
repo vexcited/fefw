@@ -2,9 +2,11 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_2acc80(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                          _QWORD);
-__int64 SdkRoutine_2ace60(_QWORD, _QWORD);
+__int64 nn_sf_hipc_client_Hipc2ProxyKindBase_ProcessWithObjects(_QWORD, _QWORD,
+                                                                _QWORD, _QWORD,
+                                                                _QWORD, _QWORD,
+                                                                _QWORD);
+__int64 nn_sf_cmif_client_detail_OutObjectCreator_Create(_QWORD, _QWORD);
 __int64 nn_lmem_CreateUnitHeap_plt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                                    _QWORD);
 __int64 nn_lmem_DestroyUnitHeap_plt(_QWORD);
@@ -92,7 +94,7 @@ __int64 nn_audio_devmgr_detail_CreateProxyContextImpl(_QWORD* a1, __int64 a2)
   v21 = 0;
   v19 = v12;
   v20 = &v21;
-  SdkRoutine_2ace60(&v19, 0);
+  nn_sf_cmif_client_detail_OutObjectCreator_Create(&v19, 0);
   if (v20 == nullptr) {
     v10 = 5642;
     v17 = v21;
@@ -102,7 +104,8 @@ __int64 nn_audio_devmgr_detail_CreateProxyContextImpl(_QWORD* a1, __int64 a2)
     goto LABEL_15;
   }
   v19 = &v18;
-  v10 = SdkRoutine_2acc80(v15 + 8, &v19, 2, a2, 0, 0, &v21);
+  v10 = nn_sf_hipc_client_Hipc2ProxyKindBase_ProcessWithObjects(
+      v15 + 8, &v19, 2, a2, 0, 0, &v21);
   v17 = v21;
   if (v21 != 0) {
   LABEL_15:

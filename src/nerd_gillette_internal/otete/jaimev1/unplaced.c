@@ -3,17 +3,25 @@
 #pragma GCC visibility push(hidden)
 
 __attribute__((swiftcall)) void
-SdkRoutine_745d80_alt1(PSEUDO_X8, __int16*) __asm__("SdkRoutine_745d80");
-__int64 SdkRoutine_745d80();
-__int64 SdkRoutine_87ac90(_QWORD, _QWORD);
-__int64 SdkRoutine_87aca0(_QWORD, _QWORD);
-__int64 SdkRoutine_87acb0(_QWORD, _QWORD);
-__int64 SdkRoutine_87acc0(_QWORD, _QWORD);
-__int64 SdkRoutine_87ace0(_QWORD, _QWORD, float);
-__int64 SdkRoutine_87acf0(_QWORD, _QWORD);
+unplaced_745d80_745d80_alt1(PSEUDO_X8,
+                            __int16*) __asm__("unplaced_745d80_745d80");
+__int64 unplaced_745d80_745d80();
+__int64 nerd_gillette_internal_otete_jaimev1_Serialize_87ac90_plt(_QWORD,
+                                                                  _QWORD);
+__int64 nerd_gillette_internal_otete_jaimev1_Serialize_87aca0_plt(_QWORD,
+                                                                  _QWORD);
+__int64 nerd_gillette_internal_otete_jaimev1_Serialize_87acb0_plt(_QWORD,
+                                                                  _QWORD);
+__int64 nerd_gillette_internal_otete_jaimev1_Serialize_87acc0_plt(_QWORD,
+                                                                  _QWORD);
+__int64 nerd_gillette_internal_otete_ImageCodec2_DecodeInPlace_plt(_QWORD,
+                                                                   _QWORD,
+                                                                   float);
+__int64 nerd_gillette_internal_otete_jaimev1_Serialize_87acf0_plt(_QWORD,
+                                                                  _QWORD);
 __int64 nerd_gillette_internal_otete_jaimev1_DecodeFullSilhouetteROK_plt(
     _QWORD, _QWORD, _QWORD, _QWORD);
-bool SdkRoutine_7441e0(__int64**, unsigned int*, unsigned __int64);
+bool unplaced_7441e0_7441e0(__int64**, unsigned int*, unsigned __int64);
 extern _UNKNOWN SdkData_ca72b4;
 _DWORD* nerd_gillette_internal_otete_jaimev1_GetTanHalfFieldOfView(
     _DWORD* this_, float* a2, float* a3);
@@ -389,7 +397,8 @@ __int64 nerd_gillette_internal_otete_jaimev1_DecodeIntensityROK(
   v8 = a2;
   v9 = v5;
   v11 = &v8;
-  result = SdkRoutine_87ac90(a1, &v11) & 1;
+  result =
+      nerd_gillette_internal_otete_jaimev1_Serialize_87ac90_plt(a1, &v11) & 1;
   *a4 = v9;
   return result;
 }
@@ -825,7 +834,7 @@ __int64 nerd_gillette_internal_otete_jaimev1_DecodeHandROK(__int64 a1,
   v23_.v23 = a2;
   v23_.v24 = v5;
   v22 = &v23_.v23;
-  v8 = SdkRoutine_87aca0(a1, &v22);
+  v8 = nerd_gillette_internal_otete_jaimev1_Serialize_87aca0_plt(a1, &v22);
   if ((v8 & 1) != 0) {
     v9 = (float)(*(float*)(a1 + 4) + -0x1.e000000000000p+7f) *
          0x1.1111120000000p-8f;
@@ -1670,7 +1679,8 @@ LABEL_84:
   v156 = v153;
   do {
     while ((v156 & 1) != 0) {
-      v156 = SdkRoutine_87acb0(v155, a2);
+      v156 =
+          nerd_gillette_internal_otete_jaimev1_Serialize_87acb0_plt(v155, a2);
       --v154;
       v155 += 28;
       if (v154 == 0) {
@@ -1798,7 +1808,7 @@ bool nerd_gillette_internal_otete_jaimev1_DecodeShapeROK(float* a1, __int64 a2,
   v14_.v14 = a2;
   v14_.v15 = v6;
   v17 = &v14_.v14;
-  ok = SdkRoutine_87acc0(a1, &v17) & 1;
+  ok = nerd_gillette_internal_otete_jaimev1_Serialize_87acc0_plt(a1, &v17) & 1;
   v10 = *a1;
   v11 = (float)(a1[2] + -0x1.e000000000000p+7f) * 0x1.1111120000000p-8f;
   a1[1] = (float)(a1[1] + -0x1.4000000000000p+8f) * 0x1.1111120000000p-8f;
@@ -2408,7 +2418,7 @@ __int64 nerd_gillette_internal_otete_jaimev1_DecodeSilhouetteROK(
   v14 = v6;
   v15 = 8 * a5;
   result = nerd_gillette_internal_otete_jaimev1_DecodeFullSilhouetteROK_plt(
-               &v10_.v10, &v13, &SdkData_ca72b4, SdkRoutine_745d80) &
+               &v10_.v10, &v13, &SdkData_ca72b4, unplaced_745d80_745d80) &
            1;
   *a2 = v10_.v11;
   *a6 = v14;
@@ -2466,7 +2476,8 @@ __int64 nerd_gillette_internal_otete_jaimev1_DecodeShapeAndSilhouetteROK(
   v26_.v27 = v8;
   v26_.v28 = 8 * a6;
   v23_.v23 = &v26_.v26;
-  v17 = SdkRoutine_87acc0(a1, &v23_.v23);
+  v17 =
+      nerd_gillette_internal_otete_jaimev1_Serialize_87acc0_plt(a1, &v23_.v23);
   v18 = *a1;
   v19 = (float)(a1[2] + -0x1.e000000000000p+7f) * 0x1.1111120000000p-8f;
   a1[1] = (float)(a1[1] + -0x1.4000000000000p+8f) * 0x1.1111120000000p-8f;
@@ -2485,7 +2496,7 @@ __int64 nerd_gillette_internal_otete_jaimev1_DecodeShapeAndSilhouetteROK(
     v26_.v27 = v20;
     v26_.v28 = v9;
     v21 = nerd_gillette_internal_otete_jaimev1_DecodeFullSilhouetteROK_plt(
-        &v23_.v23, &v26_.v26, &SdkData_ca72b4, SdkRoutine_745d80_alt1);
+        &v23_.v23, &v26_.v26, &SdkData_ca72b4, unplaced_745d80_745d80_alt1);
     *a3 = v23_.v24;
     *a7 = v26_.v27;
   }
@@ -2521,7 +2532,8 @@ __int64 nerd_gillette_internal_otete_jaimev1_DecodeImageROK(
   LODWORD(v10_.v11) = 40;
   v10_.v10[0] = a1;
   v10_.v10[1] = 0x1E00000028LL;
-  v8 = SdkRoutine_87ace0(v10_.v10, &v12, 25500.0 / v6);
+  v8 = nerd_gillette_internal_otete_ImageCodec2_DecodeInPlace_plt(
+      v10_.v10, &v12, 25500.0 / v6);
   if ((v8 & 1) != 0) {
     *a4 = v13;
   }
@@ -2575,7 +2587,8 @@ __int64 nerd_gillette_internal_otete_jaimev1_DecodeFullFrameShapeROK(
   v8 = a2;
   v9 = v5;
   v11 = &v8;
-  result = SdkRoutine_87acf0(a1, &v11) & 1;
+  result =
+      nerd_gillette_internal_otete_jaimev1_Serialize_87acf0_plt(a1, &v11) & 1;
   *a4 = v9;
   return result;
 }
@@ -4215,7 +4228,7 @@ LABEL_85:
     v165[1] = v167 + 1;
     *(_DWORD*)(a1 + 20) = (v200 >> (v167 & 7)) & 1 | (2 * v199);
   }
-  return SdkRoutine_7441e0(a2, (unsigned int*)(a1 + 24), 9u);
+  return unplaced_7441e0_7441e0(a2, (unsigned int*)(a1 + 24), 9u);
 }
 
 __int64 nerd_gillette_internal_otete_jaimev1_EncodeFullSilhouetteROK(

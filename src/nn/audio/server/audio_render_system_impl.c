@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_2388c0(__int64, __int64, __int64, __int64, __int64);
-__int64 SdkRoutine_238a00(__int64, __int64, __int64, __int64, __int64);
+__int64 SdkHr_2388c0(__int64, __int64, __int64, __int64, __int64);
+__int64 SdkHr_238a00(__int64, __int64, __int64, __int64, __int64);
 __int64 nn_audio_server_AudioRenderSystem_SetUpDspRenderingTimeBudgetInfo_plt(
     _QWORD, _QWORD, _QWORD);
 __int64 nn_audio_server_AudioRenderSystem_SetUpRenderResourceSet_plt(
@@ -190,8 +190,8 @@ __int64 nn_audio_server_AudioRenderSystem_DumpRenderResourceSet(void* this_)
     do {
       v3 = nn_audio_server_VoiceContext_GetInfo_plt((char*)this_ + 360, v2);
       if ((*(_WORD*)(v3 + 36) & 1) != 0) {
-        SdkRoutine_2388c0(v2, v3, (__int64)this_ + 360, (__int64)this_ + 640,
-                          (__int64)this_ + 448);
+        SdkHr_2388c0(v2, v3, (__int64)this_ + 360, (__int64)this_ + 640,
+                     (__int64)this_ + 448);
       }
       ++v2;
     } while ((int)v2 < (int)nn_audio_server_VoiceContext_GetCount_plt(
@@ -203,8 +203,8 @@ __int64 nn_audio_server_AudioRenderSystem_DumpRenderResourceSet(void* this_)
       v5 = (_BYTE*)nn_audio_server_MixContext_GetInfo_plt((char*)this_ + 448,
                                                           v4);
       if (*v5 == 1) {
-        SdkRoutine_238a00(v4, (__int64)v5, (__int64)this_ + 576,
-                          (__int64)this_ + 640, (__int64)this_ + 448);
+        SdkHr_238a00(v4, (__int64)v5, (__int64)this_ + 576,
+                     (__int64)this_ + 640, (__int64)this_ + 448);
       }
       ++v4;
     } while ((int)v4 <

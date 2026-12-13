@@ -2,10 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_87a350();
-__int64 SdkRoutine_87a360();
-__int64 SdkRoutine_87a370(__int64, __int64);
-__int64 SdkRoutine_87a380();
+__int64 nerd_linear_algebra_LLowerCholeskyDecomposition_plt();
+__int64 nerd_linear_algebra_op_mul_plt();
+__int64 nerd_linear_algebra_LSymmetricProductLSLTInPlace_plt(__int64, __int64);
+__int64 nerd_linear_algebra_LEigenDecomposition_plt();
 extern __int64 SdkData_e89100;
 __int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 memset_plt(__int64, int, unsigned __int64);
@@ -270,7 +270,7 @@ void nerd_gyro_pointing_72a940(__int64 a1, __int64 a2, float* a3, __int64 a4)
   *(float*)(a1 + 76) = v42 - v24;
   memset_plt((__int64)v147_.v150, 0, 0x6E4u);
   memcpy_plt((__int64)&v147_.v149, a4, 0x6E4u);
-  SdkRoutine_87a350();
+  nerd_linear_algebra_LLowerCholeskyDecomposition_plt();
   if (v147_.v150[0] != 0x0.0p+0f && v147_.v150[22] != 0x0.0p+0f &&
       v147_.v150[44] != 0x0.0p+0f && v147_.v150[66] != 0x0.0p+0f &&
       v147_.v150[88] != 0x0.0p+0f && v147_.v150[110] != 0x0.0p+0f &&
@@ -493,7 +493,7 @@ void nerd_gyro_pointing_72a940(__int64 a1, __int64 a2, float* a3, __int64 a4)
       v50 += 21;
     } while (v47 != 21);
     memcpy_plt((__int64)v147_.v148, (__int64)v147_.v147, 0x6E4u);
-    SdkRoutine_87a360();
+    nerd_linear_algebra_op_mul_plt();
     v104 = v147_.v162;
     v105 = v147_.v163;
     *(_QWORD*)(a1 + 64) = v147_.v161;
@@ -512,7 +512,8 @@ void nerd_gyro_pointing_72a940(__int64 a1, __int64 a2, float* a3, __int64 a4)
     v110 = v147_.v156;
     *(_QWORD*)(a1 + 16) = v147_.v155;
     *(_QWORD*)(a1 + 24) = v110;
-    SdkRoutine_87a370((__int64)v147_.v148, a2);
+    nerd_linear_algebra_LSymmetricProductLSLTInPlace_plt((__int64)v147_.v148,
+                                                         a2);
     v136_.v146 = 0;
     v136_.v145 = 0;
     v136_.v144 = 0;
@@ -533,7 +534,7 @@ void nerd_gyro_pointing_72a940(__int64 a1, __int64 a2, float* a3, __int64 a4)
     v133_.v134 = 0;
     memset(v133_.v133, 0, sizeof(v133_.v133));
     memcpy_plt((__int64)v130_.v132, a2, 0x6E4u);
-    SdkRoutine_87a380();
+    nerd_linear_algebra_LEigenDecomposition_plt();
     v111 = v136_.v137;
     v112 = v136_.v136;
     v113 = 0x1.0000000000000p+0f;

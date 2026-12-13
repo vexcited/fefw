@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_78ead0(_QWORD);
+__int64 musl_src_78ead0_78ead0(_QWORD);
 unsigned __int64 scanexp(_QWORD* a1, int a2);
 _QWORD* musl_78eaa0(_QWORD* result, __int64);
 __int64 __errno_location_plt();
@@ -14,7 +14,7 @@ double fmod_plt(double, double);
 double scalbn_plt(_QWORD, double, long double, long double);
 extern _DWORD SdkData_bb05b0[8];
 extern __int128 SdkData_bb22c0;
-long double SdkRoutine_854fd0(long double, long double);
+long double multf3(long double, long double);
 long double __addtf3(long double, long double);
 long double __extenddftf2(double);
 long double __floatunsitf(unsigned int);
@@ -922,7 +922,7 @@ LABEL_20:
               COERCE_AS(__typeof__(v128), PSEUDO_REGISTER(__n128, "v1", "=w")),
           v129 =
               COERCE_AS(__typeof__(v129), PSEUDO_REGISTER(__n128, "v2", "=w"));
-          v119 = SdkRoutine_854fd0(v144, *(long double*)&SdkData_bb22c0),
+          v119 = multf3(v144, *(long double*)&SdkData_bb22c0),
           v120 =
               COERCE_AS(__typeof__(v120), PSEUDO_REGISTER(__n128, "v1", "=w")),
           v121 =
@@ -1274,7 +1274,7 @@ unsigned __int64 scanexp(_QWORD* a1, int a2)
 
   v2 = (unsigned __int8*)a1[1];
   if (v2 == (unsigned __int8*)a1[22]) {
-    v5 = SdkRoutine_78ead0(a1);
+    v5 = musl_src_78ead0_78ead0(a1);
     v6 = v5 == 45;
     if (v5 == 43) {
       goto LABEL_6;
@@ -1296,7 +1296,7 @@ unsigned __int64 scanexp(_QWORD* a1, int a2)
 LABEL_6:
   v7 = (unsigned __int8*)a1[1];
   if (v7 == (unsigned __int8*)a1[22]) {
-    v5 = SdkRoutine_78ead0(a1);
+    v5 = musl_src_78ead0_78ead0(a1);
     v8 = v5 - 58;
     if (a2 == 0) {
       goto LABEL_14;
@@ -1333,7 +1333,7 @@ LABEL_14:
     do {
       v14 = (unsigned __int8*)a1[1];
       if (v14 == (unsigned __int8*)a1[22]) {
-        v11 = SdkRoutine_78ead0(a1);
+        v11 = musl_src_78ead0_78ead0(a1);
       }
       else {
         a1[1] = v14 + 1;
@@ -1348,7 +1348,7 @@ LABEL_14:
       do {
         v19 = (unsigned __int8*)a1[1];
         if (v19 == (unsigned __int8*)a1[22]) {
-          v16 = SdkRoutine_78ead0(a1);
+          v16 = musl_src_78ead0_78ead0(a1);
         }
         else {
           a1[1] = v19 + 1;
@@ -1365,7 +1365,7 @@ LABEL_14:
             if (v20 != (unsigned __int8*)a1[22]) {
               break;
             }
-            if ((unsigned int)SdkRoutine_78ead0(a1) - 48 >= 0xA) {
+            if ((unsigned int)musl_src_78ead0_78ead0(a1) - 48 >= 0xA) {
               goto LABEL_44;
             }
           }

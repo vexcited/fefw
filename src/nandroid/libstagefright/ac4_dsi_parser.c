@@ -5,8 +5,8 @@
 _QWORD* ATSParser_53c7b0(_QWORD*, __int64, unsigned __int64);
 __int64* ac4_dsi_parser_55e160(__int64**, unsigned int*);
 __int64* nn_fs_dc120(__int64* result, __int64*);
-__int64 SdkRoutine_857220(_QWORD, _QWORD);
-__int64 SdkRoutine_85e050(unsigned __int64);
+__int64 operator_delete_sized_plt(_QWORD, _QWORD);
+__int64 operator_new_plt(unsigned __int64);
 __int64 __cxa_guard_acquire_plt(_QWORD);
 __int64 __cxa_guard_release_plt(_QWORD);
 __int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
@@ -126,7 +126,7 @@ __int64 nandroid_AC4DSIParser_parseLanguageTag(void* this_, unsigned int a2)
           else {
             v10 = (v5 | 7LL) + 1;
           }
-          v9 = (char*)SdkRoutine_85e050(v10);
+          v9 = (char*)operator_new_plt(v10);
           v23_.v24 = v8;
           v23_.v25 = v9;
           v23_.v23 = v10 | 1;
@@ -230,7 +230,7 @@ __int64 nandroid_AC4DSIParser_parseLanguageTag(void* this_, unsigned int a2)
           return 1;
         }
       LABEL_37:
-        SdkRoutine_857220(v23_.v25, v23_.v23 & 0xFFFFFFFFFFFFFFFELL);
+        operator_delete_sized_plt(v23_.v25, v23_.v23 & 0xFFFFFFFFFFFFFFFELL);
         return 1;
       }
     }

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_86e240(_QWORD, _QWORD, _QWORD);
+__int64 std_tree_emplace_unique_key_args_plt(_QWORD, _QWORD, _QWORD);
 __int64 __cxa_guard_acquire_plt(_QWORD);
 __int64 __cxa_guard_release_plt(_QWORD);
 __int64 memmove_plt(_QWORD, _QWORD, _QWORD);
@@ -274,7 +274,7 @@ bool nandroid_HlsMediaHttpConnection_connect(__int64 a1, __int64 a2, __int64 a3)
         v30_.v34 = v37_.v38;
         v30_.v35 = v37_.v39;
         v30_.v36 = v37_.v40;
-        SdkRoutine_86e240(&v45_.v45, &v29, &v29);
+        std_tree_emplace_unique_key_args_plt(&v45_.v45, &v29, &v29);
         if ((v30_.v33 & 1) != 0) {
           nn_movie_detail_FreeMemory(v30_.v35, v30_.v36);
           if ((v29 & 1) != 0) {

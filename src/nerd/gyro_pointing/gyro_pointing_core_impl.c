@@ -28,8 +28,8 @@ __attribute__((swiftcall)) void math_724870(PSEUDO_X8, float*);
 __int64 memcpy_plt_alt1(__int64, __int64, unsigned __int64);
 __int64 memset_plt_alt3(__int64, int, unsigned __int64) __asm__("memset_plt");
 float atan2f_plt_alt1(float, float) __asm__("atan2f_plt");
-__int64 SdkRoutine_879cb0(__int64, unsigned __int64, __int64, unsigned __int64,
-                          unsigned __int64);
+__int64 nerd_GaussJordanInversionROK_plt(__int64, unsigned __int64, __int64,
+                                         unsigned __int64, unsigned __int64);
 __int64 nerd_gyro_pointing_GyroPointingCore_Recover_plt_alt1(__int64, bool);
 __int64 nerd_gyro_pointing_GyroPointingKalmanFilter_GetIntegrityState_plt_alt2(
     __int64) __asm__("nerd_gyro_pointing_GyroPointingKalmanFilter_"
@@ -39,31 +39,41 @@ nerd_gyro_pointing_GyroPointingCore_UpdateFusedGyroBiasEstimate_plt_alt1(
     __int64, __int64);
 void nerd_gyro_pointing_GyroPointingCore_UpdateStableOrientation_plt_alt1(
     __int64, float, float, float, float);
-__attribute__((swiftcall)) void SdkRoutine_879f80(PSEUDO_X8, _QWORD, _QWORD);
-__attribute__((swiftcall)) void SdkRoutine_879f90(PSEUDO_X8, _QWORD, _QWORD);
-__attribute__((swiftcall)) void SdkRoutine_879fa0(PSEUDO_X8, _QWORD, _QWORD);
-__int64 SdkRoutine_879fb0(__int64, __int64, __int64, __int64, __int64);
+__attribute__((swiftcall)) void
+    nerd_linear_algebra_LMakeBackwardAutoDiff_plt(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void nerd_linear_algebra_op_add_plt(PSEUDO_X8,
+                                                               _QWORD, _QWORD);
+__attribute__((swiftcall)) void nerd_linear_algebra_op_mul_plt(PSEUDO_X8,
+                                                               _QWORD, _QWORD);
+__int64 nerd_kalman_ExtendedKalmanFilter_TransitionUpdate_879fb0_plt(
+    __int64, __int64, __int64, __int64, __int64);
 __int64
 nerd_gyro_pointing_GyroPointingKalmanFilter_AddUnbiasedGyrVariable_plt_alt1(
     __int64, __int64, __int64);
-__int64 SdkRoutine_879fd0_alt2(__int64, __int64, __int64, __int64,
-                               __int64) __asm__("SdkRoutine_879fd0");
-__int64 SdkRoutine_879fe0(__int64, __int64, __int64, __int64, __int64, float);
+__int64 nerd_kalman_ExtendedKalmanFilter_TransitionUpdate_879fd0_plt_alt2(
+    __int64, __int64, __int64, __int64,
+    __int64) __asm__("nerd_kalman_ExtendedKalmanFilter_TransitionUpdate_879fd0_"
+                     "plt");
+__int64 nerd_kalman_ExtendedKalmanFilter_ObservationUpdate_879fe0_plt(
+    __int64, __int64, __int64, __int64, __int64, float);
 __int64
 nerd_gyro_pointing_GyroPointingKalmanFilter_AddRelativeRotationVariable_plt_alt1(
     __int64, __int64, __int64);
-__int64 SdkRoutine_87a000(__int64, __int64, __int64, __int64, __int64);
+__int64 nerd_kalman_ExtendedKalmanFilter_TransitionUpdate_87a000_plt(
+    __int64, __int64, __int64, __int64, __int64);
 __int64
 nerd_gyro_pointing_GyroPointingKalmanFilter_RemoveUnbiasedGyrVariable_plt_alt1(
     __int64);
-__int64 SdkRoutine_87a020(__int64, __int64, __int64, __int64, __int64);
+__int64 nerd_kalman_ExtendedKalmanFilter_TransitionUpdate_87a020_plt(
+    __int64, __int64, __int64, __int64, __int64);
 __int64
 nerd_gyro_pointing_GyroPointingKalmanFilter_RemoveRelativeRotationVariable_plt_alt1(
     __int64);
 __int64
 nerd_gyro_pointing_GyroPointingKalmanFilter_AddVariableCovariances_plt_alt1(
     __int64, float);
-__int64 SdkRoutine_87a050(__int64, __int64, __int64, __int64, __int64, float);
+__int64 nerd_kalman_ExtendedKalmanFilter_ObservationUpdate_87a050_plt(
+    __int64, __int64, __int64, __int64, __int64, float);
 __int64
 nerd_gyro_pointing_GyroPointingKalmanFilter_TestParameterStates_plt_alt1(
     __int64);
@@ -71,11 +81,15 @@ __int64 nerd_gyro_pointing_GyroPointingKalmanFilter_PushParameterState_plt_alt1(
     __int64);
 
 _QWORD* SdkRoutine_717820(_QWORD*, __int64*);
-__attribute__((swiftcall)) void SdkRoutine_719ca0(PSEUDO_X8, _QWORD*, __int64*);
-__attribute__((swiftcall)) void SdkRoutine_7202e0(PSEUDO_X8, __int64, __int64*,
-                                                  __int64*, unsigned __int64);
-__attribute__((swiftcall)) void SdkRoutine_728730(PSEUDO_X8, float*);
-__attribute__((swiftcall)) void SdkRoutine_87a1e0(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void math_719ca0(PSEUDO_X8, _QWORD*, __int64*);
+__attribute__((swiftcall)) void
+nerd_kalman_ExtendedKalmanFilter_GetCovarianceBlock(PSEUDO_X8, __int64,
+                                                    __int64*, __int64*,
+                                                    unsigned __int64);
+__attribute__((swiftcall)) void math_728730(PSEUDO_X8, float*);
+__attribute__((swiftcall)) void
+    nerd_linear_algebra_LTridiagonalDecomposition_plt(PSEUDO_X8, _QWORD,
+                                                      _QWORD);
 __attribute__((swiftcall)) void
 fw_math_MapStateIndices21(PSEUDO_X8, unsigned __int64*, __int64*);
 __attribute__((swiftcall)) void
@@ -83,10 +97,12 @@ fw_math_MapStateIndices9(PSEUDO_X8, unsigned __int64*, __int64*);
 __attribute__((swiftcall)) void math_71d560(PSEUDO_X8, _QWORD*, __int64*);
 __attribute__((swiftcall)) void math_7241f0(PSEUDO_X8, float*, float*);
 __attribute__((swiftcall)) void math_724480(PSEUDO_X8, float*);
-__int64 SdkRoutine_879f50(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_879fd0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_87a1f0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                          _QWORD);
+__int64 nerd_kalman_ExtendedKalmanFilter_TransitionUpdate_879f50_plt(
+    _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 nerd_kalman_ExtendedKalmanFilter_TransitionUpdate_879fd0_plt(
+    _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 nerd_linear_algebra_Detail_LEigenDecompositionSymmetricTridiagonal_plt(
+    _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64
     fw_math_LookupStateIndex_alt1(_QWORD,
                                   _QWORD) __asm__("fw_math_LookupStateIndex");
@@ -100,8 +116,7 @@ __int64
     nerd_gyro_pointing_GyroPointingKalmanFilter_ResetVelocityAndParameters_plt(
         _QWORD);
 extern void (*SdkData_e891a8[31])();
-float SdkRoutine_712760(float*, float*, long double, double, double,
-                        long double);
+float math_712760(float*, float*, long double, double, double, long double);
 float atan2f_plt(float, float);
 float cosf_plt(float);
 // The bias comes back as three floats in s0 to s2.
@@ -1060,8 +1075,7 @@ nerd_gyro_pointing_GyroPointingCore_InitializeOrientationFromAcceleration(
     v44[2] = *(float*)&v15 + *(float*)&v18;
     *(_QWORD*)v36 = 0;
     *(_DWORD*)&v36[8] = 1065353216;
-    *(float*)(v6 + 8224) =
-        SdkRoutine_712760(v44, (float*)v36, v15, v13, v14, v18),
+    *(float*)(v6 + 8224) = math_712760(v44, (float*)v36, v15, v13, v14, v18),
                    v30 = COERCE_AS(__typeof__(v30),
                                    PSEUDO_REGISTER(float, "s1", "=w")),
                    v31 = COERCE_AS(__typeof__(v31),
@@ -1086,7 +1100,8 @@ nerd_gyro_pointing_GyroPointingCore_InitializeOrientationFromAcceleration(
         *(_DWORD*)((char*)SdkData_e891a8[0] + (unsigned __int64)((int*)0x14LL));
     v38 = v34;
     v41 = v35;
-    return SdkRoutine_879f50(v6 + 200, &v43, &v42, v6 + 8240, v36);
+    return nerd_kalman_ExtendedKalmanFilter_TransitionUpdate_879f50_plt(
+        v6 + 200, &v43, &v42, v6 + 8240, v36);
   }
   return this_;
 }
@@ -2236,8 +2251,8 @@ __int64 nerd_gyro_pointing_GyroPointingCore_Update(__int64 this_)
     v846_.v1015[3] = *(_QWORD*)(this_ + 8480);
     v846_.v1016 = *(_DWORD*)(this_ + 8488);
     v846_.v1015[0] = *(_QWORD*)(this_ + 8456);
-    if ((SdkRoutine_879cb0((__int64)v846_.v1015, 3u, (__int64)&v846_.v977, 3u,
-                           3u) &
+    if ((nerd_GaussJordanInversionROK_plt((__int64)v846_.v1015, 3u,
+                                          (__int64)&v846_.v977, 3u, 3u) &
          1) == 0) {
       v846_.v1016 = 0;
       memset(v846_.v1015, 0, sizeof(v846_.v1015));
@@ -2385,7 +2400,8 @@ __int64 nerd_gyro_pointing_GyroPointingCore_Update(__int64 this_)
     v846_.v974 = 3;
     v846_.v952 = 3;
     memset_plt_alt3((__int64)&v846_.v910, 0, 0x1F8u);
-    SdkRoutine_879f80((void*)(v846_.v1022), &v846_.v977, &v846_.v942);
+    nerd_linear_algebra_LMakeBackwardAutoDiff_plt((void*)(v846_.v1022),
+                                                  &v846_.v977, &v846_.v942);
     v56 = &v846_.v977 + 2 * v846_.v1014;
     *((_WORD*)v56 + 2) = 0;
     v56[1] = 0;
@@ -2599,7 +2615,8 @@ __int64 nerd_gyro_pointing_GyroPointingCore_Update(__int64 this_)
         v846_.v1039 = v846_.v869;
         v846_.v1028 = v846_.v858;
         v846_.v1029 = v846_.v859;
-        SdkRoutine_879f90((void*)(v846_.v873), v846_.v1022, v5 + 8304);
+        nerd_linear_algebra_op_add_plt((void*)(v846_.v873), v846_.v1022,
+                                       v5 + 8304);
         v99 = *(float*)&v846_.v935;
         v100 = v846_.v933;
         if (v846_.v933 != nullptr) {
@@ -2748,8 +2765,8 @@ __int64 nerd_gyro_pointing_GyroPointingCore_Update(__int64 this_)
                   *(float*)&v846_.v848 = v130 - (float)(v84 + v82);
                   *(float*)&v846_.v851 = v129 - v128;
                   *(float*)&v846_.v854 = v131 - (float)(v86 + v97);
-                  SdkRoutine_879fa0((void*)(&v837_.v837), v846_.v873,
-                                    &v846_.v846);
+                  nerd_linear_algebra_op_mul_plt((void*)(&v837_.v837),
+                                                 v846_.v873, &v846_.v846);
                   v138 = 0x0.0p+0f;
                   math_70b0c0((void*)((__int64)v846_.v1022),
                               (float*)&v846_.v898, 0x0.0p+0f, 0x0.0p+0f,
@@ -3558,7 +3575,7 @@ __int64 nerd_gyro_pointing_GyroPointingCore_Update(__int64 this_)
                                                                   .v823 +
                                                               1))) +
                                             (float)(v295 * v820_.v824);
-                                        SdkRoutine_879fb0(
+                                        nerd_kalman_ExtendedKalmanFilter_TransitionUpdate_879fb0_plt(
                                             v5 + 200, (__int64)v846_.v1022,
                                             (__int64)&v846_.v955, (__int64)v825,
                                             (__int64)v811_.v819);
@@ -4208,7 +4225,7 @@ __int64 nerd_gyro_pointing_GyroPointingCore_Update(__int64 this_)
                                                     (float)(v364 *
                                                             v846_.v987)) +
                                             (float)(v365 * v846_.v990);
-                                        SdkRoutine_879fd0_alt2(
+                                        nerd_kalman_ExtendedKalmanFilter_TransitionUpdate_879fd0_plt_alt2(
                                             v5 + 200, (__int64)&v846_.v910,
                                             (__int64)v846_.v873,
                                             (__int64)&v846_.v846,
@@ -4354,7 +4371,7 @@ __int64 nerd_gyro_pointing_GyroPointingCore_Update(__int64 this_)
                                               &v846_.v977;
                                           v846_.v912 = &v846_.v977;
                                           *(float*)&v846_.v963 = v415;
-                                          SdkRoutine_879f90(
+                                          nerd_linear_algebra_op_add_plt(
                                               (void*)(v846_.v1022), &v846_.v910,
                                               v5 + 8456);
                                           v846_.v906 = 0;
@@ -4366,7 +4383,7 @@ __int64 nerd_gyro_pointing_GyroPointingCore_Update(__int64 this_)
                                           v846_.v900 = 0;
                                           v846_.v899 = 0;
                                           v846_.v898 = 0;
-                                          SdkRoutine_879fa0(
+                                          nerd_linear_algebra_op_mul_plt(
                                               (void*)(&v846_.v898), v846_.v1022,
                                               &v846_.v955);
                                           v416 = *(float*)&v846_.v900;
@@ -5118,7 +5135,7 @@ __int64 nerd_gyro_pointing_GyroPointingCore_Update(__int64 this_)
                                                     v846_.v984;
                                                 *(_DWORD*)&v846_.v911[96] =
                                                     v846_.v999;
-                                                SdkRoutine_87a000(
+                                                nerd_kalman_ExtendedKalmanFilter_TransitionUpdate_87a000_plt(
                                                     v5 + 200,
                                                     (__int64)&v846_.v910,
                                                     (__int64)&v846_.v846,
@@ -6483,7 +6500,7 @@ __int64 nerd_gyro_pointing_GyroPointingCore_Update(__int64 this_)
                                                     v648 +
                                                     (float)(v598 *
                                                             *(float*)&v493);
-                                                SdkRoutine_87a020(
+                                                nerd_kalman_ExtendedKalmanFilter_TransitionUpdate_87a020_plt(
                                                     v5 + 200,
                                                     (__int64)&v846_.v910,
                                                     (__int64)v846_.v873,
@@ -6536,7 +6553,7 @@ __int64 nerd_gyro_pointing_GyroPointingCore_Update(__int64 this_)
                                                     *(float*)v846_.v1022;
                                                 *(float*)&v846_.v1023[2] =
                                                     *(float*)v846_.v1022;
-                                                SdkRoutine_87a050(
+                                                nerd_kalman_ExtendedKalmanFilter_ObservationUpdate_87a050_plt(
                                                     v5 + 200,
                                                     (__int64)&v846_.v846,
                                                     (__int64)&v846_.v910,
@@ -6888,7 +6905,7 @@ __int64 nerd_gyro_pointing_GyroPointingCore_Update(__int64 this_)
                                             v846_.v1022[0] = v846_.v910;
                                             v846_.v1022[1] =
                                                 *(_QWORD*)v846_.v911;
-                                            SdkRoutine_879fe0(
+                                            nerd_kalman_ExtendedKalmanFilter_ObservationUpdate_879fe0_plt(
                                                 v5 + 200, (__int64)&v846_.v942,
                                                 (__int64)v846_.v873,
                                                 (__int64)v846_.v1022,
@@ -7645,8 +7662,8 @@ __int64 nerd_gyro_pointing_GyroPointingCore_Recover(void* this_, char a2)
     v33 = (char*)this_ + 56 * (v31 - v32) + 15016;
     *((_QWORD*)this_ + 1052) = *((_QWORD*)v33 + 1);
     *((_DWORD*)this_ + 2106) = *((_DWORD*)v33 + 4);
-    result = SdkRoutine_879f50((char*)this_ + 200, &v42, &v41,
-                               (char*)this_ + 8432, v33 + 20),
+    result = nerd_kalman_ExtendedKalmanFilter_TransitionUpdate_879f50_plt(
+        (char*)this_ + 200, &v42, &v41, (char*)this_ + 8432, v33 + 20),
     v5 = COERCE_AS(__typeof__(v5), PSEUDO_REGISTER(float, "s1", "=w")),
     v7 = COERCE_AS(__typeof__(v7), PSEUDO_REGISTER(float, "s2", "=w")),
     v9 = COERCE_AS(__typeof__(v9), PSEUDO_REGISTER(float, "s3", "=w"));
@@ -8113,13 +8130,16 @@ __int64 nerd_gyro_pointing_GyroPointingCore_GetFusedGyroBiasEstimate(__int64 a1,
   v26 = 0x3F80000000000000LL;
   v28 = 0x3F80000000000000LL;
   v24 = 0x1.0000000000000p+0f;
-  SdkRoutine_87a1e0((void*)(&v34_.v34), v32_.v32, &v24);
+  nerd_linear_algebra_LTridiagonalDecomposition_plt((void*)(&v34_.v34),
+                                                    v32_.v32, &v24);
   v29_.v29 = *(float*)&v34_.v34;
   v29_.v30 = *(float*)&v34_.v36;
   v29_.v31 = v34_.v38;
   v39[0] = HIDWORD(v34_.v35);
   v39[1] = HIDWORD(v34_.v37);
-  result = SdkRoutine_87a1f0(3, &v29_.v29, v39, 3, 3, 1, &v24);
+  result =
+      nerd_linear_algebra_Detail_LEigenDecompositionSymmetricTridiagonal_plt(
+          3, &v29_.v29, v39, 3, 3, 1, &v24);
   v11 = 0x1.0000000000000p+0f / v29_.v29;
   v12 = 0x1.0000000000000p+0f / v29_.v30;
   v13 = (float)((float)((float)(v24 * a2) + 0x0.0p+0f) +
@@ -8563,8 +8583,8 @@ nerd_gyro_pointing_GyroPointingCore_GetStateUniqueStd(PSEUDO_X8 x8_,
   *(_DWORD*)(a2 + 24) = v10;
   *(_DWORD*)(a2 + 28) = v11;
   *(_DWORD*)(a2 + 32) = v12;
-  SdkRoutine_719ca0((void*)((float*)(a2 + 36)), (_QWORD*)this_ + 25,
-                    (__int64*)this_ + 1043),
+  math_719ca0((void*)((float*)(a2 + 36)), (_QWORD*)this_ + 25,
+              (__int64*)this_ + 1043),
       v10 = COERCE_AS(__typeof__(v10), PSEUDO_REGISTER(float, "s0", "=w")),
       v11 = COERCE_AS(__typeof__(v11), PSEUDO_REGISTER(float, "s1", "=w")),
       v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(float, "s2", "=w")),
@@ -8746,8 +8766,9 @@ nerd_gyro_pointing_GyroPointingCore_StoreParameters(PSEUDO_X8 x8_, void* this_,
       v35 = COERCE_AS(__typeof__(v35),
                       PSEUDO_REGISTER(unsigned long long, "x3", "=r"));
   {
-    X8CALL_X0(__int64, SdkRoutine_7202e0((void*)(a3 + 96), (__int64)this_ + 200,
-                                         v38, v38, v35)),
+    X8CALL_X0(__int64,
+              nerd_kalman_ExtendedKalmanFilter_GetCovarianceBlock(
+                  (void*)(a3 + 96), (__int64)this_ + 200, v38, v38, v35)),
         v35 = COERCE_AS(__typeof__(v35),
                         PSEUDO_REGISTER(unsigned long long, "x3", "=r"));
     return;
@@ -8837,7 +8858,7 @@ __int64 nerd_gyro_pointing_GyroPointingCore_ResetHeadingCovariance(void* this_)
   *(float*)&v11_.v11[1] = -v5;
   HIDWORD(v11_.v11[1]) = v6;
   math_7241f0((void*)((float*)&v29_.v29), (float*)v17_.v17, (float*)v11_.v11);
-  SdkRoutine_728730((void*)((float*)&v14), (float*)&v29_.v29);
+  math_728730((void*)((float*)&v14), (float*)&v29_.v29);
   v7 = *((_QWORD*)this_ + 1031);
   v13[0] = *((_QWORD*)this_ + 1030);
   v13[1] = v7;
@@ -8855,7 +8876,8 @@ __int64 nerd_gyro_pointing_GyroPointingCore_ResetHeadingCovariance(void* this_)
   v11_.v11[3] = *(_QWORD*)((char*)&v16 + 4);
   v11_.v11[0] = *(_QWORD*)((char*)&v14 + 4);
   *(_OWORD*)&v11_.v11[1] = v9;
-  return SdkRoutine_879fd0((char*)this_ + 200, v11_.v11, v23, v13, &v29_.v29);
+  return nerd_kalman_ExtendedKalmanFilter_TransitionUpdate_879fd0_plt(
+      (char*)this_ + 200, v11_.v11, v23, v13, &v29_.v29);
 }
 
 __int64 nerd_gyro_pointing_GyroPointingCore_ResetHeading(__int64 result,
@@ -8914,7 +8936,7 @@ __int64 nerd_gyro_pointing_GyroPointingCore_ResetHeading(__int64 result,
   if (*(float*)&a3 != 0x0.0p+0f || *(float*)&a2 != 0x0.0p+0f) {
     v12 = result;
     *(float*)&a4 = *(float*)&a3 + 0x0.0p+0f;
-    v13 = SdkRoutine_712760(v21, (float*)v22 + 1, a2, a3, a4, a5),
+    v13 = math_712760(v21, (float*)v22 + 1, a2, a3, a4, a5),
     v18 = COERCE_AS(__typeof__(v18), PSEUDO_REGISTER(float, "s1", "=w")),
     v19 = COERCE_AS(__typeof__(v19), PSEUDO_REGISTER(float, "s2", "=w")),
     v20 = COERCE_AS(__typeof__(v20), PSEUDO_REGISTER(float, "s3", "=w"));

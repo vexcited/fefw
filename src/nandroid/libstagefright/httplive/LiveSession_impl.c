@@ -19,10 +19,10 @@ __attribute__((swiftcall)) void
 __int64 LiveSession_5277a0_alt1(_QWORD) __asm__("LiveSession_5277a0");
 __int64 LiveSession_527960_alt1(_QWORD) __asm__("LiveSession_527960");
 __int64 SdkRoutine_4c3860(__int64, __int64, _QWORD**);
-__int64 SdkRoutine_86e160(_QWORD, _QWORD);
-__int64 SdkRoutine_86f010(_QWORD, _QWORD);
-__int64 SdkRoutine_86f350(_QWORD, _QWORD);
-__int64 SdkRoutine_86ff90(_QWORD, _QWORD);
+__int64 nandroid_AString_op_assign_plt(_QWORD, _QWORD);
+__int64 nandroid_SortedVectorImpl_op_assign_plt(_QWORD, _QWORD);
+__int64 nandroid_AString_op_eq_plt(_QWORD, _QWORD);
+__int64 nandroid_op_lt_plt(_QWORD, _QWORD);
 __int64 __cxa_guard_acquire_plt(_QWORD);
 __int64 __cxa_guard_release_plt(_QWORD);
 __int64 nandroid_ALooper_ALooper_plt(__int64);
@@ -169,7 +169,7 @@ __int64 nandroid_LiveSession_onConnect(__int64 a1, _QWORD* a2)
     }
     goto LABEL_8;
   }
-  SdkRoutine_86f010(a1 + 400, v19);
+  nandroid_SortedVectorImpl_op_assign_plt(a1 + 400, v19);
   v5 = (__int64)v19;
   if (v19 != nullptr) {
     v6 = v19;
@@ -427,11 +427,13 @@ __int64 nandroid_LiveSession_cancelBandwidthSwitch(void* this_, char a2)
   v17_.v17 = 0;
   nandroid_AString_AString_plt_86dba0(&v17_.v17, (char*)this_ + 128);
   if ((nandroid_AString_empty_plt(&v17_.v17) & 1) == 0) {
-    if ((SdkRoutine_86f350((char*)this_ + 128, &v17_.v17) & 1) != 0) {
+    if ((nandroid_AString_op_eq_plt((char*)this_ + 128, &v17_.v17) & 1) != 0) {
       nandroid_AString_clear_plt((char*)this_ + 128);
-      if ((SdkRoutine_86f350((char*)this_ + 216, &v17_.v17) & 1) == 0) {
+      if ((nandroid_AString_op_eq_plt((char*)this_ + 216, &v17_.v17) & 1) ==
+          0) {
       LABEL_15:
-        if ((SdkRoutine_86f350((char*)this_ + 304, &v17_.v17) & 1) == 0) {
+        if ((nandroid_AString_op_eq_plt((char*)this_ + 304, &v17_.v17) & 1) ==
+            0) {
         LABEL_17:
           nandroid_AString_AString_plt_86dba0(v20, &v17_.v17);
           v21[0] = 0;
@@ -453,11 +455,12 @@ __int64 nandroid_LiveSession_cancelBandwidthSwitch(void* this_, char a2)
         goto LABEL_17;
       }
     }
-    else if ((SdkRoutine_86f350((char*)this_ + 216, &v17_.v17) & 1) == 0) {
+    else if ((nandroid_AString_op_eq_plt((char*)this_ + 216, &v17_.v17) & 1) ==
+             0) {
       goto LABEL_15;
     }
     nandroid_AString_clear_plt((char*)this_ + 216);
-    if ((SdkRoutine_86f350((char*)this_ + 304, &v17_.v17) & 1) == 0) {
+    if ((nandroid_AString_op_eq_plt((char*)this_ + 304, &v17_.v17) & 1) == 0) {
       goto LABEL_17;
     }
     goto LABEL_16;
@@ -469,10 +472,10 @@ LABEL_21:
   v17_.v17 = 0;
   nandroid_AString_AString_plt_86dba0(&v17_.v17, (char*)this_ + 216);
   if ((nandroid_AString_empty_plt(&v17_.v17) & 1) == 0) {
-    if ((SdkRoutine_86f350((char*)this_ + 216, &v17_.v17) & 1) != 0) {
+    if ((nandroid_AString_op_eq_plt((char*)this_ + 216, &v17_.v17) & 1) != 0) {
       nandroid_AString_clear_plt((char*)this_ + 216);
     }
-    if ((SdkRoutine_86f350((char*)this_ + 304, &v17_.v17) & 1) != 0) {
+    if ((nandroid_AString_op_eq_plt((char*)this_ + 304, &v17_.v17) & 1) != 0) {
       nandroid_AString_clear_plt((char*)this_ + 304);
     }
     nandroid_AString_AString_plt_86dba0(v20, &v17_.v17);
@@ -494,7 +497,7 @@ LABEL_21:
   v17_.v17 = 0;
   nandroid_AString_AString_plt_86dba0(&v17_.v17, (char*)this_ + 304);
   if ((nandroid_AString_empty_plt(&v17_.v17) & 1) == 0) {
-    if ((SdkRoutine_86f350((char*)this_ + 304, &v17_.v17) & 1) != 0) {
+    if ((nandroid_AString_op_eq_plt((char*)this_ + 304, &v17_.v17) & 1) != 0) {
       nandroid_AString_clear_plt((char*)this_ + 304);
     }
     nandroid_AString_AString_plt_86dba0(v20, &v17_.v17);
@@ -1060,7 +1063,7 @@ LABEL_28:
     }
     memset(v93, 0, sizeof(v93));
     nandroid_AString_AString_plt_86d9f0(v93);
-    SdkRoutine_86e160(v93, v75 + 88 * v31);
+    nandroid_AString_op_assign_plt(v93, v75 + 88 * v31);
     v92 = 0;
     v33 = nandroid_AString_c_str_plt(v93);
     nn_os_LockMutex_plt(a1 + 768);
@@ -1108,7 +1111,7 @@ LABEL_28:
     v38 = v31;
     while (1) {
       if ((v96[1] & (1 << v38)) == 0 ||
-          (SdkRoutine_86f350(v93, v10 + v32) & 1) == 0) {
+          (nandroid_AString_op_eq_plt(v93, v10 + v32) & 1) == 0) {
         goto LABEL_49;
       }
       LODWORD(v82) = 1 << v38;
@@ -1225,7 +1228,7 @@ LABEL_28:
             v84 = 0;
             v82 = nullptr;
             nandroid_HLSTime_HLSTime_plt(&v82, &v80);
-            v56 = SdkRoutine_86ff90(&v89, &v82);
+            v56 = nandroid_op_lt_plt(&v89, &v82);
             v57 = v84;
             if ((v56 & 1) != 0) {
               v89 = v82;

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_1c965c();
+__int64 SdkHr_1c965c();
 __int64 am_interface_accessors_1c6b2c(_QWORD);
 __int64 am_interface_accessors_1c6b88(_QWORD);
 __int64 nn_diag_detail_AbortImpl_plt_858db0(_QWORD);
@@ -163,7 +163,7 @@ LABEL_19:
   nn_os_SdkMutexType_Lock_plt(&SdkData_efd360);
   if (SdkData_efd364 != 0) {
     if (SdkData_efd368 == 0) {
-      SdkData_efd368 = (__int64)SdkRoutine_1c965c;
+      SdkData_efd368 = (__int64)SdkHr_1c965c;
       SdkData_efd370 = 0;
     }
     ++SdkData_efd364;
@@ -200,7 +200,7 @@ LABEL_19:
   }
   SdkData_efd364 = 1;
   SdkData_efd358 = v18;
-  SdkData_efd368 = (__int64)SdkRoutine_1c965c;
+  SdkData_efd368 = (__int64)SdkHr_1c965c;
   SdkData_efd370 = 0;
 LABEL_26:
   nn_os_SdkMutexType_Unlock_plt(&SdkData_efd360);

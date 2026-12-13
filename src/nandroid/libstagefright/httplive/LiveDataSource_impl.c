@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_56cfe0(__int64 result);
+__int64 nandroid_List_clear(__int64 result);
 __int64 __cxa_guard_acquire_plt(_QWORD);
 __int64 __cxa_guard_release_plt(_QWORD);
 __int64 nn_movie_detail_FreeMemory(__int64 result, _QWORD*);
@@ -21,7 +21,7 @@ __int64 LiveDataSource_56c830(_QWORD* a1)
   int v7;
 
   *a1 = SdkData_e88d60 + 16;
-  SdkRoutine_56cfe0((__int64)a1);
+  nandroid_List_clear((__int64)a1);
   v2 = a1[1];
   explicit = atomic_load_explicit((atomic_uchar* volatile)SdkData_e88330,
                                   memory_order_acquire);

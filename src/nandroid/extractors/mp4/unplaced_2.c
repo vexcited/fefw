@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_857220(__int64, unsigned __int64);
-__int64 SdkRoutine_86ee70(_QWORD, _QWORD);
-__int64 SdkRoutine_86ee80(__int64);
+__int64 operator_delete_sized_plt(__int64, unsigned __int64);
+__int64 std_ostream_dtor_plt(_QWORD, _QWORD);
+__int64 std_basic_ios_dtor_plt(__int64);
 extern __int64 SdkData_e888e8;
 extern __int64 SdkData_e888f0;
 extern void (*SdkData_e888e0[312])();
@@ -31,12 +31,12 @@ __int64 nandroid_extractors_mp4_4f0490(_QWORD* a1)
   *(_QWORD*)((char*)a1 + *(_QWORD*)(v3 - 24)) = v4;
   a1[1] = SdkData_e888f0 + 16;
   if ((a1[9] & 1) != 0) {
-    SdkRoutine_857220(a1[11], a1[9] & 0xFFFFFFFFFFFFFFFELL);
+    operator_delete_sized_plt(a1[11], a1[9] & 0xFFFFFFFFFFFFFFFELL);
   }
   a1[1] = SdkData_e888e8 + 16;
   std___1_locale_Destroy_locale_plt((__int64)(a1 + 2));
-  SdkRoutine_86ee70(a1, (char*)v2 + 8);
-  return SdkRoutine_86ee80((__int64)(a1 + 14));
+  std_ostream_dtor_plt(a1, (char*)v2 + 8);
+  return std_basic_ios_dtor_plt((__int64)(a1 + 14));
 }
 
 #pragma GCC visibility pop

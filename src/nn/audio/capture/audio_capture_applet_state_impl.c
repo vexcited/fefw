@@ -2,11 +2,15 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_863c20(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                          _QWORD, _QWORD, float, float, float, float, float,
-                          float, float, float, _DWORD, _DWORD);
-__int64 SdkRoutine_863c30(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                          _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 nn_util_CreateOscMessageByteArray_plt(_QWORD, _QWORD, _QWORD, _QWORD,
+                                              _QWORD, _QWORD, _QWORD, _QWORD,
+                                              float, float, float, float, float,
+                                              float, float, float, _DWORD,
+                                              _DWORD);
+__int64 nn_util_detail_WriteOscMessageArguments_plt(_QWORD, _QWORD, _QWORD,
+                                                    _QWORD, _QWORD, _QWORD,
+                                                    _QWORD, _QWORD, _QWORD,
+                                                    _QWORD, _QWORD, _QWORD);
 __int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
 __int64 memset_plt(void* this_, void*, int, unsigned __int64);
 __int64
@@ -485,7 +489,7 @@ nn_audio_capture_detail_SystemAudioCaptureServerImplBase_SendWaveformResponse(
   (*(void (**)(__int64*, __int64*))(*a1 + 56))(a1, &v16_.v16),
       v10 = COERCE_AS(__typeof__(v10),
                       PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
-  v11 = SdkRoutine_863c20(
+  v11 = nn_util_CreateOscMessageByteArray_plt(
       (char*)a1 + 57348, 15616, v19, a2, a3, a4, v10, (unsigned __int8)v16_.v16,
       *(float*)&v20_.v20, *((float*)&v20_.v20 + 1), *(float*)&v20_.v21,
       *((float*)&v20_.v21 + 1), *((float*)&v16_.v16 + 1), *(float*)&v16_.v17,
@@ -649,8 +653,9 @@ nn_util_CreateOscMessageByteArray_nn_util_OscBlob_long_float_float_float_float_i
   }
   v41 = v34 + v36 + 20;
   v39[4] = bswap32(LODWORD(a11));
-  if ((SdkRoutine_863c30(&v41, v39 + 5, v37 - 20, &v48, &v47, v46, &a17, &v45,
-                         &v44, &v43, &v42, &a18) &
+  if ((nn_util_detail_WriteOscMessageArguments_plt(&v41, v39 + 5, v37 - 20,
+                                                   &v48, &v47, v46, &a17, &v45,
+                                                   &v44, &v43, &v42, &a18) &
        1) != 0) {
     return v41;
   }

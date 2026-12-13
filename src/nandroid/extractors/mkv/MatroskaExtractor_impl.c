@@ -22,7 +22,7 @@ __int64
     MatroskaExtractor_4e6aa0_alt1(_QWORD, _QWORD,
                                   _QWORD) __asm__("MatroskaExtractor_4e6aa0");
 __int64 SdkRoutine_4c3860(__int64, __int64, _QWORD**);
-__int64 SdkRoutine_86e8b0(_QWORD);
+__int64 operator_new_array_plt(_QWORD);
 __int64 __cxa_guard_acquire_plt(_QWORD);
 __int64 __cxa_guard_release_plt(_QWORD);
 __int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
@@ -164,7 +164,7 @@ extern void (*SdkData_e886e0[376])();
 extern void (*SdkData_e886e8[375])();
 extern void (*SdkData_e886f0[374])();
 extern void (*SdkData_e886f8[373])();
-void SdkRoutine_85c8b0(void*);
+void SdkHr_85c8b0(void*);
 void __attribute__((noreturn)) nn_fs_10de70(_QWORD);
 __int64 MatroskaExtractor_4e0680(_QWORD* a1);
 __attribute__((swiftcall)) void
@@ -214,12 +214,12 @@ __int64 MatroskaExtractor_4e7290(_QWORD* a1);
 __int64 MatroskaExtractor_4e6990_alt1() __asm__("MatroskaExtractor_4e6990");
 __int64 MatroskaExtractor_4e69c0();
 __int64 MovieMalloc_plt(_QWORD);
-__int64 SdkRoutine_4e69b0();
-__int64 SdkRoutine_4e6d10();
-__int64 SdkRoutine_4e6d20();
-__int64 SdkRoutine_4e6d30();
-__int64 SdkRoutine_4e6d40();
-__int64 SdkRoutine_4e6d50();
+__int64 SdkStub_4e69b0();
+__int64 SdkStub_4e6d10();
+__int64 SdkStub_4e6d20();
+__int64 SdkStub_4e6d30();
+__int64 SdkStub_4e6d40();
+__int64 SdkStub_4e6d50();
 __int64 nandroid_MatroskaExtractor_MatroskaExtractor_plt(_QWORD, _QWORD);
 __int64* MatroskaExtractor_4e6840(__int64 a1);
 
@@ -2317,7 +2317,7 @@ void MatroskaExtractor_4e54e0(__int64 a1, char a2, __int64 a3,
   else {
     v21 = v20;
   }
-  v22 = (_BYTE*)SdkRoutine_86e8b0((int)(v21 + v16));
+  v22 = (_BYTE*)operator_new_array_plt((int)(v21 + v16));
   v23 = v22;
   *v22 = 3;
   if (v18 != 0) {
@@ -2433,7 +2433,7 @@ LABEL_55:
 LABEL_70:
   memcpy_plt(v38, a3, a4);
   AMediaFormat_setBuffer_plt(a1, *(_QWORD*)SdkData_e88358[0], a3, a4);
-  SdkRoutine_85c8b0(v23);
+  SdkHr_85c8b0(v23);
 }
 
 char* MatroskaExtractor_4e5f50(unsigned int a1)
@@ -2827,13 +2827,13 @@ __int64* MatroskaExtractor_4e6840(__int64 a1)
   result = (__int64*)MovieMalloc_plt(72);
   *result = v6;
   result[1] = (__int64)MatroskaExtractor_4e6990_alt1;
-  result[2] = (__int64)SdkRoutine_4e69b0;
+  result[2] = (__int64)SdkStub_4e69b0;
   result[3] = (__int64)MatroskaExtractor_4e69c0;
-  result[4] = (__int64)SdkRoutine_4e6d10;
-  result[5] = (__int64)SdkRoutine_4e6d20;
-  result[6] = (__int64)SdkRoutine_4e6d30;
-  result[7] = (__int64)SdkRoutine_4e6d40;
-  result[8] = (__int64)SdkRoutine_4e6d50;
+  result[4] = (__int64)SdkStub_4e6d10;
+  result[5] = (__int64)SdkStub_4e6d20;
+  result[6] = (__int64)SdkStub_4e6d30;
+  result[7] = (__int64)SdkStub_4e6d40;
+  result[8] = (__int64)SdkStub_4e6d50;
   return result;
 }
 

@@ -2,11 +2,12 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_85fd80(_QWORD, _QWORD);
-__int64 SdkRoutine_85fde0(_QWORD, _QWORD);
-__int64 SdkRoutine_85fe00(_QWORD, _QWORD);
-__int64 SdkRoutine_85fe20(_QWORD, _QWORD);
-__int64 SdkRoutine_85fed0(_QWORD, _QWORD);
+__int64 nn_account_ProfileEditor_op_assign_plt(_QWORD, _QWORD);
+__int64 nn_account_ExternalNetworkServiceAccountRegistrar_op_assign_plt(_QWORD,
+                                                                        _QWORD);
+__int64 nn_account_UserRegistrationProcedure_op_assign_plt(_QWORD, _QWORD);
+__int64 nn_account_UserCreationProcedure_op_assign_plt(_QWORD, _QWORD);
+__int64 nn_account_DeviceMigrationUserImporter_op_assign_plt(_QWORD, _QWORD);
 __int64
     nn_account_DeviceMigrationUserImporter_Destroy_DeviceMigrationUserImporter_plt(
         _QWORD);
@@ -81,7 +82,7 @@ __int64 nn_account_GetProfileEditor(__int64 a1, __int64 a2)
     nn_account_ProfileEditor_ProfileEditor_plt_85fd60(v8, a2, v6);
     v5 = nn_account_ProfileEditor_Refresh_plt(v8);
     if (v5 == 0) {
-      SdkRoutine_85fd80(a1, v8);
+      nn_account_ProfileEditor_op_assign_plt(a1, v8);
     }
     nn_account_ProfileEditor_Destroy_ProfileEditor_plt(v8);
   }
@@ -141,7 +142,7 @@ __int64 nn_account_CreateExternalNetworkServiceAccountRegistrar(void* this_,
   v13 = 0;
   nn_account_ExternalNetworkServiceAccountRegistrar_ExternalNetworkServiceAccountRegistrar_plt_85fdd0(
       &v15, v10);
-  SdkRoutine_85fde0(this_, &v15);
+  nn_account_ExternalNetworkServiceAccountRegistrar_op_assign_plt(this_, &v15);
   nn_account_ExternalNetworkServiceAccountRegistrar_Destroy_ExternalNetworkServiceAccountRegistrar_plt(
       &v15);
   v8 = v13;
@@ -204,7 +205,7 @@ __int64 nn_account_CreateProcedureToRegisterUser(__int64 a1, __int64 a2,
   v15 = 0;
   nn_account_UserRegistrationProcedure_UserRegistrationProcedure_plt_85fdf0(
       v11, v10);
-  SdkRoutine_85fe00(a1, v11);
+  nn_account_UserRegistrationProcedure_op_assign_plt(a1, v11);
   nn_account_detail_OAuthProcedureBase_Destroy_OAuthProcedureBase_plt_85fa40(
       v11);
   v8 = v15;
@@ -272,7 +273,7 @@ __int64 nn_account_ResumeProcedureToRegisterUser(__int64 a1, __int64* a2,
   v19 = 0;
   nn_account_UserRegistrationProcedure_UserRegistrationProcedure_plt_85fdf0(
       v14, v13);
-  SdkRoutine_85fe00(a1, v14);
+  nn_account_UserRegistrationProcedure_op_assign_plt(a1, v14);
   nn_account_detail_OAuthProcedureBase_Destroy_OAuthProcedureBase_plt_85fa40(
       v14);
   v11 = v19;
@@ -334,7 +335,7 @@ __int64 nn_account_CreateProcedureToCreateUserLinkedWithNintendoAccount(
   v10 = v15;
   v15 = 0;
   nn_account_UserCreationProcedure_UserCreationProcedure_plt_85fe10(v11, v10);
-  SdkRoutine_85fe20(a1, v11);
+  nn_account_UserCreationProcedure_op_assign_plt(a1, v11);
   nn_account_detail_OAuthProcedureBase_Destroy_OAuthProcedureBase_plt_85fa40(
       v11);
   v8 = v15;
@@ -401,7 +402,7 @@ __int64 nn_account_ResumeProcedureToCreateUserLinkedWithNintendoAccount(
   v13 = v19;
   v19 = 0;
   nn_account_UserCreationProcedure_UserCreationProcedure_plt_85fe10(v14, v13);
-  SdkRoutine_85fe20(a1, v14);
+  nn_account_UserCreationProcedure_op_assign_plt(a1, v14);
   nn_account_detail_OAuthProcedureBase_Destroy_OAuthProcedureBase_plt_85fa40(
       v14);
   v11 = v19;
@@ -470,7 +471,7 @@ nn_account_ResumeProcedureToCreateUserLinkedWithNintendoAccountAfterApplyRespons
   v13 = v19;
   v19 = 0;
   nn_account_UserCreationProcedure_UserCreationProcedure_plt_85fe10(v14, v13);
-  SdkRoutine_85fe20(a1, v14);
+  nn_account_UserCreationProcedure_op_assign_plt(a1, v14);
   nn_account_detail_OAuthProcedureBase_Destroy_OAuthProcedureBase_plt_85fa40(
       v14);
   v11 = v19;
@@ -517,7 +518,7 @@ __int64 nn_account_CreateDeviceMigrationUserImporter_1ac8f0(__int64 a1,
       v9 = nullptr;
       nn_account_DeviceMigrationUserImporter_DeviceMigrationUserImporter_plt_85fec0(
           &v13, v8);
-      SdkRoutine_85fed0(a1, &v13);
+      nn_account_DeviceMigrationUserImporter_op_assign_plt(a1, &v13);
       nn_account_DeviceMigrationUserImporter_Destroy_DeviceMigrationUserImporter_plt(
           &v13);
       result = 0;

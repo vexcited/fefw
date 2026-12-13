@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_857220(__int64, unsigned __int64);
-__int64 SdkRoutine_85e050(unsigned __int64);
-__int64 SdkRoutine_86f350(__int64, __int64);
+__int64 operator_delete_sized_plt(__int64, unsigned __int64);
+__int64 operator_new_plt(unsigned __int64);
+__int64 nandroid_AString_op_eq_plt(__int64, __int64);
 __int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 memmem_plt(__int64, unsigned __int64, __int64, unsigned __int64);
 __int64 memset_plt(__int64, int, unsigned __int64);
@@ -1029,7 +1029,8 @@ LABEL_117:
        1) == 0) {
     nandroid_AString_AString_plt_86da90((__int64)&v124_.v124,
                                         *(const char**)SdkData_e885f8[0]);
-    if ((SdkRoutine_86f350((__int64)v138, (__int64)&v124_.v124) & 1) != 0) {
+    if ((nandroid_AString_op_eq_plt((__int64)v138, (__int64)&v124_.v124) & 1) !=
+        0) {
       v50 = nandroid_AMessage_findBuffer_plt(*a1, "csd-avc",
                                              (__int64)&v122_.v122);
       nandroid_AString_Destroy_AString_plt((__int64)&v124_.v124);
@@ -1060,7 +1061,8 @@ LABEL_117:
     }
     nandroid_AString_AString_plt_86da90((__int64)&v124_.v124,
                                         *(const char**)SdkData_e88600[0]);
-    if ((SdkRoutine_86f350((__int64)v138, (__int64)&v124_.v124) & 1) != 0) {
+    if ((nandroid_AString_op_eq_plt((__int64)v138, (__int64)&v124_.v124) & 1) !=
+        0) {
       v59 = nandroid_AMessage_findBuffer_plt(*a1, "csd-hevc",
                                              (__int64)&v122_.v122);
       nandroid_AString_Destroy_AString_plt((__int64)&v124_.v124);
@@ -1079,7 +1081,7 @@ LABEL_117:
     else {
       nandroid_AString_AString_plt_86da90((__int64)v119,
                                           *(const char**)SdkData_e887a8[0]);
-      if ((SdkRoutine_86f350((__int64)v138, (__int64)v119) & 1) == 0) {
+      if ((nandroid_AString_op_eq_plt((__int64)v138, (__int64)v119) & 1) == 0) {
         nandroid_AString_Destroy_AString_plt((__int64)v119);
         nandroid_AString_Destroy_AString_plt((__int64)&v124_.v124);
         if ((nandroid_AMessage_findBuffer_plt(*a1, "esds",
@@ -1142,7 +1144,7 @@ LABEL_117:
   }
   nandroid_AString_AString_plt_86da90((__int64)&v124_.v124,
                                       *(const char**)SdkData_e885f8[0]);
-  v45 = SdkRoutine_86f350((__int64)v138, (__int64)&v124_.v124);
+  v45 = nandroid_AString_op_eq_plt((__int64)v138, (__int64)&v124_.v124);
   nandroid_AString_Destroy_AString_plt((__int64)&v124_.v124);
   if ((v45 & 1) != 0) {
     {
@@ -1305,11 +1307,11 @@ LABEL_117:
       *(_BYTE*)(v49 + v66) = v88;
       nandroid_MetaDataBase_setData_plt(v101, 0x61766363u, 0x61766363u, v49,
                                         v86);
-      SdkRoutine_857220(v49, v115 - v49);
+      operator_delete_sized_plt(v49, v115 - v49);
       goto LABEL_187;
     }
     if ((v48 & 0x8000000000000000LL) == 0) {
-      v49 = SdkRoutine_85e050(v47 + 1024);
+      v49 = operator_new_plt(v47 + 1024);
       v115 = v49 + v48;
       memset_plt(v49, 0, v48);
       goto LABEL_155;
@@ -1319,12 +1321,13 @@ LABEL_117:
   }
   nandroid_AString_AString_plt_86da90((__int64)&v124_.v124,
                                       *(const char**)SdkData_e88608[0]);
-  if ((SdkRoutine_86f350((__int64)v138, (__int64)&v124_.v124) & 1) != 0) {
+  if ((nandroid_AString_op_eq_plt((__int64)v138, (__int64)&v124_.v124) & 1) !=
+      0) {
     goto LABEL_133;
   }
   nandroid_AString_AString_plt_86da90((__int64)v119,
                                       *(const char**)SdkData_e88680[0]);
-  if ((SdkRoutine_86f350((__int64)v138, (__int64)v119) & 1) != 0) {
+  if ((nandroid_AString_op_eq_plt((__int64)v138, (__int64)v119) & 1) != 0) {
   LABEL_132:
     nandroid_AString_Destroy_AString_plt((__int64)v119);
   LABEL_133:
@@ -1333,20 +1336,20 @@ LABEL_117:
   }
   nandroid_AString_AString_plt_86da90((__int64)v118,
                                       *(const char**)SdkData_e886b0[0]);
-  if ((SdkRoutine_86f350((__int64)v138, (__int64)v118) & 1) != 0) {
+  if ((nandroid_AString_op_eq_plt((__int64)v138, (__int64)v118) & 1) != 0) {
   LABEL_131:
     nandroid_AString_Destroy_AString_plt((__int64)v118);
     goto LABEL_132;
   }
   nandroid_AString_AString_plt_86da90((__int64)v117,
                                       *(const char**)SdkData_e886b8[0]);
-  if ((SdkRoutine_86f350((__int64)v138, (__int64)v117) & 1) != 0) {
+  if ((nandroid_AString_op_eq_plt((__int64)v138, (__int64)v117) & 1) != 0) {
     nandroid_AString_Destroy_AString_plt((__int64)v117);
     goto LABEL_131;
   }
   nandroid_AString_AString_plt_86da90((__int64)v116,
                                       *(const char**)SdkData_e886c0[0]);
-  v103 = SdkRoutine_86f350((__int64)v138, (__int64)v116);
+  v103 = nandroid_AString_op_eq_plt((__int64)v138, (__int64)v116);
   nandroid_AString_Destroy_AString_plt((__int64)v116);
   nandroid_AString_Destroy_AString_plt((__int64)v117);
   nandroid_AString_Destroy_AString_plt((__int64)v118);
@@ -1364,7 +1367,7 @@ LABEL_117:
       if (v55 >> 32 < 0) {
         goto LABEL_214;
       }
-      v57 = SdkRoutine_85e050(v55 >> 32);
+      v57 = operator_new_plt(v55 >> 32);
       v58 = v57 + v56;
       memset_plt(v57, 0, v56);
     }
@@ -1393,12 +1396,12 @@ LABEL_117:
     memcpy_plt(v57 + 31, v61[3] + v61[5], (int)v62);
     nandroid_MetaDataBase_setData_plt(*a2, 0x65736473u, 0x65736473u, v57,
                                       v58 - v57);
-    SdkRoutine_857220(v57, v58 - v57);
+    operator_delete_sized_plt(v57, v58 - v57);
     goto LABEL_189;
   }
   nandroid_AString_AString_plt_86da90((__int64)&v124_.v124,
                                       *(const char**)SdkData_e886f0[0]);
-  v104 = SdkRoutine_86f350((__int64)v138, (__int64)&v124_.v124);
+  v104 = nandroid_AString_op_eq_plt((__int64)v138, (__int64)&v124_.v124);
   nandroid_AString_Destroy_AString_plt((__int64)&v124_.v124);
   if ((v104 & 1) != 0) {
     v51 = v122_.v122;
@@ -1412,7 +1415,7 @@ LABEL_117:
   }
   nandroid_AString_AString_plt_86da90((__int64)&v124_.v124,
                                       *(const char**)SdkData_e886e0[0]);
-  v105 = SdkRoutine_86f350((__int64)v138, (__int64)&v124_.v124);
+  v105 = nandroid_AString_op_eq_plt((__int64)v138, (__int64)&v124_.v124);
   nandroid_AString_Destroy_AString_plt((__int64)&v124_.v124);
   if ((v105 & 1) != 0) {
     v51 = v122_.v122;
@@ -1426,12 +1429,12 @@ LABEL_117:
   }
   nandroid_AString_AString_plt_86da90((__int64)&v124_.v124,
                                       *(const char**)SdkData_e886d0[0]);
-  v106 = SdkRoutine_86f350((__int64)v138, (__int64)&v124_.v124);
+  v106 = nandroid_AString_op_eq_plt((__int64)v138, (__int64)&v124_.v124);
   nandroid_AString_Destroy_AString_plt((__int64)&v124_.v124);
   if ((v106 & 1) == 0) {
     nandroid_AString_AString_plt_86da90((__int64)&v124_.v124,
                                         *(const char**)SdkData_e88818[0]);
-    v112 = SdkRoutine_86f350((__int64)v138, (__int64)&v124_.v124);
+    v112 = nandroid_AString_op_eq_plt((__int64)v138, (__int64)&v124_.v124);
     nandroid_AString_Destroy_AString_plt((__int64)&v124_.v124);
     if ((v112 & 1) == 0) {
       goto LABEL_189;

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_1c9568();
+__int64 SdkHr_1c9568();
 __int64 nn_diag_detail_AbortImpl_plt_858db0(__int64);
 __int64 nn_os_SleepThread_plt(_QWORD);
 __attribute__((swiftcall)) void nn_am_1c94cc(PSEUDO_X8 x8_);
@@ -17,7 +17,7 @@ __attribute__((swiftcall)) void nn_am_1c94cc(PSEUDO_X8 x8_)
   int v5;
   __int64* v6;
 
-  v2 = SdkRoutine_1c9568();
+  v2 = SdkHr_1c9568();
   *a1 = 0;
   v6 = a1;
   v3 = v2;
@@ -54,7 +54,7 @@ __attribute__((swiftcall)) void nn_am_1c95d8(PSEUDO_X8 x8_)
   int v6;
   _QWORD* v7;
 
-  v3 = SdkRoutine_1c9568();
+  v3 = SdkHr_1c9568();
   *a1 = 0;
   v7 = a1;
   v4 = v3;

@@ -4,8 +4,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void SdkRoutine_7202e0(PSEUDO_X8, __int64, __int64*,
-                                                  __int64*, unsigned __int64);
+__attribute__((swiftcall)) void
+nerd_kalman_ExtendedKalmanFilter_GetCovarianceBlock(PSEUDO_X8, __int64,
+                                                    __int64*, __int64*,
+                                                    unsigned __int64);
 __attribute__((swiftcall)) void
 fw_math_MapStateIndices21(PSEUDO_X8, unsigned __int64*, __int64*);
 __attribute__((swiftcall)) void
@@ -17,14 +19,16 @@ __attribute__((swiftcall)) void math_730a40(PSEUDO_X8, unsigned __int64*,
                                             __int64*);
 __attribute__((swiftcall)) void math_730ca0(PSEUDO_X8, __int64, __int64*,
                                             __int64*, unsigned __int64);
-__int64 SdkRoutine_87a390(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 nerd_kalman_ExtendedKalmanFilter_TransitionUpdate_plt(_QWORD, _QWORD,
+                                                              _QWORD, _QWORD,
+                                                              _QWORD);
 __int64
     fw_math_LookupStateIndex_alt1(_QWORD,
                                   _QWORD) __asm__("fw_math_LookupStateIndex");
 __int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
 __int64 memset_plt(void* this_, void*, int);
 __int64 memset_plt_alt1(void* this_, void*, int) __asm__("memset_plt");
-float SdkRoutine_87a340(_QWORD, _QWORD, _QWORD, _QWORD);
+float nerd_gyro_pointing_EllipsoidDistance_plt(_QWORD, _QWORD, _QWORD, _QWORD);
 float cosf_plt(float);
 float math_7314a0(__int64, __int64);
 float sinf_plt(float);
@@ -1732,7 +1736,8 @@ bool nerd_gyro_pointing_GyroPointingKalmanFilter_TestParameterStates(
                             (unsigned __int64*)this_ + 548, v87),
       v13 = COERCE_AS(__typeof__(v13),
                       PSEUDO_REGISTER(unsigned long long, "x3", "=r"));
-  SdkRoutine_7202e0((void*)((__int64)v86), (__int64)this_, v88, v88, v13),
+  nerd_kalman_ExtendedKalmanFilter_GetCovarianceBlock(
+      (void*)((__int64)v86), (__int64)this_, v88, v88, v13),
       v13 = COERCE_AS(__typeof__(v13),
                       PSEUDO_REGISTER(unsigned long long, "x3", "=r"));
   v14 = *((_QWORD*)this_ + 1520);
@@ -1830,7 +1835,8 @@ bool nerd_gyro_pointing_GyroPointingKalmanFilter_TestParameterStates(
   memcpy_plt(v82, v86, 1764),
       v13 = COERCE_AS(__typeof__(v13),
                       PSEUDO_REGISTER(unsigned long long, "x3", "=r"));
-  return SdkRoutine_87a340(v85, v84, v83, v82) <= 0x1.0000000000000p+2f;
+  return nerd_gyro_pointing_EllipsoidDistance_plt(v85, v84, v83, v82) <=
+         0x1.0000000000000p+2f;
 }
 
 void nerd_gyro_pointing_GyroPointingKalmanFilter_ApplyCorrection(__int64 a1,
@@ -3541,7 +3547,8 @@ LABEL_15:
 LABEL_27:
   v144 = 0;
   v106 = v117_.v143;
-  SdkRoutine_87a390(a1, &v106, &v144, v117_.v117, v107);
+  nerd_kalman_ExtendedKalmanFilter_TransitionUpdate_plt(a1, &v106, &v144,
+                                                        v117_.v117, v107);
   return 1;
 }
 

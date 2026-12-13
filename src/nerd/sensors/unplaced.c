@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_6fefc0(__int64 result, unsigned __int64);
+__int64 nerd_RingBuffer_SetCapacity(__int64 result, unsigned __int64);
 
 __int64 __cxa_guard_acquire_plt(_QWORD);
 

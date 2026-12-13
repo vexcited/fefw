@@ -2,12 +2,14 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* SdkRoutine_2ace60(_QWORD* result, int);
-_QWORD* SdkRoutine_2baa00(_QWORD* result, int);
-__int64 SdkRoutine_2acc80(__int64, __int64**, int, __int64, __int64,
-                          unsigned int, _QWORD*);
-__int64 SdkRoutine_2ba830(__int64, __int64**, int, __int64, unsigned int,
-                          _QWORD*);
+_QWORD* nn_sf_cmif_client_detail_OutObjectCreator_Create_2ace60(_QWORD* result,
+                                                                int);
+_QWORD* nn_sf_cmif_client_detail_OutObjectCreator_Create_2baa00(_QWORD* result,
+                                                                int);
+__int64 nn_sf_hipc_client_Hipc2ProxyKindBase_ProcessWithObjects_2acc80(
+    __int64, __int64**, int, __int64, __int64, unsigned int, _QWORD*);
+__int64 nn_sf_hipc_client_Hipc2ProxyKindBase_ProcessWithObjects_2ba830(
+    __int64, __int64**, int, __int64, unsigned int, _QWORD*);
 __int64 nn_applet_GetAppletResourceUserId_plt(void* this_);
 __int64 nn_lmem_CreateUnitHeap_plt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                                    _QWORD);
@@ -120,10 +122,11 @@ __int64 nn_audio_devmgr_detail_InitializeImpl(void* this_)
   v21 = 0;
   v19_.v19 = v11;
   v19_.v20 = &v21;
-  SdkRoutine_2ace60(&v19_.v19, 0);
+  nn_sf_cmif_client_detail_OutObjectCreator_Create_2ace60(&v19_.v19, 0);
   if (v19_.v20 != nullptr) {
     v19_.v19 = &nn_audio_devmgr_detail_g_DefaultContext;
-    v2 = SdkRoutine_2acc80(v15 + 8, &v19_.v19, 2, v8, 0, 0, &v21);
+    v2 = nn_sf_hipc_client_Hipc2ProxyKindBase_ProcessWithObjects_2acc80(
+        v15 + 8, &v19_.v19, 2, v8, 0, 0, &v21);
     v17 = v21;
     if (v21 == 0) {
       goto LABEL_14;
@@ -233,10 +236,11 @@ __int64 nn_audio_devmgr_detail_InitializeSystemImpl(void* this_)
   v19 = 0;
   v17_.v17 = v9;
   v17_.v18 = &v19;
-  SdkRoutine_2baa00(&v17_.v17, 0);
+  nn_sf_cmif_client_detail_OutObjectCreator_Create_2baa00(&v17_.v17, 0);
   if (v17_.v18 != nullptr) {
     v17_.v17 = &nn_audio_devmgr_detail_g_SystemManager;
-    v2 = SdkRoutine_2ba830(v13 + 8, &v17_.v17, 2, 0, 0, &v19);
+    v2 = nn_sf_hipc_client_Hipc2ProxyKindBase_ProcessWithObjects_2ba830(
+        v13 + 8, &v17_.v17, 2, 0, 0, &v19);
     v15 = v19;
     if (v19 == 0) {
       goto LABEL_14;

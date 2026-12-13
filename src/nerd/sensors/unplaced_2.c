@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_6fefc0(__int64 result, unsigned __int64);
+__int64 nerd_RingBuffer_SetCapacity(__int64 result, unsigned __int64);
 __int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
 __int64 memset_plt(void* this_, void*, int, unsigned __int64);
 __int64 nerd_gyro_pointing_6ff380(__int64 result, unsigned __int64, __int64,
@@ -154,7 +154,7 @@ unsigned __int128 nerd_sensors_6fea40(void* this_)
   LODWORD(v3) = *((_DWORD*)v2 + 6);
   v6 = v104_.v104;
   v101_.v102 = v3;
-  SdkRoutine_6fefc0((__int64)v104_.v104, v5);
+  nerd_RingBuffer_SetCapacity((__int64)v104_.v104, v5);
   v7 = *((_QWORD*)this_ + 3431);
   if (v7 == 0) {
     goto LABEL_28;

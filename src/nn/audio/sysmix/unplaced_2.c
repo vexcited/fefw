@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_2b1e80(__int64, __int64*, __int64, unsigned int);
+__int64 SdkHr_2b1e80(__int64, __int64*, __int64, unsigned int);
 __int64 nn_dd_GetCurrentProcessHandle_plt(__int64);
 __int64 nn_diag_detail_AbortImpl_plt_858db0(__int64);
 __int64 nn_lmem_CreateUnitHeap_plt(__int64, unsigned __int64, unsigned __int64,
@@ -95,8 +95,8 @@ __int64 nn_audio_sysmix_2b07a0(void* this_)
     }
     goto LABEL_14;
   }
-  v13 = SdkRoutine_2b1e80((__int64)&SdkData_f284b0, &SdkData_f285f8, v8 + 144,
-                          (unsigned int)v18);
+  v13 = SdkHr_2b1e80((__int64)&SdkData_f284b0, &SdkData_f285f8, v8 + 144,
+                     (unsigned int)v18);
   v10 = v13;
   nn_sf_hipc_FinalizeHipcServiceResolution_plt(v13);
   if (v10 != 0) {

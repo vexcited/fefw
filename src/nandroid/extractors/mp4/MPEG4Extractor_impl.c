@@ -12,10 +12,11 @@ __int64 AMediaFormat_setInt64_plt(_QWORD, _QWORD, _QWORD);
 __int64 AMediaFormat_setString_plt(_QWORD, _QWORD, _QWORD);
 __int64 MatroskaExtractor_4e2540(__int64*, __int64**, bool, unsigned __int64);
 __int64 SdkRoutine_4c3860(__int64, __int64, _QWORD**);
-__int64 SdkRoutine_8546b0();
-__int64 SdkRoutine_857220(_QWORD, _QWORD);
-__int64 SdkRoutine_85e050(unsigned __int64);
-__int64 SdkRoutine_86ee30(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 fixtfdi();
+__int64 operator_delete_sized_plt(_QWORD, _QWORD);
+__int64 operator_new_plt(unsigned __int64);
+__int64 std_tree_emplace_hint_unique_key_args_plt(_QWORD, _QWORD, _QWORD,
+                                                  _QWORD);
 __int64 __cxa_guard_acquire_plt(_QWORD);
 __int64 __cxa_guard_release_plt(_QWORD);
 __int64 gmtime_plt(_QWORD);
@@ -146,8 +147,8 @@ extern void (*SdkData_e888a0[320])();
 extern void (*SdkData_e888a8[319])();
 extern void (*SdkData_e888e0[312])();
 extern void (*SdkData_e88910[306])();
-long double SdkRoutine_853f10(long double, long double);
-long double SdkRoutine_854fd0(long double, long double);
+long double divtf3(long double, long double);
+long double multf3(long double, long double);
 long double __addtf3(long double, long double);
 long double __floatditf(__int64);
 long double __floatsitf(int);
@@ -691,7 +692,8 @@ _QWORD* MPEG4Extractor_4f0040(_QWORD* result, _QWORD* a2)
   if ((_QWORD*)*a2 != a2 + 1) {
     v6 = result;
     do {
-      result = (_QWORD*)SdkRoutine_86ee30(v6, v2, v5 + 4, v5 + 4);
+      result = (_QWORD*)std_tree_emplace_hint_unique_key_args_plt(
+          v6, v2, v5 + 4, v5 + 4);
       v7 = (_QWORD*)v5[1];
       if (v7 != nullptr) {
         do {
@@ -803,7 +805,7 @@ __int64 MPEG4Extractor_4f01a0(__int64 a1, __int64* a2)
 __int64 MPEG4Extractor_4f0270(_QWORD* a1)
 {
   if ((a1[6] & 1) != 0) {
-    SdkRoutine_857220(a1[8], a1[6] & 0xFFFFFFFFFFFFFFFELL);
+    operator_delete_sized_plt(a1[8], a1[6] & 0xFFFFFFFFFFFFFFFELL);
   }
   return nandroid_extractors_mp4_4f4ab0(a1 + 2, a1[3]);
 }
@@ -905,7 +907,7 @@ __attribute__((swiftcall)) void MPEG4Extractor_4f03a0(PSEUDO_X8 x8_,
     else {
       v9 = (v8 | 7) + 1;
     }
-    v10 = SdkRoutine_85e050(v9);
+    v10 = operator_new_plt(v9);
     *(_QWORD*)(a2 + 8) = v8;
     *(_QWORD*)(a2 + 16) = v10;
     *(_QWORD*)a2 = v9 | 1;
@@ -942,8 +944,8 @@ __int64* MPEG4Extractor_4f0520(__int64* result)
     if (v1 != v2) {
       do {
         if ((*(_BYTE*)(v2 - 32) & 1) != 0) {
-          SdkRoutine_857220(*(_QWORD*)(v2 - 16),
-                            *(_QWORD*)(v2 - 32) & 0xFFFFFFFFFFFFFFFELL);
+          operator_delete_sized_plt(*(_QWORD*)(v2 - 16),
+                                    *(_QWORD*)(v2 - 32) & 0xFFFFFFFFFFFFFFFELL);
         }
         nandroid_extractors_mp4_4f4ab0(v2 - 64, *(_QWORD*)(v2 - 56));
         v2 -= 80;
@@ -952,7 +954,7 @@ __int64* MPEG4Extractor_4f0520(__int64* result)
     }
     v5 = v3[2];
     v3[1] = v1;
-    return (__int64*)SdkRoutine_857220(v4, v5 - v4);
+    return (__int64*)operator_delete_sized_plt(v4, v5 - v4);
   }
   return result;
 }
@@ -1084,12 +1086,12 @@ __int64 nandroid_MPEG4Source_fragmentedRead(__int64 a1, _QWORD* a2, int* a3)
   }
   v19 = *((_QWORD*)a3 + 1);
   v20 = __floatunditf(*(_QWORD*)(a1 + 272));
-  v116 = SdkRoutine_854fd0(v20, *(long double*)&SdkData_bb3070);
+  v116 = multf3(v20, *(long double*)&SdkData_bb3070);
   v21 = __floatsitf(*(_DWORD*)(a1 + 64));
-  v117 = SdkRoutine_853f10(v116, v21);
+  v117 = divtf3(v116, v21);
   v22 = __floatditf(v19);
   __addtf3(v117, v22);
-  v23 = SdkRoutine_8546b0();
+  v23 = fixtfdi();
   v24 = *(_QWORD*)(a1 + 88);
   v25 = *(_QWORD*)(v24 + 16);
   if ((_DWORD)v25 == 0) {
@@ -1290,22 +1292,22 @@ LABEL_6:
     (*(void (**)(void*))(v49 + 56))((void*)*(_QWORD**)(a1 + 240));
     v83 = *(_QWORD*)SdkData_e88448[0];
     v84 = __floatsitf(*(_DWORD*)(a1 + 64));
-    SdkRoutine_853f10(v111, v84);
-    v85 = SdkRoutine_8546b0();
+    divtf3(v111, v84);
+    v85 = fixtfdi();
     AMediaFormat_setInt64_plt(v15, v83, v85);
     v86 = *(_QWORD*)SdkData_e88430[0];
     v87 = __floatunsitf(*(_DWORD*)(v14 + 16));
-    v110 = SdkRoutine_854fd0(v87, *(long double*)&SdkData_bb3070);
+    v110 = multf3(v87, *(long double*)&SdkData_bb3070);
     v88 = __floatsitf(*(_DWORD*)(a1 + 64));
-    SdkRoutine_853f10(v110, v88);
-    v89 = SdkRoutine_8546b0();
+    divtf3(v110, v88);
+    v89 = fixtfdi();
     AMediaFormat_setInt64_plt(v15, v86, v89);
     v90 = *(_QWORD*)SdkData_e88450[0];
     v91 = __floatditf(v112);
-    v114 = SdkRoutine_854fd0(v91, *(long double*)&SdkData_bb3070);
+    v114 = multf3(v91, *(long double*)&SdkData_bb3070);
     v92 = __floatsitf(*(_DWORD*)(a1 + 64));
-    SdkRoutine_853f10(v114, v92);
-    v93 = SdkRoutine_8546b0();
+    divtf3(v114, v92);
+    v93 = fixtfdi();
     AMediaFormat_setInt64_plt(v15, v90, v93);
     if (*(_BYTE*)(a1 + 216) == 1) {
       v94 = (*(__int64 (**)(_QWORD))(*(_QWORD*)*v7 + 24LL))(*v7);
@@ -1377,22 +1379,22 @@ LABEL_6:
           *(_QWORD*)(a1 + 240));
       v72 = *(_QWORD*)SdkData_e88448[0];
       v73 = __floatsitf(*(_DWORD*)(a1 + 64));
-      SdkRoutine_853f10(v111, v73);
-      v74 = SdkRoutine_8546b0();
+      divtf3(v111, v73);
+      v74 = fixtfdi();
       AMediaFormat_setInt64_plt(v71, v72, v74);
       v75 = *(_QWORD*)SdkData_e88430[0];
       v76 = __floatunsitf(*(_DWORD*)(v14 + 16));
-      v109 = SdkRoutine_854fd0(v76, *(long double*)&SdkData_bb3070);
+      v109 = multf3(v76, *(long double*)&SdkData_bb3070);
       v77 = __floatsitf(*(_DWORD*)(a1 + 64));
-      SdkRoutine_853f10(v109, v77);
-      v78 = SdkRoutine_8546b0();
+      divtf3(v109, v77);
+      v78 = fixtfdi();
       AMediaFormat_setInt64_plt(v71, v75, v78);
       v79 = *(_QWORD*)SdkData_e88450[0];
       v80 = __floatditf(v112);
-      v113 = SdkRoutine_854fd0(v80, *(long double*)&SdkData_bb3070);
+      v113 = multf3(v80, *(long double*)&SdkData_bb3070);
       v81 = __floatsitf(*(_DWORD*)(a1 + 64));
-      SdkRoutine_853f10(v113, v81);
-      v82 = SdkRoutine_8546b0();
+      divtf3(v113, v81);
+      v82 = fixtfdi();
       AMediaFormat_setInt64_plt(v71, v79, v82);
       if (v115) {
         AMediaFormat_setInt32_plt(v71, *(_QWORD*)SdkData_e88470[0], 1);

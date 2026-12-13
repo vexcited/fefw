@@ -2,8 +2,12 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_860020(_QWORD, _QWORD);
-__int64 SdkRoutine_860060(_QWORD, _QWORD);
+__int64
+    nn_account_NintendoAccountAuthorizationRequestContext_op_assign_plt(_QWORD,
+                                                                        _QWORD);
+__int64
+    nn_account_NetworkServiceAccountDeviceHistoryRequestContext_op_assign_plt(
+        _QWORD, _QWORD);
 __int64
     nn_account_NetworkServiceAccountDeviceHistoryRequestContext_Destroy_NetworkServiceAccountDeviceHistoryRequestContext_plt(
         _QWORD);
@@ -96,7 +100,8 @@ nn_account_NetworkServiceAccountManager_CreateNintendoAccountAuthorizationReques
       v18, v17, a1 + 8);
   v14 = nn_account_NintendoAccountAuthorizationRequestContext_Invoke_plt(v18);
   if (v14 == 0) {
-    SdkRoutine_860020(a2, v18);
+    nn_account_NintendoAccountAuthorizationRequestContext_op_assign_plt(a2,
+                                                                        v18);
   }
   nn_account_NintendoAccountAuthorizationRequestContext_Destroy_NintendoAccountAuthorizationRequestContext_plt(
       v18);
@@ -166,7 +171,7 @@ nn_account_NetworkServiceAccountManager_DebugCreateNintendoAccountAuthorizationR
   v21 = 0;
   nn_account_NintendoAccountAuthorizationRequestContext_NintendoAccountAuthorizationRequestContext_plt_860000(
       v18, v17, a1 + 8);
-  SdkRoutine_860020(a2, v18);
+  nn_account_NintendoAccountAuthorizationRequestContext_op_assign_plt(a2, v18);
   nn_account_NintendoAccountAuthorizationRequestContext_Destroy_NintendoAccountAuthorizationRequestContext_plt(
       v18);
   v15 = v21;
@@ -233,7 +238,8 @@ nn_account_NetworkServiceAccountManager_CreateNetworkServiceAccountDeviceHistory
   v9 = nn_account_NetworkServiceAccountDeviceHistoryRequestContext_Invoke_plt(
       v13);
   if (v9 == 0) {
-    SdkRoutine_860060(a2, v13);
+    nn_account_NetworkServiceAccountDeviceHistoryRequestContext_op_assign_plt(
+        a2, v13);
   }
   nn_account_NetworkServiceAccountDeviceHistoryRequestContext_Destroy_NetworkServiceAccountDeviceHistoryRequestContext_plt(
       v13);

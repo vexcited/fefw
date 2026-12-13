@@ -3,9 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 __int64* nn_fs_dc120_alt1(__int64* result, __int64*) __asm__("nn_fs_dc120");
-__int64 SdkRoutine_857220(_QWORD, _QWORD);
-__int64 SdkRoutine_85e050(unsigned __int64);
-__int64 SdkRoutine_8716e0(_QWORD, _QWORD);
+__int64 operator_delete_sized_plt(_QWORD, _QWORD);
+__int64 operator_new_plt(unsigned __int64);
+__int64 std_hash_table_do_rehash_plt(_QWORD, _QWORD);
 __int64 __cxa_guard_acquire_plt(_QWORD);
 __int64 __cxa_guard_release_plt(_QWORD);
 __int64 nandroid_RefBase_Destroy_RefBase_plt_86def0(_QWORD, _QWORD);
@@ -349,7 +349,7 @@ __int64 nandroid_heif_ItemTable_parseIinfBox(void* this_)
               v18 = (__int64*)((char*)this_ + 256);
               v19 = (__int64*)((char*)this_ + 256);
             LABEL_51:
-              v21 = SdkRoutine_85e050(0x20u);
+              v21 = operator_new_plt(0x20u);
               *(_DWORD*)(v21 + 28) = 1769104742;
               *(_QWORD*)v21 = 0;
               *(_QWORD*)(v21 + 8) = 0;
@@ -449,14 +449,14 @@ LABEL_56:
   if (v28_.v34 != nullptr) {
     do {
       v25 = (_QWORD*)*v24;
-      SdkRoutine_857220(v24, 24);
+      operator_delete_sized_plt(v24, 24);
       v24 = v25;
     } while (v25 != nullptr);
   }
   v26 = v28_.v32;
   v28_.v32 = 0;
   if (v26 != 0) {
-    SdkRoutine_857220(v26, 8 * v28_.v33);
+    operator_delete_sized_plt(v26, 8 * v28_.v33);
   }
   return v4;
 }
@@ -472,14 +472,14 @@ __int64 ItemTable_563560(_QWORD* a1)
   if (v2 != nullptr) {
     do {
       v3 = (_QWORD*)*v2;
-      SdkRoutine_857220(v2, 24);
+      operator_delete_sized_plt(v2, 24);
       v2 = v3;
     } while (v3 != nullptr);
   }
   result = a1[5];
   a1[5] = 0;
   if (result != 0) {
-    return SdkRoutine_857220(result, 8LL * a1[6]);
+    return operator_delete_sized_plt(result, 8LL * a1[6]);
   }
   return result;
 }
@@ -784,16 +784,16 @@ __int64 ItemTable_5647a0(_QWORD* a1)
   if (v2 != nullptr) {
     do {
       v3 = (_QWORD*)*v2;
-      SdkRoutine_857220(v2, 24);
+      operator_delete_sized_plt(v2, 24);
       v2 = v3;
     } while (v3 != nullptr);
   }
   v4 = a1[5];
   a1[5] = 0;
   if (v4 != 0) {
-    SdkRoutine_857220(v4, 8LL * a1[6]);
+    operator_delete_sized_plt(v4, 8LL * a1[6]);
   }
-  return SdkRoutine_857220(a1, 80);
+  return operator_delete_sized_plt(a1, 80);
 }
 
 __int64 ItemTable_564850(_QWORD* a1)
@@ -1174,7 +1174,7 @@ std___1___hash_table___emplace_unique_key_args(float* a1, unsigned int* a2,
     } while (result != 0);
   }
 LABEL_24:
-  result = SdkRoutine_85e050(0x18u);
+  result = operator_new_plt(0x18u);
   v13 = *a3;
   v14 = a1[8];
   *(_QWORD*)result = 0;
@@ -1222,7 +1222,7 @@ LABEL_24:
         }
       LABEL_38:
         v24 = result;
-        SdkRoutine_8716e0(a1, v22);
+        std_hash_table_do_rehash_plt(a1, v22);
         result = v24;
         goto LABEL_51;
       }
@@ -1319,7 +1319,7 @@ __int64 std___1___hash_table___do_rehash_true(__int64* a1, unsigned __int64 a2)
     result = *a1;
     *a1 = 0;
     if (result != 0) {
-      result = SdkRoutine_857220(result, 8 * a1[1]);
+      result = operator_delete_sized_plt(result, 8 * a1[1]);
     }
     a1[1] = 0;
     return result;
@@ -1327,11 +1327,11 @@ __int64 std___1___hash_table___do_rehash_true(__int64* a1, unsigned __int64 a2)
   if (a2 >> 61 != 0) {
     nn_nlibsdk_173a00(a1);
   }
-  v4 = SdkRoutine_85e050(8 * a2);
+  v4 = operator_new_plt(8 * a2);
   result = *a1;
   *a1 = v4;
   if (result != 0) {
-    result = SdkRoutine_857220(result, 8 * a1[1]);
+    result = operator_delete_sized_plt(result, 8 * a1[1]);
   }
   v6 = a2 & 7;
   a1[1] = a2;

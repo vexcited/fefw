@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_1eb350(__int64*, __int64*);
+__int64 SdkHr_1eb350(__int64*, __int64*);
 __int64 memset_plt(void* this_, void*, int, unsigned __int64);
 __int64 nn_audio_1ee2e0();
 __int64 nn_diag_detail_AbortImpl_plt_858db0(_QWORD);
@@ -49,7 +49,7 @@ __int64 nn_audio_detail_1eb250(__int64 a1, __int64 a2, __int64 a3,
   }
   else {
     v8 = 0;
-    v4 = SdkRoutine_1eb350(v7, &v8);
+    v4 = SdkHr_1eb350(v7, &v8);
     if (v4 != 0) {
       v6 = v4;
       if (v8 != 0) {

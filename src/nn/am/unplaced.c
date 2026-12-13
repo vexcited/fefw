@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_1db6cc(__int64, __int64*, __int64, __int64);
-__int64 SdkRoutine_1dcb20();
+__int64 SdkHr_1db6cc(__int64, __int64*, __int64, __int64);
+__int64 SdkHr_1dcb20();
 __int64 nn_diag_detail_AbortImpl_plt_858db0(_QWORD);
 __int64 nn_os_SdkMutexType_Lock_plt(_QWORD);
 __int64 nn_os_SdkMutexType_Unlock_plt(_QWORD);
@@ -28,9 +28,8 @@ __int64 nn_am_InitializeSystemProcessInterfaces(void* this_)
   v5[2] = 0;
   v5[0] = (__int64)SdkData_efd3a0;
   v5[1] = (__int64)"appletAE";
-  LODWORD(v5[0]) =
-      SdkRoutine_1db6cc((__int64)&SdkData_efeea0, v5,
-                        (__int64)SdkRoutine_1dcb20, (__int64)SdkData_efd3a0);
+  LODWORD(v5[0]) = SdkHr_1db6cc((__int64)&SdkData_efeea0, v5,
+                                (__int64)SdkHr_1dcb20, (__int64)SdkData_efd3a0);
   if (LODWORD(v5[0]) != 0) {
     nn_diag_detail_AbortImpl_plt_858db0(v5);
   }

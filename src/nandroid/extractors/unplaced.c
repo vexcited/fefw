@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_85e050(unsigned __int64);
+__int64 operator_new_plt(unsigned __int64);
 __int64 __cxa_guard_acquire_plt(_QWORD);
 __int64 __cxa_guard_release_plt(_QWORD);
 __int64 nn_movie_detail_FreeMemory(__int64 result, _QWORD*);
@@ -20,7 +20,7 @@ _QWORD* nandroid_extractors_4e7430()
 {
   _QWORD* result;
 
-  result = (_QWORD*)SdkRoutine_85e050(0x10u);
+  result = (_QWORD*)operator_new_plt(0x10u);
   *result = SdkData_e88708 + 16;
   return result;
 }

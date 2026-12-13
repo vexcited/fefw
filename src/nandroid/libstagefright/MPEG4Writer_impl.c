@@ -9,14 +9,14 @@ __int64* MPEG4Writer_50d9e0_alt1(__int64*,
 __int64 MovieFree_plt(void* this_);
 __int64 MovieMalloc_plt(_QWORD);
 __int64 SdkRoutine_4c3860(__int64, __int64, _QWORD**);
-__int64 SdkRoutine_5093c0(__int64);
-__int64 SdkRoutine_5094a0(__int64);
-__int64 SdkRoutine_512f00(_QWORD*);
-__int64 SdkRoutine_857220(_QWORD, _QWORD);
-__int64 SdkRoutine_85e050(unsigned __int64);
-__int64 SdkRoutine_86e8b0(_QWORD);
-__int64 SdkRoutine_86fc70(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_86fc80(_QWORD, _QWORD, _QWORD);
+__int64 nandroid_MPEG4Writer_Track_ListTableEntries_dtor_5093c0(__int64);
+__int64 nandroid_MPEG4Writer_Track_ListTableEntries_dtor_5094a0(__int64);
+__int64 nandroid_List_dtor(_QWORD*);
+__int64 operator_delete_sized_plt(_QWORD, _QWORD);
+__int64 operator_new_plt(unsigned __int64);
+__int64 operator_new_array_plt(_QWORD);
+__int64 std_string_insert_plt(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 std_string_append_plt(_QWORD, _QWORD, _QWORD);
 __int64 __cxa_guard_acquire_plt(_QWORD);
 __int64 __cxa_guard_release_plt(_QWORD);
 __int64 htonl_plt(void);
@@ -154,7 +154,7 @@ __int64 MPEG4Writer_5044a0(_QWORD* a1)
   if (v3 != v2) {
     do {
       v6 = *(_QWORD*)(v3 + 48);
-      SdkRoutine_512f00((_QWORD*)(v3 + 8));
+      nandroid_List_dtor((_QWORD*)(v3 + 8));
       if ((atomic_load_explicit(v4, memory_order_acquire) & 1) == 0 &&
           (unsigned int)__cxa_guard_acquire_plt(v4) != 0) {
         *(_DWORD*)v5 = 0;
@@ -588,7 +588,7 @@ __int64 nandroid_MPEG4Writer_startWriterThread(void* this_)
       v12[5] = v15;
       *(_QWORD*)(v15 + 48) = v12;
       *(_QWORD*)(v10 + 40) = v12;
-      this_ = (void*)SdkRoutine_512f00(&v38_.v38);
+      this_ = (void*)nandroid_List_dtor(&v38_.v38);
       v3 = (__int64*)v3[2];
     } while (v3 != *((__int64**)v1 + 30));
   }
@@ -673,7 +673,7 @@ __int64 MPEG4Writer_5096b0(__int64 result, _DWORD* a2)
   v5 = *(_DWORD*)(result + 8) % 3u;
   if ((v4 | v5) == 0) {
     *(_QWORD*)(result + 16) =
-        SdkRoutine_86e8b0(4LL * (unsigned int)(3 * *(_DWORD*)result));
+        operator_new_array_plt(4LL * (unsigned int)(3 * *(_DWORD*)result));
     v6 = *(_QWORD*)(v3 + 32);
     explicit = atomic_load_explicit((atomic_uchar* volatile)SdkData_e88330,
                                     memory_order_acquire);
@@ -724,7 +724,7 @@ unsigned int* MPEG4Writer_509840(unsigned int* result, _DWORD* a2)
   v4 = result;
   v5 = result[1] % (unsigned int)v2;
   if (v5 == 0) {
-    *((_QWORD*)result + 2) = SdkRoutine_86e8b0(4 * v2);
+    *((_QWORD*)result + 2) = operator_new_array_plt(4 * v2);
     v6 = v4[4];
     explicit = atomic_load_explicit((atomic_uchar* volatile)SdkData_e88330,
                                     memory_order_acquire);
@@ -773,7 +773,7 @@ __int64 MPEG4Writer_5099a0(__int64 result, _DWORD* a2)
   v5 = *(_DWORD*)(result + 4) % *(_DWORD*)result;
   if ((v5 | v4) == 0) {
     *(_QWORD*)(result + 16) =
-        SdkRoutine_86e8b0(4LL * (unsigned int)(2 * *(_DWORD*)result));
+        operator_new_array_plt(4LL * (unsigned int)(2 * *(_DWORD*)result));
     v6 = *(_QWORD*)(v3 + 32);
     explicit = atomic_load_explicit((atomic_uchar* volatile)SdkData_e88330,
                                     memory_order_acquire);
@@ -824,7 +824,7 @@ unsigned int* MPEG4Writer_509da0(unsigned int* result, _QWORD* a2)
   v4 = result;
   v5 = result[1] % (unsigned int)v2;
   if (v5 == 0) {
-    *((_QWORD*)result + 2) = SdkRoutine_86e8b0(8 * v2);
+    *((_QWORD*)result + 2) = operator_new_array_plt(8 * v2);
     v6 = v4[4];
     explicit = atomic_load_explicit((atomic_uchar* volatile)SdkData_e88330,
                                     memory_order_acquire);
@@ -877,43 +877,51 @@ void nandroid_MPEG4Writer_Track_Destroy_Track(void* this_)
   nandroid_MPEG4Writer_Track_stop_plt(this_, 1);
   v3 = *((_QWORD*)this_ + 17);
   if (v3 != 0) {
-    SdkRoutine_5093c0(*((_QWORD*)this_ + 17));
-    SdkRoutine_857220(v3, 40);
+    nandroid_MPEG4Writer_Track_ListTableEntries_dtor_5093c0(
+        *((_QWORD*)this_ + 17));
+    operator_delete_sized_plt(v3, 40);
   }
   v4 = *((_QWORD*)this_ + 18);
   if (v4 != 0) {
-    SdkRoutine_5093c0(*((_QWORD*)this_ + 18));
-    SdkRoutine_857220(v4, 40);
+    nandroid_MPEG4Writer_Track_ListTableEntries_dtor_5093c0(
+        *((_QWORD*)this_ + 18));
+    operator_delete_sized_plt(v4, 40);
   }
   v5 = *((_QWORD*)this_ + 19);
   if (v5 != 0) {
-    SdkRoutine_5094a0(*((_QWORD*)this_ + 19));
-    SdkRoutine_857220(v5, 40);
+    nandroid_MPEG4Writer_Track_ListTableEntries_dtor_5094a0(
+        *((_QWORD*)this_ + 19));
+    operator_delete_sized_plt(v5, 40);
   }
   v6 = *((_QWORD*)this_ + 20);
   if (v6 != 0) {
-    SdkRoutine_5093c0(*((_QWORD*)this_ + 20));
-    SdkRoutine_857220(v6, 40);
+    nandroid_MPEG4Writer_Track_ListTableEntries_dtor_5093c0(
+        *((_QWORD*)this_ + 20));
+    operator_delete_sized_plt(v6, 40);
   }
   v7 = *((_QWORD*)this_ + 22);
   if (v7 != 0) {
-    SdkRoutine_5093c0(*((_QWORD*)this_ + 22));
-    SdkRoutine_857220(v7, 40);
+    nandroid_MPEG4Writer_Track_ListTableEntries_dtor_5093c0(
+        *((_QWORD*)this_ + 22));
+    operator_delete_sized_plt(v7, 40);
   }
   v8 = *((_QWORD*)this_ + 21);
   if (v8 != 0) {
-    SdkRoutine_5093c0(*((_QWORD*)this_ + 21));
-    SdkRoutine_857220(v8, 40);
+    nandroid_MPEG4Writer_Track_ListTableEntries_dtor_5093c0(
+        *((_QWORD*)this_ + 21));
+    operator_delete_sized_plt(v8, 40);
   }
   v9 = *((_QWORD*)this_ + 23);
   if (v9 != 0) {
-    SdkRoutine_5093c0(*((_QWORD*)this_ + 23));
-    SdkRoutine_857220(v9, 40);
+    nandroid_MPEG4Writer_Track_ListTableEntries_dtor_5093c0(
+        *((_QWORD*)this_ + 23));
+    operator_delete_sized_plt(v9, 40);
   }
   v10 = *((_QWORD*)this_ + 24);
   if (v10 != 0) {
-    SdkRoutine_5093c0(*((_QWORD*)this_ + 24));
-    SdkRoutine_857220(v10, 40);
+    nandroid_MPEG4Writer_Track_ListTableEntries_dtor_5093c0(
+        *((_QWORD*)this_ + 24));
+    operator_delete_sized_plt(v10, 40);
   }
   v11 = *((void**)this_ + 36);
   *((_QWORD*)this_ + 23) = 0;
@@ -950,10 +958,10 @@ void nandroid_MPEG4Writer_Track_Destroy_Track(void* this_)
       do {
         v19 = *((void**)v13 + 1);
         if ((*((_BYTE*)v13 + 32) & 1) != 0) {
-          SdkRoutine_857220(*((_QWORD*)v13 + 6),
-                            *((_QWORD*)v13 + 4) & 0xFFFFFFFFFFFFFFFELL);
+          operator_delete_sized_plt(*((_QWORD*)v13 + 6),
+                                    *((_QWORD*)v13 + 4) & 0xFFFFFFFFFFFFFFFELL);
         }
-        SdkRoutine_857220(v13, 56);
+        operator_delete_sized_plt(v13, 56);
         v13 = v19;
       } while (v19 != (void*)((char*)this_ + 224));
     }
@@ -1842,7 +1850,8 @@ __int64 nandroid_MPEG4Writer_Track_threadEntry(void* this_)
           goto LABEL_115;
         }
       LABEL_114:
-        SdkRoutine_857220(v180_.v183, v180_.v182[0] & 0xFFFFFFFFFFFFFFFELL);
+        operator_delete_sized_plt(v180_.v183,
+                                  v180_.v182[0] & 0xFFFFFFFFFFFFFFFELL);
         goto LABEL_115;
       }
     }
@@ -2218,7 +2227,7 @@ __int64 nandroid_MPEG4Writer_Track_dumpTimeStamps(__int64 this_)
       else {
         v6 = (v3 | 7) + 1;
       }
-      v5 = (char*)SdkRoutine_85e050(v6);
+      v5 = (char*)operator_new_plt(v6);
       v57_.v58 = v4;
       v57_.v59 = v5;
       v57_.v57 = v6 | 1;
@@ -2229,7 +2238,7 @@ __int64 nandroid_MPEG4Writer_Track_dumpTimeStamps(__int64 this_)
       if (v3 == 0) {
       LABEL_18:
         v5[v4] = 0;
-        v7 = (__int64*)SdkRoutine_86fc70(&v57_.v57, 0, "Dumping ", 8);
+        v7 = (__int64*)std_string_insert_plt(&v57_.v57, 0, "Dumping ", 8);
         v9 = v7[1];
         v8 = v7[2];
         v60_.v60 = *v7;
@@ -2238,7 +2247,7 @@ __int64 nandroid_MPEG4Writer_Track_dumpTimeStamps(__int64 this_)
         v7[1] = 0;
         v7[2] = 0;
         *v7 = 0;
-        v10 = (__int64*)SdkRoutine_86fc80(&v60_.v60, " track's last ", 14);
+        v10 = (__int64*)std_string_append_plt(&v60_.v60, " track's last ", 14);
         v12 = v10[1];
         v11 = v10[2];
         v63_.v63 = *v10;
@@ -2260,7 +2269,7 @@ __int64 nandroid_MPEG4Writer_Track_dumpTimeStamps(__int64 this_)
         else {
           v14 = (unsigned __int64)(unsigned __int8)v54_.v54 >> 1;
         }
-        v15 = (__int64*)SdkRoutine_86fc80(&v63_.v63, v13, v14);
+        v15 = (__int64*)std_string_append_plt(&v63_.v63, v13, v14);
         v17 = v15[1];
         v16 = (char*)v15[2];
         v66_.v66 = *v15;
@@ -2269,7 +2278,7 @@ __int64 nandroid_MPEG4Writer_Track_dumpTimeStamps(__int64 this_)
         v15[1] = 0;
         v15[2] = 0;
         *v15 = 0;
-        this_ = SdkRoutine_86fc80(
+        this_ = std_string_append_plt(
             &v66_.v66, " frames' timestamps(pts, dts) and frame type : ", 47);
         v19 = *(_QWORD*)(this_ + 8);
         v18 = *(_QWORD*)(this_ + 16);
@@ -2280,7 +2289,8 @@ __int64 nandroid_MPEG4Writer_Track_dumpTimeStamps(__int64 this_)
         *(_QWORD*)(this_ + 16) = 0;
         *(_QWORD*)this_ = 0;
         if ((v66_.v66 & 1) != 0) {
-          this_ = SdkRoutine_857220(v66_.v68, v66_.v66 & 0xFFFFFFFFFFFFFFFELL);
+          this_ = operator_delete_sized_plt(v66_.v68,
+                                            v66_.v66 & 0xFFFFFFFFFFFFFFFELL);
           if ((v54_.v54 & 1) == 0) {
           LABEL_26:
             if ((v63_.v63 & 1) == 0) {
@@ -2292,7 +2302,8 @@ __int64 nandroid_MPEG4Writer_Track_dumpTimeStamps(__int64 this_)
         else if ((v54_.v54 & 1) == 0) {
           goto LABEL_26;
         }
-        this_ = SdkRoutine_857220(v54_.v56, v54_.v54 & 0xFFFFFFFFFFFFFFFELL);
+        this_ = operator_delete_sized_plt(v54_.v56,
+                                          v54_.v54 & 0xFFFFFFFFFFFFFFFELL);
         if ((v63_.v63 & 1) == 0) {
         LABEL_27:
           if ((v60_.v60 & 1) == 0) {
@@ -2301,7 +2312,8 @@ __int64 nandroid_MPEG4Writer_Track_dumpTimeStamps(__int64 this_)
           goto LABEL_34;
         }
       LABEL_33:
-        this_ = SdkRoutine_857220(v63_.v65, v63_.v63 & 0xFFFFFFFFFFFFFFFELL);
+        this_ = operator_delete_sized_plt(v63_.v65,
+                                          v63_.v63 & 0xFFFFFFFFFFFFFFFELL);
         if ((v60_.v60 & 1) == 0) {
         LABEL_28:
           v20 = v1 + 224;
@@ -2309,20 +2321,21 @@ __int64 nandroid_MPEG4Writer_Track_dumpTimeStamps(__int64 this_)
             goto LABEL_29;
           }
         LABEL_35:
-          this_ = SdkRoutine_857220(v57_.v59, v57_.v57 & 0xFFFFFFFFFFFFFFFELL);
+          this_ = operator_delete_sized_plt(v57_.v59,
+                                            v57_.v57 & 0xFFFFFFFFFFFFFFFELL);
           v21 = *(_QWORD*)(v1 + 232);
           if (v21 == v20) {
           LABEL_73:
             if ((v69_.v69[0] & 1) != 0) {
-              return SdkRoutine_857220(v69_.v70,
-                                       v69_.v69[0] & 0xFFFFFFFFFFFFFFFELL);
+              return operator_delete_sized_plt(
+                  v69_.v70, v69_.v69[0] & 0xFFFFFFFFFFFFFFFELL);
             }
             return this_;
           }
           while (1) {
           LABEL_38:
             std___1_to_string_plt_86fca0((void*)(v51), *(_QWORD*)(v21 + 16));
-            v22 = (_QWORD*)SdkRoutine_86fc70(v51, 0, "\n(", 2);
+            v22 = (_QWORD*)std_string_insert_plt(v51, 0, "\n(", 2);
             v24 = v22[1];
             v23 = v22[2];
             v52_.v52[0] = *v22;
@@ -2331,7 +2344,7 @@ __int64 nandroid_MPEG4Writer_Track_dumpTimeStamps(__int64 this_)
             v22[1] = 0;
             v22[2] = 0;
             *v22 = 0;
-            v25 = (__int64*)SdkRoutine_86fc80(v52_.v52, "us, ", 4);
+            v25 = (__int64*)std_string_append_plt(v52_.v52, "us, ", 4);
             v27 = v25[1];
             v26 = (char*)v25[2];
             v54_.v54 = *v25;
@@ -2354,7 +2367,7 @@ __int64 nandroid_MPEG4Writer_Track_dumpTimeStamps(__int64 this_)
             else {
               v29 = (unsigned __int64)LOBYTE(v49_.v49[0]) >> 1;
             }
-            v30 = (__int64*)SdkRoutine_86fc80(&v54_.v54, v28, v29);
+            v30 = (__int64*)std_string_append_plt(&v54_.v54, v28, v29);
             v32 = v30[1];
             v31 = (char*)v30[2];
             v57_.v57 = *v30;
@@ -2363,7 +2376,7 @@ __int64 nandroid_MPEG4Writer_Track_dumpTimeStamps(__int64 this_)
             v30[1] = 0;
             v30[2] = 0;
             *v30 = 0;
-            v33 = (__int64*)SdkRoutine_86fc80(&v57_.v57, "us ", 3);
+            v33 = (__int64*)std_string_append_plt(&v57_.v57, "us ", 3);
             v35 = v33[1];
             v34 = v33[2];
             v60_.v60 = *v33;
@@ -2387,7 +2400,7 @@ __int64 nandroid_MPEG4Writer_Track_dumpTimeStamps(__int64 this_)
             else {
               v40 = *(_QWORD*)(v21 + 40);
             }
-            v41 = (__int64*)SdkRoutine_86fc80(&v60_.v60, v39, v40);
+            v41 = (__int64*)std_string_append_plt(&v60_.v60, v39, v40);
             v43 = v41[1];
             v42 = v41[2];
             v63_.v63 = *v41;
@@ -2396,7 +2409,7 @@ __int64 nandroid_MPEG4Writer_Track_dumpTimeStamps(__int64 this_)
             v41[1] = 0;
             v41[2] = 0;
             *v41 = 0;
-            v44 = (__int64*)SdkRoutine_86fc80(&v63_.v63, ") ", 2);
+            v44 = (__int64*)std_string_append_plt(&v63_.v63, ") ", 2);
             v46 = v44[1];
             v45 = (char*)v44[2];
             v66_.v66 = *v44;
@@ -2417,10 +2430,10 @@ __int64 nandroid_MPEG4Writer_Track_dumpTimeStamps(__int64 this_)
             else {
               v48 = (unsigned __int64)(unsigned __int8)v66_.v66 >> 1;
             }
-            this_ = SdkRoutine_86fc80(v69_.v69, v47, v48);
+            this_ = std_string_append_plt(v69_.v69, v47, v48);
             if ((v66_.v66 & 1) != 0) {
-              this_ =
-                  SdkRoutine_857220(v66_.v68, v66_.v66 & 0xFFFFFFFFFFFFFFFELL);
+              this_ = operator_delete_sized_plt(
+                  v66_.v68, v66_.v66 & 0xFFFFFFFFFFFFFFFELL);
               if ((v63_.v63 & 1) == 0) {
               LABEL_58:
                 if ((v60_.v60 & 1) == 0) {
@@ -2432,8 +2445,8 @@ __int64 nandroid_MPEG4Writer_Track_dumpTimeStamps(__int64 this_)
             else if ((v63_.v63 & 1) == 0) {
               goto LABEL_58;
             }
-            this_ =
-                SdkRoutine_857220(v63_.v65, v63_.v63 & 0xFFFFFFFFFFFFFFFELL);
+            this_ = operator_delete_sized_plt(v63_.v65,
+                                              v63_.v63 & 0xFFFFFFFFFFFFFFFELL);
             if ((v60_.v60 & 1) == 0) {
             LABEL_59:
               if ((v57_.v57 & 1) == 0) {
@@ -2442,8 +2455,8 @@ __int64 nandroid_MPEG4Writer_Track_dumpTimeStamps(__int64 this_)
               goto LABEL_68;
             }
           LABEL_67:
-            this_ =
-                SdkRoutine_857220(v60_.v62, v60_.v60 & 0xFFFFFFFFFFFFFFFELL);
+            this_ = operator_delete_sized_plt(v60_.v62,
+                                              v60_.v60 & 0xFFFFFFFFFFFFFFFELL);
             if ((v57_.v57 & 1) == 0) {
             LABEL_60:
               if ((v49_.v49[0] & 1) == 0) {
@@ -2452,8 +2465,8 @@ __int64 nandroid_MPEG4Writer_Track_dumpTimeStamps(__int64 this_)
               goto LABEL_69;
             }
           LABEL_68:
-            this_ =
-                SdkRoutine_857220(v57_.v59, v57_.v57 & 0xFFFFFFFFFFFFFFFELL);
+            this_ = operator_delete_sized_plt(v57_.v59,
+                                              v57_.v57 & 0xFFFFFFFFFFFFFFFELL);
             if ((v49_.v49[0] & 1) == 0) {
             LABEL_61:
               if ((v54_.v54 & 1) == 0) {
@@ -2462,8 +2475,8 @@ __int64 nandroid_MPEG4Writer_Track_dumpTimeStamps(__int64 this_)
               goto LABEL_70;
             }
           LABEL_69:
-            this_ =
-                SdkRoutine_857220(v49_.v50, v49_.v49[0] & 0xFFFFFFFFFFFFFFFELL);
+            this_ = operator_delete_sized_plt(
+                v49_.v50, v49_.v49[0] & 0xFFFFFFFFFFFFFFFELL);
             if ((v54_.v54 & 1) == 0) {
             LABEL_62:
               if ((v52_.v52[0] & 1) == 0) {
@@ -2472,8 +2485,8 @@ __int64 nandroid_MPEG4Writer_Track_dumpTimeStamps(__int64 this_)
               goto LABEL_71;
             }
           LABEL_70:
-            this_ =
-                SdkRoutine_857220(v54_.v56, v54_.v54 & 0xFFFFFFFFFFFFFFFELL);
+            this_ = operator_delete_sized_plt(v54_.v56,
+                                              v54_.v54 & 0xFFFFFFFFFFFFFFFELL);
             if ((v52_.v52[0] & 1) == 0) {
             LABEL_63:
               if ((v51[0] & 1) != 0) {
@@ -2482,11 +2495,12 @@ __int64 nandroid_MPEG4Writer_Track_dumpTimeStamps(__int64 this_)
               goto LABEL_37;
             }
           LABEL_71:
-            this_ =
-                SdkRoutine_857220(v52_.v53, v52_.v52[0] & 0xFFFFFFFFFFFFFFFELL);
+            this_ = operator_delete_sized_plt(
+                v52_.v53, v52_.v52[0] & 0xFFFFFFFFFFFFFFFELL);
             if ((v51[0] & 1) != 0) {
             LABEL_72:
-              this_ = SdkRoutine_857220(v51[2], v51[0] & 0xFFFFFFFFFFFFFFFELL);
+              this_ = operator_delete_sized_plt(v51[2],
+                                                v51[0] & 0xFFFFFFFFFFFFFFFELL);
             }
           LABEL_37:
             v21 = *(_QWORD*)(v21 + 8);
@@ -2496,7 +2510,8 @@ __int64 nandroid_MPEG4Writer_Track_dumpTimeStamps(__int64 this_)
           }
         }
       LABEL_34:
-        this_ = SdkRoutine_857220(v60_.v62, v60_.v60 & 0xFFFFFFFFFFFFFFFELL);
+        this_ = operator_delete_sized_plt(v60_.v62,
+                                          v60_.v60 & 0xFFFFFFFFFFFFFFFELL);
         v20 = v1 + 224;
         if ((v57_.v57 & 1) == 0) {
         LABEL_29:
@@ -2526,9 +2541,9 @@ __int64 MPEG4Writer_50d980(__int64 a1)
   *v2 = *v1;
   --*(_QWORD*)(a1 + 16);
   if ((v1[4] & 1) != 0) {
-    SdkRoutine_857220(v1[6], v1[4] & 0xFFFFFFFFFFFFFFFELL);
+    operator_delete_sized_plt(v1[6], v1[4] & 0xFFFFFFFFFFFFFFFELL);
   }
-  return SdkRoutine_857220(v1, 56);
+  return operator_delete_sized_plt(v1, 56);
 }
 
 _QWORD* MPEG4Writer_50d9e0(__int64* a1, __int64* a2)
@@ -2541,7 +2556,7 @@ _QWORD* MPEG4Writer_50d9e0(__int64* a1, __int64* a2)
   __int64 v9;
   __int64 v10;
 
-  result = (_QWORD*)SdkRoutine_85e050(0x38u);
+  result = (_QWORD*)operator_new_plt(0x38u);
   v5 = *a2;
   v6 = a2[1];
   v7 = result;
@@ -2705,10 +2720,10 @@ unsigned __int64* MPEG4Writer_5130c0(unsigned __int64* a1, __int64 a2)
         v14 = 23;
       }
     }
-    v15 = SdkRoutine_85e050(v14);
+    v15 = operator_new_plt(v14);
     memcpy_plt(v15, v10, v7);
     if (v8 != 22) {
-      SdkRoutine_857220(v11, v8 + 1);
+      operator_delete_sized_plt(v11, v8 + 1);
     }
     a1[2] = v15;
     *a1 = v14 | 1;

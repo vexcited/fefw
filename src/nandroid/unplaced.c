@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 SdkRoutine_4c3860(__int64, __int64, _QWORD**);
-__int64 SdkRoutine_86eff0(_QWORD, _QWORD, _QWORD);
+__int64 std_string_append_plt(_QWORD, _QWORD, _QWORD);
 __int64 __cxa_guard_acquire_plt(_QWORD);
 __int64 __cxa_guard_release_plt(_QWORD);
 __int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
@@ -223,7 +223,7 @@ unsigned __int8* nandroid_55f480(unsigned __int8* result, unsigned __int64 a2)
   v4 = a2 >= v3;
   v5 = a2 - v3;
   if (v5 != 0 && v4) {
-    return (unsigned __int8*)SdkRoutine_86eff0(result, v5, 0);
+    return (unsigned __int8*)std_string_append_plt(result, v5, 0);
   }
   if ((v2 & 1) != 0) {
     v6 = *((_QWORD*)result + 2);

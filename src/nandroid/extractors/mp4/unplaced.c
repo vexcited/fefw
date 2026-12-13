@@ -6,15 +6,15 @@ __int64 MatroskaExtractor_4e6990();
 __int64 MatroskaExtractor_4e69c0();
 __int64 MovieMalloc_plt(_QWORD);
 __int64 SdkRoutine_4c3860(__int64, __int64, _QWORD**);
-__int64 SdkRoutine_4e69b0();
-__int64 SdkRoutine_4e6d10();
-__int64 SdkRoutine_4e6d20();
-__int64 SdkRoutine_4e6d30();
-__int64 SdkRoutine_4e6d40();
-__int64 SdkRoutine_4e6d50();
-__int64 SdkRoutine_857220(_QWORD, _QWORD);
-__int64 SdkRoutine_85e050(unsigned __int64);
-__int64 SdkRoutine_86eff0(_QWORD, _QWORD, _QWORD);
+__int64 SdkStub_4e69b0();
+__int64 SdkStub_4e6d10();
+__int64 SdkStub_4e6d20();
+__int64 SdkStub_4e6d30();
+__int64 SdkStub_4e6d40();
+__int64 SdkStub_4e6d50();
+__int64 operator_delete_sized_plt(_QWORD, _QWORD);
+__int64 operator_new_plt(unsigned __int64);
+__int64 std_string_append_plt(_QWORD, _QWORD, _QWORD);
 __int64 __cxa_guard_acquire_plt(_QWORD);
 __int64 __cxa_guard_release_plt(_QWORD);
 __int64 memmove_plt(_QWORD, _QWORD, _QWORD);
@@ -62,7 +62,7 @@ __int64 nandroid_extractors_mp4_4f6440(__int64 result);
 __int64 nandroid_extractors_mp4_4f6590(_QWORD* a1);
 __int64 nandroid_extractors_mp4_5675f0(__int64 a1, __int64 a2);
 __int64 nandroid_extractors_mp4_567620(__int64 result, _QWORD* a2);
-__int64 SdkRoutine_86efe0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 std_tree_find_equal_plt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcmp_plt(_QWORD, _QWORD, _QWORD);
 __int64 nandroid_extractors_mp4_4f61b0_alt1(_QWORD, _QWORD, _QWORD) __asm__(
     "nandroid_extractors_mp4_4f61b0");
@@ -130,7 +130,7 @@ __int64 nandroid_extractors_mp4_4f4780(__int64* a1, __int64* a2)
     if (v9 > 0x333333333333333LL) {
       nn_nlibsdk_173a00(a1);
     }
-    v10 = SdkRoutine_85e050(80 * v9);
+    v10 = operator_new_plt(80 * v9);
   }
   else {
     v10 = 0;
@@ -182,13 +182,13 @@ __int64 nandroid_extractors_mp4_4f4780(__int64* a1, __int64* a2)
     }
     v26 -= 80;
     if ((*(_BYTE*)(v22 - 32) & 1) != 0) {
-      SdkRoutine_857220(*(_QWORD*)(v22 - 16),
-                        *(_QWORD*)(v22 - 32) & 0xFFFFFFFFFFFFFFFELL);
+      operator_delete_sized_plt(*(_QWORD*)(v22 - 16),
+                                *(_QWORD*)(v22 - 32) & 0xFFFFFFFFFFFFFFFELL);
     }
     nandroid_extractors_mp4_4f4ab0_alt1(v22 - 64, *(_QWORD*)(v22 - 56));
   }
   if (v24_.v24 != 0) {
-    SdkRoutine_857220(v24_.v24, v27 - v24_.v24);
+    operator_delete_sized_plt(v24_.v24, v27 - v24_.v24);
   }
   return v20;
 }
@@ -261,7 +261,7 @@ __int64* nandroid_extractors_mp4_4f4940(__int64* result, _QWORD* a2)
     } while (&v3[v7] != v2);
     do {
       if ((v3[6] & 1) != 0) {
-        SdkRoutine_857220(v3[8], v3[6] & 0xFFFFFFFFFFFFFFFELL);
+        operator_delete_sized_plt(v3[8], v3[6] & 0xFFFFFFFFFFFFFFFELL);
       }
       result = (__int64*)nandroid_extractors_mp4_4f4ab0_alt1(v3 + 2, v3[3]);
       v3 += 10;
@@ -291,8 +291,8 @@ __int64 nandroid_extractors_mp4_4f4ab0(__int64 result, __int64 a2)
     nandroid_extractors_mp4_4f4ab0(result, *(_QWORD*)a2);
     nandroid_extractors_mp4_4f4ab0(v3, *(_QWORD*)(a2 + 8));
     if ((*(_BYTE*)(a2 + 56) & 1) != 0) {
-      SdkRoutine_857220(*(_QWORD*)(a2 + 72),
-                        *(_QWORD*)(a2 + 56) & 0xFFFFFFFFFFFFFFFELL);
+      operator_delete_sized_plt(*(_QWORD*)(a2 + 72),
+                                *(_QWORD*)(a2 + 56) & 0xFFFFFFFFFFFFFFFELL);
       if ((*(_BYTE*)(a2 + 32) & 1) == 0) {
         return nn_movie_detail_FreeMemory(a2, *(_QWORD*)(v3 + 16));
       }
@@ -300,8 +300,8 @@ __int64 nandroid_extractors_mp4_4f4ab0(__int64 result, __int64 a2)
     else if ((*(_BYTE*)(a2 + 32) & 1) == 0) {
       return nn_movie_detail_FreeMemory(a2, *(_QWORD*)(v3 + 16));
     }
-    SdkRoutine_857220(*(_QWORD*)(a2 + 48),
-                      *(_QWORD*)(a2 + 32) & 0xFFFFFFFFFFFFFFFELL);
+    operator_delete_sized_plt(*(_QWORD*)(a2 + 48),
+                              *(_QWORD*)(a2 + 32) & 0xFFFFFFFFFFFFFFFELL);
     return nn_movie_detail_FreeMemory(a2, *(_QWORD*)(v3 + 16));
   }
   return result;
@@ -380,13 +380,13 @@ __int64* nandroid_extractors_mp4_4f4d50(__int64 a1)
   result = (__int64*)MovieMalloc_plt(72);
   *result = v6;
   result[1] = (__int64)MatroskaExtractor_4e6990;
-  result[2] = (__int64)SdkRoutine_4e69b0;
+  result[2] = (__int64)SdkStub_4e69b0;
   result[3] = (__int64)MatroskaExtractor_4e69c0;
-  result[4] = (__int64)SdkRoutine_4e6d10;
-  result[5] = (__int64)SdkRoutine_4e6d20;
-  result[6] = (__int64)SdkRoutine_4e6d30;
-  result[7] = (__int64)SdkRoutine_4e6d40;
-  result[8] = (__int64)SdkRoutine_4e6d50;
+  result[4] = (__int64)SdkStub_4e6d10;
+  result[5] = (__int64)SdkStub_4e6d20;
+  result[6] = (__int64)SdkStub_4e6d30;
+  result[7] = (__int64)SdkStub_4e6d40;
+  result[8] = (__int64)SdkStub_4e6d50;
   return result;
 }
 
@@ -399,8 +399,8 @@ __int64 nandroid_extractors_mp4_4f4ea0(__int64 result, __int64 a2)
     nandroid_extractors_mp4_4f4ea0(result, *(_QWORD*)a2);
     nandroid_extractors_mp4_4f4ea0(v3, *(_QWORD*)(a2 + 8));
     if ((*(_BYTE*)(a2 + 88) & 1) != 0) {
-      SdkRoutine_857220(*(_QWORD*)(a2 + 104),
-                        *(_QWORD*)(a2 + 88) & 0xFFFFFFFFFFFFFFFELL);
+      operator_delete_sized_plt(*(_QWORD*)(a2 + 104),
+                                *(_QWORD*)(a2 + 88) & 0xFFFFFFFFFFFFFFFELL);
       if ((*(_BYTE*)(a2 + 64) & 1) == 0) {
         return nn_movie_detail_FreeMemory(a2, *(_QWORD*)(v3 + 16));
       }
@@ -408,8 +408,8 @@ __int64 nandroid_extractors_mp4_4f4ea0(__int64 result, __int64 a2)
     else if ((*(_BYTE*)(a2 + 64) & 1) == 0) {
       return nn_movie_detail_FreeMemory(a2, *(_QWORD*)(v3 + 16));
     }
-    SdkRoutine_857220(*(_QWORD*)(a2 + 80),
-                      *(_QWORD*)(a2 + 64) & 0xFFFFFFFFFFFFFFFELL);
+    operator_delete_sized_plt(*(_QWORD*)(a2 + 80),
+                              *(_QWORD*)(a2 + 64) & 0xFFFFFFFFFFFFFFFELL);
     return nn_movie_detail_FreeMemory(a2, *(_QWORD*)(v3 + 16));
   }
   return result;
@@ -473,7 +473,7 @@ _QWORD* nandroid_extractors_mp4_4f5e50()
 {
   _QWORD* result;
 
-  result = (_QWORD*)SdkRoutine_85e050(0x10u);
+  result = (_QWORD*)operator_new_plt(0x10u);
   *result = nn_os_detail_RemoveNativeWaitHolder_ptr;
   return result;
 }
@@ -508,7 +508,7 @@ unsigned __int128 std___1___tree___emplace_hint_unique_key_args(__int64** a1,
 
   v22 = 0;
   v23 = 0;
-  v6 = (_QWORD**)SdkRoutine_86efe0(a1, a2, &v23, &v22, a3);
+  v6 = (_QWORD**)std_tree_find_equal_plt(a1, a2, &v23, &v22, a3);
   v7 = *v6;
   // Returns the node in x0 and in x1 whether it was inserted.
   if (*v6 != nullptr) {
@@ -728,7 +728,7 @@ __int64 nandroid_extractors_mp4_4f61b0(unsigned __int64* a1, __int64 a2,
     else {
       v8 = (a3 | 7) + 1;
     }
-    v4 = SdkRoutine_85e050(v8);
+    v4 = operator_new_plt(v8);
     a1[1] = a3;
     a1[2] = v4;
     a2 = v7;
@@ -959,7 +959,7 @@ __int64 nandroid_extractors_mp4_4f6440(__int64 result)
     }
     else {
       v10 = result;
-      SdkRoutine_86eff0(result + 64, v9 - v3, 0);
+      std_string_append_plt(result + 64, v9 - v3, 0);
       result = v10;
     }
     v11 = *(unsigned __int8*)(result + 64);
@@ -1043,7 +1043,7 @@ __int64 nandroid_extractors_mp4_567620(__int64 result, _QWORD* a2)
     v2 = result;
     nandroid_extractors_mp4_567620(result, *a2);
     nandroid_extractors_mp4_567620(v2, a2[1]);
-    return SdkRoutine_857220(a2, 32);
+    return operator_delete_sized_plt(a2, 32);
   }
   return result;
 }

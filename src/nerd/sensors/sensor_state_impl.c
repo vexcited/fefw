@@ -7,7 +7,7 @@ typedef struct {
   float x, y, z;
 } nerd_Vector3f;
 
-__int64 SdkRoutine_6fefc0(__int64 result, unsigned __int64);
+__int64 nerd_RingBuffer_SetCapacity(__int64 result, unsigned __int64);
 __int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
 __int64 memset_plt(void* this_, void*, int, unsigned __int64);
 __int64 nerd_gyro_pointing_6ff380(__int64 result, unsigned __int64, __int64,
@@ -470,7 +470,7 @@ unsigned __int64 nerd_sensors_SensorState_GetSignalAnalysis(void* this_,
   LODWORD(v6) = *((_DWORD*)v5 + 6);
   v9 = v107_.v107;
   v104_.v105 = v6;
-  SdkRoutine_6fefc0((__int64)v107_.v107, v8),
+  nerd_RingBuffer_SetCapacity((__int64)v107_.v107, v8),
       v12 = COERCE_AS(__typeof__(v12),
                       PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
       v13 = COERCE_AS(__typeof__(v13),

@@ -4,9 +4,12 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void SdkRoutine_87a2e0(PSEUDO_X8, _QWORD, _QWORD);
-__attribute__((swiftcall)) void SdkRoutine_87a2f0(PSEUDO_X8, _QWORD, _QWORD);
-__int64 SdkRoutine_87a2d0(_QWORD);
+__attribute__((swiftcall)) void
+    nerd_linear_algebra_op_mul_87a2e0_plt(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void
+    nerd_linear_algebra_op_mul_87a2f0_plt(PSEUDO_X8, _QWORD, _QWORD);
+__int64
+    nerd_linear_algebra_LInverseSymmetricPositiveDefiniteInPlace_plt(_QWORD);
 __int64 exp_plt(double);
 __int64 exp_plt_alt1(double) __asm__("exp_plt");
 __int64 log1p_plt(_QWORD, double);
@@ -17,7 +20,7 @@ __int64 memmove_plt(_QWORD, _QWORD, _QWORD);
 __int64 memset_plt(void* this_, void*, int);
 double lgamma_plt(_QWORD, double);
 double log1p_plt_alt1(_QWORD, double) __asm__("log1p_plt");
-float SdkRoutine_87a330(_QWORD);
+float nerd_linear_algebra_sinc_plt(_QWORD);
 float atan2f_plt(float, float);
 float cosf_plt(float);
 float sinf_plt(float);
@@ -2929,7 +2932,7 @@ LABEL_44:
                       PSEUDO_REGISTER(unsigned long long, "x3", "=r")),
       v8 = COERCE_AS(__typeof__(v8),
                      PSEUDO_REGISTER(unsigned long long, "x3", "=r"));
-  SdkRoutine_87a2d0(v93),
+  nerd_linear_algebra_LInverseSymmetricPositiveDefiniteInPlace_plt(v93),
       v32 = COERCE_AS(__typeof__(v32),
                       PSEUDO_REGISTER(unsigned long long, "x3", "=r")),
       v58 = COERCE_AS(__typeof__(v58),
@@ -2943,7 +2946,7 @@ LABEL_44:
                       PSEUDO_REGISTER(unsigned long long, "x3", "=r")),
       v8 = COERCE_AS(__typeof__(v8),
                      PSEUDO_REGISTER(unsigned long long, "x3", "=r"));
-  SdkRoutine_87a2e0((void*)(v95), v94, &v112_.v112),
+  nerd_linear_algebra_op_mul_87a2e0_plt((void*)(v95), v94, &v112_.v112),
       v32 = COERCE_AS(__typeof__(v32),
                       PSEUDO_REGISTER(unsigned long long, "x3", "=r")),
       v58 = COERCE_AS(__typeof__(v58),
@@ -3028,7 +3031,8 @@ LABEL_51:
                       PSEUDO_REGISTER(unsigned long long, "x3", "=r")),
       v8 = COERCE_AS(__typeof__(v8),
                      PSEUDO_REGISTER(unsigned long long, "x3", "=r"));
-  result = X8CALL_X0(void*, SdkRoutine_87a2f0((void*)(&v112_.v116), v95, v92)),
+  result = X8CALL_X0(void*, nerd_linear_algebra_op_mul_87a2f0_plt(
+                                (void*)(&v112_.v116), v95, v92)),
   v32 = COERCE_AS(__typeof__(v32),
                   PSEUDO_REGISTER(unsigned long long, "x3", "=r")),
   v58 = COERCE_AS(__typeof__(v58),
@@ -4421,7 +4425,7 @@ __attribute__((swiftcall)) void math_724480(PSEUDO_X8 x8_, float* a1)
   v37[1] = v12;
   v37[2] = v13;
   v37[3] = v14;
-  v15 = SdkRoutine_87a330(v37) * 0x1.0000000000000p-1f,
+  v15 = nerd_linear_algebra_sinc_plt(v37) * 0x1.0000000000000p-1f,
   v16 = COERCE_AS(__typeof__(v16), PSEUDO_REGISTER(float, "s1", "=w")),
   v18 = COERCE_AS(__typeof__(v18), PSEUDO_REGISTER(float, "s2", "=w")),
   v20 = COERCE_AS(__typeof__(v20), PSEUDO_REGISTER(float, "s3", "=w"));

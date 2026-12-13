@@ -2,11 +2,13 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_751ac0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_87ada0(_QWORD, _QWORD);
-__int64 SdkRoutine_87adb0(_QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_87add0(_QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_87adf0(void);
+__int64 nerd_gillette_internal_otete_751ac0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 nerd_gillette_internal_otete_ImageCodec2_Encode_plt(_QWORD, _QWORD);
+__int64 nerd_gillette_internal_otete_ImageCodec2_DecodeInPlace_87adb0_plt(
+    _QWORD, _QWORD, _QWORD);
+__int64 nerd_gillette_internal_otete_ImageCodec2_DecodeInPlace_87add0_plt(
+    _QWORD, _QWORD, _QWORD);
+__int64 nerd_gillette_internal_otete_ImageCodec2_EncodeWithQuints_plt(void);
 __int64 memset_plt(void* this_, void*, int, unsigned __int64);
 __int64 nerd_gillette_internal_otete_ImageCodec2_Quantization_plt(_QWORD,
                                                                   _QWORD,
@@ -1056,7 +1058,9 @@ nerd_gillette_internal_otete_ImageCodec2_DecodeInPlace_74dc00(__int64 a1,
   _BYTE v3[4];
 
   v3[0] = 0;
-  return SdkRoutine_87adb0(a1, a2, v3) & 1;
+  return nerd_gillette_internal_otete_ImageCodec2_DecodeInPlace_87adb0_plt(
+             a1, a2, v3) &
+         1;
 }
 
 __int64
@@ -1067,7 +1071,9 @@ nerd_gillette_internal_otete_ImageCodec2_DecodeInPlace_74ead0(__int64 a1,
   _BYTE v3[4];
 
   v3[0] = 0;
-  return SdkRoutine_87add0(a1, a2, v3) & 1;
+  return nerd_gillette_internal_otete_ImageCodec2_DecodeInPlace_87add0_plt(
+             a1, a2, v3) &
+         1;
 }
 
 __int64 nerd_gillette_internal_otete_ImageCodec2_EncodeInPlace(__int64* a1,
@@ -1326,7 +1332,7 @@ LABEL_33:
   *(_BYTE*)(v29 + ((v22 + 7) >> 3)) |= (v21 & 1) << ((v22 + 7) & 7);
   a1[1] = v22 + 8;
 LABEL_47:
-  SdkRoutine_87ada0(a2, a3);
+  nerd_gillette_internal_otete_ImageCodec2_Encode_plt(a2, a3);
   v118 = 0x500000001LL;
   LODWORD(v119) = 25;
   v54 = *((unsigned int*)a2 + 3);
@@ -1616,7 +1622,7 @@ bool nerd_gillette_internal_otete_ImageCodec2_EncodeInPlaceOnlyQuints(
     *(_BYTE*)(*a1 + (v9 >> 3)) |= 1 << (v9 & 7);
     a1[1] = v2;
   LABEL_4:
-    SdkRoutine_87adf0();
+    nerd_gillette_internal_otete_ImageCodec2_EncodeWithQuints_plt();
     return v2 < 0x1B61;
   }
   if (v2 <= 0x1B60) {
@@ -1681,11 +1687,12 @@ double nerd_gillette_internal_otete_ImageCodec2_EncodeWithQuints(
   v51 = 1;
   v47 = &v50;
   v48 = &v51;
-  SdkRoutine_751ac0(&v47, v4, 0, **(unsigned __int8**)a3);
-  SdkRoutine_751ac0(&v47, *a2 + 1, **a2,
-                    *(unsigned __int8*)(*(_QWORD*)a3 + 1LL));
-  SdkRoutine_751ac0(&v47, &(*a2)[*((unsigned int*)a2 + 4)], **a2,
-                    *(unsigned __int8*)(*(_QWORD*)a3 + a3[4]));
+  nerd_gillette_internal_otete_751ac0(&v47, v4, 0, **(unsigned __int8**)a3);
+  nerd_gillette_internal_otete_751ac0(&v47, *a2 + 1, **a2,
+                                      *(unsigned __int8*)(*(_QWORD*)a3 + 1LL));
+  nerd_gillette_internal_otete_751ac0(
+      &v47, &(*a2)[*((unsigned int*)a2 + 4)], **a2,
+      *(unsigned __int8*)(*(_QWORD*)a3 + a3[4]));
   v7 = *((unsigned int*)a2 + 2);
   v6 = *((unsigned int*)a2 + 3);
   if ((unsigned int)v7 >= 3) {
@@ -1703,8 +1710,8 @@ double nerd_gillette_internal_otete_ImageCodec2_EncodeWithQuints(
       else {
         v12 = 0;
       }
-      SdkRoutine_751ac0(&v47, v9 + 2, v12,
-                        *(unsigned __int8*)(*(_QWORD*)a3 + v8++ + 2));
+      nerd_gillette_internal_otete_751ac0(
+          &v47, v9 + 2, v12, *(unsigned __int8*)(*(_QWORD*)a3 + v8++ + 2));
     } while (v7 - 2 != v8);
   }
   if ((unsigned int)v6 < 3) {
@@ -1726,8 +1733,9 @@ double nerd_gillette_internal_otete_ImageCodec2_EncodeWithQuints(
     else {
       v17 = 0;
     }
-    SdkRoutine_751ac0(&v47, &(*a2)[i * v14], v17,
-                      *(unsigned __int8*)(*(_QWORD*)a3 + i * a3[4]));
+    nerd_gillette_internal_otete_751ac0(
+        &v47, &(*a2)[i * v14], v17,
+        *(unsigned __int8*)(*(_QWORD*)a3 + i * a3[4]));
   }
   if ((unsigned int)v7 >= 2) {
   LABEL_21:

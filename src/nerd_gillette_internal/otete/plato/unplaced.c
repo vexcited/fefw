@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_87ad60(_QWORD, _QWORD);
-__int64 SdkRoutine_87ad70(_QWORD, _QWORD);
+__int64 nerd_gillette_internal_otete_Serialize_87ad60_plt(_QWORD, _QWORD);
+__int64 nerd_gillette_internal_otete_Serialize_87ad70_plt(_QWORD, _QWORD);
 __int64 memset_plt(void* this_, void*, int, unsigned __int64);
 __int64 nerd_gillette_internal_otete_plato_DecodePacketROK(
     unsigned __int8* a1, __int64 a2, __int64 a3, unsigned __int64* a4);
@@ -34,7 +34,7 @@ __int64 nerd_gillette_internal_otete_plato_DecodePacketROK(unsigned __int8* a1,
   v19[0] = a2;
   v19[1] = v9;
   v18 = v19;
-  v10 = SdkRoutine_87ad60(a1, &v18);
+  v10 = nerd_gillette_internal_otete_Serialize_87ad60_plt(a1, &v18);
   v11 = 0;
   if ((v10 & 1) != 0) {
     if (a1[3] >= 0x2Fu) {
@@ -47,7 +47,7 @@ __int64 nerd_gillette_internal_otete_plato_DecodePacketROK(unsigned __int8* a1,
       v13 = a1 + 12;
       v14 = v12 - 1;
       do {
-        v11 = SdkRoutine_87ad70(v13, &v18);
+        v11 = nerd_gillette_internal_otete_Serialize_87ad70_plt(v13, &v18);
         v16 = v14-- != 0;
         if ((v11 & 1) == 0) {
           break;

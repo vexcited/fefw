@@ -2,8 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_863c00(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                          _QWORD, _QWORD, _DWORD, _DWORD);
+__int64 nn_util_CreateOscMessageByteArray_plt(_QWORD, _QWORD, _QWORD, _QWORD,
+                                              _QWORD, _QWORD, _QWORD, _QWORD,
+                                              _DWORD, _DWORD);
 __int64
     nn_audio_capture_detail_SystemAudioCaptureServerImplBase_CopyCaptureTypeName_plt(
         _QWORD, _QWORD);
@@ -154,9 +155,9 @@ LABEL_80:
   *((_DWORD*)this_ + 14336) = v11;
   nn_audio_capture_detail_SystemAudioCaptureServerImplBase_CopyCaptureTypeName_plt(
       v25, v7);
-  v21 = SdkRoutine_863c00((char*)this_ + 57348, 15616,
-                          "/SystemAudioCapture/Response/Initialize", 1, 5, v25,
-                          6, 4, 5, 7);
+  v21 = nn_util_CreateOscMessageByteArray_plt(
+      (char*)this_ + 57348, 15616, "/SystemAudioCapture/Response/Initialize", 1,
+      5, v25, 6, 4, 5, 7);
   {
     v22 = *(_QWORD*)this_;
     __asm__ volatile("" ::"r"(v22));

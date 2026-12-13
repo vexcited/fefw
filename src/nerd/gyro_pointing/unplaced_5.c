@@ -7,8 +7,8 @@
 __attribute__((swiftcall)) void
     nerd_gyro_pointing_GyroPointingStateDetector_GetSensorCovariance_plt(
         PSEUDO_X8, _QWORD);
-__int64 SdkRoutine_879cb0(__int64, unsigned __int64, __int64, unsigned __int64,
-                          unsigned __int64);
+__int64 nerd_GaussJordanInversionROK_plt(__int64, unsigned __int64, __int64,
+                                         unsigned __int64, unsigned __int64);
 __int64 nerd_gyro_pointing_GyroPointingCore_FeedImuSampleNoUpdate_plt(__int64,
                                                                       __int64);
 __int64 nerd_gyro_pointing_GyroPointingStateDetector_AddCorrectedGlobalAcc_plt(
@@ -16,7 +16,7 @@ __int64 nerd_gyro_pointing_GyroPointingStateDetector_AddCorrectedGlobalAcc_plt(
 __int64 nerd_gyro_pointing_GyroPointingStateDetector_AddSample_plt(__int64,
                                                                    __int64);
 __int64 nerd_gyro_pointing_GyroPointingStateDetector_IsMoving_plt(__int64);
-float SdkRoutine_879ca0(__int64, __int64);
+float nerd_linear_algebra_op_mul_plt(__int64, __int64);
 float atan2f_plt(float, float);
 float cosf_plt(float);
 float nerd_gyro_pointing_GyroPointingStateDetector_GetVelVarTime_plt(__int64);
@@ -532,7 +532,9 @@ void nerd_gyro_pointing_6ffa60(__int64 a1, __int64* a2)
           }
           v292_.v292 = __PAIR64__(v53, v52);
           *(float*)&v292_.v293 = v54 - v44;
-          v55 = SdkRoutine_879ca0((__int64)&v267, (__int64)&v292_.v292) / v48,
+          v55 = nerd_linear_algebra_op_mul_plt((__int64)&v267,
+                                               (__int64)&v292_.v292) /
+                v48,
           v56 = COERCE_AS(__typeof__(v56), PSEUDO_REGISTER(float, "s1", "=w")),
           v58 = COERCE_AS(__typeof__(v58), PSEUDO_REGISTER(float, "s2", "=w"));
           v57 = v56 / v48;
@@ -875,8 +877,8 @@ void nerd_gyro_pointing_6ffa60(__int64 a1, __int64* a2)
                 }
                 v296_.v296[0] = *v42;
                 v296_.v296[1] = v134;
-                if ((SdkRoutine_879cb0((__int64)v296_.v296, 3u, (__int64)&v267,
-                                       3u, 3u) &
+                if ((nerd_GaussJordanInversionROK_plt((__int64)v296_.v296, 3u,
+                                                      (__int64)&v267, 3u, 3u) &
                      1) == 0) {
                   v296_.v299 = 0;
                   v296_.v297 = 0;

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_85fa00(_QWORD, _QWORD);
+__int64 nn_account_AsyncContext_op_assign_plt(_QWORD, _QWORD);
 __int64 nn_account_AsyncContext_AsyncContext_plt_85f9f0(_QWORD, _QWORD);
 __int64 nn_account_AsyncContext_Destroy_AsyncContext_plt_85fa10(_QWORD);
 __int64 nn_account_DeviceMigrationUserImporter_RegisterAllUsers(__int64* a1,
@@ -33,7 +33,7 @@ __int64 nn_account_DeviceMigrationUserImporter_RegisterAllUsers(__int64* a1,
     v7 = v10;
     v10 = 0;
     nn_account_AsyncContext_AsyncContext_plt_85f9f0(v9, v7);
-    SdkRoutine_85fa00(a2, v9);
+    nn_account_AsyncContext_op_assign_plt(a2, v9);
     nn_account_AsyncContext_Destroy_AsyncContext_plt_85fa10(v9);
   }
   if (v10 != 0) {

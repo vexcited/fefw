@@ -200,7 +200,7 @@ __int64 unplaced_23b8b0(__int64 a1);
 __int64 unplaced_23b8c0(__int64 a1);
 __int64 unplaced_23b8d0(__int64 a1);
 extern _UNKNOWN* SdkData_e4c300;
-__int64 SdkRoutine_23a7f0();
+__int64 nn_audio_server_23a7f0_23a7f0();
 
 __int64 nn_audio_server_238b20(_QWORD* a1)
 {
@@ -2021,7 +2021,7 @@ __int64 nn_audio_server_23b8e0()
   v1[1] = &SdkData_f1f018;
   *((_QWORD*)SdkData_f1f018 + 1) = &SdkData_f1f068;
   SdkData_f1f018 = v1;
-  return fw_rtld_RegisterCrtDestructor((__int64)SdkRoutine_23a7f0,
+  return fw_rtld_RegisterCrtDestructor((__int64)nn_audio_server_23a7f0_23a7f0,
                                        (__int64)&SdkData_f1f010,
                                        (__int64)&SdkData_e4c300);
 }

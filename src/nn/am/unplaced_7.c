@@ -2,11 +2,11 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_1c96e4(__int64);
-__int64 SdkRoutine_1c9760(__int64, __int64);
-__int64 SdkRoutine_1c9854(__int64, int);
-__int64 SdkRoutine_1d3d5c(__int64);
-__int64 SdkRoutine_1d3d98(_DWORD*);
+__int64 SdkHr_1c96e4(__int64);
+__int64 SdkHr_1c9760(__int64, __int64);
+__int64 SdkHr_1c9854(__int64, int);
+__int64 SdkHr_1d3d5c(__int64);
+__int64 SdkHr_1d3d98(_DWORD*);
 __int64 am_interface_accessors_1c6b2c();
 __int64 am_interface_accessors_1c6b88(_QWORD*);
 __int64 am_service_proxy_1d5a68();
@@ -156,12 +156,12 @@ __int64 nn_am_1c7698(void* this_)
     ++SdkData_efeeac;
   }
   else {
-    SdkRoutine_1c96e4((__int64)SdkData_efd3a0);
+    SdkHr_1c96e4((__int64)SdkData_efd3a0);
     {
       v1 = SdkData_efd3a0[0];
       __asm__ volatile("" ::"r"(v1));
     }
-    v2 = SdkRoutine_1c9760((__int64)&SdkData_efed50, (__int64)&SdkData_efed50);
+    v2 = SdkHr_1c9760((__int64)&SdkData_efed50, (__int64)&SdkData_efed50);
     nn_sf_hipc_InitializeHipcServiceResolution_plt(v2);
     LODWORD(v29) = 0;
     v3 = nn_sf_hipc_ConnectToHipcService_plt((__int64)&v29, "appletAE");
@@ -174,8 +174,8 @@ __int64 nn_am_1c7698(void* this_)
       v24 = v3;
       nn_sf_hipc_FinalizeHipcServiceResolution_plt(v3);
       SdkData_efed50 = SdkData_e86d80 + 16;
-      SdkRoutine_1d3d5c((__int64)&SdkData_efed50);
-      SdkRoutine_1d3d98(SdkData_efd3a0);
+      SdkHr_1d3d5c((__int64)&SdkData_efed50);
+      SdkHr_1d3d98(SdkData_efd3a0);
       nn_os_SdkMutexType_Unlock_plt((__int64)&SdkData_efeea8);
       LODWORD(v30) = v24;
       nn_diag_detail_AbortImpl_plt_858db0((__int64)&v30);
@@ -195,7 +195,7 @@ __int64 nn_am_1c7698(void* this_)
       *(_QWORD*)v7 = nn_sf_hipc_client_AddDomainProxyReference_ptr_e59a88;
       *(_QWORD*)(v7 + 32) = &nn_sf_hipc_client_GetDomainProxyOwner_ptr_e59b28;
     }
-    v9 = SdkRoutine_1c9854((__int64)&SdkData_efed60, v4);
+    v9 = SdkHr_1c9854((__int64)&SdkData_efed60, v4);
     ++SdkData_efed8c;
     nn_sf_hipc_FinalizeHipcServiceResolution_plt(v9);
     SdkData_efeeac = 1;
@@ -460,12 +460,12 @@ __int64 nn_am_1c7de0(void* this_)
     ++SdkData_efeeac;
   }
   else {
-    SdkRoutine_1c96e4((__int64)SdkData_efd3a0);
+    SdkHr_1c96e4((__int64)SdkData_efd3a0);
     {
       v1 = SdkData_efd3a0[0];
       __asm__ volatile("" ::"r"(v1));
     }
-    v2 = SdkRoutine_1c9760((__int64)&SdkData_efed50, (__int64)&SdkData_efed50);
+    v2 = SdkHr_1c9760((__int64)&SdkData_efed50, (__int64)&SdkData_efed50);
     nn_sf_hipc_InitializeHipcServiceResolution_plt(v2);
     LODWORD(v31) = 0;
     v3 = nn_sf_hipc_ConnectToHipcService_plt((__int64)&v31, "appletAE");
@@ -478,8 +478,8 @@ __int64 nn_am_1c7de0(void* this_)
       v25 = v3;
       nn_sf_hipc_FinalizeHipcServiceResolution_plt(v3);
       SdkData_efed50 = SdkData_e86d80 + 16;
-      SdkRoutine_1d3d5c((__int64)&SdkData_efed50);
-      SdkRoutine_1d3d98(SdkData_efd3a0);
+      SdkHr_1d3d5c((__int64)&SdkData_efed50);
+      SdkHr_1d3d98(SdkData_efd3a0);
       nn_os_SdkMutexType_Unlock_plt((__int64)&SdkData_efeea8);
       LODWORD(v32) = v25;
       nn_diag_detail_AbortImpl_plt_858db0((__int64)&v32);
@@ -499,7 +499,7 @@ __int64 nn_am_1c7de0(void* this_)
       *(_QWORD*)v7 = nn_sf_hipc_client_AddDomainProxyReference_ptr_e59f28;
       *(_QWORD*)(v7 + 32) = &nn_sf_hipc_client_GetDomainProxyOwner_ptr_e59fc8;
     }
-    v9 = SdkRoutine_1c9854((__int64)&SdkData_efed60, v4);
+    v9 = SdkHr_1c9854((__int64)&SdkData_efed60, v4);
     ++SdkData_efed8c;
     nn_sf_hipc_FinalizeHipcServiceResolution_plt(v9);
     SdkData_efeeac = 1;

@@ -2,14 +2,19 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void SdkRoutine_87a0a0(PSEUDO_X8, _QWORD, _QWORD);
-__attribute__((swiftcall)) void SdkRoutine_87a0b0(PSEUDO_X8, _QWORD, _QWORD);
-__attribute__((swiftcall)) void SdkRoutine_87a2e0(PSEUDO_X8, _QWORD, _QWORD);
-__attribute__((swiftcall)) void SdkRoutine_87a2f0(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void
+    nerd_linear_algebra_op_mul_87a0a0_plt(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void nerd_linear_algebra_cross_plt(PSEUDO_X8, _QWORD,
+                                                              _QWORD);
+__attribute__((swiftcall)) void
+    nerd_linear_algebra_op_mul_87a2e0_plt(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void
+    nerd_linear_algebra_op_mul_87a2f0_plt(PSEUDO_X8, _QWORD, _QWORD);
 __attribute__((swiftcall)) void math_716760(PSEUDO_X8, float*);
 __attribute__((swiftcall)) void math_71ec60(PSEUDO_X8, __int64, _QWORD*,
                                             __int64, unsigned __int64);
-__int64 SdkRoutine_87a2d0(_QWORD);
+__int64
+    nerd_linear_algebra_LInverseSymmetricPositiveDefiniteInPlace_plt(_QWORD);
 __int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
 __int64 memset_plt(void* this_, void*, int, unsigned __int64);
 unsigned __int64* fw_math_LookupStateIndex(unsigned __int64*, __int64*);
@@ -424,7 +429,8 @@ __attribute__((swiftcall)) void math_70b0c0(PSEUDO_X8 x8_, float* a1, float a3,
   v14 = *((_QWORD**)a1 + 9);
   v15 = *((_QWORD*)a1 + 10);
   v171_.v171 = &v186_.v186;
-  SdkRoutine_87a0a0((void*)(&v180_.v180), &v171_.v171, &v192_.v192);
+  nerd_linear_algebra_op_mul_87a0a0_plt((void*)(&v180_.v180), &v171_.v171,
+                                        &v192_.v192);
   v16 = v186_.v188;
   v17 = v180_.v182;
   v18 = v180_.v180;
@@ -727,7 +733,7 @@ LABEL_51:
   v38 = nullptr;
   LOBYTE(v74) = -1;
 LABEL_54:
-  SdkRoutine_87a0b0((void*)(&v171_.v171), &v186_.v186, &v192_.v192);
+  nerd_linear_algebra_cross_plt((void*)(&v171_.v171), &v186_.v186, &v192_.v192);
   v75 = v171_.v173;
   v76 = v171_.v171;
   if (v171_.v171 != nullptr) {

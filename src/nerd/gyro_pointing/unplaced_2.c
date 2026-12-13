@@ -2,8 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void SdkRoutine_87a0a0(PSEUDO_X8, _QWORD, _QWORD);
-__attribute__((swiftcall)) void SdkRoutine_87a0b0(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void nerd_linear_algebra_op_mul_plt(PSEUDO_X8,
+                                                               _QWORD, _QWORD);
+__attribute__((swiftcall)) void nerd_linear_algebra_cross_plt(PSEUDO_X8, _QWORD,
+                                                              _QWORD);
 __int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
 __int64 memset_plt(__int64, int, unsigned __int64);
 extern __int64 SdkData_e89100;
@@ -529,7 +531,7 @@ __attribute__((swiftcall)) void nerd_gyro_pointing_720480(PSEUDO_X8 x8_,
   v115_.v122 = v18;
   v124 = &v115_.v115;
   v113_.v113 = v19;
-  SdkRoutine_87a0a0((void*)(&v104_.v104), &v124, &v113_.v113);
+  nerd_linear_algebra_op_mul_plt((void*)(&v104_.v104), &v124, &v113_.v113);
   v20 = v104_.v104;
   v101 = *(float*)&v104_.v106;
   if (v4 != 0) {
@@ -810,7 +812,7 @@ LABEL_55:
   v74 = *(_QWORD*)a2;
   LODWORD(v104_.v112) = v73;
   v113_.v113 = v74;
-  SdkRoutine_87a0b0((void*)(&v115_.v115), &v104_.v104, &v113_.v113);
+  nerd_linear_algebra_cross_plt((void*)(&v115_.v115), &v104_.v104, &v113_.v113);
   v75 = *(float*)&v115_.v117;
   v76 = v115_.v115;
   if (v40 != 0) {

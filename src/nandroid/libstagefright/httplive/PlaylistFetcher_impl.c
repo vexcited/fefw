@@ -14,11 +14,11 @@ __attribute__((swiftcall)) void nandroid_DataURISource_Create_plt(PSEUDO_X8,
                                                                   _QWORD);
 __attribute__((swiftcall)) void nandroid_M3UParser_meta_plt(PSEUDO_X8, _QWORD);
 __int64 SdkRoutine_4c3860(__int64, __int64, _QWORD**);
-__int64 SdkRoutine_4d4780(__int64);
-__int64 SdkRoutine_86e160(_QWORD, _QWORD);
-__int64 SdkRoutine_86ec90(_QWORD, _QWORD);
-__int64 SdkRoutine_86f350(_QWORD, _QWORD);
-__int64 SdkRoutine_870550(_QWORD, _QWORD);
+__int64 nn_movie_detail_4d4780(__int64);
+__int64 nandroid_AString_op_assign_plt(_QWORD, _QWORD);
+__int64 nandroid_sp_op_assign_86ec90_plt(_QWORD, _QWORD);
+__int64 nandroid_AString_op_eq_plt(_QWORD, _QWORD);
+__int64 nandroid_sp_op_assign_870550_plt(_QWORD, _QWORD);
 __int64 __cxa_guard_acquire_plt(_QWORD);
 __int64 __cxa_guard_release_plt(_QWORD);
 __int64 isxdigit_plt(_QWORD);
@@ -224,7 +224,7 @@ __int64 nandroid_PlaylistFetcher_decryptBuffer(__int64 a1, __int64 a2,
   LABEL_5:
     v9 = (_QWORD*)(a1 + 456);
     nandroid_AString_AString_plt_86da90(&v60_.v60, "NONE");
-    SdkRoutine_86e160(v58, &v60_.v60);
+    nandroid_AString_op_assign_plt(v58, &v60_.v60);
     nandroid_AString_Destroy_AString_plt(&v60_.v60);
   }
   else {
@@ -247,7 +247,7 @@ __int64 nandroid_PlaylistFetcher_decryptBuffer(__int64 a1, __int64 a2,
     v9 = (_QWORD*)(a1 + 456);
     if ((a4 & 1) != 0 && *(_QWORD*)(a1 + 456) != 0) {
       nandroid_AString_AString_plt_86da90(&v60_.v60, "SAMPLE-AES");
-      v22 = SdkRoutine_86f350(v58, &v60_.v60);
+      v22 = nandroid_AString_op_eq_plt(v58, &v60_.v60);
       v23 = nandroid_AString_Destroy_AString_plt(&v60_.v60);
       if ((v22 & 1) == 0) {
         v24 = *v9;
@@ -270,18 +270,18 @@ __int64 nandroid_PlaylistFetcher_decryptBuffer(__int64 a1, __int64 a2,
     nandroid_RefBase_decStrong_plt(v60_.v60, &v60_.v60);
   }
   nandroid_AString_AString_plt_86da90(&v60_.v60, "NONE");
-  v12 = SdkRoutine_86f350(v58, &v60_.v60);
+  v12 = nandroid_AString_op_eq_plt(v58, &v60_.v60);
   nandroid_AString_Destroy_AString_plt(&v60_.v60);
   if ((v12 & 1) != 0) {
     v13 = 0;
     goto LABEL_90;
   }
   nandroid_AString_AString_plt_86da90(&v60_.v60, "SAMPLE-AES");
-  v14 = SdkRoutine_86f350(v58, &v60_.v60);
+  v14 = nandroid_AString_op_eq_plt(v58, &v60_.v60);
   nandroid_AString_Destroy_AString_plt(&v60_.v60);
   if ((v14 & 1) == 0) {
     nandroid_AString_AString_plt_86da90(&v60_.v60, "AES-128");
-    v15 = SdkRoutine_86f350(v58, &v60_.v60);
+    v15 = nandroid_AString_op_eq_plt(v58, &v60_.v60);
     nandroid_AString_Destroy_AString_plt(&v60_.v60);
     if ((v15 & 1) == 0) {
       v13 = -1010;
@@ -323,9 +323,9 @@ __int64 nandroid_PlaylistFetcher_decryptBuffer(__int64 a1, __int64 a2,
         if ((*(unsigned int (**)(__int64, _QWORD*))(*(_QWORD*)v26 + 16LL))(
                 v26, v53) == 0 &&
             (v53[0] & 0x8000000000000000LL) == 0) {
-          v27 = SdkRoutine_4d4780(64);
+          v27 = nn_movie_detail_4d4780(64);
           nandroid_ABuffer_ABuffer_plt_86e010(v27, v53[0]);
-          SdkRoutine_86ec90(&v56, v27);
+          nandroid_sp_op_assign_86ec90_plt(&v56, v27);
           (*(void (**)(__int64, _QWORD, _QWORD, _QWORD))(
               *(_QWORD*)v60_.v60 + 8LL))(v60_.v60, 0, v56[3] + v56[5], v53[0]);
           nandroid_ABuffer_setRange_plt(v56, 0, v53[0]);
@@ -450,7 +450,7 @@ __int64 nandroid_PlaylistFetcher_decryptBuffer(__int64 a1, __int64 a2,
         *(_QWORD*)(a1 + 416) = v54_.v54;
         *(_QWORD*)(a1 + 424) = v35;
         nandroid_AString_AString_plt_86da90(v53, "SAMPLE-AES");
-        v36 = SdkRoutine_86f350(v58, v53);
+        v36 = nandroid_AString_op_eq_plt(v58, v53);
         nandroid_AString_Destroy_AString_plt(v53);
         if ((v36 & 1) != 0) {
           v53[0] = 0;
@@ -458,9 +458,9 @@ __int64 nandroid_PlaylistFetcher_decryptBuffer(__int64 a1, __int64 a2,
           nandroid_ABuffer_CreateAsCopy_plt((void*)(v53), a1 + 432, 16);
           v52 = 0;
           nandroid_ABuffer_CreateAsCopy_plt((void*)(&v52), a1 + 416, 16);
-          v37 = SdkRoutine_4d4780(1344);
+          v37 = nn_movie_detail_4d4780(1344);
           nandroid_AMessage_AMessage_plt_86da50(v37);
-          SdkRoutine_870550(v9, v37);
+          nandroid_sp_op_assign_870550_plt(v9, v37);
           nandroid_AMessage_setBuffer_plt(*(_QWORD*)(a1 + 456), "keyData", v53);
           nandroid_AMessage_setBuffer_plt(*(_QWORD*)(a1 + 456), "initVec",
                                           &v52);
@@ -475,7 +475,7 @@ __int64 nandroid_PlaylistFetcher_decryptBuffer(__int64 a1, __int64 a2,
       nandroid_AString_Destroy_AString_plt(&v60_.v60);
     }
     nandroid_AString_AString_plt_86da90(&v60_.v60, "SAMPLE-AES");
-    v38 = SdkRoutine_86f350(v58, &v60_.v60);
+    v38 = nandroid_AString_op_eq_plt(v58, &v60_.v60);
     nandroid_AString_Destroy_AString_plt(&v60_.v60);
     if ((v38 & 1) != 0 || (v39 = *(_QWORD*)(*(_QWORD*)a3 + 48LL)) == 0) {
       v13 = 0;
@@ -1500,7 +1500,7 @@ __int64 nandroid_PlaylistFetcher_onDownloadNext(void* this_)
         }
         if (v73[6] != 0) {
           nandroid_AString_AString_plt_86da90(v67, "NONE");
-          if ((SdkRoutine_86f350(&v68, v67) & 1) != 0) {
+          if ((nandroid_AString_op_eq_plt(&v68, v67) & 1) != 0) {
             nandroid_AString_Destroy_AString_plt(v67);
           LABEL_117:
             v59 = *((_QWORD*)this_ + 11);

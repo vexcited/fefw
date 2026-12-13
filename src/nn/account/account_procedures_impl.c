@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_85fa00(_QWORD, _QWORD);
+__int64 nn_account_AsyncContext_op_assign_plt(_QWORD, _QWORD);
 __int64 nn_account_AsyncContext_AsyncContext_plt_85f9f0(_QWORD, __int64);
 __int64 nn_account_AsyncContext_Destroy_AsyncContext_plt_85fa10(_QWORD);
 __int64 nn_account_detail_OAuthProcedureBase_GetPtr_plt(_QWORD);
@@ -40,7 +40,7 @@ nn_account_NintendoAccountLinkageProcedure_ApplyAsyncWithAuthorizedToken(
     }
     v15 = 0;
     nn_account_AsyncContext_AsyncContext_plt_85f9f0(v12, (v15));
-    SdkRoutine_85fa00(a2, v12);
+    nn_account_AsyncContext_op_assign_plt(a2, v12);
     nn_account_AsyncContext_Destroy_AsyncContext_plt_85fa10(v12);
   }
   if (v15 != 0) {

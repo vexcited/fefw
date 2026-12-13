@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_860020(_QWORD, _QWORD);
+__int64
+    nn_account_NintendoAccountAuthorizationRequestContext_op_assign_plt(_QWORD,
+                                                                        _QWORD);
 __int64 nn_account_GetUserId_plt(_QWORD, _QWORD);
 __int64
     nn_account_NintendoAccountAuthorizationRequestContext_Destroy_NintendoAccountAuthorizationRequestContext_plt(
@@ -72,7 +74,8 @@ __int64 nn_account_CreateNintendoAccountAuthorizationRequest(
         v14 = nn_account_NintendoAccountAuthorizationRequestContext_Invoke_plt(
             v17);
         if (v14 == 0) {
-          SdkRoutine_860020(a1, v17);
+          nn_account_NintendoAccountAuthorizationRequestContext_op_assign_plt(
+              a1, v17);
         }
         nn_account_NintendoAccountAuthorizationRequestContext_Destroy_NintendoAccountAuthorizationRequestContext_plt(
             v17);

@@ -3,8 +3,8 @@
 #pragma GCC visibility push(hidden)
 
 __int64 SdkRoutine_4c3860(__int64, __int64, _QWORD**);
-__int64 SdkRoutine_857220(_QWORD, _QWORD);
-__int64 SdkRoutine_85e050(unsigned __int64);
+__int64 operator_delete_sized_plt(_QWORD, _QWORD);
+__int64 operator_new_plt(unsigned __int64);
 __int64 __cxa_guard_acquire_plt(_QWORD);
 __int64 __cxa_guard_release_plt(_QWORD);
 __int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
@@ -334,7 +334,7 @@ __int64 ESQueue_542fc0(__int64* a1, __int64 a2, __int64 a3, unsigned __int64 a4)
     if (result != 0) {
       a1[1] = result;
       v9 = a4;
-      result = SdkRoutine_857220(result, v5 - result);
+      result = operator_delete_sized_plt(result, v5 - result);
       a4 = v9;
       v5 = 0;
       a1[1] = 0;
@@ -354,7 +354,7 @@ __int64 ESQueue_542fc0(__int64* a1, __int64 a2, __int64 a3, unsigned __int64 a4)
     else {
       v11 = v10;
     }
-    result = SdkRoutine_85e050(v11);
+    result = operator_new_plt(v11);
     v12 = a3 - a2;
     v13 = result;
     *a1 = result;

@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_87adc0(_QWORD);
-__int64 SdkRoutine_87ade0(_QWORD);
+__int64 nerd_gillette_internal_otete_ImageCodec2_Decode_87adc0_plt(_QWORD);
+__int64 nerd_gillette_internal_otete_ImageCodec2_Decode_87ade0_plt(_QWORD);
 __int64 memset_plt(__int64, int, unsigned __int64);
 __int64 nerd_gillette_internal_otete_74dc40(__int64* a1, __int64* a2, float a3);
 __int64 nerd_gillette_internal_otete_74eb00(__int64* a1, __int64* a2, float a3);
@@ -757,7 +757,7 @@ LABEL_45:
     }
   }
 LABEL_106:
-  SdkRoutine_87adc0(a1);
+  nerd_gillette_internal_otete_ImageCodec2_Decode_87adc0_plt(a1);
   v135 = *((unsigned int*)a1 + 3);
   if ((_DWORD)v135 != 0) {
     v136 = *((_DWORD*)a1 + 2);
@@ -1572,7 +1572,7 @@ LABEL_26:
     }
   }
 LABEL_87:
-  SdkRoutine_87ade0(a1);
+  nerd_gillette_internal_otete_ImageCodec2_Decode_87ade0_plt(a1);
   v114 = *((unsigned int*)a1 + 3);
   if ((_DWORD)v114 != 0) {
     v115 = *((_DWORD*)a1 + 2);
@@ -2400,7 +2400,7 @@ LABEL_26:
     }
   }
 LABEL_88:
-  SdkRoutine_87ade0(a1);
+  nerd_gillette_internal_otete_ImageCodec2_Decode_87ade0_plt(a1);
   v113 = *((unsigned int*)a1 + 3);
   if ((_DWORD)v113 == 0) {
     return 1;

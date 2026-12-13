@@ -8,12 +8,12 @@ struct PseudoSret {
 __attribute__((swiftcall)) void nandroid_M3UParser_unquoteString_plt(PSEUDO_X8,
                                                                      _QWORD);
 __int64 SdkRoutine_4c3860(__int64, __int64, _QWORD**);
-__int64 SdkRoutine_4d4780(__int64);
-__int64 SdkRoutine_86e160(_QWORD, _QWORD);
-__int64 SdkRoutine_86f350(_QWORD, _QWORD);
-__int64 SdkRoutine_86fe70(_QWORD, _QWORD);
-__int64 SdkRoutine_870550(_QWORD, _QWORD);
-__int64 SdkRoutine_8705a0(_QWORD);
+__int64 nn_movie_detail_4d4780(__int64);
+__int64 nandroid_AString_op_assign_plt(_QWORD, _QWORD);
+__int64 nandroid_AString_op_eq_plt(_QWORD, _QWORD);
+__int64 nandroid_sp_op_assign_86fe70_plt(_QWORD, _QWORD);
+__int64 nandroid_sp_op_assign_870550_plt(_QWORD, _QWORD);
+__int64 nandroid_sp_clear_plt(_QWORD);
 __int64 __cxa_guard_acquire_plt(_QWORD);
 __int64 __cxa_guard_release_plt(_QWORD);
 __int64 nandroid_AMessage_AMessage_plt_86da50(__int64);
@@ -540,7 +540,7 @@ __int64 nandroid_M3UParser_parse(void* this_, _BYTE* a2, unsigned __int64 a3)
     }
     if (v7 == 0) {
       nandroid_AString_AString_plt_86da90(&v56_.v56, "#EXTM3U");
-      v11 = SdkRoutine_86f350(v60, &v56_.v56);
+      v11 = nandroid_AString_op_eq_plt(v60, &v56_.v56);
       nandroid_AString_Destroy_AString_plt(&v56_.v56);
       if ((v11 & 1) != 0) {
         *((_BYTE*)this_ + 64) = 1;
@@ -660,9 +660,9 @@ __int64 nandroid_M3UParser_parse(void* this_, _BYTE* a2, unsigned __int64 a3)
       }
       v18 = v59;
       if (v59 == 0) {
-        v19 = SdkRoutine_4d4780(1344);
+        v19 = nn_movie_detail_4d4780(1344);
         nandroid_AMessage_AMessage_plt_86da50(v19);
-        SdkRoutine_870550(&v59, v19);
+        nandroid_sp_op_assign_870550_plt(&v59, v19);
         v18 = v59;
       }
       nandroid_AMessage_setInt32_plt(v18, "discontinuity", 1);
@@ -694,9 +694,9 @@ __int64 nandroid_M3UParser_parse(void* this_, _BYTE* a2, unsigned __int64 a3)
     }
     v20 = v59;
     if (v59 == 0) {
-      v21 = SdkRoutine_4d4780(1344);
+      v21 = nn_movie_detail_4d4780(1344);
       nandroid_AMessage_AMessage_plt_86da50(v21);
-      SdkRoutine_870550(&v59, v21);
+      nandroid_sp_op_assign_870550_plt(&v59, v21);
       v20 = v59;
     }
     v22 = v55;
@@ -738,7 +738,7 @@ __int64 nandroid_M3UParser_parse(void* this_, _BYTE* a2, unsigned __int64 a3)
         nandroid_VectorImpl_push_plt_86e780((char*)this_ + 112);
         v29 = nandroid_VectorImpl_editItemLocation_plt(
             (char*)this_ + 112, *((_QWORD*)this_ + 16) - 1LL);
-        v30 = SdkRoutine_86e160(v29, v60);
+        v30 = nandroid_AString_op_assign_plt(v29, v60);
         v33 = *(_QWORD*)(v29 + 24);
         v32 = (__int64*)(v29 + 24);
         v31 = v33;
@@ -790,12 +790,12 @@ __int64 nandroid_M3UParser_parse(void* this_, _BYTE* a2, unsigned __int64 a3)
     if ((nandroid_AMessage_findString_plt(v59, "URI", &v56_.v56) & 1) != 0) {
       nandroid_AMessage_setInt64_plt(v59, "durationUs", 0);
       nandroid_AMessage_setInt64_plt(v59, "startTimeUs", 0);
-      SdkRoutine_86fe70((char*)this_ + 176, &v59);
+      nandroid_sp_op_assign_86fe70_plt((char*)this_ + 176, &v59);
       v25 = (void*)nandroid_AString_c_str_plt((char*)this_ + 40);
       v26 = (_BYTE*)nandroid_AString_c_str_plt(&v56_.v56);
       M3UParser_528a40(v25, v26, (__int64)this_ + 152);
     }
-    SdkRoutine_8705a0(&v59);
+    nandroid_sp_clear_plt(&v59);
     nandroid_AString_Destroy_AString_plt(&v56_.v56);
     goto LABEL_80;
   }

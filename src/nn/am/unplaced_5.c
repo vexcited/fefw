@@ -2,12 +2,12 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_1c96e4(__int64);
-__int64 SdkRoutine_1c9760(__int64, __int64);
-__int64 SdkRoutine_1c9854(__int64, int);
-__int64 SdkRoutine_1d3d5c(__int64);
-__int64 SdkRoutine_1d3d98(_DWORD*);
-__int64 SdkRoutine_1db688();
+__int64 SdkHr_1c96e4(__int64);
+__int64 SdkHr_1c9760(__int64, __int64);
+__int64 SdkHr_1c9854(__int64, int);
+__int64 SdkHr_1d3d5c(__int64);
+__int64 SdkHr_1d3d98(_DWORD*);
+__int64 SdkHr_1db688();
 __int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 memset_plt(__int64, int, unsigned __int64);
 __int64 nn_am_1c6580(__int64);
@@ -169,18 +169,18 @@ __int64 nn_am_1c8ec4(void* this_)
   nn_os_SdkMutexType_Lock_plt((__int64)&SdkData_efeea8);
   if (SdkData_efeeac != 0) {
     if (SdkData_efeeb0 == 0) {
-      SdkData_efeeb0 = (__int64)SdkRoutine_1db688;
+      SdkData_efeeb0 = (__int64)SdkHr_1db688;
       SdkData_efeeb8 = (__int64)SdkData_efd3a0;
     }
     ++SdkData_efeeac;
   }
   else {
-    SdkRoutine_1c96e4((__int64)SdkData_efd3a0);
+    SdkHr_1c96e4((__int64)SdkData_efd3a0);
     {
       v1 = SdkData_efd3a0[0];
       __asm__ volatile("" ::"r"(v1));
     }
-    v2 = SdkRoutine_1c9760((__int64)&SdkData_efed50, (__int64)&SdkData_efed50);
+    v2 = SdkHr_1c9760((__int64)&SdkData_efed50, (__int64)&SdkData_efed50);
     nn_sf_hipc_InitializeHipcServiceResolution_plt(v2);
     LODWORD(v21) = 0;
     v3 = nn_sf_hipc_ConnectToHipcService_plt((__int64)&v21, "appletAE");
@@ -193,8 +193,8 @@ __int64 nn_am_1c8ec4(void* this_)
       v17 = v3;
       nn_sf_hipc_FinalizeHipcServiceResolution_plt(v3);
       SdkData_efed50 = SdkData_e86d80 + 16;
-      SdkRoutine_1d3d5c((__int64)&SdkData_efed50);
-      SdkRoutine_1d3d98(SdkData_efd3a0);
+      SdkHr_1d3d5c((__int64)&SdkData_efed50);
+      SdkHr_1d3d98(SdkData_efd3a0);
       nn_os_SdkMutexType_Unlock_plt((__int64)&SdkData_efeea8);
       LODWORD(v22) = v17;
       nn_diag_detail_AbortImpl_plt_858db0((__int64)&v22);
@@ -214,12 +214,12 @@ __int64 nn_am_1c8ec4(void* this_)
       *(_QWORD*)v7 = nn_sf_hipc_client_AddDomainProxyReference_ptr;
       *(_QWORD*)(v7 + 32) = &nn_sf_hipc_client_GetDomainProxyOwner_ptr;
     }
-    v9 = SdkRoutine_1c9854((__int64)&SdkData_efed60, v4);
+    v9 = SdkHr_1c9854((__int64)&SdkData_efed60, v4);
     ++SdkData_efed8c;
     nn_sf_hipc_FinalizeHipcServiceResolution_plt(v9);
     SdkData_efeeac = 1;
     SdkData_efeea0 = v8;
-    SdkData_efeeb0 = (__int64)SdkRoutine_1db688;
+    SdkData_efeeb0 = (__int64)SdkHr_1db688;
     SdkData_efeeb8 = (__int64)SdkData_efd3a0;
   }
   nn_os_SdkMutexType_Unlock_plt((__int64)&SdkData_efeea8);

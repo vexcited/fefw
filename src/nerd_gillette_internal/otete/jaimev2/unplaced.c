@@ -5,17 +5,28 @@
 #pragma GCC visibility push(hidden)
 
 __attribute__((swiftcall)) void
-SdkRoutine_7477f0_alt1(PSEUDO_X8, __int16*) __asm__("SdkRoutine_7477f0");
-__int64 SdkRoutine_7477f0();
-__int64 SdkRoutine_87ac90(_QWORD, _QWORD);
-__int64 SdkRoutine_87acc0(_QWORD, _QWORD);
-__int64 SdkRoutine_87ace0(_QWORD, _QWORD, float);
-__int64 SdkRoutine_87ad00(_QWORD, _QWORD);
-__int64 SdkRoutine_87ad10(_QWORD, _QWORD);
-__int64 SdkRoutine_87ad20(_QWORD, _QWORD);
-__int64 SdkRoutine_87ad30(_QWORD, _QWORD);
-__int64 SdkRoutine_87ad40(_QWORD, _QWORD);
-__int64 SdkRoutine_87ad50(_QWORD, _QWORD);
+unplaced_7477f0_7477f0_alt1(PSEUDO_X8,
+                            __int16*) __asm__("unplaced_7477f0_7477f0");
+__int64 unplaced_7477f0_7477f0();
+__int64 nerd_gillette_internal_otete_jaimev1_Serialize_87ac90_plt(_QWORD,
+                                                                  _QWORD);
+__int64 nerd_gillette_internal_otete_jaimev1_Serialize_87acc0_plt(_QWORD,
+                                                                  _QWORD);
+__int64 nerd_gillette_internal_otete_ImageCodec2_DecodeInPlace_plt(_QWORD,
+                                                                   _QWORD,
+                                                                   float);
+__int64 nerd_gillette_internal_otete_jaimev2_Serialize_87ad00_plt(_QWORD,
+                                                                  _QWORD);
+__int64 nerd_gillette_internal_otete_jaimev2_SerializePosition_plt(_QWORD,
+                                                                   _QWORD);
+__int64 nerd_gillette_internal_otete_jaimev2_Serialize_87ad20_plt(_QWORD,
+                                                                  _QWORD);
+__int64 nerd_gillette_internal_otete_jaimev2_Serialize_87ad30_plt(_QWORD,
+                                                                  _QWORD);
+__int64 nerd_gillette_internal_otete_jaimev2_Serialize_87ad40_plt(_QWORD,
+                                                                  _QWORD);
+__int64 nerd_gillette_internal_otete_jaimev2_Serialize_87ad50_plt(_QWORD,
+                                                                  _QWORD);
 __int64 nerd_gillette_internal_otete_jaimev1_DecodeFullSilhouetteROK_plt(
     _QWORD, _QWORD, _QWORD, _QWORD);
 extern _UNKNOWN SdkData_ca72b4;
@@ -310,7 +321,8 @@ __int64 nerd_gillette_internal_otete_jaimev2_DecodeIntensityROK(
   v8 = a2;
   v9 = v5;
   v11 = &v8;
-  result = SdkRoutine_87ac90(a1, &v11) & 1;
+  result =
+      nerd_gillette_internal_otete_jaimev1_Serialize_87ac90_plt(a1, &v11) & 1;
   *a4 = v9;
   return result;
 }
@@ -382,7 +394,7 @@ __int64 nerd_gillette_internal_otete_jaimev2_DecodeHandROK(__int64 a1,
   v25_.v25 = a2;
   v25_.v26 = v5;
   v24 = &v25_.v25;
-  v8 = SdkRoutine_87ad00(a1, &v24);
+  v8 = nerd_gillette_internal_otete_jaimev2_Serialize_87ad00_plt(a1, &v24);
   if ((v8 & 1) != 0) {
     if (*(_DWORD*)a1 == 7) {
       *(_DWORD*)a1 = -1;
@@ -683,7 +695,9 @@ LABEL_9:
 LABEL_10:
   if (v12 >= v13) {
     *(_BYTE*)(a1 + 4) = 0;
-    if ((SdkRoutine_87ad10(a1 + 8, a2) & 1) == 0) {
+    if ((nerd_gillette_internal_otete_jaimev2_SerializePosition_plt(a1 + 8,
+                                                                    a2) &
+         1) == 0) {
       return 0;
     }
   }
@@ -691,7 +705,9 @@ LABEL_10:
     v17 = *(unsigned __int8*)(*v11 + (v12 >> 3));
     v11[1] = v12 + 1;
     *(_BYTE*)(a1 + 4) = (v17 >> (v12 & 7)) & 1;
-    if ((SdkRoutine_87ad10(a1 + 8, a2) & 1) == 0) {
+    if ((nerd_gillette_internal_otete_jaimev2_SerializePosition_plt(a1 + 8,
+                                                                    a2) &
+         1) == 0) {
       return 0;
     }
   }
@@ -1066,7 +1082,8 @@ LABEL_40:
       v129 = v125 + v120 + v123;
       do {
         while ((v128 & 1) != 0) {
-          v128 = SdkRoutine_87ad20(v127, a2);
+          v128 = nerd_gillette_internal_otete_jaimev2_Serialize_87ad20_plt(v127,
+                                                                           a2);
           --v129;
           v127 += 8;
           if (v129 == 0) {
@@ -1080,12 +1097,23 @@ LABEL_40:
     LABEL_92:
       if ((v128 & 1) != 0) {
       LABEL_97:
-        if ((SdkRoutine_87ad30(a1 + 84, a2) & 1) != 0 &&
-            (SdkRoutine_87ad30(a1 + 112, a2) & 1) != 0 &&
-            (SdkRoutine_87ad30(a1 + 140, a2) & 1) != 0 &&
-            (SdkRoutine_87ad30(a1 + 168, a2) & 1) != 0 &&
-            (SdkRoutine_87ad30(a1 + 196, a2) & 1) != 0) {
-          return SdkRoutine_87ad40(a1 + 224, a2);
+        if ((nerd_gillette_internal_otete_jaimev2_Serialize_87ad30_plt(a1 + 84,
+                                                                       a2) &
+             1) != 0 &&
+            (nerd_gillette_internal_otete_jaimev2_Serialize_87ad30_plt(a1 + 112,
+                                                                       a2) &
+             1) != 0 &&
+            (nerd_gillette_internal_otete_jaimev2_Serialize_87ad30_plt(a1 + 140,
+                                                                       a2) &
+             1) != 0 &&
+            (nerd_gillette_internal_otete_jaimev2_Serialize_87ad30_plt(a1 + 168,
+                                                                       a2) &
+             1) != 0 &&
+            (nerd_gillette_internal_otete_jaimev2_Serialize_87ad30_plt(a1 + 196,
+                                                                       a2) &
+             1) != 0) {
+          return nerd_gillette_internal_otete_jaimev2_Serialize_87ad40_plt(
+              a1 + 224, a2);
         }
       }
     }
@@ -1146,7 +1174,7 @@ __int64 nerd_gillette_internal_otete_jaimev2_DecodeSilhouetteROK(
   v14 = v6;
   v15 = 8 * a5;
   result = nerd_gillette_internal_otete_jaimev1_DecodeFullSilhouetteROK_plt(
-               &v10_.v10, &v13, &SdkData_ca72b4, SdkRoutine_7477f0) &
+               &v10_.v10, &v13, &SdkData_ca72b4, unplaced_7477f0_7477f0) &
            1;
   *a2 = v10_.v11;
   *a6 = v14;
@@ -1204,7 +1232,8 @@ __int64 nerd_gillette_internal_otete_jaimev2_DecodeShapeAndSilhouetteROK(
   v26_.v27 = v8;
   v26_.v28 = 8 * a6;
   v23_.v23 = &v26_.v26;
-  v17 = SdkRoutine_87acc0(a1, &v23_.v23);
+  v17 =
+      nerd_gillette_internal_otete_jaimev1_Serialize_87acc0_plt(a1, &v23_.v23);
   v18 = *a1;
   v19 = (float)(a1[2] + -0x1.e000000000000p+7f) * 0x1.1111120000000p-8f;
   a1[1] = (float)(a1[1] + -0x1.4000000000000p+8f) * 0x1.1111120000000p-8f;
@@ -1223,7 +1252,7 @@ __int64 nerd_gillette_internal_otete_jaimev2_DecodeShapeAndSilhouetteROK(
     v26_.v27 = v20;
     v26_.v28 = v9;
     v21 = nerd_gillette_internal_otete_jaimev1_DecodeFullSilhouetteROK_plt(
-        &v23_.v23, &v26_.v26, &SdkData_ca72b4, SdkRoutine_7477f0_alt1);
+        &v23_.v23, &v26_.v26, &SdkData_ca72b4, unplaced_7477f0_7477f0_alt1);
     *a3 = v23_.v24;
     *a7 = v26_.v27;
   }
@@ -1259,7 +1288,8 @@ __int64 nerd_gillette_internal_otete_jaimev2_DecodeImageROK(
   LODWORD(v10_.v11) = 40;
   v10_.v10[0] = a1;
   v10_.v10[1] = 0x1E00000028LL;
-  v8 = SdkRoutine_87ace0(v10_.v10, &v12, 144000.0 / v6);
+  v8 = nerd_gillette_internal_otete_ImageCodec2_DecodeInPlace_plt(
+      v10_.v10, &v12, 144000.0 / v6);
   if ((v8 & 1) != 0) {
     *a4 = v13;
   }
@@ -1304,7 +1334,7 @@ __int64 nerd_gillette_internal_otete_jaimev2_DecodeFullFrameShapeROK(
   v27_.v28 = v15;
   v27_.v29 = 8 * a7;
   v30 = &v27_.v27;
-  v16 = SdkRoutine_87acc0(a1, &v30);
+  v16 = nerd_gillette_internal_otete_jaimev1_Serialize_87acc0_plt(a1, &v30);
   v17 = *a1;
   v18 = (float)(a1[2] + -0x1.e000000000000p+7f) * 0x1.1111120000000p-8f;
   a1[1] = (float)(a1[1] + -0x1.4000000000000p+8f) * 0x1.1111120000000p-8f;
@@ -1317,7 +1347,7 @@ __int64 nerd_gillette_internal_otete_jaimev2_DecodeFullFrameShapeROK(
       v19 = v24_.v26;
     }
     v24_.v25 = v19;
-    v20 = SdkRoutine_87ad50(a5, &v23);
+    v20 = nerd_gillette_internal_otete_jaimev2_Serialize_87ad50_plt(a5, &v23);
     *a8 = v24_.v25;
     if (a4 < 4) {
       v21 = 0;
@@ -3237,10 +3267,12 @@ __int64 nerd_gillette_internal_otete_jaimev2_Serialize_74b2e0(__int64 a1,
   if (((1 << (v3 & 7)) & v6) == 0) {
     return 1;
   }
-  if ((SdkRoutine_87ad10(a1 + 4, a2) & 1) == 0) {
+  if ((nerd_gillette_internal_otete_jaimev2_SerializePosition_plt(a1 + 4, a2) &
+       1) == 0) {
     return 0;
   }
-  if ((SdkRoutine_87ad10(a1 + 12, a2) & 1) == 0) {
+  if ((nerd_gillette_internal_otete_jaimev2_SerializePosition_plt(a1 + 12, a2) &
+       1) == 0) {
     return 0;
   }
   v9 = *a2;
@@ -3455,7 +3487,8 @@ __int64 nerd_gillette_internal_otete_jaimev2_Serialize_74b600(__int64 a1,
   if (((1 << (v3 & 7)) & v6) == 0) {
     return 1;
   }
-  if ((SdkRoutine_87ad10(a1 + 4, a2) & 1) == 0) {
+  if ((nerd_gillette_internal_otete_jaimev2_SerializePosition_plt(a1 + 4, a2) &
+       1) == 0) {
     return 0;
   }
   v9 = *a2;
