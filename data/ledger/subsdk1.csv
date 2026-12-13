@@ -9177,8 +9177,8 @@ ff600,3424,verified,src/nvidia/unplaced_21.c,nvidia_ff600
 249640,1332,disputed,src/zstd/decompress/huf_decompress_impl.c,HUF_readDTableX2_wksp
 24a9a0,656,verified,src/zstd/decompress/unplaced.c,zstd_decompress_24a9a0
 24dc10,144,verified,src/zstd/decompress/unplaced_2.c,zstd_decompress_24dc10
-24dca0,1392,disputed,src/zstd/decompress/huf_decompress.c,HUF_decompress1X1_usingDTable_internal
-24e070,4964,verified,src/zstd/decompress/huf_decompress.c,HUF_decompress4X2_usingDTable_internal
+24dca0,1508,disputed,src/zstd/decompress/huf_decompress.c,HUF_decompress1X1_usingDTable_internal
+24e070,7332,verified,src/zstd/decompress/huf_decompress.c,HUF_decompress4X2_usingDTable_internal
 251bf0,280,verified,src/zstd/decompress/unplaced_2.c,zstd_decompress_251bf0
 251d50,344,verified,src/zstd/decompress/unplaced.c,zstd_decompress_251d50
 251eb0,716,verified,src/zstd/decompress/zstd_decompress.c,ZSTD_getFrameHeader_advanced
@@ -9192,8 +9192,8 @@ ff600,3424,verified,src/nvidia/unplaced_21.c,nvidia_ff600
 253cb0,556,verified,src/zstd/decompress/zstd_decompress_block.c,ZSTD_decodeSeqHeaders
 253ee0,388,verified,src/zstd/decompress/zstd_decompress_block.c,ZSTD_buildSeqTable
 254080,92,verified,src/zstd/decompress/zstd_decompress_block.c,ZSTD_getOffsetInfo
-254100,2644,verified,src/zstd/decompress/zstd_decompress_block.c,ZSTD_decompressSequencesLong
-256820,3936,verified,src/zstd/decompress/zstd_decompress_block.c,ZSTD_decompressSequencesSplitLitBuffer
+254100,6644,verified,src/zstd/decompress/zstd_decompress_block.c,ZSTD_decompressSequencesLong
+256820,4744,verified,src/zstd/decompress/zstd_decompress_block.c,ZSTD_decompressSequencesSplitLitBuffer
 258060,2000,verified,src/zstd/decompress/zstd_decompress_block.c,ZSTD_decompressSequences
 258ab0,300,verified,src/zstd/common/fse_decompress.c,BIT_initDStream
 258be0,180,verified,src/zstd/common/fse_decompress.c,FSE_initDState

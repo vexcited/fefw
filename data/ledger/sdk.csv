@@ -11883,14 +11883,14 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 2cee80,12,verified,src/opus/celt/celt.c,opus_get_version_string
 2cee90,72,verified,src/opus/celt/celt_decoder.c,celt_decoder_get_size
 2ceee0,236,verified,src/opus/celt/celt_decoder.c,celt_decoder_init
-2cefe0,4756,verified,src/opus/celt/celt_decoder.c,celt_decode_with_ec
-2d0be0,1916,verified,src/opus/celt/celt_decoder.c,celt_decode_lost
+2cefe0,6296,verified,src/opus/celt/celt_decoder.c,celt_decode_with_ec
+2d0be0,7820,verified,src/opus/celt/celt_decoder.c,celt_decode_lost
 2d3b60,1676,verified,src/opus/celt/celt_decoder_impl.c,celt_synthesis
 2d42e0,700,disputed,src/opus/celt/celt_decoder.c,opus_custom_decoder_ctl
 2d47d0,72,verified,src/opus/celt/celt_encoder.c,celt_encoder_get_size
 2d4820,248,verified,src/opus/celt/celt_encoder.c,celt_encoder_init
 2d4920,820,verified,src/opus/celt/celt_encoder_impl.c,celt_encoder_2d4920
-2d4ca0,10336,verified,src/opus/celt/celt_encoder.c,celt_encode_with_ec
+2d4ca0,14548,verified,src/opus/celt/celt_encoder.c,celt_encode_with_ec
 2d9080,1528,verified,src/opus/celt/celt_encoder.c,run_prefilter
 2d9720,2444,verified,src/opus/celt/celt_encoder.c,transient_analysis
 2da160,944,verified,src/opus/celt/celt_encoder.c,compute_mdcts
@@ -11992,7 +11992,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 2f7ad0,372,verified,src/opus/silk/control_codec.c,silk_setup_resamplers
 2f7c50,16,verified,src/opus/silk/dec_API.c,silk_Get_Decoder_Size
 2f7c60,60,verified,src/opus/silk/dec_API.c,silk_InitDecoder
-2f7ca0,564,verified,src/opus/silk/dec_API.c,silk_Decode
+2f7ca0,2500,verified,src/opus/silk/dec_API.c,silk_Decode
 2f8a80,1620,verified,src/opus/silk/decode_core.c,silk_decode_core
 2f99a0,500,verified,src/opus/silk/decode_frame.c,silk_decode_frame
 2f9ba0,956,verified,src/opus/silk/decode_indices.c,silk_decode_indices
@@ -12002,7 +12002,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 2faa30,408,verified,src/opus/silk/decoder_set_fs.c,silk_decoder_set_fs
 2fabe0,16,verified,src/opus/silk/enc_API.c,silk_Get_Encoder_Size
 2fabf0,268,verified,src/opus/silk/enc_API.c,silk_InitEncoder
-2fad00,368,verified,src/opus/silk/enc_API.c,silk_Encode
+2fad00,4076,verified,src/opus/silk/enc_API.c,silk_Encode
 2fc440,1004,verified,src/opus/silk/encode_indices.c,silk_encode_indices
 2fdf80,408,verified,src/opus/silk/gain_quant.c,silk_gains_quant
 2fe120,228,verified,src/opus/silk/gain_quant.c,silk_gains_dequant
@@ -12054,7 +12054,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 3083a0,452,verified,src/opus/silk/fixed/k2a_FIX.c,silk_k2a
 3085a0,592,verified,src/opus/silk/fixed/k2a_Q16_FIX.c,silk_k2a_Q16
 308800,3796,verified,src/opus/silk/fixed/noise_shape_analysis_FIX.c,silk_noise_shape_analysis_FIX
-309c80,3448,verified,src/opus/silk/fixed/pitch_analysis_core_FIX.c,silk_pitch_analysis_core
+309c80,3728,verified,src/opus/silk/fixed/pitch_analysis_core_FIX.c,silk_pitch_analysis_core
 30b940,1348,disputed,src/opus/silk/fixed/pitch_analysis_core_FIX_impl.c,silk_P_Ana_calc_corr_st3
 30bec0,1908,verified,src/opus/silk/fixed/pitch_analysis_core_FIX.c,silk_P_Ana_calc_energy_st3
 30c6a0,796,verified,src/opus/silk/fixed/process_gains_FIX.c,silk_process_gains_FIX
@@ -12161,7 +12161,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 322320,4,verified,src/opus/src/opus_multistream_encoder.c,opus_multistream_encoder_destroy
 322340,400,verified,src/opus/silk/arm/biquad_alt_neon_intr.c,silk_biquad_alt_stride2_neon
 3224e0,1164,verified,src/opus/silk/arm/LPC_inv_pred_gain_neon_intr.c,silk_LPC_inverse_pred_gain_neon
-322a40,7992,verified,src/opus/silk/arm/NSQ_del_dec_neon_intr.c,silk_NSQ_del_dec_neon
+322a40,9340,verified,src/opus/silk/arm/NSQ_del_dec_neon_intr.c,silk_NSQ_del_dec_neon
 325720,1496,verified,src/opus/silk/arm/NSQ_del_dec_neon_intr.c,copy_winner_state
 325d30,76,verified,src/opus/silk/arm/NSQ_neon.c,silk_noise_shape_quantizer_short_prediction_neon
 325d80,228,verified,src/opus/silk/arm/NSQ_neon.c,silk_NSQ_noise_shape_feedback_loop_neon
