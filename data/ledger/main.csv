@@ -13683,7 +13683,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 41a620,5884,verified,src/physx/source/geomutils/src/GuSweepSharedTests.cpp,_ZN5physx2Gu14gjkPenetrationINS0_14RelativeConvexINS0_11ConvexHullVEEENS0_11LocalConvexIS3_EEEENS0_9GjkStatusERKT_RKT0_RK13__Float32x4_tRK13__Float32x2_tbPhSK_PSE_SL_RhRNS0_9GjkOutputE
 41bf20,540,verified,src/physx/source/geomutils/src/unplaced_4.c,physx_source_geomutils_src_41bf20
 41c990,704,verified,src/physx/source/geomutils/src/GuSweepMTD.cpp,_ZN5physxmlERKNS_12PxTransformTIfEERKNS_11PxMeshScaleE
-41cc60,980,disputed,src/physx/source/geomutils/src/unplaced_4.c,physx_source_geomutils_src_41cc60
+41cc60,2192,verified,src/physx/source/geomutils/src/unplaced_4.c,physx_source_geomutils_src_41cc60
 41d750,716,verified,src/physx/source/geomutils/src/GuSweepMTD.cpp,_ZL13midPhaseQueryRKN5physx2Gu15HeightFieldUtilERKNS_12PxTransformTIfEERKNS_9PxBounds3ERNS_7PxArrayIjNS_21PxReflectionAllocatorIjEEEE
 41da20,848,verified,src/physx/source/geomutils/src/GuSweepMTD.cpp,_ZN5physx2Gu26computeBox_TriangleMeshMTDERKNS_22PxTriangleMeshGeometryERKNS_12PxTransformTIfEERKNS0_3BoxES7_fbRNS_14PxGeomSweepHitE
 41e8a0,2432,verified,src/physx/source/geomutils/src/GuSweepMTD.cpp,_ZN5physx2Gu25computeBox_HeightFieldMTDERKNS_21PxHeightFieldGeometryERKNS_12PxTransformTIfEERKNS0_3BoxES7_fbRNS_14PxGeomSweepHitE
@@ -17147,7 +17147,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 5eab00,312,verified,src/nn/g3d/shape_anim_obj.c,ShapeAnimObj_Unknown3
 5eac40,628,verified,src/nn/g3d/shape_anim_obj.c,ShapeAnimObj_Unknown7
 5eaee0,8,verified,src/game/game_trivial_forwarders.cpp,_Z15GameStub_5eaee0m
-5eaef0,1736,disputed,src/game/unplaced_53.c,game_5eaef0
+5eaef0,1736,verified,src/game/unplaced_53.c,game_5eaef0
 5eb5c0,92,verified,src/nn/g3d/unplaced.c,nn_g3d_5eb5c0
 5eb620,272,verified,src/game/unnamed/b003_3.c,GameHr_5eb620
 5eb740,1168,disputed,src/nn/g3d/unplaced_12.c,nn_g3d_5eb740
@@ -37077,7 +37077,7 @@ c1ce40,592,verified,src/game/unnamed/b010_0.c,GameHr_c1ce40
 c1d100,720,verified,src/wld/map/layout.c,Layout_c1d100
 c1d3e0,4912,verified,src/wld/map/layout.c,Layout_c1d3e0
 c1e830,476,verified,src/game/unnamed/b010_0.c,GameHr_c1e830
-c1ea10,2380,disputed,src/wld/map/unplaced_6.c,wld_map_c1ea10
+c1ea10,2936,verified,src/wld/map/unplaced_6.c,wld_map_c1ea10
 c1f5e0,1456,verified,src/wld/map/unplaced_3.c,wld_map_c1f5e0
 c1fbe0,976,verified,src/game/unnamed/b010_1.c,GameHr_c1fbe0
 c1ffc0,76,verified,src/game/unnamed/b010_0.c,GameHr_c1ffc0
@@ -50680,7 +50680,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1072570,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::character::CharacterAnimSet::LoadAsync()::$_0::operator()(int) const::'lambda'(), void ()>::target_type()"
 1072580,3884,verified,src/game/character/character_appearance.c,game_character_CharacterAppearance_Setup
 10735d0,932,verified,src/game/character/character_appearance.c,CharacterAppearance_10735d0
-1073980,2620,disputed,src/game/character/unplaced_11.c,game_character_1073980
+1073980,2572,verified,src/game/character/unplaced_11.c,game_character_1073980
 10743e0,616,verified,src/game/character/character_appearance.c,CharacterAppearance_10743e0
 1074680,616,verified,src/game/character/character_appearance.c,game_character_CharacterAppearance_LoadAsync
 1074940,1176,verified,src/game/character/character_appearance.c,CharacterAppearance_1074940

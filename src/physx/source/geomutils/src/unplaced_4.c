@@ -1171,6 +1171,7 @@ __int64 physx_source_geomutils_src_41cc60(__int64 a1, float* a2, __int64 a3,
     float v175;
     float v176;
     float v177;
+    float pad_[305];
   } v163_;
   float v178[6];
   struct {
