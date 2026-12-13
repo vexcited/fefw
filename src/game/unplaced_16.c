@@ -3515,14 +3515,14 @@ __int64 game_80cec0(char a1)
   int v9;
   __int64 v10;
   __int64 v11;
-  struct {
+  __int64 v17;
+  struct __attribute__((aligned(16))) {
     __int64 v13;
     __int64* v14;
     const char* v15;
     char gap24_[8];
     __int64* v16;
   } v13_;
-  __int64 v17;
 
   v2 = *(_QWORD*)GameData_212dbb8[0];
   if (*(_QWORD*)GameData_212dbb8[0] == 0 || *(_BYTE*)(v2 + 9) != 1 ||

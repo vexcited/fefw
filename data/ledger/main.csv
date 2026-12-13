@@ -3177,7 +3177,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 129170,1000,verified,src/snd/seq_voice.c,SeqVoice_Unknown96
 129560,460,verified,src/snd/unplaced_13.c,snd_129560
 129740,616,verified,src/snd/seq_voice.c,SeqVoice_129740
-1299c0,404,disputed,src/snd/seq_voice.c,SeqVoice_1299c0
+1299c0,404,verified,src/snd/seq_voice.c,SeqVoice_1299c0
 129b60,1064,verified,src/game/unnamed/b000_1.c,GameHr_129b60
 129fc0,432,verified,src/snd/seq_voice.c,SeqVoice_129fc0
 12a180,448,verified,src/snd/seq_voice.c,SeqVoice_12a180
@@ -21423,7 +21423,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 78e3b0,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::map::(anonymous namespace)::ProcMapSeqTargetSelect::UpdateFocus(game::map::TargetData const&)::'lambda'(game::map::MapUtil::SummonArgs const&), void (game::map::MapUtil::SummonArgs const&)>::target_type()"
 78e3c0,492,verified,src/game/map/anonymous/proc_map_seq_target_select.c,ProcMapSeqTargetSelect_78e3c0
 78e5d0,1496,verified,src/game/map/anonymous/proc_map_seq_target_select.c,ProcMapSeqTargetSelect_78e5d0
-78ece0,360,disputed,src/game/map/anonymous/proc_map_seq_target_select.c,ProcMapSeqTargetSelect_78ece0
+78ece0,360,verified,src/game/map/anonymous/proc_map_seq_target_select.c,ProcMapSeqTargetSelect_78ece0
 78ee60,940,verified,src/game/map/anonymous/proc_map_seq_target_select.c,ProcMapSeqTargetSelect_78ee60
 78f220,736,verified,src/game/map/anonymous/proc_map_seq_target_select.c,ProcMapSeqTargetSelect_78f220
 78f500,368,verified,src/game/map/anonymous/proc_map_seq_target_select.c,ProcMapSeqTargetSelect_78f500
@@ -23156,7 +23156,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 80cb30,324,verified,src/game/unnamed/f000_0.c,GameHr_80cb30
 80cc80,308,verified,src/game/unnamed/e002_1.c,GameHr_80cc80
 80cdc0,244,verified,src/game/unplaced.c,game_80cdc0
-80cec0,348,disputed,src/game/unplaced_16.c,game_80cec0
+80cec0,436,verified,src/game/unplaced_16.c,game_80cec0
 80d080,92,verified,src/game/sound/se.cpp,_ZN4game5sound12PlayDecideSeEv
 80d0e0,92,verified,src/game/sound/se.cpp,_ZN4game5sound17PlayDecideLightSeEv
 80d140,196,verified,src/game/sound/se.cpp,_ZN4game5sound22PlayCursorHorizontalSeEv
@@ -49283,7 +49283,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 10047e0,140,verified,src/game/unnamed/b014_1.c,GameHr_10047e0
 1004880,964,verified,src/game/cmdbtl/cmd_btl_dispos.c,game_cmdbtl_CmdBtlDispos_CreateExpUnit
 1004ca0,312,verified,src/game/cmdbtl/cmd_btl_dispos.c,CmdBtlDispos_1004ca0
-1004e00,408,disputed,src/game/cmdbtl/cmd_btl_dispos.c,CmdBtlDispos_1004e00
+1004e00,420,verified,src/game/cmdbtl/cmd_btl_dispos.c,CmdBtlDispos_1004e00
 1005280,644,verified,src/game/cmdbtl/unplaced_6.c,game_cmdbtl_1005280
 1005520,640,verified,src/game/unnamed/e005_4.c,GameHr_1005520
 1005820,844,verified,src/game/unnamed/e005_4.c,GameHr_1005820
@@ -59887,7 +59887,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1333de0,292,verified,src/game/gmap/spot_mgr.c,SpotMgr_1333de0
 1333f20,536,verified,src/game/unnamed/b018_1.c,GameHr_1333f20
 1334160,476,verified,src/game/gmap/spot_mgr.c,SpotMgr_1334160
-1334360,476,disputed,src/game/gmap/spot_mgr.c,SpotMgr_1334360
+1334360,476,verified,src/game/gmap/spot_mgr.c,SpotMgr_1334360
 1334560,1872,verified,src/game/gmap/spot_mgr.c,SpotMgr_1334560
 1334d40,352,verified,src/game/gmap/spot_mgr.c,SpotMgr_1334d40
 1334ec0,876,verified,src/game/gmap/spot_mgr.c,SpotMgr_1334ec0
@@ -79104,7 +79104,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 17e0bd0,408,verified,src/fs/manager.c,fs_Manager_createFileAsync_fs_ResFile
 17e0d70,88,verified,src/app/gfx_file_system.cpp,_ZN3app13GfxFileSystem6Load07ENSt3__117basic_string_viewIcNS1_11char_traitsIcEEEEi
 17e0dd0,72,verified,src/app/gfx_file_system.cpp,_ZN3app13GfxFileSystem6Load08ENSt3__117basic_string_viewIcNS1_11char_traitsIcEEEE
-17e0e20,528,disputed,src/app/unplaced_2.c,app_17e0e20
+17e0e20,532,verified,src/app/unplaced_2.c,app_17e0e20
 17e1080,72,verified,src/app/gfx_file_system.cpp,_ZN3app13GfxFileSystem6Load10ENSt3__117basic_string_viewIcNS1_11char_traitsIcEEEE
 17e10d0,72,verified,src/app/gfx_file_system.cpp,_ZN3app13GfxFileSystem6Load11ENSt3__117basic_string_viewIcNS1_11char_traitsIcEEEE
 17e1120,28,verified,src/app/gfx_file_system.cpp,_ZN3app13GfxFileSystem6Load12ENSt3__117basic_string_viewIcNS1_11char_traitsIcEEEEi

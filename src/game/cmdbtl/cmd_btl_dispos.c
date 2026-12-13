@@ -3017,23 +3017,23 @@ void CmdBtlDispos_1004e00(_QWORD* a1)
   int v35;
   int v36;
   unsigned __int64 v37;
-  struct {
-    __int64 v38;
-    __int64 v39;
-  } v38_;
-  struct {
-    __int64* v40;
-    __int64* v41;
-    char gap10_[8];
-  } v40_;
-  struct {
+  __int64 v46;
+  struct __attribute__((aligned(16))) {
     __int64 (**v42)();
     __int64* v43;
     __int64* v44;
     char gap88_[8];
     unsigned __int64* v45;
   } v42_;
-  __int64 v46;
+  struct {
+    __int64* v40;
+    __int64* v41;
+    char gap10_[8];
+  } v40_;
+  struct {
+    __int64 v38;
+    __int64 v39;
+  } v38_;
 
   v42_.v43 = (__int64*)&GameData_1a8e364;
   v2 = *(_DWORD*)(*(_QWORD*)GameData_212f528[0] + 16LL);

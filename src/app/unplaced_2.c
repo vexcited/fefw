@@ -43,7 +43,8 @@ __int64 app_17e0e20(__int64 a1, __int64 a2, __int64 a3)
   __int64 v22;
   __int64 (**v23)();
   __int64 v24;
-  struct {
+  __int64* v34;
+  struct __attribute__((aligned(16))) {
     __int64 v26[3];
     unsigned int v27;
     char gap28_[4];
@@ -57,7 +58,6 @@ __int64 app_17e0e20(__int64 a1, __int64 a2, __int64 a3)
     char gap88_[24];
     __int64* v33;
   } f_;
-  __int64* v34;
 
   v12 = COERCE_AS(__typeof__(v12),
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r")),

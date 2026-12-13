@@ -63,7 +63,7 @@ __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
 float game_map_anonymous_ProcMapSeqTargetSelect_UpdateFocus_closure_Invoke(
     __int64 a1, _DWORD* a2, long double a3);
 __int64 ProcMapSeqTargetSelect_78e3c0(__int64 a1, unsigned __int8 a2);
-__int64 ProcMapSeqTargetSelect_78ece0(__int64 a1, long double a2);
+__int64 ProcMapSeqTargetSelect_78ece0(__int64 a1);
 __int64 ProcMapSeqTargetSelect_78f500(__int64 a1);
 __int64 game_map_78d280_rt_alt1(__int64, _BYTE*) __asm__("game_map_78d280");
 float fmodf_alt1(float, float) __asm__("fmodf");
@@ -632,7 +632,7 @@ LABEL_85:
   return game_map_78d280(a1, v53);
 }
 
-__int64 ProcMapSeqTargetSelect_78ece0(__int64 a1, long double a2)
+__int64 ProcMapSeqTargetSelect_78ece0(__int64 a1)
 {
   __int64* v3;
   __int64 v4;
@@ -659,7 +659,7 @@ __int64 ProcMapSeqTargetSelect_78ece0(__int64 a1, long double a2)
   LABEL_13:
     *(_BYTE*)(a1 + 23272) =
         *(_QWORD*)(a1 + 22936) - *(_QWORD*)(a1 + 22928) < 0x11u;
-    ProcMapSeqTargetSelect_78e5d0_rt(a1, a2);
+    ProcMapSeqTargetSelect_78e5d0(a1);
     snd_Fade_Fade_10c830(v18, 0.0);
     snd_play_ff2d0((void*)(&v17_.v17), "SE_SYS_Cursor_Target",
                    "SE_SYS_Cursor_Target", v18, 0, 65537, 0, 0.0, 1.0);
