@@ -688,7 +688,6 @@ __int64 GameHr_809990(__int64 a1);
 __int64 GameHr_809ce0(long double a1);
 void GameHr_80a0c0();
 __int64 GameHr_8107e0(__int64 result);
-void GameHr_81d740(__int64 a1);
 
 __int64 GameHr_8308a0(__int64 a1, __int64 a2, __int16* a3);
 __int64 GameHr_8309a0(__int64 a1, __int64 a2, __int16* a3);
@@ -5634,68 +5633,6 @@ __int64 GameHr_818ec0(_QWORD* a1)
     return _ZN2nn3mem17StandardAllocator4FreeEPv_plt(v23 + v24, v22);
   }
   return result;
-}
-
-void GameHr_81d740(__int64 a1)
-{
-
-#pragma clang fp contract(off)
-  long double a2;
-  float v2;
-  float v3;
-  float v5;
-  float v6;
-  float v7;
-  float v8;
-  float v9;
-  __int64 v15;
-  bool v16;
-
-  v2 = *(float*)(a1 + 56);
-  v3 = *(float*)(a1 + 60);
-  *(_BYTE*)(a1 + 73) = 0;
-  if (v3 < v2) {
-    *(float*)(a1 + 60) = v2;
-  }
-  v5 = *(float*)(a1 + 120);
-  v6 = *(float*)(a1 + 124);
-  *(_BYTE*)(a1 + 137) = 0;
-  if (v6 < v5) {
-    *(float*)(a1 + 124) = v5;
-  }
-  v7 = *(float*)(a1 + 160);
-  v8 = *(float*)(a1 + 164);
-  *(_BYTE*)(a1 + 177) = 0;
-  if (v8 < v7) {
-    *(float*)(a1 + 164) = v7;
-  }
-  a2 = COERCE_LONG_DOUBLE(
-      (unsigned __int128)(unsigned int)(*(_DWORD*)(a1 + 200)));
-  v9 = *(float*)(a1 + 204);
-  *(_BYTE*)(a1 + 217) = 0;
-  if (v9 < *(float*)&a2) {
-    *(_DWORD*)(a1 + 204) = LODWORD(a2);
-  }
-  if ((*(_WORD*)(a1 + 20) & 1) != 0 &&
-      (game_UnitActor_TryReload((_QWORD*)a1) & 1) != 0) {
-    *(_WORD*)(a1 + 20) &= ~1u;
-  }
-  UnitActor_81ba20(a1);
-  UnitActor_81b840(a1);
-  game_UnitActor_UpdateAlpha(a1);
-  UnitActor_81bdc0(a1);
-  game_UnitActor_UpdateEffect(a1);
-  v15 = *(_QWORD*)(a1 + 8);
-  if ((v15 == 0 || (*(_BYTE*)(v15 + 419) & 8) == 0) &&
-      (GameData_21cd0d0 == 0 ||
-       *(int*)(*(_QWORD*)(GameData_21cd0d0 + 8) + 8LL) <= 0) &&
-      *(_QWORD*)(a1 + 232) != 0) {
-    v16 = v15 == 0 || (*(_BYTE*)(v15 + 417) & 0x1C) == 0;
-    *(_BYTE*)(*(_QWORD*)(a1 + 232) + 289LL) =
-        (*(float (**)(__int64))(*(_QWORD*)(a1 + 152) + 16LL))(a1 + 152) !=
-            0x0.0p+0f &&
-        v16;
-  }
 }
 
 __int64 GameHr_81fe40(__int64 result, _DWORD* a2)

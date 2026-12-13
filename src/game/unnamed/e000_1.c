@@ -16,7 +16,6 @@ __int64 snd_data_f77e0(__int64, unsigned __int64);
 __int64 GameHr_f8300(_QWORD, _QWORD, _QWORD);
 __int16* LayoutPaneFactory_599ea0(__int16* result);
 __int64 memset(__int64, int, unsigned __int64);
-__int64 GameHr_590940(__int64 a1);
 
 __int64 GameHr_f35a0(__int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5,
                      __int64 a6)
@@ -299,15 +298,6 @@ __int64 GameHr_f5940(__int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5,
   result = GameHr_f8300(v10 + 1, v27, v28);
   *(_DWORD*)(a1 + 400) = result;
   return result;
-}
-
-__int64 GameHr_590940(__int64 a1)
-{
-  *(_QWORD*)a1 = 0;
-  LayoutPaneFactory_599ea0((__int16*)(a1 + 16));
-  LayoutPaneFactory_599ea0((__int16*)(a1 + 32));
-  LayoutPaneFactory_599ea0((__int16*)(a1 + 96));
-  return memset(a1 + 8, 0, 0x221u);
 }
 
 #pragma GCC visibility pop

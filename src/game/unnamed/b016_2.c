@@ -7056,38 +7056,6 @@ __int64 GameHr_11ed8d0(__int64 a1)
   return result;
 }
 
-__int64 GameHr_11eddb0(__int64 a1)
-{
-  __int64 result;
-
-  GameHr_11ed500();
-  result = AIOrder_11ec780(a1);
-  *(_BYTE*)(*(_QWORD*)(*(_QWORD*)GameData_212d290 + 16LL) + 2240LL) = 5;
-  return result;
-}
-
-__int64 GameHr_11ede00(__int64 a1)
-{
-  __int64 result;
-
-  GameHr_11ed500();
-  result = AIOrder_11ec780(a1);
-  *(_BYTE*)(*(_QWORD*)(*(_QWORD*)GameData_212d290 + 16LL) + 2240LL) = 6;
-  return result;
-}
-
-__int64 GameHr_11ede50(__int64 a1)
-{
-  __int64 result;
-
-  GameHr_11ed500();
-  result = AIOrder_11ec780(a1);
-  *(_BYTE*)(*(_QWORD*)(*(_QWORD*)GameData_212d290 + 16LL) + 2240LL) = 7;
-  return result;
-}
-
-void GameHr_11ee4f0() { *(_DWORD*)(*(_QWORD*)GameData_212d290 + 24LL) = 3; }
-
 __int64 GameHr_11ef240(_QWORD* a1)
 {
   __int64 v1;

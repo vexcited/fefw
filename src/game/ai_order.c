@@ -39,6 +39,12 @@ __int64 AIOrder_11ee890(__int64 a1);
 __int64 AIOrder_11ee920(__int64 result);
 __int64 AIOrder_11eea90(__int64 a1);
 
+__int64 AIOrder_11ec780_alt1(__int64 result);
+__int64 AIOrder_11eddb0(__int64 a1);
+__int64 AIOrder_11ede00(__int64 a1);
+__int64 AIOrder_11ede50(__int64 a1);
+void AIOrder_11ee4f0();
+
 __int64 AIOrder_11ec0a0(__int64 result)
 {
   __int64 v1;
@@ -1994,5 +2000,37 @@ __int64 AIOrder_11eeb70(__int64 a1)
   *(_BYTE*)(*(_QWORD*)(*(_QWORD*)GameData_212d290 + 16LL) + 2240LL) = 3;
   return result;
 }
+
+__int64 AIOrder_11eddb0(__int64 a1)
+{
+  __int64 result;
+
+  GameHr_11ed500();
+  result = AIOrder_11ec780_alt1(a1);
+  *(_BYTE*)(*(_QWORD*)(*(_QWORD*)GameData_212d290 + 16LL) + 2240LL) = 5;
+  return result;
+}
+
+__int64 AIOrder_11ede00(__int64 a1)
+{
+  __int64 result;
+
+  GameHr_11ed500();
+  result = AIOrder_11ec780_alt1(a1);
+  *(_BYTE*)(*(_QWORD*)(*(_QWORD*)GameData_212d290 + 16LL) + 2240LL) = 6;
+  return result;
+}
+
+__int64 AIOrder_11ede50(__int64 a1)
+{
+  __int64 result;
+
+  GameHr_11ed500();
+  result = AIOrder_11ec780_alt1(a1);
+  *(_BYTE*)(*(_QWORD*)(*(_QWORD*)GameData_212d290 + 16LL) + 2240LL) = 7;
+  return result;
+}
+
+void AIOrder_11ee4f0() { *(_DWORD*)(*(_QWORD*)GameData_212d290 + 24LL) = 3; }
 
 #pragma GCC visibility pop

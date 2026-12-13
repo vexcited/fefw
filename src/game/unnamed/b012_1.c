@@ -1471,7 +1471,7 @@ __int64 GameHr_e6c5b0(__int64 a1);
 void GameHr_e6ce50();
 void GameHr_e6cfa0(int a1, unsigned int a2);
 __int64 GameHr_e6e0a0(__int64 a1);
-void GameHr_e7ca80(__int64 a1, float a2);
+
 __int64 MapSortieMenu_871860_alt1(__int64, __int64, __int64, __int64,
                                   __int64) __asm__("MapSortieMenu_871860");
 __int64 game_1007060(__int64);
@@ -9308,106 +9308,6 @@ LABEL_16:
     return 0;
   }
   return result;
-}
-
-void GameHr_e7ca80(__int64 a1, float a2)
-{
-
-#pragma clang fp contract(off)
-  const char* v4;
-  unsigned __int64 v5;
-  unsigned __int64 v6;
-  char* v7;
-  __int64 v8;
-  __int64 v9;
-  struct {
-    _QWORD v10[2];
-    char* v11;
-  } v10_;
-
-  if ((*(_BYTE*)(a1 + 376) & 1) != 0) {
-    v4 = *(const char**)(a1 + 392);
-  }
-  else {
-    v4 = (const char*)(a1 + 377);
-  }
-  v5 = strlen(v4);
-  if (v5 >= 0xFFFFFFFFFFFFFFF7LL) {
-    String_60a1d0();
-  }
-  v6 = v5;
-  if (v5 >= 0x17) {
-    if ((v5 | 7) == 0x17) {
-      v8 = 26;
-    }
-    else {
-      v8 = (v5 | 7) + 1;
-    }
-    v7 = (char*)fw_memory_HeapManager_Allocate(fw_memory_g_heap_manager, v8, 16,
-                                               0);
-    v10_.v10[1] = v6;
-    v10_.v11 = v7;
-    v10_.v10[0] = v8 | 1;
-  }
-  else {
-    LOBYTE(v10_.v10[0]) = 2 * v5;
-    v7 = (char*)v10_.v10 + 1;
-    if (v5 == 0) {
-      goto LABEL_13;
-    }
-  }
-  memmove((__int64)v7, (__int64)v4, v6);
-LABEL_13:
-  v7[v6] = 0;
-  CmdBtlUnit_e7da80(a1, v10_.v10, a2);
-  if ((v10_.v10[0] & 1) != 0 && v10_.v11 != nullptr) {
-    v9 = 128;
-    if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
-      v9 = 56;
-    }
-    nn_mem_StandardAllocator_Free(*(_QWORD*)fw_memory_g_heap_manager_ptr + v9,
-                                  (__int64)v10_.v11);
-  }
-}
-
-void GameHr_e7cc80(__int64 a1)
-{
-  __int64 v1;
-  __int64* v2;
-  int v3;
-  __int64 v4;
-  __int64 v5;
-  __int64 v6;
-  bool v7;
-  __int64 v8;
-  __int64 v9;
-
-  v1 = *(_QWORD*)(a1 + 216);
-  if (*(_DWORD*)(v1 + 64) == 1) {
-    v2 = *(__int64**)(v1 + 40);
-    v3 = *((_DWORD*)v2 + 5);
-    *((_DWORD*)v2 + 5) = v3 | 0x20;
-    if (v3 != (v3 | 0x20)) {
-      v4 = *v2;
-      v5 = *(_QWORD*)(v4 + 8);
-      if (v5 != 0) {
-        v6 = *(_QWORD*)(v4 + 16);
-        v7 = *(_QWORD*)(v5 + 8) == -1 || v6 == 0;
-        if (!v7 && *(_QWORD*)(v5 + 8) != -1 && (*(_BYTE*)(v4 + 61) & 1) == 0 &&
-            *(_DWORD*)(v4 + 64) != 1 && (*(_BYTE*)(v6 + 342) & 1) != 0) {
-          v8 = a1;
-          game_character_1084940(v6, 0, 0.0);
-          a1 = v8;
-          *(_BYTE*)(*(_QWORD*)(v6 + 8) + 289LL) = 0;
-        }
-      }
-    }
-    *(_DWORD*)(v1 + 64) = 2;
-  }
-  v9 = a1;
-  game_cmdbtl_CmdBtlUnit_SetupLookToEnemy(a1);
-  *(_BYTE*)(v9 + 80) = 1;
-  game_cmdbtl_e7b880(v9);
 }
 
 #pragma GCC visibility pop
