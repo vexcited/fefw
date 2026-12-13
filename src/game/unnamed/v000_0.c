@@ -89,21 +89,6 @@ __int64 GameHr_190240(__int64 a1)
 
 __int64 GameHr_190a10() { return GameData_2199c38; }
 
-__int64 GameHr_1db390(__int64 a1)
-{
-  __int64 result;
-  __int64 v2;
-  __int64 v3;
-
-  v3 = *(_QWORD*)(a1 + 16);
-  result = a1 + 16;
-  v2 = v3;
-  if (*(_DWORD*)(result - 8) >= 0xCu) {
-    return v2;
-  }
-  return result;
-}
-
 __int64 GameHr_263990(__int64 result)
 {
   GameData_219c9b8 = result;

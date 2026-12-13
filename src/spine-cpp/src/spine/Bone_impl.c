@@ -28,6 +28,14 @@ void spine_16c30(__int64 a1, float a2, float a3, float a4, float a5, float a6,
                  float a7, float a8);
 void spine_Bone_updateWorldTransform(float* a1);
 
+extern __int64 (*GameData_1f50fd8[])();
+__int64 GameRoutine_19e10(_QWORD);
+__int64 _ZN5spine11SpineObjectD2Ev(_QWORD);
+__int64 spine_Bone_177e0(_QWORD* a1);
+extern __int64* GameData_21327a8;
+__int64 _ZN5spine11SpineObjectdlEPv(_QWORD);
+__int64 spine_Bone_17840(_QWORD* a1);
+
 void spine_Bone_updateWorldTransform(float* a1)
 {
   spine_16c30((__int64)a1, a1[23], a1[24], a1[25], a1[26], a1[27], a1[28],
@@ -607,6 +615,42 @@ void spine_16c30(__int64 a1, float a2, float a3, float a4, float a5, float a6,
   *(float*)(a1 + 132) = (float)(PSEUDO_UNFUSED(v79 * v62)) + (float)(v19 * v60);
 LABEL_23:
   *(float*)(a1 + 136) = v64;
+}
+
+__int64 spine_Bone_177e0(_QWORD* a1)
+{
+  __int64 v1;
+  _QWORD* v2;
+  __int64 v3;
+
+  v1 = a1[3];
+  *a1 = GameData_1f50fd8;
+  a1[1] = 0;
+  if (v1 != 0) {
+    v2 = a1;
+    v3 = GameRoutine_19e10(a1);
+    (*(void (**)(__int64, __int64, const char*, __int64))(*(_QWORD*)v3 + 40LL))(
+        v3, v1, "/Program/Externals/Spine/include\\spine/Vector.h", 206);
+    a1 = v2;
+  }
+  return _ZN5spine11SpineObjectD2Ev(a1);
+}
+
+__int64 spine_Bone_17840(_QWORD* a1)
+{
+  __int64 v2;
+  __int64 v3;
+
+  v2 = a1[3];
+  *a1 = GameData_21327a8 + 2;
+  a1[1] = 0;
+  if (v2 != 0) {
+    v3 = GameRoutine_19e10(a1);
+    (*(void (**)(__int64, __int64, const char*, __int64))(*(_QWORD*)v3 + 40LL))(
+        v3, v2, "/Program/Externals/Spine/include\\spine/Vector.h", 206);
+  }
+  _ZN5spine11SpineObjectD2Ev(a1);
+  return _ZN5spine11SpineObjectdlEPv(a1);
 }
 
 #pragma GCC visibility pop

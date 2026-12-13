@@ -55,6 +55,8 @@ __int64 _ZNK15asCScriptEngine18GetParentNameSpaceEP12asSNameSpace(_QWORD,
                                                                   _QWORD);
 __int64 asCModule_1dc8e0(_QWORD* a1, __int64 a2);
 
+__int64 asCModule_1db390(__int64 a1);
+
 __int64 asCModule_1dbf80(__int64 a1, __int64 a2)
 {
   __int64 v2;
@@ -529,6 +531,21 @@ LABEL_26:
   _ZN17asCScriptFunctionD2Ev(v17_.v17);
   _ZN10asCBuilderD2Ev(v22);
   return v13;
+}
+
+__int64 asCModule_1db390(__int64 a1)
+{
+  __int64 result;
+  __int64 v2;
+  __int64 v3;
+
+  v3 = *(_QWORD*)(a1 + 16);
+  result = a1 + 16;
+  v2 = v3;
+  if (*(_DWORD*)(result - 8) >= 0xCu) {
+    return v2;
+  }
+  return result;
 }
 
 #pragma GCC visibility pop

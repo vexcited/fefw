@@ -26,6 +26,15 @@ __int64 spine_TransformConstraint_getData(_QWORD);
 __int64 spine_cpp_src_spine_1d560(_QWORD* a1);
 __int64 spine_cpp_src_spine_1ed60(__int64 result);
 
+__int64 _ZN5spine4Bone7getDataEv(_QWORD);
+__int64 _ZN5spine8BoneData7getNameEv(_QWORD);
+__int64 __assert_fail_plt(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 strcmp_plt(_QWORD, _QWORD);
+__int64 spine_Skeleton_1eec0(__int64 a1, __int64 a2);
+__int64 _ZN5spine4Slot7getDataEv(_QWORD);
+__int64 _ZN5spine8SlotData7getNameEv(_QWORD);
+__int64 spine_Skeleton_1efd0(__int64 a1, __int64 a2);
+
 __int64 spine_cpp_src_spine_1d560(_QWORD* a1)
 {
   __int64 v1;
@@ -477,6 +486,98 @@ __int64* spine_Skeleton_setSkin(__int64* result, __int64 a2)
     return (__int64*)spine_cpp_src_spine_1d560(v6);
   }
   return result;
+}
+
+__int64 spine_Skeleton_1eec0(__int64 a1, __int64 a2)
+{
+  __int64 v2;
+  __int64 v3;
+  __int64 v5;
+  __int64 v6;
+  __int64 v7;
+  __int64 v8;
+  __int64 v9;
+  __int64 v10;
+  bool v11;
+  bool v12;
+
+  v2 = a1 + 16;
+  if (*(_QWORD*)(a2 + 8) == 0) {
+    __assert_fail_plt("name.length() > 0",
+                      "/Program/Externals/Spine/include\\spine/ContainerUtil.h",
+                      81, "findWithDataName");
+    __udf(0);
+  }
+  v3 = v2;
+  if (*(_QWORD*)(v2 + 8) == 0) {
+    return 0;
+  }
+  v5 = 0;
+  while (1) {
+    v6 = *(_QWORD*)(*(_QWORD*)(v3 + 24) + 8 * v5);
+    v7 = _ZN5spine4Bone7getDataEv(v6);
+    v8 = _ZN5spine8BoneData7getNameEv(v7);
+    v9 = *(_QWORD*)(v8 + 16);
+    v10 = *(_QWORD*)(a2 + 16);
+    if (v9 == v10) {
+      break;
+    }
+    v11 = *(_QWORD*)(v8 + 8) != *(_QWORD*)(a2 + 8) || v9 == 0;
+    v12 = v11 || v10 == 0;
+    if (!v12 && (unsigned int)strcmp_plt(v9, v10) == 0) {
+      break;
+    }
+    if ((unsigned __int64)++v5 >= *(_QWORD*)(v3 + 8)) {
+      return 0;
+    }
+  }
+  return v6;
+}
+
+__int64 spine_Skeleton_1efd0(__int64 a1, __int64 a2)
+{
+  __int64 v2;
+  __int64 v3;
+  __int64 v5;
+  __int64 v6;
+  __int64 v7;
+  __int64 v8;
+  __int64 v9;
+  __int64 v10;
+  bool v11;
+  bool v12;
+
+  v2 = a1 + 48;
+  if (*(_QWORD*)(a2 + 8) == 0) {
+    __assert_fail_plt("name.length() > 0",
+                      "/Program/Externals/Spine/include\\spine/ContainerUtil.h",
+                      81, "findWithDataName");
+    __udf(0);
+  }
+  v3 = v2;
+  if (*(_QWORD*)(v2 + 8) == 0) {
+    return 0;
+  }
+  v5 = 0;
+  while (1) {
+    v6 = *(_QWORD*)(*(_QWORD*)(v3 + 24) + 8 * v5);
+    v7 = _ZN5spine4Slot7getDataEv(v6);
+    v8 = _ZN5spine8SlotData7getNameEv(v7);
+    v9 = *(_QWORD*)(v8 + 16);
+    v10 = *(_QWORD*)(a2 + 16);
+    if (v9 == v10) {
+      break;
+    }
+    v11 = *(_QWORD*)(v8 + 8) != *(_QWORD*)(a2 + 8) || v9 == 0;
+    v12 = v11 || v10 == 0;
+    if (!v12 && (unsigned int)strcmp_plt(v9, v10) == 0) {
+      break;
+    }
+    if ((unsigned __int64)++v5 >= *(_QWORD*)(v3 + 8)) {
+      return 0;
+    }
+  }
+  return v6;
 }
 
 #pragma GCC visibility pop

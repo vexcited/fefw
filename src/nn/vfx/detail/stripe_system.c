@@ -73,6 +73,17 @@ __int64 StripeSystem_5cc460(__int64 a1, __int64 a2, __int64 a3, _DWORD* a4,
 __int64 StripeSystem_5cc670(__int64 a1, __int64 a2, __int64 a3,
                             unsigned int* a4, __int64 a5);
 
+_BYTE* StripeSystem_5ca3b0(_BYTE* result);
+__int64 StripeSystem_5cb940_alt1(_QWORD, __int64);
+__int64 StripeSystem_5ca400(__int64 result);
+__int64 GameRoutine_5cbd40(__int64, __int64, __int64, unsigned int, __int64,
+                           __int64);
+bool StripeSystem_5ca430(_QWORD* a1);
+__int64 GameHr_5c02d0_alt1(__int64, char);
+__int64 StripeSystem_5ca4a0(__int64 result);
+__int64 StripeSystem_5caeb0(__int64 a1);
+__int64 StripeSystem_5caee0(__int64 a1);
+
 __int64 StripeSystem_5c9d00(__int64* a1)
 {
 
@@ -1835,6 +1846,126 @@ __int64 StripeSystem_5cc670(__int64 a1, __int64 a2, __int64 a3,
     GameHr_5fe120_alt1(a2, v17, 4, v20, 1872);
   }
   return 1;
+}
+
+_BYTE* StripeSystem_5ca3b0(_BYTE* result)
+{
+  __int64 v1;
+  __int64 v2;
+  int v3;
+
+  if (result[8] != 0) {
+    v1 = *(_QWORD*)result;
+    if (*(_BYTE*)(*(_QWORD*)(*(_QWORD*)result + 160LL) + 1874LL) == 0) {
+      v2 = *(_QWORD*)(v1 + 1048);
+      if (*(_BYTE*)(*(_QWORD*)(*(_QWORD*)(v1 + 120) + 32LL) + 54LL) != 0) {
+        v3 = 3;
+      }
+      else {
+        v3 = 2;
+      }
+      *(_DWORD*)(v2 + 56) = (*(_DWORD*)(v2 + 56) + 1) % v3;
+    }
+  }
+  return result;
+}
+
+__int64 StripeSystem_5ca400(__int64 result)
+{
+  if (*(_BYTE*)(*(_QWORD*)(*(_QWORD*)result + 160LL) + 1874LL) == 0) {
+    return StripeSystem_5cb940_alt1(GameData_21a3a20, *((__int64*)(result)));
+  }
+  return result;
+}
+
+bool StripeSystem_5ca430(_QWORD* a1)
+{
+  __int64 v1;
+  int v2;
+
+  v1 = *(_QWORD*)(a1[1] + 160LL);
+  v2 = *(unsigned __int8*)(v1 + 1874);
+  if (*(_BYTE*)(v1 + 1874) == 0) {
+    GameRoutine_5cbd40(*a1, *(_QWORD*)(*(_QWORD*)GameData_2136480[0] + 8LL),
+                       a1[1], *((_DWORD*)a1 + 4), a1[3], a1[4]);
+  }
+  return v2 == 0;
+}
+
+__int64 StripeSystem_5ca4a0(__int64 result)
+{
+  __int64 v1;
+  __int64 v2;
+  __int64 v3;
+  __int64 v4;
+  __int64 v5;
+  __int64 v6;
+  float v7;
+  __int64 v8;
+
+  if (*(_BYTE*)(*(_QWORD*)(*(_QWORD*)result + 160LL) + 1874LL) == 0) {
+    v1 = *(_QWORD*)(*(_QWORD*)result + 1048LL);
+    if (v1 != 0) {
+      v2 = *(_QWORD*)(v1 + 24);
+      *(_BYTE*)(v1 + 16) = 0;
+      if (v2 != 0) {
+        v3 = *(_QWORD*)result;
+        v4 = result;
+        v5 = *(_QWORD*)GameData_2136480[0];
+        do {
+          v6 = *(_QWORD*)(v2 + 80);
+          v7 = *(float*)(*(_QWORD*)(*(_QWORD*)(v3 + 568) + 824LL) + 20LL);
+          --*(_DWORD*)(v3 + 2104);
+          *(_QWORD*)(v3 + 2096) -=
+              (((unsigned __int64)(unsigned int)v7 << 6) + 255) &
+              0x7FFFFFFF00LL;
+          GameHr_5c02d0_alt1(v6, 1);
+          *(_QWORD*)(v2 + 80) = 0;
+          *(_BYTE*)(v2 + 132) = 0;
+          --*(_DWORD*)(v5 + 44);
+          v2 = *(_QWORD*)(v2 + 104);
+        } while (v2 != 0);
+        *(_QWORD*)(v1 + 24) = 0;
+        result = v4;
+      }
+      v8 = result;
+      result = (*(__int64 (**)(__int64, __int64))(
+          *(_QWORD*)(*(_QWORD*)result + 2088LL) + 24LL))(
+          *(_QWORD*)result + 2088LL, v1);
+      *(_QWORD*)(*(_QWORD*)v8 + 1048LL) = 0;
+    }
+  }
+  return result;
+}
+
+__int64 StripeSystem_5caeb0(__int64 a1)
+{
+  float v1;
+  float v2;
+
+  v1 = *(float*)(a1 + 76);
+  v2 = *(float*)(*(_QWORD*)(*(_QWORD*)(a1 + 568) + 824LL) + 20LL);
+  if (v1 > 1.0) {
+    v2 = v2 * v1;
+  }
+  return (unsigned int)(int)v2;
+}
+
+__int64 StripeSystem_5caee0(__int64 a1)
+{
+  __int64 v1;
+  __int64 result;
+  __int64 i;
+
+  v1 = *(_QWORD*)(a1 + 1048);
+  if (*(_BYTE*)(v1 + 16) == 0) {
+    return 0;
+  }
+  result = *(unsigned int*)(a1 + 44);
+  for (i = *(_QWORD*)(v1 + 24); i != 0; result = (unsigned int)(result + 1)) {
+    i = *(_QWORD*)(i + 104);
+  }
+  return result;
 }
 
 #pragma GCC visibility pop
