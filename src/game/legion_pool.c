@@ -134,6 +134,20 @@ void LegionPool_938ca0(__int64 a1);
 void LegionPool_Impl_DeletingDestructor(_QWORD* a1);
 void game_LegionPool_GetVariety_lambda0_Invoke(__int64 a1, unsigned __int8* a2);
 
+extern _DWORD* GameData_212d330;
+__attribute__((swiftcall)) void LegionPool_936f60_alt1(PSEUDO_X8, _QWORD,
+                                                       _QWORD, _QWORD);
+__int64 LegionPool_937de0_alt2(_QWORD, _QWORD);
+__int64 _ZN4game8HasSkillERKNS_4Unit9SkillListERKNS_8SkillKeyE(_QWORD, _QWORD);
+__int64 game_6c51e0_alt1(_QWORD);
+__int64 game_6c6ec0_alt1(_QWORD);
+_QWORD* LegionPool_fn_936cf0(_QWORD* result, __int64 a2);
+unsigned __int8* LegionPool_93a150_alt1(unsigned __int8*, unsigned __int8*,
+                                        unsigned __int8*, unsigned __int8*);
+unsigned __int8* LegionPool_fn_93a310(unsigned __int8* a1, unsigned __int8* a2,
+                                      unsigned __int8* a3, unsigned __int8* a4,
+                                      unsigned __int8* a5);
+
 __int64 LegionPool_9369a0(__int64 result)
 {
 
@@ -3670,6 +3684,269 @@ LABEL_19:
     v11 = (__int64)(v5 + 1);
   }
   v3[1] = v11;
+}
+
+_QWORD* LegionPool_fn_936cf0(_QWORD* result, __int64 a2)
+{
+  _QWORD* v3;
+  char v4;
+  __int64 v5;
+  _QWORD* v6;
+  unsigned int v7;
+  bool v8;
+  int v9;
+  bool v10;
+  unsigned __int64 v11;
+  unsigned __int64 v12;
+  unsigned __int64 v13;
+  __int64 v14;
+  __int64*** v15;
+  __int64** v16;
+  unsigned __int64 v17;
+  __int64* v18;
+  __int64 v19;
+  __int64* v20;
+  __int64 v21;
+  int v22;
+  int v23;
+  __int64 v24;
+  int v25;
+
+  if (*((_BYTE*)result + 76) != 1) {
+    return result;
+  }
+  v3 = result;
+  v25 = *GameData_212d330 & 0xFFF;
+  v4 = _ZN4game8HasSkillERKNS_4Unit9SkillListERKNS_8SkillKeyE(a2 + 1744, &v25);
+  v5 = *(_QWORD*)(a2 + 440);
+  if ((v4 & 1) != 0) {
+    v6 = v3;
+    if (v5 != 0 && ((1 << *(_BYTE*)(v5 + 16)) & 0xF1) == 0) {
+      goto LABEL_7;
+    }
+    return (_QWORD*)LegionPool_937de0_alt2(v6, a2);
+  }
+  v6 = v3;
+  if (v5 == 0) {
+    return (_QWORD*)LegionPool_937de0_alt2(v6, a2);
+  }
+LABEL_7:
+  v7 = *(unsigned __int8*)(v5 + 16);
+  v8 = v7 > 7;
+  v9 = (1 << v7) & 0x91;
+  v10 = v8 || v9 == 0;
+  if (v10 || *(_BYTE*)(a2 + 1944) == 0) {
+    return (_QWORD*)LegionPool_937de0_alt2(v6, a2);
+  }
+  if (*((_BYTE*)v6 + 76) != 1) {
+    goto LABEL_38;
+  }
+  v11 = v6[2];
+  if (v11 == 0 || v6[4] == 0) {
+    goto LABEL_38;
+  }
+  v12 = *(unsigned __int8*)(a2 + 2088);
+  v13 = v11 - 1;
+  if ((v11 & (v11 - 1)) != 0) {
+    v14 = *(unsigned __int8*)(a2 + 2088);
+    if (v11 <= v12) {
+      v14 = (unsigned int)v12 % (unsigned int)v11;
+    }
+  }
+  else {
+    v14 = ((_DWORD)v11 - 1) & (unsigned int)v12;
+  }
+  v15 = *(__int64****)(v6[1] + 8 * v14);
+  if (v15 == nullptr) {
+    goto LABEL_38;
+  }
+  v16 = *v15;
+  if (v16 == nullptr) {
+    goto LABEL_38;
+  }
+  if ((v11 & v13) == 0) {
+    while (1) {
+      v18 = v16[1];
+      if (v18 == (__int64*)v12) {
+        if (*((unsigned __int8*)v16 + 16) == (_DWORD)v12) {
+          goto LABEL_36;
+        }
+      }
+      else if (((unsigned __int64)v18 & v13) != v14) {
+        goto LABEL_38;
+      }
+      v16 = (__int64**)*v16;
+      if (v16 == nullptr) {
+        goto LABEL_38;
+      }
+    }
+  }
+  while (1) {
+    v17 = (unsigned __int64)v16[1];
+    if (v17 == v12) {
+      break;
+    }
+    if (v17 >= v11) {
+      v17 %= v11;
+    }
+    if (v17 != v14) {
+      goto LABEL_38;
+    }
+  LABEL_25:
+    v16 = (__int64**)*v16;
+    if (v16 == nullptr) {
+      goto LABEL_38;
+    }
+  }
+  if (*((unsigned __int8*)v16 + 16) != (_DWORD)v12) {
+    goto LABEL_25;
+  }
+LABEL_36:
+  v19 = *((unsigned int*)v16 + 5);
+  if ((v19 & 0x80000000) == 0) {
+    return (_QWORD*)UnitHeroes_6d2c90(a2, v6[6] + 8 * v19);
+  }
+LABEL_38:
+  result = X8CALL_X0(__typeof__(result),
+                     LegionPool_936f60_alt1((void*)(&v24), v6, a2 + 1944, a2));
+  if (v24 < 0) {
+    v20 = GameData_212ceb0;
+    v21 = *GameData_212ceb0;
+    if (*(_QWORD*)(a2 + 1944) != *GameData_212ceb0) {
+      *(_WORD*)(a2 + 1944) = v21;
+      *(_BYTE*)(a2 + 1946) = BYTE2(v21);
+      v22 = *(_DWORD*)((char*)v20 + 3);
+      *(_BYTE*)(a2 + 1951) = *((_BYTE*)v20 + 7);
+      v23 = *(_DWORD*)(a2 + 416);
+      *(_DWORD*)(a2 + 1947) = v22;
+      if ((v23 & 0x10000000) == 0) {
+        *(_DWORD*)(a2 + 416) = v23 | 0x10000000;
+        game_6c51e0_alt1(a2);
+        GameHr_6c6da0(a2);
+        result = (_QWORD*)game_6c6ec0_alt1(a2);
+        *(_DWORD*)(a2 + 416) &= ~0x10000000u;
+      }
+      *(_WORD*)(a2 + 20) |= 1u;
+    }
+  }
+  return result;
+}
+
+unsigned __int8* LegionPool_fn_93a310(unsigned __int8* a1, unsigned __int8* a2,
+                                      unsigned __int8* a3, unsigned __int8* a4,
+                                      unsigned __int8* a5)
+{
+  unsigned __int8* result;
+  __int64 v11;
+  unsigned __int64 v12;
+  unsigned __int8 v13;
+  unsigned __int64 v14;
+  unsigned __int8 v15;
+  unsigned __int64 v16;
+  unsigned __int8 v17;
+  unsigned __int64 v18;
+  int v19;
+
+  result = LegionPool_93a150_alt1(a1, a2, a3, a4);
+  v11 = GameData_212c998_alt1[0];
+  if ((signed __int32)*(
+          _DWORD*)(*(_QWORD*)(*(_QWORD*)(*(_QWORD*)(*(_QWORD*)
+                                                        GameData_212c998_alt1
+                                                            [0] +
+                                                    64LL) +
+                                         8LL * *a5) +
+                              24LL) +
+                   88LL) <
+      (signed __int32)*(
+          _DWORD*)(*(_QWORD*)(*(_QWORD*)(*(_QWORD*)(*(_QWORD*)
+                                                        GameData_212c998_alt1
+                                                            [0] +
+                                                    64LL) +
+                                         8LL * *a4) +
+                              24LL) +
+                   88LL)) {
+    v12 = *a4 != 0 ? *(_QWORD*)a4 : 0LL;
+    *(_WORD*)a4 = *(_WORD*)a5;
+    a4[2] = a5[2];
+    v13 = a5[7];
+    *(_DWORD*)(a4 + 3) = *(_DWORD*)(a5 + 3);
+    a4[7] = v13;
+    *(_WORD*)a5 = v12;
+    a5[2] = BYTE2(v12);
+    *(_DWORD*)(a5 + 3) = v12 >> 24;
+    a5[7] = HIBYTE(v12);
+    if ((signed __int32)*(
+            _DWORD*)(*(_QWORD*)(*(_QWORD*)(*(_QWORD*)(*(_QWORD*)v11 + 64LL) +
+                                           8LL * *a4) +
+                                24LL) +
+                     88LL) <
+        (signed __int32)*(
+            _DWORD*)(*(_QWORD*)(*(_QWORD*)(*(_QWORD*)(*(_QWORD*)v11 + 64LL) +
+                                           8LL * *a3) +
+                                24LL) +
+                     88LL)) {
+      v14 = *a3 != 0 ? *(_QWORD*)a3 : 0LL;
+      *(_WORD*)a3 = *(_WORD*)a4;
+      a3[2] = a4[2];
+      v15 = a4[7];
+      *(_DWORD*)(a3 + 3) = *(_DWORD*)(a4 + 3);
+      a3[7] = v15;
+      *(_WORD*)a4 = v14;
+      a4[2] = BYTE2(v14);
+      *(_DWORD*)(a4 + 3) = v14 >> 24;
+      a4[7] = HIBYTE(v14);
+      if ((signed __int32)*(
+              _DWORD*)(*(_QWORD*)(*(_QWORD*)(*(_QWORD*)(*(_QWORD*)v11 + 64LL) +
+                                             8LL * *a3) +
+                                  24LL) +
+                       88LL) <
+          (signed __int32)*(
+              _DWORD*)(*(_QWORD*)(*(_QWORD*)(*(_QWORD*)(*(_QWORD*)v11 + 64LL) +
+                                             8LL * *a2) +
+                                  24LL) +
+                       88LL)) {
+        v16 = *a2 != 0 ? *(_QWORD*)a2 : 0LL;
+        *(_WORD*)a2 = *(_WORD*)a3;
+        a2[2] = a3[2];
+        v17 = a3[7];
+        *(_DWORD*)(a2 + 3) = *(_DWORD*)(a3 + 3);
+        a2[7] = v17;
+        *(_WORD*)a3 = v16;
+        a3[2] = BYTE2(v16);
+        *(_DWORD*)(a3 + 3) = v16 >> 24;
+        a3[7] = HIBYTE(v16);
+        if ((signed __int32)*(
+                _DWORD*)(*(_QWORD*)(*(_QWORD*)(*(_QWORD*)(*(_QWORD*)v11 +
+                                                          64LL) +
+                                               8LL * *a2) +
+                                    24LL) +
+                         88LL) <
+            (signed __int32)*(
+                _DWORD*)(*(_QWORD*)(*(_QWORD*)(*(_QWORD*)(*(_QWORD*)v11 +
+                                                          64LL) +
+                                               8LL * *a1) +
+                                    24LL) +
+                         88LL)) {
+          if (*a1 != 0) {
+            v18 = *(_QWORD*)a1;
+          }
+          else {
+            v18 = 0;
+          }
+          *(_WORD*)a1 = *(_WORD*)a2;
+          a1[2] = a2[2];
+          v19 = *(_DWORD*)(a2 + 3);
+          a1[7] = a2[7];
+          *(_DWORD*)(a1 + 3) = v19;
+          *(_WORD*)a2 = v18;
+          a2[2] = BYTE2(v18);
+          a2[7] = HIBYTE(v18);
+          *(_DWORD*)(a2 + 3) = v18 >> 24;
+        }
+      }
+    }
+  }
+  return result;
 }
 
 #pragma GCC visibility pop

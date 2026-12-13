@@ -1,5 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "msg/tag_selector.h"
+
 #pragma GCC visibility push(hidden)
 
 __int64 _ZN4game8DataFileINS_13CausationDataES1_E6UnloadEv(_QWORD);
@@ -97,6 +99,14 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
 void CausationFile_Unknown5();
 void CausationFile_DeletingDestructor_9dce10(_QWORD* a1);
 void CausationFile_DeletingDestructor_9dcf40(_QWORD* a1);
+
+extern __int64* GameData_212e348;
+void GameHr_a51e10(__int64, unsigned int, unsigned int, int);
+char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
+                              void*) __asm__("task_a4dbe0");
+extern __int64* msg_MessageManager_instance__ptr[2];
+char* CausationFile_DeletingDestructor_9dc060(__int64 a1);
+char* CausationFile_DeletingDestructor_9dc130(__int64 a1, unsigned int a2);
 
 __int64 CausationFile_9dbdc0(__int64 result)
 {
@@ -896,6 +906,35 @@ __int64 game_CausationFile_EachFlag_lambda1_Invoke(__int64 a1,
   }
   return (*(__int64 (**)(__int64, __int64))(*(_QWORD*)v2 + 48LL))(
       v2, GameData_21f84b8 + 40LL * *a2);
+}
+
+char* CausationFile_DeletingDestructor_9dc060(__int64 a1)
+{
+  __int64* v2;
+  msg_TagSelector tag_;
+
+  msg_TagSelector_Construct(&tag_, GameData_212e348 + 2);
+  if (*(_QWORD*)(a1 + 40) == 0) {
+    return nullptr;
+  }
+  v2 = msg_MessageManager_instance__ptr[0];
+  GameHr_a51e10(*msg_MessageManager_instance__ptr[0] + 14704, 0,
+                *(unsigned __int8*)(a1 + 58), 0);
+  return GameRoutine_a4dbe0_alt1(*v2, *(_BYTE**)(a1 + 40), 0, &tag_);
+}
+
+char* CausationFile_DeletingDestructor_9dc130(__int64 a1, unsigned int a2)
+{
+  __int64* v3;
+  msg_TagSelector tag_;
+
+  msg_TagSelector_Construct(&tag_, GameData_212e348 + 2);
+  if (*(_QWORD*)(a1 + 40) == 0) {
+    return nullptr;
+  }
+  v3 = msg_MessageManager_instance__ptr[0];
+  GameHr_a51e10(*msg_MessageManager_instance__ptr[0] + 14704, 0, a2, 0);
+  return GameRoutine_a4dbe0_alt1(*v3, *(_BYTE**)(a1 + 40), 0, &tag_);
 }
 
 #pragma GCC visibility pop

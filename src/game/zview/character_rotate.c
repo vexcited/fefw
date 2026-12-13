@@ -73,6 +73,13 @@ void __attribute__((noreturn)) String_60a1d0_alt1() __asm__("String_60a1d0");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 
+__int64 _ZNK3snd3fnd10WeakHandle3getEv(_QWORD);
+__int64 _ZNK3snd3fnd10WeakHandle7isValidEv(_QWORD);
+__int64 _ZNSt3__119__shared_weak_count14__release_weakEv_plt(_QWORD);
+__int64 CharacterRotate_d51e80(__int64 a1);
+bool HubCharacterNatives_cf7e00(__int64);
+bool CharacterRotate_d52000(__int64 a1);
+
 __int64 CharacterRotate_Destructor(_QWORD* a1)
 {
   __int64 v2;
@@ -1244,6 +1251,103 @@ LABEL_20:
 LABEL_26:
   CharacterRotate_d50de0(a1);
   CharacterRotate_d514c0(a1, 0x1.9000000000000p+6f);
+}
+
+__int64 CharacterRotate_d51e80(__int64 a1)
+{
+  __int64* v1;
+  __int64 v3;
+  __int64 v4;
+  __int64 v5;
+  __int64 v6;
+  int v7;
+  __int64 v8;
+  __int64 result;
+  __int64 v10;
+
+  v1 = *(__int64**)(a1 + 88);
+  v3 = *v1;
+  v4 = v1[1];
+  if (*v1 != v4) {
+    do {
+      v5 = *(_QWORD*)(v4 - 8);
+      if (v5 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v5 + 8),
+                                      0xFFFFFFFFFFFFFFFFLL) == 0) {
+        (*(void (**)(__int64))(*(_QWORD*)v5 + 16LL))(v5);
+        _ZNSt3__119__shared_weak_count14__release_weakEv_plt(v5);
+      }
+      v4 -= 16;
+    } while (v4 != v3);
+  }
+  v1[1] = v3;
+  if ((_ZNK3snd3fnd10WeakHandle7isValidEv(a1 + 120) & 1) != 0) {
+    v6 = _ZNK3snd3fnd10WeakHandle3getEv(a1 + 120);
+    (*(void (**)(__int64))(*(_QWORD*)(v6 - 5592) + 264LL))(v6 - 5592);
+  }
+  v7 = *(unsigned __int8*)(a1 + 180);
+  *(_QWORD*)(a1 + 160) = 0;
+  *(_QWORD*)(a1 + 168) = 0;
+  *(_QWORD*)(a1 + 144) = 0;
+  *(_QWORD*)(a1 + 152) = 0;
+  *(_QWORD*)(a1 + 136) = 0;
+  if (v7 == 1) {
+    *(_BYTE*)(a1 + 180) = 0;
+  }
+  v8 = *(_QWORD*)(a1 + 192);
+  *(_QWORD*)(a1 + 184) = 0;
+  *(_QWORD*)(a1 + 192) = 0;
+  if (v8 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v8 + 8),
+                                  0xFFFFFFFFFFFFFFFFLL) == 0) {
+    (*(void (**)(__int64))(*(_QWORD*)v8 + 16LL))(v8);
+    _ZNSt3__119__shared_weak_count14__release_weakEv_plt(v8);
+  }
+  result = *(_QWORD*)(a1 + 208);
+  *(_QWORD*)(a1 + 200) = 0;
+  *(_QWORD*)(a1 + 208) = 0;
+  if (result != 0) {
+    result = _ZNSt3__119__shared_weak_count14__release_weakEv_plt(result);
+  }
+  if (*(_BYTE*)(a1 + 220) == 1) {
+    *(_BYTE*)(a1 + 220) = 0;
+  }
+  if (*(_BYTE*)(a1 + 228) == 1) {
+    *(_BYTE*)(a1 + 228) = 0;
+  }
+  if (*(_BYTE*)(a1 + 236) == 1) {
+    *(_BYTE*)(a1 + 236) = 0;
+  }
+  if (*(_BYTE*)(a1 + 320) == 1) {
+    *(_BYTE*)(a1 + 320) = 0;
+  }
+  if (*(_BYTE*)(a1 + 340) == 1) {
+    *(_BYTE*)(a1 + 340) = 0;
+  }
+  v10 = *(_QWORD*)(a1 + 344);
+  *(_QWORD*)(a1 + 368) = 0;
+  *(_QWORD*)(a1 + 376) = 0;
+  *(_DWORD*)(a1 + 384) = 0;
+  *(_QWORD*)(a1 + 352) = v10;
+  return result;
+}
+
+bool CharacterRotate_d52000(__int64 a1)
+{
+  __int64 v1;
+  int v2;
+  bool v3;
+  _BOOL8 result;
+
+  v1 = *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(a1 + 8) + 8LL) + 8LL);
+  result = true;
+  if (!HubCharacterNatives_cf7e00(v1)) {
+    v2 = *(_DWORD*)(*(_QWORD*)(v1 + 344) + 360LL);
+    v3 = (unsigned int)(v2 - 1804569020) >= 2 &&
+         (unsigned int)(v2 - 1804569206) >= 2;
+    if (v3 && v2 != -1841313413) {
+      return false;
+    }
+  }
+  return result;
 }
 
 #pragma GCC visibility pop

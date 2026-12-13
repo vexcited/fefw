@@ -110,6 +110,13 @@ unsigned __int64 GameRoutine_190020_alt1(__int64*,
 __int64 TargetFile_a392e0(__int64, __int64, ...);
 __int64 snd_data_f0230_alt1(__int64, __int64, unsigned __int8*);
 
+extern char GameData_1a9f09e;
+__int64 _Z15GameStub_a1efd0v(__int64);
+void nn_diag_detail_AbortImpl_1a0a590();
+__int64 nn_os_LockMutex_alt1(__int64);
+__int64 nn_os_UnlockMutex_alt1(__int64);
+_QWORD* VibVoice_140190(__int64 a1);
+
 void VibVoice_13f5c0(__int64 a1, __int64 a2)
 {
 
@@ -2148,6 +2155,39 @@ float VibVoice_Unknown67(__int64 a1)
 LABEL_26:
   nn_os_UnlockMutex(a1 + 5944);
   return v3;
+}
+
+_QWORD* VibVoice_140190(__int64 a1)
+{
+  unsigned int v2;
+  unsigned int v3;
+  __int64 v4;
+  __int64 v5;
+  __int64 v6;
+  _QWORD* v7;
+
+  nn_os_LockMutex_alt1(a1 + 40);
+  nn_os_LockMutex_alt1(a1 + 40);
+  v2 = *(unsigned __int16*)(a1 + 32);
+  v3 = *(unsigned __int16*)(a1 + 34);
+  nn_os_UnlockMutex_alt1(a1 + 40);
+  if (v2 >= v3) {
+    _Z15GameStub_a1efd0v(a1 + 40);
+    nn_diag_detail_AbortImpl_1a0a590();
+  }
+  v4 = *(unsigned __int16*)(a1 + 32);
+  v5 = *(_QWORD*)(a1 + 24);
+  v6 = *(unsigned __int16*)(v5 + 2 * v4);
+  *(_WORD*)(a1 + 32) = v4 + 1;
+  *(_WORD*)(v5 + 2 * v4) = -1;
+  v7 = (_QWORD*)(*(_QWORD*)(a1 + 16) + 32 * v6);
+  nn_os_UnlockMutex_alt1(a1 + 40);
+  v7[1] = 0;
+  v7[2] = 0;
+  v7[3] = 0;
+  *v7 = 0;
+  GameRoutine_190020_alt1(v7 + 1, &GameData_1a9f09e);
+  return v7;
 }
 
 #pragma GCC visibility pop

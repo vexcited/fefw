@@ -350,6 +350,14 @@ extern _UNKNOWN* GameData_1f50948;
 extern __int64 (*GameData_2134100)(__int64);
 extern __int64 (*GameData_2134568)();
 
+extern __int64* GameData_212d480[2];
+extern __int64* GameData_212e250;
+extern __int64 GameData_212e2d0[2];
+__n128 _ZN2nn2os11UnlockMutexEPNS0_9MutexTypeE_plt(_QWORD);
+__int64 _ZN2nn2os9LockMutexEPNS0_9MutexTypeE_plt(_QWORD);
+__int64 Manager_120520(_QWORD* a1, __int64 a2);
+__n128 Manager_1206a0(_QWORD* a1, _QWORD* a2);
+
 __int64 Manager_113100(__int64 a1)
 {
   __int64* v2;
@@ -5697,6 +5705,94 @@ __int64 Manager_125eb0()
   nn_os_InitializeMutex(v6, 1, 0);
   return GameHr_2b0((__int64)(GameData_2134100), (__int64)v6,
                     (__int64)&GameData_1f50948);
+}
+
+__int64 Manager_120520(_QWORD* a1, __int64 a2)
+{
+  int v4;
+  __int64* v5;
+  __int64 v6;
+  const char* v7;
+  __int64 v8;
+  __int64* v9;
+  __int64 v10;
+  __int64 v11;
+  __int64 v12;
+  __int64 v13;
+  long double v14;
+
+  (*(void (**)(__int64))(*(_QWORD*)a2 + 176LL))(a2);
+  v4 = 101;
+  v5 = GameData_212e250;
+  while (((*(__int64 (**)(__int64))(*(_QWORD*)a2 + 184LL))(a2) & 1) == 0) {
+    (*(void (**)(__int64, __int64))(*(_QWORD*)*v5 + 56LL))(*v5, 1);
+    if ((unsigned int)--v4 <= 1) {
+      v6 = *(_QWORD*)GameData_212e2d0[0];
+      v7 = (const char*)(*(__int64 (**)(__int64))(*(_QWORD*)a2 + 24LL))(a2);
+      (*(void (**)(__int64, const char*, ...))(*(_QWORD*)v6 + 384LL))(
+          v6,
+          "#SoundLibrary warning : Effect remove time out from FinalMix : %s\n",
+          v7);
+      break;
+    }
+  }
+  _ZN2nn2os9LockMutexEPNS0_9MutexTypeE_plt(&GameData_2198f28);
+  (*(void (**)(__int64, __int64))(*(_QWORD*)*v5 + 1096LL))(*v5, a2);
+  (*(void (**)(__int64, __int64))(*(_QWORD*)*v5 + 56LL))(*v5, 5);
+  v8 = a1[264];
+  v9 = (__int64*)(v8 + a2);
+  v11 = *(_QWORD*)(v8 + a2);
+  v10 = *(_QWORD*)(v8 + a2 + 8);
+  if (v11 == 0) {
+    a1[262] = v10;
+    v12 = *v9;
+    v13 = v9[1];
+    if (v13 != 0) {
+      goto LABEL_7;
+    }
+  LABEL_9:
+    a1[263] = v12;
+    goto LABEL_10;
+  }
+  *(_QWORD*)(v8 + v11 + 8) = v10;
+  v8 = a1[264];
+  v9 = (__int64*)(v8 + a2);
+  v12 = *(_QWORD*)(v8 + a2);
+  v13 = *(_QWORD*)(v8 + a2 + 8);
+  if (v13 == 0) {
+    goto LABEL_9;
+  }
+LABEL_7:
+  *(_QWORD*)(v8 + v13) = v12;
+  v9 = (__int64*)(a1[264] + a2);
+LABEL_10:
+  *v9 = 0;
+  *(_QWORD*)(a1[264] + a2 + 8) = 0;
+  *(__n128*)&v14 =
+      _ZN2nn2os11UnlockMutexEPNS0_9MutexTypeE_plt(GameData_2134648[0]);
+  (**(void (***)(__int64, long double))a2)(a2, v14);
+  return (*(__int64 (**)(_QWORD, __int64))(**(_QWORD**)GameData_212d480[0] +
+                                           24LL))(*GameData_212d480[0], a2);
+}
+
+__n128 Manager_1206a0(_QWORD* a1, _QWORD* a2)
+{
+  __int16* v4;
+  __int64 v5;
+  __int64 v6;
+  __int64 v7;
+
+  v4 = GameData_2134658[0];
+  _ZN2nn2os9LockMutexEPNS0_9MutexTypeE_plt(GameData_2134658[0]);
+  a1[396] = *a2;
+  v5 = a2[1];
+  v6 = a2[2];
+  v7 = a2[3];
+  a1[400] = a2[4];
+  a1[399] = v7;
+  a1[398] = v6;
+  a1[397] = v5;
+  return _ZN2nn2os11UnlockMutexEPNS0_9MutexTypeE_plt(v4);
 }
 
 #pragma GCC visibility pop
