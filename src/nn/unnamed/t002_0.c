@@ -14,60 +14,63 @@ extern float SdkData_c925f0[7];
 extern _DWORD SdkData_c92ba8[3];
 extern _UNKNOWN* SdkData_e89ba0;
 extern _UNKNOWN* SdkData_e89bd8;
-__int64 SdkRoutine_64ac60(_QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_64b750(_QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_65ce80(_QWORD);
-__int64 SdkRoutine_669460(void);
-__int64 SdkRoutine_669550(__int64, int, __int64);
-__int64 SdkRoutine_669c40(_QWORD, _QWORD);
-__int64 SdkRoutine_669f00(_QWORD);
-__int64 SdkRoutine_669f10(_QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_669f40(_QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_66a6d0(_QWORD, _QWORD);
-__int64 SdkRoutine_66cfa0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_67a390(_QWORD, _QWORD);
-unsigned __int64 SdkRoutine_6863c0(__int64, _DWORD*);
-__int64 SdkRoutine_686c00(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_686d90(__int64, __int64, unsigned int*, unsigned int,
-                          __int64);
-__int64 SdkRoutine_696a70(_QWORD, _QWORD, _QWORD);
+__int64 nvidia_64ac60(_QWORD, _QWORD, _QWORD);
+__int64 nvidia_64b750_64b750(_QWORD, _QWORD, _QWORD);
+__int64 nn_65ce80(_QWORD);
+__int64 SdkHr_669460(void);
+__int64 SdkHr_669550(__int64, int, __int64);
+__int64 SdkHr_669c40(_QWORD, _QWORD);
+__int64 SdkHr_669f00(_QWORD);
+__int64 SdkHr_669f10(_QWORD, _QWORD, _QWORD);
+__int64 SdkHr_669f40(_QWORD, _QWORD, _QWORD);
+__int64 nn_66a6d0(_QWORD, _QWORD);
+__int64 SdkHr_66cfa0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 nn_67a390_67a390(_QWORD, _QWORD);
+unsigned __int64 SdkHr_6863c0(__int64, _DWORD*);
+__int64 SdkHr_686c00(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 SdkHr_686d90_686d90(__int64, __int64, unsigned int*, unsigned int,
+                            __int64);
+__int64 SdkHr_696a70(_QWORD, _QWORD, _QWORD);
 __int64 SdkRoutine_699440(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_6a9c00(__int64);
-__int64 SdkRoutine_6adbf0(_QWORD);
-__int64 SdkRoutine_86acf0(void);
-__int64 SdkRoutine_86ad00(_QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_86ad40(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_875d30(_QWORD);
-__int64 SdkRoutine_876530(_QWORD);
-__int64 SdkRoutine_876550(_QWORD, _QWORD);
-__int64 SdkRoutine_876560(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_876570(_QWORD);
-__int64 SdkRoutine_876580(_QWORD);
-__int64 SdkRoutine_8765a0(_QWORD, _QWORD);
-__int64 SdkRoutine_8765b0(_QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_8767c0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_8767d0(_QWORD, _QWORD);
-__int64 SdkRoutine_8767e0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_8767f0(_QWORD, _QWORD);
-__int64 SdkRoutine_876830(_QWORD, _QWORD);
-__int64 SdkRoutine_876850(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_8768b0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_8768c0(void);
-__int64 SdkRoutine_8768d0(void);
-__int64 SdkRoutine_8768e0(void);
-__int64 SdkRoutine_876900(void);
-__int64 SdkRoutine_876910(__int64, __int64);
-__int64 SdkRoutine_876930(_QWORD, _QWORD);
-__int64 SdkRoutine_8769c0(_QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_8769d0(_QWORD);
-__int64 SdkRoutine_8769e0(_QWORD, _QWORD);
-__int64 SdkRoutine_8769f0(__int64, __int64, __int64);
-__int64 SdkRoutine_876a00(__int64);
-__int64 SdkRoutine_876a10(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_876a20(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                          _QWORD, _QWORD);
-__int64 SdkRoutine_876a30(void);
-__int64 SdkRoutine_876a80(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 SdkHr_6a9c00_6a9c00(__int64);
+__int64 nn_6adbf0(_QWORD);
+__int64 NvOsGetCurrentAllocator_plt(void);
+__int64 NvRmMemHandleAllocAttr_plt(_QWORD, _QWORD, _QWORD);
+__int64 NvRmMemMap_plt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 NvOsSleepMS_plt(_QWORD);
+__int64 NvRmGpuLibOpen_plt(_QWORD);
+__int64 NvRmGpuLibListDevices_plt(_QWORD, _QWORD);
+__int64 NvRmGpuDeviceOpen_plt(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 NvRmGpuDeviceClose_plt(_QWORD);
+__int64 NvRmGpuDeviceGetInfo_plt(_QWORD);
+__int64 NvRmGpuDeviceCacheControl_plt(_QWORD, _QWORD);
+__int64 NvRmGpuDeviceReadTimeNs_plt(_QWORD, _QWORD, _QWORD);
+__int64 NvRmGpuDeviceSetSmDebugMode_plt(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 NvRmGpuChannelGetErrorInfo_plt(_QWORD, _QWORD);
+__int64 NvRmGpuDeviceGetCpuTimeCorrelationInfo_plt(_QWORD, _QWORD, _QWORD,
+                                                   _QWORD);
+__int64 NvRmGpuRegOpsSessionCreateChannelless_plt(_QWORD, _QWORD);
+__int64 NvRmGpuRegOpsSessionCreateForChannel_plt(_QWORD, _QWORD);
+__int64 NvRmGpuChannelEventIdControl_plt(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 NvRmGpuRegOpsSessionSuspendResumeContexts_plt(_QWORD, _QWORD, _QWORD,
+                                                      _QWORD);
+__int64 NvRmGpuRegOpsSessionSetPowergateMode_plt(void);
+__int64 NvRmGpuRegOpsSessionSetSmpcContextSwitchMode_plt(void);
+__int64 NvRmGpuRegOpsSessionSetHwpmContextSwitchMode_plt(void);
+__int64 NvRmGpuRegOpsSessionSetPcSamplingMode_plt(void);
+__int64 NvRmGpuRegOpsSessionSetErrbarDebugMode_plt(__int64, __int64);
+__int64 NvRmGpuRegOpsSessionSetTimeoutMode_plt(_QWORD, _QWORD);
+__int64 NvRmGpuProfilerV2CreateForDevice_plt(_QWORD, _QWORD, _QWORD);
+__int64 NvRmGpuProfilerV2Close_plt(_QWORD);
+__int64 NvRmGpuProfilerV2GetInfo_plt(_QWORD, _QWORD);
+__int64 NvRmGpuProfilerV2ReservePmResource_plt(__int64, __int64, __int64);
+__int64 NvRmGpuProfilerV2BindPmResources_plt(__int64);
+__int64 NvRmGpuProfilerV2RegOpsExec_plt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 NvRmGpuProfilerV2PmaStreamAlloc_plt(_QWORD, _QWORD, _QWORD, _QWORD,
+                                            _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 NvRmGpuProfilerV2PmaStreamUpdateState_plt(void);
+__int64 NvRmGpuTaskSchedulingGroupEventIdControl_plt(_QWORD, _QWORD, _QWORD,
+                                                     _QWORD);
 __int64* nn_67a390(__int64* result, __int64);
 __int64 nvidia_64b750(__int64 result, __int64, __int64);
 unsigned __int64 SdkHr_688090(unsigned __int64 result, __int64 a2, _DWORD* a3,
@@ -93,7 +96,7 @@ __int64 SdkHr_681b60(__int64 result, int a2, int a3, __int64 a4)
   v8 = (__int64*)result;
   if (*(_QWORD*)result + 4 * (unsigned __int64)(unsigned int)(7 * a3) >
       *(_QWORD*)(result + 8)) {
-    result = SdkRoutine_64b750(
+    result = nvidia_64b750_64b750(
         result, v5, 4LL * (unsigned int)(*(_DWORD*)(result + 104) + 7 * a3));
     v5 = *v8;
   }
@@ -150,14 +153,13 @@ __int64 SdkHr_682f70(__int64 a1, unsigned int a2, unsigned int a3)
 
   v3 = *(_DWORD**)a1;
   if ((unsigned __int64)(*(_QWORD*)a1 + 8LL) > *(_QWORD*)(a1 + 8)) {
-    SdkRoutine_64b750(a1, *(_QWORD*)a1,
-                      4LL * (unsigned int)(*(_DWORD*)(a1 + 104) + 2));
+    nvidia_64b750_64b750(a1, *(_QWORD*)a1,
+                         4LL * (unsigned int)(*(_DWORD*)(a1 + 104) + 2));
     v3 = *(_DWORD**)a1;
   }
-  if ((unsigned int)SdkRoutine_65ce80(a2) < 4 ||
-      (unsigned int)SdkRoutine_65ce80(a2) <= 0xF) {
-    if ((unsigned int)SdkRoutine_65ce80(a2) >= 4) {
-      v7 = SdkRoutine_65ce80(a2);
+  if ((unsigned int)nn_65ce80(a2) < 4 || (unsigned int)nn_65ce80(a2) <= 0xF) {
+    if ((unsigned int)nn_65ce80(a2) >= 4) {
+      v7 = nn_65ce80(a2);
     }
     else {
       v7 = 4;
@@ -166,10 +168,9 @@ __int64 SdkHr_682f70(__int64 a1, unsigned int a2, unsigned int a3)
   else {
     v7 = 15;
   }
-  if ((unsigned int)SdkRoutine_65ce80(a3) < 4 ||
-      (unsigned int)SdkRoutine_65ce80(a3) <= 0xF) {
-    if ((unsigned int)SdkRoutine_65ce80(a3) >= 4) {
-      result = SdkRoutine_65ce80(a3);
+  if ((unsigned int)nn_65ce80(a3) < 4 || (unsigned int)nn_65ce80(a3) <= 0xF) {
+    if ((unsigned int)nn_65ce80(a3) >= 4) {
+      result = nn_65ce80(a3);
     }
     else {
       result = 4;
@@ -339,7 +340,7 @@ LABEL_35:
     v39 = 180;
   }
   *(_DWORD*)(a1 + v39) = *(_DWORD*)(a1 + v39) & 0x7FFFF | v11;
-  return SdkRoutine_686c00(a2, v24, a4, v22 & 0xFFFFFF00, a1);
+  return SdkHr_686c00(a2, v24, a4, v22 & 0xFFFFFF00, a1);
 }
 
 unsigned __int64 SdkHr_688090(unsigned __int64 result, __int64 a2, _DWORD* a3,
@@ -439,8 +440,8 @@ unsigned __int64 SdkHr_688090(unsigned __int64 result, __int64 a2, _DWORD* a3,
             *(_QWORD*)(v9 + 11240) = v18 + 16;
           }
         LABEL_11:
-          result = SdkRoutine_686d90((__int64)a3, (__int64)v11,
-                                     (unsigned int*)a2, a4, a5);
+          result = SdkHr_686d90_686d90((__int64)a3, (__int64)v11,
+                                       (unsigned int*)a2, a4, a5);
           {
             v21 = a3[64];
             __asm__ volatile("" ::"r"(v21));
@@ -539,7 +540,7 @@ unsigned __int64 SdkHr_688090(unsigned __int64 result, __int64 a2, _DWORD* a3,
   }
 LABEL_30:
   if (*(_BYTE*)(a2 + 32) == 0 && (*(_WORD*)(v9 + 360) & 0x58) != 0) {
-    result = SdkRoutine_6863c0(v9, (_DWORD*)(v9 + 4284));
+    result = SdkHr_6863c0(v9, (_DWORD*)(v9 + 4284));
   }
   if (*(_BYTE*)(v9 + 11408) == 1 && (a6 & 1) == 0 &&
       (*(_BYTE*)(v9 + 5977) & 1) != 0) {
@@ -597,7 +598,8 @@ __int64 SdkHr_6975b0(__int64 a1, __int64 a2, _BYTE* a3, __int64 a4, __int64 a5)
   v6 = *(_DWORD**)a1;
   v7 = *(_DWORD**)(a1 + 112);
   if ((unsigned __int64)(*(_QWORD*)a1 + 4LL) > *(_QWORD*)(a1 + 8)) {
-    SdkRoutine_64b750(a1, v6, 4LL * (unsigned int)(*(_DWORD*)(a1 + 104) + 1));
+    nvidia_64b750_64b750(a1, v6,
+                         4LL * (unsigned int)(*(_DWORD*)(a1 + 104) + 1));
     v6 = *(_DWORD**)a1;
   }
   v12 = *(unsigned int*)(a1 + 24);
@@ -606,17 +608,17 @@ __int64 SdkHr_6975b0(__int64 a1, __int64 a2, _BYTE* a3, __int64 a4, __int64 a5)
   }
   *(_QWORD*)a1 = v6;
   if (a3 == nullptr || a5 == 0) {
-    SdkRoutine_669f00(v52);
-    SdkRoutine_669f10(v52, 0, 1);
-    SdkRoutine_669f40(v52, 0, 1);
-    SdkRoutine_669c40(v52, 7);
+    SdkHr_669f00(v52);
+    SdkHr_669f10(v52, 0, 1);
+    SdkHr_669f40(v52, 0, 1);
+    SdkHr_669c40(v52, 7);
     if (a3 == nullptr) {
       a3 = v52;
     }
   }
   SdkRoutine_699440(v7, a2, a3, v51, 0, 1);
   v42 = a4;
-  SdkRoutine_66a6d0(a4, v44);
+  nn_66a6d0(a4, v44);
   if (v44[6] == 2) {
     v13 = v44[9];
     v14 = (v44[8] + v48 * (64 / v49) - 1) & -(v48 * (64 / v49));
@@ -632,8 +634,8 @@ __int64 SdkHr_6975b0(__int64 a1, __int64 a2, _BYTE* a3, __int64 a4, __int64 a5)
   v18 = *((_DWORD*)SdkData_e89ba0 + 12 * v50 + 8);
   v19 = *(_DWORD**)a1;
   if ((unsigned __int64)(*(_QWORD*)a1 + 104LL) > *(_QWORD*)(a1 + 8)) {
-    SdkRoutine_64b750(a1, *(_QWORD*)a1,
-                      4LL * (unsigned int)(*(_DWORD*)(a1 + 104) + 26));
+    nvidia_64b750_64b750(a1, *(_QWORD*)a1,
+                         4LL * (unsigned int)(*(_DWORD*)(a1 + 104) + 26));
     v19 = *(_DWORD**)a1;
   }
   v20 = (int)v7[644];
@@ -695,13 +697,13 @@ __int64 SdkHr_6975b0(__int64 a1, __int64 a2, _BYTE* a3, __int64 a4, __int64 a5)
   }
   v19[24] = v38;
   *(_QWORD*)a1 = v36;
-  result = SdkRoutine_64ac60(a1, &v43, 40);
+  result = nvidia_64ac60(a1, &v43, 40);
   *(_BYTE*)v43 = 22;
   *(_DWORD*)(v43 + 4) = *(char*)(a2 + 31);
   qmemcpy((void*)(v43 + 8), v51, 32);
   if ((unsigned __int64)(v19 + 41) > *(_QWORD*)(a1 + 8)) {
-    result = SdkRoutine_64b750(a1, v19 + 25,
-                               4LL * (unsigned int)(*(_DWORD*)(a1 + 104) + 16));
+    result = nvidia_64b750_64b750(
+        a1, v19 + 25, 4LL * (unsigned int)(*(_DWORD*)(a1 + 104) + 16));
     v36 = *(_DWORD**)a1;
   }
   v36[2] = v16;
@@ -717,8 +719,8 @@ __int64 SdkHr_6975b0(__int64 a1, __int64 a2, _BYTE* a3, __int64 a4, __int64 a5)
   *(_QWORD*)(v36 + 11) = 0x80010E1A80010049LL;
   *(_QWORD*)a1 = v36 + 15;
   if ((unsigned __int64)(v36 + 16) > *(_QWORD*)(a1 + 8)) {
-    result = SdkRoutine_64b750(a1, v40,
-                               4LL * (unsigned int)(*(_DWORD*)(a1 + 104) + 1));
+    result = nvidia_64b750_64b750(
+        a1, v40, 4LL * (unsigned int)(*(_DWORD*)(a1 + 104) + 1));
     v40 = *(_DWORD**)a1;
   }
   v41 = *(unsigned int*)(a1 + 24);
@@ -756,7 +758,7 @@ __int64 SdkHr_6a1420(__int64 result, __int64 a2, int a3)
         v8 = *(_QWORD*)(result + 11240);
         if ((unsigned __int64)(v8 + 48) > *(_QWORD*)(result + 11248)) {
           v9 = result;
-          SdkRoutine_64b750(
+          nvidia_64b750_64b750(
               result + 11240, v8,
               4LL * (unsigned int)(*(_DWORD*)(result + 11344) + 12));
           v8 = *(_QWORD*)(v9 + 11240);
@@ -774,22 +776,22 @@ __int64 SdkHr_6a1420(__int64 result, __int64 a2, int a3)
       }
       return result;
     }
-    return SdkRoutine_669460();
+    return SdkHr_669460();
   }
   if (v5 == 0) {
     v7 = 16;
-    return SdkRoutine_696a70(result + 11240, v7, a2);
+    return SdkHr_696a70(result + 11240, v7, a2);
   }
   if (v5 == 1) {
     v6 = *(_DWORD*)(result + 356);
     if ((v6 & 4) == 0) {
       if ((v6 & 0x10) == 0) {
         v7 = 0;
-        return SdkRoutine_696a70(result + 11240, v7, a2);
+        return SdkHr_696a70(result + 11240, v7, a2);
       }
-      return SdkRoutine_669550(result, 0, a2);
+      return SdkHr_669550(result, 0, a2);
     }
-    return SdkRoutine_669460();
+    return SdkHr_669460();
   }
   return result;
 }
@@ -798,7 +800,7 @@ __int64 SdkHr_6a5310(__int64 result, __int64 a2, __int64 a3, __int64 a4,
                      unsigned int a5)
 {
   if (result != 0) {
-    return SdkRoutine_66cfa0(result, *(_QWORD*)(result + 2536), a2, a3, a4, a5);
+    return SdkHr_66cfa0(result, *(_QWORD*)(result + 2536), a2, a3, a4, a5);
   }
   return result;
 }
@@ -818,11 +820,11 @@ __int64 SdkHr_6a9340(__int64 a1)
                                    (unsigned int*)&v2, 1u);
     if (v2 != 0) {
       while (SdkData_10450c0 == 1) {
-        SdkRoutine_875d30(100);
+        NvOsSleepMS_plt(100);
       }
     }
     else {
-      v3 = SdkRoutine_876530(0);
+      v3 = NvRmGpuLibOpen_plt(0);
       if (v3 != 0) {
         SdkData_10450c8 = v3;
       }
@@ -838,16 +840,18 @@ __int64 SdkHr_6a9340(__int64 a1)
     v7 = v4[3];
     v8 = 0;
     if (v7 != 0) {
-      if ((unsigned int)SdkRoutine_876830(v7, &v8) != 0) {
+      if ((unsigned int)NvRmGpuRegOpsSessionCreateForChannel_plt(v7, &v8) !=
+          0) {
         return 7;
       }
     }
-    else if ((unsigned int)SdkRoutine_8767f0(*v4, &v8) != 0) {
+    else if ((unsigned int)NvRmGpuRegOpsSessionCreateChannelless_plt(
+                 *v4, &v8) != 0) {
       return 7;
     }
     v4[1] = v8;
   }
-  v5 = SdkRoutine_8768c0();
+  v5 = NvRmGpuRegOpsSessionSetPowergateMode_plt();
   if (*(_BYTE*)(a1 + 16) != 0) {
     *(_BYTE*)(a1 + 17) = v5 == 0;
   }
@@ -877,11 +881,11 @@ __int64 SdkHr_6a9480(__int64 a1)
                                    (unsigned int*)&v2, 1u);
     if (v2 != 0) {
       while (SdkData_10450c0 == 1) {
-        SdkRoutine_875d30(100);
+        NvOsSleepMS_plt(100);
       }
     }
     else {
-      v3 = SdkRoutine_876530(0);
+      v3 = NvRmGpuLibOpen_plt(0);
       if (v3 != 0) {
         SdkData_10450c8 = v3;
       }
@@ -898,7 +902,7 @@ __int64 SdkHr_6a9480(__int64 a1)
     return 5;
   }
   v11 = 0;
-  v5 = (int*)SdkRoutine_876550(SdkData_10450c8, &v11);
+  v5 = (int*)NvRmGpuLibListDevices_plt(SdkData_10450c8, &v11);
   v6 = v11;
   LODWORD(v7) = 1;
   if (v11 != 0 && v5 != nullptr) {
@@ -945,11 +949,11 @@ __int64 SdkHr_6a95c0(__int64 a1)
                                    (unsigned int*)&v2, 1u);
     if (v2 != 0) {
       while (SdkData_10450c0 == 1) {
-        SdkRoutine_875d30(100);
+        NvOsSleepMS_plt(100);
       }
     }
     else {
-      v3 = SdkRoutine_876530(0);
+      v3 = NvRmGpuLibOpen_plt(0);
       if (v3 != 0) {
         SdkData_10450c8 = v3;
       }
@@ -969,7 +973,7 @@ __int64 SdkHr_6a95c0(__int64 a1)
   }
   v5 = *(_DWORD*)(a1 + 4);
   v16 = 0;
-  v6 = SdkRoutine_876550(SdkData_10450c8, &v16);
+  v6 = NvRmGpuLibListDevices_plt(SdkData_10450c8, &v16);
   if (v16 == 0 || v6 == 0) {
     return 5;
   }
@@ -981,11 +985,11 @@ __int64 SdkHr_6a95c0(__int64 a1)
       return 5;
     }
   }
-  if ((unsigned int)SdkRoutine_876560(SdkData_10450c8, *(unsigned int*)(a1 + 4),
-                                      0, &v16) != 0) {
+  if ((unsigned int)NvRmGpuDeviceOpen_plt(
+          SdkData_10450c8, *(unsigned int*)(a1 + 4), 0, &v16) != 0) {
     return 1;
   }
-  v10 = (_DWORD*)SdkRoutine_876580(v16);
+  v10 = (_DWORD*)NvRmGpuDeviceGetInfo_plt(v16);
   if (v10 != nullptr) {
     v11 = *(_QWORD*)(a1 + 16);
     if (v11 != 0) {
@@ -1019,7 +1023,7 @@ __int64 SdkHr_6a95c0(__int64 a1)
   else {
     v15 = 1;
   }
-  SdkRoutine_876570(v16);
+  NvRmGpuDeviceClose_plt(v16);
   return v15;
 }
 
@@ -1044,11 +1048,11 @@ __int64 SdkHr_6a9920(__int64 a1)
                                    (unsigned int*)&v2, 1u);
     if (v2 != 0) {
       while (SdkData_10450c0 == 1) {
-        SdkRoutine_875d30(100);
+        NvOsSleepMS_plt(100);
       }
     }
     else {
-      v3 = SdkRoutine_876530(0);
+      v3 = NvRmGpuLibOpen_plt(0);
       if (v3 != 0) {
         SdkData_10450c8 = v3;
       }
@@ -1059,11 +1063,11 @@ __int64 SdkHr_6a9920(__int64 a1)
   if (SdkData_10450c4 != 1) {
     return 10;
   }
-  if ((unsigned int)SdkRoutine_876560(SdkData_10450c8, *(unsigned int*)(a1 + 4),
-                                      0, &v14) != 0) {
+  if ((unsigned int)NvRmGpuDeviceOpen_plt(
+          SdkData_10450c8, *(unsigned int*)(a1 + 4), 0, &v14) != 0) {
     return 1;
   }
-  v5 = SdkRoutine_876580(v14);
+  v5 = NvRmGpuDeviceGetInfo_plt(v14);
   if (v5 != 0 && *(_QWORD*)(v5 + 568) != 0) {
     v6 = *(_DWORD*)(v5 + 528);
     v7 = *(_QWORD*)(a1 + 16);
@@ -1086,7 +1090,7 @@ __int64 SdkHr_6a9920(__int64 a1)
   else {
     v8 = 1;
   }
-  SdkRoutine_876570(v14);
+  NvRmGpuDeviceClose_plt(v14);
   return v8;
 }
 
@@ -1104,11 +1108,11 @@ __int64 SdkHr_6a9ae0(__int64 a1)
                                    (unsigned int*)&v2, 1u);
     if (v2 != 0) {
       while (SdkData_10450c0 == 1) {
-        SdkRoutine_875d30(100);
+        NvOsSleepMS_plt(100);
       }
     }
     else {
-      v3 = SdkRoutine_876530(0);
+      v3 = NvRmGpuLibOpen_plt(0);
       if (v3 != 0) {
         SdkData_10450c8 = v3;
       }
@@ -1124,16 +1128,18 @@ __int64 SdkHr_6a9ae0(__int64 a1)
     v6 = v4[3];
     v7 = 0;
     if (v6 != 0) {
-      if ((unsigned int)SdkRoutine_876830(v6, &v7) != 0) {
+      if ((unsigned int)NvRmGpuRegOpsSessionCreateForChannel_plt(v6, &v7) !=
+          0) {
         return 7;
       }
     }
-    else if ((unsigned int)SdkRoutine_8767f0(*v4, &v7) != 0) {
+    else if ((unsigned int)NvRmGpuRegOpsSessionCreateChannelless_plt(
+                 *v4, &v7) != 0) {
       return 7;
     }
     v4[1] = v7;
   }
-  if ((unsigned int)SdkRoutine_8768d0() != 0) {
+  if ((unsigned int)NvRmGpuRegOpsSessionSetSmpcContextSwitchMode_plt() != 0) {
     return 7;
   }
   else {
@@ -1155,11 +1161,11 @@ __int64 SdkHr_6a9c00(__int64 a1)
                                    (unsigned int*)&v2, 1u);
     if (v2 != 0) {
       while (SdkData_10450c0 == 1) {
-        SdkRoutine_875d30(100);
+        NvOsSleepMS_plt(100);
       }
     }
     else {
-      v3 = SdkRoutine_876530(0);
+      v3 = NvRmGpuLibOpen_plt(0);
       if (v3 != 0) {
         SdkData_10450c8 = v3;
       }
@@ -1175,16 +1181,18 @@ __int64 SdkHr_6a9c00(__int64 a1)
     v6 = v4[3];
     v7 = 0;
     if (v6 != 0) {
-      if ((unsigned int)SdkRoutine_876830(v6, &v7) != 0) {
+      if ((unsigned int)NvRmGpuRegOpsSessionCreateForChannel_plt(v6, &v7) !=
+          0) {
         return 7;
       }
     }
-    else if ((unsigned int)SdkRoutine_8767f0(*v4, &v7) != 0) {
+    else if ((unsigned int)NvRmGpuRegOpsSessionCreateChannelless_plt(
+                 *v4, &v7) != 0) {
       return 7;
     }
     v4[1] = v7;
   }
-  if ((unsigned int)SdkRoutine_8768e0() != 0) {
+  if ((unsigned int)NvRmGpuRegOpsSessionSetHwpmContextSwitchMode_plt() != 0) {
     return 7;
   }
   else {
@@ -1205,11 +1213,11 @@ __int64 SdkHr_6a9d20(__int64 a1)
                                    (unsigned int*)&v2, 1u);
     if (v2 != 0) {
       while (SdkData_10450c0 == 1) {
-        SdkRoutine_875d30(100);
+        NvOsSleepMS_plt(100);
       }
     }
     else {
-      v3 = SdkRoutine_876530(0);
+      v3 = NvRmGpuLibOpen_plt(0);
       if (v3 != 0) {
         SdkData_10450c8 = v3;
       }
@@ -1224,7 +1232,7 @@ __int64 SdkHr_6a9d20(__int64 a1)
   v4 = *(_DWORD*)(a1 + 4);
   LODWORD(v6[0]) = 16;
   HIDWORD(v6[0]) = v4;
-  return SdkRoutine_6a9c00((__int64)v6);
+  return SdkHr_6a9c00_6a9c00((__int64)v6);
 }
 
 __int64 SdkHr_6a9e00(__int64 a1)
@@ -1241,11 +1249,11 @@ __int64 SdkHr_6a9e00(__int64 a1)
                                    (unsigned int*)&v2, 1u);
     if (v2 != 0) {
       while (SdkData_10450c0 == 1) {
-        SdkRoutine_875d30(100);
+        NvOsSleepMS_plt(100);
       }
     }
     else {
-      v3 = SdkRoutine_876530(0);
+      v3 = NvRmGpuLibOpen_plt(0);
       if (v3 != 0) {
         SdkData_10450c8 = v3;
       }
@@ -1261,16 +1269,18 @@ __int64 SdkHr_6a9e00(__int64 a1)
     v6 = v4[3];
     v7 = 0;
     if (v6 != 0) {
-      if ((unsigned int)SdkRoutine_876830(v6, &v7) != 0) {
+      if ((unsigned int)NvRmGpuRegOpsSessionCreateForChannel_plt(v6, &v7) !=
+          0) {
         return 7;
       }
     }
-    else if ((unsigned int)SdkRoutine_8767f0(*v4, &v7) != 0) {
+    else if ((unsigned int)NvRmGpuRegOpsSessionCreateChannelless_plt(
+                 *v4, &v7) != 0) {
       return 7;
     }
     v4[1] = v7;
   }
-  if ((unsigned int)SdkRoutine_876900() != 0) {
+  if ((unsigned int)NvRmGpuRegOpsSessionSetPcSamplingMode_plt() != 0) {
     return 7;
   }
   else {
@@ -1294,11 +1304,11 @@ __int64 SdkHr_6aa020(__int64 a1)
                                    (unsigned int*)&v2, 1u);
     if (v2 != 0) {
       while (SdkData_10450c0 == 1) {
-        SdkRoutine_875d30(100);
+        NvOsSleepMS_plt(100);
       }
     }
     else {
-      v3 = SdkRoutine_876530(0);
+      v3 = NvRmGpuLibOpen_plt(0);
       if (v3 != 0) {
         SdkData_10450c8 = v3;
       }
@@ -1325,7 +1335,8 @@ __int64 SdkHr_6aa020(__int64 a1)
   default:
     return 5;
   }
-  if ((unsigned int)SdkRoutine_8765a0(**(_QWORD**)(a1 + 8), &v6_.v6) != 0) {
+  if ((unsigned int)NvRmGpuDeviceCacheControl_plt(**(_QWORD**)(a1 + 8),
+                                                  &v6_.v6) != 0) {
     return 7;
   }
   else {
@@ -1348,11 +1359,11 @@ __int64 SdkHr_6aa580(__int64 a1)
                                    (unsigned int*)&v2, 1u);
     if (v2 != 0) {
       while (SdkData_10450c0 == 1) {
-        SdkRoutine_875d30(100);
+        NvOsSleepMS_plt(100);
       }
     }
     else {
-      v3 = SdkRoutine_876530(0);
+      v3 = NvRmGpuLibOpen_plt(0);
       if (v3 != 0) {
         SdkData_10450c8 = v3;
       }
@@ -1369,17 +1380,20 @@ __int64 SdkHr_6aa580(__int64 a1)
     v7 = v4[3];
     v8 = 0;
     if (v7 != 0) {
-      if ((unsigned int)SdkRoutine_876830(v7, &v8) != 0) {
+      if ((unsigned int)NvRmGpuRegOpsSessionCreateForChannel_plt(v7, &v8) !=
+          0) {
         return 7;
       }
     }
-    else if ((unsigned int)SdkRoutine_8767f0(*v4, &v8) != 0) {
+    else if ((unsigned int)NvRmGpuRegOpsSessionCreateChannelless_plt(
+                 *v4, &v8) != 0) {
       return 7;
     }
     v5 = v8;
     v4[1] = v8;
   }
-  if ((unsigned int)SdkRoutine_876930(v5, *(_DWORD*)(a1 + 4) == 0) != 0) {
+  if ((unsigned int)NvRmGpuRegOpsSessionSetTimeoutMode_plt(
+          v5, *(_DWORD*)(a1 + 4) == 0) != 0) {
     return 7;
   }
   else {
@@ -1398,11 +1412,11 @@ __int64 SdkHr_6aa7e0(__int64 a1)
                                    (unsigned int*)&v2, 1u);
     if (v2 != 0) {
       while (SdkData_10450c0 == 1) {
-        SdkRoutine_875d30(100);
+        NvOsSleepMS_plt(100);
       }
     }
     else {
-      v3 = SdkRoutine_876530(0);
+      v3 = NvRmGpuLibOpen_plt(0);
       if (v3 != 0) {
         SdkData_10450c8 = v3;
       }
@@ -1443,11 +1457,11 @@ __int64 SdkHr_6aa8a0(__int64 a1)
                                    (unsigned int*)&v2, 1u);
     if (v2 != 0) {
       while (SdkData_10450c0 == 1) {
-        SdkRoutine_875d30(100);
+        NvOsSleepMS_plt(100);
       }
     }
     else {
-      v3 = SdkRoutine_876530(0);
+      v3 = NvRmGpuLibOpen_plt(0);
       if (v3 != 0) {
         SdkData_10450c8 = v3;
       }
@@ -1473,7 +1487,8 @@ __int64 SdkHr_6aa8a0(__int64 a1)
   memset(&v17[8], 0, 192);
   if (v8 != 1) {
     if (v8 == 2) {
-      if ((unsigned int)SdkRoutine_8767e0(*v5, &v18, v17, v7) != 0) {
+      if ((unsigned int)NvRmGpuDeviceGetCpuTimeCorrelationInfo_plt(
+              *v5, &v18, v17, v7) != 0) {
         return 7;
       }
       else {
@@ -1537,11 +1552,11 @@ __int64 SdkHr_6aae80(__int64 a1)
                                    (unsigned int*)&v2, 1u);
     if (v2 != 0) {
       while (SdkData_10450c0 == 1) {
-        SdkRoutine_875d30(100);
+        NvOsSleepMS_plt(100);
       }
     }
     else {
-      v3 = SdkRoutine_876530(0);
+      v3 = NvRmGpuLibOpen_plt(0);
       if (v3 != 0) {
         SdkData_10450c8 = v3;
       }
@@ -1557,16 +1572,18 @@ __int64 SdkHr_6aae80(__int64 a1)
     v6 = v4[3];
     v7 = 0;
     if (v6 != 0) {
-      if ((unsigned int)SdkRoutine_876830(v6, &v7) != 0) {
+      if ((unsigned int)NvRmGpuRegOpsSessionCreateForChannel_plt(v6, &v7) !=
+          0) {
         return 7;
       }
     }
-    else if ((unsigned int)SdkRoutine_8767f0(*v4, &v7) != 0) {
+    else if ((unsigned int)NvRmGpuRegOpsSessionCreateChannelless_plt(
+                 *v4, &v7) != 0) {
       return 7;
     }
     v4[1] = v7;
   }
-  if ((unsigned int)SdkRoutine_8768e0() != 0) {
+  if ((unsigned int)NvRmGpuRegOpsSessionSetHwpmContextSwitchMode_plt() != 0) {
     return 7;
   }
   else {
@@ -1587,11 +1604,11 @@ __int64 SdkHr_6aafa0(__int64 a1)
                                    (unsigned int*)&v2, 1u);
     if (v2 != 0) {
       while (SdkData_10450c0 == 1) {
-        SdkRoutine_875d30(100);
+        NvOsSleepMS_plt(100);
       }
     }
     else {
-      v3 = SdkRoutine_876530(0);
+      v3 = NvRmGpuLibOpen_plt(0);
       if (v3 != 0) {
         SdkData_10450c8 = v3;
       }
@@ -1608,12 +1625,13 @@ __int64 SdkHr_6aafa0(__int64 a1)
   }
   if (v4[1] == 0) {
     v6 = 0;
-    if ((unsigned int)SdkRoutine_8767f0(*v4, &v6) != 0) {
+    if ((unsigned int)NvRmGpuRegOpsSessionCreateChannelless_plt(*v4, &v6) !=
+        0) {
       return 7;
     }
     v4[1] = v6;
   }
-  if ((unsigned int)SdkRoutine_8768d0() != 0) {
+  if ((unsigned int)NvRmGpuRegOpsSessionSetSmpcContextSwitchMode_plt() != 0) {
     return 7;
   }
   else {
@@ -1635,11 +1653,11 @@ __int64 SdkHr_6ab0c0(__int64 a1)
                                    (unsigned int*)&v2, 1u);
     if (v2 != 0) {
       while (SdkData_10450c0 == 1) {
-        SdkRoutine_875d30(100);
+        NvOsSleepMS_plt(100);
       }
     }
     else {
-      v3 = SdkRoutine_876530(0);
+      v3 = NvRmGpuLibOpen_plt(0);
       if (v3 != 0) {
         SdkData_10450c8 = v3;
       }
@@ -1650,11 +1668,11 @@ __int64 SdkHr_6ab0c0(__int64 a1)
   if (SdkData_10450c4 != 1) {
     return 10;
   }
-  if ((unsigned int)SdkRoutine_876560(SdkData_10450c8, *(unsigned int*)(a1 + 4),
-                                      0, &v7) != 0) {
+  if ((unsigned int)NvRmGpuDeviceOpen_plt(
+          SdkData_10450c8, *(unsigned int*)(a1 + 4), 0, &v7) != 0) {
     return 1;
   }
-  v5 = SdkRoutine_876580(v7);
+  v5 = NvRmGpuDeviceGetInfo_plt(v7);
   if (v5 != 0) {
     v6 = 0;
     *(_OWORD*)(a1 + 8) = *(_OWORD*)(v5 + 488);
@@ -1662,7 +1680,7 @@ __int64 SdkHr_6ab0c0(__int64 a1)
   else {
     v6 = 1;
   }
-  SdkRoutine_876570(v7);
+  NvRmGpuDeviceClose_plt(v7);
   return v6;
 }
 
@@ -1686,11 +1704,11 @@ __int64 SdkHr_6ab1e0(__int64 a1)
                                    (unsigned int*)&v2, 1u);
     if (v2 != 0) {
       while (SdkData_10450c0 == 1) {
-        SdkRoutine_875d30(100);
+        NvOsSleepMS_plt(100);
       }
     }
     else {
-      v3 = SdkRoutine_876530(0);
+      v3 = NvRmGpuLibOpen_plt(0);
       if (v3 != 0) {
         SdkData_10450c8 = v3;
       }
@@ -1713,11 +1731,11 @@ __int64 SdkHr_6ab1e0(__int64 a1)
       v9_.v9 = v4[3];
     }
     v11 = 0;
-    v7 = SdkRoutine_8769c0(*v4, &v9_.v9, &v11);
+    v7 = NvRmGpuProfilerV2CreateForDevice_plt(*v4, &v9_.v9, &v11);
     if (v7 == 0) {
       v8 = v11;
       v4[5] = v11;
-      SdkRoutine_8769e0(v8, v4 + 6);
+      NvRmGpuProfilerV2GetInfo_plt(v8, v4 + 6);
       return 0;
     }
     if (v7 != 4) {
@@ -1749,11 +1767,11 @@ __int64 SdkHr_6ab320(__int64 a1)
                                    (unsigned int*)&v2, 1u);
     if (v2 != 0) {
       while (SdkData_10450c0 == 1) {
-        SdkRoutine_875d30(100);
+        NvOsSleepMS_plt(100);
       }
     }
     else {
-      v3 = SdkRoutine_876530(0);
+      v3 = NvRmGpuLibOpen_plt(0);
       if (v3 != 0) {
         SdkData_10450c8 = v3;
       }
@@ -1772,11 +1790,13 @@ __int64 SdkHr_6ab320(__int64 a1)
     v7 = v4[3];
     v9 = 0;
     if (v7 != 0) {
-      if ((unsigned int)SdkRoutine_876830(v7, &v9) != 0) {
+      if ((unsigned int)NvRmGpuRegOpsSessionCreateForChannel_plt(v7, &v9) !=
+          0) {
         return 11;
       }
     }
-    else if ((unsigned int)SdkRoutine_8767f0(*v4, &v9) != 0) {
+    else if ((unsigned int)NvRmGpuRegOpsSessionCreateChannelless_plt(
+                 *v4, &v9) != 0) {
       return 11;
     }
     v4[1] = v9;
@@ -1791,9 +1811,9 @@ __int64 SdkHr_6ab320(__int64 a1)
     goto LABEL_21;
   }
 LABEL_11:
-  v5 = SdkRoutine_6adbf0(v4);
+  v5 = nn_6adbf0(v4);
 LABEL_22:
-  LODWORD(result) = SdkRoutine_8769d0(v4[5]);
+  LODWORD(result) = NvRmGpuProfilerV2Close_plt(v4[5]);
   if ((_DWORD)result != 0) {
     if ((_DWORD)result == 196623) {
       LODWORD(result) = 9;
@@ -1831,11 +1851,11 @@ __int64 SdkHr_6ab4a0(__int64 a1)
                                    (unsigned int*)&v2, 1u);
     if (v2 != 0) {
       while (SdkData_10450c0 == 1) {
-        SdkRoutine_875d30(100);
+        NvOsSleepMS_plt(100);
       }
     }
     else {
-      v3 = SdkRoutine_876530(0);
+      v3 = NvRmGpuLibOpen_plt(0);
       if (v3 != 0) {
         SdkData_10450c8 = v3;
       }
@@ -1850,7 +1870,8 @@ __int64 SdkHr_6ab4a0(__int64 a1)
   if (v4 == 0 || *(_QWORD*)(v4 + 40) == 0) {
     return 5;
   }
-  result = SdkRoutine_8769f0((*(_QWORD*)(v4 + 40)), 1, *(_DWORD*)(a1 + 4) != 0);
+  result = NvRmGpuProfilerV2ReservePmResource_plt((*(_QWORD*)(v4 + 40)), 1,
+                                                  *(_DWORD*)(a1 + 4) != 0);
   if ((_DWORD)result != 0) {
     if ((_DWORD)result == 196623) {
       return 9;
@@ -1878,11 +1899,11 @@ __int64 SdkHr_6ab5a0(__int64 a1)
                                    (unsigned int*)&v2, 1u);
     if (v2 != 0) {
       while (SdkData_10450c0 == 1) {
-        SdkRoutine_875d30(100);
+        NvOsSleepMS_plt(100);
       }
     }
     else {
-      v3 = SdkRoutine_876530(0);
+      v3 = NvRmGpuLibOpen_plt(0);
       if (v3 != 0) {
         SdkData_10450c8 = v3;
       }
@@ -1897,7 +1918,8 @@ __int64 SdkHr_6ab5a0(__int64 a1)
   if (v4 == 0 || *(_QWORD*)(v4 + 40) == 0) {
     return 5;
   }
-  result = SdkRoutine_8769f0((*(_QWORD*)(v4 + 40)), 2, *(_DWORD*)(a1 + 4) != 0);
+  result = NvRmGpuProfilerV2ReservePmResource_plt((*(_QWORD*)(v4 + 40)), 2,
+                                                  *(_DWORD*)(a1 + 4) != 0);
   if ((_DWORD)result != 0) {
     if ((_DWORD)result == 196623) {
       return 9;
@@ -1960,11 +1982,11 @@ __int64 SdkHr_6ab6a0(__int64 a1)
                                    (unsigned int*)&v2, 1u);
     if (v2 != 0) {
       while (SdkData_10450c0 == 1) {
-        SdkRoutine_875d30(100);
+        NvOsSleepMS_plt(100);
       }
     }
     else {
-      v3 = SdkRoutine_876530(0);
+      v3 = NvRmGpuLibOpen_plt(0);
       if (v3 != 0) {
         SdkData_10450c8 = v3;
       }
@@ -1984,11 +2006,13 @@ __int64 SdkHr_6ab6a0(__int64 a1)
     v11 = v4[3];
     v26 = 0;
     if (v11 != 0) {
-      if ((unsigned int)SdkRoutine_876830(v11, &v26) != 0) {
+      if ((unsigned int)NvRmGpuRegOpsSessionCreateForChannel_plt(v11, &v26) !=
+          0) {
         return 11;
       }
     }
-    else if ((unsigned int)SdkRoutine_8767f0(*v4, &v26) != 0) {
+    else if ((unsigned int)NvRmGpuRegOpsSessionCreateChannelless_plt(
+                 *v4, &v26) != 0) {
       return 11;
     }
     v4[1] = v26;
@@ -2026,7 +2050,7 @@ __int64 SdkHr_6ab6a0(__int64 a1)
   v36 = 0;
   v33 = 0;
   v34 = 0;
-  v37 = SdkRoutine_86acf0();
+  v37 = NvOsGetCurrentAllocator_plt();
   v38 = 0;
   v30 = v8;
   v39 = 0u;
@@ -2037,7 +2061,7 @@ __int64 SdkHr_6ab6a0(__int64 a1)
   if (v12 != 0) {
     v38 = v12;
   }
-  v17 = SdkRoutine_86ad00(v14, &v26, v16);
+  v17 = NvRmMemHandleAllocAttr_plt(v14, &v26, v16);
   if (v17 != 0) {
     if (v17 != 4) {
       if (v17 == 196623) {
@@ -2051,14 +2075,14 @@ __int64 SdkHr_6ab6a0(__int64 a1)
   LABEL_29:
     v9 = 5;
   LABEL_30:
-    SdkRoutine_6adbf0(v5);
+    nn_6adbf0(v5);
     goto LABEL_31;
   }
-  v18 = SdkRoutine_86ad40(*(unsigned int*)v16, 0, *(unsigned int*)(v7 + 16), 3,
-                          v16 + 1);
+  v18 = NvRmMemMap_plt(*(unsigned int*)v16, 0, *(unsigned int*)(v7 + 16), 3,
+                       v16 + 1);
   if (v18 != 0) {
     v19 = v18;
-    SdkRoutine_6adbf0(v5);
+    nn_6adbf0(v5);
     if (v19 == 4) {
       v20 = 5;
     }
@@ -2073,8 +2097,9 @@ __int64 SdkHr_6ab6a0(__int64 a1)
     v25[0] = 0;
     v23 = *(unsigned int*)v16;
     v16[3] = v22;
-    result = SdkRoutine_876a20(*(_QWORD*)(v5 + 40), v23, 0, v22,
-                               *(_DWORD*)(a1 + 16) != 0, v25, v16 + 2, &v26);
+    result = NvRmGpuProfilerV2PmaStreamAlloc_plt(*(_QWORD*)(v5 + 40), v23, 0,
+                                                 v22, *(_DWORD*)(a1 + 16) != 0,
+                                                 v25, v16 + 2, &v26);
     if ((_DWORD)result == 0) {
       *(_QWORD*)(v7 + 40) = v16[1];
       *(_QWORD*)(v7 + 24) = *(unsigned int*)v16;
@@ -2084,7 +2109,7 @@ __int64 SdkHr_6ab6a0(__int64 a1)
       return result;
     }
     v24 = result;
-    SdkRoutine_6adbf0(v5);
+    nn_6adbf0(v5);
     if (v24 == 4) {
       v20 = 5;
     }
@@ -2100,7 +2125,7 @@ __int64 SdkHr_6ab6a0(__int64 a1)
     v9 = v20;
   }
 LABEL_31:
-  SdkRoutine_6adbf0(v4);
+  nn_6adbf0(v4);
   return v9;
 }
 
@@ -2116,11 +2141,11 @@ __int64 SdkHr_6ab9e0(__int64 a1)
                                    (unsigned int*)&v2, 1u);
     if (v2 != 0) {
       while (SdkData_10450c0 == 1) {
-        SdkRoutine_875d30(100);
+        NvOsSleepMS_plt(100);
       }
     }
     else {
-      v3 = SdkRoutine_876530(0);
+      v3 = NvRmGpuLibOpen_plt(0);
       if (v3 != 0) {
         SdkData_10450c8 = v3;
       }
@@ -2133,7 +2158,7 @@ __int64 SdkHr_6ab9e0(__int64 a1)
   }
   v4 = *(_QWORD*)(a1 + 8);
   if (v4 != 0 && *(_QWORD*)(v4 + 40) != 0) {
-    return SdkRoutine_6adbf0(v4);
+    return nn_6adbf0(v4);
   }
   else {
     return 5;
@@ -2153,11 +2178,11 @@ __int64 SdkHr_6abac0(__int64 a1)
                                    (unsigned int*)&v2, 1u);
     if (v2 != 0) {
       while (SdkData_10450c0 == 1) {
-        SdkRoutine_875d30(100);
+        NvOsSleepMS_plt(100);
       }
     }
     else {
-      v3 = SdkRoutine_876530(0);
+      v3 = NvRmGpuLibOpen_plt(0);
       if (v3 != 0) {
         SdkData_10450c8 = v3;
       }
@@ -2172,7 +2197,7 @@ __int64 SdkHr_6abac0(__int64 a1)
   if (v4 == 0 || *(_QWORD*)(v4 + 40) == 0) {
     return 5;
   }
-  result = SdkRoutine_876a00((*(_QWORD*)(v4 + 40)));
+  result = NvRmGpuProfilerV2BindPmResources_plt((*(_QWORD*)(v4 + 40)));
   if ((_DWORD)result != 0) {
     if ((_DWORD)result == 196623) {
       return 9;
@@ -2201,11 +2226,11 @@ __int64 SdkHr_6abbc0(__int64 a1)
                                    (unsigned int*)&v2, 1u);
     if (v2 != 0) {
       while (SdkData_10450c0 == 1) {
-        SdkRoutine_875d30(100);
+        NvOsSleepMS_plt(100);
       }
     }
     else {
-      v3 = SdkRoutine_876530(0);
+      v3 = NvRmGpuLibOpen_plt(0);
       if (v3 != 0) {
         SdkData_10450c8 = v3;
       }
@@ -2220,7 +2245,7 @@ __int64 SdkHr_6abbc0(__int64 a1)
   if (v4 == 0 || *(_QWORD*)(v4 + 40) == 0 || *(_DWORD*)(v4 + 112) == -1) {
     return 5;
   }
-  v5 = SdkRoutine_876a30();
+  v5 = NvRmGpuProfilerV2PmaStreamUpdateState_plt();
   if (v5 != 0) {
     if (v5 != 4) {
       if (v5 == 196623) {
@@ -2298,11 +2323,11 @@ __int64 SdkHr_6abd60(__int64 a1)
                                    (unsigned int*)&v2, 1u);
     if (v2 != 0) {
       while (SdkData_10450c0 == 1) {
-        SdkRoutine_875d30(100);
+        NvOsSleepMS_plt(100);
       }
     }
     else {
-      v3 = SdkRoutine_876530(0);
+      v3 = NvRmGpuLibOpen_plt(0);
       if (v3 != 0) {
         SdkData_10450c8 = v3;
       }
@@ -2414,7 +2439,8 @@ __int64 SdkHr_6abd60(__int64 a1)
                 v22 += 3;
               } while (v21 != 0);
             }
-            v25 = SdkRoutine_876a10(*(_QWORD*)(v4 + 40), v46, v11, v49, &v48);
+            v25 = NvRmGpuProfilerV2RegOpsExec_plt(*(_QWORD*)(v4 + 40), v46, v11,
+                                                  v49, &v48);
             if (v25 != 0) {
               break;
             }
@@ -2516,11 +2542,11 @@ __int64 SdkHr_6ac460(__int64 a1)
                                    (unsigned int*)&v2, 1u);
     if (v2 != 0) {
       while (SdkData_10450c0 == 1) {
-        SdkRoutine_875d30(100);
+        NvOsSleepMS_plt(100);
       }
     }
     else {
-      v3 = SdkRoutine_876530(0);
+      v3 = NvRmGpuLibOpen_plt(0);
       if (v3 != 0) {
         SdkData_10450c8 = v3;
       }
@@ -2536,16 +2562,18 @@ __int64 SdkHr_6ac460(__int64 a1)
     v7 = v4[3];
     v8 = 0;
     if (v7 != 0) {
-      if ((unsigned int)SdkRoutine_876830(v7, &v8) != 0) {
+      if ((unsigned int)NvRmGpuRegOpsSessionCreateForChannel_plt(v7, &v8) !=
+          0) {
         return 7;
       }
     }
-    else if ((unsigned int)SdkRoutine_8767f0(*v4, &v8) != 0) {
+    else if ((unsigned int)NvRmGpuRegOpsSessionCreateChannelless_plt(
+                 *v4, &v8) != 0) {
       return 7;
     }
     v4[1] = v8;
   }
-  v5 = SdkRoutine_876580(*v4);
+  v5 = NvRmGpuDeviceGetInfo_plt(*v4);
   if (v5 == 0) {
     return 1;
   }
@@ -2576,11 +2604,11 @@ __int64 SdkHr_6ac680(_QWORD* a1)
                                    (unsigned int*)&v2, 1u);
     if (v2 != 0) {
       while (SdkData_10450c0 == 1) {
-        SdkRoutine_875d30(100);
+        NvOsSleepMS_plt(100);
       }
     }
     else {
-      v3 = SdkRoutine_876530(0);
+      v3 = NvRmGpuLibOpen_plt(0);
       if (v3 != 0) {
         SdkData_10450c8 = v3;
       }
@@ -2596,16 +2624,18 @@ __int64 SdkHr_6ac680(_QWORD* a1)
     v15 = v4[3];
     v16 = 0;
     if (v15 != 0) {
-      if ((unsigned int)SdkRoutine_876830(v15, &v16) != 0) {
+      if ((unsigned int)NvRmGpuRegOpsSessionCreateForChannel_plt(v15, &v16) !=
+          0) {
         return 7;
       }
     }
-    else if ((unsigned int)SdkRoutine_8767f0(*v4, &v16) != 0) {
+    else if ((unsigned int)NvRmGpuRegOpsSessionCreateChannelless_plt(
+                 *v4, &v16) != 0) {
       return 7;
     }
     v4[1] = v16;
   }
-  v5 = (_QWORD*)SdkRoutine_876580(*v4);
+  v5 = (_QWORD*)NvRmGpuDeviceGetInfo_plt(*v4);
   if (v5 == nullptr) {
     return 1;
   }
@@ -2691,11 +2721,11 @@ __int64 SdkHr_6ac8e0(__int64 a1)
                                    (unsigned int*)&v2, 1u);
     if (v2 != 0) {
       while (SdkData_10450c0 == 1) {
-        SdkRoutine_875d30(100);
+        NvOsSleepMS_plt(100);
       }
     }
     else {
-      v3 = SdkRoutine_876530(0);
+      v3 = NvRmGpuLibOpen_plt(0);
       if (v3 != 0) {
         SdkData_10450c8 = v3;
       }
@@ -2733,11 +2763,11 @@ __int64 SdkHr_6ac9e0(__int64 a1)
                                    (unsigned int*)&v2, 1u);
     if (v2 != 0) {
       while (SdkData_10450c0 == 1) {
-        SdkRoutine_875d30(100);
+        NvOsSleepMS_plt(100);
       }
     }
     else {
-      v3 = SdkRoutine_876530(0);
+      v3 = NvRmGpuLibOpen_plt(0);
       if (v3 != 0) {
         SdkData_10450c8 = v3;
       }
@@ -2754,7 +2784,7 @@ __int64 SdkHr_6ac9e0(__int64 a1)
   }
   v6 = 0;
   v7[0] = 0;
-  result = SdkRoutine_8765b0(*v4, v7, &v6);
+  result = NvRmGpuDeviceReadTimeNs_plt(*v4, v7, &v6);
   if ((_DWORD)result != 0) {
     return 7;
   }
@@ -2777,11 +2807,11 @@ __int64 SdkHr_6acc00(__int64 a1)
                                    (unsigned int*)&v2, 1u);
     if (v2 != 0) {
       while (SdkData_10450c0 == 1) {
-        SdkRoutine_875d30(100);
+        NvOsSleepMS_plt(100);
       }
     }
     else {
-      v3 = SdkRoutine_876530(0);
+      v3 = NvRmGpuLibOpen_plt(0);
       if (v3 != 0) {
         SdkData_10450c8 = v3;
       }
@@ -2796,7 +2826,7 @@ __int64 SdkHr_6acc00(__int64 a1)
   if (v4 == nullptr) {
     return 5;
   }
-  v5 = SdkRoutine_876580(*v4);
+  v5 = NvRmGpuDeviceGetInfo_plt(*v4);
   if (v5 == 0) {
     return 1;
   }
@@ -2825,11 +2855,11 @@ __int64 SdkHr_6acd20(__int64 a1)
                                    (unsigned int*)&v2, 1u);
     if (v2 != 0) {
       while (SdkData_10450c0 == 1) {
-        SdkRoutine_875d30(100);
+        NvOsSleepMS_plt(100);
       }
     }
     else {
-      v3 = SdkRoutine_876530(0);
+      v3 = NvRmGpuLibOpen_plt(0);
       if (v3 != 0) {
         SdkData_10450c8 = v3;
       }
@@ -2849,13 +2879,13 @@ __int64 SdkHr_6acd20(__int64 a1)
   }
   v5 = v4[2];
   if (v5 != 0) {
-    result = SdkRoutine_876a80(v5, 0, 2, v4 + 4);
+    result = NvRmGpuTaskSchedulingGroupEventIdControl_plt(v5, 0, 2, v4 + 4);
     if ((_DWORD)result == 0) {
       return result;
     }
     return 7;
   }
-  result = SdkRoutine_876850(v4[1], 0, 2, v4 + 4);
+  result = NvRmGpuChannelEventIdControl_plt(v4[1], 0, 2, v4 + 4);
   if ((_DWORD)result != 0) {
     return 7;
   }
@@ -2878,11 +2908,11 @@ __int64 SdkHr_6ace40(__int64 a1)
                                    (unsigned int*)&v2, 1u);
     if (v2 != 0) {
       while (SdkData_10450c0 == 1) {
-        SdkRoutine_875d30(100);
+        NvOsSleepMS_plt(100);
       }
     }
     else {
-      v3 = SdkRoutine_876530(0);
+      v3 = NvRmGpuLibOpen_plt(0);
       if (v3 != 0) {
         SdkData_10450c8 = v3;
       }
@@ -2904,7 +2934,7 @@ __int64 SdkHr_6ace40(__int64 a1)
   if (v5 == 0) {
     return 5;
   }
-  result = SdkRoutine_8768b0(v5, 0, &v8, v7);
+  result = NvRmGpuRegOpsSessionSuspendResumeContexts_plt(v5, 0, &v8, v7);
   if ((_DWORD)result != 0) {
     return 7;
   }
@@ -2927,11 +2957,11 @@ __int64 SdkHr_6acf40(__int64 a1)
                                    (unsigned int*)&v2, 1u);
     if (v2 != 0) {
       while (SdkData_10450c0 == 1) {
-        SdkRoutine_875d30(100);
+        NvOsSleepMS_plt(100);
       }
     }
     else {
-      v3 = SdkRoutine_876530(0);
+      v3 = NvRmGpuLibOpen_plt(0);
       if (v3 != 0) {
         SdkData_10450c8 = v3;
       }
@@ -2953,7 +2983,8 @@ __int64 SdkHr_6acf40(__int64 a1)
   if (v5 == 0) {
     return 5;
   }
-  if ((unsigned int)SdkRoutine_8768b0(v5, 1, &v8, v7) != 0) {
+  if ((unsigned int)NvRmGpuRegOpsSessionSuspendResumeContexts_plt(v5, 1, &v8,
+                                                                  v7) != 0) {
     return 7;
   }
   return 0;
@@ -2973,11 +3004,11 @@ __int64 SdkHr_6ad420(__int64 a1)
                                    (unsigned int*)&v2, 1u);
     if (v2 != 0) {
       while (SdkData_10450c0 == 1) {
-        SdkRoutine_875d30(100);
+        NvOsSleepMS_plt(100);
       }
     }
     else {
-      v3 = SdkRoutine_876530(0);
+      v3 = NvRmGpuLibOpen_plt(0);
       if (v3 != 0) {
         SdkData_10450c8 = v3;
       }
@@ -2995,7 +3026,8 @@ __int64 SdkHr_6ad420(__int64 a1)
   if (v4 == 0 || *(_QWORD*)(v4 + 24) == 0) {
     return 5;
   }
-  if ((unsigned int)SdkRoutine_8767d0(*(_QWORD*)(v4 + 8), v7) != 0) {
+  if ((unsigned int)NvRmGpuChannelGetErrorInfo_plt(*(_QWORD*)(v4 + 8), v7) !=
+      0) {
     return 7;
   }
   if (v7[0] == 2) {
@@ -3023,11 +3055,11 @@ __int64 SdkHr_6ad6e0(__int64 a1)
                                    (unsigned int*)&v2, 1u);
     if (v2 != 0) {
       while (SdkData_10450c0 == 1) {
-        SdkRoutine_875d30(100);
+        NvOsSleepMS_plt(100);
       }
     }
     else {
-      v3 = SdkRoutine_876530(0);
+      v3 = NvRmGpuLibOpen_plt(0);
       if (v3 != 0) {
         SdkData_10450c8 = v3;
       }
@@ -3047,13 +3079,13 @@ __int64 SdkHr_6ad6e0(__int64 a1)
   }
   v5 = v4[2];
   if (v5 != 0) {
-    result = SdkRoutine_876a80(v5, 2, 2, v4 + 4);
+    result = NvRmGpuTaskSchedulingGroupEventIdControl_plt(v5, 2, 2, v4 + 4);
     if ((_DWORD)result == 0) {
       return result;
     }
     return 7;
   }
-  result = SdkRoutine_876850(v4[1], 2, 2, v4 + 4);
+  result = NvRmGpuChannelEventIdControl_plt(v4[1], 2, 2, v4 + 4);
   if ((_DWORD)result != 0) {
     return 7;
   }
@@ -3072,11 +3104,11 @@ __int64 SdkHr_6ad800(__int64 a1)
                                    (unsigned int*)&v2, 1u);
     if (v2 != 0) {
       while (SdkData_10450c0 == 1) {
-        SdkRoutine_875d30(100);
+        NvOsSleepMS_plt(100);
       }
     }
     else {
-      v3 = SdkRoutine_876530(0);
+      v3 = NvRmGpuLibOpen_plt(0);
       if (v3 != 0) {
         SdkData_10450c8 = v3;
       }
@@ -3094,8 +3126,8 @@ __int64 SdkHr_6ad800(__int64 a1)
   if (v4 == nullptr || v4[3] == 0) {
     return 5;
   }
-  if ((unsigned int)SdkRoutine_8767c0(*v4, v4[1], -1,
-                                      *(_DWORD*)(a1 + 24) != 0) != 0) {
+  if ((unsigned int)NvRmGpuDeviceSetSmDebugMode_plt(
+          *v4, v4[1], -1, *(_DWORD*)(a1 + 24) != 0) != 0) {
     return 7;
   }
   return 0;
@@ -3113,11 +3145,11 @@ __int64 SdkHr_6ad900(__int64 a1)
                                    (unsigned int*)&v2, 1u);
     if (v2 != 0) {
       while (SdkData_10450c0 == 1) {
-        SdkRoutine_875d30(100);
+        NvOsSleepMS_plt(100);
       }
     }
     else {
-      v3 = SdkRoutine_876530(0);
+      v3 = NvRmGpuLibOpen_plt(0);
       if (v3 != 0) {
         SdkData_10450c8 = v3;
       }
@@ -3135,8 +3167,8 @@ __int64 SdkHr_6ad900(__int64 a1)
   if (v4 == 0 || *(_QWORD*)(v4 + 24) == 0) {
     return 5;
   }
-  if ((unsigned int)SdkRoutine_876910((*(_QWORD*)(v4 + 24)),
-                                      *(_DWORD*)(a1 + 24) != 0) != 0) {
+  if ((unsigned int)NvRmGpuRegOpsSessionSetErrbarDebugMode_plt(
+          (*(_QWORD*)(v4 + 24)), *(_DWORD*)(a1 + 24) != 0) != 0) {
     return 7;
   }
   return 0;
@@ -3153,11 +3185,11 @@ __int64 SdkHr_6adb40()
                                    (unsigned int*)&v0, 1u);
     if (v0 != 0) {
       while (SdkData_10450c0 == 1) {
-        SdkRoutine_875d30(100);
+        NvOsSleepMS_plt(100);
       }
     }
     else {
-      v1 = SdkRoutine_876530(0);
+      v1 = NvRmGpuLibOpen_plt(0);
       if (v1 != 0) {
         SdkData_10450c8 = v1;
       }

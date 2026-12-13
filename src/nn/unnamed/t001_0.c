@@ -24,31 +24,31 @@ extern __int64 SdkData_f72e90;
 
 extern int SdkData_f72e98;
 
-__int64 SdkRoutine_5f4280(_QWORD);
+__int64 dlmalloc_5f4280(_QWORD);
 
-__int64 SdkRoutine_5f50f0(_QWORD, _QWORD);
+__int64 nvidia_5f50f0(_QWORD, _QWORD);
 
-_QWORD* SdkRoutine_64ac60(_QWORD* result, _QWORD*, unsigned int);
+_QWORD* nvidia_64ac60(_QWORD* result, _QWORD*, unsigned int);
 
-__int64 SdkRoutine_64b750(__int64 result, __int64, __int64);
+__int64 nvidia_64b750(__int64 result, __int64, __int64);
 
-__int64 SdkRoutine_6589a0(_QWORD);
+__int64 SdkStub_6589a0(_QWORD);
 
-__int64* SdkRoutine_67a390(__int64* result, __int64);
+__int64* nn_67a390(__int64* result, __int64);
 
-__int64 SdkRoutine_695200(_QWORD, _QWORD, _QWORD);
+__int64 SdkHr_695200(_QWORD, _QWORD, _QWORD);
 
-__int64 SdkRoutine_698610(_QWORD, _QWORD, _QWORD);
+__int64 nn_698610(_QWORD, _QWORD, _QWORD);
 
-__int64 SdkRoutine_856130(_QWORD, _QWORD, _QWORD);
+__int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
 
-__int64 SdkRoutine_85d9b0(_QWORD);
+__int64 nnosLockMutex_plt(_QWORD);
 
-__int64 SdkRoutine_85d9c0(_QWORD);
+__int64 nnosUnlockMutex_plt(_QWORD);
 
-__int64 SdkRoutine_875c00(_QWORD, _QWORD, _QWORD);
+__int64 NvOsBreakPoint_plt(_QWORD, _QWORD, _QWORD);
 
-__int64 SdkRoutine_876060(__int64);
+__int64 NvRmHost1xClose_plt(__int64);
 
 __int64 SdkHr_5f1580(int* a1, unsigned __int64 a2)
 {
@@ -261,7 +261,7 @@ __int64 SdkHr_5f1580(int* a1, unsigned __int64 a2)
   _QWORD* v215;
 
   if ((a1[220] & 2) != 0) {
-    SdkRoutine_85d9b0(a1 + 222);
+    nnosLockMutex_plt(a1 + 222);
   }
   if (a2 <= 0xE8) {
     if (a2 >= 0x17) {
@@ -288,7 +288,7 @@ __int64 SdkHr_5f1580(int* a1, unsigned __int64 a2)
         *((_QWORD*)v11 + 2) = v12;
       }
       else {
-        SdkRoutine_875c00(
+        NvOsBreakPoint_plt(
             "D:\\home\\teamcity\\work\\sdk\\Externals\\Gimle\\core-"
             "hos\\utils\\nvos\\hos\\dlmalloc.c",
             5557, 0);
@@ -342,7 +342,7 @@ __int64 SdkHr_5f1580(int* a1, unsigned __int64 a2)
         else {
           v215 = *(_QWORD**)(v36 + 16);
           v210 = v35;
-          SdkRoutine_875c00(
+          NvOsBreakPoint_plt(
               "D:\\home\\teamcity\\work\\sdk\\Externals\\Gimle\\core-"
               "hos\\utils\\nvos\\hos\\dlmalloc.c",
               5575, 0);
@@ -380,7 +380,7 @@ __int64 SdkHr_5f1580(int* a1, unsigned __int64 a2)
           }
           v207 = *((_QWORD*)a1 + 4);
           v215 = (_QWORD*)v40;
-          SdkRoutine_875c00(
+          NvOsBreakPoint_plt(
               "D:\\home\\teamcity\\work\\sdk\\Externals\\Gimle\\core-"
               "hos\\utils\\nvos\\hos\\dlmalloc.c",
               5584, 0);
@@ -464,7 +464,7 @@ __int64 SdkHr_5f1580(int* a1, unsigned __int64 a2)
           }
           v211 = *(_QWORD*)(v20 + 48);
           v215 = v75;
-          SdkRoutine_875c00(
+          NvOsBreakPoint_plt(
               "D:\\home\\teamcity\\work\\sdk\\Externals\\Gimle\\core-"
               "hos\\utils\\nvos\\hos\\dlmalloc.c",
               4561, 0);
@@ -486,7 +486,7 @@ __int64 SdkHr_5f1580(int* a1, unsigned __int64 a2)
           else if (v74 < *((_QWORD*)a1 + 3)) {
             v214 = v74;
             v215 = v75;
-            SdkRoutine_875c00(
+            NvOsBreakPoint_plt(
                 "D:\\home\\teamcity\\work\\sdk\\Externals\\Gimle\\core-"
                 "hos\\utils\\nvos\\hos\\dlmalloc.c",
                 4561, 0);
@@ -511,7 +511,7 @@ __int64 SdkHr_5f1580(int* a1, unsigned __int64 a2)
           v114 = *((_QWORD*)a1 + 3);
           if ((unsigned __int64)v75 < v114) {
           LABEL_282:
-            SdkRoutine_875c00(
+            NvOsBreakPoint_plt(
                 "D:\\home\\teamcity\\work\\sdk\\Externals\\Gimle\\core-"
                 "hos\\utils\\nvos\\hos\\dlmalloc.c",
                 4561, 0);
@@ -539,7 +539,7 @@ __int64 SdkHr_5f1580(int* a1, unsigned __int64 a2)
             goto LABEL_282;
           }
           v215 = v75;
-          SdkRoutine_875c00(
+          NvOsBreakPoint_plt(
               "D:\\home\\teamcity\\work\\sdk\\Externals\\Gimle\\core-"
               "hos\\utils\\nvos\\hos\\dlmalloc.c",
               4561, 0);
@@ -579,7 +579,7 @@ __int64 SdkHr_5f1580(int* a1, unsigned __int64 a2)
             }
             v208 = v122;
             v215 = v118;
-            SdkRoutine_875c00(
+            NvOsBreakPoint_plt(
                 "D:\\home\\teamcity\\work\\sdk\\Externals\\Gimle\\core-"
                 "hos\\utils\\nvos\\hos\\dlmalloc.c",
                 4567, 0);
@@ -622,7 +622,7 @@ __int64 SdkHr_5f1580(int* a1, unsigned __int64 a2)
       v129 = v127 - v4;
       if (!v128) {
         if (SdkData_f72e70 == 0) {
-          SdkRoutine_85d9b0(&SdkData_ea40a0);
+          nnosLockMutex_plt(&SdkData_ea40a0);
           if (SdkData_f72e70 == 0) {
             SdkData_f72e78 = 4096;
             SdkData_f72e80 = 0x200000;
@@ -631,7 +631,7 @@ __int64 SdkHr_5f1580(int* a1, unsigned __int64 a2)
             SdkData_f72e98 = 7;
             SdkData_f72e70 = (unsigned __int64)&v215 ^ 0x55555558;
           }
-          SdkRoutine_85d9c0(&SdkData_ea40a0);
+          nnosUnlockMutex_plt(&SdkData_ea40a0);
         }
         if ((a1[220] & 1) != 0 && v4 >= SdkData_f72e88 &&
             *((_QWORD*)a1 + 2) != 0) {
@@ -640,9 +640,8 @@ __int64 SdkHr_5f1580(int* a1, unsigned __int64 a2)
           if ((v133 == 0 || (v134 = *((_QWORD*)a1 + 107)) + v132 > v134 &&
                                 v134 + v132 <= v133) &&
               v132 > v4) {
-            v135 =
-                SdkRoutine_5f50f0(*((_QWORD*)a1 + 119),
-                                  (v4 + SdkData_f72e80 + 62) & -SdkData_f72e80);
+            v135 = nvidia_5f50f0(*((_QWORD*)a1 + 119),
+                                 (v4 + SdkData_f72e80 + 62) & -SdkData_f72e80);
             if (v135 != -1) {
               v136 = (-16 - (_BYTE)v135) & 0xF;
               v137 = (_QWORD*)(v135 + v136);
@@ -677,8 +676,8 @@ __int64 SdkHr_5f1580(int* a1, unsigned __int64 a2)
             goto LABEL_201;
           }
         }
-        v145 = SdkRoutine_5f50f0(*((_QWORD*)a1 + 119),
-                                 (v4 + SdkData_f72e80 + 95) & -SdkData_f72e80);
+        v145 = nvidia_5f50f0(*((_QWORD*)a1 + 119),
+                             (v4 + SdkData_f72e80 + 95) & -SdkData_f72e80);
         v146 = v145 == -1 ? 0LL : v142;
         if (v145 == -1) {
           goto LABEL_279;
@@ -737,7 +736,7 @@ __int64 SdkHr_5f1580(int* a1, unsigned __int64 a2)
             v169 = *((_QWORD*)v168 + 1) + v146;
             *(_QWORD*)v168 = v145;
             *((_QWORD*)v168 + 1) = v169;
-            v13 = SdkRoutine_5f4280(a1);
+            v13 = dlmalloc_5f4280(a1);
             goto LABEL_201;
           }
         LABEL_240:
@@ -857,7 +856,7 @@ __int64 SdkHr_5f1580(int* a1, unsigned __int64 a2)
                 goto LABEL_278;
               }
             LABEL_290:
-              SdkRoutine_875c00(
+              NvOsBreakPoint_plt(
                   "D:\\home\\teamcity\\work\\sdk\\Externals\\Gimle\\core-"
                   "hos\\utils\\nvos\\hos\\dlmalloc.c",
                   4063, 0);
@@ -891,7 +890,7 @@ __int64 SdkHr_5f1580(int* a1, unsigned __int64 a2)
             if (v185 >= *((_QWORD*)a1 + 3)) {
               goto LABEL_267;
             }
-            SdkRoutine_875c00(
+            NvOsBreakPoint_plt(
                 "D:\\home\\teamcity\\work\\sdk\\Externals\\Gimle\\core-"
                 "hos\\utils\\nvos\\hos\\dlmalloc.c",
                 4063, 0);
@@ -1141,9 +1140,9 @@ LABEL_45:
   if (v20 < v54) {
     v124 = 4534;
   LABEL_173:
-    SdkRoutine_875c00("D:\\home\\teamcity\\work\\sdk\\Externals\\Gimle\\core-"
-                      "hos\\utils\\nvos\\hos\\dlmalloc.c",
-                      v124, 0);
+    NvOsBreakPoint_plt("D:\\home\\teamcity\\work\\sdk\\Externals\\Gimle\\core-"
+                       "hos\\utils\\nvos\\hos\\dlmalloc.c",
+                       v124, 0);
     goto LABEL_174;
   }
   v55 = *(_QWORD*)(v20 + 48);
@@ -1185,9 +1184,9 @@ LABEL_45:
   v209 = v56;
   v215 = v17;
   v205 = v55;
-  SdkRoutine_875c00("D:\\home\\teamcity\\work\\sdk\\Externals\\Gimle\\core-"
-                    "hos\\utils\\nvos\\hos\\dlmalloc.c",
-                    4523, 0);
+  NvOsBreakPoint_plt("D:\\home\\teamcity\\work\\sdk\\Externals\\Gimle\\core-"
+                     "hos\\utils\\nvos\\hos\\dlmalloc.c",
+                     4523, 0);
   v55 = v205;
   v56 = v209;
   v17 = v215;
@@ -1207,9 +1206,9 @@ LABEL_84:
     v212 = v56;
     v215 = v17;
     v206 = v55;
-    SdkRoutine_875c00("D:\\home\\teamcity\\work\\sdk\\Externals\\Gimle\\core-"
-                      "hos\\utils\\nvos\\hos\\dlmalloc.c",
-                      4523, 0);
+    NvOsBreakPoint_plt("D:\\home\\teamcity\\work\\sdk\\Externals\\Gimle\\core-"
+                       "hos\\utils\\nvos\\hos\\dlmalloc.c",
+                       4523, 0);
     v55 = v206;
     v56 = v212;
     v17 = v215;
@@ -1233,9 +1232,9 @@ LABEL_84:
   if ((unsigned __int64)v56 < v92) {
   LABEL_171:
     v215 = v17;
-    SdkRoutine_875c00("D:\\home\\teamcity\\work\\sdk\\Externals\\Gimle\\core-"
-                      "hos\\utils\\nvos\\hos\\dlmalloc.c",
-                      4523, 0);
+    NvOsBreakPoint_plt("D:\\home\\teamcity\\work\\sdk\\Externals\\Gimle\\core-"
+                       "hos\\utils\\nvos\\hos\\dlmalloc.c",
+                       4523, 0);
     v17 = v215;
     goto LABEL_116;
   }
@@ -1262,9 +1261,9 @@ LABEL_84:
   }
   v213 = v56;
   v215 = v17;
-  SdkRoutine_875c00("D:\\home\\teamcity\\work\\sdk\\Externals\\Gimle\\core-"
-                    "hos\\utils\\nvos\\hos\\dlmalloc.c",
-                    4523, 0);
+  NvOsBreakPoint_plt("D:\\home\\teamcity\\work\\sdk\\Externals\\Gimle\\core-"
+                     "hos\\utils\\nvos\\hos\\dlmalloc.c",
+                     4523, 0);
   v56 = v213;
   v17 = v215;
   v94 = *(_QWORD*)(v20 + 40);
@@ -1299,9 +1298,10 @@ LABEL_116:
         goto LABEL_201;
       }
       v99 = v95;
-      SdkRoutine_875c00("D:\\home\\teamcity\\work\\sdk\\Externals\\Gimle\\core-"
-                        "hos\\utils\\nvos\\hos\\dlmalloc.c",
-                        4529, 0);
+      NvOsBreakPoint_plt(
+          "D:\\home\\teamcity\\work\\sdk\\Externals\\Gimle\\core-"
+          "hos\\utils\\nvos\\hos\\dlmalloc.c",
+          4529, 0);
       v95 = v99;
     }
     else {
@@ -1366,9 +1366,9 @@ LABEL_116:
       goto LABEL_201;
     }
   LABEL_287:
-    SdkRoutine_875c00("D:\\home\\teamcity\\work\\sdk\\Externals\\Gimle\\core-"
-                      "hos\\utils\\nvos\\hos\\dlmalloc.c",
-                      4529, 0);
+    NvOsBreakPoint_plt("D:\\home\\teamcity\\work\\sdk\\Externals\\Gimle\\core-"
+                       "hos\\utils\\nvos\\hos\\dlmalloc.c",
+                       4529, 0);
     v13 = v20 + 16;
   }
   else {
@@ -1382,7 +1382,7 @@ LABEL_116:
   }
 LABEL_201:
   if ((a1[220] & 2) != 0) {
-    SdkRoutine_85d9c0(a1 + 222);
+    nnosUnlockMutex_plt(a1 + 222);
   }
   return v13;
 }
@@ -1393,7 +1393,7 @@ __int64 SdkHr_5feb50()
 
   result = SdkData_103f1d0;
   if (SdkData_103f1d0 != 0) {
-    result = SdkRoutine_876060(SdkData_103f1d0);
+    result = NvRmHost1xClose_plt(SdkData_103f1d0);
     SdkData_103f1d0 = 0;
   }
   return result;
@@ -1424,7 +1424,7 @@ __int64 SdkHr_655de0(unsigned __int64 a1)
     }
   }
   v4 = SdkData_e89c30;
-  SdkRoutine_856130(SdkData_e89c30, SdkData_e89c38, 5880);
+  memcpy_plt(SdkData_e89c30, SdkData_e89c38, 5880);
   v5 = v4 + 3;
   v6 = (_QWORD*)(a1 + 24);
   for (i = 735; i != 0; i -= 7) {
@@ -1471,7 +1471,7 @@ bool SdkHr_655ee0(__int64 a1)
                                  (unsigned __int64*)&v1, 0);
   v2 = v1 == a1;
   if (v1 == a1) {
-    SdkRoutine_856130(SdkData_e89c30, SdkData_e89c38, 5880);
+    memcpy_plt(SdkData_e89c30, SdkData_e89c38, 5880);
   }
   return v2;
 }
@@ -1484,7 +1484,7 @@ __int64 SdkHr_6671d0(__int64* a1, int a2, __int64 a3)
   __int64 result;
   _DWORD v9[8];
 
-  SdkRoutine_698610(*(_QWORD*)(*a1 + 8), a3, v9);
+  nn_698610(*(_QWORD*)(*a1 + 8), a3, v9);
   v5 = *a1;
   if (*(_DWORD*)*a1 == 0 && (*(_BYTE*)(v5 + 16) & 1) != 0) {
     v6 = 0;
@@ -1499,7 +1499,7 @@ __int64 SdkHr_6671d0(__int64* a1, int a2, __int64 a3)
   qmemcpy((void*)(v7 + 32LL * a2), v9, 32);
   result = *a1;
   if ((*(_BYTE*)(*a1 + 16) & 4) != 0) {
-    return SdkRoutine_6589a0(result);
+    return SdkStub_6589a0(result);
   }
   return result;
 }
@@ -1603,17 +1603,17 @@ __int64 SdkHr_67a700(__int64 result, __int64 a2, int a3)
   if (a2 != 0 && a3 != 0) {
     v6 = *(_DWORD*)(a2 + 128);
     if ((v6 & 0x100) != 0) {
-      result = (__int64)SdkRoutine_64ac60((_QWORD*)result, &v32, 0x10u);
+      result = (__int64)nvidia_64ac60((_QWORD*)result, &v32, 0x10u);
       v8 = (char*)v32;
       v9 = 69;
       goto LABEL_10;
     }
     if ((a3 & v6 & 0x20) != 0) {
       if (*(_BYTE*)(result + 168) == 1) {
-        result = (__int64)SdkRoutine_67a390((__int64*)result, a2);
+        result = (__int64)nn_67a390((__int64*)result, a2);
       }
       if ((unsigned int)(*(_DWORD*)(v5 + 24) - 5) <= 0xFFFFFFFD) {
-        result = (__int64)SdkRoutine_64ac60((_QWORD*)v5, &v32, 0x10u);
+        result = (__int64)nvidia_64ac60((_QWORD*)v5, &v32, 0x10u);
         v8 = (char*)v32;
         v9 = 8;
       LABEL_10:
@@ -1629,8 +1629,8 @@ __int64 SdkHr_67a700(__int64 result, __int64 a2, int a3)
     v16 = *(_QWORD*)(a2 + 24);
     if (*(_QWORD*)result + 4 * (unsigned __int64)(v14 + 1) >
         *(_QWORD*)(result + 8)) {
-      result = SdkRoutine_64b750(result, v15,
-                                 4LL * (*(_DWORD*)(result + 104) + v14 + 1));
+      result = nvidia_64b750(result, v15,
+                             4LL * (*(_DWORD*)(result + 104) + v14 + 1));
       v15 = *(_QWORD*)v5;
       v14 = *(_DWORD*)(a2 + 20);
     }
@@ -1645,7 +1645,7 @@ __int64 SdkHr_67a700(__int64 result, __int64 a2, int a3)
       if ((*(_WORD*)(a2 + 129) & 0x3FE) == 0) {
         goto LABEL_11;
       }
-      result = (__int64)SdkRoutine_64ac60((_QWORD*)v5, &v32, 0x10u);
+      result = (__int64)nvidia_64ac60((_QWORD*)v5, &v32, 0x10u);
       v8 = (char*)v32;
       v9 = 19;
       goto LABEL_10;
@@ -1714,11 +1714,10 @@ LABEL_12:
     v13 = *(_QWORD*)v5 + 196LL;
     v32 = *(_QWORD*)v5;
     if (v13 > v12) {
-      SdkRoutine_64b750(v5, v11,
-                        4LL * (unsigned int)(*(_DWORD*)(v5 + 104) + 49));
+      nvidia_64b750(v5, v11, 4LL * (unsigned int)(*(_DWORD*)(v5 + 104) + 49));
       v32 = *(_QWORD*)v5;
     }
-    result = SdkRoutine_695200(&v32, *(_QWORD*)(v5 + 112), v10);
+    result = SdkHr_695200(&v32, *(_QWORD*)(v5 + 112), v10);
     *(_QWORD*)v5 = v32;
   }
   return result;

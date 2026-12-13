@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_6165a0(_QWORD, _QWORD);
+__int64 SdkStub_6165a0(_QWORD, _QWORD);
 __int64 SdkRoutine_65f8b0();
 __int64 graphics_616510(_QWORD*, __int64);
 __int64 memcpy_plt(__int64, __int64, unsigned __int64);
@@ -174,7 +174,7 @@ LABEL_16:
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v20 = COERCE_AS(__typeof__(v20),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-        SdkRoutine_6165a0(v27, *v26),
+        SdkStub_6165a0(v27, *v26),
             v10 = COERCE_AS(__typeof__(v10),
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
             v20 = COERCE_AS(__typeof__(v20),
@@ -191,7 +191,7 @@ LABEL_16:
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
     v20 = COERCE_AS(__typeof__(v20),
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-    SdkRoutine_6165a0(v28, *(_QWORD*)(a1 + 16)),
+    SdkStub_6165a0(v28, *(_QWORD*)(a1 + 16)),
         v10 = COERCE_AS(__typeof__(v10),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v20 = COERCE_AS(__typeof__(v20),

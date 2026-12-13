@@ -5,7 +5,7 @@
 __int64 NvOsAlloc_plt(_QWORD);
 __int64 NvOsFflush_plt(_QWORD);
 __int64 NvOsFree_plt(_QWORD);
-__int64 SdkRoutine_86e8b0(_QWORD);
+__int64 operator_new_array_plt(_QWORD);
 __int64 memset_plt(void* this_, void*, int);
 __int64 nn_fs_CloseFile_plt(_QWORD);
 __int64 nn_fs_CreateDirectory_plt(_QWORD);
@@ -35,7 +35,7 @@ extern char SdkData_103b02b;
 extern char* SdkData_ea4100[3];
 extern int SdkData_103b038;
 extern int SdkData_103b03c;
-void SdkRoutine_85c8b0(void*);
+void SdkHr_85c8b0(void*);
 __int64 nvos_log_5f6880(__int64 a1, int a2, _QWORD* a3);
 __int64 nvos_log_5f6d30(__int64 result);
 
@@ -85,7 +85,7 @@ __int64 nvos_log_5f6880(__int64 a1, int a2, _QWORD* a3)
       v39 = 0;
       nn_fs_QueryMountRomCacheSize_plt(&v39);
       v15 = v39;
-      v16 = (void*)SdkRoutine_86e8b0(v39);
+      v16 = (void*)operator_new_array_plt(v39);
       memset_plt(v16, nullptr, v15);
       v18 = nn_fs_MountRom_plt(*v6, v16, v15);
       if ((v18 & 0x3FFFFF) == 0x7802) {
@@ -100,10 +100,10 @@ __int64 nvos_log_5f6880(__int64 a1, int a2, _QWORD* a3)
         else {
           v23 = 196611;
         }
-        SdkRoutine_85c8b0(v16);
+        SdkHr_85c8b0(v16);
         return v23;
       }
-      SdkRoutine_85c8b0(v16);
+      SdkHr_85c8b0(v16);
       v10 = &SdkData_ea4278;
     }
     goto LABEL_19;

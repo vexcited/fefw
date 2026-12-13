@@ -3,13 +3,13 @@
 
 extern __int64 (*SdkData_1042158)(__int64);
 extern _UNKNOWN* SdkData_e89e50;
-__int64 SdkRoutine_8594a0(void);
-__int64 SdkRoutine_86a640(_QWORD);
-__int64 SdkRoutine_86ad50(_QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_86ade0(_QWORD);
-__int64 SdkRoutine_876680(__int64);
-__int64 SdkRoutine_8766d0(__int64);
-__int64 SdkRoutine_876700(__int64);
+__int64 close_plt(void);
+__int64 NvRmMemHandleFree_plt(_QWORD);
+__int64 NvRmMemUnmap_plt(_QWORD, _QWORD, _QWORD);
+__int64 NvRmSyncClose_plt(_QWORD);
+__int64 NvRmGpuChannelClose_plt(__int64);
+__int64 NvRmGpuTaskSchedulingGroupClose_plt(__int64);
+__int64 NvRmGpuTSGSubcontextClose_plt(__int64);
 
 __int64 SdkHr_66f7e0(__int64 a1)
 {
@@ -28,36 +28,36 @@ __int64 SdkHr_66f7e0(__int64 a1)
   }
   v3 = *(_QWORD*)(a1 + 272);
   if (v3 != 0) {
-    SdkRoutine_86ade0(v3);
+    NvRmSyncClose_plt(v3);
     *(_QWORD*)(a1 + 272) = 0;
   }
   if (*(_DWORD*)(a1 + 256) != -1) {
-    SdkRoutine_8594a0();
+    close_plt();
     *(_DWORD*)(a1 + 256) = -1;
   }
   if (*(_QWORD*)(a1 + 8) != 0) {
-    SdkRoutine_876680((*(_QWORD*)(a1 + 8)));
+    NvRmGpuChannelClose_plt((*(_QWORD*)(a1 + 8)));
     *(_QWORD*)(a1 + 8) = 0;
   }
   if ((*(_BYTE*)(*(_QWORD*)(a1 + 208) + 356LL) & 0x14) != 0) {
     if (*(_QWORD*)(a1 + 144) != 0) {
-      SdkRoutine_876700((*(_QWORD*)(a1 + 144)));
+      NvRmGpuTSGSubcontextClose_plt((*(_QWORD*)(a1 + 144)));
       *(_QWORD*)(a1 + 144) = 0;
     }
   }
   else if (*(_QWORD*)(a1 + 64) != 0) {
-    SdkRoutine_8766d0((*(_QWORD*)(a1 + 64)));
+    NvRmGpuTaskSchedulingGroupClose_plt((*(_QWORD*)(a1 + 64)));
     *(_QWORD*)(a1 + 64) = 0;
   }
   result = *(unsigned int*)(a1 + 240);
   if ((_DWORD)result != 0) {
     v5 = *(_QWORD*)(a1 + 248);
     if (v5 != 0) {
-      SdkRoutine_86ad50(result, v5, 4096);
+      NvRmMemUnmap_plt(result, v5, 4096);
       result = *(unsigned int*)(a1 + 240);
     }
     *(_QWORD*)(a1 + 248) = 0;
-    result = SdkRoutine_86a640(result);
+    result = NvRmMemHandleFree_plt(result);
     *(_DWORD*)(a1 + 240) = 0;
   }
   if (*(_BYTE*)(a1 + 200) == 1) {

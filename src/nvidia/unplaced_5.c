@@ -12,12 +12,12 @@ __int64 NvOsEventPoolLink_plt(_QWORD, _QWORD);
 __int64 NvOsFree_plt(_QWORD);
 __int64 NvOsSystemEventCreate_plt(_QWORD, _QWORD, _QWORD);
 __int64 NvRmMemGetSize_plt(_QWORD);
-__int64 SdkRoutine_629ca0(_QWORD);
-__int64 SdkRoutine_629ca0_alt1(__int64) __asm__("SdkRoutine_629ca0");
-__int64 SdkRoutine_62d0e0(_QWORD);
-__int64 SdkRoutine_62ea10(__int64, __int64, char);
-__int64 SdkRoutine_62fe00(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_ae0f0(_QWORD, _QWORD);
+__int64 SdkStub_629ca0(_QWORD);
+__int64 SdkStub_629ca0_alt1(__int64) __asm__("SdkStub_629ca0");
+__int64 SdkStub_62d0e0(_QWORD);
+__int64 nvidia_62ea10(__int64, __int64, char);
+__int64 nvidia_62fe00(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 nn_audio_server_BufferMixerInfo_GetType(_QWORD, _QWORD);
 __int64 isalnum_plt(_QWORD);
 __int64 isspace_plt(_QWORD);
 __int64 memcmp_plt(_QWORD, _QWORD, _QWORD);
@@ -2592,7 +2592,7 @@ __int64 nvidia_62e060(__int64 a1)
     NvOsDrvClose_plt(v2);
     *(_DWORD*)(a1 + 24) = -1;
   }
-  return SdkRoutine_629ca0(a1);
+  return SdkStub_629ca0(a1);
 }
 
 void nvidia_62e0d0(__int64 a1)
@@ -2609,7 +2609,7 @@ void nvidia_62e0d0(__int64 a1)
     NvOsDrvClose_plt(v2);
     *(_DWORD*)(a1 + 24) = -1;
   }
-  SdkRoutine_629ca0(a1);
+  SdkStub_629ca0(a1);
   nn_os_detail_RemoveNativeWaitHolder();
 }
 
@@ -2664,7 +2664,7 @@ __int64 nvidia_62e140(__int64 a1, unsigned int a2, unsigned __int64 a3,
         v18 = *(_QWORD*)(a1 + 8);
         v27[0] = 0;
         v27[1] = 0;
-        v19 = SdkRoutine_62d0e0(v18);
+        v19 = SdkStub_62d0e0(v18);
         v20 = (*(__int64 (**)(__int64))(*(_QWORD*)v19 + 56LL))(v19);
         (*(void (**)(__int64, _QWORD, _QWORD*))(*(_QWORD*)v20 + 144LL))(
             v20, *(unsigned int*)(a5 + 12), v27);
@@ -2745,7 +2745,7 @@ __int64 nvidia_62eb50(__int64 a1, __int64 a2)
   v4 = *(_BYTE*)(a2 + 4);
   v12_.v12[0] = 0;
   v12_.v12[1] = 0;
-  LODWORD(result) = SdkRoutine_62ea10(a1, v3, v4);
+  LODWORD(result) = nvidia_62ea10(a1, v3, v4);
   v7 = result;
   if ((_DWORD)result != 0) {
     result = (unsigned int)result;
@@ -2854,7 +2854,7 @@ __int64 nvidia_62ed10(__int64 result, _QWORD* a2)
 __int64 nvidia_62ed30(_QWORD* a1)
 {
   *a1 = SdkData_e740d8;
-  return SdkRoutine_629ca0_alt1((__int64)a1);
+  return SdkStub_629ca0_alt1((__int64)a1);
 }
 
 __int64 nvidia_62ed90(__int64 a1, __int64* a2)
@@ -4041,7 +4041,7 @@ __int64 nvidia_6308c0(__int64 result, __int64 a2, _QWORD* a3, __int64 a4,
   }
   *(_QWORD*)(a4 + 256) = *(unsigned int*)(a5 + 56);
   *(_QWORD*)(a4 + 288) = *(unsigned int*)(a5 + 136);
-  SdkRoutine_62fe00(result, a2, a3, a4);
+  nvidia_62fe00(result, a2, a3, a4);
   v18 =
       nvidia_6280e0_alt1(a3 + 41, *(unsigned int*)(*(_QWORD*)(a4 + 248) + 8LL));
   *(_BYTE*)(v13 + 4) = 1;
@@ -5223,14 +5223,18 @@ __int64 nvidia_631b10(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
   *(_DWORD*)(a1 + 92) = v24;
   if (SdkData_10406d8 == 1) {
     *(_BYTE*)(a1 + 140) = 1;
-    if ((SdkRoutine_ae0f0(*(_QWORD*)(*(_QWORD*)a1 + 40LL), 1) & 1) == 0) {
+    if ((nn_audio_server_BufferMixerInfo_GetType(
+             *(_QWORD*)(*(_QWORD*)a1 + 40LL), 1) &
+         1) == 0) {
       goto LABEL_27;
     }
   }
   else {
     if (SdkData_10406d8 == 2) {
       *(_BYTE*)(a1 + 140) = 0;
-      if ((SdkRoutine_ae0f0(*(_QWORD*)(*(_QWORD*)a1 + 40LL), 1) & 1) != 0) {
+      if ((nn_audio_server_BufferMixerInfo_GetType(
+               *(_QWORD*)(*(_QWORD*)a1 + 40LL), 1) &
+           1) != 0) {
         goto LABEL_23;
       }
     LABEL_27:
@@ -5244,12 +5248,15 @@ __int64 nvidia_631b10(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
       goto LABEL_32;
     }
     *(_BYTE*)(a1 + 140) = (v21 & 0x2000000) != 0;
-    if ((SdkRoutine_ae0f0(*(_QWORD*)(*(_QWORD*)a1 + 40LL), 1) & 1) == 0) {
+    if ((nn_audio_server_BufferMixerInfo_GetType(
+             *(_QWORD*)(*(_QWORD*)a1 + 40LL), 1) &
+         1) == 0) {
       goto LABEL_27;
     }
   }
 LABEL_23:
-  v25 = SdkRoutine_ae0f0(*(_QWORD*)(*(_QWORD*)a1 + 56LL), 1);
+  v25 = nn_audio_server_BufferMixerInfo_GetType(*(_QWORD*)(*(_QWORD*)a1 + 56LL),
+                                                1);
   *(_BYTE*)(a1 + 141) = v25 & 1;
   if ((v25 & 1) != 0) {
     *(_BYTE*)(a1 + 142) = *(_DWORD*)(a1 + 36) > 1u;
@@ -5273,10 +5280,12 @@ LABEL_32:
   }
 LABEL_34:
   if (*(_DWORD*)(a1 + 56) != 0) {
-    *(_BYTE*)(a1 + 146) =
-        SdkRoutine_ae0f0(*(_QWORD*)(*(_QWORD*)a1 + 72LL), 1) & 1;
-    *(_BYTE*)(a1 + 147) =
-        SdkRoutine_ae0f0(*(_QWORD*)(*(_QWORD*)a1 + 88LL), 1) & 1;
+    *(_BYTE*)(a1 + 146) = nn_audio_server_BufferMixerInfo_GetType(
+                              *(_QWORD*)(*(_QWORD*)a1 + 72LL), 1) &
+                          1;
+    *(_BYTE*)(a1 + 147) = nn_audio_server_BufferMixerInfo_GetType(
+                              *(_QWORD*)(*(_QWORD*)a1 + 88LL), 1) &
+                          1;
   }
   v29 = *(_DWORD**)(a1 + 72);
   v30 = *(_DWORD*)(a1 + 132);
@@ -5541,7 +5550,7 @@ _QWORD* nvidia_632590(_QWORD* result, __int64 a2, __int64 a3)
   if (v6 != 0) {
     v7 = result;
     v8 = (int*)a2;
-    v5 = SdkRoutine_62d0e0(*(_QWORD*)(a3 + 48));
+    v5 = SdkStub_62d0e0(*(_QWORD*)(a3 + 48));
     result = v7;
     v9 = *v8;
     goto LABEL_8;

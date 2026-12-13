@@ -20,9 +20,9 @@ __int64 NvRmMemMap_plt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 NvRmMemRead_plt(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 NvRmMemUnmap_plt(_QWORD, _QWORD, _QWORD);
 __int64 NvRmSyncCalculateSizeForInplaceSyncpoints_plt(_QWORD);
-__int64 SdkRoutine_629ca0(_QWORD);
-__int64 SdkRoutine_6318c0(unsigned int*, __int64, _QWORD*, unsigned __int64,
-                          __int64);
+__int64 SdkStub_629ca0(_QWORD);
+__int64 nvidia_6318c0(unsigned int*, __int64, _QWORD*, unsigned __int64,
+                      __int64);
 __int64 SdkRoutine_634120(__int64*, unsigned int, __int64, unsigned __int64,
                           __int64, __int64, __int64);
 __int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
@@ -1884,7 +1884,7 @@ __int64 nvidia_635670(__int64 a1)
     a1 = v2;
     *(_DWORD*)(v2 + 24) = -1;
   }
-  return SdkRoutine_629ca0(a1);
+  return SdkStub_629ca0(a1);
 }
 
 void nvidia_6356d0(__int64 a1)
@@ -1897,7 +1897,7 @@ void nvidia_6356d0(__int64 a1)
     NvOsDrvClose_plt(v2);
     *(_DWORD*)(a1 + 24) = -1;
   }
-  SdkRoutine_629ca0(a1);
+  SdkStub_629ca0(a1);
   nn_os_detail_RemoveNativeWaitHolder();
 }
 
@@ -2227,8 +2227,8 @@ __int64 nvidia_635f20(__int64 result, int* a2)
     v2 = result + 24;
     v4 = result;
     v5 = (*(__int64 (**)(__int64))(*(_QWORD*)result + 24LL))(result);
-    result = SdkRoutine_6318c0((unsigned int*)(v4 + 920), v2,
-                               (_QWORD*)(v4 + 264), v4 + 960, v5);
+    result = nvidia_6318c0((unsigned int*)(v4 + 920), v2, (_QWORD*)(v4 + 264),
+                           v4 + 960, v5);
     *((_BYTE*)a2 + 4) = 1;
     v6 = *a2;
     if ((_DWORD)result != 0) {

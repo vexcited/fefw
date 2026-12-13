@@ -2,10 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_b6ac0(__int64, _QWORD*);
+__int64 SdkHr_b6ac0(__int64, _QWORD*);
 __int64 SdkRoutine_b6b60(__int64);
-__int64 SdkRoutine_b7120(__int64);
-__int64 SdkRoutine_b71a0(__int64);
+__int64 SdkHr_b7120(__int64);
+__int64 SdkHr_b71a0(__int64);
 __int64 memset_plt(void* this_, void*, int);
 __int64 nn_os_MemoryAllocatorForThreadLocalInitialized_plt(_QWORD);
 __int64 nn_os_SdkMutexType_Lock_plt(_QWORD);
@@ -628,8 +628,8 @@ __int64 nnmusl_b6e00(__int64 result, __int64 a2, __int64 a3, __int64 a4,
                   v19[11] != a4 || v19[14] != a5 || v19[15] != a6) {
                 goto LABEL_16;
               }
-              SdkRoutine_b7120((__int64)v19);
-              SdkRoutine_b71a0((__int64)v19);
+              SdkHr_b7120((__int64)v19);
+              SdkHr_b71a0((__int64)v19);
               v21 = v19[5];
               if (v21 != 0) {
                 do {
@@ -645,14 +645,14 @@ __int64 nnmusl_b6e00(__int64 result, __int64 a2, __int64 a3, __int64 a4,
                 v23 = 1;
                 v30 = 0;
                 while (1) {
-                  SdkRoutine_b6ac0(v23, &v30);
+                  SdkHr_b6ac0(v23, &v30);
                   v26 = v30;
                   if (v30 == 0) {
                     break;
                   }
                   v27 = *(_QWORD*)(v30 + 48);
-                  SdkRoutine_b7120(v30);
-                  SdkRoutine_b71a0(v26);
+                  SdkHr_b7120(v30);
+                  SdkHr_b71a0(v26);
                   v28 = *(_QWORD*)(v26 + 40);
                   if (v28 != 0) {
                     do {

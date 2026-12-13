@@ -5,7 +5,7 @@ __int64 GameRoutine_5e66a0();
 __int64 _ZN2nn4diag6detail9AbortImplEv_plt();
 __int64 _ZN2nn2os18DestroySystemEventEPNS0_15SystemEventTypeE_plt();
 
-__int64 SdkRoutine_5e5930();
+__int64 unplaced_5e5930_5e5930();
 __int64 nn_detail_UnexpectedDefaultImpl_plt_857150(_QWORD);
 __int64 nn_diag_detail_AbortImpl_plt_856170(_QWORD);
 __int64 nn_os_AttachReadableHandleToSystemEvent_plt(_QWORD, _QWORD, _QWORD,
@@ -216,7 +216,7 @@ __int64 nn_vi2_5e56e0(__int64* a1)
       nn_diag_detail_AbortImpl_plt_856170(v14);
     }
     a1[79] = 1;
-    a1[77] = (__int64)SdkRoutine_5e5930;
+    a1[77] = (__int64)unplaced_5e5930_5e5930;
     a1[78] = (__int64)a1;
     nn_vi2_5e59a0((__int64)(a1 + 33));
     a1[52] = (__int64)a1;

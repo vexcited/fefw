@@ -8,11 +8,11 @@ _QWORD* unplaced_4_62b500(_QWORD**);
 __int64 NvOsFree_plt(_QWORD);
 __int64 NvOsGetConfigString_plt(__int64, __int64, __int64);
 __int64 NvRmMemMgrInit_plt();
-__int64 SdkRoutine_65cf40(_QWORD, _QWORD);
-__int64 SdkRoutine_65cf50(__int64 result);
-__int64 SdkRoutine_65cf70(__int64 result, __int64, __int64);
-__int64 SdkRoutine_65d040(_QWORD, _QWORD);
-__int64 SdkRoutine_65d380(__int64);
+__int64 SdkStub_65cf40(_QWORD, _QWORD);
+__int64 SdkHr_65cf50(__int64 result);
+__int64 SdkHr_65cf70(__int64 result, __int64, __int64);
+__int64 SdkStub_65d040(_QWORD, _QWORD);
+__int64 SdkHr_65d380(__int64);
 __int64 nn_65d0a0(_OWORD*, __int64);
 __int64 nn_os_detail_GetUserWaitNativeHandle();
 __int64 nvidia_625d00();
@@ -268,7 +268,7 @@ __int64 nvidia_64a8d0(__int64 a1, __int64 a2)
                      PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
   if (a2 != 0) {
     --*(_DWORD*)(*(_QWORD*)(a2 + 8) + 7632LL);
-    SdkRoutine_65d380(a2),
+    SdkHr_65d380(a2),
         result = COERCE_AS(__typeof__(result),
                            PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
     return (*(__int64 (**)(__int64))((char*)(*(void*(*)[1])0x18LL) +
@@ -285,7 +285,7 @@ __int64 nvidia_64a9e0(__int64 a1, __int64 a2)
                      PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
   if (a2 != 0) {
     --*(_DWORD*)(*(_QWORD*)(a2 + 8) + 7632LL);
-    SdkRoutine_65d380(a2),
+    SdkHr_65d380(a2),
         result = COERCE_AS(__typeof__(result),
                            PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
     return (*(__int64 (**)(__int64))((char*)(*(void*(*)[1])0x18LL) +
@@ -309,10 +309,10 @@ __int64 nvidia_64d950(__int64 a1)
   result = (*(__int64 (**)(__int64))SdkData_e89bd8)(256);
   if (result != 0) {
     v4 = (_OWORD*)result;
-    SdkRoutine_65cf50((__int64)v6_.v6);
-    SdkRoutine_65cf40(v6_.v6, *(_QWORD*)(a1 + 16));
-    SdkRoutine_65cf70((__int64)v6_.v6, 0, 0x20000);
-    SdkRoutine_65d040(v6_.v6, 33);
+    SdkHr_65cf50((__int64)v6_.v6);
+    SdkStub_65cf40(v6_.v6, *(_QWORD*)(a1 + 16));
+    SdkHr_65cf70((__int64)v6_.v6, 0, 0x20000);
+    SdkStub_65d040(v6_.v6, 33);
     v5 = (unsigned __int8)nn_65d0a0(v4, (__int64)v6_.v6);
     result = v5 != 0;
     if (v5 != 0) {

@@ -2,31 +2,31 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_6666a0(__int64);
+__int64 SdkStub_6666a0(__int64);
 
-__int64 SdkRoutine_683090(__int64, __int64);
+__int64 SdkHr_683090(__int64, __int64);
 
-__int64 SdkRoutine_6831f0(__int64, __int64);
+__int64 SdkHr_6831f0(__int64, __int64);
 
-__int64 SdkRoutine_6b6810(_QWORD*, __int64);
+__int64 nn_chat_6b6810(_QWORD*, __int64);
 
-__int64 SdkRoutine_858b60(_QWORD);
+__int64 nn_os_SdkMutexType_Lock_plt(_QWORD);
 
-__int64 SdkRoutine_858b80(_QWORD);
+__int64 nn_os_SdkMutexType_Unlock_plt(_QWORD);
 
-__int64 SdkRoutine_85d430(_QWORD);
+__int64 nn_os_TryWaitSystemEvent_plt(_QWORD);
 
-__int64 SdkRoutine_85d490(_QWORD);
+__int64 nn_os_ClearSystemEvent_plt(_QWORD);
 
 __int64 SdkHr_6a5330(__int64 a1, __int64 a2, __int64 a3)
 {
   if (a2 != 0) {
-    SdkRoutine_683090(a1, a2);
+    SdkHr_683090(a1, a2);
   }
   if (a3 != 0) {
-    SdkRoutine_6831f0(a1, a3);
+    SdkHr_6831f0(a1, a3);
   }
-  return SdkRoutine_6666a0(a1);
+  return SdkStub_6666a0(a1);
 }
 
 __int64 SdkHr_6b7560(unsigned __int64* a1, __int64 a2, __int64 a3, __int64 a4,
@@ -43,7 +43,7 @@ __int64 SdkHr_6b7560(unsigned __int64* a1, __int64 a2, __int64 a3, __int64 a4,
   unsigned __int64 v18;
   unsigned int v19;
 
-  SdkRoutine_858b60(a4);
+  nn_os_SdkMutexType_Lock_plt(a4);
   v10 = *a5;
   v11 = a4 + 8;
   if (*a5 >= 3) {
@@ -70,17 +70,17 @@ __int64 SdkHr_6b7560(unsigned __int64* a1, __int64 a2, __int64 a3, __int64 a4,
       }
     }
   }
-  SdkRoutine_858b80(a4);
-  SdkRoutine_858b60(a3);
-  if ((SdkRoutine_85d430(a2) & 1) != 0) {
-    SdkRoutine_85d490(a2);
+  nn_os_SdkMutexType_Unlock_plt(a4);
+  nn_os_SdkMutexType_Lock_plt(a3);
+  if ((nn_os_TryWaitSystemEvent_plt(a2) & 1) != 0) {
+    nn_os_ClearSystemEvent_plt(a2);
     v15 = *(_QWORD**)(a3 + 8);
     if (v15 != nullptr) {
-      SdkRoutine_6b6810(v15, a4);
+      nn_chat_6b6810(v15, a4);
     }
   }
-  SdkRoutine_858b80(a3);
-  SdkRoutine_858b60(a4);
+  nn_os_SdkMutexType_Unlock_plt(a3);
+  nn_os_SdkMutexType_Lock_plt(a4);
   v16 = *a5;
   if (*a5 >= 3) {
     v17 = (_QWORD*)a5[1];
@@ -105,7 +105,7 @@ __int64 SdkHr_6b7560(unsigned __int64* a1, __int64 a2, __int64 a3, __int64 a4,
   }
   v19 = 0;
 LABEL_24:
-  SdkRoutine_858b80(a4);
+  nn_os_SdkMutexType_Unlock_plt(a4);
   return v19;
 }
 

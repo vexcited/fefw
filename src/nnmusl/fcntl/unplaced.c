@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_b4680(_QWORD);
+__int64 SdkStub_b4680(_QWORD);
 __int64 __errno_location_plt(_QWORD, _QWORD);
 __int64 __nnmusl_ftruncate(void);
 __int64 __nnmusl_open_file(_QWORD, _QWORD);
@@ -50,7 +50,7 @@ __int64 nnmusl_fcntl_b5b00(__int64 a1)
   }
   v7 = v6;
   v8 = __nnmusl_ftruncate();
-  if ((int)SdkRoutine_b4680(v7) <= -1) {
+  if ((int)SdkStub_b4680(v7) <= -1) {
     return 0xFFFFFFFFLL;
   }
   else {

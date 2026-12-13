@@ -16,7 +16,7 @@ int strcmp_plt(const char*, const char*);
 __int64 (*nn_69ee50(__int64 a1))();
 __int64 nn_69ef10(__int64 a1, __int64 (*a2)());
 __int64 nn_6a7360(__int64 result, int a2, unsigned __int64* a3);
-__int64 SdkRoutine_86ee80();
+__int64 std_basic_ios_dtor_plt();
 __int64 nn_audio_CreateAudioRendererManager_plt(bool);
 __int64 nn_diag_detail_AbortImpl_plt_858db0(__int64);
 extern _UNKNOWN** SdkData_e89eb0;
@@ -494,7 +494,7 @@ void __attribute__((noreturn)) nn_7f7134(__int64 a1)
 
   v6 = COERCE_AS(__typeof__(v6),
                  PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
-  SdkRoutine_86ee80(),
+  std_basic_ios_dtor_plt(),
       v6 = COERCE_AS(__typeof__(v6),
                      PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
   _Unwind_Resume_plt(a1),

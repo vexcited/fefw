@@ -30,7 +30,7 @@ __int64 NvRmMemUnmap_plt(_QWORD, _QWORD, _QWORD);
 
 __int64 NvRmSurfaceGetAlignment_plt(_QWORD, _QWORD);
 
-__int64 SdkRoutine_607f20(_QWORD);
+__int64 SdkStub_607f20(_QWORD);
 
 __int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
 
@@ -272,7 +272,7 @@ __int64 NvRmSurfaceFromJson(__int64 a1, __int64 a2, unsigned int* a3,
       if (v16 == 0 ||
           (v18 = v16, v66 = nvrm_surface_query_607de0(v16, "inflate"),
            (v71 = nvrm_surface_query_607e80(v18, "surfaces")) == 0) ||
-          (v20 = SdkRoutine_607f20(v71), *a3 = v20, v20 - 4 < 0xFFFFFFFD)) {
+          (v20 = SdkStub_607f20(v71), *a3 = v20, v20 - 4 < 0xFFFFFFFD)) {
       LABEL_10:
         nvrm_surface_query_6078d0(v72);
         goto LABEL_12;
@@ -323,7 +323,7 @@ __int64 NvRmSurfaceFromJson(__int64 a1, __int64 a2, unsigned int* a3,
             goto LABEL_10;
           }
           v38 = v37;
-          v39 = SdkRoutine_607f20(v37);
+          v39 = SdkStub_607f20(v37);
           if (v39 >= 1) {
             v41 = v39;
             for (i = 0; v41 != i; ++i) {

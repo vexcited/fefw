@@ -4,7 +4,7 @@
 
 __attribute__((swiftcall)) void nvidia_619950(PSEUDO_X8, __int64, _DWORD*,
                                               __int64);
-__int64 SdkRoutine_602440(_QWORD);
+__int64 SdkStub_602440(_QWORD);
 bool nvidia_619fb0(__int64, __int64);
 __int64 nvidia_61dc00(__int64 a1);
 
@@ -46,7 +46,7 @@ __int64 nvidia_61dc00(__int64 a1)
   v1 = *(_QWORD*)(a1 + 8);
   v3 = *(_QWORD*)(v1 + 40);
   if (v3 != 0) {
-    v4 = SdkRoutine_602440(a1);
+    v4 = SdkStub_602440(a1);
     nvidia_619950((void*)((__int64)f_.v23), v4,
                   *(_DWORD**)(*(_QWORD*)(a1 + 8) + 40LL), v4 + 64);
     if ((f_.v23[0] & 1) == 0) {
@@ -74,7 +74,7 @@ __int64 nvidia_61dc00(__int64 a1)
   if (*(_BYTE*)(v1 + 3032) != 1) {
     goto LABEL_9;
   }
-  v10 = SdkRoutine_602440(a1);
+  v10 = SdkStub_602440(a1);
   nvidia_619950((void*)((__int64)f_.v23), v10,
                 *(_DWORD**)(*(_QWORD*)(a1 + 8) + 3048LL), v10 + 64);
   if ((f_.v23[0] & 1) == 0) {
@@ -100,7 +100,7 @@ __int64 nvidia_61dc00(__int64 a1)
   *(_DWORD*)(a1 + 128) = v15;
 LABEL_9:
   if (*(_QWORD*)(v1 + 3360) != 0) {
-    v16 = SdkRoutine_602440(a1);
+    v16 = SdkStub_602440(a1);
     nvidia_619950((void*)((__int64)f_.v23), v16,
                   *(_DWORD**)(*(_QWORD*)(a1 + 8) + 3360LL), v16 + 64);
     if ((f_.v23[0] & 1) != 0) {

@@ -4,8 +4,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void SdkRoutine_87af00(PSEUDO_X8, _QWORD, _QWORD,
-                                                  float, float, double);
+__attribute__((swiftcall)) void
+cos_fitting_FindBestConstructiveInterferenceSecondOrderSearch_plt(
+    PSEUDO_X8, _QWORD, _QWORD, float, float, double);
 __int64 memset_plt(__int64, int, unsigned __int64);
 __int64 peak_detector_FindPeakPeriod_plt(_QWORD, _QWORD, _QWORD);
 __int64 peak_detector_FindPeaks_plt(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -283,8 +284,9 @@ bool peak_detector_7594a0(float* a1, __int64 a2, unsigned __int64 a3,
       v15 = a6[1];
       v20_.v20 = 0;
       v20_.v21 = 0;
-      SdkRoutine_87af00((void*)(&v20_.v20), v14, v15, (float)v6,
-                        vcvts_n_f32_u64(v6, 1u), 0x0.0p+0);
+      cos_fitting_FindBestConstructiveInterferenceSecondOrderSearch_plt(
+          (void*)(&v20_.v20), v14, v15, (float)v6, vcvts_n_f32_u64(v6, 1u),
+          0x0.0p+0);
       v6 += 10LL;
       if (v13 < *((float*)&v20_.v21 + 1)) {
         v7 = *(float*)&v20_.v20;
@@ -543,10 +545,11 @@ LABEL_25:
     do {
       v116 = 0;
       *(_QWORD*)v117 = 0;
-      this_ = X8CALL_X0(void*,
-                        SdkRoutine_87af00((void*)(&v116), v32 + 4 * v33, v35,
-                                          (float)v28, vcvts_n_f32_u64(v28, 1u),
-                                          0x0.0p+0));
+      this_ = X8CALL_X0(
+          void*,
+          cos_fitting_FindBestConstructiveInterferenceSecondOrderSearch_plt(
+              (void*)(&v116), v32 + 4 * v33, v35, (float)v28,
+              vcvts_n_f32_u64(v28, 1u), 0x0.0p+0));
       v28 += 10LL;
       if (v37 < *(float*)&v117[4]) {
         v29 = *(float*)&v116;

@@ -10,19 +10,19 @@ __int64 SdkRoutine_1bcc60(__int64, __int64*, __int64, __int64, __int64, __int64,
 __int64 SdkRoutine_5a32e0(__int64, __int64, char, unsigned int);
 __int64 SdkRoutine_5a34f0(__int64, _DWORD*, __int64, char, unsigned int);
 __int64 SdkRoutine_6581c0(__int64 result, __int64);
-__int64 SdkRoutine_664890(__int64 result);
+__int64 SdkHr_664890(__int64 result);
 __int64 SdkRoutine_69c720(__int64, char, __int64, unsigned int, __int64,
                           unsigned int);
 __int64 SdkRoutine_69cc00(__int64, __int64);
-__int64 SdkRoutine_6a0ba0(__int64 result);
+__int64 SdkHr_6a0ba0(__int64 result);
 __int64 SdkRoutine_7e0410(__int64*, __int64, unsigned __int64);
-__int64 SdkRoutine_857220(__int64, unsigned __int64);
+__int64 operator_delete_sized_plt(__int64, unsigned __int64);
 __int64 nn_diag_detail_AbortImpl_plt_859ba0(const char*, const char*,
                                             const char*, int);
 __int64 nvidia_64b2a0(__int64 result, __int64, __int64);
 __int64 std_runtime_error_what_plt(void);
-bool SdkRoutine_66eaa0(__int64, int, __int64);
-int* SdkRoutine_6a0b30(int* result);
+bool SdkHr_66eaa0(__int64, int, __int64);
+int* SdkHr_6a0b30(int* result);
 void SdkRoutine_64b940();
 __int64 nn_1bca20(__int64 a1, __int64* a2, __int64 a3, __int64* a4);
 __int64 nn_5a3170(__int64 a1, __int64 a2, char a3);
@@ -321,11 +321,11 @@ _QWORD* nn_664a50(_QWORD* result, char a2)
     }
     *(_BYTE*)(v7 + 11448) = 1;
     *(_QWORD*)v7 += 8 * HIDWORD(v20);
-    v21 = SdkRoutine_66eaa0(v7 + 40, SHIDWORD(v20), (__int64)(v19 + 1));
+    v21 = SdkHr_66eaa0(v7 + 40, SHIDWORD(v20), (__int64)(v19 + 1));
     result = (_QWORD*)nvidia_64b2a0(v7 + 11240, v7 + 9648, 512);
     *(_QWORD*)(v7 + 11320) = *(_QWORD*)(v7 + 11280);
     if (v21) {
-      return (_QWORD*)SdkRoutine_664890(v7);
+      return (_QWORD*)SdkHr_664890(v7);
     }
   }
   return result;
@@ -335,7 +335,7 @@ __int64 nn_69d180(__int64 a1)
 {
   __int64 v2;
 
-  v2 = SdkRoutine_6a0ba0(*(_QWORD*)(a1 + 8));
+  v2 = SdkHr_6a0ba0(*(_QWORD*)(a1 + 8));
   return SdkRoutine_69c720(v2, *(_DWORD*)(*(_QWORD*)(a1 + 16) + 8LL) == 7,
                            *(_QWORD*)(a1 + 24), *(_DWORD*)(a1 + 32),
                            *(_QWORD*)(*(_QWORD*)(a1 + 16) + 64LL),
@@ -351,10 +351,10 @@ __int64 nn_69d3b0(__int64 a1)
     v1 = *(int**)(a1 + 8);
     __asm__ volatile("" ::"r"(v1));
   }
-  if (SdkRoutine_6a0b30(v1) == nullptr) {
+  if (SdkHr_6a0b30(v1) == nullptr) {
     return 5;
   }
-  v3 = SdkRoutine_6a0ba0((__int64)v1);
+  v3 = SdkHr_6a0ba0((__int64)v1);
   return SdkRoutine_69c720(v3, *(_BYTE*)(*(_QWORD*)(a1 + 16) + 16LL),
                            *(_QWORD*)(a1 + 24), *(_DWORD*)(a1 + 32),
                            *(_QWORD*)(*(_QWORD*)(a1 + 16) + 8LL),
@@ -517,8 +517,8 @@ __int64 nn_7d3630(void* this_, int a2)
       }
     }
   LABEL_15:
-    result = SdkRoutine_857220(*(_QWORD*)(v14 + 64),
-                               *(_QWORD*)(v14 + 48) & 0xFFFFFFFFFFFFFFFELL),
+    result = operator_delete_sized_plt(
+        *(_QWORD*)(v14 + 64), *(_QWORD*)(v14 + 48) & 0xFFFFFFFFFFFFFFFELL),
     v10 = COERCE_AS(__typeof__(v10),
                     PSEUDO_REGISTER(unsigned long long, "x7", "=r")),
     v5 = COERCE_AS(__typeof__(v5),

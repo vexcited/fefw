@@ -3,8 +3,8 @@
 #pragma GCC visibility push(hidden)
 
 __int64 NvOsDrvAttach_plt(_QWORD);
-__int64 SdkRoutine_596650(__int64, unsigned int**, int*, __int64*, char*);
-__int64 SdkRoutine_596840(_QWORD, _QWORD);
+__int64 nvsrv_596650(__int64, unsigned int**, int*, __int64*, char*);
+__int64 nvsrv_596840(_QWORD, _QWORD);
 __int64 nn_diag_detail_AbortImpl_plt_856170(_QWORD);
 __int64 nn_diag_detail_AbortImpl_plt_858db0(_QWORD);
 __int64 nn_gsv_GetUserSession_plt(_QWORD);
@@ -52,7 +52,7 @@ __int64 nn_nvsrv_BootWithTransferMemory(__int64 a1, __int64 a2, char a3)
   v12 = v7;
   v11 = a2;
   v16[0] = &v14;
-  v8 = SdkRoutine_596650(v6, v16, (int*)&v12, &v11, v15);
+  v8 = nvsrv_596650(v6, v16, (int*)&v12, &v11, v15);
   v13 = v8;
   if ((_DWORD)v8 != 0) {
     nn_diag_detail_AbortImpl_plt_858db0(&v13);
@@ -106,7 +106,7 @@ __int64 nn_nvsrv_BootWithRemoteMemory(__int64 a1, void* a2)
   v4 = v3;
   v12 = 0;
   v10 = &v12;
-  v5 = SdkRoutine_596840(v3, &v10);
+  v5 = nvsrv_596840(v3, &v10);
   v11 = v5;
   if ((_DWORD)v5 != 0) {
   LABEL_12:
@@ -117,7 +117,7 @@ __int64 nn_nvsrv_BootWithRemoteMemory(__int64 a1, void* a2)
   if (v12 == 0) {
   LABEL_13:
     v8 = nn_diag_detail_AbortImpl_plt_856170(v5);
-    return SdkRoutine_596840(v8, v9);
+    return nvsrv_596840(v8, v9);
   }
   v12 = 0;
   v10 = (_DWORD*)(v6 | 0x100000000LL);

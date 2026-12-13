@@ -4,7 +4,7 @@
 
 __int64 NvOsAlloc_plt(_QWORD);
 __int64 NvOsFree_plt(_QWORD);
-__int64 SdkRoutine_5fec50(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 nvidia_5fec50(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
 __int64 NvRmChannelMapRelocs(__int64 a1, __int64 a2, unsigned int a3, char a4);
 __int64 NvRmChannelSubmit(__int64 a1, __int64 a2, unsigned int a3, __int64 a4,
@@ -129,11 +129,11 @@ LABEL_12:
   else {
     v28 = v27;
   }
-  v29 = SdkRoutine_5fec50(v24, v28 & 0xC000002F | (((v8 >> 2) & 0xFFF) << 18),
-                          v10, 8);
+  v29 = nvidia_5fec50(v24, v28 & 0xC000002F | (((v8 >> 2) & 0xFFF) << 18), v10,
+                      8);
   if (v28 == -1072955355 && v29 == 5) {
-    v29 = SdkRoutine_5fec50(*(unsigned int*)(a1 + 8), (v8 << 16) | 0xC0000009,
-                            v10, 8);
+    v29 = nvidia_5fec50(*(unsigned int*)(a1 + 8), (v8 << 16) | 0xC0000009, v10,
+                        8);
   }
   v31 = v29;
   if (a4 == 0 || a3 == 0) {
@@ -459,8 +459,8 @@ LABEL_32:
   else {
     v83 = -1073741823;
   }
-  v84 = SdkRoutine_5fec50(*(unsigned int*)(a1 + 8),
-                          v83 & 0xC000FFFF | ((v87 & 0x3FFF) << 16), v28, 8);
+  v84 = nvidia_5fec50(*(unsigned int*)(a1 + 8),
+                      v83 & 0xC000FFFF | ((v87 & 0x3FFF) << 16), v28, 8);
   memcpy_plt(a16, v63, 4LL * a18);
   NvOsFree_plt(v28);
   return v84;

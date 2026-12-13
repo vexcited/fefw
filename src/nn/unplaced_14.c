@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_6a0c00(unsigned int);
+__int64 SdkHr_6a0c00(unsigned int);
 __int64 nn_69bce0(__int64 result, __int64);
 __int64 nn_os_LockMutex_plt(__int64);
 __int64 nn_os_UnlockMutex_plt(__int64);
@@ -148,7 +148,7 @@ __int64 nn_69b6e0(__int64 a1, int a2, __int64 a3)
             *(_OWORD*)(v32 + 16) = *(_OWORD*)&f_.v43[213];
             *(_OWORD*)(v32 + 32) = v30;
             *(_QWORD*)v32 = a1;
-            *(_DWORD*)(v32 + 8) = SdkRoutine_6a0c00(v29),
+            *(_DWORD*)(v32 + 8) = SdkHr_6a0c00(v29),
                              v33 = COERCE_AS(__typeof__(v33),
                                              PSEUDO_REGISTER(unsigned long long,
                                                              "x1", "=r")),

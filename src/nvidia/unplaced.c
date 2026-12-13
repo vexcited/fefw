@@ -14,18 +14,18 @@ __int64 NvRmMemGetNvRmMemIdForDebug_plt(_QWORD);
 __int64 NvRmMemGetSize_plt(_QWORD);
 __int64 NvRmMemHandleFree_plt(_QWORD);
 __int64 NvRmMemHandleFromFd_plt(_QWORD, _QWORD);
-__int64 SdkRoutine_5fb200(_QWORD, _QWORD);
-__int64 SdkRoutine_5fb200_alt1(__int64, __int64) __asm__("SdkRoutine_5fb200");
-__int64 SdkRoutine_5fb210(__int64);
-__int64 SdkRoutine_5fb210_alt1(_QWORD) __asm__("SdkRoutine_5fb210");
-__int64 SdkRoutine_5fb210_alt2(_DWORD*) __asm__("SdkRoutine_5fb210");
-__int64 SdkRoutine_5fb5c0(void (*)(void), __int64, int);
-__int64 SdkRoutine_5fb8a0();
-__int64 SdkRoutine_5fbf90();
-__int64 SdkRoutine_5fbfa0(_QWORD);
+__int64 SdkStub_5fb200(_QWORD, _QWORD);
+__int64 SdkStub_5fb200_alt1(__int64, __int64) __asm__("SdkStub_5fb200");
+__int64 SdkStub_5fb210(__int64);
+__int64 SdkStub_5fb210_alt1(_QWORD) __asm__("SdkStub_5fb210");
+__int64 SdkStub_5fb210_alt2(_DWORD*) __asm__("SdkStub_5fb210");
+__int64 nvidia_5fb5c0(void (*)(void), __int64, int);
+__int64 SdkHr_5fb8a0();
+__int64 SdkStub_5fbf90();
+__int64 SdkStub_5fbfa0(_QWORD);
 __int64 SdkRoutine_5fc5c0(__int64 result);
 __int64 SdkRoutine_5fec30(void);
-__int64 SdkRoutine_5fec50(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 nvidia_5fec50(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 __cxa_guard_acquire_plt(_QWORD);
 __int64 __cxa_guard_release_plt(_QWORD);
 __int64 memset_plt(void* this_, void*, int, unsigned __int64);
@@ -151,7 +151,7 @@ extern void (*SdkData_ea42b8_alt1)(_QWORD, __int64,
 extern void (*SdkData_ea42c0)(_QWORD, __int64, __int64);
 extern void (*SdkData_ea42c8)(_QWORD, __int64, __int64);
 extern void (*SdkData_ea42d0)(_QWORD, __int64, _QWORD);
-void __attribute__((noreturn)) SdkRoutine_0(_QWORD, _QWORD, _QWORD);
+void __attribute__((noreturn)) SdkHr_0(_QWORD, _QWORD, _QWORD);
 void nn_os_detail_RemoveNativeWaitHolder();
 __int64 nvidia_5f0d40(_BYTE* a1, unsigned int a2);
 __int64 nvidia_5f0ea0(_WORD* a1, unsigned int a2);
@@ -860,7 +860,7 @@ void __attribute__((noreturn)) NvOsBreakPoint(__int64 a1)
     nn_os_detail_RemoveNativeWaitHolder();
     nn_os_detail_RemoveNativeWaitHolder();
   }
-  *(_DWORD*)SdkRoutine_0 += SdkData_ea4118 / SdkData_f72ea0;
+  *(_DWORD*)SdkHr_0 += SdkData_ea4118 / SdkData_f72ea0;
   __udf(0x8002u);
 }
 
@@ -1193,8 +1193,8 @@ bool hosSetupSystemEvents(int* a1, __int64 a2, __int64 a3, int a4)
   nn_os_InitializeMultiWaitHolder_plt_8591f0(a1 + 26, a1 + 14);
   nn_os_SetMultiWaitHolderUserData_plt(a1 + 26, a1 + 14);
   nn_os_LinkMultiWaitHolder_plt(a1 + 2, a1 + 26);
-  return (unsigned int)NvOsThreadCreateWithAttr_plt(SdkRoutine_5fb8a0, a1 + 2,
-                                                    a2, v10) == 0;
+  return (unsigned int)NvOsThreadCreateWithAttr_plt(SdkHr_5fb8a0, a1 + 2, a2,
+                                                    v10) == 0;
 }
 
 void* NvOsDrvGpuGetGpukDevice()
@@ -1240,21 +1240,21 @@ __int64 nvidia_5fb9d0(void** a1)
     NvRmGpu((__int64)&SdkData_103f160);
     __cxa_guard_release_plt(&SdkData_103f168);
   }
-  v2 = (void*)SdkRoutine_5fb200(8, 368);
+  v2 = (void*)SdkStub_5fb200(8, 368);
   if (v2 == nullptr) {
     return 6;
   }
   v4 = v2;
   memset_plt_alt1(v2, nullptr, 368);
-  v5 = (_QWORD*)SdkRoutine_5fb200(8, 128);
+  v5 = (_QWORD*)SdkStub_5fb200(8, 128);
   if (v5 == nullptr) {
   LABEL_6:
     v6 = *((_QWORD*)v4 + 44);
     if (v6 != 0) {
-      SdkRoutine_5fb210(v6);
+      SdkStub_5fb210(v6);
       *((_QWORD*)v4 + 44) = 0;
     }
-    SdkRoutine_5fb210(v4);
+    SdkStub_5fb210(v4);
     return 6;
   }
   v5[14] = 0;
@@ -1281,8 +1281,8 @@ __int64 nvidia_5fb9d0(void** a1)
     goto LABEL_6;
   }
   nn_gpu_sdk_util_InitializeVirtualMachine_plt(
-      (char*)v4 + 32, &SdkData_103f160, v4, *((_QWORD*)v4 + 44),
-      SdkRoutine_5fbf90, SdkRoutine_5fbfa0, 0);
+      (char*)v4 + 32, &SdkData_103f160, v4, *((_QWORD*)v4 + 44), SdkStub_5fbf90,
+      SdkStub_5fbfa0, 0);
   *((_QWORD*)v4 + 45) = 1;
   *a1 = v4;
   return 0;
@@ -1303,10 +1303,10 @@ __int64 nvidia_5fbb10(__int64 result)
     v2 = *(_QWORD*)(v1 + 352);
     if (v2 != 0) {
       nn_gpu_sdk_util_FinalizeJobManager_plt(v2);
-      SdkRoutine_5fb210_alt1(*(_QWORD*)(v1 + 352));
+      SdkStub_5fb210_alt1(*(_QWORD*)(v1 + 352));
       *(_QWORD*)(v1 + 352) = 0;
     }
-    return SdkRoutine_5fb210_alt1(v1);
+    return SdkStub_5fb210_alt1(v1);
   }
   return result;
 }
@@ -1319,7 +1319,7 @@ __int64 nvidia_5fbb80(int a1, _QWORD* a2)
 
   v4 = 0;
   v5 = &v4;
-  SdkRoutine_5fb5c0((void (*)(void))nvidia_5fbfb0_alt1, (__int64)&v5, a1);
+  nvidia_5fb5c0((void (*)(void))nvidia_5fbfb0_alt1, (__int64)&v5, a1);
   if (v4 == 0) {
     return 4;
   }
@@ -1356,10 +1356,10 @@ __int64 nvidia_5fbc40(__int64 result)
     v2 = *(_QWORD*)(v1 + 352);
     if (v2 != 0) {
       nn_gpu_sdk_util_FinalizeJobManager_plt(v2);
-      SdkRoutine_5fb210_alt1(*(_QWORD*)(v1 + 352));
+      SdkStub_5fb210_alt1(*(_QWORD*)(v1 + 352));
       *(_QWORD*)(v1 + 352) = 0;
     }
-    return SdkRoutine_5fb210_alt1(v1);
+    return SdkStub_5fb210_alt1(v1);
   }
   return result;
 }
@@ -1512,7 +1512,7 @@ __int64 nvidia_5fbff0(_QWORD* a1)
   _DWORD* v3;
   __int64 result;
 
-  v2 = SdkRoutine_5fb200_alt1(4, 4);
+  v2 = SdkStub_5fb200_alt1(4, 4);
   if (v2 == 0) {
     return 6;
   }
@@ -1533,7 +1533,7 @@ __int64 nvidia_5fc040(_DWORD* a1)
     a1 = v1;
     *v1 = 0;
   }
-  return SdkRoutine_5fb210_alt2(a1);
+  return SdkStub_5fb210_alt2(a1);
 }
 
 __int64 nvidia_5fc080(_DWORD* a1, __int64 a2, int a3, unsigned int* a4,
@@ -1808,7 +1808,7 @@ __int64 nvidia_5fc660(int a1, _QWORD* a2)
 
   v4 = 0;
   v5 = &v4;
-  SdkRoutine_5fb5c0((void (*)(void))nvidia_5fcab0_alt1, (__int64)&v5, a1);
+  nvidia_5fb5c0((void (*)(void))nvidia_5fcab0_alt1, (__int64)&v5, a1);
   if (v4 == 0) {
     return 4;
   }
@@ -1823,7 +1823,7 @@ __int64 nvidia_5fc6d0(_QWORD* a1)
   _QWORD* v3;
   __int64 result;
 
-  v2 = SdkRoutine_5fb200_alt1(8, 32);
+  v2 = SdkStub_5fb200_alt1(8, 32);
   if (v2 == 0) {
     return 6;
   }
@@ -1904,7 +1904,7 @@ __int64 nvidia_5fcaf0(_QWORD* a1)
   _QWORD* v3;
   __int64 result;
 
-  v2 = SdkRoutine_5fb200_alt1(4, 8);
+  v2 = SdkStub_5fb200_alt1(4, 8);
   if (v2 == 0) {
     return 6;
   }
@@ -2252,7 +2252,7 @@ __int64 nvidia_5ff970(__int64 a1, unsigned int a2)
     v8[3] = a2;
     v8[4] = 0;
     *v8 = 1;
-    v4 = SdkRoutine_5fec50(v6, 3222536201LL, v8, 20);
+    v4 = nvidia_5fec50(v6, 3222536201LL, v8, 20);
     if (v4 == 0) {
       v9 = (unsigned int)v8[4];
       v10 = v2 + 32 * v5;

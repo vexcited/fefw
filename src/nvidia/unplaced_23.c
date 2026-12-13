@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_62d0e0(_QWORD);
-__int64 SdkRoutine_6567c0(__int64, unsigned __int64*);
+__int64 SdkStub_62d0e0(_QWORD);
+__int64 SdkHr_6567c0(__int64, unsigned __int64*);
 __int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 memset_plt(__int64, int, unsigned __int64);
 __int64 nn_diag_detail_AbortImpl_plt_859ba0(const char*, const char*,
@@ -146,7 +146,7 @@ __int64 nvidia_62e340(__int64 a1, __int64 a2, __int64 a3, unsigned __int64* a4)
     v5 = *a4;
     __asm__ volatile("" ::"r"(v5));
   }
-  v9 = SdkRoutine_62d0e0(*(_QWORD*)(a1 + 8));
+  v9 = SdkStub_62d0e0(*(_QWORD*)(a1 + 8));
   memset_plt((__int64)v77, 0, 0x400u);
   if (*(_DWORD*)(v9 + 312) < 0xDu |
       (*(_QWORD*)(v9 + 360) & 0x800000000LL) == 0) {
@@ -1263,7 +1263,7 @@ __int64 nvidia_64b4e0(__int64 a1)
     __asm__ volatile("" ::"r"(v22));
   }
   if ((unsigned int)(*(int*)(a1 + 24) - 3) <= 1 &&
-      (SdkRoutine_6567c0(a1, (unsigned __int64*)&v27) & 1) != 0) {
+      (SdkHr_6567c0(a1, (unsigned __int64*)&v27) & 1) != 0) {
     result = v27;
   }
   else if (*(_BYTE*)(a1 + 18) == 0 &&

@@ -14,15 +14,15 @@ __int64 NvSha1Digest(_QWORD, _QWORD, _QWORD);
 __int64 NvSpookyHashShort(unsigned __int8*, unsigned __int64, __int64,
                           unsigned __int64);
 __int64 NvTegraSysDeInit_plt(void);
-__int64 SdkRoutine_602440(_QWORD);
-__int64 SdkRoutine_6165a0(_QWORD, _QWORD);
-__int64 SdkRoutine_619420(__int64, unsigned int, unsigned __int64,
-                          unsigned int);
+__int64 SdkStub_602440(_QWORD);
+__int64 SdkStub_6165a0(_QWORD, _QWORD);
+__int64 nvidia_619420_619420(__int64, unsigned int, unsigned __int64,
+                             unsigned int);
 __int64 SdkRoutine_61a3c0(_QWORD);
-__int64 SdkRoutine_61cd70(__int64, unsigned __int16, double, double);
-__int64 SdkRoutine_61dc00(__int64);
-__int64 SdkRoutine_620ae0(_QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_85e050(unsigned __int64);
+__int64 nvidia_61cd70(__int64, unsigned __int16, double, double);
+__int64 nvidia_61dc00(__int64);
+__int64 nvidia_620ae0(_QWORD, _QWORD, _QWORD);
+__int64 operator_new_plt(unsigned __int64);
 __int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
 __int64 memmove_plt(_QWORD, _QWORD, _QWORD);
 __int64 nvidia_617380(__int64, int, int);
@@ -129,7 +129,7 @@ float log10f_plt(float);
 float nvidia_621720_alt1(float) __asm__("nvidia_621720");
 float powf_plt_alt1(float, float) __asm__("powf_plt");
 long double powf_plt(float, float);
-void SdkRoutine_6225f0(__int64, float, float, float);
+void nvidia_6225f0(__int64, float, float, float);
 bool nvidia_619fb0(__int64 a1, __int64 a2);
 __int64 nvidia_61a070(__int64 a1);
 __int64 nvidia_61b5f0(_QWORD* a1);
@@ -897,7 +897,7 @@ __int64 nvidia_61bb60(__int64 a1, __int64 a2, int a3, __int64 a4)
     v8 = v10;
   }
 LABEL_22:
-  v13 = SdkRoutine_602440(a1),
+  v13 = SdkStub_602440(a1),
   v102 = COERCE_AS(__typeof__(v102), PSEUDO_REGISTER(double, "d0", "=w")),
   v104 = COERCE_AS(__typeof__(v104), PSEUDO_REGISTER(double, "d0", "=w")),
   v107 = COERCE_AS(__typeof__(v107), PSEUDO_REGISTER(double, "d0", "=w")),
@@ -2294,7 +2294,7 @@ LABEL_22:
     else if (a3 == 1) {
       v91 = (_WORD*)(a4 + 36);
       v92 = 8200;
-      v93 = SdkRoutine_602440(a1),
+      v93 = SdkStub_602440(a1),
       v102 = COERCE_AS(__typeof__(v102), PSEUDO_REGISTER(double, "d0", "=w")),
       v104 = COERCE_AS(__typeof__(v104), PSEUDO_REGISTER(double, "d0", "=w")),
       v107 = COERCE_AS(__typeof__(v107), PSEUDO_REGISTER(double, "d0", "=w")),
@@ -3778,7 +3778,7 @@ LABEL_22:
       v219_.v220 = 0x3FFF;
       do {
         v192 = v191;
-        v193 = (unsigned __int16)SdkRoutine_61cd70(
+        v193 = (unsigned __int16)nvidia_61cd70(
             (__int64)v219_.v219, (0x3FFF * (unsigned int)v191) >> 10, v163,
             v162),
         v102 = COERCE_AS(__typeof__(v102), PSEUDO_REGISTER(double, "d0", "=w")),
@@ -5888,9 +5888,9 @@ __int64 nvidia_61d8a0(__int64 a1)
   }
   v3 = v2;
   v4 = nvidia_617a60(a1);
-  return SdkRoutine_619420(a1 + 3984, *(_DWORD*)(v4 + 32),
-                           *(_QWORD*)(v3 + 112) * *(unsigned int*)(v3 + 16),
-                           *(_DWORD*)(v3 + 68));
+  return nvidia_619420_619420(a1 + 3984, *(_DWORD*)(v4 + 32),
+                              *(_QWORD*)(v3 + 112) * *(unsigned int*)(v3 + 16),
+                              *(_DWORD*)(v3 + 68));
 }
 
 __int64 nvidia_61d910(__int64 a1)
@@ -5905,8 +5905,8 @@ __int64 nvidia_61d910(__int64 a1)
   }
   v3 = v2;
   v4 = nvidia_617a60(a1);
-  return SdkRoutine_620ae0(a1 + 4080, *(unsigned int*)(v4 + 44),
-                           *(_QWORD*)(v3 + 112));
+  return nvidia_620ae0(a1 + 4080, *(unsigned int*)(v4 + 44),
+                       *(_QWORD*)(v3 + 112));
 }
 
 __attribute__((swiftcall)) void nvidia_61db80(PSEUDO_X8 x8_, __int64* result,
@@ -6023,7 +6023,7 @@ __int64 nvidia_61de50(__int64 a1)
   v69 = COERCE_AS(__typeof__(v69), PSEUDO_REGISTER(double, "d1", "=w"));
   v2 = nvidia_617a70_alt1((_QWORD*)a1),
   v69 = COERCE_AS(__typeof__(v69), PSEUDO_REGISTER(double, "d1", "=w"));
-  result = SdkRoutine_61dc00(a1),
+  result = nvidia_61dc00(a1),
   v69 = COERCE_AS(__typeof__(v69), PSEUDO_REGISTER(double, "d1", "=w"));
   if ((_DWORD)result != 0) {
     return result;
@@ -6143,7 +6143,7 @@ __int64 nvidia_61de50(__int64 a1)
           return 2;
         }
         v32 = (_DWORD**)(v31 + v20 + 3032);
-        v33 = SdkRoutine_602440(a1),
+        v33 = SdkStub_602440(a1),
         v69 = COERCE_AS(__typeof__(v69), PSEUDO_REGISTER(double, "d1", "=w"));
         nvidia_619950((void*)((__int64)v86), v33, *v32, v2),
             v69 =
@@ -8579,7 +8579,7 @@ __int64 nvidia_620cc0(__int64 result)
     do {
       if (*v5 != 0) {
         v6 = nvidia_617a80(v3);
-        result = SdkRoutine_6165a0(v6, *v5);
+        result = SdkStub_6165a0(v6, *v5);
       }
       v5 += 4;
       v4 -= 32;
@@ -8588,7 +8588,7 @@ __int64 nvidia_620cc0(__int64 result)
   }
   if (v1 != 0) {
     v7 = nvidia_617a80(v3 + 8);
-    result = SdkRoutine_6165a0(v7, *(_QWORD*)(v3 + 16));
+    result = SdkStub_6165a0(v7, *(_QWORD*)(v3 + 16));
     *(_QWORD*)(v3 + 16) = 0;
     *(_DWORD*)(v3 + 24) = 0;
   }
@@ -9776,7 +9776,7 @@ float nvidia_623710(__int64 a1, float a2)
   v18 = COERCE_AS(__typeof__(v18), PSEUDO_REGISTER(float, "s1", "=w")),
   v19 = COERCE_AS(__typeof__(v19), PSEUDO_REGISTER(float, "s0", "=w")),
   v20 = COERCE_AS(__typeof__(v20), PSEUDO_REGISTER(float, "s2", "=w"));
-  SdkRoutine_6225f0(
+  nvidia_6225f0(
       a1 + 76,
       (float)((float)(PSEUDO_UNFUSED(v13 * -0x1.5483120000000p+2f)) +
               (float)(v30 * 0x1.8b12440000000p+2f)) +
@@ -9858,7 +9858,7 @@ _QWORD* nvidia_623a50(__int64 a1)
   _QWORD* result;
   __int64 v3;
 
-  result = (_QWORD*)SdkRoutine_85e050(0x10u);
+  result = (_QWORD*)operator_new_plt(0x10u);
   v3 = *(_QWORD*)(a1 + 8);
   *result = nn_os_detail_RemoveNativeWaitHolder_ptr;
   result[1] = v3;
@@ -9938,7 +9938,7 @@ _QWORD* nvidia_623c40(__int64 a1)
   _QWORD* result;
   __int64 v3;
 
-  result = (_QWORD*)SdkRoutine_85e050(0x10u);
+  result = (_QWORD*)operator_new_plt(0x10u);
   v3 = *(_QWORD*)(a1 + 8);
   *result = nn_os_detail_RemoveNativeWaitHolder_ptr;
   result[1] = v3;
@@ -9981,7 +9981,7 @@ _QWORD* nvidia_623d70()
 {
   _QWORD* result;
 
-  result = (_QWORD*)SdkRoutine_85e050(0x10u);
+  result = (_QWORD*)operator_new_plt(0x10u);
   *result = nn_os_detail_RemoveNativeWaitHolder_ptr;
   return result;
 }

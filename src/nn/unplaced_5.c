@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* SdkRoutine_6565e0(_QWORD* result);
+_QWORD* SdkHr_6565e0(_QWORD* result);
 __int64* nvidia_64d260(__int64* result, __int64, unsigned __int64,
                        unsigned __int64);
 __int64 NvOsSleepMS_plt(_QWORD);
@@ -13,14 +13,14 @@ __int64 NvRmGpuLibOpen_plt(_QWORD);
 __int64 NvRmGpuProfilerV2GetInfo_plt(_QWORD, _QWORD);
 __int64 NvRmGpuRegOpsSessionCreateChannelless_plt(_QWORD, _QWORD);
 __int64 NvRmGpuRegOpsSessionCreateForChannel_plt(_QWORD, _QWORD);
-__int64 SdkRoutine_64b750(__int64 result, __int64, __int64);
-__int64 SdkRoutine_654d40(__int64);
-__int64 SdkRoutine_6a0ba0(__int64 result);
-__int64 SdkRoutine_6a1100(__int64 result, char);
-__int64 SdkRoutine_6ae420(unsigned int, __int64, int);
+__int64 nvidia_64b750(__int64 result, __int64, __int64);
+__int64 SdkHr_654d40(__int64);
+__int64 SdkHr_6a0ba0(__int64 result);
+__int64 SdkHr_6a1100(__int64 result, char);
+__int64 SdkHr_6ae420(unsigned int, __int64, int);
 __int64 SdkRoutine_6aecc0(int, int, unsigned int, int, unsigned int,
                           unsigned int, unsigned int, unsigned int*);
-__int64 SdkRoutine_85c780(_QWORD, _QWORD);
+__int64 operator_new_array_nothrow_plt(_QWORD, _QWORD);
 __int64 __cxa_decrement_exception_refcount_plt(_QWORD);
 __int64 __cxa_increment_exception_refcount_plt(void);
 __int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
@@ -84,7 +84,7 @@ extern __int64 SdkData_e86c08;
 extern char SdkData_10450c4;
 extern int SdkData_10450c0;
 void SdkRoutine_64b940();
-void SdkRoutine_698610(__int64, __int64, __int64);
+void nn_698610(__int64, __int64, __int64);
 __int64 nn_69f550(_QWORD* a1);
 __int64 nn_6a0a70(__int64 result, __int64 a2);
 __int64 nn_6a0ce0(__int64 a1, __int64 a2);
@@ -129,7 +129,7 @@ __int64 nn_69f550(_QWORD* a1)
   v1 = (_DWORD*)a1[1];
   v3 = nvidia_6497e0(a1[3] + 272LL);
   v4 = nvidia_6497e0(a1[4] + 272LL);
-  v5 = (__int64*)SdkRoutine_6a0ba0((__int64)v1);
+  v5 = (__int64*)SdkHr_6a0ba0((__int64)v1);
   if (v5 == nullptr) {
     return 5;
   }
@@ -245,7 +245,7 @@ __int64 nn_6a0ce0(__int64 a1, __int64 a2)
         }
         v10 = a2;
         v11 = a1;
-        SdkRoutine_6a1100(a1, 0);
+        SdkHr_6a1100(a1, 0);
         a1 = v11;
         v2 = *(__int64**)(v11 + 32);
         if (v2 == nullptr) {
@@ -294,7 +294,8 @@ __int64 nn_6a0ce0(__int64 a1, __int64 a2)
     v13 = *(_QWORD*)(a1 + 24);
     v14 = a2;
     v15 = a1;
-    v16 = (_QWORD*)SdkRoutine_85c780(v13 * v12 + 8, SdkData_e86c08);
+    v16 =
+        (_QWORD*)operator_new_array_nothrow_plt(v13 * v12 + 8, SdkData_e86c08);
     a1 = v15;
     if (v16 != nullptr) {
       v17 = *(_QWORD*)v15;
@@ -662,9 +663,9 @@ __int64 nn_6a41a0(__int64 a1, _OWORD* a2)
   } v14_;
   __int64 v18;
 
-  SdkRoutine_654d40((__int64)v6);
+  SdkHr_654d40((__int64)v6);
   v14_.v14[615] = 0x10000000000LL;
-  SdkRoutine_698610((__int64)v6, a1 + 8, (__int64)&v5);
+  nn_698610((__int64)v6, a1 + 8, (__int64)&v5);
   *a2 = v5;
   nn_os_FinalizeMutex_plt(&v18);
   if (v14_.v15 != 0) {
@@ -675,7 +676,7 @@ __int64 nn_6a41a0(__int64 a1, _OWORD* a2)
     v14_.v16 = 0;
   }
   nn_os_FinalizeMutex_plt(v14_.v14);
-  SdkRoutine_6565e0(&v13);
+  SdkHr_6565e0(&v13);
   v13 = (__typeof__(v13)){0};
   nn_os_FinalizeMutex_plt(&v12);
   if (v8_.v9 != 0) {
@@ -716,9 +717,8 @@ __int64 nn_6a42b0(__int64 a1, __int64 a2, unsigned __int64 a3, __int64 a4)
     if ((unsigned __int64)(v5 + 4 * v6) > *(_QWORD*)(a1 + 11248)) {
       v7 = a2;
       v8 = a3;
-      SdkRoutine_64b750(a1 + 11240, *(_QWORD*)(a1 + 11240),
-                        4LL *
-                            (*(_DWORD*)(a1 + 11344) + (unsigned int)(a3 >> 2)));
+      nvidia_64b750(a1 + 11240, *(_QWORD*)(a1 + 11240),
+                    4LL * (*(_DWORD*)(a1 + 11344) + (unsigned int)(a3 >> 2)));
       a3 = v8;
       v5 = *(_QWORD*)(a1 + 11240);
       a2 = v7;
@@ -1903,7 +1903,7 @@ bool nn_6ade60(__int64 a1, unsigned int a2, unsigned int a3,
       LABEL_22:
         v15 = v17[v16];
       LABEL_23:
-        v19 = SdkRoutine_6ae420(a2, (__int64)a4, v15);
+        v19 = SdkHr_6ae420(a2, (__int64)a4, v15);
         if (v19 <= v12) {
           goto LABEL_36;
         }
@@ -1911,7 +1911,7 @@ bool nn_6ade60(__int64 a1, unsigned int a2, unsigned int a3,
           v20 = a2;
           v15 = v9 << (4 * v6 - 4);
         LABEL_35:
-          v19 = SdkRoutine_6ae420(v20, (__int64)a4, v15);
+          v19 = SdkHr_6ae420(v20, (__int64)a4, v15);
         LABEL_36:
           if ((~v15 & 0xFFF0) != 0) {
             if (v6 != 0) {

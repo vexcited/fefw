@@ -2,37 +2,37 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_617a60(_QWORD);
+__int64 nvidia_617a60(_QWORD);
 
-__int64 SdkRoutine_631ec0(__int64*, unsigned __int64);
+__int64 nvidia_631ec0(__int64*, unsigned __int64);
 
-__int64 SdkRoutine_632040(_QWORD*, unsigned __int64);
+__int64 nvidia_632040(_QWORD*, unsigned __int64);
 
-__int64 SdkRoutine_632390(__int64);
+__int64 nvidia_632390(__int64);
 
-__int64 SdkRoutine_632550(__int64);
+__int64 nvidia_632550(__int64);
 
-__int64 SdkRoutine_634ea0(__int64);
+__int64 nvidia_634ea0(__int64);
 
-__int64 SdkRoutine_638990(__int64*, unsigned __int64);
+__int64 nvidia_638990(__int64*, unsigned __int64);
 
-__int64 SdkRoutine_638a20(__int64*, unsigned __int64);
+__int64 nvidia_638a20(__int64*, unsigned __int64);
 
-__int64 SdkRoutine_875f80(_QWORD);
+__int64 NvRmHost1xGetDefaultOpenAttrs_plt(_QWORD);
 
-__int64 SdkRoutine_875f90(_QWORD, _QWORD);
+__int64 NvRmHost1xOpen_plt(_QWORD, _QWORD);
 
-__int64 SdkRoutine_875fa0(_QWORD, __int64);
+__int64 NvRmHost1xWaiterAllocate_plt(_QWORD, __int64);
 
-__int64 SdkRoutine_876070(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 NvRmHost1xChannelOpen_plt(_QWORD, _QWORD, _QWORD, _QWORD);
 
-__int64 SdkRoutine_8760e0(void);
+__int64 NvRmHost1xGetDefaultSyncpointAllocateAttrs_plt(void);
 
-__int64 SdkRoutine_8760f0(_QWORD, _QWORD, _QWORD);
+__int64 NvRmHost1xSyncpointAllocate_plt(_QWORD, _QWORD, _QWORD);
 
-__int64 SdkRoutine_876120(_QWORD, _QWORD);
+__int64 NvRmHost1xSyncpointAttachChannel_plt(_QWORD, _QWORD);
 
-__int64 SdkRoutine_8762c0(_QWORD, _QWORD);
+__int64 NvRmHost1xStreamCreate_plt(_QWORD, _QWORD);
 
 __int64 SdkHr_617f10(_QWORD* a1)
 {
@@ -42,22 +42,22 @@ __int64 SdkHr_617f10(_QWORD* a1)
   __int64 v5;
   unsigned int v6;
 
-  v2 = SdkRoutine_875f80(a1);
-  result = SdkRoutine_875f90(a1 + 2, v2);
+  v2 = NvRmHost1xGetDefaultOpenAttrs_plt(a1);
+  result = NvRmHost1xOpen_plt(a1 + 2, v2);
   if ((_DWORD)result == 0) {
-    v4 = SdkRoutine_617a60(a1);
-    result =
-        SdkRoutine_876070(a1 + 3, a1[2], "vic", *(unsigned __int8*)(v4 + 4));
+    v4 = nvidia_617a60(a1);
+    result = NvRmHost1xChannelOpen_plt(a1 + 3, a1[2], "vic",
+                                       *(unsigned __int8*)(v4 + 4));
     if ((_DWORD)result == 0) {
       v5 = a1[2];
-      v6 = SdkRoutine_8760e0();
-      result = SdkRoutine_8760f0(a1 + 4, v5, v6);
+      v6 = NvRmHost1xGetDefaultSyncpointAllocateAttrs_plt();
+      result = NvRmHost1xSyncpointAllocate_plt(a1 + 4, v5, v6);
       if ((_DWORD)result == 0) {
-        result = SdkRoutine_876120(a1[4], a1[3]);
+        result = NvRmHost1xSyncpointAttachChannel_plt(a1[4], a1[3]);
         if ((_DWORD)result == 0) {
-          result = SdkRoutine_875fa0(a1 + 5, a1[2]);
+          result = NvRmHost1xWaiterAllocate_plt(a1 + 5, a1[2]);
           if ((_DWORD)result == 0) {
-            return SdkRoutine_8762c0(a1 + 6, a1[3]);
+            return NvRmHost1xStreamCreate_plt(a1 + 6, a1[3]);
           }
         }
       }
@@ -72,7 +72,7 @@ __int64 SdkHr_631e20(_QWORD* a1, unsigned __int64 a2)
   unsigned __int64 v5;
   __int64 v6;
 
-  result = SdkRoutine_631ec0(a1, a2);
+  result = nvidia_631ec0(a1, a2);
   if ((_DWORD)result == 0) {
     v5 = a1[1];
     if (v5 <= a2) {
@@ -95,7 +95,7 @@ __int64 SdkHr_631fc0(_QWORD* a1, unsigned __int64 a2)
   __int64 result;
   unsigned __int64 v5;
 
-  result = SdkRoutine_632040(a1, a2);
+  result = nvidia_632040(a1, a2);
   if ((_DWORD)result == 0) {
     v5 = a1[1];
     if (v5 <= a2) {
@@ -118,13 +118,13 @@ __int64 SdkHr_634e30(__int64 a1)
   __int64 result;
   unsigned int v5;
 
-  v2 = SdkRoutine_634ea0(a1);
-  v3 = SdkRoutine_632550(a1);
+  v2 = nvidia_634ea0(a1);
+  v3 = nvidia_632550(a1);
   if (v2 != 0) {
     v3 = v2;
   }
   else if (v3 == 0) {
-    LODWORD(result) = SdkRoutine_632390(a1);
+    LODWORD(result) = nvidia_632390(a1);
     if ((_DWORD)result != 0) {
       return (unsigned int)result;
     }
@@ -133,7 +133,7 @@ __int64 SdkHr_634e30(__int64 a1)
     }
   }
   v5 = v3;
-  SdkRoutine_632390(a1);
+  nvidia_632390(a1);
   return v5;
 }
 
@@ -141,7 +141,7 @@ __int64 SdkHr_637730(__int64 a1, __int64 a2)
 {
   __int64 result;
 
-  result = SdkRoutine_638990(((__int64*)(a1)), a2);
+  result = nvidia_638990(((__int64*)(a1)), a2);
   if ((_DWORD)result == 0 && *(_QWORD*)(a1 + 8) != a2) {
     *(_QWORD*)(a1 + 8) = a2;
   }
@@ -154,7 +154,7 @@ __int64 SdkHr_637780(_QWORD* a1, unsigned __int64 a2)
   unsigned __int64 v5;
   _QWORD* v6;
 
-  result = SdkRoutine_638a20(a1, a2);
+  result = nvidia_638a20(a1, a2);
   if ((_DWORD)result == 0) {
     v5 = a1[1];
     if (v5 <= a2) {

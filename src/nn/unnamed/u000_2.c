@@ -14,41 +14,41 @@ extern int SdkData_ea8514;
 
 extern char SdkData_ea8518;
 
-__int64 SdkRoutine_699e40(_QWORD, _QWORD, _QWORD);
+__int64 SdkHr_699e40(_QWORD, _QWORD, _QWORD);
 
-__int64 SdkRoutine_7786e0(void);
+__int64 stdio_read(void);
 
-__int64 SdkRoutine_778820(void);
+__int64 stdio_write(void);
 
-__int64 SdkRoutine_7e62a0(_QWORD);
+__int64 future_7e62a0(_QWORD);
 
 void __attribute__((noreturn)) SdkRoutine_84c1f0(_QWORD);
 
-__int64 SdkRoutine_85cc20(_QWORD, _QWORD);
+__int64 pthread_getspecific_plt(_QWORD, _QWORD);
 
-__int64 SdkRoutine_86ee50(_QWORD);
+__int64 std_locale_ctor_plt(_QWORD);
 
-__int64 SdkRoutine_87c790(_QWORD);
+__int64 Unwind_Resume_plt(_QWORD);
 
-__int64 SdkRoutine_87c7a0(__int64);
+__int64 cxa_begin_catch_plt(__int64);
 
-__int64 SdkRoutine_87c800(_QWORD);
+__int64 cxa_increment_exception_refcount_plt(_QWORD);
 
-__int64 SdkRoutine_87c810(_QWORD, _QWORD);
+__int64 std_exception_ptr_op_assign_plt(_QWORD, _QWORD);
 
-__int64 SdkRoutine_87c840(_QWORD);
+__int64 std_exception_ptr_dtor_plt(_QWORD);
 
-__int64 SdkRoutine_87c920(_QWORD);
+__int64 cxa_free_exception_plt(_QWORD);
 
-__int64 SdkRoutine_87c9d0(_QWORD);
+__int64 std_mutex_lock_plt(_QWORD);
 
-__int64 SdkRoutine_87c9e0(_QWORD);
+__int64 std_mutex_unlock_plt(_QWORD);
 
-__int64 SdkRoutine_87cc80(_QWORD);
+__int64 std_condition_variable_notify_all_plt(_QWORD);
 
-__int64 SdkRoutine_87cca0(_QWORD);
+__int64 std_thread_local_data_plt(_QWORD);
 
-__int64 SdkRoutine_87ccf0(_QWORD, _QWORD);
+__int64 std_thread_struct_make_ready_at_thread_exit_plt(_QWORD, _QWORD);
 
 __int64 SdkHr_6684e0(_QWORD* a1, __int64 a2)
 {
@@ -71,7 +71,7 @@ __int64 SdkHr_6684f0(_QWORD* a1, __int64 a2)
 __int64 SdkHr_668ee0(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
                      unsigned int a5)
 {
-  return SdkRoutine_699e40(a1 + 11240, a3, a5);
+  return SdkHr_699e40(a1 + 11240, a3, a5);
 }
 
 double SdkHr_669680(__int64 a1, int a2)
@@ -472,14 +472,14 @@ __int64 SdkHr_6a8ef0(__int64 result)
 
 __int64 SdkHr_778690(__int64 a1)
 {
-  *(_QWORD*)(a1 + 72) = SdkRoutine_778820;
-  return SdkRoutine_778820();
+  *(_QWORD*)(a1 + 72) = stdio_write;
+  return stdio_write();
 }
 
 __int64 SdkHr_7786a0(__int64 a1)
 {
-  *(_QWORD*)(a1 + 64) = SdkRoutine_7786e0;
-  return SdkRoutine_7786e0();
+  *(_QWORD*)(a1 + 64) = stdio_read;
+  return stdio_read();
 }
 
 __int64 SdkHr_7d3320(__int64* a1, __int64* a2)
@@ -488,7 +488,7 @@ __int64 SdkHr_7d3320(__int64* a1, __int64* a2)
 
   v2 = *a2;
   *a1 = *a2;
-  return SdkRoutine_87c800(v2);
+  return cxa_increment_exception_refcount_plt(v2);
 }
 
 __int64 SdkHr_7e631c(__int64 a1)
@@ -531,20 +531,20 @@ __int64 SdkHr_7e631c(__int64 a1)
   _QWORD v38[3];
   __int64 v39;
 
-  SdkRoutine_87c920(v1);
-  v6 = SdkRoutine_87c790(a1);
+  cxa_free_exception_plt(v1);
+  v6 = Unwind_Resume_plt(a1);
   v38[0] = v4;
   v38[1] = v7;
   v38[2] = a1;
   v39 = v1;
   v8 = v6;
-  SdkRoutine_87c9d0(v6 + 24);
+  std_mutex_lock_plt(v6 + 24);
   if ((*(_BYTE*)(v8 + 40) & 1) != 0 ||
-      (v9 = *(_QWORD*)(v8 + 16), v37 = 0, v10 = SdkRoutine_87c840(&v37),
-       v9 != 0)) {
-    v15 = SdkRoutine_7e62a0(2);
-    SdkRoutine_87c9e0(v8 + 24);
-    v16 = SdkRoutine_87c790(v15);
+      (v9 = *(_QWORD*)(v8 + 16), v37 = 0,
+       v10 = std_exception_ptr_dtor_plt(&v37), v9 != 0)) {
+    v15 = future_7e62a0(2);
+    std_mutex_unlock_plt(v8 + 24);
+    v16 = Unwind_Resume_plt(v15);
     v36[0] = v38;
     v36[1] = v17;
     v36[2] = v3;
@@ -553,13 +553,13 @@ __int64 SdkHr_7e631c(__int64 a1)
     v36[5] = v8;
     v18 = v16;
     v20 = v19;
-    SdkRoutine_87c9d0(v16 + 24);
+    std_mutex_lock_plt(v16 + 24);
     if ((*(_BYTE*)(v18 + 40) & 1) != 0 ||
         (v2 = v18 + 16, v3 = *(_QWORD*)(v18 + 16), v35 = 0,
-         SdkRoutine_87c840(&v35), v3 != 0)) {
-      v21 = SdkRoutine_7e62a0(2);
-      SdkRoutine_87c9e0(v18 + 24);
-      v22 = SdkRoutine_87c790(v21);
+         std_exception_ptr_dtor_plt(&v35), v3 != 0)) {
+      v21 = future_7e62a0(2);
+      std_mutex_unlock_plt(v18 + 24);
+      v22 = Unwind_Resume_plt(v21);
       v34[1] = v36;
       v34[2] = v23;
       v34[3] = v3;
@@ -568,39 +568,39 @@ __int64 SdkHr_7e631c(__int64 a1)
       v34[6] = v18;
       v24 = v22;
       v26 = v25;
-      SdkRoutine_87c9d0(v22 + 24);
+      std_mutex_lock_plt(v22 + 24);
       if ((*(_BYTE*)(v24 + 40) & 1) != 0 ||
-          (v27 = *(_QWORD*)(v24 + 16), v34[0] = 0, SdkRoutine_87c840(v34),
-           v27 != 0)) {
-        v32 = SdkRoutine_7e62a0(2);
-        SdkRoutine_87c9e0(v24 + 24);
-        v33 = SdkRoutine_87c790(v32);
-        SdkRoutine_87c9d0(v33 + 24);
+          (v27 = *(_QWORD*)(v24 + 16), v34[0] = 0,
+           std_exception_ptr_dtor_plt(v34), v27 != 0)) {
+        v32 = future_7e62a0(2);
+        std_mutex_unlock_plt(v24 + 24);
+        v33 = Unwind_Resume_plt(v32);
+        std_mutex_lock_plt(v33 + 24);
         *(_DWORD*)(v33 + 40) |= 4u;
-        SdkRoutine_87cc80(v33 + 32);
-        return SdkRoutine_87c9e0(v33 + 24);
+        std_condition_variable_notify_all_plt(v33 + 32);
+        return std_mutex_unlock_plt(v33 + 24);
       }
       else {
-        v28 = SdkRoutine_87c810(v24 + 16, v26);
-        v29 = (unsigned int*)SdkRoutine_87cca0(v28);
-        v31 = SdkRoutine_85cc20(*v29, v30);
-        SdkRoutine_87ccf0(v31, v24);
-        return SdkRoutine_87c9e0(v24 + 24);
+        v28 = std_exception_ptr_op_assign_plt(v24 + 16, v26);
+        v29 = (unsigned int*)std_thread_local_data_plt(v28);
+        v31 = pthread_getspecific_plt(*v29, v30);
+        std_thread_struct_make_ready_at_thread_exit_plt(v31, v24);
+        return std_mutex_unlock_plt(v24 + 24);
       }
     }
     else {
-      SdkRoutine_87c810(v18 + 16, v20);
+      std_exception_ptr_op_assign_plt(v18 + 16, v20);
       *(_DWORD*)(v18 + 40) |= 4u;
-      SdkRoutine_87cc80(v18 + 32);
-      return SdkRoutine_87c9e0(v18 + 24);
+      std_condition_variable_notify_all_plt(v18 + 32);
+      return std_mutex_unlock_plt(v18 + 24);
     }
   }
   else {
     *(_DWORD*)(v8 + 40) |= 1u;
-    v11 = (unsigned int*)SdkRoutine_87cca0(v10);
-    v13 = SdkRoutine_85cc20(*v11, v12);
-    SdkRoutine_87ccf0(v13, v8);
-    return SdkRoutine_87c9e0(v8 + 24);
+    v11 = (unsigned int*)std_thread_local_data_plt(v10);
+    v13 = pthread_getspecific_plt(*v11, v12);
+    std_thread_struct_make_ready_at_thread_exit_plt(v13, v8);
+    return std_mutex_unlock_plt(v8 + 24);
   }
 }
 
@@ -612,8 +612,8 @@ __int64 SdkHr_7e896c(__int64 a1)
   __int64 v3;
   __int64 v4;
 
-  SdkRoutine_87c920(v1);
-  v3 = SdkRoutine_87c790(a1);
+  cxa_free_exception_plt(v1);
+  v3 = Unwind_Resume_plt(a1);
   *(_QWORD*)(v3 + 40) = v4;
   *(_QWORD*)(v3 + 56) = 0;
   *(_QWORD*)(v3 + 64) = 0;
@@ -630,12 +630,12 @@ __int64 SdkHr_7e896c(__int64 a1)
   *(_DWORD*)(v3 + 36) = 0;
   *(_QWORD*)(v3 + 16) = 6;
   *(_QWORD*)(v3 + 24) = 0;
-  return SdkRoutine_86ee50(v3 + 48);
+  return std_locale_ctor_plt(v3 + 48);
 }
 
 void __attribute__((noreturn)) SdkHr_84b34c(__int64 a1)
 {
-  SdkRoutine_87c7a0(a1);
+  cxa_begin_catch_plt(a1);
   SdkRoutine_84c1f0(
       "libc++abi: terminate_handler unexpectedly threw an exception");
 }

@@ -4,52 +4,51 @@
 
 #pragma GCC visibility push(hidden)
 
-_DWORD** SdkRoutine_687a20(_DWORD** result, __int64, __int64);
-_QWORD* SdkRoutine_67b920(_QWORD* result, int, int, unsigned __int64);
-_QWORD* SdkRoutine_6a13c0(_QWORD* result);
+_DWORD** SdkHr_687a20(_DWORD** result, __int64, __int64);
+_QWORD* SdkHr_67b920(_QWORD* result, int, int, unsigned __int64);
+_QWORD* SdkHr_6a13c0(_QWORD* result);
 _QWORD* nvidia_64ac60(_QWORD* result, _QWORD*, unsigned int);
 __int64 (*nn_650c00(__int64, _BYTE*))();
-__int64* SdkRoutine_685980(__int64* result, __int64, __int64, int, char);
+__int64* SdkHr_685980(__int64* result, __int64, __int64, int, char);
 __int64 NvOsDrvClose_plt(_QWORD);
 __int64 NvOsDrvIoctl3_plt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 NvOsDrvOpen_plt(_QWORD);
-__int64 SdkRoutine_64b750(__int64 result, __int64, __int64);
-__int64 SdkRoutine_650bc0(__int64, unsigned int, _DWORD*);
-__int64 SdkRoutine_661df0(__int64);
-__int64 SdkRoutine_6668a0(__int64);
-__int64 SdkRoutine_66a500(_DWORD*, __int64, unsigned int, unsigned int,
-                          unsigned int, int, int, __int16);
-__int64 SdkRoutine_66a6d0(__int64 result, __int64, __int64*);
-__int64 SdkRoutine_6704c0(__int64 result, __int64);
-__int64 SdkRoutine_671c20(__int64, __int64);
-__int64 SdkRoutine_672000(__int64 result, __int64);
-__int64 SdkRoutine_672c40(__int64 result, int, __int64);
-__int64 SdkRoutine_672c50(__int64 result, int, __int64);
-__int64 SdkRoutine_672c60(__int64 result, int, __int64);
-__int64 SdkRoutine_672c70(__int64 result, int, __int64);
-__int64 SdkRoutine_672cb0(__int64 result, int, __int64, int);
-__int64 SdkRoutine_672ce0(__int64 result, int, __int64);
+__int64 nvidia_64b750_64b750(__int64 result, __int64, __int64);
+__int64 SdkHr_650bc0(__int64, unsigned int, _DWORD*);
+__int64 SdkHr_661df0(__int64);
+__int64 SdkHr_6668a0(__int64);
+__int64 SdkHr_66a500(_DWORD*, __int64, unsigned int, unsigned int, unsigned int,
+                     int, int, __int16);
+__int64 nn_66a6d0(__int64 result, __int64, __int64*);
+__int64 SdkHr_6704c0(__int64 result, __int64);
+__int64 SdkHr_671c20(__int64, __int64);
+__int64 SdkHr_672000(__int64 result, __int64);
+__int64 SdkHr_672c40(__int64 result, int, __int64);
+__int64 SdkHr_672c50(__int64 result, int, __int64);
+__int64 SdkHr_672c60(__int64 result, int, __int64);
+__int64 SdkHr_672c70(__int64 result, int, __int64);
+__int64 SdkHr_672cb0(__int64 result, int, __int64, int);
+__int64 SdkHr_672ce0(__int64 result, int, __int64);
 __int64 SdkRoutine_678120(__int64 result);
-__int64 SdkRoutine_6859f0(__int64, __int64, __int64);
-__int64 SdkRoutine_6860f0(__int64 result, int, __int64);
-__int64 SdkRoutine_686150(__int64 result, int, __int64);
-__int64 SdkRoutine_686170(__int64 result, int, __int64);
-__int64 SdkRoutine_686190(__int64 result, int, __int64);
-__int64 SdkRoutine_6861b0(__int64 result, int, __int64);
-__int64 SdkRoutine_686330(__int64 result, int, __int64, int);
-__int64 SdkRoutine_686d90(__int64, __int64, unsigned int*, unsigned int,
-                          __int64);
-__int64 SdkRoutine_688090(__int64 result, __int64, _DWORD*, unsigned int,
-                          __int64, char);
-__int64 SdkRoutine_689bc0(__int64 result);
-__int64 SdkRoutine_690f30(__int64);
-__int64 SdkRoutine_69a140(__int64 result, char, char);
+__int64 SdkHr_6859f0(__int64, __int64, __int64);
+__int64 SdkHr_6860f0(__int64 result, int, __int64);
+__int64 SdkHr_686150(__int64 result, int, __int64);
+__int64 SdkHr_686170(__int64 result, int, __int64);
+__int64 SdkHr_686190(__int64 result, int, __int64);
+__int64 SdkHr_6861b0(__int64 result, int, __int64);
+__int64 SdkHr_686330(__int64 result, int, __int64, int);
+__int64 SdkHr_686d90(__int64, __int64, unsigned int*, unsigned int, __int64);
+__int64 SdkHr_688090(__int64 result, __int64, _DWORD*, unsigned int, __int64,
+                     char);
+__int64 SdkHr_689bc0(__int64 result);
+__int64 SdkHr_690f30(__int64);
+__int64 SdkHr_69a140(__int64 result, char, char);
 __int64 SdkRoutine_6a0860(__int64);
 __int64 SdkRoutine_6a0870(__int64 result);
-__int64 SdkRoutine_6a0900(__int64 result, __int64, __int64);
-__int64 SdkRoutine_6a0c00(unsigned int);
-__int64 SdkRoutine_6a0c20(int);
-__int64 SdkRoutine_6a11f0(__int64 result, int, __int64, int, char, __int64);
+__int64 nn_6a0900(__int64 result, __int64, __int64);
+__int64 SdkHr_6a0c00(unsigned int);
+__int64 SdkHr_6a0c20(int);
+__int64 SdkHr_6a11f0(__int64 result, int, __int64, int, char, __int64);
 __int64 SdkRoutine_6ade10(__int64, __int64, __int64);
 __int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
 __int64 memset_plt(void* this_, void*, int);
@@ -62,10 +61,10 @@ __int64 nn_os_UnlockMutex_plt(_QWORD);
 __int64 nvidia_649b10(__int64);
 __int64 nvidia_649b40(__int64, __int64*, unsigned __int64, unsigned __int64);
 __int64 strcpy_plt(void* this_, char*);
-bool SdkRoutine_653ca0(__int64, __int64);
-__int64 SdkRoutine_654120(__int64);
-bool SdkRoutine_66ff80(__int64, __int64, __int64, int, int, int);
-double SdkRoutine_68a1d0(__int64, unsigned int);
+bool SdkHr_653ca0(__int64, __int64);
+__int64 SdkStub_654120(__int64);
+bool SdkHr_66ff80(__int64, __int64, __int64, int, int, int);
+double SdkHr_68a1d0(__int64, unsigned int);
 extern _DWORD SdkData_bb00b0[8];
 extern _DWORD SdkData_bb0430[8];
 extern _DWORD SdkData_bb0530[8];
@@ -213,15 +212,14 @@ extern void (*SdkData_ea8318[66])();
 extern void (*SdkData_ea8338)(_QWORD*, __int64, __int64);
 extern void (*SdkData_ea83a0[49])();
 extern void (*SdkData_ea84d8[10])();
-int* SdkRoutine_66a6d0_alt1(int* result, __int64,
-                            __int64*) __asm__("SdkRoutine_66a6d0");
-int* SdkRoutine_678d00(__int64, _DWORD*);
-int* SdkRoutine_69aee0(int* result, char, char, __int16, char, int);
+int* nn_66a6d0_alt1(int* result, __int64, __int64*) __asm__("nn_66a6d0");
+int* SdkHr_678d00(__int64, _DWORD*);
+int* SdkHr_69aee0(int* result, char, char, __int16, char, int);
 int32x2_t nn_6790b0_alt1(__int64, unsigned int,
                          unsigned int) __asm__("nn_6790b0");
 int32x2_t nn_6796c0_alt1(__int64*, int, unsigned int) __asm__("nn_6796c0");
-long double SdkRoutine_679cf0(__int64*, int, int);
-long double SdkRoutine_6a10c0(__int64);
+long double SdkHr_679cf0(__int64*, int, int);
+long double SdkHr_6a10c0(__int64);
 long double nn_65fa80(__int64, __int64, __int64);
 __int64 SdkRoutine_64b940(__int64, __int64, __int64);
 void SdkRoutine_66fd00();
@@ -379,7 +377,7 @@ bool nn_66fe20(int64x2_t* a1)
   a1[651] = v7;
   a1[650] = v7;
   LANES128(a1[635]).n128_u64[0] = (unsigned __int64)v8 + 16;
-  SdkRoutine_653ca0((__int64)&a1[527], (__int64)&a1[635]);
+  SdkHr_653ca0((__int64)&a1[527], (__int64)&a1[635]);
   v9 = SdkData_e89e78;
   LANES128(a1[642]).n128_u64[0] = (unsigned __int64)a1;
   LANES128(a1[643]).n128_u64[1] = 0;
@@ -406,8 +404,8 @@ bool nn_66fe20(int64x2_t* a1)
   else {
     v13 = 0x10000;
   }
-  result = SdkRoutine_66ff80((__int64)&a1[652], (__int64)a1, (__int64)v6, v11,
-                             v13, v12);
+  result =
+      SdkHr_66ff80((__int64)&a1[652], (__int64)a1, (__int64)v6, v11, v13, v12);
   LANES128(v2[160]).n128_u8[0] |= 8u;
   return result;
 }
@@ -591,12 +589,12 @@ LABEL_15:
   v104 = (v29 & 0x14) != 0;
   v105 = 0xFFFFFF00104000LL;
   if ((v29 & 0x10) == 0) {
-    SdkRoutine_69aee0((int*)&v99, 10, 0, 4, 0, 0);
+    SdkHr_69aee0((int*)&v99, 10, 0, 4, 0, 0);
     v30 = *(unsigned int**)(a1 + 11240);
     v31 = v99;
     if ((unsigned __int64)(v30 + 1) > *(_QWORD*)(a1 + 11248)) {
-      SdkRoutine_64b750(a1 + 11240, (__int64)v30,
-                        4LL * (unsigned int)(*(_DWORD*)(a1 + 11344) + 1));
+      nvidia_64b750_64b750(a1 + 11240, (__int64)v30,
+                           4LL * (unsigned int)(*(_DWORD*)(a1 + 11344) + 1));
       v30 = *(unsigned int**)(a1 + 11240);
     }
     *v30 = (v31 << 16) | 0x80002E8C;
@@ -630,7 +628,7 @@ LABEL_15:
         v46 = 0;
         v47 = 0;
         do {
-          SdkRoutine_6704c0(v45, *((_QWORD*)v42 + 1) + v46);
+          SdkHr_6704c0(v45, *((_QWORD*)v42 + 1) + v46);
           ++v47;
           v46 += 64;
           v45 += 80;
@@ -655,7 +653,7 @@ LABEL_15:
       v33 = *(void (**)(__int64, _QWORD, _BOOL4*, __int64*, _QWORD, __int64,
                         _QWORD, _QWORD*, _DWORD,
                         _BYTE*))(*(_QWORD*)(v96 + 7688) + 216LL);
-      v34 = SdkRoutine_6668a0(a1);
+      v34 = SdkHr_6668a0(a1);
       v33(v34, *(unsigned int*)(a1 + 5984), &v104, &v99, (unsigned int)v42[4],
           v110_.v112, 0, v97_.v97, a4, v94);
       v35 = *(_QWORD*)(a1 + 16);
@@ -663,7 +661,7 @@ LABEL_15:
       v110_.v111 = 0;
       v36 = *(__int64 (**)(__int64, _QWORD, _QWORD, __int64, __int64*))(
           *(_QWORD*)(v35 + 7688) + 552LL);
-      v37 = SdkRoutine_6668a0(a1);
+      v37 = SdkHr_6668a0(a1);
       v38 = v36(v37, 0, 0, 3222077441LL, &v110_.v110);
       v39 = *(_QWORD*)(a1 + 10208);
       v40 = v110_.v110 + HIDWORD(v110_.v111);
@@ -793,14 +791,14 @@ LABEL_15:
   }
 LABEL_71:
   v79 = *(void (**)(__int64))(*(_QWORD*)(v96 + 7688) + 224LL);
-  v80 = SdkRoutine_6668a0(a1);
+  v80 = SdkHr_6668a0(a1);
   v79(v80);
   v81 = *(_QWORD*)(a1 + 16);
   v99 = 0;
   *(_QWORD*)v100 = 0;
   v82 = *(__int64 (**)(__int64, _QWORD, _QWORD, __int64, __int64*))(
       *(_QWORD*)(v81 + 7688) + 552LL);
-  v83 = SdkRoutine_6668a0(a1);
+  v83 = SdkHr_6668a0(a1);
   v84 = v82(v83, 0, 0, 3222077441LL, &v99);
   v85 = *(_QWORD*)(a1 + 10208);
   v86 = v99 + *(unsigned int*)&v100[4];
@@ -819,13 +817,13 @@ LABEL_71:
   *(_QWORD*)(a1 + 10280) = v85;
   result = SdkData_1042158(v110_.v112);
   if ((*(_BYTE*)(a1 + 356) & 0x10) == 0) {
-    result = (__int64)SdkRoutine_69aee0((int*)&v99, 11, 2, 4, 0, 0);
+    result = (__int64)SdkHr_69aee0((int*)&v99, 11, 2, 4, 0, 0);
     v90 = *(unsigned int**)(a1 + 11240);
     v91 = v99;
     if ((unsigned __int64)(v90 + 1) > *(_QWORD*)(a1 + 11248)) {
-      result =
-          SdkRoutine_64b750(a1 + 11240, (__int64)v90,
-                            4LL * (unsigned int)(*(_DWORD*)(a1 + 11344) + 1));
+      result = nvidia_64b750_64b750(
+          a1 + 11240, (__int64)v90,
+          4LL * (unsigned int)(*(_DWORD*)(a1 + 11344) + 1));
       v90 = *(unsigned int**)(a1 + 11240);
     }
     *v90 = (v91 << 16) | 0x80002E8C;
@@ -867,7 +865,7 @@ __int64 nn_671720(__int64 a1)
   else {
     v8 = 148;
   }
-  SdkRoutine_650bc0(v6, v8, &v10);
+  SdkHr_650bc0(v6, v8, &v10);
   if (v7 <= v10) {
     return v10;
   }
@@ -949,19 +947,19 @@ __int64 nn_6718f0(__int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5,
     v18 = 0;
   }
   nn_688a40((int**)(a1 + 11240), v16 + 5024, v18, 16, 0);
-  SdkRoutine_671c20(a1, v16 + 1072);
-  SdkRoutine_672000(a1, v16 + 2968);
+  SdkHr_671c20(a1, v16 + 1072);
+  SdkHr_672000(a1, v16 + 2968);
   v19 = *(_DWORD*)(a1 + 356);
   if ((v19 & 0x10) == 0) {
-    SdkRoutine_69aee0(v40_.v40, 8, 0, 16, 0, 0);
+    SdkHr_69aee0(v40_.v40, 8, 0, 16, 0, 0);
     v20 = *(_QWORD*)(a1 + 11240);
     v21 = *(_QWORD*)(a1 + 11248);
     v40_.v40[1] = a6;
     v40_.v40[2] = a7;
     v40_.v40[3] = a8;
     if (v20 + 20 > v21) {
-      SdkRoutine_64b750(a1 + 11240, v20,
-                        4LL * (unsigned int)(*(_DWORD*)(a1 + 11344) + 5));
+      nvidia_64b750_64b750(a1 + 11240, v20,
+                           4LL * (unsigned int)(*(_DWORD*)(a1 + 11344) + 5));
       v20 = *(_QWORD*)(a1 + 11240);
     }
     *(_DWORD*)v20 = -1610338676;
@@ -978,7 +976,7 @@ __int64 nn_6718f0(__int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5,
                     _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                     _QWORD, _QWORD,
                     _QWORD))(*(_QWORD*)(*(_QWORD*)(v35 + 8) + 7688LL) + 384LL);
-  v23 = SdkRoutine_6668a0(a1);
+  v23 = SdkHr_6668a0(a1);
   v22(v23, *(unsigned int*)(a1 + 5984), v40_.v40, *v14, 0, v36, v38, a2, 0,
       *(_QWORD*)a3, *(unsigned int*)(a3 + 16), *(_QWORD*)(a3 + 8), *(_QWORD*)a4,
       *(unsigned int*)(a4 + 16), *(_QWORD*)(a4 + 8), *(_QWORD*)a5,
@@ -989,7 +987,7 @@ __int64 nn_6718f0(__int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5,
   v42_.v43 = 0;
   v25 = *(__int64 (**)(__int64, _QWORD, _QWORD, __int64, __int64*))(
       *(_QWORD*)(v24 + 7688) + 552LL);
-  v26 = SdkRoutine_6668a0(a1);
+  v26 = SdkHr_6668a0(a1);
   result = v25(v26, 0, 0, 3222077441LL, &v42_.v42);
   v28 = *(_QWORD*)(a1 + 10208);
   v29 = v42_.v42 + HIDWORD(v42_.v43);
@@ -1008,13 +1006,13 @@ __int64 nn_6718f0(__int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5,
   v32 = *(_BYTE*)(a1 + 356);
   *(_QWORD*)(a1 + 10280) = v28;
   if ((v32 & 0x10) == 0) {
-    result = (__int64)SdkRoutine_69aee0((int*)&v42_.v42, 9, 2, 4, 0, 0);
+    result = (__int64)SdkHr_69aee0((int*)&v42_.v42, 9, 2, 4, 0, 0);
     v33 = *(unsigned int**)(a1 + 11240);
     v34 = v42_.v42;
     if ((unsigned __int64)(v33 + 1) > *(_QWORD*)(a1 + 11248)) {
-      result =
-          SdkRoutine_64b750(a1 + 11240, (__int64)v33,
-                            4LL * (unsigned int)(*(_DWORD*)(a1 + 11344) + 1));
+      result = nvidia_64b750_64b750(
+          a1 + 11240, (__int64)v33,
+          4LL * (unsigned int)(*(_DWORD*)(a1 + 11344) + 1));
       v33 = *(unsigned int**)(a1 + 11240);
     }
     *v33 = (v34 << 16) | 0x80002E8C;
@@ -1128,19 +1126,19 @@ __int64 nn_672190(__int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64* a5,
     v16 = 0;
   }
   nn_688a40((int**)(a1 + 11240), v14 + 5024, v16, 16, 0);
-  SdkRoutine_671c20(a1, v14 + 1072);
-  SdkRoutine_672000(a1, v14 + 2968);
+  SdkHr_671c20(a1, v14 + 1072);
+  SdkHr_672000(a1, v14 + 2968);
   v17 = *(_DWORD*)(a1 + 356);
   if ((v17 & 0x10) == 0) {
-    SdkRoutine_69aee0((int*)&v70_.v70, 22, 0, 28, 0, 0);
+    SdkHr_69aee0((int*)&v70_.v70, 22, 0, 28, 0, 0);
     if ((unsigned __int64)(*(_QWORD*)(a1 + 11280) + 56LL) >
         *(_QWORD*)(a1 + 11288)) {
       SdkRoutine_64b940(a1 + 11240, *(_QWORD*)(a1 + 11280), 72);
     }
     v18 = *(_DWORD**)(a1 + 11240);
     if ((unsigned __int64)(v18 + 2) > *(_QWORD*)(a1 + 11248)) {
-      SdkRoutine_64b750(a1 + 11240, (__int64)v18,
-                        4LL * (unsigned int)(*(_DWORD*)(a1 + 11344) + 2));
+      nvidia_64b750_64b750(a1 + 11240, (__int64)v18,
+                           4LL * (unsigned int)(*(_DWORD*)(a1 + 11344) + 2));
       v18 = *(_DWORD**)(a1 + 11240);
     }
     *v18 = -1610142068;
@@ -1220,7 +1218,7 @@ __int64 nn_672190(__int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64* a5,
   *(_QWORD*)&v80[3] = 0;
   v80[0] = (v17 & 0x14) != 0;
   *(_QWORD*)&v80[1] = 0xFFFFFF00104000LL;
-  v32 = SdkRoutine_6668a0(a1);
+  v32 = SdkHr_6668a0(a1);
   (*(void (**)(__int64, _QWORD, _DWORD*, _QWORD, __int64, __int64, _QWORD,
                unsigned __int64*, unsigned __int64*))(
       *(_QWORD*)(*(_QWORD*)(v6 + 8) + 7688LL) + 392LL))(
@@ -1252,11 +1250,11 @@ __int64 nn_672190(__int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64* a5,
     SdkRoutine_64b940(a1 + 11240, *(_QWORD*)(a1 + 11280), 72);
   }
   if ((unsigned __int64)(v37 + 28) > *(_QWORD*)(a1 + 11248)) {
-    SdkRoutine_64b750(a1 + 11240, v37,
-                      4LL * (unsigned int)(*(_DWORD*)(a1 + 11344) + 7));
+    nvidia_64b750_64b750(a1 + 11240, v37,
+                         4LL * (unsigned int)(*(_DWORD*)(a1 + 11344) + 7));
     v69 = *(_QWORD*)(a1 + 11240);
   }
-  SdkRoutine_685980(&v69, *(_QWORD*)(a1 + 16) + 16LL, v13 + v36 + 104, 24, 0);
+  SdkHr_685980(&v69, *(_QWORD*)(a1 + 16) + 16LL, v13 + v36 + 104, 24, 0);
   v40 = v69;
   v41 = *(_QWORD*)(a1 + 11312);
   v42 = *(_QWORD*)(a1 + 11280);
@@ -1323,7 +1321,8 @@ __int64 nn_672190(__int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64* a5,
     v51 = v81_.v81;
     v52 = nvidia_649b10(a1);
     if (v51 + 4 * (unsigned __int64)v52 > *(_QWORD*)(a1 + 11248)) {
-      SdkRoutine_64b750(a1 + 11240, v51, 4LL * (*(_DWORD*)(a1 + 11344) + v52));
+      nvidia_64b750_64b750(a1 + 11240, v51,
+                           4LL * (*(_DWORD*)(a1 + 11344) + v52));
       v81_.v81 = *(_QWORD*)(a1 + 11240);
     }
     nvidia_649b40(a1, &v81_.v81, v79, v78);
@@ -1340,7 +1339,7 @@ __int64 nn_672190(__int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64* a5,
   v81_.v82 = 0;
   v54 = *(__int64 (**)(__int64, _QWORD, _QWORD, __int64, __int64*))(
       *(_QWORD*)(v53 + 7688) + 552LL);
-  v55 = SdkRoutine_6668a0(a1);
+  v55 = SdkHr_6668a0(a1);
   result = v54(v55, 0, 0, 3222077441LL, &v81_.v81);
   v57 = *(_QWORD*)(a1 + 10208);
   v58 = v81_.v81 + HIDWORD(v81_.v82);
@@ -1359,13 +1358,13 @@ __int64 nn_672190(__int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64* a5,
   v61 = *(_BYTE*)(a1 + 356);
   *(_QWORD*)(a1 + 10280) = v57;
   if ((v61 & 0x10) == 0) {
-    result = (__int64)SdkRoutine_69aee0((int*)&v81_.v81, 23, 2, 4, 0, 0);
+    result = (__int64)SdkHr_69aee0((int*)&v81_.v81, 23, 2, 4, 0, 0);
     v62 = *(unsigned int**)(a1 + 11240);
     v63 = v81_.v81;
     if ((unsigned __int64)(v62 + 1) > *(_QWORD*)(a1 + 11248)) {
-      result =
-          SdkRoutine_64b750(a1 + 11240, (__int64)v62,
-                            4LL * (unsigned int)(*(_DWORD*)(a1 + 11344) + 1));
+      result = nvidia_64b750_64b750(
+          a1 + 11240, (__int64)v62,
+          4LL * (unsigned int)(*(_DWORD*)(a1 + 11344) + 1));
       v62 = *(unsigned int**)(a1 + 11240);
     }
     *v62 = (v63 << 16) | 0x80002E8C;
@@ -6133,7 +6132,7 @@ int* nn_678ac0(int a1, int a2, char a3, char a4, int** a5)
   v16_.v19 = 0;
   v16_.v20 = a2;
   nn_674030((__int64)v16_.v16, a1, a2, a4 & 1);
-  result = SdkRoutine_678d00((__int64)v16_.v16, *a5);
+  result = SdkHr_678d00((__int64)v16_.v16, *a5);
   v14 = v16_.v16[0];
   *a5 = result;
   if (v14 != 0) {
@@ -6576,8 +6575,8 @@ int32x2_t nn_6796c0(__int64* a1, int a2, int a3)
   __int64 v59;
   int32x2_t result;
 
-  SdkRoutine_679cf0(a1, a3, a3);
-  SdkRoutine_679cf0(a1, 9, a2);
+  SdkHr_679cf0(a1, a3, a3);
+  SdkHr_679cf0(a1, 9, a2);
   v6 = *((_DWORD*)a1 + 2);
   v7 = *a1;
   v8 = *((_DWORD*)a1 + 4);
@@ -6974,10 +6973,10 @@ __int64* nn_67a390(__int64* result, __int64 a2)
     v10 = *(_DWORD*)(v2 + 56);
     v11 = *(unsigned int*)(a2 + 16);
     LODWORD(v23_.v24) = v9;
-    result = (__int64*)SdkRoutine_686d90((__int64)&v23_.v23, v4,
-                                         (unsigned int*)v2, v10, v11);
+    result = (__int64*)SdkHr_686d90((__int64)&v23_.v23, v4, (unsigned int*)v2,
+                                    v10, v11);
     if ((unsigned __int64)(v5 + 76) > *(_QWORD*)(v6 + 8)) {
-      result = (__int64*)SdkRoutine_64b750(
+      result = (__int64*)nvidia_64b750_64b750(
           v6, v5, 4LL * (unsigned int)(*(_DWORD*)(v6 + 104) + 19));
       v5 = *(_QWORD*)v6;
     }
@@ -7044,21 +7043,21 @@ __int64* nn_67a390(__int64* result, __int64 a2)
                            0xF9FFFFFFF9FFFFFFLL))))
               .n64_u64[0];
       if ((unsigned __int64)(v5 + 104) > *(_QWORD*)(v6 + 8)) {
-        SdkRoutine_64b750(v6, v5 + 76,
-                          4LL * (unsigned int)(*(_DWORD*)(v6 + 104) + 7));
+        nvidia_64b750_64b750(v6, v5 + 76,
+                             4LL * (unsigned int)(*(_DWORD*)(v6 + 104) + 7));
         v13 = *(int8x8_t**)v6;
       }
       LANES64(v13[2]).n64_u32[0] = v20;
       LANES64(*(v13)).n64_u64[0] = 0x50047A0062EA6LL;
       LANES64(v13[1]).n64_u64[0] = LANES64(v21).n64_u64[0];
-      result = (__int64*)SdkRoutine_661df0(a2);
+      result = (__int64*)SdkHr_661df0(a2);
       LANES64(v13[2]).n64_u32[1] = (unsigned int)result;
       LANES64(v13[3]).n64_u32[0] = v14;
       v22 = (char*)&v13[3] + 4;
     }
     else {
       if ((unsigned __int64)(v5 + 88) > *(_QWORD*)(v6 + 8)) {
-        result = (__int64*)SdkRoutine_64b750(
+        result = (__int64*)nvidia_64b750_64b750(
             v6, v5 + 76, 4LL * (unsigned int)(*(_DWORD*)(v6 + 104) + 3));
         v13 = *(int8x8_t**)v6;
       }
@@ -7105,15 +7104,14 @@ __int64 nn_67bba0(__int64 result, int a2, int a3, unsigned int a4, __int64* a5)
       if ((int)a4 >= 1) {
         for (i = a4; i != 0; --i) {
           v10 = *a5++;
-          result = SdkRoutine_672ce0(v7, a3++, v10);
+          result = SdkHr_672ce0(v7, a3++, v10);
         }
       }
     }
     else if ((int)a4 >= 1) {
       for (j = a4; j != 0; --j) {
         v22 = *a5++;
-        result =
-            (__int64)SdkRoutine_67b920((_QWORD*)(v7 + 11240), a2, a3++, v22);
+        result = (__int64)SdkHr_67b920((_QWORD*)(v7 + 11240), a2, a3++, v22);
       }
     }
     return result;
@@ -7128,8 +7126,8 @@ __int64 nn_67bba0(__int64 result, int a2, int a3, unsigned int a4, __int64* a5)
   v11 = *(unsigned int**)(result + 11240);
   if ((unsigned __int64)&v11[a4 + 2] > *(_QWORD*)(result + 11248)) {
     v12 = a4;
-    result = SdkRoutine_64b750(result + 11240, (__int64)v11,
-                               4LL * (*(_DWORD*)(result + 11344) + a4 + 2));
+    result = nvidia_64b750_64b750(result + 11240, (__int64)v11,
+                                  4LL * (*(_DWORD*)(result + 11344) + a4 + 2));
     v11 = *(unsigned int**)(v7 + 11240);
     a4 = v12;
   }
@@ -7196,7 +7194,7 @@ LABEL_31:
   if ((v23 & 1) == 0) {
     for (m = a4; m != 0; --m) {
       v32 = *a5++;
-      result = SdkRoutine_6860f0(v7, a3++, v32);
+      result = SdkHr_6860f0(v7, a3++, v32);
     }
   }
   return result;
@@ -7289,8 +7287,8 @@ __int64 nn_67bfc0(__int64 result, int a2, int a3, unsigned int a4,
     if (*(_QWORD*)result + 4 * (unsigned __int64)v20 > *(_QWORD*)(result + 8)) {
       v21 = a5;
       v22 = a4;
-      result = SdkRoutine_64b750(result, v19,
-                                 4LL * (*(_DWORD*)(result + 104) + v20));
+      result = nvidia_64b750_64b750(result, v19,
+                                    4LL * (*(_DWORD*)(result + 104) + v20));
       v19 = *(_QWORD*)v6;
       a4 = v22;
       a5 = v21;
@@ -7390,8 +7388,8 @@ __int64 nn_67bfc0(__int64 result, int a2, int a3, unsigned int a4,
   if (*(_QWORD*)result + 4 * (unsigned __int64)v13 > *(_QWORD*)(result + 8)) {
     v14 = a5;
     v15 = a4;
-    result = SdkRoutine_64b750(result, (__int64)v11,
-                               4LL * (*(_DWORD*)(result + 104) + v13));
+    result = nvidia_64b750_64b750(result, (__int64)v11,
+                                  4LL * (*(_DWORD*)(result + 104) + v13));
     v11 = *(unsigned int**)v6;
     a4 = v15;
     a5 = v14;
@@ -7559,7 +7557,7 @@ __int64 nn_67c500(__int64 result, int a2, int a3, int a4, unsigned __int64 a5)
           v9 = *((_QWORD*)v7 - 1);
           v10 = *v7;
           v7 += 4;
-          result = SdkRoutine_672cb0(v6, a3++, v9, v10);
+          result = SdkHr_672cb0(v6, a3++, v9, v10);
         }
       }
       return result;
@@ -7569,8 +7567,8 @@ __int64 nn_67c500(__int64 result, int a2, int a3, int a4, unsigned __int64 a5)
     if (v19 + 4 * (unsigned __int64)v20 > *(_QWORD*)(result + 11248)) {
       v21 = a5;
       v22 = a4;
-      result = SdkRoutine_64b750(result + 11240, v19,
-                                 4LL * (*(_DWORD*)(result + 11344) + v20));
+      result = nvidia_64b750_64b750(result + 11240, v19,
+                                    4LL * (*(_DWORD*)(result + 11344) + v20));
       v19 = *(_QWORD*)(v6 + 11240);
       a4 = v22;
       a5 = v21;
@@ -7671,8 +7669,8 @@ __int64 nn_67c500(__int64 result, int a2, int a3, int a4, unsigned __int64 a5)
   if ((unsigned __int64)&v11[v13] > *(_QWORD*)(result + 11248)) {
     v14 = a5;
     v15 = a4;
-    result = SdkRoutine_64b750(result + 11240, (__int64)v11,
-                               4LL * (*(_DWORD*)(result + 11344) + v13));
+    result = nvidia_64b750_64b750(result + 11240, (__int64)v11,
+                                  4LL * (*(_DWORD*)(result + 11344) + v13));
     v11 = *(unsigned int**)(v6 + 11240);
     a4 = v15;
     a5 = v14;
@@ -7759,7 +7757,7 @@ __int64 nn_67c500(__int64 result, int a2, int a3, int a4, unsigned __int64 a5)
         v53 = *((_QWORD*)v51 - 1);
         v54 = *v51;
         v51 += 4;
-        result = SdkRoutine_686330(v6, a3++, v53, v54);
+        result = SdkHr_686330(v6, a3++, v53, v54);
       }
     }
   }
@@ -7838,8 +7836,8 @@ __int64 nn_67cc80(__int64 result, int a2, int a3, unsigned int a4,
     if (*(_QWORD*)result + 4 * (unsigned __int64)v20 > *(_QWORD*)(result + 8)) {
       v22 = a2;
       v23 = a4;
-      result = SdkRoutine_64b750(result, *(_QWORD*)result,
-                                 4LL * (*(_DWORD*)(result + 104) + v20));
+      result = nvidia_64b750_64b750(result, *(_QWORD*)result,
+                                    4LL * (*(_DWORD*)(result + 104) + v20));
       v21 = *(unsigned int**)v7;
       a2 = v22;
       a4 = v23;
@@ -7938,8 +7936,8 @@ __int64 nn_67cc80(__int64 result, int a2, int a3, unsigned int a4,
     if (*(_QWORD*)result + 4 * (unsigned __int64)(a4 + 2) >
         *(_QWORD*)(result + 8)) {
       v11 = a4;
-      result = SdkRoutine_64b750(result, (__int64)v10,
-                                 4LL * (*(_DWORD*)(result + 104) + a4 + 2));
+      result = nvidia_64b750_64b750(result, (__int64)v10,
+                                    4LL * (*(_DWORD*)(result + 104) + a4 + 2));
       v10 = *(unsigned int**)v7;
       a4 = v11;
     }
@@ -8075,7 +8073,7 @@ __int64 nn_67d180(__int64 result, int a2, int a3, int a4, __int64* a5)
       if (a4 >= 1) {
         for (i = (unsigned int)a4; i != 0; --i) {
           v10 = *a5++;
-          result = SdkRoutine_672c50(v8, a3++, v10);
+          result = SdkHr_672c50(v8, a3++, v10);
         }
       }
       return result;
@@ -8085,8 +8083,8 @@ __int64 nn_67d180(__int64 result, int a2, int a3, int a4, __int64* a5)
     if ((unsigned __int64)&v21[v22] > *(_QWORD*)(result + 11248)) {
       v23 = a2;
       v24 = a4;
-      result = SdkRoutine_64b750(result + 11240, *(_QWORD*)(result + 11240),
-                                 4LL * (*(_DWORD*)(result + 11344) + v22));
+      result = nvidia_64b750_64b750(result + 11240, *(_QWORD*)(result + 11240),
+                                    4LL * (*(_DWORD*)(result + 11344) + v22));
       v21 = *(unsigned int**)(v8 + 11240);
       a2 = v23;
       a4 = v24;
@@ -8190,7 +8188,7 @@ __int64 nn_67d180(__int64 result, int a2, int a3, int a4, __int64* a5)
   v11 = *(unsigned int**)(result + 11240);
   if ((unsigned __int64)&v11[a4 + 2] > *(_QWORD*)(result + 11248)) {
     v12 = a4;
-    result = SdkRoutine_64b750(
+    result = nvidia_64b750_64b750(
         result + 11240, (__int64)v11,
         4LL * (unsigned int)(*(_DWORD*)(result + 11344) + a4 + 2));
     v11 = *(unsigned int**)(v8 + 11240);
@@ -8260,7 +8258,7 @@ LABEL_53:
   if ((v34 & 1) == 0) {
     for (k = (unsigned int)a4; k != 0; --k) {
       v50 = *a5++;
-      result = SdkRoutine_686170(v8, a3++, v50);
+      result = SdkHr_686170(v8, a3++, v50);
     }
   }
   return result;
@@ -8338,8 +8336,8 @@ __int64 nn_67d760(__int64 result, int a2, int a3, unsigned int a4,
     if (*(_QWORD*)result + 4 * (unsigned __int64)v20 > *(_QWORD*)(result + 8)) {
       v22 = a2;
       v23 = a4;
-      result = SdkRoutine_64b750(result, *(_QWORD*)result,
-                                 4LL * (*(_DWORD*)(result + 104) + v20));
+      result = nvidia_64b750_64b750(result, *(_QWORD*)result,
+                                    4LL * (*(_DWORD*)(result + 104) + v20));
       v21 = *(unsigned int**)v7;
       a2 = v22;
       a4 = v23;
@@ -8438,8 +8436,8 @@ __int64 nn_67d760(__int64 result, int a2, int a3, unsigned int a4,
     if (*(_QWORD*)result + 4 * (unsigned __int64)(a4 + 2) >
         *(_QWORD*)(result + 8)) {
       v11 = a4;
-      result = SdkRoutine_64b750(result, (__int64)v10,
-                                 4LL * (*(_DWORD*)(result + 104) + a4 + 2));
+      result = nvidia_64b750_64b750(result, (__int64)v10,
+                                    4LL * (*(_DWORD*)(result + 104) + a4 + 2));
       v10 = *(unsigned int**)v7;
       a4 = v11;
     }
@@ -8575,7 +8573,7 @@ __int64 nn_67dc60(__int64 result, int a2, int a3, int a4, __int64* a5)
       if (a4 >= 1) {
         for (i = (unsigned int)a4; i != 0; --i) {
           v10 = *a5++;
-          result = SdkRoutine_672c60(v8, a3++, v10);
+          result = SdkHr_672c60(v8, a3++, v10);
         }
       }
       return result;
@@ -8585,8 +8583,8 @@ __int64 nn_67dc60(__int64 result, int a2, int a3, int a4, __int64* a5)
     if ((unsigned __int64)&v21[v22] > *(_QWORD*)(result + 11248)) {
       v23 = a2;
       v24 = a4;
-      result = SdkRoutine_64b750(result + 11240, *(_QWORD*)(result + 11240),
-                                 4LL * (*(_DWORD*)(result + 11344) + v22));
+      result = nvidia_64b750_64b750(result + 11240, *(_QWORD*)(result + 11240),
+                                    4LL * (*(_DWORD*)(result + 11344) + v22));
       v21 = *(unsigned int**)(v8 + 11240);
       a2 = v23;
       a4 = v24;
@@ -8690,7 +8688,7 @@ __int64 nn_67dc60(__int64 result, int a2, int a3, int a4, __int64* a5)
   v11 = *(unsigned int**)(result + 11240);
   if ((unsigned __int64)&v11[a4 + 2] > *(_QWORD*)(result + 11248)) {
     v12 = a4;
-    result = SdkRoutine_64b750(
+    result = nvidia_64b750_64b750(
         result + 11240, (__int64)v11,
         4LL * (unsigned int)(*(_DWORD*)(result + 11344) + a4 + 2));
     v11 = *(unsigned int**)(v8 + 11240);
@@ -8760,7 +8758,7 @@ LABEL_53:
   if ((v34 & 1) == 0) {
     for (k = (unsigned int)a4; k != 0; --k) {
       v50 = *a5++;
-      result = SdkRoutine_686190(v8, a3++, v50);
+      result = SdkHr_686190(v8, a3++, v50);
     }
   }
   return result;
@@ -8838,8 +8836,8 @@ __int64 nn_67e0c0(__int64 result, int a2, int a3, unsigned int a4,
     if (*(_QWORD*)result + 4 * (unsigned __int64)v20 > *(_QWORD*)(result + 8)) {
       v22 = a2;
       v23 = a4;
-      result = SdkRoutine_64b750(result, *(_QWORD*)result,
-                                 4LL * (*(_DWORD*)(result + 104) + v20));
+      result = nvidia_64b750_64b750(result, *(_QWORD*)result,
+                                    4LL * (*(_DWORD*)(result + 104) + v20));
       v21 = *(unsigned int**)v7;
       a2 = v22;
       a4 = v23;
@@ -8938,8 +8936,8 @@ __int64 nn_67e0c0(__int64 result, int a2, int a3, unsigned int a4,
     if (*(_QWORD*)result + 4 * (unsigned __int64)(a4 + 2) >
         *(_QWORD*)(result + 8)) {
       v11 = a4;
-      result = SdkRoutine_64b750(result, (__int64)v10,
-                                 4LL * (*(_DWORD*)(result + 104) + a4 + 2));
+      result = nvidia_64b750_64b750(result, (__int64)v10,
+                                    4LL * (*(_DWORD*)(result + 104) + a4 + 2));
       v10 = *(unsigned int**)v7;
       a4 = v11;
     }
@@ -9075,7 +9073,7 @@ __int64 nn_67e5c0(__int64 result, int a2, int a3, int a4, __int64* a5)
       if (a4 >= 1) {
         for (i = (unsigned int)a4; i != 0; --i) {
           v10 = *a5++;
-          result = SdkRoutine_672c40(v8, a3++, v10);
+          result = SdkHr_672c40(v8, a3++, v10);
         }
       }
       return result;
@@ -9085,8 +9083,8 @@ __int64 nn_67e5c0(__int64 result, int a2, int a3, int a4, __int64* a5)
     if ((unsigned __int64)&v21[v22] > *(_QWORD*)(result + 11248)) {
       v23 = a2;
       v24 = a4;
-      result = SdkRoutine_64b750(result + 11240, *(_QWORD*)(result + 11240),
-                                 4LL * (*(_DWORD*)(result + 11344) + v22));
+      result = nvidia_64b750_64b750(result + 11240, *(_QWORD*)(result + 11240),
+                                    4LL * (*(_DWORD*)(result + 11344) + v22));
       v21 = *(unsigned int**)(v8 + 11240);
       a2 = v23;
       a4 = v24;
@@ -9190,7 +9188,7 @@ __int64 nn_67e5c0(__int64 result, int a2, int a3, int a4, __int64* a5)
   v11 = *(unsigned int**)(result + 11240);
   if ((unsigned __int64)&v11[a4 + 2] > *(_QWORD*)(result + 11248)) {
     v12 = a4;
-    result = SdkRoutine_64b750(
+    result = nvidia_64b750_64b750(
         result + 11240, (__int64)v11,
         4LL * (unsigned int)(*(_DWORD*)(result + 11344) + a4 + 2));
     v11 = *(unsigned int**)(v8 + 11240);
@@ -9260,7 +9258,7 @@ LABEL_53:
   if ((v34 & 1) == 0) {
     for (k = (unsigned int)a4; k != 0; --k) {
       v50 = *a5++;
-      result = SdkRoutine_686150(v8, a3++, v50);
+      result = SdkHr_686150(v8, a3++, v50);
     }
   }
   return result;
@@ -9338,8 +9336,8 @@ __int64 nn_67eba0(__int64 result, int a2, int a3, unsigned int a4,
     if (*(_QWORD*)result + 4 * (unsigned __int64)v20 > *(_QWORD*)(result + 8)) {
       v22 = a2;
       v23 = a4;
-      result = SdkRoutine_64b750(result, *(_QWORD*)result,
-                                 4LL * (*(_DWORD*)(result + 104) + v20));
+      result = nvidia_64b750_64b750(result, *(_QWORD*)result,
+                                    4LL * (*(_DWORD*)(result + 104) + v20));
       v21 = *(unsigned int**)v7;
       a2 = v22;
       a4 = v23;
@@ -9438,8 +9436,8 @@ __int64 nn_67eba0(__int64 result, int a2, int a3, unsigned int a4,
     if (*(_QWORD*)result + 4 * (unsigned __int64)(a4 + 2) >
         *(_QWORD*)(result + 8)) {
       v11 = a4;
-      result = SdkRoutine_64b750(result, (__int64)v10,
-                                 4LL * (*(_DWORD*)(result + 104) + a4 + 2));
+      result = nvidia_64b750_64b750(result, (__int64)v10,
+                                    4LL * (*(_DWORD*)(result + 104) + a4 + 2));
       v10 = *(unsigned int**)v7;
       a4 = v11;
     }
@@ -9575,7 +9573,7 @@ __int64 nn_67f0a0(__int64 result, int a2, int a3, int a4, __int64* a5)
       if (a4 >= 1) {
         for (i = (unsigned int)a4; i != 0; --i) {
           v10 = *a5++;
-          result = SdkRoutine_672c70(v8, a3++, v10);
+          result = SdkHr_672c70(v8, a3++, v10);
         }
       }
       return result;
@@ -9585,8 +9583,8 @@ __int64 nn_67f0a0(__int64 result, int a2, int a3, int a4, __int64* a5)
     if ((unsigned __int64)&v21[v22] > *(_QWORD*)(result + 11248)) {
       v23 = a2;
       v24 = a4;
-      result = SdkRoutine_64b750(result + 11240, *(_QWORD*)(result + 11240),
-                                 4LL * (*(_DWORD*)(result + 11344) + v22));
+      result = nvidia_64b750_64b750(result + 11240, *(_QWORD*)(result + 11240),
+                                    4LL * (*(_DWORD*)(result + 11344) + v22));
       v21 = *(unsigned int**)(v8 + 11240);
       a2 = v23;
       a4 = v24;
@@ -9690,7 +9688,7 @@ __int64 nn_67f0a0(__int64 result, int a2, int a3, int a4, __int64* a5)
   v11 = *(unsigned int**)(result + 11240);
   if ((unsigned __int64)&v11[a4 + 2] > *(_QWORD*)(result + 11248)) {
     v12 = a4;
-    result = SdkRoutine_64b750(
+    result = nvidia_64b750_64b750(
         result + 11240, (__int64)v11,
         4LL * (unsigned int)(*(_DWORD*)(result + 11344) + a4 + 2));
     v11 = *(unsigned int**)(v8 + 11240);
@@ -9760,7 +9758,7 @@ LABEL_53:
   if ((v34 & 1) == 0) {
     for (k = (unsigned int)a4; k != 0; --k) {
       v50 = *a5++;
-      result = SdkRoutine_6861b0(v8, a3++, v50);
+      result = SdkHr_6861b0(v8, a3++, v50);
     }
   }
   return result;
@@ -9785,9 +9783,9 @@ __int64 nn_67f8a0(__int64 result, int a2, __int64 a3)
   v3 = *(_QWORD*)result;
   v6 = result;
   if ((unsigned __int64)(*(_QWORD*)result + 32LL) > *(_QWORD*)(result + 8)) {
-    result =
-        SdkRoutine_64b750(result, *(_QWORD*)result,
-                          4LL * (unsigned int)(*(_DWORD*)(result + 104) + 8));
+    result = nvidia_64b750_64b750(
+        result, *(_QWORD*)result,
+        4LL * (unsigned int)(*(_DWORD*)(result + 104) + 8));
     v3 = *(_QWORD*)v6;
   }
   *(_DWORD*)(v3 + 8) = -1610281396;
@@ -9857,8 +9855,8 @@ __int64 nn_67f8a0(__int64 result, int a2, __int64 a3)
   v16 = *(_QWORD*)(v6 + 8);
   *(_QWORD*)(v6 + 40) = v14 + 24;
   if (v3 + 20 > v16) {
-    result = SdkRoutine_64b750(v6, v3 + 16,
-                               4LL * (unsigned int)(*(_DWORD*)(v6 + 104) + 1));
+    result = nvidia_64b750_64b750(
+        v6, v3 + 16, 4LL * (unsigned int)(*(_DWORD*)(v6 + 104) + 1));
     v7 = *(_DWORD**)v6;
   }
   v17 = *(unsigned int*)(v6 + 24);
@@ -9888,9 +9886,9 @@ __int64 nn_67fab0(__int64 result, int a2, int a3, __int64 a4, __int64 a5)
   v5 = *(_QWORD*)result;
   v10 = result;
   if ((unsigned __int64)(*(_QWORD*)result + 52LL) > *(_QWORD*)(result + 8)) {
-    result =
-        SdkRoutine_64b750(result, *(_QWORD*)result,
-                          4LL * (unsigned int)(*(_DWORD*)(result + 104) + 13));
+    result = nvidia_64b750_64b750(
+        result, *(_QWORD*)result,
+        4LL * (unsigned int)(*(_DWORD*)(result + 104) + 13));
     v5 = *(_QWORD*)v10;
   }
   *(_DWORD*)(v5 + 8) = (a3 << 16) | 0x800005F6;
@@ -9964,8 +9962,8 @@ __int64 nn_67fab0(__int64 result, int a2, int a3, __int64 a4, __int64 a5)
   v20 = *(_QWORD*)(v10 + 8);
   *(_QWORD*)(v10 + 40) = v18 + 24;
   if (v5 + 36 > v20) {
-    result = SdkRoutine_64b750(v10, v5 + 32,
-                               4LL * (unsigned int)(*(_DWORD*)(v10 + 104) + 1));
+    result = nvidia_64b750_64b750(
+        v10, v5 + 32, 4LL * (unsigned int)(*(_DWORD*)(v10 + 104) + 1));
     v11 = *(_DWORD**)v10;
   }
   v21 = *(unsigned int*)(v10 + 24);
@@ -10026,9 +10024,9 @@ __int64 nn_67fe00(__int64 result, unsigned int a2, unsigned int a3,
   v14 = result;
   v15 = *(unsigned int**)result;
   if ((unsigned __int64)(*(_QWORD*)result + 8LL) > *(_QWORD*)(result + 8)) {
-    result =
-        SdkRoutine_64b750(result, *(_QWORD*)result,
-                          4LL * (unsigned int)(*(_DWORD*)(result + 104) + 2));
+    result = nvidia_64b750_64b750(
+        result, *(_QWORD*)result,
+        4LL * (unsigned int)(*(_DWORD*)(result + 104) + 2));
     v15 = *(unsigned int**)v14;
   }
   *v15 = -2121265610;
@@ -10064,7 +10062,7 @@ __int64 nn_67fe00(__int64 result, unsigned int a2, unsigned int a3,
         v25 = a7;
       }
       if ((unsigned __int64)&v16[v21] > *(_QWORD*)(v14 + 8)) {
-        result = SdkRoutine_64b750(
+        result = nvidia_64b750_64b750(
             v14, (__int64)v16,
             4LL * (unsigned int)(*(_DWORD*)(v14 + 104) + v21));
         v16 = *(unsigned int**)v14;
@@ -10257,9 +10255,9 @@ __int64 nn_6804c0(__int64 result, __int64 a2)
   v2 = *(_QWORD*)result;
   v4 = result;
   if ((unsigned __int64)(*(_QWORD*)result + 12LL) > *(_QWORD*)(result + 8)) {
-    result =
-        SdkRoutine_64b750(result, *(_QWORD*)result,
-                          4LL * (unsigned int)(*(_DWORD*)(result + 104) + 3));
+    result = nvidia_64b750_64b750(
+        result, *(_QWORD*)result,
+        4LL * (unsigned int)(*(_DWORD*)(result + 104) + 3));
     v2 = *(_QWORD*)v4;
   }
   v5 = (_DWORD*)(v2 + 12);
@@ -10328,8 +10326,8 @@ __int64 nn_6804c0(__int64 result, __int64 a2)
   v14 = *(_QWORD*)(v4 + 8);
   *(_QWORD*)(v4 + 40) = v12 + 24;
   if (v2 + 16 > v14) {
-    result = SdkRoutine_64b750(v4, v2 + 12,
-                               4LL * (unsigned int)(*(_DWORD*)(v4 + 104) + 1));
+    result = nvidia_64b750_64b750(
+        v4, v2 + 12, 4LL * (unsigned int)(*(_DWORD*)(v4 + 104) + 1));
     v5 = *(_DWORD**)v4;
   }
   v15 = *(unsigned int*)(v4 + 24);
@@ -10361,9 +10359,9 @@ __int64 nn_680950(__int64 result, __int64 a2)
   v2 = *(_DWORD**)result;
   v4 = result;
   if ((unsigned __int64)(*(_QWORD*)result + 4LL) > *(_QWORD*)(result + 8)) {
-    result =
-        SdkRoutine_64b750(result, *(_QWORD*)result,
-                          4LL * (unsigned int)(*(_DWORD*)(result + 104) + 1));
+    result = nvidia_64b750_64b750(
+        result, *(_QWORD*)result,
+        4LL * (unsigned int)(*(_DWORD*)(result + 104) + 1));
     v2 = *(_DWORD**)v4;
   }
   v5 = *(unsigned int*)(v4 + 24);
@@ -10373,8 +10371,8 @@ __int64 nn_680950(__int64 result, __int64 a2)
   v6 = *(_QWORD*)(v4 + 8);
   *(_QWORD*)v4 = v2;
   if ((unsigned __int64)(v2 + 1) > v6) {
-    result = SdkRoutine_64b750(v4, (__int64)v2,
-                               4LL * (unsigned int)(*(_DWORD*)(v4 + 104) + 1));
+    result = nvidia_64b750_64b750(
+        v4, (__int64)v2, 4LL * (unsigned int)(*(_DWORD*)(v4 + 104) + 1));
     v2 = *(_DWORD**)v4;
   }
   *v2 = -1610412324;
@@ -10442,8 +10440,8 @@ __int64 nn_680950(__int64 result, __int64 a2)
   v16 = *(_QWORD*)(v4 + 8);
   *(_QWORD*)(v4 + 40) = v14 + 24;
   if ((unsigned __int64)(v2 + 2) > v16) {
-    result = SdkRoutine_64b750(v4, (__int64)(v2 + 1),
-                               4LL * (unsigned int)(*(_DWORD*)(v4 + 104) + 1));
+    result = nvidia_64b750_64b750(
+        v4, (__int64)(v2 + 1), 4LL * (unsigned int)(*(_DWORD*)(v4 + 104) + 1));
     v7 = *(_DWORD**)v4;
   }
   v17 = *(unsigned int*)(v4 + 24);
@@ -10632,8 +10630,8 @@ __int64 nn_681f60(__int64 result, unsigned int a2, unsigned int a3,
   v8 = (float**)result;
   if (*(_QWORD*)result + 4 * (unsigned __int64)(3 * a3) >
       *(_QWORD*)(result + 8)) {
-    result = SdkRoutine_64b750(result, (__int64)v5,
-                               4LL * (*(_DWORD*)(result + 104) + 3 * a3));
+    result = nvidia_64b750_64b750(result, (__int64)v5,
+                                  4LL * (*(_DWORD*)(result + 104) + 3 * a3));
     v5 = *v8;
   }
   if ((int)a3 < 1) {
@@ -10750,7 +10748,8 @@ double nn_682650(__int64 a1, __int64 a2)
 
   v3 = *(_QWORD*)a1;
   if ((unsigned __int64)(*(_QWORD*)a1 + 84LL) > *(_QWORD*)(a1 + 8)) {
-    SdkRoutine_64b750(a1, v3, 4LL * (unsigned int)(*(_DWORD*)(a1 + 104) + 21));
+    nvidia_64b750_64b750(a1, v3,
+                         4LL * (unsigned int)(*(_DWORD*)(a1 + 104) + 21));
     v3 = *(_QWORD*)a1;
   }
   *(_DWORD*)(v3 + 32) = a2 + 8;
@@ -10802,7 +10801,7 @@ int** nn_682840(int** result, __int64 a2)
     *(_QWORD*)v17 &= 0xFFFFFFFFFFFF00FFLL;
     do {
       if ((unsigned __int64)(v2 + 1) > *(_QWORD*)(v3 + 8)) {
-        result = (int**)SdkRoutine_64b750(
+        result = (int**)nvidia_64b750_64b750(
             v3, (__int64)v2, 4LL * (unsigned int)(*(_DWORD*)(v3 + 104) + 1));
         v2 = *(int**)v3;
       }
@@ -10878,7 +10877,7 @@ int** nn_682840(int** result, __int64 a2)
     } while (v6 != 4);
   }
   if ((unsigned __int64)(v2 + 1) > *(_QWORD*)(v3 + 8)) {
-    result = (int**)SdkRoutine_64b750(
+    result = (int**)nvidia_64b750_64b750(
         v3, (__int64)v2, 4LL * (unsigned int)(*(_DWORD*)(v3 + 104) + 1));
     v2 = *(int**)v3;
   }
@@ -10913,8 +10912,8 @@ __int64 nn_682ab0(__int64 a1, int a2, __int64 a3)
 
   v3 = *(_DWORD**)a1;
   if ((unsigned __int64)(*(_QWORD*)a1 + 4LL) > *(_QWORD*)(a1 + 8)) {
-    SdkRoutine_64b750(a1, *(_QWORD*)a1,
-                      4LL * (unsigned int)(*(_DWORD*)(a1 + 104) + 1));
+    nvidia_64b750_64b750(a1, *(_QWORD*)a1,
+                         4LL * (unsigned int)(*(_DWORD*)(a1 + 104) + 1));
     v3 = *(_DWORD**)a1;
   }
   *v3 = -1861287934;
@@ -10956,8 +10955,8 @@ __int64 nn_682ab0(__int64 a1, int a2, __int64 a3)
     *(_QWORD*)(a1 + 40) = v10 + 24;
   }
   if ((unsigned __int64)(v3 + 3) > *(_QWORD*)(a1 + 8)) {
-    result = SdkRoutine_64b750(a1, (__int64)(v3 + 1),
-                               4LL * (unsigned int)(*(_DWORD*)(a1 + 104) + 2));
+    result = nvidia_64b750_64b750(
+        a1, (__int64)(v3 + 1), 4LL * (unsigned int)(*(_DWORD*)(a1 + 104) + 2));
     v7 = *(_DWORD**)a1;
   }
   *v7 = -1610412460;
@@ -11026,8 +11025,8 @@ __int64 nn_682ab0(__int64 a1, int a2, __int64 a3)
   v24 = *(_QWORD*)(a1 + 8);
   *(_QWORD*)(a1 + 40) = v22 + 24;
   if ((unsigned __int64)(v7 + 3) > v24) {
-    result = SdkRoutine_64b750(a1, (__int64)(v7 + 2),
-                               4LL * (unsigned int)(*(_DWORD*)(a1 + 104) + 1));
+    result = nvidia_64b750_64b750(
+        a1, (__int64)(v7 + 2), 4LL * (unsigned int)(*(_DWORD*)(a1 + 104) + 1));
     v15 = *(_DWORD**)a1;
   }
   v25 = *(unsigned int*)(a1 + 24);
@@ -11055,8 +11054,8 @@ double nn_683580(__int64 a1, __int64 a2, __int64 a3)
       v4 = (__int64*)a1;
       v5 = a2;
       v6 = a3;
-      SdkRoutine_64b750(a1, *(_QWORD*)a1,
-                        4LL * (unsigned int)(*(_DWORD*)(a1 + 104) + 7)),
+      nvidia_64b750_64b750(a1, *(_QWORD*)a1,
+                           4LL * (unsigned int)(*(_DWORD*)(a1 + 104) + 7)),
           result = COERCE_AS(__typeof__(result),
                              PSEUDO_REGISTER(double, "d0", "=w"));
       v3 = *v4;
@@ -11084,7 +11083,8 @@ double nn_684d90(__int64 a1, int a2)
 
   v3 = *(_QWORD*)a1;
   if ((unsigned __int64)(*(_QWORD*)a1 + 12LL) > *(_QWORD*)(a1 + 8)) {
-    SdkRoutine_64b750(a1, v3, 4LL * (unsigned int)(*(_DWORD*)(a1 + 104) + 3));
+    nvidia_64b750_64b750(a1, v3,
+                         4LL * (unsigned int)(*(_DWORD*)(a1 + 104) + 3));
     v3 = *(_QWORD*)a1;
   }
   *(_DWORD*)(v3 + 8) = a2;
@@ -11101,7 +11101,8 @@ double nn_684e00(__int64 a1, int a2)
 
   v3 = *(_QWORD*)a1;
   if ((unsigned __int64)(*(_QWORD*)a1 + 12LL) > *(_QWORD*)(a1 + 8)) {
-    SdkRoutine_64b750(a1, v3, 4LL * (unsigned int)(*(_DWORD*)(a1 + 104) + 3));
+    nvidia_64b750_64b750(a1, v3,
+                         4LL * (unsigned int)(*(_DWORD*)(a1 + 104) + 3));
     v3 = *(_QWORD*)a1;
   }
   *(_DWORD*)(v3 + 8) = a2;
@@ -11136,8 +11137,8 @@ double nn_685160(__int64 a1, unsigned __int8 a2)
       v3 = *(_QWORD*)(a1 + 11240);
       if ((unsigned __int64)(v3 + 48) > *(_QWORD*)(a1 + 11248)) {
         v4 = a1;
-        SdkRoutine_64b750(a1 + 11240, v3,
-                          4LL * (unsigned int)(*(_DWORD*)(a1 + 11344) + 12)),
+        nvidia_64b750_64b750(a1 + 11240, v3,
+                             4LL * (unsigned int)(*(_DWORD*)(a1 + 11344) + 12)),
             result = COERCE_AS(__typeof__(result),
                                PSEUDO_REGISTER(double, "d0", "=w"));
         v3 = *(_QWORD*)(v4 + 11240);
@@ -11336,7 +11337,7 @@ __int64 nn_685bd0(__int64 a1, __int64 a2, __int64 a3, unsigned __int64 a4)
   }
   v25 = *(_QWORD*)(a1 + 11240);
   if ((unsigned __int64)(v25 + 2048) > *(_QWORD*)(a1 + 11248)) {
-    result = SdkRoutine_64b750(
+    result = nvidia_64b750_64b750(
         a1 + 11240, v25, 4LL * (unsigned int)(*(_DWORD*)(a1 + 11344) + 512)),
     v5 = COERCE_AS(__typeof__(v5),
                    PSEUDO_REGISTER(unsigned long long, "x3", "=r")),
@@ -11405,7 +11406,7 @@ LABEL_38:
     }
   }
   else {
-    result = SdkRoutine_689bc0(a1),
+    result = SdkHr_689bc0(a1),
     v5 = COERCE_AS(__typeof__(v5),
                    PSEUDO_REGISTER(unsigned long long, "x3", "=r")),
     v8 = COERCE_AS(__typeof__(v8),
@@ -11414,7 +11415,7 @@ LABEL_38:
       return result;
     }
   }
-  SdkRoutine_68a1d0(a1, 1u),
+  SdkHr_68a1d0(a1, 1u),
       v5 = COERCE_AS(__typeof__(v5),
                      PSEUDO_REGISTER(unsigned long long, "x3", "=r")),
       v8 = COERCE_AS(__typeof__(v8),
@@ -11423,8 +11424,8 @@ LABEL_38:
   v33 = *(_QWORD*)(a1 + 11240);
   if (*(_BYTE*)(v32 + 7928) == 1) {
     if ((unsigned __int64)(v33 + 36) > *(_QWORD*)(a1 + 11248)) {
-      SdkRoutine_64b750(a1 + 11240, v33,
-                        4LL * (unsigned int)(*(_DWORD*)(a1 + 11344) + 9)),
+      nvidia_64b750_64b750(a1 + 11240, v33,
+                           4LL * (unsigned int)(*(_DWORD*)(a1 + 11344) + 9)),
           v5 = COERCE_AS(__typeof__(v5),
                          PSEUDO_REGISTER(unsigned long long, "x3", "=r")),
           v8 = COERCE_AS(__typeof__(v8),
@@ -11441,8 +11442,8 @@ LABEL_38:
     *(_QWORD*)(a1 + 11240) = v33;
   }
   if ((unsigned __int64)(v33 + 4) > *(_QWORD*)(a1 + 11248)) {
-    SdkRoutine_64b750(a1 + 11240, v33,
-                      4LL * (unsigned int)(*(_DWORD*)(a1 + 11344) + 1)),
+    nvidia_64b750_64b750(a1 + 11240, v33,
+                         4LL * (unsigned int)(*(_DWORD*)(a1 + 11344) + 1)),
         v5 = COERCE_AS(__typeof__(v5),
                        PSEUDO_REGISTER(unsigned long long, "x3", "=r")),
         v8 = COERCE_AS(__typeof__(v8),
@@ -11457,7 +11458,7 @@ LABEL_38:
   }
   *(_DWORD*)v33 = v35;
   *(_QWORD*)(a1 + 11240) = v33 + 4;
-  return SdkRoutine_689bc0(a1);
+  return SdkHr_689bc0(a1);
 }
 
 __int64 nn_687020(__int64 a1, __int64 a2, int a3, int a4, int a5, __int64 a6,
@@ -11583,7 +11584,7 @@ __int64 nn_687020(__int64 a1, __int64 a2, int a3, int a4, int a5, __int64 a6,
     v109 = 1360 - v17;
   }
   v18 = (unsigned int)(v16 + 256);
-  v19 = SdkRoutine_6859f0(a1 + 5904, a1, (unsigned int)v18),
+  v19 = SdkHr_6859f0(a1 + 5904, a1, (unsigned int)v18),
   v34 = COERCE_AS(__typeof__(v34),
                   PSEUDO_REGISTER(unsigned long long, "x2", "=r"));
   v20 = *(_QWORD*)(a1 + 8);
@@ -11641,7 +11642,7 @@ __int64 nn_687020(__int64 a1, __int64 a2, int a3, int a4, int a5, __int64 a6,
   }
   v33 = a8;
   *(_DWORD*)(a7 + 16) = v32;
-  SdkRoutine_6a0900(a1, a7, a6),
+  nn_6a0900(a1, a7, a6),
       v34 = COERCE_AS(__typeof__(v34),
                       PSEUDO_REGISTER(unsigned long long, "x2", "=r"));
   if (a8 != 0) {
@@ -11700,8 +11701,8 @@ LABEL_44:
   v43 = var8[0];
   if (&var8[0][v41] > v44) {
     v45 = v37;
-    SdkRoutine_64b750(v37, (__int64)var8[0],
-                      4LL * (unsigned int)(*(_DWORD*)(a1 + 11344) + v41)),
+    nvidia_64b750_64b750(v37, (__int64)var8[0],
+                         4LL * (unsigned int)(*(_DWORD*)(a1 + 11344) + v41)),
         v34 = COERCE_AS(__typeof__(v34),
                         PSEUDO_REGISTER(unsigned long long, "x2", "=r"));
     v43 = *(_DWORD**)(a1 + 11240);
@@ -11844,7 +11845,7 @@ LABEL_44:
         v66[2] = HIDWORD(v105);
         v66[3] = v105;
         var8[0] = v66 + 4;
-        SdkRoutine_687a20(var8, a1, (__int64)v110),
+        SdkHr_687a20(var8, a1, (__int64)v110),
             v34 = COERCE_AS(__typeof__(v34),
                             PSEUDO_REGISTER(unsigned long long, "x2", "=r"));
         v70 = var8[0];
@@ -12013,9 +12014,9 @@ __int64 nn_6886c0(__int64 result, int a2)
   v3 = *(unsigned int**)result;
   v4 = result;
   if ((unsigned __int64)(*(_QWORD*)result + 4LL) > *(_QWORD*)(result + 8)) {
-    result =
-        SdkRoutine_64b750(result, (__int64)v3,
-                          4LL * (unsigned int)(*(_DWORD*)(result + 104) + 1));
+    result = nvidia_64b750_64b750(
+        result, (__int64)v3,
+        4LL * (unsigned int)(*(_DWORD*)(result + 104) + 1));
     v3 = *(unsigned int**)v4;
   }
   v5 = *(unsigned int*)(v4 + 24);
@@ -12024,10 +12025,10 @@ __int64 nn_6886c0(__int64 result, int a2)
   }
   *(_QWORD*)v4 = v3;
   if ((a2 & 0x80000000) == 0 && *(_DWORD*)(v4 + 24) != 2) {
-    result = (__int64)SdkRoutine_69aee0((int*)&v21, 20, 0, 4, 1, a2);
+    result = (__int64)SdkHr_69aee0((int*)&v21, 20, 0, 4, 1, a2);
     v6 = *(unsigned int**)v4;
     if ((unsigned __int64)(*(_QWORD*)v4 + 8LL) > *(_QWORD*)(v4 + 8)) {
-      result = SdkRoutine_64b750(
+      result = nvidia_64b750_64b750(
           v4, (__int64)v6, 4LL * (unsigned int)(*(_DWORD*)(v4 + 104) + 2));
       v6 = *(unsigned int**)v4;
     }
@@ -12044,8 +12045,8 @@ __int64 nn_6886c0(__int64 result, int a2)
     v3 = *(unsigned int**)v4;
   }
   if ((unsigned __int64)(v3 + 6) > *(_QWORD*)(v4 + 8)) {
-    result = SdkRoutine_64b750(v4, (__int64)v3,
-                               4LL * (unsigned int)(*(_DWORD*)(v4 + 104) + 6));
+    result = nvidia_64b750_64b750(
+        v4, (__int64)v3, 4LL * (unsigned int)(*(_DWORD*)(v4 + 104) + 6));
     v3 = *(unsigned int**)v4;
   }
   if ((a2 & 0x408) == 0) {
@@ -12097,7 +12098,7 @@ LABEL_27:
   *(_QWORD*)v4 = v3;
   if ((a2 & 0x100) != 0) {
   LABEL_28:
-    result = SdkRoutine_69a140(v4, 1, 1);
+    result = SdkHr_69a140(v4, 1, 1);
     v3 = *(unsigned int**)v4;
     if ((a2 & 0x408) == 0) {
       goto LABEL_36;
@@ -12149,11 +12150,11 @@ LABEL_36:
     v19 = *(unsigned int**)v4;
   }
   else {
-    result = (__int64)SdkRoutine_69aee0((int*)&v21, 21, 0, 4, 0, 0);
+    result = (__int64)SdkHr_69aee0((int*)&v21, 21, 0, 4, 0, 0);
     v17 = *(unsigned int**)v4;
     v18 = (int)v21;
     if ((unsigned __int64)(*(_QWORD*)v4 + 4LL) > *(_QWORD*)(v4 + 8)) {
-      result = SdkRoutine_64b750(
+      result = nvidia_64b750_64b750(
           v4, (__int64)v17, 4LL * (unsigned int)(*(_DWORD*)(v4 + 104) + 1));
       v17 = *(unsigned int**)v4;
     }
@@ -12162,8 +12163,8 @@ LABEL_36:
     *(_QWORD*)v4 = v19;
   }
   if ((unsigned __int64)(v19 + 1) > *(_QWORD*)(v4 + 8)) {
-    result = SdkRoutine_64b750(v4, (__int64)v19,
-                               4LL * (unsigned int)(*(_DWORD*)(v4 + 104) + 1));
+    result = nvidia_64b750_64b750(
+        v4, (__int64)v19, 4LL * (unsigned int)(*(_DWORD*)(v4 + 104) + 1));
     v19 = *(unsigned int**)v4;
   }
   v20 = *(unsigned int*)(v4 + 24);
@@ -12204,8 +12205,8 @@ int** nn_688a40(int** result, __int64 a2, __int64 a3, int a4, char a5)
       }
       v14 = (unsigned int)(v13 + 3) >> 2;
       if (&v6[v14 + 7] > v9[1]) {
-        SdkRoutine_64b750((__int64)v9, (__int64)v6,
-                          4LL * (*((_DWORD*)v9 + 26) + v14 + 7));
+        nvidia_64b750_64b750((__int64)v9, (__int64)v6,
+                             4LL * (*((_DWORD*)v9 + 26) + v14 + 7));
         v6 = *v9;
       }
       v11 = v6 + 5;
@@ -12315,7 +12316,7 @@ __int64 nn_688b60(__int64 a1, __int64 a2, __int64 a3, unsigned __int64 a4)
   *(_OWORD*)&v21_.v21[2] = v16;
   HIDWORD(v21_.v23[2]) = 1;
   *(_QWORD*)((char*)&v21_.v23[1] + 4) = 0x100000020LL;
-  result = SdkRoutine_688090(a1, (__int64)v21_.v21, v24, v14, 0, 1);
+  result = SdkHr_688090(a1, (__int64)v21_.v21, v24, v14, 0, 1);
   v18 = *(_WORD*)(a1 + 360);
   if ((v18 & 0x200) != 0) {
     result = nn_687020(a1, (__int64)v21_.v21,
@@ -12356,8 +12357,8 @@ double nn_695b00(__int64 a1, unsigned __int64 a2, unsigned int a3)
   v11 = *(_QWORD*)(a1 + 11248);
   *(_WORD*)(a1 + 360) |= 0x102u;
   if (v5 + 68 > v11) {
-    SdkRoutine_64b750(a1 + 11240, v5,
-                      4LL * (unsigned int)(*(_DWORD*)(a1 + 11344) + 17));
+    nvidia_64b750_64b750(a1 + 11240, v5,
+                         4LL * (unsigned int)(*(_DWORD*)(a1 + 11344) + 17));
     v5 = *(_QWORD*)(a1 + 11240);
     v3 = *(_DWORD**)(a1 + 16);
   }
@@ -12498,9 +12499,9 @@ __int64 nn_695c40(__int64 result, int a2, __int64* a3, __int64** a4, __int64 a5,
   v7 = *(_DWORD**)result;
   v11 = result;
   if ((unsigned __int64)(*(_QWORD*)result + 196LL) > *(_QWORD*)(result + 8)) {
-    result =
-        SdkRoutine_64b750(result, (__int64)v7,
-                          4LL * (unsigned int)(*(_DWORD*)(result + 104) + 49));
+    result = nvidia_64b750_64b750(
+        result, (__int64)v7,
+        4LL * (unsigned int)(*(_DWORD*)(result + 104) + 49));
     v7 = *(_DWORD**)v11;
   }
   v12 = (__int64)(v7 + 2);
@@ -12525,7 +12526,7 @@ __int64 nn_695c40(__int64 result, int a2, __int64* a3, __int64** a4, __int64 a5,
       v12 += 4;
     LABEL_26:
       if ((unsigned __int64)(v12 + 196) > *(_QWORD*)(v11 + 8)) {
-        result = SdkRoutine_64b750(
+        result = nvidia_64b750_64b750(
             v11, v12, 4LL * (unsigned int)(*(_DWORD*)(v11 + 104) + 49));
         v12 = *(_QWORD*)v11;
       }
@@ -12540,7 +12541,7 @@ __int64 nn_695c40(__int64 result, int a2, __int64* a3, __int64** a4, __int64 a5,
       if (*v18 != nullptr && (*v21 & 0x2000000000000000LL) != 0) {
         v22 = *v21 << 8 >> 56;
       LABEL_14:
-        result = SdkRoutine_66a6d0(v19, (__int64)&v88_.v88, v21);
+        result = nn_66a6d0(v19, (__int64)&v88_.v88, v21);
         v23 = v88_.v88;
         v24 = HIDWORD(v88_.v88);
         if (v88_.v92 == 2) {
@@ -12648,7 +12649,7 @@ LABEL_29:
     }
   }
   if ((unsigned __int64)(v12 + 196) > *(_QWORD*)(v11 + 8)) {
-    result = SdkRoutine_64b750(
+    result = nvidia_64b750_64b750(
         v11, v12, 4LL * (unsigned int)(*(_DWORD*)(v11 + 104) + 49));
     v12 = *(_QWORD*)v11;
   }
@@ -12659,11 +12660,11 @@ LABEL_29:
     goto LABEL_103;
   }
   if ((unsigned __int64)(v12 + 392) > *(_QWORD*)(v11 + 8)) {
-    SdkRoutine_64b750(v11, v12,
-                      4LL * (unsigned int)(*(_DWORD*)(v11 + 104) + 98));
+    nvidia_64b750_64b750(v11, v12,
+                         4LL * (unsigned int)(*(_DWORD*)(v11 + 104) + 98));
     v12 = *(_QWORD*)v11;
   }
-  SdkRoutine_66a6d0(v37, (__int64)&v88_.v88, a6);
+  nn_66a6d0(v37, (__int64)&v88_.v88, a6);
   v38 = v88_.v88;
   v39 = HIDWORD(v88_.v88);
   v40 = *((_DWORD*)SdkData_e89ba0 + 12 * SHIDWORD(v88_.v101) + 8);
@@ -12686,9 +12687,9 @@ LABEL_29:
   *(_DWORD*)(v12 + 36) = v45;
   *(_DWORD*)(v12 + 40) = v44;
   *(_DWORD*)(v12 + 44) = (unsigned __int16)v43;
-  result = SdkRoutine_66a500(*(_DWORD**)(v11 + 112), (__int64)&v81_.v81, v41,
-                             v42, v43, SHIDWORD(v88_.v101), *(char*)(v37 + 31),
-                             *(_WORD*)(v37 + 40));
+  result = SdkHr_66a500(*(_DWORD**)(v11 + 112), (__int64)&v81_.v81, v41, v42,
+                        v43, SHIDWORD(v88_.v101), *(char*)(v37 + 31),
+                        *(_WORD*)(v37 + 40));
   if (*(_DWORD*)(*(_QWORD*)(v11 + 112) + 7292LL) == 147371889) {
     v46 = v12 + 48;
     goto LABEL_96;
@@ -12714,7 +12715,7 @@ LABEL_29:
   *(int32x2_t*)(v12 + 52) = v50;
   *(_DWORD*)(v12 + 88) = -2147483149;
   *(_QWORD*)(v12 + 80) = 0x800005808000057FLL;
-  result = SdkRoutine_654120(*(_QWORD*)(v11 + 112));
+  result = SdkStub_654120(*(_QWORD*)(v11 + 112));
   if ((result & 1) == 0 || (*(_QWORD*)(v37 + 40) & 0x80) == 0) {
     LANES64(v54).n64_u64[0] = v88_.v101;
     v55 = false;
@@ -12850,7 +12851,7 @@ LABEL_96:
   v13 |= v68;
 LABEL_103:
   if ((unsigned __int64)(v46 + 196) > *(_QWORD*)(v11 + 8)) {
-    result = SdkRoutine_64b750(
+    result = nvidia_64b750_64b750(
         v11, v46, 4LL * (unsigned int)(*(_DWORD*)(v11 + 104) + 49));
     v46 = *(_QWORD*)v11;
   }
@@ -12950,9 +12951,9 @@ __int64 nn_696650(__int64 result, int a2)
       }
     }
     else {
-      result =
-          SdkRoutine_64b750(result, (__int64)v5,
-                            4LL * (unsigned int)(*(_DWORD*)(result + 104) + 1));
+      result = nvidia_64b750_64b750(
+          result, (__int64)v5,
+          4LL * (unsigned int)(*(_DWORD*)(result + 104) + 1));
       v5 = *(int**)v4;
       v2 = *(_DWORD*)(v4 + 24);
       if (v2 > 4) {
@@ -12966,13 +12967,13 @@ __int64 nn_696650(__int64 result, int a2)
     }
   LABEL_11:
     if (*(_DWORD*)(v4 + 24) != 2) {
-      result = (__int64)SdkRoutine_69aee0((int*)&v29, 20, 0, 4, 1, a2);
+      result = (__int64)SdkHr_69aee0((int*)&v29, 20, 0, 4, 1, a2);
       v6 = *(_DWORD*)(v4 + 24);
       v7 = v6 == 1 || v6 == 4;
       v8 = *(int**)v4;
       v9 = v7;
       if ((unsigned __int64)(v8 + 2) > *(_QWORD*)(v4 + 8)) {
-        result = SdkRoutine_64b750(
+        result = nvidia_64b750_64b750(
             v4, (__int64)v8, 4LL * (unsigned int)(*(_DWORD*)(v4 + 104) + 2));
         v8 = *(int**)v4;
       }
@@ -12995,7 +12996,7 @@ __int64 nn_696650(__int64 result, int a2)
       v5 = *(int**)v4;
     }
     if ((unsigned __int64)(v5 + 8) > *(_QWORD*)(v4 + 8)) {
-      result = SdkRoutine_64b750(
+      result = nvidia_64b750_64b750(
           v4, (__int64)v5, 4LL * (unsigned int)(*(_DWORD*)(v4 + 104) + 8));
       v5 = *(int**)v4;
     }
@@ -13069,14 +13070,14 @@ __int64 nn_696650(__int64 result, int a2)
               v27 = *(int**)v4;
             }
             else {
-              result = (__int64)SdkRoutine_69aee0((int*)&v29, 21, 1, 4, 0, 0);
+              result = (__int64)SdkHr_69aee0((int*)&v29, 21, 1, 4, 0, 0);
               v21 = *(_DWORD*)(v4 + 24);
               v22 = (int)v29;
               v23 = v21 == 1 || v21 == 4;
               v24 = *(int**)v4;
               v25 = v23;
               if ((unsigned __int64)(v24 + 1) > *(_QWORD*)(v4 + 8)) {
-                result = SdkRoutine_64b750(
+                result = nvidia_64b750_64b750(
                     v4, (__int64)v24,
                     4LL * (unsigned int)(*(_DWORD*)(v4 + 104) + 1));
                 v24 = *(int**)v4;
@@ -13092,7 +13093,7 @@ __int64 nn_696650(__int64 result, int a2)
               *(_QWORD*)v4 = v27;
             }
             if ((unsigned __int64)(v27 + 1) > *(_QWORD*)(v4 + 8)) {
-              result = SdkRoutine_64b750(
+              result = nvidia_64b750_64b750(
                   v4, (__int64)v27,
                   4LL * (unsigned int)(*(_DWORD*)(v4 + 104) + 1));
               v27 = *(int**)v4;
@@ -13143,7 +13144,7 @@ __int64 nn_696650(__int64 result, int a2)
           goto LABEL_58;
         }
       LABEL_50:
-        result = SdkRoutine_69a140(v4, 1, 1);
+        result = SdkHr_69a140(v4, 1, 1);
         v5 = *(int**)v4;
         if ((a2 & 0x408) == 0) {
           goto LABEL_58;
@@ -13356,8 +13357,8 @@ double nn_697a00(__int64 a1, __int64 a2, __int64* a3, int* a4, _DWORD* a5,
       if ((unsigned __int64)(*(_QWORD*)a1 + 164LL) > *(_QWORD*)(a1 + 8)) {
         v19 = a3;
         v20 = a5;
-        SdkRoutine_64b750(a1, *(_QWORD*)a1,
-                          4LL * (unsigned int)(*(_DWORD*)(a1 + 104) + 41)),
+        nvidia_64b750_64b750(a1, *(_QWORD*)a1,
+                             4LL * (unsigned int)(*(_DWORD*)(a1 + 104) + 41)),
             result = COERCE_AS(__typeof__(result),
                                PSEUDO_REGISTER(double, "d0", "=w"));
         a3 = v19;
@@ -13378,7 +13379,7 @@ double nn_697a00(__int64 a1, __int64 a2, __int64* a3, int* a4, _DWORD* a5,
         v22 = (__int64)(int)*(_QWORD*)(a2 + 40) >> 25;
       }
       v57 = v22;
-      SdkRoutine_66a6d0_alt1((int*)a2, (__int64)&v59_.v59, a3),
+      nn_66a6d0_alt1((int*)a2, (__int64)&v59_.v59, a3),
           result = COERCE_AS(__typeof__(result),
                              PSEUDO_REGISTER(double, "d0", "=w"));
       v23 = v59_.v59;
@@ -13633,8 +13634,8 @@ double nn_697e10(__int64 a1, __int64 a2, __int64* a3, int* a4, _DWORD* a5,
       if ((unsigned __int64)(*(_QWORD*)a1 + 164LL) > *(_QWORD*)(a1 + 8)) {
         v19 = a3;
         v20 = a5;
-        SdkRoutine_64b750(a1, *(_QWORD*)a1,
-                          4LL * (unsigned int)(*(_DWORD*)(a1 + 104) + 41)),
+        nvidia_64b750_64b750(a1, *(_QWORD*)a1,
+                             4LL * (unsigned int)(*(_DWORD*)(a1 + 104) + 41)),
             result = COERCE_AS(__typeof__(result),
                                PSEUDO_REGISTER(double, "d0", "=w"));
         a3 = v19;
@@ -13654,7 +13655,7 @@ double nn_697e10(__int64 a1, __int64 a2, __int64* a3, int* a4, _DWORD* a5,
         v21 = (__int64)(int)*(_QWORD*)(a2 + 40) >> 25;
       }
       v56 = v21;
-      SdkRoutine_66a6d0_alt1((int*)a2, (__int64)&v58_.v58, a3),
+      nn_66a6d0_alt1((int*)a2, (__int64)&v58_.v58, a3),
           result = COERCE_AS(__typeof__(result),
                              PSEUDO_REGISTER(double, "d0", "=w"));
       v22 = v58_.v58;
@@ -13909,8 +13910,8 @@ double nn_698210(__int64 a1, __int64 a2, __int64* a3, int* a4, _DWORD* a5,
       if ((unsigned __int64)(*(_QWORD*)a1 + 164LL) > *(_QWORD*)(a1 + 8)) {
         v19 = a3;
         v20 = a5;
-        SdkRoutine_64b750(a1, *(_QWORD*)a1,
-                          4LL * (unsigned int)(*(_DWORD*)(a1 + 104) + 41)),
+        nvidia_64b750_64b750(a1, *(_QWORD*)a1,
+                             4LL * (unsigned int)(*(_DWORD*)(a1 + 104) + 41)),
             result = COERCE_AS(__typeof__(result),
                                PSEUDO_REGISTER(double, "d0", "=w"));
         a3 = v19;
@@ -13930,7 +13931,7 @@ double nn_698210(__int64 a1, __int64 a2, __int64* a3, int* a4, _DWORD* a5,
         v21 = (__int64)(int)*(_QWORD*)(a2 + 40) >> 25;
       }
       v56 = v21;
-      SdkRoutine_66a6d0_alt1((int*)a2, (__int64)&v58_.v58, a3),
+      nn_66a6d0_alt1((int*)a2, (__int64)&v58_.v58, a3),
           result = COERCE_AS(__typeof__(result),
                              PSEUDO_REGISTER(double, "d0", "=w"));
       v22 = v58_.v58;
@@ -14439,7 +14440,8 @@ double nn_69a400(__int64 a1, char a2, unsigned int a3, __int64 a4)
 LABEL_19:
   v30 = *(_QWORD*)a1;
   if ((unsigned __int64)(*(_QWORD*)a1 + 16LL) > *(_QWORD*)(a1 + 8)) {
-    SdkRoutine_64b750(a1, v30, 4LL * (unsigned int)(*(_DWORD*)(a1 + 104) + 4));
+    nvidia_64b750_64b750(a1, v30,
+                         4LL * (unsigned int)(*(_DWORD*)(a1 + 104) + 4));
     v30 = *(_QWORD*)a1;
   }
   result = v32;
@@ -14495,8 +14497,8 @@ __int64 nn_69a740(__int64 result, unsigned int a2, unsigned int a3,
   v8 = (float**)result;
   if (*(_QWORD*)result + 4 * (unsigned __int64)(3 * a3) >
       *(_QWORD*)(result + 8)) {
-    result = SdkRoutine_64b750(result, (__int64)v5,
-                               4LL * (*(_DWORD*)(result + 104) + 3 * a3));
+    result = nvidia_64b750_64b750(result, (__int64)v5,
+                                  4LL * (*(_DWORD*)(result + 104) + 3 * a3));
     v5 = *v8;
   }
   if ((int)a3 < 1) {
@@ -14631,14 +14633,14 @@ __int64 nn_69a9a0(__int64 result, int* a2, __int64* a3)
   v5 = (__int64*)result;
   if ((unsigned __int64)(*(_QWORD*)result + 40LL) > *(_QWORD*)(result + 8)) {
     v6 = a3;
-    result =
-        SdkRoutine_64b750(result, *(_QWORD*)result,
-                          4LL * (unsigned int)(*(_DWORD*)(result + 104) + 10));
+    result = nvidia_64b750_64b750(
+        result, *(_QWORD*)result,
+        4LL * (unsigned int)(*(_DWORD*)(result + 104) + 10));
     a3 = v6;
     v3 = *v5;
   }
   if (a2 != nullptr) {
-    result = (__int64)SdkRoutine_66a6d0_alt1(a2, (__int64)v9_.v9, a3);
+    result = (__int64)nn_66a6d0_alt1(a2, (__int64)v9_.v9, a3);
     *(_DWORD*)v3 = 537396394;
     *(_QWORD*)(v3 + 4) = __ROR8__(v9_.v9[0], 32);
     v7 = v9_.v10;
@@ -14724,14 +14726,14 @@ __int64 nn_69abc0(_QWORD* a1)
     *v3 = 0;
     v3[1] = 0;
     v3[2] = 0;
-    SdkRoutine_6a10c0((__int64)(v3 + 4)),
+    SdkHr_6a10c0((__int64)(v3 + 4)),
         v10 = COERCE_AS(__typeof__(v10),
                         PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
         v9 = COERCE_AS(__typeof__(v9),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     v4[1] = a1;
     *(_DWORD*)v4 = 1;
-    if ((unsigned int)SdkRoutine_690f30((__int64)a1) >= 0x11201) {
+    if ((unsigned int)SdkHr_690f30((__int64)a1) >= 0x11201) {
       v5 = a1[945];
       v6 = *(_QWORD*)(v5 + 56);
       if (*(_DWORD*)(v5 + 32) == 0 && (*(_BYTE*)(v5 + 48) & 1) != 0) {
@@ -14740,13 +14742,13 @@ __int64 nn_69abc0(_QWORD* a1)
       else {
         v7 = *(_QWORD*)(v5 + 80);
       }
-      v8 = SdkRoutine_690f30((__int64)a1),
+      v8 = SdkHr_690f30((__int64)a1),
       v10 = COERCE_AS(__typeof__(v10),
                       PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
       v9 = COERCE_AS(__typeof__(v9),
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-      SdkRoutine_6a11f0((__int64)(v4 + 4), v8 - 70144, v6 + 68096, 256, 1,
-                        v7 + 68096),
+      SdkHr_6a11f0((__int64)(v4 + 4), v8 - 70144, v6 + 68096, 256, 1,
+                   v7 + 68096),
           v10 = COERCE_AS(__typeof__(v10),
                           PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
           v9 = COERCE_AS(__typeof__(v9),
@@ -14807,7 +14809,7 @@ __int64 nn_69abc0(_QWORD* a1)
   else {
     v19 = a1[909];
     if (v19 != 0) {
-      SdkRoutine_6a13c0((_QWORD*)(v19 + 32)),
+      SdkHr_6a13c0((_QWORD*)(v19 + 32)),
           v10 = COERCE_AS(__typeof__(v10),
                           PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
           v9 = COERCE_AS(__typeof__(v9),
@@ -14889,7 +14891,7 @@ __int64 nn_69af20(__int64 result)
                          PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       v7 = *(_QWORD*)(v2 + 7272);
       if (v7 != 0) {
-        SdkRoutine_6a13c0((_QWORD*)(v7 + 32)),
+        SdkHr_6a13c0((_QWORD*)(v7 + 32)),
             v10 = COERCE_AS(__typeof__(v10),
                             PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
             v4 = COERCE_AS(__typeof__(v4),
@@ -15345,7 +15347,7 @@ __int64 nn_69b9e0(__int64 a1, int a2, __int64 a3)
             *(_OWORD*)(v32 + 16) = *(_OWORD*)&v43[213];
             *(_OWORD*)(v32 + 32) = v30;
             *(_QWORD*)v32 = a1;
-            *(_DWORD*)(v32 + 8) = SdkRoutine_6a0c00(v29),
+            *(_DWORD*)(v32 + 8) = SdkHr_6a0c00(v29),
                              v33 = COERCE_AS(__typeof__(v33),
                                              PSEUDO_REGISTER(unsigned long long,
                                                              "x1", "=r")),
@@ -15607,7 +15609,7 @@ int8x8_t nn_69d490(int8x8_t* a1)
   unsigned int v3;
   int8x8_t result;
 
-  v2 = (unsigned int)SdkRoutine_6a0c20(LANES64(a1[2]).n64_i32[0]) == 5;
+  v2 = (unsigned int)SdkHr_6a0c20(LANES64(a1[2]).n64_i32[0]) == 5;
   LANES64(a1[2]).n64_u32[1] = 0;
   v3 = v2;
   LANES64(result).n64_u64[0] =
@@ -15653,8 +15655,9 @@ double nn_69d8e0(__int64 a1, int a2)
         v7 = *(_QWORD*)(a1 + 11240);
         if ((unsigned __int64)(v7 + 48) > *(_QWORD*)(a1 + 11248)) {
           v8 = a1;
-          SdkRoutine_64b750(a1 + 11240, v7,
-                            4LL * (unsigned int)(*(_DWORD*)(a1 + 11344) + 12)),
+          nvidia_64b750_64b750(a1 + 11240, v7,
+                               4LL *
+                                   (unsigned int)(*(_DWORD*)(a1 + 11344) + 12)),
               result = COERCE_AS(__typeof__(result),
                                  PSEUDO_REGISTER(double, "d0", "=w"));
           v7 = *(_QWORD*)(v8 + 11240);

@@ -59,13 +59,13 @@ __int64 NvTegraSysGetChipIdRev_plt(void);
 __int64 NvTegraSysGetChipId_plt(void);
 __int64 NvTegraSysGetProductionMode_plt(void);
 __int64 NvTegraSysInit_plt(_QWORD);
-__int64 SdkRoutine_616510(_QWORD*, __int64);
-unsigned __int128 SdkRoutine_616510_pair(_QWORD*,
-                                         __int64) __asm__("SdkRoutine_616510");
-__int64 SdkRoutine_6165a0(_QWORD, _QWORD);
-__int64 SdkRoutine_617b40(_QWORD);
-__int64 SdkRoutine_617f10(_QWORD);
-__int64 SdkRoutine_61d3a0(_QWORD);
+__int64 graphics_616510_616510(_QWORD*, __int64);
+unsigned __int128
+SdkRoutine_616510_pair(_QWORD*, __int64) __asm__("graphics_616510_616510");
+__int64 SdkStub_6165a0(_QWORD, _QWORD);
+__int64 SdkStub_617b40(_QWORD);
+__int64 SdkHr_617f10(_QWORD);
+__int64 nvidia_61d3a0(_QWORD);
 __int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
 __int64 memset_plt(void* this_, void*, int, unsigned __int64);
 __int64 memset_plt_alt1(void* this_, void*, int) __asm__("memset_plt");
@@ -2729,7 +2729,7 @@ __int64 nvidia_617550(__int64 a1)
   _QWORD v12[7];
   int v13;
 
-  v2 = SdkRoutine_617f10(a1 + 1192);
+  v2 = SdkHr_617f10(a1 + 1192);
   if (v2 != 0 || (v2 = nvidia_618460_alt1(a1 + 1256)) != 0) {
     v3 = v2;
     v4 = a1 + 4952;
@@ -2741,7 +2741,7 @@ __int64 nvidia_617550(__int64 a1)
       v4 = a1 + 4952;
     }
     else {
-      v3 = SdkRoutine_61d3a0(a1 + 4952);
+      v3 = nvidia_61d3a0(a1 + 4952);
       if (v3 == 0) {
         nvidia_6176c0_alt1((void*)v12, a1 + 8, a1 + 64);
         v6 = v12[5];
@@ -2764,7 +2764,7 @@ __int64 nvidia_617550(__int64 a1)
     }
   }
   if ((unsigned int)nvidia_61d630(v4) == 0 &&
-      (unsigned int)SdkRoutine_617b40(a1 + 1288) == 0 &&
+      (unsigned int)SdkStub_617b40(a1 + 1288) == 0 &&
       (unsigned int)nvidia_6185c0_alt1(a1 + 1256) == 0) {
     nvidia_617fc0_alt1(a1 + 1192);
   }
@@ -2777,7 +2777,7 @@ __int64 nvidia_617660(__int64 a1)
 
   result = nvidia_61d630(a1 + 4952);
   if ((_DWORD)result == 0) {
-    result = SdkRoutine_617b40(a1 + 1288);
+    result = SdkStub_617b40(a1 + 1288);
     if ((_DWORD)result == 0) {
       result = nvidia_6185c0_alt1(a1 + 1256);
       if ((_DWORD)result == 0) {
@@ -3667,7 +3667,7 @@ LABEL_4:
   if (v1 != 0 && v6 == 0) {
   LABEL_17:
     v14 = nvidia_617a80_alt1(a1 + 8);
-    SdkRoutine_6165a0(v14, *(_QWORD*)(a1 + 16));
+    SdkStub_6165a0(v14, *(_QWORD*)(a1 + 16));
     *(_QWORD*)(a1 + 16) = 0;
     *(_DWORD*)(a1 + 24) = 0;
   }
@@ -4447,7 +4447,7 @@ __int64 nvidia_6195f0(__int64 a1)
     }
   LABEL_7:
     v4 = nvidia_617a80_alt1(a1 + 32);
-    SdkRoutine_6165a0(v4, *(_QWORD*)(a1 + 40));
+    SdkStub_6165a0(v4, *(_QWORD*)(a1 + 40));
     *(_QWORD*)(a1 + 40) = 0;
     *(_DWORD*)(a1 + 48) = 0;
     goto LABEL_8;

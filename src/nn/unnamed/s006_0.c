@@ -10,57 +10,58 @@ extern __int64 SdkData_e89760;
 
 extern __int64 SdkData_e89768;
 
-__int64 SdkRoutine_82dd20(_QWORD);
+__int64 std_libcpp_locale_guard_dtor(_QWORD);
 
-__int64 SdkRoutine_83db20(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 SdkHr_83db20_83db20(_QWORD, _QWORD, _QWORD, _QWORD);
 
-__int64 SdkRoutine_83e420(_QWORD, _QWORD);
+__int64 SdkHr_83e420(_QWORD, _QWORD);
 
-__int64 SdkRoutine_83ff70(_QWORD);
+__int64 SdkStub_83ff70(_QWORD);
 
-__int64 SdkRoutine_841700(_QWORD);
+__int64 SdkHr_841700_841700(_QWORD);
 
-__int64 SdkRoutine_841a00(_QWORD);
+__int64 anonymous_itanium_demangle_NonTypeTemplateParamDecl_printRight(_QWORD);
 
-__int64 SdkRoutine_841f10(_QWORD, _QWORD);
+__int64 SdkHr_841f10(_QWORD, _QWORD);
 
-__int64 SdkRoutine_842d00(__int64, __int64);
+__int64 SdkHr_842d00_842d00(__int64, __int64);
 
-__int64 SdkRoutine_844f90(_QWORD);
+__int64 SdkHr_844f90_844f90(_QWORD);
 
-__int64 SdkRoutine_849500(_QWORD);
+__int64 SdkHr_849500_849500(_QWORD);
 
-__int64 SdkRoutine_849660(_QWORD);
+__int64 anonymous_itanium_demangle_AbstractManglingParser_make_849660(_QWORD);
 
-__int64 SdkRoutine_84a900(_QWORD);
+__int64 SdkHr_84a900_84a900(_QWORD);
 
-__int64 SdkRoutine_84ade0(_QWORD, _QWORD, _QWORD);
+__int64 anonymous_itanium_demangle_ReferenceType_collapse(_QWORD, _QWORD,
+                                                          _QWORD);
 
 void __attribute__((noreturn)) SdkRoutine_84c1f0(const char*, ...);
 
-__int64 SdkRoutine_856130(_QWORD, _QWORD, _QWORD);
+__int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
 
-__int64 SdkRoutine_857220(_QWORD, _QWORD);
+__int64 operator_delete_sized_plt(_QWORD, _QWORD);
 
-__int64 SdkRoutine_857810(_QWORD);
+__int64 abort_plt(_QWORD);
 
-__int64 SdkRoutine_8578d0(_QWORD);
+__int64 malloc_plt(_QWORD);
 
-__int64 SdkRoutine_858a50(_QWORD, _QWORD, _QWORD);
+__int64 memmove_plt(_QWORD, _QWORD, _QWORD);
 
-__int64 SdkRoutine_858b30(_QWORD, _QWORD, const char*, ...);
+__int64 snprintf_plt(_QWORD, _QWORD, const char*, ...);
 
-__int64 SdkRoutine_859610(_QWORD);
+__int64 realloc_plt(_QWORD);
 
-void SdkRoutine_85c8b0(void*, void*);
+void SdkHr_85c8b0(void*, void*);
 
-__int64 SdkRoutine_87c0e0(_QWORD);
+__int64 freelocale_plt(_QWORD);
 
-__int64 SdkRoutine_87c790(_QWORD);
+__int64 Unwind_Resume_plt(_QWORD);
 
-__int64 SdkRoutine_87c9c0(_QWORD);
+__int64 std_shared_count_dtor_plt(_QWORD);
 
-__int64 SdkRoutine_87cb10(_QWORD);
+__int64 std_wstring_dtor_plt(_QWORD);
 
 void __attribute__((noreturn)) SdkHr_829060(__int64 a1)
 {
@@ -71,16 +72,16 @@ void __attribute__((noreturn)) SdkHr_829060(__int64 a1)
   __int64 v6;
   __int64 v7;
 
-  SdkRoutine_87cb10(v1);
-  v4 = SdkRoutine_87c790(a1);
-  SdkRoutine_82dd20(v2 - 16);
-  v5 = SdkRoutine_87c790(v4);
-  SdkRoutine_87cb10(v1);
-  v6 = SdkRoutine_87c790(v5);
-  SdkRoutine_87cb10(v1);
-  v7 = SdkRoutine_87c790(v6);
-  SdkRoutine_87cb10(v1);
-  SdkRoutine_87c790(v7);
+  std_wstring_dtor_plt(v1);
+  v4 = Unwind_Resume_plt(a1);
+  std_libcpp_locale_guard_dtor(v2 - 16);
+  v5 = Unwind_Resume_plt(v4);
+  std_wstring_dtor_plt(v1);
+  v6 = Unwind_Resume_plt(v5);
+  std_wstring_dtor_plt(v1);
+  v7 = Unwind_Resume_plt(v6);
+  std_wstring_dtor_plt(v1);
+  Unwind_Resume_plt(v7);
   __udf(0);
 }
 
@@ -90,14 +91,14 @@ __int64 SdkHr_82f0e0(__int64 a1)
   void* v3;
 
   *(_QWORD*)a1 = SdkData_e89768 + 16;
-  SdkRoutine_87c0e0(*(_QWORD*)(a1 + 32));
+  freelocale_plt(*(_QWORD*)(a1 + 32));
   v3 = *(void**)(a1 + 16);
   *(_QWORD*)a1 = SdkData_e89760 + 16;
   if (v3 != nullptr && (*(_BYTE*)(a1 + 24) & 1) != 0) {
-    SdkRoutine_85c8b0(v3, v2);
+    SdkHr_85c8b0(v3, v2);
   }
-  SdkRoutine_87c9c0(a1);
-  return SdkRoutine_857220(a1, 40);
+  std_shared_count_dtor_plt(a1);
+  return operator_delete_sized_plt(a1, 40);
 }
 
 __int64 SdkHr_837370(_QWORD* a1, _QWORD* a2)
@@ -133,15 +134,15 @@ __int64 SdkHr_837370(_QWORD* a1, _QWORD* a2)
         v11 = v10;
       }
       a2[3] = v11;
-      v12 = SdkRoutine_859610(v9);
+      v12 = realloc_plt(v9);
       a2[1] = v12;
       if (v12 == 0) {
-        SdkRoutine_857810(0);
+        abort_plt(0);
         __udf(0);
       }
       v5 = a2[2];
     }
-    SdkRoutine_856130(v12 + v5, v7, v2);
+    memcpy_plt(v12 + v5, v7, v2);
     a2[2] += v2;
   }
   v13 = a1[4];
@@ -187,7 +188,7 @@ __int64 SdkHr_837470(__int64 a1, _QWORD* a2)
       v9 = v8;
     }
     a2[3] = v9;
-    v10 = SdkRoutine_859610(v6);
+    v10 = realloc_plt(v6);
     a2[1] = v10;
     if (v10 == 0) {
       goto LABEL_19;
@@ -214,14 +215,14 @@ __int64 SdkHr_837470(__int64 a1, _QWORD* a2)
       v17 = v16;
     }
     a2[3] = v17;
-    v10 = SdkRoutine_859610(v14);
+    v10 = realloc_plt(v14);
     a2[1] = v10;
     if (v10 != 0) {
       v12 = a2[2];
       goto LABEL_17;
     }
   LABEL_19:
-    SdkRoutine_857810(v10);
+    abort_plt(v10);
     __udf(0);
   }
   v10 = a2[1];
@@ -267,15 +268,15 @@ __int64 SdkHr_837920(__int64 result, _QWORD* a2)
         v10 = v9;
       }
       a2[3] = v10;
-      v11 = SdkRoutine_859610(v8);
+      v11 = realloc_plt(v8);
       a2[1] = v11;
       if (v11 == 0) {
-        SdkRoutine_857810(0);
+        abort_plt(0);
         __udf(0);
       }
       v3 = a2[2];
     }
-    result = SdkRoutine_856130(v11 + v3, v5, v2);
+    result = memcpy_plt(v11 + v3, v5, v2);
     a2[2] += v2;
   }
   return result;
@@ -325,10 +326,10 @@ __int64 SdkHr_8379c0(__int64 a1, _QWORD* a2)
         v12 = 2 * v8;
       }
       a2[3] = v12;
-      v13 = SdkRoutine_859610(v10);
+      v13 = realloc_plt(v10);
       a2[1] = v13;
       if (v13 == 0) {
-        SdkRoutine_857810(0);
+        abort_plt(0);
         __udf(0);
       }
       v7 = a2[2];
@@ -362,26 +363,26 @@ __int64* SdkHr_839020(__int64* result, __int64 a2)
     v5 = result;
     v6 = (__int64)v2 - *result;
     if ((__int64*)*result == result + 3) {
-      result = (__int64*)SdkRoutine_8578d0(2 * v6);
+      result = (__int64*)malloc_plt(2 * v6);
       if (result == nullptr) {
         goto LABEL_11;
       }
       v7 = (__int64)result;
       if (v2 != v3) {
         v8 = result;
-        SdkRoutine_858a50(result, v3, v6);
+        memmove_plt(result, v3, v6);
         v7 = (__int64)v8;
       }
       result = v5;
       *v5 = v7;
     }
     else {
-      v7 = SdkRoutine_859610(*result);
+      v7 = realloc_plt(*result);
       result = v5;
       *v5 = v7;
       if (v7 == 0) {
       LABEL_11:
-        SdkRoutine_857810(result);
+        abort_plt(result);
         __udf(0);
       }
     }
@@ -470,7 +471,7 @@ LABEL_47:
       v42 = 2 * v38;
     }
     *(_QWORD*)(a2 + 24) = v42;
-    result = SdkRoutine_859610(v40);
+    result = realloc_plt(v40);
     *(_QWORD*)(a2 + 8) = result;
     if (result == 0) {
       goto LABEL_55;
@@ -489,7 +490,7 @@ LABEL_3:
   else {
     v6 = *(_BYTE*)(a1 + 9) & 0x3F;
   }
-  SdkRoutine_83db20(*(_QWORD*)(a1 + 16), a2, v6, v5 != 17);
+  SdkHr_83db20_83db20(*(_QWORD*)(a1 + 16), a2, v6, v5 != 17);
   if (*(_QWORD*)(a1 + 32) == 1 && *(_BYTE*)(v7 = *(_QWORD*)(a1 + 24)) == 44) {
     v8 = 1;
     v9 = *(_QWORD*)(a2 + 16);
@@ -518,7 +519,7 @@ LABEL_3:
         v18 = v17;
       }
       *(_QWORD*)(a2 + 24) = v18;
-      result = SdkRoutine_859610(v15);
+      result = realloc_plt(v15);
       *(_QWORD*)(a2 + 8) = result;
       if (result == 0) {
         goto LABEL_55;
@@ -555,14 +556,14 @@ LABEL_3:
     v23 = v22;
   }
   *(_QWORD*)(a2 + 24) = v23;
-  result = SdkRoutine_859610(v21);
+  result = realloc_plt(v21);
   *(_QWORD*)(a2 + 8) = result;
   if (result == 0) {
     goto LABEL_55;
   }
   v9 = *(_QWORD*)(a2 + 16);
 LABEL_28:
-  SdkRoutine_856130(result + v9, v7, v8);
+  memcpy_plt(result + v9, v7, v8);
   v24 = *(_QWORD*)(a2 + 24);
   v25 = *(_QWORD*)(a2 + 16) + v8;
   *(_QWORD*)(a2 + 16) = v25;
@@ -580,7 +581,7 @@ LABEL_29:
     v29 = v28;
   }
   *(_QWORD*)(a2 + 24) = v29;
-  result = SdkRoutine_859610(v26);
+  result = realloc_plt(v26);
   *(_QWORD*)(a2 + 8) = result;
   if (result == 0) {
     goto LABEL_55;
@@ -590,7 +591,7 @@ LABEL_36:
   *(_BYTE*)(result + v25) = 32;
   v30 = *(_QWORD*)(a1 + 40);
   ++*(_QWORD*)(a2 + 16);
-  result = SdkRoutine_83db20(v30, a2, *(_BYTE*)(a1 + 9) & 0x3F, v5 == 17);
+  result = SdkHr_83db20_83db20(v30, a2, *(_BYTE*)(a1 + 9) & 0x3F, v5 == 17);
   if (v4 == 0) {
     return result;
   }
@@ -611,11 +612,11 @@ LABEL_36:
     v36 = 2 * v32;
   }
   *(_QWORD*)(a2 + 24) = v36;
-  result = SdkRoutine_859610(v34);
+  result = realloc_plt(v34);
   *(_QWORD*)(a2 + 8) = result;
   if (result == 0) {
   LABEL_55:
-    SdkRoutine_857810(result);
+    abort_plt(result);
     __udf(0);
   }
   v31 = *(_QWORD*)(a2 + 16);
@@ -660,7 +661,7 @@ __int64 SdkHr_83db20(__int64 a1, __int64 a2, unsigned __int8 a3, char a4)
         v12 = 2 * v8;
       }
       *(_QWORD*)(a2 + 24) = v12;
-      result = SdkRoutine_859610(v10);
+      result = realloc_plt(v10);
       *(_QWORD*)(a2 + 8) = result;
       if (result == 0) {
         goto LABEL_22;
@@ -691,7 +692,7 @@ __int64 SdkHr_83db20(__int64 a1, __int64 a2, unsigned __int8 a3, char a4)
       v18 = 2 * v14;
     }
     *(_QWORD*)(a2 + 24) = v18;
-    result = SdkRoutine_859610(v16);
+    result = realloc_plt(v16);
     *(_QWORD*)(a2 + 8) = result;
     if (result != 0) {
       v13 = *(_QWORD*)(a2 + 16);
@@ -702,7 +703,7 @@ __int64 SdkHr_83db20(__int64 a1, __int64 a2, unsigned __int8 a3, char a4)
       return result;
     }
   LABEL_22:
-    SdkRoutine_857810(result);
+    abort_plt(result);
     __udf(0);
   }
   result = (*(__int64 (**)(__int64, __int64))(*(_QWORD*)a2 + 16LL))(a2, a1);
@@ -782,7 +783,7 @@ __int64 SdkHr_83e0a0(__int64 a1, __int64 a2)
         v9 = v8;
       }
       *(_QWORD*)(a2 + 24) = v9;
-      result = SdkRoutine_859610(v6);
+      result = realloc_plt(v6);
       *(_QWORD*)(a2 + 8) = result;
       if (result == 0) {
         goto LABEL_68;
@@ -808,7 +809,7 @@ __int64 SdkHr_83e0a0(__int64 a1, __int64 a2)
       v15 = v14;
     }
     *(_QWORD*)(a2 + 24) = v15;
-    result = SdkRoutine_859610(v12);
+    result = realloc_plt(v12);
     *(_QWORD*)(a2 + 8) = result;
     if (result == 0) {
       goto LABEL_68;
@@ -836,7 +837,7 @@ __int64 SdkHr_83e0a0(__int64 a1, __int64 a2)
         v22 = 2 * v20;
       }
       *(_QWORD*)(a2 + 24) = v22;
-      result = SdkRoutine_859610(v21);
+      result = realloc_plt(v21);
       *(_QWORD*)(a2 + 8) = result;
       if (result == 0) {
         goto LABEL_68;
@@ -864,7 +865,7 @@ __int64 SdkHr_83e0a0(__int64 a1, __int64 a2)
         v27 = 2 * v23;
       }
       *(_QWORD*)(a2 + 24) = v27;
-      result = SdkRoutine_859610(v25);
+      result = realloc_plt(v25);
       *(_QWORD*)(a2 + 8) = result;
       if (result == 0) {
         goto LABEL_68;
@@ -874,7 +875,7 @@ __int64 SdkHr_83e0a0(__int64 a1, __int64 a2)
     }
     *(_QWORD*)(a2 + 16) = v24;
     *(_BYTE*)(result + v19) = 40;
-    SdkRoutine_83e420(a1 + 16, a2);
+    SdkHr_83e420(a1 + 16, a2);
     --*(_DWORD*)(a2 + 40);
     v28 = *(_QWORD*)(a2 + 16);
     v29 = *(_QWORD*)(a2 + 24);
@@ -892,7 +893,7 @@ __int64 SdkHr_83e0a0(__int64 a1, __int64 a2)
         v33 = 2 * v29;
       }
       *(_QWORD*)(a2 + 24) = v33;
-      result = SdkRoutine_859610(v31);
+      result = realloc_plt(v31);
       *(_QWORD*)(a2 + 8) = result;
       if (result == 0) {
         goto LABEL_68;
@@ -919,7 +920,7 @@ __int64 SdkHr_83e0a0(__int64 a1, __int64 a2)
       v38 = v37;
     }
     *(_QWORD*)(a2 + 24) = v38;
-    result = SdkRoutine_859610(v35);
+    result = realloc_plt(v35);
     *(_QWORD*)(a2 + 8) = result;
     if (result == 0) {
       goto LABEL_68;
@@ -951,7 +952,7 @@ __int64 SdkHr_83e0a0(__int64 a1, __int64 a2)
         v45 = 2 * v41;
       }
       *(_QWORD*)(a2 + 24) = v45;
-      result = SdkRoutine_859610(v43);
+      result = realloc_plt(v43);
       *(_QWORD*)(a2 + 8) = result;
       if (result == 0) {
         goto LABEL_68;
@@ -961,7 +962,7 @@ __int64 SdkHr_83e0a0(__int64 a1, __int64 a2)
     }
     *(_QWORD*)(a2 + 16) = v42;
     *(_BYTE*)(result + v40) = 40;
-    SdkRoutine_83e420(a1 + 40, a2);
+    SdkHr_83e420(a1 + 40, a2);
     --*(_DWORD*)(a2 + 40);
     v46 = *(_QWORD*)(a2 + 16);
     v47 = *(_QWORD*)(a2 + 24);
@@ -979,7 +980,7 @@ __int64 SdkHr_83e0a0(__int64 a1, __int64 a2)
       v51 = 2 * v47;
     }
     *(_QWORD*)(a2 + 24) = v51;
-    result = SdkRoutine_859610(v49);
+    result = realloc_plt(v49);
     *(_QWORD*)(a2 + 8) = result;
     if (result != 0) {
       v46 = *(_QWORD*)(a2 + 16);
@@ -990,8 +991,8 @@ __int64 SdkHr_83e0a0(__int64 a1, __int64 a2)
       return result;
     }
   LABEL_68:
-    v52 = SdkRoutine_857810(result);
-    return SdkRoutine_83e420(v52, v53);
+    v52 = abort_plt(result);
+    return SdkHr_83e420(v52, v53);
   }
   return result;
 }
@@ -1042,7 +1043,7 @@ __int64 SdkHr_83e550(__int64 a1, _QWORD* a2)
         v9 = v8;
       }
       a2[3] = v9;
-      v10 = SdkRoutine_859610(v6);
+      v10 = realloc_plt(v6);
       a2[1] = v10;
       if (v10 == 0) {
         goto LABEL_35;
@@ -1068,7 +1069,7 @@ __int64 SdkHr_83e550(__int64 a1, _QWORD* a2)
       v15 = v14;
     }
     a2[3] = v15;
-    v10 = SdkRoutine_859610(v12);
+    v10 = realloc_plt(v12);
     a2[1] = v10;
     if (v10 == 0) {
       goto LABEL_35;
@@ -1096,7 +1097,7 @@ __int64 SdkHr_83e550(__int64 a1, _QWORD* a2)
         v22 = 2 * v20;
       }
       a2[3] = v22;
-      v10 = SdkRoutine_859610(v21);
+      v10 = realloc_plt(v21);
       a2[1] = v10;
       if (v10 == 0) {
         goto LABEL_35;
@@ -1119,7 +1120,7 @@ __int64 SdkHr_83e550(__int64 a1, _QWORD* a2)
       v27 = 2 * v23;
     }
     a2[3] = v27;
-    v10 = SdkRoutine_859610(v25);
+    v10 = realloc_plt(v25);
     a2[1] = v10;
     if (v10 != 0) {
       v19 = a2[2];
@@ -1127,7 +1128,7 @@ __int64 SdkHr_83e550(__int64 a1, _QWORD* a2)
       goto LABEL_33;
     }
   LABEL_35:
-    SdkRoutine_857810(v10);
+    abort_plt(v10);
     __udf(0);
   }
   v10 = a2[1];
@@ -1191,14 +1192,14 @@ __int64 SdkHr_83eea0(_QWORD* a1, __int64 a2)
         v10 = 2 * v7;
       }
       *(_QWORD*)(a2 + 24) = v10;
-      result = SdkRoutine_859610(v9);
+      result = realloc_plt(v9);
       *(_QWORD*)(a2 + 8) = result;
       if (result == 0) {
         goto LABEL_35;
       }
       v3 = *(_QWORD*)(a2 + 16);
     }
-    SdkRoutine_856130(result + v3, v6, v2);
+    memcpy_plt(result + v3, v6, v2);
     v3 = *(_QWORD*)(a2 + 16) + v2;
     *(_QWORD*)(a2 + 16) = v3;
   }
@@ -1218,7 +1219,7 @@ __int64 SdkHr_83eea0(_QWORD* a1, __int64 a2)
       v16 = 2 * v12;
     }
     *(_QWORD*)(a2 + 24) = v16;
-    result = SdkRoutine_859610(v14);
+    result = realloc_plt(v14);
     *(_QWORD*)(a2 + 8) = result;
     if (result == 0) {
       goto LABEL_35;
@@ -1246,7 +1247,7 @@ __int64 SdkHr_83eea0(_QWORD* a1, __int64 a2)
       v22 = 2 * v19;
     }
     *(_QWORD*)(a2 + 24) = v22;
-    result = SdkRoutine_859610(v20);
+    result = realloc_plt(v20);
     *(_QWORD*)(a2 + 8) = result;
     if (result == 0) {
       goto LABEL_35;
@@ -1283,17 +1284,17 @@ __int64 SdkHr_83eea0(_QWORD* a1, __int64 a2)
       v31 = v30;
     }
     *(_QWORD*)(a2 + 24) = v31;
-    result = SdkRoutine_859610(v29);
+    result = realloc_plt(v29);
     *(_QWORD*)(a2 + 8) = result;
     if (result != 0) {
       v25 = *(_QWORD*)(a2 + 16);
     LABEL_34:
-      result = SdkRoutine_856130(result + v25, v27, v24);
+      result = memcpy_plt(result + v25, v27, v24);
       *(_QWORD*)(a2 + 16) += v24;
       return result;
     }
   LABEL_35:
-    SdkRoutine_857810(result);
+    abort_plt(result);
     __udf(0);
   }
   return result;
@@ -1373,7 +1374,7 @@ __int64 SdkHr_83fc40(__int64 result, __int64 a2)
       v8 = 2 * v5;
     }
     *(_QWORD*)(a2 + 24) = v8;
-    result = SdkRoutine_859610(v6);
+    result = realloc_plt(v6);
     *(_QWORD*)(a2 + 8) = result;
     if (result == 0) {
       goto LABEL_64;
@@ -1402,14 +1403,14 @@ __int64 SdkHr_83fc40(__int64 result, __int64 a2)
         v17 = 2 * v14;
       }
       *(_QWORD*)(a2 + 24) = v17;
-      result = SdkRoutine_859610(v16);
+      result = realloc_plt(v16);
       *(_QWORD*)(a2 + 8) = result;
       if (result == 0) {
         goto LABEL_64;
       }
       v11 = *(_QWORD*)(a2 + 16);
     }
-    SdkRoutine_856130(result + v11, v13, v10);
+    memcpy_plt(result + v11, v13, v10);
     v11 = *(_QWORD*)(a2 + 16) + v10;
     *(_QWORD*)(a2 + 16) = v11;
     goto LABEL_18;
@@ -1439,7 +1440,7 @@ LABEL_18:
       v22 = 2 * v18;
     }
     *(_QWORD*)(a2 + 24) = v22;
-    result = SdkRoutine_859610(v20);
+    result = realloc_plt(v20);
     *(_QWORD*)(a2 + 8) = result;
     if (result == 0) {
       goto LABEL_64;
@@ -1472,14 +1473,14 @@ LABEL_26:
         v38 = v37;
       }
       *(_QWORD*)(a2 + 24) = v38;
-      result = SdkRoutine_859610(v36);
+      result = realloc_plt(v36);
       *(_QWORD*)(a2 + 8) = result;
       if (result == 0) {
         goto LABEL_64;
       }
       v33 = *(_QWORD*)(a2 + 16);
     }
-    result = SdkRoutine_856130(result + v33, v23, v32);
+    result = memcpy_plt(result + v33, v23, v32);
     v47 = *(_QWORD*)(a2 + 16) + v32;
   LABEL_52:
     *(_QWORD*)(a2 + 16) = v47;
@@ -1507,7 +1508,7 @@ LABEL_26:
     v28 = 2 * v25;
   }
   *(_QWORD*)(a2 + 24) = v28;
-  result = SdkRoutine_859610(v26);
+  result = realloc_plt(v26);
   *(_QWORD*)(a2 + 8) = result;
   if (result == 0) {
     goto LABEL_64;
@@ -1536,14 +1537,14 @@ LABEL_26:
         v46 = v45;
       }
       *(_QWORD*)(a2 + 24) = v46;
-      result = SdkRoutine_859610(v44);
+      result = realloc_plt(v44);
       *(_QWORD*)(a2 + 8) = result;
       if (result == 0) {
         goto LABEL_64;
       }
       v40 = *(_QWORD*)(a2 + 16);
     }
-    result = SdkRoutine_856130(result + v40, v42 + 1, v31);
+    result = memcpy_plt(result + v40, v42 + 1, v31);
     v47 = *(_QWORD*)(a2 + 16) + v31;
     goto LABEL_52;
   }
@@ -1567,18 +1568,18 @@ LABEL_53:
       v55 = v54;
     }
     *(_QWORD*)(a2 + 24) = v55;
-    result = SdkRoutine_859610(v53);
+    result = realloc_plt(v53);
     *(_QWORD*)(a2 + 8) = result;
     if (result != 0) {
       v49 = *(_QWORD*)(a2 + 16);
     LABEL_62:
-      result = SdkRoutine_856130(result + v49, v51, v48);
+      result = memcpy_plt(result + v49, v51, v48);
       *(_QWORD*)(a2 + 16) += v48;
       return result;
     }
   LABEL_64:
-    v56 = SdkRoutine_857810(result);
-    return SdkRoutine_83ff70(v56);
+    v56 = abort_plt(result);
+    return SdkStub_83ff70(v56);
   }
   return result;
 }
@@ -1953,7 +1954,7 @@ __int64 SdkHr_840480(__int64 result, _QWORD* a2)
                       ((unsigned __int64)v17 << 48) | (v10 << 56);
     *((_QWORD*)&v133 + 1) =
         (v79 >> 40) & 0xFF00 | v97 | v98 | v80 | HIBYTE(v79);
-    result = SdkRoutine_858b30(v134, 42, "%LaL", v133);
+    result = snprintf_plt(v134, 42, "%LaL", v133);
     if ((_DWORD)result != 0) {
       v125 = a2[2];
       v126 = a2[3];
@@ -1972,15 +1973,15 @@ __int64 SdkHr_840480(__int64 result, _QWORD* a2)
           v131 = v130;
         }
         a2[3] = v131;
-        v132 = SdkRoutine_859610(v129);
+        v132 = realloc_plt(v129);
         a2[1] = v132;
         if (v132 == 0) {
-          SdkRoutine_857810(0);
+          abort_plt(0);
           __udf(0);
         }
         v125 = a2[2];
       }
-      result = SdkRoutine_856130(v132 + v125, v134, v127);
+      result = memcpy_plt(v132 + v125, v134, v127);
       a2[2] += v127;
     }
   }
@@ -2020,7 +2021,7 @@ __int64 SdkHr_840940(__int64 a1, _QWORD* a2)
       v9 = v8;
     }
     a2[3] = v9;
-    result = SdkRoutine_859610(v6);
+    result = realloc_plt(v6);
     a2[1] = result;
     if (result == 0) {
       goto LABEL_18;
@@ -2050,11 +2051,11 @@ __int64 SdkHr_840940(__int64 a1, _QWORD* a2)
     v17 = v16;
   }
   a2[3] = v17;
-  result = SdkRoutine_859610(v14);
+  result = realloc_plt(v14);
   a2[1] = result;
   if (result == 0) {
   LABEL_18:
-    SdkRoutine_857810(result);
+    abort_plt(result);
     __udf(0);
   }
   v12 = a2[2];
@@ -2102,7 +2103,7 @@ __int64 SdkHr_841190(__int64 a1, _QWORD* a2)
       v9 = v8;
     }
     a2[3] = v9;
-    result = SdkRoutine_859610(v6);
+    result = realloc_plt(v6);
     a2[1] = result;
     if (result == 0) {
       goto LABEL_25;
@@ -2129,14 +2130,14 @@ __int64 SdkHr_841190(__int64 a1, _QWORD* a2)
         v17 = 2 * v14;
       }
       a2[3] = v17;
-      result = SdkRoutine_859610(v16);
+      result = realloc_plt(v16);
       a2[1] = result;
       if (result == 0) {
         goto LABEL_25;
       }
       v11 = a2[2];
     }
-    SdkRoutine_856130(result + v11, v13, v12);
+    memcpy_plt(result + v11, v13, v12);
     v11 = a2[2] + v12;
     a2[2] = v11;
   }
@@ -2155,11 +2156,11 @@ __int64 SdkHr_841190(__int64 a1, _QWORD* a2)
     v22 = v21;
   }
   a2[3] = v22;
-  result = SdkRoutine_859610(v19);
+  result = realloc_plt(v19);
   a2[1] = result;
   if (result == 0) {
   LABEL_25:
-    SdkRoutine_857810(result);
+    abort_plt(result);
     __udf(0);
   }
   v11 = a2[2];
@@ -2232,7 +2233,7 @@ __int64 SdkHr_8414e0(__int64 result, _QWORD* a2)
         v26 = v25;
       }
       a2[3] = v26;
-      v11 = SdkRoutine_859610(v23);
+      v11 = realloc_plt(v23);
       a2[1] = v11;
       if (v11 == 0) {
         goto LABEL_41;
@@ -2266,7 +2267,7 @@ __int64 SdkHr_8414e0(__int64 result, _QWORD* a2)
           v18 = v17;
         }
         a2[3] = v18;
-        v11 = SdkRoutine_859610(v15);
+        v11 = realloc_plt(v15);
         a2[1] = v11;
         if (v11 == 0) {
           goto LABEL_41;
@@ -2298,7 +2299,7 @@ __int64 SdkHr_8414e0(__int64 result, _QWORD* a2)
           v10 = v9;
         }
         a2[3] = v10;
-        v11 = SdkRoutine_859610(v7);
+        v11 = realloc_plt(v7);
         a2[1] = v11;
         if (v11 == 0) {
           goto LABEL_41;
@@ -2343,16 +2344,16 @@ LABEL_29:
     v41 = v40;
   }
   a2[3] = v41;
-  v11 = SdkRoutine_859610(v39);
+  v11 = realloc_plt(v39);
   a2[1] = v11;
   if (v11 == 0) {
   LABEL_41:
-    v42 = SdkRoutine_857810(v11);
-    return SdkRoutine_841700(v42);
+    v42 = abort_plt(v11);
+    return SdkHr_841700_841700(v42);
   }
   v36 = a2[2];
 LABEL_39:
-  result = SdkRoutine_856130(v11 + v36, &v43[v32 + 21], -v32);
+  result = memcpy_plt(v11 + v36, &v43[v32 + 21], -v32);
   a2[2] -= v32;
   return result;
 }
@@ -2384,10 +2385,10 @@ __int64 SdkHr_841700(__int64 a1, _QWORD* a2)
       v8 = v7;
     }
     a2[3] = v8;
-    result = SdkRoutine_859610(v5);
+    result = realloc_plt(v5);
     a2[1] = result;
     if (result == 0) {
-      SdkRoutine_857810(0);
+      abort_plt(0);
       __udf(0);
     }
     v2 = a2[2];
@@ -2434,11 +2435,12 @@ __int64 SdkHr_841930(__int64 a1, _QWORD* a2)
         v10 = v9;
       }
       a2[3] = v10;
-      result = SdkRoutine_859610(v7);
+      result = realloc_plt(v7);
       a2[1] = result;
       if (result == 0) {
-        v11 = SdkRoutine_857810(0);
-        return SdkRoutine_841a00(v11);
+        v11 = abort_plt(0);
+        return anonymous_itanium_demangle_NonTypeTemplateParamDecl_printRight(
+            v11);
       }
       v5 = a2[2];
     }
@@ -2488,10 +2490,10 @@ __int64 SdkHr_841bb0(__int64 a1, _QWORD* a2)
         v11 = v10;
       }
       a2[3] = v11;
-      v12 = SdkRoutine_859610(v8);
+      v12 = realloc_plt(v8);
       a2[1] = v12;
       if (v12 == 0) {
-        SdkRoutine_857810(0);
+        abort_plt(0);
         __udf(0);
       }
       v6 = a2[2];
@@ -2537,10 +2539,10 @@ __int64 SdkHr_841ce0(__int64 a1, _QWORD* a2)
       v8 = v7;
     }
     a2[3] = v8;
-    result = SdkRoutine_859610(v5);
+    result = realloc_plt(v5);
     a2[1] = result;
     if (result == 0) {
-      SdkRoutine_857810(0);
+      abort_plt(0);
       __udf(0);
     }
     v3 = a2[2];
@@ -2593,7 +2595,7 @@ __int64 SdkHr_841db0(__int64 a1, _QWORD* a2)
       v9 = v8;
     }
     a2[3] = v9;
-    v10 = SdkRoutine_859610(v6);
+    v10 = realloc_plt(v6);
     a2[1] = v10;
     if (v10 == 0) {
       goto LABEL_26;
@@ -2622,14 +2624,14 @@ __int64 SdkHr_841db0(__int64 a1, _QWORD* a2)
         v18 = 2 * v15;
       }
       a2[3] = v18;
-      v10 = SdkRoutine_859610(v17);
+      v10 = realloc_plt(v17);
       a2[1] = v10;
       if (v10 == 0) {
         goto LABEL_26;
       }
       v12 = a2[2];
     }
-    SdkRoutine_856130(v10 + v12, v14, v13);
+    memcpy_plt(v10 + v12, v14, v13);
     v12 = a2[2] + v13;
     a2[2] = v12;
   }
@@ -2648,12 +2650,12 @@ __int64 SdkHr_841db0(__int64 a1, _QWORD* a2)
     v23 = v22;
   }
   a2[3] = v23;
-  v10 = SdkRoutine_859610(v20);
+  v10 = realloc_plt(v20);
   a2[1] = v10;
   if (v10 == 0) {
   LABEL_26:
-    v25 = SdkRoutine_857810(v10);
-    return SdkRoutine_841f10(v25, v24);
+    v25 = abort_plt(v10);
+    return SdkHr_841f10(v25, v24);
   }
   v12 = a2[2];
 LABEL_24:
@@ -2661,7 +2663,7 @@ LABEL_24:
   *(_BYTE*)(v10 + v12) = 39;
   v25 = a1;
   ++a2[2];
-  return SdkRoutine_841f10(v25, v24);
+  return SdkHr_841f10(v25, v24);
 }
 
 __int64 SdkHr_8423a0(_QWORD* a1, __int64 a2)
@@ -2723,7 +2725,7 @@ __int64 SdkHr_8423a0(_QWORD* a1, __int64 a2)
       v9 = 2 * v5;
     }
     *(_QWORD*)(a2 + 24) = v9;
-    result = SdkRoutine_859610(v7);
+    result = realloc_plt(v7);
     *(_QWORD*)(a2 + 8) = result;
     if (result == 0) {
       goto LABEL_44;
@@ -2755,7 +2757,7 @@ __int64 SdkHr_8423a0(_QWORD* a1, __int64 a2)
       v17 = 2 * v13;
     }
     *(_QWORD*)(a2 + 24) = v17;
-    result = SdkRoutine_859610(v15);
+    result = realloc_plt(v15);
     *(_QWORD*)(a2 + 8) = result;
     if (result == 0) {
       goto LABEL_44;
@@ -2779,7 +2781,7 @@ __int64 SdkHr_8423a0(_QWORD* a1, __int64 a2)
         v23 = 2 * v20;
       }
       *(_QWORD*)(a2 + 24) = v23;
-      result = SdkRoutine_859610(v21);
+      result = realloc_plt(v21);
       *(_QWORD*)(a2 + 8) = result;
       if (result == 0) {
         goto LABEL_44;
@@ -2818,7 +2820,7 @@ __int64 SdkHr_8423a0(_QWORD* a1, __int64 a2)
         v40 = v39;
       }
       *(_QWORD*)(a2 + 24) = v40;
-      result = SdkRoutine_859610(v38);
+      result = realloc_plt(v38);
       *(_QWORD*)(a2 + 8) = result;
       if (result != 0) {
         v34 = *(_QWORD*)(a2 + 16);
@@ -2828,7 +2830,7 @@ __int64 SdkHr_8423a0(_QWORD* a1, __int64 a2)
         goto LABEL_43;
       }
     LABEL_44:
-      SdkRoutine_857810(result);
+      abort_plt(result);
       __udf(0);
     }
   }
@@ -2851,7 +2853,7 @@ __int64 SdkHr_8423a0(_QWORD* a1, __int64 a2)
           v32 = v31;
         }
         *(_QWORD*)(a2 + 24) = v32;
-        result = SdkRoutine_859610(v30);
+        result = realloc_plt(v30);
         *(_QWORD*)(a2 + 8) = result;
         if (result == 0) {
           goto LABEL_44;
@@ -2861,7 +2863,7 @@ __int64 SdkHr_8423a0(_QWORD* a1, __int64 a2)
       v41 = result + v27;
       v42 = v18;
     LABEL_43:
-      result = SdkRoutine_856130(v41, v42, v26);
+      result = memcpy_plt(v41, v42, v26);
       *(_QWORD*)(a2 + 16) += v26;
     }
   }
@@ -2901,7 +2903,7 @@ __int64 SdkHr_8426b0(__int64 a1, _QWORD* a2)
       v9 = v8;
     }
     a2[3] = v9;
-    result = SdkRoutine_859610(v6);
+    result = realloc_plt(v6);
     a2[1] = result;
     if (result == 0) {
       goto LABEL_18;
@@ -2930,16 +2932,16 @@ __int64 SdkHr_8426b0(__int64 a1, _QWORD* a2)
     v17 = 2 * v14;
   }
   a2[3] = v17;
-  result = SdkRoutine_859610(v16);
+  result = realloc_plt(v16);
   a2[1] = result;
   if (result == 0) {
   LABEL_18:
-    SdkRoutine_857810(result);
+    abort_plt(result);
     __udf(0);
   }
   v11 = a2[2];
 LABEL_16:
-  result = SdkRoutine_856130(result + v11, v13, v12);
+  result = memcpy_plt(result + v11, v13, v12);
   a2[2] += v12;
   return result;
 }
@@ -2982,7 +2984,7 @@ __int64 SdkHr_842ba0(__int64 a1, __int64 a2)
       v9 = 2 * v5;
     }
     *(_QWORD*)(a1 + 24) = v9;
-    result = SdkRoutine_859610(v7);
+    result = realloc_plt(v7);
     *(_QWORD*)(a1 + 8) = result;
     if (result == 0) {
       goto LABEL_18;
@@ -3018,11 +3020,11 @@ __int64 SdkHr_842ba0(__int64 a1, __int64 a2)
     v17 = 2 * v13;
   }
   *(_QWORD*)(a1 + 24) = v17;
-  result = SdkRoutine_859610(v15);
+  result = realloc_plt(v15);
   *(_QWORD*)(a1 + 8) = result;
   if (result == 0) {
   LABEL_18:
-    SdkRoutine_857810(result);
+    abort_plt(result);
     __udf(0);
   }
   v12 = *(_QWORD*)(a1 + 16);
@@ -3086,17 +3088,17 @@ __int64 SdkHr_842d00(__int64 a1, __int64 a2)
         v15 = v14;
       }
       *(_QWORD*)(a2 + 24) = v15;
-      result = SdkRoutine_859610(v12);
+      result = realloc_plt(v12);
       *(_QWORD*)(a2 + 8) = result;
       if (result == 0) {
       LABEL_28:
-        v25 = SdkRoutine_857810(result);
+        v25 = abort_plt(result);
         *(_DWORD*)(a2 + 32) = v2;
         *(_DWORD*)(a2 + 36) = v3;
-        v26 = SdkRoutine_87c790(v25);
+        v26 = Unwind_Resume_plt(v25);
         *(_DWORD*)(a2 + 32) = v2;
         *(_DWORD*)(a2 + 36) = v3;
-        SdkRoutine_87c790(v26);
+        Unwind_Resume_plt(v26);
         __udf(0);
       }
       v10 = *(_QWORD*)(a2 + 16);
@@ -3132,7 +3134,7 @@ __int64 SdkHr_842d00(__int64 a1, __int64 a2)
           v22 = v21;
         }
         *(_QWORD*)(a2 + 24) = v22;
-        result = SdkRoutine_859610(v19);
+        result = realloc_plt(v19);
         *(_QWORD*)(a2 + 8) = result;
         if (result == 0) {
           goto LABEL_28;
@@ -3204,7 +3206,7 @@ __int64 SdkHr_842ef0(__int64 a1, _QWORD* a2)
         v9 = 2 * v3;
       }
       a2[3] = v9;
-      v10 = SdkRoutine_859610(v7);
+      v10 = realloc_plt(v7);
       a2[1] = v10;
       if (v10 == 0) {
         goto LABEL_40;
@@ -3235,7 +3237,7 @@ __int64 SdkHr_842ef0(__int64 a1, _QWORD* a2)
         v20 = 2 * v16;
       }
       a2[3] = v20;
-      v10 = SdkRoutine_859610(v18);
+      v10 = realloc_plt(v18);
       a2[1] = v10;
       if (v10 == 0) {
         goto LABEL_40;
@@ -3264,7 +3266,7 @@ __int64 SdkHr_842ef0(__int64 a1, _QWORD* a2)
       v13 = 2 * v3;
     }
     a2[3] = v13;
-    v10 = SdkRoutine_859610(v11);
+    v10 = realloc_plt(v11);
     a2[1] = v10;
     if (v10 == 0) {
       goto LABEL_40;
@@ -3298,7 +3300,7 @@ __int64 SdkHr_842ef0(__int64 a1, _QWORD* a2)
       v28 = v27;
     }
     a2[3] = v28;
-    v10 = SdkRoutine_859610(v25);
+    v10 = realloc_plt(v25);
     a2[1] = v10;
     if (v10 != 0) {
       v23 = a2[2];
@@ -3311,7 +3313,7 @@ __int64 SdkHr_842ef0(__int64 a1, _QWORD* a2)
       goto LABEL_38;
     }
   LABEL_40:
-    SdkRoutine_857810(v10);
+    abort_plt(v10);
     __udf(0);
   }
 LABEL_38:
@@ -3372,7 +3374,7 @@ __int64 SdkHr_843170(_QWORD* a1, _QWORD* a2)
       v9 = 2 * v3;
     }
     a2[3] = v9;
-    v10 = SdkRoutine_859610(v7);
+    v10 = realloc_plt(v7);
     a2[1] = v10;
     if (v10 == 0) {
       goto LABEL_37;
@@ -3403,7 +3405,7 @@ __int64 SdkHr_843170(_QWORD* a1, _QWORD* a2)
       v17 = v16;
     }
     a2[3] = v17;
-    v10 = SdkRoutine_859610(v14);
+    v10 = realloc_plt(v14);
     a2[1] = v10;
     if (v10 == 0) {
       goto LABEL_37;
@@ -3435,7 +3437,7 @@ __int64 SdkHr_843170(_QWORD* a1, _QWORD* a2)
       v25 = 2 * v21;
     }
     a2[3] = v25;
-    v10 = SdkRoutine_859610(v23);
+    v10 = realloc_plt(v23);
     a2[1] = v10;
     if (v10 == 0) {
       goto LABEL_37;
@@ -3465,11 +3467,11 @@ __int64 SdkHr_843170(_QWORD* a1, _QWORD* a2)
     v32 = v31;
   }
   a2[3] = v32;
-  v10 = SdkRoutine_859610(v29);
+  v10 = realloc_plt(v29);
   a2[1] = v10;
   if (v10 == 0) {
   LABEL_37:
-    SdkRoutine_857810(v10);
+    abort_plt(v10);
     __udf(0);
   }
   v27 = a2[2];
@@ -3534,7 +3536,7 @@ __int64 SdkHr_843520(__int64 a1, __int64 a2)
       v9 = 2 * v5;
     }
     *(_QWORD*)(a2 + 24) = v9;
-    result = SdkRoutine_859610(v7);
+    result = realloc_plt(v7);
     *(_QWORD*)(a2 + 8) = result;
     if (result == 0) {
       goto LABEL_34;
@@ -3566,7 +3568,7 @@ __int64 SdkHr_843520(__int64 a1, __int64 a2)
       v17 = 2 * v13;
     }
     *(_QWORD*)(a2 + 24) = v17;
-    result = SdkRoutine_859610(v15);
+    result = realloc_plt(v15);
     *(_QWORD*)(a2 + 8) = result;
     if (result == 0) {
       goto LABEL_34;
@@ -3593,7 +3595,7 @@ __int64 SdkHr_843520(__int64 a1, __int64 a2)
       v23 = 2 * v19;
     }
     *(_QWORD*)(a2 + 24) = v23;
-    result = SdkRoutine_859610(v21);
+    result = realloc_plt(v21);
     *(_QWORD*)(a2 + 8) = result;
     if (result == 0) {
       goto LABEL_34;
@@ -3625,11 +3627,11 @@ __int64 SdkHr_843520(__int64 a1, __int64 a2)
     v30 = 2 * v26;
   }
   *(_QWORD*)(a2 + 24) = v30;
-  result = SdkRoutine_859610(v28);
+  result = realloc_plt(v28);
   *(_QWORD*)(a2 + 8) = result;
   if (result == 0) {
   LABEL_34:
-    SdkRoutine_857810(result);
+    abort_plt(result);
     __udf(0);
   }
   v25 = *(_QWORD*)(a2 + 16);
@@ -3701,7 +3703,7 @@ __int64 SdkHr_843740(__int64 a1, __int64 a2)
       v9 = v8;
     }
     *(_QWORD*)(a2 + 24) = v9;
-    result = SdkRoutine_859610(v6);
+    result = realloc_plt(v6);
     *(_QWORD*)(a2 + 8) = result;
     if (result == 0) {
       goto LABEL_56;
@@ -3729,7 +3731,7 @@ __int64 SdkHr_843740(__int64 a1, __int64 a2)
         v17 = 2 * v14;
       }
       *(_QWORD*)(a2 + 24) = v17;
-      result = SdkRoutine_859610(v16);
+      result = realloc_plt(v16);
       *(_QWORD*)(a2 + 8) = result;
       if (result == 0) {
         goto LABEL_56;
@@ -3769,7 +3771,7 @@ __int64 SdkHr_843740(__int64 a1, __int64 a2)
       v23 = 2 * v20;
     }
     *(_QWORD*)(a2 + 24) = v23;
-    result = SdkRoutine_859610(v21);
+    result = realloc_plt(v21);
     *(_QWORD*)(a2 + 8) = result;
     if (result == 0) {
       goto LABEL_56;
@@ -3801,7 +3803,7 @@ __int64 SdkHr_843740(__int64 a1, __int64 a2)
       v31 = v30;
     }
     *(_QWORD*)(a2 + 24) = v31;
-    result = SdkRoutine_859610(v28);
+    result = realloc_plt(v28);
     *(_QWORD*)(a2 + 8) = result;
     if (result == 0) {
       goto LABEL_56;
@@ -3830,7 +3832,7 @@ __int64 SdkHr_843740(__int64 a1, __int64 a2)
         v38 = v37;
       }
       *(_QWORD*)(a2 + 24) = v38;
-      result = SdkRoutine_859610(v35);
+      result = realloc_plt(v35);
       *(_QWORD*)(a2 + 8) = result;
       if (result == 0) {
         goto LABEL_56;
@@ -3862,11 +3864,11 @@ LABEL_48:
     v45 = 2 * v41;
   }
   *(_QWORD*)(a2 + 24) = v45;
-  result = SdkRoutine_859610(v43);
+  result = realloc_plt(v43);
   *(_QWORD*)(a2 + 8) = result;
   if (result == 0) {
   LABEL_56:
-    SdkRoutine_857810(result);
+    abort_plt(result);
     __udf(0);
   }
   v40 = *(_QWORD*)(a2 + 16);
@@ -3911,7 +3913,7 @@ __int64 SdkHr_843a60(__int64 a1, _QWORD* a2)
       v9 = v8;
     }
     a2[3] = v9;
-    result = SdkRoutine_859610(v6);
+    result = realloc_plt(v6);
     a2[1] = result;
     if (result == 0) {
       goto LABEL_18;
@@ -3943,11 +3945,11 @@ __int64 SdkHr_843a60(__int64 a1, _QWORD* a2)
     v18 = 2 * v14;
   }
   a2[3] = v18;
-  result = SdkRoutine_859610(v16);
+  result = realloc_plt(v16);
   a2[1] = result;
   if (result == 0) {
   LABEL_18:
-    SdkRoutine_857810(result);
+    abort_plt(result);
     __udf(0);
   }
   v13 = a2[2];
@@ -4026,7 +4028,7 @@ __int64 SdkHr_844040(_QWORD* a1, _QWORD* a2)
       v10 = v9;
     }
     a2[3] = v10;
-    result = SdkRoutine_859610(v7);
+    result = realloc_plt(v7);
     a2[1] = result;
     if (result == 0) {
       goto LABEL_63;
@@ -4056,7 +4058,7 @@ __int64 SdkHr_844040(_QWORD* a1, _QWORD* a2)
       v18 = v17;
     }
     a2[3] = v18;
-    result = SdkRoutine_859610(v15);
+    result = realloc_plt(v15);
     a2[1] = result;
     if (result == 0) {
       goto LABEL_63;
@@ -4084,7 +4086,7 @@ __int64 SdkHr_844040(_QWORD* a1, _QWORD* a2)
         v29 = 2 * v27;
       }
       a2[3] = v29;
-      result = SdkRoutine_859610(v28);
+      result = realloc_plt(v28);
       a2[1] = result;
       if (result == 0) {
         goto LABEL_63;
@@ -4111,7 +4113,7 @@ __int64 SdkHr_844040(_QWORD* a1, _QWORD* a2)
         v32 = 2 * v24;
       }
       a2[3] = v32;
-      result = SdkRoutine_859610(v31);
+      result = realloc_plt(v31);
       a2[1] = result;
       if (result == 0) {
         goto LABEL_63;
@@ -4134,7 +4136,7 @@ __int64 SdkHr_844040(_QWORD* a1, _QWORD* a2)
       v26 = 2 * v24;
     }
     a2[3] = v26;
-    result = SdkRoutine_859610(v25);
+    result = realloc_plt(v25);
     a2[1] = result;
     if (result == 0) {
       goto LABEL_63;
@@ -4163,7 +4165,7 @@ __int64 SdkHr_844040(_QWORD* a1, _QWORD* a2)
         v40 = 2 * v38;
       }
       a2[3] = v40;
-      result = SdkRoutine_859610(v39);
+      result = realloc_plt(v39);
       a2[1] = result;
       if (result == 0) {
         goto LABEL_63;
@@ -4173,7 +4175,7 @@ __int64 SdkHr_844040(_QWORD* a1, _QWORD* a2)
     v41 = result + v35;
     v42 = (_BYTE*)(v36 + 1);
   LABEL_53:
-    SdkRoutine_856130(v41, v42, v21);
+    memcpy_plt(v41, v42, v21);
   LABEL_54:
     v35 = a2[2] + v21;
     a2[2] = v35;
@@ -4193,11 +4195,11 @@ __int64 SdkHr_844040(_QWORD* a1, _QWORD* a2)
     v47 = v46;
   }
   a2[3] = v47;
-  result = SdkRoutine_859610(v44);
+  result = realloc_plt(v44);
   a2[1] = result;
   if (result == 0) {
   LABEL_63:
-    SdkRoutine_857810(result);
+    abort_plt(result);
     __udf(0);
   }
   v35 = a2[2];
@@ -4251,7 +4253,7 @@ __int64 SdkHr_844370(__int64 a1, __int64 a2)
       v9 = v8;
     }
     *(_QWORD*)(a2 + 24) = v9;
-    result = SdkRoutine_859610(v6);
+    result = realloc_plt(v6);
     *(_QWORD*)(a2 + 8) = result;
     if (result == 0) {
       goto LABEL_23;
@@ -4279,7 +4281,7 @@ __int64 SdkHr_844370(__int64 a1, __int64 a2)
       v17 = 2 * v13;
     }
     *(_QWORD*)(a2 + 24) = v17;
-    result = SdkRoutine_859610(v16);
+    result = realloc_plt(v16);
     *(_QWORD*)(a2 + 8) = result;
     if (result == 0) {
       goto LABEL_23;
@@ -4294,7 +4296,7 @@ __int64 SdkHr_844370(__int64 a1, __int64 a2)
   v27 = 1344;
   v25 = SdkData_e83e50;
   v28 = v18;
-  SdkRoutine_842d00((__int64)&v25, a2);
+  SdkHr_842d00_842d00((__int64)&v25, a2);
   --*(_DWORD*)(a2 + 40);
   v19 = *(_QWORD*)(a2 + 16);
   v20 = *(_QWORD*)(a2 + 24);
@@ -4312,11 +4314,11 @@ __int64 SdkHr_844370(__int64 a1, __int64 a2)
     v24 = 2 * v20;
   }
   *(_QWORD*)(a2 + 24) = v24;
-  result = SdkRoutine_859610(v22);
+  result = realloc_plt(v22);
   *(_QWORD*)(a2 + 8) = result;
   if (result == 0) {
   LABEL_23:
-    SdkRoutine_857810(result);
+    abort_plt(result);
     __udf(0);
   }
   v19 = *(_QWORD*)(a2 + 16);
@@ -4356,10 +4358,10 @@ __int64 SdkHr_844500(__int64 a1, _QWORD* a2)
       v9 = v8;
     }
     a2[3] = v9;
-    v10 = SdkRoutine_859610(v6);
+    v10 = realloc_plt(v6);
     a2[1] = v10;
     if (v10 == 0) {
-      SdkRoutine_857810(0);
+      abort_plt(0);
       __udf(0);
     }
     v2 = a2[2];
@@ -4410,10 +4412,10 @@ __int64 SdkHr_844a40(__int64 a1, _QWORD* a2)
       v10 = v9;
     }
     a2[3] = v10;
-    v11 = SdkRoutine_859610(v7);
+    v11 = realloc_plt(v7);
     a2[1] = v11;
     if (v11 == 0) {
-      SdkRoutine_857810(0);
+      abort_plt(0);
       __udf(0);
     }
     v5 = a2[2];
@@ -4456,7 +4458,7 @@ __int64 SdkHr_844f00(__int64 a1, _QWORD* a2)
     v9 = v8;
   }
   a2[3] = v9;
-  v10 = SdkRoutine_859610(v6);
+  v10 = realloc_plt(v6);
   a2[1] = v10;
   if (v10 != 0) {
     v2 = a2[2];
@@ -4466,8 +4468,8 @@ __int64 SdkHr_844f00(__int64 a1, _QWORD* a2)
     ++a2[2];
     return (*(__int64 (**)(_QWORD*, __int64))(*a2 + 16LL))(a2, v11);
   }
-  v13 = SdkRoutine_857810(0);
-  return SdkRoutine_844f90(v13);
+  v13 = abort_plt(0);
+  return SdkHr_844f90_844f90(v13);
 }
 
 __int64 SdkHr_844f90(__int64 a1, _QWORD* a2)
@@ -4499,10 +4501,10 @@ __int64 SdkHr_844f90(__int64 a1, _QWORD* a2)
       v9 = v8;
     }
     a2[3] = v9;
-    v10 = SdkRoutine_859610(v6);
+    v10 = realloc_plt(v6);
     a2[1] = v10;
     if (v10 == 0) {
-      SdkRoutine_857810(0);
+      abort_plt(0);
       __udf(0);
     }
     v2 = a2[2];
@@ -4548,10 +4550,10 @@ __int64 SdkHr_845070(__int64 a1, _QWORD* a2)
       v9 = v8;
     }
     a2[3] = v9;
-    v10 = SdkRoutine_859610(v6);
+    v10 = realloc_plt(v6);
     a2[1] = v10;
     if (v10 == 0) {
-      SdkRoutine_857810(0);
+      abort_plt(0);
       __udf(0);
     }
     v2 = a2[2];
@@ -4596,10 +4598,10 @@ __int64 SdkHr_845160(__int64 a1, _QWORD* a2)
       v9 = v8;
     }
     a2[3] = v9;
-    v10 = SdkRoutine_859610(v6);
+    v10 = realloc_plt(v6);
     a2[1] = v10;
     if (v10 == 0) {
-      SdkRoutine_857810(0);
+      abort_plt(0);
       __udf(0);
     }
     v2 = a2[2];
@@ -4650,7 +4652,7 @@ __int64 SdkHr_845480(__int64 a1, _QWORD* a2)
       v9 = v8;
     }
     a2[3] = v9;
-    v10 = SdkRoutine_859610(v6);
+    v10 = realloc_plt(v6);
     a2[1] = v10;
     if (v10 == 0) {
       goto LABEL_34;
@@ -4718,20 +4720,20 @@ LABEL_22:
       v20 = 2 * v16;
     }
     a2[3] = v20;
-    v10 = SdkRoutine_859610(v19);
+    v10 = realloc_plt(v19);
     a2[1] = v10;
     if (v10 != 0) {
       v13 = a2[2];
       goto LABEL_33;
     }
   LABEL_34:
-    SdkRoutine_857810(v10);
+    abort_plt(v10);
     goto LABEL_35;
   }
 LABEL_16:
   v10 = a2[1];
 LABEL_33:
-  result = SdkRoutine_856130(v10 + v13, v14, v15);
+  result = memcpy_plt(v10 + v13, v14, v15);
   a2[2] += v15;
   return result;
 }
@@ -4776,7 +4778,7 @@ __int64 SdkHr_8458c0(_QWORD* a1, _QWORD* a2)
       v9 = v8;
     }
     a2[3] = v9;
-    result = SdkRoutine_859610(v6);
+    result = realloc_plt(v6);
     a2[1] = result;
     if (result == 0) {
       goto LABEL_25;
@@ -4805,14 +4807,14 @@ __int64 SdkHr_8458c0(_QWORD* a1, _QWORD* a2)
         v18 = 2 * v15;
       }
       a2[3] = v18;
-      result = SdkRoutine_859610(v17);
+      result = realloc_plt(v17);
       a2[1] = result;
       if (result == 0) {
         goto LABEL_25;
       }
       v12 = a2[2];
     }
-    SdkRoutine_856130(result + v12, v14, v13);
+    memcpy_plt(result + v12, v14, v13);
     v12 = a2[2] + v13;
     a2[2] = v12;
   }
@@ -4831,11 +4833,11 @@ __int64 SdkHr_8458c0(_QWORD* a1, _QWORD* a2)
     v23 = v22;
   }
   a2[3] = v23;
-  result = SdkRoutine_859610(v20);
+  result = realloc_plt(v20);
   a2[1] = result;
   if (result == 0) {
   LABEL_25:
-    SdkRoutine_857810(result);
+    abort_plt(result);
     __udf(0);
   }
   v12 = a2[2];
@@ -4879,10 +4881,10 @@ __int64 SdkHr_845d90(__int64 a1, _QWORD* a2)
       v10 = 2 * v6;
     }
     a2[3] = v10;
-    v11 = SdkRoutine_859610(v8);
+    v11 = realloc_plt(v8);
     a2[1] = v11;
     if (v11 == 0) {
-      SdkRoutine_857810(0);
+      abort_plt(0);
       __udf(0);
     }
     v5 = a2[2];
@@ -4927,10 +4929,10 @@ __int64 SdkHr_846610(__int64 a1, _QWORD* a2)
       v9 = v8;
     }
     a2[3] = v9;
-    v10 = SdkRoutine_859610(v6);
+    v10 = realloc_plt(v6);
     a2[1] = v10;
     if (v10 == 0) {
-      SdkRoutine_857810(0);
+      abort_plt(0);
       __udf(0);
     }
     v2 = a2[2];
@@ -4989,10 +4991,10 @@ __int64 SdkHr_8466f0(__int64 a1, _QWORD* a2)
       v10 = v9;
     }
     a2[3] = v10;
-    v11 = SdkRoutine_859610(v7);
+    v11 = realloc_plt(v7);
     a2[1] = v11;
     if (v11 == 0) {
-      SdkRoutine_857810(0);
+      abort_plt(0);
       __udf(0);
     }
     v5 = a2[2];
@@ -5052,7 +5054,7 @@ __int64 SdkHr_846c40(_QWORD* a1, _QWORD* a2)
       v10 = v9;
     }
     a2[3] = v10;
-    result = SdkRoutine_859610(v7);
+    result = realloc_plt(v7);
     a2[1] = result;
     if (result == 0) {
       goto LABEL_27;
@@ -5079,14 +5081,14 @@ __int64 SdkHr_846c40(_QWORD* a1, _QWORD* a2)
         v18 = 2 * v15;
       }
       a2[3] = v18;
-      result = SdkRoutine_859610(v17);
+      result = realloc_plt(v17);
       a2[1] = result;
       if (result == 0) {
         goto LABEL_27;
       }
       v12 = a2[2];
     }
-    SdkRoutine_856130(result + v12, v14, v13);
+    memcpy_plt(result + v12, v14, v13);
     v12 = a2[2] + v13;
     a2[2] = v12;
   }
@@ -5105,11 +5107,11 @@ __int64 SdkHr_846c40(_QWORD* a1, _QWORD* a2)
     v23 = v22;
   }
   a2[3] = v23;
-  result = SdkRoutine_859610(v20);
+  result = realloc_plt(v20);
   a2[1] = result;
   if (result == 0) {
   LABEL_27:
-    SdkRoutine_857810(result);
+    abort_plt(result);
     __udf(0);
   }
   v12 = a2[2];
@@ -5146,10 +5148,10 @@ __int64 SdkHr_848450(__int64 a1, _QWORD* a2)
       v8 = v7;
     }
     a2[3] = v8;
-    result = SdkRoutine_859610(v5);
+    result = realloc_plt(v5);
     a2[1] = result;
     if (result == 0) {
-      SdkRoutine_857810(0);
+      abort_plt(0);
       __udf(0);
     }
     v3 = a2[2];
@@ -5203,7 +5205,7 @@ __int64 SdkHr_8488a0(_QWORD* a1, _QWORD* a2)
       v10 = v9;
     }
     a2[3] = v10;
-    result = SdkRoutine_859610(v7);
+    result = realloc_plt(v7);
     a2[1] = result;
     if (result == 0) {
       goto LABEL_27;
@@ -5230,14 +5232,14 @@ __int64 SdkHr_8488a0(_QWORD* a1, _QWORD* a2)
         v18 = 2 * v15;
       }
       a2[3] = v18;
-      result = SdkRoutine_859610(v17);
+      result = realloc_plt(v17);
       a2[1] = result;
       if (result == 0) {
         goto LABEL_27;
       }
       v12 = a2[2];
     }
-    SdkRoutine_856130(result + v12, v14, v13);
+    memcpy_plt(result + v12, v14, v13);
     v12 = a2[2] + v13;
     a2[2] = v12;
   }
@@ -5256,11 +5258,11 @@ __int64 SdkHr_8488a0(_QWORD* a1, _QWORD* a2)
     v23 = v22;
   }
   a2[3] = v23;
-  result = SdkRoutine_859610(v20);
+  result = realloc_plt(v20);
   a2[1] = result;
   if (result == 0) {
   LABEL_27:
-    SdkRoutine_857810(result);
+    abort_plt(result);
     __udf(0);
   }
   v12 = a2[2];
@@ -5310,7 +5312,7 @@ __int64 SdkHr_848a20(_QWORD* a1, _QWORD* a2)
       v10 = v9;
     }
     a2[3] = v10;
-    result = SdkRoutine_859610(v7);
+    result = realloc_plt(v7);
     a2[1] = result;
     if (result == 0) {
       goto LABEL_23;
@@ -5339,16 +5341,16 @@ __int64 SdkHr_848a20(_QWORD* a1, _QWORD* a2)
     v18 = 2 * v15;
   }
   a2[3] = v18;
-  result = SdkRoutine_859610(v17);
+  result = realloc_plt(v17);
   a2[1] = result;
   if (result == 0) {
   LABEL_23:
-    SdkRoutine_857810(result);
+    abort_plt(result);
     __udf(0);
   }
   v12 = a2[2];
 LABEL_18:
-  result = SdkRoutine_856130(result + v12, v14, v13);
+  result = memcpy_plt(result + v12, v14, v13);
   a2[2] += v13;
 LABEL_19:
   v19 = a1[5];
@@ -5407,7 +5409,7 @@ __int64 SdkHr_848c30(__int64 a1, _QWORD* a2)
         v11 = v10;
       }
       a2[3] = v11;
-      result = SdkRoutine_859610(v8);
+      result = realloc_plt(v8);
       a2[1] = result;
       if (result == 0) {
         goto LABEL_29;
@@ -5437,7 +5439,7 @@ __int64 SdkHr_848c30(__int64 a1, _QWORD* a2)
         v18 = v17;
       }
       a2[3] = v18;
-      result = SdkRoutine_859610(v15);
+      result = realloc_plt(v15);
       a2[1] = result;
       if (result == 0) {
         goto LABEL_29;
@@ -5469,11 +5471,11 @@ __int64 SdkHr_848c30(__int64 a1, _QWORD* a2)
     v25 = v24;
   }
   a2[3] = v25;
-  result = SdkRoutine_859610(v22);
+  result = realloc_plt(v22);
   a2[1] = result;
   if (result == 0) {
   LABEL_29:
-    SdkRoutine_857810(result);
+    abort_plt(result);
     __udf(0);
   }
   v20 = a2[2];
@@ -5526,14 +5528,14 @@ __int64 SdkHr_848dc0(_QWORD* a1, _QWORD* a2)
         v10 = 2 * v7;
       }
       a2[3] = v10;
-      result = SdkRoutine_859610(v9);
+      result = realloc_plt(v9);
       a2[1] = result;
       if (result == 0) {
         goto LABEL_27;
       }
       v3 = a2[2];
     }
-    SdkRoutine_856130(result + v3, v6, v2);
+    memcpy_plt(result + v3, v6, v2);
     v3 = a2[2] + v2;
     a2[2] = v3;
   }
@@ -5552,7 +5554,7 @@ __int64 SdkHr_848dc0(_QWORD* a1, _QWORD* a2)
       v16 = 2 * v12;
     }
     a2[3] = v16;
-    result = SdkRoutine_859610(v14);
+    result = realloc_plt(v14);
     a2[1] = result;
     if (result == 0) {
       goto LABEL_27;
@@ -5583,11 +5585,11 @@ __int64 SdkHr_848dc0(_QWORD* a1, _QWORD* a2)
     v23 = 2 * v19;
   }
   a2[3] = v23;
-  result = SdkRoutine_859610(v21);
+  result = realloc_plt(v21);
   a2[1] = result;
   if (result == 0) {
   LABEL_27:
-    SdkRoutine_857810(result);
+    abort_plt(result);
     __udf(0);
   }
   v18 = a2[2];
@@ -5627,10 +5629,10 @@ __int64 SdkHr_848f40(__int64 a1, _QWORD* a2)
       v9 = v8;
     }
     a2[3] = v9;
-    v10 = SdkRoutine_859610(v6);
+    v10 = realloc_plt(v6);
     a2[1] = v10;
     if (v10 == 0) {
-      SdkRoutine_857810(0);
+      abort_plt(0);
       __udf(0);
     }
     v2 = a2[2];
@@ -5680,15 +5682,15 @@ __int64 SdkHr_8491f0(_QWORD* a1, _QWORD* a2)
         v12 = v11;
       }
       a2[3] = v12;
-      v13 = SdkRoutine_859610(v10);
+      v13 = realloc_plt(v10);
       a2[1] = v13;
       if (v13 == 0) {
-        SdkRoutine_857810(0);
+        abort_plt(0);
         __udf(0);
       }
       v6 = a2[2];
     }
-    result = SdkRoutine_856130(v13 + v6, v8, v5);
+    result = memcpy_plt(v13 + v6, v8, v5);
     a2[2] += v5;
   }
   return result;
@@ -5728,7 +5730,7 @@ __int64 SdkHr_8493e0(__int64 a1, _QWORD* a2)
       v9 = v8;
     }
     a2[3] = v9;
-    result = SdkRoutine_859610(v6);
+    result = realloc_plt(v6);
     a2[1] = result;
     if (result == 0) {
       goto LABEL_18;
@@ -5758,7 +5760,7 @@ __int64 SdkHr_8493e0(__int64 a1, _QWORD* a2)
     v17 = v16;
   }
   a2[3] = v17;
-  result = SdkRoutine_859610(v14);
+  result = realloc_plt(v14);
   a2[1] = result;
   if (result != 0) {
     v12 = a2[2];
@@ -5768,8 +5770,8 @@ __int64 SdkHr_8493e0(__int64 a1, _QWORD* a2)
     return result;
   }
 LABEL_18:
-  v18 = SdkRoutine_857810(result);
-  return SdkRoutine_849500(v18);
+  v18 = abort_plt(result);
+  return SdkHr_849500_849500(v18);
 }
 
 __int64 SdkHr_849500(__int64 a1, _QWORD* a2)
@@ -5812,7 +5814,7 @@ __int64 SdkHr_849500(__int64 a1, _QWORD* a2)
       v10 = v9;
     }
     a2[3] = v10;
-    result = SdkRoutine_859610(v7);
+    result = realloc_plt(v7);
     a2[1] = result;
     if (result == 0) {
       goto LABEL_21;
@@ -5844,7 +5846,7 @@ __int64 SdkHr_849500(__int64 a1, _QWORD* a2)
     v18 = v17;
   }
   a2[3] = v18;
-  result = SdkRoutine_859610(v15);
+  result = realloc_plt(v15);
   a2[1] = result;
   if (result != 0) {
     v13 = a2[2];
@@ -5854,8 +5856,8 @@ __int64 SdkHr_849500(__int64 a1, _QWORD* a2)
     return result;
   }
 LABEL_21:
-  v19 = SdkRoutine_857810(result);
-  return SdkRoutine_849660(v19);
+  v19 = abort_plt(result);
+  return anonymous_itanium_demangle_AbstractManglingParser_make_849660(v19);
 }
 
 __int64 SdkHr_849700(__int64 a1, _QWORD* a2, _QWORD* a3)
@@ -5978,7 +5980,7 @@ __int64 SdkHr_849700(__int64 a1, _QWORD* a2, _QWORD* a3)
       v9 = v10;
     }
     a2[3] = v9;
-    v12 = SdkRoutine_859610(v8);
+    v12 = realloc_plt(v8);
     v7[1] = v12;
     if (v12 == 0) {
       goto LABEL_153;
@@ -6095,7 +6097,7 @@ __int64 SdkHr_849700(__int64 a1, _QWORD* a2, _QWORD* a3)
           v28 = v29;
         }
         a2[3] = v28;
-        v12 = SdkRoutine_859610(v27);
+        v12 = realloc_plt(v27);
         v7[1] = v12;
         if (v12 == 0) {
           goto LABEL_153;
@@ -6123,7 +6125,7 @@ __int64 SdkHr_849700(__int64 a1, _QWORD* a2, _QWORD* a3)
                 v51 = v50;
               }
               a2[3] = v51;
-              v12 = SdkRoutine_859610(v49);
+              v12 = realloc_plt(v49);
               v7[1] = v12;
               if (v12 == 0) {
                 goto LABEL_153;
@@ -6149,7 +6151,7 @@ __int64 SdkHr_849700(__int64 a1, _QWORD* a2, _QWORD* a3)
                 v47 = v46;
               }
               a2[3] = v47;
-              v12 = SdkRoutine_859610(v45);
+              v12 = realloc_plt(v45);
               v7[1] = v12;
               if (v12 == 0) {
                 goto LABEL_153;
@@ -6177,7 +6179,7 @@ __int64 SdkHr_849700(__int64 a1, _QWORD* a2, _QWORD* a3)
               v55 = v54;
             }
             a2[3] = v55;
-            v12 = SdkRoutine_859610(v53);
+            v12 = realloc_plt(v53);
             v7[1] = v12;
             if (v12 == 0) {
               goto LABEL_153;
@@ -6204,7 +6206,7 @@ __int64 SdkHr_849700(__int64 a1, _QWORD* a2, _QWORD* a3)
               v43 = v42;
             }
             a2[3] = v43;
-            v12 = SdkRoutine_859610(v41);
+            v12 = realloc_plt(v41);
             v7[1] = v12;
             if (v12 == 0) {
               goto LABEL_153;
@@ -6235,7 +6237,7 @@ __int64 SdkHr_849700(__int64 a1, _QWORD* a2, _QWORD* a3)
               v63 = v62;
             }
             a2[3] = v63;
-            v12 = SdkRoutine_859610(v61);
+            v12 = realloc_plt(v61);
             v7[1] = v12;
             if (v12 == 0) {
               goto LABEL_153;
@@ -6261,7 +6263,7 @@ __int64 SdkHr_849700(__int64 a1, _QWORD* a2, _QWORD* a3)
               v39 = v38;
             }
             a2[3] = v39;
-            v12 = SdkRoutine_859610(v37);
+            v12 = realloc_plt(v37);
             v7[1] = v12;
             if (v12 == 0) {
               goto LABEL_153;
@@ -6294,7 +6296,7 @@ __int64 SdkHr_849700(__int64 a1, _QWORD* a2, _QWORD* a3)
             v59 = v58;
           }
           a2[3] = v59;
-          v12 = SdkRoutine_859610(v57);
+          v12 = realloc_plt(v57);
           v7[1] = v12;
           if (v12 == 0) {
             goto LABEL_153;
@@ -6320,7 +6322,7 @@ __int64 SdkHr_849700(__int64 a1, _QWORD* a2, _QWORD* a3)
             v68 = v67;
           }
           a2[3] = v68;
-          v12 = SdkRoutine_859610(v66);
+          v12 = realloc_plt(v66);
           v7[1] = v12;
           if (v12 == 0) {
             goto LABEL_153;
@@ -6346,7 +6348,7 @@ __int64 SdkHr_849700(__int64 a1, _QWORD* a2, _QWORD* a3)
             v34 = v33;
           }
           a2[3] = v34;
-          v12 = SdkRoutine_859610(v32);
+          v12 = realloc_plt(v32);
           v7[1] = v12;
           if (v12 == 0) {
             goto LABEL_153;
@@ -6375,7 +6377,7 @@ __int64 SdkHr_849700(__int64 a1, _QWORD* a2, _QWORD* a3)
             v80 = 2 * v77;
           }
           a2[3] = v80;
-          v12 = SdkRoutine_859610(v79);
+          v12 = realloc_plt(v79);
           v7[1] = v12;
           if (v12 == 0) {
             goto LABEL_153;
@@ -6400,7 +6402,7 @@ __int64 SdkHr_849700(__int64 a1, _QWORD* a2, _QWORD* a3)
               v85 = 2 * v82;
             }
             a2[3] = v85;
-            v12 = SdkRoutine_859610(v84);
+            v12 = realloc_plt(v84);
             v7[1] = v12;
             if (v12 == 0) {
               goto LABEL_153;
@@ -6426,7 +6428,7 @@ __int64 SdkHr_849700(__int64 a1, _QWORD* a2, _QWORD* a3)
                 v91 = 2 * v88;
               }
               a2[3] = v91;
-              v12 = SdkRoutine_859610(v90);
+              v12 = realloc_plt(v90);
               v7[1] = v12;
               if (v12 == 0) {
                 goto LABEL_153;
@@ -6453,7 +6455,7 @@ __int64 SdkHr_849700(__int64 a1, _QWORD* a2, _QWORD* a3)
             v97 = 2 * v94;
           }
           a2[3] = v97;
-          v12 = SdkRoutine_859610(v96);
+          v12 = realloc_plt(v96);
           v7[1] = v12;
           if (v12 == 0) {
             goto LABEL_153;
@@ -6481,7 +6483,7 @@ __int64 SdkHr_849700(__int64 a1, _QWORD* a2, _QWORD* a3)
             v74 = v73;
           }
           a2[3] = v74;
-          v12 = SdkRoutine_859610(v72);
+          v12 = realloc_plt(v72);
           v7[1] = v12;
           if (v12 == 0) {
             goto LABEL_153;
@@ -6512,11 +6514,11 @@ LABEL_146:
     v103 = 2 * v100;
   }
   a2[3] = v103;
-  v12 = SdkRoutine_859610(v102);
+  v12 = realloc_plt(v102);
   v7[1] = v12;
   if (v12 == 0) {
   LABEL_153:
-    SdkRoutine_857810(v12);
+    abort_plt(v12);
     __udf(0);
   }
   v99 = v7[2];
@@ -6582,10 +6584,10 @@ LABEL_8:
       v13 = v12;
     }
     a2[3] = v13;
-    v14 = SdkRoutine_859610(v10);
+    v14 = realloc_plt(v10);
     a2[1] = v14;
     if (v14 == 0) {
-      SdkRoutine_857810(0);
+      abort_plt(0);
       __udf(0);
     }
     v8 = a2[2];
@@ -6632,14 +6634,14 @@ __int64 SdkHr_84a480(_QWORD* a1, _QWORD* a2)
         v10 = 2 * v7;
       }
       a2[3] = v10;
-      v11 = SdkRoutine_859610(v9);
+      v11 = realloc_plt(v9);
       a2[1] = v11;
       if (v11 == 0) {
         goto LABEL_19;
       }
       v3 = a2[2];
     }
-    SdkRoutine_856130(v11 + v3, v6, v2);
+    memcpy_plt(v11 + v3, v6, v2);
     v3 = a2[2] + v2;
     a2[2] = v3;
   }
@@ -6655,7 +6657,7 @@ __int64 SdkHr_84a480(_QWORD* a1, _QWORD* a2)
       v16 = 2 * v12;
     }
     a2[3] = v16;
-    v11 = SdkRoutine_859610(v14);
+    v11 = realloc_plt(v14);
     a2[1] = v11;
     if (v11 != 0) {
       v3 = a2[2];
@@ -6663,7 +6665,7 @@ __int64 SdkHr_84a480(_QWORD* a1, _QWORD* a2)
       goto LABEL_17;
     }
   LABEL_19:
-    SdkRoutine_857810(v11);
+    abort_plt(v11);
     __udf(0);
   }
   v11 = a2[1];
@@ -6756,7 +6758,7 @@ __int64 SdkHr_84a5c0(__int64 a1, _QWORD* a2)
             v41 = v39;
           }
           a2[3] = v41;
-          result = SdkRoutine_859610(v37);
+          result = realloc_plt(v37);
           a2[1] = result;
           if (result == 0) {
             goto LABEL_67;
@@ -6786,14 +6788,14 @@ __int64 SdkHr_84a5c0(__int64 a1, _QWORD* a2)
               v48 = 2 * v45;
             }
             a2[3] = v48;
-            result = SdkRoutine_859610(v47);
+            result = realloc_plt(v47);
             a2[1] = result;
             if (result == 0) {
               goto LABEL_67;
             }
             v28 = a2[2];
           }
-          SdkRoutine_856130(result + v28, v44, v43);
+          memcpy_plt(result + v28, v44, v43);
           v28 = a2[2] + v43;
           a2[2] = v28;
         }
@@ -6812,7 +6814,7 @@ __int64 SdkHr_84a5c0(__int64 a1, _QWORD* a2)
             v53 = v52;
           }
           a2[3] = v53;
-          result = SdkRoutine_859610(v50);
+          result = realloc_plt(v50);
           a2[1] = result;
           if (result == 0) {
             goto LABEL_67;
@@ -6846,7 +6848,7 @@ __int64 SdkHr_84a5c0(__int64 a1, _QWORD* a2)
         v16 = v15;
       }
       a2[3] = v16;
-      result = SdkRoutine_859610(v13);
+      result = realloc_plt(v13);
       a2[1] = result;
       if (result == 0) {
         goto LABEL_67;
@@ -6895,7 +6897,7 @@ LABEL_26:
       v27 = v26;
     }
     a2[3] = v27;
-    result = SdkRoutine_859610(v24);
+    result = realloc_plt(v24);
     a2[1] = result;
     if (result == 0) {
       goto LABEL_67;
@@ -6921,7 +6923,7 @@ LABEL_34:
     v33 = v32;
   }
   a2[3] = v33;
-  result = SdkRoutine_859610(v30);
+  result = realloc_plt(v30);
   a2[1] = result;
   if (result != 0) {
     v28 = a2[2];
@@ -6933,8 +6935,8 @@ LABEL_34:
     return result;
   }
 LABEL_67:
-  v54 = SdkRoutine_857810(result);
-  return SdkRoutine_84a900(v54);
+  v54 = abort_plt(result);
+  return SdkHr_84a900_84a900(v54);
 }
 
 __int64 SdkHr_84a900(__int64 a1, _QWORD* a2)
@@ -7002,10 +7004,10 @@ __int64 SdkHr_84a900(__int64 a1, _QWORD* a2)
         v18 = v17;
       }
       a2[3] = v18;
-      v19 = SdkRoutine_859610(v15);
+      v19 = realloc_plt(v15);
       a2[1] = v19;
       if (v19 == 0) {
-        SdkRoutine_857810(0);
+        abort_plt(0);
         __udf(0);
       }
       v13 = a2[2];
@@ -7055,7 +7057,8 @@ __int64 SdkHr_84aa60(__int64 result, _QWORD* a2)
     v3 = result;
     v4 = *(unsigned int*)(result + 24);
     *(_BYTE*)(result + 28) = 1;
-    result = SdkRoutine_84ade0(*(_QWORD*)(result + 16), v4, a2);
+    result = anonymous_itanium_demangle_ReferenceType_collapse(
+        *(_QWORD*)(result + 16), v4, a2);
     v6 = v5;
     if (v5 == 0) {
     LABEL_43:
@@ -7084,7 +7087,7 @@ __int64 SdkHr_84aa60(__int64 result, _QWORD* a2)
           v13 = v12;
         }
         a2[3] = v13;
-        v14 = SdkRoutine_859610(v10);
+        v14 = realloc_plt(v10);
         a2[1] = v14;
         if (v14 == 0) {
           goto LABEL_45;
@@ -7140,19 +7143,19 @@ __int64 SdkHr_84aa60(__int64 result, _QWORD* a2)
         v31 = v30;
       }
       a2[3] = v31;
-      v14 = SdkRoutine_859610(v29);
+      v14 = realloc_plt(v29);
       a2[1] = v14;
       if (v14 != 0) {
         v26 = a2[2];
       LABEL_42:
-        result = SdkRoutine_856130(v14 + v26, v24, v25);
+        result = memcpy_plt(v14 + v26, v24, v25);
         a2[2] += v25;
         goto LABEL_43;
       }
     LABEL_45:
-      v32 = SdkRoutine_857810(v14);
+      v32 = abort_plt(v14);
       *(_BYTE*)(v3 + 28) = 0;
-      SdkRoutine_87c790(v32);
+      Unwind_Resume_plt(v32);
       __udf(0);
     }
   LABEL_21:
@@ -7172,7 +7175,7 @@ __int64 SdkHr_84aa60(__int64 result, _QWORD* a2)
         v23 = v22;
       }
       a2[3] = v23;
-      v14 = SdkRoutine_859610(v20);
+      v14 = realloc_plt(v20);
       a2[1] = v14;
       if (v14 == 0) {
         goto LABEL_45;
@@ -7212,7 +7215,8 @@ __int64 SdkHr_84ac90(__int64 result, _QWORD* a2)
     v3 = result;
     v4 = *(unsigned int*)(result + 24);
     *(_BYTE*)(result + 28) = 1;
-    result = SdkRoutine_84ade0(*(_QWORD*)(result + 16), v4, a2);
+    result = anonymous_itanium_demangle_ReferenceType_collapse(
+        *(_QWORD*)(result + 16), v4, a2);
     if (v5 == 0) {
     LABEL_19:
       *(_BYTE*)(v3 + 28) = 0;
@@ -7260,12 +7264,12 @@ __int64 SdkHr_84ac90(__int64 result, _QWORD* a2)
         v19 = v17;
       }
       a2[3] = v19;
-      v20 = SdkRoutine_859610(v15);
+      v20 = realloc_plt(v15);
       a2[1] = v20;
       if (v20 == 0) {
-        v21 = SdkRoutine_857810(0);
+        v21 = abort_plt(0);
         *(_BYTE*)(v3 + 28) = 0;
-        SdkRoutine_87c790(v21);
+        Unwind_Resume_plt(v21);
         __udf(0);
       }
       v13 = a2[2];

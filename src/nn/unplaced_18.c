@@ -2,14 +2,14 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_65f150(__int64, _DWORD*, _DWORD*);
-__int64 SdkRoutine_691990(__int64 result, __int64);
-bool SdkRoutine_65f080(__int64, __int128*, __int128*, int);
-bool SdkRoutine_65f240(__int64, unsigned int, _OWORD*, _OWORD*, _DWORD*);
+__int64 SdkHr_65f150(__int64, _DWORD*, _DWORD*);
+__int64 SdkHr_691990(__int64 result, __int64);
+bool SdkHr_65f080(__int64, __int128*, __int128*, int);
+bool SdkHr_65f240(__int64, unsigned int, _OWORD*, _OWORD*, _DWORD*);
 extern _UNKNOWN* SdkData_e89ba0;
 int8x16_t* nn_691a40(int8x16_t* result);
 __int64 nn_6913c0_alt1(__int64 a1, unsigned int* a2, unsigned int a3, char a4);
-__int64 SdkRoutine_691990_alt1(int, __int64);
+__int64 SdkHr_691990_alt1(int, __int64);
 float nn_691a40_alt1(int8x16_t* result);
 __int64 nn_6913c0_alt2(__int64 a1, unsigned int* a2, int a3, char a4);
 __int64 nn_6913c0(__int64 a1, unsigned int* a2, unsigned int a3, char a4);
@@ -90,18 +90,18 @@ __int64 nn_6913c0(__int64 a1, unsigned int* a2, unsigned int a3, char a4)
   LABEL_23:
     *((_QWORD*)&v24_.v24 + 1) = __PAIR64__(v5, v4);
   }
-  if ((unsigned __int8)SdkRoutine_691990(a3, (__int64)&v23_.v23) == 0) {
+  if ((unsigned __int8)SdkHr_691990(a3, (__int64)&v23_.v23) == 0) {
     return 0xFFFFFFFFLL;
   }
   nn_691a40(&v23_.v23);
   v14 = v24_.v25;
 LABEL_26:
-  v17 = SdkRoutine_65f080(a1 + 2520, (__int128*)&v23_.v23, &v24_.v24, v14);
+  v17 = SdkHr_65f080(a1 + 2520, (__int128*)&v23_.v23, &v24_.v24, v14);
   result = (unsigned int)v17 - 1;
   if ((a4 & 1) == 0 || !v17) {
     return result;
   }
-  if ((SdkRoutine_65f150(a1 + 2520, &v23_.v27, &v23_.v26) & 1) == 0) {
+  if ((SdkHr_65f150(a1 + 2520, &v23_.v27, &v23_.v26) & 1) == 0) {
     return 0xFFFFFFFFLL;
   }
   v19 = v23_.v27;
@@ -116,8 +116,7 @@ LABEL_26:
     if (v23_.v27 < v23_.v26) {
       for (i = (_DWORD*)(a1 + 36LL * v23_.v27 + 7844);; i += 9) {
         if (*(_DWORD*)i == 0) {
-          if (SdkRoutine_65f240(a1 + 2520, v19, (_OWORD*)i - 2, (_OWORD*)i - 1,
-                                i)) {
+          if (SdkHr_65f240(a1 + 2520, v19, (_OWORD*)i - 2, (_OWORD*)i - 1, i)) {
             if (*(i - 8) == LANES128(v23_.v23).n128_u32[0] &&
                 *(_QWORD*)(i - 7) ==
                     *(unsigned __int64*)((char*)LANES128(v23_.v23).n128_u64 +

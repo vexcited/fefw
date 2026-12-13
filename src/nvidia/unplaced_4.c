@@ -9,10 +9,10 @@ __int64 NvOsGetCurrentAllocator_plt(void);
 __int64 NvRmMemGetSize_plt(_QWORD);
 __int64 NvRmMemHandleAllocAttr_plt(_QWORD, _QWORD, _QWORD);
 __int64 NvRmMemQueryHeaps_plt(_QWORD, _QWORD);
-__int64 SdkRoutine_628dc0(_QWORD, _QWORD);
-__int64 SdkRoutine_629310(void);
-__int64 SdkRoutine_629ca0(__int64);
-__int64 SdkRoutine_629ca0_alt1(_QWORD) __asm__("SdkRoutine_629ca0");
+__int64 nvidia_628dc0(_QWORD, _QWORD);
+__int64 SdkStub_629310(void);
+__int64 SdkStub_629ca0(__int64);
+__int64 SdkStub_629ca0_alt1(_QWORD) __asm__("SdkStub_629ca0");
 __int64 abort_plt(void);
 __int64 bsearch_plt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
@@ -1157,7 +1157,7 @@ __int64 nvidia_627b10(__int64 a1, __int64 a2, __int64 a3, _QWORD* a4)
       *(_QWORD*)(a3 + 672) = v13;
     }
   }
-  SdkRoutine_628dc0(&v14_.v14, 0);
+  nvidia_628dc0(&v14_.v14, 0);
   NvOsFree_plt(v14_.v14);
   return v10;
 }
@@ -1489,7 +1489,7 @@ __int64 nvidia_628ea0(__int64* a1, unsigned __int64 a2)
 __int64 nvidia_629010(_QWORD* a1)
 {
   *a1 = &SdkData_e72d18;
-  return SdkRoutine_629ca0((__int64)a1);
+  return SdkStub_629ca0((__int64)a1);
 }
 
 __int64 nvidia_6290b0(__int64 a1, int a2, __int64 a3, int a4, unsigned int* a5,
@@ -1857,7 +1857,7 @@ __int64 nvidia_629840(_QWORD* a1)
   a1[4] = 0;
   a1[6] = 0;
   nn_os_detail_RemoveNativeWaitHolder();
-  return SdkRoutine_629ca0_alt1(a1);
+  return SdkStub_629ca0_alt1(a1);
 }
 
 void nvidia_6298d0(_QWORD* a1)
@@ -1876,7 +1876,7 @@ void nvidia_6298d0(_QWORD* a1)
   a1[4] = 0;
   a1[6] = 0;
   nn_os_detail_RemoveNativeWaitHolder();
-  SdkRoutine_629ca0_alt1(a1);
+  SdkStub_629ca0_alt1(a1);
   nn_os_detail_RemoveNativeWaitHolder();
 }
 
@@ -2329,7 +2329,7 @@ __int64 nvidia_62a380(__int64* a1)
     v9 = (void (***)(_QWORD))v8;
     *v8 = SdkData_e73650;
     v8[1] = 0;
-    v10 = SdkRoutine_629310();
+    v10 = SdkStub_629310();
     if (v10 != 0 || (v10 = nvidia_629980(a1, 1u)) != 0) {
       v11 = v10;
       (**v9)(v9);
@@ -2456,7 +2456,7 @@ __int64 nvidia_62aed0(_QWORD* a1)
   NvOsFree_plt(a1[10]);
   a1[10] = 0;
   a1[12] = 0;
-  return SdkRoutine_629ca0_alt1(a1);
+  return SdkStub_629ca0_alt1(a1);
 }
 
 void nvidia_62af20(_QWORD* a1)
@@ -2466,7 +2466,7 @@ void nvidia_62af20(_QWORD* a1)
   NvOsFree_plt(a1[10]);
   a1[10] = 0;
   a1[12] = 0;
-  SdkRoutine_629ca0_alt1(a1);
+  SdkStub_629ca0_alt1(a1);
   nn_os_detail_RemoveNativeWaitHolder();
 }
 
