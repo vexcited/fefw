@@ -13,6 +13,11 @@ void _ZdlPvm(void*, unsigned __int64);
 void Sound3DManager_Destructor();
 void Sound3DManager_DeletingDestructor(__int64 a1);
 
+__int64 GameHr_2a4da0(_QWORD);
+__int64 Sound3DManager_278080_alt1(_QWORD);
+__int64 Sound3DManager_277fb0(__int64 a1, __int64 a2);
+__int64 Sound3DManager_278000(__int64 a1, __int64 a2);
+
 __int64 Sound3DManager_Unknown2(__int64 a1, __int64 a2, unsigned int a3,
                                 __int64 a4)
 {
@@ -72,6 +77,40 @@ void Sound3DManager_Destructor() {}
 void Sound3DManager_DeletingDestructor(__int64 a1)
 {
   _ZdlPvm((void*)(a1 - 8), 0x60u);
+}
+
+__int64 Sound3DManager_277fb0(__int64 a1, __int64 a2)
+{
+  __int64 result;
+  __int64 v3;
+
+  if (a2 != 64) {
+    return 0;
+  }
+  result = GameHr_2a4da0(a1 + 16);
+  if (result != 0) {
+    v3 = result;
+    Sound3DManager_278080_alt1(result);
+    return v3;
+  }
+  return result;
+}
+
+__int64 Sound3DManager_278000(__int64 a1, __int64 a2)
+{
+  __int64 result;
+  __int64 v3;
+
+  if (a2 != 64) {
+    return 0;
+  }
+  result = GameHr_2a4da0(a1 + 8);
+  if (result != 0) {
+    v3 = result;
+    Sound3DManager_278080_alt1(result);
+    return v3;
+  }
+  return result;
 }
 
 #pragma GCC visibility pop

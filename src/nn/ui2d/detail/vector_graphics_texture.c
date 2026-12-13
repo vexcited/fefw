@@ -45,6 +45,10 @@ __int64 GameRoutine_5fc260_alt1(__int64 result) __asm__("GameHr_5fc260");
 __int64 GameRoutine_5fc280_alt1(__int64 result) __asm__("GameHr_5fc280");
 __int64 GameRoutine_5fc390_alt1(__int64 result) __asm__("GameHr_5fc390");
 
+__int64 DynamicRenderingTexture_Unknown3(_QWORD, __int64);
+__int64 VectorGraphicsTexture_5adbb0_alt1(_QWORD*, __int64);
+__int64 VectorGraphicsTexture_5adb30(_QWORD* a1, __int64 a2);
+
 __int64 VectorGraphicsTexture_DeletingDestructor(_QWORD* a1)
 {
   *a1 = GameData_2136390 + 2;
@@ -410,6 +414,31 @@ __int64 VectorGraphicsTexture_5adfc0(__int64 a1, _QWORD* a2, __int64 a3)
   }
   DrawInfo_576aa0_alt1((__int64)a2, a3);
   return (*(__int64 (**)(_QWORD*, __int64))(*a2 + 24LL))(a2, a3);
+}
+
+__int64 VectorGraphicsTexture_5adb30(_QWORD* a1, __int64 a2)
+{
+  __int64 v4;
+  __int64 v5;
+
+  VectorGraphicsTexture_5adbb0_alt1(a1, a2);
+  v4 = a1[5];
+  if (v4 != 0) {
+    (*(void (**)(__int64, __int64))(*(_QWORD*)v4 + 24LL))(v4, a2);
+    (**(void (***)(_QWORD))a1[5])(a1[5]);
+    a1[5] = 0;
+  }
+  if (a1[4] != 0) {
+    a1[4] = 0;
+  }
+  v5 = a1[36];
+  if (v5 != 0) {
+    GameHr_5791a0(v5);
+    a1[37] = 0;
+    a1[38] = 0;
+    a1[36] = 0;
+  }
+  return DynamicRenderingTexture_Unknown3(a1, a2);
 }
 
 #pragma GCC visibility pop

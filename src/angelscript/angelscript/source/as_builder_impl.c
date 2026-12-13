@@ -66,6 +66,9 @@ asCBuilder_CreateDataTypeFromNode(PSEUDO_X8 x8_, __int64 a1, __int64 a2,
 void asCBuilder_WriteError_1e0ca0(__int64 a1, unsigned int* a2,
                                   unsigned int* a3, int a4, int a5);
 
+_DWORD* asCBuilder_1ed230(__int64 a1, unsigned int* a2, unsigned int* a3,
+                          int a4, int a5);
+
 void asCBuilder_WriteError_1e0ca0(__int64 a1, unsigned int* a2,
                                   unsigned int* a3, int a4, int a5)
 {
@@ -1158,6 +1161,27 @@ LABEL_139:
     asCDataType_Destroy_asCDataType(v122_.v122);
     return;
   }
+}
+
+_DWORD* asCBuilder_1ed230(__int64 a1, unsigned int* a2, unsigned int* a3,
+                          int a4, int a5)
+{
+  _DWORD* result;
+  const char* section;
+  const char* message;
+
+  result = *(_DWORD**)(a1 + 16);
+  if (result[3478] != 0) {
+    ++*(_DWORD*)(a1 + 4);
+    if ((*(_BYTE*)(a1 + 8) & 1) == 0) {
+      section = *a2 < 12 ? (const char*)(a2 + 2) : *(const char**)(a2 + 2);
+      message = *a3 < 12 ? (const char*)(a3 + 2) : *(const char**)(a3 + 2);
+      return (_DWORD*)(*(__int64 (**)(void*, const char*, int, int, int,
+                                      const char*))(*(_QWORD*)result + 56LL))(
+          (void*)result, section, a4, a5, 1, message);
+    }
+  }
+  return result;
 }
 
 #pragma GCC visibility pop

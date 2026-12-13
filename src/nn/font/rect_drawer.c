@@ -103,6 +103,10 @@ bool RectDrawer_Unknown2(__int64 a1, __int64 a2, __int64 a3, int a4, __int64 a5,
 __int64 RectDrawer_Unknown4(__int64 result, __int64 a2, unsigned int* a3,
                             __int64 a4);
 
+__int64 RectDrawer_5fd120(__int64 a1, __int64 a2);
+__int64 RectDrawer_5fd220(__int64 a1, __int64* a2);
+__int64 RectDrawer_5fd2e0(__int64 a1, __int64 a2);
+
 __int64 RectDrawer_Destructor(_QWORD* a1)
 {
   *a1 = GameData_2135f80[0] + 2;
@@ -989,6 +993,73 @@ __int64 RectDrawer_5fd5f0(__int64 a1, unsigned int a2, _QWORD* a3, __int64 a4,
   v8 = _Z15GameStub_6036c0v(*a3, a3[1]);
   return (*(__int64 (**)(__int64, _QWORD, __int64,
                          __int64))GameData_2136808[0])(v6, a2, v8, a5);
+}
+
+__int64 RectDrawer_5fd120(__int64 a1, __int64 a2)
+{
+  char v4;
+
+  (*(void (**)(_QWORD))GameData_21367a0[0])(*(_QWORD*)(a1 + 208));
+  (*(void (**)(_QWORD, float, float, float))GameData_21367a8[0])(
+      *(_QWORD*)(a1 + 208), *(float*)(a2 + 40), *(float*)(a2 + 32),
+      *(float*)(a2 + 36));
+  (*(void (**)(_QWORD, __int64))GameData_21367b0[0])(*(_QWORD*)(a1 + 208),
+                                                     a2 + 4);
+  v4 = *(_BYTE*)(a2 + 45);
+  if ((v4 & 1) != 0) {
+    (*(void (**)(_QWORD, _QWORD))GameData_21367b8[0])(
+        *(_QWORD*)(a1 + 208), *(unsigned int*)(a2 + 28));
+    v4 = *(_BYTE*)(a2 + 45);
+  }
+  GameData_21a4c98(*(_QWORD*)(a1 + 208), (v4 & 2) == 0);
+  GameData_21a4c90(*(_QWORD*)(a1 + 208), (*(_BYTE*)(a2 + 45) & 4) == 0);
+  return GameData_21a4ca0(*(_QWORD*)(a1 + 208), (*(_BYTE*)(a2 + 45) & 8) != 0);
+}
+
+__int64 RectDrawer_5fd220(__int64 a1, __int64* a2)
+{
+  __int64 v2;
+  __int64 v5;
+  _UNKNOWN** v6;
+
+  v2 = *((unsigned __int8*)a2 + 37);
+  if (*((_BYTE*)a2 + 37) != 0) {
+    v5 = *a2;
+    v6 = GameData_212e850[0];
+    do {
+      ((void (*)(_QWORD, __int64))*v6)(*(_QWORD*)(a1 + 208), v5);
+      v5 += 8;
+      --v2;
+    } while (v2 != 0);
+  }
+  (*(void (**)(_QWORD, __int64))GameData_212e858[0])(*(_QWORD*)(a1 + 208),
+                                                     (__int64)a2 + 12);
+  (*(void (**)(_QWORD, __int64*))GameData_212e860[0])(*(_QWORD*)(a1 + 208),
+                                                      a2 + 1);
+  return (*(__int64 (**)(_QWORD, __int64*))GameData_21367d8[0])(
+      *(_QWORD*)(a1 + 208), a2 + 2);
+}
+
+__int64 RectDrawer_5fd2e0(__int64 a1, __int64 a2)
+{
+  _UNKNOWN** v4;
+  __int64 result;
+
+  (*(void (**)(_QWORD))GameData_212e840[0])(*(_QWORD*)(a1 + 208));
+  (*(void (**)(_QWORD, __int64, _QWORD))GameData_212e838[0])(
+      *(_QWORD*)(a1 + 208), 3, *(unsigned int*)(a2 + 8));
+  (*(void (**)(_QWORD, __int64, _QWORD))GameData_212e830[0])(
+      *(_QWORD*)(a1 + 208), 3, *(unsigned int*)(a2 + 12));
+  v4 = GameData_212e828[0];
+  (*(void (**)(_QWORD, __int64, _QWORD))GameData_212e828[0])(
+      *(_QWORD*)(a1 + 208), 2, *(unsigned int*)(a2 + 16));
+  result = ((__int64 (*)(_QWORD, __int64, _QWORD))*v4)(
+      *(_QWORD*)(a1 + 208), 1, *(unsigned int*)(a2 + 20));
+  if ((*(_WORD*)(a2 + 26) & 8) == 0) {
+    return (*(__int64 (**)(_QWORD, _QWORD, double, float))GameData_21367e0[0])(
+        *(_QWORD*)(a1 + 208), 0, 0.0, 1.0);
+  }
+  return result;
 }
 
 #pragma GCC visibility pop

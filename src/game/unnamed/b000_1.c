@@ -757,25 +757,6 @@ __int64 GameHr_1ad40(__int64 a1)
   }
 }
 
-__int64 GameHr_3ca20(_QWORD* a1)
-{
-  __int64 v1;
-  _QWORD* v2;
-  __int64 v3;
-
-  v1 = a1[3];
-  *a1 = GameData_1f52148;
-  a1[1] = 0;
-  if (v1 != 0) {
-    v2 = a1;
-    v3 = GameHr_19e10();
-    (*(void (**)(__int64, __int64, const char*, __int64))(*(_QWORD*)v3 + 40LL))(
-        v3, v1, "/Program/Externals/Spine/include\\spine/Vector.h", 206);
-    a1 = v2;
-  }
-  return _ZN5spine11SpineObjectD2Ev(a1);
-}
-
 __int64 GameHr_106f20(__int64 a1)
 {
   __int64 v2;

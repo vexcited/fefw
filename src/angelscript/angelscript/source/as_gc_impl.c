@@ -11,6 +11,13 @@ __int64 asCThreadCriticalSection_Leave(__int64);
 bool GameHr_2606c0(__int64, const char*);
 __int64 asCGarbageCollector_ReportAndReleaseUndestroyedObjects(__int64 a1);
 
+__int64 _ZN19asCGarbageCollector14GarbageCollectEjj(_QWORD, _QWORD, _QWORD);
+__int64 _ZN24asCThreadCriticalSection5EnterEv(__int64);
+__int64 _ZN24asCThreadCriticalSection5LeaveEv(__int64);
+__int64 asCGarbageCollector_ReportAndReleaseUndestroyedObjects_alt1(_QWORD);
+__int64 asCGarbageCollector_1d9120(__int64 a1, unsigned int a2, _DWORD* a3,
+                                   _QWORD* a4, _QWORD* a5);
+
 __int64 asCGarbageCollector_ReportAndReleaseUndestroyedObjects(__int64 a1)
 {
   __int64 v2;
@@ -96,6 +103,52 @@ __int64 asCGarbageCollector_ReportAndReleaseUndestroyedObjects(__int64 a1)
   }
   LODWORD(v3) = 0;
   return (unsigned int)v3;
+}
+
+__int64 asCGarbageCollector_1d9120(__int64 a1, unsigned int a2, _DWORD* a3,
+                                   _QWORD* a4, _QWORD* a5)
+{
+  unsigned int v10;
+  __int64 v11;
+
+  if (a3 != nullptr) {
+    *a3 = 0;
+  }
+  if (a4 != nullptr) {
+    *a4 = 0;
+  }
+  if (a5 != nullptr) {
+    *a5 = 0;
+  }
+  _ZN24asCThreadCriticalSection5EnterEv(a1 + 296);
+  v10 = *(_DWORD*)(a1 + 32);
+  if (a2 >= v10) {
+    if (a2 >= *(_DWORD*)(a1 + 64) + v10) {
+      _ZN24asCThreadCriticalSection5LeaveEv(a1 + 296);
+      return 4294967291LL;
+    }
+    v11 = *(_QWORD*)(a1 + 56) + 24LL * (a2 - v10);
+    if (a3 != nullptr) {
+      goto LABEL_9;
+    }
+  }
+  else {
+    v11 = *(_QWORD*)(a1 + 24) + 24LL * a2;
+    if (a3 != nullptr) {
+    LABEL_9:
+      *a3 = *(_DWORD*)(v11 + 16);
+    }
+  }
+  if (a4 != nullptr) {
+    *a4 = *(_QWORD*)v11;
+  }
+  if (a5 != nullptr) {
+    *a5 = *(_QWORD*)(v11 + 8);
+  }
+  _ZN24asCThreadCriticalSection5LeaveEv(a1 + 296);
+  _ZN19asCGarbageCollector14GarbageCollectEjj(a1, 5, 1);
+  asCGarbageCollector_ReportAndReleaseUndestroyedObjects_alt1(a1);
+  return 0;
 }
 
 #pragma GCC visibility pop

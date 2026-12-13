@@ -36,6 +36,25 @@ __int64 asCModule_1dcfc0(__int64 a1, unsigned int a2, _QWORD* a3, _QWORD* a4,
 __int64 asCModule_1de470(__int64 a1, unsigned int a2);
 __int64 asCModule_1de570(__int64 a1, unsigned int a2);
 
+__int64 GameRoutine_2606c0(_QWORD, _QWORD);
+__int64
+    _ZN10asCBuilder24ParseFunctionDeclarationEP13asCObjectTypePKcP17asCScriptFunctionbP8asCArrayIbEPbP12asSNameSpacePP13asCScriptNodePS1_(
+        _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+        _QWORD);
+__int64 _ZN10asCBuilderC2EP15asCScriptEngineP9asCModule(_QWORD, _QWORD, _QWORD);
+__int64 _ZN10asCBuilderD2Ev(_QWORD);
+__int64 _ZN17asCScriptFunctionC2EP15asCScriptEngineP9asCModule11asEFuncType(
+    _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 _ZN17asCScriptFunctionD2Ev(_QWORD);
+__int64 _ZNK11asCDataTypeeqERKS_(_QWORD, _QWORD);
+__int64 _ZNK11asCDataTypeneERKS_(_QWORD, _QWORD);
+__int64
+    _ZNK14asCSymbolTableI17asCScriptFunctionE10GetIndexesEPK12asSNameSpaceRK9asCString(
+        _QWORD, _QWORD, _QWORD);
+__int64 _ZNK15asCScriptEngine18GetParentNameSpaceEP12asSNameSpace(_QWORD,
+                                                                  _QWORD);
+__int64 asCModule_1dc8e0(_QWORD* a1, __int64 a2);
+
 __int64 asCModule_1dbf80(__int64 a1, __int64 a2)
 {
   __int64 v2;
@@ -393,6 +412,123 @@ __int64 asCModule_1de570(__int64 a1, unsigned int a2)
   else {
     return v3;
   }
+}
+
+__int64 asCModule_1dc8e0(_QWORD* a1, __int64 a2)
+{
+  __int64 v4;
+  __int64 v5;
+  __int64 v6;
+  __int64 v7;
+  char v8;
+  __int64 v9;
+  __int64 v10;
+  unsigned __int64 v11;
+  __int64 v12;
+  __int64 v13;
+  __int64 v14;
+  unsigned __int64 v15;
+  // One record in the original frame.
+  struct __attribute__((packed, aligned(8))) {
+    _BYTE v17[72];
+    __int64 v18;
+    char gap50_[16];
+    _QWORD v19[4];
+    unsigned int v20;
+    char gap84_[156];
+    __int64 v21;
+    char gap128_[56];
+  } v17_;
+  _BYTE v22[536];
+
+  _ZN10asCBuilderC2EP15asCScriptEngineP9asCModule(v22, a1[4], a1);
+  v4 = a1[4];
+  v22[8] = 1;
+  _ZN17asCScriptFunctionC2EP15asCScriptEngineP9asCModule11asEFuncType(
+      v17_.v17, v4, a1, 0xFFFFFFFFLL);
+  if ((_ZN10asCBuilder24ParseFunctionDeclarationEP13asCObjectTypePKcP17asCScriptFunctionbP8asCArrayIbEPbP12asSNameSpacePP13asCScriptNodePS1_(
+           v22, 0, a2, v17_.v17, 0, 0, 0, a1[11], 0, 0) &
+       0x80000000) == 0) {
+    v5 = v17_.v21;
+    v6 = a1[11];
+    v7 = **(_QWORD**)(a1[4] + 13408LL);
+    v8 = GameRoutine_2606c0(v17_.v21, &GameData_1a9f09e);
+    if (v5 == v7) {
+      v5 = v6;
+    }
+  LABEL_4:
+    if (v5 == 0) {
+      goto LABEL_25;
+    }
+    do {
+      v9 =
+          _ZNK14asCSymbolTableI17asCScriptFunctionE10GetIndexesEPK12asSNameSpaceRK9asCString(
+              a1 + 16, v5, &v17_.v18);
+      if (*(_DWORD*)(v9 + 8) == 0) {
+        v13 = 0;
+        if ((v8 & 1) == 0) {
+          goto LABEL_23;
+        }
+        goto LABEL_21;
+      }
+      v10 = v9;
+      v11 = 0;
+      v12 = 0;
+      do {
+        while (1) {
+          v13 = *(_QWORD*)(a1[30] +
+                           8LL * *(unsigned int*)(*(_QWORD*)v10 + 4 * v11));
+          if (*(_QWORD*)(v13 + 256) == 0 &&
+              (_ZNK11asCDataTypeeqERKS_(v17_.v19, v13 + 96) & 1) != 0 &&
+              v17_.v20 == *(_DWORD*)(v13 + 128)) {
+            break;
+          }
+        LABEL_17:
+          v13 = v12;
+          if (++v11 >= *(unsigned int*)(v10 + 8)) {
+            goto LABEL_18;
+          }
+        }
+        if (v17_.v20 != 0) {
+          v14 = 0;
+          v15 = 0;
+          while ((_ZNK11asCDataTypeneERKS_(v17_.v19[3] + v14,
+                                           *(_QWORD*)(v13 + 120) + v14) &
+                  1) == 0) {
+            ++v15;
+            v14 += 24;
+            if (v15 >= v17_.v20) {
+              goto LABEL_7;
+            }
+          }
+          goto LABEL_17;
+        }
+      LABEL_7:
+        if (v12 != 0) {
+          goto LABEL_25;
+        }
+        ++v11;
+        v12 = v13;
+      } while (v11 < *(unsigned int*)(v10 + 8));
+    LABEL_18:
+      if (v13 != 0 || (v8 & 1) == 0) {
+      LABEL_23:
+        v5 = 0;
+        if (v13 != 0) {
+          goto LABEL_26;
+        }
+        goto LABEL_4;
+      }
+    LABEL_21:
+      v5 = _ZNK15asCScriptEngine18GetParentNameSpaceEP12asSNameSpace(a1[4], v5);
+    } while (v5 != 0);
+  }
+LABEL_25:
+  v13 = 0;
+LABEL_26:
+  _ZN17asCScriptFunctionD2Ev(v17_.v17);
+  _ZN10asCBuilderD2Ev(v22);
+  return v13;
 }
 
 #pragma GCC visibility pop

@@ -16,6 +16,10 @@ __int64 asCTokenizer_GetToken(__int64, __int64, __int64, _QWORD*, _DWORD*);
 bool asCScriptCode_TokenEquals(__int64, __int64, __int64, __int64);
 _QWORD* asCParser_ParseFunctionDefinition_1f7200(__int64 a1);
 
+__int64 _ZN8asCArrayI9asCStringE8AllocateEjb(_QWORD, _QWORD, _QWORD);
+__int64 _ZN9asCStringaSERKS_(_QWORD, _QWORD);
+__int64 asCParser_2088e0(__int64* a1, __int64 a2);
+
 _QWORD* asCParser_ParseFunctionDefinition_1f7200(__int64 a1)
 {
   __int64 v2;
@@ -175,6 +179,39 @@ LABEL_16:
     }
   }
   return v3;
+}
+
+__int64 asCParser_2088e0(__int64* a1, __int64 a2)
+{
+  unsigned int v2;
+  __int64 v4;
+  __int64 result;
+  __int64 v6;
+
+  v2 = *((_DWORD*)a1 + 2);
+  if (v2 != *((_DWORD*)a1 + 3)) {
+    goto LABEL_6;
+  }
+  v4 = a2;
+  if (v2 != 0) {
+    result = _ZN8asCArrayI9asCStringE8AllocateEjb(a1, 2 * v2, 1);
+    v2 = *((_DWORD*)a1 + 2);
+    a2 = v4;
+    if (v2 == *((_DWORD*)a1 + 3)) {
+      return result;
+    }
+  LABEL_6:
+    v6 = *a1;
+    *((_DWORD*)a1 + 2) = v2 + 1;
+    return _ZN9asCStringaSERKS_(v6 + 24LL * v2, a2);
+  }
+  result = _ZN8asCArrayI9asCStringE8AllocateEjb(a1, 1, 0);
+  v2 = *((_DWORD*)a1 + 2);
+  a2 = v4;
+  if (v2 != *((_DWORD*)a1 + 3)) {
+    goto LABEL_6;
+  }
+  return result;
 }
 
 #pragma GCC visibility pop

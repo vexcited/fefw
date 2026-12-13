@@ -1,5 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "decomp/pseudo_types.h"
+
 #pragma GCC visibility push(hidden)
 
 __int64 AnimTransformBasic_5714e0(_QWORD, _QWORD);
@@ -89,6 +91,24 @@ void Layout_57b280(_QWORD* a1, __int64 a2, _QWORD* a3, __int64 a4, _BYTE* a5,
                    __int64 a6);
 void Layout_57ce20(__int64 a1, __int64 a2);
 __int64 Layout_57dd70(__int64 a1, int a2);
+
+__int64 Layout_57d240_alt1(_QWORD, _QWORD);
+float Layout_57d260(__int64 a1, __int64 a2, __int64 a3, __int64 a4, float* a5);
+extern int* GameData_2136218[14];
+extern int GameData_2166434;
+extern int GameData_2166438;
+__int64 Layout_57d490_alt1(_QWORD);
+__int64 Layout_fn_57d2e0(__int64 result, __int64 a2);
+__int64 GameHr_59fc00(_QWORD, _QWORD);
+__int64 VectorGraphicsTexture_5ada40(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+                                     _QWORD, _QWORD, _QWORD);
+__int64 _ZN2nn4util15RelocationTable8RelocateEv_plt(_QWORD);
+__int64 _ZN2nn4util16BinaryFileHeader18GetRelocationTableEv_plt(_QWORD);
+__int64 _ZN2nn4util8SNPrintfEPcmPKcz_plt(_QWORD, _QWORD, const char*, ...);
+__int64 _ZNK2nn4util16BinaryFileHeader11IsRelocatedEv_plt(__int64);
+__int64 strcmp_plt(_QWORD, _QWORD);
+__int64 Layout_57dbe0(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
+                      __int64 a5, __int64 a6);
 
 _BYTE* Layout_579280(_QWORD* a1, __int64 a2)
 {
@@ -1483,6 +1503,135 @@ __int64* Layout_Destructor()
     __cxa_guard_release_alt2((__int64)GameData_2136118);
   }
   return GameData_2136120[0];
+}
+
+float Layout_57d260(__int64 a1, __int64 a2, __int64 a3, __int64 a4, float* a5)
+{
+  float result;
+
+  Layout_57d240_alt1(a1, a3);
+  *(_QWORD*)(a1 + 24) = a2;
+  *(_QWORD*)(a1 + 32) = a4;
+  *(float*)(a1 + 40) = (float)(*(float*)(a2 + 80) / *a5) * *(float*)(a3 + 88);
+  result = (float)(*(float*)(a2 + 84) / a5[1]) * *(float*)(a3 + 92);
+  *(float*)(a1 + 44) = result;
+  return result;
+}
+
+__int64 Layout_fn_57d2e0(__int64 result, __int64 a2)
+{
+  __int64 v2;
+  __int64 v3;
+  __int64 v4;
+  __int64 v5;
+  _QWORD* v6;
+  __int64 v7;
+  __int64 v8;
+  __int64 v9;
+  __int64 v10;
+  _QWORD* v11;
+  int v12;
+  __int64 v13;
+  __int64 v14;
+
+  v2 = result;
+  v3 = (__int64)GameData_2136218[0];
+  *(_QWORD*)result = a2;
+  LODWORD(v3) = *(_DWORD*)v3;
+  *(_DWORD*)(result + 12) = v3;
+  if ((int)v3 >= 1) {
+    v4 = 0;
+    v5 = 0;
+    do {
+      ++v5;
+      v6 = (_QWORD*)(*(_QWORD*)result + v4);
+      v4 += 48;
+      v6[2] = 0;
+      v6[3] = 0;
+      *v6 = 0;
+      v6[1] = 0;
+      v6[4] = v6 + 4;
+      v6[5] = v6 + 4;
+      v3 = *(int*)(result + 12);
+    } while (v5 < v3);
+  }
+  v7 = a2 + 48LL * (int)v3;
+  *(_QWORD*)(result + 16) = v7;
+  LODWORD(v8) = GameData_2166434;
+  *(_DWORD*)(result + 28) = GameData_2166434;
+  if ((int)v8 >= 1) {
+    v9 = 0;
+    v10 = 0;
+    do {
+      ++v10;
+      v11 = (_QWORD*)(*(_QWORD*)(result + 16) + v9);
+      v9 += 24;
+      *v11 = 0;
+      v11[1] = v11 + 1;
+      v11[2] = v11 + 1;
+      v8 = *(int*)(result + 28);
+    } while (v10 < v8);
+  }
+  *(_QWORD*)(result + 32) = v7 + 24LL * (int)v8;
+  v12 = GameData_2166438;
+  *(_DWORD*)(result + 44) = GameData_2166438;
+  if (v12 >= 1) {
+    v13 = 0;
+    v14 = 0;
+    do {
+      result = Layout_57d490_alt1(*(_QWORD*)(v2 + 32) + v13);
+      ++v14;
+      v13 += 104;
+    } while (v14 < *(int*)(v2 + 44));
+  }
+  *(_DWORD*)(v2 + 8) = 0;
+  *(_DWORD*)(v2 + 24) = 0;
+  *(_DWORD*)(v2 + 40) = 0;
+  return result;
+}
+
+__int64 Layout_57dbe0(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
+                      __int64 a5, __int64 a6)
+{
+  __int64 v12;
+  __int64* v13;
+  __int64 v14;
+  __int64 v15;
+  unsigned int* v16;
+  __int64 v17;
+  __int64 v18;
+  __int64 RelocationTableEv;
+  _QWORD v21[9];
+
+  if (*(_DWORD*)(a1 + 96) != 0) {
+    v12 = a1 + 80;
+    v13 = (__int64*)(a1 + 88);
+    while (1) {
+      v14 = *v13;
+      if (*v13 == v12) {
+        break;
+      }
+      v15 = *(_QWORD*)(v14 - 8);
+      v13 = (__int64*)(v14 + 8);
+      if ((unsigned int)strcmp_plt(a6, *(_QWORD*)(v15 + 16)) == 0) {
+        goto LABEL_7;
+      }
+    }
+  }
+  v15 = 0;
+LABEL_7:
+  v16 = (unsigned int*)GameHr_59fc00(*(_QWORD*)(a1 + 32), a6);
+  v17 = *(_QWORD*)(a1 + 32) + *v16;
+  __builtin_memset(v21, 0, sizeof(v21));
+  _ZN2nn4util8SNPrintfEPcmPKcz_plt(v21, 72, "%s.bnvg", (const char*)(v17 + 12));
+  v18 = (*(__int64 (**)(__int64, __int64, _QWORD*))(*(_QWORD*)a5 + 80LL))(
+      a5, 1651406439, v21);
+  if ((_ZNK2nn4util16BinaryFileHeader11IsRelocatedEv_plt(v18) & 1) == 0) {
+    RelocationTableEv =
+        _ZN2nn4util16BinaryFileHeader18GetRelocationTableEv_plt(v18);
+    _ZN2nn4util15RelocationTable8RelocateEv_plt(RelocationTableEv);
+  }
+  return VectorGraphicsTexture_5ada40(v15, a2, a3, a5, a4, v16, v17 + 12, v18);
 }
 
 #pragma GCC visibility pop

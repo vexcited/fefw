@@ -12,6 +12,10 @@ __int64 spine_SkeletonClipping_clip(__int64 a1, __int64 a2, _QWORD* a3,
                                     float a8, float a9);
 __int64 __assert_fail_alt1();
 
+extern __int64 (*GameData_1f52148[])();
+__int64 _ZN5spine11SpineObjectD2Ev(_QWORD);
+__int64 spine_SkeletonClipping_3ca20(_QWORD* a1);
+
 __int64 spine_SkeletonClipping_clip(__int64 a1, __int64 a2, _QWORD* a3,
                                     float a4, float a5, float a6, float a7,
                                     float a8, float a9)
@@ -1150,6 +1154,25 @@ LABEL_49:
     } while (v20 < v236);
   }
   return v9 & 1;
+}
+
+__int64 spine_SkeletonClipping_3ca20(_QWORD* a1)
+{
+  __int64 v1;
+  _QWORD* v2;
+  __int64 v3;
+
+  v1 = a1[3];
+  *a1 = GameData_1f52148;
+  a1[1] = 0;
+  if (v1 != 0) {
+    v2 = a1;
+    v3 = GameHr_19e10();
+    (*(void (**)(__int64, __int64, const char*, __int64))(*(_QWORD*)v3 + 40LL))(
+        v3, v1, "/Program/Externals/Spine/include\\spine/Vector.h", 206);
+    a1 = v2;
+  }
+  return _ZN5spine11SpineObjectD2Ev(a1);
 }
 
 #pragma GCC visibility pop

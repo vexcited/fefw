@@ -75,6 +75,9 @@ void nn_detail_UnexpectedDefaultImpl_alt1() __asm__(
 void nn_diag_detail_AbortImpl_1a0a590_alt1() __asm__(
     "nn_diag_detail_AbortImpl_1a0a590");
 
+__int64 _Z15GameStub_281e30mm(_QWORD, _QWORD);
+__int64 BasicSound_27c6a0(__int64 a1, __int64 a2);
+
 __int64 BasicSound_27c5a0(__int64 result, __int64 a2)
 {
   _QWORD* v2;
@@ -1778,5 +1781,118 @@ __int64 BasicSound_DeletingDestructor(__int64 result)
 void __attribute__((noreturn)) BasicSound_Unknown2() { __udf(0x8002u); }
 
 void BasicSound_Unknown9() {}
+
+__int64 BasicSound_27c6a0(__int64 a1, __int64 a2)
+{
+  int v2;
+  unsigned int v3;
+  unsigned int v6;
+  __int64 v7;
+  int v8;
+  __int64 v9;
+  __int64 v11;
+  _QWORD* v12;
+  _QWORD* v13;
+  unsigned int v14;
+  int v15;
+  __int64 v16;
+
+  v2 = (*(_DWORD*)(a2 + 124) + *(unsigned __int8*)(a2 + 256)) &
+       ~((int)((*(_DWORD*)(a2 + 124) + *(unsigned __int8*)(a2 + 256))) >> 31);
+  if (v2 >= 127) {
+    v3 = 127;
+  }
+  else {
+    v3 = (*(_DWORD*)(a2 + 124) + *(unsigned __int8*)(a2 + 256)) &
+         ~((int)((*(_DWORD*)(a2 + 124) + *(unsigned __int8*)(a2 + 256))) >> 31);
+  }
+  if (*(_DWORD*)(a1 + 64) == 0) {
+    return 0;
+  }
+  while (1) {
+    v7 = *(_QWORD*)(a1 + 8);
+    if (v7 != a1) {
+      break;
+    }
+    if (*(int*)(a1 + 64) > 0) {
+      goto LABEL_19;
+    }
+  LABEL_16:
+    v9 = *(_QWORD*)(a1 + 24);
+    v6 = (*(_DWORD*)(v9 - 388) + *(unsigned __int8*)(v9 - 256)) &
+         ~((int)((*(_DWORD*)(v9 - 388) + *(unsigned __int8*)(v9 - 256))) >> 31);
+    if (*(_BYTE*)(a1 + 128) == 1) {
+      if (v6 >= v3) {
+        return 0;
+      }
+    }
+    else {
+      if (v6 >= 0x7F) {
+        v6 = 127;
+      }
+      if (v2 < v6) {
+        return 0;
+      }
+    }
+    (*(void (**)(__int64))(*(_QWORD*)(v9 - 512) + 32LL))(v9 - 512);
+  }
+  v8 = 0;
+  do {
+    v7 = *(_QWORD*)(v7 + 8);
+    ++v8;
+  } while (v7 != a1);
+  if (v8 >= (signed __int32)*(_DWORD*)(a1 + 64)) {
+    goto LABEL_16;
+  }
+LABEL_19:
+  v11 = *(_QWORD*)(a2 + 496);
+  *(_QWORD*)(a2 + 496) = *(_QWORD*)a1;
+  *(_QWORD*)(v11 + 8) = a1;
+  *(_QWORD*)(*(_QWORD*)a1 + 8LL) = a2 + 496;
+  *(_QWORD*)a1 = v11;
+  v12 = (_QWORD*)(a1 + 16);
+  v13 = *(_QWORD**)(a1 + 24);
+  if (v13 != (_QWORD*)(a1 + 16)) {
+    v14 =
+        (*(_DWORD*)(a2 + 124) + *(unsigned __int8*)(a2 + 256)) &
+        ~((int)((*(_DWORD*)(a2 + 124) + *(unsigned __int8*)(a2 + 256))) >> 31);
+    if ((*(_BYTE*)(a1 + 128) & 1) != 0) {
+      if (v14 >= 0x7F) {
+        v14 = 127;
+      }
+      do {
+        if (((*((_DWORD*)v13 - 97) + *((unsigned __int8*)v13 - 256)) &
+             (unsigned int)~((int)((*((_DWORD*)v13 - 97) +
+                                    *((unsigned __int8*)v13 - 256))) >>
+                             31)) >= v14) {
+          break;
+        }
+        v13 = (_QWORD*)v13[1];
+      } while (v13 != v12);
+    }
+    else {
+      do {
+        v15 =
+            (*((_DWORD*)v13 - 97) + *((unsigned __int8*)v13 - 256)) &
+            ~((int)((*((_DWORD*)v13 - 97) + *((unsigned __int8*)v13 - 256))) >>
+              31);
+        if (v15 >= 127) {
+          v15 = 127;
+        }
+        if (v14 < v15) {
+          break;
+        }
+        v13 = (_QWORD*)v13[1];
+      } while (v13 != v12);
+    }
+  }
+  v16 = *(_QWORD*)(a2 + 512);
+  *(_QWORD*)(a2 + 512) = *v13;
+  *(_QWORD*)(v16 + 8) = v13;
+  *(_QWORD*)(*v13 + 8LL) = a2 + 512;
+  *v13 = v16;
+  _Z15GameStub_281e30mm(a2, a1);
+  return 1;
+}
 
 #pragma GCC visibility pop

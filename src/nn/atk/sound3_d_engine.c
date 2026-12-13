@@ -25,6 +25,8 @@ float Sound3DEngine_277870(float32x4_t* a1, float* a2, float* a3, float a4,
                            float a5, float a6, float a7, float a8, float a9);
 float atan2f_alt1(float, float) __asm__("atan2f");
 
+float* Sound3DEngine_277830(float* result, float a2, __int64 a3, float* a4);
+
 void Sound3DEngine_Unknown4(__int64 a1, float* a2, __int64 a3, float32x4_t* a4,
                             __int64 a5, char a6)
 {
@@ -565,6 +567,23 @@ float Sound3DEngine_277870(float32x4_t* a1, float* a2, float* a3, float a4,
                            (float)((float)(a6 * v25) * v35)) +
                    0x1.0000000000000p+0f);
   *a3 = result;
+  return result;
+}
+
+float* Sound3DEngine_277830(float* result, float a2, __int64 a3, float* a4)
+{
+  float v4;
+  float v5;
+
+  v4 = a4[25];
+  v5 = 0.0;
+  if (a2 > v4) {
+    v5 = (float)((float)(a2 - v4) / a4[26]) * a4[28];
+    if (v5 > a4[29]) {
+      v5 = a4[29];
+    }
+  }
+  *result = v5;
   return result;
 }
 

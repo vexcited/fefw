@@ -30,6 +30,11 @@ __int64 asCCompiler_CompileOverloadedDualOperator(__int64 a1,
                                                   __int64 a5, __int64 a6,
                                                   __int64 a7, __int64 a8);
 
+__int64 _ZN16asCVariableScope19GetVariableByOffsetEi(_QWORD, _QWORD);
+__int64 _ZNK11asCDataType8IsObjectEv(_QWORD);
+__int64 _ZNK11asCDataType9IsFuncdefEv(_QWORD);
+__int64 asCCompiler_21ece0(__int64 a1, __int64 a2);
+
 __int64 asCCompiler_CompileOverloadedDualOperator(__int64 a1,
                                                   unsigned __int64 a2,
                                                   __int64 a3, __int64 a4,
@@ -851,6 +856,38 @@ LABEL_68:
       v20 = COERCE_AS(__typeof__(v20),
                       PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
   return v22;
+}
+
+__int64 asCCompiler_21ece0(__int64 a1, __int64 a2)
+{
+  __int64 v2;
+  __int64 v3;
+  __int64 result;
+  __int64 v5;
+  char v6;
+
+  v2 = *(_QWORD*)(a1 + 120);
+  if (v2 == 0 || (*(_WORD*)(a2 + 24) & 0xA) != 8) {
+    return 1;
+  }
+  v3 = _ZN16asCVariableScope19GetVariableByOffsetEi(
+      v2, (unsigned int)*(__int16*)(a2 + 26));
+  if (v3 != 0) {
+    if ((*(_BYTE*)(v3 + 52) & 1) != 0) {
+      return 1;
+    }
+    v5 = v3;
+    if ((_ZNK11asCDataType8IsObjectEv(v3 + 24) & 1) == 0) {
+      v6 = _ZNK11asCDataType9IsFuncdefEv(v5 + 24);
+      result = 1;
+      if ((v6 & 1) == 0) {
+        *(_BYTE*)(v5 + 52) = 1;
+        return 0;
+      }
+      return result;
+    }
+  }
+  return 1;
 }
 
 #pragma GCC visibility pop

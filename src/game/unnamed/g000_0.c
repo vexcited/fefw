@@ -356,30 +356,6 @@ __int64 GameHr_1937c0(__int64 a1)
   return atomic_fetch_add((atomic_uint* volatile)(v1 + 8), 1u) + 1;
 }
 
-_DWORD* GameHr_1d0660(__int64 a1, _DWORD* a2, _DWORD* a3, _DWORD* a4,
-                      _DWORD* a5, _DWORD* a6)
-{
-  _DWORD* result;
-
-  result = (_DWORD*)(a1 + 12592);
-  if (a2 != nullptr) {
-    *a2 = result[16] + result[8];
-  }
-  if (a3 != nullptr) {
-    *a3 = result[52];
-  }
-  if (a4 != nullptr) {
-    *a4 = result[56];
-  }
-  if (a5 != nullptr) {
-    *a5 = result[8];
-  }
-  if (a6 != nullptr) {
-    *a6 = result[53];
-  }
-  return result;
-}
-
 __int64 GameHr_278770(__int64 a1, unsigned int a2)
 {
   return GameHr_285320(*(_QWORD*)(a1 + 8), a2);

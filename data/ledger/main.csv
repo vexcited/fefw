@@ -689,7 +689,7 @@ ff20,632,disputed,src/spine-cpp/src/spine/AnimationState.cpp,_ZN5spine14Animatio
 3c8e0,104,verified,src/spine-cpp/src/spine/SkeletonClipping.cpp,_ZN5spine6VectorIPNS0_IfEEED0Ev
 3c950,96,verified,src/spine-cpp/src/spine/SkeletonClipping.cpp,_ZN5spine6VectorIPNS0_IiEEED2Ev
 3c9b0,104,verified,src/spine-cpp/src/spine/SkeletonClipping.cpp,_ZN5spine6VectorIPNS0_IiEEED0Ev
-3ca20,96,verified,src/game/unnamed/b000_1.c,GameHr_3ca20
+3ca20,96,verified,src/spine-cpp/src/spine/SkeletonClipping_impl.c,spine_SkeletonClipping_3ca20
 3ca80,104,verified,src/spine-cpp/src/spine/SkeletonClipping.cpp,_ZN5spine6VectorIbED0Ev
 3cb00,224,verified,src/spine-cpp/src/spine/SkeletonClipping.cpp,_ZN5spine4PoolINS_6VectorIfEEED2Ev
 3cc70,44,verified,src/spine-cpp/src/spine/SkeletonClipping.cpp,_ZN5spine4PoolINS_6VectorIfEEED0Ev
@@ -6980,7 +6980,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 1d05f0,12,verified,src/angelscript/fork/angelscript/source/as_scriptengine.cpp,_ZN15asCScriptEngine33NotifyGarbageCollectorOfNewObjectEPvP11asITypeInfo
 1d0600,12,verified,src/angelscript/fork/angelscript/source/as_scriptengine.cpp,_ZN15asCScriptEngine13GetObjectInGCEjPjPPvPP11asITypeInfo
 1d0610,76,verified,src/angelscript/fork/angelscript/source/as_scriptengine.cpp,_ZN15asCScriptEngine14GarbageCollectEjj
-1d0660,84,verified,src/game/unnamed/g000_0.c,GameHr_1d0660
+1d0660,84,verified,src/angelscript/fork/angelscript/source/as_scriptengine_impl.c,asCScriptEngine_1d0660
 1d0670,12,verified,src/angelscript/fork/angelscript/source/as_scriptengine.cpp,_ZNK15asCScriptEngine15GetGCStatisticsEPjS0_S0_S0_S0_
 1d0680,84,verified,src/angelscript/fork/angelscript/source/as_scriptengine.cpp,_ZN15asCScriptEngine23ForwardGCEnumReferencesEPvP11asITypeInfo
 1d06e0,84,verified,src/angelscript/angelscript/source/as_scriptengine.cpp,_ZN15asCScriptEngine26ForwardGCReleaseReferencesEPvP11asITypeInfo
@@ -7075,7 +7075,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 1d8960,696,verified,src/angelscript/angelscript/source/as_gc.cpp,_ZN19asCGarbageCollector17DestroyOldGarbageEv
 1d8c60,644,verified,src/angelscript/angelscript/source/as_gc.cpp,_ZN19asCGarbageCollector17DestroyNewGarbageEv
 1d8f20,440,verified,src/angelscript/angelscript/source/as_gc.cpp,_ZN8asCArrayIN19asCGarbageCollector14asSObjTypePairEE8PushLastERKS1_
-1d9120,272,verified,src/game/unnamed/b001_0.c,GameHr_1d9120
+1d9120,272,verified,src/angelscript/angelscript/source/as_gc_impl.c,asCGarbageCollector_1d9120
 1d9240,188,disputed,src/angelscript/angelscript/source/as_gc.cpp,_ZN19asCGarbageCollector14GarbageCollectEjj
 1d9480,512,verified,src/angelscript/angelscript/source/as_gc_impl.c,asCGarbageCollector_ReportAndReleaseUndestroyedObjects
 1d9700,488,verified,src/angelscript/angelscript/source/as_gc.cpp,_ZN8asCArrayIN19asCGarbageCollector14asSObjTypePairEE11ConcatenateERKS2_
@@ -7108,7 +7108,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 1dc700,8,verified,src/angelscript/angelscript/source/as_module.cpp,_ZNK9asCModule24GetImportedFunctionCountEv
 1dc720,404,verified,src/angelscript/angelscript/source/as_module.cpp,_ZNK9asCModule30GetImportedFunctionIndexByDeclEPKc
 1dc8d0,8,verified,src/angelscript/angelscript/source/as_module.cpp,_ZNK9asCModule16GetFunctionCountEv
-1dc8e0,520,verified,src/game/unnamed/b001_0.c,GameHr_1dc8e0
+1dc8e0,520,verified,src/angelscript/angelscript/source/as_module_impl.c,asCModule_1dc8e0
 1dcb10,8,verified,src/angelscript/angelscript/source/as_module.cpp,_ZNK9asCModule17GetGlobalVarCountEv
 1dcb20,316,verified,src/angelscript/angelscript/source/as_module.cpp,_ZNK9asCModule23GetGlobalVarIndexByNameEPKc
 1dcc70,180,verified,src/angelscript/angelscript/source/as_module_impl.c,asCModule_1dcc70
@@ -7198,7 +7198,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 1ec9d0,392,verified,src/angelscript/fork/angelscript/source/as_builder.cpp,_ZN10asCBuilder15RegisterFuncDefEP13asCScriptNodeP13asCScriptCodeP12asSNameSpaceP13asCObjectType
 1ecb60,828,verified,src/angelscript/angelscript/source/as_builder.cpp,_ZN10asCBuilder18RegisterMixinClassEP13asCScriptNodeP13asCScriptCodeP12asSNameSpace
 1ecec0,456,verified,src/angelscript/angelscript/source/as_builder.cpp,_ZN10asCBuilder24RegisterImportedFunctionEiP13asCScriptNodeP13asCScriptCodeP12asSNameSpace
-1ed230,96,verified,src/game/unnamed/b001_0.c,GameHr_1ed230
+1ed230,96,verified,src/angelscript/angelscript/source/as_builder_impl.c,asCBuilder_1ed230
 1ed290,188,verified,src/angelscript/angelscript/source/as_builder.cpp,_ZN10asCBuilder9WriteInfoERK9asCStringS2_iib
 1ed350,344,verified,src/angelscript/angelscript/source/as_builder.cpp,_ZN10asCBuilder13ParseDataTypeEPKcP11asCDataTypeP12asSNameSpaceb
 1ed4c0,2748,verified,src/angelscript/angelscript/source/as_builder_impl.c,asCBuilder_CreateDataTypeFromNode
@@ -7328,7 +7328,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 207580,900,disputed,src/angelscript/angelscript/source/as_parser.cpp,_ZN9asCParser16ParseDeclarationEbb
 207ca0,1228,verified,src/angelscript/angelscript/source/as_parser.cpp,_ZN9asCParser13ParseFunctionEb
 2082e0,1440,verified,src/angelscript/angelscript/source/as_parser.cpp,_ZN9asCParser14ParseNamespaceEv
-2088e0,152,verified,src/game/unnamed/b001_0.c,GameHr_2088e0
+2088e0,152,verified,src/angelscript/angelscript/source/as_parser_impl.c,asCParser_2088e0
 208980,132,verified,src/angelscript/angelscript/source/as_parser.cpp,_ZN9asCParser19ParseStatementBlockEP13asCScriptCodeP13asCScriptNode
 208a20,480,verified,src/angelscript/angelscript/source/as_parser.cpp,_ZN9asCParser19ParseStatementBlockEv
 2090a0,1528,verified,src/angelscript/angelscript/source/as_parser.cpp,_ZN9asCParser25SuperficiallyParseVarInitEv
@@ -7444,7 +7444,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 21d220,1056,verified,src/angelscript/angelscript/source/as_compiler.cpp,_ZN11asCCompiler17PerformAssignmentEP12asCExprValueS1_P11asCByteCodeP13asCScriptNode
 21d650,4276,verified,src/angelscript/fork/angelscript/source/as_compiler.cpp,_ZN11asCCompiler15PrepareArgumentEP11asCDataTypeP14asCExprContextP13asCScriptNodebib
 21e890,1092,verified,src/angelscript/angelscript/source/as_compiler.cpp,_ZN11asCCompiler26ProcessPropertyGetAccessorEP14asCExprContextP13asCScriptNode
-21ece0,160,verified,src/game/unnamed/b001_0.c,GameHr_21ece0
+21ece0,160,verified,src/angelscript/angelscript/source/as_compiler_impl.c,asCCompiler_21ece0
 21ed80,940,verified,src/angelscript/angelscript/source/as_compiler.cpp,_ZN11asCCompiler17ConvertToVariableEP14asCExprContext
 21f130,748,verified,src/angelscript/angelscript/source/as_compiler.cpp,_ZN11asCCompiler18ImplicitConversionEP14asCExprContextRK11asCDataTypeP13asCScriptNode13EImplicitConvbb
 21f420,164,verified,src/angelscript/angelscript/source/as_compiler.cpp,_ZN11asCCompiler21ConvertToTempVariableEP14asCExprContext
@@ -8048,7 +8048,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 2775e0,196,verified,src/game/unnamed/b001_1.c,GameHr_2775e0
 2776b0,116,verified,src/nn/atk/sound3_d_engine.c,Sound3DEngine_2776b0
 277730,252,verified,src/nn/atk/sound3_d_engine.c,Sound3DEngine_277730
-277830,56,verified,src/game/unnamed/b001_1.c,GameHr_277830
+277830,56,verified,src/nn/atk/sound3_d_engine.c,Sound3DEngine_277830
 277870,904,verified,src/nn/atk/sound3_d_engine.c,Sound3DEngine_277870
 277c00,72,verified,src/game/unnamed/b001_1.c,GameHr_277c00
 277c50,160,verified,src/nn/atk/unplaced.c,nn_atk_277c50
@@ -8063,8 +8063,8 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 277ea0,152,verified,src/game/unnamed/b001_1.c,GameHr_277ea0
 277f50,40,verified,src/nn/atk/sound3_d_manager.c,Sound3DManager_Unknown2
 277f80,36,verified,src/nn/atk/sound3_d_manager.c,Sound3DManager_Unknown3
-277fb0,68,verified,src/game/unnamed/b001_1.c,GameHr_277fb0
-278000,68,verified,src/game/unnamed/b001_1.c,GameHr_278000
+277fb0,68,verified,src/nn/atk/sound3_d_manager.c,Sound3DManager_277fb0
+278000,68,verified,src/nn/atk/sound3_d_manager.c,Sound3DManager_278000
 278050,16,verified,src/nn/atk/sound3_d_manager.c,Sound3DManager_Unknown5
 278060,16,verified,src/nn/atk/sound3_d_manager.c,Sound3DManager_278060
 278070,8,verified,src/game/game_trivial.cpp,_Z15GameStub_278070mj
@@ -8190,7 +8190,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 27c340,220,verified,src/game/unnamed/b001_1.c,GameHr_27c340
 27c570,44,verified,src/game/unnamed/b001_1.c,GameHr_27c570
 27c5a0,224,verified,src/nn/atk/detail/basic_sound.c,BasicSound_27c5a0
-27c6a0,448,verified,src/game/unnamed/b001_1.c,GameHr_27c6a0
+27c6a0,448,verified,src/nn/atk/detail/basic_sound.c,BasicSound_27c6a0
 27c8a0,112,verified,src/nn/atk/detail/basic_sound.c,BasicSound_27c8a0
 27c920,132,verified,src/game/unnamed/b001_1.c,GameHr_27c920
 27c9c0,8,verified,src/game/game_trivial.cpp,_Z15GameStub_27c9c0mj
@@ -15831,7 +15831,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 57a160,416,verified,src/nn/ui2d/layout_ex.c,LayoutEx_57a160
 57a320,304,verified,src/nn/ui2d/layout_ex.c,LayoutEx_57a320
 57a480,260,verified,src/nn/ui2d/layout_ex.c,LayoutEx_57a480
-57a5a0,684,verified,src/game/unnamed/b003_0.c,GameHr_57a5a0
+57a5a0,684,verified,src/nn/ui2d/layout_ex.c,LayoutEx_fn_57a5a0
 57ac40,52,verified,src/nn/ui2d/layout_ex.c,LayoutEx_57ac40
 57ac80,928,verified,src/nn/ui2d/layout.c,Layout_57ac80
 57b060,4,verified,src/game/game_trivial.cpp,_Z15GameStub_57b060v
@@ -15842,7 +15842,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 57b5c0,116,verified,src/nn/ui2d/layout_ex.c,LayoutEx_57b5c0
 57b640,140,verified,src/nn/ui2d/layout_ex.c,LayoutEx_Unknown3
 57b6d0,340,verified,src/nn/ui2d/layout_ex.c,LayoutEx_57b6d0
-57b830,132,verified,src/game/unnamed/b003_0.c,GameHr_57b830
+57b830,132,verified,src/nn/ui2d/layout_ex.c,LayoutEx_fn_57b830
 57b8c0,340,verified,src/nn/ui2d/layout_ex.c,LayoutEx_57b8c0
 57ba20,360,verified,src/nn/ui2d/layout_ex.c,LayoutEx_57ba20
 57bb90,264,verified,src/nn/ui2d/layout.c,Layout_57bb90
@@ -15876,8 +15876,8 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 57d100,80,verified,src/nn/ui2d/layout_ex.c,LayoutEx_57d100
 57d150,228,verified,src/game/unnamed/b003_0.c,GameHr_57d150
 57d240,20,verified,src/nn/ui2d/layout.c,Layout_57d240
-57d260,124,verified,src/game/unnamed/b003_0.c,GameHr_57d260
-57d2e0,292,verified,src/game/unnamed/b003_0.c,GameHr_57d2e0
+57d260,124,verified,src/nn/ui2d/layout.c,Layout_57d260
+57d2e0,292,verified,src/nn/ui2d/layout.c,Layout_fn_57d2e0
 57d420,104,verified,src/nn/ui2d/layout.c,Layout_57d420
 57d490,48,verified,src/nn/ui2d/layout.c,Layout_57d490
 57d4c0,4,verified,src/game/game_trivial.cpp,_Z15GameStub_57d4c0v
@@ -15888,7 +15888,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 57d920,120,verified,src/nn/ui2d/layout.c,Layout_57d920
 57d9a0,200,verified,src/nn/ui2d/layout.c,Layout_57d9a0
 57da80,312,verified,src/nn/ui2d/layout.c,Layout_57da80
-57dbe0,312,verified,src/game/unnamed/b003_0.c,GameHr_57dbe0
+57dbe0,312,verified,src/nn/ui2d/layout.c,Layout_57dbe0
 57dd20,20,verified,src/nn/ui2d/layout.c,Layout_57dd20
 57dd40,4,verified,src/game/game_trivial.cpp,_Z15GameStub_57dd40v
 57dd50,12,verified,src/nn/ui2d/layout.c,Layout_57dd50
@@ -16163,13 +16163,13 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 5903d0,84,verified,src/nn/ui2d/pane.c,Pane_5903d0
 590430,80,verified,src/nn/ui2d/pane.c,Pane_590430
 590480,96,verified,src/nn/ui2d/pane.c,Pane_GetRuntimeTypeInfo
-5904e0,568,verified,src/game/unnamed/b003_2.c,GameHr_5904e0
-590760,244,verified,src/game/unnamed/b003_2.c,GameHr_590760
-590860,204,verified,src/game/unnamed/b003_2.c,GameHr_590860
+5904e0,568,verified,src/nn/ui2d/pane.c,Pane_5904e0
+590760,244,verified,src/nn/ui2d/pane.c,Pane_590760
+590860,204,verified,src/nn/ui2d/pane.c,Pane_590860
 590940,80,verified,src/nn/ui2d/pane.c,Pane_590940
 590990,416,verified,src/nn/ui2d/pane.c,Pane_590990
-590b30,572,verified,src/game/unnamed/b003_0.c,GameHr_590b30
-590d80,384,verified,src/game/unnamed/b003_0.c,GameHr_590d80
+590b30,572,verified,src/nn/ui2d/pane.c,Pane_fn_590b30
+590d80,384,verified,src/nn/ui2d/pane.c,Pane_fn_590d80
 590f00,204,verified,src/nn/ui2d/pane.c,Pane_590f00
 590fe0,1208,verified,src/nn/ui2d/pane.c,Pane_590fe0
 5914b0,272,verified,src/game/unnamed/b003_2.c,GameHr_5914b0
@@ -16530,7 +16530,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 5ad9c0,76,verified,src/nn/ui2d/detail/vector_graphics_texture.c,VectorGraphicsTexture_DeletingDestructor
 5ada10,48,verified,src/memory/new_delete.cpp,deleting destructor at 0x5ada10
 5ada40,236,verified,src/nn/ui2d/detail/vector_graphics_texture.c,VectorGraphicsTexture_5ada40
-5adb30,128,verified,src/game/unnamed/b003_2.c,GameHr_5adb30
+5adb30,128,verified,src/nn/ui2d/detail/vector_graphics_texture.c,VectorGraphicsTexture_5adb30
 5adbb0,208,verified,src/nn/ui2d/detail/vector_graphics_texture.c,VectorGraphicsTexture_5adbb0
 5adc80,252,verified,src/nn/ui2d/detail/vector_graphics_texture.c,VectorGraphicsTexture_Unknown4
 5add80,24,verified,src/nn/ui2d/detail/vector_graphics_texture.c,VectorGraphicsTexture_Unknown5
@@ -17338,9 +17338,9 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 5fcd30,136,verified,src/game/unnamed/b004_0.c,GameHr_5fcd30
 5fcdc0,160,verified,src/nn/font/rect_drawer.c,RectDrawer_5fcdc0
 5fce60,700,verified,src/nn/font/rect_drawer.c,RectDrawer_5fce60
-5fd120,236,verified,src/game/unnamed/b004_0.c,GameHr_5fd120
-5fd220,172,verified,src/game/unnamed/b004_0.c,GameHr_5fd220
-5fd2e0,224,verified,src/game/unnamed/b004_0.c,GameHr_5fd2e0
+5fd120,236,verified,src/nn/font/rect_drawer.c,RectDrawer_5fd120
+5fd220,172,verified,src/nn/font/rect_drawer.c,RectDrawer_5fd220
+5fd2e0,224,verified,src/nn/font/rect_drawer.c,RectDrawer_5fd2e0
 5fd3c0,92,verified,src/nn/font/rect_drawer.c,RectDrawer_5fd3c0
 5fd420,96,verified,src/nn/font/rect_drawer.c,RectDrawer_5fd420
 5fd480,356,verified,src/game/unnamed/b004_0.c,GameHr_5fd480

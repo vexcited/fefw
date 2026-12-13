@@ -1,5 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "decomp/pseudo_float.h"
+
 #pragma GCC visibility push(hidden)
 
 bool GameHr_2606c0(__int64, __int64, __int64, __int64, __int64, __int64,
@@ -12,6 +14,9 @@ __int64 asCGeneric_Destroy_asCGeneric_1be220(_QWORD);
 __int64 asCGeneric_GetReturnPointer(__int64);
 __int64 angelscript_fork_angelscript_source_1cf860(__int64 a1, __int64 a2,
                                                    unsigned int a3);
+
+_DWORD* asCScriptEngine_1d0660(__int64 a1, _DWORD* a2, _DWORD* a3, _DWORD* a4,
+                               _DWORD* a5, _DWORD* a6);
 
 __int64 angelscript_fork_angelscript_source_1cf860(__int64 a1, __int64 a2,
                                                    unsigned int a3)
@@ -184,6 +189,30 @@ __int64 asCScriptEngine_1d1000(_QWORD* a1, __int64 a2, __int64 a3, __int64 a4,
       }
     }
     return 0;
+  }
+  return result;
+}
+
+_DWORD* asCScriptEngine_1d0660(__int64 a1, _DWORD* a2, _DWORD* a3, _DWORD* a4,
+                               _DWORD* a5, _DWORD* a6)
+{
+  _DWORD* result;
+
+  result = (_DWORD*)(a1 + 12592);
+  if (a2 != nullptr) {
+    *a2 = result[16] + result[8];
+  }
+  if (a3 != nullptr) {
+    *a3 = result[52];
+  }
+  if (a4 != nullptr) {
+    *a4 = result[56];
+  }
+  if (a5 != nullptr) {
+    *a5 = result[8];
+  }
+  if (a6 != nullptr) {
+    *a6 = result[53];
   }
   return result;
 }
