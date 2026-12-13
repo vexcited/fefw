@@ -22,7 +22,7 @@ extern GameAlign_21a359c GameData_21a359c;
 void* BaseNx_2a1b90();
 __int64 nn_atk_detail_2a19c0();
 __int64 nn_atk_detail_2a69c0(__int64 a1, __int64 a2);
-__int64 nn_atk_detail_2a9b20(_QWORD* a1, __int64 a2, __int64 a3);
+
 char* nn_atk_detail_2b9870(char* result, __int64 a2, int a3);
 
 __int64 nn_atk_detail_2a19c0()
@@ -40,29 +40,6 @@ __int64 nn_atk_detail_2a69c0(__int64 a1, __int64 a2)
   result = *(_QWORD*)(a1 + 304);
   if (result != 0) {
     return GameHr_283cc0(result, a2);
-  }
-  return result;
-}
-
-__int64 nn_atk_detail_2a9b20(_QWORD* a1, __int64 a2, __int64 a3)
-{
-  __int64 result;
-  __int64 v7;
-  __int64 v8;
-
-  result = a1[44];
-  if (result != 0) {
-    result = ((__int64 (*)(__int64))_Z15GameStub_283cd0m)(result);
-    if (a2 != 0 && (result & 1) != 0) {
-      v7 = _Z15GameStub_283c20m(a1[44]);
-      if (a3 != 0) {
-        v8 = a3;
-      }
-      else {
-        v8 = a2;
-      }
-      return (__int64)GameHr_2a86a0(a1, a2, v8, v7);
-    }
   }
   return result;
 }

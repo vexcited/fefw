@@ -93,7 +93,7 @@ __attribute__((swiftcall)) void game_character_1077d10(PSEUDO_X8 x8_,
                                                        __int64 result);
 void game_character_107add0(__int64 a1, __int64 a2);
 __int64 (***game_character_1084940(__int64 (***result)(), char a2, float a3))();
-__int64 game_character_1084ea0(_QWORD* a1, __int64 a2);
+
 __attribute__((swiftcall)) void game_character_1085300(PSEUDO_X8 x8_,
                                                        _QWORD* a1, char a2);
 _QWORD* game_character_1085470(_QWORD* result, float32x4_t* a2, float32x4_t* a3,
@@ -1031,117 +1031,6 @@ __int64 (***game_character_1084940(__int64 (***result)(), char a2, float a3))()
   }
   return (__int64 (***)(void))((__int64 (*)(__int64))(*v8_.v10)[v7])(
       (__int64)v8_.v10);
-}
-
-__int64 game_character_1084ea0(_QWORD* a1, __int64 a2)
-{
-  __int64 v2;
-  unsigned __int8 explicit;
-  int* v4;
-  __int64 v5;
-  __int64 i;
-  int v7;
-  __int64 v8;
-  __int64 v9;
-  __int64 v10;
-  _QWORD* v11;
-  __int64 v12;
-  __int64 v13;
-  unsigned __int64 v14;
-  __int64 v15;
-  __int64 v16;
-  __int64 v17;
-  int v18;
-  __int64 v19;
-  bool v20;
-  unsigned __int64 v21;
-  unsigned __int16* v22;
-  _QWORD* v24;
-  __int64 v25;
-  int v26;
-  int v27;
-
-  v2 = *a1;
-  if (*a1 != 0) {
-    explicit = atomic_load_explicit((atomic_uchar* volatile)GameData_212df10,
-                                    memory_order_acquire);
-    v4 = GameData_212df08;
-    if ((explicit & 1) == 0) {
-      v24 = a1;
-      v25 = a2;
-      v26 = __cxa_guard_acquire(GameData_212df10);
-      a2 = v25;
-      v27 = v26;
-      a1 = v24;
-      if (v27 != 0) {
-        *v4 = wld_Crc32(0, "ModelModule", 0xBu);
-        __cxa_guard_release(GameData_212df10);
-        a2 = v25;
-        a1 = v24;
-      }
-    }
-    v5 = *(_QWORD*)(v2 + 512);
-    for (i = v5; i != *(_QWORD*)(v2 + 504); i -= 16) {
-      v7 = *(_DWORD*)(i - 16);
-      v5 -= 16;
-      if (v7 == *v4) {
-        if (*(_QWORD*)(v2 + 512) != v5) {
-          v8 = *(_QWORD*)(v5 + 8);
-          if (v8 != 0) {
-            v9 = *(_QWORD*)(*(_QWORD*)(v8 + 24) + 168LL);
-            if (v9 != 0) {
-              v10 = *(_QWORD*)(*(_QWORD*)v9 + 8LL);
-              if (v10 != 0) {
-                v11 = a1;
-                if (a2 != 0) {
-                  v12 = a2;
-                  v13 = strlen(a2);
-                  a2 = v12;
-                  v14 = v13;
-                }
-                else {
-                  v14 = 0;
-                }
-                v15 = v10 + 8;
-                v16 = *(unsigned __int16*)(v10 + 12);
-                v17 = v10 + 8 + 16 * v16;
-                v18 = *(_DWORD*)v17;
-                if (*(int*)(v10 + 8) < *(int*)v17) {
-                  do {
-                    v21 = (__int64)v18 >> 3;
-                    if (v14 > v21) {
-                      v19 =
-                          (*(unsigned __int8*)(a2 + v14 + ~v21) >> (v18 & 7)) &
-                          1;
-                    }
-                    else {
-                      v19 = 0;
-                    }
-                    v16 = *(unsigned __int16*)(v10 + 12 + 16 * v16 + 2 * v19);
-                    v20 = v18 < *(int*)(v15 + 16 * v16);
-                    v18 = *(_DWORD*)(v15 + 16 * v16);
-                  } while (v20);
-                  v17 = v15 + 16 * v16;
-                }
-                v22 = *(unsigned __int16**)(v17 + 8);
-                if (v14 == *v22 &&
-                    (unsigned int)memcmp(v22 + 1, a2, v14) == 0) {
-                  if ((~(v17 - v10 - 24) & 0xFFFFFFFF0LL) != 0) {
-                    return *v11;
-                  }
-                  else {
-                    return 0;
-                  }
-                }
-              }
-            }
-          }
-        }
-        return 0;
-      }
-    }
-  }
-  return 0;
 }
 
 __attribute__((swiftcall)) void game_character_1085300(PSEUDO_X8 x8_,

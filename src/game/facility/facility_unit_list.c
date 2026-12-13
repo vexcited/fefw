@@ -1,5 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "decomp/pseudo_float.h"
+
 #pragma GCC visibility push(hidden)
 
 __int64 game_UnitUtil_GetSpotAsPlayerCorps(_QWORD);
@@ -123,6 +125,17 @@ __int64 FacilityUnitList_1460900(__int64 result, __int64* a2,
                                  unsigned __int64 a3, __int64* a4, __int64 a5);
 void FacilityUnitList_145ea80(__int64 a1);
 __int64 ui_game_15b7370();
+void FacilityUnitList_145d160(__int64, __int64);
+extern __int64 (*GameData_203f9b0[])();
+extern __int64 (*GameData_203fa30[])();
+extern __int64 game_UnitListSet_instance_;
+__int64 FacilityUnitList_145d6e0();
+extern __int64 (*GameData_203f830[])();
+extern __int64 (*GameData_203f8b0[])();
+extern __int64 (*GameData_203f930[])();
+__int64 game_145d6e0();
+void FacilityUnitList_145d990(int* a1);
+
 __int64
 
 game_facility_FacilityUnitList_GetEnableCount_closure_Invoke(__int64 result,
@@ -2345,6 +2358,240 @@ void FacilityUnitList_1461340(__int64* a1, __int64* a2, __int64* a3, __int64 a4,
       }
     }
   }
+}
+
+__int64 FacilityUnitList_145d6e0()
+{
+  __int64 v0;
+  __int64 v1;
+  _QWORD* v2;
+  __int64 v3;
+  __int64 v4;
+  __int64 v5;
+  __int64 v6;
+  _QWORD* v7;
+  __int64 v8;
+  __int64 v9;
+  __int64 result;
+  __int64 v11;
+  struct {
+    _QWORD v12[4];
+    _QWORD* v13;
+  } v12_;
+  struct {
+    _BYTE v14[16];
+    _QWORD v15[4];
+    _QWORD* v16;
+  } v14_;
+
+  v0 = *(_QWORD*)(game_UnitListSet_instance_ + 24);
+  v14_.v16 = nullptr;
+  v14_.v14[0] = 5;
+  FacilityUnitList_145d160(v0, (__int64)v14_.v14);
+  v1 = *(_QWORD*)(game_UnitListSet_instance_ + 32);
+  v12_.v13 = v12_.v12;
+  v14_.v16 = v14_.v15;
+  v12_.v12[0] = GameData_203f9b0;
+  v14_.v15[0] = GameData_203f9b0;
+  v14_.v14[0] = 1;
+  FacilityUnitList_145d160(v1, (__int64)v14_.v14);
+  v2 = v14_.v16;
+  v14_.v16 = nullptr;
+  if (v2 == v14_.v15) {
+    v3 = 32;
+  }
+  else {
+    if (v2 == nullptr) {
+      goto LABEL_10;
+    }
+    v3 = 40;
+  }
+  (*(void (**)(__int64))(*v2 + v3))((__int64)v2);
+  if (v14_.v16 == v14_.v15) {
+    v4 = 32;
+  }
+  else {
+    if (v14_.v16 == nullptr) {
+      goto LABEL_10;
+    }
+    v4 = 40;
+  }
+  (*(void (**)(__int64))(*v14_.v16 + v4))((__int64)v14_.v16);
+LABEL_10:
+  if (v12_.v13 == v12_.v12) {
+    v5 = 32;
+  }
+  else {
+    if (v12_.v13 == nullptr) {
+      goto LABEL_15;
+    }
+    v5 = 40;
+  }
+  (*(void (**)(__int64))(*v12_.v13 + v5))((__int64)v12_.v13);
+LABEL_15:
+  v12_.v13 = v12_.v12;
+  v6 = *(_QWORD*)(game_UnitListSet_instance_ + 40);
+  v14_.v16 = v14_.v15;
+  v12_.v12[0] = GameData_203fa30;
+  v14_.v15[0] = GameData_203fa30;
+  v14_.v14[0] = 1;
+  FacilityUnitList_145d160(v6, (__int64)v14_.v14);
+  v7 = v14_.v16;
+  v14_.v16 = nullptr;
+  if (v7 == v14_.v15) {
+    v8 = 32;
+  }
+  else {
+    if (v7 == nullptr) {
+      goto LABEL_24;
+    }
+    v8 = 40;
+  }
+  (*(void (**)(__int64))(*v7 + v8))((__int64)v7);
+  if (v14_.v16 == v14_.v15) {
+    v9 = 32;
+  }
+  else {
+    if (v14_.v16 == nullptr) {
+      goto LABEL_24;
+    }
+    v9 = 40;
+  }
+  (*(void (**)(__int64))(*v14_.v16 + v9))((__int64)v14_.v16);
+LABEL_24:
+  result = (__int64)v12_.v13;
+  if (v12_.v13 == v12_.v12) {
+    v11 = 32;
+  }
+  else {
+    if (v12_.v13 == nullptr) {
+      return result;
+    }
+    v11 = 40;
+  }
+  return (*(__int64 (**)(__int64))(*v12_.v13 + v11))((__int64)v12_.v13);
+}
+
+void FacilityUnitList_145d990(int* a1)
+{
+  int v1;
+  __int64 v2;
+  __int64 v3;
+  __int64 v4;
+  __int64 (**v5)();
+  char v6;
+  _QWORD* v7;
+  __int64 v8;
+  __int64 v9;
+  __int64 v10;
+  struct {
+    _QWORD v11[4];
+    _QWORD* v12;
+  } v11_;
+  struct {
+    _BYTE v13[16];
+    _QWORD v14[4];
+    _QWORD* v15;
+  } v13_;
+
+  v1 = *a1;
+  if (*a1 > 7) {
+    if (v1 > 10) {
+      if (v1 != 11) {
+        if (v1 != 17) {
+          return;
+        }
+        goto LABEL_15;
+      }
+      v4 = *(_QWORD*)(game_UnitListSet_instance_ + 24);
+      v5 = GameData_203f830;
+    }
+    else {
+      if (v1 == 8) {
+        game_145d6e0();
+        return;
+      }
+      if (v1 != 10) {
+        return;
+      }
+      v4 = *(_QWORD*)(game_UnitListSet_instance_ + 24);
+      v5 = GameData_203f930;
+    }
+  }
+  else {
+    if (v1 <= 5) {
+      if (v1 != 1) {
+        if (v1 != 5) {
+          return;
+        }
+        v2 = *(_QWORD*)(game_UnitListSet_instance_ + 24);
+        v13_.v15 = nullptr;
+        v13_.v13[0] = 5;
+        FacilityUnitList_145d160(v2, (__int64)v13_.v13);
+        v3 = *(_QWORD*)(game_UnitListSet_instance_ + 32);
+        goto LABEL_18;
+      }
+    LABEL_15:
+      v3 = *(_QWORD*)(game_UnitListSet_instance_ + 24);
+      v6 = 5;
+      v13_.v15 = nullptr;
+    LABEL_19:
+      v13_.v13[0] = v6;
+      FacilityUnitList_145d160(v3, (__int64)v13_.v13);
+      return;
+    }
+    if (v1 == 6) {
+      v3 = *(_QWORD*)(game_UnitListSet_instance_ + 24);
+    LABEL_18:
+      v13_.v15 = nullptr;
+      v6 = 3;
+      goto LABEL_19;
+    }
+    if (v1 != 7) {
+      return;
+    }
+    v4 = *(_QWORD*)(game_UnitListSet_instance_ + 24);
+    v5 = GameData_203f8b0;
+  }
+  v11_.v12 = v11_.v11;
+  v11_.v11[0] = v5;
+  v13_.v14[0] = v5;
+  v13_.v15 = v13_.v14;
+  v13_.v13[0] = 1;
+  FacilityUnitList_145d160(v4, (__int64)v13_.v13);
+  v7 = v13_.v15;
+  v13_.v15 = nullptr;
+  if (v7 == v13_.v14) {
+    v8 = 32;
+  }
+  else {
+    if (v7 == nullptr) {
+      goto LABEL_30;
+    }
+    v8 = 40;
+  }
+  (*(void (**)(__int64))(*v7 + v8))((__int64)v7);
+  if (v13_.v15 == v13_.v14) {
+    v9 = 32;
+  }
+  else {
+    if (v13_.v15 == nullptr) {
+      goto LABEL_30;
+    }
+    v9 = 40;
+  }
+  (*(void (**)(__int64))(*v13_.v15 + v9))((__int64)v13_.v15);
+LABEL_30:
+  if (v11_.v12 == v11_.v11) {
+    v10 = 32;
+  }
+  else {
+    if (v11_.v12 == nullptr) {
+      return;
+    }
+    v10 = 40;
+  }
+  (*(void (**)(__int64))(*v11_.v12 + v10))((__int64)v11_.v12);
 }
 
 #pragma GCC visibility pop

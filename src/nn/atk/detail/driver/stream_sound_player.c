@@ -172,6 +172,11 @@ __int64 BaseNx_2a76b0(__int64 result);
 __int64 BaseNx_2a8b00(__int64 result, __int64, __int64);
 __int64 StreamSoundPlayer_299260(__int64 result);
 
+_QWORD* GameHr_2a86a0(_QWORD* result, __int64, __int64, __int64);
+__int64 _Z15GameStub_283c20m(_QWORD);
+bool _Z15GameStub_283cd0m(__int64);
+__int64 StreamSoundPlayer_2a9b20(_QWORD* a1, __int64 a2, __int64 a3);
+
 __int64 StreamSoundPlayer_Destructor(_QWORD* a1)
 {
   __int64* v2;
@@ -3804,6 +3809,29 @@ __int64 StreamSoundPlayer_Unknown3_29b740(__int64 result)
 __int64 StreamSoundPlayer_Unknown4_29b760(__int64 a1)
 {
   return (*(__int64 (**)(__int64))(*(_QWORD*)(a1 - 200) + 40LL))(a1 - 200);
+}
+
+__int64 StreamSoundPlayer_2a9b20(_QWORD* a1, __int64 a2, __int64 a3)
+{
+  __int64 result;
+  __int64 v7;
+  __int64 v8;
+
+  result = a1[44];
+  if (result != 0) {
+    result = ((__int64 (*)(__int64))_Z15GameStub_283cd0m)(result);
+    if (a2 != 0 && (result & 1) != 0) {
+      v7 = _Z15GameStub_283c20m(a1[44]);
+      if (a3 != 0) {
+        v8 = a3;
+      }
+      else {
+        v8 = a2;
+      }
+      return (__int64)GameHr_2a86a0(a1, a2, v8, v7);
+    }
+  }
+  return result;
 }
 
 #pragma GCC visibility pop

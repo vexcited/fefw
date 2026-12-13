@@ -635,8 +635,7 @@ void nn_mem_StandardAllocator_Free(__int64, __int64);
 __int64 game_facility_anonymous_13e2b40(__int64 a1);
 __int64 game_facility_anonymous_13e2b50(__int64 a1);
 __int64 game_facility_anonymous_13e2b60(__int64 a1);
-void game_facility_anonymous_142e910(__int64 a1);
-_QWORD* game_facility_anonymous_142e940(_QWORD* result);
+
 void game_facility_anonymous_14317b0();
 __int64 game_facility_anonymous_1465580(__int64 a1);
 __int64 game_facility_anonymous_1465590(__int64 a1);
@@ -671,89 +670,6 @@ __int64 game_facility_anonymous_13e2b50(__int64 a1)
 __int64 game_facility_anonymous_13e2b60(__int64 a1)
 {
   return game_facility_142de10(a1, a1 + 184);
-}
-
-void game_facility_anonymous_142e910(__int64 a1)
-{
-  __int64 v1;
-
-  v1 = *(_QWORD*)(*(_QWORD*)(a1 + 184) + 32LL);
-  if (v1 != 0 && *(_BYTE*)(v1 + 72) == 3) {
-    game_149edd0(GameData_1a966f7);
-  }
-  else {
-    game_149edd0(GameData_1ad7f83);
-  }
-}
-
-_QWORD* game_facility_anonymous_142e940(_QWORD* result)
-{
-  __int64 v1;
-  __int64 v2;
-  __int64 v3;
-  __int64 v4;
-  __int64 v5;
-  __int64 v6;
-
-  if (GameData_22420e0 != 0) {
-    *(_WORD*)(GameData_22420e0 + 880) = 257;
-  }
-  v1 = result[24];
-  if ((*(_BYTE*)(v1 + 136) & 1) == 0) {
-    result = *(_QWORD**)(v1 + 96);
-    *(_QWORD*)(v1 + 96) = 0;
-    *(_BYTE*)(v1 + 136) = 1;
-    if (result == (_QWORD*)(v1 + 64)) {
-      v2 = 32;
-    }
-    else {
-      if (result == nullptr) {
-        goto LABEL_9;
-      }
-      v2 = 40;
-    }
-    result = (_QWORD*)(*(__int64 (**)(__int64))(*result + v2))((__int64)result);
-  LABEL_9:
-    v3 = *(_QWORD*)(v1 + 112);
-    v4 = *(_QWORD*)(v1 + 120);
-    if (v3 == v4) {
-    LABEL_10:
-      *(_QWORD*)(v1 + 120) = v3;
-      return result;
-    }
-    while (1) {
-      result = *(_QWORD**)(v4 - 16);
-      *(_QWORD*)(v4 - 16) = 0;
-      if ((_QWORD*)(v4 - 48) == result) {
-        v6 = 32;
-      }
-      else {
-        if (result == nullptr) {
-          goto LABEL_14;
-        }
-        v6 = 40;
-      }
-      (*(void (**)(__int64))(*result + v6))((__int64)result);
-      result = *(_QWORD**)(v4 - 16);
-      if ((_QWORD*)(v4 - 48) == result) {
-        v5 = 32;
-      }
-      else {
-        if (result == nullptr) {
-          goto LABEL_14;
-        }
-        v5 = 40;
-      }
-      result =
-          (_QWORD*)(*(__int64 (**)(__int64))(*result + v5))((__int64)result);
-    LABEL_14:
-      v4 -= 64;
-      if (v4 == v3) {
-        goto LABEL_10;
-      }
-    }
-  }
-  return result;
 }
 
 void game_facility_anonymous_14317b0()
