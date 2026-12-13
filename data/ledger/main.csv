@@ -5587,7 +5587,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 1700c0,476,verified,src/game/unnamed/b000_2.c,GameHr_1700c0
 1702d0,140,verified,src/nn/atk/fx_vib.c,FxVib_Destructor
 170380,48,verified,src/memory/new_delete.cpp,deleting destructor at 0x170380
-1703c0,6040,verified,src/nn/atk/fx_vib.c,FxVib_Unknown5
+1703c0,9916,verified,src/nn/atk/fx_vib.c,FxVib_Unknown5
 172c30,668,verified,src/nn/atk/fx_vib.c,FxVib_172c30
 172f50,256,verified,src/nn/atk/fx_vib/bi_quad4.c,BiQuad4_Destructor_172f50
 1730d0,48,verified,src/memory/new_delete.cpp,deleting destructor at 0x1730d0
