@@ -115,6 +115,9 @@ __int64 Trick_Unknown3(__int64 a1);
 __int64 game_map_Trick_Impl_Register_closure_Invoke(__int64 result, _DWORD* a2,
                                                     _DWORD* a3);
 
+_QWORD* game_map_trick_7cb620(__int64, __int64, int);
+_QWORD* Trick_Unknown7(__int64 a1, __int64 a2, int a3);
+
 __int64 Trick_Destructor(_QWORD* a1)
 {
   __int64 result;
@@ -2097,6 +2100,11 @@ __int64 game_map_Trick_Impl_TryCommit_closure0_Invoke(__int64 a1, int* a2,
     }
   }
   return result;
+}
+
+_QWORD* Trick_Unknown7(__int64 a1, __int64 a2, int a3)
+{
+  return game_map_trick_7cb620(*(_QWORD*)(a1 + 16), a2, a3);
 }
 
 #pragma GCC visibility pop

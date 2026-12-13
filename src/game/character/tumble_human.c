@@ -38,6 +38,8 @@ int __cxa_guard_acquire(__int64);
 void __cxa_guard_release(__int64);
 void TumbleHuman_Unknown4(__int64 a1);
 
+void __attribute__((noreturn)) Body_Unknown1();
+
 void TumbleHuman_DeletingDestructor(_QWORD* a1)
 {
   _QWORD* v2;
@@ -410,6 +412,14 @@ __int64 TumbleHuman_Unknown5(__int64 a1)
 {
   TumbleHorse_Unknown5(a1);
   return (*(__int64 (**)(__int64))(*(_QWORD*)a1 + 16LL))(a1);
+}
+
+void __attribute__((noreturn)) Body_Unknown1()
+{
+
+#pragma clang fp contract(on)
+
+  __udf(0x8002u);
 }
 
 #pragma GCC visibility pop

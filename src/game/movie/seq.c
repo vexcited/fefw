@@ -404,6 +404,13 @@ __int64 Seq_11d0dc0(__int64 a1);
 __int64 LayoutAccessor_1563280_alt1(_QWORD, _QWORD, _QWORD);
 __int64 Seq_11d0e50(__int64 a1);
 
+__int64 SpineModel_64dde0_alt2(_QWORD, _QWORD, _QWORD, long double);
+float _ZNK3snd3BGM20getFirstPlayPositionEv(_QWORD);
+__int64
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm_alt1(
+    _QWORD, _QWORD, _QWORD, long double);
+__int64 Seq_a31610(__int64 a1, __int64 a2);
+
 void Seq_a30f00(__int64 a1, __int64 a2)
 {
   __int64 v4;
@@ -4327,6 +4334,78 @@ __int64 Seq_11d0e50(__int64 a1)
     v3 = LayoutAccessor_1563280_alt1(a1 + 16, "FastIn", 0) ^ 1;
   }
   return v3 & 1;
+}
+
+__int64 Seq_a31610(__int64 a1, __int64 a2)
+{
+  long double v4;
+  unsigned __int64 v5;
+  _QWORD* v6;
+  _QWORD* v7;
+  __int64 v8;
+  bool v9;
+  unsigned __int64 v10;
+  __int64 v11;
+  unsigned __int64 v12;
+  __int64 result;
+  _BYTE* v14;
+  _QWORD v15[2];
+
+  v4 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
+      unsigned int,
+      (float)(_ZNK3snd3BGM20getFirstPlayPositionEv(*(_QWORD*)(a1 + 8)))));
+  if (*(float*)&v4 > 0.0) {
+    *(_DWORD*)(a1 + 2892) = LODWORD(v4);
+  }
+  v5 = *(unsigned __int8*)(a1 + 2824);
+  v6 = (_QWORD*)(a1 + 2824);
+  v7 = (_QWORD*)(a1 + 2896);
+  if ((*(_BYTE*)(a1 + 2896) & 1) != 0) {
+    v9 = (v5 & 1) == 0;
+    v10 = v5 >> 1;
+    if (v9) {
+      v11 = a1 + 2825;
+    }
+    else {
+      v11 = *(_QWORD*)(a1 + 2840);
+    }
+    if (v9) {
+      v12 = v10;
+    }
+    else {
+      v12 = *(_QWORD*)(a1 + 2832);
+    }
+    SpineModel_64dde0_alt2(v7, v11, v12, v4);
+  }
+  else if ((v5 & 1) != 0) {
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm_alt1(
+        v7, *(_QWORD*)(a1 + 2840), *(_QWORD*)(a1 + 2832), v4);
+  }
+  else {
+    v8 = *(_QWORD*)(a1 + 2832);
+    *v7 = *v6;
+    *(_QWORD*)(a1 + 2904) = v8;
+    *(_QWORD*)(a1 + 2912) = *(_QWORD*)(a1 + 2840);
+  }
+  _ZNK3snd3BGM14getFirstHandleEv((void*)(v15), *(_QWORD*)(a1 + 8));
+  result = _ZNK3snd3fnd10WeakHandle3getEv(v15);
+  if (result != 0) {
+    result = _ZNK3snd5Voice8hasSendsEv(result - 5592);
+    if ((result & 1) == 0) {
+      result = (*(__int64 (**)(_QWORD, __int64, _QWORD))(
+          **(_QWORD**)(a1 + 8) + 48LL))(*(_QWORD*)(a1 + 8), a2, 0);
+    }
+  }
+  if ((*(_BYTE*)v6 & 1) != 0) {
+    v14 = *(_BYTE**)(a1 + 2840);
+    *(_QWORD*)(a1 + 2832) = 0;
+  }
+  else {
+    v14 = (_BYTE*)(a1 + 2825);
+    *(_BYTE*)(a1 + 2824) = 0;
+  }
+  *v14 = 0;
+  return result;
 }
 
 #pragma GCC visibility pop

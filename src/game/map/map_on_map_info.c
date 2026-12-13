@@ -2,6 +2,8 @@
 
 #include "decomp/pseudo_float.h"
 
+#include "msg/tag_selector.h"
+
 #pragma GCC visibility push(hidden)
 
 __int64 LayoutAccessor_155e140(_QWORD);
@@ -213,6 +215,15 @@ const char* Pane_58fac0(__int64, const char*);
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void __attribute__((noreturn)) String_60a1d0();
 __int64 MapOnMapInfo_15ffb10(__int64 a1);
+
+__int64 Alignment_56b600(__int64 result);
+extern __int64 GameData_22587d8;
+__int64 LayoutAccessor_1562cf0_alt1(__int64 result, unsigned int*);
+__int64 _ZN2ui14LayoutAccessor13FindAlignmentEPKc(_QWORD, _QWORD);
+__int64 _ZN2ui14LayoutAccessor14SetPaneVisibleEPKcb(_QWORD, _QWORD, _QWORD);
+__int64 _ZNSt3__119__shared_weak_count14__release_weakEv_plt(_QWORD);
+__int64 _ZNSt3__119__shared_weak_count4lockEv_plt(_QWORD);
+__int64 MapOnMapInfo_15fc630(__int64 a1);
 
 _QWORD* MapOnMapInfo_15fbb90(_QWORD* a1, unsigned int a2)
 {
@@ -3536,6 +3547,130 @@ _QWORD* game_map_MapOnMapInfo_Info_SetStatusIcon_lambda1_Invoke(__int64 a1,
     }
   }
   return result;
+}
+
+__int64 MapOnMapInfo_15fc630(__int64 a1)
+{
+  __int64 v2;
+  __int64 v3;
+  __int64* v4;
+  __int64* v5;
+  __int64 v6;
+  __int64 v7;
+  __int64* v8;
+  __int64* v9;
+  char v10;
+  int v11;
+  const char* v12;
+  const char* v13;
+  __int64 v14;
+  const char* v15;
+  __int64 v16;
+  __int64* v17;
+  __int64* v18;
+  __int64 v19;
+
+  v2 = *(_QWORD*)(a1 + 8);
+  if (v2 != 0) {
+    v3 = _ZNSt3__119__shared_weak_count4lockEv_plt(v2);
+    v4 = &GameData_22587d8;
+    if (v3 != 0) {
+      if (*(_QWORD*)a1 != 0) {
+        v4 = *(__int64**)a1;
+      }
+      if (atomic_fetch_add((atomic_ullong* volatile)(v3 + 8),
+                           0xFFFFFFFFFFFFFFFFLL) == 0) {
+        v5 = v4;
+        (*(void (**)(__int64))(*(_QWORD*)v3 + 16LL))(v3);
+        _ZNSt3__119__shared_weak_count14__release_weakEv_plt(v3);
+        v4 = v5;
+      }
+    }
+  }
+  else {
+    v4 = &GameData_22587d8;
+  }
+  v19 = _ZN2ui14LayoutAccessor13FindAlignmentEPKc(v4, "A_Icon");
+  if (v19 != 0) {
+    Alignment_56b600(v19);
+  }
+  v6 = *(_QWORD*)(a1 + 8);
+  if (v6 != 0) {
+    v7 = _ZNSt3__119__shared_weak_count4lockEv_plt(v6);
+    v8 = &GameData_22587d8;
+    if (v7 == 0) {
+      goto LABEL_15;
+    }
+    if (*(_QWORD*)a1 != 0) {
+      v8 = *(__int64**)a1;
+    }
+    if (atomic_fetch_add((atomic_ullong* volatile)(v7 + 8),
+                         0xFFFFFFFFFFFFFFFFLL) == 0) {
+      v9 = v8;
+      (*(void (**)(__int64))(*(_QWORD*)v7 + 16LL))(v7);
+      _ZNSt3__119__shared_weak_count14__release_weakEv_plt(v7);
+      v8 = v9;
+      if (*(_DWORD*)(a1 + 96) == 0) {
+        goto LABEL_20;
+      }
+    }
+    else {
+    LABEL_15:
+      if (*(_DWORD*)(a1 + 96) == 0) {
+        goto LABEL_20;
+      }
+    }
+  LABEL_21:
+    v10 = 1;
+    goto LABEL_22;
+  }
+  v8 = &GameData_22587d8;
+  if (*(_DWORD*)(a1 + 96) != 0) {
+    goto LABEL_21;
+  }
+LABEL_20:
+  if (*(_QWORD*)(a1 + 24) != *(_QWORD*)(a1 + 32)) {
+    goto LABEL_21;
+  }
+  v10 = *(_BYTE*)(a1 + 2394);
+LABEL_22:
+  _ZN2ui14LayoutAccessor14SetPaneVisibleEPKcb(v8, "Border", v10 & 1);
+  v11 = *(_DWORD*)(a1 + 96);
+  v12 = "Icon1";
+  v13 = "Icon2";
+  v14 = *(_QWORD*)(a1 + 8);
+  if ((v11 & 8) == 0) {
+    v13 = "Icon1";
+  }
+  if ((v11 & 4) != 0) {
+    v12 = v13;
+  }
+  if ((~v11 & 3) != 0) {
+    v15 = v12;
+  }
+  else {
+    v15 = "Icon2";
+  }
+  if (v14 != 0) {
+    v16 = _ZNSt3__119__shared_weak_count4lockEv_plt(v14);
+    v17 = &GameData_22587d8;
+    if (v16 != 0) {
+      if (*(_QWORD*)a1 != 0) {
+        v17 = *(__int64**)a1;
+      }
+      if (atomic_fetch_add((atomic_ullong* volatile)(v16 + 8),
+                           0xFFFFFFFFFFFFFFFFLL) == 0) {
+        v18 = v17;
+        (*(void (**)(__int64))(*(_QWORD*)v16 + 16LL))(v16);
+        _ZNSt3__119__shared_weak_count14__release_weakEv_plt(v16);
+        v17 = v18;
+      }
+    }
+  }
+  else {
+    v17 = &GameData_22587d8;
+  }
+  return LayoutAccessor_1562cf0_alt1(v17, v15);
 }
 
 #pragma GCC visibility pop

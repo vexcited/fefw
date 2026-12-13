@@ -1,5 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "decomp/pseudo_float.h"
+
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_10f5f80(_QWORD);
@@ -14,6 +16,10 @@ void GameRoutine_10f5f80_alt1(__int64*) __asm__("GameHr_10f5f80");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void AuraModule_Destructor(_QWORD* a1);
+
+extern __int64 GameData_212bf68;
+__int64 _ZN2nn3mem17StandardAllocator4FreeEPv_plt(_QWORD, long double);
+__int64 AuraModule_10f5f80(__int64 result, long double a2);
 
 void AuraModule_Destructor(_QWORD* a1)
 {
@@ -54,6 +60,69 @@ void AuraModule_Destructor(_QWORD* a1)
   }
   GameRoutine_10f5f80_alt1(a1 + 9);
   GameRoutine_10f5f80_alt1(a1 + 4);
+}
+
+__int64 AuraModule_10f5f80(__int64 result, long double a2)
+{
+  _QWORD* v2;
+  __int64* v3;
+  __int64 i;
+  __int64 v5;
+  _QWORD* v6;
+  __int64 v7;
+  __int64 v8;
+  __int64 v9;
+  __int64 v10;
+
+  v2 = *(_QWORD**)(result + 16);
+  v3 = (__int64*)result;
+  for (i = GameData_212bf68; v2 != nullptr;
+       result = ((__int64 (*)(
+           __int64, __int64))_ZN2nn3mem17StandardAllocator4FreeEPv_plt)(
+           *(_QWORD*)i + v5, (__int64)v6)) {
+    v6 = v2;
+    v2 = (_QWORD*)*v2;
+    if ((v6[6] & 1) != 0 && v6[8] != 0) {
+      if (*(_QWORD*)(*(_QWORD*)i + 200LL) != 0) {
+        v7 = 128;
+      }
+      else {
+        v7 = 56;
+      }
+      ((__int64 (*)(__int64,
+                    __int64))_ZN2nn3mem17StandardAllocator4FreeEPv_plt)(
+          *(_QWORD*)i + v7, (__int64)v6[8]);
+    }
+    if ((v6[3] & 1) != 0 && v6[5] != 0) {
+      if (*(_QWORD*)(*(_QWORD*)i + 200LL) != 0) {
+        v8 = 128;
+      }
+      else {
+        v8 = 56;
+      }
+      ((__int64 (*)(__int64,
+                    __int64))_ZN2nn3mem17StandardAllocator4FreeEPv_plt)(
+          *(_QWORD*)i + v8, (__int64)v6[5]);
+    }
+    if (*(_QWORD*)(*(_QWORD*)i + 200LL) != 0) {
+      v5 = 128;
+    }
+    else {
+      v5 = 56;
+    }
+  }
+  v9 = *v3;
+  *v3 = 0;
+  if (v9 != 0) {
+    v10 = 128;
+    if (*(_QWORD*)(*(_QWORD*)i + 200LL) == 0) {
+      v10 = 56;
+    }
+    return ((__int64 (*)(__int64,
+                         __int64))_ZN2nn3mem17StandardAllocator4FreeEPv_plt)(
+        *(_QWORD*)i + v10, (__int64)v9);
+  }
+  return result;
 }
 
 #pragma GCC visibility pop

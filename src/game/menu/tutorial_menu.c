@@ -71,6 +71,11 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64 TutorialMenu_Unknown128(_QWORD* a1);
 
+bool GameRoutine_163efe0_alt1(unsigned __int8*,
+                              unsigned __int8*) __asm__("GameHr_163efe0");
+__int64 TutorialMenu_163e360(__int64 result, unsigned __int8* a2, __int64 a3,
+                             char a4);
+
 __int64 TutorialMenu_Destructor(_QWORD* a1)
 {
   __int64 v1;
@@ -1805,6 +1810,965 @@ bool game_menu_TutorialMenu_SortAndFilter_lambda0_Invoke(__int64 a1,
       }
     }
     return (v12 != 0) & (unsigned __int8)v4;
+  }
+}
+
+__int64 TutorialMenu_163e360(__int64 result, unsigned __int8* a2, __int64 a3,
+                             char a4)
+{
+  unsigned __int8* v7;
+  unsigned __int8* v8;
+  __int64 v9;
+  unsigned __int64 v10;
+  unsigned int v11;
+  unsigned __int8* v12;
+  unsigned int v13;
+  unsigned int v14;
+  unsigned int v15;
+  unsigned int v16;
+  unsigned int v17;
+  unsigned int v18;
+  unsigned int v19;
+  unsigned int v20;
+  unsigned int v21;
+  unsigned int v22;
+  unsigned int v23;
+  unsigned int v24;
+  unsigned int v25;
+  unsigned int v26;
+  unsigned int v27;
+  unsigned int v28;
+  unsigned int v29;
+  unsigned int v30;
+  unsigned int v31;
+  unsigned int v32;
+  unsigned int v33;
+  unsigned int v34;
+  unsigned int v35;
+  unsigned int v36;
+  unsigned int v37;
+  unsigned __int8 v38;
+  unsigned int v39;
+  __int64 v40;
+  unsigned __int8* v41;
+  unsigned int v42;
+  unsigned __int8* v43;
+  unsigned __int8* v44;
+  unsigned int v45;
+  unsigned int v46;
+  unsigned __int8 v47;
+  unsigned __int8* v48;
+  unsigned __int8* v49;
+  unsigned int v50;
+  unsigned int v51;
+  unsigned __int8* v52;
+  bool v53;
+  bool v54;
+  unsigned int v55;
+  unsigned __int64 v56;
+  unsigned __int8* v57;
+  unsigned int v58;
+  unsigned __int8 v59;
+  unsigned __int8 v60;
+  unsigned int v61;
+  unsigned int v62;
+  unsigned __int8* v63;
+  unsigned int v64;
+  unsigned int v65;
+  unsigned int v66;
+  unsigned int v67;
+  unsigned int v68;
+  unsigned int v69;
+  unsigned int v70;
+  unsigned int v71;
+  unsigned int v72;
+  unsigned int v73;
+  unsigned int v74;
+  unsigned int v75;
+  unsigned int v76;
+  unsigned __int8* v77;
+  bool v79;
+  __int64 v80;
+  __int64 v81;
+  unsigned __int8* v82;
+  unsigned __int8* v83;
+  unsigned int v84;
+  unsigned int v85;
+  __int64 v86;
+  __int64 v87;
+  unsigned __int8* v88;
+  unsigned __int64 v89;
+  unsigned __int64 v90;
+  bool v91;
+  __int64 v92;
+  unsigned __int8* v93;
+  unsigned int v94;
+  unsigned int v95;
+  bool v96;
+  unsigned __int8* v97;
+  unsigned int v98;
+  unsigned int v99;
+  bool v100;
+  unsigned __int8* v101;
+  __int64 v102;
+  unsigned __int8 v103;
+  __int64 v104;
+  unsigned __int8* v105;
+  unsigned __int8* v106;
+  char v107;
+  unsigned int v108;
+  bool v109;
+  unsigned int v110;
+  unsigned __int8* v111;
+  unsigned __int8* v112;
+  __int64 v113;
+  unsigned __int64 v114;
+  unsigned int v115;
+  unsigned __int8* v116;
+  unsigned int v117;
+  unsigned __int8* v118;
+  unsigned int v119;
+  __int64 v120;
+  unsigned int v121;
+  unsigned int v122;
+  unsigned int v123;
+  unsigned int v124;
+  unsigned __int8* v125;
+  unsigned __int8* v126;
+  unsigned __int8* v127;
+  unsigned int v128;
+  unsigned int v129;
+  unsigned __int8* v130;
+  unsigned int v131;
+  unsigned int v132;
+  unsigned int v133;
+  unsigned __int8* v134;
+  unsigned int v135;
+  unsigned int v136;
+  unsigned __int8* v137;
+  unsigned int v138;
+  unsigned int v139;
+  unsigned __int8* v140;
+  unsigned int v141;
+  unsigned int v142;
+  unsigned int v143;
+  unsigned int v144;
+  unsigned int v145;
+  unsigned __int8* v146;
+  unsigned __int8* v147;
+  unsigned __int8* v148;
+  unsigned __int8* v149;
+  unsigned int v150;
+  unsigned int v151;
+  unsigned __int8* v152;
+  unsigned int v153;
+  _BYTE* v154;
+  unsigned int v155;
+  unsigned int v156;
+  unsigned __int8* v157;
+  unsigned int v158;
+  unsigned int v159;
+  unsigned __int8* v160;
+  unsigned int v161;
+  unsigned int v162;
+
+  v7 = (unsigned __int8*)result;
+  while (2) {
+    v8 = v7;
+    while (1) {
+      while (1) {
+        v9 = a2 - v8;
+        v7 = v8;
+        v10 = a2 - v8 - 2;
+        if (a2 - v8 > 2) {
+          if (v9 == 3) {
+            v71 = v8[1];
+            v72 = *v8;
+            v73 = *(a2 - 1);
+            if (v71 < v72) {
+              if (v73 >= v71) {
+                *v8 = v71;
+                v8[1] = v72;
+                v123 = *(a2 - 1);
+                if (v123 < v72) {
+                  v8[1] = v123;
+                  *(a2 - 1) = v72;
+                }
+              }
+              else {
+                *v8 = v73;
+                *(a2 - 1) = v72;
+              }
+              return result;
+            }
+            if (v73 >= v71) {
+              return result;
+            }
+            v8[1] = v73;
+            *(a2 - 1) = v71;
+            v119 = v8[1];
+          LABEL_230:
+            v145 = *v8;
+            if (v119 < v145) {
+              *v8 = v119;
+              v8[1] = v145;
+            }
+            return result;
+          }
+          if (v9 != 4) {
+            if (v9 != 5) {
+              goto LABEL_10;
+            }
+            v64 = v8[1];
+            v65 = *v8;
+            v66 = v8[2];
+            if (v64 >= v65) {
+              if (v66 < v64) {
+                v8[1] = v66;
+                v8[2] = v64;
+                if (v66 >= v65) {
+                  v67 = v65;
+                  v68 = v66;
+                }
+                else {
+                  *v8 = v66;
+                  v8[1] = v65;
+                  v67 = v66;
+                  v68 = v65;
+                }
+                goto LABEL_220;
+              }
+              v67 = *v8;
+              v68 = v8[1];
+            }
+            else {
+              if (v66 < v64) {
+                *v8 = v66;
+                v8[2] = v65;
+                v67 = v66;
+                v68 = v64;
+              LABEL_188:
+                v64 = v65;
+              LABEL_220:
+                v141 = v8[3];
+                if (v141 >= v64) {
+                  v64 = v8[3];
+                }
+                else {
+                  v8[2] = v141;
+                  v8[3] = v64;
+                  if (v141 < v68) {
+                    v8[1] = v141;
+                    v8[2] = v68;
+                    if (v141 < v67) {
+                      *v8 = v141;
+                      v8[1] = v67;
+                    }
+                  }
+                }
+                v142 = *(a2 - 1);
+                if (v142 >= v64) {
+                  return result;
+                }
+                v8[3] = v142;
+                *(a2 - 1) = v64;
+                v119 = v8[3];
+                v143 = v8[2];
+                if (v119 >= v143) {
+                  return result;
+                }
+                v8[2] = v119;
+                v8[3] = v143;
+                goto LABEL_228;
+              }
+              *v8 = v64;
+              v8[1] = v65;
+              if (v66 < v65) {
+                v8[1] = v66;
+                v8[2] = v65;
+                v67 = v64;
+                v68 = v66;
+                goto LABEL_188;
+              }
+              v67 = v64;
+              v68 = v65;
+            }
+            v64 = v66;
+            goto LABEL_220;
+          }
+          v74 = v8[1];
+          v75 = *v8;
+          v76 = v8[2];
+          if (v74 >= v75) {
+            if (v76 < v74) {
+              v8[1] = v76;
+              v8[2] = v74;
+              if (v76 < v75) {
+                *v8 = v76;
+                v8[1] = v75;
+              }
+              goto LABEL_196;
+            }
+          }
+          else {
+            if (v76 < v74) {
+              *v8 = v76;
+            LABEL_194:
+              v8[2] = v75;
+              v74 = v75;
+            LABEL_196:
+              v124 = *(a2 - 1);
+              if (v124 >= v74) {
+                return result;
+              }
+              v8[2] = v124;
+              *(a2 - 1) = v74;
+              v119 = v8[2];
+            LABEL_228:
+              v144 = v8[1];
+              if (v119 >= v144) {
+                return result;
+              }
+              v8[1] = v119;
+              v8[2] = v144;
+              goto LABEL_230;
+            }
+            *v8 = v74;
+            v8[1] = v75;
+            if (v76 < v75) {
+              v8[1] = v76;
+              goto LABEL_194;
+            }
+          }
+          v74 = v76;
+          goto LABEL_196;
+        }
+        if ((unsigned __int64)(a2 - v8) < 2) {
+          return result;
+        }
+        if (v9 == 2) {
+          v69 = *(a2 - 1);
+          v70 = *v8;
+          if (v69 < v70) {
+            *v8 = v69;
+            *(a2 - 1) = v70;
+          }
+          return result;
+        }
+      LABEL_10:
+        if (v9 <= 23) {
+          v77 = v8 + 1;
+          v79 = v8 == a2 || v77 == a2;
+          if ((a4 & 1) != 0) {
+            if (!v79) {
+              if ((~((_BYTE)v8 - (_BYTE)a2) & 3) != 0) {
+                v80 = 1;
+                v81 = 0;
+                v82 = v8;
+                do {
+                  v84 = v82[1];
+                  v85 = *v82;
+                  v82 = v77;
+                  if (v84 < v85) {
+                    v86 = v80;
+                    do {
+                      v87 = v86 - 1;
+                      v8[v86] = v85;
+                      if (v86 == 1) {
+                        v83 = v8;
+                        goto LABEL_126;
+                      }
+                      v88 = &v8[v86--];
+                      v85 = *(v88 - 2);
+                    } while (v84 < v85);
+                    v83 = &v8[v87];
+                  LABEL_126:
+                    *v83 = v84;
+                  }
+                  v77 = v82 + 1;
+                  ++v81;
+                  ++v80;
+                } while (v81 != (~((_BYTE)v8 - (_BYTE)a2) & 3));
+              }
+              else {
+                v82 = v8;
+              }
+              if (v10 >= 3) {
+                v146 = v77 + 1;
+                v147 = v77 + 2;
+                v148 = v77 + 3;
+                do {
+                  v150 = *v77;
+                  v151 = *v82;
+                  if (v150 < v151) {
+                    v152 = v77;
+                    while (1) {
+                      *v152 = v151;
+                      if (v82 == v8) {
+                        break;
+                      }
+                      v152 = v82;
+                      v153 = *--v82;
+                      LOBYTE(v151) = v153;
+                      if (v150 >= v153) {
+                        v154 = v82 + 1;
+                        goto LABEL_245;
+                      }
+                    }
+                    v154 = v8;
+                  LABEL_245:
+                    *v154 = v150;
+                  }
+                  v155 = v77[1];
+                  v156 = *v77;
+                  if (v155 < v156) {
+                    v157 = v146;
+                    while (1) {
+                      *v157 = v156;
+                      if (v157 - 1 == v8) {
+                        break;
+                      }
+                      v156 = *(v157 - 2);
+                      --v157;
+                      if (v155 >= v156) {
+                        goto LABEL_252;
+                      }
+                    }
+                    v157 = v8;
+                  LABEL_252:
+                    *v157 = v155;
+                  }
+                  v158 = v77[2];
+                  v159 = v77[1];
+                  if (v158 < v159) {
+                    v160 = v147;
+                    while (1) {
+                      *v160 = v159;
+                      if (v160 - 1 == v8) {
+                        break;
+                      }
+                      v159 = *(v160 - 2);
+                      --v160;
+                      if (v158 >= v159) {
+                        goto LABEL_259;
+                      }
+                    }
+                    v160 = v8;
+                  LABEL_259:
+                    *v160 = v158;
+                  }
+                  v82 = v77 + 3;
+                  v161 = v77[3];
+                  v162 = v77[2];
+                  if (v161 < v162) {
+                    v149 = v148;
+                    while (1) {
+                      *v149 = v162;
+                      if (v149 - 1 == v8) {
+                        break;
+                      }
+                      v162 = *(v149 - 2);
+                      --v149;
+                      if (v161 >= v162) {
+                        goto LABEL_237;
+                      }
+                    }
+                    v149 = v8;
+                  LABEL_237:
+                    *v149 = v161;
+                  }
+                  v77 += 4;
+                  v146 += 4;
+                  v147 += 4;
+                  v148 += 4;
+                } while (v77 != a2);
+              }
+            }
+          }
+          else if (!v79) {
+            if ((~((_BYTE)v8 - (_BYTE)a2) & 3) != 0) {
+              v120 = 0;
+              do {
+                v121 = v7[1];
+                v122 = *v7;
+                v7 = v77;
+                if (v121 < v122) {
+                  do {
+                    *v77 = v122;
+                    v122 = *(v77 - 2);
+                    --v77;
+                  } while (v121 < v122);
+                  *v77 = v121;
+                }
+                v77 = v7 + 1;
+                ++v120;
+              } while (v120 != (~((_BYTE)v8 - (_BYTE)a2) & 3));
+            }
+            if (v10 >= 3) {
+              v125 = v77 + 1;
+              v126 = v77 + 2;
+              v127 = v77 + 3;
+              do {
+                v128 = *v77;
+                v129 = *v7;
+                if (v128 < v129) {
+                  v130 = v77;
+                  do {
+                    *v130 = v129;
+                    v130 = v7;
+                    v131 = *--v7;
+                    LOBYTE(v129) = v131;
+                  } while (v128 < v131);
+                  v7[1] = v128;
+                }
+                v132 = v77[1];
+                v133 = *v77;
+                if (v132 < v133) {
+                  v134 = v125;
+                  do {
+                    *v134 = v133;
+                    v133 = *(v134 - 2);
+                    --v134;
+                  } while (v132 < v133);
+                  *v134 = v132;
+                }
+                v135 = v77[2];
+                v136 = v77[1];
+                if (v135 < v136) {
+                  v137 = v126;
+                  do {
+                    *v137 = v136;
+                    v136 = *(v137 - 2);
+                    --v137;
+                  } while (v135 < v136);
+                  *v137 = v135;
+                }
+                v7 = v77 + 3;
+                v138 = v77[3];
+                v139 = v77[2];
+                if (v138 < v139) {
+                  v140 = v127;
+                  do {
+                    *v140 = v139;
+                    v139 = *(v140 - 2);
+                    --v140;
+                  } while (v138 < v139);
+                  *v140 = v138;
+                }
+                v77 += 4;
+                v125 += 4;
+                v126 += 4;
+                v127 += 4;
+              } while (v77 != a2);
+            }
+          }
+          return result;
+        }
+        if (a3 == 0) {
+          if (v8 != a2) {
+            v89 = v10 >> 1;
+            v90 = v89;
+            do {
+              if (v89 >= v90) {
+                v92 = (2 * (v90 & 0x3FFFFFFFFFFFFFFFLL)) | 1;
+                v93 = &v8[v92];
+                v94 = v8[v92];
+                if ((__int64)(2 * v90 + 2) < v9) {
+                  v95 = v93[1];
+                  v96 = v94 >= v95;
+                  if (v94 <= v95) {
+                    v94 = v93[1];
+                  }
+                  if (!v96) {
+                    ++v93;
+                    v92 = 2 * v90 + 2;
+                  }
+                }
+                v97 = &v8[v90];
+                v98 = v8[v90];
+                if (v94 >= v98) {
+                  do {
+                    v101 = v93;
+                    *v97 = v94;
+                    if ((__int64)v89 < v92) {
+                      break;
+                    }
+                    v102 = (2 * (v92 & 0x3FFFFFFFFFFFFFFFLL)) | 1;
+                    v92 = 2 * v92 + 2;
+                    v93 = &v8[v102];
+                    v94 = v8[v102];
+                    if (v92 < v9) {
+                      v99 = v93[1];
+                      v100 = v94 >= v99;
+                      if (v94 <= v99) {
+                        v94 = v93[1];
+                      }
+                      if (v100) {
+                        v92 = v102;
+                      }
+                      else {
+                        ++v93;
+                      }
+                    }
+                    else {
+                      v92 = v102;
+                    }
+                    v97 = v101;
+                  } while (v94 >= v98);
+                  *v101 = v98;
+                }
+              }
+              v91 = (__int64)v90-- <= 0;
+            } while (!v91);
+            do {
+              v103 = *v8;
+              v104 = 0;
+              v105 = v8;
+              do {
+                v112 = &v105[v104];
+                v111 = &v105[v104 + 1];
+                v110 = *v111;
+                v113 = (2 * v104) | 1;
+                v104 = 2 * v104 + 2;
+                if (v104 < v9) {
+                  v108 = v112[2];
+                  v106 = v112 + 2;
+                  v107 = v108;
+                  v109 = v110 >= v108;
+                  if (v110 <= v108) {
+                    LOBYTE(v110) = v107;
+                  }
+                  if (v109) {
+                    v104 = v113;
+                  }
+                  else {
+                    v111 = v106;
+                  }
+                }
+                else {
+                  v104 = v113;
+                }
+                *v105 = v110;
+                v105 = v111;
+              } while (v104 <= (__int64)((unsigned __int64)(v9 - 2) >> 1));
+              if (v111 == --a2) {
+                *v111 = v103;
+              }
+              else {
+                *v111 = *a2;
+                *a2 = v103;
+                if (v111 - v8 + 1 >= 2) {
+                  v114 = (unsigned __int64)(v111 - v8 - 1) >> 1;
+                  v115 = *v111;
+                  v116 = &v8[v114];
+                  v117 = v8[v114];
+                  if (v117 < v115) {
+                    do {
+                      v118 = v116;
+                      *v111 = v117;
+                      if (v114 == 0) {
+                        break;
+                      }
+                      v114 = (v114 - 1) >> 1;
+                      v111 = v116;
+                      v116 = &v8[v114];
+                      v117 = v8[v114];
+                    } while (v117 < v115);
+                    *v118 = v115;
+                  }
+                }
+              }
+              v91 = v9-- <= 2;
+            } while (!v91);
+          }
+          return result;
+        }
+        v11 = *(a2 - 1);
+        v12 = &v8[(unsigned __int64)v9 >> 1];
+        if ((unsigned __int64)v9 >= 0x81) {
+          v13 = *v12;
+          v14 = *v8;
+          if (v13 >= v14) {
+            if (v11 < v13) {
+              *v12 = v11;
+              *(a2 - 1) = v13;
+              v17 = *v12;
+              v18 = *v8;
+              if (v17 < v18) {
+                *v8 = v17;
+                *v12 = v18;
+              }
+            }
+          }
+          else {
+            if (v11 >= v13) {
+              *v8 = v13;
+              *v12 = v14;
+              v21 = *(a2 - 1);
+              if (v21 >= v14) {
+                goto LABEL_28;
+              }
+              *v12 = v21;
+            }
+            else {
+              *v8 = v11;
+            }
+            *(a2 - 1) = v14;
+          }
+        LABEL_28:
+          v22 = *(v12 - 1);
+          v23 = v8[1];
+          v24 = *(a2 - 2);
+          if (v22 >= v23) {
+            if (v24 < v22) {
+              *(v12 - 1) = v24;
+              *(a2 - 2) = v22;
+              v25 = *(v12 - 1);
+              v26 = v8[1];
+              if (v25 < v26) {
+                v8[1] = v25;
+                *(v12 - 1) = v26;
+              }
+            }
+          }
+          else {
+            if (v24 >= v22) {
+              v8[1] = v22;
+              *(v12 - 1) = v23;
+              v28 = *(a2 - 2);
+              if (v28 >= v23) {
+                goto LABEL_40;
+              }
+              *(v12 - 1) = v28;
+            }
+            else {
+              v8[1] = v24;
+            }
+            *(a2 - 2) = v23;
+          }
+        LABEL_40:
+          v29 = v12[1];
+          v30 = v8[2];
+          v31 = *(a2 - 3);
+          if (v29 >= v30) {
+            if (v31 < v29) {
+              v12[1] = v31;
+              *(a2 - 3) = v29;
+              v32 = v12[1];
+              v33 = v8[2];
+              if (v32 < v33) {
+                v8[2] = v32;
+                v12[1] = v33;
+              }
+            }
+          }
+          else {
+            if (v31 >= v29) {
+              v8[2] = v29;
+              v12[1] = v30;
+              v34 = *(a2 - 3);
+              if (v34 >= v30) {
+                goto LABEL_49;
+              }
+              v12[1] = v34;
+            }
+            else {
+              v8[2] = v31;
+            }
+            *(a2 - 3) = v30;
+          }
+        LABEL_49:
+          v35 = *v12;
+          v36 = *(v12 - 1);
+          v37 = v12[1];
+          if (v35 >= v36) {
+            if (v37 >= v35) {
+              goto LABEL_55;
+            }
+            *v12 = v37;
+            v12[1] = v35;
+            if (v37 < v36) {
+              *(v12 - 1) = v37;
+              *v12 = v36;
+            LABEL_59:
+              v38 = *v8;
+              *v8 = v36;
+              *v12 = v38;
+              goto LABEL_60;
+            }
+          }
+          else {
+            if (v37 < v35) {
+              *(v12 - 1) = v37;
+              v12[1] = v36;
+            LABEL_55:
+              LOBYTE(v36) = v35;
+              goto LABEL_59;
+            }
+            *(v12 - 1) = v35;
+            *v12 = v36;
+            if (v37 >= v36) {
+              goto LABEL_59;
+            }
+            *v12 = v37;
+            v12[1] = v36;
+          }
+          LOBYTE(v36) = v37;
+          goto LABEL_59;
+        }
+        v15 = *v8;
+        v16 = *v12;
+        if (v15 >= v16) {
+          if (v11 < v15) {
+            *v8 = v11;
+            *(a2 - 1) = v15;
+            v19 = *v8;
+            v20 = *v12;
+            if (v19 < v20) {
+              *v12 = v19;
+              *v8 = v20;
+            }
+          }
+        }
+        else {
+          if (v11 < v15) {
+            *v12 = v11;
+          LABEL_36:
+            *(a2 - 1) = v16;
+            goto LABEL_60;
+          }
+          *v12 = v15;
+          *v8 = v16;
+          v27 = *(a2 - 1);
+          if (v27 < v16) {
+            *v8 = v27;
+            goto LABEL_36;
+          }
+        }
+      LABEL_60:
+        v39 = *v8;
+        --a3;
+        if ((a4 & 1) != 0 || *(v8 - 1) < v39) {
+          break;
+        }
+        if (v39 >= *(a2 - 1)) {
+          v56 = (unsigned __int64)(v8 + 1);
+          do {
+            v8 = (unsigned __int8*)v56;
+            if (v56 >= (unsigned __int64)a2) {
+              break;
+            }
+            ++v56;
+          } while (v39 >= *v8);
+        }
+        else {
+          do {
+            v55 = *++v8;
+          } while (v39 >= v55);
+        }
+        v57 = a2;
+        if (v8 < a2) {
+          v57 = a2;
+          do {
+            v58 = *--v57;
+          } while (v39 < v58);
+        }
+        if (v8 < v57) {
+          v59 = *v8;
+          v60 = *v57;
+          do {
+            *v8 = v60;
+            *v57 = v59;
+            do {
+              v61 = *++v8;
+              v59 = v61;
+            } while (v39 >= v61);
+            do {
+              v62 = *--v57;
+              v60 = v62;
+            } while (v39 < v62);
+          } while (v8 < v57);
+        }
+        v63 = v8 - 1;
+        if (v7 != v8 - 1) {
+          *v7 = *v63;
+        }
+        a4 = 0;
+        *v63 = v39;
+      }
+      v40 = 0;
+      do {
+        v41 = &v8[v40++];
+        v42 = v41[1];
+      } while (v42 < v39);
+      v43 = &v8[v40];
+      v44 = a2;
+      if (v40 == 1) {
+        v44 = a2;
+        do {
+          if (v43 >= v44) {
+            break;
+          }
+          v46 = *--v44;
+        } while (v46 >= v39);
+      }
+      else {
+        do {
+          v45 = *--v44;
+        } while (v45 >= v39);
+      }
+      if (v43 >= v44) {
+        v52 = v43 - 1;
+        if (v8 == v43 - 1) {
+          goto LABEL_80;
+        }
+      LABEL_79:
+        *v8 = *v52;
+        goto LABEL_80;
+      }
+      v47 = *v44;
+      v48 = &v8[v40];
+      v49 = v44;
+      do {
+        *v48 = v47;
+        *v49 = v42;
+        do {
+          v50 = *++v48;
+          LOBYTE(v42) = v50;
+        } while (v50 < v39);
+        do {
+          v51 = *--v49;
+          v47 = v51;
+        } while (v51 >= v39);
+      } while (v48 < v49);
+      v52 = v48 - 1;
+      if (v8 != v48 - 1) {
+        goto LABEL_79;
+      }
+    LABEL_80:
+      *v52 = v39;
+      if (v43 < v44) {
+        goto LABEL_83;
+      }
+      v53 = GameRoutine_163efe0_alt1(v8, v52);
+      v8 = v52 + 1;
+      v54 = v53;
+      result = GameRoutine_163efe0_alt1(v52 + 1, a2);
+      if ((result & 1) != 0) {
+        break;
+      }
+      if (!v54) {
+      LABEL_83:
+        result = TutorialMenu_163e360((__int64)v7, v52, a3, a4 & 1);
+        a4 = 0;
+        v8 = v52 + 1;
+      }
+    }
+    a2 = v52;
+    if (!v54) {
+      continue;
+    }
+    return result;
   }
 }
 

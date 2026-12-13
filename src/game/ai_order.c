@@ -45,6 +45,9 @@ __int64 AIOrder_11ede00(__int64 a1);
 __int64 AIOrder_11ede50(__int64 a1);
 void AIOrder_11ee4f0();
 
+__int64 GameRoutine_11f2730(_QWORD, _QWORD, _QWORD);
+__int64 AIOrder_11ed500();
+
 __int64 AIOrder_11ec0a0(__int64 result)
 {
   __int64 v1;
@@ -2032,5 +2035,78 @@ __int64 AIOrder_11ede50(__int64 a1)
 }
 
 void AIOrder_11ee4f0() { *(_DWORD*)(*(_QWORD*)GameData_212d290 + 24LL) = 3; }
+
+__int64 AIOrder_11ed500()
+{
+  __int64* v0;
+  _QWORD* v1;
+  __int64 v2;
+  __int64* v3;
+  int v4;
+  __int64 v6;
+  __int64 v7;
+  __int64 result;
+  __int64 v9;
+  __int64 v10;
+  __int64 v11;
+  __int64 v12;
+  int v13;
+  __int64 v15;
+  __int64 v16;
+
+  v0 = GameData_212ce90[0];
+  v1 = *(_QWORD**)(GameData_21ca310 + 56);
+  v2 = 3LL * *(unsigned __int8*)(*GameData_212ce90[0] + 24);
+  v3 = v1 + 69500;
+  v4 = LOBYTE(v1[v2 + 69502]);
+  if (v4 == 3 || v4 == 0) {
+    v6 = *v3;
+    if (*v3 != 0) {
+      v7 = GameData_212d290;
+      do {
+        result = GameRoutine_11f2730(*(_QWORD*)(*(_QWORD*)v7 + 16LL), v6, 0);
+        v6 = *(_QWORD*)(v6 + 432);
+      } while (v6 != 0);
+      v1 = *(_QWORD**)(GameData_21ca310 + 56);
+      v2 = 3LL * *(unsigned __int8*)(*v0 + 24);
+    }
+  }
+  if (LOBYTE(v1[v2 + 69502]) == 1) {
+    v9 = v1[69503];
+    if (v9 != 0) {
+      v10 = GameData_212d290;
+      do {
+        result = GameRoutine_11f2730(*(_QWORD*)(*(_QWORD*)v10 + 16LL), v9, 0);
+        v9 = *(_QWORD*)(v9 + 432);
+      } while (v9 != 0);
+      v1 = *(_QWORD**)(GameData_21ca310 + 56);
+      v2 = 3LL * *(unsigned __int8*)(*v0 + 24);
+    }
+  }
+  if (LOBYTE(v1[v2 + 69502]) == 2) {
+    v11 = v1[69506];
+    if (v11 != 0) {
+      v12 = GameData_212d290;
+      do {
+        result = GameRoutine_11f2730(*(_QWORD*)(*(_QWORD*)v12 + 16LL), v11, 0);
+        v11 = *(_QWORD*)(v11 + 432);
+      } while (v11 != 0);
+      v1 = *(_QWORD**)(GameData_21ca310 + 56);
+      v2 = 3LL * *(unsigned __int8*)(*v0 + 24);
+    }
+  }
+  v13 = LOBYTE(v1[v2 + 69502]);
+  if (v13 == 3 || v13 == 0) {
+    v15 = v1[69509];
+    if (v15 != 0) {
+      v16 = GameData_212d290;
+      do {
+        result = GameRoutine_11f2730(*(_QWORD*)(*(_QWORD*)v16 + 16LL), v15, 0);
+        v15 = *(_QWORD*)(v15 + 432);
+      } while (v15 != 0);
+    }
+  }
+  return result;
+}
 
 #pragma GCC visibility pop

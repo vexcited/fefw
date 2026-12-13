@@ -85,6 +85,12 @@ void LayoutAccessor_1562060_alt1(__int64*, __int64,
                                  __int64) __asm__("LayoutAccessor_1562060");
 void snd_Fade_Fade_10c830_alt1(__int64, float) __asm__("snd_Fade_Fade_10c830");
 
+extern char* GameData_207f4d0[9];
+extern __int64 GameData_21caab0;
+__int64 _ZNK4game17GameVariableTable4FindERKNS_12HashedStringE(_QWORD, _QWORD);
+__int64* game_8224a0_alt1(unsigned __int8);
+__int64 BgmCmdBtlMenuItem_1676880(__int64 a1);
+
 __int64 BgmCmdBtlMenuItem_Destructor(__int64 a1)
 {
   __int64 v1;
@@ -1092,6 +1098,72 @@ LABEL_12:
   snd_Fade_Fade_10c830(v9, 0.0);
   snd_BGM_playNext(v7, v9, 0, 0.0, 1.0);
   return snd_Fade_Destroy_Fade(v9);
+}
+
+__int64 BgmCmdBtlMenuItem_1676880(__int64 a1)
+{
+  __int64 result;
+  unsigned int v3;
+  __int64 v4;
+  __int64 v5;
+  __int64 v6;
+  __int64 v7;
+  unsigned int v8;
+  char* v9;
+  unsigned __int64 v10;
+  __int64 v11;
+  __int64 v12;
+  __int64* v13;
+  __int64 v14;
+  __int64 v15;
+
+  if (*(_BYTE*)(a1 + 184) == 1) {
+    *(_BYTE*)(a1 + 184) = 0;
+  }
+  result = game_8224a0_alt1(22);
+  if (GameData_21caab0 != 0) {
+    result = _ZNK4game17GameVariableTable4FindERKNS_12HashedStringE(
+        *(_QWORD*)(GameData_21caab0 + 48), result);
+    if (result != 0) {
+      v3 = *(_DWORD*)(result + 32) - 1;
+      if (v3 <= 8) {
+        v4 = *(_QWORD*)(a1 + 152);
+        v5 = *(_QWORD*)(a1 + 160);
+        v6 = v5 - v4;
+        if (v5 != v4) {
+          v7 = 0;
+          v8 = 0;
+          v9 = GameData_207f4d0[v3];
+          v10 = 0xAAAAAAAAAAAAAAABLL * (v6 >> 3);
+          while (1) {
+            v11 = v4 + 24 * v7;
+            v12 = *(_QWORD*)(v11 + 8);
+            if ((*(_BYTE*)v11 & 1) == 0) {
+              v12 = *(_BYTE*)v11 >> 1;
+            }
+            if (v12 == 13) {
+              v13 = (*(_BYTE*)v11 & 1) != 0 ? *(__int64**)(v11 + 16)
+                                            : (__int64*)(v11 + 1);
+              v14 = *v13;
+              v15 = *(__int64*)((char*)v13 + 5);
+              if (v14 == *(_QWORD*)v9 && v15 == *(_QWORD*)(v9 + 5)) {
+                break;
+              }
+            }
+            v7 = ++v8;
+            if (v10 <= v8) {
+              return result;
+            }
+          }
+          if ((*(_BYTE*)(a1 + 184) & 1) == 0) {
+            *(_BYTE*)(a1 + 184) = 1;
+          }
+          *(_QWORD*)(a1 + 176) = (int)v8;
+        }
+      }
+    }
+  }
+  return result;
 }
 
 #pragma GCC visibility pop

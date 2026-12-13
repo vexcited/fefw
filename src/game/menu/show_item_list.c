@@ -66,6 +66,11 @@ void Se_80e330_alt1(__int64, const char*) __asm__("Se_80e330");
 void game_menu_ShowItemList_CreateBindResult_lambda1_Invoke(__int64 a1,
                                                             __int64* a2);
 
+extern __int64 GameData_212bf68;
+__int64 fw_memory_HeapManager_Allocate_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error_e66f80(_QWORD);
+__int64* ShowItemList_1a05f00(__int64* result, __int64* a2);
+
 void game_menu_ShowItemList_CreateBindResult_lambda0_Destructor(__int64 a1)
 {
   _QWORD* v2;
@@ -838,6 +843,71 @@ void game_menu_ShowItemList_CreateBindResult_lambda1_Invoke(__int64 a1,
     v16 = "FF_Positive1";
   }
   Se_80e330_alt1(v12, v16);
+}
+
+__int64* ShowItemList_1a05f00(__int64* result, __int64* a2)
+{
+  __int64 v2;
+  __int64 v3;
+  __int64 v4;
+  __int64* v5;
+  __int64 v6;
+  __int64 v7;
+  __int64 v8;
+  __int64 v9;
+  __int64 v10;
+  __int64 v11;
+  __int64 v12;
+
+  result[1] = 0;
+  result[2] = 0;
+  *result = 0;
+  v2 = *a2;
+  v3 = a2[1];
+  v4 = v3 - *a2;
+  if (v3 != *a2) {
+    if ((unsigned __int64)(0x6DB6DB6DB6DB6DB7LL * (v4 >> 4)) >=
+        0x24924924924924ALL) {
+      std_vector_throw_length_error_e66f80(result);
+    }
+    v5 = result;
+    v6 = fw_memory_HeapManager_Allocate_651b90(*(_QWORD*)GameData_212bf68,
+                                               v3 - *a2, 16, 0);
+    v7 = 0;
+    *v5 = v6;
+    v5[1] = v6;
+    v5[2] = v6 + v4;
+    do {
+      v11 = v2 + v7;
+      v12 = v6 + v7;
+      *(_DWORD*)v12 = *(_DWORD*)(v2 + v7);
+      *(_QWORD*)(v12 + 4) = *(_QWORD*)(v2 + v7 + 4);
+      if (*(_BYTE*)(v2 + v7 + 12) != 0) {
+        v8 = *(_QWORD*)(v11 + 12);
+      }
+      else {
+        v8 = 0;
+      }
+      *(_QWORD*)(v12 + 48) = 0;
+      v9 = v12 + 48;
+      *(_QWORD*)(v12 + 12) = v8;
+      *(_WORD*)(v12 + 26) = 0;
+      *(_DWORD*)(v12 + 28) = 0;
+      *(_QWORD*)(v12 + 40) = v12 + 48;
+      *(_QWORD*)(v12 + 56) = 0;
+      *(_QWORD*)(v12 + 64) = 0;
+      *(_QWORD*)(v12 + 72) = 0;
+      *(_QWORD*)(v12 + 80) = 0;
+      result = (__int64*)_ZN4game4Unit9VariablesaSERKS1_(v12 + 24, v11 + 24);
+      v10 = *(_QWORD*)(v11 + 88);
+      v7 += 112;
+      *(_DWORD*)(v9 + 48) = *(_DWORD*)(v11 + 96);
+      *(_QWORD*)(v9 + 40) = v10;
+      *(_WORD*)(v9 + 56) = *(_WORD*)(v11 + 104);
+    } while (v2 + v7 != v3);
+    v5[1] = v6 + v7;
+  }
+  return result;
 }
 
 #pragma GCC visibility pop

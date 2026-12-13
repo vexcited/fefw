@@ -1,5 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "msg/tag_selector.h"
+
 #pragma GCC visibility push(hidden)
 
 __int64 _Z21GameMapDestroy_f9f480m(_QWORD);
@@ -56,6 +58,14 @@ void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 void MapDrawOutlineGrid_Unknown3(__int64 a1);
 void MapDrawOutlineGrid_DeletingDestructor(__int64 a1);
 int MapDrawOutlineGrid_Unknown5(__int64 a1);
+
+extern __int64 (*GameData_1ff9080[])();
+extern __int64 GameData_212bf68;
+__int64 fw_containers_BalanceAfterInsert_60abc0(_QWORD, _QWORD);
+__int64 fw_memory_HeapManager_Allocate_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_map_f54910_alt1(_QWORD);
+__int64 MapDrawOutlineGrid_f9f740(__int64** a1, unsigned __int64* a2,
+                                  _QWORD** a3);
 
 void MapDrawOutlineGrid_Unknown3(__int64 a1)
 {
@@ -840,6 +850,72 @@ void MapDrawOutlineGrid_DeletingDestructor(__int64 a1)
 int MapDrawOutlineGrid_Unknown5(__int64 a1)
 {
   return 1;
+}
+
+__int64 MapDrawOutlineGrid_f9f740(__int64** a1, unsigned __int64* a2,
+                                  _QWORD** a3)
+{
+  __int64 v3;
+  __int64* v4;
+  unsigned __int64 v7;
+  __int64 v8;
+  unsigned __int64 v9;
+  __int64 v10;
+  __int64 v11;
+  __int64* v12;
+
+  v4 = (__int64*)(a1 + 1);
+  v3 = (__int64)a1[1];
+  if (v3 != 0) {
+    v7 = *a2;
+    while (1) {
+      while (1) {
+        v8 = v3;
+        v9 = *(_QWORD*)(v3 + 32);
+        if (v7 >= v9) {
+          break;
+        }
+        v3 = *(_QWORD*)v8;
+        v4 = (__int64*)v8;
+        if (*(_QWORD*)v8 == 0) {
+          goto LABEL_9;
+        }
+      }
+      if (v9 >= v7) {
+        break;
+      }
+      v3 = *(_QWORD*)(v8 + 8);
+      if (v3 == 0) {
+        v4 = (__int64*)(v8 + 8);
+        goto LABEL_9;
+      }
+    }
+  }
+  else {
+    v8 = (__int64)(a1 + 1);
+  LABEL_9:
+    v10 = v8;
+    v8 = fw_memory_HeapManager_Allocate_651b90(*(_QWORD*)GameData_212bf68, 304,
+                                               16, 0);
+    *(_QWORD*)(v8 + 32) = **a3;
+    game_map_f54910_alt1(v8 + 48);
+    *(_BYTE*)(v8 + 284) = 0;
+    *(_QWORD*)v8 = 0;
+    *(_QWORD*)(v8 + 8) = 0;
+    v11 = v8;
+    *(_QWORD*)(v8 + 16) = v10;
+    *(_QWORD*)(v8 + 48) = GameData_1ff9080;
+    *(_DWORD*)(v8 + 288) = 3;
+    *v4 = v8;
+    v12 = (__int64*)**a1;
+    if (v12 != nullptr) {
+      *a1 = v12;
+      v11 = *v4;
+    }
+    fw_containers_BalanceAfterInsert_60abc0(a1[1], v11);
+    a1[2] = (__int64*)((char*)a1[2] + 1);
+  }
+  return v8;
 }
 
 #pragma GCC visibility pop

@@ -1,5 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "msg/tag_selector.h"
+
 #pragma GCC visibility push(hidden)
 
 __int64
@@ -148,6 +150,18 @@ extern __int64* GameData_212d1f8[2];
 __int64
 game_map_MapUnitCommandSkillMenu_CreateBindSpecial_lambda0_Invoke(__int64 a1,
                                                                   int* a2);
+
+extern _UNKNOWN GameData_1be0e2e;
+extern int GameData_1be151c[];
+extern __int64 (*GameData_2052900[])();
+extern __int64 (*GameData_2052d98[])();
+extern __int64 (*GameData_2052e68[])();
+extern __int64 (*GameData_209d8c0[])();
+extern __int64 (*GameData_209dd28[])();
+extern __int64 (*GameData_209ddf8[])();
+__int64 _ZNSt3__119__shared_weak_count14__release_weakEv_plt(_QWORD);
+__int64 game_menu_16dcd30(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 MapUnitCommandSkillMenu_fn_15bd960(__int64 a1, char a2, __int64 a3);
 
 const char* MapUnitCommandSkillMenu_Unknown36(__int64 a1)
 {
@@ -1133,6 +1147,59 @@ game_map_MapUnitCommandSkillMenu_CreateBindSpecial_lambda0_Invoke(__int64 a1,
     (*(void (**)(__int64))(*f_.v24 + v11))((__int64)f_.v24);
   }
   return f_.v25;
+}
+
+__int64 MapUnitCommandSkillMenu_fn_15bd960(__int64 a1, char a2, __int64 a3)
+{
+  char* v6;
+  __int64 result;
+  __int64 v8;
+  struct {
+    __int64 v9;
+    __int64 v10;
+  } v9_;
+
+  *(_QWORD*)a1 = GameData_2052900;
+  *(_QWORD*)(a1 + 176) = GameData_2052d98;
+  *(_QWORD*)(a1 + 1056) = GameData_2052e68;
+  if ((unsigned __int8)(a2 - 2) > 7u) {
+    v6 = (char*)&GameData_1be0e2e;
+  }
+  else {
+    v6 = (char*)GameData_1be151c + GameData_1be151c[(unsigned __int8)(a2 - 2)];
+  }
+  v9_.v9 = 0;
+  v9_.v10 = 0;
+  result = game_menu_16dcd30(a1, "BelongingMenu", &v9_.v9, 0);
+  v8 = v9_.v10;
+  *(_QWORD*)a1 = GameData_209d8c0;
+  *(_QWORD*)(a1 + 176) = GameData_209dd28;
+  *(_QWORD*)(a1 + 1056) = GameData_209ddf8;
+  if (v8 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v8 + 8),
+                                  0xFFFFFFFFFFFFFFFFLL) == 0) {
+    (*(void (**)(__int64))(*(_QWORD*)v8 + 16LL))(v8);
+    result = _ZNSt3__119__shared_weak_count14__release_weakEv_plt(v8);
+  }
+  *(_QWORD*)(a1 + 1104) = 0;
+  *(_QWORD*)(a1 + 1096) = 0;
+  *(_QWORD*)(a1 + 1064) = 0;
+  *(_QWORD*)(a1 + 1072) = 0;
+  *(_QWORD*)(a1 + 1080) = 0;
+  *(_QWORD*)(a1 + 1112) = 0;
+  *(_QWORD*)(a1 + 1120) = 0;
+  *(_QWORD*)(a1 + 1128) = 0;
+  *(_QWORD*)(a1 + 1136) = 0;
+  *(_QWORD*)(a1 + 1088) = a1 + 1096;
+  *(_QWORD*)(a1 + 1152) = 0;
+  *(_QWORD*)(a1 + 1160) = 0;
+  *(_QWORD*)(a1 + 1168) = a3;
+  *(_QWORD*)(a1 + 1176) = v6;
+  *(_QWORD*)a1 = GameData_2052900;
+  *(_BYTE*)(a1 + 1184) = a2;
+  *(_DWORD*)(a1 + 1144) = 1065353216;
+  *(_QWORD*)(a1 + 176) = GameData_2052d98;
+  *(_QWORD*)(a1 + 1056) = GameData_2052e68;
+  return result;
 }
 
 #pragma GCC visibility pop

@@ -339,7 +339,6 @@ _BYTE* GameHr_7aa770(_BYTE* result, __int128* a2);
 void GameHr_7aa840(_BYTE* a1, __int64 a2);
 __int64 GameHr_7aac70(__int64 a1, int a2);
 
-_QWORD* GameHr_7cb610(__int64 a1, __int64 a2, int a3);
 bool GameHr_7ecc80(__int64 a1, __int64 a2, unsigned __int8* a3);
 void GameHr_7f26a0(unsigned __int64 a1);
 __int64 GameHr_80f430();
@@ -1064,11 +1063,6 @@ LABEL_6:
     v3 = 40;
   }
   return (*(__int64 (**)(__int64))(*v4_.v5 + v3))((__int64)v4_.v5);
-}
-
-_QWORD* GameHr_7cb610(__int64 a1, __int64 a2, int a3)
-{
-  return game_map_trick_7cb620(*(_QWORD*)(a1 + 16), a2, a3);
 }
 
 __int64 GameHr_7e8000(__int64 a1)

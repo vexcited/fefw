@@ -1765,36 +1765,6 @@ LABEL_12:
   }
 }
 
-__int64 GameHr_16e7bd0(__int64 a1)
-{
-  __int64 v2;
-  __int64 result;
-  struct {
-    __int64 v4;
-    __int64 v5;
-  } v4_;
-
-  v4_.v4 = 0;
-  v4_.v5 = 0;
-  game_menu_16dcd30(a1, (__int64)"ChoiceMenu", &v4_.v4, 0);
-  v2 = v4_.v5;
-  if (v4_.v5 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v4_.v5 + 8),
-                                      0xFFFFFFFFFFFFFFFFLL) == 0) {
-    (*(void (**)(__int64))(*(_QWORD*)v2 + 16LL))(v2);
-    _ZNSt3__119__shared_weak_count14__release_weakEv_plt(v2);
-  }
-  *(_BYTE*)(a1 + 1056) = 0;
-  *(_QWORD*)a1 = GameData_209cf58;
-  *(_QWORD*)(a1 + 176) = GameData_209d3a0;
-  ui_1567590("WindowHide", 1);
-  result = ui_1567590("AutoPlay", 1);
-  if (*GameData_212d460[0] != 0 && *(_BYTE*)(*GameData_212d460[0] + 289) == 1) {
-    return _ZN2ui14LayoutAccessor14SetPaneVisibleEPKcb(GameData_2130258[0],
-                                                       "N_Auto", 0);
-  }
-  return result;
-}
-
 __int64 GameHr_16eb960(__int64 a1, _QWORD* a2)
 {
   _QWORD* v4;

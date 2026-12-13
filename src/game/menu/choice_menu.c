@@ -54,6 +54,15 @@ extern __int64* GameData_212fc70[2];
 extern __int64 as_g_base_frame_counter;
 void game_menu_16e79a0(__int64 a1);
 
+extern __int64 (*GameData_209cf58[])();
+extern __int64 (*GameData_209d3a0[])();
+extern __int64* GameData_2130258[5];
+__int64 _ZN2ui14LayoutAccessor14SetPaneVisibleEPKcb(_QWORD, _QWORD, _QWORD);
+__int64 _ZNSt3__119__shared_weak_count14__release_weakEv_plt(_QWORD);
+__int64 game_menu_16dcd30(__int64, __int64, _QWORD*, __int64);
+__int64 ui_1567590(_QWORD, _QWORD);
+__int64 ChoiceMenu_16e7bd0(__int64 a1);
+
 void game_menu_16e79a0(__int64 a1)
 {
 
@@ -545,6 +554,36 @@ __int64 ChoiceMenu_Unknown57(__int64 a1, __int64* a2)
   game_menu_BasicMenu_Unknown57(a1, a2);
   return ui_1565800(0, 0, 0, 2 * (unsigned int)*(unsigned __int8*)(a1 + 1056),
                     0);
+}
+
+__int64 ChoiceMenu_16e7bd0(__int64 a1)
+{
+  __int64 v2;
+  __int64 result;
+  struct {
+    __int64 v4;
+    __int64 v5;
+  } v4_;
+
+  v4_.v4 = 0;
+  v4_.v5 = 0;
+  game_menu_16dcd30(a1, (__int64)"ChoiceMenu", &v4_.v4, 0);
+  v2 = v4_.v5;
+  if (v4_.v5 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v4_.v5 + 8),
+                                      0xFFFFFFFFFFFFFFFFLL) == 0) {
+    (*(void (**)(__int64))(*(_QWORD*)v2 + 16LL))(v2);
+    _ZNSt3__119__shared_weak_count14__release_weakEv_plt(v2);
+  }
+  *(_BYTE*)(a1 + 1056) = 0;
+  *(_QWORD*)a1 = GameData_209cf58;
+  *(_QWORD*)(a1 + 176) = GameData_209d3a0;
+  ui_1567590("WindowHide", 1);
+  result = ui_1567590("AutoPlay", 1);
+  if (*GameData_212d460[0] != 0 && *(_BYTE*)(*GameData_212d460[0] + 289) == 1) {
+    return _ZN2ui14LayoutAccessor14SetPaneVisibleEPKcb(GameData_2130258[0],
+                                                       "N_Auto", 0);
+  }
+  return result;
 }
 
 #pragma GCC visibility pop

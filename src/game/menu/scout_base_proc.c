@@ -71,6 +71,13 @@ _QWORD* ScoutBaseProc_f6c060(__int64 a1, _BYTE** a2, const char* a3, __int64 a4,
 _QWORD* game_menu_ScoutBaseProc_ShowItemDialog(_QWORD** a1, __int64 a2,
                                                char a3);
 
+void BasicMenuCursor_16e0c00_alt2(_QWORD*, __int64);
+__int64 GameRoutine_f6d390_alt1(__int64, _QWORD*) __asm__("GameHr_f6d390");
+__int64 fw_memory_HeapManager_Allocate_alt2(__int64, __int64, __int64,
+                                            unsigned int);
+_QWORD* ScoutBaseProc_f6c320(__int64 a1, _BYTE** a2, const char* a3, __int64 a4,
+                             __int64 a5, __int64 a6);
+
 __int64 game_menu_ScoutBaseProc_ShowYesNoDialog(__int64 a1, __int64 a2,
                                                 char* a3, char* a4)
 {
@@ -608,6 +615,91 @@ __int64 game_menu_ScoutBaseProc_ShowItemDialog_lambda1_Invoke(__int64 a1)
   *(_DWORD*)(v1 + 12) = 1;
   GameData_2262bf8 = 0;
   return 3;
+}
+
+_QWORD* ScoutBaseProc_f6c320(__int64 a1, _BYTE** a2, const char* a3, __int64 a4,
+                             __int64 a5, __int64 a6)
+{
+  _BYTE* v6;
+  __int64 v10;
+  __int64* v11;
+  const char* v12;
+  __int64 v13;
+  char* v14;
+  _QWORD* v15;
+  __int64* v16;
+  __int64 v17;
+  __int64 v18;
+  struct {
+    _QWORD v20[4];
+    int v21;
+    int v22;
+    __int64 v23;
+    __int64 v24;
+    __int64 v25;
+    __int64 v26;
+    __int64 v27;
+    __int64 v28;
+    __int64 v29;
+    __int64 v30;
+    __int64 v31;
+    __int64 v32;
+    __int64 v33;
+    __int64 v34;
+    __int64 v35;
+  } v20_;
+
+  v6 = *a2;
+  if (*a2 != nullptr) {
+    v10 = a1;
+    v11 = msg_MessageManager_instance__ptr[0];
+    if (a3 != nullptr) {
+      v12 = a3;
+    }
+    else {
+      v12 = *msg_MessageManager_empty_text__ptr;
+    }
+    fw_text_String_Assign_terminated_text_alt1(
+        *msg_MessageManager_instance__ptr[0] + 14704, v12);
+    v13 = *v11;
+    v20_.v23 = -1;
+    v20_.v24 = -1;
+    v20_.v25 = -1;
+    v20_.v26 = -1;
+    v20_.v27 = -1;
+    v20_.v28 = -1;
+    v20_.v29 = -1;
+    v20_.v30 = -1;
+    v20_.v31 = -1;
+    v20_.v32 = -1;
+    v20_.v33 = -1;
+    v20_.v34 = -1;
+    v20_.v20[0] = GameData_212e348 + 2;
+    v20_.v20[1] = 0xFFFF0001FFFF0000LL;
+    v20_.v20[2] = 0xFFFF0004FFFF0002LL;
+    v20_.v20[3] = 0xFFFF0006FFFF0005LL;
+    v20_.v35 = 8;
+    v20_.v21 = -65529;
+    v20_.v22 = -65528;
+    v14 = task_a4dbe0_rt_alt1(v13, v6, 0, v20_.v20);
+    a1 = v10;
+  }
+  else {
+    v14 = nullptr;
+  }
+  v20_.v20[0] = v14;
+  v15 = (_QWORD*)GameRoutine_f6d390_alt1(a1, v20_.v20);
+  if (v15 != nullptr) {
+    v16 = (__int64*)fw_memory_g_heap_manager_ptr;
+    v17 = fw_memory_HeapManager_Allocate_alt2(
+        *(_QWORD*)fw_memory_g_heap_manager_ptr, 192, 16, 0);
+    GameRoutine_16477d0_alt1(v17, "MID_Sys_Yes", a4, a6);
+    BasicMenuCursor_16e0c00_alt2(v15, v17);
+    v18 = fw_memory_HeapManager_Allocate_alt2(*v16, 192, 16, 0);
+    GameRoutine_16477d0_alt1(v18, "MID_Sys_No", a5, a6);
+    BasicMenuCursor_16e0c00_alt2(v15, v18);
+  }
+  return v15;
 }
 
 #pragma GCC visibility pop

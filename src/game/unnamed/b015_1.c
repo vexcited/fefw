@@ -355,7 +355,7 @@ void nn_mem_StandardAllocator_Free(__int64, __int64);
 void GameHr_10431c0(__int64 a1, _WORD* a2);
 __int64 GameHr_10c1070(__int64 a1, __int128* a2, __int128* a3);
 __int64 GameHr_10f15b0();
-void __attribute__((noreturn)) GameHr_10bc310();
+
 void __attribute__((noreturn)) GameHr_10ec980();
 
 void GameHr_10431c0(__int64 a1, _WORD* a2)
@@ -1613,14 +1613,6 @@ __int64 GameHr_10bc1a0(__int64 a1)
     }
   }
   return 0;
-}
-
-void __attribute__((noreturn)) GameHr_10bc310()
-{
-
-#pragma clang fp contract(on)
-
-  __udf(0x8002u);
 }
 
 float GameHr_10be300(__int64 a1, __int64 a2)
@@ -3783,69 +3775,6 @@ __int64 GameHr_10f4050(__int64 a1, unsigned __int8* a2)
   }
   return _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
       a1, v6, v7);
-}
-
-__int64 GameHr_10f5f80(__int64 result, long double a2)
-{
-  _QWORD* v2;
-  __int64* v3;
-  __int64 i;
-  __int64 v5;
-  _QWORD* v6;
-  __int64 v7;
-  __int64 v8;
-  __int64 v9;
-  __int64 v10;
-
-  v2 = *(_QWORD**)(result + 16);
-  v3 = (__int64*)result;
-  for (i = GameData_212bf68; v2 != nullptr;
-       result = ((__int64 (*)(
-           __int64, __int64))_ZN2nn3mem17StandardAllocator4FreeEPv_plt)(
-           *(_QWORD*)i + v5, (__int64)v6)) {
-    v6 = v2;
-    v2 = (_QWORD*)*v2;
-    if ((v6[6] & 1) != 0 && v6[8] != 0) {
-      if (*(_QWORD*)(*(_QWORD*)i + 200LL) != 0) {
-        v7 = 128;
-      }
-      else {
-        v7 = 56;
-      }
-      ((__int64 (*)(__int64,
-                    __int64))_ZN2nn3mem17StandardAllocator4FreeEPv_plt)(
-          *(_QWORD*)i + v7, (__int64)v6[8]);
-    }
-    if ((v6[3] & 1) != 0 && v6[5] != 0) {
-      if (*(_QWORD*)(*(_QWORD*)i + 200LL) != 0) {
-        v8 = 128;
-      }
-      else {
-        v8 = 56;
-      }
-      ((__int64 (*)(__int64,
-                    __int64))_ZN2nn3mem17StandardAllocator4FreeEPv_plt)(
-          *(_QWORD*)i + v8, (__int64)v6[5]);
-    }
-    if (*(_QWORD*)(*(_QWORD*)i + 200LL) != 0) {
-      v5 = 128;
-    }
-    else {
-      v5 = 56;
-    }
-  }
-  v9 = *v3;
-  *v3 = 0;
-  if (v9 != 0) {
-    v10 = 128;
-    if (*(_QWORD*)(*(_QWORD*)i + 200LL) == 0) {
-      v10 = 56;
-    }
-    return ((__int64 (*)(__int64,
-                         __int64))_ZN2nn3mem17StandardAllocator4FreeEPv_plt)(
-        *(_QWORD*)i + v10, (__int64)v9);
-  }
-  return result;
 }
 
 __int64 GameHr_10f8ba0(__int64 result, __int64 a2)
