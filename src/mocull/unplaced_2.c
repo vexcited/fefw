@@ -6,8 +6,8 @@ __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memcpy(__int64, __int64, unsigned __int64);
 __int64 memset(__int64, int, unsigned __int64);
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_1943370();
-void __attribute__((noreturn)) GameRoutine_1943390();
+void __attribute__((noreturn)) std_vector_throw_length_error_1943370();
+void __attribute__((noreturn)) std_vector_throw_length_error_1943390();
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void mocull_1942c80(__int64 a1, int a2, int a3, unsigned int a4);
@@ -155,7 +155,7 @@ void mocull_1942c80(__int64 a1, int a2, int a3, unsigned int a4)
       v19 = v17 - *v7;
       v20 = v15 - 0x71C71C71C71C71C7LL * (v19 >> 4);
       if (v20 > 0x1C71C71C71C71C7LL) {
-        GameRoutine_1943370();
+        std_vector_throw_length_error_1943370();
       }
       v21 = 0x8E38E38E38E38E39LL * ((v16 - v18) >> 4);
       v22 = 2 * v21;
@@ -220,7 +220,7 @@ void mocull_1942c80(__int64 a1, int a2, int a3, unsigned int a4)
     v35 = v33 - v34;
     v36 = v31 - 0x5555555555555555LL * (v35 >> 3);
     if (v36 > 0xAAAAAAAAAAAAAAALL) {
-      GameRoutine_1943390();
+      std_vector_throw_length_error_1943390();
     }
     v37 = 0xAAAAAAAAAAAAAAABLL * ((v32 - v34) >> 3);
     if (2 * v37 > v36) {

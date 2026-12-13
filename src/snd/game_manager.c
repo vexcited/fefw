@@ -465,7 +465,7 @@ __int64 GameManager_a2a770(__int64 a1, char a2);
 __int64 vsnprintf(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameManager_a2af20(__int64 a1, __int64 a2, char* a3, ...);
 unsigned __int64* GameHr_1905100_alt1(unsigned __int64* result);
-char* GameRoutine_60a060(char*, __int64, unsigned __int64);
+char* fw_text_String_Assign_explicit_length(char*, __int64, unsigned __int64);
 __attribute__((swiftcall)) void GroupCtrl_ecb80(PSEUDO_X8);
 __int64* SpineModel_64dde0_alt2(__int64*, __int64, unsigned __int64);
 _QWORD*
@@ -485,8 +485,8 @@ __int64* GameManager_a2dc20(__int64* result, unsigned __int8* a2, _BYTE* a3,
                             float a4);
 __int64 GameManager_a22bd0_alt1();
 __int64 GameManager_a2bd50_alt2(__int64, unsigned __int8*, char);
-__int64 GameRoutine_a290c0_alt1(__int64 result, __int64, __int64, unsigned int,
-                                char, float) __asm__("snd_a290c0");
+__int64 snd_a290c0_rt_alt1(__int64 result, __int64, __int64, unsigned int, char,
+                           float) __asm__("snd_a290c0");
 __int64 snd_getDefineInt_alt1(unsigned __int8*);
 __int64* GameManager_a2e0c0(__int64 a1, __int64 a2);
 __int64 GameManager_a2c3b0_alt1(__int64, const char*, const char*, char, char,
@@ -505,7 +505,7 @@ snd_play_ff2d0_alt1(PSEUDO_X8, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
 __int64 GameManager_a2f2a0(__int64 result, _BYTE* a2);
 __int64 GameManager_a2fab0(__int64 result, __int64 a2);
 __int64 GameHr_190240(__int64);
-__int64 GameRoutine_60a020(__int64, __int64);
+__int64 fw_text_String_Assign_terminated_text_60a020(__int64, __int64);
 __int64 snd_BGM_resumeMuteAll(__int64 result, __int64);
 __int64 GameManager_a2fc30(__int64 result, __int64 a2);
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
@@ -10839,7 +10839,8 @@ __int64 GameManager_a2bea0(__int64 a1)
     else {
       v18 = (char*)v24_.v24 + 1;
     }
-    result = (__int64)GameRoutine_60a060((char*)(a1 + 2608), (__int64)v18, v17);
+    result = (__int64)fw_text_String_Assign_explicit_length((char*)(a1 + 2608),
+                                                            (__int64)v18, v17);
     if ((v24_.v24[0] & 1) != 0) {
       result = (*(__int64 (**)(_QWORD, char*))(**(_QWORD**)snd_g_memory_ptr[0] +
                                                24LL))(*snd_g_memory_ptr[0],
@@ -11530,7 +11531,7 @@ LABEL_92:
   else {
     v51 = a1 + 2825;
   }
-  GameRoutine_a290c0_alt1(a1, v51, a2, (int)*(float*)(a1 + 2892), 1, 0x0.0p+0f);
+  snd_a290c0_rt_alt1(a1, v51, a2, (int)*(float*)(a1 + 2892), 1, 0x0.0p+0f);
   return snd_a292c0_alt1(a1, *(_DWORD*)(a1 + 2852), 1);
 }
 
@@ -11634,9 +11635,9 @@ __int64 GameManager_a2ede0(__int64 result, __int64 a2, unsigned __int64 a3,
     }
   }
 LABEL_18:
-  GameRoutine_60a060((char*)v10, a2, a3);
+  fw_text_String_Assign_explicit_length((char*)v10, a2, a3);
   snd_Fade_Fade_10c830_alt3((__int64)v42, 0x0.0p+0f);
-  GameRoutine_a290c0_alt1(v7, a4, (__int64)v42, 0, 0, 0x0.0p+0f);
+  snd_a290c0_rt_alt1(v7, a4, (__int64)v42, 0, 0, 0x0.0p+0f);
   snd_Fade_Destroy_Fade_alt5(v42);
   v22 = *(_DWORD*)(v7 + 2812);
   v23 = *(_DWORD*)(v7 + 2808);
@@ -12061,7 +12062,7 @@ __int64 GameManager_a2fc30(__int64 result, __int64 a2)
         snd_Fade_Destroy_Fade_alt5(v20);
         v8 = snd_fnd_WeakHandle_get_alt3((__int64)v19);
         v9 = GameHr_190240(v8 + 88);
-        result = GameRoutine_60a020(v3 + 2824, v9);
+        result = fw_text_String_Assign_terminated_text_60a020(v3 + 2824, v9);
         if ((*v5 & 1) != 0) {
         LABEL_8:
           v10 = *(_BYTE**)(v3 + 2912);
@@ -12107,8 +12108,8 @@ __int64 GameManager_a2fc30(__int64 result, __int64 a2)
         else {
           v18 = v3 + 2825;
         }
-        result = GameRoutine_a290c0_alt1(v3, v18, a2, (int)*(float*)(v3 + 2892),
-                                         0, 0x0.0p+0f);
+        result = snd_a290c0_rt_alt1(v3, v18, a2, (int)*(float*)(v3 + 2892), 0,
+                                    0x0.0p+0f);
         if ((*v5 & 1) != 0) {
           goto LABEL_8;
         }

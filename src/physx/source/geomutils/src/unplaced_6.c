@@ -6,7 +6,7 @@
 
 __int64 fabsf_plt();
 __int64 physx_source_geomutils_src_3edfc0(__int64 a1, float32x4_t* a2);
-float GameRoutine_1a0ccb0_alt1(float);
+float plt_fabsf_alt1(float);
 __int64 physx_source_geomutils_src_3ee120(__int64 a1, float32x4_t* a2);
 
 __int64 physx_source_geomutils_src_3edfc0(__int64 a1, float32x4_t* a2)
@@ -222,7 +222,7 @@ __int64 physx_source_geomutils_src_3ee120(__int64 a1, float32x4_t* a2)
     v13 = (float*)&f_.v66 + 1;
   }
   v14 = *(float*)&f_.v67[v12 - 2];
-  v15 = 0x1.0000000000000p+0f / GameRoutine_1a0ccb0_alt1(v14);
+  v15 = 0x1.0000000000000p+0f / plt_fabsf_alt1(v14);
   v16 = vcvts_n_f32_u32(v9 - 1, 1u);
   v17 = (float)(v16 * (float)((float)(*v6 * v15) + 0x1.0000000000000p+0f)) +
         0x1.0000000000000p-1f;

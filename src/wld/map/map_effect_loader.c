@@ -15,8 +15,8 @@ extern __int64* snd_g_fileIndex_ptr[2];
 __int64 wld_map_MapEffectLoader_LoadAsync(__int64 a1, __int64 a2, __int64 a3);
 __int64 ElfFile_631220(_QWORD, _QWORD);
 __int64 GameHr_18df040(_QWORD);
-__int64 GameHr_198de80(_QWORD, _QWORD, _QWORD);
-__int64 GameHr_198e090(_QWORD, _QWORD);
+__int64 wld_map_MapEffectLoader_198de80_hr(_QWORD, _QWORD, _QWORD);
+__int64 wld_map_MapEffectLoader_198e090_hr(_QWORD, _QWORD);
 __int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
@@ -397,7 +397,7 @@ __int64 wld_map_MapEffectLoader_LoadAsync_lambda0_Invoke(__int64 result,
       v13 = v144_.v145 - v144_.v144;
       v14 = fw_memory_HeapManager_Allocate(
           *(_QWORD*)fw_memory_g_heap_manager_ptr, 288 * v9, 16, 0);
-      GameHr_198de80(v8, v11, v14);
+      wld_map_MapEffectLoader_198de80_hr(v8, v11, v14);
       v15 = v144_.v144;
       v144_.v144 = v14;
       v144_.v145 = v14 + v13;
@@ -866,10 +866,11 @@ __int64 wld_map_MapEffectLoader_LoadAsync_lambda0_Invoke(__int64 result,
           }
           v68 = v67 + v64;
           v69 = v67 + 288 * v66;
-          GameHr_198e090(v68, &v160_.v160);
+          wld_map_MapEffectLoader_198e090_hr(v68, &v160_.v160);
           v63 = v68 + 288;
           v70 = v68 + v144_.v144 - v144_.v145;
-          result = GameHr_198de80(v144_.v144, v144_.v145, v70);
+          result =
+              wld_map_MapEffectLoader_198de80_hr(v144_.v144, v144_.v145, v70);
           v71 = v144_.v144;
           v144_.v144 = v70;
           v144_.v145 = v63;
@@ -883,7 +884,7 @@ __int64 wld_map_MapEffectLoader_LoadAsync_lambda0_Invoke(__int64 result,
           }
         }
         else {
-          result = GameHr_198e090(v144_.v145, &v160_.v160);
+          result = wld_map_MapEffectLoader_198e090_hr(v144_.v145, &v160_.v160);
           v63 = result + 288;
         }
         v144_.v145 = v63;

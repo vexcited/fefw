@@ -36,7 +36,7 @@ __int64 gfxa_c65bf0(__int64 result, float);
 __int64 llvm_libcxx_21_libcxx_include___functional_bf3520(__int64*, __int64);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 wld_c4a9a0(float32x4_t*, _DWORD*);
-char* GameRoutine_60a060(char*, __int64, unsigned __int64);
+char* fw_text_String_Assign_explicit_length(char*, __int64, unsigned __int64);
 extern _UNKNOWN* GameData_212c2a0;
 extern _UNKNOWN* GameData_212c2b0;
 extern _UNKNOWN* GameData_212c540;
@@ -102,7 +102,7 @@ void gfx_render_b3ca50(__int64 a1, __int64 a2);
 void gfx_render_b7fd60(__int64 a1, __int64 a2, int a3, __int64* a4);
 void gfx_render_b83060(__int64 a1);
 void gfx_render_b853e0(__int64 a1, _QWORD* a2);
-int8x16_t* GameRoutine_b7ea80_alt1(__int64, __int64*);
+int8x16_t* gfx_render_b7ea80_rt_alt1(__int64, __int64*);
 __int64 llvm_libcxx_21_libcxx_include___functional_bf3cc0(__int64, __int64);
 int8x16_t* gfx_render_b7ea80(__int64, __int64*);
 
@@ -690,7 +690,7 @@ void gfx_render_b7fd60(__int64 a1, __int64 a2, int a3, __int64* a4)
     else {
       v26 = (char*)&v340_.v340 + 1;
     }
-    GameRoutine_60a060((char*)(v21 + 24), (__int64)v26, v25);
+    fw_text_String_Assign_explicit_length((char*)(v21 + 24), (__int64)v26, v25);
     if (((unsigned __int8)v340_.v340 & 1) != 0 && v340_.v342 != nullptr) {
       v27 = 128;
       if (*(_QWORD*)(*(_QWORD*)v11 + 200LL) == 0) {
@@ -1352,8 +1352,9 @@ LABEL_115:
     std___1___shared_weak_count___release_weak(v178);
   }
   if (v179 != *v180) {
-    GameRoutine_60a060((char*)(v179 + 48),
-                       (__int64)"gfxa::GrassInfluenceMapUpdateTask", 0x21u);
+    fw_text_String_Assign_explicit_length(
+        (char*)(v179 + 48), (__int64)"gfxa::GrassInfluenceMapUpdateTask",
+        0x21u);
   }
   if (v178 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v178 + 8),
                                     0xFFFFFFFFFFFFFFFFLL) == 0) {

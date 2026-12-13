@@ -36,7 +36,7 @@ extern __int64 game_gameui_footer_animations_;
 float LayoutAccessor_15638b0(__int64*, const char*, char);
 unsigned __int64 strlen_plt(const char*);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_874520();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __attribute__((noreturn)) String_60a1d0();
 void game_templates_156e100(__int64*);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -177,7 +177,7 @@ void ui_1566440(__int64 a1, char a2)
       v13 = (__int64)&v5[-v9];
       v14 = 0xCCCCCCCCCCCCCCCDLL * ((__int64)&v5[-v9] >> 3) + 1;
       if (v14 > 0x666666666666666LL) {
-        GameRoutine_874520();
+        std_vector_throw_length_error();
       }
       v15 = 0xCCCCCCCCCCCCCCCDLL * ((__int64)(v8 - v9) >> 3);
       if (2 * v15 > v14) {

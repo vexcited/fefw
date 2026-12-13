@@ -27,7 +27,7 @@ float32x4_t InstanceModel_19862d0(__int64, int, float32x4_t*, float32x4_t*,
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 void InstancedObjectCtrlModule_Unknown7(_QWORD* a1, long double a2);
-__int64 GameHr_193b020(__int64*, __int64, int);
+__int64 InstancedObjectCtrlModule_193b020_hr(__int64*, __int64, int);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 std___1___shared_weak_count_lock(__int64);
 void GameHr_1943530(_QWORD*, int);
@@ -408,7 +408,8 @@ void InstancedObjectCtrlModule_193bb40(__int64 a1)
               else {
                 v25 = 72;
               }
-              GameHr_193b020((__int64*)(v24 + 40), *(_QWORD*)(v13 + v25), v23);
+              InstancedObjectCtrlModule_193b020_hr((__int64*)(v24 + 40),
+                                                   *(_QWORD*)(v13 + v25), v23);
             }
             ++v23;
             v22 += 24;

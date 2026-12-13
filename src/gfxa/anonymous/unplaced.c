@@ -7,7 +7,7 @@ __int64 memcpy(__int64, __int64, unsigned __int64);
 __int64 memset(__int64, int, unsigned __int64);
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_bbce10();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void gfxa_anonymous_bbccb0(__int64* a1, unsigned __int64 a2);
 
@@ -39,7 +39,7 @@ void gfxa_anonymous_bbccb0(__int64* a1, unsigned __int64 a2)
     v8 = v7 >> 4;
     v9 = (v7 >> 4) + a2;
     if (v9 >> 60 != 0) {
-      GameRoutine_bbce10();
+      std_vector_throw_length_error();
     }
     v10 = v2 - v6;
     v11 = fw_memory_g_heap_manager_ptr;

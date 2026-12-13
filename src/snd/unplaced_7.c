@@ -18,14 +18,14 @@ __int64 Crc32List_11b5e0(__int64, __int64, __int64, __int64, __int64, __int64,
 __int64 Crc32List_11ed40(__int64, int*);
 __int64 Data_f6c20(int*, _QWORD*);
 __int64 Data_f6cc0(int*);
-__int64 GameHr_11d450(__int64, __int64, __int64, __int64, __int64, __int64,
-                      __int64, float, float, float);
-__int64 GameHr_11d560(__int64, __int64, __int64, __int64, __int64, __int64,
-                      __int64, float, float, float);
-__int64 GameHr_11d670(__int64, __int64, __int64, __int64, __int64, float, float,
-                      float, __int64, __int64, __int64);
-__int64 GameHr_11d790(__int64, __int64, __int64, __int64, __int64, __int64,
-                      __int64, __int64, float, float, float);
+__int64 Crc32List_11d450(__int64, __int64, __int64, __int64, __int64, __int64,
+                         __int64, float, float, float);
+__int64 Crc32List_11d560(__int64, __int64, __int64, __int64, __int64, __int64,
+                         __int64, float, float, float);
+__int64 Crc32List_11d670(__int64, __int64, __int64, __int64, __int64, float,
+                         float, float, __int64, __int64, __int64);
+__int64 Crc32List_11d790(__int64, __int64, __int64, __int64, __int64, __int64,
+                         __int64, __int64, float, float, float);
 __int64 GameHr_1279a0(__int64*, int);
 __int64 GameHr_127be0(__int64 result);
 __int64

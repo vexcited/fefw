@@ -23,7 +23,7 @@ extern __int64 snd_g_memory;
 unsigned __int8* snd_fnd_calcCrc32(unsigned __int8* result, int);
 void Env_e0580(__int64, _QWORD*, const char*, const char*, char*, char, __int64,
                __int64, __int64);
-void __attribute__((noreturn)) GameRoutine_e30d0();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void nn_diag_detail_AbortImpl_1a0a590();
 _QWORD* snd_e0040(_QWORD* result, __int64 a2, int* a3, char* a4, char* a5,
                   char a6, __int64 a7);
@@ -294,7 +294,7 @@ LABEL_41:
             v52 = (__int64)v50 - v51;
             v53 = (v52 >> 3) + 1;
             if (v53 >> 61 != 0) {
-              GameRoutine_e30d0();
+              std_vector_throw_length_error();
             }
             v54 = v49 - v51;
             v55 = v54 >> 2;

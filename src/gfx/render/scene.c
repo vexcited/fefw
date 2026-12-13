@@ -9,7 +9,7 @@ __int64
     _ZNSt3__16vectorIN4game16UnrecoveredValueILj4ELm4ELm4EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
         _QWORD, _QWORD);
 __int64 GameHr_a73160(_QWORD);
-__int64 GameHr_a733a0(_QWORD, _QWORD, _QWORD);
+__int64 Scene_a733a0_hr(_QWORD, _QWORD, _QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -83,8 +83,8 @@ void __attribute__((noreturn)) std_vector_throw_length_error_a71b60();
 __int64 gfx_render_Scene_Update(__int64 result);
 _QWORD* GameHr_a73480(_QWORD* result);
 __int64 GameRoutine_a73160_alt1(__int64 result) __asm__("GameHr_a73160");
-__int64 GameRoutine_a733a0_alt1(_QWORD*, int,
-                                unsigned __int64) __asm__("GameHr_a733a0");
+__int64 Scene_a733a0_rt_alt1(_QWORD*, int,
+                             unsigned __int64) __asm__("Scene_a733a0_hr");
 __int64 fw_world_JobContext_Drain_alt1(unsigned int*) __asm__(
     "fw_world_JobContext_Drain");
 __int64 memset_alt1(__int64, int, unsigned __int64) __asm__("memset");
@@ -1644,7 +1644,7 @@ _QWORD* gfx_render_Scene_BuildRenderer(__int64 a1, __int64 (**a2)(), int* a3)
   result = (_QWORD*)GameRoutine_a73160_alt1((__int64)a2);
   if (*(_BYTE*)(a1 + 324) == 1) {
     v7 = (unsigned int**)GameData_21323e8[0];
-    GameRoutine_a733a0_alt1(
+    Scene_a733a0_rt_alt1(
         a2,
         ((*(_QWORD*)(*(_QWORD*)GameData_21323e8[0] + 2088LL) -
           *(_QWORD*)(*(_QWORD*)GameData_21323e8[0] + 2080LL)) >>

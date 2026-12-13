@@ -35,8 +35,8 @@ void __attribute__((noreturn)) std_vector_throw_length_error();
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64);
 bool game_anonymous_97dc00(__int64 a1, char* a2, char* a3, unsigned int a4);
 
-__int64 GameHr_7e74e0(__int64);
-__int64 GameHr_7e94a0(__int64);
+__int64 AssetTableFile_7e74e0(__int64);
+__int64 AssetTableFile_7e94a0(__int64);
 bool game_97e640_alt1(unsigned __int8* a1, const char* a2, const char* a3,
                       const char* a4, unsigned int a5, char a6);
 bool game_anonymous_97dc00_alt1(__int64, char*, char*, unsigned int);
@@ -420,7 +420,7 @@ bool game_anonymous_97d9e0(__int64 a1, __int64* a2, int a3, int a4)
   v4 = *a2;
   if (a3 == 1) {
     if (v4 != 0) {
-      v10 = GameHr_7e74e0(*a2);
+      v10 = AssetTableFile_7e74e0(*a2);
       if (v10 == 0) {
         v11 = *(_QWORD*)(v4 + 392);
         if (v11 != 0) {
@@ -440,7 +440,7 @@ bool game_anonymous_97d9e0(__int64 a1, __int64* a2, int a3, int a4)
       if (v15 == 0) {
         goto LABEL_26;
       }
-      v10 = GameHr_7e94a0(a2[1]);
+      v10 = AssetTableFile_7e94a0(a2[1]);
       if (v10 == 0) {
         v9 = *(const char**)(v15 + 8);
         if (v9 != nullptr) {
@@ -470,7 +470,7 @@ bool game_anonymous_97d9e0(__int64 a1, __int64* a2, int a3, int a4)
   }
   if (a3 == 2) {
     if (v4 != 0) {
-      v7 = GameHr_7e74e0(*a2);
+      v7 = AssetTableFile_7e74e0(*a2);
       if (v7 == 0) {
         v8 = *(_QWORD*)(v4 + 392);
         if (v8 != 0) {
@@ -492,7 +492,7 @@ bool game_anonymous_97d9e0(__int64 a1, __int64* a2, int a3, int a4)
       if (v14 == 0) {
         goto LABEL_24;
       }
-      v7 = GameHr_7e94a0(a2[1]);
+      v7 = AssetTableFile_7e94a0(a2[1]);
       if (v7 == 0) {
         v9 = *(const char**)(v14 + 8);
         if (v9 != nullptr) {
@@ -521,7 +521,7 @@ bool game_anonymous_97d9e0(__int64 a1, __int64* a2, int a3, int a4)
     goto LABEL_25;
   }
   if (v4 != 0) {
-    v12 = GameHr_7e74e0(*a2);
+    v12 = AssetTableFile_7e74e0(*a2);
     if (v12 == 0) {
       v13 = *(_QWORD*)(v4 + 392);
       if (v13 != 0) {
@@ -538,7 +538,7 @@ bool game_anonymous_97d9e0(__int64 a1, __int64* a2, int a3, int a4)
   if (v16 == 0) {
     goto LABEL_30;
   }
-  v12 = GameHr_7e94a0(a2[1]);
+  v12 = AssetTableFile_7e94a0(a2[1]);
   if (v12 != 0) {
   LABEL_23:
     v9 = *(const char**)(v12 + 32);

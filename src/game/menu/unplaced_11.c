@@ -81,7 +81,7 @@ unsigned __int64 fs_6360e0(__int64, __int64, unsigned __int64, char, int);
 unsigned __int64 strlen(const char*);
 void GameHr_157e0f0(__int64*, __int64, const char*);
 void TextBoxEx_188ac20(__int64, const char*, unsigned __int16*);
-void __attribute__((noreturn)) GameRoutine_17e6d90();
+void __attribute__((noreturn)) std_vector_throw_out_of_range();
 void __attribute__((noreturn)) String_60a1d0();
 void __cxa_guard_release(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);

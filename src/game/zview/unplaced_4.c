@@ -72,8 +72,8 @@ void Graph_d29060(_QWORD*);
 void SkeletalBlendCallback_ce4b70(__int64, int, long double);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameHr_8123d0();
-void __attribute__((noreturn)) GameRoutine_a78a90();
-void __attribute__((noreturn)) GameRoutine_d1d2e0();
+void __attribute__((noreturn)) std_vector_throw_length_error_a78a90();
+void __attribute__((noreturn)) std_vector_throw_length_error_d1d2e0();
 void __attribute__((noreturn)) String_60a1d0();
 void __cxa_guard_release(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -611,7 +611,7 @@ __int64 game_zview_d198c0(float32x2_t* a1, float32x2_t* a2, char a3, char a4)
     v28 = ((__int64)v5 - v4) >> 6;
     v29 = v28 + 1;
     if ((unsigned __int64)(v28 + 1) >> 58 != 0) {
-      GameRoutine_d1d2e0();
+      std_vector_throw_length_error_d1d2e0();
     }
     v30 = v21 - v4;
     if (v30 >> 5 > v29) {
@@ -1882,7 +1882,7 @@ LABEL_29:
   v84 = GameData_212eba8[0];
   if ((v83 & 0x8000000000000000LL) != 0) {
   LABEL_175:
-    GameRoutine_a78a90();
+    std_vector_throw_length_error_a78a90();
   }
   v85 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                        (__int64)v49 - v48, 16, 0);

@@ -12,7 +12,7 @@ extern __int64 (*GameData_1fceb70[])();
 extern __int64 (*GameData_1fcec00[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_b32f30();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __int64 gfxa_anonymous_bbc200(__int64 a1, __int64 a2);
 
@@ -96,7 +96,7 @@ __int64 gfxa_anonymous_bbc200(__int64 a1, __int64 a2)
     v17 = (signed __int64)v14 - *(_QWORD*)a1;
     v18 = (v17 >> 3) + 1;
     if (v18 >> 61 != 0) {
-      GameRoutine_b32f30();
+      std_vector_throw_length_error();
     }
     v19 = v13 - v16;
     if (v19 >> 2 > v18) {

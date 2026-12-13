@@ -80,7 +80,7 @@ std_hash_iterator_std_hash_table_find_alt1(_QWORD*, unsigned __int8*) __asm__(
     "EELb1EEENS_21__unordered_map_equalIS7_SG_SK_SI_Lb1EEENS5_ISG_EEE4findIS7_"
     "EENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_");
 __int64 GameHr_ad5280(_QWORD*);
-__int64 GameHr_18d1060(__int64);
+__int64 Manager_18d1060_hr(__int64);
 __int64 GameHr_5fc230(__int64 result);
 __int64 game_604060(__int64, __int64*, __int64);
 __int64 fw_memory_HeapManager_Allocate_alt1(
@@ -357,7 +357,7 @@ void Manager_18cf910(__int64 a1, __int64 a2)
     v5 = fw_memory_g_heap_manager_ptr;
     v6 = fw_memory_HeapManager_Allocate_alt1(
         *(_QWORD*)fw_memory_g_heap_manager_ptr, 4904, 16, 0);
-    GameHr_18d1060(v6);
+    Manager_18d1060_hr(v6);
     if ((v12_.v12[0] & 1) != 0) {
       v7 = v12_.v13;
     }

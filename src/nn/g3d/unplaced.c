@@ -22,10 +22,10 @@ extern __int128 GameData_1a83800;
 extern __int64 (*GameData_1f8dbd8[4])();
 extern int* GameData_2136530;
 float powf(float, float);
-float32x4_t* GameRoutine_5f80f0(float32x4_t* result, float32x4_t*, float);
-float32x4_t* GameRoutine_5f80f0_alt1(float32x4_t*, float32x4_t*, float, double,
-                                     double, double, double,
-                                     double) __asm__("GameRoutine_5f80f0");
+float32x4_t* nn_g3d_5f80f0_rt(float32x4_t* result, float32x4_t*, float);
+float32x4_t* nn_g3d_5f80f0_rt_alt1(float32x4_t*, float32x4_t*, float, double,
+                                   double, double, double,
+                                   double) __asm__("nn_g3d_5f80f0_rt");
 __int64 nn_g3d_5e2c00(__int64 result);
 _QWORD* nn_g3d_5e3ab0(__int64 a1, int a2);
 
@@ -58,7 +58,7 @@ int8x16_t* SkeletalAnimObj_5f7910(int8x16_t* result, unsigned int, float32x4_t,
 float powf_plt(float, float);
 float32x4_t* nn_g3d_5f80f0(float32x4_t* result, float32x4_t*, float);
 int8x16_t* nn_g3d_5f7910(int8x16_t* result, unsigned int, float32x4_t, float);
-float GameRoutine_1a0a550_alt1(float, float);
+float plt_powf_alt1(float, float);
 __int64 nn_g3d_5ed7e0(__int64 result, __int64 a2, __int64 a3, __int64 a4,
                       __int64 a5, __int64 a6, int a7, int a8, float a9,
                       float a10);
@@ -1990,9 +1990,9 @@ void nn_g3d_5f1f50(__int64* a1, __int64 a2, float a3)
           v19[2] = vaddq_f32(v19[2], vmulq_n_f32(v30, v4));
           v19[3] = v32;
           if ((*((_BYTE*)a1 + 12) & 1) != 0) {
-            v40 = GameRoutine_1a0a550_alt1(*(v9 - 5), v4);
-            v39 = GameRoutine_1a0a550_alt1(*(v9 - 4), a3);
-            v36 = GameRoutine_1a0a550_alt1(*(v9 - 3), a3);
+            v40 = plt_powf_alt1(*(v9 - 5), v4);
+            v39 = plt_powf_alt1(*(v9 - 4), a3);
+            v36 = plt_powf_alt1(*(v9 - 3), a3);
             v37 = LANES128(v19[4]).n128_f32[1];
             v38 = COERCE_AS(float32x4_t, GameData_1a837f0);
             if (fabsf(v37) >= 0x1.0624de0000000p-10f) {
@@ -2084,8 +2084,8 @@ void nn_g3d_5f2710(__int64* a1, __int64 a2, double a3, double a4,
       v21 = (float32x4_t*)(v8 + v13);
       v22 = v9 + 80LL * v20;
       if ((*(_BYTE*)(v8 + v13 + 2) & 0x30) != 0) {
-        v23 = GameRoutine_5f80f0_alt1((float32x4_t*)v22, v21, *(float*)&a3, a4,
-                                      *(double*)&a5, a6, a7, a8),
+        v23 = nn_g3d_5f80f0_rt_alt1((float32x4_t*)v22, v21, *(float*)&a3, a4,
+                                    *(double*)&a5, a6, a7, a8),
         v28 = COERCE_AS(__typeof__(v28),
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
         v30 = COERCE_AS(__typeof__(v30),
@@ -2356,7 +2356,7 @@ void nn_g3d_5f2d90(__int64* a1, __int64 a2, float a3)
                                                                   &v33_.v33);
           v18 = (float32x4_t*)(v6 + 80LL * v16);
           v32 = v33_.v35;
-          GameRoutine_5f80f0(v18, v5, v33_.v35);
+          nn_g3d_5f80f0_rt(v18, v5, v33_.v35);
           if ((*((_BYTE*)a1 + 12) & 1) != 0) {
             v31 = powf_alt1(LANES128(*(v5)).n128_f32[1], v32);
             v30 = powf_alt1(LANES128(*(v5)).n128_f32[2], v32);

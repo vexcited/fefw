@@ -26,7 +26,7 @@ __int64 GameHr_14689a0(char);
 __int64 GameHr_16477d0(__int64, const char*, __int64, __int64);
 __int64 GameHr_17b9400(__int64 result);
 __int64 GameHr_19577f0(__int64, __int64);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 GameHr_869d10();
 __int64 HubTalkNatives_e14270(__int64, const char**);
 __int64 MapSortieMenu_871860(__int64, __int64, __int64, __int64, __int64);
@@ -374,14 +374,14 @@ __int64 game_facility_1668700(__int64 a1)
           v38_.v39 = v38_.v38;
           v23 = *v4;
           v36_.v37 = v36_.v36;
-          GameRoutine_60a020(v23 + 14704, v22);
+          fw_text_String_Assign_terminated_text(v23 + 14704, v22);
           if (v20 != nullptr) {
             v24 = v20;
           }
           else {
             v24 = *v3;
           }
-          GameRoutine_60a020(*v4 + 14728, v24);
+          fw_text_String_Assign_terminated_text(*v4 + 14728, v24);
           v25 = *v4;
           v42_.v46 = -1;
           v42_.v47 = -1;

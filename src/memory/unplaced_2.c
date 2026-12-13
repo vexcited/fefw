@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memset(__int64, int, unsigned __int64);
 __int64 nn_os_FinalizeMutex(__int64);
@@ -88,7 +88,7 @@ __attribute__((swiftcall)) void memory_a6e580(PSEUDO_X8 x8_, _QWORD* a1,
   *(_QWORD*)(a3 + 8) = 0;
   *(_QWORD*)(a3 + 16) = 0;
   *(_QWORD*)a3 = 0;
-  GameRoutine_60a020(a3, a2);
+  fw_text_String_Assign_terminated_text(a3, a2);
   v6 = a1[12];
   if (v6 == 0) {
     goto LABEL_12;

@@ -13,7 +13,7 @@ __int64* nn_ui2d_Pane_GetRuntimeTypeInfoStatic();
 __int64 Alignment_56b600(__int64 result);
 __int64 GameHr_1896a00(__int64 result, _QWORD*);
 __int64 GameHr_18bb600(__int64 result, _QWORD*);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 LayoutAccessor_1562cf0(__int64 result, const char*);
 __int64 Manager_136a920(__int64, __int64, int, unsigned int, _BYTE*);
 __int64 MenuItemLegionGambit_1897250(__int64);
@@ -412,7 +412,8 @@ void game_gameui_control_18a8b50(__int64 a1, int a2)
     v5 = "MID_H_Sys_Attack";
     goto LABEL_23;
   case 1:
-    GameRoutine_60a020((__int64)v28, "MID_H_Sys_Physicalattack");
+    fw_text_String_Assign_terminated_text((__int64)v28,
+                                          "MID_H_Sys_Physicalattack");
     v4 = LOBYTE(v28[0]);
     break;
   case 2:

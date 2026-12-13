@@ -27,7 +27,8 @@ __int64 EffectReverb_Unknown2(__int64 a1);
 
 extern unsigned int GameData_1a83730_alt1[4] __asm__("GameData_1a83730");
 void* SoundVoiceNX_14e360_alt2();
-__int64 GameHr_2b2140(__int64 a1, __int64 a2, __int64 (***a3)(_QWORD));
+__int64 EffectReverb_Unknown3_2b2140(__int64 a1, __int64 a2,
+                                     __int64 (***a3)(_QWORD));
 __int64 nn_audio_AddReverb_1a0cad0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                                    _QWORD);
 __int64 nn_audio_AddReverb_1a0cba0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,

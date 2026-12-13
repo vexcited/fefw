@@ -9,7 +9,7 @@ __int64 GameHr_5d1310(__int64*, __int64);
 __int64 GameHr_bc7fc0(__int64*);
 __int64 GameHr_5d3ee0(__int64, __int64 (*)(__int64*, void*, __int64), __int64);
 __int64 _Z15GameStub_5d3ef0mmm(__int64, __int64, __int64);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 GameHr_634d80(__int64, __int64);
 __int64 GameHr_bc3cf0();
 __int64 GameHr_bc3d70();
@@ -638,7 +638,8 @@ __attribute__((swiftcall)) void memory_a6ea10(PSEUDO_X8 x8_, __int64 a1, int a2)
       goto LABEL_16;
     }
   LABEL_20:
-    GameRoutine_60a020(a3, (const char*)(*(_QWORD*)(v6 + 8) + 2LL));
+    fw_text_String_Assign_terminated_text(
+        a3, (const char*)(*(_QWORD*)(v6 + 8) + 2LL));
     goto LABEL_21;
   }
   v10 = 0;

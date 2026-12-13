@@ -57,7 +57,7 @@ void GameHr_d132c0(__int64*, int*);
 void GameHr_d96580(__int64*, int, int, int);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameHr_8123d0();
-void __attribute__((noreturn)) GameRoutine_d13ce0();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __cxa_guard_release(__int64);
 void game_cfc7c0(__int64, float*, char, float);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -2800,7 +2800,7 @@ LABEL_440:
       v352 = ((__int64)v343 - v350) >> 3;
       v353 = v352 + 1;
       if ((unsigned __int64)(v352 + 1) >> 61 != 0) {
-        GameRoutine_d13ce0(),
+        std_vector_throw_length_error(),
             v321 =
                 COERCE_AS(__typeof__(v321), PSEUDO_REGISTER(float, "s1", "=w"));
       }

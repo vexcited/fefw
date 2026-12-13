@@ -24,7 +24,7 @@ extern __int64 (*gfx_light_BoxDirectionalLight_vtable[])();
 extern __int64 GameData_212eb00[6];
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_c53620();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __int64 wld_6a0(unsigned __int64* a1, __int64 a2, unsigned __int64 a3);
 float wld_c51ba0(__int64 a1, float a2);
@@ -632,7 +632,7 @@ LABEL_40:
     v29 = (__int64)v26 - *(_QWORD*)a1;
     v30 = (v29 >> 4) + 1;
     if (v30 >> 60 != 0) {
-      GameRoutine_c53620();
+      std_vector_throw_length_error();
     }
     v31 = v27 - *(_QWORD*)a1;
     if (v31 >> 3 > v30) {

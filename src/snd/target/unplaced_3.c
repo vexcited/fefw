@@ -21,7 +21,7 @@ __int64 memcmp_plt(__int64, __int64, unsigned __int64);
 unsigned __int64 GameHr_190020(__int64*, const char*);
 unsigned __int64 strlen_plt(const char*);
 unsigned __int64 GameHr_279360(__int64, const char*);
-void __attribute__((noreturn)) GameRoutine_164e10();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __attribute__((noreturn)) snd_a36650();
 __int64 snd_target_15b660(__int64 result, char* a2, __int64 a3,
                           unsigned __int64 a4, char* a5);
@@ -119,7 +119,7 @@ __int64 snd_target_15b660(__int64 result, char* a2, __int64 a3,
             v23 = (__int64)v19 - v22;
             v24 = (v23 >> 3) + 1;
             if (v24 >> 61 != 0) {
-              GameRoutine_164e10();
+              std_vector_throw_length_error();
             }
             v25 = v20 - v22;
             v26 = v25 >> 2;

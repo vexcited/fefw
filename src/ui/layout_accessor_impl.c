@@ -5,7 +5,7 @@
 
 extern __int64 (*GameData_210fe18[])();
 __int64 TroopMgr_134d2e0(_QWORD);
-__int64 GameHr_1546680(__int64);
+__int64 LayoutAccessor_1546680_hr(__int64);
 __int64 ui_155e4a0(__int64, __int64, __int64);
 __int64 ui_155f760(__int64, __int64, __int64);
 __int64 ui_15623e0(_QWORD*, __int64);
@@ -295,7 +295,7 @@ __int64 LayoutAccessor_1555810(__int64 a1)
 {
   if ((*(_BYTE*)(a1 + 212) & 1) == 0) {
     *(_BYTE*)(a1 + 212) = 1;
-    return GameHr_1546680(a1);
+    return LayoutAccessor_1546680_hr(a1);
   }
   return a1;
 }

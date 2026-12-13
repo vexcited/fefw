@@ -10,7 +10,7 @@ __int64 memcpy(__int64, __int64, unsigned __int64);
 __int64 memmove(__int64, __int64, unsigned __int64);
 __int64 memset(__int64, int, unsigned __int64);
 __int64 std___1___shared_weak_count___release_weak(__int64);
-char* GameRoutine_60a060(char*, __int64, unsigned __int64);
+char* fw_text_String_Assign_explicit_length(char*, __int64, unsigned __int64);
 extern __int64 (*GameData_1fc81d8[])();
 extern __int64 (*g3d_Material_vtable[])();
 extern __int64 fw_memory_g_heap_manager;
@@ -19,7 +19,7 @@ extern __int64 game_g_frame_clock;
 extern char GameData_1ac00b9[11];
 unsigned __int64 strlen(const char*);
 void GameHr_7a8220(__int64*, _QWORD*);
-void __attribute__((noreturn)) GameRoutine_1938be0();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) String_60a1d0();
 void game_adc400(__int64, __int64, __int64, __int64, __int64, _QWORD*, __int64*,
@@ -138,8 +138,8 @@ char* gfx_render_b3cae0(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
   *(_WORD*)(a1 + 408) = 256;
   *(_QWORD*)a1 = g3d_Material_vtable;
   *(_QWORD*)(a1 + 8) = a3;
-  GameRoutine_60a060((char*)(a1 + 328), a5, a6);
-  GameRoutine_60a060((char*)(a1 + 352), a7, a8);
+  fw_text_String_Assign_explicit_length((char*)(a1 + 328), a5, a6);
+  fw_text_String_Assign_explicit_length((char*)(a1 + 352), a7, a8);
   v17 = **(_QWORD**)(a1 + 416);
   v18 = *(_QWORD*)(v17 + 112);
   if (v18 != 0) {
@@ -271,7 +271,7 @@ LABEL_31:
   game_adc400(a1, v16, v15, a7, a8, v10, (__int64*)(a1 + 424), v11);
   v38 = *(_QWORD*)(**(_QWORD**)(a1 + 416) + 8LL);
   v39 = strlen((const char*)(v38 + 2));
-  return GameRoutine_60a060((char*)(a1 + 376), v38 + 2, v39);
+  return fw_text_String_Assign_explicit_length((char*)(a1 + 376), v38 + 2, v39);
 }
 
 __int64 gfx_render_b81e20(__int64 a1)
@@ -572,7 +572,7 @@ void gfx_render_19387a0(__int64* a1, unsigned __int64 a2, _QWORD* a3)
     v6 = (__int64)v4 - *a1;
     v7 = a2 - 0x5555555555555555LL * (v6 >> 4);
     if (v7 > 0x555555555555555LL) {
-      GameRoutine_1938be0();
+      std_vector_throw_length_error();
     }
     v8 = fw_memory_g_heap_manager_ptr;
     v9 = 0xAAAAAAAAAAAAAAABLL * ((v3 - *a1) >> 4);

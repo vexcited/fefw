@@ -26,7 +26,7 @@ __int64 WaveSoundPlayer_2ad6d0_rt(__int64);
 __int64
     WaveSoundPlayer_2ad6d0_rt_alt1(_QWORD) __asm__("WaveSoundPlayer_2ad6d0_rt");
 __int64 WaveSoundPlayer_2adad0_rt(_QWORD);
-__int64 GameHr_2ae090(__int64);
+__int64 WaveSoundPlayer_2ae090_hr(__int64);
 __int64 GameHr_2ae140(_QWORD);
 __int64 SequenceSoundPlayer_2910d0(_QWORD);
 __int64 SequenceSoundPlayer_291150(_QWORD, _QWORD);
@@ -66,8 +66,8 @@ extern __int64 (*WaveSoundPlayer_2adf30_ptr)();
 float GameRoutine_2a3450_alt1(__int64, int) __asm__("GameHr_2a3450");
 __int64 WaveSoundPlayer_2adad0_rt_alt1(__int64 result, long double) __asm__(
     "WaveSoundPlayer_2adad0_rt");
-__int64 GameHr_2ae000(__int64, __int64);
-__int64 GameHr_2ae0d0(__int64);
+__int64 WaveSoundPlayer_2ae000_hr(__int64, __int64);
+__int64 WaveSoundPlayer_2ae0d0_hr(__int64);
 __int64
 SequenceSoundPlayer_291150_alt1(__int64 result,
                                 __int64) __asm__("SequenceSoundPlayer_291150");
@@ -198,7 +198,7 @@ LABEL_5:
     return result;
   }
 LABEL_15:
-  result = GameHr_2ae090(result);
+  result = WaveSoundPlayer_2ae090_hr(result);
   v6 = *((_QWORD*)v1 + 48);
   if (v6 != 0) {
     v7 = *((_QWORD*)v1 + 47);
@@ -542,9 +542,9 @@ __int64 WaveSoundPlayer_2ad6d0(__int64 result, long double a2)
     *v6 = v8;
     *(_QWORD*)(result + 384) = v6 - 126;
     *(_BYTE*)(result + 372) = 2;
-    GameHr_2ae000((__int64)(v6 - 126), result + 392);
+    WaveSoundPlayer_2ae000_hr((__int64)(v6 - 126), result + 392);
   }
-  result = GameHr_2ae0d0(*(_QWORD*)(v3 + 384));
+  result = WaveSoundPlayer_2ae0d0_hr(*(_QWORD*)(v3 + 384));
   if ((result & 1) == 0) {
     return result;
   }

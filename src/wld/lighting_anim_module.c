@@ -7,7 +7,7 @@ __int64 gfxa_c686d0(__int64, __int64);
 __int64 GameHr_c69950(__int64 result);
 __int64 GameHr_c6c4f0(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_c6da10(__int64 result);
-__int64 GameHr_c6db70(__int64 result, unsigned int);
+__int64 LightingAnimModule_c6db70_hr(__int64 result, unsigned int);
 __int64 memcmp(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 (*wld_LightingAnimModule_vtable[])();
@@ -232,7 +232,7 @@ __int64 LightingAnimModule_c74700(__int64 a1, __int64 a2, __int64 a3, float a4)
   }
 
 LABEL_16:
-  result = GameHr_c6db70(v7, v8);
+  result = LightingAnimModule_c6db70_hr(v7, v8);
   if (*(_DWORD*)(v7 + 516) != -1) {
     *(_DWORD*)(v7 + 520) = 1065353216;
     if (a4 <= 0.0) {

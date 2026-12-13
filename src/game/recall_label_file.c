@@ -45,8 +45,8 @@ extern _UNKNOWN GameData_1b59fd8;
 extern __int64 GameData_21f8fa0;
 extern __int64 GameData_21f8fa8;
 extern __int64 GameData_21f8fb8;
-__int64 GameRoutine_60a020(__int64, const char*);
-void __attribute__((noreturn)) GameRoutine_9ddeb0();
+__int64 fw_text_String_Assign_terminated_text_60a020(__int64, const char*);
+void __attribute__((noreturn)) std_vector_throw_length_error_9ddeb0();
 void _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj12EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm(
     __int64*, unsigned __int64);
 void __attribute__((noreturn))
@@ -1498,7 +1498,7 @@ LABEL_113:
   v50 = game_util_Format_alt1("%s_%s%s", v41, v40,
                               (const char*)&GameData_1b59fd8 +
                                   *((int*)&GameData_1b59fd8 + v49));
-  GameRoutine_60a020((__int64)&v101_.v101, v50);
+  fw_text_String_Assign_terminated_text_60a020((__int64)&v101_.v101, v50);
   if ((v101_.v101 & 1) != 0) {
     v51 = v101_.v103;
   }
@@ -1514,7 +1514,7 @@ LABEL_113:
     v57 = (__int64)v54 - *v8;
     v58 = 1 - 0x3333333333333333LL * (v57 >> 3);
     if (v58 > 0x666666666666666LL) {
-      GameRoutine_9ddeb0();
+      std_vector_throw_length_error_9ddeb0();
     }
     v59 = 0xCCCCCCCCCCCCCCCDLL * ((__int64)(v53 - *v8) >> 3);
     v60 = 2 * v59;

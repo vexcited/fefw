@@ -25,7 +25,7 @@ extern __int64 game_script_hub_g_frame_counter;
 int __cxa_guard_acquire(__int64);
 void GameHr_cf12a0(_QWORD*);
 void GameHr_d23f80(__int64);
-void __attribute__((noreturn)) GameRoutine_cf3740();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __cxa_guard_release(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __int64 game_zview_cf06a0(__int64 a1);
@@ -255,7 +255,7 @@ __int64 game_zview_cf06a0(__int64 a1)
                                                        : v22;
     if (v23 >> 60 != 0) {
     LABEL_165:
-      GameRoutine_cf3740();
+      std_vector_throw_length_error();
     }
     v1 = (char*)fw_memory_HeapManager_Allocate(*v7, 16 * v23, 16, 0);
     *(_QWORD*)(a1 + 32) = v1;

@@ -32,7 +32,7 @@ _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
     __int64, const char*, unsigned __int64);
 char* fw_text_String_Assign_explicit_length(char*, __int64, unsigned __int64);
 char* TextSelector_1907d20(char* result, __int64 a2, __int64* a3);
-_QWORD* GameHr_190ad40(__int64*, __int64*);
+_QWORD* TextSelector_190ad40_hr(__int64*, __int64*);
 __int64* EmbeddedImage_188a0a0_alt1(__int64,
                                     __int64) __asm__("EmbeddedImage_188a0a0");
 __int64 TextSelector_1907d20_alt2(__int64 result, __int64,
@@ -337,7 +337,8 @@ __attribute__((swiftcall)) void TextSelector_19063a0(PSEUDO_X8 x8_, __int64* a1,
     v20 = v171_.v172;
     v21 = v166_.v166 != nullptr ? v166_.v167 : 0LL;
     if ((unsigned __int64)v171_.v172 >= v171_.v173) {
-      v29 = GameHr_190ad40((__int64*)&v171_.v171, (__int64*)&v166_.v166);
+      v29 =
+          TextSelector_190ad40_hr((__int64*)&v171_.v171, (__int64*)&v166_.v166);
     }
     else {
       *v171_.v172 = 0;
@@ -451,7 +452,8 @@ __attribute__((swiftcall)) void TextSelector_19063a0(PSEUDO_X8 x8_, __int64* a1,
       }
       if ((unsigned __int64)v29 >= v171_.v173) {
         v62 = v51;
-        v61 = GameHr_190ad40((__int64*)&v171_.v171, (__int64*)&v166_.v166);
+        v61 = TextSelector_190ad40_hr((__int64*)&v171_.v171,
+                                      (__int64*)&v166_.v166);
         v51 = v62;
       }
       else {
@@ -1309,8 +1311,8 @@ bool TextSelector_19073e0(char* a1, int* a2)
            1) != 0) {
         v20 = v87_.v88;
         if (v87_.v88 >= v87_.v89) {
-          v26 =
-              (char**)GameHr_190ad40((__int64*)&v87_.v87, (__int64*)&v90_.v90);
+          v26 = (char**)TextSelector_190ad40_hr((__int64*)&v87_.v87,
+                                                (__int64*)&v90_.v90);
         }
         else {
           v21 = (__int64*)v3;
@@ -1896,7 +1898,7 @@ __int64 TextSelector_1907f20(char* a1)
     v10 = v49_.v50;
     if ((unsigned __int64)v49_.v50 >= v49_.v51) {
       v12 = v44_.v46;
-      v11 = GameHr_190ad40((__int64*)&v49_.v49, (__int64*)&v44_.v44);
+      v11 = TextSelector_190ad40_hr((__int64*)&v49_.v49, (__int64*)&v44_.v44);
       v5 = v12;
     }
     else {

@@ -83,19 +83,19 @@ extern __int64 snd_data_s_windDataList;
 extern __int64 snd_s_target;
 unsigned __int64 GameHr_190020(__int64*, char*);
 unsigned __int8* snd_fnd_calcCrc32(unsigned __int8* result, int);
-void __attribute__((noreturn)) GameRoutine_ee420();
-void __attribute__((noreturn)) GameRoutine_ef5d0();
-void __attribute__((noreturn)) GameRoutine_f7ff0();
-void __attribute__((noreturn)) GameRoutine_f8010();
-void __attribute__((noreturn)) GameRoutine_f8290();
-void __attribute__((noreturn)) GameRoutine_f82b0();
-void __attribute__((noreturn)) GameRoutine_f8fc0();
+void __attribute__((noreturn)) std_vector_throw_length_error_ee420();
+void __attribute__((noreturn)) std_vector_throw_length_error_ef5d0();
+void __attribute__((noreturn)) std_vector_throw_out_of_range_f7ff0();
+void __attribute__((noreturn)) std_vector_throw_out_of_range_f8010();
+void __attribute__((noreturn)) std_vector_throw_out_of_range_f8290();
+void __attribute__((noreturn)) std_vector_throw_length_error_f82b0();
+void __attribute__((noreturn)) std_vector_throw_out_of_range_f8fc0();
 void __attribute__((noreturn)) snd_a36650();
 __int64 snd_data_ee200(__int64* a1, char* a2);
 __int64* snd_data_ee440(__int64* a1, char* a2);
 void snd_data_ee660(const char* path, char isDirectory);
-void __attribute__((noreturn)) GameRoutine_ee1b0();
-void __attribute__((noreturn)) GameRoutine_ef5b0();
+void __attribute__((noreturn)) std_vector_throw_length_error_ee1b0();
+void __attribute__((noreturn)) std_vector_throw_length_error_ef5b0();
 extern __int64* GameData_2134198[1];
 extern __int64* GameData_21341a0[1];
 extern __int64* GameData_21341a8[1];
@@ -112,10 +112,10 @@ void snd_data_f6760();
 extern __int64 (*snd_fnd_Vec3_vtable[])();
 extern __int64 GameData_212e2d8;
 float GameHr_f8bc0(__int64, __int64);
-void __attribute__((noreturn)) GameRoutine_f7d90();
-void __attribute__((noreturn)) GameRoutine_f8b90();
+void __attribute__((noreturn)) std_vector_throw_length_error_f7d90();
+void __attribute__((noreturn)) std_vector_throw_length_error_f8b90();
 void snd_data_f8400(char** result, unsigned __int64 a2, long double a3);
-__int64 GameRoutine_a2af20_alt1(__int64, __int64, __int64,
+__int64 GameManager_a2af20_alt1(__int64, __int64, __int64,
                                 ...) __asm__("snd_a2af20");
 __int64 strcpy_alt1(__int64, const char*) __asm__("strcpy");
 __int64 strstr_alt1(const char*, const char*) __asm__("strstr");
@@ -158,7 +158,7 @@ __int64 snd_data_ee200(__int64* a1, char* a2)
   v2 = a1[1] - *a1;
   v3 = 1 - 0x5555555555555555LL * (v2 >> 3);
   if (v3 > 0xAAAAAAAAAAAAAAALL) {
-    GameRoutine_ee420();
+    std_vector_throw_length_error_ee420();
   }
   v5 = snd_g_memory_ptr[0];
   if (0x5555555555555556LL * ((a1[2] - *a1) >> 3) > v3) {
@@ -280,7 +280,7 @@ __int64* snd_data_ee440(__int64* a1, char* a2)
   v2 = a1[1] - *a1;
   v3 = 1 - 0x5555555555555555LL * (v2 >> 3);
   if (v3 > 0xAAAAAAAAAAAAAAALL) {
-    GameRoutine_ee420();
+    std_vector_throw_length_error_ee420();
   }
   v5 = snd_g_memory_ptr[0];
   if (0x5555555555555556LL * ((a1[2] - *a1) >> 3) > v3) {
@@ -407,7 +407,7 @@ static void snd_data_pushIndex(__int64* memory, __int64* vector, char value)
   }
   size = end - begin;
   if ((__int64)(size + 1) < 0) {
-    GameRoutine_ee1b0();
+    std_vector_throw_length_error_ee1b0();
   }
   capacity = vector[2] - (__int64)begin;
   wanted = 2 * capacity > size + 1 ? 2 * capacity : size + 1;
@@ -451,7 +451,7 @@ static void snd_data_pushPointer(__int64* memory, __int64* vector,
   }
   size = end - begin;
   if ((size + 1) >> 61 != 0) {
-    GameRoutine_ef5b0();
+    std_vector_throw_length_error_ef5b0();
   }
   capacity = vector[2] - (__int64)begin;
   wanted = capacity >> 2 > size + 1 ? capacity >> 2 : size + 1;
@@ -569,7 +569,7 @@ void snd_data_ee660(const char* path, char isDirectory)
     if (strstr_alt1(entry, "data_sndDisposEnv") == 0) {
       continue;
     }
-    GameRoutine_a2af20_alt1((__int64)file, 256, (__int64)"%s/%s", path, entry);
+    GameManager_a2af20_alt1((__int64)file, 256, (__int64)"%s/%s", path, entry);
     cut = (char*)strstr_alt1(file, ".zst");
     if (cut != nullptr) {
       *cut = 0;
@@ -689,7 +689,7 @@ __int64 snd_data_ef080(__int64 result, char a2)
         do {
           if (strstr_alt1((const char*)(v64 + (v12 << 8)),
                           "data_sndDisposMove") != 0) {
-            GameRoutine_a2af20_alt1((__int64)v66, 256, (__int64)"%s/%s", v2,
+            GameManager_a2af20_alt1((__int64)v66, 256, (__int64)"%s/%s", v2,
                                     (const char*)(v64 + (v12 << 8)));
             v13 = (_BYTE*)strstr_alt1(v66, ".zst");
             if (v13 != nullptr) {
@@ -802,7 +802,7 @@ __int64 snd_data_ef080(__int64 result, char a2)
               v52 = (v51 >> 3) + 1;
               if (v52 >> 61 != 0) {
               LABEL_48:
-                GameRoutine_ef5d0();
+                std_vector_throw_length_error_ef5d0();
               }
               v53 = v49 - *(_QWORD*)snd_data_s_windDataList;
               v54 = v53 >> 2;
@@ -1239,7 +1239,7 @@ const char** snd_data_f3c60(const char** result)
             v50 = (v49 >> 6) + 1;
             if (v50 >> 58 != 0) {
             LABEL_43:
-              GameRoutine_f82b0();
+              std_vector_throw_length_error_f82b0();
             }
             v51 = v48 - *(_QWORD*)GameData_2178df0;
             if (v51 >> 5 > v50) {
@@ -1323,7 +1323,7 @@ static int* snd_data_f4080_index(int id)
 
   for (int i = 0; i < count; i++) {
     if ((unsigned __int64)i >= (entries[1] - entries[0]) / 104) {
-      GameRoutine_f7ff0();
+      std_vector_throw_out_of_range_f7ff0();
     }
 
     __int64 entry = entries[0] + 104LL * i;
@@ -1338,7 +1338,7 @@ static int* snd_data_f4080_index(int id)
 
   for (int i = 0; i < count; i++) {
     if ((unsigned __int64)i >= (groups[1] - groups[0]) / 152) {
-      GameRoutine_f8010();
+      std_vector_throw_out_of_range_f8010();
     }
 
     __int64 group = groups[0] + 152LL * i;
@@ -1373,7 +1373,7 @@ void snd_data_f4080()
 
   for (int i = 0; i < count; i++) {
     if ((unsigned __int64)i >= (entries[1] - entries[0]) / 104) {
-      GameRoutine_f7ff0();
+      std_vector_throw_out_of_range_f7ff0();
     }
 
     __int64 entry = entries[0] + 104LL * i;
@@ -1388,7 +1388,7 @@ void snd_data_f4080()
 
   for (int i = 0; i < count; i++) {
     if ((unsigned __int64)i >= (groups[1] - groups[0]) / 152) {
-      GameRoutine_f8010();
+      std_vector_throw_out_of_range_f8010();
     }
 
     __int64 group = groups[0] + 152LL * i;
@@ -1477,7 +1477,7 @@ void snd_data_f4400()
                             *(_QWORD*)GameData_2178d80) >>
             5) {
         LABEL_36:
-          GameRoutine_f8290();
+          std_vector_throw_out_of_range_f8290();
         }
         v8 = (__int64*)(v7 + v4);
         v9 = (__int64*)(v31_.v31 + v5);
@@ -1903,7 +1903,7 @@ void snd_data_f4c20()
               (*(_DWORD*)(*v18 + v16) = v17,
                0x4EC4EC4EC4EC4EC5LL * ((__int64)(v18[1] - *v18) >> 3) <= v17)) {
           LABEL_129:
-            GameRoutine_f7ff0();
+            std_vector_throw_out_of_range_f7ff0();
           }
           v19 = *v18 + v16;
           v16 += 104;
@@ -2439,7 +2439,7 @@ void snd_data_f5b80()
               (*(_DWORD*)(*v18 + v16) = v19,
                0x86BCA1AF286BCA1BLL * ((__int64)(v18[1] - *v18) >> 3) <= v17)) {
           LABEL_67:
-            GameRoutine_f8010();
+            std_vector_throw_out_of_range_f8010();
           }
           v20 = *v18 + v16;
           ++v17;
@@ -2761,7 +2761,7 @@ void snd_data_f6760()
       }
     }
   LABEL_31:
-    GameRoutine_f8fc0();
+    std_vector_throw_out_of_range_f8fc0();
   }
 LABEL_10:
   v13 = (*(__int64 (**)(__int64, __int64, __int64))(*(_QWORD*)*v3 + 16LL))(
@@ -3056,7 +3056,7 @@ char** snd_data_f77e0(char** result, unsigned __int64 a2)
     v4 = v2 - *result;
     v5 = a2 + 0x4EC4EC4EC4EC4EC5LL * (v4 >> 3);
     if (v5 > 0x276276276276276LL) {
-      GameRoutine_f7d90();
+      std_vector_throw_length_error_f7d90();
     }
     v6 = snd_g_memory_ptr[0];
     v7 = 0x4EC4EC4EC4EC4EC5LL * ((v3 - *result) >> 3);
@@ -3523,7 +3523,7 @@ void snd_data_f8400(char** result, unsigned __int64 a2, long double a3)
     v6 = v3 - *result;
     v7 = a2 - 0x79435E50D79435E5LL * (v6 >> 3);
     if (v7 > 0x1AF286BCA1AF286LL) {
-      GameRoutine_f8b90();
+      std_vector_throw_length_error_f8b90();
     }
     v8 = snd_g_memory_ptr[0];
     v9 = 0x86BCA1AF286BCA1BLL * ((v4 - *result) >> 3);

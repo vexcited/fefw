@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameHr_89b900(_QWORD);
+__int64 TransporterConst_89b900(_QWORD);
 __int64 GameHr_95f500(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_89aac0(_QWORD, _QWORD);
 __int64 GameHr_95e0e0(_QWORD, _QWORD);
@@ -141,7 +141,7 @@ __int64 ui_control_8b7900(__int64 a1)
               *(_QWORD*)(v31 + 4) = 0;
             }
             *(_WORD*)(v31 + 2) = 0;
-            GameHr_89b900(v25);
+            TransporterConst_89b900(v25);
           }
         }
       }

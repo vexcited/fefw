@@ -6,7 +6,7 @@ __int64
     _ZN2nn5audio32InitializeAudioRendererParameterEPNS0_22AudioRendererParameterE_plt(
         _QWORD);
 __int64 GameHr_285c20(__int64, unsigned int, __int64);
-void GameRoutine_2894d0();
+void nn_atk_detail_2894d0_rt();
 
 _QWORD* BaseNx_2ac830(_QWORD* result, __int64);
 _QWORD* GameHr_2abdc0(_QWORD* result);
@@ -25,7 +25,7 @@ __int64 BaseNx_286d50(_QWORD*, __int64, unsigned int, __int64, __int64);
 __int64 BaseNx_2a7d60(__int64 result);
 __int64 _Z15GameStub_279010m(_QWORD, _QWORD);
 __int64 GameHr_28b4e0(__int64, __int64);
-__int64 GameHr_290820(__int64, unsigned int, __int64);
+__int64 SequenceSoundPlayer_290820(__int64, unsigned int, __int64);
 __int64 GameHr_29e630(__int64 result);
 __int64 GameHr_2a3470(__int64 result, int);
 __int64 _Z15GameStub_2a3510mh(_QWORD, _QWORD);
@@ -231,7 +231,7 @@ __int64 nn_os_UnlockMutex_alt1(__int64) __asm__("nn_os_UnlockMutex");
 unsigned __int64 GameHr_2b6650(unsigned int, unsigned int, unsigned int,
                                unsigned int, char);
 void* BaseNx_2a1860_alt1() __asm__("BaseNx_2a1860");
-void* GameRoutine_28ad60_alt1() __asm__("_Z15GameStub_28ad60v");
+void* GameStub_28ad60_alt1() __asm__("_Z15GameStub_28ad60v");
 void nn_detail_UnexpectedDefaultImpl_alt2() __asm__(
     "nn_detail_UnexpectedDefaultImpl");
 void nn_diag_detail_AbortImpl_1a0a590_alt1() __asm__(
@@ -466,7 +466,7 @@ __int64 nn_atk_detail_289600(__int64 a1, __int64 a2)
 
   v2 = *(unsigned __int8*)(a2 + 35);
   __builtin_memset(v19, 0, sizeof(v19));
-  ((void (*)(__int64, _QWORD*, __int64))GameRoutine_2894d0)(a1, v19, a2);
+  ((void (*)(__int64, _QWORD*, __int64))nn_atk_detail_2894d0_rt)(a1, v19, a2);
   v4 = nn_audio_GetAudioRendererWorkBufferSize(v19);
   v5 = nn_audio_GetAudioRendererConfigWorkBufferSize(v19);
   v6 = *(unsigned __int8*)(a2 + 39);
@@ -556,7 +556,8 @@ __int64 nn_atk_detail_289840(__int64 a1, __int64 a2)
   v9_.v10 = 0;
   v9_.v11 = 0;
   v9_.v9 = 0;
-  ((void (*)(__int64, __int64*, __int64))GameRoutine_2894d0)(a1, &v9_.v9, a2);
+  ((void (*)(__int64, __int64*, __int64))nn_atk_detail_2894d0_rt)(a1, &v9_.v9,
+                                                                  a2);
   if (*(_BYTE*)(a1 + 1700) != 0) {
     v4 = 2;
   }
@@ -573,7 +574,8 @@ __int64 nn_atk_detail_289840(__int64 a1, __int64 a2)
   v9_.v10 = 0;
   v9_.v11 = 0;
   v9_.v9 = 0;
-  ((void (*)(__int64, __int64*, __int64))GameRoutine_2894d0)(a1, &v9_.v9, a2);
+  ((void (*)(__int64, __int64*, __int64))nn_atk_detail_2894d0_rt)(a1, &v9_.v9,
+                                                                  a2);
   if (*(_BYTE*)(a1 + 1700) != 0) {
     v7 = 2;
   }
@@ -591,7 +593,7 @@ unsigned __int64 nn_atk_detail_289ff0(__int64 a1, __int64 a2)
   _QWORD v3[7];
 
   __builtin_memset(v3, 0, sizeof(v3));
-  ((void (*)(__int64, _QWORD*, __int64))GameRoutine_2894d0)(a1, v3, a2);
+  ((void (*)(__int64, _QWORD*, __int64))nn_atk_detail_2894d0_rt)(a1, v3, a2);
   return (nn_audio_GetRequiredBufferSizeForPerformanceFrames(v3) + 63) &
          0xFFFFFFFFFFFFFFC0LL;
 }
@@ -717,7 +719,8 @@ __int64 nn_atk_detail_28a040(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
       *(_DWORD*)(a8 + 24) + (*(unsigned __int8*)(a8 + 39) ^ 1);
   *(_DWORD*)(a1 + 1716) = *(_DWORD*)(a8 + 28) + *(unsigned __int8*)(a8 + 39);
   *(_DWORD*)(a1 + 1708) = *(_DWORD*)(a8 + 24) + *(_DWORD*)(a8 + 28) + 1;
-  ((void (*)(__int64, __int64, __int64))GameRoutine_2894d0)(a1, a1 + 1552, a8);
+  ((void (*)(__int64, __int64, __int64))nn_atk_detail_2894d0_rt)(a1, a1 + 1552,
+                                                                 a8);
   if ((nn_audio_IsValidAudioRendererParameter_alt1(a1 + 1552) & 1) == 0) {
     nn_diag_detail_AbortImpl_1a0a590_alt1();
   }
@@ -1165,7 +1168,7 @@ __int64 nn_atk_detail_28a040(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
         }
       }
     }
-    v112 = GameRoutine_28ad60_alt1();
+    v112 = GameStub_28ad60_alt1();
     _Z15GameStub_28bb20m(v112);
     return 0;
   }
@@ -1422,7 +1425,7 @@ LABEL_10:
   v36_.v41 = *(_QWORD*)(v15 + 48);
   v36_.v42 = v17;
   LODWORD(v36_.v43) = *(_DWORD*)(v15 + 936);
-  v18 = GameHr_290820(v15, v16, (__int64)v36_.v36);
+  v18 = SequenceSoundPlayer_290820(v15, v16, (__int64)v36_.v36);
   v12 = v18;
   if (v18 == 0) {
     return v12;

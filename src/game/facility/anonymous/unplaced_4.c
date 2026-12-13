@@ -13,12 +13,12 @@ __int64 game_facility_SceneManager_SceneManager(__int64);
 __int64 GameHr_1437140();
 __int64 GameHr_1437150();
 __int64 GameHr_1437560();
-__int64 GameHr_1437860();
-__int64 GameHr_1437970();
+__int64 ProcPerchSceneGaze_1437860();
+__int64 ProcPerchSceneGaze_1437970();
 __int64 GameHr_1553130(__int64 result);
 __int64 ui_1567590(__int64 result, char);
 __int64 GameHr_2b0(__int64, __int64, __int64);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 LayoutAccessor_155ea30(__int64*);
 __int64 ProcInst_657850(__int64, __int64, __int64, char, __int64);
 __int64 ProcPerchSceneGaze_14376e0();
@@ -342,7 +342,7 @@ void FacilitySceneBase_1958ed0(__int64, __int64);
 void GameHr_1418aa0();
 void _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
     __int64*);
-void __attribute__((noreturn)) GameRoutine_19e2a00();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) String_60a1d0();
 void __cxa_guard_release(__int64);
@@ -464,7 +464,7 @@ __int64 game_facility_anonymous_14368c0(__int64 a1, char a2)
     GameData_2246750 = 15;
     GameData_2246450 = 4;
     GameData_22466f0 = 4;
-    GameData_2246760 = (__int64)GameHr_1437860;
+    GameData_2246760 = (__int64)ProcPerchSceneGaze_1437860;
     GameData_22467d0 = 4;
     GameData_2246478 = 0;
     GameData_2246488 = 0;
@@ -555,7 +555,7 @@ __int64 game_facility_anonymous_14368c0(__int64 a1, char a2)
     GameData_2246788 = 0;
     GameData_2246790 = 13;
     GameData_2246798 = 0;
-    GameData_22467a0 = (__int64)GameHr_1437970;
+    GameData_22467a0 = (__int64)ProcPerchSceneGaze_1437970;
     GameData_22467a8 = 0;
     GameData_22467b0 = 0;
     GameData_22467b8 = 0;
@@ -964,7 +964,7 @@ void game_facility_anonymous_196abd0(__int64 a1, char a2)
   else {
     v3 = "MID_LGV_Divination_Continue_m01";
   }
-  GameRoutine_60a020((__int64)v9_.v9, v3);
+  fw_text_String_Assign_terminated_text((__int64)v9_.v9, v3);
   v4 = v9_.v9[0] & 1;
   if ((v9_.v9[0] & 1) != 0) {
     v5 = v9_.v10;
@@ -1555,7 +1555,7 @@ __int64 game_facility_anonymous_19e7820()
     if (v75 != v76) {
       if (0xAAAAAAAAAAAAAAABLL * (v77 >> 3) > 0xAAAAAAAAAAAAAAALL) {
       LABEL_159:
-        GameRoutine_19e2a00();
+        std_vector_throw_length_error();
       }
       v78 = fw_memory_HeapManager_Allocate(*v1, v77, 16, 0);
       v79 = v78 + v77;

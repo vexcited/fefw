@@ -16,17 +16,17 @@ __int64 nn_mem_StandardAllocator_Free(_QWORD, long double);
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_ad5a30(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 _QWORD* gfx_ad57c0_alt1(_QWORD* result, unsigned __int64 a2,
                         _QWORD* a3) __asm__("gfx_ad57c0");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_ad5a30_alt1() __asm__("GameRoutine_ad5a30");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void gfx_ad57c0(__int64* a1, unsigned __int64 a2, _QWORD* a3);
@@ -195,7 +195,7 @@ void gfx_ad57c0(__int64* a1, unsigned __int64 a2, _QWORD* a3)
     v6 = (__int64)v4 - *a1;
     v7 = a2 + (v6 >> 3);
     if (v7 >> 61 != 0) {
-      GameRoutine_ad5a30_alt1();
+      std_vector_throw_length_error_alt1();
     }
     v8 = v3 - *a1;
     v9 = fw_memory_g_heap_manager_ptr;
@@ -210,7 +210,7 @@ void gfx_ad57c0(__int64* a1, unsigned __int64 a2, _QWORD* a3)
     }
     if (v10 != 0) {
       if (v10 >> 61 != 0) {
-        GameRoutine_60a210_alt1();
+        std_throw_bad_array_new_length_alt1();
       }
       v11 = a2;
       v12 = a3;

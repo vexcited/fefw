@@ -32,7 +32,7 @@ extern int GameData_2235720;
 float game_5eaef0(__int64, float32x4_t*, float, float, float, float);
 int __cxa_guard_acquire(__int64);
 void GameHr_10e33a0(__int64*, _QWORD*);
-void GameRoutine_112ca50(__int64);
+void deleting_destructor_at_0x112ca50(__int64);
 void IKSlopeCrawling_DeletingDestructor(_QWORD*);
 void __cxa_guard_release(__int64);
 void game_character_IKFoot_IKFoot(__int64, _QWORD*, __int64);
@@ -697,7 +697,7 @@ LABEL_17:
             }
           }
           else {
-            GameRoutine_112ca50(v25);
+            deleting_destructor_at_0x112ca50(v25);
           }
         }
         if (v22 > 0x20) {

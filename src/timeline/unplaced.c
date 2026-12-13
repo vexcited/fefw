@@ -36,7 +36,7 @@ __attribute__((swiftcall)) void timeline_6530(PSEUDO_X8 x8_, __int64 a1,
                                               _BYTE* a2, __int64 unused_int2,
                                               unsigned __int64 a3, __int64 a4,
                                               __int64 a5);
-void GameRoutine_651250_alt1(__int64);
+void operator_delete_sized_alt1(__int64);
 void GameRoutine_6b55a0_alt1(__int64, unsigned __int8);
 __int64 timeline_6a48(__int64 a1, int a2);
 
@@ -1101,11 +1101,11 @@ __int64 timeline_6a48(__int64 a1, int a2)
   v4 = (__int64)v7;
   if (v7 != nullptr) {
     for (i = *v7; i != 0; --i) {
-      GameRoutine_651250_alt1(*(_QWORD*)(v4 + 8 * i));
+      operator_delete_sized_alt1(*(_QWORD*)(v4 + 8 * i));
       v4 = (__int64)v7;
       v7[i] = 0;
     }
-    GameRoutine_651250_alt1(v4);
+    operator_delete_sized_alt1(v4);
   }
   return 0;
 }

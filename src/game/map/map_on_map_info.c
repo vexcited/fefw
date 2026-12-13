@@ -85,7 +85,7 @@ __attribute__((swiftcall)) void game_1366bd0(PSEUDO_X8, __int64, __int64,
 __int64 AssetTableFile_7e74e0(_QWORD);
 __int64 GameHr_15fc1d0(_QWORD, _QWORD);
 __int64 game_15fc3b0(_QWORD, _QWORD, _QWORD);
-__int64 GameHr_15fc630(_QWORD);
+__int64 MapOnMapInfo_15fc630_hr(_QWORD);
 __int64 GameHr_1840740(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_155e830(__int64 result, char);
 __int64 LayoutAccessor_155fbe0(_QWORD, _QWORD);
@@ -561,7 +561,7 @@ LABEL_60:
   (*(void (**)(__int64))(*v50_.v51 + v47))((__int64)v50_.v51);
 LABEL_81:
   ui_LayoutAccessor_SetPaneVisible(v45, "IconItemDrop", v52 > 0);
-  GameHr_15fc630(a1);
+  MapOnMapInfo_15fc630_hr(a1);
   if (*(_BYTE*)(a1 + 2395) == 1) {
     v48 = AssetTableFile_7e74e0(a2);
   }

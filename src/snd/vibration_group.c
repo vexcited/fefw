@@ -15,7 +15,7 @@ __int64 _ZN3snd3fnd10WeakHandleaSERKS1_(__int64, __int64);
 __int64 snd_fnd_WeakHandle_op_assign_alt1(_QWORD, _QWORD) __asm__(
     "_ZN3snd3fnd10WeakHandleaSERKS1_");
 __int64 _Z15GameStub_118ff0m(_QWORD);
-__int64 GameHr_13f240(_QWORD, _QWORD);
+__int64 VibrationGroup_13f240_hr(_QWORD, _QWORD);
 __int64 GameHr_190200(__int64, char*);
 __int64
 _ZNSt3__112basic_stringIcNS_11char_traitsIcEEN3snd3fnd9AllocatorIcEEE25__init_copy_ctor_externalEPKcm(
@@ -39,7 +39,9 @@ __n128
 VibrationGroup_13e9d0_alt1(__int64 a1,
                            const char* a2) __asm__("VibrationGroup_13e9d0");
 __int64* VibrationGroup_13eb00_alt1(__int64*) __asm__("VibrationGroup_13eb00");
-__int64 GameRoutine_13f240_alt1(__int64*, __int64) __asm__("GameHr_13f240");
+__int64
+VibrationGroup_13f240_rt_alt1(__int64*,
+                              __int64) __asm__("VibrationGroup_13f240_hr");
 __int64 snd_a2af20_rt_alt1(__int64, __int64, __int64,
                            ...) __asm__("snd_a2af20");
 __int64 nn_os_LockMutex_alt1(__int64) __asm__("nn_os_LockMutex");
@@ -306,7 +308,7 @@ __int64 VibrationGroup_13e9d0(__int64 a1, const char* a2)
   v13_.v15 = 1;
   v8 = v4[4];
   if (v8 >= v4[5]) {
-    v9 = GameRoutine_13f240_alt1(v4 + 3, (__int64)&v13_.v13);
+    v9 = VibrationGroup_13f240_rt_alt1(v4 + 3, (__int64)&v13_.v13);
   }
   else {
     *(_QWORD*)v8 = 0;

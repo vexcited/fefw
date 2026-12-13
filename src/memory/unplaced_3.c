@@ -21,8 +21,8 @@ extern __int64 GameData_226b910;
 extern __int64 fw_memory_g_heap_manager_ptr;
 int __cxa_guard_acquire(__int64);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_a71b20();
-void __attribute__((noreturn)) GameRoutine_a71b40();
+void __attribute__((noreturn)) std_vector_throw_length_error_a71b20();
+void __attribute__((noreturn)) std_vector_throw_length_error_a71b40();
 void __cxa_guard_release(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void memory_a6eb40(int* a1, __int64 a2, int* a3);
@@ -112,7 +112,7 @@ void memory_a6eb40(int* a1, __int64 a2, int* a3)
   *((_QWORD*)a1 + 16) = 0;
   if ((_DWORD)v5 != 0) {
     if ((v5 & 0x80000000) != 0) {
-      GameRoutine_a71b20(),
+      std_vector_throw_length_error_a71b20(),
           v30 = COERCE_AS(__typeof__(v30),
                           PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
     }
@@ -331,7 +331,7 @@ void memory_a6eb40(int* a1, __int64 a2, int* a3)
   if (0xCCCCCCCCCCCCCCCDLL * ((*((_QWORD*)a1 + 25) - v20) >> 2) < v21) {
     if (v21 < 0) {
     LABEL_35:
-      GameRoutine_a71b40(),
+      std_vector_throw_length_error_a71b40(),
           v30 = COERCE_AS(__typeof__(v30),
                           PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
     }

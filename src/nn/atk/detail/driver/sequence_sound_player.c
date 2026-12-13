@@ -103,7 +103,7 @@ _QWORD* GameHr_28bbd0(_QWORD* result, __int64);
 __int64 GameHr_2910d0(_QWORD);
 __int64 GameHr_291150(_QWORD, _QWORD);
 __int64 GameHr_291220(_QWORD, _QWORD);
-__int64 GameHr_2940a0(_QWORD, _QWORD, _QWORD);
+__int64 SequenceSoundPlayer_2940a0_hr(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_2940b0(_QWORD);
 __int64 SequenceSoundPlayer_28dff0_alt1(__int64);
 __int64 _Z15GameStub_2912d0m(_QWORD);
@@ -1813,7 +1813,7 @@ __int64 SequenceSoundPlayer_fn_290000(__int64 a1, __int64* a2)
   __builtin_memset(v11, 0, sizeof(v11));
   GameHr_291220(v11, v5);
   v6 = _Z15GameStub_2912d0m(v11);
-  GameHr_2940a0(v4, v6, *((unsigned int*)a2 + 19));
+  SequenceSoundPlayer_2940a0_hr(v4, v6, *((unsigned int*)a2 + 19));
   GameHr_2940b0(v4);
   GameHr_28bbd0((_QWORD*)(a1 + 688), a2[1]);
   GameHr_2889a0((_QWORD*)(a1 + 560), a2[5], *((_BYTE*)a2 + 72));
@@ -1916,7 +1916,7 @@ __int64 SequenceSoundPlayer_290840(__int64 a1, __int64* a2)
   __builtin_memset(v13, 0, sizeof(v13));
   GameHr_291220(v13, v5);
   v6 = _Z15GameStub_2912d0m(v13);
-  GameHr_2940a0(v4, v6, *((unsigned int*)a2 + 19));
+  SequenceSoundPlayer_2940a0_hr(v4, v6, *((unsigned int*)a2 + 19));
   GameHr_2940b0(v4);
   GameHr_28bbd0((_QWORD*)(a1 + 688), a2[1]);
   GameHr_2889a0((_QWORD*)(a1 + 560), a2[5], *((_BYTE*)a2 + 72));

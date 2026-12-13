@@ -5,7 +5,7 @@
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_cdcc10();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __int64*** game_zview_fe7fa0(__int64*** result, __int64** a2, __int64* a3);
 
@@ -66,7 +66,7 @@ __int64*** game_zview_fe7fa0(__int64*** result, __int64** a2, __int64* a3)
         v15 = v14 >> 4;
         v16 = (v14 >> 4) + 1;
         if (v16 >> 60 != 0) {
-          GameRoutine_cdcc10();
+          std_vector_throw_length_error();
         }
         v17 = v11 - v13;
         v28 = v12;

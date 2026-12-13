@@ -15,7 +15,7 @@ __int64 GameHr_4c20();
 
 __int64 _ZnamRKSt9nothrow_t_plt(unsigned __int64, __int64);
 
-__int64 GameHr_b290(__int64*, __int64);
+__int64 Value_b290(__int64*, __int64);
 
 __int64 Value_10e0(unsigned __int64*, unsigned __int64*, __int64,
                    unsigned __int64, __int64, unsigned __int64, int);
@@ -397,7 +397,7 @@ __int64 timeline_a3e0(__int64 a1, int* a2, __int64 a3)
             }
             v70 = v100 - v94_.v96;
             if (v100 <= v94_.v96 ||
-                (v44 = GameHr_b290((__int64*)*v3, v100 - v94_.v96)) == v70) {
+                (v44 = Value_b290((__int64*)*v3, v100 - v94_.v96)) == v70) {
               **(_BYTE**)(a3 + 8) = 0;
               *(_QWORD*)(a3 + 16) = 0;
               *(_BYTE*)(a3 + 24) = 1;
@@ -509,7 +509,7 @@ __int64 timeline_a3e0(__int64 a1, int* a2, __int64 a3)
     LABEL_54:
       if ((unsigned int)v40 < (unsigned int)v41) {
         v43 = v41 - v40;
-        v44 = GameHr_b290((__int64*)*v3, v43);
+        v44 = Value_b290((__int64*)*v3, v43);
         if (v44 != v43) {
           goto LABEL_145;
         }

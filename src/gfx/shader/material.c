@@ -7,7 +7,7 @@
 __int64 GameHr_5fb840(_QWORD, _QWORD);
 __int64 GameHr_5fb900(_QWORD);
 __int64 GameHr_5fba80(_QWORD, _QWORD);
-__int64 GameHr_ad5500(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 Material_ad5500_hr(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -32,8 +32,8 @@ _QWORD* Material_addb00(_QWORD* result, __int64 a2, __int64 a3,
                         unsigned int a4);
 _QWORD* Material_addbe0(_QWORD* result, __int64 a2, __int64 a3, char a4);
 __int64 GameRoutine_5fb840_alt1(_QWORD, _QWORD) __asm__("GameHr_5fb840");
-__int64 GameRoutine_ad5500_alt1(_QWORD*, __int64, __int64,
-                                unsigned int) __asm__("GameHr_ad5500");
+__int64 Material_ad5500_rt_alt1(_QWORD*, __int64, __int64,
+                                unsigned int) __asm__("Material_ad5500_hr");
 void __attribute__((noreturn)) String_60a250(_QWORD);
 _QWORD* Material_ade0e0(_QWORD* result, _QWORD* a2, __int64 a3, __int64 a4,
                         unsigned int a5);
@@ -234,7 +234,7 @@ __int64 Material_add7a0(__int64 result, _QWORD* a2, unsigned __int8 a3)
               while (v23 != v24) {
                 result = *v23;
                 if (*v23 != 0) {
-                  GameHr_ad5500(result, "co_alpha_clip", 13, v22);
+                  Material_ad5500_hr(result, "co_alpha_clip", 13, v22);
                   v25 = (_QWORD*)*v23;
                   v26 = GameHr_5fba80(*(_QWORD*)(*v23 + 120),
                                       *(_QWORD*)(*v23 + 200));
@@ -262,8 +262,8 @@ __int64 Material_add7a0(__int64 result, _QWORD* a2, unsigned __int8 a3)
               while (v16 != v17) {
                 result = *v16;
                 if (*v16 != 0) {
-                  GameHr_ad5500(result, "co_2sided_normal", 16,
-                                (unsigned int)v9);
+                  Material_ad5500_hr(result, "co_2sided_normal", 16,
+                                     (unsigned int)v9);
                   v18 = (_QWORD*)*v16;
                   v19 = GameHr_5fba80(*(_QWORD*)(*v16 + 120),
                                       *(_QWORD*)(*v16 + 200));
@@ -353,7 +353,7 @@ _QWORD* Material_addb00(_QWORD* result, __int64 a2, __int64 a3, unsigned int a4)
     for (i = result[34]; v4 != i; v4 += 24) {
       result = *(_QWORD**)v4;
       if (*(_QWORD*)v4 != 0) {
-        GameHr_ad5500(result, a2, a3, a4);
+        Material_ad5500_hr(result, a2, a3, a4);
         v9 = *(_QWORD**)v4;
         v10 = GameHr_5fba80(*(_QWORD*)(*(_QWORD*)v4 + 120LL),
                             *(_QWORD*)(*(_QWORD*)v4 + 200LL));
@@ -384,7 +384,7 @@ _QWORD* Material_addbe0(_QWORD* result, __int64 a2, __int64 a3, char a4)
     for (i = result[34]; v4 != i; v4 += 24) {
       result = *(_QWORD**)v4;
       if (*(_QWORD*)v4 != 0) {
-        GameHr_ad5500(result, a2, a3, a4 & 1);
+        Material_ad5500_hr(result, a2, a3, a4 & 1);
         v9 = *(_QWORD**)v4;
         v10 = GameHr_5fba80(*(_QWORD*)(*(_QWORD*)v4 + 120LL),
                             *(_QWORD*)(*(_QWORD*)v4 + 200LL));
@@ -658,7 +658,7 @@ _QWORD* Material_ade0e0(_QWORD* result, _QWORD* a2, __int64 a3, __int64 a4,
           String_60a250("bitset test argument out of range");
         }
         if (((*a2 >> v11) & 1) != 0) {
-          GameRoutine_ad5500_alt1(result, a3, a4, a5);
+          Material_ad5500_rt_alt1(result, a3, a4, a5);
           v12 = *(_QWORD**)v5;
           v13 = GameHr_5fba80(*(_QWORD*)(*(_QWORD*)v5 + 120LL),
                               *(_QWORD*)(*(_QWORD*)v5 + 200LL));
@@ -694,7 +694,7 @@ __int64* Material_ade1f0(__int64* result, int a2, __int64 a3, __int64 a4,
       v6 = (__int64**)(v5 + 24LL * a2);
       result = *v6;
       if (*v6 != nullptr) {
-        GameRoutine_ad5500_alt1(result, a3, a4, a5);
+        Material_ad5500_rt_alt1(result, a3, a4, a5);
         v7 = *v6;
         v8 = GameHr_5fba80(v7[15], v7[25]);
         v9 = v7[15];

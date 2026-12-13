@@ -35,8 +35,8 @@ float exp2f(float);
 float tanf(float);
 void TranslucencySetting_Destructor(__int64);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_a9fd80();
-void __attribute__((noreturn)) GameRoutine_aa0e00();
+void __attribute__((noreturn)) std_vector_throw_length_error_a9fd80();
+void __attribute__((noreturn)) std_vector_throw_length_error_aa0e00();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void gfxa_a9d8c0_alt1(_DWORD* a1, __int64 a2, __int64 a3, __int64 a4,
                       __int64 a5, __int64 a6, __int64 a7, char a8, float a9);
@@ -3296,7 +3296,7 @@ LABEL_185:
   v373 = v371 - v372;
   if (v371 != v372) {
     if ((v373 & 0x8000000000000000LL) != 0) {
-      GameRoutine_a9fd80(),
+      std_vector_throw_length_error_a9fd80(),
           v119 =
               COERCE_AS(__typeof__(v119), PSEUDO_REGISTER(double, "d0", "=w")),
           v121 =
@@ -4324,7 +4324,7 @@ LABEL_185:
       goto LABEL_260;
     }
   LABEL_287:
-    GameRoutine_aa0e00(),
+    std_vector_throw_length_error_aa0e00(),
         v119 = COERCE_AS(__typeof__(v119), PSEUDO_REGISTER(double, "d0", "=w")),
         v121 = COERCE_AS(__typeof__(v121), PSEUDO_REGISTER(float, "s0", "=w")),
         v122 = COERCE_AS(__typeof__(v122), PSEUDO_REGISTER(float, "s0", "=w")),

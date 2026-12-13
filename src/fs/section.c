@@ -66,9 +66,9 @@ extern __int64 GameData_212ce30_alt1;
 extern int (*GameData_212ce38_alt1)[29];
 unsigned int GameHr_7aa0_alt1(int**, _QWORD*);
 __int64 GameHr_dbf0(unsigned __int8);
-void __attribute__((noreturn)) GameRoutine_18db820();
-void __attribute__((noreturn)) GameRoutine_18dcac0();
-void __attribute__((noreturn)) GameRoutine_6706a0();
+void __attribute__((noreturn)) std_vector_throw_length_error_18db820();
+void __attribute__((noreturn)) std_vector_throw_length_error_18dcac0();
+void __attribute__((noreturn)) std_vector_throw_length_error_6706a0();
 __attribute__((swiftcall)) void Section_18d9aa0_alt1(PSEUDO_X8, __int64);
 void Section_18dabe0_alt2(__int64, __int64);
 void Section_18db560_alt2(__int64*);
@@ -2313,7 +2313,7 @@ LABEL_7:
             v97 = &v91[-v87];
             v98 = 0xAAAAAAAAAAAAAAABLL * ((__int64)&v91[-v87] >> 3) + 1;
             if (v98 > 0xAAAAAAAAAAAAAAALL) {
-              GameRoutine_18dcac0(),
+              std_vector_throw_length_error_18dcac0(),
                   v107 = COERCE_AS(
                       __typeof__(v107),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
@@ -2612,7 +2612,7 @@ LABEL_7:
     else {
       v115 = 1 - 0x71C71C71C71C71C7LL * (((__int64)v41 - v146) >> 3);
       if (v115 > 0x38E38E38E38E38ELL) {
-        GameRoutine_18db820(),
+        std_vector_throw_length_error_18db820(),
             v107 = COERCE_AS(__typeof__(v107),
                              PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
             v15 = COERCE_AS(__typeof__(v15),
@@ -2785,7 +2785,7 @@ LABEL_7:
     v69 = v171_.v172;
     if (v171_.v172 == v171_.v173 << 6) {
       if ((__int64)(v171_.v172 + 1) < 0) {
-        GameRoutine_6706a0(),
+        std_vector_throw_length_error_6706a0(),
             v107 = COERCE_AS(__typeof__(v107),
                              PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
             v15 = COERCE_AS(__typeof__(v15),

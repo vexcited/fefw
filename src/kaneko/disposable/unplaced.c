@@ -5,7 +5,7 @@
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_10aaaa0();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 _QWORD* kaneko_disposable_10aa900(__int64* a1, __int64* a2);
@@ -36,7 +36,7 @@ _QWORD* kaneko_disposable_10aa900(__int64* a1, __int64* a2)
   v2 = a1[1] - *a1;
   v3 = 1 - 0x5555555555555555LL * (v2 >> 3);
   if (v3 > 0xAAAAAAAAAAAAAAALL) {
-    GameRoutine_10aaaa0();
+    std_vector_throw_length_error();
   }
   if (0x5555555555555556LL * ((a1[2] - *a1) >> 3) > v3) {
     v3 = 0x5555555555555556LL * ((a1[2] - *a1) >> 3);

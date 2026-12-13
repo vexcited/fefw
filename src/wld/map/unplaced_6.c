@@ -10,7 +10,7 @@ _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
 __int64 memmove_plt(__int64, __int64, unsigned __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 std___1___shared_weak_count___release_weak(__int64);
-char* GameRoutine_60a060(char*, __int64, unsigned __int64);
+char* fw_text_String_Assign_explicit_length(char*, __int64, unsigned __int64);
 extern __int64* game_g_frame_clock_ptr[3];
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
@@ -769,8 +769,8 @@ LABEL_175:
     nn_mem_StandardAllocator_Free(*(_QWORD*)fw_memory_g_heap_manager_ptr + v116,
                                   (__int64)f_.v128);
   }
-  GameRoutine_60a060((char*)(a9 + 16), v118, v119);
-  GameRoutine_60a060((char*)(a9 + 40), v120, v38);
+  fw_text_String_Assign_explicit_length((char*)(a9 + 16), v118, v119);
+  fw_text_String_Assign_explicit_length((char*)(a9 + 40), v120, v38);
   LOBYTE(v60) = 1;
   return (unsigned __int8)v60 & 1;
 }

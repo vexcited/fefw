@@ -4,8 +4,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameHr_3328d0(__int64, unsigned int, unsigned int, unsigned int, float,
-                      float, float, float);
+__int64 physx_Dy_FeatherstoneArticulation_3328d0(__int64, unsigned int,
+                                                 unsigned int, unsigned int,
+                                                 float, float, float, float);
 __int64 GameHr_3697a0(__int64 result, __int64, __int64, unsigned int, __int64*,
                       float, float, __int64, int, int, char);
 __int64 GameHr_55b6d0(atomic_uint*, unsigned int);
@@ -3571,9 +3572,9 @@ void physx_source_lowleveldynamics_src_3678e0(__int64 a1)
           do {
             v30 = *v28;
             v28 += 9;
-            GameHr_3328d0(v30, 0, 0, v3 != 0, *(float*)(a1 + 144),
-                          *(float*)(a1 + 148), 0x0.0p+0f,
-                          0x1.99999a0000000p-1f);
+            physx_Dy_FeatherstoneArticulation_3328d0(
+                v30, 0, 0, v3 != 0, *(float*)(a1 + 144), *(float*)(a1 + 148),
+                0x0.0p+0f, 0x1.99999a0000000p-1f);
             --v29;
           } while (v29 != 0);
         }
@@ -3673,9 +3674,9 @@ void physx_source_lowleveldynamics_src_3678e0(__int64 a1)
           do {
             v51 = *v36;
             v36 += 9;
-            GameHr_3328d0(v51, 1u, 0, v3 != 0, *(float*)(a1 + 144),
-                          *(float*)(a1 + 148), 0x0.0p+0f,
-                          0x1.99999a0000000p-1f);
+            physx_Dy_FeatherstoneArticulation_3328d0(
+                v51, 1u, 0, v3 != 0, *(float*)(a1 + 144), *(float*)(a1 + 148),
+                0x0.0p+0f, 0x1.99999a0000000p-1f);
             --v50;
           } while (v50 != 0);
         }
@@ -3812,8 +3813,9 @@ void physx_source_lowleveldynamics_src_3678e0(__int64 a1)
     v66 = v74;
     if ((_DWORD)v74 != 0) {
       do {
-        GameHr_3328d0(*v67, 1u, 0, v3 != 0, *(float*)(a1 + 144),
-                      *(float*)(a1 + 148), 0x0.0p+0f, 0x1.99999a0000000p-1f);
+        physx_Dy_FeatherstoneArticulation_3328d0(
+            *v67, 1u, 0, v3 != 0, *(float*)(a1 + 144), *(float*)(a1 + 148),
+            0x0.0p+0f, 0x1.99999a0000000p-1f);
         v68 = *v67;
         v67 += 9;
         physx_Dy_FeatherstoneArticulation_writebackInternalConstraints(v68, 0);
@@ -4485,8 +4487,8 @@ void physx_source_lowleveldynamics_src_3681c0(int* a1, __int64 a2, _QWORD* a3,
       do {
         v57 = *v56;
         v56 += 9;
-        GameHr_3328d0(v57, 0, 0, a3 != nullptr, v8, v9, 0x0.0p+0f,
-                      0x1.99999a0000000p-1f);
+        physx_Dy_FeatherstoneArticulation_3328d0(
+            v57, 0, 0, a3 != nullptr, v8, v9, 0x0.0p+0f, 0x1.99999a0000000p-1f);
         ++v54;
         ++v55;
       } while (v54 < v53);
@@ -4819,8 +4821,9 @@ void physx_source_lowleveldynamics_src_3681c0(int* a1, __int64 a2, _QWORD* a3,
       do {
         v117 = *v116;
         v116 += 9;
-        GameHr_3328d0(v117, 1u, 0, a3 != nullptr, v8, v9, 0x0.0p+0f,
-                      0x1.99999a0000000p-1f);
+        physx_Dy_FeatherstoneArticulation_3328d0(v117, 1u, 0, a3 != nullptr, v8,
+                                                 v9, 0x0.0p+0f,
+                                                 0x1.99999a0000000p-1f);
         ++v83;
         ++v115;
       } while (v83 < v114);
@@ -5034,8 +5037,9 @@ LABEL_226:
         v156 = v151;
         v157 = (__int64*)(v185 - 72LL * v191 + 72LL * v151);
         do {
-          GameHr_3328d0(*v157, 0, 0, a3 != nullptr, v8, v9, 0x0.0p+0f,
-                        0x1.99999a0000000p-1f);
+          physx_Dy_FeatherstoneArticulation_3328d0(*v157, 0, 0, a3 != nullptr,
+                                                   v8, v9, 0x0.0p+0f,
+                                                   0x1.99999a0000000p-1f);
           v158 = *v157;
           v157 += 9;
           physx_Dy_FeatherstoneArticulation_writebackInternalConstraints(v158,

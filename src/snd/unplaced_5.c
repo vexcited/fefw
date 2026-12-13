@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameHr_188d70(__int64, __int64, int);
+__int64 WaveReader_fn_188d70(__int64, __int64, int);
 __int64 snd_fnd_WeakHandle_get(__int64);
 extern __int64* snd_g_memory_ptr[2];
 __int64 snd_1898a0(__int64 a1);
@@ -74,7 +74,7 @@ __int64 snd_1898a0(__int64 a1)
         }
         *(_DWORD*)(a1 + 76) = v14;
       }
-      GameHr_188d70(a1, v5, v3);
+      WaveReader_fn_188d70(a1, v5, v3);
       if ((unsigned int)v3 <= 0xFFF) {
         v20 = 0;
         do {

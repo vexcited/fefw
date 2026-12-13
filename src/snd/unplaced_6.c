@@ -16,7 +16,7 @@ void* snd_data_getMuseumData(int);
 
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 
-void __attribute__((noreturn)) GameRoutine_a36670();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 
@@ -114,7 +114,7 @@ __attribute__((swiftcall)) void snd_a35e20(PSEUDO_X8 x8_, __int64 a1)
         v20 = v19 + 1;
         if ((unsigned __int64)(v19 + 1) >> 59 != 0) {
           *v33 = v7;
-          GameRoutine_a36670();
+          std_vector_throw_length_error();
         }
         v21 = v17 - v7;
         if (v21 >> 4 > v20) {

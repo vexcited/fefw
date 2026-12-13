@@ -12,7 +12,7 @@ _BYTE* GameHr_7aa770(_BYTE* result, __int128*);
 _QWORD* ui_LayoutAccessor_Setup_155dda0(_QWORD*, _QWORD*);
 __attribute__((swiftcall)) void BattleUtil_7aa190(PSEUDO_X8, __int64,
                                                   unsigned int, unsigned int);
-__attribute__((swiftcall)) void GameRoutine_79ca50(PSEUDO_X8, __int64);
+__attribute__((swiftcall)) void game_map_79ca50_rt(PSEUDO_X8, __int64);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __attribute__((swiftcall)) void MapBattleHUD_18c6be0(PSEUDO_X8, __int64);
@@ -41,7 +41,7 @@ __int64 Cursor_730b20(__int64, int, int);
 __int64 EffectConst_961260(__int64, _BYTE**, __int64);
 __int64 FloatingHelp_18af980(__int64, __int64*);
 __int64 GameHr_961420(__int64, const char**, __int64);
-__int64 GameHr_10a4c70(__int64 result, unsigned int, unsigned int);
+__int64 MagicInst_10a4c70(__int64 result, unsigned int, unsigned int);
 __int64 GameHr_1237390(__int64 result, __int64*);
 __int64 ui_155f760(__int64, __int64, const char*);
 __int64 GameHr_18c6e70(__int64, __int64, __int64*, char, char);
@@ -50,7 +50,7 @@ __int64 GameHr_68ea90(__int64, _QWORD*);
 __int64 GameHr_747df0(__int64, int, int, unsigned __int8);
 __int64 GameHr_7a75b0(__int64);
 __int64 GameHr_90dac0(__int64, __int64);
-__int64 GameHr_f098f0(__int64 result, __int64*, char);
+__int64 MapDrawManager_f098f0(__int64 result, __int64*, char);
 __int64 LayoutAccessor_155ea30(__int64*);
 __int64 LayoutAccessor_1562cf0(__int64 result, const char*);
 __int64 PrimitiveDrawStack_f525a0(__int64*, __int64);
@@ -144,7 +144,7 @@ float BattleUtil_7aa490(__int64, unsigned int, unsigned int);
 float Height_7c4d10(__int64, float, float);
 float math_Vec3_Angle(float32x4_t*, float32x4_t*);
 float ui_LayoutAccessor_GetPaneSize(__int64*, const char*);
-float32x4_t* GameRoutine_18c4dd0_alt1(
+float32x4_t* game_map_MapBattleHUD_DamagePopupFactory_18c4dd0_alt1(
     float32x4_t* result, float32x4_t*, int,
     int) __asm__("game_map_MapBattleHUD_DamagePopupFactory");
 int __cxa_guard_acquire(__int64);
@@ -158,7 +158,7 @@ void PrimitiveDrawStack_f51430(__int64, __int64);
 void ProcMapSeqBattle_7b6e80(__int64, __int64, unsigned int, unsigned int,
                              float32x4_t);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_cdcc10();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __attribute__((noreturn)) String_60a250(const char*);
 void __cxa_guard_release(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -1828,7 +1828,7 @@ LABEL_260:
     }
     v155 = (unsigned int)(*(int*)(v153 + 32) - 5) < 2;
   }
-  return GameHr_f098f0(GameData_21cd120, v152, v155);
+  return MapDrawManager_f098f0(GameData_21cd120, v152, v155);
 }
 
 void game_map_7aa980(_BYTE* a1, __int64 a2)
@@ -1844,7 +1844,7 @@ void game_map_7aa980(_BYTE* a1, __int64 a2)
   float32x4_t v8;
   _QWORD v9[25];
 
-  GameRoutine_79ca50((void*)(&v8), a2);
+  game_map_79ca50_rt((void*)(&v8), a2);
   if (a1 != nullptr && *a1 != 0) {
     if (game_ProcGameSkipView_instance_ == 0 ||
         *(_BYTE*)(game_ProcGameSkipView_instance_ + 152) != 3 ||
@@ -1897,7 +1897,7 @@ void game_map_f55a00(__int64 a1, unsigned __int64 a2)
     v8 = v7 >> 4;
     v9 = (v7 >> 4) + a2;
     if (v9 >> 60 != 0) {
-      GameRoutine_cdcc10();
+      std_vector_throw_length_error();
     }
     v10 = v2 - (_QWORD)v6;
     v11 = fw_memory_g_heap_manager_ptr;

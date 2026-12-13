@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 _ZN3snd3fnd10WeakHandleaSERKS1_(__int64, __int64);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 snd_a2af20(__int64, __int64, const char*, ...);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memmove(__int64, __int64, unsigned __int64);
@@ -65,7 +65,7 @@ __attribute__((swiftcall)) void snd_a2fe30(PSEUDO_X8 x8_, __int64 a1,
     _ZN3snd3fnd10WeakHandleaSERKS1_(a9, (__int64)a2);
     return;
   }
-  GameRoutine_60a020(a1 + 3048, a3);
+  fw_text_String_Assign_terminated_text(a1 + 3048, a3);
   if ((snd_fnd_WeakHandle_isValid(a2) & 1) != 0) {
     v15 = snd_fnd_WeakHandle_get((__int64)a2);
     v16 = (const char*)snd_Voice_getBufferLabel(v15 - 5592);

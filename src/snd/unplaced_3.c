@@ -42,7 +42,7 @@ unsigned __int64* GameHr_1905100(unsigned __int64* result);
 unsigned __int64 GameHr_190020(__int64*, const char*);
 unsigned __int64 strlen(const char*);
 unsigned __int8* snd_fnd_calcCrc32(unsigned __int8* result, int);
-void __attribute__((noreturn)) GameRoutine_1905ae0();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __attribute__((noreturn)) snd_a36650();
 void __cxa_guard_release(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -290,7 +290,7 @@ void snd_1905280(unsigned __int64* a1)
         v33 = v31 - *v56;
         v34 = 0x6DB6DB6DB6DB6DB7LL * (v33 >> 3) + 1;
         if (v34 > 0x492492492492492LL) {
-          GameRoutine_1905ae0();
+          std_vector_throw_length_error();
         }
         v35 = 0x6DB6DB6DB6DB6DB7LL * ((__int64)(v30 - *v56) >> 3);
         if (2 * v35 > v34) {

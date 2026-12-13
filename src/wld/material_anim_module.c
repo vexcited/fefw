@@ -236,7 +236,8 @@ __int64** MaterialAnimModule_beb370(__int64** result, __int64 a2, __int64 a3,
 void MaterialAnimModule_beb520(__int64** a1);
 void MaterialAnimModule_beb940(__int64* a1);
 
-char* GameRoutine_60a060(char*, __int64, unsigned __int64);
+char* fw_text_String_Assign_explicit_length_60a060(char*, __int64,
+                                                   unsigned __int64);
 __int64 MaterialAnimModule_be6340_alt1(__int64 result);
 int memcmp_alt2(__int64, __int64, unsigned __int64) __asm__("memcmp");
 void wld_be68a0(__int64);
@@ -8144,7 +8145,7 @@ void MaterialAnimModule_be6480(__int64 a1, __int64 a2, unsigned __int64 a3,
 
   if (*(float*)(a1 + 272) <= 0x0.0p+0f) {
     if (a3 != 0) {
-      GameRoutine_60a060((char*)(a1 + 48), a2, a3);
+      fw_text_String_Assign_explicit_length_60a060((char*)(a1 + 48), a2, a3);
       MaterialAnimModule_be6340_alt1(a1);
       return;
     }
@@ -8338,7 +8339,7 @@ void MaterialAnimModule_be6480(__int64 a1, __int64 a2, unsigned __int64 a3,
   }
   *(float*)(a1 + 108) = a4;
   *(_DWORD*)(a1 + 112) = 0;
-  GameRoutine_60a060((char*)(a1 + 80), a2, a3);
+  fw_text_String_Assign_explicit_length_60a060((char*)(a1 + 80), a2, a3);
   wld_be68a0(a1);
 }
 

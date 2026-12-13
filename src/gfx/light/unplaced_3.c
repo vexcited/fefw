@@ -12,7 +12,7 @@ float32x4_t RectangleLight_c53f20(__int64, float32x4_t*);
 void _ZNSt3__16vectorIN4game16UnrecoveredValueILj1ELm4ELm4EEENS_9allocatorIS3_EEE8__appendEm(
     __int64*, unsigned __int64);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_c55dc0();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void gfx_light_c557e0(float32x4_t* a1, __int64* a2);
 
@@ -103,7 +103,7 @@ void gfx_light_c557e0(float32x4_t* a1, __int64* a2)
   else {
     if (v5 < 0) {
     LABEL_75:
-      GameRoutine_c55dc0(),
+      std_vector_throw_length_error(),
           v18 = COERCE_AS(__typeof__(v18), PSEUDO_REGISTER(__n128, "v1", "=w"));
     }
     v7 = v5;

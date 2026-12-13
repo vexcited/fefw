@@ -7,7 +7,7 @@
 struct PseudoSret {
   _QWORD words[3];
 };
-_QWORD* GameRoutine_654050_alt1(_QWORD* result, _QWORD*) __asm__(
+_QWORD* std_function_value_func_swap_alt1(_QWORD* result, _QWORD*) __asm__(
     "_ZNSt3__110__function12__value_"
     "funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_");
 _QWORD*
@@ -138,14 +138,14 @@ unsigned __int64 GameHr_d2b5f0(__int64);
 void CharacterTrailModule_d3b6a0(__int64);
 void GameHr_1311810(__int64);
 void GameHr_1311ce0(__int64);
-void GameHr_1312b50(__int64);
+void Manager_1312b50(__int64);
 void Manager_130fb60(__int64);
 void Manager_130fdc0(__int64);
 void Manager_13122a0(__int64);
 void Manager_1312e60(__int64);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_d38e30();
-void __attribute__((noreturn)) GameRoutine_e5aa20();
+void __attribute__((noreturn)) std_vector_throw_out_of_range();
+void __attribute__((noreturn)) std_vector_throw_length_error_e5aa20();
 void __cxa_guard_release(__int64);
 void game_playreport_13108c0(__int64, _QWORD*);
 void game_playreport_Manager_ReportReliance(__int64);
@@ -210,7 +210,7 @@ __int64 strstr_plt(const char*, const char*);
 __int64 memmove_plt(__int64, __int64, unsigned __int64);
 __int64 memset_plt(__int64, int, unsigned __int64);
 __int64 _Z15GameStub_27a290m(_QWORD);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 GameHr_a1b200(unsigned __int8*, const char*);
 __int64 GameHr_a1b490(__int64, __int64);
 __int64 GameHr_ad6000(__int64, unsigned __int64);
@@ -236,7 +236,7 @@ __int64 std___1___shared_weak_count_lock_alt1(_QWORD);
 __int64 wld_c03400(_QWORD*);
 bool game_109ded0(__int128*, int8x16_t*, __int64);
 __int64 GameHr_10a2760(__int64);
-char* GameRoutine_60a060(char*, __int64, unsigned __int64);
+char* fw_text_String_Assign_explicit_length(char*, __int64, unsigned __int64);
 extern _QWORD GameData_1b018e8[4];
 extern _UNKNOWN GameData_1b7ee48;
 extern __int128 GameData_1a829d0;
@@ -277,8 +277,8 @@ unsigned __int64 fs_6360e0(__int64, __int64, unsigned __int64, char, int);
 void DecalModule_a92840(__int64*, _QWORD*);
 void DecalModule_a929a0(_QWORD*);
 void game_combat_10a51c0(float32x4_t*, float);
-void __attribute__((noreturn)) GameRoutine_a93290();
-void __attribute__((noreturn)) GameRoutine_a932d0();
+void __attribute__((noreturn)) std_vector_throw_length_error_a93290();
+void __attribute__((noreturn)) std_vector_throw_length_error_a932d0();
 void __attribute__((noreturn)) String_60a1d0();
 void __attribute__((noreturn)) String_60a230();
 void game_menu_BasicMenu_Destroy_BasicMenu(__int64);
@@ -293,7 +293,7 @@ void memory_1712bf0(_QWORD* a1);
 void memory_1712cd0(_QWORD* a1);
 float GameRoutine_5eaef0_alt1(__int64, float32x4_t*, float, float, float,
                               float);
-_QWORD* GameRoutine_654050_alt2(_QWORD* result, _QWORD*);
+_QWORD* std_function_value_func_swap_alt2(_QWORD* result, _QWORD*);
 __int64 memcpy_plt(__int64, __int64, unsigned __int64);
 float game_10be1a0_alt1(__int64, __int64);
 
@@ -2470,7 +2470,7 @@ __int64 memory_a91f40(_QWORD* a1, __int64 a2, __int64 a3)
     goto LABEL_27;
   }
   if (v11 > 0x2AAAAAAAAAAAAAALL) {
-    GameRoutine_a93290();
+    std_vector_throw_length_error_a93290();
   }
   v14 = 0xAAAAAAAAAAAAAAABLL * ((v13 - v3) >> 5);
   if (2 * v14 > v11) {
@@ -2582,7 +2582,7 @@ LABEL_34:
   }
   v55 = *(const char**)a2;
   v56 = strlen_plt(*(const char**)a2);
-  GameRoutine_60a060((char*)(v53 + 8), (__int64)v55, v56);
+  fw_text_String_Assign_explicit_length((char*)(v53 + 8), (__int64)v55, v56);
   v57 = *(_OWORD*)(a2 + 76);
   v58 = *(_QWORD*)(v20 - 96);
   f_.v121 = nullptr;
@@ -2717,7 +2717,7 @@ LABEL_63:
     v85 = v10 - v84;
     v86 = 0x6DB6DB6DB6DB6DB7LL * ((__int64)(v10 - v84) >> 3) + 1;
     if (v86 > 0x492492492492492LL) {
-      GameRoutine_a932d0();
+      std_vector_throw_length_error_a932d0();
     }
     v87 = 0x6DB6DB6DB6DB6DB7LL * ((__int64)(v82 - v84) >> 3);
     if (2 * v87 > v86) {
@@ -2819,7 +2819,7 @@ LABEL_63:
 LABEL_92:
   a1[9] = v83;
   *(_DWORD*)(v83 - 8) = v10;
-  GameRoutine_60a020(v83 - 56, *(const char**)(a2 + 16));
+  fw_text_String_Assign_terminated_text(v83 - 56, *(const char**)(a2 + 16));
   v105 = f_.v121;
   v104 = f_.v122;
   *(_DWORD*)(v83 - 16) = f_.v123;
@@ -4230,7 +4230,7 @@ LABEL_77:
   }
   if (v82 <= (unsigned int)v81) {
   LABEL_167:
-    GameRoutine_d38e30();
+    std_vector_throw_out_of_range();
   }
   if (v28 < v52) {
     *(_DWORD*)v28 = 3;
@@ -4245,7 +4245,7 @@ LABEL_77:
   v116 = v115 + 1;
   if ((unsigned __int64)(v115 + 1) >> 62 != 0) {
   LABEL_168:
-    GameRoutine_e5aa20();
+    std_vector_throw_length_error_e5aa20();
   }
   if ((__int64)&v52[-v69] >> 1 > v116) {
     v116 = (__int64)&v52[-v69] >> 1;
@@ -4360,7 +4360,7 @@ LABEL_112:
   f_.v130 = GameData_1fe6eb0;
   f_.v131 = a1;
   f_.v133 = &f_.v130;
-  GameRoutine_654050_alt1(&f_.v130, v104);
+  std_function_value_func_swap_alt1(&f_.v130, v104);
   if (f_.v133 == &f_.v130) {
     v105 = 4;
   }
@@ -6144,7 +6144,7 @@ LABEL_28:
   if (*(_BYTE*)(a1 + 120) == 1) {
     nn_prepo_PlayReport_Add_1a0ae20(a1 + 32, "MapGameOverCount", a1 + 208);
   }
-  GameHr_1312b50(a1 + 32);
+  Manager_1312b50(a1 + 32);
   GameHr_13140f0(a1 + 32);
   if (*(_BYTE*)(a1 + 120) == 1) {
     if ((int)nn_prepo_PlayReport_GetCount(a1 + 32) < 2 ||

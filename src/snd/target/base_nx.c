@@ -19,7 +19,7 @@ __int64 _Z15GameStub_118fd0m(_QWORD);
 __int64 _Z15GameStub_119020m(_QWORD);
 __int64 _Z15GameStub_13e770m(_QWORD);
 __int64 GameHr_157010(void);
-__int64 GameHr_1574a0(_QWORD, _QWORD);
+__int64 BaseNX_1574a0_hr(_QWORD, _QWORD);
 __int64 GameHr_190200(_QWORD, _QWORD);
 __int64 GameHr_190240(_QWORD);
 __int64 _Z15GameStub_2766e0v(_QWORD);
@@ -137,7 +137,7 @@ _QWORD* Crc32List_1168a0(__int64**);
 _QWORD* Crc32List_1170c0(__int64);
 __attribute__((swiftcall)) void Manager_1181f0(PSEUDO_X8, __int64 result, int);
 __int64 (***snd_Manager_updateVoice(__int64**, long double))();
-__int64* GameHr_165260(__int64*, __int64);
+__int64* BaseNX_165260_hr(__int64*, __int64);
 __int64 BaseNx_278690(__int64, unsigned int);
 __int64 Listener_112ab0(__int64 result);
 __int64 Listener_112ad0(__int64 result);
@@ -544,7 +544,7 @@ __int64 BaseNX_1599e0(__int64 a1)
   v2 = (*(__int64 (**)(_QWORD, __int64, __int64))(
       **(_QWORD**)snd_g_memory_ptr[0] + 16LL))(*snd_g_memory_ptr[0], 261952,
                                                32);
-  GameHr_1574a0(v2, a1);
+  BaseNX_1574a0_hr(v2, a1);
   snd_target_s_platform = v2;
   return v2;
 }
@@ -5095,7 +5095,8 @@ __attribute__((swiftcall)) void BaseNX_getInfo(PSEUDO_X8 x8_, __int64 a1)
         GameRoutine_190020_alt1(&v14_.v14, result);
         v9 = *(__int64**)(a2 + 8);
         if ((unsigned __int64)v9 >= *(_QWORD*)(a2 + 16)) {
-          result = (const char*)GameHr_165260((__int64*)a2, (__int64)&v14_.v14);
+          result =
+              (const char*)BaseNX_165260_hr((__int64*)a2, (__int64)&v14_.v14);
           v12 = v14_.v14;
           *(_QWORD*)(a2 + 8) = result;
           if ((v12 & 1) != 0) {

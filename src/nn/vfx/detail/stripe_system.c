@@ -42,7 +42,7 @@ __int64 StripeSystem_5ca340(__int64 a1);
 float StripeSystem_5cacd0(float32x4_t* a1, float32x4_t* a2, __int64 a3, int a4,
                           int a5, float a6);
 
-__int64 GameRoutine_5ca740(__int64, __int64);
+__int64 StripeSystem_5ca740_rt(__int64, __int64);
 __int64 StripeSystem_5ca180(__int64 a1);
 __int64 GameHr_5df120(_QWORD, _QWORD);
 __int64 StripeSystem_5cbec0_rt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
@@ -1476,8 +1476,8 @@ __int64 StripeSystem_5ca180(__int64 a1)
   if (*(_BYTE*)(*(_QWORD*)(*(_QWORD*)(a1 + 16) + 160LL) + 1874LL) != 0) {
     return 0;
   }
-  result =
-      GameRoutine_5ca740(*(_QWORD*)GameData_2136480[0], *(_QWORD*)(a1 + 16));
+  result = StripeSystem_5ca740_rt(*(_QWORD*)GameData_2136480[0],
+                                  *(_QWORD*)(a1 + 16));
   if (result != 0) {
     *(_DWORD*)(result + 136) = 0;
     *(_QWORD*)(a1 + 8) = result;

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameHr_2d8750(_QWORD, _QWORD);
+__int64 physx_NpScene_2d8750(_QWORD, _QWORD);
 __int64 PxGetFoundation(_QWORD);
 __int64 physx_source_physx_src_2dc9d0(__int64 a1, _DWORD* a2);
 __int64 physx_source_physx_src_2ec130(__int64 a1);
@@ -21,8 +21,8 @@ __int64 physx_source_physx_src_2dc9d0(__int64 a1, _DWORD* a2)
   int v5;
 
   if ((*(_BYTE*)(a1 + 1002) & 1) != 0) {
-    GameHr_2d8750(2208, "PxScene::getActiveActors() not allowed while "
-                        "simulation is running. Call will be ignored.");
+    physx_NpScene_2d8750(2208, "PxScene::getActiveActors() not allowed while "
+                               "simulation is running. Call will be ignored.");
     *a2 = 0;
     return 0;
   }

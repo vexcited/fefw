@@ -33,8 +33,8 @@ __int64 nn_font_5697e0(__int64 a1, int a2, float* a3);
 __int64 nn_font_569bc0(__int64 a1, int a2, float* a3, __int64 a4);
 float GameRoutine_55c300_alt1(__int64, __int64) __asm__("game_55c300");
 float game_55c300(__int64, __int64);
-__int64 GameRoutine_5662e0_alt1(_QWORD);
-__int64 GameRoutine_567cd0_alt1(_QWORD);
+__int64 GameStub_5662e0_alt1(_QWORD);
+__int64 GameStub_567cd0_alt1(_QWORD);
 float GameRoutine_5691c0_alt1(__int64, float*, float*, __int64, unsigned int);
 float game_55c300_alt1(__int64, __int64);
 float nn_font_568880(__int64 a1, __int64 a2, signed int a3, int a4, _DWORD* a5,
@@ -620,7 +620,7 @@ __int64 nn_font_5665e0(__int64 a1, float* a2, unsigned __int64* a3, int a4)
           break;
         }
         v88_.v88 = v26;
-        GameRoutine_5662e0_alt1(v72_.v72),
+        GameStub_5662e0_alt1(v72_.v72),
             v66 =
                 COERCE_AS(__typeof__(v66), PSEUDO_REGISTER(float, "s0", "=w"));
         v23 = v88_.v88;
@@ -630,7 +630,7 @@ __int64 nn_font_5665e0(__int64 a1, float* a2, unsigned __int64* a3, int a4)
           goto LABEL_5;
         }
       }
-      GameRoutine_5662e0_alt1(v72_.v72),
+      GameStub_5662e0_alt1(v72_.v72),
           v66 = COERCE_AS(__typeof__(v66), PSEUDO_REGISTER(float, "s0", "=w"));
     LABEL_72:
       v54 = (*(__int64 (**)(__int64, __int64, __int64, __int64))(
@@ -2161,7 +2161,7 @@ float nn_font_568880(__int64 a1, __int64 a2, signed int a3, int a4, _DWORD* a5,
           if ((float)(*((float*)&v143_.v156 + 1) - *(float*)&v143_.v149) <=
               (float)(*(float*)(a1 + 60) + v55)) {
           LABEL_63:
-            GameRoutine_567cd0_alt1(&v143_.v154),
+            GameStub_567cd0_alt1(&v143_.v154),
                 v84 = COERCE_AS(__typeof__(v84),
                                 PSEUDO_REGISTER(float, "s0", "=w"));
           LABEL_64:
@@ -2210,7 +2210,7 @@ float nn_font_568880(__int64 a1, __int64 a2, signed int a3, int a4, _DWORD* a5,
                     v84 = COERCE_AS(__typeof__(v84),
                                     PSEUDO_REGISTER(float, "s0", "=w"));
                 v83 = *((float*)&v137_.v138 + 1) - *((float*)&v137_.v137 + 1);
-                GameRoutine_567cd0_alt1(&v143_.v154),
+                GameStub_567cd0_alt1(&v143_.v154),
                     v84 = COERCE_AS(__typeof__(v84),
                                     PSEUDO_REGISTER(float, "s0", "=w"));
                 (*(void (**)(__int64, __int64))(**(_QWORD**)(a1 + 88) + 40LL))(
@@ -2265,7 +2265,7 @@ float nn_font_568880(__int64 a1, __int64 a2, signed int a3, int a4, _DWORD* a5,
                     v84 = COERCE_AS(__typeof__(v84),
                                     PSEUDO_REGISTER(float, "s0", "=w"));
                 v121 = *(float*)&v137_.v138 - *(float*)&v137_.v137;
-                GameRoutine_567cd0_alt1(&v143_.v154),
+                GameStub_567cd0_alt1(&v143_.v154),
                     v84 = COERCE_AS(__typeof__(v84),
                                     PSEUDO_REGISTER(float, "s0", "=w"));
                 *(float*)(a1 + 20) =
@@ -2306,7 +2306,7 @@ float nn_font_568880(__int64 a1, __int64 a2, signed int a3, int a4, _DWORD* a5,
                     v84 = COERCE_AS(__typeof__(v84),
                                     PSEUDO_REGISTER(float, "s0", "=w"));
                 v95 = *(float*)&v137_.v138 - *(float*)&v137_.v137;
-                GameRoutine_567cd0_alt1(&v143_.v154),
+                GameStub_567cd0_alt1(&v143_.v154),
                     v84 = COERCE_AS(__typeof__(v84),
                                     PSEUDO_REGISTER(float, "s0", "=w"));
                 v96 = v21 * 0x1.0000000000000p-1f;
@@ -2355,7 +2355,7 @@ float nn_font_568880(__int64 a1, __int64 a2, signed int a3, int a4, _DWORD* a5,
           }
           DWORDn(v143_.v151, sizeof(v143_.v151) / 4 - 1) = 0;
           v143_.v143 = v39;
-          GameRoutine_567cd0_alt1(&v143_.v154),
+          GameStub_567cd0_alt1(&v143_.v154),
               v84 = COERCE_AS(__typeof__(v84),
                               PSEUDO_REGISTER(float, "s0", "=w"));
         LABEL_24:

@@ -77,7 +77,7 @@ int __cxa_guard_acquire(__int64);
 int memcmp(__int64, __int64, unsigned __int64);
 void _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj42EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm(
     __int64*, unsigned __int64);
-void __attribute__((noreturn)) GameRoutine_16176c0();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __cxa_guard_release(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -308,7 +308,7 @@ void ui_control_18855c0(_QWORD* a1, _QWORD* a2)
       v27 = ((__int64)v8 - v25) >> 4;
       v28 = v27 + 1;
       if ((unsigned __int64)(v27 + 1) >> 60 != 0) {
-        GameRoutine_16176c0();
+        std_vector_throw_length_error();
       }
       v29 = v22 - v25;
       if (v29 >> 3 > v28) {

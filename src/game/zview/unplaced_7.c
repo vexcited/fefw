@@ -8,7 +8,7 @@ __int64 game_zview_d24440(float, __int64, __int64, float32x4_t*, float32x4_t*,
                           __int64);
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_cf38d0();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __attribute__((swiftcall)) void game_zview_d24620(PSEUDO_X8 x8_, __int64 a1,
                                                   __int64 a2, float32x4_t* a3,
@@ -201,7 +201,7 @@ __attribute__((swiftcall)) void game_zview_d24620(PSEUDO_X8 x8_, __int64 a1,
               a6[1] = (__int64)v20;
               a6[2] = v28;
               *a6 = v26;
-              GameRoutine_cf38d0();
+              std_vector_throw_length_error();
             }
             if ((v28 - v26) >> 2 > v34) {
               v34 = (v28 - v26) >> 2;

@@ -40,11 +40,11 @@ extern __int64 GameData_212e530[2];
 extern __int64 fw_memory_g_heap_manager_ptr;
 void GaussianBlurSetting_Destructor(__int64);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_a9fd80();
-void __attribute__((noreturn)) GameRoutine_aa0e00();
-void __attribute__((noreturn)) GameRoutine_ab9110();
-void __attribute__((noreturn)) GameRoutine_abae00();
-void __attribute__((noreturn)) GameRoutine_b32f30();
+void __attribute__((noreturn)) std_vector_throw_length_error_a9fd80();
+void __attribute__((noreturn)) std_vector_throw_length_error_aa0e00();
+void __attribute__((noreturn)) std_vector_throw_length_error_ab9110();
+void __attribute__((noreturn)) std_vector_throw_length_error_abae00();
+void __attribute__((noreturn)) std_vector_throw_length_error_b32f30();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void gfxa_ba1640(_QWORD** a1, __int64 a2, _QWORD* a3, _QWORD* a4);
 
@@ -340,7 +340,7 @@ void gfxa_ba1640(_QWORD** a1, __int64 a2, _QWORD* a3, _QWORD* a4)
   v13 = v10 - v11;
   if (v10 != v11) {
     if ((v13 & 0x8000000000000000LL) != 0) {
-      GameRoutine_a9fd80();
+      std_vector_throw_length_error_a9fd80();
     }
     v14 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                          v10 - v11, 16, 0);
@@ -378,7 +378,7 @@ void gfxa_ba1640(_QWORD** a1, __int64 a2, _QWORD* a3, _QWORD* a4)
   v23 = v21 - v22;
   if (v21 != v22) {
     if (0xAAAAAAAAAAAAAAABLL * (v23 >> 2) > 0x1555555555555555LL) {
-      GameRoutine_ab9110();
+      std_vector_throw_length_error_ab9110();
     }
     v24 = fw_memory_HeapManager_Allocate(*v12, v23, 16, 0);
     v25 = v24 + v23;
@@ -415,7 +415,7 @@ void gfxa_ba1640(_QWORD** a1, __int64 a2, _QWORD* a3, _QWORD* a4)
   v32 = v30 - v31;
   if (v30 != v31) {
     if (0xAAAAAAAAAAAAAAABLL * (v32 >> 2) > 0x1555555555555555LL) {
-      GameRoutine_aa0e00();
+      std_vector_throw_length_error_aa0e00();
     }
     v33 = fw_memory_HeapManager_Allocate(*v12, v32, 16, 0);
     v34 = v33 + v32;
@@ -452,7 +452,7 @@ void gfxa_ba1640(_QWORD** a1, __int64 a2, _QWORD* a3, _QWORD* a4)
   v41 = v39 - v40;
   if (v39 != v40) {
     if (v41 < 0) {
-      GameRoutine_abae00();
+      std_vector_throw_length_error_abae00();
     }
     v42 = fw_memory_HeapManager_Allocate(*v12, v39 - v40, 16, 0);
     v43 = v42 + v41;
@@ -1313,7 +1313,7 @@ LABEL_195:
         _ZSt28__throw_bad_array_new_lengthB8nn210108v();
       }
     LABEL_217:
-      GameRoutine_b32f30();
+      std_vector_throw_length_error_b32f30();
     }
   }
 LABEL_216:

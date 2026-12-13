@@ -16,7 +16,7 @@ __int64 GameHr_190b6a0(__int64, __int64, unsigned __int64);
 __int64 spine_190b870(__int64, unsigned int, int);
 __int64 GameHr_1916fe0(__int64 result, int, float);
 __int64 GameHr_1917040(__int64 result, int, float);
-__int64 GameRoutine_60a020(__int64, __int64);
+__int64 fw_text_String_Assign_terminated_text(__int64, __int64);
 __int64 Pane_58f8a0(__int64);
 __int64 Unit_6c8300(_QWORD*, char);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);

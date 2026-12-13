@@ -514,7 +514,7 @@ extern __int64 GameData_21a60d0;
 extern __int64 GameData_22030f8_alt1;
 __int64* GameHr_6380e0(__int64, __int64**);
 __int64 GameHr_64be60();
-void __attribute__((noreturn)) GameRoutine_64a810();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 __int64 fw_memory_HeapManager_Allocate_alt2(__int64, __int64, __int64,
                                             unsigned int);
 __int64 memmove(_QWORD, _QWORD, _QWORD);
@@ -8373,7 +8373,7 @@ __int64 Registration_6478c0(__int64 a1)
         v18 = ((__int64)v14 - v16) >> 4;
         v19 = v18 + 1;
         if ((unsigned __int64)(v18 + 1) >> 60 != 0) {
-          GameRoutine_64a810();
+          std_vector_throw_length_error();
         }
         v20 = v13 - v16;
         if (v20 >> 3 > v19) {

@@ -20,7 +20,7 @@ __int64 nn_os_UnlockMutex(_QWORD);
 extern __int64 (*GameData_21a4eb0)(__int64, _QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
 void MovieVideoRenderer_18ce260();
-void __attribute__((noreturn)) GameRoutine_18cda20(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64 omovie_18cd4a0(__int64 a1, __int64 a2);
@@ -50,8 +50,8 @@ __int64 nn_os_LockMutex_alt1(__int64) __asm__("nn_os_LockMutex");
 __int64 nn_os_SignalEvent_alt1(__int64) __asm__("nn_os_SignalEvent");
 __int64 nn_os_UnlockMutex_alt1(__int64) __asm__("nn_os_UnlockMutex");
 void __attribute__((noreturn))
-GameRoutine_18cda20_alt1() __asm__("GameRoutine_18cda20");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -274,7 +274,7 @@ LABEL_11:
             v41 = ((__int64)v35 - v39) >> 4;
             v42 = v41 + 1;
             if ((unsigned __int64)(v41 + 1) >> 60 != 0) {
-              GameRoutine_18cda20_alt1();
+              std_vector_throw_length_error_alt1();
             }
             v43 = v37 - v39;
             v44 = fw_memory_g_heap_manager_ptr;
@@ -289,7 +289,7 @@ LABEL_11:
             }
             if (v45 != 0) {
               if (v45 >> 60 != 0) {
-                GameRoutine_60a210_alt1();
+                std_throw_bad_array_new_length_alt1();
               }
               v46 = fw_memory_HeapManager_Allocate_alt1(
                   *(_QWORD*)fw_memory_g_heap_manager_ptr, 16 * v45, 16, 0);

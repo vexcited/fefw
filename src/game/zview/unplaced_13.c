@@ -20,7 +20,7 @@ __int64 Signal_d30a60(int*, const char*, __int64, __int64);
 __int64 StateActionBase_Unknown3(__int64 result);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 std___1___shared_weak_count___release_weak(__int64);
-char* GameRoutine_60a020(char*, const char*);
+char* fw_text_String_Assign_terminated_text(char*, const char*);
 double GameHr_d1cbc0(__int64, int);
 extern _UNKNOWN* GameData_212c188;
 extern _UNKNOWN* GameData_212c190;
@@ -659,7 +659,8 @@ LABEL_56:
         }
       }
     }
-    GameRoutine_60a020((char*)(*(_QWORD*)(a1 + 328) + 112LL), v80);
+    fw_text_String_Assign_terminated_text((char*)(*(_QWORD*)(a1 + 328) + 112LL),
+                                          v80);
     goto LABEL_98;
   }
 LABEL_101:

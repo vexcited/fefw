@@ -20,7 +20,7 @@ __int64 nn_os_LockMutex(__int64);
 __int64 nn_os_UnlockMutex(__int64);
 __int64 nn_vfx_detail_5b4f80(__int64, int, int, int, int, int, __int64);
 bool nn_vfx_5d93c0(__int64*, __int64*, __int64);
-bool GameHr_ad7390(_QWORD*);
+bool ResFile_ad7390(_QWORD*);
 extern __int64 fw_memory_g_heap_manager_ptr;
 float* GameHr_5d8fc0(float*, float*);
 float* GameHr_5d9ac0(float* result, __int64, __int64, __int64);
@@ -2798,7 +2798,7 @@ __int64 nn_vfx_bc5ea0(_QWORD* a1, char* a2)
     if (v37 != 0) {
       v38 = v37;
       if (*(_QWORD*)(v11 + 40) != 0) {
-        if (*(_BYTE*)(v37 + 165) == 1 && GameHr_ad7390((_QWORD*)v37)) {
+        if (*(_BYTE*)(v37 + 165) == 1 && ResFile_ad7390((_QWORD*)v37)) {
           v39 =
               (_QWORD*)ResFile_5e5f00(*(_QWORD*)(*(_QWORD*)(v38 + 8) + 592LL));
         }
@@ -2820,7 +2820,7 @@ __int64 nn_vfx_bc5ea0(_QWORD* a1, char* a2)
         v16 = 0;
       }
       if (*(_QWORD*)(v11 + 48) != 0) {
-        v41 = *(_BYTE*)(v38 + 165) == 1 && GameHr_ad7390((_QWORD*)v38)
+        v41 = *(_BYTE*)(v38 + 165) == 1 && ResFile_ad7390((_QWORD*)v38)
                   ? (_QWORD*)ResFile_5e5f00(
                         *(_QWORD*)(*(_QWORD*)(v38 + 8) + 592LL))
                   : nullptr;
@@ -2837,7 +2837,7 @@ __int64 nn_vfx_bc5ea0(_QWORD* a1, char* a2)
         }
       }
       if (*(_QWORD*)(v11 + 56) != 0) {
-        v43 = *(_BYTE*)(v38 + 165) == 1 && GameHr_ad7390((_QWORD*)v38)
+        v43 = *(_BYTE*)(v38 + 165) == 1 && ResFile_ad7390((_QWORD*)v38)
                   ? (_QWORD*)ResFile_5e5f00(
                         *(_QWORD*)(*(_QWORD*)(v38 + 8) + 592LL))
                   : nullptr;
@@ -2854,7 +2854,7 @@ __int64 nn_vfx_bc5ea0(_QWORD* a1, char* a2)
         }
       }
       if (*(_QWORD*)(v11 + 64) != 0) {
-        v45 = *(_BYTE*)(v38 + 165) == 1 && GameHr_ad7390((_QWORD*)v38)
+        v45 = *(_BYTE*)(v38 + 165) == 1 && ResFile_ad7390((_QWORD*)v38)
                   ? (_QWORD*)ResFile_5e5f00(
                         *(_QWORD*)(*(_QWORD*)(v38 + 8) + 592LL))
                   : nullptr;

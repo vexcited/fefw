@@ -28,14 +28,14 @@ extern __int64* snd_data_s_userGroupDataList_ptr[11];
 extern __int64* snd_g_memory_ptr[2];
 extern char GameData_1a9f09e;
 unsigned __int64 GameHr_190020(__int64*, char*);
-void __attribute__((noreturn)) GameRoutine_ee1b0();
-void __attribute__((noreturn)) GameRoutine_ee1d0();
-void __attribute__((noreturn)) GameRoutine_f0150();
-void __attribute__((noreturn)) GameRoutine_f0170();
-void __attribute__((noreturn)) GameRoutine_f0190();
+void __attribute__((noreturn)) std_vector_throw_length_error_ee1b0();
+void __attribute__((noreturn)) std_vector_throw_length_error_ee1d0();
+void __attribute__((noreturn)) std_vector_throw_length_error_f0150();
+void __attribute__((noreturn)) std_vector_throw_length_error_f0170();
+void __attribute__((noreturn)) std_vector_throw_length_error_f0190();
 __int64 snd_data_ed5a0(__int64 result, char a2);
 __int64 snd_data_ef600(__int64 result, char a2);
-__int64 GameRoutine_a2af20_alt1(__int64, __int64, __int64,
+__int64 GameManager_a2af20_alt1(__int64, __int64, __int64,
                                 ...) __asm__("snd_a2af20");
 __int64 strstr_alt1(const char*, const char*) __asm__("strstr");
 
@@ -281,7 +281,7 @@ __int64 snd_data_ed5a0(__int64 result, char a2)
         v50 = (v49 >> 3) + 1;
         if (v50 >> 61 != 0) {
         LABEL_126:
-          GameRoutine_ee1d0();
+          std_vector_throw_length_error_ee1d0();
         }
         v51 = v47 - (_QWORD)*v45;
         v52 = v51 >> 2;
@@ -329,7 +329,7 @@ __int64 snd_data_ed5a0(__int64 result, char a2)
     v32 = (unsigned __int64)(v31 + 1);
     if ((__int64)(v31 + 1) < 0) {
     LABEL_125:
-      GameRoutine_ee1b0();
+      std_vector_throw_length_error_ee1b0();
     }
     v33 = v28 - *v26;
     if (2 * v33 > v32) {
@@ -865,7 +865,7 @@ __int64 snd_data_ef600(__int64 result, char a2)
               strstr_alt1((const char*)(v11 + (v14 << 8)), "data_sndDispos") !=
                   0) {
             v149 = v3;
-            GameRoutine_a2af20_alt1((__int64)v151, 256, (__int64)"%s/%s", v3,
+            GameManager_a2af20_alt1((__int64)v151, 256, (__int64)"%s/%s", v3,
                                     (const char*)(v11 + (v14 << 8)));
             v81 = (_BYTE*)strstr_alt1(v151, ".zst");
             if (v81 != nullptr) {
@@ -1113,7 +1113,7 @@ __int64 snd_data_ef600(__int64 result, char a2)
             v29 = (v28 >> 3) + 1;
             if (v29 >> 61 != 0) {
             LABEL_124:
-              GameRoutine_f0150();
+              std_vector_throw_length_error_f0150();
             }
             v30 = v26 - (_QWORD)*v24;
             v31 = v30 >> 2;
@@ -1178,7 +1178,7 @@ __int64 snd_data_ef600(__int64 result, char a2)
               v51 = (v50 >> 3) + 1;
               if (v51 >> 61 != 0) {
               LABEL_125:
-                GameRoutine_f0170();
+                std_vector_throw_length_error_f0170();
               }
               v52 = v48 - (_QWORD)*v46;
               v53 = v52 >> 2;
@@ -1242,7 +1242,7 @@ __int64 snd_data_ef600(__int64 result, char a2)
               v71 = (v70 >> 3) + 1;
               if (v71 >> 61 != 0) {
               LABEL_126:
-                GameRoutine_f0190();
+                std_vector_throw_length_error_f0190();
               }
               v72 = v68 - (_QWORD)*v66;
               v73 = v72 >> 2;

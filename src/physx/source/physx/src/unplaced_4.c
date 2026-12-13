@@ -13,7 +13,7 @@ __attribute__((swiftcall)) void
 physx_NpArticulationLink_getGlobalPose_alt1(PSEUDO_X8, __int64);
 __attribute__((swiftcall)) void physx_NpScene_getFlags(PSEUDO_X8,
                                                        __int64 result);
-__int64 GameHr_2d8750(unsigned int, __int64);
+__int64 physx_NpScene_2d8750(unsigned int, __int64);
 __int64 physx_source_physx_src_2d8df0(unsigned int, __int64);
 __int64 GameHr_2de160(unsigned int);
 __int64 physx_source_simulationcontroller_src_3102c0(_QWORD*);
@@ -117,7 +117,7 @@ __int64 physx_source_physx_src_2d8830(__int64 a1, __int64 a2)
     return GameHr_2de160(0xB5Cu);
   }
   if (*(_DWORD*)(a1 + 5788) != 2) {
-    return GameHr_2d8750(
+    return physx_NpScene_2d8750(
         0xB63u, (__int64)"PxScene::advance: advance() called illegally! "
                          "advance() needed to be called after fetchCollision()"
                          " and before fetchResult()!!");
@@ -243,7 +243,7 @@ __int64 physx_source_physx_src_2d8c20(__int64 a1, __int64 a2, __int64 a3)
   }
   else if (*(_QWORD*)(a2 + *((_QWORD*)GameData_2135580 +
                              *(unsigned __int16*)(a2 + 8))) != 0) {
-    return GameHr_2d8750(
+    return physx_NpScene_2d8750(
         0x1FAu, (__int64)"PxScene::addActor(): Actor already assigned to a "
                          "scene. Call will be ignored!");
   }

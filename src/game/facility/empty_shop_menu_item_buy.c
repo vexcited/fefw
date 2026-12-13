@@ -23,7 +23,7 @@ __int64 EmptyShopMenuItem_Buy_BCall(__int64 a1);
 
 extern __int64* GameData_212c878[6];
 __int64 GameHr_8a1dc0(__int64**);
-void __attribute__((noreturn)) GameRoutine_9c2e00();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 bool ShopMenuItem_Buy_1868b60(__int64);
 bool TransporterConst_89ca00(unsigned __int16*);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
@@ -308,7 +308,7 @@ __int64 EmptyShopMenuItem_Buy_186ad20(_QWORD* a1, _WORD* a2)
           v41 = ((__int64)v37 - v39) >> 3;
           v42 = v41 + 1;
           if ((unsigned __int64)(v41 + 1) >> 61 != 0) {
-            GameRoutine_9c2e00();
+            std_vector_throw_length_error();
           }
           v43 = v36 - v39;
           v44 = fw_memory_g_heap_manager_ptr;

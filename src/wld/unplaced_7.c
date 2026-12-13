@@ -21,7 +21,7 @@ __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 std___1___shared_weak_count_lock(__int64);
 __int64 wld_map_ObjectEffectLoader_LoadAsync(__int64, __int64,
                                              unsigned __int64);
-char* GameRoutine_60a060(char*, __int64, unsigned __int64);
+char* fw_text_String_Assign_explicit_length(char*, __int64, unsigned __int64);
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern char GameData_1a9f09e;
 unsigned __int64 strlen(const char*);
@@ -30,7 +30,7 @@ void GameHr_198f8e0(_QWORD*);
 void GameHr_c15450(_QWORD*, __int64, unsigned __int64);
 void GameHr_c27c00(__int64);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_637ae0();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __attribute__((noreturn)) String_60a1d0();
 void __attribute__((noreturn)) fs_60a230();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -415,7 +415,8 @@ __int64 wld_c10300(__int64 a1, unsigned __int8* a2, __int64* a3, _QWORD* a4,
           v58 = "@all";
           v59 = 4;
         }
-        GameRoutine_60a060((char*)(a1 + 192), (__int64)v58, v59);
+        fw_text_String_Assign_explicit_length((char*)(a1 + 192), (__int64)v58,
+                                              v59);
         v60 = (__int64*)(a1 + 88);
         *(_DWORD*)(a1 + 248) = *((_DWORD*)a2 + 12);
         v61 = a2 + 24;
@@ -571,7 +572,7 @@ __int64 wld_c10300(__int64 a1, unsigned __int8* a2, __int64* a3, _QWORD* a4,
             v81 = ((__int64)v77 - v79) >> 3;
             v82 = v81 + 1;
             if ((unsigned __int64)(v81 + 1) >> 61 != 0) {
-              GameRoutine_637ae0();
+              std_vector_throw_length_error();
             }
             v83 = v76 - v79;
             if (v83 >> 2 > v82) {

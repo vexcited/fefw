@@ -22,7 +22,7 @@ extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
 int memcmp(__int64, __int64, unsigned __int64);
 void GameHr_1916980(__int64*, _QWORD*);
-void __attribute__((noreturn)) GameRoutine_190c900();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) String_60a1d0();
 void __attribute__((noreturn)) String_60a250(const char*);
@@ -84,7 +84,7 @@ __attribute__((swiftcall)) void spine_190bad0(PSEUDO_X8 x8_, __int64* a1,
       v16 = (signed __int64)v12 - *a1;
       v17 = (v16 >> 4) + 1;
       if (v17 >> 60 != 0) {
-        GameRoutine_190c900();
+        std_vector_throw_length_error();
       }
       v18 = v13 - v15;
       if (v18 >> 3 > v17) {
@@ -187,7 +187,7 @@ __attribute__((swiftcall)) void spine_190bd20(PSEUDO_X8 x8_, __int64* a1,
       v15 = (signed __int64)v11 - *a1;
       v16 = (v15 >> 4) + 1;
       if (v16 >> 60 != 0) {
-        GameRoutine_190c900();
+        std_vector_throw_length_error();
       }
       v17 = v12 - v14;
       if (v17 >> 3 > v16) {

@@ -11,7 +11,7 @@ __int64 GameHr_5fba80(_QWORD, _QWORD);
 __int64 GameHr_634d80(_QWORD, _QWORD);
 __int64 llvm_libcxx_21_libcxx_include___vector_ad1740(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_ad4be0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameHr_ad5500(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 Material_ad5500_hr(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_text_String_CopyTerminated(_QWORD, _QWORD, _QWORD);
 __int64 memcmp(_QWORD, _QWORD, _QWORD);
@@ -58,8 +58,8 @@ __int64 GameRoutine_634d80_alt1(__int64, __int64) __asm__("GameHr_634d80");
 __int64 llvm_libcxx_21_libcxx_include_vector_ad1740_alt1(
     float*, __int64,
     unsigned __int64) __asm__("llvm_libcxx_21_libcxx_include___vector_ad1740");
-__int64 GameRoutine_ad5500_alt1(_QWORD*, __int64, unsigned __int64,
-                                unsigned int) __asm__("GameHr_ad5500");
+__int64 Material_ad5500_rt_alt1(_QWORD*, __int64, unsigned __int64,
+                                unsigned int) __asm__("Material_ad5500_hr");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -1245,7 +1245,7 @@ void Archive_ad3360(__int64 a1, char a2)
                                     else {
                                       v146 = *((_QWORD*)v140 + 1);
                                     }
-                                    GameRoutine_ad5500_alt1(
+                                    Material_ad5500_rt_alt1(
                                         (_QWORD*)v166, v145, v146,
                                         *((_DWORD*)v140 + 6));
                                   }

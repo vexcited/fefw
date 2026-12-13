@@ -14,7 +14,7 @@ __int64 GameManager_a21ca0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameManager_a223a0(_QWORD);
 __int64 _ZN3snd3fnd10WeakHandleaSERKS1_(_QWORD, _QWORD);
 __int64 memcmp_plt(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_60a020(_QWORD, _QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 __int64 _ZN3snd4Game6updateEv(_QWORD);
 __int64 _Z14GameStub_ecb40v(void);
 __int64 GameHr_efde00(_QWORD);
@@ -474,7 +474,7 @@ __int64 (***snd_a203a0(__int64 (***result)()))()
             else {
               v45 = &GameData_1a9f09e;
             }
-            GameRoutine_60a020(v1 + 392, v45);
+            fw_text_String_Assign_terminated_text(v1 + 392, v45);
           }
         }
       LABEL_117:

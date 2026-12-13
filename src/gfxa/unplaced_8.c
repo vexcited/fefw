@@ -18,7 +18,7 @@ extern _UNKNOWN* GameData_212c960;
 extern __int128 GameData_1a83190;
 extern __int64 fw_memory_g_heap_manager_ptr;
 void GameHr_1999780(__int64*, __int64, __int64, unsigned __int64);
-void __attribute__((noreturn)) GameRoutine_1995140();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void gfxa_1993840(__int64 a1);
@@ -247,7 +247,7 @@ void gfxa_1993840(__int64 a1)
     v11 = (__int64)v7 - v10;
     v12 = (v11 >> 2) + 1;
     if (v12 >> 62 != 0) {
-      GameRoutine_1995140();
+      std_vector_throw_length_error();
     }
     v13 = v8 - v10;
     v14 = v13 >> 1;

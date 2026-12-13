@@ -39,9 +39,9 @@ void _ZdlPvm(void*);
 void gxc_54ea0(_QWORD*, unsigned __int64);
 void gxc_56ce0(__int64 a1, unsigned int* a2);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_5e750();
+void __attribute__((noreturn)) std_vector_throw_length_error_5e750();
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_adf500();
+void __attribute__((noreturn)) std_vector_throw_length_error_adf500();
 void gxc_5e560(_QWORD* a1, unsigned __int64 a2, _QWORD* a3);
 
 void gxc_54ea0(_QWORD* a1, unsigned __int64 a2)
@@ -121,7 +121,7 @@ void gxc_54ea0(_QWORD* a1, unsigned __int64 a2)
     v5 = (__int64)v2 - *a1;
     v6 = a2 + (v5 >> 4);
     if (v6 >> 60 != 0) {
-      GameRoutine_adf500();
+      std_vector_throw_length_error_adf500();
     }
     v7 = v3 - *a1;
     if (v7 >> 3 > v6) {
@@ -630,7 +630,7 @@ void gxc_5e560(_QWORD* a1, unsigned __int64 a2, _QWORD* a3)
     v6 = (__int64)v3 - *a1;
     v7 = a2 + (v6 >> 3);
     if (v7 >> 61 != 0) {
-      GameRoutine_5e750();
+      std_vector_throw_length_error_5e750();
     }
     v8 = v4 - *a1;
     if (v8 >> 2 > v7) {

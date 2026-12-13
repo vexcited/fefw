@@ -166,13 +166,13 @@ void GameHr_6c1760(__int64, __int64);
 void _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj19EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm(
     __int64*, unsigned __int64);
 void ProcMapSeqZoomViewer_fb0fc0();
-void __attribute__((noreturn)) GameRoutine_18c7090();
+void __attribute__((noreturn)) std_vector_throw_length_error_18c7090();
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
-void __attribute__((noreturn)) GameRoutine_6bddd0();
-void __attribute__((noreturn)) GameRoutine_7d18f0();
-void __attribute__((noreturn)) GameRoutine_9692a0();
+void __attribute__((noreturn)) std_vector_throw_length_error_6bddd0();
+void __attribute__((noreturn)) std_vector_throw_length_error_7d18f0();
+void __attribute__((noreturn)) std_vector_throw_length_error_9692a0();
 void __attribute__((noreturn)) String_60a1d0();
 void __cxa_guard_release(__int64);
 void game_741260(_QWORD*, const char*, int);
@@ -499,7 +499,7 @@ LABEL_43:
           v108 = v27 + 1;
           if ((v34 & 0x8000000000000000LL) != 0) {
           LABEL_184:
-            GameRoutine_6bddd0();
+            std_vector_throw_length_error_6bddd0();
           }
           v109 = v30;
           v35 = fw_memory_HeapManager_Allocate(*v26, v34, 16, 0);
@@ -1227,7 +1227,7 @@ LABEL_40:
           v52 = ((__int64)v49 - v50) >> 3;
           v53 = v52 + 1;
           if ((unsigned __int64)(v52 + 1) >> 61 != 0) {
-            GameRoutine_7d18f0();
+            std_vector_throw_length_error_7d18f0();
           }
           v54 = v48 - v50;
           v55 = fw_memory_g_heap_manager_ptr;
@@ -1699,7 +1699,7 @@ LABEL_28:
     v32 = ((__int64)v28 - v30) >> 3;
     v33 = v32 + 1;
     if ((unsigned __int64)(v32 + 1) >> 61 != 0) {
-      GameRoutine_9692a0(),
+      std_vector_throw_length_error_9692a0(),
           v114 = COERCE_AS(__typeof__(v114),
                            PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
           v56 = COERCE_AS(__typeof__(v56),
@@ -3219,7 +3219,7 @@ LABEL_54:
       _ZSt28__throw_bad_array_new_lengthB8nn210108v();
     }
   LABEL_153:
-    GameRoutine_18c7090();
+    std_vector_throw_length_error_18c7090();
   }
   v51 = v98_.v98;
   v52 = (*(__int64 (**)(__int64))(*(_QWORD*)v98_.v98 + 168LL))(v98_.v98);

@@ -46,7 +46,7 @@ __int64
 __int64 GameHr_c1a430(_QWORD, _QWORD);
 __int64 Layout_c1bb50_hr(__int64 result);
 __int64 GameHr_c1cbe0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameHr_c1cd40(__int64, __int64, __int64);
+__int64 Layout_c1cd40_hr(__int64, __int64, __int64);
 __int64 GameHr_c38340(__int64 result, __int64);
 __int64 ObjectBuildCreate_c284a0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate_alt1(
@@ -2209,7 +2209,7 @@ void Layout_c1ba40(__int64 a1, __int64 a2)
     v4 = 0;
   }
   v6 = *(_QWORD*)(v5 + 80);
-  GameHr_c1cd40(a1, *(unsigned int*)(*(_QWORD*)(a1 + 8) + 16LL), 1);
+  Layout_c1cd40_hr(a1, *(unsigned int*)(*(_QWORD*)(a1 + 8) + 16LL), 1);
   GameRoutine_c38340_alt1(a2, v6);
   v8_.v8 = v5;
   v8_.v9 = v4;

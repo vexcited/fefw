@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 Executor_19449a0(_QWORD, _QWORD);
-__int64 GameHr_18cd240(__int64);
+__int64 MoviePlayer_18cd240_hr(__int64);
 __int64 MoviePlayer_18d2d60_alt1(_QWORD, _QWORD) __asm__("MoviePlayer_18d2d60");
 __int64 MoviePlayer_18d2e60_alt1(_QWORD) __asm__("MoviePlayer_18d2e60");
 __int64 movie_VideoDecoder_Flush(_QWORD);
@@ -70,10 +70,10 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
 __int64 omovie_MoviePlayer_PrepareMovie(__int64 a1, const char* a2);
 void omovie_MoviePlayer_PrepareMovie_lambda0_Unknown1(__int64 a1);
 __int64* MovieVideoRenderer_18cf080(__int64, int, int, int);
-__int64 GameHr_18cd1a0(__int64);
-__int64 GameHr_18cddf0(__int64, _QWORD*, __int64*, __int64);
-__int64 GameHr_18cc7c0(__int64, __int64, __int64, int, int, __int64, __int64,
-                       __int64, int, int, int);
+__int64 MoviePlayer_18cd1a0_hr(__int64);
+__int64 MoviePlayer_18cddf0_hr(__int64, _QWORD*, __int64*, __int64);
+__int64 MoviePlayer_18cc7c0_hr(__int64, __int64, __int64, int, int, __int64,
+                               __int64, __int64, int, int, int);
 __int64 MovieEventHandler_18cb930(_QWORD*, __int64, __int64);
 __int64 MovieEventHandler_18cbd60(_QWORD*, __int64, __int64);
 __int64 MovieEventHandler_18cc080(__int64);
@@ -497,7 +497,7 @@ __int64 MoviePlayer_18d1c50(__int64 a1)
       if (*(_DWORD*)(a1 + 3088) == 1) {
         v37 = 0;
         v38 = 0;
-        GameHr_18cddf0(a1 + 4048, &v38, (__int64*)&v37, 0);
+        MoviePlayer_18cddf0_hr(a1 + 4048, &v38, (__int64*)&v37, 0);
         result = movie_VideoFrame_SetBuffer(a1 + 2480, v38, v37);
         if ((_DWORD)result != 0) {
           return result;
@@ -512,7 +512,7 @@ __int64 MoviePlayer_18d1c50(__int64 a1)
       if (*(_DWORD*)(a1 + 3088) == 1) {
         v37 = 0;
         v38 = 0;
-        GameHr_18cddf0(a1 + 4048, &v38, (__int64*)&v37, 1);
+        MoviePlayer_18cddf0_hr(a1 + 4048, &v38, (__int64*)&v37, 1);
         result = movie_VideoFrame_SetBuffer(a1 + 2624, v38, v37);
         if ((_DWORD)result != 0) {
           return result;
@@ -527,7 +527,7 @@ __int64 MoviePlayer_18d1c50(__int64 a1)
       if (*(_DWORD*)(a1 + 3088) == 1) {
         v37 = 0;
         v38 = 0;
-        GameHr_18cddf0(a1 + 4048, &v38, (__int64*)&v37, 2);
+        MoviePlayer_18cddf0_hr(a1 + 4048, &v38, (__int64*)&v37, 2);
         result = movie_VideoFrame_SetBuffer(a1 + 2768, v38, v37);
         if ((_DWORD)result != 0) {
           return result;
@@ -542,7 +542,7 @@ __int64 MoviePlayer_18d1c50(__int64 a1)
       if (*(_DWORD*)(a1 + 3088) == 1) {
         v37 = 0;
         v38 = 0;
-        GameHr_18cddf0(a1 + 4048, &v38, (__int64*)&v37, 3);
+        MoviePlayer_18cddf0_hr(a1 + 4048, &v38, (__int64*)&v37, 3);
         result = movie_VideoFrame_SetBuffer(a1 + 2912, v38, v37);
         if ((_DWORD)result != 0) {
           return result;
@@ -562,9 +562,10 @@ __int64 MoviePlayer_18d1c50(__int64 a1)
            1) == 0) {
         nn_diag_detail_AbortImpl_1a0a590();
       }
-      result = GameHr_18cc7c0(a1 + 3096, a1 + 3968, a1 + 2400,
-                              *(_DWORD*)(a1 + 3928), *(_DWORD*)(a1 + 2388),
-                              a1 + 4048, a1 + 4736, a1, SHIDWORD(v36), v36, 4);
+      result = MoviePlayer_18cc7c0_hr(a1 + 3096, a1 + 3968, a1 + 2400,
+                                      *(_DWORD*)(a1 + 3928),
+                                      *(_DWORD*)(a1 + 2388), a1 + 4048,
+                                      a1 + 4736, a1, SHIDWORD(v36), v36, 4);
       if ((_DWORD)result != 0) {
         return result;
       }
@@ -701,7 +702,7 @@ __int64 MoviePlayer_18d1c50(__int64 a1)
       if (*(_BYTE*)(a1 + 680) == 1) {
         *(_BYTE*)(a1 + 681) = 0;
         *(_QWORD*)(a1 + 3728) = a1 + 696;
-        result = GameHr_18cd1a0(a1 + 3096);
+        result = MoviePlayer_18cd1a0_hr(a1 + 3096);
         if ((_DWORD)result != 0) {
           return result;
         }
@@ -955,7 +956,8 @@ __int64 omovie_MoviePlayer_Play_lambda1_Invoke(__int64 result)
     v1[681] = 1;
     if (v1[4864] == 1) {
       if (v1[680] != 1 ||
-          (_DWORD)(result = GameHr_18cd240((__int64)(v1 + 3096))) == 0 &&
+          (_DWORD)(result = MoviePlayer_18cd240_hr((__int64)(v1 + 3096))) ==
+                  0 &&
               (_DWORD)(result = movie_VideoDecoder_Flush(v1 + 2400)) == 0) {
         result = nn_movie_MediaExtractor_SeekTo(v1 + 3968, 0, 0);
         if ((_DWORD)result == 0 && (v1[680] & 1) != 0) {

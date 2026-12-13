@@ -17,8 +17,8 @@ void GameHr_3f2da0();
 __int64 physx_source_geomutils_src_cooking_54c110(__int64 a1);
 __int64 physx_source_geomutils_src_cooking_554500(__int64 a1, __int64 a2,
                                                   unsigned int a3);
-int GameRoutine_1a0cd30_alt1(int);
-void GameRoutine_362560_alt1(__int64, int, __int64, __int64, unsigned int);
+int plt_abs_alt1(int);
+void void_physx_PxSort_alt1(__int64, int, __int64, __int64, unsigned int);
 
 __int64 physx_source_geomutils_src_cooking_54c110(__int64 a1)
 {
@@ -442,8 +442,8 @@ __int64 physx_source_geomutils_src_cooking_554500(__int64 a1, __int64 a2,
         goto LABEL_26;
       }
     LABEL_28:
-      GameRoutine_362560_alt1(v25, v6, (__int64)f_.v263, (__int64)&f_.v262,
-                              0x20u);
+      void_physx_PxSort_alt1(v25, v6, (__int64)f_.v263, (__int64)&f_.v262,
+                             0x20u);
       v42 = *(_QWORD*)(a1 + 88);
       v23 = *(unsigned int**)(a1 + 8);
       if (v6 < 8) {
@@ -896,9 +896,8 @@ __int64 physx_source_geomutils_src_cooking_554500(__int64 a1, __int64 a2,
                 (float)((float)(unsigned int)(v13 + v169) *
                         *(float*)(*(_QWORD*)(a1 + 24) + 4 * v169));
             if (v179 < v21 ||
-                v179 <= v21 &&
-                    (v180 = GameRoutine_1a0cd30_alt1(f_.v235 + v169)) <
-                        GameRoutine_1a0cd30_alt1(v20 - f_.v242)) {
+                v179 <= v21 && (v180 = plt_abs_alt1(f_.v235 + v169)) <
+                                   plt_abs_alt1(v20 - f_.v242)) {
               v21 = v179;
               v20 = v13 + v169;
             }
@@ -909,9 +908,8 @@ __int64 physx_source_geomutils_src_cooking_554500(__int64 a1, __int64 a2,
                 (float)((float)(unsigned int)(v13 + v169 + 1) *
                         *(float*)(*(_QWORD*)(a1 + 24) + 4 * v169 + 4));
             if (v181 < v21 ||
-                v181 <= v21 &&
-                    (v182 = GameRoutine_1a0cd30_alt1(f_.v235 + v169 + 1)) <
-                        GameRoutine_1a0cd30_alt1(v20 - f_.v242)) {
+                v181 <= v21 && (v182 = plt_abs_alt1(f_.v235 + v169 + 1)) <
+                                   plt_abs_alt1(v20 - f_.v242)) {
               v21 = v181;
               v20 = v13 + v169 + 1;
             }
@@ -922,9 +920,8 @@ __int64 physx_source_geomutils_src_cooking_554500(__int64 a1, __int64 a2,
                 (float)((float)(unsigned int)(v13 + v169 + 2) *
                         *(float*)(*(_QWORD*)(a1 + 24) + 4 * v169 + 8));
             if (v183 < v21 ||
-                v183 <= v21 &&
-                    (v184 = GameRoutine_1a0cd30_alt1(f_.v235 + v169 + 2)) <
-                        GameRoutine_1a0cd30_alt1(v20 - f_.v242)) {
+                v183 <= v21 && (v184 = plt_abs_alt1(f_.v235 + v169 + 2)) <
+                                   plt_abs_alt1(v20 - f_.v242)) {
               v21 = v183;
               v20 = v13 + v169 + 2;
             }
@@ -935,9 +932,8 @@ __int64 physx_source_geomutils_src_cooking_554500(__int64 a1, __int64 a2,
                 (float)((float)(unsigned int)(v13 + v169 + 3) *
                         *(float*)(*(_QWORD*)(a1 + 24) + 4 * v169 + 12));
             if (v185 < v21 ||
-                v185 <= v21 &&
-                    (v186 = GameRoutine_1a0cd30_alt1(f_.v235 + v169 + 3)) <
-                        GameRoutine_1a0cd30_alt1(v20 - f_.v242)) {
+                v185 <= v21 && (v186 = plt_abs_alt1(f_.v235 + v169 + 3)) <
+                                   plt_abs_alt1(v20 - f_.v242)) {
               v21 = v185;
               v20 = v13 + v169 + 3;
             }
@@ -964,8 +960,8 @@ __int64 physx_source_geomutils_src_cooking_554500(__int64 a1, __int64 a2,
                    (float)((float)(unsigned int)(v173 + v171) *
                            *(float*)(*(_QWORD*)(a1 + 24) + v170 + 4 * v171));
             if (v176 < v21 ||
-                v176 <= v21 && (v177 = GameRoutine_1a0cd30_alt1(v175 + v171)) <
-                                   GameRoutine_1a0cd30_alt1(v20 - f_.v242)) {
+                v176 <= v21 && (v177 = plt_abs_alt1(v175 + v171)) <
+                                   plt_abs_alt1(v20 - f_.v242)) {
               v21 = v176;
               v20 = v173 + v171;
             }
@@ -1087,8 +1083,8 @@ __int64 physx_source_geomutils_src_cooking_554500(__int64 a1, __int64 a2,
           } while (v196 != 0);
         }
       LABEL_121:
-        GameRoutine_362560_alt1(v195, a3, (__int64)f_.v263, (__int64)&f_.v262,
-                                0x20u);
+        void_physx_PxSort_alt1(v195, a3, (__int64)f_.v263, (__int64)&f_.v262,
+                               0x20u);
         v212 = *(_QWORD*)(a1 + 88);
         v213 = a3 & 7;
         if (a3 >= 8) {

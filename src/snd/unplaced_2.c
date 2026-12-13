@@ -20,16 +20,15 @@ __int64 Data_f6c20(_QWORD, _QWORD, long double);
 __int64 Data_f6cc0(_QWORD);
 __int64 _ZN3snd4FadeaSERKS0_(__int64, __int64);
 __int64 _ZN3snd3fnd10WeakHandleaSERKS1_(__int64, __int64);
-__int64
-    GameRoutine_112180_alt1(_QWORD,
-                            _QWORD) __asm__("_ZN3snd3fnd10WeakHandleaSERKS1_");
+__int64 snd_fnd_WeakHandle_op_assign_alt1(_QWORD, _QWORD) __asm__(
+    "_ZN3snd3fnd10WeakHandleaSERKS1_");
 __int64 snd_11cdf0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, float, float,
                    float);
 __int64 GameHr_13ed60(_QWORD, _QWORD);
 __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
         _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_60a020(__int64, __int64);
+__int64 fw_text_String_Assign_terminated_text(__int64, __int64);
 __int64 math_624e60(__int64, __int64, _DWORD*);
 __int64 GameHr_f57c0(_QWORD);
 __int64 GameHr_f5850(void);
@@ -69,7 +68,7 @@ extern char GameData_1a9f09e;
 extern int* GameData_212c300;
 extern int* GameData_212ea88;
 float snd_Fade_Fade_10cd70(_QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_179230();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __attribute__((noreturn)) String_60a1d0(_QWORD);
 void __attribute__((noreturn)) String_60a230(void);
 void snd_Fade_Fade_10c830(__int64, float);
@@ -90,9 +89,9 @@ __int64 snd_a290c0(__int64 result, __int64 a2, __int64 a3, unsigned int a4,
                    char a5, float a6);
 __int64 snd_19057e0(__int64 result);
 __attribute__((swiftcall)) void
-GameRoutine_11cdf0_alt1(PSEUDO_X8, __int64 result, __int64, __int64, int*,
-                        __int64, __int64, float, float,
-                        float) __asm__("snd_11cdf0");
+Crc32List_11cdf0_alt1(PSEUDO_X8, __int64 result, __int64, __int64, int*,
+                      __int64, __int64, float, float,
+                      float) __asm__("snd_11cdf0");
 __int64 Crc32List_119b10_alt1(__int64) __asm__("Crc32List_119b10");
 __int64 Crc32List_11cae0_alt1(__int64, __int64, __int64, __int64, __int64,
                               __int64, float, float,
@@ -408,8 +407,8 @@ __attribute__((swiftcall)) void snd_11c560(PSEUDO_X8 x8_, __int64 result,
   v45 = *(_DWORD*)(v43 + 36);
   LODWORD(v76) = *(_DWORD*)(v43 + 32);
   HIDWORD(v76) = v45;
-  GameRoutine_11cdf0_alt1((void*)(a6), v14, a2, a3, (int*)&v76, v44, a5, a7, a8,
-                          a9);
+  Crc32List_11cdf0_alt1((void*)(a6), v14, a2, a3, (int*)&v76, v44, a5, a7, a8,
+                        a9);
   GameRoutine_f7060_alt1(v44);
   nn_os_LockMutex_alt1(v14 + 2880);
   v46 = *(_QWORD*)(v14 + 2864);
@@ -456,7 +455,7 @@ __int64* snd_178f40(__int64* result, unsigned __int64 a2)
     v5 = v2 - *result;
     v6 = a2 + (v5 >> 4);
     if (v6 >> 60 != 0) {
-      GameRoutine_179230();
+      std_vector_throw_length_error();
     }
     v7 = v3 - *result;
     v8 = snd_g_memory_ptr[0];
@@ -724,7 +723,7 @@ __int64 snd_a290c0(__int64 result, __int64 a2, __int64 a3, unsigned int a4,
   if (a2 != 0) {
     v6 = result;
     if ((*(_BYTE*)(result + 3128) & 1) == 0) {
-      GameRoutine_60a020(result + 2824, a2);
+      fw_text_String_Assign_terminated_text(result + 2824, a2);
       snd_Fade_Fade_10cd70_alt1((__int64)v15, a3);
       if (a4 != 0 || (a5 & 1) != 0) {
         goto LABEL_15;
@@ -878,7 +877,7 @@ __int64 snd_19057e0(__int64 result)
                   snd_playAt_ff5f0((void*)(v31), &GameData_1a9f09e, v21,
                                    &v27_.v27, v32, 0, 65537, 0, 0.0,
                                    0x1.0000000000000p+0);
-                  GameRoutine_112180_alt1(v1 + 10, v31);
+                  snd_fnd_WeakHandle_op_assign_alt1(v1 + 10, v31);
                   result = snd_Fade_Destroy_Fade_alt2(v32);
                   v24 = *((_QWORD*)v1 + 3);
                   *((_QWORD*)v1 + 3) = v24 + 48;

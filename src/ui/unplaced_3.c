@@ -70,10 +70,10 @@ int memcmp(__int64, __int64, unsigned __int64);
 unsigned __int64 strlen(const char*);
 void GameHr_16832b0(_QWORD*, __int64, __int64, __int64, const char*);
 void game_156c910(__int64, const char*, int, ...);
-void __attribute__((noreturn)) GameRoutine_1654e20();
-void __attribute__((noreturn)) GameRoutine_1686400();
+void __attribute__((noreturn)) std_vector_throw_length_error_1654e20();
+void __attribute__((noreturn)) std_vector_throw_length_error_1686400();
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_60f930();
+void __attribute__((noreturn)) std_vector_throw_length_error_60f930();
 void __attribute__((noreturn)) String_60a1d0();
 void __attribute__((noreturn)) fs_60a230();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -373,7 +373,7 @@ void ui_1567280(const char*** a1, const char* a2)
             v21 = (GameData_2258a48 - game_gameui_footer_animations_) >> 3;
             v22 = v21 + 1;
             if ((unsigned __int64)(v21 + 1) >> 61 != 0) {
-              GameRoutine_60f930();
+              std_vector_throw_length_error_60f930();
             }
             v23 = GameData_2258a50 - game_gameui_footer_animations_;
             if ((GameData_2258a50 - game_gameui_footer_animations_) >> 2 >
@@ -1119,7 +1119,7 @@ __int64 ui_1685c40(_QWORD* a1, int* a2)
     if ((unsigned __int64)v3 >= v7) {
       v9 = v6 + 1;
       if (v9 > 0x2E8BA2E8BA2E8BALL) {
-        GameRoutine_1686400();
+        std_vector_throw_length_error_1686400();
       }
       if (0x5D1745D1745D1746LL * ((__int64)(v7 - (_QWORD)v2) >> 3) > v9) {
         v9 = 0x5D1745D1745D1746LL * ((__int64)(v7 - (_QWORD)v2) >> 3);
@@ -1182,7 +1182,7 @@ __int64 ui_1685c40(_QWORD* a1, int* a2)
           v23 = v22 - v21;
           if (v22 != v21) {
             if (0xAAAAAAAAAAAAAAABLL * (v23 >> 4) >= 0x555555555555556LL) {
-              GameRoutine_1654e20();
+              std_vector_throw_length_error_1654e20();
             }
             v24 = fw_memory_HeapManager_Allocate(
                 *(_QWORD*)fw_memory_g_heap_manager_ptr, v22 - v21, 16, 0);

@@ -24,7 +24,7 @@ float cosf(float);
 float sinf(float);
 float tanf(float);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_a74630();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void gfx_render_a72660(__int64 a1, int a2);
 bool gfx_render_a73cb0(__int64 a1, __int64 a2);
@@ -99,7 +99,7 @@ void gfx_render_a72660(__int64 a1, int a2)
       }
       else {
         if (a2 <= -511) {
-          GameRoutine_a74630();
+          std_vector_throw_length_error();
         }
         v13 = 0xAAAAAAAAAAAAAAABLL * ((v12 - v6) >> 3);
         if (2 * v13 > (int)v4) {
