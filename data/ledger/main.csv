@@ -12089,7 +12089,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 386950,4,verified,src/physx/source/simulationcontroller/src/ScRigidSim.cpp,_ZN5physx2Sc8RigidSimD2Ev
 386960,60,verified,src/physx/source/simulationcontroller/src/ScRigidSim.cpp,_ZN5physx2Sc8RigidSimD0Ev
 3869a0,88,verified,src/physx/source/simulationcontroller/src/ScRigidSim.cpp,_ZN5physx2Sc8RigidSim29notifyShapesOfTransformChangeEv
-386a20,216,verified,src/physx/source/simulationcontroller/src/ScScene_impl.c,physx_Sc_Scene_Scene
+386a20,6940,verified,src/physx/source/simulationcontroller/src/ScScene_impl.c,physx_Sc_Scene_Scene
 388630,236,verified,src/physx/source/simulationcontroller/src/ScScene.cpp,_ZN5physx2Cm9FlushPoolC2Ej
 388740,112,verified,src/physx/source/simulationcontroller/src/unplaced_2.c,physx_source_simulationcontroller_src_388740
 3887c0,2408,verified,src/physx/source/simulationcontroller/src/ScScene.cpp,_ZN5physx2Sc5Scene7releaseEv
