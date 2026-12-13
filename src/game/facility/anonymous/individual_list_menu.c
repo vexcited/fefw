@@ -50,6 +50,10 @@ extern __int64* GameData_212e008[9];
 extern __int64 GameData_21175a8;
 __int64 IndividualListMenu_1935790(__int64 a1);
 
+__int64 LayoutAccessor_155ea30(__int64*);
+__int64 ui_1567590(__int64 result, char);
+__int64 IndividualListMenu_1935e90(__int64 a1, char a2);
+
 __int64 IndividualListMenu_Unknown30(__int64 result, char a2)
 {
   __int64 v2;
@@ -551,6 +555,45 @@ bool game_facility_anonymous_IndividualListMenu_SortAndFilter_closure_Invoke(
   }
   v17 = (int)v5 < (int)v6;
   goto LABEL_22;
+}
+
+__int64 IndividualListMenu_1935e90(__int64 a1, char a2)
+{
+  __int64 v3;
+  __int64* v4;
+  char v6;
+  struct {
+    __int64* v8;
+    __int64 v9;
+  } v8_;
+
+  LayoutAccessor_1560070((void*)(&v8_.v8), (__int64*)(a1 + 200),
+                         "L_UnitInfo00");
+  if (v8_.v9 != 0) {
+    v3 = std___1___shared_weak_count_lock(v8_.v9);
+    v4 = v8_.v8;
+    if (v8_.v9 != 0) {
+      std___1___shared_weak_count___release_weak(v8_.v9);
+    }
+    if (v3 == 0 || v4 == nullptr) {
+      v6 = 1;
+      if (v3 == 0) {
+        return ui_1567590((__int64)"ItemChange", (v6 & 1) == 0);
+      }
+    }
+    else {
+      v6 = LayoutAccessor_155ea30(v4) & (a2 ^ 1);
+    }
+    if (atomic_fetch_add((atomic_ullong* volatile)(v3 + 8),
+                         0xFFFFFFFFFFFFFFFFLL) == 0) {
+      (*(void (**)(__int64))(*(_QWORD*)v3 + 16LL))(v3);
+      std___1___shared_weak_count___release_weak(v3);
+    }
+  }
+  else {
+    v6 = 1;
+  }
+  return ui_1567590((__int64)"ItemChange", (v6 & 1) == 0);
 }
 
 #pragma GCC visibility pop

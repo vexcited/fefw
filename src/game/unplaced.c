@@ -908,7 +908,7 @@ bool game_855ec0(int* a1, int* a2);
 bool game_857500(__int64* a1, __int64* a2);
 __int64 game_85a340();
 bool game_8680c0();
-double game_868350();
+
 bool game_868630();
 
 __attribute__((swiftcall)) void game_8c50a0(PSEUDO_X8, _DWORD*);
@@ -14145,63 +14145,6 @@ bool game_8680c0()
     }
   }
   return false;
-}
-
-double game_868350()
-{
-
-#pragma clang fp contract(off)
-  double result;
-  __int64 v1;
-  __int64 v2;
-  int v3;
-  float v4;
-  float v5;
-  float v6;
-  int v7;
-
-  result = 0x0.0p+0;
-  v1 = game_ProcGameSkipView_instance_;
-  if (game_ProcGameSkipView_instance_ != 0 &&
-      (*(_DWORD*)(game_ProcGameSkipView_instance_ + 156) & 5) == 4) {
-    if ((atomic_load_explicit((atomic_uchar* volatile)&GameData_21ee258,
-                              memory_order_acquire) &
-         1) == 0) {
-      v7 = __cxa_guard_acquire(&GameData_21ee258);
-      result = 0x0.0p+0;
-      if (v7 != 0) {
-        GameData_21ee250 = (__int64)&GameData_1a9c92c;
-        GameData_21ee248 = game_HashString((__int64)&GameData_1a9c92c);
-        __cxa_guard_release(&GameData_21ee258);
-        result = 0x0.0p+0;
-      }
-    }
-    if (game_GameModeData_instance_ != 0) {
-      v2 = game_GameVariableTable_Find(
-          *(_QWORD**)(game_GameModeData_instance_ + 48),
-          (unsigned __int64*)&GameData_21ee248);
-      if (v2 != 0) {
-        v3 = *(_DWORD*)(v2 + 32);
-        result = 0x0.0p+0;
-        if (v3 != 0) {
-          v4 = (float)v3 * 0x1.eb851e0000000p-5f;
-          if ((int)v4 != 0) {
-            v5 = *(float*)(v1 + 224);
-            v6 = (float)(int)v4;
-            LODWORD(result) =
-                COERCE_UNSIGNED_INT((float)(0x1.0000000000000p+0f));
-            if (!(v5 >= v6)) {
-              *(float*)&result = v5 / v6;
-            }
-          }
-        }
-      }
-      else {
-        return 0x0.0p+0;
-      }
-    }
-  }
-  return result;
 }
 
 bool game_868630()

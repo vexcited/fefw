@@ -1,5 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "decomp/pseudo_float.h"
+
 #pragma GCC visibility push(hidden)
 
 __attribute__((swiftcall)) void game_109ea80(PSEUDO_X8, __int64 result,
@@ -27,6 +29,16 @@ extern char GameData_1a9f09e;
 void __attribute__((noreturn)) String_60a1d0(_QWORD);
 void __attribute__((noreturn)) String_60a230(_QWORD);
 unsigned __int64 FaceSetFile_10acb20(unsigned __int64 result, _BYTE* a2);
+
+__int64
+_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+    __int64, const char*, unsigned __int64);
+__int64 fw_memory_HeapManager_Allocate_alt1(__int64, __int64, __int64,
+                                            unsigned int);
+__int64 memmove_alt1(__int64, __int64, unsigned __int64);
+void nn_mem_StandardAllocator_Free_alt1(__int64, __int64);
+__attribute__((swiftcall)) void FaceSetFile_109ea80(PSEUDO_X8 x8_, __int64 a1,
+                                                    __int64 a2);
 
 unsigned __int64 FaceSetFile_10acb20(unsigned __int64 result, _BYTE* a2)
 {
@@ -1015,6 +1027,125 @@ unsigned __int64 FaceSetFile_10acb20(unsigned __int64 result, _BYTE* a2)
     }
   }
   return result;
+}
+
+__attribute__((swiftcall)) void FaceSetFile_109ea80(PSEUDO_X8 x8_, __int64 a1,
+                                                    __int64 a2)
+{
+  __int64* a3 = (__int64*)PSEUDO_X8_VALUE(x8_);
+  __int64 v4;
+  unsigned __int64* v5;
+  unsigned __int64 v6;
+  __int64 v7;
+  unsigned __int64 v8;
+  __int64 v9;
+  __int64 v10;
+  __int64 v11;
+  bool v12;
+  __int64 v13;
+  __int64 v14;
+  unsigned int v15;
+  __int64 v16;
+  __int64 v17;
+  char* v18;
+
+  a3[1] = 0;
+  a3[2] = 0;
+  *a3 = 0;
+  if (a2 != 0) {
+    v4 = 16 * a2;
+    v5 = (unsigned __int64*)(a1 + 8);
+    while (1) {
+      if (*v5 != 0) {
+        _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+            (__int64)a3, (const char*)*(v5 - 1), *v5);
+        v8 = *(unsigned __int8*)a3;
+        if ((v8 & 1) != 0) {
+          break;
+        }
+        if ((_DWORD)v8 == 44) {
+          v6 = 22;
+          v7 = (__int64)a3 + 1;
+          v9 = 48;
+          goto LABEL_18;
+        }
+        v6 = v8 >> 1;
+        v7 = (__int64)a3 + 1;
+        *(_BYTE*)a3 = v8 + 2;
+      LABEL_4:
+        *(_WORD*)(v7 + v6) = 95;
+      }
+      v4 -= 16;
+      v5 += 2;
+      if (v4 == 0) {
+        v15 = *(unsigned __int8*)a3;
+        v16 = a3[1];
+        goto LABEL_30;
+      }
+    }
+    v7 = a3[2];
+    v6 = (*a3 & 0xFFFFFFFFFFFFFFFELL) - 1;
+    if (a3[1] == v6) {
+      if (v6 > 0x7FFFFFFFFFFFFFF2LL) {
+        v12 = false;
+        v9 = -9;
+      }
+      else {
+        v10 = (2 * v6) | 7;
+        if (v10 == 23) {
+          v11 = 26;
+        }
+        else {
+          v11 = v10 + 1;
+        }
+        if (v6 >= 0xC) {
+          v9 = v11;
+        }
+        else {
+          v9 = 23;
+        }
+      LABEL_18:
+        v12 = v6 == 22;
+      }
+      v13 = fw_memory_HeapManager_Allocate_alt1(
+          *(_QWORD*)fw_memory_g_heap_manager_ptr, v9, 16, 0);
+      memmove_alt1(v13, v7, v6);
+      if (!v12 && v7 != 0) {
+        v14 = 128;
+        if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
+          v14 = 56;
+        }
+        nn_mem_StandardAllocator_Free_alt1(
+            *(_QWORD*)fw_memory_g_heap_manager_ptr + v14, v7);
+      }
+      a3[2] = v13;
+      v7 = v13;
+      *a3 = v9 | 1;
+    }
+    else {
+      v6 = a3[1];
+    }
+    a3[1] = v6 + 1;
+    goto LABEL_4;
+  }
+  v16 = 0;
+  v15 = 0;
+LABEL_30:
+  if ((v15 & 1) == 0) {
+    v16 = v15 >> 1;
+  }
+  if (v16 != 0) {
+    v17 = v16 - 1;
+    if ((v15 & 1) != 0) {
+      v18 = (char*)a3[2];
+      a3[1] = v17;
+    }
+    else {
+      *(_BYTE*)a3 = 2 * v17;
+      v18 = (char*)a3 + 1;
+    }
+    v18[v17] = 0;
+  }
 }
 
 #pragma GCC visibility pop

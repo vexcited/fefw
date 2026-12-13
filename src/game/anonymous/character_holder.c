@@ -1,5 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "decomp/pseudo_float.h"
+
 #pragma GCC visibility push(hidden)
 
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
@@ -32,6 +34,14 @@ void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) std_vector_throw_length_error();
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64);
 bool game_anonymous_97dc00(__int64 a1, char* a2, char* a3, unsigned int a4);
+
+__int64 GameHr_7e74e0(__int64);
+__int64 GameHr_7e94a0(__int64);
+bool game_97e640_alt1(unsigned __int8* a1, const char* a2, const char* a3,
+                      const char* a4, unsigned int a5, char a6);
+bool game_anonymous_97dc00_alt1(__int64, char*, char*, unsigned int);
+__int64 strchr(const char*, int);
+bool game_anonymous_97d9e0(__int64 a1, __int64* a2, int a3, int a4);
 
 __int64 CharacterHolder_Destructor(_QWORD* a1)
 {
@@ -379,6 +389,183 @@ LABEL_62:
     goto LABEL_89;
   }
   return true;
+}
+
+bool game_anonymous_97d9e0(__int64 a1, __int64* a2, int a3, int a4)
+{
+  __int64 v4;
+  __int64 v7;
+  __int64 v8;
+  const char* v9;
+  __int64 v10;
+  __int64 v11;
+  __int64 v12;
+  __int64 v13;
+  __int64 v14;
+  __int64 v15;
+  __int64 v16;
+  unsigned int v17;
+  const char* v18;
+  unsigned __int8* v19;
+  const char* v20;
+  __int64 v21;
+  const char* v22;
+  const char* v23;
+  __int64 v24;
+  const char* v25;
+  const char* v26;
+  __int64 v27;
+  const char* v28;
+
+  v4 = *a2;
+  if (a3 == 1) {
+    if (v4 != 0) {
+      v10 = GameHr_7e74e0(*a2);
+      if (v10 == 0) {
+        v11 = *(_QWORD*)(v4 + 392);
+        if (v11 != 0) {
+          v9 = *(const char**)(v11 + 40);
+        LABEL_27:
+          v17 = a4 & ~(a4 >> 31);
+          v18 = "MID_LevelUp_Min";
+          goto LABEL_28;
+        }
+      LABEL_26:
+        v9 = nullptr;
+        goto LABEL_27;
+      }
+    }
+    else {
+      v15 = a2[1];
+      if (v15 == 0) {
+        goto LABEL_26;
+      }
+      v10 = GameHr_7e94a0(a2[1]);
+      if (v10 == 0) {
+        v9 = *(const char**)(v15 + 8);
+        if (v9 != nullptr) {
+          v23 = *(const char**)(v15 + 8);
+          v24 = strchr(v23, 95);
+          if (v24 != 0) {
+            v25 = (const char*)(v24 + 1);
+          }
+          else {
+            v25 = v23;
+          }
+          if (*v25 == 62) {
+            v9 = v25 + 1;
+          }
+          else {
+            v9 = v23;
+            if (v24 != 0) {
+              v9 = (const char*)(v24 + 1);
+            }
+          }
+        }
+        goto LABEL_27;
+      }
+    }
+    v9 = *(const char**)(v10 + 32);
+    goto LABEL_27;
+  }
+  if (a3 == 2) {
+    if (v4 != 0) {
+      v7 = GameHr_7e74e0(*a2);
+      if (v7 == 0) {
+        v8 = *(_QWORD*)(v4 + 392);
+        if (v8 != 0) {
+          v9 = *(const char**)(v8 + 40);
+        LABEL_25:
+          v17 = a4 & ~(a4 >> 31);
+          v18 = "MID_LevelUp_Max";
+        LABEL_28:
+          v19 = (unsigned __int8*)a1;
+          return game_97e640_alt1(v19, v18, v9, nullptr, v17, 0);
+        }
+      LABEL_24:
+        v9 = nullptr;
+        goto LABEL_25;
+      }
+    }
+    else {
+      v14 = a2[1];
+      if (v14 == 0) {
+        goto LABEL_24;
+      }
+      v7 = GameHr_7e94a0(a2[1]);
+      if (v7 == 0) {
+        v9 = *(const char**)(v14 + 8);
+        if (v9 != nullptr) {
+          v20 = *(const char**)(v14 + 8);
+          v21 = strchr(v20, 95);
+          if (v21 != 0) {
+            v22 = (const char*)(v21 + 1);
+          }
+          else {
+            v22 = v20;
+          }
+          if (*v22 == 62) {
+            v9 = v22 + 1;
+          }
+          else {
+            v9 = v20;
+            if (v21 != 0) {
+              v9 = (const char*)(v21 + 1);
+            }
+          }
+        }
+        goto LABEL_25;
+      }
+    }
+    v9 = *(const char**)(v7 + 32);
+    goto LABEL_25;
+  }
+  if (v4 != 0) {
+    v12 = GameHr_7e74e0(*a2);
+    if (v12 == 0) {
+      v13 = *(_QWORD*)(v4 + 392);
+      if (v13 != 0) {
+        v9 = *(const char**)(v13 + 40);
+        goto LABEL_31;
+      }
+    LABEL_30:
+      v9 = nullptr;
+      goto LABEL_31;
+    }
+    goto LABEL_23;
+  }
+  v16 = a2[1];
+  if (v16 == 0) {
+    goto LABEL_30;
+  }
+  v12 = GameHr_7e94a0(a2[1]);
+  if (v12 != 0) {
+  LABEL_23:
+    v9 = *(const char**)(v12 + 32);
+    goto LABEL_31;
+  }
+  v9 = *(const char**)(v16 + 8);
+  if (v9 != nullptr) {
+    v26 = *(const char**)(v16 + 8);
+    v27 = strchr(v26, 95);
+    if (v27 != 0) {
+      v28 = (const char*)(v27 + 1);
+    }
+    else {
+      v28 = v26;
+    }
+    if (*v28 == 62) {
+      v9 = v28 + 1;
+    }
+    else {
+      v9 = v26;
+      if (v27 != 0) {
+        v9 = (const char*)(v27 + 1);
+      }
+    }
+  }
+LABEL_31:
+  return game_anonymous_97dc00_alt1(a1, "MID_LevelUp", (char*)v9, a4);
 }
 
 #pragma GCC visibility pop

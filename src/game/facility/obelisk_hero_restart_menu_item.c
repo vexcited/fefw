@@ -55,6 +55,23 @@ void game_menu_GameMenuItem_DrawText_alt1(_QWORD*) __asm__(
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 
+extern char GameData_1a92aa6[];
+extern char GameData_1afe93a[];
+extern __int64 (*GameData_2077460[])();
+extern __int64 (*GameData_20774e0[])();
+__int64 ScoutBaseProc_f6c060(__int64, __int64*, const char*, __int64, __int64,
+                             __int64);
+char* game_util_Format_alt2(const char*, ...);
+extern char* msg_MessageManager_empty_text_;
+extern __int64 (*msg_TagSelector_vtable[])();
+__int64 snd_Fade_Destroy_Fade(_QWORD*);
+double snd_Fade_Fade_10c830(__int64, float);
+__attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, __int64, __int64,
+                                               __int64, unsigned int,
+                                               unsigned int, int, float, float);
+char* task_a4dbe0_alt1(__int64, const char*, char, void*);
+__int64 ObeliskHeroRestartMenuItem_16643a0(__int64 a1);
+
 __int64 ObeliskHeroRestartMenuItem_Unknown55(__int64 a1)
 {
   __int64 result;
@@ -350,6 +367,148 @@ game_facility_ObeliskHeroRestartMenuItem_CreateConfirmDialog_lambda0_Invoke(
     game_hub_f8a870_rt_alt1(v2, &v6_.v6);
   }
   return 4;
+}
+
+__int64 ObeliskHeroRestartMenuItem_16643a0(__int64 a1)
+{
+  // The result handle the callee writes through x8.
+  __int64 x8_handle_[2];
+  int v2;
+  __int64 v3;
+  int v4;
+  char* v8;
+  char* v9;
+  __int64 v10;
+  char* v11;
+  __int64 v12;
+  __int64 v13;
+  __int64 v14;
+  __int64 v15;
+  struct {
+    _QWORD v17[4];
+    _QWORD* v18;
+    char gap40_[8];
+    _QWORD v19[4];
+    _QWORD* v20;
+    char gap88_[16];
+    char* v21;
+    _QWORD v22[4];
+    _QWORD* v23;
+    __int64 v24;
+    __int64 v25;
+    __int64 v26;
+    __int64 v27;
+    __int64 v28;
+    __int64 v29;
+    __int64 v30;
+    __int64 v31;
+    __int64 v32;
+    __int64 v33;
+    __int64 v34;
+    __int64 v35;
+    __int64 v36;
+    char gap100_[56];
+  } f_;
+
+  snd_Fade_Fade_10c830((__int64)f_.v22, 0x0.0p+0f);
+  snd_play_ff2d0((void*)x8_handle_, (__int64)"SE_SYS_Decide_L",
+                 (__int64)"SE_SYS_Decide_L", (__int64)f_.v22, 0, 0x10001u, 0,
+                 0x0.0p+0f, 0x1.0000000000000p+0f);
+  snd_Fade_Destroy_Fade(f_.v22);
+  v2 = *(_DWORD*)(a1 + 92);
+  v3 = *(_QWORD*)(a1 + 8);
+  f_.v21 = "MID_HeroMenu_Continue_Confirm";
+  v4 = *(_DWORD*)(a1 + 84);
+  if (v4 == 0 & v2 == 3) {
+    v9 = "MCID_chapter_Ex01";
+    if (GameData_1a92aa6[0] != 0) {
+      goto LABEL_18;
+    }
+  }
+  else {
+    if (v2 != 13 | v4 != 1 || *(_BYTE*)(a1 + 83) != 7) {
+      if (v4 >= 3) {
+        v8 = game_util_Format_alt2("MCID_chapter_Sect%02d", v2);
+      }
+      else {
+        v8 = game_util_Format_alt2("MCID_chapter_%02d", v2);
+      }
+      v9 = v8;
+      if (*v8 == 0) {
+        goto LABEL_20;
+      }
+    LABEL_18:
+      f_.v24 = -1;
+      f_.v25 = -1;
+      f_.v26 = -1;
+      f_.v27 = -1;
+      v10 = *msg_MessageManager_instance__ptr[0];
+      f_.v28 = -1;
+      f_.v29 = -1;
+      f_.v30 = -1;
+      f_.v31 = -1;
+      f_.v32 = -1;
+      f_.v33 = -1;
+      f_.v34 = -1;
+      f_.v35 = -1;
+      f_.v22[0] = msg_TagSelector_vtable;
+      f_.v22[1] = 0xFFFF0001FFFF0000LL;
+      f_.v22[2] = 0xFFFF0004FFFF0002LL;
+      f_.v22[3] = 0xFFFF0006FFFF0005LL;
+      f_.v36 = 8;
+      f_.v23 = (_QWORD*)0xFFFF0008FFFF0007LL;
+      v11 = task_a4dbe0_alt1(v10, v9, 0, f_.v22);
+      goto LABEL_21;
+    }
+    v9 = "MCID_chapter_Ex02";
+    if (GameData_1afe93a[0] != 0) {
+      goto LABEL_18;
+    }
+  }
+LABEL_20:
+  v11 = msg_MessageManager_empty_text_;
+LABEL_21:
+  f_.v22[0] = GameData_2077460;
+  f_.v22[1] = a1;
+  f_.v20 = f_.v19;
+  f_.v18 = f_.v17;
+  f_.v23 = f_.v22;
+  f_.v19[0] = GameData_20774e0;
+  f_.v17[0] = GameData_20774e0;
+  v12 = ScoutBaseProc_f6c060(v3, (__int64*)&f_.v21, v11, (__int64)f_.v22,
+                             (__int64)f_.v19, (__int64)f_.v17);
+  if (f_.v18 == f_.v17) {
+    v13 = 32;
+  }
+  else {
+    if (f_.v18 == nullptr) {
+      goto LABEL_26;
+    }
+    v13 = 40;
+  }
+  (*(void (**)(__int64))(*f_.v18 + v13))((__int64)f_.v18);
+LABEL_26:
+  if (f_.v20 == f_.v19) {
+    v14 = 32;
+  }
+  else {
+    if (f_.v20 == nullptr) {
+      goto LABEL_31;
+    }
+    v14 = 40;
+  }
+  (*(void (**)(__int64))(*f_.v20 + v14))((__int64)f_.v20);
+LABEL_31:
+  if (f_.v23 == f_.v22) {
+    v15 = 32;
+    goto LABEL_35;
+  }
+  if (f_.v23 != nullptr) {
+    v15 = 40;
+  LABEL_35:
+    (*(void (**)(__int64))(*f_.v23 + v15))((__int64)f_.v23);
+  }
+  return v12;
 }
 
 #pragma GCC visibility pop

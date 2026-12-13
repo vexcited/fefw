@@ -293,7 +293,7 @@ void snd_Fade_Fade_10c830_alt2(__int64, float);
 __int64 game_menu_15bac00(__int64 a1);
 void game_menu_1608980(_QWORD* a1);
 __int64 game_menu_1649f60(__int64 a1, const char** a2);
-__int64 game_menu_164cfc0(__int64 a1, char** a2);
+
 _QWORD* game_menu_166a500(__int64 a1, char* a2, int a3, __int64 a4);
 void game_menu_169f990(__int64 a1, __int64 a2, __int64 a3, __int64 a4);
 __int64 game_menu_16a0c30(_QWORD* a1);
@@ -1171,65 +1171,6 @@ __int64 game_menu_1649f60(__int64 a1, const char** a2)
     v10 = 40;
   LABEL_19:
     (*(void (**)(__int64))(*v12_.v13 + v10))((__int64)v12_.v13);
-  }
-  return v4;
-}
-
-__int64 game_menu_164cfc0(__int64 a1, char** a2)
-{
-  __int64 v4;
-  __int64 v5;
-  __int64 v6;
-  struct {
-    _QWORD v8[4];
-    _QWORD* v9;
-    char gap40_[8];
-    char* v10[4];
-    char** v11;
-  } f_;
-
-  if (a1 == 0) {
-    return 0;
-  }
-  v4 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
-                                      1584, 16, 0);
-  f_.v10[0] = *a2;
-  GameRoutine_1647b80_alt1(v4, f_.v10);
-  *(_WORD*)(v4 + 1496) = 0;
-  *(_QWORD*)(v4 + 1520) = 0;
-  *(_QWORD*)(v4 + 1528) = 0;
-  *(_QWORD*)(v4 + 1536) = 0;
-  *(_QWORD*)v4 = game_menu_ExchangeNumDialog_vtable;
-  *(_QWORD*)(v4 + 1544) = 0;
-  *(_QWORD*)(v4 + 1552) = 0;
-  *(_QWORD*)(v4 + 1560) = 0;
-  *(_BYTE*)(v4 + 1568) = 0;
-  *(_DWORD*)(v4 + 1572) = 0;
-  *(_QWORD*)(v4 + 176) = game_menu_MenuInput_InputUnknown00_ptr_20744a0;
-  ProcInst_657850(v4, (__int64)GameData_212c730, "T", 1, a1);
-  f_.v11 = f_.v10;
-  f_.v8[0] = GameData_2074d38;
-  f_.v9 = f_.v8;
-  f_.v10[0] = (const char*)GameData_2074d38;
-  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
-      f_.v10, (_QWORD*)(v4 + 1200));
-  if (f_.v11 == f_.v10) {
-    v5 = 32;
-    goto LABEL_7;
-  }
-  if (f_.v11 != nullptr) {
-    v5 = 40;
-  LABEL_7:
-    (*(void (**)(void*)) & (*f_.v11)[v5])((void*)f_.v11);
-  }
-  if (f_.v9 == f_.v8) {
-    v6 = 32;
-    goto LABEL_12;
-  }
-  if (f_.v9 != nullptr) {
-    v6 = 40;
-  LABEL_12:
-    (*(void (**)(__int64))(*f_.v9 + v6))((__int64)f_.v9);
   }
   return v4;
 }

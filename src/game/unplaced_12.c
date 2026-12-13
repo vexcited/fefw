@@ -393,7 +393,7 @@ __attribute__((swiftcall)) void game_185a130(PSEUDO_X8 x8_, unsigned __int8 a2);
 unsigned __int128 game_18dc580(float* a1, unsigned __int8* a2, __int64* a3,
                                _DWORD* a4);
 __attribute__((swiftcall)) void game_1905b70(PSEUDO_X8 x8_);
-__int64 game_191ab90(__int64 a1, unsigned __int8* a2, _DWORD* a3);
+
 __int64 game_191bd10(__int64 result, __int64 a2);
 __int64 game_19b0cd0(__int64 a1);
 __int64 nn_os_LockMutex_alt1(__int64) __asm__("nn_os_LockMutex");
@@ -3704,132 +3704,6 @@ __attribute__((swiftcall)) void game_1905b70(PSEUDO_X8 x8_)
   _QWORD* a1 = (_QWORD*)PSEUDO_X8_VALUE(x8_);
   *a1 = 0;
   a1[1] = 0;
-}
-
-__int64 game_191ab90(__int64 a1, unsigned __int8* a2, _DWORD* a3)
-{
-  __int64 result;
-  unsigned int v7;
-  unsigned int v8;
-  unsigned int v9;
-  unsigned int v10;
-  unsigned int v11;
-  unsigned int v12;
-  unsigned int v13;
-  unsigned int v14;
-  unsigned int v15;
-  unsigned int v16;
-  int8x16_t v17;
-  float v18;
-  const char* v19;
-  __int64 v20;
-  unsigned __int64 v21;
-  unsigned __int64 v22;
-  bool v23;
-  unsigned __int64 v24;
-  unsigned __int8* v25;
-  unsigned int v26;
-  unsigned int v27;
-  unsigned int v28;
-  unsigned int v29;
-  unsigned int v30;
-  unsigned int v31;
-  unsigned int v32;
-  unsigned int v33;
-  unsigned int v34;
-  unsigned int v35;
-  unsigned int v36;
-  int8x16_t v37;
-  int8x16_t v38;
-  int8x16_t v39;
-  int8x16_t v40;
-  int8x16_t v41;
-
-  result = game_111c720(a2);
-  if ((result & 1) != 0) {
-    v7 = a3[1];
-    v8 = a3[2];
-    v9 = (unsigned __int8)*a3;
-    v10 = (unsigned __int8)BYTE1(*a3);
-    v11 = (unsigned __int8)BYTE2(*a3);
-    v12 = HIBYTE(*a3);
-    v13 = (unsigned __int8)v8;
-    v14 = BYTE1(v8);
-    v15 = BYTE2(v8);
-    v16 = HIBYTE(v8);
-    LANES128(v17).n128_f32[0] = (float)v9 / 0x1.fe00000000000p+7f;
-    LANES128(v17).n128_f32[1] = (float)v10 / 0x1.fe00000000000p+7f;
-    LANES128(v17).n128_f32[2] = (float)v11 / 0x1.fe00000000000p+7f;
-    LANES128(v17).n128_f32[3] = (float)v12 / 0x1.fe00000000000p+7f;
-    v41 = v17;
-    LANES128(v17).n128_f32[0] =
-        (float)(unsigned __int8)v7 / 0x1.fe00000000000p+7f;
-    LANES128(v17).n128_f32[1] = (float)BYTE1(v7) / 0x1.fe00000000000p+7f;
-    LANES128(v17).n128_f32[2] = (float)BYTE2(v7) / 0x1.fe00000000000p+7f;
-    LANES128(v17).n128_f32[3] = (float)HIBYTE(v7) / 0x1.fe00000000000p+7f;
-    v40 = v17;
-    spine_1917400(a1, (__int64)"_Skin", 5u, &v41, 1, 1);
-    spine_1917400(a1, (__int64)"_Lip", 4u, &v40, 1, 1);
-    v18 = (float)v13;
-    v19 = "_Hair";
-    v20 = a1;
-    v21 = 5;
-  LABEL_12:
-    LANES128(v39).n128_f32[0] = v18 / 0x1.fe00000000000p+7f;
-    LANES128(v39).n128_f32[1] = (float)v14 / 0x1.fe00000000000p+7f;
-    LANES128(v39).n128_f32[2] = (float)v15 / 0x1.fe00000000000p+7f;
-    LANES128(v39).n128_f32[3] = (float)v16 / 0x1.fe00000000000p+7f;
-    v41 = v39;
-    return spine_1917400(v20, (__int64)v19, v21, &v41, 1, 1);
-  }
-  v22 = *a2;
-  v23 = (v22 & 1) == 0;
-  if ((v22 & 1) != 0) {
-    v24 = *((_QWORD*)a2 + 1);
-  }
-  else {
-    v24 = v22 >> 1;
-  }
-  if (v24 != 0) {
-    v25 = *((unsigned __int8**)a2 + 2);
-    if (v23) {
-      v25 = a2 + 1;
-    }
-    if ((unsigned int)*v25 - 51 <= 1) {
-      v26 = a3[1];
-      v27 = (unsigned __int8)v26;
-      v28 = BYTE1(v26);
-      v29 = BYTE2(v26);
-      v30 = HIBYTE(v26);
-      v31 = a3[2];
-      v32 = (unsigned __int8)*a3;
-      v33 = (unsigned __int8)BYTE1(*a3);
-      v34 = (unsigned __int8)BYTE2(*a3);
-      v35 = HIBYTE(*a3);
-      v36 = (unsigned __int8)v31;
-      v14 = BYTE1(v31);
-      v15 = BYTE2(v31);
-      v16 = HIBYTE(v31);
-      LANES128(v37).n128_f32[0] = (float)v32 / 0x1.fe00000000000p+7f;
-      LANES128(v37).n128_f32[1] = (float)v33 / 0x1.fe00000000000p+7f;
-      LANES128(v37).n128_f32[2] = (float)v34 / 0x1.fe00000000000p+7f;
-      LANES128(v37).n128_f32[3] = (float)v35 / 0x1.fe00000000000p+7f;
-      v41 = v37;
-      spine_1917400(a1, (__int64)"_ArmyColor01", 0xCu, &v41, 1, 1);
-      LANES128(v38).n128_f32[0] = (float)v27 / 0x1.fe00000000000p+7f;
-      LANES128(v38).n128_f32[1] = (float)v28 / 0x1.fe00000000000p+7f;
-      LANES128(v38).n128_f32[2] = (float)v29 / 0x1.fe00000000000p+7f;
-      LANES128(v38).n128_f32[3] = (float)v30 / 0x1.fe00000000000p+7f;
-      v41 = v38;
-      spine_1917400(a1, (__int64)"_ArmyColor02", 0xCu, &v41, 1, 1);
-      v18 = (float)v36;
-      v19 = "_ArmyColor03";
-      v21 = 12;
-      v20 = a1;
-      goto LABEL_12;
-    }
-  }
-  return result;
 }
 
 __int64 game_191bd10(__int64 result, __int64 a2)

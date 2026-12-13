@@ -86,7 +86,7 @@ __int64 ui_1567980(__int64 result);
 __int64 ui_1567c00(__int64 result);
 void ui_1567d70(__int64 a1, char a2);
 __int64 ui_1685c40(_QWORD* a1, int* a2);
-__int64 ui_1839420(__int64 result);
+
 __int64 ui_1839980(__int64 a1, char a2);
 
 __int64 ui_1564dd0()
@@ -1343,62 +1343,6 @@ __int64 ui_1685c40(_QWORD* a1, int* a2)
     LayoutAccessor_155e830(v40, 1);
   }
   return v37;
-}
-
-__int64 ui_1839420(__int64 result)
-{
-  int v1;
-  __int64 v2;
-  const char* v3;
-  char* v4;
-  __int64* v5;
-  __int64 v6;
-  int v7;
-  const char* v8;
-  char* v9;
-  __int64* v10;
-
-  if (*(_BYTE*)(result + 215) == 1 &&
-      (*(_BYTE*)(result + 213) != 1 ||
-       *(unsigned __int8*)(result + 214) != *(unsigned __int8*)(result + 212) ||
-       *(_DWORD*)(result + 216) != *(_DWORD*)(result + 220))) {
-    v1 = *(_DWORD*)(result + 220);
-    if (v1 <= 2 && *(int*)(result + 216) <= 2) {
-      v2 = result;
-      if (*(_BYTE*)(result + 214) != 0) {
-        v3 = "Player";
-      }
-      else {
-        v3 = "Target";
-      }
-      v4 = game_util_Format(
-          "L_%s_Turn%s", v3,
-          *((_QWORD*)&GameData_20e3128 + (v1 & (unsigned int)~(v1 >> 31))));
-      v5 = LayoutAccessor_155fbe0((__int64*)(v2 + 24), v4);
-      result = GameHr_1562680((__int64)v5, "Wait", 0x1.0000000000000p+0f);
-      v6 = v2;
-      if (*(_BYTE*)(v2 + 213) == 1) {
-        v7 = *(_DWORD*)(v2 + 216) & ~(*(int*)(v2 + 216) >> 31);
-        if (*(_BYTE*)(v2 + 212) != 0) {
-          v8 = "Player";
-        }
-        else {
-          v8 = "Target";
-        }
-        if (v7 >= 2) {
-          v7 = 2;
-        }
-        v9 = game_util_Format("L_%s_Turn%s", v8,
-                              *((_QWORD*)&GameData_20e3128 + (unsigned int)v7));
-        v10 = LayoutAccessor_155fbe0((__int64*)(v2 + 24), v9);
-        result = GameHr_1562680((__int64)v10, "Disable", 0x1.0000000000000p+0f);
-        v6 = v2;
-      }
-      *(_DWORD*)(v6 + 216) = *(_DWORD*)(v6 + 220);
-      *(_WORD*)(v6 + 212) = *(_WORD*)(v6 + 214);
-    }
-  }
-  return result;
 }
 
 __int64 ui_1839980(__int64 a1, char a2)

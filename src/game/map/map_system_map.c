@@ -51,6 +51,14 @@ float ui_LayoutAccessor_SetTranslate(__int64*, __int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void game_map_1a029a0(__int64 a1, __int64 a2);
 
+__attribute__((swiftcall)) void Layout_c147c0(PSEUDO_X8, unsigned __int8*,
+                                              const char*);
+__int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
+__attribute__((swiftcall)) void MapSystemMap_1a01550(PSEUDO_X8 x8_,
+                                                     __int64 unused_int0,
+                                                     __int64 a1, char a2,
+                                                     char a3);
+
 bool MapSystemMap_Unknown8(__int64 a1, int a2, int a3)
 {
   __int64 v3;
@@ -1285,6 +1293,116 @@ LABEL_6:
     (*(void (**)(__int64))(*(_QWORD*)v4 + 16LL))(v4);
     std___1___shared_weak_count___release_weak(v4);
   }
+}
+
+__attribute__((swiftcall)) void MapSystemMap_1a01550(PSEUDO_X8 x8_,
+                                                     __int64 unused_int0,
+                                                     __int64 a1, char a2,
+                                                     char a3)
+{
+  __int64* a4 = (__int64*)PSEUDO_X8_VALUE(x8_);
+  __int64* v8;
+  char* v9;
+  int v10;
+  char* v11;
+  __int64 v12;
+  __int64 v13;
+  char* v14;
+  char* v15;
+  __int64 v16;
+  struct {
+    _QWORD v17[2];
+    char* v18;
+  } v17_;
+
+  v8 = (__int64*)fw_memory_g_heap_manager_ptr;
+  v9 = (char*)fw_memory_HeapManager_Allocate(
+      *(_QWORD*)fw_memory_g_heap_manager_ptr, 32, 16, 0);
+  v17_.v17[0] = 33;
+  v17_.v17[1] = 27;
+  v17_.v18 = v9;
+  v10 = *(unsigned __int8*)(a1 + 57);
+  strcpy(v9, "Battle_MiniMapLarge_Object_");
+  if ((unsigned int)(v10 - 4) >= 3) {
+    if (v10 == 3) {
+      if ((a2 & 1) != 0) {
+        v14 = (char*)fw_memory_HeapManager_Allocate(*v8, 40, 16, 0);
+        strcpy(v14, "Battle_MiniMapLarge_Object_Treasure");
+        *a4 = 41;
+        a4[1] = 35;
+      }
+      else {
+        v14 = (char*)fw_memory_HeapManager_Allocate(*v8, 48, 16, 0);
+        strcpy(v14, "Battle_MiniMapLarge_Object_TreasureOpened");
+        *a4 = 49;
+        a4[1] = 41;
+      }
+      a4[2] = (__int64)v14;
+      goto LABEL_25;
+    }
+    if (v10 == 7) {
+      if ((a2 & 1) == 0) {
+        goto LABEL_24;
+      }
+      v12 = fw_memory_HeapManager_Allocate(*v8, 32, 16, 0);
+      *a4 = 33;
+      a4[1] = 31;
+      a4[2] = v12;
+      v13 = 0x707261575F746365LL;
+    }
+    else {
+      if ((a3 & 1) != 0 && v10 == 10) {
+        v15 = (char*)fw_memory_HeapManager_Allocate(*v8, 40, 16, 0);
+        strcpy(v15, "Battle_MiniMapLarge_Object_Destructible");
+        *a4 = 41;
+        a4[1] = 39;
+        a4[2] = (__int64)v15;
+        goto LABEL_25;
+      }
+      if (v10 == 2) {
+        if ((a2 & 1) != 0 && *(_BYTE*)(a1 + 59) != 0) {
+          Layout_c147c0((void*)(a4), (unsigned __int8*)v17_.v17, "Device");
+          if ((v17_.v17[0] & 1) == 0) {
+            return;
+          }
+          v9 = v17_.v18;
+          if (v17_.v18 == nullptr) {
+            return;
+          }
+          goto LABEL_25;
+        }
+        goto LABEL_24;
+      }
+      if (v10 != 1) {
+      LABEL_24:
+        *(_WORD*)a4 = 0;
+        goto LABEL_25;
+      }
+      v12 = fw_memory_HeapManager_Allocate(*v8, 32, 16, 0);
+      *a4 = 33;
+      a4[1] = 31;
+      a4[2] = v12;
+      v13 = 0x726F6F445F746365LL;
+    }
+    *(_QWORD*)(v12 + 23) = v13;
+    qmemcpy((void*)v12, "Battle_MiniMapLarge_Obj", 23);
+    *(_BYTE*)(v12 + 31) = 0;
+    goto LABEL_25;
+  }
+  if ((a2 & 1) == 0) {
+    goto LABEL_24;
+  }
+  v11 = (char*)fw_memory_HeapManager_Allocate(*v8, 40, 16, 0);
+  strcpy(v11, "Battle_MiniMapLarge_Object_Cannon");
+  *a4 = 41;
+  a4[1] = 33;
+  a4[2] = (__int64)v11;
+LABEL_25:
+  v16 = 128;
+  if (*(_QWORD*)(*v8 + 200) == 0) {
+    v16 = 56;
+  }
+  nn_mem_StandardAllocator_Free(*v8 + v16, (__int64)v9);
 }
 
 #pragma GCC visibility pop

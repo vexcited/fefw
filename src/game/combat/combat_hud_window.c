@@ -68,6 +68,12 @@ __int64 __dynamic_cast_plt(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 CombatHUDWindow_fn_183e230(__int64 a1);
 __int64 CombatHUDWindow_183e8f0(__int64 a1, _BYTE* a2);
 
+extern _UNKNOWN GameData_20e3128;
+__int64 GameHr_1562680_alt1(__int64 result, const char*, float);
+__int64* LayoutAccessor_155fbe0_alt1(__int64*, const char*);
+char* game_util_Format(const char*, ...);
+__int64 CombatHUDWindow_1839420(__int64 result);
+
 __int64 CombatHudWindow_1832b70(__int64 a1, unsigned int a2, char a3)
 {
   char v3;
@@ -796,6 +802,63 @@ __int64 CombatHUDWindow_183e8f0(__int64 a1, _BYTE* a2)
     }
   }
   return v3 & 1;
+}
+
+__int64 CombatHUDWindow_1839420(__int64 result)
+{
+  int v1;
+  __int64 v2;
+  const char* v3;
+  char* v4;
+  __int64* v5;
+  __int64 v6;
+  int v7;
+  const char* v8;
+  char* v9;
+  __int64* v10;
+
+  if (*(_BYTE*)(result + 215) == 1 &&
+      (*(_BYTE*)(result + 213) != 1 ||
+       *(unsigned __int8*)(result + 214) != *(unsigned __int8*)(result + 212) ||
+       *(_DWORD*)(result + 216) != *(_DWORD*)(result + 220))) {
+    v1 = *(_DWORD*)(result + 220);
+    if (v1 <= 2 && *(int*)(result + 216) <= 2) {
+      v2 = result;
+      if (*(_BYTE*)(result + 214) != 0) {
+        v3 = "Player";
+      }
+      else {
+        v3 = "Target";
+      }
+      v4 = game_util_Format(
+          "L_%s_Turn%s", v3,
+          *((_QWORD*)&GameData_20e3128 + (v1 & (unsigned int)~(v1 >> 31))));
+      v5 = LayoutAccessor_155fbe0_alt1((__int64*)(v2 + 24), v4);
+      result = GameHr_1562680_alt1((__int64)v5, "Wait", 0x1.0000000000000p+0f);
+      v6 = v2;
+      if (*(_BYTE*)(v2 + 213) == 1) {
+        v7 = *(_DWORD*)(v2 + 216) & ~(*(int*)(v2 + 216) >> 31);
+        if (*(_BYTE*)(v2 + 212) != 0) {
+          v8 = "Player";
+        }
+        else {
+          v8 = "Target";
+        }
+        if (v7 >= 2) {
+          v7 = 2;
+        }
+        v9 = game_util_Format("L_%s_Turn%s", v8,
+                              *((_QWORD*)&GameData_20e3128 + (unsigned int)v7));
+        v10 = LayoutAccessor_155fbe0_alt1((__int64*)(v2 + 24), v9);
+        result =
+            GameHr_1562680_alt1((__int64)v10, "Disable", 0x1.0000000000000p+0f);
+        v6 = v2;
+      }
+      *(_DWORD*)(v6 + 216) = *(_DWORD*)(v6 + 220);
+      *(_WORD*)(v6 + 212) = *(_WORD*)(v6 + 214);
+    }
+  }
+  return result;
 }
 
 #pragma GCC visibility pop

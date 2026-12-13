@@ -58,6 +58,19 @@ void Util_157f4e0(__int64*, __int64, __int64);
 void MenuItemLegionName_1896ee0();
 void MenuItemSkill_1899480(__int64, unsigned int, char, char);
 __int64 MenuItemLegion_1897960(__int64 a1);
+void GameHr_157e0f0(__int64, const char*, const char*);
+__int64 GameHr_1896a00(__int64 result, _QWORD*);
+__int64* LayoutAccessor_155fbe0(__int64*, const char*);
+__attribute__((swiftcall)) void
+_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control13MenuItemSkillEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE_alt1(
+    PSEUDO_X8, __int64*, _QWORD*);
+__int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
+extern __int64 fw_memory_g_heap_manager_ptr;
+extern __int64 (*game_gameui_control_MenuItemLegionGambit_vtable[])();
+__int64 std___1___shared_weak_count___release_weak_alt2(__int64);
+__int64 std___1___shared_weak_count_lock_alt2(__int64);
+__int64 MenuItemLegion_1897520(__int64 a1);
+
 __attribute__((swiftcall)) void
 
 MenuItemLegion_18977d0(PSEUDO_X8 x8_, __int64 a1, __int64 a2, __int64 a3)
@@ -472,6 +485,154 @@ void MenuItemLegion_1897d20(__int64 a1, _QWORD** a2)
       }
     }
   }
+}
+
+__int64 MenuItemLegion_1897520(__int64 a1)
+{
+  __int64* v2;
+  __int64* v3;
+  __int64 v4;
+  __int64 v5;
+  __int64 v6;
+  __int64 v7;
+  __int64 v8;
+  const char* v9;
+  __int64 v10;
+  __int64 v11;
+  __int64 v12;
+  __int64 v13;
+  _QWORD* v14;
+  _QWORD* v15;
+  _QWORD* v16;
+  __int64 v17;
+  __int64 v18;
+  _QWORD* v19;
+  __int64 v20;
+  __int64 v21;
+  __int64 v22;
+  bool v23;
+  __int64 v24;
+  char v25;
+  struct {
+    const char* v27;
+    __int64 v28;
+  } v27_;
+  struct {
+    const char* v29;
+    __int64 v30;
+  } v29_;
+
+  v2 = LayoutAccessor_155fbe0((__int64*)(a1 + 88), "L_Legion_Gambit_Info");
+  GameHr_157e0f0((__int64)v2, "MID_BtlMenu_Gambit", "MID_Sys_Remaining");
+  v29_.v29 = "L_MenuItem_Name";
+  v29_.v30 = 15;
+  _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control13MenuItemSkillEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE_alt1(
+      (void*)(&v27_.v27), (__int64*)(a1 + 88), &v29_.v29);
+  v3 = (__int64*)fw_memory_g_heap_manager_ptr;
+  v4 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
+                                      40, 16, 0);
+  v5 = v27_.v28;
+  v6 = v4;
+  v29_.v29 = v27_.v27;
+  v29_.v30 = v27_.v28;
+  if (v27_.v28 != 0) {
+    atomic_fetch_add_explicit((atomic_ullong* volatile)(v27_.v28 + 16), 1u,
+                              memory_order_relaxed);
+    GameHr_1896a00(v4, &v29_.v29);
+    std___1___shared_weak_count___release_weak_alt2(v5);
+  }
+  else {
+    GameHr_1896a00(v4, &v29_.v29);
+  }
+  v7 = *(_QWORD*)(a1 + 1080);
+  *(_QWORD*)(a1 + 1080) = v6;
+  if (v7 != 0) {
+    (*(void (**)(__int64))(*(_QWORD*)v7 + 8LL))(v7);
+  }
+  if (v27_.v28 != 0) {
+    std___1___shared_weak_count___release_weak_alt2(v27_.v28);
+  }
+  v27_.v27 = "L_MenuItem_Gambit";
+  v27_.v28 = 17;
+  _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control13MenuItemSkillEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE_alt1(
+      (void*)(&v29_.v29), (__int64*)(a1 + 88), &v27_.v27);
+  v8 = fw_memory_HeapManager_Allocate(*v3, 40, 16, 0);
+  v9 = v29_.v29;
+  v10 = v29_.v30;
+  v11 = v8;
+  if (v29_.v30 != 0) {
+    v12 = v29_.v30;
+    atomic_fetch_add_explicit((atomic_ullong* volatile)(v29_.v30 + 16), 1u,
+                              memory_order_relaxed);
+    *(_QWORD*)(v11 + 16) = v10;
+    *(_QWORD*)v11 = game_gameui_control_MenuItemLegionGambit_vtable;
+    *(_QWORD*)(v11 + 8) = v9;
+    atomic_fetch_add_explicit((atomic_ullong* volatile)(v10 + 16), 1u,
+                              memory_order_relaxed);
+    *(_QWORD*)(v11 + 24) = 0;
+    *(_BYTE*)(v11 + 32) = 0;
+    v13 = std___1___shared_weak_count_lock_alt2(v12);
+    if (v13 != 0) {
+      v14 = *(_QWORD**)(v11 + 8);
+      if (v14 != nullptr) {
+        v15 = (_QWORD*)v14[131];
+        v16 = v14 + 130;
+        if (v15 == v14 + 130) {
+          goto LABEL_14;
+        }
+        while (v15[2] != v11) {
+          v15 = (_QWORD*)v15[1];
+          if (v15 == v16) {
+            goto LABEL_14;
+          }
+        }
+        if (v15 == v16) {
+        LABEL_14:
+          v17 = *v3;
+          v18 = v13;
+          v19 = (_QWORD*)fw_memory_HeapManager_Allocate(v17, 24, 16, 0);
+          v19[1] = v16;
+          v19[2] = v11;
+          v13 = v18;
+          v20 = v14[130];
+          *v19 = v20;
+          *(_QWORD*)(v20 + 8) = v19;
+          v14[130] = v19;
+          ++v14[132];
+        }
+      }
+      if (atomic_fetch_add((atomic_ullong* volatile)(v13 + 8),
+                           0xFFFFFFFFFFFFFFFFLL) == 0) {
+        v21 = v13;
+        (*(void (**)(__int64))(*(_QWORD*)v13 + 16LL))(v13);
+        std___1___shared_weak_count___release_weak_alt2(v21);
+      }
+    }
+    std___1___shared_weak_count___release_weak_alt2(v10);
+  }
+  else {
+    *(_QWORD*)(v8 + 16) = 0;
+    *(_QWORD*)(v8 + 24) = 0;
+    *(_BYTE*)(v8 + 32) = 0;
+    *(_QWORD*)v8 = game_gameui_control_MenuItemLegionGambit_vtable;
+    *(_QWORD*)(v8 + 8) = v9;
+  }
+  v22 = *(_QWORD*)(a1 + 1088);
+  *(_QWORD*)(a1 + 1088) = v11;
+  if (v22 != 0) {
+    (*(void (**)(__int64))(*(_QWORD*)v22 + 8LL))(v22);
+  }
+  if (v29_.v30 != 0) {
+    std___1___shared_weak_count___release_weak_alt2(v29_.v30);
+  }
+  v23 = ui_LayoutAccessor_FindPane((__int64*)(a1 + 88),
+                                   (__int64)"L_GambitRange") == 0;
+  v24 = *(_QWORD*)(a1 + 1080);
+  v25 = !v23;
+  *(_BYTE*)(a1 + 1076) = v25;
+  ((void (*)(__int64))MenuItemLegionName_1896ee0)(v24);
+  MenuItemLegionGambit_1897250(*(_QWORD*)(a1 + 1088));
+  return ui_LayoutAccessor_SetPaneVisible(a1 + 88, (__int64)"L_GambitRange", 0);
 }
 
 #pragma GCC visibility pop

@@ -352,7 +352,7 @@ __int64 game_facility_anonymous_14368c0(__int64 a1, char a2);
 
 void game_facility_anonymous_15f1810(_QWORD* a1);
 __int64 game_facility_anonymous_16bc520(__int64 a1, const char* a2, int* a3);
-__int64 game_facility_anonymous_1935e90(__int64 a1, char a2);
+
 void game_facility_anonymous_196abd0(__int64 a1, char a2);
 __int64 game_facility_anonymous_19e7820();
 extern _UNKNOWN* GameData_1f50948;
@@ -943,45 +943,6 @@ __int64 game_facility_anonymous_16bc520(__int64 a1, const char* a2, int* a3)
     *(_DWORD*)(a1 + 28) = -1;
   }
   return a1;
-}
-
-__int64 game_facility_anonymous_1935e90(__int64 a1, char a2)
-{
-  __int64 v3;
-  __int64* v4;
-  char v6;
-  struct {
-    __int64* v8;
-    __int64 v9;
-  } v8_;
-
-  LayoutAccessor_1560070((void*)(&v8_.v8), (__int64*)(a1 + 200),
-                         "L_UnitInfo00");
-  if (v8_.v9 != 0) {
-    v3 = std___1___shared_weak_count_lock(v8_.v9);
-    v4 = v8_.v8;
-    if (v8_.v9 != 0) {
-      std___1___shared_weak_count___release_weak(v8_.v9);
-    }
-    if (v3 == 0 || v4 == nullptr) {
-      v6 = 1;
-      if (v3 == 0) {
-        return ui_1567590((__int64)"ItemChange", (v6 & 1) == 0);
-      }
-    }
-    else {
-      v6 = LayoutAccessor_155ea30(v4) & (a2 ^ 1);
-    }
-    if (atomic_fetch_add((atomic_ullong* volatile)(v3 + 8),
-                         0xFFFFFFFFFFFFFFFFLL) == 0) {
-      (*(void (**)(__int64))(*(_QWORD*)v3 + 16LL))(v3);
-      std___1___shared_weak_count___release_weak(v3);
-    }
-  }
-  else {
-    v6 = 1;
-  }
-  return ui_1567590((__int64)"ItemChange", (v6 & 1) == 0);
 }
 
 void game_facility_anonymous_196abd0(__int64 a1, char a2)

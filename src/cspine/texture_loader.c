@@ -18,6 +18,14 @@ void nn_mem_StandardAllocator_Free(__int64, __int64);
 void spine_19167a0(__int64, __int64, unsigned __int64);
 void TextureLoader_Unknown2(__int64 a1, __int64 a2, __int64 a3);
 
+void GameHr_1916980(__int64*, _QWORD*);
+_QWORD* Registration_6064e0(_QWORD* result);
+void __attribute__((noreturn)) String_60a250(const char*);
+__int64 _Z15GameStub_606500v(_QWORD);
+char* cspine_1919480(__int64, __int64, unsigned __int64);
+int memcmp(__int64, __int64, unsigned __int64);
+void TextureLoader_19167a0(__int64 a1, __int64 a2, unsigned __int64 a3);
+
 void TextureLoader_Unknown2(__int64 a1, __int64 a2, __int64 a3)
 {
   char* v3;
@@ -328,6 +336,121 @@ LABEL_58:
     }
     nn_mem_StandardAllocator_Free(*(_QWORD*)fw_memory_g_heap_manager_ptr + v49,
                                   (__int64)f_.v57);
+  }
+}
+
+void TextureLoader_19167a0(__int64 a1, __int64 a2, unsigned __int64 a3)
+{
+  __int64 v5;
+  __int64 v6;
+  int v7;
+  int v8;
+  __int64 v9;
+  unsigned __int64 v10;
+  __int64* v11;
+  __int64* v12;
+  __int64* v13;
+  unsigned __int64 v14;
+  unsigned __int64 v15;
+  __int64 v16;
+  unsigned __int64 v17;
+  unsigned __int64 v18;
+  __int64 v19;
+  __int64 v20;
+  __int64 v21;
+  __int64 v22;
+  __int64 v23;
+  __int64 v24;
+  __int64 v25;
+  __int64 v26;
+  __int64 v27;
+  __int64 v28;
+
+  if (a3 != 0) {
+    v5 = a2 - 1;
+    v6 = a3;
+    while (v6 != 0) {
+      v7 = *(unsigned __int8*)(v5 + v6--);
+      if (v7 == 47) {
+        if (v6 != -1) {
+          goto LABEL_11;
+        }
+        break;
+      }
+    }
+    v6 = a3;
+    while (v6 != 0) {
+      v8 = *(unsigned __int8*)(v5 + v6--);
+      if (v8 == 92) {
+        goto LABEL_11;
+      }
+    }
+  }
+  v6 = -1;
+LABEL_11:
+  v9 = v6 + 1;
+  v10 = a3 - (v6 + 1);
+  if (a3 < v6 + 1) {
+    String_60a250("string_view::substr");
+  }
+  v12 = *(__int64**)(a1 + 128);
+  v13 = *(__int64**)(a1 + 136);
+  v11 = (__int64*)(a1 + 128);
+  v14 = a3 - v6;
+  if (v10 >= v14) {
+    v15 = v14;
+  }
+  else {
+    v15 = v10;
+  }
+  while (v12 != v13) {
+    v16 = *v12;
+    v17 = *(unsigned __int8*)(*v12 + 96);
+    v18 = *(_QWORD*)(*v12 + 104);
+    if ((v17 & 1) == 0) {
+      v18 = v17 >> 1;
+    }
+    if (v15 == v18) {
+      v19 = v16 + 97;
+      v20 = *(_QWORD*)(v16 + 112);
+      v21 = (v17 & 1) != 0 ? v20 : v19;
+      if (memcmp(a2 + v9, v21, v15) == 0) {
+        return;
+      }
+    }
+    ++v12;
+  }
+  v22 = fw_memory_g_heap_manager_ptr;
+  v23 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
+                                       128, 16, 0);
+  *(_QWORD*)v23 = 0;
+  *(_QWORD*)(v23 + 8) = 0;
+  Registration_6064e0((_QWORD*)(v23 + 16));
+  *(_WORD*)(v23 + 96) = 0;
+  *(_WORD*)(v23 + 120) = 0;
+  v28 = v23;
+  *(_QWORD*)(v23 + 88) = -1;
+  cspine_1919480(v23, a2, a3);
+  GameHr_1916980(v11, &v28);
+  v24 = v28;
+  v28 = 0;
+  if (v24 != 0) {
+    if ((*(_BYTE*)(v24 + 96) & 1) != 0) {
+      v25 = *(_QWORD*)(v24 + 112);
+      if (v25 != 0) {
+        v26 = 128;
+        if (*(_QWORD*)(*(_QWORD*)v22 + 200LL) == 0) {
+          v26 = 56;
+        }
+        nn_mem_StandardAllocator_Free(*(_QWORD*)v22 + v26, v25);
+      }
+    }
+    _Z15GameStub_606500v(v24 + 16);
+    v27 = 128;
+    if (*(_QWORD*)(*(_QWORD*)v22 + 200LL) == 0) {
+      v27 = 56;
+    }
+    nn_mem_StandardAllocator_Free(*(_QWORD*)v22 + v27, v24);
   }
 }
 
