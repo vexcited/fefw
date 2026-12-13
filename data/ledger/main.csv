@@ -67463,7 +67463,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1575f30,368,verified,src/game/unnamed/b020_2.c,GameHr_1575f30
 15760a0,324,verified,src/game/gameui/util.c,Util_15760a0
 15761f0,636,verified,src/game/gameui/util.c,Util_15761f0
-1576480,5808,verified,src/game/gameui/util.c,Util_1576480
+1576480,7928,verified,src/game/gameui/util.c,Util_1576480
 1578f20,792,disputed,src/game/gameui/util.c,Util_1578f20
 15792c0,2000,verified,src/game/gameui/util.c,Util_15792c0
 1579aa0,568,verified,src/game/unnamed/b020_1.c,GameHr_1579aa0
@@ -67501,7 +67501,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 157ee20,288,verified,src/game/gameui/util.c,Util_157ee20
 157ef40,1152,verified,src/game/gameui/util.c,game_gameui_Util_SetSkillInfo
 157f3e0,228,verified,src/game/gameui/util.c,Util_157f3e0
-157f4e0,800,verified,src/game/gameui/util.c,Util_157f4e0
+157f4e0,5268,verified,src/game/gameui/util.c,Util_157f4e0
 1580a10,480,verified,src/game/gameui/util.c,Util_1580a10
 1580bf0,1124,verified,src/game/gameui/util.c,Util_1580bf0
 1581060,1248,verified,src/game/gameui/util.c,Util_1581060
