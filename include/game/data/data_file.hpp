@@ -179,6 +179,10 @@ inline constexpr bool kInlineDataRef = false;
 template<typename T>
 inline constexpr bool kInlineAssign = true;
 
+// Link time optimization inlined the temporary map insert except when shared.
+template<typename T>
+inline constexpr bool kInlineFirstEmplace = true;
+
 // A row referenced by name, looked up once the target file is loaded.
 template<typename T>
 class DataRef {
@@ -668,7 +672,12 @@ public:
 
         for (T* item : items_) {
           if (!first.contains(item->key)) {
-            first.emplace(item->key, Local<T*>{item});
+            if constexpr (kInlineFirstEmplace<T>) {
+              first.emplace(item->key, Local<T*>{item});
+            }
+            else {
+              first.emplace(item->key, item);
+            }
           }
         }
 

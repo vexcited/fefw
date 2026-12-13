@@ -413,6 +413,9 @@ struct GmapSpotGroupData : Data {
 
 static_assert(sizeof(GmapSpotGroupData) == 0x40);
 
+template<>
+inline constexpr bool kInlineFirstEmplace<GmapSpotGroupData> = false;
+
 struct GmapMiasmaData : Data {
   void Build() {
     gmap_troop_38.Resolve();
@@ -2340,6 +2343,9 @@ struct AchieveInfoData : DataState<AchieveInfoDataState> {
 
 static_assert(sizeof(AchieveInfoData) == 0x68);
 
+template<>
+inline constexpr bool kInlineFirstEmplace<AchieveInfoData> = false;
+
 // The first row of each table is zero, the others are the tables of the row.
 struct RideDataState {
   [[gnu::always_inline]] ~RideDataState() = default;
@@ -3198,6 +3204,9 @@ struct VariableData : DataState<VariableDataState> {
 };
 
 static_assert(sizeof(VariableData) == 0x68);
+
+template<>
+inline constexpr bool kInlineFirstEmplace<VariableData> = false;
 
 extern const char* g_camera_work_default;
 [[gnu::visibility("default")]] extern const char* const
