@@ -3,7 +3,8 @@
 #pragma GCC visibility push(hidden)
 
 __int64 ActionWaitAttack_10d49d0(_QWORD);
-__int64 GameRoutine_1495240(void);
+__int64
+game_facility_IProcFacilitySceneCombat_CopyCombatCameraProperty_1495240(void);
 extern __int64 GameData_21ec7b0;
 extern __int64 game_ProcGameSkipView_instance_;
 __int64 IProcFacilitySceneCombat_14951c0();
@@ -37,7 +38,8 @@ __int64 IProcFacilitySceneCombat_14951c0()
   __int64 v1;
   __int64 v2;
 
-  result = GameRoutine_1495240();
+  result =
+      game_facility_IProcFacilitySceneCombat_CopyCombatCameraProperty_1495240();
   if (GameData_21ec7b0 != 0) {
     v1 = *(_QWORD*)(GameData_21ec7b0 + 8);
     if (v1 != 0 && (*(_BYTE*)(v1 + 113) & 8) != 0 &&

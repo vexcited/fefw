@@ -18,7 +18,7 @@ game_facility_StableSceneDiff_SetCamera_lambda0_Invoke_alt1(__int64 a1) __asm__(
 __attribute__((swiftcall)) void ProcStableScene_1955550(PSEUDO_X8, __int64);
 __int64 GameHr_1389160(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_19513c0(_QWORD);
-__int64 GameRoutine_60a020(_QWORD, _QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 __int64 GameHr_a0d9a0(_QWORD);
 __int64 SceneManager_138a920(_QWORD, _QWORD);
 __int64 SceneManager_138c000(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -33,8 +33,8 @@ extern char GameData_1aff162[];
 __int64 game_facility_StableSceneDiff_Initialize_lambda0_Invoke_alt1(
     __int64
         a1) __asm__("game_facility_StableSceneDiff_Initialize_lambda0_Invoke");
-__int64 GameRoutine_60a020_alt1(__int64,
-                                const char*) __asm__("GameRoutine_60a020");
+__int64 fw_text_String_Assign_terminated_text_alt1(
+    __int64, const char*) __asm__("fw_text_String_Assign_terminated_text");
 __int64 SceneManager_138a920_alt1(__int64,
                                   __int64) __asm__("SceneManager_138a920");
 __int64 SceneManager_138c000_alt1(_QWORD*, unsigned __int8*, __int64,
@@ -562,7 +562,7 @@ void game_facility_StableSceneDiff_Initialize_lambda0_Invoke(__int64 a1)
                             32LL)]),
   v6 = COERCE_AS(__typeof__(v6),
                  PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  GameRoutine_60a020_alt1((__int64)&v30_.v32, v11),
+  fw_text_String_Assign_terminated_text_alt1((__int64)&v30_.v32, v11),
       v6 = COERCE_AS(__typeof__(v6),
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   v12 = *v5;
@@ -644,7 +644,7 @@ LABEL_31:
                             32LL)]),
   v6 = COERCE_AS(__typeof__(v6),
                  PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  GameRoutine_60a020_alt1((__int64)&v30_.v32, v22),
+  fw_text_String_Assign_terminated_text_alt1((__int64)&v30_.v32, v22),
       v6 = COERCE_AS(__typeof__(v6),
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   v23 = *v5;

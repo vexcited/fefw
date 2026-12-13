@@ -5,7 +5,7 @@
 __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
         _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_60a020(_QWORD, _QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 __int64 GameHr_975940(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_util_Format(const char*, ...);
@@ -74,11 +74,11 @@ unsigned __int64 Manager_6326c0(__int64*, __int64);
 void SceneTalk_1497180_alt1(_DWORD*, __int64, unsigned __int64, __int64,
                             __int64, unsigned __int64,
                             unsigned int) __asm__("SceneTalk_1497180");
-void __attribute__((noreturn)) GameRoutine_14984e0();
+void __attribute__((noreturn)) std_vector_throw_out_of_range();
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
-void __attribute__((noreturn)) GameRoutine_6e5a20();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __attribute__((noreturn)) String_60a1d0_alt1() __asm__("String_60a1d0");
 __n128 game_facility_SceneTalk_Args_Args_alt1(
     unsigned __int8* a1, __int64 a2, unsigned __int64 a3,
@@ -641,7 +641,7 @@ void game_facility_SceneTalk_Args_Args(unsigned __int8* a1, __int64 a2,
         }
       }
     }
-    GameRoutine_14984e0(),
+    std_vector_throw_out_of_range(),
         v55 = COERCE_AS(__typeof__(v55),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   }
@@ -1069,7 +1069,7 @@ __attribute__((swiftcall)) void SceneTalk_1497520(PSEUDO_X8 x8_, __int64 a1,
       v27 = ((__int64)v23 - v22) >> 2;
       v28 = v27 + 1;
       if ((unsigned __int64)(v27 + 1) >> 62 != 0) {
-        GameRoutine_6e5a20();
+        std_vector_throw_length_error();
       }
       if ((__int64)(v24 - v22) >> 1 > v28) {
         v28 = (__int64)(v24 - v22) >> 1;
@@ -1878,7 +1878,7 @@ __int64 game_facility_SceneTalk_Args_Args_lambda0_Invoke(__int64 result,
             if ((unsigned __int8*)v12 == v11 || v12 - (_QWORD)v7 == -1) {
               return result;
             }
-            return GameRoutine_60a020(v3, v5);
+            return fw_text_String_Assign_terminated_text(v3, v5);
           }
           result = v12 + 1;
           v8 = (__int64)&v11[-v12 - 1];
@@ -1886,7 +1886,7 @@ __int64 game_facility_SceneTalk_Args_Args_lambda0_Invoke(__int64 result,
       }
     }
     else {
-      return GameRoutine_60a020(v3, v5);
+      return fw_text_String_Assign_terminated_text(v3, v5);
     }
   }
   return result;

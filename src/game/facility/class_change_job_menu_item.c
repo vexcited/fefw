@@ -19,10 +19,12 @@ extern __int64 GameData_21f3ff8;
 extern __int64 game_facility_FacilityView_instance_;
 __int64 ClassChangeJobMenuItem_16b3c70(__int64 a1);
 bool ClassChangeJobMenuItem_IsActive(__int64 a1);
-__attribute__((swiftcall)) void
-GameRoutine_1587740_alt1(PSEUDO_X8, __int64*, __int64*) __asm__(
-    "_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control7JobIconEEENSt3__"
-    "18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE");
+__attribute__((swiftcall)) void std_weak_ptr_ui_LayoutAccessor_GetControl_alt1(
+    PSEUDO_X8, __int64*,
+    __int64*) __asm__("_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control"
+                      "7JobIconEEENSt3__"
+                      "18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_"
+                      "traitsIcEEEE");
 __int64 GameHr_1562680(__int64 result, const char*, float);
 __int64 GameRoutine_157ac20_alt1(__int64*, __int64, char,
                                  char) __asm__("GameHr_157ac20");
@@ -70,7 +72,8 @@ __int64 ClassChangeJobMenuItem_DrawText(_QWORD* a1)
                                               v5);
         v10[0] = (__int64)"L_JobIcon";
         v10[1] = 9;
-        GameRoutine_1587740_alt1((void*)(&v11_.v11), v3, v10);
+        std_weak_ptr_ui_LayoutAccessor_GetControl_alt1((void*)(&v11_.v11), v3,
+                                                       v10);
         result = v11_.v12;
         if (v11_.v12 != 0) {
           v7 = std___1___shared_weak_count_lock_alt1(v11_.v12);

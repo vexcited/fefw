@@ -26,12 +26,12 @@ extern __int64 (
         [])();
 extern __int64 (*game_gameui_control_BattleInfoSkillList_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_18b6f90(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __attribute__((swiftcall)) void BattleInfoSkillList_18b66c0_alt1(
     PSEUDO_X8 x8_, __int64 a1) __asm__("BattleInfoSkillList_18b66c0");
-__attribute__((swiftcall)) void GameRoutine_15abc70_alt1(
+__attribute__((swiftcall)) void std_weak_ptr_ui_Layout_GetControl_alt1(
     PSEUDO_X8, __int64,
     __int64) __asm__("_ZN2ui6Layout10GetControlIN4game6gameui7control9IconSkill"
                      "EEENSt3__18weak_ptrIT_EEPN2nn4ui2d4PaneE");
@@ -53,8 +53,8 @@ const char* GameRoutine_576740_alt1(__int64,
 const char* Pane_58fac0_alt1(__int64, const char*) __asm__("Pane_58fac0");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void __attribute__((noreturn))
-GameRoutine_18b6f90_alt1() __asm__("GameRoutine_18b6f90");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -150,8 +150,8 @@ BattleInfoSkillList_18b66c0(PSEUDO_X8 x8_, __int64 a1, __int64 a2, __int64 a3)
     v48 = (__int64*)(v7 + 1064);
     v14 = (__int64*)fw_memory_g_heap_manager_ptr;
     do {
-      GameRoutine_15abc70_alt1((void*)((__int64*)&v49_.v49),
-                               *(_QWORD*)(v7 + 104), v11 - 216);
+      std_weak_ptr_ui_Layout_GetControl_alt1((void*)((__int64*)&v49_.v49),
+                                             *(_QWORD*)(v7 + 104), v11 - 216);
       if (v49_.v50 != 0) {
         v15 = std___1___shared_weak_count_lock_alt1(v49_.v50);
         v16 = v49_.v49;
@@ -225,7 +225,7 @@ BattleInfoSkillList_18b66c0(PSEUDO_X8 x8_, __int64 a1, __int64 a2, __int64 a3)
           v31 = v30 >> 4;
           v32 = (v30 >> 4) + 1;
           if (v32 >> 60 != 0) {
-            GameRoutine_18b6f90_alt1();
+            std_vector_throw_length_error_alt1();
           }
           v33 = v27 - v29;
           if (v33 >> 3 > v32) {
@@ -238,7 +238,7 @@ BattleInfoSkillList_18b66c0(PSEUDO_X8 x8_, __int64 a1, __int64 a2, __int64 a3)
             v34 = v32;
           }
           if (v34 >> 60 != 0) {
-            GameRoutine_60a210_alt1();
+            std_throw_bad_array_new_length_alt1();
           }
           v35 = fw_memory_HeapManager_Allocate_alt1(*v14, 16 * v34, 16, 0);
           v36 = (_QWORD*)(v35 + v30);

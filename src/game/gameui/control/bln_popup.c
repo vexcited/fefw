@@ -70,8 +70,8 @@ float32x4_t*
 GameRoutine_156c240_alt1(float32x4_t* result) __asm__("game_156c240");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
-void GameRoutine_190a0c0_alt1(float*, __int64, float*, _QWORD*,
-                              __int64) __asm__("ui_text_190a0c0");
+void ui_text_190a0c0_rt_alt1(float*, __int64, float*, _QWORD*,
+                             __int64) __asm__("ui_text_190a0c0");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -273,8 +273,7 @@ void BlnPopup_19f1f60(__int64 a1)
         goto LABEL_24;
       }
     }
-    GameRoutine_190a0c0_alt1((float*)&v34_.v34, (__int64)&v42, &v41, v8,
-                             v8[27]);
+    ui_text_190a0c0_rt_alt1((float*)&v34_.v34, (__int64)&v42, &v41, v8, v8[27]);
     v14 = *((_BYTE*)v8 + 88) | 0x10;
     v8[10] = v42;
     *((_BYTE*)v8 + 88) = v14;
@@ -341,8 +340,8 @@ LABEL_24:
     } while (v24 != v11 && v24 != nullptr);
     if (v20 != nullptr && v24 != nullptr) {
     LABEL_44:
-      GameRoutine_190a0c0_alt1((float*)&v34_.v34, (__int64)&v42, &v41, v23,
-                               v23[27]);
+      ui_text_190a0c0_rt_alt1((float*)&v34_.v34, (__int64)&v42, &v41, v23,
+                              v23[27]);
       v26 = *((_BYTE*)v23 + 88) | 0x10;
       v23[10] = v42;
       *((_BYTE*)v23 + 88) = v26;

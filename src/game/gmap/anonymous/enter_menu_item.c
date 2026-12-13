@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_60a020(_QWORD, _QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 __int64 EnterMenuItem_131e070(__int64 a1, __int64 a2);
 __int64 GameHr_d5d770(_QWORD, _QWORD);
 __int64 game_dbced0(_QWORD, _QWORD);
@@ -59,10 +59,10 @@ __int64 EnterMenuItem_131e070(__int64 a1, __int64 a2)
 
   result = (*(__int64 (**)(__int64))(*(_QWORD*)a1 + 592LL))(a1);
   if (result != 0) {
-    GameRoutine_60a020(a2 + 8, result);
+    fw_text_String_Assign_terminated_text(a2 + 8, result);
     result = (*(__int64 (**)(__int64))(*(_QWORD*)a1 + 600LL))(a1);
     if (result != 0) {
-      return GameRoutine_60a020(a2 + 32, result);
+      return fw_text_String_Assign_terminated_text(a2 + 32, result);
     }
   }
   return result;

@@ -56,7 +56,7 @@ __n128 nn_mem_StandardAllocator_Free_alt1(_QWORD) __asm__(
 extern _UNKNOWN GameData_1aa5cc9;
 extern __int64* GameData_212c780;
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_892740();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 __n128 GameGmapData_13602c0_alt1(__int64 a1,
                                  __n128 a2) __asm__("GameGmapData_13602c0");
 _DWORD* MiasmaManager_14aa1a0_alt1(_DWORD* result,
@@ -392,7 +392,7 @@ __int64 GameGmapData_13602c0(__int64 a1)
           v10 = (__int64)&v5[-v24_.v24] >> 3;
           v11 = v10 + 1;
           if ((unsigned __int64)(v10 + 1) >> 61 != 0) {
-            GameRoutine_892740();
+            std_vector_throw_length_error();
           }
           v12 = v24_.v26 - v24_.v24;
           if ((__int64)(v24_.v26 - v24_.v24) >> 2 > v11) {

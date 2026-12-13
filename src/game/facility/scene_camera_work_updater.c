@@ -98,7 +98,7 @@ float game_facility_144f680_alt1(float32x4_t*,
                                  __int64) __asm__("game_facility_144f680");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
-void GameRoutine_b3aee0_alt1(float32x4_t*) __asm__("gfx_render_b3aee0");
+void gfx_render_b3aee0_rt_alt1(float32x4_t*) __asm__("gfx_render_b3aee0");
 void SceneCameraWorkUpdater_14531a0_alt2(__int64, __int64) __asm__(
     "SceneCameraWorkUpdater_14531a0");
 void SceneCameraWorkUpdater_1453690_alt2(

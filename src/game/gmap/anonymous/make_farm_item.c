@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_60a020(_QWORD, _QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 __int64 GameHr_715440(_QWORD);
 __int64 Impl_13261c0(_QWORD);
 __int64 game_gmap_MakeFarmMenu_CreateBind(_QWORD, _QWORD);
@@ -177,9 +177,9 @@ __int64 MakeFarmItem_Unknown70(_WORD* a1, __int64 a2)
   unsigned int v30;
 
   v4 = (*(__int64 (**)(_WORD*))(*(_QWORD*)a1 + 592LL))(a1);
-  v5 = GameRoutine_60a020(a2 + 8, v4);
+  v5 = fw_text_String_Assign_terminated_text(a2 + 8, v4);
   if ((a1[42] & 0x80) != 0) {
-    v5 = GameRoutine_60a020(
+    v5 = fw_text_String_Assign_terminated_text(
         a2 + 32, *(_QWORD*)game_menu_g_mid_cause_shortage_material_ptr[0]);
   }
   v6 = game_gmap_SpotAttachmentFarm_GetGrowthData(v5);

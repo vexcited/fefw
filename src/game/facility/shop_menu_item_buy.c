@@ -53,7 +53,7 @@ extern __int64 (*GameData_20f38c8[])();
 extern _UNALIGNED_INT64 GameData_21caa2c;
 extern __int64 GameData_21f61c0;
 extern __int64* GameData_212e000[10];
-void __attribute__((noreturn)) GameRoutine_8a54f0(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 _QWORD* game_facility_ShopMenuItem_Buy_OnDialogYes_lambda0_Clone(__int64 a1);
 __int64
 game_facility_ShopMenuItem_Buy_OnDialogYes_lambda0_CloneInto(__int64 result,
@@ -92,10 +92,9 @@ __int64 ShopMenuItem_Buy_Unknown2(__int64 a1);
 __int64 ShopMenuItem_Buy_Unknown77(__int64* a1, __int64 a2, __int64 a3);
 _QWORD* ObeliskDestinyMenuItem_1a06060_alt1(_QWORD* result, int*, char) __asm__(
     "ObeliskDestinyMenuItem_1a06060");
-__int64
-GameRoutine_930b90_alt1(__int64,
-                        __int64) __asm__("_ZN4game4Unit9VariablesaSERKS1_");
-void GameRoutine_6e3b50_alt1(__int64, _QWORD*) __asm__(
+__int64 game_Unit_Variables_op_assign_alt1(__int64, __int64) __asm__(
+    "_ZN4game4Unit9VariablesaSERKS1_");
+void std_tree_destroy_alt1(__int64, _QWORD*) __asm__(
     "_ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_"
     "4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_"
     "nodeIS2_PvEE");
@@ -108,7 +107,7 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 void ShopMenuItem_Trade_1867b40(__int64, __int64);
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void ShopMenuItem_Buy_Unknown78(__int64 a1, __int64* a2);
 __attribute__((swiftcall)) void game_UnitUtil_UniqueMap_Commit_89abc0_alt1(
@@ -1111,7 +1110,7 @@ void ShopMenuItem_Buy_Unknown78(__int64 a1, __int64* a2)
           }
         }
       LABEL_64:
-        GameRoutine_60a310_alt1();
+        std_throw_bad_function_call_alt1();
       }
     LABEL_21:
       if (v55_.v57 != 0) {
@@ -1198,7 +1197,8 @@ LABEL_37:
   v40_.v48 = nullptr;
   v40_.v43 = &v40_.v44;
   v40_.v44 = nullptr;
-  GameRoutine_930b90_alt1((__int64)&v40_.v41, (__int64)GameData_212c8b0[0]);
+  game_Unit_Variables_op_assign_alt1((__int64)&v40_.v41,
+                                     (__int64)GameData_212c8b0[0]);
   v40_.v49 = 0;
   v40_.v50 = v34;
   v40_.v51 = 0;
@@ -1212,7 +1212,7 @@ LABEL_37:
   else {
     LOWORD(v40_.v46) = 0;
   }
-  GameRoutine_6e3b50_alt1((__int64)&v40_.v43, v40_.v44);
+  std_tree_destroy_alt1((__int64)&v40_.v43, v40_.v44);
   v40_.v44 = nullptr;
   v40_.v45 = 0;
   v40_.v43 = &v40_.v44;
@@ -1231,7 +1231,7 @@ LABEL_37:
   else {
     v38 = nullptr;
   }
-  GameRoutine_6e3b50_alt1((__int64)&v40_.v43, v38);
+  std_tree_destroy_alt1((__int64)&v40_.v43, v38);
 }
 
 _QWORD* game_facility_ShopMenuItem_Buy_OnDialogYes_lambda0_Clone(__int64 a1)
@@ -1262,7 +1262,7 @@ _QWORD* game_facility_ShopMenuItem_Buy_OnDialogYes_lambda0_Clone(__int64 a1)
   v8 = v6 - v7;
   if (v6 != v7) {
     if (v8 < 0) {
-      GameRoutine_8a54f0();
+      std_vector_throw_length_error();
     }
     v9 = fw_memory_HeapManager_Allocate(*v2, v6 - v7, 16, 0);
     v10 = v9 + v8;
@@ -1300,7 +1300,7 @@ game_facility_ShopMenuItem_Buy_OnDialogYes_lambda0_CloneInto(__int64 result,
   v6 = v4 - v5;
   if (v4 != v5) {
     if (v6 < 0) {
-      GameRoutine_8a54f0();
+      std_vector_throw_length_error();
     }
     v8 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                         v4 - v5, 16, 0);
@@ -1401,7 +1401,7 @@ _QWORD* game_facility_ShopMenuItem_Buy_OnDialogYes_lambda2_Clone(__int64 a1)
   v8 = v6 - v7;
   if (v6 != v7) {
     if (v8 < 0) {
-      GameRoutine_8a54f0();
+      std_vector_throw_length_error();
     }
     v9 = fw_memory_HeapManager_Allocate(*v2, v6 - v7, 16, 0);
     v10 = v9 + v8;
@@ -1439,7 +1439,7 @@ game_facility_ShopMenuItem_Buy_OnDialogYes_lambda2_CloneInto(__int64 result,
   v6 = v4 - v5;
   if (v4 != v5) {
     if (v6 < 0) {
-      GameRoutine_8a54f0();
+      std_vector_throw_length_error();
     }
     v8 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                         v4 - v5, 16, 0);
@@ -1615,7 +1615,8 @@ void game_facility_ShopMenuItem_Buy_OnOpenDialog_lambda0_Invoke(__int64 a1,
   v8_.v18 = nullptr;
   v8_.v13 = &v8_.v14;
   v8_.v14 = nullptr;
-  GameRoutine_930b90_alt1((__int64)&v8_.v11, (__int64)GameData_212c8b0[0]);
+  game_Unit_Variables_op_assign_alt1((__int64)&v8_.v11,
+                                     (__int64)GameData_212c8b0[0]);
   v8_.v19 = 0;
   v8_.v20 = v3;
   v8_.v21 = -1;
@@ -1629,7 +1630,7 @@ void game_facility_ShopMenuItem_Buy_OnOpenDialog_lambda0_Invoke(__int64 a1,
   else {
     LOWORD(v8_.v16) = 0;
   }
-  GameRoutine_6e3b50_alt1((__int64)&v8_.v13, v8_.v14);
+  std_tree_destroy_alt1((__int64)&v8_.v13, v8_.v14);
   v8_.v14 = nullptr;
   v8_.v15 = 0;
   v8_.v13 = &v8_.v14;
@@ -1648,7 +1649,7 @@ void game_facility_ShopMenuItem_Buy_OnOpenDialog_lambda0_Invoke(__int64 a1,
   else {
     v6 = nullptr;
   }
-  GameRoutine_6e3b50_alt1((__int64)&v8_.v13, v6);
+  std_tree_destroy_alt1((__int64)&v8_.v13, v6);
 }
 
 #pragma GCC visibility pop

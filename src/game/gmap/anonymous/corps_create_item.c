@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_60a020(_QWORD, _QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 __int64 ProcInst_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_ProcInst_Register(_QWORD);
@@ -104,10 +104,10 @@ __int64 CorpsCreateItem_Unknown70(_DWORD* a1, __int64 a2)
 
   result = (*(__int64 (**)(_DWORD*))(*(_QWORD*)a1 + 592LL))(a1);
   if (result != 0) {
-    GameRoutine_60a020(a2 + 8, result);
+    fw_text_String_Assign_terminated_text(a2 + 8, result);
     result = (*(__int64 (**)(_DWORD*))(*(_QWORD*)a1 + 600LL))(a1);
     if (result != 0) {
-      result = GameRoutine_60a020(a2 + 32, result);
+      result = fw_text_String_Assign_terminated_text(a2 + 32, result);
     }
   }
   *(_DWORD*)(a2 + 72) = a1[23] - a1[22];

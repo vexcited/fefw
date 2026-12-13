@@ -29,8 +29,8 @@ game_facility_SkillReinforceSceneDiff_LoadCharacter_Educate_lambda2_Invoke(
 _QWORD*
 _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj44EEEEE4swapB8nn210108ERS7_(
     _QWORD* result, _QWORD*);
-_QWORD* GameRoutine_1413d00(float*, unsigned __int8*, __int64, __int64**,
-                            __int64*);
+_QWORD* DiningSceneDiff_1413d00_rt(float*, unsigned __int8*, __int64, __int64**,
+                                   __int64*);
 _QWORD* SceneManager_138a920(__int64, __int64);
 __attribute__((swiftcall)) void
 SceneCharacterAppearance_140f320(PSEUDO_X8, __int64, __int64);
@@ -38,7 +38,7 @@ __attribute__((swiftcall)) void
 SceneCharacterAppearance_140fb60(PSEUDO_X8, _QWORD*, __int64);
 __attribute__((swiftcall)) void game_facility_anonymous_1475e80(PSEUDO_X8,
                                                                 __int64);
-__int64 GameRoutine_60a020(__int64, __int64);
+__int64 fw_text_String_Assign_terminated_text(__int64, __int64);
 __int64 GameHr_94cee0();
 __int64 SceneManager_138c000(_QWORD*, __int64*, __int64, __int64*);
 __int64 SceneManager_138c360(_QWORD*, __int64*, __int64*, __int64*);
@@ -100,8 +100,8 @@ __attribute__((swiftcall)) void SceneCharacterAppearance_140f320_alt1(
     PSEUDO_X8, __int64*, __int64) __asm__("SceneCharacterAppearance_140f320");
 __attribute__((swiftcall)) void SceneCharacterAppearance_140fb60_alt1(
     PSEUDO_X8, __int64*, __int64) __asm__("SceneCharacterAppearance_140fb60");
-__int64 GameRoutine_60a020_alt1(__int64,
-                                const char*) __asm__("GameRoutine_60a020");
+__int64 fw_text_String_Assign_terminated_text_alt1(
+    __int64, const char*) __asm__("fw_text_String_Assign_terminated_text");
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
@@ -710,7 +710,8 @@ void game_facility_SkillReinforceSceneDiff_LoadCharacter_Reinforce(__int64 a1)
                                         v5);
   v29[0] = v38_.v38;
   v29[1] = v38_.v39;
-  GameRoutine_60a020_alt1((__int64)&v30_.v30, (const char*)&GameData_1ab17e0);
+  fw_text_String_Assign_terminated_text_alt1((__int64)&v30_.v30,
+                                             (const char*)&GameData_1ab17e0);
   v38_.v41 = &v38_.v38;
   v38_.v38 = (__int64)GameData_20420e8;
   v32_.v35 |= 2u;
@@ -787,7 +788,8 @@ LABEL_22:
                                         (__int64)&GameData_1aa5f37);
   v29[0] = v38_.v38;
   v29[1] = v38_.v39;
-  GameRoutine_60a020_alt1((__int64)&v30_.v30, (const char*)&GameData_1aa9e97);
+  fw_text_String_Assign_terminated_text_alt1((__int64)&v30_.v30,
+                                             (const char*)&GameData_1aa9e97);
   v38_.v41 = &v38_.v38;
   v38_.v38 = (__int64)GameData_2042168;
   _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj44EEEEE4swapB8nn210108ERS7_(

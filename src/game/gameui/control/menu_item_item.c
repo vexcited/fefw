@@ -104,13 +104,13 @@ ui_LayoutAccessor_FindPane_alt1(__int64*,
 __int64 ui_LayoutAccessor_SetPaneVisible_alt1(
     __int64 result, __int64, char) __asm__("ui_LayoutAccessor_SetPaneVisible");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
-void GameRoutine_1563f90_alt1(__int64, __int64) __asm__(
+void std_tree_destroy_alt1(__int64, __int64) __asm__(
     "_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_"
     "traitsIcEENS_9allocatorIcEEEENS_10shared_"
     "ptrIN2ui14LayoutAccessor9AnimationEEEEENS_19__map_value_compareIS7_NS_"
     "4pairIKS7_SC_EENS_4lessIS7_EELb1EEENS5_ISH_EEE7destroyEPNS_11__tree_"
     "nodeISD_PvEE");
-void GameRoutine_1564060_alt1(__int64*) __asm__(
+void std_hash_table_dtor_alt1(__int64*) __asm__(
     "_ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_"
     "11char_traitsIcEENS_9allocatorIcEEEENS_10shared_"
     "ptrIN2ui14LayoutAccessorEEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_"
@@ -436,8 +436,8 @@ __int64 MenuItemItem_189f2c0(__int64 a1, unsigned __int16* a2)
           (*(void (**)(__int64))(*(_QWORD*)v25 + 16LL))(v25);
           std___1___shared_weak_count___release_weak_alt1(v25);
         }
-        GameRoutine_1564060_alt1(v32_.v32);
-        GameRoutine_1563f90_alt1((__int64)&v30, v31[0]);
+        std_hash_table_dtor_alt1(v32_.v32);
+        std_tree_destroy_alt1((__int64)&v30, v31[0]);
         if (v27_.v28 != 0) {
           std___1___shared_weak_count___release_weak_alt1(v27_.v28);
         }
@@ -625,8 +625,8 @@ void MenuItemItem_189f620(__int64 a1)
         (*(void (**)(__int64))(*(_QWORD*)v16 + 16LL))(v16);
         std___1___shared_weak_count___release_weak_alt1(v16);
       }
-      GameRoutine_1564060_alt1(v17_.v22);
-      GameRoutine_1563f90_alt1((__int64)&v17_.v20, v17_.v21[0]);
+      std_hash_table_dtor_alt1(v17_.v22);
+      std_tree_destroy_alt1((__int64)&v17_.v20, v17_.v21[0]);
       if (v17_.v18 != 0) {
         std___1___shared_weak_count___release_weak_alt1(v17_.v18);
       }

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_60a060(_QWORD, _QWORD, _QWORD);
+__int64 fw_text_String_Assign_explicit_length(_QWORD, _QWORD, _QWORD);
 __int64
     _Z21GameStringRead_c05690PKmRKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE(
         _QWORD, _QWORD);
@@ -68,31 +68,31 @@ __int64 fw_text_String_CopyTerminated_alt1(
     unsigned __int64) __asm__("fw_text_String_CopyTerminated");
 __int64 timeline_21c0(unsigned int*, unsigned int*);
 __int64 timeline_2360(unsigned __int64*, unsigned __int64*);
-bool GameRoutine_c05690_alt1(_QWORD*, __int64) __asm__(
+bool GameStringRead_c05690_alt1(_QWORD*, __int64) __asm__(
     "_Z21GameStringRead_c05690PKmRKNSt3__112basic_stringIcNS1_11char_"
     "traitsIcEENS1_9allocatorIcEEEE");
-bool GameRoutine_c05fb0_alt1(__int64**, __int64) __asm__(
+bool GameStringRead_c05fb0_alt1(__int64**, __int64) __asm__(
     "_Z21GameStringRead_c05fb0PKmRKNSt3__112basic_stringIcNS1_11char_"
     "traitsIcEENS1_9allocatorIcEEEE");
-bool GameRoutine_c3d0b0_alt1(__int64**, __int64) __asm__(
+bool GameStringRead_c3d0b0_alt1(__int64**, __int64) __asm__(
     "_Z21GameStringRead_c3d0b0PKmRKNSt3__112basic_stringIcNS1_11char_"
     "traitsIcEENS1_9allocatorIcEEEE");
-bool GameRoutine_c3d2d0_alt1(__int64**, __int64) __asm__(
+bool GameStringRead_c3d2d0_alt1(__int64**, __int64) __asm__(
     "_Z21GameStringRead_c3d2d0PKmRKNSt3__112basic_stringIcNS1_11char_"
     "traitsIcEENS1_9allocatorIcEEEE");
-bool GameRoutine_c3da20_alt1(__int64**, __int64) __asm__(
+bool GameStringRead_c3da20_alt1(__int64**, __int64) __asm__(
     "_Z21GameStringRead_c3da20PKmRKNSt3__112basic_stringIcNS1_11char_"
     "traitsIcEENS1_9allocatorIcEEEE");
-bool GameRoutine_c3dd90_alt1(__int64**, __int64) __asm__(
+bool GameStringRead_c3dd90_alt1(__int64**, __int64) __asm__(
     "_Z21GameStringRead_c3dd90PKmRKNSt3__112basic_stringIcNS1_11char_"
     "traitsIcEENS1_9allocatorIcEEEE");
-bool GameRoutine_c3e190_alt1(__int64**, __int64) __asm__(
+bool GameStringRead_c3e190_alt1(__int64**, __int64) __asm__(
     "_Z21GameStringRead_c3e190PKmRKNSt3__112basic_stringIcNS1_11char_"
     "traitsIcEENS1_9allocatorIcEEEE");
 float GameStringReads_c3cd70_alt2(unsigned int**,
                                   char*) __asm__("GameStringReads_c3cd70");
-void GameRoutine_c3b780_alt1(__int64, __int64**) __asm__("wld_c3b780");
-void GameRoutine_c3dfb0_alt1(__int64*, unsigned __int64) __asm__(
+void wld_c3b780_rt_alt1(__int64, __int64**) __asm__("wld_c3b780");
+void std_vector_append_alt1(__int64*, unsigned __int64) __asm__(
     "_ZNSt3__16vectorIN4game16UnrecoveredValueILj1ELm12ELm4EEENS_9allocatorIS3_"
     "EEE8__appendEm");
 void GameStringReads_c3cf10_alt2(_QWORD*,
@@ -114,11 +114,12 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 memset_alt1(__int64, int, unsigned __int64) __asm__("memset");
 __int64 timeline_2020(unsigned __int16*, _WORD*);
-bool GameRoutine_c05d90_alt1(_QWORD*, __int64) __asm__(
+bool GameStringRead_c05d90_alt1(_QWORD*, __int64) __asm__(
     "_Z21GameStringRead_c05d90PKmRKNSt3__112basic_stringIcNS1_11char_"
     "traitsIcEENS1_9allocatorIcEEEE");
-char* GameRoutine_60a060_alt1(char*, __int64,
-                              unsigned __int64) __asm__("GameRoutine_60a060");
+char* fw_text_String_Assign_explicit_length_alt1(
+    char*, __int64,
+    unsigned __int64) __asm__("fw_text_String_Assign_explicit_length");
 unsigned __int64 Value_2500_alt1(__int64*, __int64,
                                  unsigned __int64) __asm__("Value_2500");
 void GameStringReads_c05cc0(__int64** a1, __int64 a2);
@@ -133,7 +134,7 @@ void GameStringReads_c05cc0(__int64** a1, __int64 a2)
   __int64 v9;
   __int16 v10;
 
-  if (GameRoutine_c05d90_alt1(a1, a2)) {
+  if (GameStringRead_c05d90_alt1(a1, a2)) {
     v4 = *a1;
     v5 = *(char**)(a2 + 24);
     v10 = 0;
@@ -144,7 +145,7 @@ void GameStringReads_c05cc0(__int64** a1, __int64 a2)
         *(_QWORD*)fw_memory_g_heap_manager_ptr, v10, 16, 0);
     memset_alt1(v8, 0, v6);
     Value_2500_alt1(*a1, v8, v6);
-    GameRoutine_60a060_alt1(v5, v8, v10);
+    fw_text_String_Assign_explicit_length_alt1(v5, v8, v10);
     v9 = 128;
     if (*(_QWORD*)(*(_QWORD*)v7 + 200LL) == 0) {
       v9 = 56;
@@ -276,11 +277,11 @@ void GameStringReads_c3cf10(unsigned int** a1, __int64 a2)
   } v14_;
   unsigned int v17;
 
-  if (GameRoutine_c3d0b0_alt1((__int64**)a1, a2)) {
+  if (GameStringRead_c3d0b0_alt1((__int64**)a1, a2)) {
     v4 = *(_DWORD**)(a2 + 24);
     v14_.v14[0] = 0;
     v14_.v16 = v4;
-    if (GameRoutine_c05fb0_alt1((__int64**)a1, (__int64)v14_.v14)) {
+    if (GameStringRead_c05fb0_alt1((__int64**)a1, (__int64)v14_.v14)) {
       v5 = v14_.v16;
       if ((timeline_21c0(*a1, &v17) & 1) != 0) {
         *v5 = v17;
@@ -297,7 +298,7 @@ void GameStringReads_c3cf10(unsigned int** a1, __int64 a2)
     v7 = *(_QWORD*)(a2 + 24);
     v14_.v14[0] = 0;
     v14_.v16 = (_DWORD*)(v7 + 4);
-    if (GameRoutine_c05fb0_alt1((__int64**)a1, (__int64)v14_.v14)) {
+    if (GameStringRead_c05fb0_alt1((__int64**)a1, (__int64)v14_.v14)) {
       v8 = v14_.v16;
       if ((timeline_21c0(*a1, &v17) & 1) != 0) {
         *v8 = v17;
@@ -314,7 +315,7 @@ void GameStringReads_c3cf10(unsigned int** a1, __int64 a2)
     v10 = *(_QWORD*)(a2 + 24);
     v14_.v14[0] = 0;
     v14_.v16 = (_DWORD*)(v10 + 8);
-    if (GameRoutine_c05fb0_alt1((__int64**)a1, (__int64)v14_.v14)) {
+    if (GameStringRead_c05fb0_alt1((__int64**)a1, (__int64)v14_.v14)) {
       v11 = *a1;
       v12 = v14_.v16;
       if ((timeline_21c0(v11, &v17) & 1) != 0) {
@@ -349,7 +350,7 @@ void GameStringReads_c3d730(unsigned int* a1, unsigned int** a2)
 
   v10_.v10[0] = 0;
   v10_.v12 = a1;
-  if (GameRoutine_c05690_alt1(a2, (__int64)v10_.v10)) {
+  if (GameStringRead_c05690_alt1(a2, (__int64)v10_.v10)) {
     timeline_21c0(*a2, v10_.v12);
   }
   if ((v10_.v10[0] & 1) != 0 && v10_.v11 != 0) {
@@ -362,7 +363,7 @@ void GameStringReads_c3d730(unsigned int* a1, unsigned int** a2)
   }
   v10_.v10[0] = 0;
   v10_.v12 = a1 + 1;
-  if (GameRoutine_c05690_alt1(a2, (__int64)v10_.v10)) {
+  if (GameStringRead_c05690_alt1(a2, (__int64)v10_.v10)) {
     timeline_21c0(*a2, v10_.v12);
   }
   if ((v10_.v10[0] & 1) != 0 && v10_.v11 != 0) {
@@ -375,7 +376,7 @@ void GameStringReads_c3d730(unsigned int* a1, unsigned int** a2)
   }
   v10_.v10[0] = 0;
   v10_.v12 = a1 + 2;
-  if (GameRoutine_c3d2d0_alt1((__int64**)a2, (__int64)v10_.v10)) {
+  if (GameStringRead_c3d2d0_alt1((__int64**)a2, (__int64)v10_.v10)) {
     v6 = *a2;
     v13 = 0;
     timeline_21c0(v6, &v13);
@@ -431,14 +432,14 @@ void GameStringReads_c3d930(__int64** a1, __int64 a2)
   unsigned int v15;
   int v16;
 
-  if (GameRoutine_c3da20_alt1(a1, a2)) {
+  if (GameStringRead_c3da20_alt1(a1, a2)) {
     v4 = *a1;
     v15 = 0;
     timeline_21c0((unsigned int*)v4, &v15);
     if (v15 != 0) {
       v11_.v11[0] = 0;
       v11_.v13 = &v14;
-      if (GameRoutine_c05fb0_alt1(a1, (__int64)v11_.v11)) {
+      if (GameStringRead_c05fb0_alt1(a1, (__int64)v11_.v11)) {
         v5 = (unsigned int*)*a1;
         v6 = v11_.v13;
         if ((timeline_21c0(v5, (unsigned int*)&v16) & 1) != 0) {
@@ -485,7 +486,7 @@ void GameStringReads_c3dc40(unsigned int** a1, __int64 a2)
   } v13_;
   unsigned __int64 v16;
 
-  if (GameRoutine_c3dd90_alt1((__int64**)a1, a2)) {
+  if (GameStringRead_c3dd90_alt1((__int64**)a1, a2)) {
     v4 = *a1;
     v16 = 0;
     timeline_2360((unsigned __int64*)v4, &v16);
@@ -497,7 +498,7 @@ void GameStringReads_c3dc40(unsigned int** a1, __int64 a2)
       }
     }
     else {
-      GameRoutine_c3dfb0_alt1(v5, v16 - v6);
+      std_vector_append_alt1(v5, v16 - v6);
     }
     v7 = *(_QWORD*)(*(_QWORD*)(a2 + 24) + 8LL) - **(_QWORD**)(a2 + 24);
     if (v7 != 0) {
@@ -508,7 +509,7 @@ void GameStringReads_c3dc40(unsigned int** a1, __int64 a2)
         v11 = **(_QWORD**)(a2 + 24);
         v13_.v13[0] = 0;
         v13_.v15 = (unsigned int*)(v11 + v8);
-        if (GameRoutine_c3e190_alt1((__int64**)a1, (__int64)v13_.v13)) {
+        if (GameStringRead_c3e190_alt1((__int64**)a1, (__int64)v13_.v13)) {
           GameStringReads_c3e3b0(v13_.v15, a1);
         }
         if ((v13_.v13[0] & 1) != 0 && v13_.v14 != 0) {
@@ -543,7 +544,7 @@ void GameStringReads_c3e3b0(unsigned int* a1, unsigned int** a2)
 
   v9_.v9[0] = 0;
   v9_.v11 = a1;
-  if (GameRoutine_c05fb0_alt1((__int64**)a2, (__int64)v9_.v9)) {
+  if (GameStringRead_c05fb0_alt1((__int64**)a2, (__int64)v9_.v9)) {
     v4 = v9_.v11;
     if ((timeline_21c0(*a2, &v12) & 1) != 0) {
       *v4 = v12;
@@ -559,7 +560,7 @@ void GameStringReads_c3e3b0(unsigned int* a1, unsigned int** a2)
   }
   v9_.v9[0] = 0;
   v9_.v11 = a1 + 1;
-  if (GameRoutine_c05fb0_alt1((__int64**)a2, (__int64)v9_.v9)) {
+  if (GameStringRead_c05fb0_alt1((__int64**)a2, (__int64)v9_.v9)) {
     v6 = v9_.v11;
     if ((timeline_21c0(*a2, &v12) & 1) != 0) {
       *v6 = v12;
@@ -575,7 +576,7 @@ void GameStringReads_c3e3b0(unsigned int* a1, unsigned int** a2)
   }
   v9_.v9[0] = 0;
   v9_.v11 = a1 + 2;
-  if (GameRoutine_c05690_alt1(a2, (__int64)v9_.v9)) {
+  if (GameStringRead_c05690_alt1(a2, (__int64)v9_.v9)) {
     timeline_21c0(*a2, v9_.v11);
   }
   if ((v9_.v9[0] & 1) != 0 && v9_.v10 != 0) {
@@ -604,7 +605,7 @@ void GameStringReads_c3ec70(__int64 a1, __int64** a2)
   } v11_;
   unsigned int v14;
 
-  GameRoutine_c3b780_alt1(a1, a2);
+  wld_c3b780_rt_alt1(a1, a2);
   v11_.v13 = (_DWORD*)(a1 + 256);
   *(_QWORD*)v11_.v11 = 0x746E6F72660ALL;
   GameStringReads_c3cd70_alt2((unsigned int**)a2, v11_.v11);
@@ -629,7 +630,7 @@ void GameStringReads_c3ec70(__int64 a1, __int64** a2)
   }
   v11_.v13 = (_DWORD*)(a1 + 288);
   *(_QWORD*)v11_.v11 = 0x68746469770ALL;
-  if (GameRoutine_c05fb0_alt1(a2, (__int64)v11_.v11)) {
+  if (GameStringRead_c05fb0_alt1(a2, (__int64)v11_.v11)) {
     v6 = v11_.v13;
     if ((timeline_21c0((unsigned int*)*a2, &v14) & 1) != 0) {
       *v6 = v14;
@@ -645,7 +646,7 @@ void GameStringReads_c3ec70(__int64 a1, __int64** a2)
   }
   v11_.v13 = (_DWORD*)(a1 + 292);
   *(_QWORD*)v11_.v11 = 0x7468676965680CLL;
-  if (GameRoutine_c05fb0_alt1(a2, (__int64)v11_.v11)) {
+  if (GameStringRead_c05fb0_alt1(a2, (__int64)v11_.v11)) {
     v8 = *a2;
     v9 = v11_.v13;
     if ((timeline_21c0((unsigned int*)v8, &v14) & 1) != 0) {
@@ -685,7 +686,7 @@ void GameStringReads_c3f080(__int64 a1, __int64** a2)
   } v17_;
   unsigned int v21;
 
-  GameRoutine_c3b780_alt1(a1, a2);
+  wld_c3b780_rt_alt1(a1, a2);
   v17_.v20 = (_DWORD*)(a1 + 256);
   v17_.v17 = 0x746E6F72660ALL;
   GameStringReads_c3cd70_alt2((unsigned int**)a2, (char*)&v17_.v17);
@@ -710,7 +711,7 @@ void GameStringReads_c3f080(__int64 a1, __int64** a2)
   }
   v17_.v20 = (_DWORD*)(a1 + 288);
   v17_.v17 = 0x68746469770ALL;
-  if (GameRoutine_c05fb0_alt1(a2, (__int64)&v17_.v17)) {
+  if (GameStringRead_c05fb0_alt1(a2, (__int64)&v17_.v17)) {
     v6 = v17_.v20;
     if ((timeline_21c0((unsigned int*)*a2, &v21) & 1) != 0) {
       *v6 = v21;
@@ -726,7 +727,7 @@ void GameStringReads_c3f080(__int64 a1, __int64** a2)
   }
   v17_.v20 = (_DWORD*)(a1 + 292);
   v17_.v17 = 0x7468676965680CLL;
-  if (GameRoutine_c05fb0_alt1(a2, (__int64)&v17_.v17)) {
+  if (GameStringRead_c05fb0_alt1(a2, (__int64)&v17_.v17)) {
     v8 = v17_.v20;
     if ((timeline_21c0((unsigned int*)*a2, &v21) & 1) != 0) {
       *v8 = v21;
@@ -743,7 +744,7 @@ void GameStringReads_c3f080(__int64 a1, __int64** a2)
   v17_.v20 = (_DWORD*)(a1 + 296);
   v17_.v17 = 0x4166666F74756318LL;
   v17_.v18 = 0x586168706CLL;
-  if (GameRoutine_c05fb0_alt1(a2, (__int64)&v17_.v17)) {
+  if (GameStringRead_c05fb0_alt1(a2, (__int64)&v17_.v17)) {
     v10 = v17_.v20;
     if ((timeline_21c0((unsigned int*)*a2, &v21) & 1) != 0) {
       *v10 = v21;
@@ -760,7 +761,7 @@ void GameStringReads_c3f080(__int64 a1, __int64** a2)
   v17_.v20 = (_DWORD*)(a1 + 300);
   v17_.v17 = 0x4166666F74756318LL;
   v17_.v18 = 0x596168706CLL;
-  if (GameRoutine_c05fb0_alt1(a2, (__int64)&v17_.v17)) {
+  if (GameStringRead_c05fb0_alt1(a2, (__int64)&v17_.v17)) {
     v12 = v17_.v20;
     if ((timeline_21c0((unsigned int*)*a2, &v21) & 1) != 0) {
       *v12 = v21;
@@ -777,7 +778,7 @@ void GameStringReads_c3f080(__int64 a1, __int64** a2)
   v17_.v20 = (_DWORD*)(a1 + 304);
   v17_.v17 = 0x4166666F74756318LL;
   v17_.v18 = 0x5A6168706CLL;
-  if (GameRoutine_c05fb0_alt1(a2, (__int64)&v17_.v17)) {
+  if (GameStringRead_c05fb0_alt1(a2, (__int64)&v17_.v17)) {
     v14 = *a2;
     v15 = v17_.v20;
     if ((timeline_21c0((unsigned int*)v14, &v21) & 1) != 0) {

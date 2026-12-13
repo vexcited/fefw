@@ -3,7 +3,7 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_1890220(__int64, int, int, int, char, char, int);
+_QWORD* StatusNum_1890220_rt(__int64, int, int, int, char, char, int);
 _QWORD* StatusNum_1890080(__int64);
 __int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
 __int64 game_156c910(_QWORD, const char*, ...);
@@ -17,8 +17,8 @@ extern __int64* msg_MessageManager_instance__ptr[2];
 _QWORD* StatusHP_18920d0_alt1(_QWORD* a1, __int64 a2,
                               char a3) __asm__("StatusHP_18920d0");
 _QWORD* StatusHP_18922b0_alt1(_QWORD* a1) __asm__("StatusHP_18922b0");
-__int64* GameRoutine_1891a80(_QWORD*);
-__int64 GameRoutine_1888c80(__int64, __int64, __int64);
+__int64* game_gameui_control_1891a80_rt(_QWORD*);
+__int64 ui_control_1888c80_rt(__int64, __int64, __int64);
 __int64 GameHr_18b26a0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_576600(_QWORD, _QWORD);
 __int64 LayoutEx_579160(_QWORD, _QWORD);
@@ -46,8 +46,7 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt1(__int64, _BYTE*, char, void*) __asm__("task_a4dbe0");
 void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void GameRoutine_156c910_alt1(__int64, const char*, int,
                               ...) __asm__("game_156c910");
@@ -225,7 +224,7 @@ __int64 StatusHP_18920d0(_QWORD* a1, __int64 a2, char a3)
       v16_.v35 = 8;
       v16_.v21 = -65529;
       v16_.v22 = -65528;
-      v15 = GameRoutine_a4dbe0_alt1(v14, "MID_Sys_ValueEmpty", 0, &v16_.v17);
+      v15 = task_a4dbe0_rt_alt1(v14, "MID_Sys_ValueEmpty", 0, &v16_.v17);
       GameRoutine_156c5d0_alt1(v13, (__int64)v15, 0);
     }
     result = a1[138];
@@ -255,8 +254,8 @@ __int64 StatusHP_18922b0(_QWORD* a1)
   msg_TagSelector_Construct(&tag_, GameData_212e348 + 2);
   v1 = a1[136];
   if (v1 != 0) {
-    v3 = GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0],
-                                 "MID_Sys_ValueEmpty", 0, &tag_);
+    v3 = task_a4dbe0_rt_alt1(*msg_MessageManager_instance__ptr[0],
+                             "MID_Sys_ValueEmpty", 0, &tag_);
     GameRoutine_156c5d0_alt1(v1, (__int64)v3, 0);
   }
   result = a1[138];

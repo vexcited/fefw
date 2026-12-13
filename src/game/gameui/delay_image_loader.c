@@ -11,7 +11,7 @@ __int64 DelayImageLoader_Destructor(_QWORD* a1);
 __int64 DelayImageLoader_DeletingDestructor_alt1(_QWORD* a1) __asm__(
     "DelayImageLoader_DeletingDestructor");
 __int64 GameHr_19a35b0(__int64, __int64);
-__int64 GameRoutine_19a3910(_QWORD, _QWORD);
+__int64 DelayImageLoader_19a3910_rt(_QWORD, _QWORD);
 __int64 GameHr_5fc1f0(_QWORD);
 __int64 GameHr_636000(_QWORD, unsigned __int64);
 __int64 Pane_58f8a0(_QWORD);
@@ -147,7 +147,7 @@ __int64 DelayImageLoader_19a37d0(__int64 a1, __int64 a2, unsigned int a3)
       *(_QWORD*)(a1 + 64) = 0;
     }
     if ((GameHr_19a35b0(a1 + 8, a2) & 1) != 0) {
-      *(_QWORD*)(a1 + 64) = GameRoutine_19a3910(a1, a3);
+      *(_QWORD*)(a1 + 64) = DelayImageLoader_19a3910_rt(a1, a3);
       return 1;
     }
     return 0;

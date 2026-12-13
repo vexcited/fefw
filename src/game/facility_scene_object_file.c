@@ -13,7 +13,7 @@ extern __int64 GameData_2241790;
 extern __int64 GameData_2241798;
 extern __int64 GameData_2241860;
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_13a2010(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64 FacilitySceneObjectFile_Unknown4_alt1(__int64 result) __asm__(
@@ -25,8 +25,8 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 void __attribute__((noreturn))
-GameRoutine_13a2010_alt1() __asm__("GameRoutine_13a2010");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -76,7 +76,7 @@ void FacilitySceneObjectFile_Unknown4()
         v17 = v16 + 1;
         if ((unsigned __int64)(v16 + 1) >> 61 != 0) {
         LABEL_40:
-          GameRoutine_13a2010_alt1();
+          std_vector_throw_length_error_alt1();
         }
         v18 = GameData_2241780 - GameData_2241770;
         if ((GameData_2241780 - GameData_2241770) >> 2 > v17) {
@@ -91,7 +91,7 @@ void FacilitySceneObjectFile_Unknown4()
         if (v19 != 0) {
           if (v19 >> 61 != 0) {
           LABEL_41:
-            GameRoutine_60a210_alt1();
+            std_throw_bad_array_new_length_alt1();
           }
           v20 = fw_memory_HeapManager_Allocate_alt1(
               *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v19, 16, 0);

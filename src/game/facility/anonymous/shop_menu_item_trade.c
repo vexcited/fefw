@@ -52,14 +52,13 @@ snd_play_ff2d0_alt1(PSEUDO_X8, __int64, __int64, __int64, unsigned int,
 void snd_Fade_Fade_10c830_alt1(__int64, float) __asm__("snd_Fade_Fade_10c830");
 _QWORD* ObeliskDestinyMenuItem_1a06060_alt1(_QWORD* result, int*, char) __asm__(
     "ObeliskDestinyMenuItem_1a06060");
-__int64
-GameRoutine_930b90_alt1(__int64,
-                        __int64) __asm__("_ZN4game4Unit9VariablesaSERKS1_");
+__int64 game_Unit_Variables_op_assign_alt1(__int64, __int64) __asm__(
+    "_ZN4game4Unit9VariablesaSERKS1_");
 __int64 game_GameVariableTable_Find_alt1(_QWORD*, unsigned __int64*) __asm__(
     "game_GameVariableTable_Find");
 __int64 nn_os_LockMutex_alt1(__int64) __asm__("nn_os_LockMutex");
 __int64 nn_os_UnlockMutex_alt1(__int64) __asm__("nn_os_UnlockMutex");
-void GameRoutine_6e3b50_alt1(__int64, _QWORD*) __asm__(
+void std_tree_destroy_alt1(__int64, _QWORD*) __asm__(
     "_ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_"
     "4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_"
     "nodeIS2_PvEE");
@@ -333,7 +332,8 @@ void ShopMenuItem_Trade_1867b40(__int64 a1, __int64 a2)
     v87_.v97 = nullptr;
     v87_.v92 = &v87_.v93;
     v87_.v93 = nullptr;
-    GameRoutine_930b90_alt1((__int64)&v87_.v90, (__int64)GameData_212c8b0[0]);
+    game_Unit_Variables_op_assign_alt1((__int64)&v87_.v90,
+                                       (__int64)GameData_212c8b0[0]);
     v87_.v98 = 0;
     v87_.v99 = v6;
     v87_.v100 = -1;
@@ -347,7 +347,7 @@ void ShopMenuItem_Trade_1867b40(__int64 a1, __int64 a2)
     else {
       LOWORD(v87_.v95) = 0;
     }
-    GameRoutine_6e3b50_alt1((__int64)&v87_.v92, v87_.v93);
+    std_tree_destroy_alt1((__int64)&v87_.v92, v87_.v93);
     v87_.v93 = nullptr;
     v87_.v94 = 0;
     v87_.v92 = &v87_.v93;
@@ -366,7 +366,7 @@ void ShopMenuItem_Trade_1867b40(__int64 a1, __int64 a2)
     else {
       v11 = nullptr;
     }
-    GameRoutine_6e3b50_alt1((__int64)&v87_.v92, v11);
+    std_tree_destroy_alt1((__int64)&v87_.v92, v11);
     v13 = (*(__int64 (**)(__int64))(*(_QWORD*)a1 + 608LL))(a1);
     if (v13 >= 1) {
       v14 = *(_DWORD*)(a1 + 84);
@@ -388,7 +388,8 @@ void ShopMenuItem_Trade_1867b40(__int64 a1, __int64 a2)
       v87_.v97 = nullptr;
       v87_.v92 = &v87_.v93;
       v87_.v93 = nullptr;
-      GameRoutine_930b90_alt1((__int64)&v87_.v90, (__int64)GameData_212c8b0[0]);
+      game_Unit_Variables_op_assign_alt1((__int64)&v87_.v90,
+                                         (__int64)GameData_212c8b0[0]);
       v87_.v98 = 0;
       v87_.v99 = v15;
       v87_.v100 = 0;
@@ -402,7 +403,7 @@ void ShopMenuItem_Trade_1867b40(__int64 a1, __int64 a2)
       else {
         LOWORD(v87_.v95) = 0;
       }
-      GameRoutine_6e3b50_alt1((__int64)&v87_.v92, v87_.v93);
+      std_tree_destroy_alt1((__int64)&v87_.v92, v87_.v93);
       v87_.v93 = nullptr;
       v87_.v94 = 0;
       v87_.v92 = &v87_.v93;
@@ -421,7 +422,7 @@ void ShopMenuItem_Trade_1867b40(__int64 a1, __int64 a2)
       else {
         v17 = nullptr;
       }
-      GameRoutine_6e3b50_alt1((__int64)&v87_.v92, v17);
+      std_tree_destroy_alt1((__int64)&v87_.v92, v17);
     }
     v19 = *(__int64***)(a1 + 120);
     v21 = *v19;
@@ -539,7 +540,7 @@ void ShopMenuItem_Trade_1867b40(__int64 a1, __int64 a2)
         v87_.v95 = 0;
         v87_.v96 = 0;
         v87_.v97 = nullptr;
-        GameRoutine_930b90_alt1((__int64)&v87_.v90, (__int64)v34);
+        game_Unit_Variables_op_assign_alt1((__int64)&v87_.v90, (__int64)v34);
         v87_.v98 = 0;
         v87_.v99 = v46;
         v87_.v100 = -1;
@@ -553,7 +554,7 @@ void ShopMenuItem_Trade_1867b40(__int64 a1, __int64 a2)
         else {
           LOWORD(v87_.v95) = 0;
         }
-        GameRoutine_6e3b50_alt1((__int64)&v87_.v92, v87_.v93);
+        std_tree_destroy_alt1((__int64)&v87_.v92, v87_.v93);
         v87_.v93 = nullptr;
         v87_.v94 = 0;
         v87_.v92 = &v87_.v93;
@@ -574,7 +575,7 @@ void ShopMenuItem_Trade_1867b40(__int64 a1, __int64 a2)
         else {
           v36 = nullptr;
         }
-        GameRoutine_6e3b50_alt1((__int64)&v87_.v92, v36);
+        std_tree_destroy_alt1((__int64)&v87_.v92, v36);
         v32 += 4;
       } while (v32 != v33);
     }
@@ -600,7 +601,8 @@ void ShopMenuItem_Trade_1867b40(__int64 a1, __int64 a2)
     v87_.v97 = nullptr;
     v87_.v92 = &v87_.v93;
     v87_.v93 = nullptr;
-    GameRoutine_930b90_alt1((__int64)&v87_.v90, (__int64)GameData_212c8b0[0]);
+    game_Unit_Variables_op_assign_alt1((__int64)&v87_.v90,
+                                       (__int64)GameData_212c8b0[0]);
     v87_.v98 = 0;
     v87_.v99 = v9;
     v87_.v100 = -1;
@@ -614,7 +616,7 @@ void ShopMenuItem_Trade_1867b40(__int64 a1, __int64 a2)
     else {
       LOWORD(v87_.v95) = 0;
     }
-    GameRoutine_6e3b50_alt1((__int64)&v87_.v92, v87_.v93);
+    std_tree_destroy_alt1((__int64)&v87_.v92, v87_.v93);
     v87_.v93 = nullptr;
     v87_.v94 = 0;
     v87_.v92 = &v87_.v93;
@@ -633,7 +635,7 @@ void ShopMenuItem_Trade_1867b40(__int64 a1, __int64 a2)
     else {
       v48 = nullptr;
     }
-    GameRoutine_6e3b50_alt1((__int64)&v87_.v92, v48);
+    std_tree_destroy_alt1((__int64)&v87_.v92, v48);
     v50 = (*(__int64 (**)(__int64))(*(_QWORD*)a1 + 608LL))(a1);
     if (v50 >= 1) {
       v51 = *(_DWORD*)(a1 + 84);
@@ -655,7 +657,8 @@ void ShopMenuItem_Trade_1867b40(__int64 a1, __int64 a2)
       v87_.v97 = nullptr;
       v87_.v92 = &v87_.v93;
       v87_.v93 = nullptr;
-      GameRoutine_930b90_alt1((__int64)&v87_.v90, (__int64)GameData_212c8b0[0]);
+      game_Unit_Variables_op_assign_alt1((__int64)&v87_.v90,
+                                         (__int64)GameData_212c8b0[0]);
       v87_.v98 = 0;
       v87_.v99 = v52;
       v87_.v100 = 0;
@@ -669,7 +672,7 @@ void ShopMenuItem_Trade_1867b40(__int64 a1, __int64 a2)
       else {
         LOWORD(v87_.v95) = 0;
       }
-      GameRoutine_6e3b50_alt1((__int64)&v87_.v92, v87_.v93);
+      std_tree_destroy_alt1((__int64)&v87_.v92, v87_.v93);
       v87_.v93 = nullptr;
       v87_.v94 = 0;
       v87_.v92 = &v87_.v93;
@@ -688,7 +691,7 @@ void ShopMenuItem_Trade_1867b40(__int64 a1, __int64 a2)
       else {
         v54 = nullptr;
       }
-      GameRoutine_6e3b50_alt1((__int64)&v87_.v92, v54);
+      std_tree_destroy_alt1((__int64)&v87_.v92, v54);
     }
     v56 = *(__int64***)(a1 + 120);
     v58 = *v56;
@@ -806,7 +809,7 @@ void ShopMenuItem_Trade_1867b40(__int64 a1, __int64 a2)
         v87_.v95 = 0;
         v87_.v96 = 0;
         v87_.v97 = nullptr;
-        GameRoutine_930b90_alt1((__int64)&v87_.v90, (__int64)v71);
+        game_Unit_Variables_op_assign_alt1((__int64)&v87_.v90, (__int64)v71);
         v87_.v98 = 0;
         v87_.v99 = v83;
         v87_.v100 = -1;
@@ -820,7 +823,7 @@ void ShopMenuItem_Trade_1867b40(__int64 a1, __int64 a2)
         else {
           LOWORD(v87_.v95) = 0;
         }
-        GameRoutine_6e3b50_alt1((__int64)&v87_.v92, v87_.v93);
+        std_tree_destroy_alt1((__int64)&v87_.v92, v87_.v93);
         v87_.v93 = nullptr;
         v87_.v94 = 0;
         v87_.v92 = &v87_.v93;
@@ -841,7 +844,7 @@ void ShopMenuItem_Trade_1867b40(__int64 a1, __int64 a2)
         else {
           v73 = nullptr;
         }
-        GameRoutine_6e3b50_alt1((__int64)&v87_.v92, v73);
+        std_tree_destroy_alt1((__int64)&v87_.v92, v73);
         v69 += 4;
       } while (v69 != v70);
     }

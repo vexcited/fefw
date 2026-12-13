@@ -12,7 +12,7 @@ __int64 memcpy(__int64, __int64, unsigned __int64);
 extern __int64 (*GameData_20f47f0[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_6e5a20();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void game_facility_ItemShopMenuInfo_ItemShopMenuInfo(__int64* a1, __int64 a2,
                                                      char a3);
@@ -156,7 +156,7 @@ LABEL_25:
       v24 = (v23 >> 2) + 1;
       if (v24 >> 62 != 0) {
       LABEL_64:
-        GameRoutine_6e5a20();
+        std_vector_throw_length_error();
       }
       v25 = v19 - v22;
       if (v25 >> 1 > v24) {

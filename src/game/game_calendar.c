@@ -9,7 +9,7 @@ __int64 GameHr_12dd380(__int64, int, int, int, char);
 __int64 game_12e1990(_QWORD, _QWORD);
 __int64 GameHr_16477d0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_16ad210(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_60a020(_QWORD, _QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 __int64
     _ZNSt3__15dequeIN4game16UnrecoveredValueILj0ELm4ELm4EEENS_9allocatorIS3_EEE19__add_back_capacityEv(
         _QWORD);
@@ -133,10 +133,10 @@ void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 void GameCalendar_12db310(__int64 a1, __int64 a2);
 __int64 GameHr_876a40(_QWORD*, _QWORD*);
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
-void GameRoutine_660f80_alt1(__int64*) __asm__(
+void std_deque_add_back_capacity_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIN4game16UnrecoveredValueILj0ELm4ELm4EEENS_9allocatorIS3_"
     "EEE19__add_back_capacityEv");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_65c760_alt1() __asm__("GameHr_65c760");
@@ -822,7 +822,7 @@ void GameCalendar_Unknown8(__int64 a1, __int64 a2)
   }
   v40 = *(_QWORD*)(a2 + 64) + *(_QWORD*)(a2 + 56);
   if (v39 == v40) {
-    GameRoutine_660f80_alt1((__int64*)(a2 + 24));
+    std_deque_add_back_capacity_alt1((__int64*)(a2 + 24));
     v37 = *(_QWORD*)(a2 + 32);
     v40 = *(_QWORD*)(a2 + 64) + *(_QWORD*)(a2 + 56);
   }
@@ -911,7 +911,7 @@ void GameCalendar_Unknown8(__int64 a1, __int64 a2)
   }
   v70 = *(_QWORD*)(a2 + 64) + *(_QWORD*)(a2 + 56);
   if (v69 == v70) {
-    GameRoutine_660f80_alt1((__int64*)(a2 + 24));
+    std_deque_add_back_capacity_alt1((__int64*)(a2 + 24));
     v67 = *(_QWORD*)(a2 + 32);
     v70 = *(_QWORD*)(a2 + 64) + *(_QWORD*)(a2 + 56);
   }
@@ -997,7 +997,7 @@ void GameCalendar_Unknown8(__int64 a1, __int64 a2)
   }
   v99 = *(_QWORD*)(a2 + 64) + *(_QWORD*)(a2 + 56);
   if (v98 == v99) {
-    GameRoutine_660f80_alt1((__int64*)(a2 + 24));
+    std_deque_add_back_capacity_alt1((__int64*)(a2 + 24));
     v96 = *(_QWORD*)(a2 + 32);
     v99 = *(_QWORD*)(a2 + 64) + *(_QWORD*)(a2 + 56);
   }
@@ -1083,7 +1083,7 @@ void GameCalendar_Unknown8(__int64 a1, __int64 a2)
   }
   v128 = *(_QWORD*)(a2 + 64) + *(_QWORD*)(a2 + 56);
   if (v127 == v128) {
-    GameRoutine_660f80_alt1((__int64*)(a2 + 24));
+    std_deque_add_back_capacity_alt1((__int64*)(a2 + 24));
     v125 = *(_QWORD*)(a2 + 32);
     v128 = *(_QWORD*)(a2 + 64) + *(_QWORD*)(a2 + 56);
   }
@@ -1183,7 +1183,7 @@ void GameCalendar_Unknown8(__int64 a1, __int64 a2)
   }
   v161 = *(_QWORD*)(a2 + 64) + *(_QWORD*)(a2 + 56);
   if (v160 == v161) {
-    GameRoutine_660f80_alt1((__int64*)(a2 + 24));
+    std_deque_add_back_capacity_alt1((__int64*)(a2 + 24));
     v158 = *(_QWORD*)(a2 + 32);
     v161 = *(_QWORD*)(a2 + 64) + *(_QWORD*)(a2 + 56);
   }
@@ -1453,7 +1453,7 @@ void GameCalendar_Unknown9(__int64 a1, __int64 a2, int a3)
         if (v39 != 0) {
           if (v39 >> 61 != 0) {
           LABEL_98:
-            GameRoutine_60a210_alt1();
+            std_throw_bad_array_new_length_alt1();
           }
           v40 = fw_memory_HeapManager_Allocate_alt1(*v20, 8 * v39, 16, 0);
         }
@@ -2403,7 +2403,7 @@ void GameCalendar_12e0da0(__int64 a1)
         goto LABEL_153;
       }
     LABEL_164:
-      GameRoutine_60a210_alt1();
+      std_throw_bad_array_new_length_alt1();
     }
     v84 = 0;
   LABEL_153:
@@ -2525,7 +2525,8 @@ __int64 game_GameCalendar_ProcNotifyBirthday_Notify(__int64 a1, __int64 a2)
       else {
         v13 = (__int64)*msg_MessageManager_empty_text__ptr;
       }
-      GameRoutine_60a020(*msg_MessageManager_instance__ptr[0] + 14704, v13);
+      fw_text_String_Assign_terminated_text(
+          *msg_MessageManager_instance__ptr[0] + 14704, v13);
       v14 = *v12;
       v35_.v39 = -1;
       v35_.v40 = -1;
@@ -2602,7 +2603,8 @@ __int64 game_GameCalendar_ProcNotifyBirthday_Notify(__int64 a1, __int64 a2)
   else {
     v22 = (__int64)*msg_MessageManager_empty_text__ptr;
   }
-  GameRoutine_60a020(*msg_MessageManager_instance__ptr[0] + 14704, v22);
+  fw_text_String_Assign_terminated_text(
+      *msg_MessageManager_instance__ptr[0] + 14704, v22);
   v23 = *v21;
   v35_.v39 = -1;
   v35_.v40 = -1;

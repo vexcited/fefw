@@ -3,12 +3,12 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_155fbe0(_QWORD, _QWORD);
+__int64 LayoutAccessor_155fbe0_rt(_QWORD, _QWORD);
 __int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
 __int64 game_menu_16ed000(_QWORD*);
 __int64 game_menu_16ed430(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_16ef100(_QWORD, _QWORD);
-__int64 GameRoutine_871860(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 MapSortieMenu_871860_rt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_facility_FacilityUtil_IsTrainingDiscountDay_lambda0_Invoke(_QWORD,
                                                                         _QWORD);
 __int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -40,8 +40,7 @@ __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
 __int64 ui_LayoutAccessor_SetPaneVisible_alt1(
     __int64 result, __int64, char) __asm__("ui_LayoutAccessor_SetPaneVisible");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt1(__int64, _BYTE*, char, void*) __asm__("task_a4dbe0");
 void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 __int64 TrainingMenuItem_Unknown76(__int64 a1, _QWORD* a2, int a3);
 
@@ -235,8 +234,8 @@ __int64 TrainingMenuItem_Unknown73_15f65b0(_QWORD* a1)
     v4 = (__int64*)(v2 + 848);
   }
   v5 = LayoutAccessor_155fbe0(v4, "L_ReceptionTime");
-  v6 = GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0],
-                               "MID_Facility_OpeningHour", 0, &tag_);
+  v6 = task_a4dbe0_rt_alt1(*msg_MessageManager_instance__ptr[0],
+                           "MID_Facility_OpeningHour", 0, &tag_);
   if (v6 != nullptr) {
     v7 = (__int64)v6;
     v8 = ui_LayoutAccessor_FindTextBox_alt1(v5, (__int64)"T_Txt");

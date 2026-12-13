@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_60a020(_QWORD, _QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 __int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_menu_GameMenuItem_DrawText(void);
@@ -30,9 +30,9 @@ bool game_879ce0(__int64, _QWORD*, __int64);
 char* GameHr_874b20(unsigned __int8, unsigned __int8, int, int);
 extern __int64 (*GameData_2001310[])();
 __int64 ObeliskHeroRestartMenuItem_Unknown27(__int64 a1);
-__int64 GameRoutine_60a020_alt1(__int64,
-                                const char*) __asm__("GameRoutine_60a020");
-__int64 GameRoutine_f8a870_alt1(__int64 result,
+__int64 fw_text_String_Assign_terminated_text_alt1(
+    __int64, const char*) __asm__("fw_text_String_Assign_terminated_text");
+__int64 game_hub_f8a870_rt_alt1(__int64 result,
                                 __int64*) __asm__("game_hub_f8a870");
 __int64 LayoutAccessor_1562cf0(__int64 result, const char*);
 __int64 fw_memory_HeapManager_Allocate_alt1(
@@ -45,8 +45,7 @@ __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt1(__int64, _BYTE*, char, void*) __asm__("task_a4dbe0");
 char* game_util_Format_alt1(const char*, ...) __asm__("game_util_Format");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
@@ -138,8 +137,8 @@ __int64 ObeliskHeroRestartMenuItem_Unknown55(__int64 a1)
         v27_.v47 = 8;
         v27_.v33 = -65529;
         v27_.v34 = -65528;
-        v8 = GameRoutine_a4dbe0_alt1(v7, "MID_HeroMenu_Continue_Part2", 0,
-                                     &v27_.v29);
+        v8 = task_a4dbe0_rt_alt1(v7, "MID_HeroMenu_Continue_Part2", 0,
+                                 &v27_.v29);
         if (v8 != nullptr) {
           v9 = (__int64)v8;
           v10 = ui_LayoutAccessor_FindTextBox_alt1(v3, (__int64)"T_Txt");
@@ -213,7 +212,7 @@ __int64 ObeliskHeroRestartMenuItem_Unknown55(__int64 a1)
         v27_.v47 = 8;
         v27_.v33 = -65529;
         v27_.v34 = -65528;
-        v19 = GameRoutine_a4dbe0_alt1(v18, v17, 0, &v27_.v29);
+        v19 = task_a4dbe0_rt_alt1(v18, v17, 0, &v27_.v29);
       }
       else {
         v19 = *msg_MessageManager_empty_text__ptr;
@@ -225,8 +224,8 @@ __int64 ObeliskHeroRestartMenuItem_Unknown55(__int64 a1)
       else {
         v21 = *v16;
       }
-      GameRoutine_60a020_alt1(*msg_MessageManager_instance__ptr[0] + 14704,
-                              v21);
+      fw_text_String_Assign_terminated_text_alt1(
+          *msg_MessageManager_instance__ptr[0] + 14704, v21);
       v22 = *v20;
       v27_.v35 = -1;
       v27_.v36 = -1;
@@ -247,8 +246,8 @@ __int64 ObeliskHeroRestartMenuItem_Unknown55(__int64 a1)
       v27_.v47 = 8;
       v27_.v33 = -65529;
       v27_.v34 = -65528;
-      v23 = GameRoutine_a4dbe0_alt1(v22, "MID_HeroMenu_Continue_Part1", 0,
-                                    &v27_.v29);
+      v23 =
+          task_a4dbe0_rt_alt1(v22, "MID_HeroMenu_Continue_Part1", 0, &v27_.v29);
       if (v23 != nullptr) {
         v24 = (__int64)v23;
         v25 = ui_LayoutAccessor_FindTextBox_alt1(v3, (__int64)"T_Txt");
@@ -348,7 +347,7 @@ game_facility_ObeliskHeroRestartMenuItem_CreateConfirmDialog_lambda0_Invoke(
     v6_.v7 = v3;
     v6_.v8 = -1;
     v6_.v9 = 1;
-    GameRoutine_f8a870_alt1(v2, &v6_.v6);
+    game_hub_f8a870_rt_alt1(v2, &v6_.v6);
   }
   return 4;
 }

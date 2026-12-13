@@ -40,7 +40,7 @@ __int64 _ZN4game4menu9BasicMenu13Unknown16dea40Ebbb_alt1(
 __int64 game_IsVibrationEnabled_alt1(_BYTE*) __asm__("game_IsVibrationEnabled");
 __int64 game_menu_BasicMenu_Unknown16dd9a0_alt1(__int64 result) __asm__(
     "game_menu_BasicMenu_Unknown16dd9a0");
-__int64 GameHr_157b310(__int64*, unsigned __int16*, __int64);
+__int64 game_gameui_157b310(__int64*, unsigned __int16*, __int64);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 std___1___shared_weak_count_lock(__int64);
 extern __int64 (*GameData_204d688[])();
@@ -346,8 +346,8 @@ void BanqueUserMenuItem_DrawText(__int64 a1)
 LABEL_6:
   v10_.v10[0] = GameData_204d688;
   v10_.v11 = v10_.v10;
-  GameHr_157b310(v7, (unsigned __int16*)game_g_empty_item_ptr,
-                 (__int64)v10_.v10);
+  game_gameui_157b310(v7, (unsigned __int16*)game_g_empty_item_ptr,
+                      (__int64)v10_.v10);
   if (v10_.v11 == v10_.v10) {
     v8 = 32;
     goto LABEL_10;

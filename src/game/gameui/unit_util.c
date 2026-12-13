@@ -29,7 +29,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_GameModeData_instance_;
 extern __int64 game_menu_UnitGridSelectMenu_listeners_;
 extern __int64* GameData_212c878[6];
-void __attribute__((noreturn)) GameRoutine_15e0b90(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_15e0b90(void);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(void);
 bool game_gameui_UnitUtil_CheckDangerCritical(__int64 a1, __int64 a2);
@@ -83,9 +83,9 @@ __int64 nn_mem_StandardAllocator_Free_alt1(_QWORD) __asm__(
 extern __int64 (*GameData_205c078[])();
 extern __int64 GameData_21c9868;
 extern __int64 GameData_21c9870;
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
-void __attribute__((noreturn)) GameRoutine_67afd0();
+void __attribute__((noreturn)) std_vector_throw_length_error_67afd0();
 __int64 UnitUtil_15df590(_QWORD* a1, __int64 a2, __int64 a3);
 __int64 game_gameui_UnitUtil_GetNext(__int64 a1, char a2, _QWORD* a3, char a4);
 __int64 UnitUtil_15e0200(__int64 a1);
@@ -212,7 +212,7 @@ __int64 UnitUtil_15df460(__int64 result)
     v5 = (GameData_2259500 - game_menu_UnitGridSelectMenu_listeners_) >> 3;
     v6 = v5 + 1;
     if ((unsigned __int64)(v5 + 1) >> 61 != 0) {
-      GameRoutine_15e0b90();
+      std_vector_throw_length_error_15e0b90();
     }
     v7 = GameData_2259508 - game_menu_UnitGridSelectMenu_listeners_;
     v8 = fw_memory_g_heap_manager_ptr;
@@ -1097,7 +1097,7 @@ __int64 UnitUtil_15e0640(__int64 a1, __int64 a2, int a3, int a4, char a5)
             v48 = (v47 >> 3) + 1;
             if (v48 >> 61 != 0) {
             LABEL_70:
-              GameRoutine_67afd0();
+              std_vector_throw_length_error_67afd0();
             }
             v49 = v44 - v46;
             v50 = a1;
@@ -1114,7 +1114,7 @@ __int64 UnitUtil_15e0640(__int64 a1, __int64 a2, int a3, int a4, char a5)
             if (v52 != 0) {
               if (v52 >> 61 != 0) {
               LABEL_71:
-                GameRoutine_60a210_alt1();
+                std_throw_bad_array_new_length_alt1();
               }
               v53 = fw_memory_HeapManager_Allocate_alt1(
                   *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v52, 16, 0);

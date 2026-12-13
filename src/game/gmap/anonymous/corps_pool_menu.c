@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1730dc0(__int64, int, char);
+__int64 game_gmap_anonymous_CorpsPoolMenu_MoveTab_1730dc0(__int64, int, char);
 __int64 MultiMenuSequence_17871c0(_QWORD, _QWORD, _QWORD);
 __int64 MultiMenu_1788420(__int64, char);
 __int64 GmapCorpsMenu_172a860(__int64, unsigned int);
@@ -63,7 +63,7 @@ __int64 game_gmap_anonymous_CorpsPoolMenu_MoveTab_alt2(
 bool game_gmap_anonymous_CorpsPoolMenu_MoveTab_closure_Invoke(__int64 a1,
                                                               __int64* a2);
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
-__int64 GameRoutine_1788420_alt1(_QWORD, _QWORD) __asm__("MultiMenu_1788420");
+__int64 MultiMenu_1788420_rt_alt1(_QWORD, _QWORD) __asm__("MultiMenu_1788420");
 __int64 game_gmap_anonymous_CorpsPoolMenu_MoveTab_alt1(
     _QWORD, _QWORD,
     _QWORD) __asm__("game_gmap_anonymous_CorpsPoolMenu_MoveTab");
@@ -96,7 +96,7 @@ __int64 game_menu_BasicMenu_Unknown16de4d0_alt1(__int64) __asm__(
     "game_menu_BasicMenu_Unknown16de4d0");
 __int64 game_menu_PageTab_Move_alt1(int*, int,
                                     char) __asm__("game_menu_PageTab_Move");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64 game_gmap_anonymous_CorpsPoolMenu_MoveTab(__int64 a1, int a2, char a3);
 __int64 CorpsPoolMenu_Unknown148(__int64 a1, unsigned __int8 a2);
@@ -591,7 +591,7 @@ __int64 CorpsPoolMenu_Unknown144(__int64 a1, char a2)
 {
   if ((*(_DWORD*)(*(_QWORD*)(a1 + 1056) + 356LL) & 1 | *(_DWORD*)(a1 + 660)) !=
       0) {
-    return GameRoutine_1730dc0(a1, -1, a2 & 1);
+    return game_gmap_anonymous_CorpsPoolMenu_MoveTab_1730dc0(a1, -1, a2 & 1);
   }
   else {
     return MultiMenu_1788420(a1, a2 & 1);
@@ -673,7 +673,7 @@ __int64 CorpsPoolMenu_Unknown7(__int64 a1, char a2)
                                                           a2 & 1);
   }
   else {
-    return GameRoutine_1788420_alt1(v4, a2 & 1);
+    return MultiMenu_1788420_rt_alt1(v4, a2 & 1);
   }
 }
 
@@ -971,7 +971,7 @@ __int64 game_gmap_anonymous_CorpsPoolMenu_MoveTab(__int64 a1, int a2, char a3)
       }
       v16 = v11;
       if (v14_.v15 == nullptr) {
-        GameRoutine_60a310_alt1(),
+        std_throw_bad_function_call_alt1(),
             v4 = COERCE_AS(__typeof__(v4),
                            PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       }

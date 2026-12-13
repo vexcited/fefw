@@ -46,13 +46,13 @@ unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void ui_ILayoutControl_UpdatePath_alt1(__int64) __asm__(
     "ui_ILayoutControl_UpdatePath");
 __int64 LayoutAccessor_155e140_alt1(__int64*) __asm__("LayoutAccessor_155e140");
-void GameRoutine_1563f90_alt1(__int64, __int64) __asm__(
+void std_tree_destroy_alt1(__int64, __int64) __asm__(
     "_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_"
     "traitsIcEENS_9allocatorIcEEEENS_10shared_"
     "ptrIN2ui14LayoutAccessor9AnimationEEEEENS_19__map_value_compareIS7_NS_"
     "4pairIKS7_SC_EENS_4lessIS7_EELb1EEENS5_ISH_EEE7destroyEPNS_11__tree_"
     "nodeISD_PvEE");
-void GameRoutine_1564060_alt1(__int64*) __asm__(
+void std_hash_table_dtor_alt1(__int64*) __asm__(
     "_ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_"
     "11char_traitsIcEENS_9allocatorIcEEEENS_10shared_"
     "ptrIN2ui14LayoutAccessorEEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_"
@@ -288,8 +288,8 @@ void HPStock_DeletingDestructor(__int64 a1)
     (*(void (**)(__int64))(*(_QWORD*)v2 + 16LL))(v2);
     std___1___shared_weak_count___release_weak_alt1(v2);
   }
-  GameRoutine_1564060_alt1((__int64*)(a1 + 120));
-  GameRoutine_1563f90_alt1(a1 + 96, *(_QWORD*)(a1 + 104));
+  std_hash_table_dtor_alt1((__int64*)(a1 + 120));
+  std_tree_destroy_alt1(a1 + 96, *(_QWORD*)(a1 + 104));
   v3 = *(_QWORD*)(a1 + 80);
   if (v3 != 0) {
     std___1___shared_weak_count___release_weak_alt1(v3);
@@ -329,8 +329,8 @@ void HPStock_18a2270(__int64 a1)
     (*(void (**)(__int64))(*(_QWORD*)v2 + 16LL))(v2);
     std___1___shared_weak_count___release_weak_alt1(v2);
   }
-  GameRoutine_1564060_alt1((__int64*)(a1 + 120));
-  GameRoutine_1563f90_alt1(a1 + 96, *(_QWORD*)(a1 + 104));
+  std_hash_table_dtor_alt1((__int64*)(a1 + 120));
+  std_tree_destroy_alt1(a1 + 96, *(_QWORD*)(a1 + 104));
   v3 = *(_QWORD*)(a1 + 80);
   if (v3 != 0) {
     std___1___shared_weak_count___release_weak_alt1(v3);

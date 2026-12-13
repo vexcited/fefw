@@ -27,7 +27,7 @@ extern char GameData_1a9f09e;
 extern char GameData_2166cf2;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_6e5a20(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 void __attribute__((noreturn)) String_60a1d0(_QWORD);
 __attribute__((swiftcall)) void
 FacilityDialogueFile_196e2b0(PSEUDO_X8 x8_, __int64 a1, __int64 a2, __int64 a3);
@@ -42,10 +42,10 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 __int64 nn_os_LockMutex_alt1(__int64) __asm__("nn_os_LockMutex");
 __int64 nn_os_UnlockMutex_alt1(__int64) __asm__("nn_os_UnlockMutex");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_6e5a20_alt1() __asm__("GameRoutine_6e5a20");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64 GameHr_196e540(_QWORD, _QWORD, _QWORD);
@@ -541,7 +541,7 @@ __int64 FacilityDialogueFile_196eb20(__int64 a1, __int64* a2, __int64 a3)
           v24 = (__int64)&v18[-v16] >> 2;
           v25 = v24 + 1;
           if ((unsigned __int64)(v24 + 1) >> 62 != 0) {
-            GameRoutine_6e5a20_alt1();
+            std_vector_throw_length_error_alt1();
           }
           if ((__int64)(v17 - v16) >> 1 > v25) {
             v25 = (__int64)(v17 - v16) >> 1;
@@ -554,7 +554,7 @@ __int64 FacilityDialogueFile_196eb20(__int64 a1, __int64* a2, __int64 a3)
           }
           if (v26 != 0) {
             if (v26 >> 62 != 0) {
-              GameRoutine_60a210_alt1();
+              std_throw_bad_array_new_length_alt1();
             }
             v27 = fw_memory_HeapManager_Allocate_alt1(*v19, 4 * v26, 16, 0);
           }

@@ -33,7 +33,7 @@ __int64 std___1___shared_weak_count_lock(__int64);
 extern __int64 (*GameData_2105728[])();
 extern __int64* GameData_2131a70[10];
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_1618240();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __int64 game_gameui_control_HelpGroup_CalcCenterPosition(__int64 a1,
@@ -476,7 +476,7 @@ __int64 game_gameui_control_HelpGroup_CalcCenterPosition(__int64 a1,
               v40 = v34 - v39;
               v41 = 1 - 0x5555555555555555LL * ((__int64)(v34 - v39) >> 4);
               if (v41 > 0x555555555555555LL) {
-                GameRoutine_1618240(),
+                std_vector_throw_length_error(),
                     v21 = COERCE_AS(__typeof__(v21),
                                     PSEUDO_REGISTER(float, "s0", "=w")),
                     v23 = COERCE_AS(__typeof__(v23),

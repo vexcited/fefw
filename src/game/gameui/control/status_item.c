@@ -82,7 +82,7 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64 StatusItem_188df50(__int64* a1, unsigned int* a2, __int64 a3,
                            __int64 a4);
-__int64 GameRoutine_188d7a0_alt1(_QWORD*) __asm__("ui_control_188d7a0");
+__int64 ui_control_188d7a0_rt_alt1(_QWORD*) __asm__("ui_control_188d7a0");
 __int64 GameRoutine_576600_alt1(__int64, const char*) __asm__("GameHr_576600");
 __int64 LayoutEx_579160_alt1(__int64, __int64) __asm__("LayoutEx_579160");
 __int64 fw_memory_HeapManager_Allocate_alt1(
@@ -195,7 +195,7 @@ __attribute__((swiftcall)) void StatusItem_188dba0(PSEUDO_X8 x8_, __int64 a1,
       ui_control_1888c80((__int64)(v10 + 29), v12 + 64, (__int64)&v24_.v24);
     }
   }
-  GameRoutine_188d7a0_alt1(v9);
+  ui_control_188d7a0_rt_alt1(v9);
   v23 = 128;
   if (*(_QWORD*)(*(_QWORD*)v11 + 200LL) == 0) {
     v23 = 56;

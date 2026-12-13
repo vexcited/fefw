@@ -6,8 +6,8 @@ __int64 GameHr_157ac20(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_gameui_control_18a6760(__int64, _QWORD*, _QWORD*, char, char);
 __int64 HelpableElement_18b2d50(_QWORD, _QWORD);
 __int64 HelpableElement_18b2e10(_QWORD, _QWORD);
-__int64 GameRoutine_19a8d80(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                            _QWORD, _QWORD, _QWORD);
+__int64 JobIcon_19a8d80_rt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+                           _QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_1562680(_QWORD, _QWORD, float);
 __int64 game_Unit_GetJob(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -23,9 +23,9 @@ bool JobIcon_19a9e80(_QWORD* a1);
 __int64 JobIcon_19a9fc0(__int64 result, __int64* a2);
 __int64 JobIcon_19aa070(__int64 result, char a2);
 __int64 JobIcon_19aa090(__int64 result, char a2);
-__int64 GameRoutine_19a8d80_alt1(__int64, __int64, char, unsigned int*, __int64,
-                                 int, char, char,
-                                 __int16) __asm__("GameRoutine_19a8d80");
+__int64 JobIcon_19a8d80_rt_alt1(__int64, __int64, char, unsigned int*, __int64,
+                                int, char, char,
+                                __int16) __asm__("JobIcon_19a8d80_rt");
 extern _UNKNOWN GameData_2259440;
 __int64 JobIcon_19a9be0(__int64 a1, __int64 a2, __int64 a3);
 __int64 JobIcon_19a9d50(__int64 a1, __int64 a2, char a3, unsigned __int8 a4,
@@ -264,7 +264,7 @@ LABEL_16:
   }
   v16 = *(unsigned __int8*)(a1 + 1109);
   v17 = v11;
-  return GameRoutine_19a8d80(a1, v4, v10, &v17, a2, v15, v16, 0, 0) & 1;
+  return JobIcon_19a8d80_rt(a1, v4, v10, &v17, a2, v15, v16, 0, 0) & 1;
 }
 
 __int64 JobIcon_19a8d80(__int64 a1, __int64 a2, char a3, unsigned int* a4,
@@ -1152,7 +1152,7 @@ LABEL_12:
   v17_.v19 = v4;
   v15 = *(_BYTE*)(a1 + 1109);
   v17_.v17 = v10;
-  v5 = GameRoutine_19a8d80_alt1(a1, a3, v9, &v17_.v17, a2, v14, v15, 0, 0);
+  v5 = JobIcon_19a8d80_rt_alt1(a1, a3, v9, &v17_.v17, a2, v14, v15, 0, 0);
   return v5 & 1;
 }
 
@@ -1179,7 +1179,7 @@ __int64 JobIcon_19a9d50(__int64 a1, __int64 a2, char a3, unsigned __int8 a4,
     v10 = (unsigned int*)GameData_211f348[a4];
   }
   v12 = *v10;
-  return GameRoutine_19a8d80_alt1(a1, a2, a3, &v12, a8, a6, a7, a9, a10) & 1;
+  return JobIcon_19a8d80_rt_alt1(a1, a2, a3, &v12, a8, a6, a7, a9, a10) & 1;
 }
 
 __int64 JobIcon_19a9dd0(__int64 a1, __int64 a2, __int64 a3)

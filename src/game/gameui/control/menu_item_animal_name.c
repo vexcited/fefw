@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 MenuItem_188bf10(__int64, __int64);
-__int64 GameRoutine_1899480(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 MenuItemSkill_1899480_rt(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 MenuItemSkill_189a700(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
@@ -138,7 +138,7 @@ __int64 MenuItemAnimalName_1892e90(__int64 a1)
       v3 = *(_QWORD*)(a1 + 8);
       v4 = result;
       if (v3 != 0) {
-        GameRoutine_1899480(v3, 4, 0, 0);
+        MenuItemSkill_1899480_rt(v3, 4, 0, 0);
         MenuItemSkill_189a700(v3);
         MenuItem_188bf10(v3, (__int64)"MID_Sys_Empty");
         v5 = *(_QWORD*)(v3 + 1032);

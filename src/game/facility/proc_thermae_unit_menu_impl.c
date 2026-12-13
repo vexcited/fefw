@@ -5,7 +5,7 @@
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
 __int64 ProcInst_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_950ec0(_QWORD);
-__int64 GameHr_fa6720(_QWORD, _QWORD);
+__int64 game_facility_FacilityMenu_fa6720(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern _UNKNOWN* GameData_212c730;
@@ -35,7 +35,7 @@ __int64 ProcThermaeUnitMenu_192bcc0(__int64 a1)
   v2 = (_QWORD*)fw_memory_g_heap_manager_ptr;
   v3 = (_QWORD*)fw_memory_HeapManager_Allocate(
       *(_QWORD*)fw_memory_g_heap_manager_ptr, 1072, 16, 0);
-  GameHr_fa6720(v3, "ThermaeThermaeMenu");
+  game_facility_FacilityMenu_fa6720(v3, "ThermaeThermaeMenu");
   *v3 = game_facility_anonymous_ProcThermaeThermaeMenu_vtable;
   v3[22] =
       (__int64)((char*)&game_facility_anonymous_ProcThermaeThermaeMenu_vtable +

@@ -49,7 +49,7 @@ void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void SceneCharacterBehaviorMove_Unknown3(__int64 a1);
-__int64 GameHr_14127e0(__int64, unsigned __int8*);
+__int64 SceneCharacterAnimator_14127e0(__int64, unsigned __int8*);
 void __attribute__((noreturn))
 GameRoutine_8123d0_alt2() __asm__("GameHr_8123d0");
 void SceneCharacterBehaviorMove_Unknown5(__int64 a1);
@@ -820,7 +820,7 @@ void SceneCharacterBehaviorMove_Unknown5(__int64 a1)
   if (v13 != 0) {
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v13 + 8), 1u,
                               memory_order_relaxed);
-    GameHr_14127e0(v12, v21_.v21);
+    SceneCharacterAnimator_14127e0(v12, v21_.v21);
     if (atomic_fetch_add((atomic_ullong* volatile)(v13 + 8),
                          0xFFFFFFFFFFFFFFFFLL) == 0) {
       (*(void (**)(__int64))(*(_QWORD*)v13 + 16LL))(v13);
@@ -831,7 +831,7 @@ void SceneCharacterBehaviorMove_Unknown5(__int64 a1)
     }
     goto LABEL_18;
   }
-  GameHr_14127e0(v12, v21_.v21);
+  SceneCharacterAnimator_14127e0(v12, v21_.v21);
   if ((v21_.v21[0] & 1) != 0) {
   LABEL_18:
     if (v21_.v22 != 0) {

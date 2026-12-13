@@ -34,8 +34,8 @@ extern _UNKNOWN GameData_2246c88;
 __int64 GameHr_145bec0(_QWORD, _QWORD);
 __int64 GameHr_2b0(_QWORD, __int64, __int64);
 __int64 GameHr_94c660(_QWORD);
-__int64 GameHr_fa6720(_QWORD, _QWORD);
-__int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_facility_FacilityMenu_fa6720_hr(_QWORD, _QWORD);
+__int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 ProcInst_657850(__int64, __int64, __int64, char, __int64);
 __int64
 _ZNSt3__16vectorIPN4game11UnrecoveredILj30EEENS_9allocatorIS4_EEED2B8nn210108Ev();
@@ -183,8 +183,9 @@ __int64 game_facility_FacilityMenu_fa6560(__int64 a1, __int64 a2)
   __int64 v12;
 
   v4 = (_QWORD*)GameData_212bf68;
-  v5 = (_QWORD*)GameRoutine_651b90(*(_QWORD*)GameData_212bf68, 1088, 16, 0);
-  GameHr_fa6720(v5, "LessonMenu");
+  v5 = (_QWORD*)fw_memory_HeapManager_Allocate(*(_QWORD*)GameData_212bf68, 1088,
+                                               16, 0);
+  game_facility_FacilityMenu_fa6720_hr(v5, "LessonMenu");
   v5[133] = 0;
   v5[134] = 0;
   v5[135] = 0;
@@ -219,7 +220,7 @@ __int64 game_facility_FacilityMenu_fa6560(__int64 a1, __int64 a2)
   if (*v7 != v9) {
     do {
       v10 = *v8++;
-      v11 = GameRoutine_651b90(*v4, 104, 16, 0);
+      v11 = fw_memory_HeapManager_Allocate(*v4, 104, 16, 0);
       *(_WORD*)(v11 + 16) = 0;
       *(_DWORD*)(v11 + 40) = 0;
       *(_QWORD*)(v11 + 48) = 0;
@@ -271,7 +272,8 @@ void game_facility_FacilityMenu_fa6720(_QWORD* a1, __int64 a2)
     ++GameData_21f3ff4;
   }
   else {
-    v5 = (__int64*)GameRoutine_651b90(*(_QWORD*)GameData_212bf68, 96, 16, 0);
+    v5 = (__int64*)fw_memory_HeapManager_Allocate(*(_QWORD*)GameData_212bf68,
+                                                  96, 16, 0);
     v6 = v5;
     if (*v4 == 0) {
       *v4 = (__int64)v5;

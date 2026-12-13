@@ -2,7 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void LayoutAccessor_1560070_rt(PSEUDO_X8, _QWORD,
+                                                          _QWORD);
 __int64 ui_1567590(_QWORD, _QWORD);
 __int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_1591700(_QWORD, _QWORD, _QWORD);
@@ -100,8 +101,8 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
 __int64* LayoutAccessor_155fbe0(__int64*, const char*);
 __int64 GameRoutine_1591700_alt1(__int64*, __int64,
                                  char) __asm__("GameHr_1591700");
-__int64 GameRoutine_15d9250_alt1(__int64*,
-                                 __int64) __asm__("game_gameui_15d9250");
+__int64 game_gameui_15d9250_rt_alt1(__int64*,
+                                    __int64) __asm__("game_gameui_15d9250");
 __int64 LayoutAccessor_155e830(__int64 result, char);
 __int64 Manager_136a920(__int64, __int64, int, unsigned int, const char*);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
@@ -113,8 +114,8 @@ ui_LayoutAccessor_FindPane_alt1(__int64*,
                                 __int64) __asm__("ui_LayoutAccessor_FindPane");
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
-char* GameRoutine_a4dbe0_alt1(__int64, const char*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt1(__int64, const char*, char,
+                          void*) __asm__("task_a4dbe0");
 char* game_util_Format_alt1(const char*, ...) __asm__("game_util_Format");
 void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -221,7 +222,7 @@ void CorpsUserMenu_172bca0(__int64 a1)
   if (v5 == 0) {
     ui_LayoutAccessor_SetPaneVisible_alt1(v2 + 200, (__int64)"N_Abilities", 0);
     v24 = LayoutAccessor_155fbe0((__int64*)(v2 + 200), "L_InfoDetail");
-    GameRoutine_15d9250_alt1(v24, 0);
+    game_gameui_15d9250_rt_alt1(v24, 0);
     return;
   }
   v6 = v5;
@@ -319,7 +320,7 @@ void CorpsUserMenu_172bca0(__int64 a1)
       v33_.v52 = 0;
       v33_.v37 = -65529;
       v33_.v38 = -65528;
-      v21 = GameRoutine_a4dbe0_alt1(v20, v18, 0, &v33_.v33);
+      v21 = task_a4dbe0_rt_alt1(v20, v18, 0, &v33_.v33);
       if (v21 != nullptr) {
         v22 = (__int64)v21;
         v23 = ui_LayoutAccessor_FindTextBox_alt1(v13, (__int64)"T_Txt");
@@ -346,7 +347,7 @@ void CorpsUserMenu_172bca0(__int64 a1)
   }
 LABEL_31:
   v25 = LayoutAccessor_155fbe0((__int64*)(v2 + 200), "L_InfoDetail");
-  GameRoutine_15d9250_alt1(v25, v6);
+  game_gameui_15d9250_rt_alt1(v25, v6);
   if (v30_.v30 != 0) {
     v30_.v31 = v30_.v30;
     v26 = 128;

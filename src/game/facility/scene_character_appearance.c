@@ -9,7 +9,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212c878[6];
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_6e5c60(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 __int64 game_facility_SceneCharacterAppearance_SetAccout_lambda0_Invoke_alt1(
     __int64 result,
     unsigned __int16* a2) __asm__("game_facility_SceneCharacterAppearance_"
@@ -18,14 +18,16 @@ _QWORD* game_UnitPool_Find_6ead60(__int64*, _DWORD*);
 _WORD* game_UnitItemList_EachItem(_WORD* result, __int64);
 __attribute__((swiftcall)) void game_1391af0(PSEUDO_X8, __int64 result);
 __attribute__((swiftcall)) void game_148f260(PSEUDO_X8, _QWORD);
-__int64 GameHr_140f040(__int64*, __int64*);
-__int64 GameRoutine_140f040_alt1(_QWORD, _QWORD) __asm__("GameHr_140f040");
-__int64 GameHr_140f1a0(__int64*, __int64*);
-__int64 GameRoutine_140f1a0_alt1(_QWORD, _QWORD) __asm__("GameHr_140f1a0");
+__int64 SceneCharacterAppearance_140f040_hr(__int64*, __int64*);
+__int64 SceneCharacterAppearance_140f040_rt_alt1(_QWORD, _QWORD) __asm__(
+    "SceneCharacterAppearance_140f040_hr");
+__int64 SceneCharacterAppearance_140f1a0_hr(__int64*, __int64*);
+__int64 SceneCharacterAppearance_140f1a0_rt_alt1(_QWORD, _QWORD) __asm__(
+    "SceneCharacterAppearance_140f1a0_hr");
 __int64
 _ZNSt3__16vectorIPN4game11UnrecoveredILj12EEENS_9allocatorIS4_EEE18__assign_with_sizeB8nn210108IPS4_S9_EEvT_T0_l(
     __int64, __int64, __int64, __int64);
-__int64 GameRoutine_14101c0_alt2(long double) __asm__(
+__int64 void_std_vector_assign_with_size_alt2(long double) __asm__(
     "_ZNSt3__16vectorIPN4game11UnrecoveredILj12EEENS_9allocatorIS4_EEE18__"
     "assign_with_sizeB8nn210108IPS4_S9_EEvT_T0_l");
 __int64 GameHr_6c2b50(_QWORD);
@@ -43,10 +45,10 @@ __int64 game_HashString(_QWORD);
 __int64 game_Unit_SkillList_CountActive(_QWORD, _QWORD);
 __int64 nn_os_LockMutex(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
-__n128
-GameRoutine_140daf0_alt1(unsigned __int8*) __asm__("game_facility_140daf0");
+__n128 game_facility_140daf0_rt_alt1(unsigned __int8*) __asm__(
+    "game_facility_140daf0");
 __n128 nn_os_UnlockMutex(_QWORD);
-char** GameRoutine_14101c0_alt1(
+char** void_std_vector_assign_with_size_alt1(
     char** result, __int64, __int64,
     unsigned __int64) __asm__("_ZNSt3__16vectorIPN4game11UnrecoveredILj12EEENS_"
                               "9allocatorIS4_EEE18__assign_with_"
@@ -104,9 +106,8 @@ __attribute__((swiftcall)) void SceneCharacterAppearance_14100c0(PSEUDO_X8 x8_,
                                                                  __int64 a3);
 __int64* GameRoutine_6d36d0_alt1(_QWORD*) __asm__("GameHr_6d36d0");
 __int64 GameRoutine_6c2b50_alt1(__int64) __asm__("GameHr_6c2b50");
-__int64
-GameRoutine_930b90_alt1(__int64,
-                        __int64) __asm__("_ZN4game4Unit9VariablesaSERKS1_");
+__int64 game_Unit_Variables_op_assign_alt1(__int64, __int64) __asm__(
+    "_ZN4game4Unit9VariablesaSERKS1_");
 __int64 GameRoutine_95f500_alt1(char, __int64, __int64,
                                 __int64) __asm__("GameHr_95f500");
 __int64 game_HashString_alt1(__int64 result) __asm__("game_HashString");
@@ -120,7 +121,7 @@ __attribute__((swiftcall)) void
 SceneCharacterAppearance_140f8e0(PSEUDO_X8 x8_, __int64* a1, __int64* a2);
 __attribute__((swiftcall)) void
 game_148f260_alt1(PSEUDO_X8, __int64) __asm__("game_148f260");
-__int64* GameRoutine_14101c0_alt3(
+__int64* void_std_vector_assign_with_size_alt3(
     __int64* result, __int64, __int64,
     unsigned __int64) __asm__("_ZNSt3__16vectorIPN4game11UnrecoveredILj12EEENS_"
                               "9allocatorIS4_EEE18__assign_with_"
@@ -128,10 +129,10 @@ __int64* GameRoutine_14101c0_alt3(
 __int64 game_Unit_SkillList_CountActive_alt1(__int64, _QWORD*) __asm__(
     "game_Unit_SkillList_CountActive");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_6e5c60_alt1() __asm__("GameRoutine_6e5c60");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 __attribute__((swiftcall)) void
 SceneCharacterAppearance_140f320(PSEUDO_X8 x8_, __int64* a1, __int64 a2);
 __attribute__((swiftcall)) void
@@ -551,12 +552,13 @@ SceneCharacterAppearance_140eea0(PSEUDO_X8 x8_, __int64* a1, __int64 a2)
   }
   *(_DWORD*)(v8 + 40) = v11;
   if (v8 + 80 != a2 + 8) {
-    GameRoutine_14101c0_alt1(
+    void_std_vector_assign_with_size_alt1(
         (char**)(v8 + 80), *(_QWORD*)(a2 + 8), *(_QWORD*)(a2 + 16),
         (__int64)(*(_QWORD*)(a2 + 16) - *(_QWORD*)(a2 + 8)) >> 3);
   }
   SceneCharacterAppearance_140e910(v9, *(_BYTE*)(a2 + 32));
-  v17 = GameHr_140f040(*(__int64**)(v8 + 80), *(__int64**)(v8 + 88));
+  v17 = SceneCharacterAppearance_140f040_hr(*(__int64**)(v8 + 80),
+                                            *(__int64**)(v8 + 88));
   if (v17 != 0) {
     goto LABEL_8;
   }
@@ -580,12 +582,13 @@ SceneCharacterAppearance_140eea0(PSEUDO_X8 x8_, __int64* a1, __int64 a2)
     }
   }
 LABEL_9:
-  v18 = GameHr_140f1a0(*(__int64**)(v8 + 80), *(__int64**)(v8 + 88));
+  v18 = SceneCharacterAppearance_140f1a0_hr(*(__int64**)(v8 + 80),
+                                            *(__int64**)(v8 + 88));
   if (v18 != 0) {
     *(_QWORD*)(v8 + 56) = v18;
   }
   {
-    GameRoutine_140daf0_alt1(v9);
+    game_facility_140daf0_rt_alt1(v9);
     return;
   }
 }
@@ -708,8 +711,8 @@ LABEL_26:
       v32_.v32 = 0;
       v32_.v33 = 0;
       v32_.v34 = 0;
-      GameRoutine_14101c0_alt3(&v32_.v32, _48[0], _48[1],
-                               (__int64)(_48[1] - _48[0]) >> 3);
+      void_std_vector_assign_with_size_alt3(&v32_.v32, _48[0], _48[1],
+                                            (__int64)(_48[1] - _48[0]) >> 3);
       SceneCharacterAppearance_140eea0((void*)(v16), v17, (__int64)&v31);
       if (v32_.v32 != 0) {
         v23 = 128;
@@ -727,7 +730,8 @@ LABEL_26:
     else {
       v19 = (__int64*)_48[0];
       v20 = (__int64*)_48[1];
-      v21 = GameHr_140f040((__int64*)_48[0], (__int64*)_48[1]);
+      v21 = SceneCharacterAppearance_140f040_hr((__int64*)_48[0],
+                                                (__int64*)_48[1]);
       v32_.v36 = 0;
       v32_.v37 = 0;
       v32_.v35 = 0;
@@ -760,10 +764,10 @@ LABEL_26:
       *(_QWORD*)v25 = v29 + 2;
       *(_QWORD*)(v25 + 48) = 0;
       *(_QWORD*)(v25 + 40) = v25 + 48;
-      GameRoutine_930b90_alt1(v25 + 24, (__int64)v24);
+      game_Unit_Variables_op_assign_alt1(v25 + 24, (__int64)v24);
       v32_.v32 = v27;
       v32_.v33 = v28;
-      v32_.v34 = GameHr_140f1a0(v19, v20);
+      v32_.v34 = SceneCharacterAppearance_140f1a0_hr(v19, v20);
       SceneCharacterAppearance_140ebb0((void*)(v16), v17, (__int64)&v31);
       if (atomic_fetch_add(v26, 0xFFFFFFFFFFFFFFFFLL) == 0) {
         (*(void (**)(__int64))(*(_QWORD*)v28 + 16LL))(v28);
@@ -822,7 +826,7 @@ __attribute__((swiftcall)) void SceneCharacterAppearance_140f650(PSEUDO_X8 x8_,
   *(_QWORD*)v7 = v11 + 2;
   *(_QWORD*)(v7 + 48) = 0;
   *(_QWORD*)(v7 + 40) = v7 + 48;
-  GameRoutine_930b90_alt1(v7 + 24, (__int64)GameData_212c8b0[0]);
+  game_Unit_Variables_op_assign_alt1(v7 + 24, (__int64)GameData_212c8b0[0]);
   v13_.v13[1] = v9;
   v13_.v13[2] = v10;
   v13_.v13[3] = a3;
@@ -897,7 +901,7 @@ SceneCharacterAppearance_140f750(PSEUDO_X8 x8_, __int64 result, __int64* a2)
     *(_QWORD*)v10 = v14 + 2;
     *(_QWORD*)(v10 + 48) = 0;
     *(_QWORD*)(v10 + 40) = v10 + 48;
-    GameRoutine_930b90_alt1(v10 + 24, (__int64)v9);
+    game_Unit_Variables_op_assign_alt1(v10 + 24, (__int64)v9);
     v15 = *v8;
     v17_.v17[1] = v12;
     v17_.v17[2] = v13;
@@ -987,7 +991,7 @@ SceneCharacterAppearance_140f8e0(PSEUDO_X8 x8_, __int64* a1, __int64* a2)
   *(_QWORD*)v7 = v11 + 2;
   *(_QWORD*)(v7 + 48) = 0;
   *(_QWORD*)(v7 + 40) = v7 + 48;
-  GameRoutine_930b90_alt1(v7 + 24, (__int64)GameData_212c8b0[0]);
+  game_Unit_Variables_op_assign_alt1(v7 + 24, (__int64)GameData_212c8b0[0]);
   v12 = *a2;
   v26_.v26[1] = v9;
   v26_.v26[2] = v10;
@@ -1154,7 +1158,7 @@ SceneCharacterAppearance_140fb60(PSEUDO_X8 x8_, __int64* a1, __int64 a2)
   *(_QWORD*)v7 = v11 + 2;
   *(_QWORD*)(v7 + 48) = 0;
   *(_QWORD*)(v7 + 40) = v7 + 48;
-  GameRoutine_930b90_alt1(v7 + 24, (__int64)GameData_212c8b0[0]);
+  game_Unit_Variables_op_assign_alt1(v7 + 24, (__int64)GameData_212c8b0[0]);
   v12 = *(unsigned __int8*)(a2 + 104);
   v41_.v41[1] = v9;
   v41_.v41[2] = v10;
@@ -1376,7 +1380,7 @@ __attribute__((swiftcall)) void SceneCharacterAppearance_140ff30(PSEUDO_X8 x8_,
     *(_QWORD*)v9 = v13 + 2;
     *(_QWORD*)(v9 + 48) = 0;
     *(_QWORD*)(v9 + 40) = v9 + 48;
-    GameRoutine_930b90_alt1(v9 + 24, (__int64)v8);
+    game_Unit_Variables_op_assign_alt1(v9 + 24, (__int64)v8);
     v14 = *(_QWORD*)(a1 + 72);
     v20_.v20[1] = v11;
     v20_.v20[2] = v12;
@@ -1446,7 +1450,7 @@ __attribute__((swiftcall)) void SceneCharacterAppearance_14100c0(PSEUDO_X8 x8_,
   *(_QWORD*)v7 = v11 + 2;
   *(_QWORD*)(v7 + 48) = 0;
   *(_QWORD*)(v7 + 40) = v7 + 48;
-  GameRoutine_930b90_alt1(v7 + 24, (__int64)GameData_212c8b0[0]);
+  game_Unit_Variables_op_assign_alt1(v7 + 24, (__int64)GameData_212c8b0[0]);
   v13_.v13[1] = v9;
   v13_.v13[2] = v10;
   v13_.v13[3] = a3;
@@ -1508,7 +1512,7 @@ void game_facility_SceneCharacterAppearance_SetAccout_lambda0_Invoke(
     v11 = ((__int64)v7 - v9) >> 3;
     v12 = v11 + 1;
     if ((unsigned __int64)(v11 + 1) >> 61 != 0) {
-      GameRoutine_6e5c60_alt1();
+      std_vector_throw_length_error_alt1();
     }
     v13 = v6 - v9;
     v14 = fw_memory_g_heap_manager_ptr;
@@ -1523,7 +1527,7 @@ void game_facility_SceneCharacterAppearance_SetAccout_lambda0_Invoke(
     }
     if (v15 != 0) {
       if (v15 >> 61 != 0) {
-        GameRoutine_60a210_alt1();
+        std_throw_bad_array_new_length_alt1();
       }
       v16 = fw_memory_HeapManager_Allocate_alt1(
           *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v15, 16, 0);

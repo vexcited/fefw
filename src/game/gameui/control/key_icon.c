@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_17aa380(_QWORD, _QWORD, _QWORD);
+__int64 KeyIcon_17aa380_rt(_QWORD, _QWORD, _QWORD);
 extern __int64 (*GameData_20d1818[])();
 extern __int64 (*GameData_20d1878[])();
 extern __int64 (*GameData_20d1a30[])();
@@ -39,11 +39,11 @@ __attribute__((swiftcall)) void KeyIcon_17aa270(PSEUDO_X8 x8_, __int64 result,
     v4 = result;
     if ((*(_BYTE*)(result + 1040) & 1) == 0) {
       v5 = *(_DWORD*)(result + 1032);
-      result = GameRoutine_17aa380(result, "TextKey",
-                                   *(unsigned int*)(result + 1028));
+      result = KeyIcon_17aa380_rt(result, "TextKey",
+                                  *(unsigned int*)(result + 1028));
       if (v5 != 36) {
         *(_DWORD*)(v4 + 1032) = v5;
-        result = GameRoutine_17aa380(v4, "TextKey2", v5);
+        result = KeyIcon_17aa380_rt(v4, "TextKey2", v5);
       }
     }
   }
@@ -65,11 +65,11 @@ __attribute__((swiftcall)) void KeyIcon_17aa2f0(PSEUDO_X8 x8_, __int64 result,
     v4 = result;
     if ((*(_BYTE*)(result + 968) & 1) == 0) {
       v5 = *(_DWORD*)(result + 960);
-      result = GameRoutine_17aa380(result - 72, "TextKey",
-                                   *(unsigned int*)(result + 956));
+      result = KeyIcon_17aa380_rt(result - 72, "TextKey",
+                                  *(unsigned int*)(result + 956));
       if (v5 != 36) {
         *(_DWORD*)(v4 + 960) = v5;
-        result = GameRoutine_17aa380(v4 - 72, "TextKey2", v5);
+        result = KeyIcon_17aa380_rt(v4 - 72, "TextKey2", v5);
       }
     }
   }

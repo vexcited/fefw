@@ -10,7 +10,8 @@ __n128 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*GameData_20076d8[])();
 extern __int64 (*GameData_2007758[])();
 void SceneCharacterFade_Unknown2(__int64 a1);
-_QWORD** GameRoutine_1469c40_alt1(_QWORD** result, __int64, _QWORD*) __asm__(
+_QWORD**
+wld_search_ModuleFinder_op_call_alt1(_QWORD** result, __int64, _QWORD*) __asm__(
     "_ZNK3wld6search12ModuleFinderINS0_16CharacterBuilderEEclERKS3_PKNS0_"
     "4NodeE");
 __int64 game_character_1084940(__int64 result, char, float);
@@ -181,7 +182,8 @@ __int64 SceneCharacterFade_Unknown3(__int64 result)
       v19 = *(_QWORD**)(v18 + 8);
       v20 = 0;
       v21 = &v20;
-      result = (__int64)GameRoutine_1469c40_alt1(&v21, (__int64)&v21, v19);
+      result = (__int64)wld_search_ModuleFinder_op_call_alt1(
+          &v21, (__int64)&v21, v19);
       v9 = v20;
       if (v20 != 0) {
         return game_character_1084940(v9, 0, *(float*)(v3 + 16));
@@ -203,7 +205,8 @@ LABEL_3:
     v8 = *(_QWORD**)(v7 + 8);
     v20 = 0;
     v21 = &v20;
-    result = (__int64)GameRoutine_1469c40_alt1(&v21, (__int64)&v21, v8);
+    result =
+        (__int64)wld_search_ModuleFinder_op_call_alt1(&v21, (__int64)&v21, v8);
     v9 = v20;
   }
   else {

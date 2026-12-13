@@ -26,11 +26,11 @@ __int64* StatusNum_1890ac0_alt1(__int64 a1,
                                 int a2) __asm__("StatusNum_1890ac0");
 __int64 Element_1884860(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 Element_1886290_alt1(_QWORD, _QWORD) __asm__("Element_1886290");
-__int64 GameRoutine_188fdc0_alt1(__int64, int, int, int, int, unsigned __int8,
-                                 int, char, int) __asm__("StatusNum_188fdc0");
-__int64 GameRoutine_188fdc0_alt2(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                                 _QWORD, _QWORD,
-                                 _DWORD) __asm__("StatusNum_188fdc0");
+__int64 StatusNum_188fdc0_rt_alt1(__int64, int, int, int, int, unsigned __int8,
+                                  int, char, int) __asm__("StatusNum_188fdc0");
+__int64 StatusNum_188fdc0_rt_alt2(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+                                  _QWORD, _QWORD, _QWORD,
+                                  _DWORD) __asm__("StatusNum_188fdc0");
 __int64 GameHr_576600(_QWORD, _QWORD);
 __int64 LayoutEx_579160(_QWORD, _QWORD);
 __int64 __cxa_guard_acquire_alt1(_QWORD) __asm__("__cxa_guard_acquire");
@@ -83,8 +83,7 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 ui_control_1888c80(__int64, __int64, __int64);
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt1(__int64, _BYTE*, char, void*) __asm__("task_a4dbe0");
 extern __int64 (*GameData_2100aa8[])();
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
@@ -400,7 +399,7 @@ _QWORD* StatusNum_1890080(__int64 a1)
       v8_.v23 = 8;
       v8_.v9 = -65529;
       v8_.v10 = -65528;
-      v6 = GameRoutine_a4dbe0_alt1(v5, "MID_Sys_ValueEmpty", 0, v8_.v8);
+      v6 = task_a4dbe0_rt_alt1(v5, "MID_Sys_ValueEmpty", 0, v8_.v8);
       GameRoutine_156c5d0_alt1((__int64)v2, (__int64)v6, 0);
     }
   }
@@ -483,7 +482,7 @@ __int64 StatusNum_1890220(__int64 a1, int a2, int a3, int a4, char a5, char a6,
       }
     }
   }
-  return GameRoutine_188fdc0_alt1(a1, a5 & 1, a2, a3, a4, 0, 0, 0, a7);
+  return StatusNum_188fdc0_rt_alt1(a1, a5 & 1, a2, a3, a4, 0, 0, 0, a7);
 }
 
 __int64 StatusNum_1890420(__int64 a1, unsigned int a2, unsigned int a3,
@@ -562,7 +561,7 @@ __int64 StatusNum_1890420(__int64 a1, unsigned int a2, unsigned int a3,
       }
     }
   }
-  return GameRoutine_188fdc0_alt2(a1, 1, a2, a3, a4, 0, 1, 0, -1);
+  return StatusNum_188fdc0_rt_alt2(a1, 1, a2, a3, a4, 0, 1, 0, -1);
 }
 
 __int64 StatusNum_1890620(__int64 a1, int a2, int a3, int a4, char a5, int a6)
@@ -640,7 +639,7 @@ __int64 StatusNum_1890620(__int64 a1, int a2, int a3, int a4, char a5, int a6)
       }
     }
   }
-  return GameRoutine_188fdc0_alt1(a1, 1, a2, a3, a4, 0, 0, 1, a6);
+  return StatusNum_188fdc0_rt_alt1(a1, 1, a2, a3, a4, 0, 0, 1, a6);
 }
 
 _QWORD* StatusNum_1890820(__int64 a1, unsigned int a2, unsigned int a3)
@@ -888,7 +887,7 @@ __int64 StatusNum_1890ba0(__int64 a1, int* a2, char a3, char a4, char a5)
       v23 = v16;
       v24 = v17;
       v30 = 0;
-      return GameRoutine_188fdc0_alt1(v26, v25, v23, v24, v27, v30, 0, 0, v29);
+      return StatusNum_188fdc0_rt_alt1(v26, v25, v23, v24, v27, v30, 0, 0, v29);
     }
     return StatusNum_1890080_alt1(a1);
   }
@@ -924,7 +923,7 @@ LABEL_25:
   v28 = *a2 == 38 || *a2 == 20;
   v29 = a2[2];
   v30 = v28;
-  return GameRoutine_188fdc0_alt1(v26, v25, v23, v24, v27, v30, 0, 0, v29);
+  return StatusNum_188fdc0_rt_alt1(v26, v25, v23, v24, v27, v30, 0, 0, v29);
 }
 
 #pragma GCC visibility pop

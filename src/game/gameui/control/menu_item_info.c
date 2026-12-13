@@ -22,8 +22,7 @@ __int64 Registration_a4da40_alt1(__int64,
 __int64
 ui_LayoutAccessor_FindPane_alt1(__int64*,
                                 __int64) __asm__("ui_LayoutAccessor_FindPane");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt1(__int64, _BYTE*, char, void*) __asm__("task_a4dbe0");
 void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void MenuItemInfo_18be1b0(__int64 a1, _BYTE* a2, _BYTE* a3);
 
@@ -49,7 +48,7 @@ void MenuItemInfo_18be1b0(__int64 a1, _BYTE* a2, _BYTE* a3)
         if ((Registration_a4da40_alt1(*msg_MessageManager_instance__ptr[0],
                                       (__int64)a3) &
              1) != 0) {
-          v9 = GameRoutine_a4dbe0_alt1(*v8, a3, 0, &tag_);
+          v9 = task_a4dbe0_rt_alt1(*v8, a3, 0, &tag_);
         }
         else {
           v9 = &GameData_1a9f09e;

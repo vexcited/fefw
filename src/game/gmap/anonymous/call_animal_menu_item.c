@@ -11,7 +11,7 @@ __int64 GameHr_13261c0(__int64);
 __int64 game_menu_1a06650(__int64, __int64, int);
 _QWORD* GameHr_9d0620(__int64, __int64, __int64, __int64, __int64);
 
-__int64 GameHr_89b900(__int64);
+__int64 TransporterConst_89b900(__int64);
 __int64 Impl_13261c0(_QWORD);
 extern __int64* GameData_212c790;
 extern __int64 GameData_212d750;
@@ -149,7 +149,7 @@ LABEL_8:
           *(_QWORD*)(v25 + 4) = 0;
         }
         *(_WORD*)(v25 + 2) = 0;
-        GameHr_89b900(v20);
+        TransporterConst_89b900(v20);
       }
     }
   }

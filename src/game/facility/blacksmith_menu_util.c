@@ -34,7 +34,7 @@ __int64 game_GameVariableTable_Find_alt1(_QWORD*, unsigned __int64*) __asm__(
     "game_GameVariableTable_Find");
 __int64 game_HashString_alt1(__int64 result) __asm__("game_HashString");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 extern _UNKNOWN* GameData_1f50948;
@@ -122,7 +122,7 @@ __int64 game_facility_BlacksmithMenuUtil_CanRefine(unsigned __int16* a1,
                   *(_DWORD*)(v18 + 32) != 0) {
             LODWORD(v24[0]) = v11;
             if (v21_.v22 == nullptr) {
-              GameRoutine_60a310_alt1();
+              std_throw_bad_function_call_alt1();
             }
             (*(void (**)(_QWORD*, unsigned __int64*))(*v21_.v22 + 48LL))(
                 v21_.v22, v24);
@@ -221,7 +221,7 @@ unsigned __int16* BlacksmithMenuUtil_187cca0(unsigned __int16* result,
         v10 = *(_QWORD*)(a2 + 32);
         LODWORD(v17[0]) = v9;
         if (v10 == 0) {
-          GameRoutine_60a310_alt1();
+          std_throw_bad_function_call_alt1();
         }
         result = (unsigned __int16*)(*(__int64 (**)(
             __int64, unsigned __int64*))(*(_QWORD*)v10 + 48LL))(v10, v17);

@@ -13,7 +13,7 @@ extern __int64 (*ui_control_MenuItem_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_6e5c60(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 __int64*
 MenuItemAnimal_18952e0_alt2(__int64* result) __asm__("MenuItemAnimal_18952e0");
 __int64
@@ -36,24 +36,26 @@ __int64 MenuItemAnimal_18957f0_alt1(_QWORD* a1, char a2, int a3);
 __int64
 MenuItemAnimal_1895910_alt1(__int64 result,
                             __int64* a2) __asm__("MenuItemAnimal_1895910");
-__attribute__((swiftcall)) void
-GameRoutine_15d4100_alt1(PSEUDO_X8, __int64*, __int64*) __asm__(
-    "_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control13MenuItemSkillEEE"
-    "NSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE");
+__attribute__((swiftcall)) void std_weak_ptr_ui_LayoutAccessor_GetControl_alt1(
+    PSEUDO_X8, __int64*,
+    __int64*) __asm__("_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control"
+                      "13MenuItemSkillEEE"
+                      "NSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_"
+                      "11char_traitsIcEEEE");
 __int64 Element_1885bc0_alt1(__int64, __int64*) __asm__("Element_1885bc0");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
-void GameRoutine_18855c0_alt1(_QWORD*, _QWORD*) __asm__("ui_control_18855c0");
+void ui_control_18855c0_rt_alt1(_QWORD*, _QWORD*) __asm__("ui_control_18855c0");
 void MenuItemAnimal_1895910(__int64 a1, _QWORD* a2);
-_DWORD* GameHr_932460(unsigned __int8*, __int64*);
+_DWORD* UnitVariables_932460(unsigned __int8*, __int64*);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __int64 Alignment_56b600(__int64 result);
 __int64 AsyncLoadThumbImage_189a3a0(__int64*, __int64);
 __int64 Element_18863e0(__int64, const char**, char);
-__int64 GameHr_932360(unsigned __int8*, __int64*);
+__int64 UnitVariables_932360(unsigned __int8*, __int64*);
 __int64 LayoutAccessor_155e830(__int64 result, char);
 __int64 LayoutAccessor_1562cf0(__int64 result, const char*);
 __int64 MenuItemAnimalAttack_1893370(_QWORD*);
@@ -81,10 +83,10 @@ void Util_157f4e0(__int64*, __int64, __int64);
 void MenuItemAnimal_18952e0_alt1(__int64*) __asm__("MenuItemAnimal_18952e0");
 void MenuItemSkill_1899480(__int64, unsigned int, char, char);
 void MenuItem_188b880_alt1(__int64, __int64) __asm__("MenuItem_188b880");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_6e5c60_alt1() __asm__("GameRoutine_6e5c60");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64 MenuItemAnimal_1894780(_QWORD* a1);
@@ -397,8 +399,8 @@ LABEL_25:
               if (v35 != 0 && *(_BYTE*)v29 != 0) {
                 v131_.v131 = *(__int64**)(v35 + 392);
                 v131_.v132 = (__int64*)v35;
-                v37 = *(_DWORD*)GameHr_932360((unsigned __int8*)v29,
-                                              (__int64*)&v131_.v131),
+                v37 = *(_DWORD*)UnitVariables_932360((unsigned __int8*)v29,
+                                                     (__int64*)&v131_.v131),
                 v119 =
                     COERCE_AS(__typeof__(v119),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
@@ -408,8 +410,8 @@ LABEL_25:
                 else {
                   v131_.v131 = *(__int64**)(v35 + 392);
                   v131_.v132 = (__int64*)v35;
-                  v37 = *GameHr_932460((unsigned __int8*)v29,
-                                       (__int64*)&v131_.v131),
+                  v37 = *UnitVariables_932460((unsigned __int8*)v29,
+                                              (__int64*)&v131_.v131),
                   v119 = COERCE_AS(
                       __typeof__(v119),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
@@ -545,7 +547,7 @@ LABEL_54:
           v44 = v40 - v131_.v131;
           v45 = v44 + 1;
           if ((unsigned __int64)(v44 + 1) >> 61 != 0) {
-            GameRoutine_6e5c60_alt1(),
+            std_vector_throw_length_error_alt1(),
                 v119 =
                     COERCE_AS(__typeof__(v119),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
@@ -565,7 +567,7 @@ LABEL_54:
           }
           if (v50 != 0) {
             if (v50 >> 61 != 0) {
-              GameRoutine_60a210_alt1(),
+              std_throw_bad_array_new_length_alt1(),
                   v119 = COERCE_AS(
                       __typeof__(v119),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
@@ -988,7 +990,7 @@ void MenuItemAnimal_18952e0(__int64* a1)
     v6 = (signed __int64)v2 - *a1;
     v7 = (v6 >> 3) + 1;
     if (v7 >> 61 != 0) {
-      GameRoutine_6e5c60_alt1();
+      std_vector_throw_length_error_alt1();
     }
     v8 = v1 - v5;
     v9 = fw_memory_g_heap_manager_ptr;
@@ -1003,7 +1005,7 @@ void MenuItemAnimal_18952e0(__int64* a1)
     }
     if (v10 != 0) {
       if (v10 >> 61 != 0) {
-        GameRoutine_60a210_alt1();
+        std_throw_bad_array_new_length_alt1();
       }
       v11 = fw_memory_HeapManager_Allocate_alt1(
           *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v10, 16, 0);
@@ -1366,7 +1368,8 @@ void MenuItemAnimal_1895910(__int64 a1, _QWORD* a2)
   }
   v47[0] = (__int64)"L_MenuItem_Name";
   v47[1] = 15;
-  GameRoutine_15d4100_alt1((void*)(&v48_.v48), (__int64*)(a1 + 88), v47);
+  std_weak_ptr_ui_LayoutAccessor_GetControl_alt1((void*)(&v48_.v48),
+                                                 (__int64*)(a1 + 88), v47);
   if (v48_.v49 != 0) {
     v4 = std___1___shared_weak_count_lock_alt1(v48_.v49);
     v5 = v48_.v48;
@@ -1420,7 +1423,7 @@ void MenuItemAnimal_1895910(__int64 a1, _QWORD* a2)
         atomic_fetch_add_explicit((atomic_ullong* volatile)(v4 + 8), 1u,
                                   memory_order_relaxed);
       }
-      GameRoutine_18855c0_alt1(v11, &v48_.v48);
+      ui_control_18855c0_rt_alt1(v11, &v48_.v48);
       v12 = v48_.v49;
       if (v48_.v49 != 0 &&
           atomic_fetch_add((atomic_ullong* volatile)(v48_.v49 + 8),
@@ -1437,7 +1440,8 @@ void MenuItemAnimal_1895910(__int64 a1, _QWORD* a2)
   }
   v47[0] = (__int64)"L_MenuItem_Skill";
   v47[1] = 16;
-  GameRoutine_15d4100_alt1((void*)(&v48_.v48), (__int64*)(a1 + 88), v47);
+  std_weak_ptr_ui_LayoutAccessor_GetControl_alt1((void*)(&v48_.v48),
+                                                 (__int64*)(a1 + 88), v47);
   if (v48_.v49 != 0) {
     v13 = std___1___shared_weak_count_lock_alt1(v48_.v49);
     if (v13 != 0) {
@@ -1498,7 +1502,7 @@ LABEL_43:
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v13 + 8), 1u,
                               memory_order_relaxed);
   }
-  GameRoutine_18855c0_alt1(v18, &v48_.v48);
+  ui_control_18855c0_rt_alt1(v18, &v48_.v48);
   v19 = v48_.v49;
   if (v48_.v49 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v48_.v49 + 8),
                                         0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -1512,7 +1516,8 @@ LABEL_43:
   }
   v47[0] = (__int64)"L_MenuItem_Attack00";
   v47[1] = 19;
-  GameRoutine_15d4100_alt1((void*)(&v48_.v48), (__int64*)(a1 + 88), v47);
+  std_weak_ptr_ui_LayoutAccessor_GetControl_alt1((void*)(&v48_.v48),
+                                                 (__int64*)(a1 + 88), v47);
   if (v48_.v49 != 0) {
     v20 = std___1___shared_weak_count_lock_alt1(v48_.v49);
     v21 = v48_.v48;
@@ -1566,7 +1571,7 @@ LABEL_43:
         atomic_fetch_add_explicit((atomic_ullong* volatile)(v20 + 8), 1u,
                                   memory_order_relaxed);
       }
-      GameRoutine_18855c0_alt1(v27, &v48_.v48);
+      ui_control_18855c0_rt_alt1(v27, &v48_.v48);
       v28 = v48_.v49;
       if (v48_.v49 != 0 &&
           atomic_fetch_add((atomic_ullong* volatile)(v48_.v49 + 8),
@@ -1583,7 +1588,8 @@ LABEL_43:
   }
   v47[0] = (__int64)"L_MenuItem_Attack01";
   v47[1] = 19;
-  GameRoutine_15d4100_alt1((void*)(&v48_.v48), (__int64*)(a1 + 88), v47);
+  std_weak_ptr_ui_LayoutAccessor_GetControl_alt1((void*)(&v48_.v48),
+                                                 (__int64*)(a1 + 88), v47);
   if (v48_.v49 != 0) {
     v29 = std___1___shared_weak_count_lock_alt1(v48_.v49);
     v30 = v48_.v48;
@@ -1637,7 +1643,7 @@ LABEL_43:
         atomic_fetch_add_explicit((atomic_ullong* volatile)(v29 + 8), 1u,
                                   memory_order_relaxed);
       }
-      GameRoutine_18855c0_alt1(v36, &v48_.v48);
+      ui_control_18855c0_rt_alt1(v36, &v48_.v48);
       v37 = v48_.v49;
       if (v48_.v49 != 0 &&
           atomic_fetch_add((atomic_ullong* volatile)(v48_.v49 + 8),
@@ -1654,7 +1660,8 @@ LABEL_43:
   }
   v47[0] = (__int64)"L_MenuItem_Morph";
   v47[1] = 16;
-  GameRoutine_15d4100_alt1((void*)(&v48_.v48), (__int64*)(a1 + 88), v47);
+  std_weak_ptr_ui_LayoutAccessor_GetControl_alt1((void*)(&v48_.v48),
+                                                 (__int64*)(a1 + 88), v47);
   if (v48_.v49 != 0) {
     v38 = std___1___shared_weak_count_lock_alt1(v48_.v49);
     v39 = v48_.v48;
@@ -1708,7 +1715,7 @@ LABEL_43:
         atomic_fetch_add_explicit((atomic_ullong* volatile)(v38 + 8), 1u,
                                   memory_order_relaxed);
       }
-      GameRoutine_18855c0_alt1(v45, &v48_.v48);
+      ui_control_18855c0_rt_alt1(v45, &v48_.v48);
       v46 = v48_.v49;
       if (v48_.v49 != 0 &&
           atomic_fetch_add((atomic_ullong* volatile)(v48_.v49 + 8),

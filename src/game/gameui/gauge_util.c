@@ -76,9 +76,12 @@ __int64 GaugeUtil_MasteryExpChangeSmall_Unknown7(__int64 a1);
 __int64 GaugeUtil_17512a0(__int64 a1, int a2);
 __int64 GaugeUtil_1752580(__int64 a1, int a2);
 __attribute__((swiftcall)) void
-GameRoutine_1114920_alt1(PSEUDO_X8, __int64*, __int64*) __asm__(
-    "_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control8BlnPopupEEENSt3__"
-    "18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE");
+std_weak_ptr_ui_LayoutAccessor_GetControl_1114920_alt1(
+    PSEUDO_X8, __int64*,
+    __int64*) __asm__("_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control"
+                      "8BlnPopupEEENSt3__"
+                      "18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_"
+                      "traitsIcEEEE");
 __attribute__((swiftcall)) void
 LayoutAccessor_1560070_alt1(PSEUDO_X8, __int64*,
                             const char*) __asm__("LayoutAccessor_1560070");
@@ -89,7 +92,7 @@ BauquetHPChange_1752840_alt1(__int64) __asm__("BauquetHPChange_1752840");
 __int64 BlnPopup_19f25b0_alt1(__int64*) __asm__("BlnPopup_19f25b0");
 __int64 GameRoutine_157c220_alt1(__int64*, int, int, char,
                                  char) __asm__("GameRoutine_157c220");
-__int64 GameRoutine_1627860_alt1(__int64 result) __asm__(
+__int64 std_shared_ptr_dtor_alt1(__int64 result) __asm__(
     "_ZNSt3__110shared_ptrIN4game11UnrecoveredILj59EEEED2B8nn210108Ev");
 __int64 GameRoutine_174dd80_alt1(__int64 result, __int64*, int,
                                  int) __asm__("GameHr_174dd80");
@@ -116,8 +119,8 @@ ui_LayoutAccessor_FindPane_alt1(__int64*,
                                 __int64) __asm__("ui_LayoutAccessor_FindPane");
 __int64 ui_LayoutAccessor_SetPaneVisible_alt1(
     __int64 result, __int64, char) __asm__("ui_LayoutAccessor_SetPaneVisible");
-float GameRoutine_618640_alt1(int, float result, float, float,
-                              float) __asm__("task_618640");
+float task_618640_rt_alt1(int, float result, float, float,
+                          float) __asm__("task_618640");
 void GameRoutine_156c910_alt1(__int64, const char*, int,
                               ...) __asm__("game_156c910");
 void snd_Fade_Fade_10c830_alt1(__int64, float) __asm__("snd_Fade_Fade_10c830");
@@ -147,13 +150,19 @@ __int64 GaugeUtil_UnitExpChangeUtil_Unknown6(__int64 result);
 __int64 GaugeUtil_ClassExpChangeUtil_Unknown5(__int64 a1);
 __int64 GaugeUtil_ClassExpChangeUtil_Unknown6(__int64 result);
 __attribute__((swiftcall)) void
-GameRoutine_1114920_alt2(PSEUDO_X8, __int64*, _QWORD*) __asm__(
-    "_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control8BlnPopupEEENSt3__"
-    "18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE");
+std_weak_ptr_ui_LayoutAccessor_GetControl_1114920_alt2(
+    PSEUDO_X8, __int64*,
+    _QWORD*) __asm__("_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control8"
+                     "BlnPopupEEENSt3__"
+                     "18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_"
+                     "traitsIcEEEE");
 __attribute__((swiftcall)) void
-GameRoutine_9d5180_alt1(PSEUDO_X8, __int64*, _QWORD*) __asm__(
-    "_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control9StatusNumEEENSt3_"
-    "_18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE");
+std_weak_ptr_ui_LayoutAccessor_GetControl_9d5180_alt1(
+    PSEUDO_X8, __int64*,
+    _QWORD*) __asm__("_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control9"
+                     "StatusNumEEENSt3_"
+                     "_18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_"
+                     "traitsIcEEEE");
 __int64* Util_1580bf0_alt1(__int64* result, __int64, unsigned int, char, char,
                            char, char, char) __asm__("Util_1580bf0");
 __int64 Alignment_56b600_alt1(__int64 result) __asm__("Alignment_56b600");
@@ -177,8 +186,8 @@ __int64 ui_LayoutAccessor_SetPaneVisible_alt2(
 float ui_LayoutAccessor_GetPaneSize_alt1(__int64*, const char*) __asm__(
     "ui_LayoutAccessor_GetPaneSize");
 unsigned __int64 BlnPopup_19f25b0_alt2(__int64*) __asm__("BlnPopup_19f25b0");
-void GameRoutine_190a0c0_alt1(float*, __int64, float*, _QWORD*,
-                              __int64) __asm__("ui_text_190a0c0");
+void ui_text_190a0c0_rt_alt1(float*, __int64, float*, _QWORD*,
+                             __int64) __asm__("ui_text_190a0c0");
 void StatusNum_1890ac0_alt1(__int64, int) __asm__("StatusNum_1890ac0");
 void ui_LayoutAccessor_FitPaneSizeToText_alt1(__int64*, const char*) __asm__(
     "ui_LayoutAccessor_FitPaneSizeToText");
@@ -487,7 +496,7 @@ __int64 GaugeUtil_174e4e0(__int64 a1, int a2)
           v19 = *(float*)(a1 + 16);
           v18 = *(_DWORD*)(a1 + 20);
           *(float*)(a1 + 44) = v17;
-          v12 = GameRoutine_618640_alt1(4, 0x0.0p+0f, (float)v18, v17, v14) -
+          v12 = task_618640_rt_alt1(4, 0x0.0p+0f, (float)v18, v17, v14) -
                 (float)((float)v18 - *(float*)(a1 + 16));
           if (!(v12 < v19)) {
             v20 = v12;
@@ -622,7 +631,7 @@ __int64 GaugeUtil_174e4e0(__int64 a1, int a2)
                                                           (__int64)"N_Eff");
                     *(_QWORD*)v75 = 0;
                     ProcPopup_1736c50_alt1(0, v74, v43, v75);
-                    GameRoutine_1627860_alt1((__int64)v76);
+                    std_shared_ptr_dtor_alt1((__int64)v76);
                     std___1___shared_weak_count___release_weak_alt2(v41);
                     *(_BYTE*)(a1 + 176) = 1;
                   }
@@ -1513,7 +1522,7 @@ __int64 GaugeUtil_174f600(__int64 a1, int a2)
           v19 = *(float*)(a1 + 16);
           v18 = *(_DWORD*)(a1 + 20);
           *(float*)(a1 + 44) = v17;
-          v12 = GameRoutine_618640_alt1(4, 0x0.0p+0f, (float)v18, v17, v14) -
+          v12 = task_618640_rt_alt1(4, 0x0.0p+0f, (float)v18, v17, v14) -
                 (float)((float)v18 - *(float*)(a1 + 16));
           if (!(v12 < v19)) {
             v20 = v12;
@@ -1629,7 +1638,8 @@ __int64 GaugeUtil_174f600(__int64 a1, int a2)
       if (*(_BYTE*)(a1 + 30) == 1) {
         v44[0] = "L_LvUP";
         v44[1] = 6;
-        GameRoutine_1114920_alt2((void*)(&v45_.v45), v40, v44);
+        std_weak_ptr_ui_LayoutAccessor_GetControl_1114920_alt2(
+            (void*)(&v45_.v45), v40, v44);
         if (v45_.v46 != 0) {
           v42 = std___1___shared_weak_count_lock_alt1(v45_.v46);
           v43 = v45_.v45;
@@ -2321,7 +2331,8 @@ LABEL_16:
     }
     v37[0] = "L_LvUP";
     v37[1] = 6;
-    GameRoutine_1114920_alt2((void*)(&v38_.v38), v20, v37);
+    std_weak_ptr_ui_LayoutAccessor_GetControl_1114920_alt2((void*)(&v38_.v38),
+                                                           v20, v37);
     if (v38_.v39 != 0) {
       v33 = std___1___shared_weak_count_lock_alt1(v38_.v39);
       v34 = v38_.v38;
@@ -2930,7 +2941,7 @@ __int64 GaugeUtil_17512a0(__int64 a1, int a2)
         v20 = *(_DWORD*)(a1 + 20);
         *(float*)(a1 + 44) = v19;
         v22 = (float)v20;
-        v23 = GameRoutine_618640_alt1(4, 0x0.0p+0f, (float)v20, v19, v14);
+        v23 = task_618640_rt_alt1(4, 0x0.0p+0f, (float)v20, v19, v14);
         v24 = *(float*)(a1 + 16);
         v25 = *(unsigned __int8*)(a1 + 48);
         *(float*)(a1 + 44) = v15;
@@ -3031,7 +3042,7 @@ __int64 GaugeUtil_17512a0(__int64 a1, int a2)
           v49 = *(float*)(a1 + 16);
           v48 = *(_DWORD*)(a1 + 20);
           *(float*)(a1 + 44) = v47;
-          v42 = GameRoutine_618640_alt1(4, 0x0.0p+0f, (float)v48, v47, v44) -
+          v42 = task_618640_rt_alt1(4, 0x0.0p+0f, (float)v48, v47, v44) -
                 (float)((float)v48 - *(float*)(a1 + 16));
           if (!(v42 < v49)) {
             v50 = v42;
@@ -3129,9 +3140,9 @@ __int64 GaugeUtil_17512a0(__int64 a1, int a2)
               v71 =
                   (_QWORD*)ui_LayoutAccessor_FindTextBox_alt1(v67, "T_NumNext");
               if (v71 != nullptr) {
-                GameRoutine_190a0c0_alt1((float*)&v114_.v114,
-                                         (__int64)&v112_.v112, &v116, v71,
-                                         v71[27]);
+                ui_text_190a0c0_rt_alt1((float*)&v114_.v114,
+                                        (__int64)&v112_.v112, &v116, v71,
+                                        v71[27]);
                 v72 = v112_.v112;
               }
               else {
@@ -3191,7 +3202,8 @@ __int64 GaugeUtil_17512a0(__int64 a1, int a2)
       v81 = *(__int64**)(a1 + 128);
       v112_.v112 = "L_LvUP";
       v112_.v113 = 6;
-      GameRoutine_1114920_alt2((void*)(&v114_.v114), v81, &v112_.v112);
+      std_weak_ptr_ui_LayoutAccessor_GetControl_1114920_alt2(
+          (void*)(&v114_.v114), v81, &v112_.v112);
       if (v114_.v115 != 0) {
         v82 = std___1___shared_weak_count_lock_alt1(v114_.v115);
         v83 = v114_.v114;
@@ -3248,7 +3260,8 @@ __int64 GaugeUtil_17512a0(__int64 a1, int a2)
       LABEL_149:
         v112_.v112 = "L_NumLv";
         v112_.v113 = 7;
-        GameRoutine_9d5180_alt1((void*)(&v114_.v114), v79, &v112_.v112);
+        std_weak_ptr_ui_LayoutAccessor_GetControl_9d5180_alt1(
+            (void*)(&v114_.v114), v79, &v112_.v112);
         if (v114_.v115 != 0) {
           v96 = std___1___shared_weak_count_lock_alt1(v114_.v115);
           v97 = (__int64)v114_.v114;
@@ -3303,8 +3316,8 @@ __int64 GaugeUtil_17512a0(__int64 a1, int a2)
           }
           v107 = (_QWORD*)ui_LayoutAccessor_FindTextBox_alt1(v79, "T_NumNext");
           if (v107 != nullptr) {
-            GameRoutine_190a0c0_alt1((float*)&v114_.v114, (__int64)&v112_.v112,
-                                     &v116, v107, v107[27]);
+            ui_text_190a0c0_rt_alt1((float*)&v114_.v114, (__int64)&v112_.v112,
+                                    &v116, v107, v107[27]);
             v108 = *(float*)&v112_.v112;
           }
           else {
@@ -3746,7 +3759,7 @@ __int64 GaugeUtil_1752580(__int64 a1, int a2)
           v19 = *(float*)(a1 + 16);
           v18 = *(_DWORD*)(a1 + 20);
           *(float*)(a1 + 44) = v17;
-          v12 = GameRoutine_618640_alt1(4, 0x0.0p+0f, (float)v18, v17, v14) -
+          v12 = task_618640_rt_alt1(4, 0x0.0p+0f, (float)v18, v17, v14) -
                 (float)((float)v18 - *(float*)(a1 + 16));
           if (!(v12 < v19)) {
             v20 = v12;

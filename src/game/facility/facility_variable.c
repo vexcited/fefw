@@ -109,7 +109,7 @@ __int64 FacilityVariable_1472c90(__int64 a1);
 __int64 FacilityVariable_1472dc0(__int64 a1);
 _QWORD* GameVariable_826e40_alt1(__int64, unsigned int, _QWORD*, int, int, int,
                                  int, char) __asm__("GameVariable_826e40");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 extern _UNKNOWN* GameData_1f50948;
 extern __int64 (*GameData_212dfa0)();
@@ -137,7 +137,7 @@ void game_facility_FacilityVariable_EntryState()
         ((*(void (**)(_QWORD*, __int64*))(*v2_.v3 + 48LL))(v2_.v3,
                                                            &GameData_22493c8),
          v2_.v3 == nullptr)) {
-      GameRoutine_60a310_alt1();
+      std_throw_bad_function_call_alt1();
     }
     (*(void (**)(_QWORD*, __int64*))(*v2_.v3 + 48LL))(v2_.v3,
                                                       &GameData_22493f0);

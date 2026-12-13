@@ -6,8 +6,8 @@ __int64 GameHr_7a88a0(_QWORD);
 __int64 game_HashString(_QWORD);
 extern __int64 GameData_21f4000;
 __int64 game_facility_DiningSceneDiff_LoadProp_lambda0_Invoke(__int64 result);
-_QWORD* GameRoutine_1413d00(float*, unsigned __int8*, __int64, __int64**,
-                            __int64*);
+_QWORD* DiningSceneDiff_1413d00_rt(float*, unsigned __int8*, __int64, __int64**,
+                                   __int64*);
 _QWORD*
 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
     _QWORD*, __int64, unsigned __int64);
@@ -22,7 +22,7 @@ __int64 game_195ab40(_QWORD, _QWORD);
 __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
         _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_60a020(_QWORD, _QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 __int64 GameHr_a0d9a0(_QWORD);
 __int64 SceneManager_138a920(_QWORD, _QWORD);
 __int64 SceneManager_138b7a0(_QWORD, _QWORD);
@@ -75,12 +75,13 @@ __attribute__((swiftcall)) void SceneCharacterAppearance_140f320_alt1(
     PSEUDO_X8, __int64*, __int64) __asm__("SceneCharacterAppearance_140f320");
 __attribute__((swiftcall)) void
 game_92b240_alt1(PSEUDO_X8, __int64) __asm__("game_92b240");
-__int64 GameRoutine_1a09ce0_alt1(
+__int64
+plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
     __int64, const char*,
     unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
                               "9allocatorIcEEE6appendEPKcm_plt");
-__int64 GameRoutine_60a020_alt1(__int64,
-                                const char*) __asm__("GameRoutine_60a020");
+__int64 fw_text_String_Assign_terminated_text_alt1(
+    __int64, const char*) __asm__("fw_text_String_Assign_terminated_text");
 __int64 SceneManager_138a920_alt1(__int64,
                                   __int64) __asm__("SceneManager_138a920");
 __int64 SceneManager_138b7a0_alt1(__int64,
@@ -382,9 +383,9 @@ LABEL_61:
   v42 = (__int64 (***)(void))&f_.v37,
   result = COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
   v43 = (__int64*)f_.v41;
-  GameRoutine_1413d00((float*)(a1 + 56), f_.v41,
-                      (__int64)std___1_piecewise_construct_ptr, &v43,
-                      (__int64*)&v42),
+  DiningSceneDiff_1413d00_rt((float*)(a1 + 56), f_.v41,
+                             (__int64)std___1_piecewise_construct_ptr, &v43,
+                             (__int64*)&v42),
       result =
           COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
   if (f_.v40 == (__int64 (***)(void))&f_.v37) {
@@ -423,9 +424,9 @@ LABEL_61:
   v42 = (__int64 (***)(void))&f_.v37,
   result = COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
   v43 = (__int64*)f_.v41;
-  GameRoutine_1413d00((float*)(a1 + 56), f_.v41,
-                      (__int64)std___1_piecewise_construct_ptr, &v43,
-                      (__int64*)&v42),
+  DiningSceneDiff_1413d00_rt((float*)(a1 + 56), f_.v41,
+                             (__int64)std___1_piecewise_construct_ptr, &v43,
+                             (__int64*)&v42),
       result =
           COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
   if (f_.v40 == (__int64 (***)(void))&f_.v37) {
@@ -1224,7 +1225,7 @@ __int64 game_facility_DiningSceneDiff_LoadProp(__int64 a1)
     strcpy((char*)&v107_.v107 + 9, "_D");
     *(_QWORD*)((char*)&v107_.v107 + 1) = 0x335FAC9CE6BA9FE5LL;
     v64 = game_util_Format_alt1(GameData_1aa9dde, v42);
-    GameRoutine_60a020_alt1((__int64)&v107_.v107, v64);
+    fw_text_String_Assign_terminated_text_alt1((__int64)&v107_.v107, v64);
     SceneManager_138dac0_alt1(*(_QWORD*)GameData_212dce8,
                               (unsigned __int8*)&v126_.v126, (__int64)&v94_.v94,
                               (__int64)&v107_.v107);
@@ -1264,7 +1265,8 @@ __int64 game_facility_DiningSceneDiff_LoadProp(__int64 a1)
     ++v42;
   } while (v42 != 3);
   game_92b240_alt1((void*)(&v94_.v94), v1);
-  GameRoutine_1a09ce0_alt1((__int64)&v94_.v94, GameData_1ae7519_alt1, 0xDu);
+  plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
+      (__int64)&v94_.v94, GameData_1ae7519_alt1, 0xDu);
   if ((v94_.v94 & 1) != 0) {
     v69 = (char*)v94_.v96;
   }

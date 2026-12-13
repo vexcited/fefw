@@ -58,14 +58,13 @@ __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt1(__int64, _BYTE*, char, void*) __asm__("task_a4dbe0");
 char* game_util_Format_alt1(const char*, ...) __asm__("game_util_Format");
 float ui_LayoutAccessor_SetTranslate_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_SetTranslate");
 void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
-void GameRoutine_157cff0_alt1(__int64*, __int64, int,
-                              char) __asm__("game_gameui_157cff0");
+void game_gameui_157cff0_rt_alt1(__int64*, __int64, int,
+                                 char) __asm__("game_gameui_157cff0");
 void GameRoutine_17372e0_alt1(_QWORD*, __int64, int, __int64*,
                               __int64) __asm__("GameHr_17372e0");
 void ProcPopup_1735f10(int a1, __int64* a2, __int64 a3, int a4, float* a5);
@@ -85,8 +84,8 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
 void game_gameui_anonymous_1737ed0(__int64*, __int64*, __int64, _QWORD*,
                                    __int64);
 void LayoutAccessor_1562060(__int64*, __int64, const char*);
-__int64 GameRoutine_a4dbe0_alt2(__int64, const char*, char,
-                                void*) __asm__("task_a4dbe0");
+__int64 task_a4dbe0_rt_alt2(__int64, const char*, char,
+                            void*) __asm__("task_a4dbe0");
 void ui_text_190a0c0(float*, __int64, float*, _QWORD*, __int64);
 __int64 ui_LayoutAccessor_FindAlignment(__int64*, __int64);
 __int64 Alignment_56b600(__int64 result);
@@ -211,7 +210,7 @@ void ProcPopup_1735f10(int a1, __int64* a2, __int64 a3, int a4, float* a5)
         v26_.v46 = 8;
         v26_.v32 = -65529;
         v26_.v33 = -65528;
-        v17 = GameRoutine_a4dbe0_alt1(v16, "MID_Sys_Plus", 0, &v26_.v28);
+        v17 = task_a4dbe0_rt_alt1(v16, "MID_Sys_Plus", 0, &v26_.v28);
         v18 = game_util_Format_alt1("%s%d", v17, a1);
       }
       v19 = (__int64)v18;
@@ -327,7 +326,7 @@ void ProcPopup_17361d0(int a1, __int64* a2, __int64 a3, int a4, float* a5)
     v14 = v21_.v21;
     v15 = v13;
     if (v21_.v21 != nullptr) {
-      GameRoutine_157cff0_alt1(v21_.v21, (__int64)"T_Txt", a1, 1);
+      game_gameui_157cff0_rt_alt1(v21_.v21, (__int64)"T_Txt", a1, 1);
       v19[0] = v14;
       v19[1] = v12;
       atomic_fetch_add_explicit((atomic_ullong* volatile)(v12 + 16), 1u,
@@ -560,7 +559,7 @@ void ProcPopup_ShowOnOff(int a1, char** a2, char a3)
     v76_.v94 = 8;
     v76_.v80 = -65529;
     v76_.v81 = -65528;
-    v18 = GameRoutine_a4dbe0_alt2(v16, "MID_Config_Enable", 0, &v76_.v76);
+    v18 = task_a4dbe0_rt_alt2(v16, "MID_Config_Enable", 0, &v76_.v76);
     if (v18 != 0) {
       v19 = v18;
       v20 = ui_LayoutAccessor_FindTextBox_alt1(v13, (__int64)"T_OnOff");
@@ -596,7 +595,7 @@ void ProcPopup_ShowOnOff(int a1, char** a2, char a3)
     v76_.v94 = 8;
     v76_.v80 = -65529;
     v76_.v81 = -65528;
-    v24 = GameRoutine_a4dbe0_alt2(v23, "MID_Config_Disable", 0, &v76_.v76);
+    v24 = task_a4dbe0_rt_alt2(v23, "MID_Config_Disable", 0, &v76_.v76);
     if (v24 != 0) {
       v25 = v24;
       v26 = ui_LayoutAccessor_FindTextBox_alt1(v13, (__int64)"T_OnOff");
@@ -638,7 +637,7 @@ void ProcPopup_ShowOnOff(int a1, char** a2, char a3)
     v76_.v94 = 8;
     v76_.v80 = -65529;
     v76_.v81 = -65528;
-    v31 = GameRoutine_a4dbe0_alt2(v29, v30, 0, &v76_.v76);
+    v31 = task_a4dbe0_rt_alt2(v29, v30, 0, &v76_.v76);
     if (v31 != 0) {
       v32 = v31;
       v33 = ui_LayoutAccessor_FindTextBox_alt1(v13, (__int64)"T_OnOff");
@@ -718,7 +717,7 @@ void ProcPopup_ShowOnOff(int a1, char** a2, char a3)
     v76_.v94 = 8;
     v76_.v80 = -65529;
     v76_.v81 = -65528;
-    v45 = GameRoutine_a4dbe0_alt2(v43, v44, 0, &v76_.v76);
+    v45 = task_a4dbe0_rt_alt2(v43, v44, 0, &v76_.v76);
     if (v45 != 0) {
       v46 = v45;
       v47 = ui_LayoutAccessor_FindTextBox_alt1(v13, (__int64)"T_OnOff");

@@ -3,7 +3,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1562cf0(_QWORD, _QWORD);
+__int64 LayoutAccessor_1562cf0_rt(_QWORD, _QWORD);
 __int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
 __int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_menu_GameMenuItem_DrawText(void);
@@ -26,18 +26,17 @@ __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt1(__int64, _BYTE*, char, void*) __asm__("task_a4dbe0");
 void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void game_menu_GameMenuItem_DrawText_alt1(_QWORD*) __asm__(
     "game_menu_GameMenuItem_DrawText");
 __int64 ObeliskHeroPart2SkipMenuItem_Unknown55(_QWORD* a1);
 __attribute__((swiftcall)) void game_185a130(PSEUDO_X8, unsigned __int8);
 __int64 Dialog_1649e50(__int64 result, const char*, char, char);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 MapSortieMenu_871860(__int64, __int64, __int64, __int64, __int64);
-char* GameRoutine_a4dbe0_alt2(__int64, const char*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt2(__int64, const char*, char,
+                          void*) __asm__("task_a4dbe0");
 extern __int64 (*GameData_2077560[])();
 extern __int64 (*GameData_20775e0[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
@@ -64,8 +63,8 @@ __int64 ObeliskHeroPart2SkipMenuItem_Unknown55(_QWORD* a1)
       v3 = (__int64*)a1[6];
       v4 = result;
       if (v3 != nullptr) {
-        v5 = GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0],
-                                     "MID_HeroMenu_Skip_Part2", 0, &tag_);
+        v5 = task_a4dbe0_rt_alt1(*msg_MessageManager_instance__ptr[0],
+                                 "MID_HeroMenu_Skip_Part2", 0, &tag_);
         if (v5 != nullptr) {
           v6 = (__int64)v5;
           v7 = ui_LayoutAccessor_FindTextBox_alt1(v3, (__int64)"T_Txt");
@@ -178,7 +177,8 @@ LABEL_11:
     v7 = (v16_.v16[0] & 1) != 0 ? v16_.v17 : (char*)v16_.v16 + 1;
     v8 = msg_MessageManager_instance__ptr[0];
     v9 = v7 != nullptr ? v7 : *msg_MessageManager_empty_text__ptr;
-    GameRoutine_60a020(*msg_MessageManager_instance__ptr[0] + 14704, v9);
+    fw_text_String_Assign_terminated_text(
+        *msg_MessageManager_instance__ptr[0] + 14704, v9);
     v10 = *v8;
     v20_.v25 = -1;
     v20_.v26 = -1;
@@ -198,8 +198,7 @@ LABEL_11:
     v20_.v23 = 0xFFFF0006FFFF0005LL;
     v20_.v37 = 8;
     v20_.v24 = (__int64**)0xFFFF0008FFFF0007LL;
-    v11 = GameRoutine_a4dbe0_alt2(v10, "MID_HeroMenu_Skip_Attention", 0,
-                                  &v20_.v20);
+    v11 = task_a4dbe0_rt_alt2(v10, "MID_HeroMenu_Skip_Attention", 0, &v20_.v20);
     Dialog_1649e50(v3, v11, 1, 1);
     if ((v16_.v16[0] & 1) != 0 && v16_.v17 != nullptr) {
       v12 = 128;

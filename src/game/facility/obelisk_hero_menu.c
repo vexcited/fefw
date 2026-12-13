@@ -98,7 +98,7 @@ __int64 game_811f20_alt1(unsigned __int8) __asm__("game_811f20");
 __int64 game_812030(__int64 result, char);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
-void GameRoutine_1566440_alt1(__int64, char) __asm__("ui_1566440");
+void ui_1566440_rt_alt1(__int64, char) __asm__("ui_1566440");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void ObeliskHeroMenu_1661e20(__int64 a1);
@@ -110,7 +110,7 @@ __int64 GameHr_156d580(__int64);
 __int64 GameHr_158a7c0(unsigned __int8);
 __int64 GameHr_1840e20(__int64, __int64);
 __int64 GameHr_185a020(unsigned __int8);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 LayoutAccessor_1563030(__int64 result, unsigned int*, char);
 __int64 LayoutAccessor_15636c0(__int64 result, __int64, char, float);
 __int64 fw_memory_HeapManager_Allocate_alt1(
@@ -126,8 +126,8 @@ ui_LayoutAccessor_FindPane_alt1(__int64*,
 __int64 ui_LayoutAccessor_SetPaneVisible_alt1(
     __int64 result, __int64, char) __asm__("ui_LayoutAccessor_SetPaneVisible");
 char* GameHr_67ed20(_QWORD*);
-char* GameRoutine_a4dbe0_alt1(__int64, const char*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt1(__int64, const char*, char,
+                          void*) __asm__("task_a4dbe0");
 char* LayoutAccessor_1562060(char* result, __int64, const char*);
 extern _QWORD GameData_20767d8[10];
 extern __int64 (*GameData_20771e0[])();
@@ -370,7 +370,7 @@ void ObeliskHeroMenu_1661e20(__int64 a1)
     (*(void (**)(__int64, __int64*))(*(_QWORD*)(a1 + 1056) + 88LL))(a1 + 1056,
                                                                     &v9_.v9);
     v3 = v9_.v9 == v9_.v10 ? nullptr : &v9_.v9;
-    GameRoutine_1566440_alt1((__int64)v3, 0);
+    ui_1566440_rt_alt1((__int64)v3, 0);
     if (v9_.v9 != 0) {
       v9_.v10 = v9_.v9;
       v4 = 128;
@@ -1525,7 +1525,7 @@ LABEL_10:
               v90_.v93 = (int*)0xFFFF0006FFFF0005LL;
               v90_.v107 = 8;
               v90_.v94 = (__int64*)0xFFFF0008FFFF0007LL;
-              v57 = GameRoutine_a4dbe0_alt1(v56, v51, 0, &v90_.v90);
+              v57 = task_a4dbe0_rt_alt1(v56, v51, 0, &v90_.v90);
             }
             else {
               v57 = *msg_MessageManager_empty_text__ptr;
@@ -1536,7 +1536,7 @@ LABEL_10:
             else {
               v74 = *v55;
             }
-            GameRoutine_60a020(*v53 + 14704, v74);
+            fw_text_String_Assign_terminated_text(*v53 + 14704, v74);
             v75 = *v53;
             v90_.v95 = -1;
             v90_.v96 = -1;
@@ -1556,8 +1556,8 @@ LABEL_10:
             v90_.v93 = (int*)0xFFFF0006FFFF0005LL;
             v90_.v107 = 8;
             v90_.v94 = (__int64*)0xFFFF0008FFFF0007LL;
-            v76 = GameRoutine_a4dbe0_alt1(v75, "MID_HeroMenu_UnOpen_Message", 0,
-                                          &v90_.v90);
+            v76 = task_a4dbe0_rt_alt1(v75, "MID_HeroMenu_UnOpen_Message", 0,
+                                      &v90_.v90);
             if (v76 != nullptr) {
               v77 = (__int64)v76;
               v78 = ui_LayoutAccessor_FindTextBox((__int64*)(a1 + 848),

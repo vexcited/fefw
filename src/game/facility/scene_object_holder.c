@@ -24,7 +24,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern int GameData_21ec968;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_d48080(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 __int64 SceneObjectHolder_1461dc0(_QWORD* a1, __int64 a2);
 void game_facility_SceneObjectHolder_HideBindEffect_lambda0_Invoke(__int64 a1,
                                                                    __int64 a2);
@@ -110,7 +110,7 @@ __int64 SceneObjectHolder_1461dc0(_QWORD* a1, __int64 a2)
         v18 = ((__int64)v11 - v16) >> 3;
         v19 = v18 + 1;
         if ((unsigned __int64)(v18 + 1) >> 61 != 0) {
-          GameRoutine_d48080();
+          std_vector_throw_length_error();
         }
         v20 = v10 - v16;
         v21 = fw_memory_g_heap_manager_ptr;

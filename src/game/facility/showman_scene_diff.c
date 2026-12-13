@@ -24,7 +24,7 @@ SceneCharacterAppearance_140f320(PSEUDO_X8, __int64, __int64);
 __attribute__((swiftcall)) void game_facility_144f120(PSEUDO_X8, _QWORD,
                                                       _QWORD);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
-__int64 GameHr_14127e0(__int64, unsigned __int8*);
+__int64 SceneCharacterAnimator_14127e0(__int64, unsigned __int8*);
 __int64 SceneManager_138c360(_QWORD*, __int64*, __int64*, __int64*);
 __int64 SceneManager_138c8e0(__int64, __int64);
 __int64 SceneManager_138e5e0(__int64, __int64, __int64, __int64, __int64,
@@ -83,7 +83,7 @@ unsigned __int64 GameHr_682bc0(_QWORD*, __int64);
 void GameHr_19513c0(unsigned __int8*);
 void game_195ab40(__int64, __int64);
 void SceneManager_138d7c0(__int64, __int64, __int64);
-void __attribute__((noreturn)) GameRoutine_6e5a20();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __attribute__((noreturn)) String_60a1d0();
 void __attribute__((noreturn))
 String_60a1d0_alt1(_QWORD) __asm__("String_60a1d0");
@@ -138,8 +138,8 @@ _QWORD* SceneCameraWorkUpdater_14559c0_alt1(
     __int64, unsigned __int64*, __int64, _QWORD**,
     __int64*) __asm__("SceneCameraWorkUpdater_14559c0");
 __attribute__((swiftcall)) void
-GameRoutine_1950100_alt1(PSEUDO_X8, __int64, __int64, __int64,
-                         unsigned int) __asm__("game_facility_1950100");
+game_facility_1950100_rt_alt1(PSEUDO_X8, __int64, __int64, __int64,
+                              unsigned int) __asm__("game_facility_1950100");
 __attribute__((swiftcall)) void
 game_facility_144f120_alt1(PSEUDO_X8, __int64,
                            __int64) __asm__("game_facility_144f120");
@@ -1188,7 +1188,7 @@ void game_facility_ShowmanSceneDiff_Initialize_lambda1_Invoke(__int64 a1)
         if (v12 != 0) {
           atomic_fetch_add_explicit((atomic_ullong* volatile)(v12 + 8), 1u,
                                     memory_order_relaxed);
-          GameHr_14127e0(v11, (unsigned __int8*)&v35_.v35);
+          SceneCharacterAnimator_14127e0(v11, (unsigned __int8*)&v35_.v35);
           if (atomic_fetch_add((atomic_ullong* volatile)(v12 + 8),
                                0xFFFFFFFFFFFFFFFFLL) == 0) {
             (*(void (**)(__int64))(*(_QWORD*)v12 + 16LL))(v12);
@@ -1199,7 +1199,7 @@ void game_facility_ShowmanSceneDiff_Initialize_lambda1_Invoke(__int64 a1)
           }
         }
         else {
-          GameHr_14127e0(v11, (unsigned __int8*)&v35_.v35);
+          SceneCharacterAnimator_14127e0(v11, (unsigned __int8*)&v35_.v35);
           if (((unsigned __int8)v35_.v35 & 1) == 0) {
           LABEL_24:
             if ((v32_.v32 & 1) != 0 && v32_.v34 != nullptr) {
@@ -1489,8 +1489,8 @@ void game_facility_ShowmanSceneDiff_Initialize_lambda3_Invoke()
   *(_QWORD*)v12 = 0x5FB4A0E59285E928LL;
   *(_QWORD*)&v12[8] = 0xE75F90ADE592B2E7LL;
   *(_QWORD*)&v12[16] = 0xA29DE9BB94LL;
-  GameRoutine_1950100_alt1((void*)(&v8_.v8), (__int64)v12, (__int64)v10_.v10,
-                           (__int64)&v6_.v6, 0);
+  game_facility_1950100_rt_alt1((void*)(&v8_.v8), (__int64)v12,
+                                (__int64)v10_.v10, (__int64)&v6_.v6, 0);
   v0 = v8_.v9;
   if (v8_.v9 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v8_.v9 + 8),
                                       0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -1686,7 +1686,7 @@ __int64 ShowmanSceneDiff_147d3c0(__int64* a1)
   }
   else {
     if ((v8 & 0x8000000000000000LL) != 0) {
-      GameRoutine_6e5a20();
+      std_vector_throw_length_error();
     }
     v9 = fw_memory_HeapManager_Allocate(*v2, v6 - *a1, 16, 0);
     memcpy_alt1(v9, v7, v8);

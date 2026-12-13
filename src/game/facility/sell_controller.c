@@ -11,7 +11,7 @@ _ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 _QWORD* game_facility_SellController_Clear(__int64* a1);
 __int64 game_facility_SellController_Clear_lambda0_Invoke(__int64 a1,
                                                           __int64 a2);
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 
 _QWORD* game_facility_SellController_Clear(__int64* a1)
@@ -54,7 +54,7 @@ _QWORD* game_facility_SellController_Clear(__int64* a1)
       }
       v13 = v9;
       if (v11_.v12 == nullptr) {
-        GameRoutine_60a310_alt1();
+        std_throw_bad_function_call_alt1();
       }
       if (((*(__int64 (**)(_QWORD*, __int64*))(*v11_.v12 + 48LL))(v11_.v12,
                                                                   &v13) &

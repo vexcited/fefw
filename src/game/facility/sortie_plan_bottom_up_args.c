@@ -42,7 +42,7 @@ __int64 SortiePlanBottomUpArgs_Unknown4_1427da0();
 __int64 GameRoutine_940640_alt1(_QWORD*, __int64**) __asm__("GameHr_940640");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -306,7 +306,7 @@ void SortiePlanBottomUpArgs_1427b00(__int64 a1)
     LABEL_12:
       v16 = **v4;
       if (v14_.v15 == nullptr) {
-        GameRoutine_60a310_alt1();
+        std_throw_bad_function_call_alt1();
       }
       (*(void (**)(_QWORD*, __int64*))(*v14_.v15 + 48LL))(v14_.v15, &v16);
     }

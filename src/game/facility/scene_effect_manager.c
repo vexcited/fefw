@@ -22,15 +22,17 @@ __attribute__((swiftcall)) void SceneEffectManager_1950850_alt1(
     unsigned int a3) __asm__("SceneEffectManager_1950850");
 __int64 _ZNK3wld6search12ModuleFinderINS0_12EffectModuleEEclERKS3_PKNS0_4NodeE(
     _QWORD, _QWORD, _QWORD);
-__int64 GameHr_ad7390(_QWORD);
+__int64 ResFile_ad7390_hr(_QWORD);
 __int64 wld_bd16c0(_QWORD, _QWORD);
 __int64 strlen(_QWORD);
 __attribute__((swiftcall)) void SceneEffectManager_1950ce0_alt1(
     PSEUDO_X8 x8_, _QWORD* a1, __int64 a2,
     unsigned int a3) __asm__("SceneEffectManager_1950ce0");
-_QWORD** GameRoutine_1951b80_alt1(_QWORD** result, __int64, _QWORD*) __asm__(
-    "_ZNK3wld6search12ModuleFinderINS0_15CharacterEffectEEclERKS3_PKNS0_"
-    "4NodeE");
+_QWORD** wld_search_ModuleFinder_op_call_1951b80_alt1(
+    _QWORD** result, __int64,
+    _QWORD*) __asm__("_ZNK3wld6search12ModuleFinderINS0_"
+                     "15CharacterEffectEEclERKS3_PKNS0_"
+                     "4NodeE");
 __int64 GameHr_108e620(__int64, __int64**, const char*, int, char);
 __int64 GameHr_1950380(__int64*, __int64);
 __int64 GameRoutine_14a1390_alt1(__int64*, char) __asm__("GameHr_14a1390");
@@ -52,12 +54,14 @@ __attribute__((swiftcall)) void SceneEffectManager_1950850(PSEUDO_X8 x8_,
                                                            __int64 a1,
                                                            __int64 a2,
                                                            unsigned __int8 a3);
-_QWORD** GameRoutine_1951cc0_alt1(_QWORD** result, __int64, _QWORD*) __asm__(
-    "_ZNK3wld6search12ModuleFinderINS0_12EffectModuleEEclERKS3_PKNS0_4NodeE");
+_QWORD** wld_search_ModuleFinder_op_call_1951cc0_alt1(
+    _QWORD** result, __int64,
+    _QWORD*) __asm__("_ZNK3wld6search12ModuleFinderINS0_"
+                     "12EffectModuleEEclERKS3_PKNS0_4NodeE");
 __int64 GameHr_14a1390(__int64*, char);
 __int64 GameHr_98ed40(__int64);
-__int64 GameRoutine_bd16c0_alt1(_QWORD*, __int64**) __asm__("wld_bd16c0");
-bool GameRoutine_ad7390_alt1(_QWORD*) __asm__("GameHr_ad7390");
+__int64 wld_bd16c0_rt_alt1(_QWORD*, __int64**) __asm__("wld_bd16c0");
+bool ResFile_ad7390_rt_alt1(_QWORD*) __asm__("ResFile_ad7390_hr");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 __attribute__((swiftcall)) void SceneEffectManager_1950ce0(PSEUDO_X8 x8_,
                                                            __int64 a1,
@@ -305,7 +309,7 @@ LABEL_44:
   v26 = *(_QWORD**)(v18 + 8);
   v43 = 0;
   v44 = &v43;
-  GameRoutine_1951b80_alt1(&v44, (__int64)&v44, v26);
+  wld_search_ModuleFinder_op_call_1951b80_alt1(&v44, (__int64)&v44, v26);
   v27 = v43;
   v28 = v41_.v42;
   if (v41_.v42 != 0) {
@@ -465,7 +469,7 @@ __attribute__((swiftcall)) void SceneEffectManager_1950ce0(PSEUDO_X8 x8_,
   }
   v6 = *(_QWORD*)(a2 + 136);
   if (v6 != 0 &&
-      (*(_BYTE*)(v6 + 165) != 1 || !GameRoutine_ad7390_alt1((_QWORD*)v6))) {
+      (*(_BYTE*)(v6 + 165) != 1 || !ResFile_ad7390_rt_alt1((_QWORD*)v6))) {
     v9 = *(_DWORD*)(a2 + 132);
     v10 = __OFSUB__(v9, 1);
     v11 = v9 - 1;
@@ -660,7 +664,8 @@ LABEL_51:
   v32 = *(_QWORD**)(a2 + 8);
   v65 = nullptr;
   v50_.v50 = (__int64*)&v65;
-  GameRoutine_1951cc0_alt1(&v50_.v50, (__int64)&v50_.v50, v32);
+  wld_search_ModuleFinder_op_call_1951cc0_alt1(&v50_.v50, (__int64)&v50_.v50,
+                                               v32);
   v33 = v65;
   if (v65 == nullptr) {
     v33 = (_QWORD*)GameHr_98ed40(*(_QWORD*)(a2 + 8));
@@ -789,7 +794,7 @@ LABEL_67:
   v50_.v58 = 0;
   v50_.v57 = 1;
   v50_.v59 = 1;
-  if ((GameRoutine_bd16c0_alt1(v33, &v50_.v50) & 1) != 0) {
+  if ((wld_bd16c0_rt_alt1(v33, &v50_.v50) & 1) != 0) {
     result = GameData_226bb88;
     if (GameData_226bb88 != 0) {
       result = Impl_1951600_alt1(GameData_226bb88, &v63_.v63, a3);

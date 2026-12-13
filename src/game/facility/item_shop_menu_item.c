@@ -44,14 +44,13 @@ __int64 game_facility_ItemShopMenuItem_CreateDialog_lambda1_Invoke_alt1(
 _QWORD* game_TransporterConst_List_Impl_EachData_alt1(
     _QWORD* result, __int64,
     __int64) __asm__("game_TransporterConst_List_Impl_EachData");
-__int64
-GameRoutine_930b90_alt1(__int64,
-                        __int64) __asm__("_ZN4game4Unit9VariablesaSERKS1_");
+__int64 game_Unit_Variables_op_assign_alt1(__int64, __int64) __asm__(
+    "_ZN4game4Unit9VariablesaSERKS1_");
 __int64 game_GameVariableTable_Find_alt1(_QWORD*, unsigned __int64*) __asm__(
     "game_GameVariableTable_Find");
 __int64 nn_os_LockMutex_alt1(__int64) __asm__("nn_os_LockMutex");
 __int64 nn_os_UnlockMutex_alt1(__int64) __asm__("nn_os_UnlockMutex");
-void GameRoutine_6e3b50_alt1(__int64, _QWORD*) __asm__(
+void std_tree_destroy_alt1(__int64, _QWORD*) __asm__(
     "_ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_"
     "4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_"
     "nodeIS2_PvEE");
@@ -521,7 +520,8 @@ void game_facility_ItemShopMenuItem_CreateDialog_lambda0_Invoke(__int64 a1,
       v19_.v26 = nullptr;
       v19_.v21 = &v19_.v22;
       v19_.v22 = nullptr;
-      GameRoutine_930b90_alt1((__int64)&v19_.v19, (__int64)GameData_212c8b0[0]);
+      game_Unit_Variables_op_assign_alt1((__int64)&v19_.v19,
+                                         (__int64)GameData_212c8b0[0]);
       v19_.v27 = 0;
       v19_.v28 = v12;
       v19_.v29 = v11;
@@ -536,7 +536,7 @@ void game_facility_ItemShopMenuItem_CreateDialog_lambda0_Invoke(__int64 a1,
       else {
         LOWORD(v19_.v24) = 0;
       }
-      GameRoutine_6e3b50_alt1((__int64)&v19_.v21, v19_.v22);
+      std_tree_destroy_alt1((__int64)&v19_.v21, v19_.v22);
       v19_.v22 = nullptr;
       v19_.v23 = 0;
       v19_.v21 = &v19_.v22;
@@ -555,7 +555,7 @@ void game_facility_ItemShopMenuItem_CreateDialog_lambda0_Invoke(__int64 a1,
       else {
         v14 = nullptr;
       }
-      GameRoutine_6e3b50_alt1((__int64)&v19_.v21, v14);
+      std_tree_destroy_alt1((__int64)&v19_.v21, v14);
     }
   }
 }
@@ -678,7 +678,8 @@ void game_facility_ItemShopMenuItem_CreateDialog_lambda1_Invoke(__int64 a1,
     v58_.v65 = nullptr;
     v58_.v60 = &v58_.v61;
     v58_.v61 = nullptr;
-    GameRoutine_930b90_alt1((__int64)&v58_.v58, (__int64)GameData_212c8b0[0]);
+    game_Unit_Variables_op_assign_alt1((__int64)&v58_.v58,
+                                       (__int64)GameData_212c8b0[0]);
     v58_.v66 = 0;
     v58_.v67 = v23;
     v58_.v68 = v9;
@@ -693,7 +694,7 @@ void game_facility_ItemShopMenuItem_CreateDialog_lambda1_Invoke(__int64 a1,
     else {
       LOWORD(v58_.v63) = 0;
     }
-    GameRoutine_6e3b50_alt1((__int64)&v58_.v60, v58_.v61);
+    std_tree_destroy_alt1((__int64)&v58_.v60, v58_.v61);
     v58_.v61 = nullptr;
     v58_.v62 = 0;
     v58_.v60 = &v58_.v61;
@@ -712,7 +713,7 @@ void game_facility_ItemShopMenuItem_CreateDialog_lambda1_Invoke(__int64 a1,
     else {
       v25 = nullptr;
     }
-    GameRoutine_6e3b50_alt1((__int64)&v58_.v60, v25);
+    std_tree_destroy_alt1((__int64)&v58_.v60, v25);
     return;
   }
   v10 = (__int64**)v54[15];
@@ -878,7 +879,8 @@ void game_facility_ItemShopMenuItem_CreateDialog_lambda1_Invoke(__int64 a1,
       v58_.v63 = 0;
       v58_.v64 = 0;
       v58_.v65 = nullptr;
-      GameRoutine_930b90_alt1((__int64)&v58_.v58, (__int64)GameData_212c8b0[0]);
+      game_Unit_Variables_op_assign_alt1((__int64)&v58_.v58,
+                                         (__int64)GameData_212c8b0[0]);
       v58_.v66 = 0;
       v58_.v67 = v38;
       v58_.v68 = v48;
@@ -893,7 +895,7 @@ void game_facility_ItemShopMenuItem_CreateDialog_lambda1_Invoke(__int64 a1,
       else {
         LOWORD(v58_.v63) = 0;
       }
-      GameRoutine_6e3b50_alt1((__int64)&v58_.v60, v58_.v61);
+      std_tree_destroy_alt1((__int64)&v58_.v60, v58_.v61);
       v58_.v61 = nullptr;
       v58_.v62 = 0;
       v58_.v60 = &v58_.v61;
@@ -912,7 +914,7 @@ void game_facility_ItemShopMenuItem_CreateDialog_lambda1_Invoke(__int64 a1,
       else {
         v30 = nullptr;
       }
-      GameRoutine_6e3b50_alt1((__int64)&v58_.v60, v30);
+      std_tree_destroy_alt1((__int64)&v58_.v60, v30);
       ++v28;
       v27 += 2;
     } while (v27 != v52);

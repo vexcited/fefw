@@ -8,7 +8,7 @@ __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_6c1f60(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 _QWORD* game_facility_BanquetArgs_CalcJoinUnits_lambda0_Invoke_alt1(
     _QWORD* result,
     __int64*
@@ -21,10 +21,10 @@ __int64 game_CorpsManager_EachUnit(__int64 result, __int64);
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 extern __int64 (*GameData_1fb0d30[])();
 extern __int64 (*GameData_2118e90[])();
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_6c1f60_alt1() __asm__("GameRoutine_6c1f60");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64
@@ -98,7 +98,7 @@ game_facility_BanquetArgs_CalcJoinUnits_lambda0_Invoke_194fcb0(_QWORD* a1,
       v13 = (signed __int64)v10 - *v4;
       v14 = (v13 >> 3) + 1;
       if (v14 >> 61 != 0) {
-        GameRoutine_6c1f60_alt1();
+        std_vector_throw_length_error_alt1();
       }
       v15 = v9 - v12;
       v16 = fw_memory_g_heap_manager_ptr;
@@ -113,7 +113,7 @@ game_facility_BanquetArgs_CalcJoinUnits_lambda0_Invoke_194fcb0(_QWORD* a1,
       }
       if (v17 != 0) {
         if (v17 >> 61 != 0) {
-          GameRoutine_60a210_alt1();
+          std_throw_bad_array_new_length_alt1();
         }
         v18 = fw_memory_HeapManager_Allocate_alt1(
             *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v17, 16, 0);
@@ -194,7 +194,7 @@ void game_facility_BanquetArgs_CalcJoinUnits_lambda0_Invoke(_QWORD* a1,
       v10 = (signed __int64)v7 - *v5;
       v11 = (v10 >> 3) + 1;
       if (v11 >> 61 != 0) {
-        GameRoutine_6c1f60_alt1();
+        std_vector_throw_length_error_alt1();
       }
       v12 = v6 - v9;
       v13 = fw_memory_g_heap_manager_ptr;
@@ -209,7 +209,7 @@ void game_facility_BanquetArgs_CalcJoinUnits_lambda0_Invoke(_QWORD* a1,
       }
       if (v14 != 0) {
         if (v14 >> 61 != 0) {
-          GameRoutine_60a210_alt1();
+          std_throw_bad_array_new_length_alt1();
         }
         v15 = fw_memory_HeapManager_Allocate_alt1(
             *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v14, 16, 0);

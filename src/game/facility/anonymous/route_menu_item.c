@@ -28,17 +28,19 @@ extern __int64 ui_Manager_instance_;
 extern __int64* GameData_212d670[3];
 extern __int64* GameData_212d678[2];
 extern char* GameData_20660e0[8];
-void __attribute__((noreturn)) GameRoutine_60a1d0(_QWORD, _QWORD, _QWORD,
-                                                  _QWORD, _QWORD);
+void __attribute__((noreturn)) String_60a1d0_rt(_QWORD, _QWORD, _QWORD, _QWORD,
+                                                _QWORD);
 __int64
 RouteMenuItem_Destructor_alt1(__int64 a1) __asm__("RouteMenuItem_Destructor");
 __int64 RouteMenuItem_DeletingDestructor_alt1(__int64 a1) __asm__(
     "RouteMenuItem_DeletingDestructor");
 __int64 RouteMenuItem_DrawText(__int64 a1);
-__attribute__((swiftcall)) void
-GameRoutine_9d5180_alt1(PSEUDO_X8, __int64*, _QWORD*) __asm__(
-    "_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control9StatusNumEEENSt3_"
-    "_18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE");
+__attribute__((swiftcall)) void std_weak_ptr_ui_LayoutAccessor_GetControl_alt1(
+    PSEUDO_X8, __int64*,
+    _QWORD*) __asm__("_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control9"
+                     "StatusNumEEENSt3_"
+                     "_18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_"
+                     "traitsIcEEEE");
 __int64 GameHr_1840740(__int64, unsigned int, __int64, unsigned __int8, char);
 __int64 GameRoutine_158a7c0_alt1(unsigned int) __asm__("GameHr_158a7c0");
 __int64 Manager_136a920(__int64, __int64, int, unsigned int, _BYTE*);
@@ -225,7 +227,8 @@ __int64 RouteMenuItem_DrawText(__int64 a1)
       GameHr_1840740(v10, 0, *(_QWORD*)(a1 + 2320), 6u, 1);
       v40[0] = "L_Lv";
       v40[1] = 4;
-      GameRoutine_9d5180_alt1((void*)(&v37_.v37), v3, v40);
+      std_weak_ptr_ui_LayoutAccessor_GetControl_alt1((void*)(&v37_.v37), v3,
+                                                     v40);
       if (v37_.v38 != 0) {
         v11 = std___1___shared_weak_count_lock_alt1(v37_.v38);
         v12 = v37_.v37;

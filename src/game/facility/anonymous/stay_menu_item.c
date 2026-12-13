@@ -21,7 +21,7 @@ __attribute__((swiftcall)) void Dir_70ea50(PSEUDO_X8, __int16* result,
 __int64 CorpsManager_971ee0(__int64);
 __int64 Dialog_1649e50(__int64 result, const char*, char, char);
 __int64 GameHr_17b9400(__int64 result, __int64);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 char* task_a4dbe0(__int64, const char*, char, void*);
 extern __int64 (*GameData_2061c18[])();
 extern __int64 (*GameData_2061c98[])();
@@ -245,7 +245,7 @@ LABEL_18:
             v27 = *v23 + 14704;
             if (v26 != nullptr) {
             LABEL_63:
-              GameRoutine_60a020(v27, v26);
+              fw_text_String_Assign_terminated_text(v27, v26);
               v28 = *v23;
               v43_.v48 = -1;
               v43_.v49 = -1;

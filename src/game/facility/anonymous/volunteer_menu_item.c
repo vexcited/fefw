@@ -2,7 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void LayoutAccessor_1560070_rt(PSEUDO_X8, _QWORD,
+                                                          _QWORD);
 __attribute__((swiftcall)) void GameRoutine_9591b0(PSEUDO_X8, _QWORD);
 __int64 Alignment_56b600(void);
 __int64 GameHr_143f2e0(_QWORD);
@@ -12,7 +13,7 @@ __int64 GameHr_16eb960(_QWORD, _QWORD);
 __int64 GameHr_16ee520(_QWORD);
 __int64 GameHr_16ef210(_QWORD, _QWORD);
 __int64 game_facility_anonymous_ProcVolunteerUnitMenu_CreateBind(_QWORD);
-__int64 GameRoutine_60a020(_QWORD, _QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 __int64 GameHr_90dc20(_QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -66,7 +67,8 @@ __int64 ui_LayoutAccessor_FindAlignment_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindAlignment");
 __int64 ui_LayoutAccessor_SetPaneVisible_alt1(
     __int64 result, __int64, char) __asm__("ui_LayoutAccessor_SetPaneVisible");
-char* GameRoutine_60a020_alt1(char*, const char*) __asm__("GameRoutine_60a020");
+char* fw_text_String_Assign_terminated_text_alt1(char*, const char*) __asm__(
+    "fw_text_String_Assign_terminated_text");
 unsigned __int64 GameHr_16ee370(__int64, __int64, _BYTE*);
 void BasicMenuCursor_16e0c00(_QWORD*, __int64);
 void GameRoutine_16ee520_alt1(__int64) __asm__("GameHr_16ee520");
@@ -77,8 +79,8 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
 void VolunteerMenuItem_Unknown75(__int64 a1, _QWORD* a2);
 __int64 VolunteerMenuItem_Unknown76(__int64 a1, _QWORD* a2, int a3);
 void VolunteerMenuItem_Unknown73(__int64 a1);
-__int64 GameRoutine_60a020_alt2(__int64,
-                                const char*) __asm__("GameRoutine_60a020");
+__int64 fw_text_String_Assign_terminated_text_alt2(
+    __int64, const char*) __asm__("fw_text_String_Assign_terminated_text");
 void LayoutAccessor_1562060_alt1(__int64, __int64,
                                  _BYTE*) __asm__("LayoutAccessor_1562060");
 
@@ -423,7 +425,7 @@ LABEL_24:
   else {
     v19 = (char*)&v31_.v31 + 1;
   }
-  GameRoutine_60a020_alt2((__int64)v23_.v24, v19);
+  fw_text_String_Assign_terminated_text_alt2((__int64)v23_.v24, v19);
   v23_.v28 = v18;
   if ((v31_.v31 & 1) != 0 && v31_.v33 != nullptr) {
     v20 = 128;

@@ -27,8 +27,7 @@ __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt1(__int64, _BYTE*, char, void*) __asm__("task_a4dbe0");
 void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void GmapSpotWarpMenuItem_Unknown70(__int64 a1);
 
@@ -112,8 +111,8 @@ void GmapSpotWarpMenuItem_Unknown70(__int64 a1)
     v4 = ui_LayoutAccessor_empty__ptr[0];
   }
 LABEL_6:
-  v5 = GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0],
-                               &GameData_1a9f09e, 0, &tag_);
+  v5 = task_a4dbe0_rt_alt1(*msg_MessageManager_instance__ptr[0],
+                           &GameData_1a9f09e, 0, &tag_);
   if (v5 != nullptr) {
     v6 = (__int64)v5;
     v7 = ui_LayoutAccessor_FindTextBox_alt1(v4, (__int64)"T_Help");

@@ -18,7 +18,7 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
-void GameRoutine_14552a0_alt1(__int64*) __asm__(
+void std_deque_add_back_capacity_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIPN12_GLOBAL__N_17ElementILj4EEENS_9allocatorIS4_EEE19__"
     "add_back_capacityEv");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -64,7 +64,7 @@ void StateBlackOutWait_Unknown4(__int64 a1, __int64* a2)
     }
     v13 = a2[10] + v5;
     if (v12 == v13) {
-      GameRoutine_14552a0_alt1(a2 + 5);
+      std_deque_add_back_capacity_alt1(a2 + 5);
       v8 = (__int64*)a2[6];
       v13 = a2[10] + a2[9];
     }

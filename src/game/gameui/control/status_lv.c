@@ -2,7 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void LayoutAccessor_1560070_rt(PSEUDO_X8, _QWORD,
+                                                          _QWORD);
 _QWORD* StatusNum_1890420(__int64, int, int, int, char);
 _QWORD* StatusNum_1890080(__int64);
 __int64 GameHr_174d670(_QWORD);
@@ -398,7 +399,7 @@ __int64 StatusLV_18a30a0(__int64 result, __int64 a2)
       }
       v14 = *(_DWORD*)(a2 + 504);
       v15 = *(_DWORD*)(GameData_21d9968 + 4 * v12);
-      GameRoutine_1560070((void*)&v22_.v22, v2 + 88, v9 + 176);
+      LayoutAccessor_1560070_rt((void*)&v22_.v22, v2 + 88, v9 + 176);
       v16 = 1.0;
       if (v13 >= 1) {
         v17 = v13 - v15;
@@ -576,7 +577,7 @@ LABEL_29:
 LABEL_57:
   v28 = 0;
 LABEL_58:
-  GameRoutine_1560070((void*)&v35, v4 + 11, v16 + 176);
+  LayoutAccessor_1560070_rt((void*)&v35, v4 + 11, v16 + 176);
   v29 = 1.0;
   if (v28 >= 1) {
     v30 = v28 - v20;

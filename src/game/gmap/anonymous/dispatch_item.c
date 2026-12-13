@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_159b400(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_60a020(_QWORD, _QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 __int64 LegionMenuUtil_16f2280(_QWORD, _QWORD, _QWORD);
 extern __int64* GameData_212c790;
 extern __int64 GameData_21c96e8;
@@ -134,7 +134,8 @@ LABEL_8:
   }
   result = GameHr_159b400(a2, *(_QWORD*)v8, 1);
   if ((*(_WORD*)(a1 + 84) & 0x1000) != 0) {
-    return GameRoutine_60a020(a2 + 32, *(_QWORD*)GameData_2130e10);
+    return fw_text_String_Assign_terminated_text(a2 + 32,
+                                                 *(_QWORD*)GameData_2130e10);
   }
   return result;
 }

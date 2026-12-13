@@ -34,7 +34,7 @@ extern __int64 (*game_menu_MenuInput_InputUnknown00_ptr[])();
 extern __int64* GameData_212c790;
 extern __int64 GameData_212c060;
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_12680d0(long double);
+void __attribute__((noreturn)) std_vector_throw_length_error(long double);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64 ProcGmapCarriageList_168b1e0(__int64 a1);
@@ -236,7 +236,7 @@ LABEL_8:
           v41 = (__int64)v38 - *v53;
           v42 = (v41 >> 3) + 1;
           if (v42 >> 61 != 0) {
-            GameRoutine_12680d0(v37);
+            std_vector_throw_length_error(v37);
           }
           v43 = v39 - v40;
           v44 = v2;

@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 game_character_1077500(_QWORD, _QWORD);
-__int64 GameRoutine_1417e70(_QWORD, _QWORD);
+__int64 SceneCharacterMovement_1417e70_rt(_QWORD, _QWORD);
 __int64
     _ZNK3wld6search12ModuleFinderINS0_16CharacterBuilderEEclERKS3_PKNS0_4NodeE(
         _QWORD, _QWORD, _QWORD);
@@ -344,7 +344,7 @@ float SceneCharacterMovement_1417ce0(__int64 a1)
 __int64 SceneCharacterMovement_Unknown2(__int64 result)
 {
   if ((*(_BYTE*)(GameData_21f4000 + 132) & 1) == 0) {
-    return GameRoutine_1417e70(result, 0);
+    return SceneCharacterMovement_1417e70_rt(result, 0);
   }
   return result;
 }

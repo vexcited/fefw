@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 Alignment_56b600(void);
-__int64 GameRoutine_136a920(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 Manager_136a920_rt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
 __int64 game_156c910(_QWORD, const char*, ...);
 __int64 GameHr_1591700(_QWORD, _QWORD, _QWORD);
@@ -68,13 +68,13 @@ __int64 ui_LayoutAccessor_SetPaneVisible_alt1(
     __int64 result, __int64, char) __asm__("ui_LayoutAccessor_SetPaneVisible");
 bool game_gmap_GmapCorpsMenu_IsOppositeEmpty_alt1(__int64, char) __asm__(
     "game_gmap_GmapCorpsMenu_IsOppositeEmpty");
-char* GameRoutine_a4dbe0_alt1(__int64, const char*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt1(__int64, const char*, char,
+                          void*) __asm__("task_a4dbe0");
 char* game_util_Format_alt1(const char*, ...) __asm__("game_util_Format");
 void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void GameRoutine_156c910_alt1(__int64, const char*, int,
                               ...) __asm__("game_156c910");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -260,7 +260,7 @@ _QWORD* game_gmap_anonymous_CorpsMenuBase_IsEmpty(__int64 a1)
       }
       _38[0] = v31;
       if (v33_.v34 == nullptr) {
-        GameRoutine_60a310_alt1(),
+        std_throw_bad_function_call_alt1(),
             v21 = COERCE_AS(__typeof__(v21),
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       }
@@ -505,7 +505,7 @@ void game_gmap_anonymous_CorpsMenuBase_UpdateCorpsInfo(_QWORD* a1)
       v72_.v89 = 8;
       v72_.v75 = -65529;
       v72_.v76 = -65528;
-      v50 = GameRoutine_a4dbe0_alt1(v49, "MID_Sys_ValueEmpty", 0, v72_.v72);
+      v50 = task_a4dbe0_rt_alt1(v49, "MID_Sys_ValueEmpty", 0, v72_.v72);
       if (v50 != nullptr) {
         v51 = (__int64)v50;
         v52 = ui_LayoutAccessor_FindTextBox_alt1(a1 + 119,
@@ -598,7 +598,7 @@ void game_gmap_anonymous_CorpsMenuBase_UpdateCorpsInfo(_QWORD* a1)
   v72_.v72[0] = GameData_212e348 + 2;
   v72_.v72[1] = 0xFFFF0001FFFF0000LL;
   v72_.v89 = 8;
-  v33 = GameRoutine_a4dbe0_alt1(v31, "MID_Sys_ValueEmpty", 0, v72_.v72);
+  v33 = task_a4dbe0_rt_alt1(v31, "MID_Sys_ValueEmpty", 0, v72_.v72);
   if (v33 != nullptr) {
     v34 = (__int64)v33;
     v35 = ui_LayoutAccessor_FindTextBox_alt1(a1 + 119, (__int64)"T_LvNum");
@@ -626,7 +626,7 @@ void game_gmap_anonymous_CorpsMenuBase_UpdateCorpsInfo(_QWORD* a1)
   v72_.v89 = 8;
   v72_.v75 = -65529;
   v72_.v76 = -65528;
-  v37 = GameRoutine_a4dbe0_alt1(v36, "MID_Sys_ValueEmpty", 0, v72_.v72);
+  v37 = task_a4dbe0_rt_alt1(v36, "MID_Sys_ValueEmpty", 0, v72_.v72);
   if (v37 != nullptr) {
     v38 = (__int64)v37;
     v39 = ui_LayoutAccessor_FindTextBox_alt1(a1 + 119, (__int64)"T_HpNum");
@@ -655,7 +655,7 @@ void game_gmap_anonymous_CorpsMenuBase_UpdateCorpsInfo(_QWORD* a1)
   v72_.v72[0] = GameData_212e348 + 2;
   v72_.v72[1] = 0xFFFF0001FFFF0000LL;
   v72_.v89 = 8;
-  v42 = GameRoutine_a4dbe0_alt1(v40, "MID_Sys_ValueEmpty", 0, v72_.v72);
+  v42 = task_a4dbe0_rt_alt1(v40, "MID_Sys_ValueEmpty", 0, v72_.v72);
   if (v42 != nullptr) {
     v43 = (__int64)v42;
     v44 = ui_LayoutAccessor_FindTextBox_alt1(a1 + 119, (__int64)"T_HpMaxNum");
@@ -685,7 +685,7 @@ void game_gmap_anonymous_CorpsMenuBase_UpdateCorpsInfo(_QWORD* a1)
   v72_.v89 = 8;
   v72_.v75 = -65529;
   v72_.v76 = -65528;
-  v46 = GameRoutine_a4dbe0_alt1(v45, "MID_Sys_ValueEmpty", 0, v72_.v72);
+  v46 = task_a4dbe0_rt_alt1(v45, "MID_Sys_ValueEmpty", 0, v72_.v72);
   if (v46 != nullptr) {
     v47 = (__int64)v46;
     v48 = ui_LayoutAccessor_FindTextBox_alt1(a1 + 119,

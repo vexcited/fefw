@@ -18,7 +18,7 @@ extern __int64 GameData_21f4000;
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern char GameData_1a9f09e;
-void __attribute__((noreturn)) GameRoutine_13d2960();
+void __attribute__((noreturn)) std_vector_throw_out_of_range();
 void __attribute__((noreturn)) String_60a1d0();
 void game_FacilitySceneObjectLocationArray_Locate(__int64 a1);
 __n128 game_FacilitySceneObjectLocationArray_Locate_lambda0_Invoke_alt1(
@@ -99,7 +99,7 @@ void game_FacilitySceneObjectLocationArray_Locate(__int64 a1)
       do {
         if (v5 >= v4 >> 3) {
         LABEL_82:
-          GameRoutine_13d2960();
+          std_vector_throw_out_of_range();
         }
         v6 = *(_QWORD*)(v3 + 8 * v5);
         if (v6 != 0) {

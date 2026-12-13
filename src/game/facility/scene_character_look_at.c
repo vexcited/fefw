@@ -11,7 +11,7 @@ extern __int64 (*game_facility_SceneCharacterLookAt_vtable[])();
 extern __int64 GameData_212dce8;
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a1d0(_QWORD);
+void __attribute__((noreturn)) String_60a1d0_rt(_QWORD);
 _QWORD* SceneCharacterLookAt_Destructor_alt1(__int64 a1) __asm__(
     "SceneCharacterLookAt_Destructor");
 __int64 SceneCharacterLookAt_1416860_alt2(__int64 a1, _QWORD* a2) __asm__(
@@ -67,10 +67,10 @@ __int64 fw_text_String_CopyTerminated_alt1(
     __int64*, __int64,
     unsigned __int64) __asm__("fw_text_String_CopyTerminated");
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
-void GameRoutine_14172a0_alt1(__int64*, _QWORD*) __asm__(
+void void_std_split_buffer_emplace_back_alt1(__int64*, _QWORD*) __asm__(
     "_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj47EEENS_9allocatorIS5_"
     "EEE12emplace_backIJRS5_EEEvDpOT_");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 __int64 SceneCharacterLookAt_1416860_alt1(__int64, const char**) __asm__(
     "SceneCharacterLookAt_1416860");
@@ -1545,7 +1545,7 @@ __int64 SceneCharacterLookAt_1416c80(__int64* a1, _QWORD* a2)
           goto LABEL_66;
         }
       LABEL_91:
-        GameRoutine_60a210_alt1();
+        std_throw_bad_array_new_length_alt1();
       }
       v31 = *a1;
       v30 = (__int64*)a1[1];
@@ -1613,7 +1613,7 @@ __int64 SceneCharacterLookAt_1416c80(__int64* a1, _QWORD* a2)
       a1[1] = v76;
       v78 = v77;
     }
-    GameRoutine_14172a0_alt1(a1, &v78);
+    void_std_split_buffer_emplace_back_alt1(a1, &v78);
   LABEL_67:
     v2 = (char*)a1[1];
     v3 = (char*)a1[2];

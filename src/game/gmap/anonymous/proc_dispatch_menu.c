@@ -41,7 +41,7 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __int64* LayoutAccessor_155fbe0(__int64*, const char*);
 __int64 GameHr_159b400(__int64, __int64, char);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 Impl_13261c0(__int64);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, const char*);
@@ -159,7 +159,7 @@ void game_gmap_anonymous_ProcDispatchMenu_OnInit(__int64 a1)
     if (v8 == nullptr) {
       v8 = *msg_MessageManager_empty_text__ptr;
     }
-    GameRoutine_60a020(*v4 + 14704, v8);
+    fw_text_String_Assign_terminated_text(*v4 + 14704, v8);
     v9 = "MID_LegionReDispatchMenu_Title";
   }
   else if (v3 > 8u) {

@@ -3,7 +3,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void LayoutAccessor_1560070_rt(PSEUDO_X8, _QWORD,
+                                                          _QWORD);
 __int64 Alignment_56b600(_QWORD);
 __int64 LayoutAccessor_155fbe0(_QWORD, _QWORD);
 __int64 GameHr_1562680(_QWORD, _QWORD, float);
@@ -30,7 +31,7 @@ __int64 game_gameui_control_18a7ae0(__int64, unsigned int*, __int64, char, int,
 __int64 GameHr_18a80b0(__int64, unsigned int*);
 __int64 GameHr_18a82e0(__int64, unsigned int, __int64, char);
 __int64 game_gameui_control_18aa420(__int64, __int64*, __int64);
-__int64 GameRoutine_60a020(_QWORD, _QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 __int64 HistoryLogInfo_6fb810(_QWORD);
 __int64 Registration_a4da40(_QWORD, __int64);
 __int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -131,7 +132,7 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __int64* nn_ui2d_Pane_GetRuntimeTypeInfoStatic_alt1() __asm__(
     "nn_ui2d_Pane_GetRuntimeTypeInfoStatic");
-__int64 GameHr_157b310(__int64*, unsigned __int16*, __int64);
+__int64 game_gameui_157b310_hr(__int64*, unsigned __int16*, __int64);
 __int64 GameRoutine_157ac20_alt1(__int64*, __int64, char,
                                  char) __asm__("GameHr_157ac20");
 __int64 GameRoutine_157ecd0_alt1(__int64*, __int64,
@@ -153,13 +154,13 @@ char* GameHr_6ed030(__int64);
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 void AsyncLoadThumbImage_18999e0_alt1(__int64) __asm__(
     "AsyncLoadThumbImage_18999e0");
-void GameRoutine_1563f90_alt1(__int64, __int64) __asm__(
+void std_tree_destroy_alt1(__int64, __int64) __asm__(
     "_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_"
     "traitsIcEENS_9allocatorIcEEEENS_10shared_"
     "ptrIN2ui14LayoutAccessor9AnimationEEEEENS_19__map_value_compareIS7_NS_"
     "4pairIKS7_SC_EENS_4lessIS7_EELb1EEENS5_ISH_EEE7destroyEPNS_11__tree_"
     "nodeISD_PvEE");
-void GameRoutine_1564060_alt1(__int64*) __asm__(
+void std_hash_table_dtor_alt1(__int64*) __asm__(
     "_ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_"
     "11char_traitsIcEENS_9allocatorIcEEEENS_10shared_"
     "ptrIN2ui14LayoutAccessorEEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_"
@@ -171,8 +172,7 @@ __int64 AsyncLoadThumbImage_189a3a0(__int64* a1, __int64 a2);
 __int64 Element_18863e0(__int64, const char**, char);
 __int64 GameRoutine_1841000_alt1(__int64, int) __asm__("GameHr_1841000");
 __int64 LayoutAccessor_1562cf0(__int64 result, const char*);
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt1(__int64, _BYTE*, char, void*) __asm__("task_a4dbe0");
 char* game_util_Format_alt1(const char*, ...) __asm__("game_util_Format");
 unsigned __int64 LayoutAccessor_1562b50(__int64*, const char*);
 void GameRoutine_156c910_alt1(__int64, const char*, int,
@@ -273,7 +273,7 @@ void AsyncLoadThumbImage_188f320(__int64 a1, unsigned int a2, char a3, char a4,
       v27_.v42 = 8;
       v27_.v28 = -65529;
       v27_.v29 = -65528;
-      v16 = GameRoutine_a4dbe0_alt1(v15, v14, 0, v27_.v27);
+      v16 = task_a4dbe0_rt_alt1(v15, v14, 0, v27_.v27);
       GameRoutine_156c5d0_alt1((__int64)v10, (__int64)v16, 0);
     }
   }
@@ -403,7 +403,7 @@ void AsyncLoadThumbImage_188f620(__int64 a1)
       v16_.v31 = 8;
       v16_.v17 = -65529;
       v16_.v18 = -65528;
-      v6 = GameRoutine_a4dbe0_alt1(v5, "MID_Sys_Phy", 0, v16_.v16);
+      v6 = task_a4dbe0_rt_alt1(v5, "MID_Sys_Phy", 0, v16_.v16);
       GameRoutine_156c5d0_alt1((__int64)v2, (__int64)v6, 0);
     }
   }
@@ -797,8 +797,8 @@ __int64 AsyncLoadThumbImage_1899d60(__int64 a1, __int64 a2)
         (*(void (**)(__int64))(*(_QWORD*)v18 + 16LL))(v18);
         std___1___shared_weak_count___release_weak_alt1(v18);
       }
-      GameRoutine_1564060_alt1(v24_.v24);
-      GameRoutine_1563f90_alt1((__int64)&v22, v23[0]);
+      std_hash_table_dtor_alt1(v24_.v24);
+      std_tree_destroy_alt1((__int64)&v22, v23[0]);
       if (v19_.v20 != 0) {
         std___1___shared_weak_count___release_weak_alt1(v19_.v20);
       }
@@ -955,8 +955,8 @@ __int64 AsyncLoadThumbImage_189a040(__int64 a1, _BYTE* a2)
         (*(void (**)(__int64))(*(_QWORD*)v20 + 16LL))(v20);
         std___1___shared_weak_count___release_weak_alt1(v20);
       }
-      GameRoutine_1564060_alt1(v26_.v26);
-      GameRoutine_1563f90_alt1((__int64)&v24, v25[0]);
+      std_hash_table_dtor_alt1(v26_.v26);
+      std_tree_destroy_alt1((__int64)&v24, v25[0]);
       if (v21_.v22 != 0) {
         std___1___shared_weak_count___release_weak_alt1(v21_.v22);
       }
@@ -1144,8 +1144,8 @@ __int64 AsyncLoadThumbImage_189a3a0(__int64* a1, __int64 a2)
         (*(void (**)(__int64))(*(_QWORD*)v28 + 16LL))(v28);
         std___1___shared_weak_count___release_weak_alt1(v28);
       }
-      GameRoutine_1564060_alt1(v29_.v34);
-      GameRoutine_1563f90_alt1((__int64)&v29_.v32, v29_.v33[0]);
+      std_hash_table_dtor_alt1(v29_.v34);
+      std_tree_destroy_alt1((__int64)&v29_.v32, v29_.v33[0]);
       if (v29_.v30 != 0) {
         std___1___shared_weak_count___release_weak_alt1(v29_.v30);
       }
@@ -1275,7 +1275,7 @@ void AsyncLoadThumbImage_189ac20(__int64 a1, unsigned int a2)
         v9_.v24 = 8;
         v9_.v10 = -65529;
         v9_.v11 = -65528;
-        v8 = GameRoutine_a4dbe0_alt1(v7, "MID_Sys_unlimited", 0, v9_.v9);
+        v8 = task_a4dbe0_rt_alt1(v7, "MID_Sys_unlimited", 0, v9_.v9);
         GameRoutine_156c5d0_alt1((__int64)v4, (__int64)v8, 0);
       }
       else {
@@ -1472,7 +1472,7 @@ __int64 AsyncLoadThumbImage_18b53c0(__int64 a1, unsigned __int16* a2,
       LayoutAccessor_155e830((__int64)v14, 1);
       v17_.v17 = GameData_204d688;
       v17_.v19 = &v17_.v17;
-      GameHr_157b310(v14, a2, (__int64)&v17_.v17);
+      game_gameui_157b310_hr(v14, a2, (__int64)&v17_.v17);
       result = (__int64)v17_.v19;
       if (v17_.v19 == &v17_.v17) {
         v15 = 4;
@@ -2052,7 +2052,7 @@ __int64 AsyncLoadThumbImage_18bf450(__int64 result, __int64 a2, const char* a3,
         v14 = a4;
         v15 = v12 + 14704;
       }
-      GameRoutine_60a020(v15, v14);
+      fw_text_String_Assign_terminated_text(v15, v14);
     }
     else {
       Registration_a51f40(v9 + 14704);

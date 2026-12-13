@@ -53,7 +53,7 @@ unsigned int* ui_text_190a0c0(unsigned int* result, __int64, float*, _QWORD*,
 void game_156c910(__int64, __int64, int, ...);
 void LayoutAccessor_1562680_alt1(__int64*, __int64,
                                  float) __asm__("LayoutAccessor_1562680");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64 game_gameui_control_GmapTroopInfo_SetInfoPlayerOther(__int64 a1,
                                                              __int64 a2,
@@ -158,7 +158,7 @@ __int64 game_gameui_control_GmapTroopInfo_SetInfoPlayerOther(__int64 a1,
       v26 = v14;
       v25 = v15;
       if (v23_.v24 == nullptr) {
-        GameRoutine_60a310_alt1(),
+        std_throw_bad_function_call_alt1(),
             v10 = COERCE_AS(__typeof__(v10),
                             PSEUDO_REGISTER(unsigned long long, "x7", "=r")),
             v11 = COERCE_AS(__typeof__(v11),
@@ -418,7 +418,7 @@ _QWORD* game_gameui_control_GmapTroopInfo_SetInfoEnemy(__int64 a1, __int64 a2,
     v22 = v14;
     v20 = v15;
     if (v18_.v19 == nullptr) {
-      GameRoutine_60a310_alt1(),
+      std_throw_bad_function_call_alt1(),
           v8 = COERCE_AS(__typeof__(v8),
                          PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
           v9 = COERCE_AS(__typeof__(v9),

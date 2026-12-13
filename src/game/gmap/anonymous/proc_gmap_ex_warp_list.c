@@ -48,13 +48,15 @@ extern __int64 (*game_menu_MenuInput_InputUnknown00_ptr[])();
 extern __int64* GameData_212cc68[58];
 extern __int64* GameData_2131b38;
 extern __int64 game_GameModeData_instance_;
-void __attribute__((noreturn)) GameRoutine_12680d0(long double);
+void __attribute__((noreturn)) std_vector_throw_length_error(long double);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64 ProcGmapExWarpList_1690440(__int64 result);
-_QWORD* GameRoutine_64df20_alt1(_QWORD*, __int64, unsigned __int64) __asm__(
-    "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_"
-    "no_aliasILb1EEERS5_PKcm");
+_QWORD* std_basic_string_std_basic_string_assign_no_alias_alt1(
+    _QWORD*, __int64,
+    unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
+                              "9allocatorIcEEE17__assign_"
+                              "no_aliasILb1EEERS5_PKcm");
 __int64* ProcGmapWarpList_f2a950(__int64, __int64, __int64*, char);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64 BasicMenu_16dd280(_QWORD*);
@@ -263,7 +265,7 @@ LABEL_14:
               v39 = (__int64)v36 - *v51;
               v40 = (v39 >> 3) + 1;
               if (v40 >> 61 != 0) {
-                GameRoutine_12680d0(v35);
+                std_vector_throw_length_error(v35);
               }
               v41 = v37 - v38;
               v42 = v3;
@@ -563,7 +565,8 @@ __int64 ProcGmapExWarpList_Unknown100(__int64 a1)
                   }
                   goto LABEL_81;
                 }
-                GameRoutine_64df20_alt1(&v45_.v52, (__int64)v40_.v42, v40_.v41);
+                std_basic_string_std_basic_string_assign_no_alias_alt1(
+                    &v45_.v52, (__int64)v40_.v42, v40_.v41);
               }
               if (v40_.v42 != nullptr) {
                 v25 = 128;

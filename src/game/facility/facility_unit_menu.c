@@ -41,7 +41,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_GameModeData_instance_;
 extern __int64 game_UnitListSet_instance_;
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_740050();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void FacilityUnitMenu_15e8760(__int64* a1);
 
@@ -387,7 +387,7 @@ LABEL_44:
               v59 = v58 + 1;
               if ((unsigned __int64)(v58 + 1) >> 61 != 0) {
               LABEL_130:
-                GameRoutine_740050();
+                std_vector_throw_length_error();
               }
               v60 = (char*)v88_.v90 - (char*)v88_.v88;
               v61 = fw_memory_g_heap_manager_ptr;

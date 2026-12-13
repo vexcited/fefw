@@ -36,15 +36,17 @@ MenuItemMorph_18bd000_alt1(__int64 result,
                            __int64* a2) __asm__("MenuItemMorph_18bd000");
 __int64 MenuItemMorph_DeletingDestructor_alt1(__int64* a1) __asm__(
     "MenuItemMorph_DeletingDestructor");
-__attribute__((swiftcall)) void
-GameRoutine_15d4100_alt1(PSEUDO_X8, __int64*, __int64*) __asm__(
-    "_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control13MenuItemSkillEEE"
-    "NSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE");
+__attribute__((swiftcall)) void std_weak_ptr_ui_LayoutAccessor_GetControl_alt1(
+    PSEUDO_X8, __int64*,
+    __int64*) __asm__("_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control"
+                      "13MenuItemSkillEEE"
+                      "NSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_"
+                      "11char_traitsIcEEEE");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
-void GameRoutine_18855c0_alt1(_QWORD*, _QWORD*) __asm__("ui_control_18855c0");
+void ui_control_18855c0_rt_alt1(_QWORD*, _QWORD*) __asm__("ui_control_18855c0");
 void MenuItemMorph_18bd000(__int64 a1, _QWORD** a2);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
@@ -582,7 +584,8 @@ void MenuItemMorph_18bd000(__int64 a1, _QWORD** a2)
   if (*a2 != nullptr) {
     v40[0] = (__int64)"L_MenuItem_Name";
     v40[1] = 15;
-    GameRoutine_15d4100_alt1((void*)(&v41_.v41), (__int64*)(a1 + 88), v40);
+    std_weak_ptr_ui_LayoutAccessor_GetControl_alt1((void*)(&v41_.v41),
+                                                   (__int64*)(a1 + 88), v40);
     if (v41_.v42 != 0) {
       v4 = std___1___shared_weak_count_lock_alt1(v41_.v42);
       v5 = v41_.v41;
@@ -636,7 +639,7 @@ void MenuItemMorph_18bd000(__int64 a1, _QWORD** a2)
           atomic_fetch_add_explicit((atomic_ullong* volatile)(v4 + 8), 1u,
                                     memory_order_relaxed);
         }
-        GameRoutine_18855c0_alt1(v11, &v41_.v41);
+        ui_control_18855c0_rt_alt1(v11, &v41_.v41);
         v12 = v41_.v42;
         if (v41_.v42 != 0 &&
             atomic_fetch_add((atomic_ullong* volatile)(v41_.v42 + 8),
@@ -653,7 +656,8 @@ void MenuItemMorph_18bd000(__int64 a1, _QWORD** a2)
     }
     v40[0] = (__int64)"L_MenuItem_Attack00";
     v40[1] = 19;
-    GameRoutine_15d4100_alt1((void*)(&v41_.v41), (__int64*)(a1 + 88), v40);
+    std_weak_ptr_ui_LayoutAccessor_GetControl_alt1((void*)(&v41_.v41),
+                                                   (__int64*)(a1 + 88), v40);
     if (v41_.v42 != 0) {
       v13 = std___1___shared_weak_count_lock_alt1(v41_.v42);
       v14 = v41_.v41;
@@ -707,7 +711,7 @@ void MenuItemMorph_18bd000(__int64 a1, _QWORD** a2)
           atomic_fetch_add_explicit((atomic_ullong* volatile)(v13 + 8), 1u,
                                     memory_order_relaxed);
         }
-        GameRoutine_18855c0_alt1(v20, &v41_.v41);
+        ui_control_18855c0_rt_alt1(v20, &v41_.v41);
         v21 = v41_.v42;
         if (v41_.v42 != 0 &&
             atomic_fetch_add((atomic_ullong* volatile)(v41_.v42 + 8),
@@ -724,7 +728,8 @@ void MenuItemMorph_18bd000(__int64 a1, _QWORD** a2)
     }
     v40[0] = (__int64)"L_MenuItem_Attack01";
     v40[1] = 19;
-    GameRoutine_15d4100_alt1((void*)(&v41_.v41), (__int64*)(a1 + 88), v40);
+    std_weak_ptr_ui_LayoutAccessor_GetControl_alt1((void*)(&v41_.v41),
+                                                   (__int64*)(a1 + 88), v40);
     if (v41_.v42 != 0) {
       v22 = std___1___shared_weak_count_lock_alt1(v41_.v42);
       v23 = v41_.v41;
@@ -778,7 +783,7 @@ void MenuItemMorph_18bd000(__int64 a1, _QWORD** a2)
           atomic_fetch_add_explicit((atomic_ullong* volatile)(v22 + 8), 1u,
                                     memory_order_relaxed);
         }
-        GameRoutine_18855c0_alt1(v29, &v41_.v41);
+        ui_control_18855c0_rt_alt1(v29, &v41_.v41);
         v30 = v41_.v42;
         if (v41_.v42 != 0 &&
             atomic_fetch_add((atomic_ullong* volatile)(v41_.v42 + 8),
@@ -795,7 +800,8 @@ void MenuItemMorph_18bd000(__int64 a1, _QWORD** a2)
     }
     v40[0] = (__int64)"L_MenuItem_Morph";
     v40[1] = 16;
-    GameRoutine_15d4100_alt1((void*)(&v41_.v41), (__int64*)(a1 + 88), v40);
+    std_weak_ptr_ui_LayoutAccessor_GetControl_alt1((void*)(&v41_.v41),
+                                                   (__int64*)(a1 + 88), v40);
     if (v41_.v42 != 0) {
       v31 = std___1___shared_weak_count_lock_alt1(v41_.v42);
       v32 = v41_.v41;
@@ -849,7 +855,7 @@ void MenuItemMorph_18bd000(__int64 a1, _QWORD** a2)
           atomic_fetch_add_explicit((atomic_ullong* volatile)(v31 + 8), 1u,
                                     memory_order_relaxed);
         }
-        GameRoutine_18855c0_alt1(v38, &v41_.v41);
+        ui_control_18855c0_rt_alt1(v38, &v41_.v41);
         v39 = v41_.v42;
         if (v41_.v42 != 0 &&
             atomic_fetch_add((atomic_ullong* volatile)(v41_.v42 + 8),

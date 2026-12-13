@@ -30,8 +30,7 @@ char* HelpQuestInfo_12568a0(__int64* a1);
 char* HelpQuestInfo_12b3a80(__int64 a1);
 __int64 HelpQuestInfo_15d4830(__int64 a1, __int64 a2);
 __int64 HelpQuestInfo_15d4a40(__int64 result, __int64 a2);
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt1(__int64, _BYTE*, char, void*) __asm__("task_a4dbe0");
 
 char* HelpQuestInfo_1256780(__int64 a1)
 {
@@ -56,8 +55,8 @@ char* HelpQuestInfo_1256780(__int64 a1)
         }
         v2 = *(_BYTE**)(v3 + 8 * v4 + 80);
       }
-      return GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0], v2,
-                                     0, &tag_);
+      return task_a4dbe0_rt_alt1(*msg_MessageManager_instance__ptr[0], v2, 0,
+                                 &tag_);
     }
   }
   v2 = (_BYTE*)v1[5];
@@ -70,8 +69,8 @@ char* HelpQuestInfo_1256780(__int64 a1)
       }
       v2 = *(_BYTE**)(v5 + 8 * v6);
     }
-    return GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0], v2, 0,
-                                   &tag_);
+    return task_a4dbe0_rt_alt1(*msg_MessageManager_instance__ptr[0], v2, 0,
+                               &tag_);
   }
   return msg_MessageManager_empty_text_;
 }
@@ -98,8 +97,8 @@ char* HelpQuestInfo_12568a0(__int64* a1)
       }
       v2 = *(_BYTE**)(v3 + 8 * v4 + 80);
     }
-    return GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0], v2, 0,
-                                   &tag_);
+    return task_a4dbe0_rt_alt1(*msg_MessageManager_instance__ptr[0], v2, 0,
+                               &tag_);
   }
   v2 = *(_BYTE**)(v1 + 40);
   if (v2 != nullptr && *v2 != 0) {
@@ -111,8 +110,8 @@ char* HelpQuestInfo_12568a0(__int64* a1)
       }
       v2 = *(_BYTE**)(v5 + 8 * v6);
     }
-    return GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0], v2, 0,
-                                   &tag_);
+    return task_a4dbe0_rt_alt1(*msg_MessageManager_instance__ptr[0], v2, 0,
+                               &tag_);
   }
   return msg_MessageManager_empty_text_;
 }
@@ -140,8 +139,8 @@ char* HelpQuestInfo_12b3a80(__int64 a1)
         }
         v2 = *(_BYTE**)(v3 + 8 * v4 + 80);
       }
-      return GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0], v2,
-                                     0, &tag_);
+      return task_a4dbe0_rt_alt1(*msg_MessageManager_instance__ptr[0], v2, 0,
+                                 &tag_);
     }
   }
   v2 = (_BYTE*)v1[9];
@@ -154,8 +153,8 @@ char* HelpQuestInfo_12b3a80(__int64 a1)
       }
       v2 = *(_BYTE**)(v5 + 8 * v6);
     }
-    return GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0], v2, 0,
-                                   &tag_);
+    return task_a4dbe0_rt_alt1(*msg_MessageManager_instance__ptr[0], v2, 0,
+                               &tag_);
   }
   return msg_MessageManager_empty_text_;
 }

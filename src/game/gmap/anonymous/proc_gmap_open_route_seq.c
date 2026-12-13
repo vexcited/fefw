@@ -16,7 +16,7 @@ extern __int64 game_script_hub_g_frame_counter;
 extern __int64* GameData_212c790;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_892740(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 __int64 game_gmap_anonymous_ProcGmapOpenRouteSeq_BeginRouteOpen_alt1(
     __int64 result) __asm__("game_gmap_anonymous_ProcGmapOpenRouteSeq_"
                             "BeginRouteOpen");
@@ -208,7 +208,7 @@ __int64 game_gmap_anonymous_ProcGmapOpenRouteSeq_BeginRouteOpen_closure_Invoke(
     v8 = (__int64)v5 - *v2;
     v9 = (v8 >> 3) + 1;
     if (v9 >> 61 != 0) {
-      GameRoutine_892740();
+      std_vector_throw_length_error();
     }
     v10 = v4 - v7;
     v11 = fw_memory_g_heap_manager_ptr;

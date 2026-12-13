@@ -19,7 +19,7 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void SceneCharacterBehaviorStack_Destructor(_QWORD* a1);
-void GameRoutine_1403f60_alt1(__int64*) __asm__(
+void std_deque_add_back_capacity_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIN4game16UnrecoveredValueILj5ELm16ELm8EEENS_9allocatorIS3_"
     "EEE19__add_back_capacityEv");
 void SceneCharacterBehaviorStack_Unknown3(__int64 a1);
@@ -232,7 +232,7 @@ void SceneCharacterBehaviorStack_Unknown3(__int64 a1)
           }
           v17 = *(_QWORD*)(a1 + 56) + *(_QWORD*)(a1 + 48);
           if (v16 == v17) {
-            GameRoutine_1403f60_alt1((__int64*)(a1 + 16));
+            std_deque_add_back_capacity_alt1((__int64*)(a1 + 16));
             v14 = *(_QWORD*)(a1 + 24);
             v17 = *(_QWORD*)(a1 + 56) + *(_QWORD*)(a1 + 48);
           }

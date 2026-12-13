@@ -27,7 +27,7 @@ extern __int64 (*GameData_20772e0[])();
 extern char* GameData_1fa6240;
 __int64 ObeliskHeroStartMenuItem_1663bb0(__int64 a1);
 __int64 game_facility_ObeliskHeroStartMenuItem_ACall(__int64 a1);
-__int64 GameRoutine_f8a870_alt1(__int64 result,
+__int64 game_hub_f8a870_rt_alt1(__int64 result,
                                 __int64*) __asm__("game_hub_f8a870");
 bool game_879ce0_alt1(__int64, __int64*, __int64) __asm__("game_879ce0");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
@@ -302,7 +302,7 @@ game_facility_ObeliskHeroStartMenuItem_CreateConfirmDialog_lambda0_Invoke(
     v6_.v7 = v3;
     v6_.v8 = 1;
     v6_.v9 = 1;
-    GameRoutine_f8a870_alt1(v2, &v6_.v6);
+    game_hub_f8a870_rt_alt1(v2, &v6_.v6);
   }
   return 4;
 }

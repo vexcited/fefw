@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_173fac0(_QWORD, _QWORD);
+__int64 ProcInOutAnim_173fac0_rt(_QWORD, _QWORD);
 __int64
     _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
         _QWORD);
@@ -30,7 +30,7 @@ __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
 float LayoutAccessor_15638b0(__int64*, char*, char);
 unsigned __int64 GameHr_1562680(unsigned __int64 result, char*, float);
-void GameRoutine_658c00_alt1(__int64*) __asm__(
+void std_deque_dtor_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
     "EEED2B8nn210108Ev");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -52,7 +52,7 @@ __int64 ProcInOutAnim_Unknown2(__int64 result)
     v3 = v1 - v2;
     *(float*)(result + 168) = v3;
     if (v3 <= 0.0) {
-      return GameRoutine_173fac0(result, 0);
+      return ProcInOutAnim_173fac0_rt(result, 0);
     }
   }
   return result;
@@ -227,7 +227,7 @@ void ProcInOutAnim_Destructor(__int64 a1)
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister_alt1(a1);
-  GameRoutine_658c00_alt1((__int64*)(a1 + 88));
+  std_deque_dtor_alt1((__int64*)(a1 + 88));
 }
 
 #pragma GCC visibility pop

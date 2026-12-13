@@ -2,10 +2,11 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void LayoutAccessor_1560070_rt(PSEUDO_X8, _QWORD,
+                                                          _QWORD);
 __int64 LayoutAccessor_155e830(_QWORD, _QWORD);
 __int64 game_159e2c0(_QWORD, _QWORD);
-__int64 GameRoutine_170e3e0(_QWORD);
+__int64 game_facility_anonymous_TalkMenu_CheckFirstSelect_170e3e0(_QWORD);
 __int64 _ZN4game4menu9BasicMenu13Unknown16dea40Ebbb(__int64 result, char,
                                                     unsigned __int8,
                                                     unsigned __int8);
@@ -19,7 +20,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_g_game_setting;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_874500(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 __int64 TalkMenu_Unknown57(__int64 a1, __int64* a2);
 __int64 TalkMenu_Unknown58(__int64 a1, __int64* a2);
 __int64 TalkMenu_Unknown85(__int64 a1);
@@ -46,7 +47,7 @@ __int64 game_menu_BasicMenu_Unknown16dd9a0_alt1(__int64 result) __asm__(
     "game_menu_BasicMenu_Unknown16dd9a0");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 
 __int64 TalkMenu_Unknown57(__int64 a1, __int64* a2)
@@ -77,7 +78,7 @@ __int64 TalkMenu_Unknown57(__int64 a1, __int64* a2)
     v10 = (__int64)v7 - *a2;
     v11 = (v10 >> 3) + 1;
     if (v11 >> 61 != 0) {
-      GameRoutine_874500(result);
+      std_vector_throw_length_error(result);
     }
     v12 = v6 - v9;
     v13 = fw_memory_g_heap_manager_ptr;
@@ -154,7 +155,7 @@ __int64 TalkMenu_Unknown58(__int64 a1, __int64* a2)
     v10 = (__int64)v7 - *a2;
     v11 = (v10 >> 3) + 1;
     if (v11 >> 61 != 0) {
-      GameRoutine_874500(result);
+      std_vector_throw_length_error(result);
     }
     v12 = v6 - v9;
     v13 = fw_memory_g_heap_manager_ptr;
@@ -318,7 +319,7 @@ __int64 TalkMenu_Unknown136(__int64 a1, int a2, char a3)
       v9 = *v5;
       if (v4 != *v5) {
       LABEL_23:
-        GameRoutine_170e3e0(a1);
+        game_facility_anonymous_TalkMenu_CheckFirstSelect_170e3e0(a1);
         v11 = *(_QWORD*)(a1 + 336);
         if (v11 != v9) {
           if (v11 != 0) {
@@ -401,7 +402,7 @@ __int64 TalkMenu_Unknown137(__int64 a1, int a2, char a3)
           return 0;
         }
       LABEL_20:
-        GameRoutine_170e3e0(a1);
+        game_facility_anonymous_TalkMenu_CheckFirstSelect_170e3e0(a1);
         v10 = *(_QWORD*)(a1 + 336);
         if (v10 != v8) {
           if (v10 != 0) {
@@ -662,7 +663,7 @@ _QWORD* game_facility_anonymous_TalkMenu_CheckFirstSelect(_QWORD* result)
       }
       v12 = v8;
       if (v10_.v11 == nullptr) {
-        GameRoutine_60a310_alt1();
+        std_throw_bad_function_call_alt1();
       }
       if (((*(__int64 (**)(_QWORD*, __int64*))(*v10_.v11 + 48LL))(v10_.v11,
                                                                   &v12) &

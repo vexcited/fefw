@@ -2,10 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_15e6c00(_QWORD);
+__int64 ThermaeThermaeMenuItem_15e6c00_rt(_QWORD);
 __int64 game_menu_16ed000(_QWORD*);
 __int64 game_menu_16ed430(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_94efe0(_QWORD, _QWORD);
+__int64 ThermaeThermaeMenuItem_94efe0_rt(_QWORD, _QWORD);
 extern __int64 (*GameData_1faf7f8[])();
 extern __int64 GameData_212c6c0[2];
 extern __int64 game_gmap_GmapClock_instance_;
@@ -65,8 +65,8 @@ __int64 fw_memory_HeapManager_Allocate_alt1(__int64, __int64, __int64,
 __int64 game_menu_1789cf0(__int64, __int64);
 __int64 std___1___shared_weak_count___release_weak_alt2(__int64);
 extern __int64 (*game_menu_GameMenuImpl_ImplUnknown00_ptr_205d5d8[])();
-void GameRoutine_f369a0_alt1(__int64*, unsigned __int64);
-void __attribute__((noreturn)) GameRoutine_60a310_alt1();
+void std_vector_append_alt1(__int64*, unsigned __int64);
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1();
 
 bool ThermaeThermaeMenuItem_94efe0(__int64 a1, __int64 a2)
 {
@@ -103,7 +103,7 @@ __int64 ThermaeThermaeMenuItem_ACall(_QWORD* a1)
   else {
     v3 = a1[1];
   }
-  GameRoutine_15e6c00(v3);
+  ThermaeThermaeMenuItem_15e6c00_rt(v3);
   return 9;
 }
 
@@ -166,7 +166,7 @@ __int64 ThermaeThermaeMenuItem_Unknown55(__int64 a1)
     goto LABEL_18;
   }
   v15 = v5;
-  v11 = GameRoutine_94efe0(v13_.v13, &v15);
+  v11 = ThermaeThermaeMenuItem_94efe0_rt(v13_.v13, &v15);
   v2 = v13_.v14;
   if (v13_.v14 == v13_.v13) {
     v10 = 32;
@@ -341,7 +341,7 @@ _QWORD* ThermaeThermaeMenuItem_15e6c00(__int64 a1)
   *(_QWORD*)v2 = v3 + 2;
   *(_QWORD*)(v2 + 176) = v3 + 163;
   *(_QWORD*)(v2 + 1056) = v3 + 189;
-  GameRoutine_f369a0_alt1((__int64*)(v2 + 1184), 2u),
+  std_vector_append_alt1((__int64*)(v2 + 1184), 2u),
       v6 = COERCE_AS(__typeof__(v6),
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   v4 = *(_QWORD*)(v2 + 1184);
@@ -406,7 +406,7 @@ _QWORD* ThermaeThermaeMenuItem_15e6c00(__int64 a1)
     LABEL_14:
       f.v17 = **v9;
       if (f.v16 == nullptr) {
-        GameRoutine_60a310_alt1(),
+        std_throw_bad_function_call_alt1(),
             v6 = COERCE_AS(__typeof__(v6),
                            PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       }

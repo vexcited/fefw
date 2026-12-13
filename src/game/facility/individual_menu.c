@@ -22,7 +22,7 @@ void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_874520(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 __int64
 IndividualMenu_Unknown50_alt1(__int64 a1,
                               __int64* a2) __asm__("IndividualMenu_Unknown50");
@@ -79,10 +79,10 @@ void game_facility_IndividualMenu_Run_lambda1_Invoke(__int64 a1, __int64 a2,
                                                      int* a3);
 __int64 game_facility_IndividualMenu_Run_lambda0_Invoke(__int64 a1, __int64 a2);
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_874520_alt1() __asm__("GameRoutine_874520");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void IndividualMenu_Unknown50(__int64 a1, __int64* a2);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
@@ -106,7 +106,7 @@ __attribute__((swiftcall)) void Dir_70ea50_alt1(PSEUDO_X8, __int16* result,
 __attribute__((swiftcall)) void task_17d8b50(PSEUDO_X8, int, __int64);
 __attribute__((swiftcall)) void task_17d8c30(PSEUDO_X8, int, __int64);
 __int64 GameHr_16477d0(__int64, const char*, __int64, __int64);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 HubTalkNatives_e14270(__int64, const char**);
 char* task_a4dbe0(__int64, const char*, char, void*);
 extern __int64 (*GameData_2118128[])();
@@ -120,7 +120,7 @@ extern char** msg_MessageManager_empty_text__ptr;
 extern int GameData_226b86c;
 void BasicMenuCursor_16e0c00(_QWORD*, __int64);
 void GameHr_a51e10(__int64, unsigned int, int, int);
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64 (***game_facility_IndividualMenu_CreateFirstReminderDialog(
     __int64 a1, int a2, __int64 a3, __int64 a4))();
@@ -258,14 +258,15 @@ __int64 (***game_facility_IndividualMenu_CreateFirstReminderDialog(
   else {
     v19 = *msg_MessageManager_empty_text__ptr;
   }
-  GameRoutine_60a020(*msg_MessageManager_instance__ptr[0] + 14704, v19);
+  fw_text_String_Assign_terminated_text(
+      *msg_MessageManager_instance__ptr[0] + 14704, v19);
   if (v18 != nullptr) {
     v20 = v18;
   }
   else {
     v20 = *v17;
   }
-  GameRoutine_60a020(*v16 + 14728, v20);
+  fw_text_String_Assign_terminated_text(*v16 + 14728, v20);
   GameHr_a51e10(*v16 + 14704, 2u, a2, 0);
   v21 = *v16;
   v58_.v63 = -1;
@@ -411,7 +412,7 @@ __int64 (***game_facility_IndividualMenu_CreateFirstReminderDialog(
             if (v46 != 0) {
               v51_.v51[0] = v46;
               if (v58_.v62 == nullptr) {
-                GameRoutine_60a310_alt1();
+                std_throw_bad_function_call_alt1();
               }
               if ((((__int64 (*)(__int64 (***)(void), __int64*))(*v58_.v62)[6])(
                        v58_.v62, v51_.v51) &
@@ -497,7 +498,7 @@ void IndividualMenu_Unknown50(__int64 a1, __int64* a2)
     v8 = v4 - *a2;
     v9 = 1 - 0x3333333333333333LL * (v8 >> 3);
     if (v9 > 0x666666666666666LL) {
-      GameRoutine_874520_alt1();
+      std_vector_throw_length_error_alt1();
     }
     v10 = fw_memory_g_heap_manager_ptr;
     v11 = 0xCCCCCCCCCCCCCCCDLL * ((__int64)(v5 - v7) >> 3);
@@ -512,7 +513,7 @@ void IndividualMenu_Unknown50(__int64 a1, __int64* a2)
     }
     if (v12 != 0) {
       if (v12 > 0x666666666666666LL) {
-        GameRoutine_60a210_alt1();
+        std_throw_bad_array_new_length_alt1();
       }
       v13 = v3;
       v14 = fw_memory_HeapManager_Allocate_alt1(

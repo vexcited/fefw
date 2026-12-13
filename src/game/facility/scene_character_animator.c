@@ -13,7 +13,7 @@ extern __int64 GameData_22356f8;
 extern __int64 GameData_2235708;
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a1d0(_QWORD);
+void __attribute__((noreturn)) String_60a1d0_rt(_QWORD);
 __int64 SceneCharacterAnimator_Destructor_alt1(__int64 result) __asm__(
     "SceneCharacterAnimator_Destructor");
 __int64 SceneCharacterAnimator_DeletingDestructor_alt1(__int64 a1) __asm__(
@@ -27,8 +27,8 @@ __int64 CharacterAnimator_1079e10(__int64);
 __int64
     _ZNK3wld6search12ModuleFinderINS0_25CharacterFacialControllerEEclERKS3_PKNS0_4NodeE(
         _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_14127e0_alt1(__int64,
-                                 unsigned __int8*) __asm__("GameHr_14127e0");
+__int64 SceneCharacterAnimator_14127e0_rt_alt1(
+    __int64, unsigned __int8*) __asm__("SceneCharacterAnimator_14127e0_hr");
 __int64
     _ZNK3wld6search12ModuleFinderINS0_17CharacterAnimatorEEclERKS3_PKNS0_4NodeE(
         _QWORD, _QWORD, _QWORD);
@@ -113,7 +113,7 @@ void SceneCharacterAnimator_1412540(__int64 a1, int a2, unsigned __int8* a3);
 __int64 GameHr_1412f00(__int64, const char*, __int64);
 __int64 GameRoutine_112ea40_alt1(__int64, _BYTE*) __asm__("GameHr_112ea40");
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
-void GameHr_14127e0(__int64, unsigned __int8*);
+void SceneCharacterAnimator_14127e0_hr(__int64, unsigned __int8*);
 void game_facility_1952140(__int64);
 __attribute__((swiftcall)) void
 SceneCharacterAnimator_1410f50(PSEUDO_X8 x8_, const char** a1, float* a2);
@@ -124,9 +124,11 @@ void SceneCharacterAnimator_1412d00(__int64 a1, const char* a2, __int64 a3);
 extern __int64 GameData_21c6978;
 __int64 GameRoutine_1952d00_alt1(__int64, __int64,
                                  __int64) __asm__("GameHr_1952d00");
-_QWORD* GameRoutine_64df20_alt1(_QWORD*, __int64, unsigned __int64) __asm__(
-    "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_"
-    "no_aliasILb1EEERS5_PKcm");
+_QWORD* std_basic_string_std_basic_string_assign_no_alias_alt1(
+    _QWORD*, __int64,
+    unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
+                              "9allocatorIcEEE17__assign_"
+                              "no_aliasILb1EEERS5_PKcm");
 void SceneCharacterAnimator_1411f80_alt2(__int64);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64 fw_memory_HeapManager_Allocate_alt2(__int64, __int64, __int64,
@@ -1793,7 +1795,7 @@ void SceneCharacterAnimator_1412540(__int64 a1, int a2, unsigned __int8* a3)
     v37_.v40 = v32_.v35;
     qmemcpy(v37_.v41, v32_.v36, 14);
   }
-  GameRoutine_14127e0_alt1(a1, (unsigned __int8*)&v37_.v37);
+  SceneCharacterAnimator_14127e0_rt_alt1(a1, (unsigned __int8*)&v37_.v37);
   if ((v37_.v37 & 1) != 0 && v37_.v38 != 0) {
     v14 = 128;
     if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
@@ -1906,7 +1908,7 @@ void SceneCharacterAnimator_1412d00(__int64 a1, const char* a2, __int64 a3)
     v20_.v21 = v17_.v19;
     v20_.v27 = WORD2(v13);
   }
-  GameHr_14127e0(a1, (unsigned __int8*)v20_.v20);
+  SceneCharacterAnimator_14127e0_hr(a1, (unsigned __int8*)v20_.v20);
   if ((v20_.v20[0] & 1) != 0 && v20_.v21 != nullptr) {
     v16 = 128;
     if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
@@ -2224,8 +2226,8 @@ LABEL_77:
         v36 = SpineModel_64dde0(v36, (__int64)v46, v47);
       }
       else if ((v37 & 1) != 0) {
-        v36 = GameRoutine_64df20_alt1(v36, *((_QWORD*)a2 + 2),
-                                      *((_QWORD*)a2 + 1));
+        v36 = std_basic_string_std_basic_string_assign_no_alias_alt1(
+            v36, *((_QWORD*)a2 + 2), *((_QWORD*)a2 + 1));
       }
       else {
         v38 = *(_QWORD*)a2;

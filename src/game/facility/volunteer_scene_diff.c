@@ -86,7 +86,7 @@ _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj45EEEEE4swapB8nn210
 __attribute__((swiftcall)) void game_facility_140d160(PSEUDO_X8, __int64);
 __attribute__((swiftcall)) void game_facility_144f120(PSEUDO_X8, __int64,
                                                       __int64);
-__int64 GameHr_14127e0(__int64, unsigned __int8*);
+__int64 SceneCharacterAnimator_14127e0(__int64, unsigned __int8*);
 __int64 SceneCharacter_1400a90(_QWORD*, __int64);
 __int64 SceneManager_138c8e0(__int64, __int64);
 __int64 game_facility_SceneCharacterLookAt_ReserveResetOnRelocate(_QWORD*,
@@ -703,7 +703,7 @@ void game_facility_VolunteerSceneDiff_Initialize_lambda1_Invoke(__int64 a1)
       if (v15 != 0) {
         atomic_fetch_add_explicit((atomic_ullong* volatile)(v15 + 8), 1u,
                                   memory_order_relaxed);
-        GameHr_14127e0(v14, (unsigned __int8*)&v42_.v42);
+        SceneCharacterAnimator_14127e0(v14, (unsigned __int8*)&v42_.v42);
         if (atomic_fetch_add((atomic_ullong* volatile)(v15 + 8),
                              0xFFFFFFFFFFFFFFFFLL) == 0) {
           (*(void (**)(__int64))(*(_QWORD*)v15 + 16LL))(v15);
@@ -723,7 +723,7 @@ void game_facility_VolunteerSceneDiff_Initialize_lambda1_Invoke(__int64 a1)
         }
         goto LABEL_26;
       }
-      GameHr_14127e0(v14, (unsigned __int8*)&v42_.v42);
+      SceneCharacterAnimator_14127e0(v14, (unsigned __int8*)&v42_.v42);
       if ((v42_.v42 & 1) != 0) {
         goto LABEL_22;
       }

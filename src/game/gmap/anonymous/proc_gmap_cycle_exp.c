@@ -57,7 +57,7 @@ extern __int64 GameData_21d99f8;
 extern __int64 GameData_2241720;
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 game_GameModeData_instance_;
-void __attribute__((noreturn)) GameRoutine_152fd80(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 _QWORD* game_gmap_anonymous_ProcGmapCycleExp_CalcExp(__int64 a1);
@@ -80,8 +80,8 @@ __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 __int64 nn_os_LockMutex_alt1(__int64) __asm__("nn_os_LockMutex");
 __int64 nn_os_UnlockMutex_alt1(__int64) __asm__("nn_os_UnlockMutex");
 void __attribute__((noreturn))
-GameRoutine_152fd80_alt1() __asm__("GameRoutine_152fd80");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void game_gmap_anonymous_ProcGmapCycleExp_CalcExp_closure_Invoke(__int64 a1,
                                                                  __int64* a2);
@@ -844,7 +844,7 @@ LABEL_53:
     v55 = v51 - v54;
     v56 = 1 - 0x5555555555555555LL * ((__int64)(v51 - v54) >> 3);
     if (v56 > 0xAAAAAAAAAAAAAAALL) {
-      GameRoutine_152fd80_alt1();
+      std_vector_throw_length_error_alt1();
     }
     v57 = 0xAAAAAAAAAAAAAAABLL * ((__int64)(v52 - v54) >> 3);
     if (2 * v57 > v56) {
@@ -858,7 +858,7 @@ LABEL_53:
     }
     if (v58 != 0) {
       if (v58 > 0xAAAAAAAAAAAAAAALL) {
-        GameRoutine_60a210_alt1();
+        std_throw_bad_array_new_length_alt1();
       }
       v59 = fw_memory_HeapManager_Allocate_alt1(fw_memory_g_heap_manager,
                                                 24 * v58, 16, 0);
