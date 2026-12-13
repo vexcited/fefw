@@ -154,8 +154,9 @@ template<RunKind kind>
     asITypeInfo* type = g_engine->GetObjectTypeByIndex(typeId);
     const char* ns = type->GetNamespace();
     const char* name = type->GetName();
-    if (g_script_manager->FindMethod(target.Get(), ns, name,
-      declaration) == nullptr) {
+    // LTO dropped loading this into x0 for FindMethod, leaving name in x0.
+    if (reinterpret_cast<ScriptManager*>(const_cast<char*>(name))->FindMethod(
+          target.Get(), ns, name, declaration) == nullptr) {
       target.Assign(FindModuleContext());
     }
     owner = target.Get();
@@ -179,10 +180,12 @@ template<RunKind kind>
     result.Assign(g_script_manager->Run(owner->GetOwner(), target,
       declaration, priority, GetRunningContext()->GetRunCtrl(), runKind));
   }
-  ScriptContext* context = Inherit(result);
-  context->GetParent().Assign(ContextHandle(GetCurrentContext()));
+  Inherit(result);
+  ContextHandle parent(GetCurrentContext());
+  result.GetRawSlotContext()->GetParent().Assign(parent);
   if (kind == RunKind::kRunBrother) {
-    context->GetBrother().Assign(ContextHandle(GetCurrentContext()));
+    ContextHandle brother(GetCurrentContext());
+    result.GetRawSlotContext()->GetBrother().Assign(brother);
   }
   EndBlock();
   return result;

@@ -51,6 +51,7 @@ public:
 
   // The context the slot holds, without checking the key.
   ScriptContext* GetSlotContext() const;
+  ScriptContext* GetRawSlotContext() const;
 
   // The variable of the context the slot holds, without any check.
   Variable& getLW(int no) const;
@@ -527,6 +528,10 @@ inline ContextHandle::ContextHandle(ScriptContext* context) {
 
 inline ScriptContext* ContextHandle::GetSlotContext() const {
   return id_ != kInvalidId ? g_context_slots[id_].context : nullptr;
+}
+
+inline ScriptContext* ContextHandle::GetRawSlotContext() const {
+  return g_context_slots[id_].context;
 }
 
 inline ScriptContext* ContextHandle::Get() const {
