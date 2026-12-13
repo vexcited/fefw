@@ -4740,8 +4740,7 @@ float game_1120420(__int64 a1, char a2, float a3, double a4, double a5,
 char* game_1175070();
 __int64* game_118a810();
 __int64 game_11cbe80(__int64 a1, __int64 a2, int a3, __int64 a4);
-__int64 game_11fc720(__int64 result, signed int a2, unsigned int a3, int a4,
-                     float a5);
+
 void game_1308480();
 char* game_1603a50(float a1);
 __int64 game_1824950(_QWORD* a1);
@@ -12822,99 +12821,6 @@ LABEL_37:
     }
   }
   return nn_oe_SetUserInactivityDetectionTimeExtended(true);
-}
-
-__int64 game_11fc720(__int64 result, signed int a2, unsigned int a3, int a4,
-                     float a5)
-{
-
-#pragma clang fp contract(off)
-  __int64 v8;
-  __int64 v9;
-  int v10;
-  __int64 v11;
-  __int64 v12;
-  __int64 v13;
-  __int64 v14;
-  __int64 v15;
-  __int64 v16;
-  float v17;
-  float v18;
-  int v19;
-  __int64 v20;
-
-  v8 = result;
-  v9 = (int)a3;
-  v10 = a3 + 1;
-  v11 = result + 24LL * a2 + 16272;
-  if ((int)a3 <= 19) {
-    v12 = 19;
-  }
-  else {
-    v12 = a3;
-  }
-  v13 = result + 160LL * a2;
-  {
-    v14 = *(_QWORD*)(v13 + 8LL * (int)a3 + 15952);
-    __asm__ volatile("" ::"r"(v14));
-  }
-  v15 = result + 80LL * a2 + 16360;
-  v16 = v13 + 15960;
-  while (v14 != 0) {
-    {
-      v17 = a5 * *(float*)(v11 + 16);
-      __asm__ volatile("" ::"w"(v17));
-    }
-    if (!(v17 <= 0x0.0p+0f)) {
-      if (!(a4 >= 1)) {
-        *(float*)(v15 + 4 * v9) = v17 + *(float*)(v15 + 4 * v9);
-      }
-      else if (v9 <= 18 && *(_QWORD*)(v16 + 8 * v9) != 0) {
-        result = game_11fc720(v8, a2, v10, a4, v17);
-      }
-    }
-    {
-      v18 = a5 * *(float*)(v11 + 8);
-      __asm__ volatile("" ::"w"(v18));
-    }
-    if (!(v18 <= 0x0.0p+0f)) {
-      {
-        v19 = a4 - *(__int16*)(v14 + 2);
-        __asm__ volatile("" ::"r"(v19));
-      }
-      if (!(v19 >= 1)) {
-        *(float*)(v15 + 4 * v9) = v18 + *(float*)(v15 + 4 * v9);
-      }
-      else if (v9 <= 18 && *(_QWORD*)(v16 + 8 * v9) != 0) {
-        result = game_11fc720(v8, a2, v10, v19, v18);
-      }
-    }
-    {
-      a5 = a5 * *(float*)(v11 + 12);
-      __asm__ volatile("" ::"w"(a5));
-    }
-    if (a5 <= 0x0.0p+0f) {
-      break;
-    }
-    a4 += *(int*)(v11 + 4) * *(__int16*)(v14 + 2) / -100;
-    if (!(a4 >= 1)) {
-      v20 = v8 + 80LL * a2 + 4 * v9;
-      *(float*)(v20 + 16360) = a5 + *(float*)(v20 + 16360);
-      return result;
-    }
-    if (v12 != v9) {
-      {
-        v14 = *(_QWORD*)(v16 + 8 * v9++);
-        __asm__ volatile("" ::"r"(v14));
-      }
-      ++v10;
-      if (v14 != 0) {
-        continue;
-      }
-    }
-    return result;
-  }
-  return result;
 }
 
 void game_1308480()

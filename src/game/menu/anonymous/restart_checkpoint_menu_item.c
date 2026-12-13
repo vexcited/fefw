@@ -28,6 +28,22 @@ RestartCheckpointMenuItem_Unknown70(PSEUDO_X8 x8_, __int64 a1);
 __attribute__((swiftcall)) void
 RestartCheckpointMenuItem_Unknown71(PSEUDO_X8 x8_, _DWORD* a1);
 
+__int64 Dialog_16499c0(__int64 result);
+__int64 Dialog_1649e50(__int64 result, const char*, char, char);
+extern __int64 (*GameData_20b7d30[])();
+extern __int64 (*GameData_20b7db0[])();
+extern __int64* GameData_212d2b8;
+__int64 MapSortieMenu_871860(__int64, __int64, __int64, __int64, __int64);
+__int64 Registration_a4da40(__int64, __int64);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
+__int64 game_menu_anonymous_173c130(__int64 (*a1)());
+extern __int64 (*game_sound_PlayDecideLightSe_ptr[6])();
+char* game_util_Format_alt1(const char*, ...);
+extern __int64* msg_MessageManager_instance__ptr[2];
+__int64 RestartCheckpointMenuItem_173c130(__int64 (*a1)());
+
 __int64 RestartCheckpointMenuItem_Unknown3(__int64 a1)
 {
   if ((*(_BYTE*)(a1 + 144) & 1) != 0) {
@@ -263,6 +279,126 @@ game_menu_anonymous_RestartCheckpointMenuItem_ACall_closure_Invoke(__int64 a1)
   }
   game_80cdc0(v4);
   return 2;
+}
+
+__int64 RestartCheckpointMenuItem_173c130(__int64 (*a1)())
+{
+  __int64 v2;
+  char* v3;
+  __int64 v4;
+  __int64 v5;
+  __int64 v7;
+  __int64 v8;
+  __int64 v9;
+  __int64 v10;
+  char* v11;
+  char* v12;
+  char* v13;
+  struct {
+    _QWORD v14[4];
+    _QWORD* v15;
+  } v14_;
+  struct {
+    __int64 (*v16[4])();
+    __int64 (**v17)();
+  } v16_;
+  struct {
+    __int64 (*v18[4])();
+    __int64 (**v19)();
+  } v18_;
+  char* v20;
+
+  if (((*(__int64 (**)(__int64))(*(_QWORD*)a1 + 464LL))((__int64)a1) & 1) ==
+      0) {
+    return 1;
+  }
+  v2 = *((_QWORD*)a1 + 1);
+  v3 =
+      (const char*)(*(__int64 (**)(__int64))(*(_QWORD*)a1 + 24LL))((__int64)a1);
+  v20 = game_util_Format_alt1("%s_Confirm", v3);
+  v18_.v18[0] = (__int64 (*)())GameData_20b7d30;
+  v18_.v18[1] = a1;
+  v16_.v17 = v16_.v16;
+  v14_.v15 = v14_.v14;
+  v18_.v19 = v18_.v18;
+  v16_.v16[0] = (__int64 (*)())GameData_20b7db0;
+  v14_.v14[0] = GameData_20b7db0;
+  v4 = MapSortieMenu_871860(v2, (__int64)&v20, (__int64)v18_.v18,
+                            (__int64)v16_.v16, (__int64)v14_.v14);
+  if (v14_.v15 == v14_.v14) {
+    v5 = 32;
+  }
+  else {
+    if (v14_.v15 == nullptr) {
+      goto LABEL_8;
+    }
+    v5 = 40;
+  }
+  (*(void (**)(__int64))(*v14_.v15 + v5))((__int64)v14_.v15);
+LABEL_8:
+  if (v16_.v17 == v16_.v16) {
+    v7 = 32;
+  }
+  else {
+    if (v16_.v17 == nullptr) {
+      goto LABEL_13;
+    }
+    v7 = 40;
+  }
+  (*(void (**)(__int64))((char*)*v16_.v17 + v7))((__int64)v16_.v17);
+LABEL_13:
+  if (v18_.v19 == v18_.v18) {
+    v8 = 32;
+  }
+  else {
+    if (v18_.v19 == nullptr) {
+      goto LABEL_18;
+    }
+    v8 = 40;
+  }
+  (*(void (**)(__int64))((char*)*v18_.v19 + v8))((__int64)v18_.v19);
+LABEL_18:
+  Dialog_16499c0(v4);
+  v16_.v17 = v16_.v16;
+  v18_.v19 = v18_.v18;
+  v16_.v16[0] = (__int64 (*)())(GameData_212d2b8 + 2);
+  v16_.v16[1] = game_sound_PlayDecideLightSe_ptr[0];
+  v18_.v18[0] = (__int64 (*)())(GameData_212d2b8 + 2);
+  v18_.v18[1] = game_sound_PlayDecideLightSe_ptr[0];
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+      v18_.v18, (_QWORD*)(v4 + 1152));
+  if (v18_.v19 == v18_.v18) {
+    v9 = 32;
+  }
+  else {
+    if (v18_.v19 == nullptr) {
+      goto LABEL_23;
+    }
+    v9 = 40;
+  }
+  (*(void (**)(__int64))((char*)*v18_.v19 + v9))((__int64)v18_.v19);
+LABEL_23:
+  if (v16_.v17 == v16_.v16) {
+    v10 = 32;
+    goto LABEL_27;
+  }
+  if (v16_.v17 != nullptr) {
+    v10 = 40;
+  LABEL_27:
+    (*(void (**)(__int64))((char*)*v16_.v17 + v10))((__int64)v16_.v17);
+  }
+  v11 =
+      (const char*)(*(__int64 (**)(__int64))(*(_QWORD*)a1 + 24LL))((__int64)a1);
+  v12 = game_util_Format_alt1("%s_Annotation", v11);
+  if (*v12 != 0) {
+    v13 = v12;
+    if ((Registration_a4da40(*msg_MessageManager_instance__ptr[0],
+                             (__int64)v12) &
+         1) != 0) {
+      Dialog_1649e50(v4, v13, 1, 0);
+    }
+  }
+  return 12;
 }
 
 #pragma GCC visibility pop

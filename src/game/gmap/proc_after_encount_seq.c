@@ -85,6 +85,8 @@ void game_gmap_ProcAfterEncountSeq_SetReturnToSpot(_QWORD* a1);
 void ProcAfterEncountSeq_1550bc0(__int64 a1);
 void ProcAfterEncountSeq_1550fc0(_QWORD* a1);
 
+__int64 ProcAfterEncountSeq_15508c0(__int64 result);
+
 __int64 game_gmap_ProcAfterEncountSeq_TryHeroWarpOut(__int64 a1)
 {
   __int64 v1;
@@ -875,6 +877,47 @@ __int64 ProcAfterEncountSeq_DeletingDestructor(__int64 a1)
     v12 = 56;
   }
   return nn_mem_StandardAllocator_Free(*(_QWORD*)v3 + v12, a1);
+}
+
+__int64 ProcAfterEncountSeq_15508c0(__int64 result)
+{
+
+#pragma clang fp contract(off)
+  __int64* v1;
+  __int64* v2;
+  __int64 v3;
+  unsigned __int8* v4;
+  unsigned int v5;
+  bool v6;
+  int v7;
+
+  v1 = *(__int64**)(result + 184);
+  v2 = *(__int64**)(result + 192);
+  if (v1 == v2) {
+  LABEL_4:
+    v4 = *(unsigned __int8**)(result + 16);
+    if (v4 != nullptr) {
+      v5 = *v4;
+      v6 = v5 > 0x10;
+      v7 = (1 << v5) & 0x1CE00;
+      if (!v6 & v7 != 0) {
+        *(_WORD*)(result + 136) |= 0x80u;
+      }
+    }
+    *(_WORD*)(result + 136) |= 8u;
+  }
+  else {
+    while (1) {
+      v3 = *v1++;
+      if (*(float*)(v3 + 276) != *(float*)(v3 + 272)) {
+        break;
+      }
+      if (v1 == v2) {
+        goto LABEL_4;
+      }
+    }
+  }
+  return result;
 }
 
 #pragma GCC visibility pop

@@ -124,6 +124,20 @@ void snd_Fade_Fade_10c830_alt1(__int64, float) __asm__("snd_Fade_Fade_10c830");
 void IndividualMenuItem_Destructor_1756c80(__int64 a1);
 void IndividualMenuItem_1758480(__int64 a1, int a2);
 
+__attribute__((swiftcall)) void
+_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control11StatusClassEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE_alt1(
+    PSEUDO_X8, __int64*, _QWORD*);
+__int64 snd_Fade_Destroy_Fade_alt2(_QWORD*);
+void snd_Fade_Fade_10c830_alt2(__int64, float);
+__attribute__((swiftcall)) void snd_play_ff2d0_alt2(PSEUDO_X8, __int64, __int64,
+                                                    __int64, unsigned int,
+                                                    unsigned int, int, float,
+                                                    float);
+__int64 std___1___shared_weak_count___release_weak_alt3(__int64);
+__int64 std___1___shared_weak_count_lock_alt2(__int64);
+extern __int64 ui_LayoutAccessor_empty_;
+__int64 IndividualMenuItem_Destructor_1758970(__int64 a1, int a2);
+
 void IndividualMenuItem_Destructor_1756c80(__int64 a1)
 {
   __int64 v1;
@@ -1124,6 +1138,90 @@ LABEL_66:
     }
   }
   game_174d800(v44, v46, v45);
+}
+
+__int64 IndividualMenuItem_Destructor_1758970(__int64 a1, int a2)
+{
+
+#pragma clang fp contract(off)
+  _QWORD handle[2];
+  __int64 v3;
+  __int64 v4;
+  __int64 v5;
+  atomic_ullong* v6;
+  __int64* v7;
+  __int64 result;
+  __int64 v9;
+  __int64 v10;
+  __int64* v11;
+  _QWORD v12[2];
+  // The record holds a snd::Fade, which is 0xc8 bytes.
+  struct {
+    __int64 v13;
+    __int64 v14;
+    char gap16_[184];
+  } v13_;
+
+  GameHr_174dbb0(a1 + 224, a2);
+  snd_Fade_Fade_10c830_alt2((__int64)&v13_.v13, 0x0.0p+0f);
+  snd_play_ff2d0_alt2((void*)(handle), (__int64)"SE_SYS_EXP",
+                      (__int64)"SE_SYS_EXP", (__int64)&v13_.v13, 0, 0x10001u, 0,
+                      0x0.0p+0f, 0x1.0000000000000p+0f);
+  snd_Fade_Destroy_Fade_alt2(&v13_.v13);
+  v3 = *(_QWORD*)(a1 + 56);
+  if (v3 == 0) {
+    goto LABEL_5;
+  }
+  v4 = std___1___shared_weak_count_lock_alt2(v3);
+  if (v4 == 0) {
+    goto LABEL_5;
+  }
+  v5 = v4;
+  v6 = (atomic_ullong*)(v4 + 8);
+  v7 = *(__int64**)(a1 + 48);
+  if (atomic_fetch_add(v6, 0xFFFFFFFFFFFFFFFFLL) != 0) {
+    if (v7 != nullptr) {
+      goto LABEL_6;
+    }
+    goto LABEL_5;
+  }
+  v11 = v7;
+  (*(void (**)(__int64))(*(_QWORD*)v5 + 16LL))(v5);
+  std___1___shared_weak_count___release_weak_alt3(v5);
+  v7 = v11;
+  if (v11 == nullptr) {
+  LABEL_5:
+    v7 = &ui_LayoutAccessor_empty_;
+  }
+LABEL_6:
+  v12[0] = "L_Class";
+  v12[1] = 7;
+  _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control11StatusClassEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE_alt1(
+      (void*)(&v13_.v13), v7, v12);
+  result = v13_.v14;
+  if (v13_.v14 == 0) {
+    return result;
+  }
+  v9 = std___1___shared_weak_count_lock_alt2(v13_.v14);
+  v10 = v13_.v13;
+  result = v13_.v14;
+  if (v13_.v14 != 0) {
+    result = std___1___shared_weak_count___release_weak_alt3(v13_.v14);
+  }
+  if (v9 != 0 && v10 != 0) {
+    result =
+        StatusClass_189dc40(v10, **(_QWORD***)(a1 + 408), *(_DWORD*)(a1 + 236),
+                            *(_DWORD*)(a1 + 352), 0, *(float*)(a1 + 256));
+  }
+  else if (v9 == 0) {
+    return result;
+  }
+  if (atomic_fetch_add((atomic_ullong* volatile)(v9 + 8),
+                       0xFFFFFFFFFFFFFFFFLL) == 0) {
+    (*(void (**)(__int64))(*(_QWORD*)v9 + 16LL))(v9);
+    return std___1___shared_weak_count___release_weak_alt3(v9);
+  }
+  return result;
 }
 
 #pragma GCC visibility pop

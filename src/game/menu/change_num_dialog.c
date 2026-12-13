@@ -25,6 +25,18 @@ _QWORD* game_menu_ChangeNumDialog_CreateBindYesNo(__int64 a1, int a2, int a3,
                                                   __int64 a10, __int64 a11);
 __int64 game_menu_ChangeNumDialog_CreateBindYesNo_lambda0_Invoke(__int64 a1);
 
+extern __int64 (*GameData_20acd68[])();
+extern _UNKNOWN* GameData_212c730;
+void GameHr_1647b80(__int64, const char**);
+__int64 ProcInst_657850(__int64, __int64, __int64, char, __int64);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
+__int64 game_menu_173cc80(__int64 (*a1)());
+extern __int64 (*game_menu_ChangeNumDialog_vtable[])();
+extern __int64 (*game_menu_MenuInput_InputUnknown00_ptr_20acc68[])();
+__int64 game_menu_ChangeNumDialog_1711fe0(__int64 a1, char** a2);
+
 _QWORD* game_menu_ChangeNumDialog_CreateBindYesNo(__int64 a1, int a2, int a3,
                                                   int a4, char** a5,
                                                   __int64* a6, __int64* a7,
@@ -165,6 +177,58 @@ __int64 game_menu_ChangeNumDialog_CreateBindYesNo_lambda0_Invoke(__int64 a1)
 LABEL_15:
   *(_DWORD*)(v2 + 356) = *(_DWORD*)(v2 + 356) & 0xFFFFFFFB | v9;
   return 0;
+}
+
+__int64 game_menu_ChangeNumDialog_1711fe0(__int64 a1, char** a2)
+{
+  __int64 v4;
+  __int64 v5;
+  __int64 v6;
+  struct {
+    _QWORD v8[4];
+    _QWORD* v9;
+  } v8_;
+  struct {
+    char* v10[4];
+    char** v11;
+  } v10_;
+
+  if (a1 == 0) {
+    return 0;
+  }
+  v4 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
+                                      1504, 16, 0);
+  v10_.v10[0] = *a2;
+  GameHr_1647b80(v4, v10_.v10);
+  *(_DWORD*)(v4 + 1492) = 0;
+  *(_QWORD*)v4 = game_menu_ChangeNumDialog_vtable;
+  *(_QWORD*)(v4 + 176) = game_menu_MenuInput_InputUnknown00_ptr_20acc68;
+  ProcInst_657850(v4, (__int64)GameData_212c730, (__int64)"T", 1, a1);
+  v10_.v11 = v10_.v10;
+  v8_.v8[0] = GameData_20acd68;
+  v8_.v9 = v8_.v8;
+  v10_.v10[0] = (const char*)GameData_20acd68;
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+      v10_.v10, (_QWORD*)(v4 + 1200));
+  if (v10_.v11 == v10_.v10) {
+    v5 = 32;
+    goto LABEL_7;
+  }
+  if (v10_.v11 != nullptr) {
+    v5 = 40;
+  LABEL_7:
+    (*(void (**)(__int64)) & (*v10_.v11)[v5])((__int64)v10_.v11);
+  }
+  if (v8_.v9 == v8_.v8) {
+    v6 = 32;
+    goto LABEL_12;
+  }
+  if (v8_.v9 != nullptr) {
+    v6 = 40;
+  LABEL_12:
+    (*(void (**)(__int64))(*v8_.v9 + v6))((__int64)v8_.v9);
+  }
+  return v4;
 }
 
 #pragma GCC visibility pop

@@ -983,10 +983,9 @@ __int64 game_gmap_14c8b20();
 __int64 game_gmap_1521a40(__int64 result);
 __int64 game_gmap_1535ec0(__int64 result);
 __int64 game_gmap_15368e0(__int64 result);
-__int64 game_gmap_1536b00(__int64 result);
+
 __int64 game_gmap_1546930(__int64 result, __int64 a2);
 __int64 game_gmap_1550640(__int64 result);
-__int64 game_gmap_15508c0(__int64 result);
 
 __int64 game_gmap_882680(__int64 a1)
 {
@@ -2121,23 +2120,6 @@ __int64 game_gmap_15368e0(__int64 result)
   return result;
 }
 
-__int64 game_gmap_1536b00(__int64 result)
-{
-  unsigned int* v1;
-  __int64 v2;
-  unsigned int* v3;
-
-  if (*(_BYTE*)(result + 152) == 1) {
-    v1 = *(unsigned int**)(*(_QWORD*)(result + 168) + 56LL);
-    if (v1 != nullptr) {
-      v2 = result;
-      v3 = game_gmap_SpotMgr_FindSpot(v1);
-      return GameHr_14cd0c0(v2, (__int64)v3);
-    }
-  }
-  return result;
-}
-
 __int64 game_gmap_1546930(__int64 result, __int64 a2)
 {
   __int64 v3;
@@ -2282,47 +2264,6 @@ __int64 game_gmap_1550640(__int64 result)
         }
       }
     }
-  }
-  else {
-    while (1) {
-      v3 = *v1++;
-      if (*(float*)(v3 + 276) != *(float*)(v3 + 272)) {
-        break;
-      }
-      if (v1 == v2) {
-        goto LABEL_4;
-      }
-    }
-  }
-  return result;
-}
-
-__int64 game_gmap_15508c0(__int64 result)
-{
-
-#pragma clang fp contract(off)
-  __int64* v1;
-  __int64* v2;
-  __int64 v3;
-  unsigned __int8* v4;
-  unsigned int v5;
-  bool v6;
-  int v7;
-
-  v1 = *(__int64**)(result + 184);
-  v2 = *(__int64**)(result + 192);
-  if (v1 == v2) {
-  LABEL_4:
-    v4 = *(unsigned __int8**)(result + 16);
-    if (v4 != nullptr) {
-      v5 = *v4;
-      v6 = v5 > 0x10;
-      v7 = (1 << v5) & 0x1CE00;
-      if (!v6 & v7 != 0) {
-        *(_WORD*)(result + 136) |= 0x80u;
-      }
-    }
-    *(_WORD*)(result + 136) |= 8u;
   }
   else {
     while (1) {

@@ -36,6 +36,10 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void game_gmap_ProcGmapShow_DisposAfterShow(__int64 a1);
 
+__int64 GameHr_14cd0c0(__int64, __int64);
+unsigned int* game_gmap_SpotMgr_FindSpot_alt2(unsigned int* result);
+__int64 ProcGmapShow_1536b00(__int64 result);
+
 void game_gmap_ProcGmapShow_DisposAfterShow(__int64 a1)
 {
   __int64 v1;
@@ -250,6 +254,23 @@ __int64 game_gmap_ProcGmapShow_DisposAfterShow_closure_Invoke(__int64 result,
       v7 = (__int64)(v6 + 1);
     }
     v4[1] = v7;
+  }
+  return result;
+}
+
+__int64 ProcGmapShow_1536b00(__int64 result)
+{
+  unsigned int* v1;
+  __int64 v2;
+  unsigned int* v3;
+
+  if (*(_BYTE*)(result + 152) == 1) {
+    v1 = *(unsigned int**)(*(_QWORD*)(result + 168) + 56LL);
+    if (v1 != nullptr) {
+      v2 = result;
+      v3 = game_gmap_SpotMgr_FindSpot_alt2(v1);
+      return GameHr_14cd0c0(v2, (__int64)v3);
+    }
   }
   return result;
 }

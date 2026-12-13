@@ -78,6 +78,12 @@ __attribute__((swiftcall)) void
 FacilityDialogueFile_196e9e0(PSEUDO_X8, unsigned __int64 result, __int64, int);
 void ProcConversation_14962e0(__int64 a1, int a2);
 
+extern __int64 (*GameData_2043bc8[])();
+__int64 GameHr_1952d00(__int64, __int64, __int64);
+__int64 llvm_libcxx_21_libcxx_include___functional_1795980(__int64, int,
+                                                           const char*);
+__int64 ProcConversation_1495ef0(__int64 result);
+
 void game_facility_anonymous_ProcConversation_PlaySpecialTelop()
 {
   __int64* v0;
@@ -781,6 +787,41 @@ __int64 ProcConversation_14960a0(__int64 result)
       }
       v1 += 64;
     }
+  }
+  return result;
+}
+
+__int64 ProcConversation_1495ef0(__int64 result)
+{
+  __int64 v1;
+  __int64 v2;
+  __int64 v3;
+  __int64 v4;
+  struct {
+    _QWORD v5[4];
+    _QWORD* v6;
+  } v5_;
+
+  v1 = *(_QWORD*)(*(_QWORD*)(result + 184) + 32LL);
+  if (*(_BYTE*)(v1 + 66) != 0) {
+    v2 = result;
+    llvm_libcxx_21_libcxx_include___functional_1795980(
+        result, 0, *(const char**)(v1 + 32));
+    v3 = *(_QWORD*)(v2 + 192);
+    v5_.v5[0] = GameData_2043bc8;
+    v5_.v6 = v5_.v5;
+    GameHr_1952d00(v3, 0, (__int64)v5_.v5);
+    result = (__int64)v5_.v6;
+    if (v5_.v6 == v5_.v5) {
+      v4 = 32;
+    }
+    else {
+      if (v5_.v6 == nullptr) {
+        return result;
+      }
+      v4 = 40;
+    }
+    return (*(__int64 (**)(__int64))(*v5_.v6 + v4))((__int64)v5_.v6);
   }
   return result;
 }

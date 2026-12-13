@@ -644,7 +644,7 @@ __int64 game_facility_anonymous_1465d90(__int64 a1);
 __int64 game_facility_anonymous_1466320(__int64 result);
 __int64 game_facility_anonymous_1466de0(__int64 result);
 __int64 game_facility_anonymous_147a4a0(__int64 a1);
-__int64 game_facility_anonymous_1495ef0(__int64 result);
+
 __int64 game_facility_anonymous_1727be0(__int64 a1);
 __int64 game_facility_anonymous_1966da0(__int64 a1);
 char* game_facility_anonymous_196a690(__int64 a1);
@@ -1152,41 +1152,6 @@ __int64 game_facility_anonymous_147a4a0(__int64 a1)
     *(_DWORD*)(v3 + 12) = v4;
   }
   return GameHr_1479fc0(a1);
-}
-
-__int64 game_facility_anonymous_1495ef0(__int64 result)
-{
-  __int64 v1;
-  __int64 v2;
-  __int64 v3;
-  __int64 v4;
-  struct {
-    _QWORD v5[4];
-    _QWORD* v6;
-  } v5_;
-
-  v1 = *(_QWORD*)(*(_QWORD*)(result + 184) + 32LL);
-  if (*(_BYTE*)(v1 + 66) != 0) {
-    v2 = result;
-    llvm_libcxx_21_libcxx_include___functional_1795980(
-        result, 0, *(const char**)(v1 + 32));
-    v3 = *(_QWORD*)(v2 + 192);
-    v5_.v5[0] = GameData_2043bc8;
-    v5_.v6 = v5_.v5;
-    GameHr_1952d00(v3, 0, (__int64)v5_.v5);
-    result = (__int64)v5_.v6;
-    if (v5_.v6 == v5_.v5) {
-      v4 = 32;
-    }
-    else {
-      if (v5_.v6 == nullptr) {
-        return result;
-      }
-      v4 = 40;
-    }
-    return (*(__int64 (**)(__int64))(*v5_.v6 + v4))((__int64)v5_.v6);
-  }
-  return result;
 }
 
 __int64 game_facility_anonymous_1727be0(__int64 a1)

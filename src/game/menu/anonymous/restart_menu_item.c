@@ -25,6 +25,24 @@ __attribute__((swiftcall)) void RestartMenuItem_Unknown70(PSEUDO_X8 x8_,
                                                           __int64 a1);
 const char* RestartMenuItem_Unknown3(__int64 a1);
 
+__int64 Dialog_16499c0(__int64 result);
+__int64 Dialog_1649e50(__int64 result, const char*, char, char);
+extern __int64 (*GameData_20b7928[])();
+extern __int64 (*GameData_20b79a8[])();
+extern __int64 (*GameData_20b7a28[])();
+extern __int64* GameData_212d2b8;
+__int64 MapSortieMenu_871860(__int64, __int64, __int64, __int64, __int64);
+_QWORD* ProcGmapPhaseSeq_14cb560(__int64, __int64, const char**, const char**,
+                                 const char**, __int64, __int64, __int64,
+                                 __int64);
+_QWORD*
+_ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+    _QWORD* result, _QWORD*);
+__int64 game_menu_anonymous_173c130(__int64 (*a1)());
+extern __int64 (*game_sound_PlayDecideLightSe_ptr[6])();
+char* game_util_Format_alt1(const char*, ...);
+__int64 RestartMenuItem_Unknown73_173b260(__int64 (*a1)());
+
 const char* RestartMenuItem_Unknown3(__int64 a1)
 {
   const char* result;
@@ -231,6 +249,215 @@ __int64 game_menu_anonymous_RestartMenuItem_ACall_closure_Invoke(__int64 a1)
   }
   game_80cdc0(v4);
   return 2;
+}
+
+__int64 RestartMenuItem_Unknown73_173b260(__int64 (*a1)())
+{
+  __int64 v2;
+  char* v3;
+  __int64 v4;
+  __int64 v5;
+  __int64 v7;
+  __int64 v8;
+  char* v9;
+  char* v10;
+  char v11;
+  char* v12;
+  __int64 v13;
+  __int64 v14;
+  __int64 v15;
+  __int64 v16;
+  char* v17;
+  __int64 v18;
+  __int64 v19;
+  __int64 v20;
+  __int64 v21;
+  char* v22;
+  char* v23;
+  char* v24;
+  struct {
+    char gap0_[16];
+    _QWORD v25[4];
+    _QWORD* v26;
+    char gap56_[8];
+    _QWORD v27[4];
+    _QWORD* v28;
+    char gap104_[8];
+    __int64 (*v29[4])();
+    __int64 (**v30)();
+    char gap152_[8];
+    char* v31;
+    char* v32;
+    char* v33;
+    char* v34;
+    __int64 (*v35[4])();
+    __int64 (**v36)();
+  } f_;
+
+  if (((*(__int64 (**)(__int64))(*(_QWORD*)a1 + 464LL))((__int64)a1) & 1) ==
+      0) {
+    return 1;
+  }
+  if (*((_BYTE*)a1 + 148) != 1 ||
+      ((*((_DWORD*)a1 + 36) - 6) & 0xFFFFFFFD) != 0) {
+    v2 = *((_QWORD*)a1 + 1);
+    v3 = (const char*)(*(__int64 (**)(__int64))(*(_QWORD*)a1 + 24LL))(
+        (__int64)a1);
+    f_.v25[0] = game_util_Format_alt1("%s_Confirm", v3);
+    f_.v35[0] = (__int64 (*)())GameData_20b79a8;
+    f_.v35[1] = a1;
+    f_.v30 = f_.v29;
+    f_.v28 = f_.v27;
+    f_.v36 = f_.v35;
+    f_.v29[0] = (__int64 (*)())GameData_20b7a28;
+    f_.v27[0] = GameData_20b7a28;
+    v4 = MapSortieMenu_871860(v2, (__int64)f_.v25, (__int64)f_.v35,
+                              (__int64)f_.v29, (__int64)f_.v27);
+    if (f_.v28 == f_.v27) {
+      v5 = 32;
+    }
+    else {
+      if (f_.v28 == nullptr) {
+        goto LABEL_10;
+      }
+      v5 = 40;
+    }
+    (*(void (**)(__int64))(*f_.v28 + v5))((__int64)f_.v28);
+  LABEL_10:
+    if (f_.v30 == f_.v29) {
+      v7 = 32;
+    }
+    else {
+      if (f_.v30 == nullptr) {
+        goto LABEL_15;
+      }
+      v7 = 40;
+    }
+    (*(void (**)(__int64))((char*)*f_.v30 + v7))((__int64)f_.v30);
+  LABEL_15:
+    if (f_.v36 == f_.v35) {
+      v8 = 32;
+    }
+    else {
+      if (f_.v36 == nullptr) {
+      LABEL_20:
+        Dialog_16499c0(v4);
+        v9 = (const char*)(*(__int64 (**)(__int64))(*(_QWORD*)a1 + 24LL))(
+            (__int64)a1);
+        v10 = game_util_Format_alt1("%s_Annotation", v9);
+        v11 = 1;
+        v12 = v10;
+        v13 = v4;
+        goto LABEL_21;
+      }
+      v8 = 40;
+    }
+    (*(void (**)(__int64))((char*)*f_.v36 + v8))((__int64)f_.v36);
+    goto LABEL_20;
+  }
+  v16 = *((_QWORD*)a1 + 1);
+  v17 =
+      (const char*)(*(__int64 (**)(__int64))(*(_QWORD*)a1 + 24LL))((__int64)a1);
+  f_.v33 = "MID_Restart_Battle_Yes_Exp";
+  f_.v34 = game_util_Format_alt1("%s_Confirm", v17);
+  f_.v26 = f_.v25;
+  f_.v31 = "MID_Sys_No";
+  f_.v32 = "MID_Restart_Battle_Yes";
+  f_.v35[0] = (__int64 (*)())GameData_20b7928;
+  f_.v35[1] = a1;
+  f_.v36 = f_.v35;
+  f_.v29[0] = (__int64 (*)())GameData_20b79a8;
+  f_.v29[1] = a1;
+  f_.v28 = f_.v27;
+  f_.v30 = f_.v29;
+  f_.v27[0] = GameData_20b7a28;
+  f_.v25[0] = GameData_20b7a28;
+  v4 = (__int64)ProcGmapPhaseSeq_14cb560(
+      v16, (__int64)&f_.v34, &f_.v33, &f_.v32, &f_.v31, (__int64)f_.v35,
+      (__int64)f_.v29, (__int64)f_.v27, (__int64)f_.v25);
+  if (f_.v26 == f_.v25) {
+    v18 = 32;
+  }
+  else {
+    if (f_.v26 == nullptr) {
+      goto LABEL_38;
+    }
+    v18 = 40;
+  }
+  (*(void (**)(__int64))(*f_.v26 + v18))((__int64)f_.v26);
+LABEL_38:
+  if (f_.v28 == f_.v27) {
+    v19 = 32;
+  }
+  else {
+    if (f_.v28 == nullptr) {
+      goto LABEL_43;
+    }
+    v19 = 40;
+  }
+  (*(void (**)(__int64))(*f_.v28 + v19))((__int64)f_.v28);
+LABEL_43:
+  if (f_.v30 == f_.v29) {
+    v20 = 32;
+  }
+  else {
+    if (f_.v30 == nullptr) {
+      goto LABEL_48;
+    }
+    v20 = 40;
+  }
+  (*(void (**)(__int64))((char*)*f_.v30 + v20))((__int64)f_.v30);
+LABEL_48:
+  if (f_.v36 == f_.v35) {
+    v21 = 32;
+    goto LABEL_52;
+  }
+  if (f_.v36 != nullptr) {
+    v21 = 40;
+  LABEL_52:
+    (*(void (**)(__int64))((char*)*f_.v36 + v21))((__int64)f_.v36);
+  }
+  Dialog_16499c0(v4);
+  v22 =
+      (const char*)(*(__int64 (**)(__int64))(*(_QWORD*)a1 + 24LL))((__int64)a1);
+  v23 = game_util_Format_alt1("%s_Annotation", v22);
+  Dialog_1649e50(v4, v23, 1, 0);
+  v24 =
+      (const char*)(*(__int64 (**)(__int64))(*(_QWORD*)a1 + 24LL))((__int64)a1);
+  v12 = game_util_Format_alt1("%s_Comment", v24);
+  v13 = v4;
+  v11 = 0;
+LABEL_21:
+  Dialog_1649e50(v13, v12, v11, 0);
+  f_.v30 = f_.v29;
+  f_.v36 = f_.v35;
+  f_.v29[0] = (__int64 (*)())(GameData_212d2b8 + 2);
+  f_.v29[1] = game_sound_PlayDecideLightSe_ptr[0];
+  f_.v35[0] = (__int64 (*)())(GameData_212d2b8 + 2);
+  f_.v35[1] = game_sound_PlayDecideLightSe_ptr[0];
+  _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
+      f_.v35, (_QWORD*)(v4 + 1152));
+  if (f_.v36 == f_.v35) {
+    v14 = 32;
+  }
+  else {
+    if (f_.v36 == nullptr) {
+      goto LABEL_26;
+    }
+    v14 = 40;
+  }
+  (*(void (**)(__int64))((char*)*f_.v36 + v14))((__int64)f_.v36);
+LABEL_26:
+  if (f_.v30 == f_.v29) {
+    v15 = 32;
+    goto LABEL_30;
+  }
+  if (f_.v30 != nullptr) {
+    v15 = 40;
+  LABEL_30:
+    (*(void (**)(__int64))((char*)*f_.v30 + v15))((__int64)f_.v30);
+  }
+  return 12;
 }
 
 #pragma GCC visibility pop

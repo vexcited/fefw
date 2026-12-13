@@ -1292,7 +1292,7 @@ void game_menu_179fec0(char**);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void snd_Fade_Fade_10c830(__int64, float);
 __int64 game_15ff1c0(__int64 a1, __int64 a2, int a3);
-__int64 game_1607900(__int64 result, __int64 a2, __int64 a3);
+
 __int64 game_161e600(__int64 a1, char a2);
 __int64 game_1636f50(__int64* a1, char a2);
 __int64 game_16503d0(__int64 a1, int a2);
@@ -1616,124 +1616,6 @@ LABEL_27:
         v24 = COERCE_AS(__typeof__(v24),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     return std___1___shared_weak_count___release_weak(v29);
-  }
-  return result;
-}
-
-__int64 game_1607900(__int64 result, __int64 a2, __int64 a3)
-{
-  __int64 v3;
-  __int64 v4;
-  __int64 v5;
-  __int64 v6;
-  __int64 v7;
-  unsigned __int64* v8;
-  unsigned __int64 v9;
-  __int64 v10;
-  __int64 v11;
-  __int64 v12;
-  __int64 v13;
-  __int64 v14;
-  __int64 v15;
-  __int64 v16;
-  struct {
-    __int64 v17;
-    __int64 v18;
-  } v17_;
-  _QWORD v19[2];
-
-  v3 = *(_QWORD*)(result + 16);
-  v4 = *(_QWORD*)(result + 24);
-  v19[0] = a2;
-  v19[1] = a3;
-  if (v3 != v4) {
-    v5 = result;
-    while (1) {
-      result = *(_QWORD*)(v3 + 24);
-      if (result == 0) {
-        break;
-      }
-      result = std___1___shared_weak_count_lock(result);
-      if (result == 0) {
-        break;
-      }
-      v6 = *(_QWORD*)(v3 + 16);
-      if (atomic_fetch_add((atomic_ullong* volatile)(result + 8),
-                           0xFFFFFFFFFFFFFFFFLL) == 0) {
-        v7 = result;
-        (*(void (**)(__int64))(*(_QWORD*)result + 16LL))(result);
-        result = std___1___shared_weak_count___release_weak(v7);
-      }
-      if (v6 == 0) {
-        break;
-      }
-      v3 += 48;
-      if (v3 == v4) {
-        if (*(_DWORD*)(v5 + 8) != 0) {
-          v8 = *(unsigned __int64**)v5;
-          result = *(_QWORD*)(*(_QWORD*)v5 + 8LL);
-          if (result != 0) {
-            result = std___1___shared_weak_count_lock(result);
-            if (result != 0) {
-              v9 = *v8;
-              v10 = result;
-              if (v9 != 0) {
-                result = X8CALL_X0(
-                    __int64,
-                    _ZN2ui6Layout10GetControlINS_7control7ElementEEENSt3__18weak_ptrIT_EERKNS4_17basic_string_viewIcNS4_11char_traitsIcEEEE(
-                        (void*)(&v17_.v17), v9, (__int64)v19));
-              }
-              if (atomic_fetch_add((atomic_ullong* volatile)(v10 + 8),
-                                   0xFFFFFFFFFFFFFFFFLL) == 0) {
-                (*(void (**)(__int64))(*(_QWORD*)v10 + 16LL))(v10);
-                result = std___1___shared_weak_count___release_weak(v10);
-              }
-              if (v9 != 0) {
-                result = v17_.v18;
-                if (v17_.v18 != 0) {
-                  v11 = std___1___shared_weak_count_lock(v17_.v18);
-                  v12 = v17_.v17;
-                  result = v17_.v18;
-                  if (v17_.v18 != 0) {
-                    result =
-                        std___1___shared_weak_count___release_weak(v17_.v18);
-                  }
-                  if (v11 != 0 && v12 != 0) {
-                    Element_1886b50(v12, 1, *(_QWORD**)(v5 + 16));
-                    v13 = *(_QWORD*)(v5 + 16);
-                    v14 = *(_QWORD*)(v13 + 24);
-                    if (v14 != 0 &&
-                        (v15 = std___1___shared_weak_count_lock(v14)) != 0) {
-                      v16 = v15;
-                      result = (__int64)Element_1886b50(*(_QWORD*)(v13 + 16), 0,
-                                                        v19);
-                      if (atomic_fetch_add((atomic_ullong* volatile)(v16 + 8),
-                                           0xFFFFFFFFFFFFFFFFLL) == 0) {
-                        (*(void (**)(__int64))(*(_QWORD*)v16 + 16LL))(v16);
-                        result =
-                            std___1___shared_weak_count___release_weak(v16);
-                      }
-                    }
-                    else {
-                      result = (__int64)Element_1886b50(0, 0, v19);
-                    }
-                  }
-                  else if (v11 == 0) {
-                    return result;
-                  }
-                  if (atomic_fetch_add((atomic_ullong* volatile)(v11 + 8),
-                                       0xFFFFFFFFFFFFFFFFLL) == 0) {
-                    (*(void (**)(__int64))(*(_QWORD*)v11 + 16LL))(v11);
-                    return std___1___shared_weak_count___release_weak(v11);
-                  }
-                }
-              }
-            }
-          }
-        }
-        return result;
-      }
-    }
   }
   return result;
 }
