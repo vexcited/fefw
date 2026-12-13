@@ -505,8 +505,7 @@ void game_109b6a0(__int64 a1, __int64* a2);
 float game_10a2940(__int64 a1);
 float32x4_t game_10a2a40(__int64 a1);
 float32x4_t game_10be1a0(__int64 a1, __int64 a2);
-__attribute__((swiftcall)) void game_10cab00(PSEUDO_X8 x8_, float32x4_t*** a1,
-                                             __int64 a2);
+
 __int64 game_10d43c0(__int64 result);
 void game_10d9020(_QWORD* a1, __int64 a2, __int64* a3);
 void game_10e7f80(int8x16_t* a1, int a2, __int64 a3, int a4);
@@ -11700,91 +11699,6 @@ float32x4_t game_10be1a0(__int64 a1, __int64 a2)
   *(_QWORD*)(a1 + 192) = 0;
   *(float32x4_t*)(a1 + 144) = result;
   return result;
-}
-
-__attribute__((swiftcall)) void game_10cab00(PSEUDO_X8 x8_, float32x4_t*** a1,
-                                             __int64 a2)
-{
-
-#pragma clang fp contract(off)
-  float32x4_t** a3 = (float32x4_t**)PSEUDO_X8_VALUE(x8_);
-  __int64 v3;
-  float32x4_t** v4;
-  float32x4_t** v5;
-  float v6;
-  float32x4_t* v7;
-  float32x4_t v8;
-  int8x16_t v9;
-  float v10;
-  float32x4_t* v11;
-  float32x4_t* v12;
-  __int64 v13;
-  float32x4_t** v14;
-  float v15;
-
-  v3 = *(_QWORD*)(a2 + 800);
-  *a3 = nullptr;
-  a3[1] = nullptr;
-  if (v3 != 0) {
-    v4 = *a1;
-    v5 = a1[1];
-    if (*a1 != v5) {
-      v6 = 0x1.fffffe0000000p+127f;
-      do {
-        v7 = *v4;
-        if (LANES128((*v4)[3]).n128_u32[1] != 0 ||
-            LANES128(v7[3]).n128_f32[0] > 0x0.0p+0f) {
-          v8 = vsubq_f32(
-              v7[1],
-              *(float32x4_t*)(*(_QWORD*)(*(_QWORD*)(a2 + 24) + 16LL) + 560LL));
-          v9 = vmulq_f32(v8, v8);
-          LANES128(v9).n128_u64[0] =
-              LANES64_OF(
-                  vadd_f32(
-                      COERCE_AS(float32x2_t,
-                                LANES128_OF(vextq_s8(v9, v9, 8u)).n128_u64[0]),
-                      COERCE_AS(float32x2_t, LANES128(v9).n128_u64[0])))
-                  .n64_u64[0];
-          v10 = LANES64_OF(
-                    vpadd_f32(COERCE_AS(float32x2_t, LANES128(v9).n128_u64[0]),
-                              COERCE_AS(float32x2_t, LANES128(v9).n128_u64[0])))
-                    .n64_f32[0];
-          if (v10 < v6 && v10 < (float)((float)(LANES128(v7[2]).n128_f32[1] +
-                                                *(float*)(v3 + 40)) *
-                                        (float)(LANES128(v7[2]).n128_f32[1] +
-                                                *(float*)(v3 + 40)))) {
-            v11 = v4[1];
-            if (v11 != nullptr) {
-              atomic_fetch_add_explicit(
-                  (atomic_ullong* volatile)&LANES128(*(v11)).n128_i8[8], 1u,
-                  memory_order_relaxed);
-            }
-            v12 = a3[1];
-            *a3 = v7;
-            a3[1] = v11;
-            if (v12 == nullptr ||
-                atomic_fetch_add(
-                    (atomic_ullong* volatile)&LANES128(*(v12)).n128_i8[8],
-                    0xFFFFFFFFFFFFFFFFLL) != 0) {
-              v6 = v10;
-            }
-            else {
-              v13 = a2;
-              v14 = a3;
-              v15 = v10;
-              (*(void (**)(float32x4_t*))(LANES128(*(v12)).n128_u64[0] + 16))(
-                  v12);
-              std___1___shared_weak_count___release_weak(v12);
-              a3 = v14;
-              a2 = v13;
-              v6 = v15;
-            }
-          }
-        }
-        v4 += 2;
-      } while (v4 != v5);
-    }
-  }
 }
 
 __int64 game_10d43c0(__int64 result)

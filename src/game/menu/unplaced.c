@@ -201,7 +201,7 @@ __int64 ui_LayoutAccessor_FindPane(_QWORD, _QWORD);
 extern __int64* GameData_212d670[3];
 extern __int64* GameData_212fc70[2];
 void game_menu_16e75a0_alt1(__int64* a1, int a2, int a3, int a4);
-void game_menu_16e7880(__int64* a1, int a2, char a3);
+
 __int64 GameRoutine_1597ab0_alt1(__int64, unsigned int, __int64, __int64,
                                  char) __asm__("game_gameui_1597ab0");
 __int64 GameRoutine_6c47b0_alt1(__int64, _BYTE*, char,
@@ -1249,91 +1249,6 @@ __int64 game_menu_16e75a0(__int64 result, int a2, int a3, int a4)
     }
   }
   return result;
-}
-
-void game_menu_16e7880(__int64* a1, int a2, char a3)
-{
-  int v3;
-  __int64 v5;
-  __int64 v8;
-  __int64 v9;
-  __int64 v10;
-  _BOOL4 v11;
-  __int64 v12;
-  __int64 v13;
-  int v14;
-  int v15;
-  bool v16;
-  int v17;
-  int v18;
-  int v19;
-  int v20;
-  int v21;
-
-  if (a1[2] == 0) {
-    return;
-  }
-  v5 = a1[1];
-  if (v5 == 0) {
-    return;
-  }
-  v8 = std___1___shared_weak_count_lock(v5);
-  if (v8 == 0) {
-    goto LABEL_11;
-  }
-  v9 = *a1;
-  if (*a1 != 0) {
-    v3 = *(unsigned __int8*)(v9 + 24);
-    v10 = v9 + 152;
-    if (v3 == 0) {
-      v10 = 0;
-    }
-    v11 = v10 != a1[2];
-  }
-  else {
-    v11 = true;
-  }
-  if (atomic_fetch_add((atomic_ullong* volatile)(v8 + 8),
-                       0xFFFFFFFFFFFFFFFFLL) != 0) {
-    if (v11) {
-    LABEL_11:
-      v12 = a1[1];
-      if (v12 == 0 || *(_QWORD*)(v12 + 8) == -1) {
-        return;
-      }
-      goto LABEL_16;
-    }
-  }
-  else {
-    v13 = v8;
-    (*(void (**)(__int64))(*(_QWORD*)v8 + 16LL))(v8);
-    std___1___shared_weak_count___release_weak_alt2(v13);
-    if (v11) {
-      goto LABEL_11;
-    }
-  }
-  if ((v3 & 1) == 0) {
-    return;
-  }
-LABEL_16:
-  v14 = *((_DWORD*)a1 + 26);
-  v15 = *((_DWORD*)a1 + 27);
-  v16 = __OFSUB__(v14, v15);
-  v17 = v14 - v15;
-  if (!((v17 < 0) ^ v16 | (v17 == 0))) {
-    v19 = *((_DWORD*)a1 + 28);
-    v18 = *((_DWORD*)a1 + 29);
-    v20 = *((_DWORD*)a1 + 31);
-    *((_DWORD*)a1 + 34) = 0;
-    v21 = v19 + (int)(float)((float)v18 -
-                             (float)((float)((v18 - v19) * a2) / (float)v17));
-    *((_DWORD*)a1 + 32) = v20;
-    *((_DWORD*)a1 + 33) = v21;
-    if ((a3 & 1) != 0) {
-      *((_DWORD*)a1 + 31) = v21;
-      *((_DWORD*)a1 + 34) = 1090519040;
-    }
-  }
 }
 
 __int64 game_menu_16edc90(__int64* a1, __int64* a2)

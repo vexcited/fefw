@@ -571,7 +571,7 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
 void game_1678f00(__int64 a1, __int64 a2);
 void game_16ad210(__int64* a1, __int64 a2, char a3, const char* a4);
 __attribute__((swiftcall)) void game_195ba40(PSEUDO_X8 x8_, char** a1);
-__int64 game_195c040(char** a1);
+
 __int64 game_19a14c0(__int64 a1);
 __int64* game_165e2a0(__int64* result, __int64*, __int64*, __int64, __int64,
                       __int64*, __int64);
@@ -5685,64 +5685,6 @@ LABEL_12:
   v12 = 0;
 LABEL_107:
   *a2 = v12;
-}
-
-__int64 game_195c040(char** a1)
-{
-  __int64 v1;
-  unsigned __int64 v2;
-  __int64* v3;
-  int v4;
-  unsigned int v5;
-  unsigned int v6;
-  int v7;
-  int v8;
-  __int64 v9;
-  __int64 result;
-  __int64 v11;
-  __int64 v12[3];
-
-  game_195ba40((void*)(v12), a1);
-  v1 = v12[0];
-  if (v12[0] == v12[1]) {
-    v9 = 0;
-    result = 0;
-    if (v12[0] == 0) {
-      return result;
-    }
-  }
-  else {
-    v2 = (unsigned __int64)(v12[1] - v12[0]) >> 3;
-    nn_os_LockMutex_alt1((__int64)&game_g_random_mutex);
-    v3 = game_map_MapRandom_instance__ptr[0];
-    v4 = *(_DWORD*)((char*)game_map_MapRandom_instance__ptr[0] +
-                    (unsigned __int64)((__int128*)0x10LL) + 8);
-    v5 = *(_DWORD*)((char*)game_map_MapRandom_instance__ptr[0] +
-                    (unsigned __int64)((__int128*)0x10LL) + 8 + 4);
-    v6 = *(_DWORD*)((char*)game_map_MapRandom_instance__ptr[0] +
-                    (unsigned __int64)((__int128*)0x10LL)) ^
-         (*(_DWORD*)((char*)game_map_MapRandom_instance__ptr[0] +
-                     (unsigned __int64)((__int128*)0x10LL))
-          << 11);
-    *(_DWORD*)((char*)game_map_MapRandom_instance__ptr[0] +
-               (unsigned __int64)((__int128*)0x10LL)) =
-        *(_DWORD*)((char*)game_map_MapRandom_instance__ptr[0] +
-                   (unsigned __int64)((__int128*)0x10LL) + 4);
-    *(_DWORD*)((char*)((__int128*)0x10LL) + (_QWORD)v3 + 4) = v4;
-    v7 = (v6 >> 8) ^ (v5 >> 19) ^ v6 ^ v5;
-    *(_DWORD*)((char*)((__int128*)0x10LL) + (_QWORD)v3 + 8) = v5;
-    *(_DWORD*)((char*)((__int128*)0x10LL) + (_QWORD)v3 + 12) = v7;
-    v8 = v7 & 0x7FFFFFFF;
-    nn_os_UnlockMutex_alt1((__int64)&game_g_random_mutex);
-    v9 = *(_QWORD*)(v1 + 8LL * (unsigned int)(v8 % (int)v2));
-  }
-  v11 = 128;
-  if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
-    v11 = 56;
-  }
-  nn_mem_StandardAllocator_Free_alt1(
-      *(_QWORD*)fw_memory_g_heap_manager_ptr + v11, v1);
-  return v9;
 }
 
 __attribute__((swiftcall)) void game_196dfe0(PSEUDO_X8 x8_, __int64 a1, int a2)

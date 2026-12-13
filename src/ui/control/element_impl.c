@@ -183,6 +183,12 @@ __int64* Element_18863e0(__int64 a1, const char** a2, char a3);
 void Element_1886580(__int64 a1, char a2);
 void Element_1888840(__int64 a1);
 
+void _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj42EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm(
+    __int64*, unsigned __int64);
+__int64 std___1___next_prime(unsigned __int64);
+__int64* ui_control_18883e0(__int64, unsigned __int8*, char*);
+void Element_1885260(__int64 a1, __int64 a2);
+
 void Element_1884860(__int64 a1, __int64 a2, __int64 a3, __int64 a4)
 {
   __int64* v8;
@@ -1720,6 +1726,76 @@ void Element_1888840(__int64 a1)
       nn_mem_StandardAllocator_Free_alt1(
           *(_QWORD*)fw_memory_g_heap_manager_ptr + v28, v27);
     }
+  }
+}
+
+void Element_1885260(__int64 a1, __int64 a2)
+{
+
+#pragma clang fp contract(off)
+  unsigned __int64 v4;
+  unsigned __int64 primeEm;
+  unsigned __int64 v6;
+  bool v7;
+  unsigned __int64 v8;
+  __int64 v9;
+  unsigned __int64 v10;
+  unsigned __int8* i;
+
+  *(_QWORD*)(a1 + 16) = 0;
+  *(_QWORD*)(a1 + 24) = 0;
+  *(_QWORD*)a1 = 0;
+  *(_QWORD*)(a1 + 8) = 0;
+  *(_DWORD*)(a1 + 32) = *(_DWORD*)(a2 + 32);
+  v4 = *(_QWORD*)(a2 + 8);
+  if (v4 == 1) {
+    v4 = 2;
+  LABEL_17:
+    _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj42EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm(
+        (__int64*)a1, v4);
+    goto LABEL_18;
+  }
+  if ((v4 & (v4 - 1)) != 0) {
+    primeEm = std___1___next_prime(v4);
+    v6 = *(_QWORD*)(a1 + 8);
+    v4 = primeEm;
+    v7 = primeEm >= v6;
+    if (primeEm > v6) {
+      goto LABEL_17;
+    }
+  }
+  else {
+    v6 = 0;
+    v7 = true;
+    if (v4 != 0) {
+      goto LABEL_17;
+    }
+  }
+  if (!v7) {
+    v8 = vcvtps_u64_f32((float)*(unsigned __int64*)(a1 + 24) /
+                        *(float*)(a1 + 32));
+    if (v6 < 3 || (v6 & (v6 - 1)) != 0) {
+      v10 = v4;
+      v8 = std___1___next_prime(v8);
+      v4 = v10;
+    }
+    else {
+      v9 = 1LL << (-(char)__clz(v8 - 1) & 63);
+      if (v8 >= 2) {
+        v8 = v9;
+      }
+    }
+    if (v4 <= v8) {
+      v4 = v8;
+    }
+    if (v4 < v6) {
+      goto LABEL_17;
+    }
+  }
+LABEL_18:
+  for (i = *(unsigned __int8**)(a2 + 16); i != nullptr;
+       i = *(unsigned __int8**)i) {
+    ui_control_18883e0(a1, i + 16, (char*)i + 16);
   }
 }
 

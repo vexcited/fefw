@@ -79,7 +79,7 @@ __attribute__((swiftcall)) void snd_11c560_alt1(PSEUDO_X8 x8_, __int64 result,
                                                 float a7, float a8,
                                                 float a9) __asm__("snd_11c560");
 __int64* snd_178f40(__int64* result, unsigned __int64 a2);
-__int64 snd_189500(__int64 a1, __int64 a2);
+
 __attribute__((swiftcall)) void snd_a1b360(PSEUDO_X8 x8_,
                                            unsigned __int8* result,
                                            unsigned __int64 a2,
@@ -588,136 +588,6 @@ __int64* snd_178f40(__int64* result, unsigned __int64 a2)
     v2 = v16;
   }
   result[1] = v2;
-  return result;
-}
-
-__int64 snd_189500(__int64 a1, __int64 a2)
-{
-  unsigned int* v4;
-  unsigned int v5;
-  _QWORD* v6;
-  __int64 v7;
-  __int64 result;
-  unsigned int v9;
-  __int64 v10;
-  __int64 v11;
-  __int64 v12;
-  _WORD* v13;
-  __int64 v14;
-  __int64 v15;
-  __int64 v16;
-  __int64 v17;
-  _WORD* v18;
-  __int64 v19;
-  __int16 v20;
-  _WORD* v21;
-  __int64 v22;
-  __int64 v23;
-  __int16 v24;
-  int v25;
-  _BYTE v26[8];
-
-  (*(void (**)(__int64, _QWORD, _QWORD))(*(_QWORD*)a1 + 64LL))(
-      a1,
-      (unsigned int)(*(_DWORD*)(*(_QWORD*)(a1 + 160) + 68LL) +
-                     *(_DWORD*)(*(_QWORD*)(a1 + 160) + 64LL)),
-      0);
-  (*(void (**)(__int64, _QWORD, __int64))(*(_QWORD*)a1 + 72LL))(
-      a1, *(_QWORD*)(*(_QWORD*)(a1 + 160) + 72LL), 8);
-  v4 = *(unsigned int**)(*(_QWORD*)(a1 + 160) + 72LL);
-  v5 = bswap32(*v4);
-  (*(void (**)(__int64, unsigned int*, _QWORD))(*(_QWORD*)a1 + 72LL))(
-      a1, v4 + 2, v5);
-  *(_DWORD*)(*(_QWORD*)(a1 + 160) + 68LL) += v5 + 8;
-  v6 = *(_QWORD**)(a1 + 160);
-  v7 = *((unsigned int*)v6 + 8);
-  if (*(_BYTE*)(a1 + 42) == 1) {
-    result = (*(__int64 (**)(_QWORD, _BYTE*, int*, _QWORD, __int64, _QWORD,
-                             __int64))(*(_QWORD*)v6[1] + 88LL))(
-        v6[1], v26, &v25, v6[10], 11520, v6[9], 4096);
-    if ((_DWORD)result != 0) {
-      return (*(__int64 (**)(_QWORD, const char*, ...))(
-          **(_QWORD**)snd_g_proxy_ptr[0] + 392LL))(
-          *(_QWORD*)snd_g_proxy_ptr[0],
-          "#Sound Library : opus decode failed.[%d]", result);
-    }
-  }
-  else {
-    result = (*(__int64 (**)(_QWORD, _BYTE*, int*, _QWORD, __int64, _QWORD,
-                             __int64))(*(_QWORD*)*v6 + 72LL))(
-        *v6, v26, &v25, v6[10], 3840, v6[9], 4096);
-    if ((_DWORD)result != 0) {
-      return (*(__int64 (**)(_QWORD, const char*, ...))(
-          **(_QWORD**)snd_g_proxy_ptr[0] + 392LL))(
-          *(_QWORD*)snd_g_proxy_ptr[0],
-          "#Sound Library : opus decode failed.[%d]", result);
-    }
-  }
-  if ((int)v7 >= 1) {
-    v9 = v25;
-    if (v25 >= 1) {
-      v10 = 0;
-      v11 = 0;
-      v12 = v25 & 7;
-      v13 = (_WORD*)(a2 + 8);
-      result = 2LL * (unsigned int)v25;
-      v14 = 2 * v7;
-      v15 = -(__int64)(v25 & 0x7FFFFFF8);
-      while (v9 < 8) {
-        v16 = 0;
-        if (v12 != 0) {
-          goto LABEL_16;
-        }
-      LABEL_9:
-        ++v11;
-        v10 += 2;
-        v13 = (_WORD*)((char*)v13 + result);
-        a2 += result;
-        if (v11 == v7) {
-          return result;
-        }
-      }
-      v17 = 0;
-      v18 = v13;
-      v19 = v10;
-      do {
-        v17 -= 8;
-        *(v18 - 4) = *(_WORD*)(*(_QWORD*)(*(_QWORD*)(a1 + 160) + 80LL) + v19);
-        *(v18 - 3) =
-            *(_WORD*)(*(_QWORD*)(*(_QWORD*)(a1 + 160) + 80LL) + v14 + v19);
-        *(v18 - 2) =
-            *(_WORD*)(*(_QWORD*)(*(_QWORD*)(a1 + 160) + 80LL) + 4 * v7 + v19);
-        *(v18 - 1) =
-            *(_WORD*)(*(_QWORD*)(*(_QWORD*)(a1 + 160) + 80LL) + 6 * v7 + v19);
-        *v18 =
-            *(_WORD*)(*(_QWORD*)(*(_QWORD*)(a1 + 160) + 80LL) + 8 * v7 + v19);
-        v18[1] =
-            *(_WORD*)(*(_QWORD*)(*(_QWORD*)(a1 + 160) + 80LL) + 10 * v7 + v19);
-        v18[2] =
-            *(_WORD*)(*(_QWORD*)(*(_QWORD*)(a1 + 160) + 80LL) + 12 * v7 + v19);
-        v20 =
-            *(_WORD*)(*(_QWORD*)(*(_QWORD*)(a1 + 160) + 80LL) + 14 * v7 + v19);
-        v19 += 16 * v7;
-        v18[3] = v20;
-        v18 += 8;
-      } while (v15 != v17);
-      v16 = -v17;
-      if (v12 == 0) {
-        goto LABEL_9;
-      }
-    LABEL_16:
-      v21 = (_WORD*)(a2 + 2 * v16);
-      v22 = v10 + v14 * v16;
-      v23 = v9 & 7;
-      do {
-        --v23;
-        v24 = *(_WORD*)(*(_QWORD*)(*(_QWORD*)(a1 + 160) + 80LL) + v22);
-        v22 += v14;
-        *v21++ = v24;
-      } while (v23 != 0);
-      goto LABEL_9;
-    }
-  }
   return result;
 }
 

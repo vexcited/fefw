@@ -219,6 +219,12 @@ __int64 std___1___shared_weak_count___release_weak_alt2(__int64);
 void __attribute__((noreturn)) GameRoutine_8123d0_alt2();
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64);
 
+__attribute__((swiftcall)) void CharacterControllerEnemy_10c3a70(PSEUDO_X8 x8_,
+                                                                 __int64 a1);
+float32x2_t CharacterControllerEnemy_10c3b70(_QWORD* a1);
+__attribute__((swiftcall)) void
+CharacterControllerEnemy_10cab00(PSEUDO_X8 x8_, float32x4_t*** a1, __int64 a2);
+
 float CharacterControllerEnemy_10c3df0(__int64 a1)
 {
   float v1;
@@ -3793,6 +3799,226 @@ game_hub_CharacterControllerEnemy_CharacterControllerEnemy_lambda2_Invoke(
     }
   }
   return result;
+}
+
+__attribute__((swiftcall)) void CharacterControllerEnemy_10c3a70(PSEUDO_X8 x8_,
+                                                                 __int64 a1)
+{
+
+#pragma clang fp contract(off)
+  _QWORD* a2 = (_QWORD*)PSEUDO_X8_VALUE(x8_);
+  __int64 v2;
+  __int64 v4;
+  __int64 v5;
+  __int64 v6;
+  long double v7;
+  __int64 v8;
+  __int64 v9;
+  __int64 v10;
+  __int64 v11;
+
+  v2 = *(_QWORD*)(a1 + 24);
+  if (v2 != 0) {
+    v4 = *(_QWORD*)(a1 + 16);
+    v5 = *(_QWORD*)(a1 + 24);
+    atomic_fetch_add_explicit((atomic_ullong* volatile)(v2 + 16), 1u,
+                              memory_order_relaxed);
+    v6 = std___1___shared_weak_count_lock(v5);
+    *(__n128*)&v7 = std___1___shared_weak_count___release_weak(v2);
+    if (v6 != 0) {
+      if (v4 != 0) {
+        v8 = *(_QWORD*)(*(_QWORD*)(v4 + 24) + 16LL);
+        v9 = *(_QWORD*)(v8 + 560);
+        v10 = *(_QWORD*)(v8 + 568);
+        *a2 = v9;
+        a2[1] = v10;
+      }
+      if (atomic_fetch_add((atomic_ullong* volatile)(v6 + 8),
+                           0xFFFFFFFFFFFFFFFFLL) != 0) {
+        if (v4 != 0) {
+          return;
+        }
+      }
+      else {
+        (*(void (**)(__int64, long double))(*(_QWORD*)v6 + 16LL))(v6, v7);
+        std___1___shared_weak_count___release_weak(v6);
+        if (v4 != 0) {
+          return;
+        }
+      }
+    }
+  }
+  if ((atomic_load_explicit((atomic_uchar* volatile)&GameData_21a6130,
+                            memory_order_acquire) &
+       1) == 0 &&
+      (unsigned int)__cxa_guard_acquire(&GameData_21a6130) != 0) {
+    v11 = *((_QWORD*)GameData_212c540 + 1);
+    *(_QWORD*)&GameData_21a6120 = *(_QWORD*)GameData_212c540;
+    *((_QWORD*)&GameData_21a6120 + 1) = v11;
+    __cxa_guard_release(&GameData_21a6130);
+  }
+  *(_OWORD*)a2 = GameData_21a6120;
+}
+
+float32x2_t CharacterControllerEnemy_10c3b70(_QWORD* a1)
+{
+
+#pragma clang fp contract(off)
+  __int64 v1;
+  __int64 v3;
+  __int64 v4;
+  __int64 v5;
+  long double v6;
+  __int128 v7;
+  float32x4_t v8;
+  int8x16_t v9;
+  __int64 v11;
+  __n128 v12;
+
+  v7 = COERCE_AS(__typeof__(v7), PSEUDO_REGISTER(__n128, "v1", "=w"));
+  v1 = a1[3];
+  if (v1 != 0) {
+    v3 = a1[2];
+    v4 = a1[3];
+    atomic_fetch_add_explicit((atomic_ullong* volatile)(v1 + 16), 1u,
+                              memory_order_relaxed);
+    v5 = std___1___shared_weak_count_lock(v4),
+    v7 = COERCE_AS(__typeof__(v7), PSEUDO_REGISTER(__n128, "v1", "=w"));
+    *(__n128*)&v6 = std___1___shared_weak_count___release_weak(v1),
+    v7 = COERCE_AS(__typeof__(v7), PSEUDO_REGISTER(__n128, "v1", "=w"));
+    if (v5 != 0) {
+      if (v3 != 0) {
+        v7 = *(_OWORD*)(*(_QWORD*)(*(_QWORD*)(v3 + 24) + 16LL) + 560LL);
+      }
+      if (atomic_fetch_add((atomic_ullong* volatile)(v5 + 8),
+                           0xFFFFFFFFFFFFFFFFLL) != 0) {
+        if (v3 != 0) {
+          goto LABEL_11;
+        }
+      }
+      else {
+        v12 = COERCE_AS(__n128, v7);
+        (*(void (**)(__int64, long double))(*(_QWORD*)v5 + 16LL))(v5, v6),
+            v7 = COERCE_AS(__typeof__(v7), PSEUDO_REGISTER(__n128, "v1", "=w"));
+        std___1___shared_weak_count___release_weak(v5),
+            v7 = COERCE_AS(__typeof__(v7), PSEUDO_REGISTER(__n128, "v1", "=w"));
+        v7 = (__int128)v12;
+        if (v3 != 0) {
+          goto LABEL_11;
+        }
+      }
+    }
+  }
+  if ((atomic_load_explicit((atomic_uchar* volatile)&GameData_21a6130,
+                            memory_order_acquire) &
+       1) == 0 &&
+      (unsigned int)__cxa_guard_acquire(&GameData_21a6130) != 0) {
+    v11 = *((_QWORD*)GameData_212c540 + 1);
+    *(_QWORD*)&GameData_21a6120 = *(_QWORD*)GameData_212c540;
+    *((_QWORD*)&GameData_21a6120 + 1) = v11;
+    __cxa_guard_release(&GameData_21a6130),
+        v7 = COERCE_AS(__typeof__(v7), PSEUDO_REGISTER(__n128, "v1", "=w"));
+  }
+  v7 = GameData_21a6120;
+LABEL_11:
+  v8 = vsubq_f32(
+      *(float32x4_t*)(*(_QWORD*)(*(_QWORD*)(a1[1] + 24LL) + 16LL) + 560LL),
+      COERCE_AS(float32x4_t, v7));
+  LANES128(v8).n128_u32[1] = 0;
+  v9 = vmulq_f32(v8, v8);
+  LANES128(v9).n128_u64[0] =
+      LANES64_OF(
+          vadd_f32(COERCE_AS(float32x2_t,
+                             LANES128_OF(vextq_s8(v9, v9, 8u)).n128_u64[0]),
+                   COERCE_AS(float32x2_t, LANES128(v9).n128_u64[0])))
+          .n64_u64[0];
+  return vsqrt_f32(vpadd_f32(COERCE_AS(float32x2_t, LANES128(v9).n128_u64[0]),
+                             COERCE_AS(float32x2_t, LANES128(v9).n128_u64[0])));
+}
+
+__attribute__((swiftcall)) void
+CharacterControllerEnemy_10cab00(PSEUDO_X8 x8_, float32x4_t*** a1, __int64 a2)
+{
+
+#pragma clang fp contract(off)
+  float32x4_t** a3 = (float32x4_t**)PSEUDO_X8_VALUE(x8_);
+  __int64 v3;
+  float32x4_t** v4;
+  float32x4_t** v5;
+  float v6;
+  float32x4_t* v7;
+  float32x4_t v8;
+  int8x16_t v9;
+  float v10;
+  float32x4_t* v11;
+  float32x4_t* v12;
+  __int64 v13;
+  float32x4_t** v14;
+  float v15;
+
+  v3 = *(_QWORD*)(a2 + 800);
+  *a3 = nullptr;
+  a3[1] = nullptr;
+  if (v3 != 0) {
+    v4 = *a1;
+    v5 = a1[1];
+    if (*a1 != v5) {
+      v6 = 0x1.fffffe0000000p+127f;
+      do {
+        v7 = *v4;
+        if (LANES128((*v4)[3]).n128_u32[1] != 0 ||
+            LANES128(v7[3]).n128_f32[0] > 0x0.0p+0f) {
+          v8 = vsubq_f32(
+              v7[1],
+              *(float32x4_t*)(*(_QWORD*)(*(_QWORD*)(a2 + 24) + 16LL) + 560LL));
+          v9 = vmulq_f32(v8, v8);
+          LANES128(v9).n128_u64[0] =
+              LANES64_OF(
+                  vadd_f32(
+                      COERCE_AS(float32x2_t,
+                                LANES128_OF(vextq_s8(v9, v9, 8u)).n128_u64[0]),
+                      COERCE_AS(float32x2_t, LANES128(v9).n128_u64[0])))
+                  .n64_u64[0];
+          v10 = LANES64_OF(
+                    vpadd_f32(COERCE_AS(float32x2_t, LANES128(v9).n128_u64[0]),
+                              COERCE_AS(float32x2_t, LANES128(v9).n128_u64[0])))
+                    .n64_f32[0];
+          if (v10 < v6 && v10 < (float)((float)(LANES128(v7[2]).n128_f32[1] +
+                                                *(float*)(v3 + 40)) *
+                                        (float)(LANES128(v7[2]).n128_f32[1] +
+                                                *(float*)(v3 + 40)))) {
+            v11 = v4[1];
+            if (v11 != nullptr) {
+              atomic_fetch_add_explicit(
+                  (atomic_ullong* volatile)&LANES128(*(v11)).n128_i8[8], 1u,
+                  memory_order_relaxed);
+            }
+            v12 = a3[1];
+            *a3 = v7;
+            a3[1] = v11;
+            if (v12 == nullptr ||
+                atomic_fetch_add(
+                    (atomic_ullong* volatile)&LANES128(*(v12)).n128_i8[8],
+                    0xFFFFFFFFFFFFFFFFLL) != 0) {
+              v6 = v10;
+            }
+            else {
+              v13 = a2;
+              v14 = a3;
+              v15 = v10;
+              (*(void (**)(float32x4_t*))(LANES128(*(v12)).n128_u64[0] + 16))(
+                  v12);
+              std___1___shared_weak_count___release_weak(v12);
+              a3 = v14;
+              a2 = v13;
+              v6 = v15;
+            }
+          }
+        }
+        v4 += 2;
+      } while (v4 != v5);
+    }
+  }
 }
 
 #pragma GCC visibility pop

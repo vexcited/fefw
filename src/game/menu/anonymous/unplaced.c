@@ -36,16 +36,13 @@ __int64 GameHr_1130770(_QWORD, _QWORD, _QWORD);
 
 __int64 GameHr_157ac20(_QWORD, _QWORD, _QWORD, _QWORD);
 
-
 __int64 GameHr_16477d0(__int64, __int64, __int64, __int64);
 
 __int64 GameRoutine_60a020(__int64, __int64);
 
-
 __int64 GameHr_91bc00(__int64);
 
 __int64 GameHr_91bea0(__int64);
-
 
 __int64 GameHr_94cab0(_QWORD);
 
@@ -488,10 +485,6 @@ void game_menu_anonymous_fdf540(__int64 a1);
 
 void game_menu_anonymous_fdf6c0(__int64 a1);
 
-void game_menu_anonymous_fdf9b0(__int64 a1);
-
-void game_menu_anonymous_fdfc30(__int64 a1);
-
 void game_menu_anonymous_fdfeb0(__int64 a1);
 
 void game_menu_anonymous_fe0140(__int64 a1);
@@ -523,8 +516,6 @@ void game_menu_anonymous_fe4d10(__int64 a1);
 void game_menu_anonymous_fe5260(__int64 a1);
 
 void game_menu_anonymous_fe55f0(__int64 a1);
-
-void game_menu_anonymous_fe57e0(__int64 a1);
 
 void game_menu_anonymous_fe59c0(__int64 a1);
 
@@ -2340,110 +2331,6 @@ void game_menu_anonymous_fdf6c0(__int64 a1)
   v3 = (char*)fw_memory_HeapManager_Allocate(
       *(_QWORD*)fw_memory_g_heap_manager_ptr, 48, 16, 0);
   strcpy(v3, "MID_LGV_Scout_Negotiation_SP_NoMoney_Zac_m01");
-  if (GameData_21ec7b8 == 0) {
-    v4 = fw_memory_HeapManager_Allocate(*v2, 1376, 16, 0);
-    GameRoutine_1130770_alt1(v4, v3, nullptr);
-    v5 = *(_QWORD*)(a1 + 40);
-    if (v5 != 0) {
-      *(_QWORD*)(v5 + 48) = v4;
-      *(_QWORD*)(v4 + 56) = *(_QWORD*)(a1 + 40);
-    }
-    *(_QWORD*)(a1 + 40) = v4;
-    *(_QWORD*)(v4 + 24) = "talk::Seq";
-    *(_QWORD*)(v4 + 32) = a1;
-    *(_DWORD*)(v4 + 140) = (unsigned int)game_HashString32_alt1("talk::Seq");
-    *(_QWORD*)(v4 + 64) = 0;
-    *(_QWORD*)(v4 + 72) = 24;
-    *(_QWORD*)(v4 + 80) = 1;
-    *(_QWORD*)(v4 + 8) = &GameData_216de68;
-    *(_QWORD*)(v4 + 16) = &GameData_216de68;
-    (*(void (**)(__int64))(*(_QWORD*)v4 + 32LL))(v4);
-    if (((*(__int64 (**)(__int64))(*(_QWORD*)v4 + 136LL))(v4) & 1) != 0 &&
-        (*(_WORD*)(v4 + 136) & 0x100) == 0) {
-      *(_WORD*)(v4 + 136) |= 0x100u;
-    }
-    v6 = *(_BYTE**)(v4 + 32);
-    v7 = v6[138];
-    if (v7 == 0) {
-      (*(void (**)(_QWORD))(*(_QWORD*)v6 + 64LL))(*(_QWORD*)(v4 + 32));
-      v7 = v6[138];
-    }
-    v6[138] = v7 + 1;
-    *(_WORD*)(v4 + 136) |= 2u;
-  }
-  v8 = 128;
-  if (*(_QWORD*)(*v2 + 200) == 0) {
-    v8 = 56;
-  }
-  nn_mem_StandardAllocator_Free_alt2(*v2 + v8, (__int64)v3);
-}
-
-void game_menu_anonymous_fdf9b0(__int64 a1)
-{
-  __int64* v2;
-  char* v3;
-  __int64 v4;
-  __int64 v5;
-  _BYTE* v6;
-  char v7;
-  __int64 v8;
-
-  v2 = (__int64*)fw_memory_g_heap_manager_ptr;
-  v3 = (char*)fw_memory_HeapManager_Allocate(
-      *(_QWORD*)fw_memory_g_heap_manager_ptr, 48, 16, 0);
-  strcpy(v3, "MID_LGV_Scout_Negotiation_SP_1st_Maj_m01");
-  if (GameData_21ec7b8 == 0) {
-    v4 = fw_memory_HeapManager_Allocate(*v2, 1376, 16, 0);
-    GameRoutine_1130770_alt1(v4, v3, nullptr);
-    v5 = *(_QWORD*)(a1 + 40);
-    if (v5 != 0) {
-      *(_QWORD*)(v5 + 48) = v4;
-      *(_QWORD*)(v4 + 56) = *(_QWORD*)(a1 + 40);
-    }
-    *(_QWORD*)(a1 + 40) = v4;
-    *(_QWORD*)(v4 + 24) = "talk::Seq";
-    *(_QWORD*)(v4 + 32) = a1;
-    *(_DWORD*)(v4 + 140) = (unsigned int)game_HashString32_alt1("talk::Seq");
-    *(_QWORD*)(v4 + 64) = 0;
-    *(_QWORD*)(v4 + 72) = 24;
-    *(_QWORD*)(v4 + 80) = 1;
-    *(_QWORD*)(v4 + 8) = &GameData_216de68;
-    *(_QWORD*)(v4 + 16) = &GameData_216de68;
-    (*(void (**)(__int64))(*(_QWORD*)v4 + 32LL))(v4);
-    if (((*(__int64 (**)(__int64))(*(_QWORD*)v4 + 136LL))(v4) & 1) != 0 &&
-        (*(_WORD*)(v4 + 136) & 0x100) == 0) {
-      *(_WORD*)(v4 + 136) |= 0x100u;
-    }
-    v6 = *(_BYTE**)(v4 + 32);
-    v7 = v6[138];
-    if (v7 == 0) {
-      (*(void (**)(_QWORD))(*(_QWORD*)v6 + 64LL))(*(_QWORD*)(v4 + 32));
-      v7 = v6[138];
-    }
-    v6[138] = v7 + 1;
-    *(_WORD*)(v4 + 136) |= 2u;
-  }
-  v8 = 128;
-  if (*(_QWORD*)(*v2 + 200) == 0) {
-    v8 = 56;
-  }
-  nn_mem_StandardAllocator_Free_alt2(*v2 + v8, (__int64)v3);
-}
-
-void game_menu_anonymous_fdfc30(__int64 a1)
-{
-  __int64* v2;
-  char* v3;
-  __int64 v4;
-  __int64 v5;
-  _BYTE* v6;
-  char v7;
-  __int64 v8;
-
-  v2 = (__int64*)fw_memory_g_heap_manager_ptr;
-  v3 = (char*)fw_memory_HeapManager_Allocate(
-      *(_QWORD*)fw_memory_g_heap_manager_ptr, 48, 16, 0);
-  strcpy(v3, "MID_LGV_Scout_Negotiation_SP_2nd_Maj_m01");
   if (GameData_21ec7b8 == 0) {
     v4 = fw_memory_HeapManager_Allocate(*v2, 1376, 16, 0);
     GameRoutine_1130770_alt1(v4, v3, nullptr);
@@ -4781,58 +4668,6 @@ void game_menu_anonymous_fe55f0(__int64 a1)
   v3 = (char*)fw_memory_HeapManager_Allocate(
       *(_QWORD*)fw_memory_g_heap_manager_ptr, 48, 16, 0);
   strcpy(v3, "MID_LGV_Scout_Negotiation_SP_Correct_Sar_m01");
-  if (GameData_21ec7b8 == 0) {
-    v4 = fw_memory_HeapManager_Allocate(*v2, 1376, 16, 0);
-    GameRoutine_1130770_alt1(v4, v3, nullptr);
-    v5 = *(_QWORD*)(a1 + 40);
-    if (v5 != 0) {
-      *(_QWORD*)(v5 + 48) = v4;
-      *(_QWORD*)(v4 + 56) = *(_QWORD*)(a1 + 40);
-    }
-    *(_QWORD*)(a1 + 40) = v4;
-    *(_QWORD*)(v4 + 24) = "talk::Seq";
-    *(_QWORD*)(v4 + 32) = a1;
-    *(_DWORD*)(v4 + 140) = (unsigned int)game_HashString32_alt1("talk::Seq");
-    *(_QWORD*)(v4 + 64) = 0;
-    *(_QWORD*)(v4 + 72) = 24;
-    *(_QWORD*)(v4 + 80) = 1;
-    *(_QWORD*)(v4 + 8) = &GameData_216de68;
-    *(_QWORD*)(v4 + 16) = &GameData_216de68;
-    (*(void (**)(__int64))(*(_QWORD*)v4 + 32LL))(v4);
-    if (((*(__int64 (**)(__int64))(*(_QWORD*)v4 + 136LL))(v4) & 1) != 0 &&
-        (*(_WORD*)(v4 + 136) & 0x100) == 0) {
-      *(_WORD*)(v4 + 136) |= 0x100u;
-    }
-    v6 = *(_BYTE**)(v4 + 32);
-    v7 = v6[138];
-    if (v7 == 0) {
-      (*(void (**)(_QWORD))(*(_QWORD*)v6 + 64LL))(*(_QWORD*)(v4 + 32));
-      v7 = v6[138];
-    }
-    v6[138] = v7 + 1;
-    *(_WORD*)(v4 + 136) |= 2u;
-  }
-  v8 = 128;
-  if (*(_QWORD*)(*v2 + 200) == 0) {
-    v8 = 56;
-  }
-  nn_mem_StandardAllocator_Free_alt2(*v2 + v8, (__int64)v3);
-}
-
-void game_menu_anonymous_fe57e0(__int64 a1)
-{
-  __int64* v2;
-  char* v3;
-  __int64 v4;
-  __int64 v5;
-  _BYTE* v6;
-  char v7;
-  __int64 v8;
-
-  v2 = (__int64*)fw_memory_g_heap_manager_ptr;
-  v3 = (char*)fw_memory_HeapManager_Allocate(
-      *(_QWORD*)fw_memory_g_heap_manager_ptr, 48, 16, 0);
-  strcpy(v3, "MID_LGV_Scout_Negotiation_SP_Correct_Sar_m02");
   if (GameData_21ec7b8 == 0) {
     v4 = fw_memory_HeapManager_Allocate(*v2, 1376, 16, 0);
     GameRoutine_1130770_alt1(v4, v3, nullptr);

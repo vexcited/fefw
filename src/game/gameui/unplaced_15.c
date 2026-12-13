@@ -12,7 +12,6 @@ bool game_gameui_15a2a40(__int64*, __int64*);
 extern __int64 (*GameData_205c0f8[])();
 extern __int64 GameData_2259500;
 __int64 game_gameui_15a19e0(__int64 result, __int64* a2, __int64 a3, char a4);
-__int64 game_gameui_15dff80(__int64 a1, char a2, _QWORD* a3, char a4);
 
 __int64 game_gameui_15a19e0(__int64 result, __int64* a2, __int64 a3, char a4)
 {
@@ -811,99 +810,6 @@ LABEL_2:
     *(a2 - 1) = v83;
   }
   return result;
-}
-
-__int64 game_gameui_15dff80(__int64 a1, char a2, _QWORD* a3, char a4)
-{
-  __int64 v5;
-  __int64 v9;
-  __int64 v10;
-  __int64 v11;
-  _QWORD* v12;
-  __int64 v13;
-  struct {
-    _QWORD v15[4];
-    _QWORD* v16;
-  } v15_;
-  struct {
-    _BYTE v17[32];
-    _BYTE* v18;
-  } v17_;
-  struct {
-    _QWORD v19[4];
-    _QWORD* v20;
-  } v19_;
-
-  v5 = a3[4];
-  if (v5 == 0) {
-    v19_.v19[0] = GameData_205c0f8;
-    v19_.v20 = v19_.v19;
-    _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj46EEEEE4swapB8nn210108ERS7_(
-        v19_.v19, a3);
-    if (v19_.v20 == v19_.v19) {
-      v9 = 32;
-    }
-    else {
-      if (v19_.v20 == nullptr) {
-      LABEL_7:
-        v5 = a3[4];
-        goto LABEL_8;
-      }
-      v9 = 40;
-    }
-    (*(void (**)(__int64))(*v19_.v20 + v9))((__int64)v19_.v20);
-    goto LABEL_7;
-  }
-LABEL_8:
-  v10 = *(_QWORD*)(GameData_2259500 - 8);
-  if (v10 != 0) {
-    if (v5 != 0) {
-      if ((_QWORD*)v5 == a3) {
-        v17_.v18 = v17_.v17;
-        (*(void (**)(__int64, __int64))(*(_QWORD*)v5 + 24LL))(
-            v5, (__int64)v17_.v17);
-      }
-      else {
-        v17_.v18 = (_BYTE*)(*(__int64 (**)(__int64))(*(_QWORD*)v5 + 16LL))(v5);
-      }
-    }
-    else {
-      v17_.v18 = nullptr;
-    }
-    v11 = game_gameui_15dfa40(v10, a1, a2 & 1, (__int64)v17_.v17, a4 & 1);
-    v12 = v17_.v18;
-    if (v17_.v18 != v17_.v17) {
-      goto LABEL_18;
-    }
-  LABEL_23:
-    v13 = 32;
-    goto LABEL_24;
-  }
-  if (v5 != 0) {
-    if ((_QWORD*)v5 == a3) {
-      v15_.v16 = v15_.v15;
-      (*(void (**)(__int64, __int64))(*(_QWORD*)v5 + 24LL))(v5,
-                                                            (__int64)v15_.v15);
-    }
-    else {
-      v15_.v16 = (_QWORD*)(*(__int64 (**)(__int64))(*(_QWORD*)v5 + 16LL))(v5);
-    }
-  }
-  else {
-    v15_.v16 = nullptr;
-  }
-  v11 = game_gameui_UnitUtil_GetPrevDefault(a1, v15_.v15, a4 & 1);
-  v12 = v15_.v16;
-  if (v15_.v16 == v15_.v15) {
-    goto LABEL_23;
-  }
-LABEL_18:
-  if (v12 != nullptr) {
-    v13 = 40;
-  LABEL_24:
-    (*(void (**)(__int64))(*v12 + v13))((__int64)v12);
-  }
-  return v11;
 }
 
 #pragma GCC visibility pop

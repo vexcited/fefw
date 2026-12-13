@@ -82,7 +82,7 @@ void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __cxa_guard_release(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __int64 ui_control_8b76c0();
-void ui_control_1885260(__int64 a1, __int64 a2);
+
 void ui_control_18855c0(_QWORD* a1, _QWORD* a2);
 __int64 ui_control_188d7a0(__int64* a1);
 extern _UNKNOWN* GameData_1f50948;
@@ -172,76 +172,6 @@ __int64 ui_control_8b76c0()
   GameData_21f1d00 = v3 + 12;
   return GameHr_2b0((__int64)GameHr_8b4780, (__int64)&GameData_21f1c48,
                     (__int64)&GameData_1f50948);
-}
-
-void ui_control_1885260(__int64 a1, __int64 a2)
-{
-
-#pragma clang fp contract(off)
-  unsigned __int64 v4;
-  unsigned __int64 primeEm;
-  unsigned __int64 v6;
-  bool v7;
-  unsigned __int64 v8;
-  __int64 v9;
-  unsigned __int64 v10;
-  unsigned __int8* i;
-
-  *(_QWORD*)(a1 + 16) = 0;
-  *(_QWORD*)(a1 + 24) = 0;
-  *(_QWORD*)a1 = 0;
-  *(_QWORD*)(a1 + 8) = 0;
-  *(_DWORD*)(a1 + 32) = *(_DWORD*)(a2 + 32);
-  v4 = *(_QWORD*)(a2 + 8);
-  if (v4 == 1) {
-    v4 = 2;
-  LABEL_17:
-    _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj42EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm(
-        (__int64*)a1, v4);
-    goto LABEL_18;
-  }
-  if ((v4 & (v4 - 1)) != 0) {
-    primeEm = std___1___next_prime(v4);
-    v6 = *(_QWORD*)(a1 + 8);
-    v4 = primeEm;
-    v7 = primeEm >= v6;
-    if (primeEm > v6) {
-      goto LABEL_17;
-    }
-  }
-  else {
-    v6 = 0;
-    v7 = true;
-    if (v4 != 0) {
-      goto LABEL_17;
-    }
-  }
-  if (!v7) {
-    v8 = vcvtps_u64_f32((float)*(unsigned __int64*)(a1 + 24) /
-                        *(float*)(a1 + 32));
-    if (v6 < 3 || (v6 & (v6 - 1)) != 0) {
-      v10 = v4;
-      v8 = std___1___next_prime(v8);
-      v4 = v10;
-    }
-    else {
-      v9 = 1LL << (-(char)__clz(v8 - 1) & 63);
-      if (v8 >= 2) {
-        v8 = v9;
-      }
-    }
-    if (v4 <= v8) {
-      v4 = v8;
-    }
-    if (v4 < v6) {
-      goto LABEL_17;
-    }
-  }
-LABEL_18:
-  for (i = *(unsigned __int8**)(a2 + 16); i != nullptr;
-       i = *(unsigned __int8**)i) {
-    ui_control_18883e0(a1, i + 16, (char*)i + 16);
-  }
 }
 
 void ui_control_18855c0(_QWORD* a1, _QWORD* a2)
