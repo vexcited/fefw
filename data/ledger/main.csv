@@ -31412,7 +31412,7 @@ a61680,328,verified,src/game/unnamed/b008_2.c,GameHr_a61680
 a617e0,440,verified,src/game/unplaced_10.c,game_a617e0
 a619b0,8,verified,src/game/game_trivial.cpp,_Z15GameStub_a619b0m
 a619c0,188,verified,src/g3d/model.c,Model_a619c0
-a61a80,2484,verified,src/g3d/model.c,Model_a61a80
+a61a80,6032,verified,src/g3d/model.c,Model_a61a80
 a636e0,240,verified,src/g3d/model.c,Model_a636e0
 a63800,1708,verified,src/g3d/model.c,Model_Destructor
 a640f0,80,verified,src/memory/new_delete.cpp,deleting destructor at 0xa640f0
