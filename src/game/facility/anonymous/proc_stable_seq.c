@@ -34,7 +34,7 @@ _QWORD*
 game_UnitPool_Find_6ead60_alt1(__int64*,
                                int*) __asm__("game_UnitPool_Find_6ead60");
 __int64* GameRoutine_1953c40_alt1(__int64) __asm__("GameHr_1953c40");
-void GameRoutine_6e3b50_alt1(__int64, _QWORD*) __asm__(
+void std_tree_destroy_alt1(__int64, _QWORD*) __asm__(
     "_ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_"
     "4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_"
     "nodeIS2_PvEE");
@@ -173,7 +173,7 @@ LABEL_22:
   else {
     LOWORD(v23_.v25) = 0;
   }
-  GameRoutine_6e3b50_alt1((__int64)&v22, v23_.v23);
+  std_tree_destroy_alt1((__int64)&v22, v23_.v23);
   v23_.v23 = nullptr;
   v23_.v24 = 0;
   v22 = &v23_.v23;
@@ -192,7 +192,7 @@ LABEL_22:
   else {
     v16 = nullptr;
   }
-  GameRoutine_6e3b50_alt1((__int64)&v22, v16);
+  std_tree_destroy_alt1((__int64)&v22, v16);
 }
 
 __int64

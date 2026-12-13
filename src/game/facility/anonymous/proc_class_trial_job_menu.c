@@ -4,8 +4,8 @@
 #pragma GCC visibility push(hidden)
 
 __attribute__((swiftcall)) void GameRoutine_95e2c0(PSEUDO_X8, _QWORD, _QWORD);
-__int64 GameRoutine_15e0640(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_16e0c00(_QWORD, _QWORD);
+__int64 UnitUtil_15e0640_rt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 BasicMenuCursor_16e0c00_rt(_QWORD, _QWORD);
 __int64 GameHr_960100(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -16,7 +16,7 @@ __int64 ProcClassTrialJobMenu_Unknown128_alt1(__int64 a1) __asm__(
     "ProcClassTrialJobMenu_Unknown128");
 __int64 game_facility_ClassChangeJobMenu_CopyUnitAndPergeSkill(__int64);
 __int64 GameHr_6c2b50(_QWORD);
-__int64 GameHr_fa6720(void);
+__int64 game_facility_FacilityMenu_fa6720(void);
 __int64 LayoutAccessor_1566d90(_QWORD, _QWORD);
 __int64 LayoutAccessor_1567000(_QWORD, _QWORD);
 __int64 ProcInst_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
@@ -52,7 +52,7 @@ __int64 GameHr_13fa790(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64
     _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj50EEEEE4swapB8nn210108ERS7_(
         _QWORD, _QWORD);
-__int64 GameRoutine_60a020(_QWORD, _QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 __int64
     _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
         _QWORD, _QWORD);
@@ -94,16 +94,15 @@ bool game_facility_anonymous_ProcClassTrialJobMenu_SortAndFilter_closure_Invoke(
 __attribute__((swiftcall)) void
 game_facility_anonymous_ProcClassTrialJobMenu_SetupRankPageTab_closure_Invoke(
     PSEUDO_X8 x8_, __int64 a1);
-__int64 GameRoutine_60a020_alt1(__int64,
-                                const char*) __asm__("GameRoutine_60a020");
+__int64 fw_text_String_Assign_terminated_text_alt1(
+    __int64, const char*) __asm__("fw_text_String_Assign_terminated_text");
 __int64 GameRoutine_960100_alt1() __asm__("GameHr_960100");
 __int64 UnitUtil_15e0640(__int64, __int64, int, int, char);
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt1(__int64, _BYTE*, char, void*) __asm__("task_a4dbe0");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void BasicMenuCursor_16e0c00(_QWORD*, __int64);
 void __attribute__((noreturn)) String_60a1d0_alt1() __asm__("String_60a1d0");
@@ -363,7 +362,7 @@ __int64 game_facility_anonymous_ProcClassTrialJobMenu_ACall(__int64 a1)
         v35 = v4[12];
         v36 = (*(__int64 (**)(_QWORD*))(*v4 + 24LL))(v4);
         if (v36 != 0) {
-          GameRoutine_60a020(v14 + 1496, v36);
+          fw_text_String_Assign_terminated_text(v14 + 1496, v36);
         }
         v40_.v40[2] = v35;
         v42_.v42[2] = v35;
@@ -987,8 +986,8 @@ game_facility_anonymous_ProcClassTrialJobMenu_SetupRankPageTab_closure_Invoke(
   v8 = msg_MessageManager_instance__ptr[0];
   v9 = (const char**)msg_MessageManager_empty_text__ptr;
   if (*v7 != 0) {
-    v10 = GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0], v7, 0,
-                                  &tag_);
+    v10 =
+        task_a4dbe0_rt_alt1(*msg_MessageManager_instance__ptr[0], v7, 0, &tag_);
   }
   else {
     v10 = *msg_MessageManager_empty_text__ptr;
@@ -999,9 +998,8 @@ game_facility_anonymous_ProcClassTrialJobMenu_SetupRankPageTab_closure_Invoke(
   else {
     v11 = *v9;
   }
-  GameRoutine_60a020_alt1(*v8 + 14704, v11);
-  v12 = GameRoutine_a4dbe0_alt1(*v8, "MID_ClassTrialMenu_JobRankSelect", 0,
-                                &tag_);
+  fw_text_String_Assign_terminated_text_alt1(*v8 + 14704, v11);
+  v12 = task_a4dbe0_rt_alt1(*v8, "MID_ClassTrialMenu_JobRankSelect", 0, &tag_);
   if (v12 != nullptr) {
     v13 = v12;
   }

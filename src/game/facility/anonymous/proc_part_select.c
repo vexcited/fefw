@@ -22,7 +22,7 @@ extern __int64* GameData_212d670[3];
 extern __int64* GameData_212d678[2];
 extern char GameData_2262bfc;
 extern char* GameData_2066090;
-void __attribute__((noreturn)) GameRoutine_60a1d0(_QWORD);
+void __attribute__((noreturn)) String_60a1d0_rt(_QWORD);
 __int64 ProcPartSelect_Unknown58(__int64 a1);
 __int64 ProcPartSelect_Unknown142(__int64 a1, unsigned int a2);
 __int64 ProcPartSelect_Unknown143(__int64 a1);
@@ -33,8 +33,8 @@ __int64 game_menu_BasicMenu_Unknown96(__int64);
 long double LayoutAccessor_15638b0(_QWORD, _QWORD, _QWORD);
 __int64 ProcPartSelect_Unknown96(_QWORD* a1);
 __int64 GameHr_1840a20(__int64, unsigned int, __int64, unsigned __int8, char);
-__int64 GameRoutine_173e750_alt1(__int64, __int64, __int64, char,
-                                 char) __asm__("game_gameui_173e750");
+__int64 game_gameui_173e750_rt_alt1(__int64, __int64, __int64, char,
+                                    char) __asm__("game_gameui_173e750");
 __int64 GameRoutine_185a020_alt1(unsigned __int8) __asm__("GameHr_185a020");
 __int64 LayoutAccessor_1562cf0(__int64 result, unsigned int*);
 __int64 UnitUtil_15e0120(__int64);
@@ -172,7 +172,7 @@ __int64 ProcPartSelect_Unknown143(__int64 a1)
     if (v2 != 0) {
       v3 = __dynamic_cast(v2, GameData_212d670[0], GameData_212d678[0], 0);
       if (v3 != 0) {
-        GameRoutine_173e750_alt1(a1, (__int64)"MV40_25", v3, 1, 1);
+        game_gameui_173e750_rt_alt1(a1, (__int64)"MV40_25", v3, 1, 1);
       }
     }
     *(_BYTE*)(a1 + 1104) = 1;

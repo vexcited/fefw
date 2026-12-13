@@ -24,7 +24,7 @@ __int64
 game_facility_ReleaseGroups_alt1() __asm__("game_facility_ReleaseGroups");
 extern __int64 (*ProcDivinationScene_Destructor_ptr)();
 void FacilitySceneBase_1958ed0(__int64, __int64);
-void GameRoutine_658c00_alt1(__int64*) __asm__(
+void std_deque_dtor_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
     "EEED2B8nn210108Ev");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -79,7 +79,7 @@ void ProcDivinationScene_Destructor(__int64* a1)
     *((_WORD*)a1 - 8) &= ~0x100u;
   }
   game_ProcInst_Unregister_alt1(v3);
-  GameRoutine_658c00_alt1(a1 - 8);
+  std_deque_dtor_alt1(a1 - 8);
 }
 
 #pragma GCC visibility pop

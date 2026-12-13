@@ -66,7 +66,7 @@ __int64 snd_fnd_WeakHandle_get_alt1(__int64) __asm__("snd_fnd_WeakHandle_get");
 __int64
 snd_fnd_WeakHandle_isValid_alt1(__int64*) __asm__("snd_fnd_WeakHandle_isValid");
 void snd_Fade_Fade_10c830_alt1(__int64, float) __asm__("snd_Fade_Fade_10c830");
-__int64 GameHr_14127e0(__int64, unsigned __int8*);
+__int64 SceneCharacterAnimator_14127e0(__int64, unsigned __int8*);
 __int64 SceneManager_138c8e0(__int64, __int64);
 __int64 SceneManager_138e5e0(__int64);
 __int64 fw_memory_HeapManager_Allocate_alt1(
@@ -187,7 +187,7 @@ __int64 (***game_facility_anonymous_ProcOpening_PlayMotion(__int64 a1))()
     if (v14 != 0) {
       atomic_fetch_add_explicit((atomic_ullong* volatile)(v14 + 8), 1u,
                                 memory_order_relaxed);
-      GameHr_14127e0(v13, (unsigned __int8*)&v33_.v33);
+      SceneCharacterAnimator_14127e0(v13, (unsigned __int8*)&v33_.v33);
       if (atomic_fetch_add((atomic_ullong* volatile)(v14 + 8),
                            0xFFFFFFFFFFFFFFFFLL) == 0) {
         (*(void (**)(__int64))(*(_QWORD*)v14 + 16LL))(v14);
@@ -206,7 +206,7 @@ __int64 (***game_facility_anonymous_ProcOpening_PlayMotion(__int64 a1))()
       }
       goto LABEL_23;
     }
-    GameHr_14127e0(v13, (unsigned __int8*)&v33_.v33);
+    SceneCharacterAnimator_14127e0(v13, (unsigned __int8*)&v33_.v33);
     if (((unsigned __int8)v33_.v33 & 1) != 0) {
       goto LABEL_19;
     }

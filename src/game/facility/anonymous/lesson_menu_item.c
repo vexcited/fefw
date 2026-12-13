@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_1433810(void);
-__int64 GameRoutine_60a020(_QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD);
 __int64 GameSubquestData_125b8e0(void);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 (*GameData_1ffa390[])();
@@ -16,8 +16,8 @@ __int64 GameRoutine_1433810_alt1(_QWORD, _QWORD) __asm__("GameHr_1433810");
 extern __int64 GameData_21f3ff8;
 __int64 game_facility_anonymous_LessonMenuItem_ACall_closure_Invoke(__int64 a1,
                                                                     __int64 a2);
-__int64 GameRoutine_60a020_alt1(__int64,
-                                const char*) __asm__("GameRoutine_60a020");
+__int64 fw_text_String_Assign_terminated_text_alt1(
+    __int64, const char*) __asm__("fw_text_String_Assign_terminated_text");
 __int64 GameSubquestData_125b8e0_alt1(
     _QWORD*, const char*, unsigned __int8) __asm__("GameSubquestData_125b8e0");
 __int64 MapSortieMenu_871860(__int64, __int64, __int64, __int64, __int64);
@@ -103,7 +103,7 @@ __int64 LessonMenuItem_ACall(_QWORD* a1)
   if ((_DWORD)v3 == 1) {
     v8 = "MID_LessonMenu_PracticeConfirm";
   LABEL_12:
-    GameRoutine_60a020_alt1((__int64)&v26_.v26, v8);
+    fw_text_String_Assign_terminated_text_alt1((__int64)&v26_.v26, v8);
     v5 = (unsigned __int8)v26_.v26;
     v3 = v26_.v27;
     goto LABEL_18;

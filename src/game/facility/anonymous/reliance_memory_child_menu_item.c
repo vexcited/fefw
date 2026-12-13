@@ -8,8 +8,8 @@ __int64 Util_157d6f0(_QWORD, _QWORD);
 __int64 UnitUtil_15e0120(_QWORD);
 __int64 UnitUtil_15e0200(_QWORD);
 __int64 UnitUtil_15e04f0(_QWORD);
-__int64 GameRoutine_19ed040(_QWORD);
-__int64 GameRoutine_19ed2b0(_QWORD, _QWORD);
+__int64 RelianceMemoryChildMenuItem_19ed040_rt(_QWORD);
+__int64 RelianceMemoryChildMenuItem_19ed2b0_rt(_QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
@@ -23,7 +23,8 @@ __int64 RelianceMemoryChildMenuItem_Destructor_alt1(__int64 a1) __asm__(
 __int64 RelianceMemoryChildMenuItem_Unknown20(__int64 a1);
 __int64 RelianceMemoryChildMenuItem_Unknown21(__int64 a1);
 __int64 RelianceMemoryChildMenuItem_Unknown55(__int64 a1);
-__attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void LayoutAccessor_1560070_rt(PSEUDO_X8, _QWORD,
+                                                          _QWORD);
 __int64 LayoutAccessor_1562680(_QWORD, _QWORD, float);
 __int64 ui_LayoutAccessor_SetPaneVisible(_QWORD, _QWORD, _QWORD);
 extern __int64* ui_LayoutAccessor_empty__ptr[3];
@@ -1249,8 +1250,8 @@ __int64 RelianceMemoryChildMenuItem_Unknown20(__int64 a1)
     v2 = 520;
   }
   (*(void (**)(void*))(*(_QWORD*)a1 + v2))((void*)a1);
-  GameRoutine_19ed2b0(a1, 1);
-  return GameRoutine_19ed040(a1);
+  RelianceMemoryChildMenuItem_19ed2b0_rt(a1, 1);
+  return RelianceMemoryChildMenuItem_19ed040_rt(a1);
 }
 
 __int64 RelianceMemoryChildMenuItem_Unknown21(__int64 a1)
@@ -1262,8 +1263,8 @@ __int64 RelianceMemoryChildMenuItem_Unknown21(__int64 a1)
     v2 = 520;
   }
   (*(void (**)(void*))(*(_QWORD*)a1 + v2))((void*)a1);
-  GameRoutine_19ed2b0(a1, 0);
-  return GameRoutine_19ed040(a1);
+  RelianceMemoryChildMenuItem_19ed2b0_rt(a1, 0);
+  return RelianceMemoryChildMenuItem_19ed040_rt(a1);
 }
 
 __int64 RelianceMemoryChildMenuItem_Unknown55(__int64 a1)
@@ -1325,8 +1326,9 @@ LABEL_6:
   game_templates_1570b30(v4, v10);
   v7 = LayoutAccessor_155fbe0(v4, "L_Level");
   Util_157d6f0(v7, a1 + 104);
-  GameRoutine_19ed2b0(a1, *(_QWORD*)(*(_QWORD*)(a1 + 8) + 336LL) == a1);
-  GameRoutine_19ed040(a1);
+  RelianceMemoryChildMenuItem_19ed2b0_rt(
+      a1, *(_QWORD*)(*(_QWORD*)(a1 + 8) + 336LL) == a1);
+  RelianceMemoryChildMenuItem_19ed040_rt(a1);
   return UnitUtil_15e04f0(v11);
 }
 

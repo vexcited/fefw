@@ -27,7 +27,7 @@ __int64
 __int64 _ZNK3wld6search12ModuleFinderINS0_9LODModuleEEclERKS3_PKNS0_4NodeE(
     _QWORD, _QWORD, _QWORD);
 __int64 GameHr_1486c20(float);
-__int64 GameRoutine_15f0540(_QWORD, _QWORD);
+__int64 ProcPerchScene_15f0540_rt(_QWORD, _QWORD);
 __int64 game_170cac0(_QWORD);
 __int64 game_telop_1775750(_QWORD, _QWORD);
 __int64 game_telop_1775df0(_QWORD, _QWORD);
@@ -88,8 +88,8 @@ __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
                                                double, float);
 __int16* FacilitySceneBase_1958ed0(__int16* result, __int64);
-__int64 GameRoutine_1958ed0_alt1(_QWORD,
-                                 _QWORD) __asm__("FacilitySceneBase_1958ed0");
+__int64 FacilitySceneBase_1958ed0_rt_alt1(_QWORD, _QWORD) __asm__(
+    "FacilitySceneBase_1958ed0");
 __int64
 _ZNSt3__15dequeIPN12_GLOBAL__N_17ElementILj0EEENS_9allocatorIS4_EEE19__add_back_capacityEv(
     __int64*);
@@ -134,8 +134,8 @@ __int64 snd_Fade_Destroy_Fade_alt1(_QWORD*) __asm__("snd_Fade_Destroy_Fade");
 __attribute__((swiftcall)) void
 snd_play_ff2d0_alt1(PSEUDO_X8, __int64, __int64, __int64, unsigned int,
                     unsigned int, int, float, float) __asm__("snd_play_ff2d0");
-void GameRoutine_1958ed0_alt2(__int64,
-                              __int64) __asm__("FacilitySceneBase_1958ed0");
+void FacilitySceneBase_1958ed0_rt_alt2(__int64, __int64) __asm__(
+    "FacilitySceneBase_1958ed0");
 void snd_Fade_Fade_10c830_alt1(__int64, float) __asm__("snd_Fade_Fade_10c830");
 void ProcPerchScene_15f0fe0(__int64 a1);
 __attribute__((swiftcall)) void PerchSceneDiff_14224a0(PSEUDO_X8, __int64);
@@ -176,8 +176,8 @@ __attribute__((swiftcall)) void game_facility_19532e0(PSEUDO_X8, _QWORD*,
 __int64
 _ZN4game9SingletonINS_8facility14PerchSceneDiffELb0EE10InitializeEv(void);
 __int64 _Z16GameStub_15edd90m();
-__int64 GameHr_15edf20();
-__int64 GameHr_15ee060();
+__int64 ProcPerchScene_15edf20_hr();
+__int64 ProcPerchScene_15ee060_hr();
 __int64 _Z16GameStub_15efc50m();
 __int64 game_facility_anonymous_15efd30();
 __int64 _Z16GameStub_15f0530m();
@@ -990,7 +990,7 @@ __int64 ProcPerchScene_15ecd50(__int64 a1, __int64* a2)
     GameData_22598d8 = 0;
     GameData_22598e0 = 8;
     GameData_2259a28 = 0;
-    GameData_2259a30 = (__int64)GameHr_15edf20;
+    GameData_2259a30 = (__int64)ProcPerchScene_15edf20_hr;
     GameData_2259900 = 0;
     GameData_2259908 = 0;
     GameData_2259910 = 0;
@@ -1035,7 +1035,7 @@ __int64 ProcPerchScene_15ecd50(__int64 a1, __int64* a2)
     GameData_2259a58 = 0;
     GameData_2259a60 = 13;
     GameData_2259a68 = 0;
-    GameData_2259a70 = (__int64)GameHr_15ee060;
+    GameData_2259a70 = (__int64)ProcPerchScene_15ee060_hr;
     GameData_2259a78 = 0;
     GameData_2259a80 = 0;
     GameData_2259a88 = 0;
@@ -1153,7 +1153,7 @@ __int64 ProcPerchScene_15ecd50(__int64 a1, __int64* a2)
     GameData_2259e18 = 0;
     GameData_2259e20 = 13;
     GameData_2259e28 = 0;
-    GameData_2259e30 = (__int64)GameHr_15ee060;
+    GameData_2259e30 = (__int64)ProcPerchScene_15ee060_hr;
     GameData_2259e38 = 0;
     GameData_2259e40 = 0;
     GameData_2259e48 = 0;
@@ -1422,7 +1422,7 @@ __int64 ProcPerchScene_15ecd50(__int64 a1, __int64* a2)
     GameData_225a6d8 = 0;
     GameData_225a6e0 = 13;
     GameData_225a6e8 = 0;
-    GameData_225a6f0 = (__int64)GameHr_15ee060;
+    GameData_225a6f0 = (__int64)ProcPerchScene_15ee060_hr;
     GameData_225a6f8 = 0;
     GameData_225a700 = 0;
     GameData_225a708 = 0;
@@ -2066,7 +2066,7 @@ __int64 ProcPerchScene_15ee740()
   *(_QWORD*)(v3 + 40) = 0xE68F95E5AAB3E85FLL;
   *(_QWORD*)v3 = 0x82E3BE81E3A2ADE6LL;
   *(_QWORD*)(v3 + 8) = 0x828FE55FA89CE68ALL;
-  GameRoutine_15f0540(v1, &v13_.v14);
+  ProcPerchScene_15f0540_rt(v1, &v13_.v14);
   if ((v13_.v14 & 1) != 0 && v16 != 0) {
     v4 = 128;
     if (*(_QWORD*)(*v2 + 200LL) == 0) {
@@ -2113,7 +2113,7 @@ LABEL_12:
   *(_QWORD*)(v11 + 32) = 0x99E68F95E5AAB3E8LL;
   *(_QWORD*)v11 = 0x82E3BE81E3A2ADE6LL;
   *(_QWORD*)(v11 + 8) = 0xA283E35FA89CE68ALL;
-  result = GameRoutine_15f0540(v10, &v13_.v14);
+  result = ProcPerchScene_15f0540_rt(v10, &v13_.v14);
   if ((v13_.v14 & 1) != 0 && v16 != 0) {
     v13_.v13 = 128;
     if (*(_QWORD*)(*v2 + 200LL) == 0) {
@@ -3557,7 +3557,7 @@ void ProcPerchScene_15f0fe0(__int64 a1)
   __n128 v7;
 
   v2 = COERCE_AS(__typeof__(v2), PSEUDO_REGISTER(__n128, "v0", "=w"));
-  GameRoutine_1958ed0_alt2(a1 + 208, a1),
+  FacilitySceneBase_1958ed0_rt_alt2(a1 + 208, a1),
       v2 = COERCE_AS(__typeof__(v2), PSEUDO_REGISTER(__n128, "v0", "=w"));
   if (*(_BYTE*)(a1 + 220) == 1 && (*(_DWORD*)(a1 + 216) & 0x80000000) != 0) {
     v3 = game_ProcFadeView_instance_;

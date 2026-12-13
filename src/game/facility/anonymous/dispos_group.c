@@ -40,13 +40,18 @@ __int64 DisposGroup_Unknown4_alt1() __asm__("DisposGroup_Unknown4");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
-bool GameRoutine_13a3300_alt1(_QWORD*, const char*, __int64, int) __asm__(
-    "_ZN4game8DataFileINS_20FacilitySceneMapDataES1_E4LoadEPKcS4_b");
-bool GameRoutine_13a6320_alt1(_QWORD*, const char*, __int64, char) __asm__(
-    "_ZN4game8DataFileINS_30FacilitySceneMapVariationGroupENS_"
-    "29FacilitySceneMapVariationDataEE4LoadEPKcS5_b");
-bool GameRoutine_13aa540_alt1(_QWORD*, const char*, __int64, int) __asm__(
-    "_ZN4game8DataFileINS_25FacilitySceneLocationDataES1_E4LoadEPKcS4_b");
+bool game_DataFile_Load_13a3300_alt1(
+    _QWORD*, const char*, __int64,
+    int) __asm__("_ZN4game8DataFileINS_20FacilitySceneMapDataES1_E4LoadEPKcS4_"
+                 "b");
+bool game_DataFile_Load_13a6320_alt1(
+    _QWORD*, const char*, __int64,
+    char) __asm__("_ZN4game8DataFileINS_30FacilitySceneMapVariationGroupENS_"
+                  "29FacilitySceneMapVariationDataEE4LoadEPKcS5_b");
+bool game_DataFile_Load_13aa540_alt1(
+    _QWORD*, const char*, __int64,
+    int) __asm__("_ZN4game8DataFileINS_25FacilitySceneLocationDataES1_"
+                 "E4LoadEPKcS4_b");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void DisposGroup_Unknown4();
@@ -123,8 +128,9 @@ void DisposGroup_Unknown4()
   v4 = GameData_21310a8 + 2;
   *(_QWORD*)(v1 + 8) = GameData_21310a8 + 8;
   *(_QWORD*)v1 = v4;
-  GameRoutine_13a3300_alt1((_QWORD*)(v1 + 8), "GameData/FacilityScene.bin",
-                           (__int64)&GameData_1aeb1d6, 1);
+  game_DataFile_Load_13a3300_alt1((_QWORD*)(v1 + 8),
+                                  "GameData/FacilityScene.bin",
+                                  (__int64)&GameData_1aeb1d6, 1);
   v5 = GameData_2130fe0[0];
   *v3 = (__int64)v2;
   *v2 = v5 + 2;
@@ -177,8 +183,9 @@ void DisposGroup_Unknown4()
   v10 = GameData_21310b8 + 2;
   *(_QWORD*)(v7 + 8) = GameData_21310b8 + 8;
   *(_QWORD*)v7 = v10;
-  GameRoutine_13a6320_alt1((_QWORD*)(v7 + 8), "GameData/FacilityScene.bin",
-                           (__int64)&GameData_1aeb1e7, 1);
+  game_DataFile_Load_13a6320_alt1((_QWORD*)(v7 + 8),
+                                  "GameData/FacilityScene.bin",
+                                  (__int64)&GameData_1aeb1e7, 1);
   v11 = GameData_2130fe8[0];
   *v9 = (__int64)v8;
   *v8 = v11 + 2;
@@ -234,8 +241,9 @@ void DisposGroup_Unknown4()
   v17 = GameData_21310d0 + 2;
   *(_QWORD*)(v14 + 8) = GameData_21310d0 + 8;
   *(_QWORD*)v14 = v17;
-  GameRoutine_13aa540_alt1((_QWORD*)(v14 + 8), "GameData/FacilityScene.bin",
-                           (__int64)&GameData_1a86e0d, 1);
+  game_DataFile_Load_13aa540_alt1((_QWORD*)(v14 + 8),
+                                  "GameData/FacilityScene.bin",
+                                  (__int64)&GameData_1a86e0d, 1);
   v18 = GameData_2130ff0[0];
   *v16 = (__int64)v15;
   *v15 = v18 + 2;

@@ -26,7 +26,7 @@ extern __int64 (*game_facility_FacilitySceneBase_vtable[])();
 extern __int64 GameData_21f4000;
 extern int GameData_2241730;
 void FacilitySceneBase_1958ed0(__int64, _QWORD*);
-void GameRoutine_658c00_alt1(__int64*) __asm__(
+void std_deque_dtor_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
     "EEED2B8nn210108Ev");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -63,7 +63,7 @@ void ProcWork_DeletingDestructor_197cb40(__int64 a1)
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister_alt1(a1);
-  GameRoutine_658c00_alt1((__int64*)(a1 + 88));
+  std_deque_dtor_alt1((__int64*)(a1 + 88));
   v5 = 128;
   if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
     v5 = 56;
@@ -134,7 +134,7 @@ void ProcWork_DeletingDestructor(__int64* a1)
     *((_WORD*)a1 - 8) &= ~0x100u;
   }
   game_ProcInst_Unregister_alt1(v3);
-  GameRoutine_658c00_alt1(a1 - 8);
+  std_deque_dtor_alt1(a1 - 8);
   v7 = 128;
   if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
     v7 = 56;

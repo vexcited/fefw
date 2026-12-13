@@ -6,7 +6,7 @@ __attribute__((swiftcall)) void game_facility_140d000(PSEUDO_X8, __int64);
 __attribute__((swiftcall)) void game_facility_140d160(PSEUDO_X8, __int64);
 __int64 game_10d4da0(__int64, __int64*, __int64);
 __int64 GameHr_10d6d40(__int64*, int*, int*);
-__int64 GameHr_14127e0(__int64, unsigned __int8*);
+__int64 SceneCharacterAnimator_14127e0(__int64, unsigned __int8*);
 __int64 SceneManager_138e5e0(__int64, __int64, __int64, __int64, __int64,
                              __int64, __int64, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -982,7 +982,7 @@ __n128 ProcEducateCombat_Unknown23(__int64 a1, __int64 a2, __int64 a3,
   v43 = *(_QWORD*)(v40 + 112);
   v44 = *(_QWORD*)(v40 + 120);
   if (v44 == 0) {
-    GameHr_14127e0(v43, (unsigned __int8*)&v65_.v65),
+    SceneCharacterAnimator_14127e0(v43, (unsigned __int8*)&v65_.v65),
         v12 = COERCE_AS(__typeof__(v12),
                         PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
         v13 = COERCE_AS(__typeof__(v13),
@@ -1026,7 +1026,7 @@ __n128 ProcEducateCombat_Unknown23(__int64 a1, __int64 a2, __int64 a3,
   }
   atomic_fetch_add_explicit((atomic_ullong* volatile)(v44 + 8), 1u,
                             memory_order_relaxed);
-  GameHr_14127e0(v43, (unsigned __int8*)&v65_.v65),
+  SceneCharacterAnimator_14127e0(v43, (unsigned __int8*)&v65_.v65),
       v12 = COERCE_AS(__typeof__(v12),
                       PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
       v13 = COERCE_AS(__typeof__(v13),

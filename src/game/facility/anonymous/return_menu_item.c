@@ -17,7 +17,7 @@ unsigned __int64 GameHr_16ee370(__int64, __int64, const char*);
 void GameHr_16ee520(__int64);
 void _ZN2nn3mem17StandardAllocator4FreeEPv_plt(__int64, __int64);
 __int64 __dynamic_cast_plt(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 char* _ZN4game4util6FormatEPKcz(const char*, ...);
 __attribute__((swiftcall)) void game_7f8880(PSEUDO_X8, unsigned __int8);
 __int64 task_a4dbe0(__int64, const char*, char, void*);
@@ -182,7 +182,7 @@ LABEL_29:
   else {
     v16 = *v5;
   }
-  GameRoutine_60a020(*v6 + 14704, v16);
+  fw_text_String_Assign_terminated_text(*v6 + 14704, v16);
   v17 = *v6;
   v22_.v27 = -1;
   v22_.v28 = -1;
@@ -204,7 +204,7 @@ LABEL_29:
   v22_.v26 = 0xFFFF0008FFFF0007LL;
   v18 =
       (const char*)task_a4dbe0(v17, "MID_PerchMenu_Obelisk_Help", 0, &v22_.v22);
-  GameRoutine_60a020((__int64)&v21, v18);
+  fw_text_String_Assign_terminated_text((__int64)&v21, v18);
   v19 = *(_DWORD*)(a1 + 84);
   v22_.v26 = 0;
   game_facility_15e7650(&v20, v19, (__int64)&v22_.v22);

@@ -5,7 +5,7 @@
 
 __int64 Alignment_56b600(void);
 __int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_82e4d0(_QWORD);
+__int64 GameVariable_82e4d0_rt(_QWORD);
 __int64 GameHr_9db8a0(_QWORD, _QWORD);
 __int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_a51e10(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -35,8 +35,8 @@ __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
 __int64 ui_LayoutAccessor_SetPaneVisible_alt1(
     __int64 result, __int64, char) __asm__("ui_LayoutAccessor_SetPaneVisible");
-char* GameRoutine_a4dbe0_alt1(__int64, const char*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt1(__int64, const char*, char,
+                          void*) __asm__("task_a4dbe0");
 void GameHr_a51e10(__int64, unsigned int, int, int);
 void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 
@@ -111,8 +111,8 @@ __int64 ProcObeliskCausationMenu_Unknown88(__int64 a1)
   v3 = result;
   v4 = *(const char**)(*(_QWORD*)(result + 88) + 48LL);
   if (v4 != nullptr) {
-    v5 = GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0], v4, 0,
-                                 &tag_);
+    v5 =
+        task_a4dbe0_rt_alt1(*msg_MessageManager_instance__ptr[0], v4, 0, &tag_);
     if (v5 != nullptr) {
       v6 = (__int64)v5;
       v7 = ui_LayoutAccessor_FindTextBox_alt1((__int64*)(a1 + 848),
@@ -369,8 +369,8 @@ LABEL_52:
         v53 = msg_MessageManager_instance__ptr[0];
         GameHr_a51e10(*msg_MessageManager_instance__ptr[0] + 14704, 0,
                       *(unsigned __int8*)(*(_QWORD*)v45 + 59LL), 0);
-        v54 = GameRoutine_a4dbe0_alt1(
-            *v53, "MID_CausationMenu_Condition_Message", 0, &tag_);
+        v54 = task_a4dbe0_rt_alt1(*v53, "MID_CausationMenu_Condition_Message",
+                                  0, &tag_);
         if (v54 != nullptr) {
           v55 = (__int64)v54;
           v56 = ui_LayoutAccessor_FindTextBox_alt1((__int64*)(a1 + 848),

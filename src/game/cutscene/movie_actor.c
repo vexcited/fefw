@@ -14,7 +14,8 @@ extern __int64* GameData_212c598[2];
 __int64 MovieActor_Destructor(__int64 result);
 __int64 MovieActor_DeletingDestructor(__int64 a1);
 __int64 MovieActor_Unknown3(__int64 a1);
-__int64* GameRoutine_18d0ec0_alt1(_QWORD*, unsigned __int8*) __asm__(
+__int64*
+std_hash_iterator_std_hash_table_find_alt1(_QWORD*, unsigned __int8*) __asm__(
     "_ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_"
     "11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj23EEEEENS_22__"
     "unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS_4hashIS7_EENS_8equal_toIS7_"
@@ -124,7 +125,7 @@ __int64 MovieActor_Unknown4(__int64 result, float a2, float a3)
     }
     if (v6 <= (float)(v8 * 0x1.0000000000000p-23f)) {
     LABEL_17:
-      result = (__int64)GameRoutine_18d0ec0_alt1(
+      result = (__int64)std_hash_iterator_std_hash_table_find_alt1(
           (_QWORD*)(*GameData_212c598[0] + 144),
           (unsigned __int8*)(result + 16));
       if (result != 0) {

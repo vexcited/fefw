@@ -24,8 +24,8 @@ __int64 ProcOpeningCameraWork_Destructor(__int64* a1);
 __int64 ProcOpeningCameraWork_DeletingDestructor_alt1(__int64* a1) __asm__(
     "ProcOpeningCameraWork_DeletingDestructor");
 __attribute__((swiftcall)) void
-GameRoutine_1450260_alt1(PSEUDO_X8, __int64,
-                         __int64) __asm__("game_facility_1450260");
+game_facility_1450260_rt_alt1(PSEUDO_X8, __int64,
+                              __int64) __asm__("game_facility_1450260");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -34,7 +34,7 @@ __int64 game_ProcInst_Unregister_alt1(__int64 result) __asm__(
 __int64
 game_facility_ReleaseGroups_alt1() __asm__("game_facility_ReleaseGroups");
 void FacilitySceneBase_1958ed0(__int64, __int64);
-void GameRoutine_658c00_alt1(__int64*) __asm__(
+void std_deque_dtor_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
     "EEED2B8nn210108Ev");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -169,7 +169,7 @@ game_facility_anonymous_ProcOpeningCameraWork_SetConversationCamera_closure_Invo
   v6_.v7 = 0xE35F82A0E59FA3E9LL;
   *(_QWORD*)v6_.v8 = 0x9683E3BC83E38683LL;
   *(_QWORD*)&v6_.v8[5] = 0x305FAB83E39683E3LL;
-  GameRoutine_1450260_alt1((void*)(a1), (__int64)v9_.v9, (__int64)&v6_.v6);
+  game_facility_1450260_rt_alt1((void*)(a1), (__int64)v9_.v9, (__int64)&v6_.v6);
   if ((v6_.v6 & 1) != 0 && *(_QWORD*)&v6_.v8[7] != 0) {
     v4 = 128;
     if (*(_QWORD*)(*(_QWORD*)v2 + 200LL) == 0) {
@@ -249,7 +249,7 @@ void ProcOpeningCameraWork_DeletingDestructor(__int64* a1)
     *((_WORD*)a1 - 8) &= ~0x100u;
   }
   game_ProcInst_Unregister_alt1(v3);
-  GameRoutine_658c00_alt1(a1 - 8);
+  std_deque_dtor_alt1(a1 - 8);
   v7 = 128;
   if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
     v7 = 56;

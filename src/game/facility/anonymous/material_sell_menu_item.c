@@ -61,13 +61,12 @@ _QWORD* ObeliskDestinyMenuItem_1a06060_alt1(_QWORD* result, int*, char) __asm__(
     "ObeliskDestinyMenuItem_1a06060");
 __attribute__((swiftcall)) void TransporterConst_89cb30(PSEUDO_X8,
                                                         __int64 result, int);
-__int64 GameRoutine_6e3b50_alt1(__int64 result, _QWORD*) __asm__(
+__int64 std_tree_destroy_alt1(__int64 result, _QWORD*) __asm__(
     "_ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_"
     "4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_"
     "nodeIS2_PvEE");
-__int64
-GameRoutine_930b90_alt1(__int64,
-                        __int64) __asm__("_ZN4game4Unit9VariablesaSERKS1_");
+__int64 game_Unit_Variables_op_assign_alt1(__int64, __int64) __asm__(
+    "_ZN4game4Unit9VariablesaSERKS1_");
 __int64 UnitUtil_1212520(unsigned __int16*);
 __int64 game_facility_1704ae0(__int64 result, __int64);
 char* game_menu_ExchangeNumDialog_CreateBindExchange(__int64, int, int, int,
@@ -84,7 +83,7 @@ __int64 game_facility_anonymous_MaterialSellMenuItem_OnOpenDialog_alt1(
 char* game_facility_anonymous_MaterialSellMenuItem_CreateDialog(_QWORD* a1,
                                                                 __int64 a2,
                                                                 __int64 a3);
-void GameRoutine_6e3b50_alt2(__int64, _QWORD*) __asm__(
+void std_tree_destroy_alt2(__int64, _QWORD*) __asm__(
     "_ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_"
     "4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_"
     "nodeIS2_PvEE");
@@ -539,8 +538,8 @@ void game_facility_anonymous_MaterialSellMenuItem_OnOpenDialog(__int64 a1,
             v41_.v49 = nullptr;
             v41_.v44 = &v41_.v45;
             v41_.v45 = nullptr;
-            GameRoutine_930b90_alt1((__int64)&v41_.v42,
-                                    (__int64)GameData_212c8b0[0]);
+            game_Unit_Variables_op_assign_alt1((__int64)&v41_.v42,
+                                               (__int64)GameData_212c8b0[0]);
             v41_.v50 = 0;
             v41_.v51 = v28;
             v41_.v52 = 0;
@@ -555,7 +554,7 @@ void game_facility_anonymous_MaterialSellMenuItem_OnOpenDialog(__int64 a1,
             else {
               LOWORD(v41_.v47) = 0;
             }
-            GameRoutine_6e3b50_alt2((__int64)&v41_.v44, v41_.v45);
+            std_tree_destroy_alt2((__int64)&v41_.v44, v41_.v45);
             v41_.v45 = nullptr;
             v41_.v46 = 0;
             v41_.v44 = &v41_.v45;
@@ -605,7 +604,8 @@ void game_facility_anonymous_MaterialSellMenuItem_OnOpenDialog(__int64 a1,
   v41_.v49 = nullptr;
   v41_.v44 = &v41_.v45;
   v41_.v45 = nullptr;
-  GameRoutine_930b90_alt1((__int64)&v41_.v42, (__int64)GameData_212c8b0[0]);
+  game_Unit_Variables_op_assign_alt1((__int64)&v41_.v42,
+                                     (__int64)GameData_212c8b0[0]);
   v41_.v50 = 0;
   v41_.v51 = v9;
   v41_.v52 = -1;
@@ -619,7 +619,7 @@ void game_facility_anonymous_MaterialSellMenuItem_OnOpenDialog(__int64 a1,
   else {
     LOWORD(v41_.v47) = 0;
   }
-  GameRoutine_6e3b50_alt2((__int64)&v41_.v44, v41_.v45);
+  std_tree_destroy_alt2((__int64)&v41_.v44, v41_.v45);
   v41_.v45 = nullptr;
   v41_.v46 = 0;
   v41_.v44 = &v41_.v45;
@@ -638,7 +638,7 @@ void game_facility_anonymous_MaterialSellMenuItem_OnOpenDialog(__int64 a1,
   else {
     v12 = nullptr;
   }
-  GameRoutine_6e3b50_alt2((__int64)&v41_.v44, v12);
+  std_tree_destroy_alt2((__int64)&v41_.v44, v12);
   v14 = (unsigned __int16*)(*(__int64 (**)(__int64))(*(_QWORD*)a1 + 560LL))(a1);
   v15 = *(_QWORD*)(*(_QWORD*)(*GameData_212c878[0] + 64) + 8LL * *v14);
   v16 = *(_DWORD*)(v15 + 80);
@@ -675,7 +675,8 @@ void game_facility_anonymous_MaterialSellMenuItem_OnOpenDialog(__int64 a1,
   v41_.v49 = nullptr;
   v41_.v44 = &v41_.v45;
   v41_.v45 = nullptr;
-  GameRoutine_930b90_alt1((__int64)&v41_.v42, (__int64)GameData_212c8b0[0]);
+  game_Unit_Variables_op_assign_alt1((__int64)&v41_.v42,
+                                     (__int64)GameData_212c8b0[0]);
   v41_.v50 = 0;
   v41_.v51 = v20;
   v41_.v52 = 0;
@@ -689,7 +690,7 @@ void game_facility_anonymous_MaterialSellMenuItem_OnOpenDialog(__int64 a1,
   else {
     LOWORD(v41_.v47) = 0;
   }
-  GameRoutine_6e3b50_alt2((__int64)&v41_.v44, v41_.v45);
+  std_tree_destroy_alt2((__int64)&v41_.v44, v41_.v45);
   v41_.v45 = nullptr;
   v41_.v46 = 0;
   v41_.v44 = &v41_.v45;
@@ -709,7 +710,7 @@ void game_facility_anonymous_MaterialSellMenuItem_OnOpenDialog(__int64 a1,
     v22 = nullptr;
   }
 LABEL_37:
-  GameRoutine_6e3b50_alt2((__int64)&v41_.v44, v22);
+  std_tree_destroy_alt2((__int64)&v41_.v44, v22);
 }
 
 char* game_facility_anonymous_MaterialSellMenuItem_CreateDialog(_QWORD* a1,
@@ -904,7 +905,8 @@ void game_facility_anonymous_MaterialSellMenuItem_OnOpenDialog_closure_Invoke(
   v8_.v18 = nullptr;
   v8_.v13 = &v8_.v14;
   v8_.v14 = nullptr;
-  GameRoutine_930b90_alt1((__int64)&v8_.v11, (__int64)GameData_212c8b0[0]);
+  game_Unit_Variables_op_assign_alt1((__int64)&v8_.v11,
+                                     (__int64)GameData_212c8b0[0]);
   v8_.v19 = 0;
   v8_.v20 = v3;
   v8_.v21 = -1;
@@ -918,7 +920,7 @@ void game_facility_anonymous_MaterialSellMenuItem_OnOpenDialog_closure_Invoke(
   else {
     LOWORD(v8_.v16) = 0;
   }
-  GameRoutine_6e3b50_alt2((__int64)&v8_.v13, v8_.v14);
+  std_tree_destroy_alt2((__int64)&v8_.v13, v8_.v14);
   v8_.v14 = nullptr;
   v8_.v15 = 0;
   v8_.v13 = &v8_.v14;
@@ -937,7 +939,7 @@ void game_facility_anonymous_MaterialSellMenuItem_OnOpenDialog_closure_Invoke(
   else {
     v6 = nullptr;
   }
-  GameRoutine_6e3b50_alt2((__int64)&v8_.v13, v6);
+  std_tree_destroy_alt2((__int64)&v8_.v13, v6);
 }
 
 void game_facility_anonymous_MaterialSellMenuItem_CreateDialog_closure_Invoke(
@@ -1023,7 +1025,8 @@ void game_facility_anonymous_MaterialSellMenuItem_CreateDialog_closure_Invoke(
       v23_.v30 = nullptr;
       v23_.v25 = &v23_.v26;
       v23_.v26 = nullptr;
-      GameRoutine_930b90_alt1((__int64)&v23_.v23, (__int64)GameData_212c8b0[0]);
+      game_Unit_Variables_op_assign_alt1((__int64)&v23_.v23,
+                                         (__int64)GameData_212c8b0[0]);
       v23_.v31 = 0;
       v23_.v32 = v16;
       v23_.v33 = 0;
@@ -1038,7 +1041,7 @@ void game_facility_anonymous_MaterialSellMenuItem_CreateDialog_closure_Invoke(
       else {
         LOWORD(v23_.v28) = 0;
       }
-      GameRoutine_6e3b50_alt2((__int64)&v23_.v25, v23_.v26);
+      std_tree_destroy_alt2((__int64)&v23_.v25, v23_.v26);
       v23_.v26 = nullptr;
       v23_.v27 = 0;
       v23_.v25 = &v23_.v26;
@@ -1057,7 +1060,7 @@ void game_facility_anonymous_MaterialSellMenuItem_CreateDialog_closure_Invoke(
       else {
         v18 = nullptr;
       }
-      GameRoutine_6e3b50_alt2((__int64)&v23_.v25, v18);
+      std_tree_destroy_alt2((__int64)&v23_.v25, v18);
     }
   }
 }

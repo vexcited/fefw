@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_1389160(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_60a020(_QWORD, _QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 __int64
     _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
         _QWORD);
@@ -31,7 +31,7 @@ extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_GameModeData_instance_;
 extern __int64* GameData_2132488;
-void __attribute__((noreturn)) GameRoutine_60a1d0(_QWORD);
+void __attribute__((noreturn)) String_60a1d0_rt(_QWORD);
 __int64 ProcDivinationSceneVisitor_DeletingDestructor_alt1(__int64 a1) __asm__(
     "ProcDivinationSceneVisitor_DeletingDestructor");
 __int64 ProcDivinationSceneVisitor_Unknown22_alt1() __asm__(
@@ -48,9 +48,9 @@ __int64
 ProcDivinationSceneVisitor_DeletingDestructor_1969710_alt1(__int64* a1) __asm__(
     "ProcDivinationSceneVisitor_DeletingDestructor_1969710");
 __attribute__((swiftcall)) void game_facility_1450640(PSEUDO_X8, __int64);
-__int64 GameHr_138a920(__int64, __int64);
-__int64 GameRoutine_60a020_alt1(__int64,
-                                const char*) __asm__("GameRoutine_60a020");
+__int64 SceneManager_138a920(__int64, __int64);
+__int64 fw_text_String_Assign_terminated_text_alt1(
+    __int64, const char*) __asm__("fw_text_String_Assign_terminated_text");
 __int64 SceneManager_138c000(_QWORD*, unsigned __int8*, __int64, __int64);
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
@@ -70,7 +70,7 @@ extern char GameData_1aefb8d_alt1[] __asm__("GameData_1aefb8d");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void FacilitySceneBase_1958ed0(__int64, __int64);
 void GameHr_19513c0(unsigned __int8*);
-void GameRoutine_658c00_alt1(__int64*) __asm__(
+void std_deque_dtor_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
     "EEED2B8nn210108Ev");
 void GameRoutine_a0d9a0_alt1(__int64) __asm__("GameHr_a0d9a0");
@@ -258,7 +258,7 @@ void ProcDivinationSceneVisitor_19690a0(__int64 a1)
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister_alt1(a1);
-  GameRoutine_658c00_alt1((__int64*)(a1 + 88));
+  std_deque_dtor_alt1((__int64*)(a1 + 88));
 }
 
 void ProcDivinationSceneVisitor_DeletingDestructor(__int64 a1)
@@ -308,7 +308,7 @@ void ProcDivinationSceneVisitor_DeletingDestructor(__int64 a1)
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister_alt1(a1);
-  GameRoutine_658c00_alt1((__int64*)(a1 + 88));
+  std_deque_dtor_alt1((__int64*)(a1 + 88));
   v11 = 128;
   if (*(_QWORD*)(*(_QWORD*)v4 + 200LL) == 0) {
     v11 = 56;
@@ -365,7 +365,7 @@ void ProcDivinationSceneVisitor_Unknown22()
   v16_.v17 = 0;
   GameRoutine_1389160_alt1((__int64)&v16_.v16, (__int64)&GameData_1a9b081, 6);
   v0 = (_QWORD**)GameData_212dce8;
-  GameHr_138a920(*(_QWORD*)GameData_212dce8, (__int64)&v16_.v16);
+  SceneManager_138a920(*(_QWORD*)GameData_212dce8, (__int64)&v16_.v16);
   v16_.v16 = &game_facility_SceneManager_IMapArgs_vtable;
   if (v18_.v21 == &v18_.v18) {
     v1 = 32;
@@ -411,7 +411,8 @@ void ProcDivinationSceneVisitor_Unknown22()
         LOBYTE(v18_.v18) = 20;
         strcpy((char*)&v18_.v18 + 9, "_D");
         *(_QWORD*)((char*)&v18_.v18 + 1) = 0x335FAC9CE6BA9FE5LL;
-        GameRoutine_60a020_alt1((__int64)&v18_.v18, GameData_1aefb8d_alt1);
+        fw_text_String_Assign_terminated_text_alt1((__int64)&v18_.v18,
+                                                   GameData_1aefb8d_alt1);
         v7 = *v0;
         v8 = (__int64)*GameData_2132498;
         v9 = strlen_alt1((const char*)*GameData_2132498);
@@ -504,7 +505,7 @@ void ProcDivinationSceneVisitor_Destructor(__int64* a1)
     *((_WORD*)a1 - 8) &= ~0x100u;
   }
   game_ProcInst_Unregister_alt1(v3);
-  GameRoutine_658c00_alt1(a1 - 8);
+  std_deque_dtor_alt1(a1 - 8);
 }
 
 void ProcDivinationSceneVisitor_DeletingDestructor_1969710(__int64* a1)
@@ -554,7 +555,7 @@ void ProcDivinationSceneVisitor_DeletingDestructor_1969710(__int64* a1)
     *((_WORD*)a1 - 8) &= ~0x100u;
   }
   game_ProcInst_Unregister_alt1(v3);
-  GameRoutine_658c00_alt1(a1 - 8);
+  std_deque_dtor_alt1(a1 - 8);
   v11 = 128;
   if (*(_QWORD*)(*(_QWORD*)v4 + 200LL) == 0) {
     v11 = 56;

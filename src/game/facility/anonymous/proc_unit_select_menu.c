@@ -12,7 +12,8 @@ extern __int64* GameData_212e008[9];
 extern char GameData_2262bfc;
 __int64 ProcUnitSelectMenu_Unknown93(__int64 result);
 __int64 ProcUnitSelectMenu_Unknown102(__int64 a1);
-__attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void LayoutAccessor_1560070_rt(PSEUDO_X8, _QWORD,
+                                                          _QWORD);
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
 __int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
 __int64 ProcInOutAnim_173fac0(_QWORD, _QWORD);
@@ -29,7 +30,7 @@ extern __int64 game_gameui_MenuAnimator_instance_;
 extern char GameData_1a9f09e;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(void);
-void __attribute__((noreturn)) GameRoutine_874500(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 __int64 ProcUnitSelectMenu_Unknown58_alt1(_QWORD* a1, __int64* a2) __asm__(
     "ProcUnitSelectMenu_Unknown58");
 bool game_facility_anonymous_ProcUnitSelectMenu_OnUnbindImpl_closure_Invoke(
@@ -120,10 +121,10 @@ extern char* GameData_20b1da0[3];
 int sprintf_alt1(__int64, const char*, ...) __asm__("sprintf");
 unsigned __int64 LayoutAccessor_1562b50(__int64*, const char*);
 void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_874500_alt1() __asm__("GameRoutine_874500");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64 ProcUnitSelectMenu_Unknown57(__int64* a1, __int64* a2);
@@ -340,10 +341,10 @@ __int64 ProcUnitSelectMenu_Unknown57(__int64* a1, __int64* a2)
         goto LABEL_36;
       }
     LABEL_77:
-      GameRoutine_60a210_alt1();
+      std_throw_bad_array_new_length_alt1();
     }
   LABEL_76:
-    GameRoutine_874500_alt1();
+    std_vector_throw_length_error_alt1();
   }
   *v13 = v5;
   v14 = (__int64)(v13 + 1);
@@ -681,10 +682,10 @@ void ProcUnitSelectMenu_Unknown58(__int64* a1, __int64* a2)
         goto LABEL_33;
       }
     LABEL_74:
-      GameRoutine_60a210_alt1();
+      std_throw_bad_array_new_length_alt1();
     }
   LABEL_73:
-    GameRoutine_874500_alt1();
+    std_vector_throw_length_error_alt1();
   }
   *v10 = v5;
   v11 = (__int64)(v10 + 1);

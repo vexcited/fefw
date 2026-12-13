@@ -20,7 +20,7 @@ void PostEffectActor_Unknown9(__int64 a1, __int64 a2);
 _QWORD* PostEffectActor_Destructor_alt1(_QWORD* result) __asm__(
     "PostEffectActor_Destructor");
 float game_cutscene_17fb4a0(__int64* a1, float a2, float a3);
-void __attribute__((noreturn)) GameRoutine_1800840(long double);
+void __attribute__((noreturn)) std_vector_throw_out_of_range(long double);
 _OWORD* PostEffectActor_17fca10(_OWORD* result, float a2, float a3, float a4,
                                 float a5, float a6, float a7);
 _OWORD* PostEffectActor_17fcb90(_OWORD* result, float a2, float a3, float a4,
@@ -29,7 +29,7 @@ __attribute__((swiftcall)) void
 game_cutscene_17fd670(PSEUDO_X8, _QWORD*, unsigned int, unsigned int,
                       float32x2_t*, float32x4_t*, char);
 extern __int64 GameData_21c6978;
-float GameRoutine_618640_alt1(_QWORD, double, double) __asm__("task_618640");
+float task_618640_rt_alt1(_QWORD, double, double) __asm__("task_618640");
 void __attribute__((noreturn)) GameHr_8123d0(_QWORD);
 __int64 PostEffectActor_Unknown5(__int64 result, float a2);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
@@ -37,11 +37,11 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
 extern _DWORD GameData_1c0b528_alt1[3] __asm__("GameData_1c0b528");
-float GameRoutine_618640_alt2(int, float result, float, float,
-                              float) __asm__("task_618640");
+float task_618640_rt_alt2(int, float result, float, float,
+                          float) __asm__("task_618640");
 void __attribute__((noreturn))
-GameRoutine_1800840_alt1() __asm__("GameRoutine_1800840");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+std_vector_throw_out_of_range_alt1() __asm__("std_vector_throw_out_of_range");
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void __attribute__((noreturn))
 GameRoutine_8123d0_alt1() __asm__("GameHr_8123d0");
@@ -83,7 +83,7 @@ float PostEffectActor_17fb700(__int64 a1, __int64* a2)
       return v12 + (float)((float)(v8 - v12) * *(float*)(a1 + 16));
     }
   LABEL_14:
-    GameRoutine_1800840_alt1();
+    std_vector_throw_out_of_range_alt1();
   }
   return v12 + (float)((float)(v8 - v12) * *(float*)(a1 + 16));
 }
@@ -293,7 +293,7 @@ __int64 PostEffectActor_Unknown8(__int64 result, __int64 a2)
     v12[0] = v8;
     v12[1] = v9;
     if (v6 == 0) {
-      GameRoutine_60a310_alt1();
+      std_throw_bad_function_call_alt1();
     }
     result = (*(__int64 (**)(__int64, _QWORD*))(*(_QWORD*)v6 + 48LL))(v6, v12);
     v2[2] = result;
@@ -725,9 +725,9 @@ __int64 PostEffectActor_Unknown4(__int64 result, double a2, float a3)
                 else {
                   v15 = GameData_1c0b528_alt1[v14];
                 }
-                *(float*)&v8 = GameRoutine_618640_alt2(
-                    v15, 0x0.0p+0f, 0x1.0000000000000p+0f, *(float*)&v9,
-                    *((float*)&v12 + 1)),
+                *(float*)&v8 =
+                    task_618640_rt_alt2(v15, 0x0.0p+0f, 0x1.0000000000000p+0f,
+                                        *(float*)&v9, *((float*)&v12 + 1)),
                 v102 = COERCE_AS(__typeof__(v102),
                                  PSEUDO_REGISTER(__n128, "v1", "=w")),
                 v103 = COERCE_AS(__typeof__(v103),
@@ -1686,9 +1686,8 @@ __int64 PostEffectActor_Unknown4(__int64 result, double a2, float a3)
                 else {
                   v46 = GameData_1c0b528_alt1[v45];
                 }
-                v43 = GameRoutine_618640_alt2(
-                    v46, 0x0.0p+0f, 0x1.0000000000000p+0f, *(float*)&v40,
-                    *((float*)&v42 + 1)),
+                v43 = task_618640_rt_alt2(v46, 0x0.0p+0f, 0x1.0000000000000p+0f,
+                                          *(float*)&v40, *((float*)&v42 + 1)),
                 v102 = COERCE_AS(__typeof__(v102),
                                  PSEUDO_REGISTER(__n128, "v1", "=w")),
                 v103 = COERCE_AS(__typeof__(v103),
@@ -2837,7 +2836,7 @@ __int64 PostEffectActor_Unknown4(__int64 result, double a2, float a3)
                       else {
                         v84 = GameData_1c0b528_alt1[v83];
                       }
-                      *(float*)&v78 = GameRoutine_618640_alt2(
+                      *(float*)&v78 = task_618640_rt_alt2(
                           v84, 0x0.0p+0f, 0x1.0000000000000p+0f, *(float*)&v79,
                           *((float*)&v81 + 1)),
                       v102 = COERCE_AS(__typeof__(v102),
@@ -4089,7 +4088,7 @@ __int64 PostEffectActor_Unknown4(__int64 result, double a2, float a3)
                       else {
                         v123 = GameData_1c0b528_alt1[v122];
                       }
-                      *(float*)&v117 = GameRoutine_618640_alt2(
+                      *(float*)&v117 = task_618640_rt_alt2(
                           v123, 0x0.0p+0f, 0x1.0000000000000p+0f,
                           *(float*)&v118, *((float*)&v120 + 1)),
                       v102 = COERCE_AS(__typeof__(v102),
@@ -5167,9 +5166,9 @@ __int64 PostEffectActor_Unknown4(__int64 result, double a2, float a3)
                 else {
                   v154 = GameData_1c0b528_alt1[v153];
                 }
-                *(float*)&v148 = GameRoutine_618640_alt2(
-                    v154, 0x0.0p+0f, 0x1.0000000000000p+0f, *(float*)&v149,
-                    *((float*)&v151 + 1)),
+                *(float*)&v148 =
+                    task_618640_rt_alt2(v154, 0x0.0p+0f, 0x1.0000000000000p+0f,
+                                        *(float*)&v149, *((float*)&v151 + 1)),
                 v102 = COERCE_AS(__typeof__(v102),
                                  PSEUDO_REGISTER(__n128, "v1", "=w")),
                 v103 = COERCE_AS(__typeof__(v103),
@@ -6066,7 +6065,7 @@ __int64 PostEffectActor_Unknown4(__int64 result, double a2, float a3)
                       else {
                         v180 = GameData_1c0b528_alt1[v179];
                       }
-                      *(float*)&v174 = GameRoutine_618640_alt2(
+                      *(float*)&v174 = task_618640_rt_alt2(
                           v180, 0x0.0p+0f, 0x1.0000000000000p+0f,
                           *(float*)&v175, *((float*)&v177 + 1)),
                       v102 = COERCE_AS(__typeof__(v102),
@@ -7296,9 +7295,9 @@ __int64 PostEffectActor_Unknown4(__int64 result, double a2, float a3)
                 else {
                   v219 = GameData_1c0b528_alt1[v218];
                 }
-                *(float*)&v213 = GameRoutine_618640_alt2(
-                    v219, 0x0.0p+0f, 0x1.0000000000000p+0f, *(float*)&v214,
-                    *((float*)&v216 + 1)),
+                *(float*)&v213 =
+                    task_618640_rt_alt2(v219, 0x0.0p+0f, 0x1.0000000000000p+0f,
+                                        *(float*)&v214, *((float*)&v216 + 1)),
                 v102 = COERCE_AS(__typeof__(v102),
                                  PSEUDO_REGISTER(__n128, "v1", "=w")),
                 v103 = COERCE_AS(__typeof__(v103),
@@ -9964,8 +9963,8 @@ __int64 PostEffectActor_Unknown5(__int64 result, float a2)
                 v13 = GameData_1c0b528_alt1[v12];
               }
               *(float*)&v6 =
-                  GameRoutine_618640_alt2(v13, 0x0.0p+0f, 0x1.0000000000000p+0f,
-                                          v11, *((float*)&v8 + 1)),
+                  task_618640_rt_alt2(v13, 0x0.0p+0f, 0x1.0000000000000p+0f,
+                                      v11, *((float*)&v8 + 1)),
               v39 = COERCE_AS(__typeof__(v39),
                               PSEUDO_REGISTER(__n128, "v0", "=w")),
               v40 = COERCE_AS(__typeof__(v40),

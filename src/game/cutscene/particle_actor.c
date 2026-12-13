@@ -18,7 +18,7 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64* Manager_bc6460(_QWORD*, __int64, char);
 unsigned __int128 Manager_bc6460_pair(_QWORD*, __int64,
@@ -70,7 +70,7 @@ __int64 ParticleActor_Unknown8(_QWORD* a1, __int64 a2)
         v15[0] = v8;
         v15[1] = v9;
         if (v13 == 0) {
-          GameRoutine_60a310_alt1();
+          std_throw_bad_function_call_alt1();
         }
         result =
             (*(__int64 (**)(__int64, _QWORD*))(*(_QWORD*)v13 + 48LL))(v13, v15);

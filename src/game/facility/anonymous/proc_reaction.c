@@ -17,11 +17,12 @@ _QWORD* SceneCameraWorkUpdater_14559c0(__int64, unsigned __int64*, __int64,
 __int64 _ZNSt3__119__shared_weak_count14__release_weakEv_plt(__int64);
 __int64 _ZNSt3__119__shared_weak_count4lockEv_plt(__int64);
 void _ZN2nn3mem17StandardAllocator4FreeEPv_plt(__int64, __int64);
-__int64 GameRoutine_651b90(__int64, __int64, __int64, unsigned int);
+__int64 fw_memory_HeapManager_Allocate_651b90(__int64, __int64, __int64,
+                                              unsigned int);
 __int64 _ZN4game10HashStringEPKc(__int64 result);
 
-__attribute__((swiftcall)) void GameRoutine_1950850(PSEUDO_X8, _QWORD, _QWORD,
-                                                    _QWORD);
+__attribute__((swiftcall)) void SceneEffectManager_1950850_rt(PSEUDO_X8, _QWORD,
+                                                              _QWORD, _QWORD);
 __int64 FacilitySceneBase_1958ed0(_QWORD, _QWORD);
 __int64
     _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
@@ -85,7 +86,7 @@ void game_facility_anonymous_ProcReaction_PlayMobMotion_closure_Invoke(
     __int64 a1, const char** a2);
 __attribute__((swiftcall)) void
 SceneEffectManager_1950850(PSEUDO_X8, __int64, __int64, unsigned int);
-__int64 GameHr_14127e0(__int64, unsigned __int8*);
+__int64 SceneCharacterAnimator_14127e0(__int64, unsigned __int8*);
 __int64 SceneManager_138e5e0_alt1(__int64, int) __asm__("SceneManager_138e5e0");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
@@ -481,7 +482,7 @@ void ProcReaction_1430380(__int64 a1, int a2)
         if (v12 != 0) {
           atomic_fetch_add_explicit((atomic_ullong* volatile)(v12 + 8), 1u,
                                     memory_order_relaxed);
-          GameHr_14127e0(v11, (unsigned __int8*)&v38_.v38);
+          SceneCharacterAnimator_14127e0(v11, (unsigned __int8*)&v38_.v38);
           if (atomic_fetch_add((atomic_ullong* volatile)(v12 + 8),
                                0xFFFFFFFFFFFFFFFFLL) == 0) {
             (*(void (**)(__int64))(*(_QWORD*)v12 + 16LL))(v12);
@@ -489,7 +490,7 @@ void ProcReaction_1430380(__int64 a1, int a2)
           }
         }
         else {
-          GameHr_14127e0(v11, (unsigned __int8*)&v38_.v38);
+          SceneCharacterAnimator_14127e0(v11, (unsigned __int8*)&v38_.v38);
         }
         if ((v38_.v38 & 1) != 0 && v38_.v40 != 0) {
           v16 = 128;
@@ -542,7 +543,7 @@ void ProcReaction_1430380(__int64 a1, int a2)
         if (v15 != 0) {
           atomic_fetch_add_explicit((atomic_ullong* volatile)(v15 + 8), 1u,
                                     memory_order_relaxed);
-          GameHr_14127e0(v14, (unsigned __int8*)&v38_.v38);
+          SceneCharacterAnimator_14127e0(v14, (unsigned __int8*)&v38_.v38);
           if (atomic_fetch_add((atomic_ullong* volatile)(v15 + 8),
                                0xFFFFFFFFFFFFFFFFLL) == 0) {
             (*(void (**)(__int64))(*(_QWORD*)v15 + 16LL))(v15);
@@ -550,7 +551,7 @@ void ProcReaction_1430380(__int64 a1, int a2)
           }
         }
         else {
-          GameHr_14127e0(v14, (unsigned __int8*)&v38_.v38);
+          SceneCharacterAnimator_14127e0(v14, (unsigned __int8*)&v38_.v38);
         }
         if ((v38_.v38 & 1) != 0 && v38_.v40 != 0) {
           v24 = 128;
@@ -616,7 +617,7 @@ void ProcReaction_1430380(__int64 a1, int a2)
       if (v23 != 0) {
         atomic_fetch_add_explicit((atomic_ullong* volatile)(v23 + 8), 1u,
                                   memory_order_relaxed);
-        GameHr_14127e0(v22, (unsigned __int8*)&v38_.v38);
+        SceneCharacterAnimator_14127e0(v22, (unsigned __int8*)&v38_.v38);
         if (atomic_fetch_add((atomic_ullong* volatile)(v23 + 8),
                              0xFFFFFFFFFFFFFFFFLL) == 0) {
           (*(void (**)(__int64))(*(_QWORD*)v23 + 16LL))(v23);
@@ -624,7 +625,7 @@ void ProcReaction_1430380(__int64 a1, int a2)
         }
       }
       else {
-        GameHr_14127e0(v22, (unsigned __int8*)&v38_.v38);
+        SceneCharacterAnimator_14127e0(v22, (unsigned __int8*)&v38_.v38);
       }
       if ((v38_.v38 & 1) != 0 && v38_.v40 != 0) {
         v30 = 128;
@@ -824,7 +825,8 @@ void game_facility_anonymous_ProcReaction_142fb10(__int64 a1)
   }
   if (v2 != 0) {
     v6 = GameData_212bf68;
-    v7 = GameRoutine_651b90(*(_QWORD*)GameData_212bf68, 40, 16, 0);
+    v7 = fw_memory_HeapManager_Allocate_651b90(*(_QWORD*)GameData_212bf68, 40,
+                                               16, 0);
     *(_BYTE*)(v7 + 35) = 0;
     v13_.v13 = (__int64 (**)(void))0x29LL;
     v13_.v14 = 35;

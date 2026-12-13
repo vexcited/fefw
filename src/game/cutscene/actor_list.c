@@ -53,24 +53,24 @@ extern __int64* GameData_2131f68[9];
 extern __int64* GameData_2131f70[8];
 extern __int64* GameData_2131f78[7];
 extern __int64* GameData_2131f80[6];
-void __attribute__((noreturn)) GameRoutine_1812b70(void);
-void __attribute__((noreturn)) GameRoutine_1812b90(void);
-void __attribute__((noreturn)) GameRoutine_1812bd0(void);
-void __attribute__((noreturn)) GameRoutine_1812c10(void);
-void __attribute__((noreturn)) GameRoutine_1812c30(void);
-void __attribute__((noreturn)) GameRoutine_1812c50(void);
-void __attribute__((noreturn)) GameRoutine_1812c70(void);
-void __attribute__((noreturn)) GameRoutine_1812cb0(void);
-void __attribute__((noreturn)) GameRoutine_1812cf0(void);
-void __attribute__((noreturn)) GameRoutine_1812d10(void);
-void __attribute__((noreturn)) GameRoutine_1812d30(void);
-void __attribute__((noreturn)) GameRoutine_1812d50(void);
-void __attribute__((noreturn)) GameRoutine_1812d70(void);
-void __attribute__((noreturn)) GameRoutine_1812d90(void);
-void __attribute__((noreturn)) GameRoutine_1812db0(void);
-void __attribute__((noreturn)) GameRoutine_1812dd0(void);
-void __attribute__((noreturn)) GameRoutine_1812df0(void);
-void __attribute__((noreturn)) GameRoutine_1812e10(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_1812b70(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_1812b90(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_1812bd0(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_1812c10(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_1812c30(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_1812c50(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_1812c70(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_1812cb0(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_1812cf0(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_1812d10(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_1812d30(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_1812d50(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_1812d70(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_1812d90(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_1812db0(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_1812dd0(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_1812df0(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_1812e10(void);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64 game_cutscene_ActorList_SetupSorted_lambda0_Invoke(__int64 a1,
@@ -182,8 +182,8 @@ __int64 fw_memory_HeapManager_Allocate_alt1(__int64, __int64, __int64,
 __int64 std___1___shared_weak_count___release_weak_alt2(__int64);
 __int64 std___1___shared_weak_count_lock_alt2(__int64);
 void AnimCtrlModule_a78450_alt2(__int64*, _DWORD*);
-void __attribute__((noreturn)) GameRoutine_1812c30_alt1();
-void __attribute__((noreturn)) GameRoutine_60a210_alt1();
+void __attribute__((noreturn)) std_vector_throw_length_error_1812c30_alt1();
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1();
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64);
 
 void game_cutscene_ActorList_SetupSorted(__int64 a1, __int64 a2, __int64 a3)
@@ -1119,7 +1119,7 @@ LABEL_11:
   v15 = ((__int64)v7 - v13) >> 4;
   v16 = v15 + 1;
   if ((unsigned __int64)(v15 + 1) >> 60 != 0) {
-    GameRoutine_1812b70();
+    std_vector_throw_length_error_1812b70();
   }
   v17 = v9 - v13;
   if (v17 >> 3 > v16) {
@@ -1272,7 +1272,7 @@ LABEL_11:
   v15 = ((__int64)v7 - v13) >> 4;
   v16 = v15 + 1;
   if ((unsigned __int64)(v15 + 1) >> 60 != 0) {
-    GameRoutine_1812b90();
+    std_vector_throw_length_error_1812b90();
   }
   v17 = v9 - v13;
   if (v17 >> 3 > v16) {
@@ -1610,7 +1610,7 @@ LABEL_11:
   v15 = ((__int64)v7 - v13) >> 4;
   v16 = v15 + 1;
   if ((unsigned __int64)(v15 + 1) >> 60 != 0) {
-    GameRoutine_1812bd0();
+    std_vector_throw_length_error_1812bd0();
   }
   v17 = v8 - v13;
   v30 = v11;
@@ -1860,7 +1860,7 @@ LABEL_8:
     v16 = ((__int64)v11 - v14) >> 4;
     v17 = v16 + 1;
     if ((unsigned __int64)(v16 + 1) >> 60 != 0) {
-      GameRoutine_1812c10();
+      std_vector_throw_length_error_1812c10();
     }
     v18 = v12 - v14;
     if (v18 >> 3 > v17) {
@@ -2047,7 +2047,7 @@ LABEL_8:
     v16 = ((__int64)v11 - v14) >> 4;
     v17 = v16 + 1;
     if ((unsigned __int64)(v16 + 1) >> 60 != 0) {
-      GameRoutine_1812c30_alt1();
+      std_vector_throw_length_error_1812c30_alt1();
     }
     v18 = v12 - v14;
     if (v18 >> 3 > v17) {
@@ -2060,7 +2060,7 @@ LABEL_8:
       v19 = v17;
     }
     if (v19 >> 60 != 0) {
-      GameRoutine_60a210_alt1();
+      std_throw_bad_array_new_length_alt1();
     }
     v20 = fw_memory_g_heap_manager_ptr;
     v21 = fw_memory_HeapManager_Allocate_alt1(
@@ -2230,7 +2230,7 @@ LABEL_8:
     v16 = ((__int64)v11 - v14) >> 4;
     v17 = v16 + 1;
     if ((unsigned __int64)(v16 + 1) >> 60 != 0) {
-      GameRoutine_1812c50();
+      std_vector_throw_length_error_1812c50();
     }
     v18 = v12 - v14;
     if (v18 >> 3 > v17) {
@@ -2413,7 +2413,7 @@ LABEL_8:
     v16 = ((__int64)v11 - v14) >> 4;
     v17 = v16 + 1;
     if ((unsigned __int64)(v16 + 1) >> 60 != 0) {
-      GameRoutine_1812c70();
+      std_vector_throw_length_error_1812c70();
     }
     v18 = v12 - v14;
     if (v18 >> 3 > v17) {
@@ -2684,7 +2684,7 @@ LABEL_8:
     v16 = ((__int64)v11 - v14) >> 4;
     v17 = v16 + 1;
     if ((unsigned __int64)(v16 + 1) >> 60 != 0) {
-      GameRoutine_1812cb0();
+      std_vector_throw_length_error_1812cb0();
     }
     v18 = v12 - v14;
     if (v18 >> 3 > v17) {
@@ -2895,7 +2895,7 @@ LABEL_11:
   v15 = ((__int64)v7 - v13) >> 4;
   v16 = v15 + 1;
   if ((unsigned __int64)(v15 + 1) >> 60 != 0) {
-    GameRoutine_1812cf0();
+    std_vector_throw_length_error_1812cf0();
   }
   v17 = v9 - v13;
   if (v17 >> 3 > v16) {
@@ -3048,7 +3048,7 @@ LABEL_11:
   v15 = ((__int64)v7 - v13) >> 4;
   v16 = v15 + 1;
   if ((unsigned __int64)(v15 + 1) >> 60 != 0) {
-    GameRoutine_1812d10();
+    std_vector_throw_length_error_1812d10();
   }
   v17 = v9 - v13;
   if (v17 >> 3 > v16) {
@@ -3201,7 +3201,7 @@ LABEL_11:
   v15 = ((__int64)v7 - v13) >> 4;
   v16 = v15 + 1;
   if ((unsigned __int64)(v15 + 1) >> 60 != 0) {
-    GameRoutine_1812d30();
+    std_vector_throw_length_error_1812d30();
   }
   v17 = v9 - v13;
   if (v17 >> 3 > v16) {
@@ -3354,7 +3354,7 @@ LABEL_11:
   v15 = ((__int64)v7 - v13) >> 4;
   v16 = v15 + 1;
   if ((unsigned __int64)(v15 + 1) >> 60 != 0) {
-    GameRoutine_1812d50();
+    std_vector_throw_length_error_1812d50();
   }
   v17 = v9 - v13;
   if (v17 >> 3 > v16) {
@@ -3507,7 +3507,7 @@ LABEL_11:
   v15 = ((__int64)v7 - v13) >> 4;
   v16 = v15 + 1;
   if ((unsigned __int64)(v15 + 1) >> 60 != 0) {
-    GameRoutine_1812d70();
+    std_vector_throw_length_error_1812d70();
   }
   v17 = v8 - v13;
   v30 = v11;
@@ -3660,7 +3660,7 @@ LABEL_11:
   v15 = ((__int64)v7 - v13) >> 4;
   v16 = v15 + 1;
   if ((unsigned __int64)(v15 + 1) >> 60 != 0) {
-    GameRoutine_1812d90();
+    std_vector_throw_length_error_1812d90();
   }
   v17 = v8 - v13;
   v30 = v11;
@@ -3813,7 +3813,7 @@ LABEL_11:
   v15 = ((__int64)v7 - v13) >> 4;
   v16 = v15 + 1;
   if ((unsigned __int64)(v15 + 1) >> 60 != 0) {
-    GameRoutine_1812db0();
+    std_vector_throw_length_error_1812db0();
   }
   v17 = v8 - v13;
   v30 = v11;
@@ -3966,7 +3966,7 @@ LABEL_11:
   v15 = ((__int64)v7 - v13) >> 4;
   v16 = v15 + 1;
   if ((unsigned __int64)(v15 + 1) >> 60 != 0) {
-    GameRoutine_1812dd0();
+    std_vector_throw_length_error_1812dd0();
   }
   v17 = v8 - v13;
   v30 = v11;
@@ -4119,7 +4119,7 @@ LABEL_11:
   v15 = ((__int64)v7 - v13) >> 4;
   v16 = v15 + 1;
   if ((unsigned __int64)(v15 + 1) >> 60 != 0) {
-    GameRoutine_1812df0();
+    std_vector_throw_length_error_1812df0();
   }
   v17 = v8 - v13;
   v30 = v11;
@@ -4272,7 +4272,7 @@ LABEL_11:
   v15 = ((__int64)v7 - v13) >> 4;
   v16 = v15 + 1;
   if ((unsigned __int64)(v15 + 1) >> 60 != 0) {
-    GameRoutine_1812e10();
+    std_vector_throw_length_error_1812e10();
   }
   v17 = v8 - v13;
   v30 = v11;

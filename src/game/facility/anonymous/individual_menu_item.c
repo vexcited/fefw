@@ -55,7 +55,7 @@ __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 ui_LayoutAccessor_FindAlignment(__int64*, __int64);
 __int64 ui_LayoutAccessor_FindPane(__int64*, __int64);
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, __int64, char);
-char* GameRoutine_60a020(char*, const char*);
+char* fw_text_String_Assign_terminated_text(char*, const char*);
 extern __int64* GameData_212d670[3];
 extern __int64* GameData_212d678[2];
 extern __int64 ui_Manager_instance_;
@@ -649,7 +649,8 @@ void IndividualMenuItem_DrawText(__int64 a1)
           v18 = (char*)v21 + 1;
           switch (v15) {
           case 3u:
-            GameRoutine_60a020((char*)v21, "MID_IndividualMenu_ActualCombat");
+            fw_text_String_Assign_terminated_text(
+                (char*)v21, "MID_IndividualMenu_ActualCombat");
             if ((v21[0] & 1) != 0) {
               v18 = (char*)v21[2];
             }

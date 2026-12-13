@@ -36,8 +36,8 @@ _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj45EEEEE4swapB8nn210
 __attribute__((swiftcall)) void TheaterWatchArgs_13db060(PSEUDO_X8, __int64,
                                                          int);
 __int64 GameHr_1130770(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1958ed0_alt1(_QWORD,
-                                 _QWORD) __asm__("FacilitySceneBase_1958ed0");
+__int64 FacilitySceneBase_1958ed0_rt_alt1(_QWORD, _QWORD) __asm__(
+    "FacilitySceneBase_1958ed0");
 __int64 ProcInst_657a50(_QWORD, _QWORD);
 __int64 ProcOpening_142ea60(__int64);
 __int64 game_809dc0(_QWORD, _QWORD, float);
@@ -70,7 +70,7 @@ extern __int64 GameData_212c608[2];
 extern __int64 GameData_21ec7b8;
 extern __int64 game_ProcFadeView_instance_;
 extern int GameData_2241730;
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64 (***game_facility_anonymous_ProcImpression_PlayMobMotion(__int64 a1))();
 __n128 game_facility_anonymous_ProcImpression_PrepareCamera(__n128 result);
@@ -118,7 +118,7 @@ void game_facility_anonymous_ProcImpression_PlayMobMotion_closure_Invoke(
 extern __int64 (*ProcImpression_14320f0_ptr[])();
 extern __int64 (*ProcImpression_1432930_ptr[])();
 void FacilitySceneBase_1958ed0(__int64, __int64);
-void GameRoutine_658c00_alt1(__int64*) __asm__(
+void std_deque_dtor_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
     "EEED2B8nn210108Ev");
 void ProcImpression_DeletingDestructor_1432200(__int64 a1);
@@ -318,7 +318,7 @@ LABEL_27:
     do {
       if (v19_.v20 == nullptr) {
       LABEL_45:
-        GameRoutine_60a310_alt1();
+        std_throw_bad_function_call_alt1();
       }
       (*(void (**)(_QWORD*, __int64))(*v19_.v20 + 48LL))(
           v19_.v20, *(_QWORD*)(v13 + 168) + v15);
@@ -395,7 +395,7 @@ __int64 (***game_facility_anonymous_ProcImpression_PlayMobMotion(__int64 a1))()
   do {
     if (v13_.v15 == nullptr) {
     LABEL_17:
-      GameRoutine_60a310_alt1(),
+      std_throw_bad_function_call_alt1(),
           v3 = COERCE_AS(__typeof__(v3),
                          PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     }
@@ -1017,7 +1017,7 @@ LABEL_12:
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister(a1);
-  GameRoutine_658c00_alt1((__int64*)(a1 + 88));
+  std_deque_dtor_alt1((__int64*)(a1 + 88));
   v6 = 128;
   if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
     v6 = 56;
@@ -1052,7 +1052,7 @@ __int64 ProcImpression_14323b0(__int64 a1)
   long double* v7;
   long double v8;
 
-  result = GameRoutine_1958ed0_alt1(a1 + 208, a1);
+  result = FacilitySceneBase_1958ed0_rt_alt1(a1 + 208, a1);
   if (*(_BYTE*)(a1 + 220) == 1 && (*(_DWORD*)(a1 + 216) & 0x80000000) != 0) {
     v4 = game_ProcFadeView_instance_;
     if (game_ProcFadeView_instance_ != 0) {
@@ -1180,7 +1180,7 @@ LABEL_12:
     *((_WORD*)a1 - 36) &= ~0x100u;
   }
   game_ProcInst_Unregister(v2);
-  GameRoutine_658c00_alt1(a1 - 15);
+  std_deque_dtor_alt1(a1 - 15);
   v8 = 128;
   if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
     v8 = 56;
@@ -1231,7 +1231,7 @@ LABEL_12:
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister(a1);
-  GameRoutine_658c00_alt1((__int64*)(a1 + 88));
+  std_deque_dtor_alt1((__int64*)(a1 + 88));
   v6 = 128;
   if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
     v6 = 56;
@@ -1328,7 +1328,7 @@ LABEL_12:
     *((_WORD*)a1 - 36) &= ~0x100u;
   }
   game_ProcInst_Unregister(v2);
-  GameRoutine_658c00_alt1(a1 - 15);
+  std_deque_dtor_alt1(a1 - 15);
   v8 = 128;
   if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
     v8 = 56;

@@ -6,7 +6,7 @@ __attribute__((swiftcall)) void
     _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control9InfoTitleEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
         PSEUDO_X8, _QWORD, _QWORD);
 __int64 game_facility_FacilityMenu_SetSelectedNotUsedItem(_QWORD);
-__int64 GameRoutine_192c430(_QWORD, _QWORD);
+__int64 ProcThermaeThermaeMenu_192c430_rt(_QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(long double, double);
@@ -16,7 +16,8 @@ extern char GameData_1a9f09e;
 __int64 ProcThermaeThermaeMenu_Unknown84(__int64 a1);
 __int64 ProcThermaeThermaeMenu_Unknown88_alt1(__int64 a1) __asm__(
     "ProcThermaeThermaeMenu_Unknown88");
-__attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void LayoutAccessor_1560070_rt(PSEUDO_X8, _QWORD,
+                                                          _QWORD);
 __int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
 __int64 game_util_Format(const char*, ...);
 extern __int64* GameData_212dcd0;
@@ -30,7 +31,7 @@ _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn2101
     _QWORD* result, _QWORD*);
 __int64 GameHr_9db9e0(unsigned int, unsigned int);
 char* GameHr_67ed20(_QWORD*);
-char* GameRoutine_60a020(char*, const char*);
+char* fw_text_String_Assign_terminated_text(char*, const char*);
 extern __int64 (*GameData_2114398[])();
 extern __int64 (*GameData_2114498[])();
 extern __int64 (*game_sound_PlayDecideLightSe_ptr[6])();
@@ -39,10 +40,12 @@ extern __int64* GameData_212d2b8;
 void* game_97b2f0(__int64);
 void game_16ad210(__int64, __int64, char, __int64);
 unsigned __int8 ProcThermaeThermaeMenu_Unknown100_alt1(__int64 a1);
-__attribute__((swiftcall)) void
-GameRoutine_13fa520_alt1(PSEUDO_X8, __int64*, _QWORD*) __asm__(
-    "_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control9InfoTitleEEENSt3_"
-    "_18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE");
+__attribute__((swiftcall)) void std_weak_ptr_ui_LayoutAccessor_GetControl_alt1(
+    PSEUDO_X8, __int64*,
+    _QWORD*) __asm__("_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control9"
+                     "InfoTitleEEENSt3_"
+                     "_18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_"
+                     "traitsIcEEEE");
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __int64
@@ -65,13 +68,13 @@ __int64 ProcThermaeThermaeMenu_Unknown100(__int64 a1);
 extern __int64 GameData_212cc58_alt1[60];
 void game_16ad210_alt1(__int64, __int64, char, const char*);
 __int64 GameRoutine_13fa790_alt1(__int64, __int64, __int64, __int64, __int64);
-__int64 GameRoutine_60a020_alt1(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text_alt1(__int64, const char*);
 void* GameRoutine_67ed20_alt1(_QWORD*);
 
 __int64 ProcThermaeThermaeMenu_Unknown84(__int64 a1)
 {
-  GameRoutine_192c430(a1, 0);
-  GameRoutine_192c430(a1, 1);
+  ProcThermaeThermaeMenu_192c430_rt(a1, 0);
+  ProcThermaeThermaeMenu_192c430_rt(a1, 1);
   return game_facility_FacilityMenu_SetSelectedNotUsedItem(a1);
 }
 
@@ -100,7 +103,8 @@ void ProcThermaeThermaeMenu_Unknown88(__int64 a1)
       v5 = v3;
       v11[0] = "L_Info";
       v11[1] = 6;
-      GameRoutine_13fa520_alt1((void*)(&v12_.v12), (__int64*)(a1 + 848), v11);
+      std_weak_ptr_ui_LayoutAccessor_GetControl_alt1((void*)(&v12_.v12),
+                                                     (__int64*)(a1 + 848), v11);
       if (v12_.v13 != 0) {
         v6 = std___1___shared_weak_count_lock_alt1(v12_.v13);
         v7 = v12_.v12;
@@ -296,7 +300,7 @@ LABEL_34:
     if (v17 != 0) {
       v18 = *(const char**)(v17 + 32);
       if (v18 != nullptr) {
-        GameRoutine_60a020_alt1(v10 + 1496, v18);
+        fw_text_String_Assign_terminated_text_alt1(v10 + 1496, v18);
       }
       v19 = GameHr_9db9e0(0x15u, *(unsigned __int16*)(v17 + 68));
       v20 = *v6;

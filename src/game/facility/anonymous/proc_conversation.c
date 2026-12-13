@@ -42,7 +42,7 @@ __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
 extern __int64 (*ProcConversation_Destructor_14968a0_ptr[])();
 float GameHr_144f360(__int64);
 void FacilitySceneBase_1958ed0(__int64, __int64);
-void GameRoutine_658c00_alt1(__int64*) __asm__(
+void std_deque_dtor_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
     "EEED2B8nn210108Ev");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -53,7 +53,7 @@ void ProcConversation_Destructor_14968a0(__int64* a1);
 void ProcConversation_DeletingDestructor_14969d0(__int64* a1);
 __attribute__((swiftcall)) void game_facility_144f120(PSEUDO_X8, __int64,
                                                       __int64);
-__int64 GameHr_14127e0(__int64, unsigned __int8*);
+__int64 SceneCharacterAnimator_14127e0(__int64, unsigned __int8*);
 __int64 SceneManager_138e5e0(__int64);
 __int64 SceneManager_138e5e0_alt1(__int64, int) __asm__("SceneManager_138e5e0");
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -166,7 +166,7 @@ void game_facility_anonymous_ProcConversation_PlaySpecialTelop()
   if (v10 != 0) {
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v10 + 8), 1u,
                               memory_order_relaxed);
-    GameHr_14127e0(v9, (unsigned __int8*)v33_.v33);
+    SceneCharacterAnimator_14127e0(v9, (unsigned __int8*)v33_.v33);
     if (atomic_fetch_add((atomic_ullong* volatile)(v10 + 8),
                          0xFFFFFFFFFFFFFFFFLL) == 0) {
       (*(void (**)(__int64))(*(_QWORD*)v10 + 16LL))(v10);
@@ -177,7 +177,7 @@ void game_facility_anonymous_ProcConversation_PlaySpecialTelop()
     }
     goto LABEL_17;
   }
-  GameHr_14127e0(v9, (unsigned __int8*)v33_.v33);
+  SceneCharacterAnimator_14127e0(v9, (unsigned __int8*)v33_.v33);
   if ((v33_.v33[0] & 1) != 0) {
   LABEL_17:
     if (v33_.v34 != 0) {
@@ -237,7 +237,7 @@ LABEL_26:
   if (v20 != 0) {
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v20 + 8), 1u,
                               memory_order_relaxed);
-    GameHr_14127e0(v19, (unsigned __int8*)v33_.v33);
+    SceneCharacterAnimator_14127e0(v19, (unsigned __int8*)v33_.v33);
     if (atomic_fetch_add((atomic_ullong* volatile)(v20 + 8),
                          0xFFFFFFFFFFFFFFFFLL) == 0) {
       (*(void (**)(__int64))(*(_QWORD*)v20 + 16LL))(v20);
@@ -248,7 +248,7 @@ LABEL_26:
     }
     goto LABEL_42;
   }
-  GameHr_14127e0(v19, (unsigned __int8*)v33_.v33);
+  SceneCharacterAnimator_14127e0(v19, (unsigned __int8*)v33_.v33);
   if ((v33_.v33[0] & 1) != 0) {
   LABEL_42:
     if (v33_.v34 != 0) {
@@ -617,7 +617,7 @@ void ProcConversation_Destructor_1496620(__int64 a1)
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister_alt1(a1);
-  GameRoutine_658c00_alt1((__int64*)(a1 + 88));
+  std_deque_dtor_alt1((__int64*)(a1 + 88));
 }
 
 void ProcConversation_DeletingDestructor_1496750(__int64 a1)
@@ -662,7 +662,7 @@ void ProcConversation_DeletingDestructor_1496750(__int64 a1)
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister_alt1(a1);
-  GameRoutine_658c00_alt1((__int64*)(a1 + 88));
+  std_deque_dtor_alt1((__int64*)(a1 + 88));
   v9 = 128;
   if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
     v9 = 56;
@@ -709,7 +709,7 @@ void ProcConversation_Destructor_14968a0(__int64* a1)
     *((_WORD*)a1 - 8) &= ~0x100u;
   }
   game_ProcInst_Unregister_alt1(v3);
-  GameRoutine_658c00_alt1(a1 - 8);
+  std_deque_dtor_alt1(a1 - 8);
 }
 
 void ProcConversation_DeletingDestructor_14969d0(__int64* a1)
@@ -751,7 +751,7 @@ void ProcConversation_DeletingDestructor_14969d0(__int64* a1)
     *((_WORD*)a1 - 8) &= ~0x100u;
   }
   game_ProcInst_Unregister_alt1(v3);
-  GameRoutine_658c00_alt1(a1 - 8);
+  std_deque_dtor_alt1(a1 - 8);
   v8 = 128;
   if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
     v8 = 56;

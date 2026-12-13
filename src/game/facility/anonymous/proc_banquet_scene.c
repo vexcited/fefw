@@ -5,7 +5,7 @@
 __int64 SceneManager_138a5a0(_QWORD);
 __int64 GameHr_14869b0(_QWORD);
 __int64 GameHr_1487cc0(_QWORD, _QWORD);
-__int64 GameRoutine_1958ed0(_QWORD, _QWORD);
+__int64 FacilitySceneBase_1958ed0_rt(_QWORD, _QWORD);
 __int64
     _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
         _QWORD);
@@ -45,7 +45,8 @@ ProcBanquetScene_194ec50_alt1(__int64 a1) __asm__("ProcBanquetScene_194ec50");
 _BYTE* ProcInst_657a50_alt1(__int64, char) __asm__("ProcInst_657a50");
 __int64 game_809dc0_alt1(__int64, _QWORD*, float) __asm__("game_809dc0");
 void GameRoutine_1487cc0_alt1(__int64, __int64) __asm__("GameHr_1487cc0");
-void GameRoutine_1958ed0_alt1(__int64, __int64) __asm__("GameRoutine_1958ed0");
+void FacilitySceneBase_1958ed0_rt_alt1(__int64, __int64) __asm__(
+    "FacilitySceneBase_1958ed0_rt");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void ProcBanquetScene_194ec50(__int64 a1);
@@ -87,7 +88,7 @@ __int64
 game_facility_ReleaseGroups_alt1() __asm__("game_facility_ReleaseGroups");
 extern __int64 (*game_facility_194f1d0_ptr[])();
 void FacilitySceneBase_1958ed0(__int64, __int64);
-void GameRoutine_658c00_alt1(__int64*) __asm__(
+void std_deque_dtor_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
     "EEED2B8nn210108Ev");
 void ProcBanquetScene_Destructor(__int64 a1);
@@ -510,7 +511,7 @@ void ProcBanquetScene_Destructor(__int64 a1)
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister_alt1(a1);
-  GameRoutine_658c00_alt1((__int64*)(a1 + 88));
+  std_deque_dtor_alt1((__int64*)(a1 + 88));
 }
 
 void ProcBanquetScene_DeletingDestructor(__int64 a1)
@@ -566,7 +567,7 @@ void ProcBanquetScene_DeletingDestructor(__int64 a1)
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister_alt1(a1);
-  GameRoutine_658c00_alt1((__int64*)(a1 + 88));
+  std_deque_dtor_alt1((__int64*)(a1 + 88));
   v11 = 128;
   if (*(_QWORD*)(*(_QWORD*)v5 + 200LL) == 0) {
     v11 = 56;
@@ -602,7 +603,7 @@ void ProcBanquetScene_194ec50(__int64 a1)
   __n128 v7;
 
   v2 = COERCE_AS(__typeof__(v2), PSEUDO_REGISTER(__n128, "v0", "=w"));
-  GameRoutine_1958ed0_alt1(a1 + 152, a1),
+  FacilitySceneBase_1958ed0_rt_alt1(a1 + 152, a1),
       v2 = COERCE_AS(__typeof__(v2), PSEUDO_REGISTER(__n128, "v0", "=w"));
   if (*(_BYTE*)(a1 + 164) == 1 && (*(_DWORD*)(a1 + 160) & 0x80000000) != 0) {
     v3 = game_ProcFadeView_instance_;
@@ -721,7 +722,7 @@ void ProcBanquetScene_Destructor_194eee0(_QWORD* a1)
     *((_WORD*)a1 - 8) &= ~0x100u;
   }
   game_ProcInst_Unregister_alt1(v2);
-  GameRoutine_658c00_alt1(a1 - 8);
+  std_deque_dtor_alt1(a1 - 8);
 }
 
 void ProcBanquetScene_Unknown2()

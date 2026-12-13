@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 _ZnwmRKSt9nothrow_t_plt(_QWORD, _QWORD);
-__int64 GameRoutine_6bde00(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 DisposFile_6bde00_rt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_HashString(_QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
@@ -19,7 +19,7 @@ extern __int64 GameData_21ca248;
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_6bddd0(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 __int64 DisposFile_6bbce0(__int64 result, __int64 a2);
 __int64 DisposFile_Unknown5_alt1() __asm__("DisposFile_Unknown5");
 __int64 DisposFile_6bc0a0();
@@ -38,10 +38,10 @@ extern __int64* GameData_212ce58;
 extern __int64 GameData_21ca000;
 extern int GameData_21ca238;
 extern int GameData_21ca25c;
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_6bddd0_alt1() __asm__("GameRoutine_6bddd0");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void DisposFile_Unknown4();
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -468,7 +468,7 @@ void DisposFile_Unknown4()
     }
     else {
       if (v36 < 0) {
-        GameRoutine_6bddd0_alt1();
+        std_vector_throw_length_error_alt1();
       }
       v37 = v13;
       v38 = v14;
@@ -640,7 +640,7 @@ void DisposFile_Unknown4()
       }
     }
     if (v58 >> 61 != 0) {
-      GameRoutine_60a210_alt1();
+      std_throw_bad_array_new_length_alt1();
     }
     v64 = fw_memory_HeapManager_Allocate_alt1(*v15, 8 * v58, 16, 0);
     v65 = GameData_21ca218;
@@ -841,7 +841,7 @@ __int64 DisposFile_6bbce0(__int64 result, __int64 a2)
           v11 = (__int64)v6 - *v3;
           v12 = (v11 >> 3) + 1;
           if (v12 >> 61 != 0) {
-            GameRoutine_6bddd0();
+            std_vector_throw_length_error();
           }
           v13 = v9 - v10;
           if (v13 >> 2 > v12) {
@@ -887,7 +887,7 @@ __int64 DisposFile_6bbce0(__int64 result, __int64 a2)
     v21 = v20 >> 3;
     if (v20 >> 3 < 129) {
       v25 = 0;
-      return GameRoutine_6bde00(v19, v6, v21, 0, v25);
+      return DisposFile_6bde00_rt(v19, v6, v21, 0, v25);
     }
     else {
       v22 = v20 >> 3;
@@ -901,11 +901,11 @@ __int64 DisposFile_6bbce0(__int64 result, __int64 a2)
         v26 = v22 > 1;
         v22 >>= 1;
         if (!v26) {
-          return GameRoutine_6bde00(v19, v6, v21, 0, v25);
+          return DisposFile_6bde00_rt(v19, v6, v21, 0, v25);
         }
       }
       v27 = v24;
-      GameRoutine_6bde00(v19, v6, v21, v24, v22);
+      DisposFile_6bde00_rt(v19, v6, v21, v24, v22);
       v28 = 128;
       if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
         v28 = 56;

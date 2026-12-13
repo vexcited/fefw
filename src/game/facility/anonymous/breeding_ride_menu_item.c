@@ -29,7 +29,7 @@ __int64 game_facility_anonymous_BreedingRideMenuItem_ACall_closure0_Invoke(
     __int64 result);
 __int64* GameRoutine_1953c40_alt1(__int64) __asm__("GameHr_1953c40");
 __int64 GameRoutine_1954030_alt1(__int64, __int64) __asm__("GameHr_1954030");
-void GameRoutine_6e3b50_alt1(__int64, _QWORD*) __asm__(
+void std_tree_destroy_alt1(__int64, _QWORD*) __asm__(
     "_ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_"
     "4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_"
     "nodeIS2_PvEE");
@@ -148,7 +148,7 @@ void game_facility_anonymous_BreedingRideMenuItem_ACall_closure_Invoke(
   else {
     LOWORD(v5_.v12) = 0;
   }
-  GameRoutine_6e3b50_alt1((__int64)&v5_.v9, v5_.v10);
+  std_tree_destroy_alt1((__int64)&v5_.v9, v5_.v10);
   v5_.v10 = nullptr;
   v5_.v11 = 0;
   v5_.v9 = &v5_.v10;
@@ -167,7 +167,7 @@ void game_facility_anonymous_BreedingRideMenuItem_ACall_closure_Invoke(
   else {
     v3 = nullptr;
   }
-  GameRoutine_6e3b50_alt1((__int64)&v5_.v9, v3);
+  std_tree_destroy_alt1((__int64)&v5_.v9, v3);
 }
 
 __int64 game_facility_anonymous_BreedingRideMenuItem_ACall_closure0_Invoke(

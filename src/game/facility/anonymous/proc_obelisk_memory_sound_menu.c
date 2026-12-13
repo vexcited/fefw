@@ -8,14 +8,14 @@ struct PseudoSret {
 };
 __int64 LayoutAccessor_155e830(_QWORD, _QWORD);
 __int64 LayoutAccessor_1562f00(_QWORD, _QWORD);
-__int64 GameRoutine_1563030(_QWORD, _QWORD, _QWORD);
+__int64 LayoutAccessor_1563030_rt(_QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_15638b0(_QWORD, _QWORD, _QWORD);
 __int64 ui_1567590(_QWORD, _QWORD);
-__int64 GameRoutine_16abc40(_QWORD);
+__int64 ProcObeliskMemorySoundMenu_16abc40_rt(_QWORD);
 __int64 BasicMenu_16df7a0(_QWORD);
 __int64 GameHr_16e3a80(__int64 result, __int64* a2, __int64 a3, __int64 a4,
                        char a5);
-__int64 GameRoutine_60a020(_QWORD, _QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 __int64 GameHr_811a70(_QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -41,7 +41,7 @@ extern char game_facility_g_memory_sound_playing;
 extern int GameData_21d87ec;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_874520(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 __int64 ProcObeliskMemorySoundMenu_Unknown2(__int64 a1);
 __int64 ProcObeliskMemorySoundMenu_Unknown88(__int64 a1);
 __int64 ProcObeliskMemorySoundMenu_Unknown94(__int64 a1);
@@ -50,7 +50,7 @@ __int64 ProcObeliskMemorySoundMenu_Unknown101(__int64 a1);
 __int64 ProcObeliskMemorySoundMenu_Unknown129(__int64 a1);
 __int64 ProcObeliskMemorySoundMenu_Unknown135(__int64 a1, __int64 a2);
 __int64 ProcObeliskMemorySoundMenu_Unknown143(__int64 a1, __int64* a2);
-__int64 GameRoutine_16ac260(_QWORD, _QWORD, _QWORD);
+__int64 ProcObeliskMemorySoundMenu_16ac260_rt(_QWORD, _QWORD, _QWORD);
 __int64 ProcObeliskMemorySoundMenu_Unknown7(__int64 a1, unsigned int a2);
 __int64 ProcObeliskMemorySoundMenu_Unknown8(__int64 a1, unsigned int a2);
 bool game_facility_anonymous_ProcObeliskMemorySoundMenu_SortAndFilter_closure_Invoke(
@@ -64,7 +64,7 @@ __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                double, float);
 __int64 ControlCreator_13633c0(_QWORD);
 __int64 _ZN3snd3fnd10WeakHandleaSERKS1_(_QWORD, _QWORD);
-__int64 GameRoutine_1567590_alt1(__int64 result, char) __asm__("ui_1567590");
+__int64 ui_1567590_rt_alt1(__int64 result, char) __asm__("ui_1567590");
 __int64 ui_text_190a0c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_811b80();
 __int64 GameHr_811c50();
@@ -137,8 +137,8 @@ __int64
     _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj5EEEEE4swapB8nn210108ERS7_(
         _QWORD, _QWORD);
 __int64 GameHr_8118f0(_QWORD);
-__int64 GameRoutine_a4dbe0_alt1(_QWORD, _QWORD, _QWORD,
-                                _QWORD) __asm__("task_a4dbe0");
+__int64 task_a4dbe0_rt_alt1(_QWORD, _QWORD, _QWORD,
+                            _QWORD) __asm__("task_a4dbe0");
 __int64 LayoutAccessor_1562060_alt1(_QWORD, _QWORD,
                                     _QWORD) __asm__("LayoutAccessor_1562060");
 __int64 LayoutAccessor_1562680_alt1(_QWORD, _QWORD,
@@ -163,9 +163,8 @@ LayoutAccessor_1560070_alt2(PSEUDO_X8, __int64*,
 __int64
 ControlCreator_13633c0_alt1(__int64 result) __asm__("ControlCreator_13633c0");
 __int64 GameHr_1562680(__int64 result, const char*, float);
-__int64
-GameRoutine_112180_alt1(__int64,
-                        __int64) __asm__("_ZN3snd3fnd10WeakHandleaSERKS1_");
+__int64 snd_fnd_WeakHandle_op_assign_alt1(__int64, __int64) __asm__(
+    "_ZN3snd3fnd10WeakHandleaSERKS1_");
 __int64
 LayoutAccessor_1562cf0_alt1(__int64 result,
                             const char*) __asm__("LayoutAccessor_1562cf0");
@@ -183,8 +182,8 @@ __int64
 ui_LayoutAccessor_FindPane_alt1(__int64*,
                                 __int64) __asm__("ui_LayoutAccessor_FindPane");
 const char* Pane_58fac0_alt1(__int64, const char*) __asm__("Pane_58fac0");
-void GameRoutine_190a0c0_alt1(float*, __int64, float*, _QWORD*,
-                              __int64) __asm__("ui_text_190a0c0");
+void ui_text_190a0c0_rt_alt1(float*, __int64, float*, _QWORD*,
+                             __int64) __asm__("ui_text_190a0c0");
 __int64 ProcObeliskMemorySoundMenu_Unknown84(__int64 a1);
 void BasicMenuCursor_16e0c00_alt1(_QWORD*,
                                   __int64) __asm__("BasicMenuCursor_16e0c00");
@@ -206,7 +205,7 @@ __int64 ProcObeliskMemorySoundMenu_Unknown2(__int64 a1)
   if (v3 == 2) {
     result = snd_BGM_isActive_dc740(result);
     if ((result & 1) == 0) {
-      return GameRoutine_16abc40(a1);
+      return ProcObeliskMemorySoundMenu_16abc40_rt(a1);
     }
   }
   else if (v3 == 1) {
@@ -572,8 +571,8 @@ LABEL_61:
     v43 = v42;
     v44 = (_QWORD*)ui_LayoutAccessor_FindTextBox_alt1(v1, (__int64)"T_Change");
     if (v44 != nullptr) {
-      GameRoutine_190a0c0_alt1((float*)&v61_.v61, (__int64)v64, &v63, v44,
-                               v44[27]);
+      ui_text_190a0c0_rt_alt1((float*)&v61_.v61, (__int64)v64, &v63, v44,
+                              v44[27]);
       v45 = v64[0];
       v46 = v64[1];
     }
@@ -868,8 +867,8 @@ LABEL_9:
           v35_.v35[3] = 0xFFFF0006FFFF0005LL;
           v35_.v49 = 8;
           v35_.v36 = (_QWORD*)0xFFFF0008FFFF0007LL;
-          v29 = GameRoutine_a4dbe0_alt1(v28, "MID_MemorySoundMenu_BattleOff", 0,
-                                        v35_.v35);
+          v29 = task_a4dbe0_rt_alt1(v28, "MID_MemorySoundMenu_BattleOff", 0,
+                                    v35_.v35);
           if (v29 != 0) {
             v30 = v29;
             v31 = ui_LayoutAccessor_FindTextBox(a1 + 848, "L_Base/T_Txt");
@@ -927,7 +926,7 @@ __int64 ProcObeliskMemorySoundMenu_Unknown101(__int64 a1)
 {
   __int64 result;
 
-  if ((GameRoutine_16abc40(a1) & 1) != 0) {
+  if ((ProcObeliskMemorySoundMenu_16abc40_rt(a1) & 1) != 0) {
     return 13;
   }
   result = *(_QWORD*)(a1 + 336);
@@ -1128,7 +1127,7 @@ __int64 ProcObeliskMemorySoundMenu_Unknown135(__int64 a1, __int64 a2)
   else {
     v7 = &GameData_1a9f09e;
   }
-  GameRoutine_60a020(a1 + 1064, v7);
+  fw_text_String_Assign_terminated_text(a1 + 1064, v7);
   snd_Fade_Fade_10c910(v13, 250);
   (*(void (**)(_QWORD, _BYTE*, _QWORD))(**(_QWORD**)(*v4 + 8) + 48LL))(
       *(_QWORD*)(*v4 + 8), v13, 0);
@@ -1139,7 +1138,7 @@ __int64 ProcObeliskMemorySoundMenu_Unknown135(__int64 a1, __int64 a2)
   GameHr_1562680(a1 + 848, "Info_Out", 1.0);
   LayoutAccessor_15638b0(a1 + 848, "Info_Out", 0);
   LayoutAccessor_1562f00(a1 + 848, "Info_Out");
-  GameRoutine_1563030(a1 + 848, "Info_Out", 0);
+  LayoutAccessor_1563030_rt(a1 + 848, "Info_Out", 0);
   v8 = *(_QWORD*)(a1 + 336);
   if (v8 != 0 && (v9 = __dynamic_cast(v8, GameData_212e008[0],
                                       &GameData_2089750, 0)) != 0) {
@@ -1270,7 +1269,7 @@ __int64 ProcObeliskMemorySoundMenu_Unknown143(__int64 a1, __int64* a2)
   v24 = 1 - 0x3333333333333333LL * (v23 >> 3);
   if (v24 > 0x666666666666666LL) {
   LABEL_34:
-    GameRoutine_874520(result);
+    std_vector_throw_length_error(result);
   }
   v25 = 0xCCCCCCCCCCCCCCCDLL * ((__int64)(v20 - v22) >> 3);
   if (2 * v25 > v24) {
@@ -1350,7 +1349,7 @@ __int64 ProcObeliskMemorySoundMenu_Unknown146()
     snd_Fade_Destroy_Fade_alt1(v4),
         result = COERCE_AS(__typeof__(result),
                            PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
-    return GameRoutine_112180_alt1((__int64)&v1_.v1, (__int64)v3);
+    return snd_fnd_WeakHandle_op_assign_alt1((__int64)&v1_.v1, (__int64)v3);
   }
   return result;
 }
@@ -1381,7 +1380,7 @@ __int64 ProcObeliskMemorySoundMenu_Unknown147()
     snd_Fade_Destroy_Fade_alt1(v4),
         result = COERCE_AS(__typeof__(result),
                            PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
-    return GameRoutine_112180_alt1((__int64)&v1_.v1, (__int64)v3);
+    return snd_fnd_WeakHandle_op_assign_alt1((__int64)&v1_.v1, (__int64)v3);
   }
   return result;
 }
@@ -1412,19 +1411,19 @@ __int64 ProcObeliskMemorySoundMenu_Unknown148()
     snd_Fade_Destroy_Fade_alt1(v4),
         result = COERCE_AS(__typeof__(result),
                            PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
-    return GameRoutine_112180_alt1((__int64)&v1_.v1, (__int64)v3);
+    return snd_fnd_WeakHandle_op_assign_alt1((__int64)&v1_.v1, (__int64)v3);
   }
   return result;
 }
 
 __int64 ProcObeliskMemorySoundMenu_Unknown7(__int64 a1, unsigned int a2)
 {
-  return GameRoutine_16ac260(a1 - 176, 1, a2);
+  return ProcObeliskMemorySoundMenu_16ac260_rt(a1 - 176, 1, a2);
 }
 
 __int64 ProcObeliskMemorySoundMenu_Unknown8(__int64 a1, unsigned int a2)
 {
-  return GameRoutine_16ac260(a1 - 176, 0, a2);
+  return ProcObeliskMemorySoundMenu_16ac260_rt(a1 - 176, 0, a2);
 }
 
 __int64 ProcObeliskMemorySoundMenu_Unknown18()
@@ -1453,7 +1452,7 @@ __int64 ProcObeliskMemorySoundMenu_Unknown18()
     snd_Fade_Destroy_Fade_alt1(v4),
         result = COERCE_AS(__typeof__(result),
                            PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
-    return GameRoutine_112180_alt1((__int64)&v1_.v1, (__int64)v3);
+    return snd_fnd_WeakHandle_op_assign_alt1((__int64)&v1_.v1, (__int64)v3);
   }
   return result;
 }
@@ -1484,7 +1483,7 @@ __int64 ProcObeliskMemorySoundMenu_Unknown21()
     snd_Fade_Destroy_Fade_alt1(v4),
         result = COERCE_AS(__typeof__(result),
                            PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
-    return GameRoutine_112180_alt1((__int64)&v1_.v1, (__int64)v3);
+    return snd_fnd_WeakHandle_op_assign_alt1((__int64)&v1_.v1, (__int64)v3);
   }
   return result;
 }
@@ -1515,7 +1514,7 @@ __int64 ProcObeliskMemorySoundMenu_Unknown22()
     snd_Fade_Destroy_Fade_alt1(v4),
         result = COERCE_AS(__typeof__(result),
                            PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
-    return GameRoutine_112180_alt1((__int64)&v1_.v1, (__int64)v3);
+    return snd_fnd_WeakHandle_op_assign_alt1((__int64)&v1_.v1, (__int64)v3);
   }
   return result;
 }
@@ -1571,8 +1570,8 @@ bool ProcObeliskMemorySoundMenu_16abc40(__int64 a1)
       v10 = 1;
       v9 = 1;
     }
-    GameRoutine_1567590_alt1((__int64)"Play", v9 & 1);
-    GameRoutine_1567590_alt1((__int64)"Stop", v10);
+    ui_1567590_rt_alt1((__int64)"Play", v9 & 1);
+    ui_1567590_rt_alt1((__int64)"Stop", v10);
   }
   return v1 != 0;
 }

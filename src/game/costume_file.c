@@ -30,7 +30,7 @@ extern __int64 fw_memory_g_heap_manager;
 extern __int64 game_GameModeData_instance_;
 extern int GameData_21f9300;
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_a008f0();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 __attribute__((swiftcall)) void CostumeFile_9fea70(PSEUDO_X8 x8_,
                                                    __int64 result, __int64 a2);
 void CostumeFile_Unknown4();
@@ -906,7 +906,7 @@ LABEL_119:
       v88 = v87 + 1;
       if ((unsigned __int64)(v87 + 1) >> 61 != 0) {
       LABEL_184:
-        GameRoutine_a008f0();
+        std_vector_throw_length_error();
       }
       v89 = v83 - v85;
       if (v89 >> 2 > v88) {

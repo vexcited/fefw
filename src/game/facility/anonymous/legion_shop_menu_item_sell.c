@@ -51,10 +51,9 @@ _QWORD* game_menu_16f60e0(__int64, __int64, int, __int64, __int64);
 _QWORD* game_menu_16f64c0(__int64, const char*, int, __int64, __int64);
 _QWORD* game_menu_16f69a0(__int64, __int64, int, __int64, __int64);
 __int64* game_UnitPool_Get_alt1(_BYTE*) __asm__("game_UnitPool_Get");
-__int64
-GameRoutine_930b90_alt1(__int64,
-                        __int64) __asm__("_ZN4game4Unit9VariablesaSERKS1_");
-void GameRoutine_6e3b50_alt1(__int64, _QWORD*) __asm__(
+__int64 game_Unit_Variables_op_assign_alt1(__int64, __int64) __asm__(
+    "_ZN4game4Unit9VariablesaSERKS1_");
+void std_tree_destroy_alt1(__int64, _QWORD*) __asm__(
     "_ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_"
     "4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_"
     "nodeIS2_PvEE");
@@ -431,7 +430,8 @@ LABEL_26:
   v29_.v37 = nullptr;
   v29_.v32 = &v29_.v33;
   v29_.v33 = nullptr;
-  GameRoutine_930b90_alt1((__int64)&v29_.v30, (__int64)GameData_212c8b0[0]),
+  game_Unit_Variables_op_assign_alt1((__int64)&v29_.v30,
+                                     (__int64)GameData_212c8b0[0]),
       v14 = COERCE_AS(__typeof__(v14),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   v29_.v38 = 0;
@@ -449,7 +449,7 @@ LABEL_26:
   else {
     LOWORD(v29_.v35) = 0;
   }
-  GameRoutine_6e3b50_alt1((__int64)&v29_.v32, v29_.v33),
+  std_tree_destroy_alt1((__int64)&v29_.v32, v29_.v33),
       v14 = COERCE_AS(__typeof__(v14),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   v29_.v33 = nullptr;
@@ -472,7 +472,7 @@ LABEL_26:
   else {
     v27 = nullptr;
   }
-  GameRoutine_6e3b50_alt1((__int64)&v29_.v32, v27),
+  std_tree_destroy_alt1((__int64)&v29_.v32, v27),
       v14 = COERCE_AS(__typeof__(v14),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   return 12;

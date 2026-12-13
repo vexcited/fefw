@@ -21,15 +21,15 @@ __int64 game_ProcInst_Unregister_alt1(__int64 result) __asm__(
     "game_ProcInst_Unregister");
 __int64
 game_facility_ReleaseGroups_alt1() __asm__("game_facility_ReleaseGroups");
-__n128 GameRoutine_658c00_alt1(_QWORD*) __asm__(
+__n128 std_deque_dtor_alt1(_QWORD*) __asm__(
     "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
     "EEED2B8nn210108Ev");
 extern __int64 (*game_ProcInst_vtable[])();
 extern __int64 (*game_facility_FacilitySceneBase_vtable[])();
 extern __int64 GameData_21f4000;
 extern int GameData_2241730;
-void GameRoutine_1958ed0_alt1(__int64,
-                              __int64) __asm__("FacilitySceneBase_1958ed0");
+void FacilitySceneBase_1958ed0_rt_alt1(__int64, __int64) __asm__(
+    "FacilitySceneBase_1958ed0");
 __n128 ProcSortiePlanVolunteerScene_Destructor_1467650(__int64 a1);
 __int64 game_telop_1773410(__int64, __int64);
 __int64 game_facility_anonymous_1467620(__int64 a1);
@@ -51,7 +51,7 @@ __n128 ProcSortiePlanVolunteerScene_Destructor_1467650(__int64 a1)
   *(_QWORD*)(a1 + 152) = GameData_212dd18[0] + 192;
   v3 = (_QWORD*)(a1 + 152);
   *(_QWORD*)a1 = v2;
-  GameRoutine_1958ed0_alt1(a1 + 152, a1);
+  FacilitySceneBase_1958ed0_rt_alt1(a1 + 152, a1);
   *v3 = game_facility_FacilitySceneBase_vtable;
   if (GameData_21f4000 != 0 && GameData_2241730-- <= 1) {
     (*(void (**)(__int64))(*(_QWORD*)GameData_21f4000 + 24LL))(
@@ -68,7 +68,7 @@ __n128 ProcSortiePlanVolunteerScene_Destructor_1467650(__int64 a1)
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister_alt1(a1);
-  return GameRoutine_658c00_alt1((_QWORD*)(a1 + 88));
+  return std_deque_dtor_alt1((_QWORD*)(a1 + 88));
 }
 
 __int64 ProcSortiePlanVolunteerScene_Destructor(__int64* a1)

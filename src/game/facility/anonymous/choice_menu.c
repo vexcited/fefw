@@ -2,8 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_1114ca0(_QWORD* result);
-__attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
+_QWORD*
+game_facility_anonymous_ChoiceMenu_CheckFirstSelect_1114ca0(_QWORD* result);
+__attribute__((swiftcall)) void LayoutAccessor_1560070_rt(PSEUDO_X8, _QWORD,
+                                                          _QWORD);
 __int64 LayoutAccessor_155e830(_QWORD, _QWORD);
 __int64 game_159e2c0(_QWORD, _QWORD);
 __int64 BasicMenu_16df7a0(__int64);
@@ -67,7 +69,7 @@ __int64 std___1___shared_weak_count_lock(__int64);
 bool LayoutAccessor_1563380(__int64*, __int64, char);
 extern __int64 (*GameData_200f760[])();
 extern __int64 as_g_base_frame_counter;
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64 game_facility_anonymous_ChoiceMenu_SetSelectedWorstItem(__int64 a1);
 
@@ -224,7 +226,7 @@ __int64 game_facility_anonymous_ChoiceMenu_SetSelectedWorstItem(__int64 a1)
       }
       v27[0] = v17;
       if (v28_.v30 == nullptr) {
-        GameRoutine_60a310_alt1();
+        std_throw_bad_function_call_alt1();
       }
       if ((((__int64 (*)(__int64 (***)(void), _QWORD*))(*v28_.v30)[6])(v28_.v30,
                                                                        v27) &
@@ -673,7 +675,8 @@ __int64 ChoiceMenu_Unknown136(__int64 a1, int a2, char a3)
       v9 = *v5;
       if (v4 != *v5) {
       LABEL_23:
-        GameRoutine_1114ca0((_QWORD*)a1);
+        game_facility_anonymous_ChoiceMenu_CheckFirstSelect_1114ca0(
+            (_QWORD*)a1);
         v11 = *(_QWORD*)(a1 + 336);
         if (v11 != v9) {
           if (v11 != 0) {
@@ -756,7 +759,8 @@ __int64 ChoiceMenu_Unknown137(__int64 a1, int a2, char a3)
           return 0;
         }
       LABEL_20:
-        GameRoutine_1114ca0((_QWORD*)a1);
+        game_facility_anonymous_ChoiceMenu_CheckFirstSelect_1114ca0(
+            (_QWORD*)a1);
         v10 = *(_QWORD*)(a1 + 336);
         if (v10 != v8) {
           if (v10 != 0) {

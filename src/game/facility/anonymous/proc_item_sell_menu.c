@@ -13,7 +13,7 @@ __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_874520(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 __int64 ProcItemSellMenu_Destructor(__int64 a1);
 __int64 ProcItemSellMenu_DeletingDestructor(__int64 a1);
 __int64 ProcItemSellMenu_Unknown154_alt1(_QWORD* a1, __int64 a2) __asm__(
@@ -58,7 +58,7 @@ __int64 GameRoutine_1873720_alt1(__int64, __int64,
                                  char) __asm__("GameHr_1873720");
 __int64 game_menu_BasicMenu_Unknown16defa0_alt1(float*) __asm__(
     "game_menu_BasicMenu_Unknown16defa0");
-void GameRoutine_1566440_alt1(__int64, char) __asm__("ui_1566440");
+void ui_1566440_rt_alt1(__int64, char) __asm__("ui_1566440");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void ProcItemSellMenu_Unknown154(__int64 a1, __int64 a2, char a3);
@@ -482,7 +482,7 @@ void ProcItemSellMenu_Unknown154(__int64 a1, __int64 a2, char a3)
   else {
     v5 = &v7_.v7;
   }
-  GameRoutine_1566440_alt1((__int64)v5, 0);
+  ui_1566440_rt_alt1((__int64)v5, 0);
   if (v7_.v7 != 0) {
     v7_.v8 = v7_.v7;
     v6 = 128;
@@ -518,7 +518,7 @@ __int64 ProcItemSellMenu_Unknown160(__int64 a1, __int64* a2)
     v7 = v2 - *a2;
     v8 = 1 - 0x3333333333333333LL * (v7 >> 3);
     if (v8 > 0x666666666666666LL) {
-      GameRoutine_874520(a1);
+      std_vector_throw_length_error(a1);
     }
     v9 = fw_memory_g_heap_manager_ptr;
     v10 = 0xCCCCCCCCCCCCCCCDLL * ((__int64)(v3 - v6) >> 3);

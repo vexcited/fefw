@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1196740(_QWORD);
+__int64 ScriptBase_1196740_rt(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 (*game_evt_ScriptBase_vtable)();
 extern __int64 fw_memory_g_heap_manager_ptr;
@@ -21,7 +21,7 @@ __int64 ScriptBase_Destructor(_QWORD* a1)
   __int64 v8;
 
   *a1 = &game_evt_ScriptBase_vtable;
-  result = GameRoutine_1196740(a1 + 4);
+  result = ScriptBase_1196740_rt(a1 + 4);
   v4 = (char*)a1[5];
   v3 = (char*)a1[6];
   v5 = fw_memory_g_heap_manager_ptr;

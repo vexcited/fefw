@@ -21,7 +21,8 @@ __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212c878[6];
-unsigned __int16* GameRoutine_16bfbb0(__int64, int, unsigned __int8*);
+unsigned __int16* ProcStableBreedingFoodMenu_16bfbb0_rt(__int64, int,
+                                                        unsigned __int8*);
 __int64
 game_facility_anonymous_ProcStableBreedingFoodMenu_AddItemList_closure_Invoke(
     __int64 a1, int* a2);
@@ -74,7 +75,7 @@ __int64 nn_os_LockMutex_alt1(__int64) __asm__("nn_os_LockMutex");
 __int64 nn_os_UnlockMutex_alt1(__int64) __asm__("nn_os_UnlockMutex");
 void BasicMenuCursor_16e0c00_alt2(_QWORD*,
                                   __int64) __asm__("BasicMenuCursor_16e0c00");
-void GameRoutine_6e3b50_alt1(__int64, _QWORD*) __asm__(
+void std_tree_destroy_alt1(__int64, _QWORD*) __asm__(
     "_ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_"
     "4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_"
     "nodeIS2_PvEE");
@@ -338,7 +339,7 @@ LABEL_17:
   else {
     LOWORD(v25_.v30) = 0;
   }
-  GameRoutine_6e3b50_alt1((__int64)&v25_.v27, v25_.v28);
+  std_tree_destroy_alt1((__int64)&v25_.v27, v25_.v28);
   v25_.v28 = nullptr;
   v25_.v29 = 0;
   v25_.v27 = &v25_.v28;
@@ -356,7 +357,7 @@ LABEL_17:
   else {
     v21 = nullptr;
   }
-  GameRoutine_6e3b50_alt1((__int64)&v25_.v27, v21);
+  std_tree_destroy_alt1((__int64)&v25_.v27, v21);
 }
 
 __int64
@@ -542,7 +543,7 @@ game_facility_anonymous_ProcStableBreedingFoodMenu_AddItemList_closure_Invoke(
   }
   v5 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                       88, 16, 0);
-  GameRoutine_16bfbb0(v5, v2, *(unsigned __int8**)(a1 + 16));
+  ProcStableBreedingFoodMenu_16bfbb0_rt(v5, v2, *(unsigned __int8**)(a1 + 16));
   return BasicMenuCursor_16e0c00(v3, v5);
 }
 

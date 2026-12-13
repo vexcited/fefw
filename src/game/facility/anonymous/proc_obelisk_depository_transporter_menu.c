@@ -19,7 +19,7 @@ void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD);
-void __attribute__((noreturn)) GameRoutine_874520(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 __int64 ProcObeliskDepositoryTransporterMenu_Unknown109(_QWORD* a1);
 _QWORD* ProcObeliskDepositoryTransporterMenu_Unknown128(__int64 a1);
 __int64 ProcObeliskDepositoryTransporterMenu_Unknown163_alt1(
@@ -77,16 +77,16 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
-void GameRoutine_71fb20_alt1(__int64*) __asm__(
+void std_deque_add_back_capacity_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIPN4game11UnrecoveredILj103EEENS_9allocatorIS4_EEE19__add_"
     "back_capacityEv");
 void LayoutAccessor_1572ac0_alt1(
     __int64, __int64, unsigned int,
     unsigned int) __asm__("LayoutAccessor_1572ac0");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_874520_alt1() __asm__("GameRoutine_874520");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void ProcObeliskDepositoryTransporterMenu_Unknown88(__int64 a1);
@@ -94,7 +94,7 @@ void ProcObeliskDepositoryTransporterMenu_Unknown163(__int64 a1, __int64* a2);
 void ProcObeliskDepositoryTransporterMenu_9c5c90(__int64 a1);
 __int64 fw_memory_HeapManager_Allocate_alt2(__int64, __int64, __int64,
                                             unsigned int);
-void __attribute__((noreturn)) GameRoutine_60a310_alt1();
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1();
 
 void ProcObeliskDepositoryTransporterMenu_Unknown88(__int64 a1)
 {
@@ -166,7 +166,7 @@ void ProcObeliskDepositoryTransporterMenu_Unknown88(__int64 a1)
   v22 = *(_QWORD*)((char*)((char*)0x20LL) + (_QWORD)v1 + 8) +
         *(_QWORD*)((char*)((char*)0x20LL) + (_QWORD)v1);
   if (v20 == v22) {
-    GameRoutine_71fb20_alt1(v1);
+    std_deque_add_back_capacity_alt1(v1);
     v17 = *(__int64*)((char*)((_UNKNOWN**)0x8LL) + (_QWORD)v1);
     v22 = *(_QWORD*)((char*)((char*)0x20LL) + (_QWORD)v1 + 8) +
           *(_QWORD*)((char*)((char*)0x20LL) + (_QWORD)v1);
@@ -272,7 +272,7 @@ _QWORD* ProcObeliskDepositoryTransporterMenu_Unknown128(__int64 a1)
   do {
     if (*(_WORD*)(*(_QWORD*)(v6 + 8) + v8 + 2) != 0) {
       if (v11_.v12 == nullptr) {
-        GameRoutine_60a310_alt1();
+        std_throw_bad_function_call_alt1();
       }
       (*(void (**)(__int64, __int64))(*v11_.v12 + 48LL))(
           (__int64)v11_.v12, *(_QWORD*)(v6 + 8) + v8);
@@ -624,7 +624,7 @@ void ProcObeliskDepositoryTransporterMenu_Unknown163(__int64 a1, __int64* a2)
     v8 = v4 - *a2;
     v9 = 1 - 0x3333333333333333LL * (v8 >> 3);
     if (v9 > 0x666666666666666LL) {
-      GameRoutine_874520_alt1();
+      std_vector_throw_length_error_alt1();
     }
     v10 = fw_memory_g_heap_manager_ptr;
     v11 = 0xCCCCCCCCCCCCCCCDLL * ((__int64)(v5 - v7) >> 3);
@@ -639,7 +639,7 @@ void ProcObeliskDepositoryTransporterMenu_Unknown163(__int64 a1, __int64* a2)
     }
     if (v12 != 0) {
       if (v12 > 0x666666666666666LL) {
-        GameRoutine_60a210_alt1();
+        std_throw_bad_array_new_length_alt1();
       }
       v13 = v3;
       v14 = fw_memory_HeapManager_Allocate_alt1(
@@ -756,7 +756,7 @@ void ProcObeliskDepositoryTransporterMenu_9c5c90(__int64 a1)
   v23 = *(_QWORD*)((char*)((char*)0x20LL) + (_QWORD)v1 + 8) +
         *(_QWORD*)((char*)((char*)0x20LL) + (_QWORD)v1);
   if (v21 == v23) {
-    GameRoutine_71fb20_alt1(v1);
+    std_deque_add_back_capacity_alt1(v1);
     v18 = *(__int64*)((char*)((_UNKNOWN**)0x8LL) + (_QWORD)v1);
     v23 = *(_QWORD*)((char*)((char*)0x20LL) + (_QWORD)v1 + 8) +
           *(_QWORD*)((char*)((char*)0x20LL) + (_QWORD)v1);

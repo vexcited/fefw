@@ -6,7 +6,7 @@ __int64 GameHr_16477d0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_1647b80(_QWORD, _QWORD);
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
 __int64 GameHr_1a06060(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_60a020(_QWORD, _QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 __int64
     _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
         _QWORD, _QWORD);
@@ -626,7 +626,7 @@ LABEL_35:
           v36 = *v23 + 14704;
           if (v35 != 0) {
           LABEL_75:
-            GameRoutine_60a020(v36, v35);
+            fw_text_String_Assign_terminated_text(v36, v35);
             v41 = v24 + 2;
             v42 = *v23;
             v43 = "MID_CausationMenu_Confirm";
@@ -699,14 +699,14 @@ LABEL_35:
       else {
         v47 = (__int64)*msg_MessageManager_empty_text__ptr;
       }
-      GameRoutine_60a020(*v23 + 14704, v47);
+      fw_text_String_Assign_terminated_text(*v23 + 14704, v47);
       if (v28 != 0) {
         v48 = v28;
       }
       else {
         v48 = (__int64)*v46;
       }
-      GameRoutine_60a020(*v23 + 14728, v48);
+      fw_text_String_Assign_terminated_text(*v23 + 14728, v48);
       v41 = v24 + 2;
       v42 = *v23;
       v43 = "MID_CausationMenu_Confirm2";
@@ -730,7 +730,7 @@ LABEL_35:
       v100 = 8;
       v85_.v87 = (_BYTE*)0xFFFF0008FFFF0007LL;
       v49 = task_a4dbe0(v42, v43, 0, v85_.v85);
-      GameRoutine_60a020(v83, v49);
+      fw_text_String_Assign_terminated_text(v83, v49);
     LABEL_86:
       v50 = *(_QWORD*)(a1 + 8);
       v51 = v77;

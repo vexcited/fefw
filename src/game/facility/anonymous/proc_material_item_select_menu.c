@@ -18,7 +18,7 @@ extern __int64* GameData_212e008[9];
 extern __int64* GameData_212e010[8];
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_874520(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error_874520(_QWORD);
 __int64 ProcMaterialItemSelectMenu_Unknown88(__int64 a1);
 __int64 ProcMaterialItemSelectMenu_Unknown110(_BYTE* a1, char a2);
 _BYTE* ProcMaterialItemSelectMenu_Unknown150(_BYTE* result, __int64* a2);
@@ -66,7 +66,7 @@ extern __int64 (*GameData_20a5c98[])();
 extern __int64 (*GameData_20a5d18[])();
 extern __int64 (*game_facility_EmptyShopItemMenuItem_vtable[])();
 extern __int64 game_gameui_MenuAnimator_instance_;
-void __attribute__((noreturn)) GameRoutine_874500(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_874500(void);
 __int64
 game_facility_anonymous_ProcMaterialItemSelectMenu_AddItemList(__int64 a1);
 __int64
@@ -102,10 +102,11 @@ __attribute__((swiftcall)) void
 snd_play_ff2d0_alt1(PSEUDO_X8, __int64, __int64, __int64, unsigned int,
                     unsigned int, int, float, float) __asm__("snd_play_ff2d0");
 int sprintf_alt1(__int64, const char*, ...) __asm__("sprintf");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_874500_alt1() __asm__("GameRoutine_874500");
+std_vector_throw_length_error_874500_alt1() __asm__(
+    "std_vector_throw_length_error_874500");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void snd_Fade_Fade_10c830_alt1(__int64, float) __asm__("snd_Fade_Fade_10c830");
@@ -453,10 +454,10 @@ __int64 ProcMaterialItemSelectMenu_Unknown135(__int64 a1, __int64* a2)
         goto LABEL_37;
       }
     LABEL_43:
-      GameRoutine_60a210_alt1();
+      std_throw_bad_array_new_length_alt1();
     }
   LABEL_42:
-    GameRoutine_874500_alt1();
+    std_vector_throw_length_error_874500_alt1();
   }
   *v9 = v22;
   v24 = (__int64)(v9 + 1);
@@ -587,7 +588,7 @@ _BYTE* ProcMaterialItemSelectMenu_Unknown150(_BYTE* result, __int64* a2)
       v7 = v3 - *a2;
       v8 = 1 - 0x3333333333333333LL * (v7 >> 3);
       if (v8 > 0x666666666666666LL) {
-        GameRoutine_874520(result);
+        std_vector_throw_length_error_874520(result);
       }
       v9 = fw_memory_g_heap_manager_ptr;
       v10 = 0xCCCCCCCCCCCCCCCDLL * ((__int64)(v4 - v6) >> 3);

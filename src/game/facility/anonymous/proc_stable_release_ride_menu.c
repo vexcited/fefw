@@ -18,12 +18,11 @@ __int64 ProcStableReleaseRideMenu_Unknown150_alt1(
     __int64 a1, _DWORD* a2,
     _DWORD* a3) __asm__("ProcStableReleaseRideMenu_Unknown150");
 __int64* game_UnitPool_Get_alt1(_BYTE*) __asm__("game_UnitPool_Get");
-__int64
-GameRoutine_930b90_alt1(__int64,
-                        __int64) __asm__("_ZN4game4Unit9VariablesaSERKS1_");
+__int64 game_Unit_Variables_op_assign_alt1(__int64, __int64) __asm__(
+    "_ZN4game4Unit9VariablesaSERKS1_");
 __int64 game_menu_AnimalPoolMenu_GetSumReliance(__int64, unsigned __int8*);
 bool GameRoutine_19efcc0_alt1(_QWORD*, _QWORD*) __asm__("GameHr_19efcc0");
-void GameRoutine_6e3b50_alt1(__int64, _QWORD*) __asm__(
+void std_tree_destroy_alt1(__int64, _QWORD*) __asm__(
     "_ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_"
     "4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_"
     "nodeIS2_PvEE");
@@ -155,7 +154,7 @@ bool ProcStableReleaseRideMenu_Unknown150(__int64 a1, _DWORD* a2, _DWORD* a3)
   v39_.v46 = nullptr;
   v39_.v41 = &v39_.v42;
   v39_.v42 = nullptr;
-  GameRoutine_930b90_alt1((__int64)&v39_.v39, v6);
+  game_Unit_Variables_op_assign_alt1((__int64)&v39_.v39, v6);
   v7 = (*(__int64 (**)(_DWORD*))(*(_QWORD*)a3 + 560LL))(a3);
   WORD1(v31_.v31) = 0;
   HIDWORD(v31_.v31) = 0;
@@ -165,7 +164,7 @@ bool ProcStableReleaseRideMenu_Unknown150(__int64 a1, _DWORD* a2, _DWORD* a3)
   v31_.v38 = nullptr;
   v31_.v33 = &v31_.v34;
   v31_.v34 = nullptr;
-  GameRoutine_930b90_alt1((__int64)&v31_.v31, v7);
+  game_Unit_Variables_op_assign_alt1((__int64)&v31_.v31, v7);
   if (BYTE3(v39_.v39) != 0) {
     v9 = game_UnitPool_Get_alt1((_BYTE*)&v39_.v39 + 3);
     if (BYTE3(v31_.v31) != 0) {
@@ -209,7 +208,7 @@ LABEL_6:
   else {
     LOWORD(v31_.v36) = 0;
   }
-  GameRoutine_6e3b50_alt1((__int64)&v31_.v33, v31_.v34);
+  std_tree_destroy_alt1((__int64)&v31_.v33, v31_.v34);
   v31_.v34 = nullptr;
   v31_.v35 = 0;
   v31_.v33 = &v31_.v34;
@@ -228,7 +227,7 @@ LABEL_6:
   else {
     v16 = nullptr;
   }
-  GameRoutine_6e3b50_alt1((__int64)&v31_.v33, v16);
+  std_tree_destroy_alt1((__int64)&v31_.v33, v16);
   v39_.v39 = 0;
   v39_.v40 = 0;
   if ((v39_.v44 & 1) != 0) {
@@ -238,7 +237,7 @@ LABEL_6:
   else {
     LOWORD(v39_.v44) = 0;
   }
-  GameRoutine_6e3b50_alt1((__int64)&v39_.v41, v39_.v42);
+  std_tree_destroy_alt1((__int64)&v39_.v41, v39_.v42);
   v39_.v42 = nullptr;
   v39_.v43 = 0;
   v39_.v41 = &v39_.v42;
@@ -257,7 +256,7 @@ LABEL_6:
   else {
     v18 = nullptr;
   }
-  GameRoutine_6e3b50_alt1((__int64)&v39_.v41, v18);
+  std_tree_destroy_alt1((__int64)&v39_.v41, v18);
   return v15;
 }
 

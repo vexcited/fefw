@@ -26,7 +26,7 @@ __int64 nn_os_UnlockMutex_alt1(__int64) __asm__("nn_os_UnlockMutex");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
-void GameHr_14127e0(__int64, unsigned __int8*);
+void SceneCharacterAnimator_14127e0(__int64, unsigned __int8*);
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 
@@ -186,7 +186,7 @@ void ExpressionLoop_anonymousnamespace_SceneCharacterBehaviorRandomExpression_St
   if (v30 != 0) {
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v30 + 8), 1u,
                               memory_order_relaxed);
-    GameHr_14127e0(v29, v21);
+    SceneCharacterAnimator_14127e0(v29, v21);
     if (atomic_fetch_add((atomic_ullong* volatile)(v30 + 8),
                          0xFFFFFFFFFFFFFFFFLL) == 0) {
       (*(void (**)(__int64))(*(_QWORD*)v30 + 16LL))(v30);
@@ -194,7 +194,7 @@ void ExpressionLoop_anonymousnamespace_SceneCharacterBehaviorRandomExpression_St
     }
   }
   else {
-    GameHr_14127e0(v29, v21);
+    SceneCharacterAnimator_14127e0(v29, v21);
   }
 }
 

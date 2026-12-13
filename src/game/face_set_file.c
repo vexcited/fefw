@@ -7,7 +7,7 @@ __attribute__((swiftcall)) void game_109ea80(PSEUDO_X8, __int64 result,
 __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7replaceEmmPKcm_plt(
         _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_60a060(_QWORD, _QWORD, _QWORD);
+__int64 fw_text_String_Assign_explicit_length(_QWORD, _QWORD, _QWORD);
 __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
         _QWORD, _QWORD, _QWORD);
@@ -483,7 +483,8 @@ unsigned __int64 FaceSetFile_10acb20(unsigned __int64 result, _BYTE* a2)
               LABEL_101:
                 v30 = memchr(v29, 44, v31);
                 if (v30 == 0 || (v48 = v30 - v29, v30 - v29 == -1)) {
-                  v30 = GameRoutine_60a060(&f_.v126, v29, v31);
+                  v30 =
+                      fw_text_String_Assign_explicit_length(&f_.v126, v29, v31);
                   v15 = v112;
                   if ((f_.v123 & 1) != 0) {
                     *f_.v125 = 0;

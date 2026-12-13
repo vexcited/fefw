@@ -33,7 +33,7 @@ _QWORD* GameHr_13fa790(__int64, __int64, __int64, __int64, __int64);
 _QWORD*
 _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
     _QWORD* result, _QWORD*);
-__int64 GameRoutine_60a020(__int64, __int64);
+__int64 fw_text_String_Assign_terminated_text(__int64, __int64);
 __int64 GameHr_928b80(_QWORD*, __int64);
 __int64 GameHr_975940(__int64);
 __int64 GameHr_9db9e0(unsigned int, unsigned int);
@@ -52,8 +52,7 @@ extern __int64 game_GameModeData_instance_;
 void* game_97b2f0(__int64);
 __int64
 game_facility_anonymous_ProcTheaterWatchUnitMenu_OnUnitDecide(__int64 a1);
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt1(__int64, _BYTE*, char, void*) __asm__("task_a4dbe0");
 void GameHr_a51e10(__int64, unsigned int, unsigned int, int);
 char* ProcTheaterWatchUnitMenu_Unknown160();
 char* ProcTheaterWatchUnitMenu_Unknown6();
@@ -218,7 +217,7 @@ LABEL_28:
     if (v13 != 0) {
       v14 = *(_QWORD*)(v13 + 48);
       if (v14 != 0) {
-        GameRoutine_60a020((__int64)(v6 + 187), v14);
+        fw_text_String_Assign_terminated_text((__int64)(v6 + 187), v14);
       }
       v34_.v35 = (__int64 (*)())&GameData_1ada574;
       v34_.v34 = (__int64*)game_HashString((__int64)&GameData_1ada574);
@@ -303,8 +302,8 @@ char* ProcTheaterWatchUnitMenu_Unknown160()
   msg_TagSelector_Construct(&tag_, GameData_212e348 + 2);
   v0 = msg_MessageManager_instance__ptr[0];
   GameHr_a51e10(*msg_MessageManager_instance__ptr[0] + 14704, 0, 2u, 0);
-  return GameRoutine_a4dbe0_alt1(*v0, "MID_Menu_Facility_UnitSelect_Help", 0,
-                                 &tag_);
+  return task_a4dbe0_rt_alt1(*v0, "MID_Menu_Facility_UnitSelect_Help", 0,
+                             &tag_);
 }
 
 char* ProcTheaterWatchUnitMenu_Unknown6()
@@ -315,8 +314,8 @@ char* ProcTheaterWatchUnitMenu_Unknown6()
   msg_TagSelector_Construct(&tag_, GameData_212e348 + 2);
   v0 = msg_MessageManager_instance__ptr[0];
   GameHr_a51e10(*msg_MessageManager_instance__ptr[0] + 14704, 0, 2u, 0);
-  return GameRoutine_a4dbe0_alt1(*v0, "MID_Menu_Facility_UnitSelect_Help", 0,
-                                 &tag_);
+  return task_a4dbe0_rt_alt1(*v0, "MID_Menu_Facility_UnitSelect_Help", 0,
+                             &tag_);
 }
 
 __int64

@@ -43,7 +43,8 @@ __attribute__((swiftcall)) void
 ProcVolunteerScene_141c270(PSEUDO_X8 x8_, __int64 a1, unsigned __int8* a2);
 __attribute__((swiftcall)) void ProcVolunteerScene_141c370(PSEUDO_X8 x8_,
                                                            __int64 a1);
-__int64 GameRoutine_1a09ce0_alt1(
+__int64
+plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
     __int64, const char*,
     unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
                               "9allocatorIcEEE6appendEPKcm_plt");
@@ -53,7 +54,7 @@ __int64
 game_facility_ReleaseGroups_alt1() __asm__("game_facility_ReleaseGroups");
 extern __int64 (*ProcVolunteerScene_Destructor_ptr[])();
 void FacilitySceneBase_1958ed0(__int64, __int64);
-void GameRoutine_658c00_alt1(__int64*) __asm__(
+void std_deque_dtor_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
     "EEED2B8nn210108Ev");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
@@ -88,7 +89,8 @@ void ProcVolunteerScene_141bf80(__int64 a1, unsigned __int8* a2)
   } v23_;
 
   ProcVolunteerScene_141c370((void*)(v23_.v23), a1);
-  GameRoutine_1a09ce0_alt1((__int64)v23_.v23, "_", 1u);
+  plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
+      (__int64)v23_.v23, "_", 1u);
   v4 = *a2;
   v5 = (v4 & 1) == 0;
   v6 = v4 >> 1;
@@ -104,7 +106,8 @@ void ProcVolunteerScene_141bf80(__int64 a1, unsigned __int8* a2)
   else {
     v8 = *((_QWORD*)a2 + 1);
   }
-  GameRoutine_1a09ce0_alt1((__int64)v23_.v23, v7, v8);
+  plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
+      (__int64)v23_.v23, v7, v8);
   v9 =
       _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj4EEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS_4hashIS7_EENS_8equal_toIS7_EELb1EEENS_21__unordered_map_equalIS7_SG_SK_SI_Lb1EEENS5_ISG_EEE4findIS7_EENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_(
           (_QWORD*)(a1 + 56), (unsigned __int8*)v23_.v23);
@@ -455,7 +458,7 @@ void ProcVolunteerScene_Destructor(__int64* a1)
     *((_WORD*)a1 - 8) &= ~0x100u;
   }
   game_ProcInst_Unregister_alt1(v2);
-  GameRoutine_658c00_alt1(a1 - 8);
+  std_deque_dtor_alt1(a1 - 8);
 }
 
 #pragma GCC visibility pop

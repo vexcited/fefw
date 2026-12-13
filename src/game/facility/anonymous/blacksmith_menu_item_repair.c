@@ -39,14 +39,13 @@ __int64 BlacksmithMenuItem_Repair_Unknown82_alt1(
     __int64 a1, __int64 a2) __asm__("BlacksmithMenuItem_Repair_Unknown82");
 _QWORD* ObeliskDestinyMenuItem_1a06060_alt1(_QWORD* result, int*, char) __asm__(
     "ObeliskDestinyMenuItem_1a06060");
-__int64
-GameRoutine_930b90_alt1(__int64,
-                        __int64) __asm__("_ZN4game4Unit9VariablesaSERKS1_");
+__int64 game_Unit_Variables_op_assign_alt1(__int64, __int64) __asm__(
+    "_ZN4game4Unit9VariablesaSERKS1_");
 __int64 GameRoutine_9db9e0_alt1(unsigned int,
                                 unsigned int) __asm__("GameHr_9db9e0");
 __int64 nn_os_LockMutex_alt1(__int64) __asm__("nn_os_LockMutex");
 __int64 nn_os_UnlockMutex_alt1(__int64) __asm__("nn_os_UnlockMutex");
-void GameRoutine_6e3b50_alt1(__int64, _QWORD*) __asm__(
+void std_tree_destroy_alt1(__int64, _QWORD*) __asm__(
     "_ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_"
     "4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_"
     "nodeIS2_PvEE");
@@ -286,7 +285,8 @@ __int64 BlacksmithMenuItem_Repair_Unknown81(__int64 a1)
   v22_.v32 = nullptr;
   v22_.v27 = &v22_.v28;
   v22_.v28 = nullptr;
-  GameRoutine_930b90_alt1((__int64)&v22_.v25, (__int64)GameData_212c8b0[0]);
+  game_Unit_Variables_op_assign_alt1((__int64)&v22_.v25,
+                                     (__int64)GameData_212c8b0[0]);
   v22_.v33 = 0;
   v22_.v34 = v14;
   v22_.v35 = v15;
@@ -300,7 +300,7 @@ __int64 BlacksmithMenuItem_Repair_Unknown81(__int64 a1)
   else {
     LOWORD(v22_.v30) = 0;
   }
-  GameRoutine_6e3b50_alt1((__int64)&v22_.v27, v22_.v28);
+  std_tree_destroy_alt1((__int64)&v22_.v27, v22_.v28);
   v22_.v28 = nullptr;
   v22_.v29 = 0;
   v22_.v27 = &v22_.v28;
@@ -319,7 +319,7 @@ __int64 BlacksmithMenuItem_Repair_Unknown81(__int64 a1)
   else {
     v17 = nullptr;
   }
-  GameRoutine_6e3b50_alt1((__int64)&v22_.v27, v17);
+  std_tree_destroy_alt1((__int64)&v22_.v27, v17);
   Se_80e330(v7, "FF_Blacksmith_Repair");
   v19 = (*(__int64 (**)(__int64))(*(_QWORD*)(a1 + 96) + 80LL))(a1 + 96);
   if (v19 != 0) {
@@ -408,7 +408,8 @@ void BlacksmithMenuItem_Repair_Unknown82(__int64 a1, __int64 a2)
   v28_.v38 = nullptr;
   v28_.v33 = &v28_.v34;
   v28_.v34 = nullptr;
-  GameRoutine_930b90_alt1((__int64)&v28_.v31, (__int64)GameData_212c8b0[0]);
+  game_Unit_Variables_op_assign_alt1((__int64)&v28_.v31,
+                                     (__int64)GameData_212c8b0[0]);
   v28_.v39 = 0x100000000LL;
   v28_.v40 = -1;
   ObeliskDestinyMenuItem_1a06060_alt1((_QWORD*)(a2 + 1520), &v28_.v28, 0);
@@ -421,7 +422,7 @@ void BlacksmithMenuItem_Repair_Unknown82(__int64 a1, __int64 a2)
   else {
     LOWORD(v28_.v36) = 0;
   }
-  GameRoutine_6e3b50_alt1((__int64)&v28_.v33, v28_.v34);
+  std_tree_destroy_alt1((__int64)&v28_.v33, v28_.v34);
   v28_.v34 = nullptr;
   v28_.v35 = 0;
   v28_.v33 = &v28_.v34;
@@ -440,7 +441,7 @@ void BlacksmithMenuItem_Repair_Unknown82(__int64 a1, __int64 a2)
   else {
     v9 = nullptr;
   }
-  GameRoutine_6e3b50_alt1((__int64)&v28_.v33, v9);
+  std_tree_destroy_alt1((__int64)&v28_.v33, v9);
   v11 = *(_QWORD*)(a1 + 112);
   v12 = *(_QWORD*)v11;
   if (*(_QWORD*)v11 != 0) {
@@ -497,7 +498,8 @@ void BlacksmithMenuItem_Repair_Unknown82(__int64 a1, __int64 a2)
   v28_.v38 = nullptr;
   v28_.v33 = &v28_.v34;
   v28_.v34 = nullptr;
-  GameRoutine_930b90_alt1((__int64)&v28_.v31, (__int64)GameData_212c8b0[0]);
+  game_Unit_Variables_op_assign_alt1((__int64)&v28_.v31,
+                                     (__int64)GameData_212c8b0[0]);
   LODWORD(v28_.v39) = 0;
   HIDWORD(v28_.v39) = v19;
   v28_.v40 = -1;
@@ -511,7 +513,7 @@ void BlacksmithMenuItem_Repair_Unknown82(__int64 a1, __int64 a2)
   else {
     LOWORD(v28_.v36) = 0;
   }
-  GameRoutine_6e3b50_alt1((__int64)&v28_.v33, v28_.v34);
+  std_tree_destroy_alt1((__int64)&v28_.v33, v28_.v34);
   v28_.v34 = nullptr;
   v28_.v35 = 0;
   v28_.v33 = &v28_.v34;
@@ -530,7 +532,7 @@ void BlacksmithMenuItem_Repair_Unknown82(__int64 a1, __int64 a2)
   else {
     v21 = nullptr;
   }
-  GameRoutine_6e3b50_alt1((__int64)&v28_.v33, v21);
+  std_tree_destroy_alt1((__int64)&v28_.v33, v21);
   v23 = GameRoutine_9db9e0_alt1(0x16u, *(_DWORD*)(*(_QWORD*)(a1 + 112) + 12LL));
   v28_.v28 = 0;
   v24 = v23;
@@ -550,7 +552,8 @@ void BlacksmithMenuItem_Repair_Unknown82(__int64 a1, __int64 a2)
   v28_.v38 = nullptr;
   v28_.v33 = &v28_.v34;
   v28_.v34 = nullptr;
-  GameRoutine_930b90_alt1((__int64)&v28_.v31, (__int64)GameData_212c8b0[0]);
+  game_Unit_Variables_op_assign_alt1((__int64)&v28_.v31,
+                                     (__int64)GameData_212c8b0[0]);
   LODWORD(v28_.v39) = 0;
   HIDWORD(v28_.v39) = v24;
   v28_.v40 = 0;
@@ -564,7 +567,7 @@ void BlacksmithMenuItem_Repair_Unknown82(__int64 a1, __int64 a2)
   else {
     LOWORD(v28_.v36) = 0;
   }
-  GameRoutine_6e3b50_alt1((__int64)&v28_.v33, v28_.v34);
+  std_tree_destroy_alt1((__int64)&v28_.v33, v28_.v34);
   v28_.v34 = nullptr;
   v28_.v35 = 0;
   v28_.v33 = &v28_.v34;
@@ -583,7 +586,7 @@ void BlacksmithMenuItem_Repair_Unknown82(__int64 a1, __int64 a2)
   else {
     v26 = nullptr;
   }
-  GameRoutine_6e3b50_alt1((__int64)&v28_.v33, v26);
+  std_tree_destroy_alt1((__int64)&v28_.v33, v26);
 }
 
 #pragma GCC visibility pop

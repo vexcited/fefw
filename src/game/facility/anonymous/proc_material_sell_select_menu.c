@@ -4,7 +4,7 @@
 #pragma GCC visibility push(hidden)
 
 extern __int64* GameData_212e348;
-__int64 GameRoutine_155fbe0(_QWORD, _QWORD);
+__int64 LayoutAccessor_155fbe0_rt(_QWORD, _QWORD);
 __int64 ui_1567590(_QWORD, _QWORD);
 __int64 game_gameui_15d2910(_QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -18,7 +18,7 @@ extern __int64* GameData_212e008[9];
 extern __int64* GameData_212e010[8];
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_874520(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 __int64 ProcMaterialSellSelectMenu_Destructor(__int64 a1);
 __int64 ProcMaterialSellSelectMenu_DeletingDestructor(__int64 a1);
 __int64 ProcMaterialSellSelectMenu_Unknown88(__int64 a1);
@@ -151,7 +151,7 @@ __int64 ProcMaterialSellSelectMenu_Unknown88(__int64 a1)
     v3 = __dynamic_cast(v2, GameData_212e008[0], GameData_212e010[0], 0);
     if (v3 != 0) {
       v4 = v3;
-      v5 = GameRoutine_155fbe0(a1 + 848, "L_InfoDetail");
+      v5 = LayoutAccessor_155fbe0_rt(a1 + 848, "L_InfoDetail");
       v6 = (*(__int64 (**)(__int64))(*(_QWORD*)v4 + 560LL))(v4);
       game_gameui_15d2910(v5, v6);
     }
@@ -642,7 +642,7 @@ __int64 ProcMaterialSellSelectMenu_Unknown148(__int64 a1, __int64* a2)
   v24 = 1 - 0x3333333333333333LL * (v23 >> 3);
   if (v24 > 0x666666666666666LL) {
   LABEL_34:
-    GameRoutine_874520(result);
+    std_vector_throw_length_error(result);
   }
   v25 = 0xCCCCCCCCCCCCCCCDLL * ((__int64)(v20 - v22) >> 3);
   if (2 * v25 > v24) {

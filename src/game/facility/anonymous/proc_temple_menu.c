@@ -13,7 +13,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern char GameData_1a9f09e;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_874520(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 __int64 ProcTempleMenu_Unknown102(__int64 a1);
 _BYTE* ProcTempleMenu_Unknown145_alt1(_BYTE* result, __int64* a2) __asm__(
     "ProcTempleMenu_Unknown145");
@@ -26,10 +26,10 @@ const char*
 game_HashString32_alt1(const char* result) __asm__("game_HashString32");
 void BasicInfo_15e5b50(__int64, __int64*, __int64);
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_874520_alt1() __asm__("GameRoutine_874520");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void ProcTempleMenu_Unknown145(_BYTE* a1, __int64* a2);
@@ -125,7 +125,7 @@ void ProcTempleMenu_Unknown145(_BYTE* a1, __int64* a2)
       v8 = v4 - *a2;
       v9 = 1 - 0x3333333333333333LL * (v8 >> 3);
       if (v9 > 0x666666666666666LL) {
-        GameRoutine_874520_alt1();
+        std_vector_throw_length_error_alt1();
       }
       v10 = fw_memory_g_heap_manager_ptr;
       v11 = 0xCCCCCCCCCCCCCCCDLL * ((__int64)(v5 - v7) >> 3);
@@ -140,7 +140,7 @@ void ProcTempleMenu_Unknown145(_BYTE* a1, __int64* a2)
       }
       if (v12 != 0) {
         if (v12 > 0x666666666666666LL) {
-          GameRoutine_60a210_alt1();
+          std_throw_bad_array_new_length_alt1();
         }
         v13 = v3;
         v14 = fw_memory_HeapManager_Allocate_alt1(

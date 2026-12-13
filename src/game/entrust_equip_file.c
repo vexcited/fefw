@@ -22,12 +22,12 @@ __n128 nn_mem_StandardAllocator_Free_alt1(_QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
 void _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj46EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm(
     __int64*, unsigned __int64);
-void __attribute__((noreturn)) GameRoutine_12f5ed0();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 float*
 EntrustEquipFile_12f5ac0_alt1(float* result, __int64 a2,
                               int a3) __asm__("EntrustEquipFile_12f5ac0");
-__int64 GameRoutine_12f5f00_alt1(_QWORD, _QWORD) __asm__(
+__int64 void_std_hash_table_do_rehash_alt1(_QWORD, _QWORD) __asm__(
     "_ZNSt3__112__hash_tableINS_17__hash_value_"
     "typeImPN4game11UnrecoveredILj46EEEEENS_22__unordered_map_hasherImNS_"
     "4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_"
@@ -416,7 +416,7 @@ _QWORD* EntrustEquipFile_12f5ac0(_QWORD* result, __int64 a2, int a3)
         v14 = v9 - *v7;
         v15 = (v14 >> 4) + 1;
         if (v15 >> 60 != 0) {
-          GameRoutine_12f5ed0();
+          std_vector_throw_length_error();
         }
         v16 = v8 - v13;
         if (v16 >> 3 > v15) {
@@ -757,7 +757,7 @@ LABEL_22:
       }
       if (v23 < v8) {
       LABEL_34:
-        result = GameRoutine_12f5f00_alt1(a1, v23);
+        result = void_std_hash_table_do_rehash_alt1(a1, v23);
       }
     }
     v8 = *((_QWORD*)a1 + 1);

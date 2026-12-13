@@ -23,7 +23,7 @@ __int64 GameHr_195a5c0();
 __int64 game_ProcInst_Unregister_alt1(__int64 result) __asm__(
     "game_ProcInst_Unregister");
 extern __int64 (*ProcProcurementSeq_Destructor_ptr[])();
-void GameRoutine_658c00_alt1(__int64*) __asm__(
+void std_deque_dtor_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
     "EEED2B8nn210108Ev");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -102,7 +102,7 @@ LABEL_6:
     *(_WORD*)(a1 + 152) &= ~0x100u;
   }
   game_ProcInst_Unregister_alt1((__int64)v2);
-  GameRoutine_658c00_alt1((__int64*)(a1 + 104));
+  std_deque_dtor_alt1((__int64*)(a1 + 104));
   v5 = 128;
   if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
     v5 = 56;
@@ -170,7 +170,7 @@ LABEL_6:
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister_alt1(a1);
-  GameRoutine_658c00_alt1((__int64*)(a1 + 88));
+  std_deque_dtor_alt1((__int64*)(a1 + 88));
   v5 = 128;
   if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
     v5 = 56;

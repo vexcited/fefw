@@ -55,8 +55,7 @@ __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt1(__int64, _BYTE*, char, void*) __asm__("task_a4dbe0");
 void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void game_menu_GameMenuItem_DrawText_alt1(_QWORD*) __asm__(
     "game_menu_GameMenuItem_DrawText");
@@ -273,8 +272,8 @@ __int64 RestartMenuItem_Unknown55(_QWORD* a1)
       v3 = (__int64*)a1[6];
       v4 = result;
       if (v3 != nullptr) {
-        v5 = GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0],
-                                     "MID_HeroMenu_Continue_Part3", 0, &tag_);
+        v5 = task_a4dbe0_rt_alt1(*msg_MessageManager_instance__ptr[0],
+                                 "MID_HeroMenu_Continue_Part3", 0, &tag_);
         if (v5 != nullptr) {
           v6 = (__int64)v5;
           v7 = ui_LayoutAccessor_FindTextBox_alt1(v3, (__int64)"T_Txt");

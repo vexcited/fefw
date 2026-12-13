@@ -2,7 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void LayoutAccessor_1560070_rt(PSEUDO_X8, _QWORD,
+                                                          _QWORD);
 __int64 ui_1572370(_QWORD, _QWORD);
 __int64 ui_game_15740c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_15d2f60(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -44,7 +45,7 @@ __int64 game_facility_anonymous_ProcReinforceSkillMenu_AddItemList(__int64 a1,
 _QWORD* GameMenu_16e9cd0(__int64, __int64);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
-__int64 GameRoutine_1572370_alt1(__int64, char) __asm__("ui_1572370");
+__int64 ui_1572370_rt_alt1(__int64, char) __asm__("ui_1572370");
 __int64 LayoutAccessor_15740c0(__int64*, __int64, char, _BYTE*, char);
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
@@ -57,14 +58,14 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64 ProcReinforceSkillMenu_16d7120(__int64* a1, char a2);
 __int64 ProcReinforceSkillMenu_16d73d0(_QWORD* a1, __int64 a2);
 __int64 GameHr_1562680(__int64 result, const char*, float);
-__int64 GameRoutine_1572370_alt2(__int64*, char) __asm__("ui_1572370");
+__int64 ui_1572370_rt_alt2(__int64*, char) __asm__("ui_1572370");
 __int64 LayoutAccessor_15740c0_alt1(__int64*, __int64, char, const char*,
                                     char) __asm__("LayoutAccessor_15740c0");
 bool game_159e890(__int64, char, __int64);
@@ -116,7 +117,7 @@ LABEL_10:
     if (v9 != 0) {
       v10 = v9;
       if (v11_.v11 != 0) {
-        GameRoutine_1572370_alt1(v11_.v11, v6);
+        ui_1572370_rt_alt1(v11_.v11, v6);
       }
       if (atomic_fetch_add((atomic_ullong* volatile)(v10 + 8),
                            0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -170,7 +171,7 @@ __int64 ProcReinforceSkillMenu_16d73d0(_QWORD* a1, __int64 a2)
       v10 = v9;
     }
     if (v10 >> 61 != 0) {
-      GameRoutine_60a210_alt1();
+      std_throw_bad_array_new_length_alt1();
     }
     v11 = fw_memory_g_heap_manager_ptr;
     v12 = (_QWORD*)fw_memory_HeapManager_Allocate_alt1(
@@ -271,7 +272,7 @@ __int64 ProcReinforceSkillMenu_Unknown84(__int64* a1)
     if (v8 != 0) {
       v9 = v8;
       if (v11_.v11 != nullptr) {
-        GameRoutine_1572370_alt2(v11_.v11, v7);
+        ui_1572370_rt_alt2(v11_.v11, v7);
       }
       if (atomic_fetch_add((atomic_ullong* volatile)(v9 + 8),
                            0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -319,7 +320,8 @@ __int64 ProcReinforceSkillMenu_Unknown88(__int64 a1)
       v3 = result;
       if ((*(_BYTE*)(result + 102) & 0x10) != 0) {
         ui_LayoutAccessor_SetPaneVisible(a1 + 848, "N_After", 0);
-        GameRoutine_1560070((void*)&v15_.v15, a1 + 848, "L_InfoDetail_Before");
+        LayoutAccessor_1560070_rt((void*)&v15_.v15, a1 + 848,
+                                  "L_InfoDetail_Before");
         GameHr_15d2f60(&v15_.v15, v3 + 96, *(_QWORD*)(v3 + 88), 0);
         result = v15_.v16;
         if (v15_.v16 != 0) {
@@ -328,7 +330,8 @@ __int64 ProcReinforceSkillMenu_Unknown88(__int64 a1)
       }
       else {
         ui_LayoutAccessor_SetPaneVisible(a1 + 848, "N_After", 1);
-        GameRoutine_1560070((void*)&v13_.v13, a1 + 848, "L_InfoDetail_Before");
+        LayoutAccessor_1560070_rt((void*)&v13_.v13, a1 + 848,
+                                  "L_InfoDetail_Before");
         v4 = GameData_212c880[0];
         GameHr_15d2f60(
             &v13_.v13,
@@ -340,7 +343,8 @@ __int64 ProcReinforceSkillMenu_Unknown88(__int64 a1)
         if (v13_.v14 != 0) {
           std___1___shared_weak_count___release_weak(v13_.v14);
         }
-        GameRoutine_1560070((void*)&v9_.v9, a1 + 848, "L_InfoDetail_After");
+        LayoutAccessor_1560070_rt((void*)&v9_.v9, a1 + 848,
+                                  "L_InfoDetail_After");
         if (v9_.v10 != 0 &&
             (v5 = std___1___shared_weak_count_lock(v9_.v10)) != 0) {
           v6 = v5;

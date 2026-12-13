@@ -101,13 +101,13 @@ extern __int64* game_map_MapRandom_instance__ptr[3];
 extern __int64 game_gameui_MenuAnimator_instance_;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_874500(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 __n128 ProcTradeItemSelectMenu_Unknown88(__int64 a1, __n128 result);
 __int64 game_facility_anonymous_ProcTradeItemSelectMenu_AddItemList(__int64 a1);
 __int64
 game_facility_anonymous_ProcTradeItemSelectMenu_SortAndFilter(__int64 a1);
 __int64 ProcTradeItemSelectMenu_Unknown135(__int64 a1, __int64* a2);
-__int64 GameRoutine_1866b00_alt1(__int64) __asm__("game_facility_1866b00");
+__int64 game_facility_1866b00_rt_alt1(__int64) __asm__("game_facility_1866b00");
 __int64 GameRoutine_8a1dc0_alt1(__int64**) __asm__("GameHr_8a1dc0");
 __int64 game_GameVariableTable_Find_alt1(_QWORD*, unsigned __int64*) __asm__(
     "game_GameVariableTable_Find");
@@ -118,10 +118,9 @@ __int64 game_menu_PageTab_Move_alt1(int*, int,
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
 bool GameRoutine_19ef8e0_alt1(_QWORD*, _QWORD*) __asm__("GameHr_19ef8e0");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt1(__int64, _BYTE*, char, void*) __asm__("task_a4dbe0");
 void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void ProcTradeItemSelectMenu_Unknown85(__int64 a1);
 __int64 ProcTradeItemSelectMenu_Unknown148(__int64 a1, int a2, char a3);
@@ -138,10 +137,10 @@ __attribute__((swiftcall)) void
 snd_play_ff2d0_alt1(PSEUDO_X8, __int64, __int64, __int64, unsigned int,
                     unsigned int, int, float, float) __asm__("snd_play_ff2d0");
 int sprintf_alt1(__int64, const char*, ...) __asm__("sprintf");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_874500_alt1() __asm__("GameRoutine_874500");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void snd_Fade_Fade_10c830_alt1(__int64, float) __asm__("snd_Fade_Fade_10c830");
@@ -207,8 +206,7 @@ void ProcTradeItemSelectMenu_Unknown85(__int64 a1)
   }
   v7 = "MID_Menu_All";
 LABEL_13:
-  v8 = GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0], v7, 0,
-                               &tag_);
+  v8 = task_a4dbe0_rt_alt1(*msg_MessageManager_instance__ptr[0], v7, 0, &tag_);
   if (v8 != nullptr) {
     v9 = (__int64)v8;
     v10 = ui_LayoutAccessor_FindTextBox_alt1((__int64*)(a1 + 848),
@@ -829,10 +827,10 @@ __int64 ProcTradeItemSelectMenu_Unknown135(__int64 a1, __int64* a2)
         goto LABEL_37;
       }
     LABEL_43:
-      GameRoutine_60a210_alt1();
+      std_throw_bad_array_new_length_alt1();
     }
   LABEL_42:
-    GameRoutine_874500_alt1();
+    std_vector_throw_length_error_alt1();
   }
   *v9 = v22;
   v24 = (__int64)(v9 + 1);
@@ -873,7 +871,7 @@ __int64 ProcTradeItemSelectMenu_Unknown148(__int64 a1, int a2, char a3)
       *v4 == game_facility_anonymous_ShopMenuItem_Trade_vtable) {
     v5 = a2;
     v6 = a3;
-    GameRoutine_1866b00_alt1((__int64)v4);
+    game_facility_1866b00_rt_alt1((__int64)v4);
     a3 = v6;
     a2 = v5;
   }
@@ -897,7 +895,7 @@ __int64 ProcTradeItemSelectMenu_Unknown148(__int64 a1, int a2, char a3)
     v22 = *(_QWORD*)(v9 + 8 * i);
     if (v20_.v21 == nullptr) {
     LABEL_34:
-      GameRoutine_60a310_alt1();
+      std_throw_bad_function_call_alt1();
     }
     if (((*(__int64 (**)(_QWORD*, __int64*))(*v20_.v21 + 48LL))(v20_.v21,
                                                                 &v22) &

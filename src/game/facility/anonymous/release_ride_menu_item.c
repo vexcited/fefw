@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameHr_932600(_QWORD);
+__int64 UnitVariables_932600_hr(_QWORD);
 __int64 ItemSeq_8af940(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 RidePool_93d820(_QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -25,7 +25,8 @@ extern __int64 (*GameData_20af7f8[])();
 void* game_97b2f0(__int64);
 __int64 game_facility_anonymous_ReleaseRideMenuItem_ACall(_QWORD* a1);
 __int64* game_8aef60(__int64, unsigned __int16*);
-__int64 GameRoutine_932600_alt1(unsigned __int8*) __asm__("GameHr_932600");
+__int64 UnitVariables_932600_rt_alt1(unsigned __int8*) __asm__(
+    "UnitVariables_932600_hr");
 __int64 ItemSeq_8af940_alt1(__int64, __int64*, __int64, const char**,
                             const char**, char) __asm__("ItemSeq_8af940");
 __int64 Message_16f9b50(__int64);
@@ -188,7 +189,7 @@ game_facility_anonymous_ReleaseRideMenuItem_ACall_closure_Invoke(__int64 a1)
                                                8LL) +
                                     120LL) +
                          ((__int64)*(int*)(v1 + 40) << 6)));
-  v4 = GameRoutine_932600_alt1(
+  v4 = UnitVariables_932600_rt_alt1(
       (unsigned __int8*)(*(_QWORD*)(*(_QWORD*)(*(_QWORD*)v2 + 8LL) + 120LL) +
                          ((__int64)*(int*)(v1 + 40) << 6)));
   if (v4 != 0 && *(v5 = *(unsigned __int16**)(v4 + 24)) != 0) {

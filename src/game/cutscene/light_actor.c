@@ -13,7 +13,7 @@ extern __int64 (*game_cutscene_LightActor_vtable[])();
 extern __int64 (*gfx_light_Actor_vtable[])();
 extern __int64 GameData_21c6978;
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_1812e30(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn))
@@ -47,7 +47,7 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 
 __int64 LightActor_Destructor(_QWORD* a1)
@@ -755,7 +755,7 @@ __int64 LightActor_180c220(__int64 result, _QWORD* a2, char a3)
     v14 = (char*)(v11 - v13);
     v15 = 1 - 0x5555555555555555LL * ((v11 - v13) >> 3);
     if (v15 > 0xAAAAAAAAAAAAAAALL) {
-      GameRoutine_1812e30();
+      std_vector_throw_length_error();
     }
     v16 = 0xAAAAAAAAAAAAAAABLL * ((__int64)(v10 - (_QWORD)v13) >> 3);
     if (2 * v16 > v15) {
@@ -1193,7 +1193,7 @@ __int64 LightActor_Unknown8(__int64 result, __int64 a2)
           v15[0] = v8;
           v15[1] = v9;
           if (v13 == 0) {
-            GameRoutine_60a310_alt1();
+            std_throw_bad_function_call_alt1();
           }
           result = (*(__int64 (**)(__int64, _QWORD*))(*(_QWORD*)v13 + 48LL))(
               v13, v15);

@@ -29,7 +29,7 @@ extern __int64 GameData_21c97e0;
 extern __int64 GameData_21c97e8;
 extern __int64 GameData_21c9d08;
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_13e9eb0(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64 DramaFile_13e6220_alt1(__int64 result) __asm__("DramaFile_13e6220");
@@ -38,15 +38,15 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 game_HashString_alt1(__int64 result) __asm__("game_HashString");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
-void GameRoutine_66cf00_alt1(__int64*) __asm__(
+void std_deque_add_back_capacity_66cf00_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIPN4game11UnrecoveredILj100EEENS_9allocatorIS4_EEE19__add_"
     "back_capacityEv");
-void GameRoutine_66d660_alt1(__int64*) __asm__(
+void std_deque_add_back_capacity_66d660_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIPN12_GLOBAL__N_17ElementILj2EEENS_9allocatorIS4_EEE19__"
     "add_back_capacityEv");
 void __attribute__((noreturn))
-GameRoutine_13e9eb0_alt1() __asm__("GameRoutine_13e9eb0");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -140,7 +140,7 @@ void DramaFile_13e6220(_BYTE* a1)
   }
   v5 = GameData_21c9788 + GameData_21c9780;
   if (v4 == GameData_21c9788 + GameData_21c9780) {
-    GameRoutine_66cf00_alt1(&GameData_21c9760);
+    std_deque_add_back_capacity_66cf00_alt1(&GameData_21c9760);
     a1 = v65;
     v5 = GameData_21c9788 + GameData_21c9780;
     v3 = GameData_21c9768;
@@ -161,7 +161,7 @@ void DramaFile_13e6220(_BYTE* a1)
   }
   v10 = GameData_21c97b8 + GameData_21c97b0;
   if (v9 == GameData_21c97b8 + GameData_21c97b0) {
-    GameRoutine_66cf00_alt1(&GameData_21c9790);
+    std_deque_add_back_capacity_66cf00_alt1(&GameData_21c9790);
     a1 = v65;
     v10 = GameData_21c97b8 + GameData_21c97b0;
     v8 = GameData_21c9798;
@@ -188,7 +188,7 @@ void DramaFile_13e6220(_BYTE* a1)
       v20 = 0;
     }
     if (v20 == v19) {
-      GameRoutine_66d660_alt1(&GameData_21c97c0);
+      std_deque_add_back_capacity_66d660_alt1(&GameData_21c97c0);
       v12 = GameData_21c97c8;
       v19 = GameData_21c97e8 + GameData_21c97e0;
     }
@@ -299,7 +299,7 @@ void DramaFile_13e6220(_BYTE* a1)
           v41 = (signed __int64)v33 - *(_QWORD*)v32;
           v42 = (v41 >> 3) + 1;
           if (v42 >> 61 != 0) {
-            GameRoutine_13e9eb0_alt1();
+            std_vector_throw_length_error_alt1();
           }
           v43 = v38 - v40;
           if (v43 >> 2 > v42) {
@@ -313,7 +313,7 @@ void DramaFile_13e6220(_BYTE* a1)
           }
           if (v44 != 0) {
             if (v44 >> 61 != 0) {
-              GameRoutine_60a210_alt1();
+              std_throw_bad_array_new_length_alt1();
             }
             v45 = fw_memory_HeapManager_Allocate_alt1(
                 *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v44, 16, 0);

@@ -7,7 +7,7 @@ __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 ProcSkillReinforceScene_StartFade_alt1() __asm__(
     "ProcSkillReinforceScene_StartFade");
-__int64 GameRoutine_1475b00(_QWORD, _QWORD);
+__int64 game_facility_anonymous_1475b00_rt(_QWORD, _QWORD);
 extern __int64* GameData_2131560[2];
 __int64 ProcSkillReinforceScene_Unknown2_alt1() __asm__(
     "ProcSkillReinforceScene_Unknown2");

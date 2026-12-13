@@ -30,7 +30,7 @@ void ExpTableFile_Unknown5();
 void ExpTableFile_7d6750();
 __int64 ExpTableFile_7d67c0(int a1);
 __int64 game_HashString_alt1(__int64 result) __asm__("game_HashString");
-void GameRoutine_7d6200_alt1(__int64*, _DWORD*) __asm__(
+void std_vector_push_back_alt1(__int64*, _DWORD*) __asm__(
     "_ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm4ELm4EEENS_9allocatorIS3_"
     "EEE9push_backB8nn210108ERKS3_");
 void ExpTableFile_Unknown4();
@@ -106,7 +106,7 @@ void ExpTableFile_Unknown4()
     do {
       v8 = *v6++;
       GameData_21d9960 += *(unsigned __int16*)(v8 + 34);
-      GameRoutine_7d6200_alt1(&GameData_21d9968, &GameData_21d9960);
+      std_vector_push_back_alt1(&GameData_21d9968, &GameData_21d9960);
     } while (v6 != v7);
   }
   v9 = game_HashString_alt1((__int64)&GameData_1aa07b9);
@@ -141,7 +141,7 @@ void ExpTableFile_Unknown4()
     do {
       v17 = *v15++;
       GameData_21d9980 += *(unsigned __int16*)(v17 + 34);
-      GameRoutine_7d6200_alt1(&GameData_21d9988, &GameData_21d9980);
+      std_vector_push_back_alt1(&GameData_21d9988, &GameData_21d9980);
     } while (v15 != v16);
   }
   v18 = game_HashString_alt1((__int64)&GameData_1acecec);
@@ -177,7 +177,7 @@ void ExpTableFile_Unknown4()
     do {
       v26 = *v24++;
       GameData_21d99a0 += *(unsigned __int16*)(v26 + 34);
-      GameRoutine_7d6200_alt1(&GameData_21d99a8, &GameData_21d99a0);
+      std_vector_push_back_alt1(&GameData_21d99a8, &GameData_21d99a0);
     } while (v24 != v25);
   }
   v27 = game_HashString_alt1((__int64)&GameData_1acaac4);
@@ -213,7 +213,7 @@ void ExpTableFile_Unknown4()
     do {
       v35 = *v33++;
       GameData_21d99c0 += *(unsigned __int16*)(v35 + 34);
-      GameRoutine_7d6200_alt1(&GameData_21d99c8, &GameData_21d99c0);
+      std_vector_push_back_alt1(&GameData_21d99c8, &GameData_21d99c0);
     } while (v33 != v34);
   }
 }

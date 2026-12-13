@@ -51,9 +51,9 @@ __attribute__((swiftcall)) void
 LayoutAccessor_1560070_alt1(PSEUDO_X8, __int64*,
                             const char*) __asm__("LayoutAccessor_1560070");
 __int64 GameHr_6c2b50(__int64);
-__int64 GameRoutine_157a1e0_alt1(__int64*, unsigned int*, unsigned __int8, char,
-                                 char, char,
-                                 char) __asm__("game_gameui_157a1e0");
+__int64 game_gameui_157a1e0_rt_alt1(__int64*, unsigned int*, unsigned __int8,
+                                    char, char, char,
+                                    char) __asm__("game_gameui_157a1e0");
 __int64
 LayoutAccessor_1562060_alt1(__int64 result, __int64,
                             const char*) __asm__("LayoutAccessor_1562060");
@@ -66,7 +66,7 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
 char* GameHr_67ed20(_QWORD*);
-void GameRoutine_6e3b50_alt1(__int64, _QWORD*) __asm__(
+void std_tree_destroy_alt1(__int64, _QWORD*) __asm__(
     "_ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_"
     "4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_"
     "nodeIS2_PvEE");
@@ -336,8 +336,8 @@ __int64 ProcLessonMenu_Unknown88(__int64 a1)
             if (v36 != 0) {
               v37 = v36;
               if (v42_.v42 != nullptr) {
-                GameRoutine_157a1e0_alt1(v42_.v42, (unsigned int*)v44_.v44, 1u,
-                                         0, 1, 0, 0);
+                game_gameui_157a1e0_rt_alt1(v42_.v42, (unsigned int*)v44_.v44,
+                                            1u, 0, 1, 0, 0);
               }
               if (atomic_fetch_add((atomic_ullong* volatile)(v37 + 8),
                                    0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -358,7 +358,7 @@ __int64 ProcLessonMenu_Unknown88(__int64 a1)
           else {
             LOWORD(v44_.v49) = 0;
           }
-          GameRoutine_6e3b50_alt1((__int64)&v44_.v46, v44_.v47);
+          std_tree_destroy_alt1((__int64)&v44_.v46, v44_.v47);
           v44_.v47 = nullptr;
           v44_.v48 = 0;
           v44_.v46 = &v44_.v47;
@@ -379,7 +379,7 @@ __int64 ProcLessonMenu_Unknown88(__int64 a1)
           else {
             v38 = nullptr;
           }
-          GameRoutine_6e3b50_alt1((__int64)&v44_.v46, v38);
+          std_tree_destroy_alt1((__int64)&v44_.v46, v38);
         }
         result = ui_LayoutAccessor_FindAlignment(v5, (__int64)"A_Reward");
         if (result != 0) {

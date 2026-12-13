@@ -15,7 +15,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_GameModeData_instance_;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_874520(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 __int64 ProcObeliskDestinyMenu_Unknown91(_QWORD* a1, int a2);
 __int64 ProcObeliskDestinyMenu_Unknown128(__int64 a1);
 __int64 ProcObeliskDestinyMenu_Unknown143_alt1(_BYTE* a1, __int64* a2) __asm__(
@@ -48,10 +48,10 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_874520_alt1() __asm__("GameRoutine_874520");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void ProcObeliskDestinyMenu_Unknown143(_BYTE* a1, __int64* a2);
@@ -411,7 +411,7 @@ void ProcObeliskDestinyMenu_Unknown143(_BYTE* a1, __int64* a2)
     v10 = v6 - *a2;
     v11 = 1 - 0x3333333333333333LL * (v10 >> 3);
     if (v11 > 0x666666666666666LL) {
-      GameRoutine_874520_alt1();
+      std_vector_throw_length_error_alt1();
     }
     v12 = fw_memory_g_heap_manager_ptr;
     v13 = 0xCCCCCCCCCCCCCCCDLL * ((__int64)(v7 - v9) >> 3);
@@ -426,7 +426,7 @@ void ProcObeliskDestinyMenu_Unknown143(_BYTE* a1, __int64* a2)
     }
     if (v14 != 0) {
       if (v14 > 0x666666666666666LL) {
-        GameRoutine_60a210_alt1();
+        std_throw_bad_array_new_length_alt1();
       }
       v15 = v4;
       v16 = fw_memory_HeapManager_Allocate_alt1(

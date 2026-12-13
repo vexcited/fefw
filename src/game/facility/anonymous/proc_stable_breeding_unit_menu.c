@@ -36,7 +36,7 @@ __int64 fw_memory_HeapManager_Allocate_alt1(__int64, __int64, __int64,
                                             unsigned int);
 __int64 game_menu_1789cf0(__int64, __int64);
 extern __int64 (*game_menu_GameMenuImpl_ImplUnknown00_ptr_2091160[])();
-void __attribute__((noreturn)) GameRoutine_60a310_alt1();
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1();
 _QWORD*
 
 game_facility_anonymous_ProcStableBreedingUnitMenu_CreateBind(__int64 a1)
@@ -142,7 +142,7 @@ game_facility_anonymous_ProcStableBreedingUnitMenu_CreateBind(__int64 a1)
     LABEL_12:
       v14 = **v6;
       if (v12_.v13 == nullptr) {
-        GameRoutine_60a310_alt1(),
+        std_throw_bad_function_call_alt1(),
             v3 = COERCE_AS(__typeof__(v3),
                            PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       }

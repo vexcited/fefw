@@ -30,7 +30,7 @@ __int64 Alignment_56b600(__int64 result);
 __int64 GameHr_1562680(__int64 result, const char*, float);
 __int64 GameHr_16ef100(_QWORD*, const char*);
 __int64 GameHr_1735a70(__int64*, __int64, const char*);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_os_LockMutex(__int64);
 __int64 nn_os_UnlockMutex(__int64);
@@ -70,7 +70,7 @@ extern _UNKNOWN* GameData_212c730;
 extern char GameData_2174af0;
 extern __int64 GameData_21caab0;
 extern char GameData_2259368;
-__int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 fw_memory_HeapManager_Allocate_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 ProcInst_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 _ZN2nn3mem17StandardAllocator4FreeEPv_plt(_QWORD, _QWORD);
 __int64 game_120e900_alt1(void);
@@ -357,7 +357,7 @@ void OrdealMenuItem_Unknown73(__int64 a1)
   else {
     v38 = *msg_MessageManager_empty_text__ptr;
   }
-  GameRoutine_60a020(*v34 + 14704, v38);
+  fw_text_String_Assign_terminated_text(*v34 + 14704, v38);
   v39 = *v34;
   v45_.v49 = -1;
   v45_.v50 = -1;
@@ -378,7 +378,7 @@ void OrdealMenuItem_Unknown73(__int64 a1)
   v45_.v61 = 8;
   v45_.v48 = 0xFFFF0008FFFF0007LL;
   v40 = task_a4dbe0(v39, "MID_TempleMenu_Trial_Help", 0, v45_.v45);
-  GameRoutine_60a020((__int64)v44, v40);
+  fw_text_String_Assign_terminated_text((__int64)v44, v40);
   if (*(_BYTE*)(a1 + 96) != 4) {
     v41 = *(_DWORD*)(a1 + 84);
     v45_.v48 = 0;
@@ -450,12 +450,13 @@ __int64 OrdealMenuItem_1926b40(_QWORD* a1)
   }
   v14 = 5;
   v8 = (_QWORD*)GameData_212bf68;
-  v9 = (_QWORD*)GameRoutine_651b90(*(_QWORD*)GameData_212bf68, 8, 16, 0);
+  v9 = (_QWORD*)fw_memory_HeapManager_Allocate_651b90(
+      *(_QWORD*)GameData_212bf68, 8, 16, 0);
   v15_.v15 = v9;
   *v9 = v6;
   v15_.v16 = v9 + 1;
   v15_.v17 = v9 + 1;
-  v10 = GameRoutine_651b90(*v8, 1440, 16, 0);
+  v10 = fw_memory_HeapManager_Allocate_651b90(*v8, 1440, 16, 0);
   game_menu_1789cf0(v10, "CmdBtlUnitSelectMenu");
   *(_DWORD*)(v10 + 1184) = 0;
   *(_DWORD*)(v10 + 1208) = 0;

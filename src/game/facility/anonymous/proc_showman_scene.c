@@ -50,7 +50,8 @@ __attribute__((swiftcall)) void ProcShowmanScene_147ab40(PSEUDO_X8 x8_,
                                                          __int64 a1);
 __n128 ProcShowmanScene_StartFade_alt1() __asm__("ProcShowmanScene_StartFade");
 __int64 GameRoutine_1487cc0_alt1(__int64, __int64) __asm__("GameHr_1487cc0");
-__int64 GameRoutine_1a09ce0_alt1(
+__int64
+plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
     __int64, const char*,
     unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
                               "9allocatorIcEEE6appendEPKcm_plt");
@@ -108,7 +109,8 @@ void ProcShowmanScene_147a7c0(__int64 a1, unsigned __int8* a2)
   } v43_;
 
   ProcShowmanScene_147ab40((void*)(&v43_.v43), a1);
-  GameRoutine_1a09ce0_alt1((__int64)&v43_.v43, "_", 1u);
+  plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
+      (__int64)&v43_.v43, "_", 1u);
   v4 = *a2;
   v5 = (v4 & 1) == 0;
   v6 = v4 >> 1;
@@ -124,7 +126,8 @@ void ProcShowmanScene_147a7c0(__int64 a1, unsigned __int8* a2)
   else {
     v8 = *((_QWORD*)a2 + 1);
   }
-  GameRoutine_1a09ce0_alt1((__int64)&v43_.v43, v7, v8);
+  plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
+      (__int64)&v43_.v43, v7, v8);
   v9 =
       _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj4EEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS_4hashIS7_EENS_8equal_toIS7_EELb1EEENS_21__unordered_map_equalIS7_SG_SK_SI_Lb1EEENS5_ISG_EEE4findIS7_EENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_(
           (_QWORD*)(a1 + 56), (unsigned __int8*)&v43_.v43);
@@ -179,7 +182,8 @@ void ProcShowmanScene_147a7c0(__int64 a1, unsigned __int8* a2)
     memmove_alt1((__int64)v16, (__int64)v13, v15);
   }
   v16[v15] = 0;
-  GameRoutine_1a09ce0_alt1((__int64)&v43_.v43, "_", 1u);
+  plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
+      (__int64)&v43_.v43, "_", 1u);
   v18 = *a2;
   v19 = (v18 & 1) == 0;
   v20 = v18 >> 1;
@@ -195,7 +199,8 @@ void ProcShowmanScene_147a7c0(__int64 a1, unsigned __int8* a2)
   else {
     v22 = *((_QWORD*)a2 + 1);
   }
-  GameRoutine_1a09ce0_alt1((__int64)&v43_.v43, v21, v22);
+  plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
+      (__int64)&v43_.v43, v21, v22);
   v23 =
       _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj4EEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS_4hashIS7_EENS_8equal_toIS7_EELb1EEENS_21__unordered_map_equalIS7_SG_SK_SI_Lb1EEENS5_ISG_EEE4findIS7_EENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_(
           (_QWORD*)(a1 + 56), (unsigned __int8*)&v43_.v43);
@@ -253,7 +258,8 @@ void ProcShowmanScene_147a7c0(__int64 a1, unsigned __int8* a2)
   memmove_alt1((__int64)v30, (__int64)v27, v29);
 LABEL_55:
   v30[v29] = 0;
-  GameRoutine_1a09ce0_alt1((__int64)&v43_.v43, "_", 1u);
+  plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
+      (__int64)&v43_.v43, "_", 1u);
   v32 = *a2;
   v33 = (v32 & 1) == 0;
   v34 = v32 >> 1;
@@ -269,7 +275,8 @@ LABEL_55:
   else {
     v36 = *((_QWORD*)a2 + 1);
   }
-  GameRoutine_1a09ce0_alt1((__int64)&v43_.v43, v35, v36);
+  plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
+      (__int64)&v43_.v43, v35, v36);
   v37 =
       _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj4EEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS_4hashIS7_EENS_8equal_toIS7_EELb1EEENS_21__unordered_map_equalIS7_SG_SK_SI_Lb1EEENS5_ISG_EEE4findIS7_EENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_(
           (_QWORD*)(a1 + 56), (unsigned __int8*)&v43_.v43);

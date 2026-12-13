@@ -6,7 +6,7 @@ struct PseudoSret {
   _QWORD words[3];
 };
 __int64 GameHr_155ca60(_QWORD);
-__int64 GameRoutine_155e140(_QWORD);
+__int64 LayoutAccessor_155e140_rt(_QWORD);
 __int64
     _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrIN2ui14LayoutAccessor9AnimationEEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SC_EENS_4lessIS7_EELb1EEENS5_ISH_EEE7destroyEPNS_11__tree_nodeISD_PvEE(
         _QWORD, _QWORD);
@@ -26,7 +26,8 @@ __int64 LayoutAccessor_155e140(_QWORD);
 __int64 ProcTheaterUI_1114230(__int64 a1);
 __int64 game_facility_anonymous_ProcTheaterUI_CreateBindChoice_closure_Invoke(
     __int64 result, _DWORD* a2);
-__attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void LayoutAccessor_1560070_rt(PSEUDO_X8, _QWORD,
+                                                          _QWORD);
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
 __int64 game_menu_16dcd30(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_155c910(_QWORD, _QWORD);
@@ -57,7 +58,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212d630[11];
 long double ui_LayoutAccessor_Setup_155dda0(_QWORD, _QWORD);
 struct PseudoSret GameRoutine_1366bd0(_QWORD, _QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_1115ca0(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 void __attribute__((noreturn)) String_60a1d0(_QWORD);
 _QWORD* game_facility_anonymous_ProcTheaterUI_CreateBindChoice_alt1(
     _QWORD* result, __int64* a2, char a3, __int64* a4,
@@ -73,7 +74,7 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        __int64);
 __int64 GameRoutine_1840740(__int64, unsigned int, __int64, unsigned __int8,
                             char);
-__int64 GameRoutine_60a020(__int64, __int64);
+__int64 fw_text_String_Assign_terminated_text(__int64, __int64);
 __int64 GameRoutine_67ed20(_QWORD*);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 ui_LayoutAccessor_FindPane(__int64*, __int64);
@@ -132,7 +133,7 @@ void BasicMenuCursor_16e0c00_alt1(_QWORD*,
                                   __int64) __asm__("BasicMenuCursor_16e0c00");
 void BasicMenu_16dcd30(__int64, __int64, _QWORD*, __int64);
 void __attribute__((noreturn))
-GameRoutine_1115ca0_alt1() __asm__("GameRoutine_1115ca0");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void __attribute__((noreturn)) String_60a1d0_alt1() __asm__("String_60a1d0");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -142,9 +143,10 @@ void game_facility_anonymous_ProcTheaterUI_CreateBindChoice(__int64 a1,
                                                             __int64* a4);
 __int64 GameHr_1840740(__int64, unsigned int, __int64, unsigned __int8, char);
 char* GameHr_67ed20(_QWORD*);
-char* GameRoutine_60a020_alt1(char*, const char*) __asm__("GameRoutine_60a020");
-char* GameRoutine_a4dbe0_alt1(__int64, const char*, char,
-                              void*) __asm__("task_a4dbe0");
+char* fw_text_String_Assign_terminated_text_alt1(char*, const char*) __asm__(
+    "fw_text_String_Assign_terminated_text");
+char* task_a4dbe0_rt_alt1(__int64, const char*, char,
+                          void*) __asm__("task_a4dbe0");
 __int64 ProcTheaterUI_1113400(__int64 result, __int64 a2);
 
 __int64 ProcTheaterUI_1113400(__int64 result, __int64 a2)
@@ -212,7 +214,7 @@ __int64 ProcTheaterUI_1113400(__int64 result, __int64 a2)
         else {
           v8 = *msg_MessageManager_empty_text__ptr;
         }
-        GameRoutine_60a020_alt1(
+        fw_text_String_Assign_terminated_text_alt1(
             (char*)(*msg_MessageManager_instance__ptr[0] + 14704), v8);
         v9 = *v7;
         v17_.v23 = -1;
@@ -234,8 +236,8 @@ __int64 ProcTheaterUI_1113400(__int64 result, __int64 a2)
         v17_.v35 = 8;
         v17_.v21 = -65529;
         v17_.v22 = -65528;
-        v10 = GameRoutine_a4dbe0_alt1(v9, "MID_TheaterAct_Recovery_Message", 0,
-                                      &v17_.v17);
+        v10 = task_a4dbe0_rt_alt1(v9, "MID_TheaterAct_Recovery_Message", 0,
+                                  &v17_.v17);
         if (v10 != nullptr) {
           v11 = (__int64)v10;
           v12 = ui_LayoutAccessor_FindTextBox(v5, (__int64)"T_Txt");
@@ -467,7 +469,7 @@ void game_facility_anonymous_ProcTheaterUI_CreateBindChoice(__int64 a1,
   }
   if (v27 < 0) {
   LABEL_113:
-    GameRoutine_1115ca0_alt1();
+    std_vector_throw_length_error_alt1();
   }
   v29 = fw_memory_HeapManager_Allocate_alt1(*v10, v27, 16, 0);
   v30 = 0;
@@ -1047,7 +1049,7 @@ __int64 ProcTheaterUI_Destructor(__int64 a1)
     (*(void (**)(__int64))(*(_QWORD*)v3 + 16LL))(v3);
     std___1___shared_weak_count___release_weak(v3);
   }
-  GameRoutine_155e140(a1 + 168);
+  LayoutAccessor_155e140_rt(a1 + 168);
   v4 = *(_QWORD*)(a1 + 832);
   if (v4 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v4 + 8),
                                   0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -1061,7 +1063,7 @@ __int64 ProcTheaterUI_Destructor(__int64 a1)
   GameHr_155ca60(a1 + 624);
   GameHr_155ca60(a1 + 448);
   GameHr_155ca60(a1 + 272);
-  GameRoutine_155e140(a1 + 168);
+  LayoutAccessor_155e140_rt(a1 + 168);
   v6 = *(_QWORD*)(a1 + 264);
   if (v6 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v6 + 8),
                                   0xFFFFFFFFFFFFFFFFLL) == 0) {

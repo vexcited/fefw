@@ -54,10 +54,10 @@ __int64
 game_facility_ReleaseGroups_alt1() __asm__("game_facility_ReleaseGroups");
 extern __int64 (*ProcStableScene_Destructor_1955bd0_ptr[])();
 void FacilitySceneBase_1958ed0(__int64, __int64);
-void GameRoutine_658c00_alt1(__int64*) __asm__(
+void std_deque_dtor_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
     "EEED2B8nn210108Ev");
-void GameRoutine_6e3b50_alt1(__int64, _QWORD*) __asm__(
+void std_tree_destroy_alt1(__int64, _QWORD*) __asm__(
     "_ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_"
     "4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_"
     "nodeIS2_PvEE");
@@ -251,7 +251,7 @@ void ProcStableScene_Destructor(__int64 a1)
   else {
     *(_WORD*)(a1 + 248) = 0;
   }
-  GameRoutine_6e3b50_alt1(a1 + 224, *(_QWORD**)(a1 + 232));
+  std_tree_destroy_alt1(a1 + 224, *(_QWORD**)(a1 + 232));
   v5 = *(_BYTE*)(a1 + 248);
   *(_QWORD*)(a1 + 232) = 0;
   *(_QWORD*)(a1 + 240) = 0;
@@ -271,7 +271,7 @@ void ProcStableScene_Destructor(__int64 a1)
   else {
     v6 = nullptr;
   }
-  GameRoutine_6e3b50_alt1(a1 + 224, v6);
+  std_tree_destroy_alt1(a1 + 224, v6);
   v8 = GameData_212dd18[0] + 192;
   *(_QWORD*)a1 = GameData_212dd18[0] + 16;
   *(_QWORD*)(a1 + 152) = v8;
@@ -293,7 +293,7 @@ void ProcStableScene_Destructor(__int64 a1)
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister_alt1(a1);
-  GameRoutine_658c00_alt1((__int64*)(a1 + 88));
+  std_deque_dtor_alt1((__int64*)(a1 + 88));
 }
 
 void ProcStableScene_DeletingDestructor(__int64 a1)
@@ -329,7 +329,7 @@ void ProcStableScene_DeletingDestructor(__int64 a1)
   else {
     *(_WORD*)(a1 + 248) = 0;
   }
-  GameRoutine_6e3b50_alt1(a1 + 224, *(_QWORD**)(a1 + 232));
+  std_tree_destroy_alt1(a1 + 224, *(_QWORD**)(a1 + 232));
   *(_QWORD*)(a1 + 232) = 0;
   *(_QWORD*)(a1 + 240) = 0;
   *(_QWORD*)(a1 + 224) = a1 + 232;
@@ -349,7 +349,7 @@ void ProcStableScene_DeletingDestructor(__int64 a1)
   else {
     v6 = nullptr;
   }
-  GameRoutine_6e3b50_alt1(a1 + 224, v6);
+  std_tree_destroy_alt1(a1 + 224, v6);
   v8 = GameData_212dd18[0] + 192;
   *(_QWORD*)a1 = GameData_212dd18[0] + 16;
   *(_QWORD*)(a1 + 152) = v8;
@@ -371,7 +371,7 @@ void ProcStableScene_DeletingDestructor(__int64 a1)
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister_alt1(a1);
-  GameRoutine_658c00_alt1((__int64*)(a1 + 88));
+  std_deque_dtor_alt1((__int64*)(a1 + 88));
   v12 = 128;
   if (*(_QWORD*)(*(_QWORD*)v5 + 200LL) == 0) {
     v12 = 56;
@@ -488,7 +488,7 @@ void ProcStableScene_Destructor_1955bd0(__int64 a1)
   else {
     *(_WORD*)(a1 + 96) = 0;
   }
-  GameRoutine_6e3b50_alt1(a1 + 72, *(_QWORD**)(a1 + 80));
+  std_tree_destroy_alt1(a1 + 72, *(_QWORD**)(a1 + 80));
   v5 = *(_BYTE*)(a1 + 96);
   *(_QWORD*)(a1 + 80) = 0;
   *(_QWORD*)(a1 + 88) = 0;
@@ -508,7 +508,7 @@ void ProcStableScene_Destructor_1955bd0(__int64 a1)
   else {
     v6 = nullptr;
   }
-  GameRoutine_6e3b50_alt1(a1 + 72, v6);
+  std_tree_destroy_alt1(a1 + 72, v6);
   v8 = GameData_212dd18[0] + 192;
   *(_QWORD*)(a1 - 152) = GameData_212dd18[0] + 16;
   *(_QWORD*)a1 = v8;
@@ -530,7 +530,7 @@ void ProcStableScene_Destructor_1955bd0(__int64 a1)
     *(_WORD*)(a1 - 16) &= ~0x100u;
   }
   game_ProcInst_Unregister_alt1(v2);
-  GameRoutine_658c00_alt1((__int64*)(a1 - 64));
+  std_deque_dtor_alt1((__int64*)(a1 - 64));
 }
 
 void ProcStableScene_DeletingDestructor_1955d80(__int64 a1)
@@ -566,7 +566,7 @@ void ProcStableScene_DeletingDestructor_1955d80(__int64 a1)
   else {
     *(_WORD*)(a1 + 96) = 0;
   }
-  GameRoutine_6e3b50_alt1(a1 + 72, *(_QWORD**)(a1 + 80));
+  std_tree_destroy_alt1(a1 + 72, *(_QWORD**)(a1 + 80));
   *(_QWORD*)(a1 + 80) = 0;
   *(_QWORD*)(a1 + 88) = 0;
   *(_QWORD*)(a1 + 72) = a1 + 80;
@@ -586,7 +586,7 @@ void ProcStableScene_DeletingDestructor_1955d80(__int64 a1)
   else {
     v6 = nullptr;
   }
-  GameRoutine_6e3b50_alt1(a1 + 72, v6);
+  std_tree_destroy_alt1(a1 + 72, v6);
   v8 = GameData_212dd18[0] + 192;
   *(_QWORD*)(a1 - 152) = GameData_212dd18[0] + 16;
   *(_QWORD*)a1 = v8;
@@ -608,7 +608,7 @@ void ProcStableScene_DeletingDestructor_1955d80(__int64 a1)
     *(_WORD*)(a1 - 16) &= ~0x100u;
   }
   game_ProcInst_Unregister_alt1(v2);
-  GameRoutine_658c00_alt1((__int64*)(a1 - 64));
+  std_deque_dtor_alt1((__int64*)(a1 - 64));
   v12 = 128;
   if (*(_QWORD*)(*(_QWORD*)v5 + 200LL) == 0) {
     v12 = 56;

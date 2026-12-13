@@ -44,7 +44,7 @@ _ZNK3wld6search12ModuleFinderINS0_25CharacterFacialControllerEEclERKS3_PKNS0_4No
 __attribute__((swiftcall)) void SceneCharacterMovement_1417860(PSEUDO_X8,
                                                                __int64);
 __attribute__((swiftcall)) void game_13f9200(PSEUDO_X8, int8x16_t*);
-__int64 GameRoutine_112180_alt1(__int64, __int64);
+__int64 snd_fnd_WeakHandle_op_assign_alt1(__int64, __int64);
 __int64 memory_a19f00(__int64 result, __int64);
 __int64 snd_Fade_Destroy_Fade(_QWORD*);
 __int64 snd_fnd_WeakHandle_isValid_alt1(__int64*);
@@ -59,7 +59,8 @@ __attribute__((swiftcall)) void
 ForceContinueBGMBinder_1488120(PSEUDO_X8 x8_, __int64 result, _QWORD* a2,
                                unsigned __int8 a3);
 __attribute__((swiftcall)) void game_80c770_alt1(PSEUDO_X8, __int64 result);
-__int64 GameRoutine_1488300_alt1(__int64, __int64, unsigned __int8);
+__int64 ForceContinueBGMBinder_1488300_rt_alt1(__int64, __int64,
+                                               unsigned __int8);
 __int64 game_HashString_alt1(__int64 result);
 __int64 GameRoutine_1488940_alt1(__int64*, __int64);
 __int64 GameRoutine_2b0_alt1(__int64, __int64, __int64);
@@ -284,7 +285,7 @@ LABEL_29:
   game_80c770_alt1((void*)(a3), *(_QWORD*)(v15 + 32));
   result = GameData_224ae20;
   if (GameData_224ae20 != 0) {
-    GameRoutine_1488300_alt1(GameData_224ae20, a3, a2);
+    ForceContinueBGMBinder_1488300_rt_alt1(GameData_224ae20, a3, a2);
     return;
   }
   {
@@ -387,7 +388,8 @@ LABEL_14:
     if (LANES128(v14_.v14).n128_u64[0] != 0 &&
         *(_DWORD*)((char*)((_UNKNOWN*)0x60LL) +
                    LANES128(v14_.v14).n128_u64[0]) <= 1u) {
-      GameRoutine_112180_alt1(LANES128(v14_.v14).n128_u64[0] + 320, a4);
+      snd_fnd_WeakHandle_op_assign_alt1(LANES128(v14_.v14).n128_u64[0] + 320,
+                                        a4);
       {
         memory_a19f00(v13 + 272, v13 + 320);
         return;
@@ -455,7 +457,7 @@ __int64 ForceContinueBGMBinder_1488300(__int64 a1, __int64* a2,
       else {
         *(_QWORD*)v11 = 0;
         *(_DWORD*)(v11 + 8) = 0x2000;
-        GameRoutine_112180_alt1(v11, (__int64)a2);
+        snd_fnd_WeakHandle_op_assign_alt1(v11, (__int64)a2);
         v14 = v11 + 16;
       }
       v10[1] = v14;

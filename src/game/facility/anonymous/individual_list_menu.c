@@ -4,7 +4,7 @@
 
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
 __int64 game_facility_19350e0(__int64);
-__int64 GameRoutine_1935e90(_QWORD, _QWORD);
+__int64 game_facility_anonymous_1935e90_rt(_QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
@@ -247,7 +247,7 @@ __int64 IndividualListMenu_1935790(__int64 a1)
 __int64 IndividualListMenu_1935950(__int64 a1)
 {
   game_menu_BasicMenu_Unknown96(a1);
-  return GameRoutine_1935e90(*(_QWORD*)(a1 + 1056), 0);
+  return game_facility_anonymous_1935e90_rt(*(_QWORD*)(a1 + 1056), 0);
 }
 
 __int64 IndividualListMenu_1935980(__int64 a1)
@@ -257,7 +257,7 @@ __int64 IndividualListMenu_1935980(__int64 a1)
   v2 = __dynamic_cast(*(_QWORD*)(a1 + 1056), GameData_21319e8[0],
                       &GameData_21168b8, 0);
   game_facility_19350e0(v2);
-  GameRoutine_1935e90(*(_QWORD*)(a1 + 1056), 1);
+  game_facility_anonymous_1935e90_rt(*(_QWORD*)(a1 + 1056), 1);
   return 12;
 }
 

@@ -22,7 +22,7 @@ extern __int64* GameData_212e008[9];
 extern __int64* GameData_2131a40[2];
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_6c1f60(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 __int64
 ProcTrainingUnitMenu_Unknown6_alt1() __asm__("ProcTrainingUnitMenu_Unknown6");
 __int64* ProcTrainingUnitMenu_15f9440(__int64* result, _QWORD* a2);
@@ -30,7 +30,8 @@ bool game_facility_anonymous_ProcTrainingUnitMenu_OnInit_closure_Invoke_15f9930(
     __int64 a1, __int64 a2);
 __int64 game_facility_anonymous_ProcTrainingUnitMenu_CreateBind_closure_Invoke(
     __int64 a1, __int64* a2);
-__attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void LayoutAccessor_1560070_rt(PSEUDO_X8, _QWORD,
+                                                          _QWORD);
 __int64 LayoutAccessor_1562680(_QWORD, _QWORD, float);
 __int64 game_util_Format(const char*, ...);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -45,8 +46,7 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt1(__int64, _BYTE*, char, void*) __asm__("task_a4dbe0");
 char* game_util_Format_alt1(const char*, ...) __asm__("game_util_Format");
 void GameHr_a51e10(__int64, unsigned int, unsigned int, int);
 char* ProcTrainingUnitMenu_Unknown160();
@@ -501,8 +501,8 @@ char* ProcTrainingUnitMenu_Unknown160()
   msg_TagSelector_Construct(&tag_, GameData_212e348 + 2);
   v0 = msg_MessageManager_instance__ptr[0];
   GameHr_a51e10(*msg_MessageManager_instance__ptr[0] + 14704, 0, 2u, 0);
-  return GameRoutine_a4dbe0_alt1(*v0, "MID_Menu_PlayerFacility_UnitSelect_Help",
-                                 0, &tag_);
+  return task_a4dbe0_rt_alt1(*v0, "MID_Menu_PlayerFacility_UnitSelect_Help", 0,
+                             &tag_);
 }
 
 char* ProcTrainingUnitMenu_Unknown6()
@@ -513,8 +513,8 @@ char* ProcTrainingUnitMenu_Unknown6()
   msg_TagSelector_Construct(&tag_, GameData_212e348 + 2);
   v0 = msg_MessageManager_instance__ptr[0];
   GameHr_a51e10(*msg_MessageManager_instance__ptr[0] + 14704, 0, 2u, 0);
-  return GameRoutine_a4dbe0_alt1(*v0, "MID_Menu_PlayerFacility_UnitSelect_Help",
-                                 0, &tag_);
+  return task_a4dbe0_rt_alt1(*v0, "MID_Menu_PlayerFacility_UnitSelect_Help", 0,
+                             &tag_);
 }
 
 __int64* ProcTrainingUnitMenu_15f9440(__int64* result, _QWORD* a2)
@@ -643,7 +643,7 @@ LABEL_23:
             v25 = v24 + 1;
             if ((unsigned __int64)(v24 + 1) >> 61 != 0) {
             LABEL_50:
-              GameRoutine_6c1f60();
+              std_vector_throw_length_error();
             }
             v26 = v21 - v19;
             if (v26 >> 2 > v25) {

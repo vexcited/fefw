@@ -54,7 +54,7 @@ __int64 memmove(__int64, __int64, unsigned __int64);
 __int64 ui_LayoutAccessor_FindPane(__int64*, __int64);
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, __int64, char);
 char* GameHr_67ed20(_QWORD*);
-char* GameRoutine_60a020(char*, const char*);
+char* fw_text_String_Assign_terminated_text(char*, const char*);
 extern __int64 (*GameData_2112d60[])();
 extern __int64 (*GameData_2112de0[])();
 extern __int64 (*game_sound_PlayDecideLightSe_ptr[6])();
@@ -444,7 +444,7 @@ LABEL_28:
     if (v13 != 0) {
       v14 = *(const char**)(v13 + 88);
       if (v14 != nullptr) {
-        GameRoutine_60a020(v6 + 1496, v14);
+        fw_text_String_Assign_terminated_text(v6 + 1496, v14);
       }
       *((_DWORD*)v6 + 394) = 1;
       v15 = *v2;

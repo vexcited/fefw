@@ -3,8 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_10b5e70(_QWORD, _QWORD);
-__int64 GameRoutine_11c53a0(__int64, __int64, __int128*, __int128*, __int128*,
-                            __int128*);
+__int64 game_evt_demo_CharacterWork_Equip_11c53a0(__int64, __int64, __int128*,
+                                                  __int128*, __int128*,
+                                                  __int128*);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -76,7 +77,8 @@ _QWORD* game_evt_demo_CharacterWork_CharacterWork_lambda0_Invoke_11c6440_alt1(
     _QWORD* result, _QWORD* a2) __asm__("game_evt_demo_CharacterWork_"
                                         "CharacterWork_lambda0_Invoke_11c6440");
 _BYTE* ProcInst_657a50_alt1(__int64, char) __asm__("ProcInst_657a50");
-__int64* GameRoutine_1152360_alt1(_QWORD*, unsigned __int8*) __asm__(
+__int64*
+std_hash_iterator_std_hash_table_find_alt1(_QWORD*, unsigned __int8*) __asm__(
     "_ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_"
     "11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj16EEEEENS_22__"
     "unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS_4hashIS7_EENS_8equal_toIS7_"
@@ -104,7 +106,7 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 wld_Crc32_alt1(int, unsigned __int8*,
                        unsigned __int64) __asm__("wld_Crc32");
-char* GameRoutine_60a020(char*, const char*);
+char* fw_text_String_Assign_terminated_text(char*, const char*);
 extern _UNKNOWN* GameData_212deb8;
 extern __int64 (*GameData_20169d0[])();
 extern __int64* GameData_212d3c8[3];
@@ -193,7 +195,7 @@ void game_evt_demo_CharacterWork_Equip(__int64 a1, char* a2, __int128* a3,
     __int64 v47;
   } f_;
 
-  GameRoutine_60a020((char*)(a1 + 96), a2);
+  fw_text_String_Assign_terminated_text((char*)(a1 + 96), a2);
   f_.v37[25] = 0;
   f_.v37[27] = 0;
   memset(f_.v37, 0, 192);
@@ -331,8 +333,8 @@ __int64 CharacterWork_11c56e0(__int64 a1)
   v3 = 0u;
   v4 = 0u;
   v2 = 0u;
-  return GameRoutine_11c53a0(a1, (__int64)&GameData_1ab52a0, &v5, &v4, &v3,
-                             &v2);
+  return game_evt_demo_CharacterWork_Equip_11c53a0(
+      a1, (__int64)&GameData_1ab52a0, &v5, &v4, &v3, &v2);
 }
 
 __int64 CharacterWork_11c5740(__int64 result, char a2)
@@ -809,7 +811,7 @@ game_evt_demo_CharacterWork_CharacterWork_lambda0_Invoke_11c6440(
     }
   }
   if (GameData_22336e0 != 0) {
-    result = (unsigned __int8*)GameRoutine_1152360_alt1(
+    result = (unsigned __int8*)std_hash_iterator_std_hash_table_find_alt1(
         (_QWORD*)(GameData_22336e0 + 560), v4 + 16);
     if (result != nullptr) {
       v8 = *((_QWORD*)result + 5);

@@ -38,13 +38,18 @@ __int64 CameraGroup_Unknown4_alt1() __asm__("CameraGroup_Unknown4");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
-bool GameRoutine_13b0580_alt1(_QWORD*, const char*, __int64, int) __asm__(
-    "_ZN4game8DataFileINS_23FacilitySceneCameraDataES1_E4LoadEPKcS4_b");
-bool GameRoutine_13b35a0_alt1(_QWORD*, const char*, __int64, int) __asm__(
-    "_ZN4game8DataFileINS_29FacilitySceneCameraMotionDataES1_E4LoadEPKcS4_b");
-bool GameRoutine_13b65c0_alt1(_QWORD*, const char*, __int64, char) __asm__(
-    "_ZN4game8DataFileINS_28FacilitySceneCameraWorkArrayENS_"
-    "27FacilitySceneCameraWorkDataEE4LoadEPKcS5_b");
+bool game_DataFile_Load_13b0580_alt1(
+    _QWORD*, const char*, __int64,
+    int) __asm__("_ZN4game8DataFileINS_23FacilitySceneCameraDataES1_"
+                 "E4LoadEPKcS4_b");
+bool game_DataFile_Load_13b35a0_alt1(
+    _QWORD*, const char*, __int64,
+    int) __asm__("_ZN4game8DataFileINS_29FacilitySceneCameraMotionDataES1_"
+                 "E4LoadEPKcS4_b");
+bool game_DataFile_Load_13b65c0_alt1(
+    _QWORD*, const char*, __int64,
+    char) __asm__("_ZN4game8DataFileINS_28FacilitySceneCameraWorkArrayENS_"
+                  "27FacilitySceneCameraWorkDataEE4LoadEPKcS5_b");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void CameraGroup_Unknown4();
@@ -121,8 +126,9 @@ void CameraGroup_Unknown4()
   v4 = GameData_21310f0[0] + 2;
   *(_QWORD*)(v1 + 8) = GameData_21310f0[0] + 8;
   *(_QWORD*)v1 = v4;
-  GameRoutine_13b0580_alt1((_QWORD*)(v1 + 8), "GameData/FacilityScene.bin",
-                           (__int64)&GameData_1adf8d9, 1);
+  game_DataFile_Load_13b0580_alt1((_QWORD*)(v1 + 8),
+                                  "GameData/FacilityScene.bin",
+                                  (__int64)&GameData_1adf8d9, 1);
   v5 = GameData_2131000[0];
   *v3 = (__int64)v2;
   *v2 = v5 + 2;
@@ -175,8 +181,9 @@ void CameraGroup_Unknown4()
   v10 = GameData_2131108[0] + 2;
   *(_QWORD*)(v7 + 8) = GameData_2131108[0] + 8;
   *(_QWORD*)v7 = v10;
-  GameRoutine_13b35a0_alt1((_QWORD*)(v7 + 8), "GameData/FacilityScene.bin",
-                           (__int64)&GameData_1ab9712, 1);
+  game_DataFile_Load_13b35a0_alt1((_QWORD*)(v7 + 8),
+                                  "GameData/FacilityScene.bin",
+                                  (__int64)&GameData_1ab9712, 1);
   v11 = GameData_2131008[0];
   *v9 = (__int64)v8;
   *v8 = v11 + 2;
@@ -232,8 +239,9 @@ void CameraGroup_Unknown4()
   v17 = GameData_2131120[0] + 2;
   *(_QWORD*)(v14 + 8) = GameData_2131120[0] + 8;
   *(_QWORD*)v14 = v17;
-  GameRoutine_13b65c0_alt1((_QWORD*)(v14 + 8), "GameData/FacilityScene.bin",
-                           (__int64)&GameData_1aad9f1, 1);
+  game_DataFile_Load_13b65c0_alt1((_QWORD*)(v14 + 8),
+                                  "GameData/FacilityScene.bin",
+                                  (__int64)&GameData_1aad9f1, 1);
   v18 = GameData_2131010[0];
   *v16 = (__int64)v15;
   *v15 = v18 + 2;

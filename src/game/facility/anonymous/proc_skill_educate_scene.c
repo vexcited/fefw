@@ -7,7 +7,7 @@ __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 ProcSkillEducateScene_StartFade_alt1() __asm__(
     "ProcSkillEducateScene_StartFade");
-__int64 GameRoutine_1475b00(__int64, unsigned __int8*);
+__int64 game_facility_anonymous_1475b00_rt(__int64, unsigned __int8*);
 __int64 FacilitySceneBase_1958ed0(_QWORD, _QWORD);
 __int64
     _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
