@@ -42763,7 +42763,7 @@ e21f40,716,verified,src/game/unnamed/b012_0.c,GameHr_e21f40
 e22300,296,verified,src/game/unnamed/b012_0.c,GameHr_e22300
 e22430,132,verified,src/game/unnamed/b012_0.c,GameHr_e22430
 e224c0,316,verified,src/game/unnamed/b012_0.c,GameHr_e224c0
-e22600,852,verified,src/game/hub/unplaced_5.c,game_hub_e22600
+e22600,5308,verified,src/game/hub/unplaced_5.c,game_hub_e22600
 e23c10,4,verified,src/game/singleton/singletons.cpp,_ZN4game9SingletonINS_3hub16ArrangementCharaELb0EE10InitializeEv
 e23c20,4,verified,src/game/singleton/singletons.cpp,_ZN4game9SingletonINS_3hub16ArrangementCharaELb0EE8FinalizeEv
 e23c40,412,verified,src/game/unnamed/b012_0.c,GameHr_e23c40
