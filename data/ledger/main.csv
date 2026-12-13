@@ -66900,14 +66900,14 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 15385b0,88,verified,src/game/gmap/gmap_singletons.cpp,_ZN4game4gmap10GmapDrawerD0Ev
 1538620,1176,verified,src/game/gmap/gmap_drawer.c,GmapDrawer_Unknown2
 1538ae0,404,verified,src/game/gmap/gmap_drawer.c,GmapDrawer_Unknown3
-1538c80,4596,verified,src/game/gmap/gmap_drawer.c,GmapDrawer_1538c80
+1538c80,4636,verified,src/game/gmap/gmap_drawer.c,GmapDrawer_1538c80
 1539fc0,620,verified,src/game/gmap/unplaced_5.c,game_gmap_1539fc0
 153a260,348,verified,src/game/unnamed/b020_0.c,GameHr_153a260
 153a3d0,348,verified,src/game/unnamed/b020_0.c,GameHr_153a3d0
 153a540,600,verified,src/game/unnamed/b020_0.c,GameHr_153a540
 153a7b0,608,verified,src/game/unnamed/b020_0.c,GameHr_153a7b0
 153aa20,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
-153aa40,8152,verified,src/game/gmap/gmap_drawer.c,GmapDrawer_153aa40
+153aa40,22176,verified,src/game/gmap/gmap_drawer.c,GmapDrawer_153aa40
 1540e50,800,verified,src/game/gmap/unplaced_2.c,game_gmap_1540e50
 1541180,1860,verified,src/game/gmap/unplaced_3.c,game_gmap_1541180
 1541940,1128,verified,src/game/gmap/unplaced_8.c,game_gmap_1541940

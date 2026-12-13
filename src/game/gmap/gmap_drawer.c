@@ -2918,6 +2918,7 @@ LABEL_211:
 
 void GmapDrawer_153aa40(__int64** a1, char a2)
 {
+#pragma clang fp contract(off)
   __int64 v3;
   int v4;
   __int64* v5;
@@ -4457,94 +4458,16 @@ void GmapDrawer_153aa40(__int64** a1, char a2)
   long double v1546;
   int32x4_t v1547;
   __int128 v1548[22];
-  float32x4_t v1549;
-  struct {
-    __int64 v1550;
-    char gap8_[8];
-  } v1550_;
-  struct {
-    __int64 v1551;
-    char gap8_[8];
-  } v1551_;
-  struct {
-    __int64 v1552;
-    char gap8_[8];
-  } v1552_;
-  struct {
-    __int64 v1553;
-    char gap8_[8];
-  } v1553_;
-  struct {
-    __int64 v1554;
-    char gap8_[8];
-  } v1554_;
-  struct {
-    __int64 v1555;
-    char gap8_[8];
-  } v1555_;
-  struct {
-    __int64 v1556;
-    char gap8_[8];
-  } v1556_;
-  struct {
-    __int64 v1557;
-    char gap8_[8];
-  } v1557_;
-  struct {
-    __int64 v1558;
-    char gap8_[8];
-  } v1558_;
-  struct {
-    __int64 v1559;
-    char gap8_[8];
-  } v1559_;
-  struct {
-    __int64 v1560;
-    char gap8_[8];
-  } v1560_;
-  struct {
-    __int64 v1561;
-    char gap8_[8];
-  } v1561_;
-  struct {
-    __int64 v1562;
-    char gap8_[8];
-  } v1562_;
-  struct {
-    __int64 v1563;
-    char gap8_[8];
-  } v1563_;
-  struct {
-    __int64 v1564;
-    char gap8_[8];
-  } v1564_;
-  struct {
-    __int64 v1565;
-    char gap8_[8];
-  } v1565_;
-  struct {
-    __int64 v1566;
-    char gap8_[8];
-  } v1566_;
-  struct {
-    __int64 v1567;
-    char gap8_[8];
-  } v1567_;
-  struct {
-    __int64 v1568;
-    char gap8_[8];
-  } v1568_;
-  struct {
-    __int64 v1569;
-    char gap8_[8];
-  } v1569_;
   __int64 v1570;
   unsigned __int64 v1571;
   _QWORD* v1572;
   unsigned __int64 v1573;
   float v1574;
-  float32x4_t*** v1575;
-  float32x4_t*** v1576;
+  struct {
+    float32x4_t*** begin;
+    float32x4_t*** end;
+    float32x4_t*** cap;
+  } v1575_;
   _QWORD v1577[44] __attribute__((aligned(16)));
   _QWORD v1581[8] __attribute__((aligned(16)));
   _QWORD v1582[8] __attribute__((aligned(16)));
@@ -4575,7 +4498,7 @@ void GmapDrawer_153aa40(__int64** a1, char a2)
   }
   v7 = 0;
 LABEL_8:
-  SpotMgr_1332660((void*)(&v1575), v7);
+  SpotMgr_1332660((void*)(&v1575_), v7);
   v1573 = 0;
   v1572 = nullptr;
   v1571 = 0;
@@ -5009,16 +4932,16 @@ LABEL_8:
         if ((a2 & 1) != 0) {
           goto LABEL_80;
         }
-        v63 = v1575;
-        if (v1575 != v1576) {
-          v64 = (char*)v1576 - (char*)v1575 - 8;
+        v63 = v1575_.begin;
+        if (v1575_.begin != v1575_.end) {
+          v64 = (char*)v1575_.end - (char*)v1575_.begin - 8;
           if ((~(_BYTE)v64 & 0x18) == 0) {
           LABEL_61:
             if (v64 >= 0x18) {
               v63 += 2;
               while (1) {
                 if (*(v63 - 2) == v52) {
-                  if (v63 - 2 != v1576) {
+                  if (v63 - 2 != v1575_.end) {
                     goto LABEL_299;
                   }
                   goto LABEL_80;
@@ -5035,11 +4958,11 @@ LABEL_8:
                 }
                 v66 = v63 + 2;
                 v63 += 4;
-                if (v66 == v1576) {
+                if (v66 == v1575_.end) {
                   goto LABEL_80;
                 }
               }
-              if (v63 + 1 != v1576) {
+              if (v63 + 1 != v1575_.end) {
                 goto LABEL_299;
               }
             }
@@ -5056,7 +4979,7 @@ LABEL_8:
           }
         }
       LABEL_298:
-        if (v63 == v1576) {
+        if (v63 == v1575_.end) {
           goto LABEL_80;
         }
       LABEL_299:
@@ -5850,7 +5773,7 @@ LABEL_8:
                   vmulq_f32((*v52)[2], vdupq_n_s32(0x3F673E6Bu)))));
             LANES128(v304).n128_u64[0] = LANES128(v307).n128_u64[0];
             LANES128(v304).n128_u64[1] = LANES128(v307).n128_u32[2];
-            v1549 = v304;
+            *(float32x4_t*)&v1548[1] = v304;
             while (1) {
               if (-1431655765 * v306 <= 0x55555555) {
                 v318 = (float)v306 / 0x1.e000000000000p+5;
@@ -5939,7 +5862,7 @@ LABEL_8:
                 ((struct GmapDrawer_mtx44 (*)(__int64)) *
                   (_QWORD*)(*(_QWORD*)v332 + 24LL))(v332);
               v339 = llvm_libcxx_21_libcxx_include___vector_a6c440(
-                  &v1549, v1577, v1582);
+                  &v1548[1], v1577, v1582);
               if (v331 != 0 &&
                 atomic_fetch_add((atomic_ullong* volatile)(v331 + 8),
                   0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -5968,7 +5891,7 @@ LABEL_8:
                   ((struct GmapDrawer_mtx44 (*)(__int64)) *
                     (_QWORD*)(*(_QWORD*)v342 + 24LL))(v342);
                 v349 = llvm_libcxx_21_libcxx_include___vector_a6c440(
-                    &v1550_.v1550, v1577, v1582);
+                    &v1548[2], v1577, v1582);
                 if (v341 != 0 &&
                   atomic_fetch_add((atomic_ullong* volatile)(v341 + 8),
                     0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -5999,7 +5922,7 @@ LABEL_8:
                     ((struct GmapDrawer_mtx44 (*)(__int64)) *
                       (_QWORD*)(*(_QWORD*)v352 + 24LL))(v352);
                   v359 = llvm_libcxx_21_libcxx_include___vector_a6c440(
-                      &v1551_.v1551, v1577, v1582);
+                      &v1548[3], v1577, v1582);
                   if (v351 != 0 &&
                     atomic_fetch_add((atomic_ullong* volatile)(v351 + 8),
                       0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -6030,7 +5953,7 @@ LABEL_8:
                       ((struct GmapDrawer_mtx44 (*)(__int64)) *
                         (_QWORD*)(*(_QWORD*)v362 + 24LL))(v362);
                     v369 = llvm_libcxx_21_libcxx_include___vector_a6c440(
-                        &v1552_.v1552, v1577, v1582);
+                        &v1548[4], v1577, v1582);
                     if (v361 != 0 &&
                       atomic_fetch_add((atomic_ullong* volatile)(v361 + 8),
                         0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -6061,7 +5984,7 @@ LABEL_8:
                         ((struct GmapDrawer_mtx44 (*)(__int64)) *
                           (_QWORD*)(*(_QWORD*)v372 + 24LL))(v372);
                       v379 = llvm_libcxx_21_libcxx_include___vector_a6c440(
-                          &v1553_.v1553, v1577, v1582);
+                          &v1548[5], v1577, v1582);
                       if (v371 != 0 &&
                         atomic_fetch_add((atomic_ullong* volatile)(v371 + 8),
                           0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -6093,7 +6016,7 @@ LABEL_8:
                           ((struct GmapDrawer_mtx44 (*)(__int64)) *
                             (_QWORD*)(*(_QWORD*)v382 + 24LL))(v382);
                         v389 = llvm_libcxx_21_libcxx_include___vector_a6c440(
-                            &v1554_.v1554, v1577, v1582);
+                            &v1548[6], v1577, v1582);
                         if (v381 != 0 &&
                           atomic_fetch_add((atomic_ullong* volatile)(v381 + 8),
                             0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -6125,7 +6048,7 @@ LABEL_8:
                             ((struct GmapDrawer_mtx44 (*)(__int64)) *
                               (_QWORD*)(*(_QWORD*)v392 + 24LL))(v392);
                           v399 = llvm_libcxx_21_libcxx_include___vector_a6c440(
-                              &v1555_.v1555, v1577, v1582);
+                              &v1548[7], v1577, v1582);
                           if (v391 != 0 &&
                             atomic_fetch_add(
                               (atomic_ullong* volatile)(v391 + 8),
@@ -6162,7 +6085,7 @@ LABEL_8:
                                 (_QWORD*)(*(_QWORD*)v402 + 24LL))(v402);
                             v409 =
                                 llvm_libcxx_21_libcxx_include___vector_a6c440(
-                                    &v1556_.v1556, v1577, v1582);
+                                    &v1548[8], v1577, v1582);
                             if (v401 != 0 &&
                               atomic_fetch_add(
                                 (atomic_ullong* volatile)(v401 + 8),
@@ -6199,7 +6122,7 @@ LABEL_8:
                                   (_QWORD*)(*(_QWORD*)v412 + 24LL))(v412);
                               v419 =
                                   llvm_libcxx_21_libcxx_include___vector_a6c440(
-                                      &v1557_.v1557, v1577, v1582);
+                                      &v1548[9], v1577, v1582);
                               if (v411 != 0 &&
                                 atomic_fetch_add(
                                   (atomic_ullong* volatile)(v411 + 8),
@@ -6225,40 +6148,40 @@ LABEL_8:
                                 (LODWORD(v420) = 1149698048,
                                   LANES128(v419).n128_f32[1] >
                                     0x1.0e00000000000p+10)) {
-                                if ((game_gmap_135bd70(&v1558_.v1558, 0.0,
+                                if ((game_gmap_135bd70(&v1548[10], 0.0,
                                                        v420) &
                                      1) == 0 &&
-                                    (game_gmap_135bd70(&v1559_.v1559, 0.0,
+                                    (game_gmap_135bd70(&v1548[11], 0.0,
                                                        v421) &
                                      1) == 0 &&
-                                    (game_gmap_135bd70(&v1560_.v1560, 0.0,
+                                    (game_gmap_135bd70(&v1548[12], 0.0,
                                                        v422) &
                                      1) == 0 &&
-                                    (game_gmap_135bd70(&v1561_.v1561, 0.0,
+                                    (game_gmap_135bd70(&v1548[13], 0.0,
                                                        v423) &
                                      1) == 0 &&
-                                    (game_gmap_135bd70(&v1562_.v1562, 0.0,
+                                    (game_gmap_135bd70(&v1548[14], 0.0,
                                                        v424) &
                                      1) == 0 &&
-                                    (game_gmap_135bd70(&v1563_.v1563, 0.0,
+                                    (game_gmap_135bd70(&v1548[15], 0.0,
                                                        v425) &
                                      1) == 0 &&
-                                    (game_gmap_135bd70(&v1564_.v1564, 0.0,
+                                    (game_gmap_135bd70(&v1548[16], 0.0,
                                                        v426) &
                                      1) == 0 &&
-                                    (game_gmap_135bd70(&v1565_.v1565, 0.0,
+                                    (game_gmap_135bd70(&v1548[17], 0.0,
                                                        v427) &
                                      1) == 0 &&
-                                    (game_gmap_135bd70(&v1566_.v1566, 0.0,
+                                    (game_gmap_135bd70(&v1548[18], 0.0,
                                                        v428) &
                                      1) == 0 &&
-                                    (game_gmap_135bd70(&v1567_.v1567, 0.0,
+                                    (game_gmap_135bd70(&v1548[19], 0.0,
                                                        v429) &
                                      1) == 0 &&
-                                    (game_gmap_135bd70(&v1568_.v1568, 0.0,
+                                    (game_gmap_135bd70(&v1548[20], 0.0,
                                                        v430) &
                                      1) == 0 &&
-                                    (game_gmap_135bd70(&v1569_.v1569, 0.0,
+                                    (game_gmap_135bd70(&v1548[21], 0.0,
                                                        v431) &
                                      1) == 0) {
                                   goto LABEL_38;
@@ -9328,14 +9251,14 @@ LABEL_758:
     }
     nn_mem_StandardAllocator_Free_alt1(*v17 + v1425, (_QWORD)(v1424));
   }
-  if (v1575 != nullptr) {
+  if (v1575_.begin != nullptr) {
     v1426 = *v17;
-    v1576 = v1575;
+    v1575_.end = v1575_.begin;
     v1427 = 128;
     if (*(_QWORD*)(v1426 + 200) == 0) {
       v1427 = 56;
     }
-    nn_mem_StandardAllocator_Free_alt1(v1426 + v1427, (_QWORD)(v1575));
+    nn_mem_StandardAllocator_Free_alt1(v1426 + v1427, (_QWORD)(v1575_.begin));
   }
 }
 
