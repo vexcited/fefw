@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 NgxRoutine_420(_QWORD);
-__int64 NgxRoutine_430(_QWORD, _QWORD);
+__int64 NgxStub_420(_QWORD);
+__int64 NgxStub_430(_QWORD, _QWORD);
 __int64 nvidia_dlss_rel_source_features_dlaa_76570(__int64*, __int64, __int64,
                                                    unsigned __int64);
 char* nvidia_dlss_rel_source_features_dlaa_97540(__int64, __int64, __int64*,
@@ -82,14 +82,14 @@ unsigned __int8 nvidia_dlss_rel_source_features_dlaa_85e00(_QWORD* a1,
     LABEL_12:
       v20 = a4[2];
       a4[1] = result;
-      result = NgxRoutine_430(result, v20 - result);
+      result = NgxStub_430(result, v20 - result);
     }
   }
   else {
     if (v13 < 0) {
       nvidia_dlss_rel_source_common_33410();
     }
-    v14 = NgxRoutine_420(v11 - *a2);
+    v14 = NgxStub_420(v11 - *a2);
     v15 = (_QWORD*)(v14 + v13);
     v16 = v13 & 7;
     v17 = v14;

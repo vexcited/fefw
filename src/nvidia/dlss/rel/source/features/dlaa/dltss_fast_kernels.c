@@ -164,8 +164,8 @@ dltss_fkinterface_nhwc_refnet_sparse_aniso_3x3_512_016_016_fp16_fp16_Launch(
     __int64 a1);
 void __attribute__((noreturn)) NgxRoutine_27cb0();
 __int64 NgxRoutine_29320(__int64*, __int64, unsigned __int64);
-__int64 NgxRoutine_420(_QWORD);
-__int64 NgxRoutine_430(_QWORD, _QWORD);
+__int64 NgxStub_420(_QWORD);
+__int64 NgxStub_430(_QWORD, _QWORD);
 __int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
 __int64 strlen_plt(_QWORD);
 _QWORD* nvidia_28d20(float* a1, unsigned __int8* a2, __int64* a3);
@@ -805,7 +805,7 @@ dltss_fkinterface_AddCallback(__int64 map, const char* name, void (*callback)())
   }
   else {
     capacity = (length | 7) == 23 ? 26 : (length | 7) + 1;
-    data = (char*)NgxRoutine_420(capacity);
+    data = (char*)NgxStub_420(capacity);
     key.size = length;
     key.data = data;
     key.cap = capacity | 1;
@@ -822,10 +822,10 @@ dltss_fkinterface_AddCallback(__int64 map, const char* name, void (*callback)())
   entry.callback = callback;
   nvidia_28d20((float*)map, (unsigned __int8*)&entry, (__int64*)&entry);
   if (*(_BYTE*)&entry & 1) {
-    NgxRoutine_430((_QWORD)entry.name.data, entry.name.cap & ~1ULL);
+    NgxStub_430((_QWORD)entry.name.data, entry.name.cap & ~1ULL);
   }
   if (key_long) {
-    NgxRoutine_430((_QWORD)key.data, key.cap & ~1ULL);
+    NgxStub_430((_QWORD)key.data, key.cap & ~1ULL);
   }
 }
 

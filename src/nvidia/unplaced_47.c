@@ -1,8 +1,8 @@
 #include "decomp/pseudo_helpers.h"
 #pragma GCC visibility push(hidden)
 _DWORD* NgxRoutine_36f0(_DWORD* result, unsigned int*, unsigned int);
-__int64 NgxRoutine_420(_QWORD);
-__int64 NgxRoutine_430(_QWORD, _QWORD);
+__int64 NgxStub_420(_QWORD);
+__int64 NgxStub_430(_QWORD, _QWORD);
 _DWORD* nvidia_4900(__int64 a1);
 _DWORD* nvidia_4f00(__int64 a1);
 _DWORD* nvidia_5380(__int64 a1);
@@ -57,7 +57,7 @@ nvidia_28a20(__int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5,
       else {
         v20 = (v14 | 7) + 1;
       }
-      v15 = (char*)NgxRoutine_420(v20);
+      v15 = (char*)NgxStub_420(v20);
       v25_.v25[1] = v14;
       v25_.v26 = v15;
       v25_.v25[0] = v20 | 1;
@@ -91,7 +91,7 @@ nvidia_28a20(__int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5,
         v22 = (*(__int64 (**)(__int64, __int64, __int64))(*(_QWORD*)v6 + 96LL))(
             v6, (__int64)v21, v14);
         if ((v25_.v25[0] & 1) != 0) {
-          NgxRoutine_430(v25_.v26, v25_.v25[0] & 0xFFFFFFFFFFFFFFFELL);
+          NgxStub_430(v25_.v26, v25_.v25[0] & 0xFFFFFFFFFFFFFFFELL);
         }
         if (v22 != v14) {
           return 0;

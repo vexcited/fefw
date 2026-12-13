@@ -5,7 +5,7 @@
 _QWORD* nvidia_dlss_rel_source_frameworks_cubin_a7260(_QWORD*, __int64*);
 __int64 NVSDK_NGX_Result_FAIL_OutOfGPUMemory(__int64, int, int, __int64,
                                              __int64, _QWORD*);
-__int64 NgxRoutine_2b0();
+__int64 NgxHr_2b0();
 __int64 NgxRoutine_e2db0(_QWORD);
 __int64 NgxRoutine_e2de0(_QWORD);
 __int64 nvidia_dlss_acc20(__int64, unsigned int*, __int64, _DWORD**);
@@ -28,7 +28,7 @@ __int64 nvidia_dlss_rel_source_a25f0()
   *(_QWORD*)&(*(_BYTE(*)[16])0x10LL)[(_QWORD)v0] = 0;
   *(_QWORD*)&(*(_BYTE(*)[16])0x10LL)[(_QWORD)v0 + 8] = 0;
   *(_DWORD*)((char*)((char*)0x20LL) + (_QWORD)v0) = 1065353216;
-  return NgxRoutine_2b0();
+  return NgxHr_2b0();
 }
 
 __int64 nvidia_dlss_rel_source_b5cf0(__int64 a1, int a2, __int64 a3,

@@ -4,12 +4,12 @@
 
 __attribute__((swiftcall)) void NgxRoutine_33440(PSEUDO_X8, _DWORD*, char*);
 __int64* nvidia_dlss_rel_source_b52a0(__int64*, __int64);
-__int64 NgxRoutine_420(_QWORD);
-__int64 NgxRoutine_430(_QWORD, _QWORD);
+__int64 NgxStub_420(_QWORD);
+__int64 NgxStub_430(_QWORD, _QWORD);
 __int64 NgxRoutine_b4150(__int64, __int64, __int64, ...);
 __int64 NgxRoutine_b5230(__int64, const char*, ...);
-__int64 NgxRoutine_baf00(_QWORD, _QWORD);
-__int64 NgxRoutine_bc9e0(_QWORD);
+__int64 NgxStub_baf00(_QWORD, _QWORD);
+__int64 NgxStub_bc9e0(_QWORD);
 __int64 NgxRoutine_be820(__int64, __int64);
 __int64 NgxRoutine_bfc00(char*, _QWORD*, unsigned int);
 __int64 NgxRoutine_db160(__int64 result);
@@ -94,7 +94,7 @@ __int64 util_log_b49c0(_DWORD* a1, _DWORD* a2, int a3)
     result = fopen_plt(v7, v8);
     if ((v12_.v12[0] & 1) != 0) {
       v9 = result;
-      NgxRoutine_430(v12_.v13, v12_.v12[0] & 0xFFFFFFFFFFFFFFFELL);
+      NgxStub_430(v12_.v13, v12_.v12[0] & 0xFFFFFFFFFFFFFFFELL);
       result = v9;
       if ((v14_.v14[0] & 1) == 0) {
         return result;
@@ -104,7 +104,7 @@ __int64 util_log_b49c0(_DWORD* a1, _DWORD* a2, int a3)
       return result;
     }
     v10 = result;
-    NgxRoutine_430(v14_.v15, v14_.v14[0] & 0xFFFFFFFFFFFFFFFELL);
+    NgxStub_430(v14_.v15, v14_.v14[0] & 0xFFFFFFFFFFFFFFFELL);
     return v10;
   }
   NgxRoutine_33440((void*)(v14_.v14), a1, nullptr);
@@ -116,7 +116,7 @@ __int64 util_log_b49c0(_DWORD* a1, _DWORD* a2, int a3)
   }
   v4 = open_plt(v3, 65, 420);
   if ((v14_.v14[0] & 1) != 0) {
-    NgxRoutine_430(v14_.v15, v14_.v14[0] & 0xFFFFFFFFFFFFFFFELL);
+    NgxStub_430(v14_.v15, v14_.v14[0] & 0xFFFFFFFFFFFFFFFELL);
   }
   if ((int)v4 >= 1) {
     v14_.v14[1] = 0;
@@ -339,7 +339,7 @@ __int64 prepareMessage(__int64 a1, int a2, const char* a3, __int64 a4,
     else {
       v26 = (v21 | 7) + 1;
     }
-    v22 = (char*)NgxRoutine_420(v26);
+    v22 = (char*)NgxStub_420(v26);
     v31_.v31[1] = v21;
     v31_.v32 = v22;
     v31_.v31[0] = v26 | 1;
@@ -355,7 +355,7 @@ LABEL_19:
   v22[v21] = 0;
   v27 = NgxRoutine_bfc00((char*)v31_.v31, nullptr, 0xAu);
   if ((v31_.v31[0] & 1) != 0) {
-    NgxRoutine_430(v31_.v32, v31_.v31[0] & 0xFFFFFFFFFFFFFFFELL);
+    NgxStub_430(v31_.v32, v31_.v31[0] & 0xFFFFFFFFFFFFFFFELL);
   }
   NgxRoutine_b4150((__int64)NgxData_2b78b30, 0x8000,
                    (__int64)"%s[tid:%llu][%s:%d] %s\n", NgxData_2b78b30, v27,
@@ -367,12 +367,12 @@ LABEL_19:
   v33_.v35 = v29;
   v33_.v36 = v18 + 2;
   if ((v33_.v43 & 1) != 0) {
-    NgxRoutine_430(v33_.v45, v33_.v43 & 0xFFFFFFFFFFFFFFFELL);
+    NgxStub_430(v33_.v45, v33_.v43 & 0xFFFFFFFFFFFFFFFELL);
   }
   v33_.v36 = v17 + 2;
   NgxRoutine_db240(&v33_.v37);
-  NgxRoutine_baf00(&v33_.v33, v12 + 1);
-  return NgxRoutine_bc9e0(v33_.v48);
+  NgxStub_baf00(&v33_.v33, v12 + 1);
+  return NgxStub_bc9e0(v33_.v48);
 }
 
 #pragma GCC visibility pop

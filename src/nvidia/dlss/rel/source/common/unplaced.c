@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 NgxRoutine_430(_QWORD, _QWORD);
+__int64 NgxStub_430(_QWORD, _QWORD);
 void __attribute__((noreturn)) NgxRoutine_27cd0(const char*);
 __int64 nvidia_dlss_rel_source_common_33380(__int64* a1);
 void __attribute__((noreturn)) nvidia_dlss_rel_source_common_33410();
@@ -18,16 +18,16 @@ __int64 nvidia_dlss_rel_source_common_33380(__int64* a1)
     do {
       v4 = (_QWORD*)*v1;
       if ((v1[2] & 1) != 0) {
-        NgxRoutine_430(v1[4], v1[2] & 0xFFFFFFFFFFFFFFFELL);
+        NgxStub_430(v1[4], v1[2] & 0xFFFFFFFFFFFFFFFELL);
       }
-      NgxRoutine_430(v1, 48);
+      NgxStub_430(v1, 48);
       v1 = v4;
     } while (v4 != nullptr);
   }
   result = *a1;
   *a1 = 0;
   if (result != 0) {
-    return NgxRoutine_430(result, 8 * a1[1]);
+    return NgxStub_430(result, 8 * a1[1]);
   }
   return result;
 }

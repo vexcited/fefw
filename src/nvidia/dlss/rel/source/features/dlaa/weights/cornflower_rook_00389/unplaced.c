@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64* NgxRoutine_2b2a0(_QWORD*, unsigned __int8*);
-__int64 NgxRoutine_420(_QWORD);
+__int64 NgxStub_420(_QWORD);
 __int64 NgxRoutine_baf10(__int64 result);
 __int64 NgxRoutine_baf10_alt1(_QWORD) __asm__("NgxRoutine_baf10");
 __int64 dlaa_template_2d450(__int64, int*, unsigned int*);
@@ -83,7 +83,7 @@ nvidia_dlss_rel_source_features_dlaa_weights_cornflower_rook_00389_2cb50(
     else {
       v13 = (v10 | 7) + 1;
     }
-    v14 = NgxRoutine_420(v13);
+    v14 = NgxStub_420(v13);
     a4[1] = v10;
     a4[2] = v14;
     *a4 = v13 | 1;

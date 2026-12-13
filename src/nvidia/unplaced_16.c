@@ -8,8 +8,8 @@ _BOOL8* nvidia_10f380(_BOOL8* result);
 _QWORD* CudaDriverRoutine_122550(_QWORD* result);
 _QWORD* CudaDriverRoutine_4d080(_QWORD* result);
 __int64* CudaDriverRoutine_d5a10(__int64* result);
-__int64 CudaDriverRoutine_101ff0(__int64);
-__int64 CudaDriverRoutine_107f60(_QWORD*);
+__int64 CudaDriverRoutine_101ff0_101ff0(__int64);
+__int64 CudaDriverRoutine_107f60_107f60(_QWORD*);
 __int64 CudaDriverRoutine_108140(__int64 result, unsigned __int64*);
 __int64 CudaDriverRoutine_108300(__int64 result, __int64);
 __int64 CudaDriverRoutine_1085b0(__int64);
@@ -70,7 +70,7 @@ __int64 CudaDriverRoutine_928b0(__int64, _DWORD*, _DWORD*);
 __int64 CudaDriverRoutine_92a90(__int64, __int64, __int64);
 __int64 CudaDriverRoutine_98340(__int64 result);
 unsigned int CudaDriverRoutine_98d00(_QWORD*, int);
-__int64 CudaDriverRoutine_99f40(__int64, _DWORD*, int);
+__int64 CudaDriverRoutine_99f40_99f40(__int64, _DWORD*, int);
 __int64 CudaDriverRoutine_bbd70(__int64 result, _QWORD*);
 __int64 CudaDriverRoutine_bc6c0(__int64, unsigned int, unsigned int);
 __int64 CudaDriverRoutine_bc6c0_alt1(__int64, int,
@@ -135,10 +135,10 @@ __int64 memset_plt(__int64, int, unsigned __int64);
 __int64 strcat_plt(__int64, const char*);
 __int64 strchr_plt(const char*, int);
 __int64 zstd_decompress_223310(__int64 result, __int64);
-unsigned __int8 CudaDriverRoutine_1dc850(__int64);
-unsigned __int8 CudaDriverRoutine_1dc9c0(__int64);
+unsigned __int8 CudaDriverRoutine_1dc850_1dc850(__int64);
+unsigned __int8 CudaDriverRoutine_1dc9c0_1dc9c0(__int64);
 unsigned __int8 CudaDriverRoutine_99700(_BOOL8 result);
-unsigned __int8 CudaDriverRoutine_99720(__int64);
+unsigned __int8 CudaDriverRoutine_99720_99720(__int64);
 unsigned __int8 CudaDriverRoutine_bbdf0(__int64);
 unsigned __int8 CudaDriverRoutine_bbe30(__int64);
 unsigned __int8 CudaDriverRoutine_bbe70(__int64);
@@ -532,7 +532,7 @@ LABEL_8:
         v32 & 0xFFFFFFC0 |
         (CudaDriverRoutine_bc6c0(a4, *(_DWORD*)(a8 + 436), v30) - 1) & 0x3F;
   }
-  if (CudaDriverRoutine_99720(a3)) {
+  if (CudaDriverRoutine_99720_99720(a3)) {
     v33 = (unsigned __int8*)CudaDriverRoutine_119540(v52);
     v34 = *(_DWORD*)(v10 + 224) & 0xFFFF00FF | (*v33 << 8);
     *(_DWORD*)(v10 + 224) = v34;
@@ -1314,7 +1314,7 @@ LABEL_37:
         v50 & 0xFFFFFFC0 |
         (CudaDriverRoutine_bc6c0(a4, *(_DWORD*)(a8 + 436), v48) - 1) & 0x3F;
   }
-  if (CudaDriverRoutine_99720(a3)) {
+  if (CudaDriverRoutine_99720_99720(a3)) {
     v51 = (unsigned __int8*)CudaDriverRoutine_119540(a5);
     v52 = *(_DWORD*)(v11 + 224) & 0xFFFF00FF | (*v51 << 8);
     *(_DWORD*)(v11 + 224) = v52;
@@ -1848,8 +1848,8 @@ __int64 nvidia_e1b60()
     CudaDriverStub_57450(v14);
   }
   cuda_driver_ecfc0();
-  CudaDriverRoutine_107f60(&CudaDriverData_1436508);
-  CudaDriverRoutine_107f60(CudaDriverData_143b960);
+  CudaDriverRoutine_107f60_107f60(&CudaDriverData_1436508);
+  CudaDriverRoutine_107f60_107f60(CudaDriverData_143b960);
   result = CudaDriverData_1438b00;
   if (CudaDriverData_1438b00 != 0) {
     return CudaDriverRoutine_4f850((__int64*)CudaDriverData_1438b00);
@@ -2906,7 +2906,7 @@ __int64 nvidia_f3ee0(unsigned int* a1)
         CudaDriverStub_102350(*v4);
         CudaDriverRoutine_f1f60(*v4, -1, 0);
         CudaDriverStub_102360(*v4);
-        CudaDriverRoutine_101ff0(*v4);
+        CudaDriverRoutine_101ff0_101ff0(*v4);
         CudaDriverRoutine_4d080((_QWORD*)v4[1]);
         result = CudaDriverRoutine_12e340((__int64)v4);
         if (*v23 != nullptr) {
@@ -3103,11 +3103,12 @@ __int64 nvidia_10ef20(__int64 result, __int64 a2)
         v11 = 0;
         if (v7 != 1 || ((result = CudaDriverRoutine_1db1b0(v2)) &
                         0x700000000LL) != 0x100000000LL) {
-          result = ((__int64 (*)(__int64))CudaDriverRoutine_1dc850)(v2),
+          result = ((__int64 (*)(__int64))CudaDriverRoutine_1dc850_1dc850)(v2),
           v10 = COERCE_AS(__typeof__(v10),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
           if ((_BYTE)result != 0) {
-            result = ((__int64 (*)(__int64))CudaDriverRoutine_1dc9c0)(v2),
+            result =
+                ((__int64 (*)(__int64))CudaDriverRoutine_1dc9c0_1dc9c0)(v2),
             v10 = COERCE_AS(__typeof__(v10),
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
             if ((_BYTE)result == 0) {
@@ -3157,11 +3158,12 @@ __int64 nvidia_10ef20(__int64 result, __int64 a2)
         if (*(_DWORD*)((char*)((_UNKNOWN*)0x112CLL) + (_QWORD)v6) != 1 ||
             ((result = CudaDriverRoutine_1db1b0(v2)) & 0x700000000LL) !=
                 0x100000000LL) {
-          result = ((__int64 (*)(__int64))CudaDriverRoutine_1dc850)(v2),
+          result = ((__int64 (*)(__int64))CudaDriverRoutine_1dc850_1dc850)(v2),
           v10 = COERCE_AS(__typeof__(v10),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
           if ((_BYTE)result != 0) {
-            result = ((__int64 (*)(__int64))CudaDriverRoutine_1dc9c0)(v2),
+            result =
+                ((__int64 (*)(__int64))CudaDriverRoutine_1dc9c0_1dc9c0)(v2),
             v10 = COERCE_AS(__typeof__(v10),
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
             if ((_BYTE)result == 0) {
@@ -4930,8 +4932,8 @@ __int64 nvidia_1cdd70(__int64 a1, __int64 a2, __int64 a3, __int64* a4,
   a4[1] = v5;
   a4[3] = v5 + 256;
   *(_DWORD*)(v5 + 576) = -1;
-  v11 = CudaDriverRoutine_99f40(*(_QWORD*)(a1 + 64), (_DWORD*)(a5 + 16),
-                                *((_DWORD*)a4 + 72));
+  v11 = CudaDriverRoutine_99f40_99f40(*(_QWORD*)(a1 + 64), (_DWORD*)(a5 + 16),
+                                      *((_DWORD*)a4 + 72));
   result = CudaDriverRoutine_10a2a0(
       a1, a2, (unsigned int*)a5,
       *((_DWORD*)a4 + 43) * *((_DWORD*)a4 + 42) * *((_DWORD*)a4 + 44),

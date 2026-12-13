@@ -7,12 +7,12 @@ nvidia_dlss_rel_source_features_dlaa_6fe30(PSEUDO_X8, _QWORD*, __int64);
 __attribute__((swiftcall)) void
 nvidia_dlss_rel_source_features_dlaa_6ff80(PSEUDO_X8, _QWORD*, __int64);
 __int64* NgxRoutine_2b2a0(_QWORD*, unsigned __int8*);
-__int64* NgxRoutine_977a0();
+__int64* NgxStub_977a0();
 __int64 NGXSetDltssWeights(__int64, __int64);
-__int64 NgxRoutine_2b0();
+__int64 NgxHr_2b0();
 __int64 NgxRoutine_2b2a0_alt1(_QWORD, _QWORD) __asm__("NgxRoutine_2b2a0");
-__int64 NgxRoutine_420(_QWORD);
-__int64 NgxRoutine_430(_QWORD, _QWORD);
+__int64 NgxStub_420(_QWORD);
+__int64 NgxStub_430(_QWORD, _QWORD);
 __int64 NgxRoutine_70310(__int64, __int64, __int64*, _QWORD*, int, int, int,
                          __int64, char, int);
 __int64 NgxRoutine_a8ee0(__int64 result, __int64, __int64);
@@ -456,7 +456,7 @@ void cornflower_rook_00389_29ee0(__int64 a1)
     else {
       v21 = (v19 | 7) + 1;
     }
-    v20 = (char*)NgxRoutine_420(v21);
+    v20 = (char*)NgxStub_420(v21);
     v125_.v126 = v19;
     v125_.v127 = v20;
     v125_.v125 = v21 | 1;
@@ -511,7 +511,7 @@ LABEL_29:
       if ((v125_.v125 & 1) == 0) {
         return;
       }
-      NgxRoutine_430(v125_.v127, v125_.v125 & 0xFFFFFFFFFFFFFFFELL);
+      NgxStub_430(v125_.v127, v125_.v125 & 0xFFFFFFFFFFFFFFFELL);
       return;
     }
     v28 = v26;
@@ -553,7 +553,7 @@ LABEL_29:
     else {
       v45 = (v43 | 7) + 1;
     }
-    v44 = (char*)NgxRoutine_420(v45);
+    v44 = (char*)NgxStub_420(v45);
     v122_.v123 = v43;
     v122_.v124 = v44;
     v122_.v122 = v45 | 1;
@@ -636,7 +636,7 @@ LABEL_29:
     else {
       v61 = (v59 | 7) + 1;
     }
-    v60 = (char*)NgxRoutine_420(v61);
+    v60 = (char*)NgxStub_420(v61);
     v119_.v120 = v59;
     v119_.v121 = v60;
     v119_.v119 = v61 | 1;
@@ -674,7 +674,7 @@ LABEL_29:
     v68 = true;
   }
   if ((v63 & 1) != 0) {
-    NgxRoutine_430(v119_.v121, v119_.v119 & 0xFFFFFFFFFFFFFFFELL);
+    NgxStub_430(v119_.v121, v119_.v119 & 0xFFFFFFFFFFFFFFFELL);
   }
   if (v68) {
   LABEL_106:
@@ -719,7 +719,7 @@ LABEL_29:
     else {
       v79 = (v76 | 7) + 1;
     }
-    v78 = (char*)NgxRoutine_420(v79);
+    v78 = (char*)NgxStub_420(v79);
     v119_.v120 = v76;
     v119_.v121 = v78;
     v119_.v119 = v79 | 1;
@@ -734,7 +734,7 @@ LABEL_29:
   v80 = v122_.v122;
   v78[v76] = 0;
   if ((v80 & 1) != 0) {
-    NgxRoutine_430(v122_.v124, v122_.v122 & 0xFFFFFFFFFFFFFFFELL);
+    NgxStub_430(v122_.v124, v122_.v122 & 0xFFFFFFFFFFFFFFFELL);
   }
   v82 = v119_.v119;
   v81 = v119_.v120;
@@ -825,7 +825,7 @@ LABEL_29:
     else {
       v100 = (v97 | 7) + 1;
     }
-    v99 = (char*)NgxRoutine_420(v100);
+    v99 = (char*)NgxStub_420(v100);
     v119_.v120 = v97;
     v119_.v121 = v99;
     v119_.v119 = v100 | 1;
@@ -840,7 +840,7 @@ LABEL_29:
   v101 = v122_.v122;
   v99[v97] = 0;
   if ((v101 & 1) != 0) {
-    NgxRoutine_430(v122_.v124, v122_.v122 & 0xFFFFFFFFFFFFFFFELL);
+    NgxStub_430(v122_.v124, v122_.v122 & 0xFFFFFFFFFFFFFFFELL);
   }
   v102 = v119_.v119;
   v103 = v119_.v120;
@@ -871,7 +871,7 @@ LABEL_29:
   v107 = v119_.v119;
   *(_DWORD*)(a1 + 1856) = v106;
   if ((v107 & 1) != 0) {
-    NgxRoutine_430(v119_.v121, v119_.v119 & 0xFFFFFFFFFFFFFFFELL);
+    NgxStub_430(v119_.v121, v119_.v119 & 0xFFFFFFFFFFFFFFFELL);
   }
   v108 = (unsigned __int64)(unsigned __int8)v122_.v122 >> 1;
   if ((v122_.v122 & 1) != 0) {
@@ -902,7 +902,7 @@ LABEL_29:
   v113 = v119_.v119;
   *(_DWORD*)(a1 + 1860) = v112;
   if ((v113 & 1) != 0) {
-    NgxRoutine_430(v119_.v121, v119_.v119 & 0xFFFFFFFFFFFFFFFELL);
+    NgxStub_430(v119_.v121, v119_.v119 & 0xFFFFFFFFFFFFFFFELL);
   }
   v114 = (unsigned __int64)(unsigned __int8)v122_.v122 >> 1;
   if ((v122_.v122 & 1) != 0) {
@@ -933,19 +933,19 @@ LABEL_29:
   v118 = v119_.v119;
   *(_DWORD*)(a1 + 1864) = result;
   if ((v118 & 1) != 0) {
-    result = NgxRoutine_430(v119_.v121, v119_.v119 & 0xFFFFFFFFFFFFFFFELL);
+    result = NgxStub_430(v119_.v121, v119_.v119 & 0xFFFFFFFFFFFFFFFELL);
   }
 LABEL_108:
   if ((v122_.v122 & 1) == 0) {
     if ((v125_.v125 & 1) == 0) {
       return;
     }
-    NgxRoutine_430(v125_.v127, v125_.v125 & 0xFFFFFFFFFFFFFFFELL);
+    NgxStub_430(v125_.v127, v125_.v125 & 0xFFFFFFFFFFFFFFFELL);
     return;
   }
-  result = NgxRoutine_430(v122_.v124, v122_.v122 & 0xFFFFFFFFFFFFFFFELL);
+  result = NgxStub_430(v122_.v124, v122_.v122 & 0xFFFFFFFFFFFFFFFELL);
   if ((v125_.v125 & 1) != 0) {
-    NgxRoutine_430(v125_.v127, v125_.v125 & 0xFFFFFFFFFFFFFFFELL);
+    NgxStub_430(v125_.v127, v125_.v125 & 0xFFFFFFFFFFFFFFFELL);
     return;
   }
 }
@@ -1551,7 +1551,7 @@ _QWORD* cornflower_rook_00389_2b4a0(__int64 a1)
     else {
       v28 = (v24 | 7) + 1;
     }
-    v27 = (char*)NgxRoutine_420(v28);
+    v27 = (char*)NgxStub_420(v28);
     v255_.v256 = v26;
     v255_.v257 = v27;
     v255_.v255 = v28 | 1;
@@ -1596,7 +1596,7 @@ _QWORD* cornflower_rook_00389_2b4a0(__int64 a1)
     else {
       v47 = (v33 | 7) + 1;
     }
-    v35 = (char*)NgxRoutine_420(v47);
+    v35 = (char*)NgxStub_420(v47);
     v258_.v259 = v33;
     v258_.v260 = v35;
     v258_.v258 = v47 | 1;
@@ -1618,7 +1618,7 @@ _QWORD* cornflower_rook_00389_2b4a0(__int64 a1)
   *((_BYTE*)&v258_.v258 + v33 + 1) = 0;
   if ((v36 & 1) != 0) {
   LABEL_51:
-    NgxRoutine_430(v255_.v257, v255_.v255 & 0xFFFFFFFFFFFFFFFELL);
+    NgxStub_430(v255_.v257, v255_.v255 & 0xFFFFFFFFFFFFFFFELL);
   }
 LABEL_52:
   v37 = *(unsigned __int8*)(a1 + 32);
@@ -1672,7 +1672,7 @@ LABEL_52:
     else {
       v52 = (v49 | 7) + 1;
     }
-    v51 = (char*)NgxRoutine_420(v52);
+    v51 = (char*)NgxStub_420(v52);
     v252_.v253 = v50;
     v252_.v254 = v51;
     v252_.v252 = v52 | 1;
@@ -1716,7 +1716,7 @@ LABEL_52:
     else {
       v70 = (v56 | 7) + 1;
     }
-    v58 = (char*)NgxRoutine_420(v70);
+    v58 = (char*)NgxStub_420(v70);
     v255_.v256 = v56;
     v255_.v257 = v58;
     v255_.v255 = v70 | 1;
@@ -1731,7 +1731,7 @@ LABEL_52:
         goto LABEL_97;
       }
     LABEL_116:
-      NgxRoutine_430(v258_.v260, v258_.v258 & 0xFFFFFFFFFFFFFFFELL);
+      NgxStub_430(v258_.v260, v258_.v258 & 0xFFFFFFFFFFFFFFFELL);
       v258_.v258 = v255_.v255;
       v258_.v259 = v255_.v256;
       v258_.v260 = v255_.v257;
@@ -1753,7 +1753,7 @@ LABEL_97:
   v258_.v260 = v255_.v257;
   if ((v252_.v252 & 1) != 0) {
   LABEL_98:
-    NgxRoutine_430(v252_.v254, v252_.v252 & 0xFFFFFFFFFFFFFFFELL);
+    NgxStub_430(v252_.v254, v252_.v252 & 0xFFFFFFFFFFFFFFFELL);
   }
 LABEL_99:
   v60 = *(unsigned __int8*)(a1 + 32);
@@ -1807,7 +1807,7 @@ LABEL_99:
     else {
       v75 = (v72 | 7) + 1;
     }
-    v74 = (char*)NgxRoutine_420(v75);
+    v74 = (char*)NgxStub_420(v75);
     v252_.v253 = v73;
     v252_.v254 = v74;
     v252_.v252 = v75 | 1;
@@ -1851,7 +1851,7 @@ LABEL_99:
     else {
       v124 = (v79 | 7) + 1;
     }
-    v81 = (char*)NgxRoutine_420(v124);
+    v81 = (char*)NgxStub_420(v124);
     v255_.v256 = v79;
     v255_.v257 = v81;
     v255_.v255 = v124 | 1;
@@ -1882,13 +1882,13 @@ LABEL_99:
     goto LABEL_142;
   }
 LABEL_203:
-  NgxRoutine_430(v258_.v260, v258_.v258 & 0xFFFFFFFFFFFFFFFELL);
+  NgxStub_430(v258_.v260, v258_.v258 & 0xFFFFFFFFFFFFFFFELL);
   v258_.v258 = v255_.v255;
   v258_.v259 = v255_.v256;
   v258_.v260 = v255_.v257;
   if ((v252_.v252 & 1) != 0) {
   LABEL_143:
-    NgxRoutine_430(v252_.v254, v252_.v252 & 0xFFFFFFFFFFFFFFFELL);
+    NgxStub_430(v252_.v254, v252_.v252 & 0xFFFFFFFFFFFFFFFELL);
   }
 LABEL_144:
   v83 = v258_.v258;
@@ -1923,7 +1923,7 @@ LABEL_144:
   *(_DWORD*)(a1 + 84) = 2;
   if ((v83 & 1) != 0) {
   LABEL_149:
-    result = (_QWORD*)NgxRoutine_430(v84, v258_.v258 & 0xFFFFFFFFFFFFFFFELL);
+    result = (_QWORD*)NgxStub_430(v84, v258_.v258 & 0xFFFFFFFFFFFFFFFELL);
   }
 LABEL_150:
   if (v88 == 0) {
@@ -2012,7 +2012,7 @@ LABEL_151:
     else {
       v107 = (v105 | 7) + 1;
     }
-    v106 = (char*)NgxRoutine_420(v107);
+    v106 = (char*)NgxStub_420(v107);
     v258_.v259 = v105;
     v258_.v260 = v106;
     v258_.v258 = v107 | 1;
@@ -2106,7 +2106,7 @@ LABEL_179:
     else {
       v136 = (v134 | 7) + 1;
     }
-    v135 = (char*)NgxRoutine_420(v136);
+    v135 = (char*)NgxStub_420(v136);
     v255_.v256 = v134;
     v255_.v257 = v135;
     v255_.v255 = v136 | 1;
@@ -2189,7 +2189,7 @@ LABEL_179:
     else {
       v152 = (v150 | 7) + 1;
     }
-    v151 = (char*)NgxRoutine_420(v152);
+    v151 = (char*)NgxStub_420(v152);
     v252_.v253 = v150;
     v252_.v254 = v151;
     v252_.v252 = v152 | 1;
@@ -2227,7 +2227,7 @@ LABEL_179:
     v159 = true;
   }
   if ((v154 & 1) != 0) {
-    NgxRoutine_430(v252_.v254, v252_.v252 & 0xFFFFFFFFFFFFFFFELL);
+    NgxStub_430(v252_.v254, v252_.v252 & 0xFFFFFFFFFFFFFFFELL);
   }
   if (v159) {
   LABEL_264:
@@ -2259,7 +2259,7 @@ LABEL_179:
     else {
       v170 = (v167 | 7) + 1;
     }
-    v169 = (char*)NgxRoutine_420(v170);
+    v169 = (char*)NgxStub_420(v170);
     v252_.v253 = v167;
     v252_.v254 = v169;
     v252_.v252 = v170 | 1;
@@ -2274,7 +2274,7 @@ LABEL_179:
   v171 = v255_.v255;
   v169[v167] = 0;
   if ((v171 & 1) != 0) {
-    NgxRoutine_430(v255_.v257, v255_.v255 & 0xFFFFFFFFFFFFFFFELL);
+    NgxStub_430(v255_.v257, v255_.v255 & 0xFFFFFFFFFFFFFFFELL);
   }
   v173 = v252_.v252;
   v172 = v252_.v253;
@@ -2351,7 +2351,7 @@ LABEL_179:
     else {
       v187 = (v185 | 7) + 1;
     }
-    v186 = (char*)NgxRoutine_420(v187);
+    v186 = (char*)NgxStub_420(v187);
     v252_.v253 = v185;
     v252_.v254 = v186;
     v252_.v252 = v187 | 1;
@@ -2389,7 +2389,7 @@ LABEL_179:
     v194 = true;
   }
   if ((v189 & 1) != 0) {
-    NgxRoutine_430(v252_.v254, v252_.v252 & 0xFFFFFFFFFFFFFFFELL);
+    NgxStub_430(v252_.v254, v252_.v252 & 0xFFFFFFFFFFFFFFFELL);
   }
   if (v194) {
   LABEL_331:
@@ -2422,7 +2422,7 @@ LABEL_179:
     else {
       v200 = (v197 | 7) + 1;
     }
-    v199 = (char*)NgxRoutine_420(v200);
+    v199 = (char*)NgxStub_420(v200);
     v252_.v253 = v197;
     v252_.v254 = v199;
     v252_.v252 = v200 | 1;
@@ -2437,7 +2437,7 @@ LABEL_179:
   v201 = v255_.v255;
   v199[v197] = 0;
   if ((v201 & 1) != 0) {
-    NgxRoutine_430(v255_.v257, v255_.v255 & 0xFFFFFFFFFFFFFFFELL);
+    NgxStub_430(v255_.v257, v255_.v255 & 0xFFFFFFFFFFFFFFFELL);
   }
   v203 = v252_.v252;
   v202 = v252_.v253;
@@ -2514,7 +2514,7 @@ LABEL_179:
     else {
       v217 = (v215 | 7) + 1;
     }
-    v216 = (char*)NgxRoutine_420(v217);
+    v216 = (char*)NgxStub_420(v217);
     v252_.v253 = v215;
     v252_.v254 = v216;
     v252_.v252 = v217 | 1;
@@ -2552,7 +2552,7 @@ LABEL_179:
     v224 = true;
   }
   if ((v219 & 1) != 0) {
-    NgxRoutine_430(v252_.v254, v252_.v252 & 0xFFFFFFFFFFFFFFFELL);
+    NgxStub_430(v252_.v254, v252_.v252 & 0xFFFFFFFFFFFFFFFELL);
   }
   if (v224) {
   LABEL_393:
@@ -2599,7 +2599,7 @@ LABEL_179:
     else {
       v230 = (v227 | 7) + 1;
     }
-    v229 = (char*)NgxRoutine_420(v230);
+    v229 = (char*)NgxStub_420(v230);
     v252_.v253 = v227;
     v252_.v254 = v229;
     v252_.v252 = v230 | 1;
@@ -2614,7 +2614,7 @@ LABEL_179:
   v231 = v255_.v255;
   v229[v227] = 0;
   if ((v231 & 1) != 0) {
-    NgxRoutine_430(v255_.v257, v255_.v255 & 0xFFFFFFFFFFFFFFFELL);
+    NgxStub_430(v255_.v257, v255_.v255 & 0xFFFFFFFFFFFFFFFELL);
   }
   v233 = v252_.v252;
   v232 = v252_.v253;
@@ -2645,7 +2645,7 @@ LABEL_179:
           (void*)(&v252_.v252), (unsigned __int8*)&v255_.v255, v242 + 1,
           0xFFFFFFFFFFFFFFFFLL);
       if ((v255_.v255 & 1) != 0) {
-        NgxRoutine_430(v255_.v257, v255_.v255 & 0xFFFFFFFFFFFFFFFELL);
+        NgxStub_430(v255_.v257, v255_.v255 & 0xFFFFFFFFFFFFFFFELL);
       }
       v255_.v255 = v252_.v252;
       v255_.v256 = v252_.v253;
@@ -2658,7 +2658,7 @@ LABEL_179:
           (void*)(&v252_.v252), (unsigned __int8*)&v255_.v255, 0, v245);
       v246 = NgxRoutine_2cc20((__int64)&v252_.v252, "conv");
       if ((v252_.v252 & 1) != 0) {
-        NgxRoutine_430(v252_.v254, v252_.v252 & 0xFFFFFFFFFFFFFFFELL);
+        NgxStub_430(v252_.v254, v252_.v252 & 0xFFFFFFFFFFFFFFFELL);
       }
       if (!v246) {
       LABEL_447:
@@ -2669,7 +2669,7 @@ LABEL_179:
           (void*)(&v252_.v252), (unsigned __int8*)&v255_.v255, v226,
           0xFFFFFFFFFFFFFFFFLL);
       if ((v255_.v255 & 1) != 0) {
-        NgxRoutine_430(v255_.v257, v255_.v255 & 0xFFFFFFFFFFFFFFFELL);
+        NgxStub_430(v255_.v257, v255_.v255 & 0xFFFFFFFFFFFFFFFELL);
       }
       v255_.v255 = v252_.v252;
       v255_.v256 = v252_.v253;
@@ -2692,8 +2692,8 @@ LABEL_179:
           goto LABEL_267;
         }
       LABEL_266:
-        result = (_QWORD*)NgxRoutine_430(v255_.v257,
-                                         v255_.v255 & 0xFFFFFFFFFFFFFFFELL);
+        result =
+            (_QWORD*)NgxStub_430(v255_.v257, v255_.v255 & 0xFFFFFFFFFFFFFFFELL);
         goto LABEL_267;
       }
     }
@@ -2741,8 +2741,7 @@ LABEL_452:
   }
 LABEL_267:
   if ((v258_.v258 & 1) != 0) {
-    return (_QWORD*)NgxRoutine_430(v258_.v260,
-                                   v258_.v258 & 0xFFFFFFFFFFFFFFFELL);
+    return (_QWORD*)NgxStub_430(v258_.v260, v258_.v258 & 0xFFFFFFFFFFFFFFFELL);
   }
   return result;
 }
@@ -3000,7 +2999,7 @@ __int64 cornflower_rook_00389_2e600(__int64 a1)
     else {
       v21 = (v19 | 7) + 1;
     }
-    v20 = (char*)NgxRoutine_420(v21);
+    v20 = (char*)NgxStub_420(v21);
     v161_.v162 = v19;
     v161_.v163 = v20;
     v161_.v161 = v21 | 1;
@@ -3077,7 +3076,7 @@ LABEL_29:
       else {
         v45 = (v43 | 7) + 1;
       }
-      v44 = (char*)NgxRoutine_420(v45);
+      v44 = (char*)NgxStub_420(v45);
       v158_.v159 = v43;
       v158_.v160 = v44;
       v158_.v158 = v45 | 1;
@@ -3158,7 +3157,7 @@ LABEL_29:
           else {
             v61 = (v59 | 7) + 1;
           }
-          v60 = (char*)NgxRoutine_420(v61);
+          v60 = (char*)NgxStub_420(v61);
           v155_.v156 = v59;
           v155_.v157 = v60;
           v155_.v155 = v61 | 1;
@@ -3194,7 +3193,7 @@ LABEL_29:
               v68 = true;
             }
             if ((v63 & 1) != 0) {
-              NgxRoutine_430(v155_.v157, v155_.v155 & 0xFFFFFFFFFFFFFFFELL);
+              NgxStub_430(v155_.v157, v155_.v155 & 0xFFFFFFFFFFFFFFFELL);
             }
             if (v68) {
             LABEL_105:
@@ -3238,7 +3237,7 @@ LABEL_29:
               else {
                 v79 = (v76 | 7) + 1;
               }
-              v78 = (char*)NgxRoutine_420(v79);
+              v78 = (char*)NgxStub_420(v79);
               v155_.v156 = v76;
               v155_.v157 = v78;
               v155_.v155 = v79 | 1;
@@ -3251,7 +3250,7 @@ LABEL_29:
                 v80 = v158_.v158;
                 v78[v76] = 0;
                 if ((v80 & 1) != 0) {
-                  NgxRoutine_430(v158_.v160, v158_.v158 & 0xFFFFFFFFFFFFFFFELL);
+                  NgxStub_430(v158_.v160, v158_.v158 & 0xFFFFFFFFFFFFFFFELL);
                 }
                 v82 = v155_.v155;
                 v81 = v155_.v156;
@@ -3342,7 +3341,7 @@ LABEL_29:
                   else {
                     v100 = (v97 | 7) + 1;
                   }
-                  v99 = (char*)NgxRoutine_420(v100);
+                  v99 = (char*)NgxStub_420(v100);
                   v155_.v156 = v97;
                   v155_.v157 = v99;
                   v155_.v155 = v100 | 1;
@@ -3355,8 +3354,8 @@ LABEL_29:
                     v101 = v158_.v158;
                     v99[v97] = 0;
                     if ((v101 & 1) != 0) {
-                      NgxRoutine_430(v158_.v160,
-                                     v158_.v158 & 0xFFFFFFFFFFFFFFFELL);
+                      NgxStub_430(v158_.v160,
+                                  v158_.v158 & 0xFFFFFFFFFFFFFFFELL);
                     }
                     v103 = v155_.v155;
                     v102 = v155_.v156;
@@ -3433,7 +3432,7 @@ LABEL_29:
                       else {
                         v117 = (v115 | 7) + 1;
                       }
-                      v116 = (char*)NgxRoutine_420(v117);
+                      v116 = (char*)NgxStub_420(v117);
                       v155_.v156 = v115;
                       v155_.v157 = v116;
                       v155_.v155 = v117 | 1;
@@ -3470,8 +3469,8 @@ LABEL_29:
                           v124 = true;
                         }
                         if ((v119 & 1) != 0) {
-                          NgxRoutine_430(v155_.v157,
-                                         v155_.v155 & 0xFFFFFFFFFFFFFFFELL);
+                          NgxStub_430(v155_.v157,
+                                      v155_.v155 & 0xFFFFFFFFFFFFFFFELL);
                         }
                         if (v124) {
                         LABEL_213:
@@ -3503,7 +3502,7 @@ LABEL_29:
                             else {
                               v130 = (v127 | 7) + 1;
                             }
-                            v129 = (char*)NgxRoutine_420(v130);
+                            v129 = (char*)NgxStub_420(v130);
                             v155_.v156 = v127;
                             v155_.v157 = v129;
                             v155_.v155 = v130 | 1;
@@ -3516,9 +3515,8 @@ LABEL_29:
                               v131 = v158_.v158;
                               v129[v127] = 0;
                               if ((v131 & 1) != 0) {
-                                NgxRoutine_430(v158_.v160,
-                                               v158_.v158 &
-                                                   0xFFFFFFFFFFFFFFFELL);
+                                NgxStub_430(v158_.v160,
+                                            v158_.v158 & 0xFFFFFFFFFFFFFFFELL);
                               }
                               v133 = v155_.v155;
                               v132 = v155_.v156;
@@ -3598,7 +3596,7 @@ LABEL_29:
                                   else {
                                     v144 = (v142 | 7) + 1;
                                   }
-                                  v143 = (char*)NgxRoutine_420(v144);
+                                  v143 = (char*)NgxStub_420(v144);
                                   v155_.v156 = v142;
                                   v155_.v157 = v143;
                                   v155_.v155 = v144 | 1;
@@ -3623,7 +3621,7 @@ LABEL_29:
                                   v149 = false;
                                 LABEL_272:
                                   if ((v145 & 1) != 0) {
-                                    result = NgxRoutine_430(
+                                    result = NgxStub_430(
                                         v155_.v157,
                                         v155_.v155 & 0xFFFFFFFFFFFFFFFELL);
                                   }
@@ -3636,9 +3634,9 @@ LABEL_29:
                                       (unsigned __int8*)&v158_.v158, v139 + 1,
                                       0xFFFFFFFFFFFFFFFFLL);
                                   if ((v158_.v158 & 1) != 0) {
-                                    NgxRoutine_430(v158_.v160,
-                                                   v158_.v158 &
-                                                       0xFFFFFFFFFFFFFFFELL);
+                                    NgxStub_430(v158_.v160,
+                                                v158_.v158 &
+                                                    0xFFFFFFFFFFFFFFFELL);
                                   }
                                   v158_.v158 = v155_.v155;
                                   v158_.v159 = v155_.v156;
@@ -3662,7 +3660,7 @@ LABEL_29:
                                       *(_DWORD*)(a1 + 2128) = v151 - 48;
                                     LABEL_108:
                                       if ((v158_.v158 & 1) != 0) {
-                                        result = NgxRoutine_430(
+                                        result = NgxStub_430(
                                             v158_.v160,
                                             v158_.v158 & 0xFFFFFFFFFFFFFFFELL);
                                       }
@@ -3741,7 +3739,7 @@ LABEL_45:
   *(_DWORD*)(a1 + 84) = 2;
 LABEL_110:
   if ((v161_.v161 & 1) != 0) {
-    return NgxRoutine_430(v161_.v163, v161_.v161 & 0xFFFFFFFFFFFFFFFELL);
+    return NgxStub_430(v161_.v163, v161_.v161 & 0xFFFFFFFFFFFFFFFELL);
   }
   return result;
 }
@@ -4478,7 +4476,7 @@ __int64 cornflower_rook_00389_6d240(__int64** a1, __int64* a2, __int64 a3,
   *a1 = a2;
   LODWORD(v15) = *(_DWORD*)(a3 + 580);
   v333 = a4;
-  v16 = (_QWORD*)NgxRoutine_420(40),
+  v16 = (_QWORD*)NgxStub_420(40),
   v214 = COERCE_AS(__typeof__(v214),
                    PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
   v215 = COERCE_AS(__typeof__(v215),
@@ -4499,7 +4497,7 @@ __int64 cornflower_rook_00389_6d240(__int64** a1, __int64* a2, __int64 a3,
   v16[2] = 0;
   v16[3] = 0;
   v16[4] = 0xFFFFFFEDFFFFFFF0LL;
-  v17 = (int*)NgxRoutine_420(4),
+  v17 = (int*)NgxStub_420(4),
   v214 = COERCE_AS(__typeof__(v214),
                    PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
   v215 = COERCE_AS(__typeof__(v215),
@@ -4528,7 +4526,7 @@ __int64 cornflower_rook_00389_6d240(__int64** a1, __int64* a2, __int64 a3,
       if (v21 != 0) {
         v22 = v20[3];
         v20[2] = v21;
-        NgxRoutine_430(v21, v22 - v21),
+        NgxStub_430(v21, v22 - v21),
             v214 = COERCE_AS(__typeof__(v214),
                              PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
             v215 = COERCE_AS(__typeof__(v215),
@@ -4546,7 +4544,7 @@ __int64 cornflower_rook_00389_6d240(__int64** a1, __int64* a2, __int64 a3,
             v317 = COERCE_AS(__typeof__(v317),
                              PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
       }
-      NgxRoutine_430(v20, 40),
+      NgxStub_430(v20, 40),
           v214 = COERCE_AS(__typeof__(v214),
                            PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
           v215 = COERCE_AS(__typeof__(v215),
@@ -4566,7 +4564,7 @@ __int64 cornflower_rook_00389_6d240(__int64** a1, __int64* a2, __int64 a3,
       v18 = *(_DWORD**)(a3 + 680);
       if (v18 != nullptr) {
       LABEL_20:
-        NgxRoutine_430(v18, 4),
+        NgxStub_430(v18, 4),
             v214 = COERCE_AS(__typeof__(v214),
                              PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
             v215 = COERCE_AS(__typeof__(v215),
@@ -4593,7 +4591,7 @@ __int64 cornflower_rook_00389_6d240(__int64** a1, __int64* a2, __int64 a3,
       if (v24 != 0) {
         v25 = v16[3];
         v16[2] = v24;
-        NgxRoutine_430(v24, v25 - v24),
+        NgxStub_430(v24, v25 - v24),
             v214 = COERCE_AS(__typeof__(v214),
                              PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
             v215 = COERCE_AS(__typeof__(v215),
@@ -4611,7 +4609,7 @@ __int64 cornflower_rook_00389_6d240(__int64** a1, __int64* a2, __int64 a3,
             v317 = COERCE_AS(__typeof__(v317),
                              PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
       }
-      NgxRoutine_430(v16, 40),
+      NgxStub_430(v16, 40),
           v214 = COERCE_AS(__typeof__(v214),
                            PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
           v215 = COERCE_AS(__typeof__(v215),
@@ -4628,7 +4626,7 @@ __int64 cornflower_rook_00389_6d240(__int64** a1, __int64* a2, __int64 a3,
                            PSEUDO_REGISTER(unsigned long long, "x6", "=r")),
           v317 = COERCE_AS(__typeof__(v317),
                            PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
-      NgxRoutine_430(v17, 4),
+      NgxStub_430(v17, 4),
           v214 = COERCE_AS(__typeof__(v214),
                            PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
           v215 = COERCE_AS(__typeof__(v215),
@@ -4658,7 +4656,7 @@ __int64 cornflower_rook_00389_6d240(__int64** a1, __int64* a2, __int64 a3,
   else {
     v27 = 0;
   }
-  v28 = NgxRoutine_420(136),
+  v28 = NgxStub_420(136),
   v214 = COERCE_AS(__typeof__(v214),
                    PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
   v215 = COERCE_AS(__typeof__(v215),
@@ -4722,7 +4720,7 @@ __int64 cornflower_rook_00389_6d240(__int64** a1, __int64* a2, __int64 a3,
     else {
       v34 = (v31 | 7) + 1;
     }
-    v33 = (char*)NgxRoutine_420(v34),
+    v33 = (char*)NgxStub_420(v34),
     v214 = COERCE_AS(__typeof__(v214),
                      PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
     v215 = COERCE_AS(__typeof__(v215),
@@ -4805,7 +4803,7 @@ __int64 cornflower_rook_00389_6d240(__int64** a1, __int64* a2, __int64 a3,
       v317 = COERCE_AS(__typeof__(v317),
                        PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
   if ((v412_.v412 & 1) != 0) {
-    NgxRoutine_430(v412_.v414, v412_.v412 & 0xFFFFFFFFFFFFFFFELL),
+    NgxStub_430(v412_.v414, v412_.v412 & 0xFFFFFFFFFFFFFFFELL),
         v214 = COERCE_AS(__typeof__(v214),
                          PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
         v215 = COERCE_AS(__typeof__(v215),
@@ -4823,7 +4821,7 @@ __int64 cornflower_rook_00389_6d240(__int64** a1, __int64* a2, __int64 a3,
         v317 = COERCE_AS(__typeof__(v317),
                          PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
   }
-  v35 = NgxRoutine_420(136),
+  v35 = NgxStub_420(136),
   v214 = COERCE_AS(__typeof__(v214),
                    PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
   v215 = COERCE_AS(__typeof__(v215),
@@ -4870,7 +4868,7 @@ __int64 cornflower_rook_00389_6d240(__int64** a1, __int64* a2, __int64 a3,
     else {
       v41 = (v38 | 7) + 1;
     }
-    v40 = (char*)NgxRoutine_420(v41),
+    v40 = (char*)NgxStub_420(v41),
     v214 = COERCE_AS(__typeof__(v214),
                      PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
     v215 = COERCE_AS(__typeof__(v215),
@@ -4954,7 +4952,7 @@ __int64 cornflower_rook_00389_6d240(__int64** a1, __int64* a2, __int64 a3,
       v317 = COERCE_AS(__typeof__(v317),
                        PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
   if ((v412_.v412 & 1) != 0) {
-    NgxRoutine_430(v412_.v414, v412_.v412 & 0xFFFFFFFFFFFFFFFELL),
+    NgxStub_430(v412_.v414, v412_.v412 & 0xFFFFFFFFFFFFFFFELL),
         v214 = COERCE_AS(__typeof__(v214),
                          PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
         v215 = COERCE_AS(__typeof__(v215),
@@ -4974,7 +4972,7 @@ __int64 cornflower_rook_00389_6d240(__int64** a1, __int64* a2, __int64 a3,
   }
   v331 = v27;
   if ((v15 & 1) == 0) {
-    v43 = NgxRoutine_420(456),
+    v43 = NgxStub_420(456),
     v214 = COERCE_AS(__typeof__(v214),
                      PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
     v215 = COERCE_AS(__typeof__(v215),
@@ -5125,7 +5123,7 @@ __int64 cornflower_rook_00389_6d240(__int64** a1, __int64* a2, __int64 a3,
     }
     goto LABEL_77;
   }
-  v50 = NgxRoutine_420(320),
+  v50 = NgxStub_420(320),
   v214 = COERCE_AS(__typeof__(v214),
                    PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
   v215 = COERCE_AS(__typeof__(v215),
@@ -5172,7 +5170,7 @@ __int64 cornflower_rook_00389_6d240(__int64** a1, __int64* a2, __int64 a3,
     else {
       v246 = (v53 | 7) + 1;
     }
-    v55 = (char*)NgxRoutine_420(v246),
+    v55 = (char*)NgxStub_420(v246),
     v214 = COERCE_AS(__typeof__(v214),
                      PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
     v215 = COERCE_AS(__typeof__(v215),
@@ -5361,7 +5359,7 @@ LABEL_67:
                          PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
   }
   if ((v412_.v412 & 1) != 0) {
-    NgxRoutine_430(v412_.v414, v412_.v412 & 0xFFFFFFFFFFFFFFFELL),
+    NgxStub_430(v412_.v414, v412_.v412 & 0xFFFFFFFFFFFFFFFELL),
         v214 = COERCE_AS(__typeof__(v214),
                          PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
         v215 = COERCE_AS(__typeof__(v215),
@@ -5380,7 +5378,7 @@ LABEL_67:
                          PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
   }
 LABEL_77:
-  v59 = NgxRoutine_420(136),
+  v59 = NgxStub_420(136),
   v214 = COERCE_AS(__typeof__(v214),
                    PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
   v215 = COERCE_AS(__typeof__(v215),
@@ -5428,7 +5426,7 @@ LABEL_77:
     else {
       v15 = (v62 | 7) + 1;
     }
-    v65 = NgxRoutine_420(v15),
+    v65 = NgxStub_420(v15),
     v214 = COERCE_AS(__typeof__(v214),
                      PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
     v215 = COERCE_AS(__typeof__(v215),
@@ -5515,7 +5513,7 @@ LABEL_77:
       v317 = COERCE_AS(__typeof__(v317),
                        PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
   if ((v412_.v412 & 1) != 0) {
-    NgxRoutine_430(v412_.v414, v412_.v412 & 0xFFFFFFFFFFFFFFFELL),
+    NgxStub_430(v412_.v414, v412_.v412 & 0xFFFFFFFFFFFFFFFELL),
         v214 = COERCE_AS(__typeof__(v214),
                          PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
         v215 = COERCE_AS(__typeof__(v215),
@@ -5535,7 +5533,7 @@ LABEL_77:
   }
   v329 = (__int64)v47;
   if ((v15 & 1) == 0) {
-    v67 = NgxRoutine_420(456),
+    v67 = NgxStub_420(456),
     v214 = COERCE_AS(__typeof__(v214),
                      PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
     v215 = COERCE_AS(__typeof__(v215),
@@ -5701,7 +5699,7 @@ LABEL_77:
   v412_.v414 = (char*)v75;
   v412_.v415 = 0x100000002LL;
   v412_.v413 = (const char*)(v333 + v74);
-  v76 = NgxRoutine_420(384),
+  v76 = NgxStub_420(384),
   v214 = COERCE_AS(__typeof__(v214),
                    PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
   v215 = COERCE_AS(__typeof__(v215),
@@ -5816,7 +5814,7 @@ LABEL_77:
     goto LABEL_110;
   }
 LABEL_112:
-  v80 = NgxRoutine_420(136),
+  v80 = NgxStub_420(136),
   v214 = COERCE_AS(__typeof__(v214),
                    PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
   v215 = COERCE_AS(__typeof__(v215),
@@ -5863,7 +5861,7 @@ LABEL_112:
     else {
       v87 = (v83 | 7) + 1;
     }
-    v88 = NgxRoutine_420(v87),
+    v88 = NgxStub_420(v87),
     v214 = COERCE_AS(__typeof__(v214),
                      PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
     v215 = COERCE_AS(__typeof__(v215),
@@ -5950,7 +5948,7 @@ LABEL_112:
       v317 = COERCE_AS(__typeof__(v317),
                        PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
   if ((v412_.v412 & 1) != 0) {
-    NgxRoutine_430(v412_.v414, v412_.v412 & 0xFFFFFFFFFFFFFFFELL),
+    NgxStub_430(v412_.v414, v412_.v412 & 0xFFFFFFFFFFFFFFFELL),
         v214 = COERCE_AS(__typeof__(v214),
                          PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
         v215 = COERCE_AS(__typeof__(v215),
@@ -5968,7 +5966,7 @@ LABEL_112:
         v317 = COERCE_AS(__typeof__(v317),
                          PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
   }
-  v90 = NgxRoutine_420(456),
+  v90 = NgxStub_420(456),
   v214 = COERCE_AS(__typeof__(v214),
                    PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
   v215 = COERCE_AS(__typeof__(v215),
@@ -6114,7 +6112,7 @@ LABEL_112:
         v317 = COERCE_AS(__typeof__(v317),
                          PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
   }
-  v96 = NgxRoutine_420(136),
+  v96 = NgxStub_420(136),
   v214 = COERCE_AS(__typeof__(v214),
                    PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
   v215 = COERCE_AS(__typeof__(v215),
@@ -6161,7 +6159,7 @@ LABEL_112:
     else {
       v102 = (v99 | 7) + 1;
     }
-    v103 = NgxRoutine_420(v102),
+    v103 = NgxStub_420(v102),
     v214 = COERCE_AS(__typeof__(v214),
                      PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
     v215 = COERCE_AS(__typeof__(v215),
@@ -6248,7 +6246,7 @@ LABEL_112:
       v317 = COERCE_AS(__typeof__(v317),
                        PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
   if ((v412_.v412 & 1) != 0) {
-    NgxRoutine_430(v412_.v414, v412_.v412 & 0xFFFFFFFFFFFFFFFELL),
+    NgxStub_430(v412_.v414, v412_.v412 & 0xFFFFFFFFFFFFFFFELL),
         v214 = COERCE_AS(__typeof__(v214),
                          PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
         v215 = COERCE_AS(__typeof__(v215),
@@ -6266,7 +6264,7 @@ LABEL_112:
         v317 = COERCE_AS(__typeof__(v317),
                          PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
   }
-  v106 = NgxRoutine_420(456),
+  v106 = NgxStub_420(456),
   v214 = COERCE_AS(__typeof__(v214),
                    PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
   v215 = COERCE_AS(__typeof__(v215),
@@ -6411,7 +6409,7 @@ LABEL_112:
         v317 = COERCE_AS(__typeof__(v317),
                          PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
   }
-  v111 = NgxRoutine_420(136),
+  v111 = NgxStub_420(136),
   v214 = COERCE_AS(__typeof__(v214),
                    PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
   v215 = COERCE_AS(__typeof__(v215),
@@ -6458,7 +6456,7 @@ LABEL_112:
     else {
       v117 = (v114 | 7) + 1;
     }
-    v118 = NgxRoutine_420(v117),
+    v118 = NgxStub_420(v117),
     v214 = COERCE_AS(__typeof__(v214),
                      PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
     v215 = COERCE_AS(__typeof__(v215),
@@ -6545,7 +6543,7 @@ LABEL_112:
       v317 = COERCE_AS(__typeof__(v317),
                        PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
   if ((v412_.v412 & 1) != 0) {
-    NgxRoutine_430(v412_.v414, v412_.v412 & 0xFFFFFFFFFFFFFFFELL),
+    NgxStub_430(v412_.v414, v412_.v412 & 0xFFFFFFFFFFFFFFFELL),
         v214 = COERCE_AS(__typeof__(v214),
                          PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
         v215 = COERCE_AS(__typeof__(v215),
@@ -6563,7 +6561,7 @@ LABEL_112:
         v317 = COERCE_AS(__typeof__(v317),
                          PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
   }
-  v121 = NgxRoutine_420(456),
+  v121 = NgxStub_420(456),
   v214 = COERCE_AS(__typeof__(v214),
                    PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
   v215 = COERCE_AS(__typeof__(v215),
@@ -6723,7 +6721,7 @@ LABEL_112:
     v128 = "dltss_nhwc_conv_1x1_064_032_064_fp16_fp16_kernel";
   }
   v450_.v452 = v128;
-  v129 = NgxRoutine_420(392),
+  v129 = NgxStub_420(392),
   v214 = COERCE_AS(__typeof__(v214),
                    PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
   v215 = COERCE_AS(__typeof__(v215),
@@ -6868,7 +6866,7 @@ LABEL_112:
   v450_.v451 = v127;
   v450_.v452 = v128;
   v450_.v453 = "dec_4_1";
-  v135 = NgxRoutine_420(392),
+  v135 = NgxStub_420(392),
   v214 = COERCE_AS(__typeof__(v214),
                    PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
   v215 = COERCE_AS(__typeof__(v215),
@@ -7025,7 +7023,7 @@ LABEL_112:
     v142 = "dltss_nhwc_bilinear_upsample_conv_1x1_128_128_032_fp16_fp16_kernel";
   }
   v437[2] = (__int64)v142;
-  v143 = NgxRoutine_420(392),
+  v143 = NgxStub_420(392),
   v214 = COERCE_AS(__typeof__(v214),
                    PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
   v215 = COERCE_AS(__typeof__(v215),
@@ -7173,7 +7171,7 @@ LABEL_112:
   v450_.v451 = v127;
   v450_.v452 = v128;
   v450_.v453 = "dec_3_1";
-  v148 = NgxRoutine_420(392),
+  v148 = NgxStub_420(392),
   v214 = COERCE_AS(__typeof__(v214),
                    PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
   v215 = COERCE_AS(__typeof__(v215),
@@ -7315,7 +7313,7 @@ LABEL_112:
         v317 = COERCE_AS(__typeof__(v317),
                          PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
   }
-  v154 = NgxRoutine_420(320),
+  v154 = NgxStub_420(320),
   v214 = COERCE_AS(__typeof__(v214),
                    PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
   v215 = COERCE_AS(__typeof__(v215),
@@ -7362,7 +7360,7 @@ LABEL_112:
     else {
       v231 = (v157 | 7) + 1;
     }
-    v159 = (char*)NgxRoutine_420(v231),
+    v159 = (char*)NgxStub_420(v231),
     v214 = COERCE_AS(__typeof__(v214),
                      PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
     v215 = COERCE_AS(__typeof__(v215),
@@ -7506,7 +7504,7 @@ LABEL_224:
                        PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
   if ((v412_.v412 & 1) != 0) {
   LABEL_227:
-    NgxRoutine_430(v412_.v414, v412_.v412 & 0xFFFFFFFFFFFFFFFELL),
+    NgxStub_430(v412_.v414, v412_.v412 & 0xFFFFFFFFFFFFFFFELL),
         v214 = COERCE_AS(__typeof__(v214),
                          PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
         v215 = COERCE_AS(__typeof__(v215),
@@ -7544,7 +7542,7 @@ LABEL_228:
   v412_.v417 = v163;
   v412_.v414 = (char*)(v333 + v162);
   v412_.v420 = 0x100000001LL;
-  v164 = NgxRoutine_420(648),
+  v164 = NgxStub_420(648),
   v214 = COERCE_AS(__typeof__(v214),
                    PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
   v215 = COERCE_AS(__typeof__(v215),
@@ -7735,7 +7733,7 @@ LABEL_228:
         v317 = COERCE_AS(__typeof__(v317),
                          PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
   }
-  v170 = NgxRoutine_420(320),
+  v170 = NgxStub_420(320),
   v214 = COERCE_AS(__typeof__(v214),
                    PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
   v215 = COERCE_AS(__typeof__(v215),
@@ -7782,7 +7780,7 @@ LABEL_228:
     else {
       v233 = (v173 | 7) + 1;
     }
-    v175 = (char*)NgxRoutine_420(v233),
+    v175 = (char*)NgxStub_420(v233),
     v214 = COERCE_AS(__typeof__(v214),
                      PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
     v215 = COERCE_AS(__typeof__(v215),
@@ -7926,7 +7924,7 @@ LABEL_252:
                        PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
   if ((v391_.v391 & 1) != 0) {
   LABEL_255:
-    NgxRoutine_430(v391_.v393, v391_.v391 & 0xFFFFFFFFFFFFFFFELL),
+    NgxStub_430(v391_.v393, v391_.v391 & 0xFFFFFFFFFFFFFFFELL),
         v214 = COERCE_AS(__typeof__(v214),
                          PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
         v215 = COERCE_AS(__typeof__(v215),
@@ -7964,7 +7962,7 @@ LABEL_256:
   v391_.v396 = v179;
   v391_.v393 = (char*)(v333 + v178);
   v391_.v399 = 0x100000002LL;
-  v180 = NgxRoutine_420(648),
+  v180 = NgxStub_420(648),
   v214 = COERCE_AS(__typeof__(v214),
                    PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
   v215 = COERCE_AS(__typeof__(v215),
@@ -8155,7 +8153,7 @@ LABEL_256:
         v317 = COERCE_AS(__typeof__(v317),
                          PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
   }
-  v186 = NgxRoutine_420(320),
+  v186 = NgxStub_420(320),
   v214 = COERCE_AS(__typeof__(v214),
                    PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
   v215 = COERCE_AS(__typeof__(v215),
@@ -8202,7 +8200,7 @@ LABEL_256:
     else {
       v235 = (v189 | 7) + 1;
     }
-    v191 = (char*)NgxRoutine_420(v235),
+    v191 = (char*)NgxStub_420(v235),
     v214 = COERCE_AS(__typeof__(v214),
                      PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
     v215 = COERCE_AS(__typeof__(v215),
@@ -8346,7 +8344,7 @@ LABEL_280:
                        PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
   if ((v370_.v370 & 1) != 0) {
   LABEL_283:
-    NgxRoutine_430(v370_.v372, v370_.v370 & 0xFFFFFFFFFFFFFFFELL),
+    NgxStub_430(v370_.v372, v370_.v370 & 0xFFFFFFFFFFFFFFFELL),
         v214 = COERCE_AS(__typeof__(v214),
                          PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
         v215 = COERCE_AS(__typeof__(v215),
@@ -8384,7 +8382,7 @@ LABEL_284:
   v370_.v376 = 0;
   v370_.v377 = 0;
   v370_.v378 = 0x200000002LL;
-  v196 = NgxRoutine_420(648),
+  v196 = NgxStub_420(648),
   v214 = COERCE_AS(__typeof__(v214),
                    PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
   v215 = COERCE_AS(__typeof__(v215),
@@ -8575,7 +8573,7 @@ LABEL_284:
         v317 = COERCE_AS(__typeof__(v317),
                          PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
   }
-  v202 = NgxRoutine_420(320),
+  v202 = NgxStub_420(320),
   v214 = COERCE_AS(__typeof__(v214),
                    PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
   v215 = COERCE_AS(__typeof__(v215),
@@ -8622,7 +8620,7 @@ LABEL_284:
     else {
       v237 = (v205 | 7) + 1;
     }
-    v207 = (char*)NgxRoutine_420(v237),
+    v207 = (char*)NgxStub_420(v237),
     v214 = COERCE_AS(__typeof__(v214),
                      PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
     v215 = COERCE_AS(__typeof__(v215),
@@ -8769,7 +8767,7 @@ LABEL_308:
                        PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
   if ((v349_.v349 & 1) != 0) {
   LABEL_311:
-    NgxRoutine_430(v349_.v351, v349_.v349 & 0xFFFFFFFFFFFFFFFELL),
+    NgxStub_430(v349_.v351, v349_.v349 & 0xFFFFFFFFFFFFFFFELL),
         v214 = COERCE_AS(__typeof__(v214),
                          PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
         v215 = COERCE_AS(__typeof__(v215),
@@ -8897,7 +8895,7 @@ LABEL_312:
     }
     v349_.v357 = 0x200000001LL;
     LOBYTE(v349_.v349) = 1;
-    v254 = NgxRoutine_420(648),
+    v254 = NgxStub_420(648),
     v214 = COERCE_AS(__typeof__(v214),
                      PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
     v215 = COERCE_AS(__typeof__(v215),
@@ -9105,7 +9103,7 @@ LABEL_312:
     v349_.v354 = "dltss_nhwc_bilinear_upsample_conv_1x1_conv_1x1_256_032_032_"
                  "048_032_e5m3_fp16_kernel";
     v349_.v357 = 0x200000001LL;
-    v211 = NgxRoutine_420(648),
+    v211 = NgxStub_420(648),
     v214 = COERCE_AS(__typeof__(v214),
                      PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
     v215 = COERCE_AS(__typeof__(v215),
@@ -9906,7 +9904,7 @@ LABEL_312:
     goto LABEL_446;
   }
 LABEL_416:
-  v261 = *(_QWORD*)(*NgxRoutine_977a0() + 8LL * *(unsigned int*)(a3 + 616)),
+  v261 = *(_QWORD*)(*NgxStub_977a0() + 8LL * *(unsigned int*)(a3 + 616)),
   v214 = COERCE_AS(__typeof__(v214),
                    PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
   v215 = COERCE_AS(__typeof__(v215),
@@ -9956,7 +9954,7 @@ LABEL_416:
           if (v278 != 0) {
             v279 = *(_QWORD*)(v276 - 8);
             *(_QWORD*)(v276 - 16) = v278;
-            NgxRoutine_430(v278, v279 - v278),
+            NgxStub_430(v278, v279 - v278),
                 v214 =
                     COERCE_AS(__typeof__(v214),
                               PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
@@ -9987,7 +9985,7 @@ LABEL_416:
           if (v281 != 0) {
             v282 = *(_QWORD*)(v276 - 32);
             *(_QWORD*)(v276 - 40) = v281;
-            NgxRoutine_430(v281, v282 - v281),
+            NgxStub_430(v281, v282 - v281),
                 v214 =
                     COERCE_AS(__typeof__(v214),
                               PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
@@ -10018,7 +10016,7 @@ LABEL_416:
         v277 = v334_.v334;
       }
       v334_.v335 = v263;
-      NgxRoutine_430(v277, v334_.v336 - v277),
+      NgxStub_430(v277, v334_.v336 - v277),
           v214 = COERCE_AS(__typeof__(v214),
                            PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
           v215 = COERCE_AS(__typeof__(v215),
@@ -10152,7 +10150,7 @@ LABEL_519:
         if (v321 != 0) {
           v322 = *(_QWORD*)(v319 - 8);
           *(_QWORD*)(v319 - 16) = v321;
-          NgxRoutine_430(v321, v322 - v321),
+          NgxStub_430(v321, v322 - v321),
               v214 = COERCE_AS(__typeof__(v214),
                                PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
               v215 = COERCE_AS(__typeof__(v215),
@@ -10175,7 +10173,7 @@ LABEL_519:
         if (v324 != 0) {
           v325 = *(_QWORD*)(v319 - 32);
           *(_QWORD*)(v319 - 40) = v324;
-          NgxRoutine_430(v324, v325 - v324),
+          NgxStub_430(v324, v325 - v324),
               v214 = COERCE_AS(__typeof__(v214),
                                PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
               v215 = COERCE_AS(__typeof__(v215),
@@ -10199,7 +10197,7 @@ LABEL_519:
       v93 = v329;
     }
     v334_.v335 = v318;
-    NgxRoutine_430(v320, v334_.v336 - v320),
+    NgxStub_430(v320, v334_.v336 - v320),
         v214 = COERCE_AS(__typeof__(v214),
                          PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
         v215 = COERCE_AS(__typeof__(v215),
@@ -11244,7 +11242,7 @@ __int64 cornflower_rook_00389_98850()
   *(_QWORD*)&(*(_BYTE(*)[16])0x10LL)[(_QWORD)v1] = 0;
   *(_QWORD*)&(*(_BYTE(*)[16])0x10LL)[(_QWORD)v1 + 8] = 0;
   *(_QWORD*)((char*)((char*)0x20LL) + (_QWORD)v1) = 0;
-  v2 = (__int64*)NgxRoutine_420(544);
+  v2 = (__int64*)NgxStub_420(544);
   v3 = NgxData_2b6b550;
   v4 = NgxData_2b6b558;
   v5 = NgxData_2b6b560;
@@ -11381,7 +11379,7 @@ __int64 cornflower_rook_00389_98850()
   *(_QWORD*)&(*(_BYTE(*)[16])0x10LL)[(_QWORD)v1 + 8] = v2 + 68;
   *(_QWORD*)((char*)((char*)0x20LL) + (_QWORD)v1) = v2 + 68;
   *(_QWORD*)((char*)((char*)0x20LL) + (_QWORD)v1 + 8) = 0;
-  return NgxRoutine_2b0();
+  return NgxHr_2b0();
 }
 
 #pragma GCC visibility pop

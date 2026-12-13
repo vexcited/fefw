@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 NgxRoutine_2b0();
-__int64 NgxRoutine_420(_QWORD);
+__int64 NgxHr_2b0();
+__int64 NgxStub_420(_QWORD);
 extern _UNKNOWN* NgxData_953b58;
 extern _UNKNOWN* NgxData_953b68;
 extern _UNKNOWN* NgxData_953b70;
@@ -276,7 +276,7 @@ __int64 agate_zebu_259_9a9c0()
   *(_QWORD*)&(*(_BYTE(*)[16])0x10LL)[(_QWORD)v1] = 0;
   *(_QWORD*)&(*(_BYTE(*)[16])0x10LL)[(_QWORD)v1 + 8] = 0;
   *(_QWORD*)((char*)((char*)0x20LL) + (_QWORD)v1) = 0;
-  v2 = (__int64*)NgxRoutine_420(544);
+  v2 = (__int64*)NgxStub_420(544);
   v3 = NgxData_2b6c4e0;
   v4 = NgxData_2b6c4e8;
   v5 = NgxData_2b6c4f0;
@@ -413,7 +413,7 @@ __int64 agate_zebu_259_9a9c0()
   *(_QWORD*)&(*(_BYTE(*)[16])0x10LL)[(_QWORD)v1 + 8] = v2 + 68;
   *(_QWORD*)((char*)((char*)0x20LL) + (_QWORD)v1) = v2 + 68;
   *(_QWORD*)((char*)((char*)0x20LL) + (_QWORD)v1 + 8) = 0;
-  return NgxRoutine_2b0();
+  return NgxHr_2b0();
 }
 
 #pragma GCC visibility pop

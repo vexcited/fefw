@@ -20,7 +20,7 @@ extern __int64* NgxData_9521f8[6];
 
 extern __int64* NgxData_952208[4];
 
-__int64 NgxRoutine_27b20(_QWORD, _QWORD);
+__int64 NgxStub_27b20(_QWORD, _QWORD);
 
 __int64 NgxRoutine_27b30(_DWORD*);
 
@@ -34,9 +34,9 @@ __int64 NgxRoutine_294b0(_QWORD, _QWORD);
 
 __int64 NgxRoutine_29780(_QWORD, _QWORD);
 
-__int64 NgxRoutine_29a20(_QWORD, _QWORD);
+__int64 NgxStub_29a20(_QWORD, _QWORD);
 
-__int64 NgxRoutine_29b90(_QWORD, _QWORD);
+__int64 NgxStub_29b90(_QWORD, _QWORD);
 
 __int64 NgxRoutine_29ca0(_QWORD);
 
@@ -44,25 +44,25 @@ __int64 NgxRoutine_29cc0(_QWORD);
 
 __int64 NgxRoutine_312c0(_QWORD, _QWORD);
 
-__int64 NgxRoutine_340(_QWORD, _QWORD, _QWORD);
+__int64 NgxHr_340_340(_QWORD, _QWORD, _QWORD);
 
-__int64 NgxRoutine_420(__int64);
+__int64 NgxStub_420(__int64);
 
-__int64 NgxRoutine_430(_QWORD, _QWORD);
+__int64 NgxStub_430(_QWORD, _QWORD);
 
 __int64 NgxRoutine_baf10(_QWORD);
 
 void __attribute__((noreturn)) NgxRoutine_e2370(const char*, ...);
 
-__int64 NgxRoutine_e30c0(_QWORD);
+__int64 plt_NvOsAlloc(_QWORD);
 
-__int64 NgxRoutine_e30e0(_QWORD, _QWORD, _QWORD);
+__int64 plt_memset(_QWORD, _QWORD, _QWORD);
 
-__int64 NgxRoutine_e3120(_QWORD, _QWORD, _QWORD);
+__int64 plt_memmove(_QWORD, _QWORD, _QWORD);
 
 __int64 NgxHr_200()
 {
-  return NgxRoutine_340(&NgxData_94c0b0, 0, NgxData_2b6ab70);
+  return NgxHr_340_340(&NgxData_94c0b0, 0, NgxData_2b6ab70);
 }
 
 void NgxHr_270() { __udf(0x8003u); }
@@ -77,8 +77,8 @@ __int64 NgxHr_440(__int64 a1, __int64 a2)
   __int64 v3;
 
   v2 = a2 * a1;
-  v3 = NgxRoutine_e30c0(a2 * a1);
-  NgxRoutine_e30e0(v3, 0, v2);
+  v3 = plt_NvOsAlloc(a2 * a1);
+  plt_memset(v3, 0, v2);
   return v3;
 }
 
@@ -292,10 +292,10 @@ void NgxHr_27fe0(__int64 a1, _QWORD* a2)
                                     0xFFFFFFFFFFFFFFFFLL) == 0) {
       (*(void (**)(__int64))(*(_QWORD*)v6 + 16LL))(v6);
       NgxRoutine_baf10(v6);
-      NgxRoutine_430(a2, 72);
+      NgxStub_430(a2, 72);
     }
     else {
-      NgxRoutine_430(a2, 72);
+      NgxStub_430(a2, 72);
     }
   }
 }
@@ -364,7 +364,7 @@ __int64 NgxHr_283b0(__int64 a1, __int64 a2)
 
 __int64 NgxHr_28490(__int64 a1)
 {
-  NgxRoutine_29a20(a1 + 104, a1 + 88);
+  NgxStub_29a20(a1 + 104, a1 + 88);
   return (*(__int64 (**)(__int64))(*(_QWORD*)a1 + 16LL))(a1);
 }
 
@@ -397,7 +397,7 @@ __int64 NgxHr_28650(__int64 a1, __int64 a2)
 
 __int64 NgxHr_28740(__int64 a1)
 {
-  NgxRoutine_29b90(a1 + 104, a1 + 88);
+  NgxStub_29b90(a1 + 104, a1 + 88);
   return (*(__int64 (**)(__int64))(*(_QWORD*)a1 + 16LL))(a1);
 }
 
@@ -412,16 +412,16 @@ __int64 NgxHr_28c80(_QWORD* a1)
     do {
       v4 = (_QWORD*)*v1;
       if ((v1[2] & 1) != 0) {
-        NgxRoutine_430(v1[4], v1[2] & 0xFFFFFFFFFFFFFFFELL);
+        NgxStub_430(v1[4], v1[2] & 0xFFFFFFFFFFFFFFFELL);
       }
-      NgxRoutine_430(v1, 48);
+      NgxStub_430(v1, 48);
       v1 = v4;
     } while (v4 != nullptr);
   }
   result = a1[3];
   a1[3] = 0;
   if (result != 0) {
-    return NgxRoutine_430(result, 8LL * a1[4]);
+    return NgxStub_430(result, 8LL * a1[4]);
   }
   return result;
 }
@@ -444,7 +444,7 @@ __int64 NgxHr_29320(__int64* a1, __int64 a2, unsigned __int64 a3)
     else {
       v8 = (a3 | 7) + 1;
     }
-    v4 = NgxRoutine_420(v8);
+    v4 = NgxStub_420(v8);
     a1[1] = a3;
     a1[2] = v4;
     a2 = v7;
@@ -456,20 +456,20 @@ __int64 NgxHr_29320(__int64* a1, __int64 a2, unsigned __int64 a3)
     v4 = (__int64)a1 + 1;
     v5 = a3 + 1;
   }
-  return NgxRoutine_e3120(v4, a2, v5);
+  return plt_memmove(v4, a2, v5);
 }
 
 __int64 NgxHr_293c0(__int64 a1, _QWORD* a2)
 {
-  NgxRoutine_27b20(*a2, a1 + 8);
-  NgxRoutine_27b20(*a2, a1 + 56);
-  NgxRoutine_27b20(*a2, a1 + 104);
-  NgxRoutine_27b20(*a2, a1 + 152);
-  NgxRoutine_27b20(*a2, a1 + 200);
-  NgxRoutine_27b20(*a2, a1 + 248);
-  NgxRoutine_27b20(*a2, a1 + 296);
-  NgxRoutine_27b20(*a2, a1 + 344);
-  return NgxRoutine_27b20(*a2, a1 + 392);
+  NgxStub_27b20(*a2, a1 + 8);
+  NgxStub_27b20(*a2, a1 + 56);
+  NgxStub_27b20(*a2, a1 + 104);
+  NgxStub_27b20(*a2, a1 + 152);
+  NgxStub_27b20(*a2, a1 + 200);
+  NgxStub_27b20(*a2, a1 + 248);
+  NgxStub_27b20(*a2, a1 + 296);
+  NgxStub_27b20(*a2, a1 + 344);
+  return NgxStub_27b20(*a2, a1 + 392);
 }
 
 __int64 NgxHr_29450(__int64 a1, _DWORD** a2)
@@ -517,21 +517,21 @@ __int64 NgxHr_295a0(__int64 a1)
 
 __int64 NgxHr_29610(__int64 a1, _QWORD* a2)
 {
-  NgxRoutine_27b20(*a2, a1 + 8);
-  NgxRoutine_27b20(*a2, a1 + 56);
-  NgxRoutine_27b20(*a2, a1 + 104);
-  NgxRoutine_27b20(*a2, a1 + 152);
-  NgxRoutine_27b20(*a2, a1 + 200);
-  NgxRoutine_27b20(*a2, a1 + 248);
-  NgxRoutine_27b20(*a2, a1 + 296);
-  NgxRoutine_27b20(*a2, a1 + 344);
-  NgxRoutine_27b20(*a2, a1 + 392);
-  NgxRoutine_27b20(*a2, a1 + 440);
-  NgxRoutine_27b20(*a2, a1 + 488);
-  NgxRoutine_27b20(*a2, a1 + 536);
-  NgxRoutine_27b20(*a2, a1 + 584);
-  NgxRoutine_27b20(*a2, a1 + 632);
-  return NgxRoutine_27b20(*a2, a1 + 680);
+  NgxStub_27b20(*a2, a1 + 8);
+  NgxStub_27b20(*a2, a1 + 56);
+  NgxStub_27b20(*a2, a1 + 104);
+  NgxStub_27b20(*a2, a1 + 152);
+  NgxStub_27b20(*a2, a1 + 200);
+  NgxStub_27b20(*a2, a1 + 248);
+  NgxStub_27b20(*a2, a1 + 296);
+  NgxStub_27b20(*a2, a1 + 344);
+  NgxStub_27b20(*a2, a1 + 392);
+  NgxStub_27b20(*a2, a1 + 440);
+  NgxStub_27b20(*a2, a1 + 488);
+  NgxStub_27b20(*a2, a1 + 536);
+  NgxStub_27b20(*a2, a1 + 584);
+  NgxStub_27b20(*a2, a1 + 632);
+  return NgxStub_27b20(*a2, a1 + 680);
 }
 
 __int64 NgxHr_296f0(__int64 a1, _DWORD** a2)
@@ -597,10 +597,10 @@ __int64 NgxHr_298d0(__int64 a1)
 
 __int64 NgxHr_29970(__int64 a1, _QWORD* a2)
 {
-  NgxRoutine_27b20(*a2, a1 + 8);
-  NgxRoutine_27b20(*a2, a1 + 56);
-  NgxRoutine_27b20(*a2, a1 + 152);
-  return NgxRoutine_27b20(*a2, a1 + 104);
+  NgxStub_27b20(*a2, a1 + 8);
+  NgxStub_27b20(*a2, a1 + 56);
+  NgxStub_27b20(*a2, a1 + 152);
+  return NgxStub_27b20(*a2, a1 + 104);
 }
 
 __int64 NgxHr_299d0(__int64 a1, _DWORD** a2)
@@ -628,11 +628,11 @@ __int64 NgxHr_29a90(__int64 a1)
 
 __int64 NgxHr_29ad0(__int64 a1, _QWORD* a2)
 {
-  NgxRoutine_27b20(*a2, a1 + 8);
-  NgxRoutine_27b20(*a2, a1 + 104);
-  NgxRoutine_27b20(*a2, a1 + 152);
-  NgxRoutine_27b20(*a2, a1 + 200);
-  return NgxRoutine_27b20(*a2, a1 + 56);
+  NgxStub_27b20(*a2, a1 + 8);
+  NgxStub_27b20(*a2, a1 + 104);
+  NgxStub_27b20(*a2, a1 + 152);
+  NgxStub_27b20(*a2, a1 + 200);
+  return NgxStub_27b20(*a2, a1 + 56);
 }
 
 __int64 NgxHr_29b30(__int64 a1, _DWORD** a2)

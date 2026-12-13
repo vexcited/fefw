@@ -45,7 +45,7 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void CmdBtlSkipInput_1006e20(__int64 a1);
 __int64 AutoPlay_f82bc0(__int64, int);
-__int64 GameRoutine_100b330_alt1(__int64 result) __asm__("game_100b330");
+__int64 CmdBtlSkipInput_100b330_rt_alt1(__int64 result) __asm__("game_100b330");
 __int64 GameRoutine_ec1530_alt1() __asm__("GameHr_ec1530");
 __int64 GameVariable_828800(__int64, unsigned __int64*, int);
 __int64 game_HashString_alt1(__int64 result) __asm__("game_HashString");
@@ -133,7 +133,7 @@ __int64 CmdBtlSkipInput_1006910(__int64 result)
         }
       }
     }
-    result = GameRoutine_100b330_alt1(*v2);
+    result = CmdBtlSkipInput_100b330_rt_alt1(*v2);
     *(_BYTE*)(v1 + 9) = 1;
   }
   return result;

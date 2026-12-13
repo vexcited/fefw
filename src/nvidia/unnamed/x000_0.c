@@ -8,9 +8,9 @@ extern __int64 (*NgxData_94f350[])();
 
 extern __int64 (*NgxData_94f470[])();
 
-__int64 NgxRoutine_430(_QWORD, _QWORD);
+__int64 NgxStub_430(_QWORD, _QWORD);
 
-__int64 NgxRoutine_baf00(void);
+__int64 NgxStub_baf00(void);
 
 void __attribute__((noreturn)) NgxRoutine_baf40(_QWORD);
 
@@ -22,11 +22,11 @@ __int64 NgxRoutine_db240(_QWORD);
 
 __int64 NgxRoutine_dfc20(_QWORD);
 
-__int64 NgxRoutine_e3720(_QWORD);
+__int64 plt_Unwind_Resume(_QWORD);
 
-__int64 NgxRoutine_e37a0(void);
+__int64 plt_cxa_end_catch(void);
 
-__int64 NgxRoutine_e37e0(_QWORD);
+__int64 plt_cxa_free_exception(_QWORD);
 
 void __attribute__((noreturn)) NgxHr_0() { __udf(1u); }
 
@@ -35,7 +35,7 @@ const char* NgxHr_400() { return "Device 0x%x"; }
 __int64 NgxHr_28c20(_QWORD* a1)
 {
   *a1 = NgxData_94c3f8;
-  return NgxRoutine_baf00();
+  return NgxStub_baf00();
 }
 
 __int64 NgxHr_b1080(__int64 a1)
@@ -44,7 +44,7 @@ __int64 NgxHr_b1080(__int64 a1)
 
   result = *(_QWORD*)(a1 + 24);
   if (result != 0) {
-    return NgxRoutine_430(result, 16);
+    return NgxStub_430(result, 16);
   }
   return result;
 }
@@ -78,8 +78,8 @@ void __attribute__((noreturn)) NgxHr_bce50(__int64 a1)
 {
   __int64 v2;
 
-  NgxRoutine_e37a0();
-  v2 = NgxRoutine_e3720(a1);
+  plt_cxa_end_catch();
+  v2 = plt_Unwind_Resume(a1);
   NgxRoutine_baf40(v2);
 }
 
@@ -114,8 +114,8 @@ __int64 NgxHr_be80c(__int64 a1)
   __int64 v1;
   __int64 v3;
 
-  NgxRoutine_e37e0(v1);
-  v3 = NgxRoutine_e3720(a1);
+  plt_cxa_free_exception(v1);
+  v3 = plt_Unwind_Resume(a1);
   return NgxRoutine_be820(v3);
 }
 

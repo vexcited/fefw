@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* CudaDriverRoutine_5f7d0(__int64, unsigned int, __int64);
+_QWORD* CudaDriverRoutine_5f7d0_5f7d0(__int64, unsigned int, __int64);
 __int64 CudaDriverRoutine_1059a0(__int64, _QWORD*, __int64, int, __int64,
                                  __int64, char);
 __int64 CudaDriverRoutine_107f40(_QWORD*, __int64, char);
@@ -24,7 +24,7 @@ __int64 CudaDriverRoutine_1ba4f0(__int64 result, __int64);
 __int64 CudaDriverRoutine_1ba580(__int64);
 __int64 CudaDriverRoutine_1ba7d0(__int64, __int64);
 __int64 CudaDriverRoutine_1fef10(__int64);
-__int64 CudaDriverRoutine_205dd0(__int64, __int64, __int64);
+__int64 CudaDriverRoutine_205dd0_205dd0(__int64, __int64, __int64);
 __int64 CudaDriverRoutine_206060(__int64, __int64);
 __int64 CudaDriverRoutine_77080();
 __int64 CudaDriverRoutine_7d4d0(__int64 result, __int64);
@@ -36,7 +36,7 @@ __int64 CudaDriverRoutine_98340(__int64 result);
 __int64 CudaDriverRoutine_985c0(__int64 result);
 __int64 CudaDriverRoutine_9ab30(__int64, _BYTE*);
 __int64 CudaDriverRoutine_c59c0(__int64 result, __int64);
-__int64 CudaDriverRoutine_df060(__int64);
+__int64 CudaDriverRoutine_df060_df060(__int64);
 __int64 CudaDriverRoutine_e2120(__int64, __int64, __int64, _QWORD*);
 __int64 CudaDriverRoutine_ee120(__int64);
 __int64 CudaDriverStub_102e00(_QWORD);
@@ -273,7 +273,7 @@ nvidia_692c0(_QWORD* a1, __int64 a2)
   __int64 v32;
 
   v32 = 0;
-  result = CudaDriverRoutine_df060((__int64)&v32);
+  result = CudaDriverRoutine_df060_df060((__int64)&v32);
   if ((_DWORD)result == 0) {
     if (a2 != 0) {
       f_.v31 = 0;
@@ -1474,9 +1474,9 @@ nvidia_114b90(__int64 a1, __int64 a2, unsigned int a3)
         v8 = a2 + 72;
         *(_QWORD*)&f_.v35 = 0;
         CudaDriverRoutine_109ff0(v7, a2);
-        v9 = CudaDriverRoutine_5f7d0(*(_QWORD*)(*(_QWORD*)(a1 + 16) + 72LL), 0,
-                                     a1);
-        CudaDriverRoutine_205dd0((__int64)v9, a1, (__int64)&f_.v35);
+        v9 = CudaDriverRoutine_5f7d0_5f7d0(
+            *(_QWORD*)(*(_QWORD*)(a1 + 16) + 72LL), 0, a1);
+        CudaDriverRoutine_205dd0_205dd0((__int64)v9, a1, (__int64)&f_.v35);
         *(_QWORD*)&f_.v35 =
             CudaDriverRoutine_10a0c0((__int64)v9, f_.v35, *(_QWORD*)(a2 + 64));
         CudaDriverRoutine_206060(a1, f_.v35);
@@ -1598,8 +1598,8 @@ nvidia_114b90(__int64 a1, __int64 a2, unsigned int a3)
     }
     f_.v53[0] = 0;
     v54 = 0;
-    v13 = CudaDriverRoutine_5f7d0(*(_QWORD*)(v12 + 72), 0, a1);
-    CudaDriverRoutine_205dd0((__int64)v13, a1, (__int64)&v54);
+    v13 = CudaDriverRoutine_5f7d0_5f7d0(*(_QWORD*)(v12 + 72), 0, a1);
+    CudaDriverRoutine_205dd0_205dd0((__int64)v13, a1, (__int64)&v54);
     {
       v14 = **(_DWORD**)(a2 + 72);
       __asm__ volatile("" ::"r"(v14));

@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 NgxRoutine_420(_QWORD);
-__int64 NgxRoutine_430(_QWORD, _QWORD);
+__int64 NgxStub_420(_QWORD);
+__int64 NgxStub_430(_QWORD, _QWORD);
 __int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 nvidia_dlss_rel_source_features_dlaa_76570(__int64*, __int64, __int64,
                                                    unsigned __int64);
@@ -84,14 +84,14 @@ __int64 nvidia_dlss_rel_source_features_dlaa_88fe0(_QWORD* a1, __int64* a2,
     LABEL_12:
       v20 = a4[2];
       a4[1] = result;
-      result = NgxRoutine_430(result, v20 - result);
+      result = NgxStub_430(result, v20 - result);
     }
   }
   else {
     if (v13 < 0) {
       nvidia_dlss_rel_source_common_33410();
     }
-    v14 = NgxRoutine_420(v11 - *a2);
+    v14 = NgxStub_420(v11 - *a2);
     v15 = (_QWORD*)(v14 + v13);
     v16 = v13 & 7;
     v17 = v14;
@@ -241,7 +241,7 @@ LABEL_3:
   if (v11 < 0) {
     nvidia_dlss_rel_source_common_33410();
   }
-  v12 = NgxRoutine_420(v11);
+  v12 = NgxStub_420(v11);
   v13 = (_QWORD*)(v12 + v11);
   v14 = v11 & 7;
   v15 = v12;
@@ -264,7 +264,7 @@ LABEL_3:
   LABEL_10:
     v18 = a4[2];
     a4[1] = v17;
-    NgxRoutine_430(v17, v18 - v17);
+    NgxStub_430(v17, v18 - v17);
   }
 LABEL_11:
   *a4 = v15;
@@ -451,7 +451,7 @@ LABEL_3:
   if (v11 < 0) {
     nvidia_dlss_rel_source_common_33410();
   }
-  v12 = NgxRoutine_420(v11);
+  v12 = NgxStub_420(v11);
   v13 = (_QWORD*)(v12 + v11);
   v14 = v11 & 7;
   v15 = v12;
@@ -474,7 +474,7 @@ LABEL_3:
   LABEL_10:
     v18 = a4[2];
     a4[1] = v17;
-    NgxRoutine_430(v17, v18 - v17);
+    NgxStub_430(v17, v18 - v17);
   }
 LABEL_11:
   *a4 = v15;

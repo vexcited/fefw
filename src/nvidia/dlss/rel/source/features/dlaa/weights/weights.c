@@ -5,8 +5,8 @@
 _QWORD* nvidia_dlss_rel_source_features_dlaa_weights_97d20(_QWORD* result,
                                                            unsigned __int64);
 __attribute__((swiftcall)) void NgxRoutine_977c0(PSEUDO_X8, __int64);
-__int64 NgxRoutine_420(_QWORD);
-__int64 NgxRoutine_430(_QWORD, _QWORD);
+__int64 NgxStub_420(_QWORD);
+__int64 NgxStub_430(_QWORD, _QWORD);
 __int64 NgxRoutine_b41e0(__int64 result, ...);
 __int64 NgxRoutine_b4c00(__int64 result, __int64, __int64, __int64, __int64,
                          __int64, __int64, __int64, char);
@@ -96,7 +96,7 @@ __int64 NGXSetDltssWeights(__int64* a1, __int64* a2)
       v6 = COERCE_AS(__typeof__(v6),
                      PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
   if ((v44_.v44 & 1) != 0) {
-    NgxRoutine_430(v44_.v46, v44_.v44 & 0xFFFFFFFFFFFFFFFELL),
+    NgxStub_430(v44_.v46, v44_.v44 & 0xFFFFFFFFFFFFFFFELL),
         v5 = COERCE_AS(__typeof__(v5),
                        PSEUDO_REGISTER(unsigned long long, "x6", "=r")),
         v6 = COERCE_AS(__typeof__(v6),
@@ -225,7 +225,7 @@ __int64 NGXSetDltssWeights(__int64* a1, __int64* a2)
       result = v44_.v44;
       if (v44_.v44 != 0) {
         v44_.v45 = v44_.v44;
-        result = NgxRoutine_430(v44_.v44, &v44_.v46[-v44_.v44]),
+        result = NgxStub_430(v44_.v44, &v44_.v46[-v44_.v44]),
         v5 = COERCE_AS(__typeof__(v5),
                        PSEUDO_REGISTER(unsigned long long, "x6", "=r")),
         v6 = COERCE_AS(__typeof__(v6),
@@ -245,7 +245,7 @@ __int64 NGXSetDltssWeights(__int64* a1, __int64* a2)
       if (v36 < 0) {
         goto LABEL_60;
       }
-      v37 = NgxRoutine_420(v44_.v45 - v44_.v44),
+      v37 = NgxStub_420(v44_.v45 - v44_.v44),
       v5 = COERCE_AS(__typeof__(v5),
                      PSEUDO_REGISTER(unsigned long long, "x6", "=r")),
       v6 = COERCE_AS(__typeof__(v6),
@@ -275,7 +275,7 @@ __int64 NGXSetDltssWeights(__int64* a1, __int64* a2)
             v6 = COERCE_AS(__typeof__(v6),
                            PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
       }
-      v41 = NgxRoutine_420(v47_.v48 - v47_.v47),
+      v41 = NgxStub_420(v47_.v48 - v47_.v47),
       v5 = COERCE_AS(__typeof__(v5),
                      PSEUDO_REGISTER(unsigned long long, "x6", "=r")),
       v6 = COERCE_AS(__typeof__(v6),
@@ -298,7 +298,7 @@ __int64 NGXSetDltssWeights(__int64* a1, __int64* a2)
     }
   LABEL_56:
     v47_.v48 = v43;
-    NgxRoutine_430(v43, v47_.v49 - v43),
+    NgxStub_430(v43, v47_.v49 - v43),
         v5 = COERCE_AS(__typeof__(v5),
                        PSEUDO_REGISTER(unsigned long long, "x6", "=r")),
         v6 = COERCE_AS(__typeof__(v6),

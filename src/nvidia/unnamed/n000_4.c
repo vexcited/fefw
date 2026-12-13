@@ -3,15 +3,15 @@
 
 extern __int64 (*NgxData_9510e0)();
 extern __int64 NgxData_9510e8;
-__int64 NgxRoutine_420(unsigned __int64);
-__int64 NgxRoutine_430(_QWORD, _QWORD);
+__int64 NgxStub_420(unsigned __int64);
+__int64 NgxStub_430(_QWORD, _QWORD);
 _QWORD* NgxRoutine_bcd70(_QWORD*);
 __int64 NgxRoutine_bec00(_QWORD*, __int64, __int64, __int64);
-__int64 NgxRoutine_e3100(_QWORD, _QWORD, _QWORD);
-__int64 NgxRoutine_e3720(_QWORD);
-__int64 NgxRoutine_e37c0(_QWORD);
-__int64 NgxRoutine_e37d0(_QWORD, _QWORD, _QWORD);
-__int64 NgxRoutine_e37e0(_QWORD);
+__int64 plt_memcpy(_QWORD, _QWORD, _QWORD);
+__int64 plt_Unwind_Resume(_QWORD);
+__int64 plt_cxa_allocate_exception(_QWORD);
+__int64 plt_cxa_throw(_QWORD, _QWORD, _QWORD);
+__int64 plt_cxa_free_exception(_QWORD);
 
 __int64 NgxHr_b3620(_QWORD* a1, __int64 a2, unsigned __int64 a3)
 {
@@ -38,10 +38,10 @@ __int64 NgxHr_b3620(_QWORD* a1, __int64 a2, unsigned __int64 a3)
     v5 = a2;
     a1[4] = a3;
     v6 = a3;
-    v7 = NgxRoutine_420(a3);
+    v7 = NgxStub_420(a3);
     a1[1] = v7;
     if (v7 == 0) {
-      NgxRoutine_430(v4, v8);
+      NgxStub_430(v4, v8);
       a1[4] = 0;
     LABEL_22:
       a3 = v6;
@@ -88,7 +88,7 @@ __int64 NgxHr_b3620(_QWORD* a1, __int64 a2, unsigned __int64 a3)
         v11 = 0;
         if (v10 == 0) {
         LABEL_21:
-          NgxRoutine_430(v4, v8);
+          NgxStub_430(v4, v8);
           goto LABEL_22;
         }
       }
@@ -112,7 +112,7 @@ __int64 NgxHr_b3620(_QWORD* a1, __int64 a2, unsigned __int64 a3)
   }
 LABEL_23:
   a1[3] = a3;
-  return NgxRoutine_e3100(a1[1], a2, a3);
+  return plt_memcpy(a1[1], a2, a3);
 }
 
 __int64 NgxHr_bcf20(__int64 result, __int64* a2)
@@ -143,11 +143,11 @@ void __attribute__((noreturn)) NgxHr_bede0(__int64 a1, __int64 a2, __int64 a3)
   _QWORD* v6;
   __int64 v7;
 
-  v6 = (_QWORD*)NgxRoutine_e37c0(32);
+  v6 = (_QWORD*)plt_cxa_allocate_exception(32);
   NgxRoutine_bec00(v6, a1, a2, a3);
-  v7 = NgxRoutine_e37d0(v6, NgxData_9510e8, NgxData_9510e0);
-  NgxRoutine_e37e0(v6);
-  NgxRoutine_e3720(v7);
+  v7 = plt_cxa_throw(v6, NgxData_9510e8, NgxData_9510e0);
+  plt_cxa_free_exception(v6);
+  plt_Unwind_Resume(v7);
   __udf(0);
 }
 

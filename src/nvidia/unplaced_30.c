@@ -8,7 +8,7 @@ __int64 CudaDriverStub_89350(__int64, __int64, __int64, __int64, __int64);
 __int64 cuda_driver_1da1b0(__int64, __int64*, __int64, _QWORD*);
 unsigned int CudaDriverRoutine_874e0(_DWORD*, int, unsigned int,
                                      unsigned int, unsigned int);
-unsigned int CudaDriverRoutine_8a640(__int64, _DWORD*);
+unsigned int CudaDriverRoutine_8a640_8a640(__int64, _DWORD*);
 extern _UNKNOWN* CudaDriverData_1411c10;
 extern __int64 (*CudaDriverData_1432df8)(__int64*);
 __int64 nvidia_1099b0(__int64* a1, __int64 a2, __int64 a3, __int64 a4, char a5);
@@ -159,7 +159,7 @@ __int64 nvidia_1099b0(__int64* a1, __int64 a2, __int64 a3, __int64 a4, char a5)
           v14 = 0;
         }
         if ((a5 & 8) != 0) {
-          if (CudaDriverRoutine_8a640(*(_QWORD*)(*a1 + 64), &f_.v30)) {
+          if (CudaDriverRoutine_8a640_8a640(*(_QWORD*)(*a1 + 64), &f_.v30)) {
             return 1;
           }
           v14 = BYTE4(f_.v32) | 8;

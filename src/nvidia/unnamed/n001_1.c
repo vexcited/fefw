@@ -32,9 +32,9 @@ extern __int64 NgxData_951478;
 
 extern __int64 NgxData_951480;
 
-__int64 NgxRoutine_420(_QWORD);
+__int64 NgxStub_420(_QWORD);
 
-__int64 NgxRoutine_430(_QWORD, _QWORD);
+__int64 NgxStub_430(_QWORD, _QWORD);
 
 void __attribute__((noreturn)) NgxRoutine_bedc0(_QWORD, _QWORD);
 
@@ -56,63 +56,63 @@ void __attribute__((noreturn)) NgxRoutine_e2bd0(_QWORD);
 
 __int64 NgxRoutine_e2c30(_QWORD, _QWORD);
 
-__int64 NgxRoutine_e30e0(_QWORD, _QWORD, _QWORD);
+__int64 plt_memset(_QWORD, _QWORD, _QWORD);
 
-__int64 NgxRoutine_e3100(_QWORD, _QWORD, _QWORD);
+__int64 plt_memcpy(_QWORD, _QWORD, _QWORD);
 
-__int64 NgxRoutine_e3180(_QWORD);
+__int64 plt_cxa_guard_acquire(_QWORD);
 
-__int64 NgxRoutine_e3190(_QWORD);
+__int64 plt_cxa_guard_release(_QWORD);
 
-__int64 NgxRoutine_e3220(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 plt_newlocale(_QWORD, _QWORD, _QWORD, _QWORD);
 
-__int64 NgxRoutine_e3230(_QWORD);
+__int64 plt_uselocale(_QWORD);
 
-__int64 NgxRoutine_e33f0(_QWORD);
+__int64 plt_errno_location(_QWORD);
 
-__int64 NgxRoutine_e3700(_QWORD);
+__int64 plt_pthread_mutex_lock(_QWORD);
 
-__int64 NgxRoutine_e3710(_QWORD);
+__int64 plt_pthread_mutex_unlock(_QWORD);
 
-__int64 NgxRoutine_e3720(_QWORD);
+__int64 plt_Unwind_Resume(_QWORD);
 
-__int64 NgxRoutine_e3730(_QWORD);
+__int64 plt_cxa_guard_abort(_QWORD);
 
-__int64 NgxRoutine_e37c0(_QWORD);
+__int64 plt_cxa_allocate_exception(_QWORD);
 
-__int64 NgxRoutine_e37d0(_QWORD, _QWORD, _QWORD);
+__int64 plt_cxa_throw(_QWORD, _QWORD, _QWORD);
 
-__int64 NgxRoutine_e37e0(_QWORD);
+__int64 plt_cxa_free_exception(_QWORD);
 
-__int64 NgxRoutine_e3800(_QWORD);
+__int64 plt_free(_QWORD);
 
-__int64 NgxRoutine_e3860(_QWORD, _QWORD, _QWORD);
+__int64 plt_strtoll(_QWORD, _QWORD, _QWORD);
 
-__int64 NgxRoutine_e3870(_QWORD, _QWORD, _QWORD);
+__int64 plt_strtoull(_QWORD, _QWORD, _QWORD);
 
-__int64 NgxRoutine_e3950(_QWORD, _QWORD, _QWORD);
+__int64 plt_strtof_l(_QWORD, _QWORD, _QWORD);
 
-__int64 NgxRoutine_e3960(_QWORD, _QWORD, _QWORD);
+__int64 plt_strtod_l(_QWORD, _QWORD, _QWORD);
 
-__int64 NgxRoutine_e3970(_QWORD, _QWORD, _QWORD);
+__int64 plt_strtold_l(_QWORD, _QWORD, _QWORD);
 
-__int64 NgxRoutine_e39a0(_QWORD, _QWORD);
+__int64 plt_pthread_cond_wait(_QWORD, _QWORD);
 
-__int64 NgxRoutine_e39b0(_QWORD);
+__int64 plt_pthread_cond_broadcast(_QWORD);
 
-__int64 NgxRoutine_e39c0(void);
+__int64 plt_ZNSt9bad_allocC1Ev(void);
 
-__int64 NgxRoutine_e39e0(_QWORD);
+__int64 plt_pthread_mutexattr_init(_QWORD);
 
-__int64 NgxRoutine_e39f0(_QWORD, _QWORD);
+__int64 plt_pthread_mutexattr_settype(_QWORD, _QWORD);
 
-__int64 NgxRoutine_e3a00(_QWORD, _QWORD);
+__int64 plt_pthread_mutex_init(_QWORD, _QWORD);
 
-__int64 NgxRoutine_e3a10(_QWORD);
+__int64 plt_pthread_mutexattr_destroy(_QWORD);
 
-__int64 NgxRoutine_e3a20(_QWORD);
+__int64 plt_pthread_mutex_destroy(_QWORD);
 
-__int64 NgxRoutine_e3a30(_QWORD, _QWORD);
+__int64 plt_clock_gettime(_QWORD, _QWORD);
 
 void __attribute__((noreturn)) NgxHr_c0f38(__int64 a1, __int64 a2, __int64 a3,
                                            __int64 a4, __int64 a5, __int64 a6,
@@ -123,10 +123,10 @@ void __attribute__((noreturn)) NgxHr_c0f38(__int64 a1, __int64 a2, __int64 a3,
 
   if (a11 != 0) {
     v11 = a1;
-    NgxRoutine_e3800(a11);
+    plt_free(a11);
     a1 = v11;
   }
-  NgxRoutine_e3720(a1);
+  plt_Unwind_Resume(a1);
   __udf(0);
 }
 
@@ -139,10 +139,10 @@ void __attribute__((noreturn)) NgxHr_c5718(__int64 a1, __int64 a2, __int64 a3,
 
   if (a11 != 0) {
     v11 = a1;
-    NgxRoutine_e3800(a11);
+    plt_free(a11);
     a1 = v11;
   }
-  NgxRoutine_e3720(a1);
+  plt_Unwind_Resume(a1);
   __udf(0);
 }
 
@@ -158,21 +158,21 @@ void __attribute__((noreturn)) NgxHr_d71f4(__int64 a1)
 LABEL_2:
   if ((*(_BYTE*)(v2 - 80) & 1) != 0) {
     while (1) {
-      NgxRoutine_430(*(_QWORD*)(v2 - 64),
-                     *(_QWORD*)(v2 - 80) & 0xFFFFFFFFFFFFFFFELL);
+      NgxStub_430(*(_QWORD*)(v2 - 64),
+                  *(_QWORD*)(v2 - 80) & 0xFFFFFFFFFFFFFFFELL);
       if ((*(_BYTE*)(v2 - 56) & 1) != 0) {
         break;
       }
     LABEL_4:
       NgxRoutine_db240(v2 - 16);
-      NgxRoutine_e3720(a1);
-      NgxRoutine_e3800(v1);
+      plt_Unwind_Resume(a1);
+      plt_free(v1);
       if ((*(_BYTE*)(v2 - 104) & 1) == 0) {
         goto LABEL_2;
       }
     LABEL_5:
-      NgxRoutine_430(*(_QWORD*)(v2 - 88),
-                     *(_QWORD*)(v2 - 104) & 0xFFFFFFFFFFFFFFFELL);
+      NgxStub_430(*(_QWORD*)(v2 - 88),
+                  *(_QWORD*)(v2 - 104) & 0xFFFFFFFFFFFFFFFELL);
       if ((*(_BYTE*)(v2 - 80) & 1) == 0) {
         goto LABEL_3;
       }
@@ -184,12 +184,11 @@ LABEL_2:
       goto LABEL_4;
     }
   }
-  NgxRoutine_430(*(_QWORD*)(v2 - 40),
-                 *(_QWORD*)(v2 - 56) & 0xFFFFFFFFFFFFFFFELL);
+  NgxStub_430(*(_QWORD*)(v2 - 40), *(_QWORD*)(v2 - 56) & 0xFFFFFFFFFFFFFFFELL);
   NgxRoutine_db240(v2 - 16);
-  v4 = NgxRoutine_e3720(a1);
+  v4 = plt_Unwind_Resume(a1);
   NgxRoutine_db240(v2 - 16);
-  NgxRoutine_e3720(v4);
+  plt_Unwind_Resume(v4);
   __udf(0);
 }
 
@@ -205,21 +204,21 @@ void __attribute__((noreturn)) NgxHr_d8484(__int64 a1)
 LABEL_2:
   if ((*(_BYTE*)(v2 - 80) & 1) != 0) {
     while (1) {
-      NgxRoutine_430(*(_QWORD*)(v2 - 64),
-                     (4LL * *(_QWORD*)(v2 - 80)) & 0xFFFFFFFFFFFFFFF8LL);
+      NgxStub_430(*(_QWORD*)(v2 - 64),
+                  (4LL * *(_QWORD*)(v2 - 80)) & 0xFFFFFFFFFFFFFFF8LL);
       if ((*(_BYTE*)(v2 - 56) & 1) != 0) {
         break;
       }
     LABEL_4:
       NgxRoutine_db240(v2 - 16);
-      NgxRoutine_e3720(a1);
-      NgxRoutine_e3800(v1);
+      plt_Unwind_Resume(a1);
+      plt_free(v1);
       if ((*(_BYTE*)(v2 - 104) & 1) == 0) {
         goto LABEL_2;
       }
     LABEL_5:
-      NgxRoutine_430(*(_QWORD*)(v2 - 88),
-                     (4LL * *(_QWORD*)(v2 - 104)) & 0xFFFFFFFFFFFFFFF8LL);
+      NgxStub_430(*(_QWORD*)(v2 - 88),
+                  (4LL * *(_QWORD*)(v2 - 104)) & 0xFFFFFFFFFFFFFFF8LL);
       if ((*(_BYTE*)(v2 - 80) & 1) == 0) {
         goto LABEL_3;
       }
@@ -231,12 +230,11 @@ LABEL_2:
       goto LABEL_4;
     }
   }
-  NgxRoutine_430(*(_QWORD*)(v2 - 40),
-                 *(_QWORD*)(v2 - 56) & 0xFFFFFFFFFFFFFFFELL);
+  NgxStub_430(*(_QWORD*)(v2 - 40), *(_QWORD*)(v2 - 56) & 0xFFFFFFFFFFFFFFFELL);
   NgxRoutine_db240(v2 - 16);
-  v4 = NgxRoutine_e3720(a1);
+  v4 = plt_Unwind_Resume(a1);
   NgxRoutine_db240(v2 - 16);
-  NgxRoutine_e3720(v4);
+  plt_Unwind_Resume(v4);
   __udf(0);
 }
 
@@ -304,7 +302,7 @@ __int64 NgxHr_dfab0(__int64 result, unsigned __int64 a2)
   v5 = result;
   if (a2 <= (v2 - v3) >> 3) {
     if (a2 != 0) {
-      result = NgxRoutine_e30e0(*(_QWORD*)(result + 8), 0, 8 * a2);
+      result = plt_memset(*(_QWORD*)(result + 8), 0, 8 * a2);
       v3 += 8 * a2;
     }
     *(_QWORD*)(v5 + 8) = v3;
@@ -333,7 +331,7 @@ __int64 NgxHr_dfab0(__int64 result, unsigned __int64 a2)
         if (v12 >> 61 != 0) {
           NgxRoutine_bfea0();
         }
-        v13 = NgxRoutine_420(8 * v12);
+        v13 = NgxStub_420(8 * v12);
       }
       else {
         v13 = result + 24;
@@ -345,8 +343,8 @@ __int64 NgxHr_dfab0(__int64 result, unsigned __int64 a2)
     }
     v14 = v13 + v7;
     v15 = v13 + 8 * v12;
-    NgxRoutine_e30e0(v13 + v7, 0, 8 * a2);
-    NgxRoutine_e3100(v14 - 8 * v8, v6, v7);
+    plt_memset(v13 + v7, 0, 8 * a2);
+    plt_memcpy(v14 - 8 * v8, v6, v7);
     result = *(_QWORD*)v5;
     v16 = *(_QWORD*)(v5 + 16);
     *(_QWORD*)v5 = v14 - 8 * v8;
@@ -357,7 +355,7 @@ __int64 NgxHr_dfab0(__int64 result, unsigned __int64 a2)
         *(_BYTE*)(v5 + 264) = 0;
       }
       else {
-        return NgxRoutine_430(result, v16 - result);
+        return NgxStub_430(result, v16 - result);
       }
     }
   }
@@ -370,7 +368,7 @@ __int64 NgxHr_dfc20(__int64* a1)
 
   result = *a1;
   if (result != 0) {
-    return NgxRoutine_e3230(result);
+    return plt_uselocale(result);
   }
   return result;
 }
@@ -398,18 +396,18 @@ __int64 NgxHr_e0d60(__int64 a1, __int64 a2, _DWORD* a3, unsigned int a4)
   if (a1 == a2) {
     goto LABEL_10;
   }
-  v8 = (_DWORD*)NgxRoutine_e33f0(a1);
+  v8 = (_DWORD*)plt_errno_location(a1);
   v9 = *v8;
   *v8 = 0;
   v10 = v8;
   if ((atomic_load_explicit((atomic_uchar* volatile)&NgxData_2b89de8,
                             memory_order_acquire) &
        1) == 0 &&
-      (unsigned int)NgxRoutine_e3180(&NgxData_2b89de8) != 0) {
-    NgxData_2b89de0 = NgxRoutine_e3220(0x7FFFFFFF, "C", 0, v13);
-    NgxRoutine_e3190(&NgxData_2b89de8);
+      (unsigned int)plt_cxa_guard_acquire(&NgxData_2b89de8) != 0) {
+    NgxData_2b89de0 = plt_newlocale(0x7FFFFFFF, "C", 0, v13);
+    plt_cxa_guard_release(&NgxData_2b89de8);
   }
-  result = NgxRoutine_e3860(a1, &v14, a4);
+  result = plt_strtoll(a1, &v14, a4);
   if (*v10 == 0) {
     v12 = v14;
     *v10 = v9;
@@ -449,18 +447,18 @@ __int64 NgxHr_e0e80(__int64 a1, __int64 a2, _DWORD* a3, unsigned int a4)
   if (a1 == a2) {
     goto LABEL_10;
   }
-  v8 = (_DWORD*)NgxRoutine_e33f0(a1);
+  v8 = (_DWORD*)plt_errno_location(a1);
   v9 = *v8;
   *v8 = 0;
   v10 = v8;
   if ((atomic_load_explicit((atomic_uchar* volatile)&NgxData_2b89de8,
                             memory_order_acquire) &
        1) == 0 &&
-      (unsigned int)NgxRoutine_e3180(&NgxData_2b89de8) != 0) {
-    NgxData_2b89de0 = NgxRoutine_e3220(0x7FFFFFFF, "C", 0, v13);
-    NgxRoutine_e3190(&NgxData_2b89de8);
+      (unsigned int)plt_cxa_guard_acquire(&NgxData_2b89de8) != 0) {
+    NgxData_2b89de0 = plt_newlocale(0x7FFFFFFF, "C", 0, v13);
+    plt_cxa_guard_release(&NgxData_2b89de8);
   }
-  result = NgxRoutine_e3860(a1, &v14, a4);
+  result = plt_strtoll(a1, &v14, a4);
   if (*v10 == 0) {
     v12 = v14;
     *v10 = v9;
@@ -511,18 +509,18 @@ unsigned __int64 NgxHr_e0fa0(unsigned __int8* a1, unsigned __int8* a2,
       goto LABEL_13;
     }
   }
-  v9 = (_DWORD*)NgxRoutine_e33f0(a1);
+  v9 = (_DWORD*)plt_errno_location(a1);
   v10 = *v9;
   *v9 = 0;
   v11 = v9;
   if ((atomic_load_explicit((atomic_uchar* volatile)&NgxData_2b89de8,
                             memory_order_acquire) &
        1) == 0 &&
-      (unsigned int)NgxRoutine_e3180(&NgxData_2b89de8) != 0) {
-    NgxData_2b89de0 = NgxRoutine_e3220(0x7FFFFFFF, "C", 0, v14);
-    NgxRoutine_e3190(&NgxData_2b89de8);
+      (unsigned int)plt_cxa_guard_acquire(&NgxData_2b89de8) != 0) {
+    NgxData_2b89de0 = plt_newlocale(0x7FFFFFFF, "C", 0, v14);
+    plt_cxa_guard_release(&NgxData_2b89de8);
   }
-  result = NgxRoutine_e3870(v8, &v15, a4);
+  result = plt_strtoull(v8, &v15, a4);
   if (*v11 != 0) {
     if (v15 == a2) {
       if (result >> 16 == 0 && *v11 != 34) {
@@ -557,8 +555,8 @@ LABEL_9:
 
 void __attribute__((noreturn)) NgxHr_e10d0(__int64 a1)
 {
-  NgxRoutine_e3730(&NgxData_2b89de8);
-  NgxRoutine_e3720(a1);
+  plt_cxa_guard_abort(&NgxData_2b89de8);
+  plt_Unwind_Resume(a1);
   __udf(0);
 }
 
@@ -586,18 +584,18 @@ unsigned __int64 NgxHr_e10f0(unsigned __int8* a1, unsigned __int8* a2,
       goto LABEL_13;
     }
   }
-  v9 = (_DWORD*)NgxRoutine_e33f0(a1);
+  v9 = (_DWORD*)plt_errno_location(a1);
   v10 = *v9;
   *v9 = 0;
   v11 = v9;
   if ((atomic_load_explicit((atomic_uchar* volatile)&NgxData_2b89de8,
                             memory_order_acquire) &
        1) == 0 &&
-      (unsigned int)NgxRoutine_e3180(&NgxData_2b89de8) != 0) {
-    NgxData_2b89de0 = NgxRoutine_e3220(0x7FFFFFFF, "C", 0, v14);
-    NgxRoutine_e3190(&NgxData_2b89de8);
+      (unsigned int)plt_cxa_guard_acquire(&NgxData_2b89de8) != 0) {
+    NgxData_2b89de0 = plt_newlocale(0x7FFFFFFF, "C", 0, v14);
+    plt_cxa_guard_release(&NgxData_2b89de8);
   }
-  result = NgxRoutine_e3870(v8, &v15, a4);
+  result = plt_strtoull(v8, &v15, a4);
   if (*v11 != 0) {
     if (v15 == a2) {
       if (HIDWORD(result) == 0 && *v11 != 34) {
@@ -632,8 +630,8 @@ LABEL_9:
 
 void __attribute__((noreturn)) NgxHr_e1220(__int64 a1)
 {
-  NgxRoutine_e3730(&NgxData_2b89de8);
-  NgxRoutine_e3720(a1);
+  plt_cxa_guard_abort(&NgxData_2b89de8);
+  plt_Unwind_Resume(a1);
   __udf(0);
 }
 
@@ -661,18 +659,18 @@ __int64 NgxHr_e1240(unsigned __int8* a1, unsigned __int8* a2, _DWORD* a3,
       goto LABEL_10;
     }
   }
-  v9 = (_DWORD*)NgxRoutine_e33f0(a1);
+  v9 = (_DWORD*)plt_errno_location(a1);
   v10 = *v9;
   *v9 = 0;
   v11 = v9;
   if ((atomic_load_explicit((atomic_uchar* volatile)&NgxData_2b89de8,
                             memory_order_acquire) &
        1) == 0 &&
-      (unsigned int)NgxRoutine_e3180(&NgxData_2b89de8) != 0) {
-    NgxData_2b89de0 = NgxRoutine_e3220(0x7FFFFFFF, "C", 0, v14);
-    NgxRoutine_e3190(&NgxData_2b89de8);
+      (unsigned int)plt_cxa_guard_acquire(&NgxData_2b89de8) != 0) {
+    NgxData_2b89de0 = plt_newlocale(0x7FFFFFFF, "C", 0, v14);
+    plt_cxa_guard_release(&NgxData_2b89de8);
   }
-  result = NgxRoutine_e3870(v8, &v15, a4);
+  result = plt_strtoull(v8, &v15, a4);
   if (*v11 == 0) {
     v13 = v15;
     *v11 = v10;
@@ -701,8 +699,8 @@ LABEL_13:
 
 void __attribute__((noreturn)) NgxHr_e1360(__int64 a1)
 {
-  NgxRoutine_e3730(&NgxData_2b89de8);
-  NgxRoutine_e3720(a1);
+  plt_cxa_guard_abort(&NgxData_2b89de8);
+  plt_Unwind_Resume(a1);
   __udf(0);
 }
 
@@ -730,18 +728,18 @@ __int64 NgxHr_e1380(unsigned __int8* a1, unsigned __int8* a2, _DWORD* a3,
       goto LABEL_10;
     }
   }
-  v9 = (_DWORD*)NgxRoutine_e33f0(a1);
+  v9 = (_DWORD*)plt_errno_location(a1);
   v10 = *v9;
   *v9 = 0;
   v11 = v9;
   if ((atomic_load_explicit((atomic_uchar* volatile)&NgxData_2b89de8,
                             memory_order_acquire) &
        1) == 0 &&
-      (unsigned int)NgxRoutine_e3180(&NgxData_2b89de8) != 0) {
-    NgxData_2b89de0 = NgxRoutine_e3220(0x7FFFFFFF, "C", 0, v14);
-    NgxRoutine_e3190(&NgxData_2b89de8);
+      (unsigned int)plt_cxa_guard_acquire(&NgxData_2b89de8) != 0) {
+    NgxData_2b89de0 = plt_newlocale(0x7FFFFFFF, "C", 0, v14);
+    plt_cxa_guard_release(&NgxData_2b89de8);
   }
-  result = NgxRoutine_e3870(v8, &v15, a4);
+  result = plt_strtoull(v8, &v15, a4);
   if (*v11 == 0) {
     v13 = v15;
     *v11 = v10;
@@ -770,8 +768,8 @@ LABEL_13:
 
 void __attribute__((noreturn)) NgxHr_e14a0(__int64 a1)
 {
-  NgxRoutine_e3730(&NgxData_2b89de8);
-  NgxRoutine_e3720(a1);
+  plt_cxa_guard_abort(&NgxData_2b89de8);
+  plt_Unwind_Resume(a1);
   __udf(0);
 }
 
@@ -789,18 +787,18 @@ __int64 NgxHr_e14c0(__int64 result, __int64 a2, _DWORD* a3)
     goto LABEL_9;
   }
   v5 = result;
-  v6 = (_DWORD*)NgxRoutine_e33f0(result);
+  v6 = (_DWORD*)plt_errno_location(result);
   v7 = *v6;
   *v6 = 0;
   v8 = v6;
   if ((atomic_load_explicit((atomic_uchar* volatile)&NgxData_2b89de8,
                             memory_order_acquire) &
        1) == 0 &&
-      (unsigned int)NgxRoutine_e3180(&NgxData_2b89de8) != 0) {
-    NgxData_2b89de0 = NgxRoutine_e3220(0x7FFFFFFF, "C", 0, v10);
-    NgxRoutine_e3190(&NgxData_2b89de8);
+      (unsigned int)plt_cxa_guard_acquire(&NgxData_2b89de8) != 0) {
+    NgxData_2b89de0 = plt_newlocale(0x7FFFFFFF, "C", 0, v10);
+    plt_cxa_guard_release(&NgxData_2b89de8);
   }
-  result = NgxRoutine_e3950(v5, &v11, NgxData_2b89de0);
+  result = plt_strtof_l(v5, &v11, NgxData_2b89de0);
   if (*v8 == 0) {
     v9 = v11;
     *v8 = v7;
@@ -819,8 +817,8 @@ __int64 NgxHr_e14c0(__int64 result, __int64 a2, _DWORD* a3)
 
 void __attribute__((noreturn)) NgxHr_e15d4(__int64 a1)
 {
-  NgxRoutine_e3730(&NgxData_2b89de8);
-  NgxRoutine_e3720(a1);
+  plt_cxa_guard_abort(&NgxData_2b89de8);
+  plt_Unwind_Resume(a1);
   __udf(0);
 }
 
@@ -838,18 +836,18 @@ __int64 NgxHr_e15f0(__int64 result, __int64 a2, _DWORD* a3)
     goto LABEL_9;
   }
   v5 = result;
-  v6 = (_DWORD*)NgxRoutine_e33f0(result);
+  v6 = (_DWORD*)plt_errno_location(result);
   v7 = *v6;
   *v6 = 0;
   v8 = v6;
   if ((atomic_load_explicit((atomic_uchar* volatile)&NgxData_2b89de8,
                             memory_order_acquire) &
        1) == 0 &&
-      (unsigned int)NgxRoutine_e3180(&NgxData_2b89de8) != 0) {
-    NgxData_2b89de0 = NgxRoutine_e3220(0x7FFFFFFF, "C", 0, v10);
-    NgxRoutine_e3190(&NgxData_2b89de8);
+      (unsigned int)plt_cxa_guard_acquire(&NgxData_2b89de8) != 0) {
+    NgxData_2b89de0 = plt_newlocale(0x7FFFFFFF, "C", 0, v10);
+    plt_cxa_guard_release(&NgxData_2b89de8);
   }
-  result = NgxRoutine_e3960(v5, &v11, NgxData_2b89de0);
+  result = plt_strtod_l(v5, &v11, NgxData_2b89de0);
   if (*v8 == 0) {
     v9 = v11;
     *v8 = v7;
@@ -868,8 +866,8 @@ __int64 NgxHr_e15f0(__int64 result, __int64 a2, _DWORD* a3)
 
 void __attribute__((noreturn)) NgxHr_e1704(__int64 a1)
 {
-  NgxRoutine_e3730(&NgxData_2b89de8);
-  NgxRoutine_e3720(a1);
+  plt_cxa_guard_abort(&NgxData_2b89de8);
+  plt_Unwind_Resume(a1);
   __udf(0);
 }
 
@@ -888,18 +886,18 @@ __int64 NgxHr_e1720(__int64 result, __int64 a2, _DWORD* a3)
     return result;
   }
   v5 = result;
-  v6 = (_DWORD*)NgxRoutine_e33f0(result);
+  v6 = (_DWORD*)plt_errno_location(result);
   v7 = *v6;
   *v6 = 0;
   v8 = v6;
   if ((atomic_load_explicit((atomic_uchar* volatile)&NgxData_2b89de8,
                             memory_order_acquire) &
        1) == 0 &&
-      (unsigned int)NgxRoutine_e3180(&NgxData_2b89de8) != 0) {
-    NgxData_2b89de0 = NgxRoutine_e3220(0x7FFFFFFF, "C", 0, v10);
-    NgxRoutine_e3190(&NgxData_2b89de8);
+      (unsigned int)plt_cxa_guard_acquire(&NgxData_2b89de8) != 0) {
+    NgxData_2b89de0 = plt_newlocale(0x7FFFFFFF, "C", 0, v10);
+    plt_cxa_guard_release(&NgxData_2b89de8);
   }
-  result = NgxRoutine_e3970(v5, &v11, NgxData_2b89de0);
+  result = plt_strtold_l(v5, &v11, NgxData_2b89de0);
   if (*v8 == 0) {
     v9 = v11;
     *v8 = v7;
@@ -918,8 +916,8 @@ __int64 NgxHr_e1720(__int64 result, __int64 a2, _DWORD* a3)
 
 void __attribute__((noreturn)) NgxHr_e1844(__int64 a1)
 {
-  NgxRoutine_e3730(&NgxData_2b89de8);
-  NgxRoutine_e3720(a1);
+  plt_cxa_guard_abort(&NgxData_2b89de8);
+  plt_Unwind_Resume(a1);
   __udf(0);
 }
 
@@ -958,20 +956,20 @@ __int64 NgxHr_e1fc0(unsigned __int64 a1, unsigned int a2)
 
 __int64 NgxHr_e21e0(unsigned __int64* a1, __int64 a2, void (*a3)(__int64))
 {
-  NgxRoutine_e3700(&NgxData_2b6ab58);
+  plt_pthread_mutex_lock(&NgxData_2b6ab58);
   while (*a1 == 1) {
-    NgxRoutine_e39a0(&NgxData_2b6ab60, &NgxData_2b6ab58);
+    plt_pthread_cond_wait(&NgxData_2b6ab60, &NgxData_2b6ab58);
   }
   if (*a1 != 0) {
-    return NgxRoutine_e3710(&NgxData_2b6ab58);
+    return plt_pthread_mutex_unlock(&NgxData_2b6ab58);
   }
   *a1 = 1;
-  NgxRoutine_e3710(&NgxData_2b6ab58);
+  plt_pthread_mutex_unlock(&NgxData_2b6ab58);
   a3(a2);
-  NgxRoutine_e3700(&NgxData_2b6ab58);
+  plt_pthread_mutex_lock(&NgxData_2b6ab58);
   atomic_store(0xFFFFFFFFFFFFFFFFLL, a1);
-  NgxRoutine_e3710(&NgxData_2b6ab58);
-  return NgxRoutine_e39b0(&NgxData_2b6ab60);
+  plt_pthread_mutex_unlock(&NgxData_2b6ab58);
+  return plt_pthread_cond_broadcast(&NgxData_2b6ab60);
 }
 
 __int64 NgxHr_e22d0(__int64 result, char a2)
@@ -980,10 +978,10 @@ __int64 NgxHr_e22d0(__int64 result, char a2)
 
   if ((a2 & 1) == 0) {
     v2 = (_QWORD*)result;
-    NgxRoutine_e3700(&NgxData_2b6ab58);
+    plt_pthread_mutex_lock(&NgxData_2b6ab58);
     *v2 = 0;
-    NgxRoutine_e3710(&NgxData_2b6ab58);
-    return NgxRoutine_e39b0(&NgxData_2b6ab60);
+    plt_pthread_mutex_unlock(&NgxData_2b6ab58);
+    return plt_pthread_cond_broadcast(&NgxData_2b6ab60);
   }
   return result;
 }
@@ -992,9 +990,9 @@ void __attribute__((noreturn)) NgxHr_e2320()
 {
   __int64 v0;
 
-  v0 = NgxRoutine_e37c0(8);
-  NgxRoutine_e39c0();
-  NgxRoutine_e37d0(v0, NgxData_951460, NgxData_951468);
+  v0 = plt_cxa_allocate_exception(8);
+  plt_ZNSt9bad_allocC1Ev();
+  plt_cxa_throw(v0, NgxData_951460, NgxData_951468);
   __udf(0);
 }
 
@@ -1532,11 +1530,11 @@ void __attribute__((noreturn)) NgxHr_e2bd0(__int64 a1)
   __int64 v2;
   __int64 v3;
 
-  v2 = NgxRoutine_e37c0(16);
+  v2 = plt_cxa_allocate_exception(16);
   NgxRoutine_e2c30(v2, a1);
-  v3 = NgxRoutine_e37d0(v2, NgxData_951470, NgxData_951478);
-  NgxRoutine_e37e0(v2);
-  NgxRoutine_e3720(v3);
+  v3 = plt_cxa_throw(v2, NgxData_951470, NgxData_951478);
+  plt_cxa_free_exception(v2);
+  plt_Unwind_Resume(v3);
   __udf(0);
 }
 
@@ -1553,14 +1551,14 @@ __int64 NgxHr_e2c70(__int64 a1)
 {
   __int64 result;
 
-  result = NgxRoutine_e3700(a1);
+  result = plt_pthread_mutex_lock(a1);
   if ((_DWORD)result != 0) {
     NgxRoutine_bedc0(result, "mutex lock failed");
   }
   return result;
 }
 
-__int64 NgxHr_e2ca0(__int64 a1) { return NgxRoutine_e3710(a1); }
+__int64 NgxHr_e2ca0(__int64 a1) { return plt_pthread_mutex_unlock(a1); }
 
 __int64 NgxHr_e2cc0(__int64 a1)
 {
@@ -1572,43 +1570,43 @@ __int64 NgxHr_e2cc0(__int64 a1)
   unsigned int v7;
   _BYTE v8[4];
 
-  v2 = NgxRoutine_e39e0(v8);
+  v2 = plt_pthread_mutexattr_init(v8);
   if (v2 != 0) {
     NgxRoutine_bedc0(v2, "recursive_mutex constructor failed");
   }
-  v3 = NgxRoutine_e39f0(v8, 1);
+  v3 = plt_pthread_mutexattr_settype(v8, 1);
   if (v3 != 0) {
     v6 = v3;
-    NgxRoutine_e3a10(v8);
+    plt_pthread_mutexattr_destroy(v8);
     NgxRoutine_bedc0(v6, "recursive_mutex constructor failed");
   }
-  v4 = NgxRoutine_e3a00(a1, v8);
-  result = NgxRoutine_e3a10(v8);
+  v4 = plt_pthread_mutex_init(a1, v8);
+  result = plt_pthread_mutexattr_destroy(v8);
   if (v4 != 0) {
     NgxRoutine_bedc0(v4, "recursive_mutex constructor failed");
   }
   if ((_DWORD)result != 0) {
     v7 = result;
-    NgxRoutine_e3a20(a1);
+    plt_pthread_mutex_destroy(a1);
     NgxRoutine_bedc0(v7, "recursive_mutex constructor failed");
   }
   return result;
 }
 
-__int64 NgxHr_e2d90(__int64 a1) { return NgxRoutine_e3a20(a1); }
+__int64 NgxHr_e2d90(__int64 a1) { return plt_pthread_mutex_destroy(a1); }
 
 __int64 NgxHr_e2db0(__int64 a1)
 {
   __int64 result;
 
-  result = NgxRoutine_e3700(a1);
+  result = plt_pthread_mutex_lock(a1);
   if ((_DWORD)result != 0) {
     NgxRoutine_bedc0(result, "recursive_mutex lock failed");
   }
   return result;
 }
 
-__int64 NgxHr_e2de0(__int64 a1) { return NgxRoutine_e3710(a1); }
+__int64 NgxHr_e2de0(__int64 a1) { return plt_pthread_mutex_unlock(a1); }
 
 __int64 NgxHr_e3000()
 {
@@ -1616,9 +1614,9 @@ __int64 NgxHr_e3000()
   unsigned int* v2;
   _QWORD v3[2];
 
-  v0 = NgxRoutine_e3a30(1, v3);
+  v0 = plt_clock_gettime(1, v3);
   if ((_DWORD)v0 != 0) {
-    v2 = (unsigned int*)NgxRoutine_e33f0(v0);
+    v2 = (unsigned int*)plt_errno_location(v0);
     NgxRoutine_bedc0(*v2, "clock_gettime(CLOCK_MONOTONIC) failed");
   }
   return v3[1] + 1000000000LL * v3[0];

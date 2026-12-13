@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 NgxRoutine_2b0(_QWORD, _QWORD, _QWORD);
-__int64 NgxRoutine_420(_QWORD);
+__int64 NgxHr_2b0(_QWORD, _QWORD, _QWORD);
+__int64 NgxStub_420(_QWORD);
 __int64 nvidia_dlss_rel_source_9e9c0();
 __int64 nvidia_dlss_rel_source_a2480();
 extern _UNKNOWN* NgxData_94c0b0;
@@ -2926,7 +2926,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6c708 = 0;
   NgxData_2b6c710 = 0;
   NgxData_2b6c718 = 0;
-  v0 = (_QWORD*)NgxRoutine_420(8);
+  v0 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6c708 = (__int64)v0;
   NgxData_2b6c730 = 0;
   NgxData_2b6c738 = 0;
@@ -2935,7 +2935,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6c718 = (__int64)(v0 + 1);
   NgxData_2b6c720 = 0x8833140B00000001LL;
   NgxData_2b6c728 = 0;
-  v1 = (char**)NgxRoutine_420(8);
+  v1 = (char**)NgxStub_420(8);
   NgxData_2b6c728 = (__int64)v1;
   NgxData_2b6c750 = 0;
   NgxData_2b6c758 = 0;
@@ -2945,7 +2945,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6c740 =
       (__int64)"swin_enc_0_block_attention_block_fn_fn_pos_embedding";
   NgxData_2b6c748 = 0;
-  v2 = (_QWORD*)NgxRoutine_420(32);
+  v2 = (_QWORD*)NgxStub_420(32);
   NgxData_2b6c768 = 0;
   NgxData_2b6c770 = 0;
   NgxData_2b6c778 = 0;
@@ -2957,7 +2957,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6c750 = (__int64)(v2 + 4);
   NgxData_2b6c758 = (__int64)(v2 + 4);
   NgxData_2b6c760 = 0x83387A0800000001LL;
-  v3 = (char**)NgxRoutine_420(8);
+  v3 = (char**)NgxStub_420(8);
   NgxData_2b6c768 = (__int64)v3;
   NgxData_2b6c790 = 0;
   NgxData_2b6c798 = 0;
@@ -2967,7 +2967,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6c780 =
       (__int64)"swin_enc_0_block_attention_block_fn_fn_to_qkv_weight";
   NgxData_2b6c788 = 0;
-  v4 = (_QWORD*)NgxRoutine_420(16);
+  v4 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6c7a8 = 0;
   NgxData_2b6c7b0 = 0;
   NgxData_2b6c7b8 = 0;
@@ -2977,7 +2977,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6c790 = (__int64)(v4 + 2);
   NgxData_2b6c798 = (__int64)(v4 + 2);
   NgxData_2b6c7a0 = 0x4129B4AF00000001LL;
-  v5 = (char**)NgxRoutine_420(8);
+  v5 = (char**)NgxStub_420(8);
   NgxData_2b6c7a8 = (__int64)v5;
   NgxData_2b6c7d0 = 0;
   NgxData_2b6c7d8 = 0;
@@ -2987,7 +2987,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6c7c0 =
       (__int64)"swin_enc_0_block_attention_block_fn_fn_to_out_weight";
   NgxData_2b6c7c8 = 0;
-  v6 = (_QWORD*)NgxRoutine_420(16);
+  v6 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6c7e8 = 0;
   NgxData_2b6c7f0 = 0;
   NgxData_2b6c7f8 = 0;
@@ -2997,7 +2997,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6c7d0 = (__int64)(v6 + 2);
   NgxData_2b6c7d8 = (__int64)(v6 + 2);
   NgxData_2b6c7e0 = 0x7DEB3FAE00000001LL;
-  v7 = (char**)NgxRoutine_420(8);
+  v7 = (char**)NgxStub_420(8);
   NgxData_2b6c7e8 = (__int64)v7;
   NgxData_2b6c810 = 0;
   NgxData_2b6c818 = 0;
@@ -3007,7 +3007,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6c800 =
       (__int64)"swin_enc_0_block_attention_block_fn_fn_to_out_bias";
   NgxData_2b6c808 = 0;
-  v8 = (_QWORD*)NgxRoutine_420(8);
+  v8 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6c808 = (__int64)v8;
   *v8 = 32;
   NgxData_2b6c810 = (__int64)(v8 + 1);
@@ -3016,7 +3016,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6c838 = 0;
   NgxData_2b6c820 = 0x7E69249A00000001LL;
   NgxData_2b6c828 = 0;
-  v9 = (char**)NgxRoutine_420(8);
+  v9 = (char**)NgxStub_420(8);
   NgxData_2b6c828 = (__int64)v9;
   NgxData_2b6c850 = 0;
   NgxData_2b6c858 = 0;
@@ -3025,7 +3025,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6c838 = (__int64)(v9 + 1);
   NgxData_2b6c840 = (__int64)"swin_enc_0_block_mlp_block_fn_norm_norm_weight";
   NgxData_2b6c848 = 0;
-  v10 = (_QWORD*)NgxRoutine_420(8);
+  v10 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6c848 = (__int64)v10;
   *v10 = 32;
   NgxData_2b6c850 = (__int64)(v10 + 1);
@@ -3034,7 +3034,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6c878 = 0;
   NgxData_2b6c860 = 0x4073191200000001LL;
   NgxData_2b6c868 = 0;
-  v11 = (char**)NgxRoutine_420(8);
+  v11 = (char**)NgxStub_420(8);
   NgxData_2b6c868 = (__int64)v11;
   NgxData_2b6c890 = 0;
   NgxData_2b6c898 = 0;
@@ -3043,7 +3043,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6c878 = (__int64)(v11 + 1);
   NgxData_2b6c880 = (__int64)"swin_enc_0_block_mlp_block_fn_fn_net_0_weight";
   NgxData_2b6c888 = 0;
-  v12 = (_QWORD*)NgxRoutine_420(16);
+  v12 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6c8a8 = 0;
   NgxData_2b6c8b0 = 0;
   NgxData_2b6c8b8 = 0;
@@ -3053,7 +3053,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6c890 = (__int64)(v12 + 2);
   NgxData_2b6c898 = (__int64)(v12 + 2);
   NgxData_2b6c8a0 = 0x79EB167100000001LL;
-  v13 = (char**)NgxRoutine_420(8);
+  v13 = (char**)NgxStub_420(8);
   NgxData_2b6c8a8 = (__int64)v13;
   NgxData_2b6c8d0 = 0;
   NgxData_2b6c8d8 = 0;
@@ -3062,7 +3062,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6c8b8 = (__int64)(v13 + 1);
   NgxData_2b6c8c0 = (__int64)"swin_enc_0_block_mlp_block_fn_fn_net_0_bias";
   NgxData_2b6c8c8 = 0;
-  v14 = (_QWORD*)NgxRoutine_420(8);
+  v14 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6c8c8 = (__int64)v14;
   *v14 = 128;
   NgxData_2b6c8d0 = (__int64)(v14 + 1);
@@ -3071,7 +3071,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6c8f8 = 0;
   NgxData_2b6c8e0 = 0x28218BBB00000001LL;
   NgxData_2b6c8e8 = 0;
-  v15 = (char**)NgxRoutine_420(8);
+  v15 = (char**)NgxStub_420(8);
   NgxData_2b6c8e8 = (__int64)v15;
   NgxData_2b6c908 = 0;
   NgxData_2b6c910 = 0;
@@ -3080,7 +3080,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6c8f0 = (__int64)(v15 + 1);
   NgxData_2b6c8f8 = (__int64)(v15 + 1);
   NgxData_2b6c900 = (__int64)"swin_enc_0_block_mlp_block_fn_fn_net_2_weight";
-  v16 = (_QWORD*)NgxRoutine_420(16);
+  v16 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6c908 = (__int64)v16;
   *v16 = 32;
   v16[1] = 128;
@@ -3090,7 +3090,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6c918 = (__int64)(v16 + 2);
   NgxData_2b6c910 = (__int64)(v16 + 2);
   NgxData_2b6c920 = 0xF237B05A00000001LL;
-  v17 = (char**)NgxRoutine_420(8);
+  v17 = (char**)NgxStub_420(8);
   NgxData_2b6c928 = (__int64)v17;
   NgxData_2b6c948 = 0;
   NgxData_2b6c950 = 0;
@@ -3099,7 +3099,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6c938 = (__int64)(v17 + 1);
   NgxData_2b6c930 = (__int64)(v17 + 1);
   NgxData_2b6c940 = (__int64)"swin_enc_0_block_mlp_block_fn_fn_net_2_bias";
-  v18 = (_QWORD*)NgxRoutine_420(8);
+  v18 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6c948 = (__int64)v18;
   *v18 = 32;
   NgxData_2b6c958 = (__int64)(v18 + 1);
@@ -3108,7 +3108,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6c970 = 0;
   NgxData_2b6c978 = 0;
   NgxData_2b6c960 = 0xD6EB1EED00000001LL;
-  v19 = (char**)NgxRoutine_420(8);
+  v19 = (char**)NgxStub_420(8);
   NgxData_2b6c968 = (__int64)v19;
   NgxData_2b6c988 = 0;
   NgxData_2b6c990 = 0;
@@ -3118,7 +3118,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6c970 = (__int64)(v19 + 1);
   NgxData_2b6c980 =
       (__int64)"swin_enc_1_block_attention_block_fn_norm_norm_weight";
-  v20 = (_QWORD*)NgxRoutine_420(8);
+  v20 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6c988 = (__int64)v20;
   *v20 = 64;
   NgxData_2b6c998 = (__int64)(v20 + 1);
@@ -3127,7 +3127,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6c9b0 = 0;
   NgxData_2b6c9b8 = 0;
   NgxData_2b6c9a0 = 0xF0F62F4B00000001LL;
-  v21 = (char**)NgxRoutine_420(8);
+  v21 = (char**)NgxStub_420(8);
   NgxData_2b6c9a8 = (__int64)v21;
   NgxData_2b6c9c8 = 0;
   NgxData_2b6c9d0 = 0;
@@ -3137,7 +3137,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6c9b0 = (__int64)(v21 + 1);
   NgxData_2b6c9c0 =
       (__int64)"swin_enc_1_block_attention_block_fn_fn_pos_embedding";
-  v22 = (_QWORD*)NgxRoutine_420(32);
+  v22 = (_QWORD*)NgxStub_420(32);
   NgxData_2b6c9c8 = (__int64)v22;
   *v22 = 2;
   v22[1] = 1;
@@ -3149,7 +3149,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6c9d8 = (__int64)(v22 + 4);
   NgxData_2b6c9d0 = (__int64)(v22 + 4);
   NgxData_2b6c9e0 = 0xF2728DEE00000001LL;
-  v23 = (char**)NgxRoutine_420(8);
+  v23 = (char**)NgxStub_420(8);
   NgxData_2b6c9e8 = (__int64)v23;
   NgxData_2b6ca08 = 0;
   NgxData_2b6ca10 = 0;
@@ -3159,7 +3159,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6c9f0 = (__int64)(v23 + 1);
   NgxData_2b6ca00 =
       (__int64)"swin_enc_1_block_attention_block_fn_fn_to_qkv_weight";
-  v24 = (_QWORD*)NgxRoutine_420(16);
+  v24 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6ca08 = (__int64)v24;
   NgxData_2b6ca28 = 0;
   NgxData_2b6ca30 = 0;
@@ -3169,7 +3169,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   *v24 = 192;
   v24[1] = 64;
   NgxData_2b6ca20 = 0x7CF421A600000001LL;
-  v25 = (char**)NgxRoutine_420(8);
+  v25 = (char**)NgxStub_420(8);
   NgxData_2b6ca28 = (__int64)v25;
   NgxData_2b6ca48 = 0;
   NgxData_2b6ca50 = 0;
@@ -3179,7 +3179,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6ca30 = (__int64)(v25 + 1);
   NgxData_2b6ca40 =
       (__int64)"swin_enc_1_block_attention_block_fn_fn_to_out_weight";
-  v26 = (_QWORD*)NgxRoutine_420(16);
+  v26 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6ca48 = (__int64)v26;
   *v26 = 64;
   v26[1] = 64;
@@ -3189,7 +3189,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6ca58 = (__int64)(v26 + 2);
   NgxData_2b6ca50 = (__int64)(v26 + 2);
   NgxData_2b6ca60 = 0xDB0BD72300000001LL;
-  v27 = (char**)NgxRoutine_420(8);
+  v27 = (char**)NgxStub_420(8);
   NgxData_2b6ca68 = (__int64)v27;
   NgxData_2b6ca88 = 0;
   NgxData_2b6ca90 = 0;
@@ -3199,7 +3199,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6ca70 = (__int64)(v27 + 1);
   NgxData_2b6ca80 =
       (__int64)"swin_enc_1_block_attention_block_fn_fn_to_out_bias";
-  v28 = (_QWORD*)NgxRoutine_420(8);
+  v28 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6ca88 = (__int64)v28;
   *v28 = 64;
   NgxData_2b6ca98 = (__int64)(v28 + 1);
@@ -3208,7 +3208,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6cab0 = 0;
   NgxData_2b6cab8 = 0;
   NgxData_2b6caa0 = 0x912A39F200000001LL;
-  v29 = (char**)NgxRoutine_420(8);
+  v29 = (char**)NgxStub_420(8);
   NgxData_2b6caa8 = (__int64)v29;
   NgxData_2b6cac8 = 0;
   NgxData_2b6cad0 = 0;
@@ -3217,7 +3217,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6cab8 = (__int64)(v29 + 1);
   NgxData_2b6cab0 = (__int64)(v29 + 1);
   NgxData_2b6cac0 = (__int64)"swin_enc_1_block_mlp_block_fn_norm_norm_weight";
-  v30 = (_QWORD*)NgxRoutine_420(8);
+  v30 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6cac8 = (__int64)v30;
   *v30 = 64;
   NgxData_2b6cad8 = (__int64)(v30 + 1);
@@ -3226,7 +3226,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6caf0 = 0;
   NgxData_2b6caf8 = 0;
   NgxData_2b6cae0 = 0x4A9D29DF00000001LL;
-  v31 = (char**)NgxRoutine_420(8);
+  v31 = (char**)NgxStub_420(8);
   NgxData_2b6cae8 = (__int64)v31;
   NgxData_2b6cb08 = 0;
   NgxData_2b6cb10 = 0;
@@ -3235,7 +3235,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6caf8 = (__int64)(v31 + 1);
   NgxData_2b6caf0 = (__int64)(v31 + 1);
   NgxData_2b6cb00 = (__int64)"swin_enc_1_block_mlp_block_fn_fn_net_0_weight";
-  v32 = (_QWORD*)NgxRoutine_420(16);
+  v32 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6cb08 = (__int64)v32;
   NgxData_2b6cb28 = 0;
   NgxData_2b6cb30 = 0;
@@ -3245,7 +3245,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   *v32 = 256;
   v32[1] = 64;
   NgxData_2b6cb20 = 0xB23F954200000001LL;
-  v33 = (char**)NgxRoutine_420(8);
+  v33 = (char**)NgxStub_420(8);
   NgxData_2b6cb28 = (__int64)v33;
   NgxData_2b6cb48 = 0;
   NgxData_2b6cb50 = 0;
@@ -3254,7 +3254,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6cb38 = (__int64)(v33 + 1);
   NgxData_2b6cb30 = (__int64)(v33 + 1);
   NgxData_2b6cb40 = (__int64)"swin_enc_1_block_mlp_block_fn_fn_net_0_bias";
-  v34 = (_QWORD*)NgxRoutine_420(8);
+  v34 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6cb48 = (__int64)v34;
   *v34 = 256;
   NgxData_2b6cb58 = (__int64)(v34 + 1);
@@ -3263,7 +3263,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6cb70 = 0;
   NgxData_2b6cb78 = 0;
   NgxData_2b6cb60 = 0xFD7267500000001LL;
-  v35 = (char**)NgxRoutine_420(8);
+  v35 = (char**)NgxStub_420(8);
   NgxData_2b6cb68 = (__int64)v35;
   NgxData_2b6cb88 = 0;
   NgxData_2b6cb90 = 0;
@@ -3272,7 +3272,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6cb78 = (__int64)(v35 + 1);
   NgxData_2b6cb70 = (__int64)(v35 + 1);
   NgxData_2b6cb80 = (__int64)"swin_enc_1_block_mlp_block_fn_fn_net_2_weight";
-  v36 = (_QWORD*)NgxRoutine_420(16);
+  v36 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6cb88 = (__int64)v36;
   *v36 = 64;
   v36[1] = 256;
@@ -3282,7 +3282,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6cb98 = (__int64)(v36 + 2);
   NgxData_2b6cb90 = (__int64)(v36 + 2);
   NgxData_2b6cba0 = 0x1797855A00000001LL;
-  v37 = (char**)NgxRoutine_420(8);
+  v37 = (char**)NgxStub_420(8);
   NgxData_2b6cba8 = (__int64)v37;
   NgxData_2b6cbc8 = 0;
   NgxData_2b6cbd0 = 0;
@@ -3291,7 +3291,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6cbb8 = (__int64)(v37 + 1);
   NgxData_2b6cbb0 = (__int64)(v37 + 1);
   NgxData_2b6cbc0 = (__int64)"swin_enc_1_block_mlp_block_fn_fn_net_2_bias";
-  v38 = (_QWORD*)NgxRoutine_420(8);
+  v38 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6cbc8 = (__int64)v38;
   *v38 = 64;
   NgxData_2b6cbd8 = (__int64)(v38 + 1);
@@ -3300,7 +3300,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6cbf0 = 0;
   NgxData_2b6cbf8 = 0;
   NgxData_2b6cbe0 = 0x49263E0600000001LL;
-  v39 = (char**)NgxRoutine_420(8);
+  v39 = (char**)NgxStub_420(8);
   NgxData_2b6cbe8 = (__int64)v39;
   NgxData_2b6cc08 = 0;
   NgxData_2b6cc10 = 0;
@@ -3310,7 +3310,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6cbf0 = (__int64)(v39 + 1);
   NgxData_2b6cc00 =
       (__int64)"swin_enc_2_block_attention_block_fn_norm_norm_weight";
-  v40 = (_QWORD*)NgxRoutine_420(8);
+  v40 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6cc08 = (__int64)v40;
   *v40 = 64;
   NgxData_2b6cc18 = (__int64)(v40 + 1);
@@ -3320,7 +3320,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6cc30 = 0;
   NgxData_2b6cc38 = 0;
   NgxData_2b6cc24 = 1266888949;
-  v41 = (char**)NgxRoutine_420(8);
+  v41 = (char**)NgxStub_420(8);
   NgxData_2b6cc28 = (__int64)v41;
   NgxData_2b6cc48 = 0;
   NgxData_2b6cc50 = 0;
@@ -3330,7 +3330,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6cc30 = (__int64)(v41 + 1);
   NgxData_2b6cc40 =
       (__int64)"swin_enc_2_block_attention_block_fn_fn_pos_embedding";
-  v42 = (_QWORD*)NgxRoutine_420(32);
+  v42 = (_QWORD*)NgxStub_420(32);
   NgxData_2b6cc48 = (__int64)v42;
   *v42 = 2;
   v42[1] = 1;
@@ -3343,7 +3343,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6cc58 = (__int64)(v42 + 4);
   NgxData_2b6cc50 = (__int64)(v42 + 4);
   NgxData_2b6cc64 = 251236544;
-  v43 = (char**)NgxRoutine_420(8);
+  v43 = (char**)NgxStub_420(8);
   NgxData_2b6cc68 = (__int64)v43;
   NgxData_2b6cc88 = 0;
   NgxData_2b6cc90 = 0;
@@ -3353,7 +3353,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6cc70 = (__int64)(v43 + 1);
   NgxData_2b6cc80 =
       (__int64)"swin_enc_2_block_attention_block_fn_fn_to_qkv_weight";
-  v44 = (_QWORD*)NgxRoutine_420(16);
+  v44 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6cc88 = (__int64)v44;
   *v44 = 192;
   v44[1] = 64;
@@ -3364,7 +3364,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6cc98 = (__int64)(v44 + 2);
   NgxData_2b6cc90 = (__int64)(v44 + 2);
   NgxData_2b6cca4 = -2101527167;
-  v45 = (char**)NgxRoutine_420(8);
+  v45 = (char**)NgxStub_420(8);
   NgxData_2b6cca8 = (__int64)v45;
   NgxData_2b6ccc8 = 0;
   NgxData_2b6ccd0 = 0;
@@ -3374,7 +3374,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6ccb0 = (__int64)(v45 + 1);
   NgxData_2b6ccc0 =
       (__int64)"swin_enc_2_block_attention_block_fn_fn_to_out_weight";
-  v46 = (_QWORD*)NgxRoutine_420(16);
+  v46 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6ccc8 = (__int64)v46;
   *v46 = 64;
   v46[1] = 64;
@@ -3385,7 +3385,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6ccd8 = (__int64)(v46 + 2);
   NgxData_2b6ccd0 = (__int64)(v46 + 2);
   NgxData_2b6cce4 = -1801281691;
-  v47 = (char**)NgxRoutine_420(8);
+  v47 = (char**)NgxStub_420(8);
   NgxData_2b6cce8 = (__int64)v47;
   NgxData_2b6cd08 = 0;
   NgxData_2b6cd10 = 0;
@@ -3395,7 +3395,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6ccf0 = (__int64)(v47 + 1);
   NgxData_2b6cd00 =
       (__int64)"swin_enc_2_block_attention_block_fn_fn_to_out_bias";
-  v48 = (_QWORD*)NgxRoutine_420(8);
+  v48 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6cd08 = (__int64)v48;
   *v48 = 64;
   NgxData_2b6cd18 = (__int64)(v48 + 1);
@@ -3405,7 +3405,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6cd30 = 0;
   NgxData_2b6cd38 = 0;
   NgxData_2b6cd24 = -559072551;
-  v49 = (char**)NgxRoutine_420(8);
+  v49 = (char**)NgxStub_420(8);
   NgxData_2b6cd28 = (__int64)v49;
   NgxData_2b6cd48 = 0;
   NgxData_2b6cd50 = 0;
@@ -3414,7 +3414,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6cd38 = (__int64)(v49 + 1);
   NgxData_2b6cd30 = (__int64)(v49 + 1);
   NgxData_2b6cd40 = (__int64)"swin_enc_2_block_mlp_block_fn_norm_norm_weight";
-  v50 = (_QWORD*)NgxRoutine_420(8);
+  v50 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6cd48 = (__int64)v50;
   *v50 = 64;
   NgxData_2b6cd58 = (__int64)(v50 + 1);
@@ -3424,7 +3424,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6cd70 = 0;
   NgxData_2b6cd78 = 0;
   NgxData_2b6cd64 = 279391015;
-  v51 = (char**)NgxRoutine_420(8);
+  v51 = (char**)NgxStub_420(8);
   NgxData_2b6cd68 = (__int64)v51;
   NgxData_2b6cd88 = 0;
   NgxData_2b6cd90 = 0;
@@ -3433,7 +3433,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6cd78 = (__int64)(v51 + 1);
   NgxData_2b6cd70 = (__int64)(v51 + 1);
   NgxData_2b6cd80 = (__int64)"swin_enc_2_block_mlp_block_fn_fn_net_0_weight";
-  v52 = (_QWORD*)NgxRoutine_420(16);
+  v52 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6cd88 = (__int64)v52;
   *v52 = 256;
   v52[1] = 64;
@@ -3444,7 +3444,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6cd98 = (__int64)(v52 + 2);
   NgxData_2b6cd90 = (__int64)(v52 + 2);
   NgxData_2b6cda4 = 471637213;
-  v53 = (char**)NgxRoutine_420(8);
+  v53 = (char**)NgxStub_420(8);
   NgxData_2b6cda8 = (__int64)v53;
   NgxData_2b6cdc8 = 0;
   NgxData_2b6cdd0 = 0;
@@ -3453,7 +3453,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6cdb8 = (__int64)(v53 + 1);
   NgxData_2b6cdb0 = (__int64)(v53 + 1);
   NgxData_2b6cdc0 = (__int64)"swin_enc_2_block_mlp_block_fn_fn_net_0_bias";
-  v54 = (_QWORD*)NgxRoutine_420(8);
+  v54 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6cdc8 = (__int64)v54;
   *v54 = 256;
   NgxData_2b6cdd8 = (__int64)(v54 + 1);
@@ -3463,7 +3463,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6cdf0 = 0;
   NgxData_2b6cdf8 = 0;
   NgxData_2b6cde4 = 1921134948;
-  v55 = (char**)NgxRoutine_420(8);
+  v55 = (char**)NgxStub_420(8);
   NgxData_2b6cde8 = (__int64)v55;
   NgxData_2b6ce08 = 0;
   NgxData_2b6ce10 = 0;
@@ -3472,7 +3472,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6cdf8 = (__int64)(v55 + 1);
   NgxData_2b6cdf0 = (__int64)(v55 + 1);
   NgxData_2b6ce00 = (__int64)"swin_enc_2_block_mlp_block_fn_fn_net_2_weight";
-  v56 = (_QWORD*)NgxRoutine_420(16);
+  v56 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6ce08 = (__int64)v56;
   *v56 = 64;
   v56[1] = 256;
@@ -3483,7 +3483,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6ce18 = (__int64)(v56 + 2);
   NgxData_2b6ce10 = (__int64)(v56 + 2);
   NgxData_2b6ce24 = 1181269884;
-  v57 = (char**)NgxRoutine_420(8);
+  v57 = (char**)NgxStub_420(8);
   NgxData_2b6ce28 = (__int64)v57;
   NgxData_2b6ce48 = 0;
   NgxData_2b6ce50 = 0;
@@ -3492,7 +3492,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6ce38 = (__int64)(v57 + 1);
   NgxData_2b6ce30 = (__int64)(v57 + 1);
   NgxData_2b6ce40 = (__int64)"swin_enc_2_block_mlp_block_fn_fn_net_2_bias";
-  v58 = (_QWORD*)NgxRoutine_420(8);
+  v58 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6ce48 = (__int64)v58;
   *v58 = 64;
   NgxData_2b6ce58 = (__int64)(v58 + 1);
@@ -3502,7 +3502,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6ce70 = 0;
   NgxData_2b6ce78 = 0;
   NgxData_2b6ce64 = 704789424;
-  v59 = (char**)NgxRoutine_420(8);
+  v59 = (char**)NgxStub_420(8);
   NgxData_2b6ce68 = (__int64)v59;
   NgxData_2b6ce88 = 0;
   NgxData_2b6ce90 = 0;
@@ -3512,7 +3512,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6ce70 = (__int64)(v59 + 1);
   NgxData_2b6ce80 =
       (__int64)"swin_enc_3_block_attention_block_fn_norm_norm_weight";
-  v60 = (_QWORD*)NgxRoutine_420(8);
+  v60 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6ce88 = (__int64)v60;
   NgxData_2b6cea0 = 1;
   *v60 = 96;
@@ -3522,7 +3522,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6ce98 = (__int64)(v60 + 1);
   NgxData_2b6ce90 = (__int64)(v60 + 1);
   NgxData_2b6cea4 = 1541096182;
-  v61 = (char**)NgxRoutine_420(8);
+  v61 = (char**)NgxStub_420(8);
   NgxData_2b6cea8 = (__int64)v61;
   NgxData_2b6cec8 = 0;
   NgxData_2b6ced0 = 0;
@@ -3532,7 +3532,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6ceb0 = (__int64)(v61 + 1);
   NgxData_2b6cec0 =
       (__int64)"swin_enc_3_block_attention_block_fn_fn_pos_embedding";
-  v62 = (_QWORD*)NgxRoutine_420(32);
+  v62 = (_QWORD*)NgxStub_420(32);
   NgxData_2b6cec8 = (__int64)v62;
   v62[2] = 19;
   v62[3] = 19;
@@ -3545,7 +3545,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   *v62 = 4;
   v62[1] = 1;
   NgxData_2b6cee4 = -211098826;
-  v63 = (char**)NgxRoutine_420(8);
+  v63 = (char**)NgxStub_420(8);
   NgxData_2b6cee8 = (__int64)v63;
   NgxData_2b6cf08 = 0;
   NgxData_2b6cf10 = 0;
@@ -3555,7 +3555,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6cef0 = (__int64)(v63 + 1);
   NgxData_2b6cf00 =
       (__int64)"swin_enc_3_block_attention_block_fn_fn_to_qkv_weight";
-  v64 = (_QWORD*)NgxRoutine_420(16);
+  v64 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6cf08 = (__int64)v64;
   NgxData_2b6cf20 = 1;
   NgxData_2b6cf28 = 0;
@@ -3566,7 +3566,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   *v64 = 384;
   v64[1] = 96;
   NgxData_2b6cf24 = -1065355225;
-  v65 = (char**)NgxRoutine_420(8);
+  v65 = (char**)NgxStub_420(8);
   NgxData_2b6cf28 = (__int64)v65;
   NgxData_2b6cf48 = 0;
   NgxData_2b6cf50 = 0;
@@ -3576,7 +3576,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6cf30 = (__int64)(v65 + 1);
   NgxData_2b6cf40 =
       (__int64)"swin_enc_3_block_attention_block_fn_fn_to_out_weight";
-  v66 = (_QWORD*)NgxRoutine_420(16);
+  v66 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6cf48 = (__int64)v66;
   *v66 = 96;
   v66[1] = 128;
@@ -3587,7 +3587,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6cf58 = (__int64)(v66 + 2);
   NgxData_2b6cf50 = (__int64)(v66 + 2);
   NgxData_2b6cf64 = 706457898;
-  v67 = (char**)NgxRoutine_420(8);
+  v67 = (char**)NgxStub_420(8);
   NgxData_2b6cf68 = (__int64)v67;
   NgxData_2b6cf88 = 0;
   NgxData_2b6cf90 = 0;
@@ -3597,7 +3597,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6cf70 = (__int64)(v67 + 1);
   NgxData_2b6cf80 =
       (__int64)"swin_enc_3_block_attention_block_fn_fn_to_out_bias";
-  v68 = (_QWORD*)NgxRoutine_420(8);
+  v68 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6cf88 = (__int64)v68;
   *v68 = 96;
   NgxData_2b6cf98 = (__int64)(v68 + 1);
@@ -3607,7 +3607,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6cfb0 = 0;
   NgxData_2b6cfb8 = 0;
   NgxData_2b6cfa4 = 1916885356;
-  v69 = (char**)NgxRoutine_420(8);
+  v69 = (char**)NgxStub_420(8);
   NgxData_2b6cfa8 = (__int64)v69;
   NgxData_2b6cfc8 = 0;
   NgxData_2b6cfd0 = 0;
@@ -3616,7 +3616,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6cfb8 = (__int64)(v69 + 1);
   NgxData_2b6cfb0 = (__int64)(v69 + 1);
   NgxData_2b6cfc0 = (__int64)"swin_enc_3_block_mlp_block_fn_norm_norm_weight";
-  v70 = (_QWORD*)NgxRoutine_420(8);
+  v70 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6cfc8 = (__int64)v70;
   *v70 = 96;
   NgxData_2b6cfd8 = (__int64)(v70 + 1);
@@ -3626,7 +3626,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6cff0 = 0;
   NgxData_2b6cff8 = 0;
   NgxData_2b6cfe4 = 673070380;
-  v71 = (char**)NgxRoutine_420(8);
+  v71 = (char**)NgxStub_420(8);
   NgxData_2b6cfe8 = (__int64)v71;
   NgxData_2b6d008 = 0;
   NgxData_2b6d010 = 0;
@@ -3635,7 +3635,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6cff8 = (__int64)(v71 + 1);
   NgxData_2b6cff0 = (__int64)(v71 + 1);
   NgxData_2b6d000 = (__int64)"swin_enc_3_block_mlp_block_fn_fn_net_0_weight";
-  v72 = (_QWORD*)NgxRoutine_420(16);
+  v72 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6d008 = (__int64)v72;
   *v72 = 384;
   v72[1] = 96;
@@ -3646,7 +3646,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d018 = (__int64)(v72 + 2);
   NgxData_2b6d010 = (__int64)(v72 + 2);
   NgxData_2b6d024 = 1469102634;
-  v73 = (char**)NgxRoutine_420(8);
+  v73 = (char**)NgxStub_420(8);
   NgxData_2b6d028 = (__int64)v73;
   NgxData_2b6d048 = 0;
   NgxData_2b6d050 = 0;
@@ -3655,7 +3655,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d038 = (__int64)(v73 + 1);
   NgxData_2b6d030 = (__int64)(v73 + 1);
   NgxData_2b6d040 = (__int64)"swin_enc_3_block_mlp_block_fn_fn_net_0_bias";
-  v74 = (_QWORD*)NgxRoutine_420(8);
+  v74 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6d048 = (__int64)v74;
   *v74 = 384;
   NgxData_2b6d058 = (__int64)(v74 + 1);
@@ -3665,7 +3665,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d070 = 0;
   NgxData_2b6d078 = 0;
   NgxData_2b6d064 = 1468780917;
-  v75 = (char**)NgxRoutine_420(8);
+  v75 = (char**)NgxStub_420(8);
   NgxData_2b6d068 = (__int64)v75;
   NgxData_2b6d088 = 0;
   NgxData_2b6d090 = 0;
@@ -3674,7 +3674,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d078 = (__int64)(v75 + 1);
   NgxData_2b6d070 = (__int64)(v75 + 1);
   NgxData_2b6d080 = (__int64)"swin_enc_3_block_mlp_block_fn_fn_net_2_weight";
-  v76 = (_QWORD*)NgxRoutine_420(16);
+  v76 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6d088 = (__int64)v76;
   *v76 = 96;
   v76[1] = 384;
@@ -3685,7 +3685,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d098 = (__int64)(v76 + 2);
   NgxData_2b6d090 = (__int64)(v76 + 2);
   NgxData_2b6d0a4 = -333836107;
-  v77 = (char**)NgxRoutine_420(8);
+  v77 = (char**)NgxStub_420(8);
   NgxData_2b6d0a8 = (__int64)v77;
   NgxData_2b6d0c8 = 0;
   NgxData_2b6d0d0 = 0;
@@ -3694,7 +3694,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d0b8 = (__int64)(v77 + 1);
   NgxData_2b6d0b0 = (__int64)(v77 + 1);
   NgxData_2b6d0c0 = (__int64)"swin_enc_3_block_mlp_block_fn_fn_net_2_bias";
-  v78 = (_QWORD*)NgxRoutine_420(8);
+  v78 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6d0c8 = (__int64)v78;
   *v78 = 96;
   NgxData_2b6d0d8 = (__int64)(v78 + 1);
@@ -3704,7 +3704,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d0f0 = 0;
   NgxData_2b6d0f8 = 0;
   NgxData_2b6d0e4 = -69510870;
-  v79 = (char**)NgxRoutine_420(8);
+  v79 = (char**)NgxStub_420(8);
   NgxData_2b6d0e8 = (__int64)v79;
   NgxData_2b6d108 = 0;
   NgxData_2b6d110 = 0;
@@ -3714,7 +3714,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d0f0 = (__int64)(v79 + 1);
   NgxData_2b6d100 =
       (__int64)"swin_enc_4_block_attention_block_fn_norm_norm_weight";
-  v80 = (_QWORD*)NgxRoutine_420(8);
+  v80 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6d108 = (__int64)v80;
   *v80 = 128;
   NgxData_2b6d118 = (__int64)(v80 + 1);
@@ -3724,7 +3724,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d130 = 0;
   NgxData_2b6d138 = 0;
   NgxData_2b6d124 = 771709830;
-  v81 = (char**)NgxRoutine_420(8);
+  v81 = (char**)NgxStub_420(8);
   NgxData_2b6d128 = (__int64)v81;
   NgxData_2b6d148 = 0;
   NgxData_2b6d150 = 0;
@@ -3734,7 +3734,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d130 = (__int64)(v81 + 1);
   NgxData_2b6d140 =
       (__int64)"swin_enc_4_block_attention_block_fn_fn_pos_embedding";
-  v82 = (_QWORD*)NgxRoutine_420(32);
+  v82 = (_QWORD*)NgxStub_420(32);
   NgxData_2b6d148 = (__int64)v82;
   *v82 = 4;
   v82[1] = 1;
@@ -3747,7 +3747,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d158 = (__int64)(v82 + 4);
   NgxData_2b6d150 = (__int64)(v82 + 4);
   NgxData_2b6d164 = 2040860696;
-  v83 = (char**)NgxRoutine_420(8);
+  v83 = (char**)NgxStub_420(8);
   NgxData_2b6d168 = (__int64)v83;
   NgxData_2b6d188 = 0;
   NgxData_2b6d190 = 0;
@@ -3757,7 +3757,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d170 = (__int64)(v83 + 1);
   NgxData_2b6d180 =
       (__int64)"swin_enc_4_block_attention_block_fn_fn_to_qkv_weight";
-  v84 = (_QWORD*)NgxRoutine_420(16);
+  v84 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6d188 = (__int64)v84;
   *v84 = 384;
   v84[1] = 128;
@@ -3768,7 +3768,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d198 = (__int64)(v84 + 2);
   NgxData_2b6d190 = (__int64)(v84 + 2);
   NgxData_2b6d1a4 = 459879040;
-  v85 = (char**)NgxRoutine_420(8);
+  v85 = (char**)NgxStub_420(8);
   NgxData_2b6d1a8 = (__int64)v85;
   NgxData_2b6d1c8 = 0;
   NgxData_2b6d1d0 = 0;
@@ -3778,7 +3778,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d1b0 = (__int64)(v85 + 1);
   NgxData_2b6d1c0 =
       (__int64)"swin_enc_4_block_attention_block_fn_fn_to_out_weight";
-  v86 = (_QWORD*)NgxRoutine_420(16);
+  v86 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6d1c8 = (__int64)v86;
   *v86 = 128;
   v86[1] = 128;
@@ -3789,7 +3789,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d1d8 = (__int64)(v86 + 2);
   NgxData_2b6d1d0 = (__int64)(v86 + 2);
   NgxData_2b6d1e4 = -2140362078;
-  v87 = (char**)NgxRoutine_420(8);
+  v87 = (char**)NgxStub_420(8);
   NgxData_2b6d1e8 = (__int64)v87;
   NgxData_2b6d208 = 0;
   NgxData_2b6d210 = 0;
@@ -3799,7 +3799,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d1f0 = (__int64)(v87 + 1);
   NgxData_2b6d200 =
       (__int64)"swin_enc_4_block_attention_block_fn_fn_to_out_bias";
-  v88 = (_QWORD*)NgxRoutine_420(8);
+  v88 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6d208 = (__int64)v88;
   *v88 = 128;
   NgxData_2b6d218 = (__int64)(v88 + 1);
@@ -3809,7 +3809,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d230 = 0;
   NgxData_2b6d238 = 0;
   NgxData_2b6d224 = 1623093297;
-  v89 = (char**)NgxRoutine_420(8);
+  v89 = (char**)NgxStub_420(8);
   NgxData_2b6d228 = (__int64)v89;
   NgxData_2b6d248 = 0;
   NgxData_2b6d250 = 0;
@@ -3818,7 +3818,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d238 = (__int64)(v89 + 1);
   NgxData_2b6d230 = (__int64)(v89 + 1);
   NgxData_2b6d240 = (__int64)"swin_enc_4_block_mlp_block_fn_norm_norm_weight";
-  v90 = (_QWORD*)NgxRoutine_420(8);
+  v90 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6d248 = (__int64)v90;
   *v90 = 128;
   NgxData_2b6d258 = (__int64)(v90 + 1);
@@ -3828,7 +3828,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d270 = 0;
   NgxData_2b6d278 = 0;
   NgxData_2b6d264 = -1533323519;
-  v91 = (char**)NgxRoutine_420(8);
+  v91 = (char**)NgxStub_420(8);
   NgxData_2b6d268 = (__int64)v91;
   NgxData_2b6d288 = 0;
   NgxData_2b6d290 = 0;
@@ -3837,7 +3837,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d278 = (__int64)(v91 + 1);
   NgxData_2b6d270 = (__int64)(v91 + 1);
   NgxData_2b6d280 = (__int64)"swin_enc_4_block_mlp_block_fn_fn_net_0_weight";
-  v92 = (_QWORD*)NgxRoutine_420(16);
+  v92 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6d288 = (__int64)v92;
   NgxData_2b6d2a0 = 1;
   NgxData_2b6d2a8 = 0;
@@ -3848,7 +3848,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   *v92 = 512;
   v92[1] = 128;
   NgxData_2b6d2a4 = 819264938;
-  v93 = (char**)NgxRoutine_420(8);
+  v93 = (char**)NgxStub_420(8);
   NgxData_2b6d2a8 = (__int64)v93;
   NgxData_2b6d2c8 = 0;
   NgxData_2b6d2d0 = 0;
@@ -3857,7 +3857,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d2b8 = (__int64)(v93 + 1);
   NgxData_2b6d2b0 = (__int64)(v93 + 1);
   NgxData_2b6d2c0 = (__int64)"swin_enc_4_block_mlp_block_fn_fn_net_0_bias";
-  v94 = (_QWORD*)NgxRoutine_420(8);
+  v94 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6d2c8 = (__int64)v94;
   *v94 = 512;
   NgxData_2b6d2d8 = (__int64)(v94 + 1);
@@ -3867,7 +3867,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d2f0 = 0;
   NgxData_2b6d2f8 = 0;
   NgxData_2b6d2e4 = 700230105;
-  v95 = (char**)NgxRoutine_420(8);
+  v95 = (char**)NgxStub_420(8);
   NgxData_2b6d2e8 = (__int64)v95;
   NgxData_2b6d308 = 0;
   NgxData_2b6d310 = 0;
@@ -3876,7 +3876,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d2f8 = (__int64)(v95 + 1);
   NgxData_2b6d2f0 = (__int64)(v95 + 1);
   NgxData_2b6d300 = (__int64)"swin_enc_4_block_mlp_block_fn_fn_net_2_weight";
-  v96 = (_QWORD*)NgxRoutine_420(16);
+  v96 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6d308 = (__int64)v96;
   *v96 = 128;
   v96[1] = 512;
@@ -3887,7 +3887,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d318 = (__int64)(v96 + 2);
   NgxData_2b6d310 = (__int64)(v96 + 2);
   NgxData_2b6d324 = 2000740437;
-  v97 = (char**)NgxRoutine_420(8);
+  v97 = (char**)NgxStub_420(8);
   NgxData_2b6d328 = (__int64)v97;
   NgxData_2b6d348 = 0;
   NgxData_2b6d350 = 0;
@@ -3896,7 +3896,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d338 = (__int64)(v97 + 1);
   NgxData_2b6d330 = (__int64)(v97 + 1);
   NgxData_2b6d340 = (__int64)"swin_enc_4_block_mlp_block_fn_fn_net_2_bias";
-  v98 = (_QWORD*)NgxRoutine_420(8);
+  v98 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6d348 = (__int64)v98;
   *v98 = 128;
   NgxData_2b6d358 = (__int64)(v98 + 1);
@@ -3906,7 +3906,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d370 = 0;
   NgxData_2b6d378 = 0;
   NgxData_2b6d364 = -2139851696;
-  v99 = (char**)NgxRoutine_420(8);
+  v99 = (char**)NgxStub_420(8);
   NgxData_2b6d368 = (__int64)v99;
   NgxData_2b6d388 = 0;
   NgxData_2b6d390 = 0;
@@ -3916,7 +3916,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d370 = (__int64)(v99 + 1);
   NgxData_2b6d380 =
       (__int64)"swin_dec_5_block_attention_block_fn_norm_norm_weight";
-  v100 = (_QWORD*)NgxRoutine_420(8);
+  v100 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6d388 = (__int64)v100;
   NgxData_2b6d3a0 = 1;
   NgxData_2b6d3a8 = 0;
@@ -3926,7 +3926,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d398 = (__int64)(v100 + 1);
   NgxData_2b6d390 = (__int64)(v100 + 1);
   NgxData_2b6d3a4 = -784045273;
-  v101 = (char**)NgxRoutine_420(8);
+  v101 = (char**)NgxStub_420(8);
   NgxData_2b6d3a8 = (__int64)v101;
   NgxData_2b6d3c8 = 0;
   NgxData_2b6d3d0 = 0;
@@ -3936,7 +3936,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d3b0 = (__int64)(v101 + 1);
   NgxData_2b6d3c0 =
       (__int64)"swin_dec_5_block_attention_block_fn_fn_pos_embedding";
-  v102 = (_QWORD*)NgxRoutine_420(32);
+  v102 = (_QWORD*)NgxStub_420(32);
   NgxData_2b6d3c8 = (__int64)v102;
   v102[2] = 19;
   v102[3] = 19;
@@ -3949,7 +3949,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   *v102 = 8;
   v102[1] = 1;
   NgxData_2b6d3e4 = 97160904;
-  v103 = (char**)NgxRoutine_420(8);
+  v103 = (char**)NgxStub_420(8);
   NgxData_2b6d3e8 = (__int64)v103;
   NgxData_2b6d408 = 0;
   NgxData_2b6d410 = 0;
@@ -3959,7 +3959,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d3f0 = (__int64)(v103 + 1);
   NgxData_2b6d400 =
       (__int64)"swin_dec_5_block_attention_block_fn_fn_to_qkv_weight";
-  v104 = (_QWORD*)NgxRoutine_420(16);
+  v104 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6d408 = (__int64)v104;
   NgxData_2b6d420 = 1;
   NgxData_2b6d428 = 0;
@@ -3970,7 +3970,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   *v104 = 768;
   v104[1] = 160;
   NgxData_2b6d424 = 240487747;
-  v105 = (char**)NgxRoutine_420(8);
+  v105 = (char**)NgxStub_420(8);
   NgxData_2b6d428 = (__int64)v105;
   NgxData_2b6d448 = 0;
   NgxData_2b6d450 = 0;
@@ -3980,7 +3980,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d430 = (__int64)(v105 + 1);
   NgxData_2b6d440 =
       (__int64)"swin_dec_5_block_attention_block_fn_fn_to_out_weight";
-  v106 = (_QWORD*)NgxRoutine_420(16);
+  v106 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6d448 = (__int64)v106;
   *v106 = 160;
   v106[1] = 256;
@@ -3991,7 +3991,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d458 = (__int64)(v106 + 2);
   NgxData_2b6d450 = (__int64)(v106 + 2);
   NgxData_2b6d464 = 1792109274;
-  v107 = (char**)NgxRoutine_420(8);
+  v107 = (char**)NgxStub_420(8);
   NgxData_2b6d468 = (__int64)v107;
   NgxData_2b6d488 = 0;
   NgxData_2b6d490 = 0;
@@ -4001,7 +4001,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d470 = (__int64)(v107 + 1);
   NgxData_2b6d480 =
       (__int64)"swin_dec_5_block_attention_block_fn_fn_to_out_bias";
-  v108 = (_QWORD*)NgxRoutine_420(8);
+  v108 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6d488 = (__int64)v108;
   *v108 = 160;
   NgxData_2b6d498 = (__int64)(v108 + 1);
@@ -4011,7 +4011,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d4b0 = 0;
   NgxData_2b6d4b8 = 0;
   NgxData_2b6d4a4 = 802066920;
-  v109 = (char**)NgxRoutine_420(8);
+  v109 = (char**)NgxStub_420(8);
   NgxData_2b6d4a8 = (__int64)v109;
   NgxData_2b6d4c8 = 0;
   NgxData_2b6d4d0 = 0;
@@ -4020,7 +4020,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d4b8 = (__int64)(v109 + 1);
   NgxData_2b6d4b0 = (__int64)(v109 + 1);
   NgxData_2b6d4c0 = (__int64)"swin_dec_5_block_mlp_block_fn_norm_norm_weight";
-  v110 = (_QWORD*)NgxRoutine_420(8);
+  v110 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6d4c8 = (__int64)v110;
   *v110 = 160;
   NgxData_2b6d4d8 = (__int64)(v110 + 1);
@@ -4030,7 +4030,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d4f0 = 0;
   NgxData_2b6d4f8 = 0;
   NgxData_2b6d4e4 = 744320255;
-  v111 = (char**)NgxRoutine_420(8);
+  v111 = (char**)NgxStub_420(8);
   NgxData_2b6d4e8 = (__int64)v111;
   NgxData_2b6d508 = 0;
   NgxData_2b6d510 = 0;
@@ -4039,7 +4039,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d4f8 = (__int64)(v111 + 1);
   NgxData_2b6d4f0 = (__int64)(v111 + 1);
   NgxData_2b6d500 = (__int64)"swin_dec_5_block_mlp_block_fn_fn_net_0_weight";
-  v112 = (_QWORD*)NgxRoutine_420(16);
+  v112 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6d508 = (__int64)v112;
   NgxData_2b6d520 = 1;
   NgxData_2b6d528 = 0;
@@ -4050,7 +4050,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   *v112 = 640;
   v112[1] = 160;
   NgxData_2b6d524 = 1650395346;
-  v113 = (char**)NgxRoutine_420(8);
+  v113 = (char**)NgxStub_420(8);
   NgxData_2b6d528 = (__int64)v113;
   NgxData_2b6d548 = 0;
   NgxData_2b6d550 = 0;
@@ -4059,7 +4059,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d538 = (__int64)(v113 + 1);
   NgxData_2b6d530 = (__int64)(v113 + 1);
   NgxData_2b6d540 = (__int64)"swin_dec_5_block_mlp_block_fn_fn_net_0_bias";
-  v114 = (_QWORD*)NgxRoutine_420(8);
+  v114 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6d548 = (__int64)v114;
   *v114 = 640;
   NgxData_2b6d558 = (__int64)(v114 + 1);
@@ -4069,7 +4069,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d570 = 0;
   NgxData_2b6d578 = 0;
   NgxData_2b6d564 = 1346084683;
-  v115 = (char**)NgxRoutine_420(8);
+  v115 = (char**)NgxStub_420(8);
   NgxData_2b6d568 = (__int64)v115;
   NgxData_2b6d588 = 0;
   NgxData_2b6d590 = 0;
@@ -4078,7 +4078,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d578 = (__int64)(v115 + 1);
   NgxData_2b6d570 = (__int64)(v115 + 1);
   NgxData_2b6d580 = (__int64)"swin_dec_5_block_mlp_block_fn_fn_net_2_weight";
-  v116 = (_QWORD*)NgxRoutine_420(16);
+  v116 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6d588 = (__int64)v116;
   *v116 = 160;
   v116[1] = 640;
@@ -4089,7 +4089,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d598 = (__int64)(v116 + 2);
   NgxData_2b6d590 = (__int64)(v116 + 2);
   NgxData_2b6d5a4 = -1343105295;
-  v117 = (char**)NgxRoutine_420(8);
+  v117 = (char**)NgxStub_420(8);
   NgxData_2b6d5a8 = (__int64)v117;
   NgxData_2b6d5c8 = 0;
   NgxData_2b6d5d0 = 0;
@@ -4098,7 +4098,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d5b8 = (__int64)(v117 + 1);
   NgxData_2b6d5b0 = (__int64)(v117 + 1);
   NgxData_2b6d5c0 = (__int64)"swin_dec_5_block_mlp_block_fn_fn_net_2_bias";
-  v118 = (_QWORD*)NgxRoutine_420(8);
+  v118 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6d5c8 = (__int64)v118;
   *v118 = 160;
   NgxData_2b6d5d8 = (__int64)(v118 + 1);
@@ -4108,7 +4108,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d5f0 = 0;
   NgxData_2b6d5f8 = 0;
   NgxData_2b6d5e4 = -390950760;
-  v119 = (char**)NgxRoutine_420(8);
+  v119 = (char**)NgxStub_420(8);
   NgxData_2b6d5e8 = (__int64)v119;
   NgxData_2b6d608 = 0;
   NgxData_2b6d610 = 0;
@@ -4118,7 +4118,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d5f0 = (__int64)(v119 + 1);
   NgxData_2b6d600 =
       (__int64)"swin_dec_4_block_attention_block_fn_norm_norm_weight";
-  v120 = (_QWORD*)NgxRoutine_420(8);
+  v120 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6d608 = (__int64)v120;
   *v120 = 128;
   NgxData_2b6d618 = (__int64)(v120 + 1);
@@ -4128,7 +4128,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d630 = 0;
   NgxData_2b6d638 = 0;
   NgxData_2b6d624 = -1924637988;
-  v121 = (char**)NgxRoutine_420(8);
+  v121 = (char**)NgxStub_420(8);
   NgxData_2b6d628 = (__int64)v121;
   NgxData_2b6d648 = 0;
   NgxData_2b6d650 = 0;
@@ -4138,7 +4138,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d630 = (__int64)(v121 + 1);
   NgxData_2b6d640 =
       (__int64)"swin_dec_4_block_attention_block_fn_fn_pos_embedding";
-  v122 = (_QWORD*)NgxRoutine_420(32);
+  v122 = (_QWORD*)NgxStub_420(32);
   NgxData_2b6d648 = (__int64)v122;
   *v122 = 4;
   v122[1] = 1;
@@ -4151,7 +4151,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d658 = (__int64)(v122 + 4);
   NgxData_2b6d650 = (__int64)(v122 + 4);
   NgxData_2b6d664 = -2078611449;
-  v123 = (char**)NgxRoutine_420(8);
+  v123 = (char**)NgxStub_420(8);
   NgxData_2b6d668 = (__int64)v123;
   NgxData_2b6d688 = 0;
   NgxData_2b6d690 = 0;
@@ -4161,7 +4161,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d670 = (__int64)(v123 + 1);
   NgxData_2b6d680 =
       (__int64)"swin_dec_4_block_attention_block_fn_fn_to_qkv_weight";
-  v124 = (_QWORD*)NgxRoutine_420(16);
+  v124 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6d688 = (__int64)v124;
   NgxData_2b6d6a0 = 1;
   NgxData_2b6d6a8 = 0;
@@ -4172,7 +4172,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   *v124 = 384;
   v124[1] = 128;
   NgxData_2b6d6a4 = 6980677;
-  v125 = (char**)NgxRoutine_420(8);
+  v125 = (char**)NgxStub_420(8);
   NgxData_2b6d6a8 = (__int64)v125;
   NgxData_2b6d6c8 = 0;
   NgxData_2b6d6d0 = 0;
@@ -4182,7 +4182,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d6b0 = (__int64)(v125 + 1);
   NgxData_2b6d6c0 =
       (__int64)"swin_dec_4_block_attention_block_fn_fn_to_out_weight";
-  v126 = (_QWORD*)NgxRoutine_420(16);
+  v126 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6d6c8 = (__int64)v126;
   *v126 = 128;
   v126[1] = 128;
@@ -4193,7 +4193,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d6d8 = (__int64)(v126 + 2);
   NgxData_2b6d6d0 = (__int64)(v126 + 2);
   NgxData_2b6d6e4 = -336555010;
-  v127 = (char**)NgxRoutine_420(8);
+  v127 = (char**)NgxStub_420(8);
   NgxData_2b6d6e8 = (__int64)v127;
   NgxData_2b6d708 = 0;
   NgxData_2b6d710 = 0;
@@ -4203,7 +4203,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d6f0 = (__int64)(v127 + 1);
   NgxData_2b6d700 =
       (__int64)"swin_dec_4_block_attention_block_fn_fn_to_out_bias";
-  v128 = (_QWORD*)NgxRoutine_420(8);
+  v128 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6d708 = (__int64)v128;
   *v128 = 128;
   NgxData_2b6d718 = (__int64)(v128 + 1);
@@ -4213,7 +4213,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d730 = 0;
   NgxData_2b6d738 = 0;
   NgxData_2b6d724 = 1011381606;
-  v129 = (char**)NgxRoutine_420(8);
+  v129 = (char**)NgxStub_420(8);
   NgxData_2b6d728 = (__int64)v129;
   NgxData_2b6d748 = 0;
   NgxData_2b6d750 = 0;
@@ -4222,7 +4222,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d738 = (__int64)(v129 + 1);
   NgxData_2b6d730 = (__int64)(v129 + 1);
   NgxData_2b6d740 = (__int64)"swin_dec_4_block_mlp_block_fn_norm_norm_weight";
-  v130 = (_QWORD*)NgxRoutine_420(8);
+  v130 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6d748 = (__int64)v130;
   *v130 = 128;
   NgxData_2b6d758 = (__int64)(v130 + 1);
@@ -4232,7 +4232,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d770 = 0;
   NgxData_2b6d778 = 0;
   NgxData_2b6d764 = 2054838079;
-  v131 = (char**)NgxRoutine_420(8);
+  v131 = (char**)NgxStub_420(8);
   NgxData_2b6d768 = (__int64)v131;
   NgxData_2b6d788 = 0;
   NgxData_2b6d790 = 0;
@@ -4241,7 +4241,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d778 = (__int64)(v131 + 1);
   NgxData_2b6d770 = (__int64)(v131 + 1);
   NgxData_2b6d780 = (__int64)"swin_dec_4_block_mlp_block_fn_fn_net_0_weight";
-  v132 = (_QWORD*)NgxRoutine_420(16);
+  v132 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6d788 = (__int64)v132;
   NgxData_2b6d7a0 = 1;
   NgxData_2b6d7a8 = 0;
@@ -4252,7 +4252,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   *v132 = 512;
   v132[1] = 128;
   NgxData_2b6d7a4 = 619011874;
-  v133 = (char**)NgxRoutine_420(8);
+  v133 = (char**)NgxStub_420(8);
   NgxData_2b6d7a8 = (__int64)v133;
   NgxData_2b6d7c8 = 0;
   NgxData_2b6d7d0 = 0;
@@ -4261,7 +4261,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d7b8 = (__int64)(v133 + 1);
   NgxData_2b6d7b0 = (__int64)(v133 + 1);
   NgxData_2b6d7c0 = (__int64)"swin_dec_4_block_mlp_block_fn_fn_net_0_bias";
-  v134 = (_QWORD*)NgxRoutine_420(8);
+  v134 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6d7c8 = (__int64)v134;
   *v134 = 512;
   NgxData_2b6d7d8 = (__int64)(v134 + 1);
@@ -4271,7 +4271,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d7f0 = 0;
   NgxData_2b6d7f8 = 0;
   NgxData_2b6d7e4 = -945701310;
-  v135 = (char**)NgxRoutine_420(8);
+  v135 = (char**)NgxStub_420(8);
   NgxData_2b6d7e8 = (__int64)v135;
   NgxData_2b6d808 = 0;
   NgxData_2b6d810 = 0;
@@ -4280,7 +4280,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d7f8 = (__int64)(v135 + 1);
   NgxData_2b6d7f0 = (__int64)(v135 + 1);
   NgxData_2b6d800 = (__int64)"swin_dec_4_block_mlp_block_fn_fn_net_2_weight";
-  v136 = (_QWORD*)NgxRoutine_420(16);
+  v136 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6d808 = (__int64)v136;
   *v136 = 128;
   v136[1] = 512;
@@ -4291,7 +4291,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d818 = (__int64)(v136 + 2);
   NgxData_2b6d810 = (__int64)(v136 + 2);
   NgxData_2b6d824 = 675197850;
-  v137 = (char**)NgxRoutine_420(8);
+  v137 = (char**)NgxStub_420(8);
   NgxData_2b6d828 = (__int64)v137;
   NgxData_2b6d848 = 0;
   NgxData_2b6d850 = 0;
@@ -4300,7 +4300,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d838 = (__int64)(v137 + 1);
   NgxData_2b6d830 = (__int64)(v137 + 1);
   NgxData_2b6d840 = (__int64)"swin_dec_4_block_mlp_block_fn_fn_net_2_bias";
-  v138 = (_QWORD*)NgxRoutine_420(8);
+  v138 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6d848 = (__int64)v138;
   *v138 = 128;
   NgxData_2b6d858 = (__int64)(v138 + 1);
@@ -4310,7 +4310,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d870 = 0;
   NgxData_2b6d878 = 0;
   NgxData_2b6d864 = -595496634;
-  v139 = (char**)NgxRoutine_420(8);
+  v139 = (char**)NgxStub_420(8);
   NgxData_2b6d868 = (__int64)v139;
   NgxData_2b6d888 = 0;
   NgxData_2b6d890 = 0;
@@ -4320,7 +4320,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d870 = (__int64)(v139 + 1);
   NgxData_2b6d880 =
       (__int64)"swin_dec_3_block_attention_block_fn_norm_norm_weight";
-  v140 = (_QWORD*)NgxRoutine_420(8);
+  v140 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6d888 = (__int64)v140;
   *v140 = 96;
   NgxData_2b6d898 = (__int64)(v140 + 1);
@@ -4330,7 +4330,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d8b0 = 0;
   NgxData_2b6d8b8 = 0;
   NgxData_2b6d8a4 = 497042934;
-  v141 = (char**)NgxRoutine_420(8);
+  v141 = (char**)NgxStub_420(8);
   NgxData_2b6d8a8 = (__int64)v141;
   NgxData_2b6d8c8 = 0;
   NgxData_2b6d8d0 = 0;
@@ -4340,7 +4340,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d8b0 = (__int64)(v141 + 1);
   NgxData_2b6d8c0 =
       (__int64)"swin_dec_3_block_attention_block_fn_fn_pos_embedding";
-  v142 = (_QWORD*)NgxRoutine_420(32);
+  v142 = (_QWORD*)NgxStub_420(32);
   NgxData_2b6d8c8 = (__int64)v142;
   *v142 = 4;
   v142[1] = 1;
@@ -4353,7 +4353,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d8d8 = (__int64)(v142 + 4);
   NgxData_2b6d8d0 = (__int64)(v142 + 4);
   NgxData_2b6d8e4 = -168941008;
-  v143 = (char**)NgxRoutine_420(8);
+  v143 = (char**)NgxStub_420(8);
   NgxData_2b6d8e8 = (__int64)v143;
   NgxData_2b6d908 = 0;
   NgxData_2b6d910 = 0;
@@ -4363,7 +4363,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d8f0 = (__int64)(v143 + 1);
   NgxData_2b6d900 =
       (__int64)"swin_dec_3_block_attention_block_fn_fn_to_qkv_weight";
-  v144 = (_QWORD*)NgxRoutine_420(16);
+  v144 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6d908 = (__int64)v144;
   NgxData_2b6d920 = 1;
   NgxData_2b6d928 = 0;
@@ -4374,7 +4374,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   *v144 = 384;
   v144[1] = 96;
   NgxData_2b6d924 = 342199334;
-  v145 = (char**)NgxRoutine_420(8);
+  v145 = (char**)NgxStub_420(8);
   NgxData_2b6d928 = (__int64)v145;
   NgxData_2b6d948 = 0;
   NgxData_2b6d950 = 0;
@@ -4384,7 +4384,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d930 = (__int64)(v145 + 1);
   NgxData_2b6d940 =
       (__int64)"swin_dec_3_block_attention_block_fn_fn_to_out_weight";
-  v146 = (_QWORD*)NgxRoutine_420(16);
+  v146 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6d948 = (__int64)v146;
   *v146 = 96;
   v146[1] = 128;
@@ -4395,7 +4395,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d958 = (__int64)(v146 + 2);
   NgxData_2b6d950 = (__int64)(v146 + 2);
   NgxData_2b6d964 = -614641104;
-  v147 = (char**)NgxRoutine_420(8);
+  v147 = (char**)NgxStub_420(8);
   NgxData_2b6d968 = (__int64)v147;
   NgxData_2b6d988 = 0;
   NgxData_2b6d990 = 0;
@@ -4405,7 +4405,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d970 = (__int64)(v147 + 1);
   NgxData_2b6d980 =
       (__int64)"swin_dec_3_block_attention_block_fn_fn_to_out_bias";
-  v148 = (_QWORD*)NgxRoutine_420(8);
+  v148 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6d988 = (__int64)v148;
   *v148 = 96;
   NgxData_2b6d998 = (__int64)(v148 + 1);
@@ -4415,7 +4415,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d9b0 = 0;
   NgxData_2b6d9b8 = 0;
   NgxData_2b6d9a4 = -503360302;
-  v149 = (char**)NgxRoutine_420(8);
+  v149 = (char**)NgxStub_420(8);
   NgxData_2b6d9a8 = (__int64)v149;
   NgxData_2b6d9c8 = 0;
   NgxData_2b6d9d0 = 0;
@@ -4424,7 +4424,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d9b8 = (__int64)(v149 + 1);
   NgxData_2b6d9b0 = (__int64)(v149 + 1);
   NgxData_2b6d9c0 = (__int64)"swin_dec_3_block_mlp_block_fn_norm_norm_weight";
-  v150 = (_QWORD*)NgxRoutine_420(8);
+  v150 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6d9c8 = (__int64)v150;
   *v150 = 96;
   NgxData_2b6d9d8 = (__int64)(v150 + 1);
@@ -4434,7 +4434,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d9f0 = 0;
   NgxData_2b6d9f8 = 0;
   NgxData_2b6d9e4 = -204717421;
-  v151 = (char**)NgxRoutine_420(8);
+  v151 = (char**)NgxStub_420(8);
   NgxData_2b6d9e8 = (__int64)v151;
   NgxData_2b6da08 = 0;
   NgxData_2b6da10 = 0;
@@ -4443,7 +4443,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6d9f8 = (__int64)(v151 + 1);
   NgxData_2b6d9f0 = (__int64)(v151 + 1);
   NgxData_2b6da00 = (__int64)"swin_dec_3_block_mlp_block_fn_fn_net_0_weight";
-  v152 = (_QWORD*)NgxRoutine_420(16);
+  v152 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6da08 = (__int64)v152;
   *v152 = 384;
   v152[1] = 96;
@@ -4454,7 +4454,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6da18 = (__int64)(v152 + 2);
   NgxData_2b6da10 = (__int64)(v152 + 2);
   NgxData_2b6da24 = 849546727;
-  v153 = (char**)NgxRoutine_420(8);
+  v153 = (char**)NgxStub_420(8);
   NgxData_2b6da28 = (__int64)v153;
   NgxData_2b6da48 = 0;
   NgxData_2b6da50 = 0;
@@ -4463,7 +4463,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6da38 = (__int64)(v153 + 1);
   NgxData_2b6da30 = (__int64)(v153 + 1);
   NgxData_2b6da40 = (__int64)"swin_dec_3_block_mlp_block_fn_fn_net_0_bias";
-  v154 = (_QWORD*)NgxRoutine_420(8);
+  v154 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6da48 = (__int64)v154;
   *v154 = 384;
   NgxData_2b6da58 = (__int64)(v154 + 1);
@@ -4473,7 +4473,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6da70 = 0;
   NgxData_2b6da78 = 0;
   NgxData_2b6da64 = -2079408997;
-  v155 = (char**)NgxRoutine_420(8);
+  v155 = (char**)NgxStub_420(8);
   NgxData_2b6da68 = (__int64)v155;
   NgxData_2b6da88 = 0;
   NgxData_2b6da90 = 0;
@@ -4482,7 +4482,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6da78 = (__int64)(v155 + 1);
   NgxData_2b6da70 = (__int64)(v155 + 1);
   NgxData_2b6da80 = (__int64)"swin_dec_3_block_mlp_block_fn_fn_net_2_weight";
-  v156 = (_QWORD*)NgxRoutine_420(16);
+  v156 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6da88 = (__int64)v156;
   *v156 = 96;
   v156[1] = 384;
@@ -4493,7 +4493,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6da98 = (__int64)(v156 + 2);
   NgxData_2b6da90 = (__int64)(v156 + 2);
   NgxData_2b6daa4 = -698385224;
-  v157 = (char**)NgxRoutine_420(8);
+  v157 = (char**)NgxStub_420(8);
   NgxData_2b6daa8 = (__int64)v157;
   NgxData_2b6dac8 = 0;
   NgxData_2b6dad0 = 0;
@@ -4502,7 +4502,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6dab8 = (__int64)(v157 + 1);
   NgxData_2b6dab0 = (__int64)(v157 + 1);
   NgxData_2b6dac0 = (__int64)"swin_dec_3_block_mlp_block_fn_fn_net_2_bias";
-  v158 = (_QWORD*)NgxRoutine_420(8);
+  v158 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6dac8 = (__int64)v158;
   *v158 = 96;
   NgxData_2b6dad8 = (__int64)(v158 + 1);
@@ -4512,7 +4512,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6daf0 = 0;
   NgxData_2b6daf8 = 0;
   NgxData_2b6dae4 = -887202409;
-  v159 = (char**)NgxRoutine_420(8);
+  v159 = (char**)NgxStub_420(8);
   NgxData_2b6dae8 = (__int64)v159;
   NgxData_2b6db08 = 0;
   NgxData_2b6db10 = 0;
@@ -4522,7 +4522,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6daf0 = (__int64)(v159 + 1);
   NgxData_2b6db00 =
       (__int64)"swin_dec_2_block_attention_block_fn_norm_norm_weight";
-  v160 = (_QWORD*)NgxRoutine_420(8);
+  v160 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6db08 = (__int64)v160;
   *v160 = 64;
   NgxData_2b6db18 = (__int64)(v160 + 1);
@@ -4532,7 +4532,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6db30 = 0;
   NgxData_2b6db38 = 0;
   NgxData_2b6db24 = 541469555;
-  v161 = (char**)NgxRoutine_420(8);
+  v161 = (char**)NgxStub_420(8);
   NgxData_2b6db28 = (__int64)v161;
   NgxData_2b6db48 = 0;
   NgxData_2b6db50 = 0;
@@ -4542,7 +4542,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6db30 = (__int64)(v161 + 1);
   NgxData_2b6db40 =
       (__int64)"swin_dec_2_block_attention_block_fn_fn_pos_embedding";
-  v162 = (_QWORD*)NgxRoutine_420(32);
+  v162 = (_QWORD*)NgxStub_420(32);
   NgxData_2b6db48 = (__int64)v162;
   v162[2] = 19;
   v162[3] = 19;
@@ -4555,7 +4555,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   *v162 = 2;
   v162[1] = 1;
   NgxData_2b6db64 = -20083752;
-  v163 = (char**)NgxRoutine_420(8);
+  v163 = (char**)NgxStub_420(8);
   NgxData_2b6db68 = (__int64)v163;
   NgxData_2b6db88 = 0;
   NgxData_2b6db90 = 0;
@@ -4565,7 +4565,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6db70 = (__int64)(v163 + 1);
   NgxData_2b6db80 =
       (__int64)"swin_dec_2_block_attention_block_fn_fn_to_qkv_weight";
-  v164 = (_QWORD*)NgxRoutine_420(16);
+  v164 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6db88 = (__int64)v164;
   NgxData_2b6dba0 = 1;
   NgxData_2b6dba8 = 0;
@@ -4576,7 +4576,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   *v164 = 192;
   v164[1] = 64;
   NgxData_2b6dba4 = -1768551799;
-  v165 = (char**)NgxRoutine_420(8);
+  v165 = (char**)NgxStub_420(8);
   NgxData_2b6dba8 = (__int64)v165;
   NgxData_2b6dbc8 = 0;
   NgxData_2b6dbd0 = 0;
@@ -4586,7 +4586,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6dbb0 = (__int64)(v165 + 1);
   NgxData_2b6dbc0 =
       (__int64)"swin_dec_2_block_attention_block_fn_fn_to_out_weight";
-  v166 = (_QWORD*)NgxRoutine_420(16);
+  v166 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6dbc8 = (__int64)v166;
   *v166 = 64;
   v166[1] = 64;
@@ -4597,7 +4597,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6dbd8 = (__int64)(v166 + 2);
   NgxData_2b6dbd0 = (__int64)(v166 + 2);
   NgxData_2b6dbe4 = 285912002;
-  v167 = (char**)NgxRoutine_420(8);
+  v167 = (char**)NgxStub_420(8);
   NgxData_2b6dbe8 = (__int64)v167;
   NgxData_2b6dc08 = 0;
   NgxData_2b6dc10 = 0;
@@ -4607,7 +4607,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6dbf0 = (__int64)(v167 + 1);
   NgxData_2b6dc00 =
       (__int64)"swin_dec_2_block_attention_block_fn_fn_to_out_bias";
-  v168 = (_QWORD*)NgxRoutine_420(8);
+  v168 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6dc08 = (__int64)v168;
   *v168 = 64;
   NgxData_2b6dc18 = (__int64)(v168 + 1);
@@ -4617,7 +4617,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6dc30 = 0;
   NgxData_2b6dc38 = 0;
   NgxData_2b6dc24 = -861520685;
-  v169 = (char**)NgxRoutine_420(8);
+  v169 = (char**)NgxStub_420(8);
   NgxData_2b6dc28 = (__int64)v169;
   NgxData_2b6dc48 = 0;
   NgxData_2b6dc50 = 0;
@@ -4626,7 +4626,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6dc38 = (__int64)(v169 + 1);
   NgxData_2b6dc30 = (__int64)(v169 + 1);
   NgxData_2b6dc40 = (__int64)"swin_dec_2_block_mlp_block_fn_norm_norm_weight";
-  v170 = (_QWORD*)NgxRoutine_420(8);
+  v170 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6dc48 = (__int64)v170;
   *v170 = 64;
   NgxData_2b6dc58 = (__int64)(v170 + 1);
@@ -4636,7 +4636,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6dc70 = 0;
   NgxData_2b6dc78 = 0;
   NgxData_2b6dc64 = 196291216;
-  v171 = (char**)NgxRoutine_420(8);
+  v171 = (char**)NgxStub_420(8);
   NgxData_2b6dc68 = (__int64)v171;
   NgxData_2b6dc88 = 0;
   NgxData_2b6dc90 = 0;
@@ -4645,7 +4645,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6dc78 = (__int64)(v171 + 1);
   NgxData_2b6dc70 = (__int64)(v171 + 1);
   NgxData_2b6dc80 = (__int64)"swin_dec_2_block_mlp_block_fn_fn_net_0_weight";
-  v172 = (_QWORD*)NgxRoutine_420(16);
+  v172 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6dc88 = (__int64)v172;
   *v172 = 256;
   v172[1] = 64;
@@ -4656,7 +4656,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6dc98 = (__int64)(v172 + 2);
   NgxData_2b6dc90 = (__int64)(v172 + 2);
   NgxData_2b6dca4 = 515181093;
-  v173 = (char**)NgxRoutine_420(8);
+  v173 = (char**)NgxStub_420(8);
   NgxData_2b6dca8 = (__int64)v173;
   NgxData_2b6dcc8 = 0;
   NgxData_2b6dcd0 = 0;
@@ -4665,7 +4665,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6dcb8 = (__int64)(v173 + 1);
   NgxData_2b6dcb0 = (__int64)(v173 + 1);
   NgxData_2b6dcc0 = (__int64)"swin_dec_2_block_mlp_block_fn_fn_net_0_bias";
-  v174 = (_QWORD*)NgxRoutine_420(8);
+  v174 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6dcc8 = (__int64)v174;
   *v174 = 256;
   NgxData_2b6dcd8 = (__int64)(v174 + 1);
@@ -4675,7 +4675,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6dcf0 = 0;
   NgxData_2b6dcf8 = 0;
   NgxData_2b6dce4 = 648685201;
-  v175 = (char**)NgxRoutine_420(8);
+  v175 = (char**)NgxStub_420(8);
   NgxData_2b6dce8 = (__int64)v175;
   NgxData_2b6dd08 = 0;
   NgxData_2b6dd10 = 0;
@@ -4684,7 +4684,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6dcf8 = (__int64)(v175 + 1);
   NgxData_2b6dcf0 = (__int64)(v175 + 1);
   NgxData_2b6dd00 = (__int64)"swin_dec_2_block_mlp_block_fn_fn_net_2_weight";
-  v176 = (_QWORD*)NgxRoutine_420(16);
+  v176 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6dd08 = (__int64)v176;
   *v176 = 64;
   v176[1] = 256;
@@ -4695,7 +4695,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6dd18 = (__int64)(v176 + 2);
   NgxData_2b6dd10 = (__int64)(v176 + 2);
   NgxData_2b6dd24 = 1682597480;
-  v177 = (char**)NgxRoutine_420(8);
+  v177 = (char**)NgxStub_420(8);
   NgxData_2b6dd28 = (__int64)v177;
   NgxData_2b6dd48 = 0;
   NgxData_2b6dd50 = 0;
@@ -4704,7 +4704,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6dd38 = (__int64)(v177 + 1);
   NgxData_2b6dd30 = (__int64)(v177 + 1);
   NgxData_2b6dd40 = (__int64)"swin_dec_2_block_mlp_block_fn_fn_net_2_bias";
-  v178 = (_QWORD*)NgxRoutine_420(8);
+  v178 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6dd48 = (__int64)v178;
   *v178 = 64;
   NgxData_2b6dd58 = (__int64)(v178 + 1);
@@ -4714,7 +4714,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6dd70 = 0;
   NgxData_2b6dd78 = 0;
   NgxData_2b6dd64 = -1641595816;
-  v179 = (char**)NgxRoutine_420(8);
+  v179 = (char**)NgxStub_420(8);
   NgxData_2b6dd68 = (__int64)v179;
   NgxData_2b6dd88 = 0;
   NgxData_2b6dd90 = 0;
@@ -4724,7 +4724,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6dd70 = (__int64)(v179 + 1);
   NgxData_2b6dd80 =
       (__int64)"swin_dec_1_block_attention_block_fn_norm_norm_weight";
-  v180 = (_QWORD*)NgxRoutine_420(8);
+  v180 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6dd88 = (__int64)v180;
   *v180 = 64;
   NgxData_2b6dd98 = (__int64)(v180 + 1);
@@ -4734,7 +4734,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6ddb0 = 0;
   NgxData_2b6ddb8 = 0;
   NgxData_2b6dda4 = -774295885;
-  v181 = (char**)NgxRoutine_420(8);
+  v181 = (char**)NgxStub_420(8);
   NgxData_2b6dda8 = (__int64)v181;
   NgxData_2b6ddc8 = 0;
   NgxData_2b6ddd0 = 0;
@@ -4744,7 +4744,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6ddb0 = (__int64)(v181 + 1);
   NgxData_2b6ddc0 =
       (__int64)"swin_dec_1_block_attention_block_fn_fn_pos_embedding";
-  v182 = (_QWORD*)NgxRoutine_420(32);
+  v182 = (_QWORD*)NgxStub_420(32);
   NgxData_2b6ddc8 = (__int64)v182;
   *v182 = 2;
   v182[1] = 1;
@@ -4757,7 +4757,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6ddd8 = (__int64)(v182 + 4);
   NgxData_2b6ddd0 = (__int64)(v182 + 4);
   NgxData_2b6dde4 = -1944545347;
-  v183 = (char**)NgxRoutine_420(8);
+  v183 = (char**)NgxStub_420(8);
   NgxData_2b6dde8 = (__int64)v183;
   NgxData_2b6de08 = 0;
   NgxData_2b6de10 = 0;
@@ -4767,7 +4767,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6ddf0 = (__int64)(v183 + 1);
   NgxData_2b6de00 =
       (__int64)"swin_dec_1_block_attention_block_fn_fn_to_qkv_weight";
-  v184 = (_QWORD*)NgxRoutine_420(16);
+  v184 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6de08 = (__int64)v184;
   *v184 = 192;
   v184[1] = 64;
@@ -4778,7 +4778,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6de18 = (__int64)(v184 + 2);
   NgxData_2b6de10 = (__int64)(v184 + 2);
   NgxData_2b6de24 = 189539972;
-  v185 = (char**)NgxRoutine_420(8);
+  v185 = (char**)NgxStub_420(8);
   NgxData_2b6de28 = (__int64)v185;
   NgxData_2b6de48 = 0;
   NgxData_2b6de50 = 0;
@@ -4788,7 +4788,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6de30 = (__int64)(v185 + 1);
   NgxData_2b6de40 =
       (__int64)"swin_dec_1_block_attention_block_fn_fn_to_out_weight";
-  v186 = (_QWORD*)NgxRoutine_420(16);
+  v186 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6de48 = (__int64)v186;
   *v186 = 64;
   v186[1] = 64;
@@ -4799,7 +4799,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6de58 = (__int64)(v186 + 2);
   NgxData_2b6de50 = (__int64)(v186 + 2);
   NgxData_2b6de64 = -1489249802;
-  v187 = (char**)NgxRoutine_420(8);
+  v187 = (char**)NgxStub_420(8);
   NgxData_2b6de68 = (__int64)v187;
   NgxData_2b6de88 = 0;
   NgxData_2b6de90 = 0;
@@ -4809,7 +4809,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6de70 = (__int64)(v187 + 1);
   NgxData_2b6de80 =
       (__int64)"swin_dec_1_block_attention_block_fn_fn_to_out_bias";
-  v188 = (_QWORD*)NgxRoutine_420(8);
+  v188 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6de88 = (__int64)v188;
   *v188 = 64;
   NgxData_2b6de98 = (__int64)(v188 + 1);
@@ -4819,7 +4819,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6deb0 = 0;
   NgxData_2b6deb8 = 0;
   NgxData_2b6dea4 = 260783121;
-  v189 = (char**)NgxRoutine_420(8);
+  v189 = (char**)NgxStub_420(8);
   NgxData_2b6dea8 = (__int64)v189;
   NgxData_2b6dec8 = 0;
   NgxData_2b6ded0 = 0;
@@ -4828,7 +4828,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6deb8 = (__int64)(v189 + 1);
   NgxData_2b6deb0 = (__int64)(v189 + 1);
   NgxData_2b6dec0 = (__int64)"swin_dec_1_block_mlp_block_fn_norm_norm_weight";
-  v190 = (_QWORD*)NgxRoutine_420(8);
+  v190 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6dec8 = (__int64)v190;
   *v190 = 64;
   NgxData_2b6ded8 = (__int64)(v190 + 1);
@@ -4838,7 +4838,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6def0 = 0;
   NgxData_2b6def8 = 0;
   NgxData_2b6dee4 = 1533225951;
-  v191 = (char**)NgxRoutine_420(8);
+  v191 = (char**)NgxStub_420(8);
   NgxData_2b6dee8 = (__int64)v191;
   NgxData_2b6df08 = 0;
   NgxData_2b6df10 = 0;
@@ -4847,7 +4847,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6def8 = (__int64)(v191 + 1);
   NgxData_2b6def0 = (__int64)(v191 + 1);
   NgxData_2b6df00 = (__int64)"swin_dec_1_block_mlp_block_fn_fn_net_0_weight";
-  v192 = (_QWORD*)NgxRoutine_420(16);
+  v192 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6df08 = (__int64)v192;
   *v192 = 256;
   v192[1] = 64;
@@ -4858,7 +4858,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6df18 = (__int64)(v192 + 2);
   NgxData_2b6df10 = (__int64)(v192 + 2);
   NgxData_2b6df24 = -570856491;
-  v193 = (char**)NgxRoutine_420(8);
+  v193 = (char**)NgxStub_420(8);
   NgxData_2b6df28 = (__int64)v193;
   NgxData_2b6df48 = 0;
   NgxData_2b6df50 = 0;
@@ -4867,7 +4867,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6df38 = (__int64)(v193 + 1);
   NgxData_2b6df30 = (__int64)(v193 + 1);
   NgxData_2b6df40 = (__int64)"swin_dec_1_block_mlp_block_fn_fn_net_0_bias";
-  v194 = (_QWORD*)NgxRoutine_420(8);
+  v194 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6df48 = (__int64)v194;
   *v194 = 256;
   NgxData_2b6df58 = (__int64)(v194 + 1);
@@ -4877,7 +4877,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6df70 = 0;
   NgxData_2b6df78 = 0;
   NgxData_2b6df64 = 1787897113;
-  v195 = (char**)NgxRoutine_420(8);
+  v195 = (char**)NgxStub_420(8);
   NgxData_2b6df68 = (__int64)v195;
   NgxData_2b6df88 = 0;
   NgxData_2b6df90 = 0;
@@ -4886,7 +4886,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6df78 = (__int64)(v195 + 1);
   NgxData_2b6df70 = (__int64)(v195 + 1);
   NgxData_2b6df80 = (__int64)"swin_dec_1_block_mlp_block_fn_fn_net_2_weight";
-  v196 = (_QWORD*)NgxRoutine_420(16);
+  v196 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6df88 = (__int64)v196;
   *v196 = 64;
   v196[1] = 256;
@@ -4897,7 +4897,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6df98 = (__int64)(v196 + 2);
   NgxData_2b6df90 = (__int64)(v196 + 2);
   NgxData_2b6dfa4 = -376805788;
-  v197 = (char**)NgxRoutine_420(8);
+  v197 = (char**)NgxStub_420(8);
   NgxData_2b6dfa8 = (__int64)v197;
   NgxData_2b6dfc8 = 0;
   NgxData_2b6dfd0 = 0;
@@ -4906,7 +4906,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6dfb8 = (__int64)(v197 + 1);
   NgxData_2b6dfb0 = (__int64)(v197 + 1);
   NgxData_2b6dfc0 = (__int64)"swin_dec_1_block_mlp_block_fn_fn_net_2_bias";
-  v198 = (_QWORD*)NgxRoutine_420(8);
+  v198 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6dfc8 = (__int64)v198;
   *v198 = 64;
   NgxData_2b6dfd8 = (__int64)(v198 + 1);
@@ -4916,7 +4916,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6dff0 = 0;
   NgxData_2b6dff8 = 0;
   NgxData_2b6dfe4 = -1190708217;
-  v199 = (char**)NgxRoutine_420(8);
+  v199 = (char**)NgxStub_420(8);
   NgxData_2b6dfe8 = (__int64)v199;
   NgxData_2b6e008 = 0;
   NgxData_2b6e010 = 0;
@@ -4926,7 +4926,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6dff0 = (__int64)(v199 + 1);
   NgxData_2b6e000 =
       (__int64)"swin_dec_0_block_attention_block_fn_norm_norm_weight";
-  v200 = (_QWORD*)NgxRoutine_420(8);
+  v200 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6e008 = (__int64)v200;
   NgxData_2b6e020 = 1;
   *v200 = 32;
@@ -4936,7 +4936,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e018 = (__int64)(v200 + 1);
   NgxData_2b6e010 = (__int64)(v200 + 1);
   NgxData_2b6e024 = -1101850772;
-  v201 = (char**)NgxRoutine_420(8);
+  v201 = (char**)NgxStub_420(8);
   NgxData_2b6e028 = (__int64)v201;
   NgxData_2b6e048 = 0;
   NgxData_2b6e050 = 0;
@@ -4946,7 +4946,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e030 = (__int64)(v201 + 1);
   NgxData_2b6e040 =
       (__int64)"swin_dec_0_block_attention_block_fn_fn_pos_embedding";
-  v202 = (_QWORD*)NgxRoutine_420(32);
+  v202 = (_QWORD*)NgxStub_420(32);
   NgxData_2b6e048 = (__int64)v202;
   *v202 = 2;
   v202[1] = 1;
@@ -4959,7 +4959,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e058 = (__int64)(v202 + 4);
   NgxData_2b6e050 = (__int64)(v202 + 4);
   NgxData_2b6e064 = -1630830514;
-  v203 = (char**)NgxRoutine_420(8);
+  v203 = (char**)NgxStub_420(8);
   NgxData_2b6e068 = (__int64)v203;
   NgxData_2b6e088 = 0;
   NgxData_2b6e090 = 0;
@@ -4969,7 +4969,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e070 = (__int64)(v203 + 1);
   NgxData_2b6e080 =
       (__int64)"swin_dec_0_block_attention_block_fn_fn_to_qkv_weight";
-  v204 = (_QWORD*)NgxRoutine_420(16);
+  v204 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6e088 = (__int64)v204;
   *v204 = 192;
   v204[1] = 32;
@@ -4980,7 +4980,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e098 = (__int64)(v204 + 2);
   NgxData_2b6e090 = (__int64)(v204 + 2);
   NgxData_2b6e0a4 = 716747864;
-  v205 = (char**)NgxRoutine_420(8);
+  v205 = (char**)NgxStub_420(8);
   NgxData_2b6e0a8 = (__int64)v205;
   NgxData_2b6e0c8 = 0;
   NgxData_2b6e0d0 = 0;
@@ -4990,7 +4990,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e0b0 = (__int64)(v205 + 1);
   NgxData_2b6e0c0 =
       (__int64)"swin_dec_0_block_attention_block_fn_fn_to_out_weight";
-  v206 = (_QWORD*)NgxRoutine_420(16);
+  v206 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6e0c8 = (__int64)v206;
   *v206 = 32;
   v206[1] = 64;
@@ -5001,7 +5001,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e0d8 = (__int64)(v206 + 2);
   NgxData_2b6e0d0 = (__int64)(v206 + 2);
   NgxData_2b6e0e4 = 459498923;
-  v207 = (char**)NgxRoutine_420(8);
+  v207 = (char**)NgxStub_420(8);
   NgxData_2b6e0e8 = (__int64)v207;
   NgxData_2b6e108 = 0;
   NgxData_2b6e110 = 0;
@@ -5011,7 +5011,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e0f0 = (__int64)(v207 + 1);
   NgxData_2b6e100 =
       (__int64)"swin_dec_0_block_attention_block_fn_fn_to_out_bias";
-  v208 = (_QWORD*)NgxRoutine_420(8);
+  v208 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6e108 = (__int64)v208;
   *v208 = 32;
   NgxData_2b6e118 = (__int64)(v208 + 1);
@@ -5021,7 +5021,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e130 = 0;
   NgxData_2b6e138 = 0;
   NgxData_2b6e124 = -1236001262;
-  v209 = (char**)NgxRoutine_420(8);
+  v209 = (char**)NgxStub_420(8);
   NgxData_2b6e128 = (__int64)v209;
   NgxData_2b6e148 = 0;
   NgxData_2b6e150 = 0;
@@ -5030,7 +5030,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e138 = (__int64)(v209 + 1);
   NgxData_2b6e130 = (__int64)(v209 + 1);
   NgxData_2b6e140 = (__int64)"swin_dec_0_block_mlp_block_fn_norm_norm_weight";
-  v210 = (_QWORD*)NgxRoutine_420(8);
+  v210 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6e148 = (__int64)v210;
   *v210 = 32;
   NgxData_2b6e158 = (__int64)(v210 + 1);
@@ -5040,7 +5040,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e170 = 0;
   NgxData_2b6e178 = 0;
   NgxData_2b6e164 = -1967451221;
-  v211 = (char**)NgxRoutine_420(8);
+  v211 = (char**)NgxStub_420(8);
   NgxData_2b6e168 = (__int64)v211;
   NgxData_2b6e188 = 0;
   NgxData_2b6e190 = 0;
@@ -5049,7 +5049,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e178 = (__int64)(v211 + 1);
   NgxData_2b6e170 = (__int64)(v211 + 1);
   NgxData_2b6e180 = (__int64)"swin_dec_0_block_mlp_block_fn_fn_net_0_weight";
-  v212 = (_QWORD*)NgxRoutine_420(16);
+  v212 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6e188 = (__int64)v212;
   *v212 = 128;
   v212[1] = 32;
@@ -5060,7 +5060,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e198 = (__int64)(v212 + 2);
   NgxData_2b6e190 = (__int64)(v212 + 2);
   NgxData_2b6e1a4 = -1664355712;
-  v213 = (char**)NgxRoutine_420(8);
+  v213 = (char**)NgxStub_420(8);
   NgxData_2b6e1a8 = (__int64)v213;
   NgxData_2b6e1c8 = 0;
   NgxData_2b6e1d0 = 0;
@@ -5069,7 +5069,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e1b8 = (__int64)(v213 + 1);
   NgxData_2b6e1b0 = (__int64)(v213 + 1);
   NgxData_2b6e1c0 = (__int64)"swin_dec_0_block_mlp_block_fn_fn_net_0_bias";
-  v214 = (_QWORD*)NgxRoutine_420(8);
+  v214 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6e1c8 = (__int64)v214;
   *v214 = 128;
   NgxData_2b6e1d8 = (__int64)(v214 + 1);
@@ -5079,7 +5079,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e1f0 = 0;
   NgxData_2b6e1f8 = 0;
   NgxData_2b6e1e4 = 2103086018;
-  v215 = (char**)NgxRoutine_420(8);
+  v215 = (char**)NgxStub_420(8);
   NgxData_2b6e1e8 = (__int64)v215;
   NgxData_2b6e208 = 0;
   NgxData_2b6e210 = 0;
@@ -5088,7 +5088,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e1f8 = (__int64)(v215 + 1);
   NgxData_2b6e1f0 = (__int64)(v215 + 1);
   NgxData_2b6e200 = (__int64)"swin_dec_0_block_mlp_block_fn_fn_net_2_weight";
-  v216 = (_QWORD*)NgxRoutine_420(16);
+  v216 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6e208 = (__int64)v216;
   *v216 = 32;
   v216[1] = 128;
@@ -5099,7 +5099,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e218 = (__int64)(v216 + 2);
   NgxData_2b6e210 = (__int64)(v216 + 2);
   NgxData_2b6e224 = 733133704;
-  v217 = (char**)NgxRoutine_420(8);
+  v217 = (char**)NgxStub_420(8);
   NgxData_2b6e228 = (__int64)v217;
   NgxData_2b6e248 = 0;
   NgxData_2b6e250 = 0;
@@ -5108,7 +5108,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e238 = (__int64)(v217 + 1);
   NgxData_2b6e230 = (__int64)(v217 + 1);
   NgxData_2b6e240 = (__int64)"swin_dec_0_block_mlp_block_fn_fn_net_2_bias";
-  v218 = (_QWORD*)NgxRoutine_420(8);
+  v218 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6e248 = (__int64)v218;
   *v218 = 32;
   NgxData_2b6e258 = (__int64)(v218 + 1);
@@ -5118,7 +5118,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e270 = 0;
   NgxData_2b6e278 = 0;
   NgxData_2b6e264 = -1371726246;
-  v219 = (char**)NgxRoutine_420(8);
+  v219 = (char**)NgxStub_420(8);
   NgxData_2b6e268 = (__int64)v219;
   NgxData_2b6e288 = 0;
   NgxData_2b6e290 = 0;
@@ -5127,7 +5127,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e278 = (__int64)(v219 + 1);
   NgxData_2b6e270 = (__int64)(v219 + 1);
   NgxData_2b6e280 = (__int64)"pool_0_1_linear_weight";
-  v220 = (_QWORD*)NgxRoutine_420(32);
+  v220 = (_QWORD*)NgxStub_420(32);
   NgxData_2b6e288 = (__int64)v220;
   *v220 = 64;
   v220[1] = 128;
@@ -5140,7 +5140,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e298 = (__int64)(v220 + 4);
   NgxData_2b6e290 = (__int64)(v220 + 4);
   NgxData_2b6e2a4 = -197261990;
-  v221 = (char**)NgxRoutine_420(8);
+  v221 = (char**)NgxStub_420(8);
   NgxData_2b6e2a8 = (__int64)v221;
   NgxData_2b6e2c8 = 0;
   NgxData_2b6e2d0 = 0;
@@ -5149,7 +5149,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e2b8 = (__int64)(v221 + 1);
   NgxData_2b6e2b0 = (__int64)(v221 + 1);
   NgxData_2b6e2c0 = (__int64)"pool_0_1_linear_bias";
-  v222 = (_QWORD*)NgxRoutine_420(8);
+  v222 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6e2c8 = (__int64)v222;
   *v222 = 64;
   NgxData_2b6e2d8 = (__int64)(v222 + 1);
@@ -5159,7 +5159,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e2f0 = 0;
   NgxData_2b6e2f8 = 0;
   NgxData_2b6e2e4 = 520108931;
-  v223 = (char**)NgxRoutine_420(8);
+  v223 = (char**)NgxStub_420(8);
   NgxData_2b6e2e8 = (__int64)v223;
   NgxData_2b6e308 = 0;
   NgxData_2b6e310 = 0;
@@ -5168,7 +5168,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e2f8 = (__int64)(v223 + 1);
   NgxData_2b6e2f0 = (__int64)(v223 + 1);
   NgxData_2b6e300 = (__int64)"pool_1_1_linear_weight";
-  v224 = (_QWORD*)NgxRoutine_420(32);
+  v224 = (_QWORD*)NgxStub_420(32);
   NgxData_2b6e308 = (__int64)v224;
   *v224 = 64;
   v224[1] = 256;
@@ -5181,7 +5181,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e318 = (__int64)(v224 + 4);
   NgxData_2b6e310 = (__int64)(v224 + 4);
   NgxData_2b6e324 = -179893082;
-  v225 = (char**)NgxRoutine_420(8);
+  v225 = (char**)NgxStub_420(8);
   NgxData_2b6e328 = (__int64)v225;
   NgxData_2b6e348 = 0;
   NgxData_2b6e350 = 0;
@@ -5190,7 +5190,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e338 = (__int64)(v225 + 1);
   NgxData_2b6e330 = (__int64)(v225 + 1);
   NgxData_2b6e340 = (__int64)"pool_1_1_linear_bias";
-  v226 = (_QWORD*)NgxRoutine_420(8);
+  v226 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6e348 = (__int64)v226;
   *v226 = 64;
   NgxData_2b6e358 = (__int64)(v226 + 1);
@@ -5200,7 +5200,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e370 = 0;
   NgxData_2b6e378 = 0;
   NgxData_2b6e364 = 903297349;
-  v227 = (char**)NgxRoutine_420(8);
+  v227 = (char**)NgxStub_420(8);
   NgxData_2b6e368 = (__int64)v227;
   NgxData_2b6e388 = 0;
   NgxData_2b6e390 = 0;
@@ -5209,7 +5209,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e378 = (__int64)(v227 + 1);
   NgxData_2b6e370 = (__int64)(v227 + 1);
   NgxData_2b6e380 = (__int64)"pool_2_1_linear_weight";
-  v228 = (_QWORD*)NgxRoutine_420(32);
+  v228 = (_QWORD*)NgxStub_420(32);
   NgxData_2b6e388 = (__int64)v228;
   *v228 = 96;
   v228[1] = 256;
@@ -5222,7 +5222,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e398 = (__int64)(v228 + 4);
   NgxData_2b6e390 = (__int64)(v228 + 4);
   NgxData_2b6e3a4 = -331918504;
-  v229 = (char**)NgxRoutine_420(8);
+  v229 = (char**)NgxStub_420(8);
   NgxData_2b6e3a8 = (__int64)v229;
   NgxData_2b6e3c8 = 0;
   NgxData_2b6e3d0 = 0;
@@ -5231,7 +5231,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e3b8 = (__int64)(v229 + 1);
   NgxData_2b6e3b0 = (__int64)(v229 + 1);
   NgxData_2b6e3c0 = (__int64)"pool_2_1_linear_bias";
-  v230 = (_QWORD*)NgxRoutine_420(8);
+  v230 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6e3c8 = (__int64)v230;
   *v230 = 96;
   NgxData_2b6e3d8 = (__int64)(v230 + 1);
@@ -5241,7 +5241,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e3f0 = 0;
   NgxData_2b6e3f8 = 0;
   NgxData_2b6e3e4 = -702063931;
-  v231 = (char**)NgxRoutine_420(8);
+  v231 = (char**)NgxStub_420(8);
   NgxData_2b6e3e8 = (__int64)v231;
   NgxData_2b6e408 = 0;
   NgxData_2b6e410 = 0;
@@ -5250,7 +5250,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e3f8 = (__int64)(v231 + 1);
   NgxData_2b6e3f0 = (__int64)(v231 + 1);
   NgxData_2b6e400 = (__int64)"pool_3_1_linear_weight";
-  v232 = (_QWORD*)NgxRoutine_420(32);
+  v232 = (_QWORD*)NgxStub_420(32);
   NgxData_2b6e408 = (__int64)v232;
   v232[2] = 1;
   v232[3] = 1;
@@ -5263,7 +5263,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   *v232 = 128;
   v232[1] = 384;
   NgxData_2b6e424 = -144688688;
-  v233 = (char**)NgxRoutine_420(8);
+  v233 = (char**)NgxStub_420(8);
   NgxData_2b6e428 = (__int64)v233;
   NgxData_2b6e448 = 0;
   NgxData_2b6e450 = 0;
@@ -5272,7 +5272,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e438 = (__int64)(v233 + 1);
   NgxData_2b6e430 = (__int64)(v233 + 1);
   NgxData_2b6e440 = (__int64)"pool_3_1_linear_bias";
-  v234 = (_QWORD*)NgxRoutine_420(8);
+  v234 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6e448 = (__int64)v234;
   *v234 = 128;
   NgxData_2b6e458 = (__int64)(v234 + 1);
@@ -5282,7 +5282,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e470 = 0;
   NgxData_2b6e478 = 0;
   NgxData_2b6e464 = -1080592742;
-  v235 = (char**)NgxRoutine_420(8);
+  v235 = (char**)NgxStub_420(8);
   NgxData_2b6e468 = (__int64)v235;
   NgxData_2b6e488 = 0;
   NgxData_2b6e490 = 0;
@@ -5291,7 +5291,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e478 = (__int64)(v235 + 1);
   NgxData_2b6e470 = (__int64)(v235 + 1);
   NgxData_2b6e480 = (__int64)"pool_4_1_linear_weight";
-  v236 = (_QWORD*)NgxRoutine_420(32);
+  v236 = (_QWORD*)NgxStub_420(32);
   NgxData_2b6e488 = (__int64)v236;
   v236[2] = 1;
   v236[3] = 1;
@@ -5304,7 +5304,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   *v236 = 160;
   v236[1] = 512;
   NgxData_2b6e4a4 = -1592578501;
-  v237 = (char**)NgxRoutine_420(8);
+  v237 = (char**)NgxStub_420(8);
   NgxData_2b6e4a8 = (__int64)v237;
   NgxData_2b6e4c8 = 0;
   NgxData_2b6e4d0 = 0;
@@ -5313,7 +5313,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e4b8 = (__int64)(v237 + 1);
   NgxData_2b6e4b0 = (__int64)(v237 + 1);
   NgxData_2b6e4c0 = (__int64)"pool_4_1_linear_bias";
-  v238 = (_QWORD*)NgxRoutine_420(8);
+  v238 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6e4c8 = (__int64)v238;
   *v238 = 160;
   NgxData_2b6e4d8 = (__int64)(v238 + 1);
@@ -5323,7 +5323,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e4f0 = 0;
   NgxData_2b6e4f8 = 0;
   NgxData_2b6e4e4 = 1526962421;
-  v239 = (char**)NgxRoutine_420(8);
+  v239 = (char**)NgxStub_420(8);
   NgxData_2b6e4e8 = (__int64)v239;
   NgxData_2b6e508 = 0;
   NgxData_2b6e510 = 0;
@@ -5332,7 +5332,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e4f8 = (__int64)(v239 + 1);
   NgxData_2b6e4f0 = (__int64)(v239 + 1);
   NgxData_2b6e500 = (__int64)"up_4_linear_weight";
-  v240 = (_QWORD*)NgxRoutine_420(32);
+  v240 = (_QWORD*)NgxStub_420(32);
   NgxData_2b6e508 = (__int64)v240;
   *v240 = 512;
   v240[1] = 160;
@@ -5345,7 +5345,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e518 = (__int64)(v240 + 4);
   NgxData_2b6e510 = (__int64)(v240 + 4);
   NgxData_2b6e524 = -1373345304;
-  v241 = (char**)NgxRoutine_420(8);
+  v241 = (char**)NgxStub_420(8);
   NgxData_2b6e528 = (__int64)v241;
   NgxData_2b6e548 = 0;
   NgxData_2b6e550 = 0;
@@ -5354,7 +5354,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e538 = (__int64)(v241 + 1);
   NgxData_2b6e530 = (__int64)(v241 + 1);
   NgxData_2b6e540 = (__int64)"up_4_linear_bias";
-  v242 = (_QWORD*)NgxRoutine_420(8);
+  v242 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6e548 = (__int64)v242;
   *v242 = 512;
   NgxData_2b6e558 = (__int64)(v242 + 1);
@@ -5364,7 +5364,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e570 = 0;
   NgxData_2b6e578 = 0;
   NgxData_2b6e564 = 326686562;
-  v243 = (char**)NgxRoutine_420(8);
+  v243 = (char**)NgxStub_420(8);
   NgxData_2b6e568 = (__int64)v243;
   NgxData_2b6e588 = 0;
   NgxData_2b6e590 = 0;
@@ -5373,7 +5373,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e578 = (__int64)(v243 + 1);
   NgxData_2b6e570 = (__int64)(v243 + 1);
   NgxData_2b6e580 = (__int64)"up_3_linear_weight";
-  v244 = (_QWORD*)NgxRoutine_420(32);
+  v244 = (_QWORD*)NgxStub_420(32);
   NgxData_2b6e588 = (__int64)v244;
   v244[2] = 1;
   v244[3] = 1;
@@ -5386,7 +5386,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   *v244 = 384;
   v244[1] = 128;
   NgxData_2b6e5a4 = 1323663805;
-  v245 = (char**)NgxRoutine_420(8);
+  v245 = (char**)NgxStub_420(8);
   NgxData_2b6e5a8 = (__int64)v245;
   NgxData_2b6e5c8 = 0;
   NgxData_2b6e5d0 = 0;
@@ -5395,7 +5395,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e5b8 = (__int64)(v245 + 1);
   NgxData_2b6e5b0 = (__int64)(v245 + 1);
   NgxData_2b6e5c0 = (__int64)"up_3_linear_bias";
-  v246 = (_QWORD*)NgxRoutine_420(8);
+  v246 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6e5c8 = (__int64)v246;
   *v246 = 384;
   NgxData_2b6e5d8 = (__int64)(v246 + 1);
@@ -5405,7 +5405,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e5f0 = 0;
   NgxData_2b6e5f8 = 0;
   NgxData_2b6e5e4 = -248094695;
-  v247 = (char**)NgxRoutine_420(8);
+  v247 = (char**)NgxStub_420(8);
   NgxData_2b6e5e8 = (__int64)v247;
   NgxData_2b6e608 = 0;
   NgxData_2b6e610 = 0;
@@ -5414,7 +5414,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e5f8 = (__int64)(v247 + 1);
   NgxData_2b6e5f0 = (__int64)(v247 + 1);
   NgxData_2b6e600 = (__int64)"up_2_linear_weight";
-  v248 = (_QWORD*)NgxRoutine_420(32);
+  v248 = (_QWORD*)NgxStub_420(32);
   NgxData_2b6e608 = (__int64)v248;
   *v248 = 256;
   v248[1] = 96;
@@ -5427,7 +5427,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e618 = (__int64)(v248 + 4);
   NgxData_2b6e610 = (__int64)(v248 + 4);
   NgxData_2b6e624 = 572797699;
-  v249 = (char**)NgxRoutine_420(8);
+  v249 = (char**)NgxStub_420(8);
   NgxData_2b6e628 = (__int64)v249;
   NgxData_2b6e648 = 0;
   NgxData_2b6e650 = 0;
@@ -5436,7 +5436,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e638 = (__int64)(v249 + 1);
   NgxData_2b6e630 = (__int64)(v249 + 1);
   NgxData_2b6e640 = (__int64)"up_2_linear_bias";
-  v250 = (_QWORD*)NgxRoutine_420(8);
+  v250 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6e648 = (__int64)v250;
   *v250 = 256;
   NgxData_2b6e658 = (__int64)(v250 + 1);
@@ -5446,7 +5446,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e670 = 0;
   NgxData_2b6e678 = 0;
   NgxData_2b6e664 = 1821701576;
-  v251 = (char**)NgxRoutine_420(8);
+  v251 = (char**)NgxStub_420(8);
   NgxData_2b6e668 = (__int64)v251;
   NgxData_2b6e688 = 0;
   NgxData_2b6e690 = 0;
@@ -5455,7 +5455,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e678 = (__int64)(v251 + 1);
   NgxData_2b6e670 = (__int64)(v251 + 1);
   NgxData_2b6e680 = (__int64)"up_1_linear_weight";
-  v252 = (_QWORD*)NgxRoutine_420(32);
+  v252 = (_QWORD*)NgxStub_420(32);
   NgxData_2b6e688 = (__int64)v252;
   *v252 = 256;
   v252[1] = 64;
@@ -5468,7 +5468,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e698 = (__int64)(v252 + 4);
   NgxData_2b6e690 = (__int64)(v252 + 4);
   NgxData_2b6e6a4 = -461116586;
-  v253 = (char**)NgxRoutine_420(8);
+  v253 = (char**)NgxStub_420(8);
   NgxData_2b6e6a8 = (__int64)v253;
   NgxData_2b6e6c8 = 0;
   NgxData_2b6e6d0 = 0;
@@ -5477,7 +5477,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e6b8 = (__int64)(v253 + 1);
   NgxData_2b6e6b0 = (__int64)(v253 + 1);
   NgxData_2b6e6c0 = (__int64)"up_1_linear_bias";
-  v254 = (_QWORD*)NgxRoutine_420(8);
+  v254 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6e6c8 = (__int64)v254;
   *v254 = 256;
   NgxData_2b6e6d8 = (__int64)(v254 + 1);
@@ -5487,7 +5487,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e6f0 = 0;
   NgxData_2b6e6f8 = 0;
   NgxData_2b6e6e4 = 120976490;
-  v255 = (char**)NgxRoutine_420(8);
+  v255 = (char**)NgxStub_420(8);
   NgxData_2b6e6e8 = (__int64)v255;
   NgxData_2b6e708 = 0;
   NgxData_2b6e710 = 0;
@@ -5496,7 +5496,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e6f8 = (__int64)(v255 + 1);
   NgxData_2b6e6f0 = (__int64)(v255 + 1);
   NgxData_2b6e700 = (__int64)"up_0_linear_weight";
-  v256 = (_QWORD*)NgxRoutine_420(32);
+  v256 = (_QWORD*)NgxStub_420(32);
   NgxData_2b6e708 = (__int64)v256;
   *v256 = 128;
   v256[1] = 64;
@@ -5509,7 +5509,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e718 = (__int64)(v256 + 4);
   NgxData_2b6e710 = (__int64)(v256 + 4);
   NgxData_2b6e724 = 548455969;
-  v257 = (char**)NgxRoutine_420(8);
+  v257 = (char**)NgxStub_420(8);
   NgxData_2b6e728 = (__int64)v257;
   NgxData_2b6e748 = 0;
   NgxData_2b6e750 = 0;
@@ -5518,7 +5518,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e738 = (__int64)(v257 + 1);
   NgxData_2b6e730 = (__int64)(v257 + 1);
   NgxData_2b6e740 = (__int64)"up_0_linear_bias";
-  v258 = (_QWORD*)NgxRoutine_420(8);
+  v258 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6e748 = (__int64)v258;
   *v258 = 128;
   NgxData_2b6e758 = (__int64)(v258 + 1);
@@ -5528,7 +5528,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e770 = 0;
   NgxData_2b6e778 = 0;
   NgxData_2b6e764 = 598244141;
-  v259 = (char**)NgxRoutine_420(8);
+  v259 = (char**)NgxStub_420(8);
   NgxData_2b6e768 = (__int64)v259;
   NgxData_2b6e788 = 0;
   NgxData_2b6e790 = 0;
@@ -5537,7 +5537,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e778 = (__int64)(v259 + 1);
   NgxData_2b6e770 = (__int64)(v259 + 1);
   NgxData_2b6e780 = (__int64)"embedding_enc_0_weight";
-  v260 = (_QWORD*)NgxRoutine_420(32);
+  v260 = (_QWORD*)NgxStub_420(32);
   NgxData_2b6e788 = (__int64)v260;
   v260[2] = 1;
   v260[3] = 1;
@@ -5550,7 +5550,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   *v260 = 32;
   v260[1] = 16;
   NgxData_2b6e7a4 = -2081692063;
-  v261 = (char**)NgxRoutine_420(8);
+  v261 = (char**)NgxStub_420(8);
   NgxData_2b6e7a8 = (__int64)v261;
   NgxData_2b6e7c8 = 0;
   NgxData_2b6e7d0 = 0;
@@ -5559,7 +5559,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e7b8 = (__int64)(v261 + 1);
   NgxData_2b6e7b0 = (__int64)(v261 + 1);
   NgxData_2b6e7c0 = (__int64)"embedding_enc_0_bias";
-  v262 = (_QWORD*)NgxRoutine_420(8);
+  v262 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6e7c8 = (__int64)v262;
   *v262 = 32;
   NgxData_2b6e7d8 = (__int64)(v262 + 1);
@@ -5569,7 +5569,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e7f0 = 0;
   NgxData_2b6e7f8 = 0;
   NgxData_2b6e7e4 = 1359944113;
-  v263 = (char**)NgxRoutine_420(8);
+  v263 = (char**)NgxStub_420(8);
   NgxData_2b6e7e8 = (__int64)v263;
   NgxData_2b6e808 = 0;
   NgxData_2b6e810 = 0;
@@ -5578,7 +5578,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e7f8 = (__int64)(v263 + 1);
   NgxData_2b6e7f0 = (__int64)(v263 + 1);
   NgxData_2b6e800 = (__int64)"pdl_1_weight";
-  v264 = (_QWORD*)NgxRoutine_420(32);
+  v264 = (_QWORD*)NgxStub_420(32);
   NgxData_2b6e808 = (__int64)v264;
   v264[2] = 1;
   v264[3] = 1;
@@ -5591,7 +5591,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   *v264 = 40;
   v264[1] = 32;
   NgxData_2b6e824 = 465659970;
-  v265 = (char**)NgxRoutine_420(8);
+  v265 = (char**)NgxStub_420(8);
   NgxData_2b6e828 = (__int64)v265;
   NgxData_2b6e848 = 0;
   NgxData_2b6e850 = 0;
@@ -5600,7 +5600,7 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e838 = (__int64)(v265 + 1);
   NgxData_2b6e830 = (__int64)(v265 + 1);
   NgxData_2b6e840 = (__int64)"pdl_1_bias";
-  v266 = (_QWORD*)NgxRoutine_420(8);
+  v266 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6e848 = (__int64)v266;
   *v266 = 40;
   NgxData_2b6e858 = (__int64)(v266 + 1);
@@ -5610,12 +5610,12 @@ __int64 nvidia_dlss_rel_source_9af80()
   NgxData_2b6e870 = 0;
   NgxData_2b6e878 = 0;
   NgxData_2b6e864 = -1970594265;
-  v267 = (char**)NgxRoutine_420(8);
+  v267 = (char**)NgxStub_420(8);
   NgxData_2b6e868 = (__int64)v267;
   *v267 = NgxData_9541a8[0];
   NgxData_2b6e878 = (__int64)(v267 + 1);
   NgxData_2b6e870 = (__int64)(v267 + 1);
-  return NgxRoutine_2b0(nvidia_dlss_rel_source_9e9c0, 0, &NgxData_94c0b0);
+  return NgxHr_2b0(nvidia_dlss_rel_source_9e9c0, 0, &NgxData_94c0b0);
 }
 
 __int64 nvidia_dlss_rel_source_9ea40()
@@ -5894,7 +5894,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6e888 = 0;
   NgxData_2b6e890 = 0;
   NgxData_2b6e898 = 0;
-  v0 = (_QWORD*)NgxRoutine_420(8);
+  v0 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6e888 = (__int64)v0;
   NgxData_2b6e8b0 = 0;
   NgxData_2b6e8b8 = 0;
@@ -5903,7 +5903,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6e898 = (__int64)(v0 + 1);
   NgxData_2b6e8a0 = 0x9B25152500000001LL;
   NgxData_2b6e8a8 = 0;
-  v1 = (char**)NgxRoutine_420(8);
+  v1 = (char**)NgxStub_420(8);
   NgxData_2b6e8a8 = (__int64)v1;
   NgxData_2b6e8d0 = 0;
   NgxData_2b6e8d8 = 0;
@@ -5913,7 +5913,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6e8c0 =
       (__int64)"swin_enc_0_block_attention_block_fn_fn_pos_embedding";
   NgxData_2b6e8c8 = 0;
-  v2 = (_QWORD*)NgxRoutine_420(32);
+  v2 = (_QWORD*)NgxStub_420(32);
   NgxData_2b6e8e8 = 0;
   NgxData_2b6e8f0 = 0;
   NgxData_2b6e8f8 = 0;
@@ -5925,7 +5925,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6e8d0 = (__int64)(v2 + 4);
   NgxData_2b6e8d8 = (__int64)(v2 + 4);
   NgxData_2b6e8e0 = 0x1A519C6E00000001LL;
-  v3 = (char**)NgxRoutine_420(8);
+  v3 = (char**)NgxStub_420(8);
   NgxData_2b6e8e8 = (__int64)v3;
   NgxData_2b6e910 = 0;
   NgxData_2b6e918 = 0;
@@ -5935,7 +5935,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6e900 =
       (__int64)"swin_enc_0_block_attention_block_fn_fn_to_qkv_weight";
   NgxData_2b6e908 = 0;
-  v4 = (_QWORD*)NgxRoutine_420(16);
+  v4 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6e928 = 0;
   NgxData_2b6e930 = 0;
   NgxData_2b6e938 = 0;
@@ -5945,7 +5945,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6e910 = (__int64)(v4 + 2);
   NgxData_2b6e918 = (__int64)(v4 + 2);
   NgxData_2b6e920 = 0xB5F5375200000001LL;
-  v5 = (char**)NgxRoutine_420(8);
+  v5 = (char**)NgxStub_420(8);
   NgxData_2b6e928 = (__int64)v5;
   NgxData_2b6e950 = 0;
   NgxData_2b6e958 = 0;
@@ -5955,7 +5955,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6e940 =
       (__int64)"swin_enc_0_block_attention_block_fn_fn_to_out_weight";
   NgxData_2b6e948 = 0;
-  v6 = (_QWORD*)NgxRoutine_420(16);
+  v6 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6e968 = 0;
   NgxData_2b6e970 = 0;
   NgxData_2b6e978 = 0;
@@ -5965,7 +5965,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6e950 = (__int64)(v6 + 2);
   NgxData_2b6e958 = (__int64)(v6 + 2);
   NgxData_2b6e960 = 0xAAB95CAA00000001LL;
-  v7 = (char**)NgxRoutine_420(8);
+  v7 = (char**)NgxStub_420(8);
   NgxData_2b6e968 = (__int64)v7;
   NgxData_2b6e990 = 0;
   NgxData_2b6e998 = 0;
@@ -5975,7 +5975,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6e980 =
       (__int64)"swin_enc_0_block_attention_block_fn_fn_to_out_bias";
   NgxData_2b6e988 = 0;
-  v8 = (_QWORD*)NgxRoutine_420(8);
+  v8 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6e988 = (__int64)v8;
   *v8 = 32;
   NgxData_2b6e990 = (__int64)(v8 + 1);
@@ -5984,7 +5984,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6e9b8 = 0;
   NgxData_2b6e9a0 = 0xB3FE256800000001LL;
   NgxData_2b6e9a8 = 0;
-  v9 = (char**)NgxRoutine_420(8);
+  v9 = (char**)NgxStub_420(8);
   NgxData_2b6e9a8 = (__int64)v9;
   NgxData_2b6e9d0 = 0;
   NgxData_2b6e9d8 = 0;
@@ -5993,7 +5993,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6e9b8 = (__int64)(v9 + 1);
   NgxData_2b6e9c0 = (__int64)"swin_enc_0_block_mlp_block_fn_norm_norm_weight";
   NgxData_2b6e9c8 = 0;
-  v10 = (_QWORD*)NgxRoutine_420(8);
+  v10 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6e9c8 = (__int64)v10;
   *v10 = 32;
   NgxData_2b6e9d0 = (__int64)(v10 + 1);
@@ -6002,7 +6002,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6e9f8 = 0;
   NgxData_2b6e9e0 = 0x2FEA17EA00000001LL;
   NgxData_2b6e9e8 = 0;
-  v11 = (char**)NgxRoutine_420(8);
+  v11 = (char**)NgxStub_420(8);
   NgxData_2b6e9e8 = (__int64)v11;
   NgxData_2b6ea10 = 0;
   NgxData_2b6ea18 = 0;
@@ -6011,7 +6011,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6e9f8 = (__int64)(v11 + 1);
   NgxData_2b6ea00 = (__int64)"swin_enc_0_block_mlp_block_fn_fn_net_0_weight";
   NgxData_2b6ea08 = 0;
-  v12 = (_QWORD*)NgxRoutine_420(16);
+  v12 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6ea28 = 0;
   NgxData_2b6ea30 = 0;
   NgxData_2b6ea38 = 0;
@@ -6021,7 +6021,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6ea10 = (__int64)(v12 + 2);
   NgxData_2b6ea18 = (__int64)(v12 + 2);
   NgxData_2b6ea20 = 0x98E11FFE00000001LL;
-  v13 = (char**)NgxRoutine_420(8);
+  v13 = (char**)NgxStub_420(8);
   NgxData_2b6ea28 = (__int64)v13;
   NgxData_2b6ea50 = 0;
   NgxData_2b6ea58 = 0;
@@ -6030,7 +6030,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6ea38 = (__int64)(v13 + 1);
   NgxData_2b6ea40 = (__int64)"swin_enc_0_block_mlp_block_fn_fn_net_0_bias";
   NgxData_2b6ea48 = 0;
-  v14 = (_QWORD*)NgxRoutine_420(8);
+  v14 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6ea48 = (__int64)v14;
   *v14 = 128;
   NgxData_2b6ea50 = (__int64)(v14 + 1);
@@ -6039,7 +6039,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6ea78 = 0;
   NgxData_2b6ea60 = 0x18B38A9B00000001LL;
   NgxData_2b6ea68 = 0;
-  v15 = (char**)NgxRoutine_420(8);
+  v15 = (char**)NgxStub_420(8);
   NgxData_2b6ea68 = (__int64)v15;
   NgxData_2b6ea88 = 0;
   NgxData_2b6ea90 = 0;
@@ -6048,7 +6048,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6ea70 = (__int64)(v15 + 1);
   NgxData_2b6ea78 = (__int64)(v15 + 1);
   NgxData_2b6ea80 = (__int64)"swin_enc_0_block_mlp_block_fn_fn_net_2_weight";
-  v16 = (_QWORD*)NgxRoutine_420(16);
+  v16 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6ea88 = (__int64)v16;
   *v16 = 32;
   v16[1] = 128;
@@ -6058,7 +6058,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6ea98 = (__int64)(v16 + 2);
   NgxData_2b6ea90 = (__int64)(v16 + 2);
   NgxData_2b6eaa0 = 0x97868C5A00000001LL;
-  v17 = (char**)NgxRoutine_420(8);
+  v17 = (char**)NgxStub_420(8);
   NgxData_2b6eaa8 = (__int64)v17;
   NgxData_2b6eac8 = 0;
   NgxData_2b6ead0 = 0;
@@ -6067,7 +6067,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6eab8 = (__int64)(v17 + 1);
   NgxData_2b6eab0 = (__int64)(v17 + 1);
   NgxData_2b6eac0 = (__int64)"swin_enc_0_block_mlp_block_fn_fn_net_2_bias";
-  v18 = (_QWORD*)NgxRoutine_420(8);
+  v18 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6eac8 = (__int64)v18;
   *v18 = 32;
   NgxData_2b6ead8 = (__int64)(v18 + 1);
@@ -6076,7 +6076,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6eaf0 = 0;
   NgxData_2b6eaf8 = 0;
   NgxData_2b6eae0 = 0xDBB9264800000001LL;
-  v19 = (char**)NgxRoutine_420(8);
+  v19 = (char**)NgxStub_420(8);
   NgxData_2b6eae8 = (__int64)v19;
   NgxData_2b6eb08 = 0;
   NgxData_2b6eb10 = 0;
@@ -6086,7 +6086,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6eaf0 = (__int64)(v19 + 1);
   NgxData_2b6eb00 =
       (__int64)"swin_enc_1_block_attention_block_fn_norm_norm_weight";
-  v20 = (_QWORD*)NgxRoutine_420(8);
+  v20 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6eb08 = (__int64)v20;
   *v20 = 64;
   NgxData_2b6eb18 = (__int64)(v20 + 1);
@@ -6095,7 +6095,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6eb30 = 0;
   NgxData_2b6eb38 = 0;
   NgxData_2b6eb20 = 0x53BF2C8100000001LL;
-  v21 = (char**)NgxRoutine_420(8);
+  v21 = (char**)NgxStub_420(8);
   NgxData_2b6eb28 = (__int64)v21;
   NgxData_2b6eb48 = 0;
   NgxData_2b6eb50 = 0;
@@ -6105,7 +6105,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6eb30 = (__int64)(v21 + 1);
   NgxData_2b6eb40 =
       (__int64)"swin_enc_1_block_attention_block_fn_fn_pos_embedding";
-  v22 = (_QWORD*)NgxRoutine_420(32);
+  v22 = (_QWORD*)NgxStub_420(32);
   NgxData_2b6eb48 = (__int64)v22;
   *v22 = 2;
   v22[1] = 1;
@@ -6117,7 +6117,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6eb58 = (__int64)(v22 + 4);
   NgxData_2b6eb50 = (__int64)(v22 + 4);
   NgxData_2b6eb60 = 0xE7171F100000001LL;
-  v23 = (char**)NgxRoutine_420(8);
+  v23 = (char**)NgxStub_420(8);
   NgxData_2b6eb68 = (__int64)v23;
   NgxData_2b6eb88 = 0;
   NgxData_2b6eb90 = 0;
@@ -6127,7 +6127,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6eb70 = (__int64)(v23 + 1);
   NgxData_2b6eb80 =
       (__int64)"swin_enc_1_block_attention_block_fn_fn_to_qkv_weight";
-  v24 = (_QWORD*)NgxRoutine_420(16);
+  v24 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6eb88 = (__int64)v24;
   NgxData_2b6eba8 = 0;
   NgxData_2b6ebb0 = 0;
@@ -6137,7 +6137,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   *v24 = 192;
   v24[1] = 64;
   NgxData_2b6eba0 = 0x39840A3600000001LL;
-  v25 = (char**)NgxRoutine_420(8);
+  v25 = (char**)NgxStub_420(8);
   NgxData_2b6eba8 = (__int64)v25;
   NgxData_2b6ebc8 = 0;
   NgxData_2b6ebd0 = 0;
@@ -6147,7 +6147,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6ebb0 = (__int64)(v25 + 1);
   NgxData_2b6ebc0 =
       (__int64)"swin_enc_1_block_attention_block_fn_fn_to_out_weight";
-  v26 = (_QWORD*)NgxRoutine_420(16);
+  v26 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6ebc8 = (__int64)v26;
   *v26 = 64;
   v26[1] = 64;
@@ -6157,7 +6157,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6ebd8 = (__int64)(v26 + 2);
   NgxData_2b6ebd0 = (__int64)(v26 + 2);
   NgxData_2b6ebe0 = 0xE408A70400000001LL;
-  v27 = (char**)NgxRoutine_420(8);
+  v27 = (char**)NgxStub_420(8);
   NgxData_2b6ebe8 = (__int64)v27;
   NgxData_2b6ec08 = 0;
   NgxData_2b6ec10 = 0;
@@ -6167,7 +6167,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6ebf0 = (__int64)(v27 + 1);
   NgxData_2b6ec00 =
       (__int64)"swin_enc_1_block_attention_block_fn_fn_to_out_bias";
-  v28 = (_QWORD*)NgxRoutine_420(8);
+  v28 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6ec08 = (__int64)v28;
   *v28 = 64;
   NgxData_2b6ec18 = (__int64)(v28 + 1);
@@ -6176,7 +6176,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6ec30 = 0;
   NgxData_2b6ec38 = 0;
   NgxData_2b6ec20 = 0x2F3235AF00000001LL;
-  v29 = (char**)NgxRoutine_420(8);
+  v29 = (char**)NgxStub_420(8);
   NgxData_2b6ec28 = (__int64)v29;
   NgxData_2b6ec48 = 0;
   NgxData_2b6ec50 = 0;
@@ -6185,7 +6185,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6ec38 = (__int64)(v29 + 1);
   NgxData_2b6ec30 = (__int64)(v29 + 1);
   NgxData_2b6ec40 = (__int64)"swin_enc_1_block_mlp_block_fn_norm_norm_weight";
-  v30 = (_QWORD*)NgxRoutine_420(8);
+  v30 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6ec48 = (__int64)v30;
   *v30 = 64;
   NgxData_2b6ec58 = (__int64)(v30 + 1);
@@ -6194,7 +6194,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6ec70 = 0;
   NgxData_2b6ec78 = 0;
   NgxData_2b6ec60 = 0xA6912D0F00000001LL;
-  v31 = (char**)NgxRoutine_420(8);
+  v31 = (char**)NgxStub_420(8);
   NgxData_2b6ec68 = (__int64)v31;
   NgxData_2b6ec88 = 0;
   NgxData_2b6ec90 = 0;
@@ -6203,7 +6203,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6ec78 = (__int64)(v31 + 1);
   NgxData_2b6ec70 = (__int64)(v31 + 1);
   NgxData_2b6ec80 = (__int64)"swin_enc_1_block_mlp_block_fn_fn_net_0_weight";
-  v32 = (_QWORD*)NgxRoutine_420(16);
+  v32 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6ec88 = (__int64)v32;
   NgxData_2b6eca8 = 0;
   NgxData_2b6ecb0 = 0;
@@ -6213,7 +6213,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   *v32 = 256;
   v32[1] = 64;
   NgxData_2b6eca0 = 0x571DD5B000000001LL;
-  v33 = (char**)NgxRoutine_420(8);
+  v33 = (char**)NgxStub_420(8);
   NgxData_2b6eca8 = (__int64)v33;
   NgxData_2b6ecc8 = 0;
   NgxData_2b6ecd0 = 0;
@@ -6222,7 +6222,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6ecb8 = (__int64)(v33 + 1);
   NgxData_2b6ecb0 = (__int64)(v33 + 1);
   NgxData_2b6ecc0 = (__int64)"swin_enc_1_block_mlp_block_fn_fn_net_0_bias";
-  v34 = (_QWORD*)NgxRoutine_420(8);
+  v34 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6ecc8 = (__int64)v34;
   *v34 = 256;
   NgxData_2b6ecd8 = (__int64)(v34 + 1);
@@ -6231,7 +6231,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6ecf0 = 0;
   NgxData_2b6ecf8 = 0;
   NgxData_2b6ece0 = 0x17BF2A5E00000001LL;
-  v35 = (char**)NgxRoutine_420(8);
+  v35 = (char**)NgxStub_420(8);
   NgxData_2b6ece8 = (__int64)v35;
   NgxData_2b6ed08 = 0;
   NgxData_2b6ed10 = 0;
@@ -6240,7 +6240,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6ecf8 = (__int64)(v35 + 1);
   NgxData_2b6ecf0 = (__int64)(v35 + 1);
   NgxData_2b6ed00 = (__int64)"swin_enc_1_block_mlp_block_fn_fn_net_2_weight";
-  v36 = (_QWORD*)NgxRoutine_420(16);
+  v36 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6ed08 = (__int64)v36;
   *v36 = 64;
   v36[1] = 256;
@@ -6250,7 +6250,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6ed18 = (__int64)(v36 + 2);
   NgxData_2b6ed10 = (__int64)(v36 + 2);
   NgxData_2b6ed20 = 0xEE949C0200000001LL;
-  v37 = (char**)NgxRoutine_420(8);
+  v37 = (char**)NgxStub_420(8);
   NgxData_2b6ed28 = (__int64)v37;
   NgxData_2b6ed48 = 0;
   NgxData_2b6ed50 = 0;
@@ -6259,7 +6259,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6ed38 = (__int64)(v37 + 1);
   NgxData_2b6ed30 = (__int64)(v37 + 1);
   NgxData_2b6ed40 = (__int64)"swin_enc_1_block_mlp_block_fn_fn_net_2_bias";
-  v38 = (_QWORD*)NgxRoutine_420(8);
+  v38 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6ed48 = (__int64)v38;
   *v38 = 64;
   NgxData_2b6ed58 = (__int64)(v38 + 1);
@@ -6268,7 +6268,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6ed70 = 0;
   NgxData_2b6ed78 = 0;
   NgxData_2b6ed60 = 0x6B63364000000001LL;
-  v39 = (char**)NgxRoutine_420(8);
+  v39 = (char**)NgxStub_420(8);
   NgxData_2b6ed68 = (__int64)v39;
   NgxData_2b6ed88 = 0;
   NgxData_2b6ed90 = 0;
@@ -6278,7 +6278,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6ed70 = (__int64)(v39 + 1);
   NgxData_2b6ed80 =
       (__int64)"swin_enc_2_block_attention_block_fn_norm_norm_weight";
-  v40 = (_QWORD*)NgxRoutine_420(8);
+  v40 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6ed88 = (__int64)v40;
   *v40 = 64;
   NgxData_2b6ed98 = (__int64)(v40 + 1);
@@ -6288,7 +6288,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6edb0 = 0;
   NgxData_2b6edb8 = 0;
   NgxData_2b6eda4 = 1970023488;
-  v41 = (char**)NgxRoutine_420(8);
+  v41 = (char**)NgxStub_420(8);
   NgxData_2b6eda8 = (__int64)v41;
   NgxData_2b6edc8 = 0;
   NgxData_2b6edd0 = 0;
@@ -6298,7 +6298,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6edb0 = (__int64)(v41 + 1);
   NgxData_2b6edc0 =
       (__int64)"swin_enc_2_block_attention_block_fn_fn_pos_embedding";
-  v42 = (_QWORD*)NgxRoutine_420(32);
+  v42 = (_QWORD*)NgxStub_420(32);
   NgxData_2b6edc8 = (__int64)v42;
   *v42 = 2;
   v42[1] = 1;
@@ -6311,7 +6311,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6edd8 = (__int64)(v42 + 4);
   NgxData_2b6edd0 = (__int64)(v42 + 4);
   NgxData_2b6ede4 = 2057190001;
-  v43 = (char**)NgxRoutine_420(8);
+  v43 = (char**)NgxStub_420(8);
   NgxData_2b6ede8 = (__int64)v43;
   NgxData_2b6ee08 = 0;
   NgxData_2b6ee10 = 0;
@@ -6321,7 +6321,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6edf0 = (__int64)(v43 + 1);
   NgxData_2b6ee00 =
       (__int64)"swin_enc_2_block_attention_block_fn_fn_to_qkv_weight";
-  v44 = (_QWORD*)NgxRoutine_420(16);
+  v44 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6ee08 = (__int64)v44;
   *v44 = 192;
   v44[1] = 64;
@@ -6332,7 +6332,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6ee18 = (__int64)(v44 + 2);
   NgxData_2b6ee10 = (__int64)(v44 + 2);
   NgxData_2b6ee24 = -1152699365;
-  v45 = (char**)NgxRoutine_420(8);
+  v45 = (char**)NgxStub_420(8);
   NgxData_2b6ee28 = (__int64)v45;
   NgxData_2b6ee48 = 0;
   NgxData_2b6ee50 = 0;
@@ -6342,7 +6342,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6ee30 = (__int64)(v45 + 1);
   NgxData_2b6ee40 =
       (__int64)"swin_enc_2_block_attention_block_fn_fn_to_out_weight";
-  v46 = (_QWORD*)NgxRoutine_420(16);
+  v46 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6ee48 = (__int64)v46;
   *v46 = 64;
   v46[1] = 64;
@@ -6353,7 +6353,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6ee58 = (__int64)(v46 + 2);
   NgxData_2b6ee50 = (__int64)(v46 + 2);
   NgxData_2b6ee64 = 1678938037;
-  v47 = (char**)NgxRoutine_420(8);
+  v47 = (char**)NgxStub_420(8);
   NgxData_2b6ee68 = (__int64)v47;
   NgxData_2b6ee88 = 0;
   NgxData_2b6ee90 = 0;
@@ -6363,7 +6363,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6ee70 = (__int64)(v47 + 1);
   NgxData_2b6ee80 =
       (__int64)"swin_enc_2_block_attention_block_fn_fn_to_out_bias";
-  v48 = (_QWORD*)NgxRoutine_420(8);
+  v48 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6ee88 = (__int64)v48;
   *v48 = 64;
   NgxData_2b6ee98 = (__int64)(v48 + 1);
@@ -6373,7 +6373,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6eeb0 = 0;
   NgxData_2b6eeb8 = 0;
   NgxData_2b6eea4 = 119750076;
-  v49 = (char**)NgxRoutine_420(8);
+  v49 = (char**)NgxStub_420(8);
   NgxData_2b6eea8 = (__int64)v49;
   NgxData_2b6eec8 = 0;
   NgxData_2b6eed0 = 0;
@@ -6382,7 +6382,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6eeb8 = (__int64)(v49 + 1);
   NgxData_2b6eeb0 = (__int64)(v49 + 1);
   NgxData_2b6eec0 = (__int64)"swin_enc_2_block_mlp_block_fn_norm_norm_weight";
-  v50 = (_QWORD*)NgxRoutine_420(8);
+  v50 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6eec8 = (__int64)v50;
   *v50 = 64;
   NgxData_2b6eed8 = (__int64)(v50 + 1);
@@ -6392,7 +6392,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6eef0 = 0;
   NgxData_2b6eef8 = 0;
   NgxData_2b6eee4 = 154085940;
-  v51 = (char**)NgxRoutine_420(8);
+  v51 = (char**)NgxStub_420(8);
   NgxData_2b6eee8 = (__int64)v51;
   NgxData_2b6ef08 = 0;
   NgxData_2b6ef10 = 0;
@@ -6401,7 +6401,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6eef8 = (__int64)(v51 + 1);
   NgxData_2b6eef0 = (__int64)(v51 + 1);
   NgxData_2b6ef00 = (__int64)"swin_enc_2_block_mlp_block_fn_fn_net_0_weight";
-  v52 = (_QWORD*)NgxRoutine_420(16);
+  v52 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6ef08 = (__int64)v52;
   *v52 = 256;
   v52[1] = 64;
@@ -6412,7 +6412,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6ef18 = (__int64)(v52 + 2);
   NgxData_2b6ef10 = (__int64)(v52 + 2);
   NgxData_2b6ef24 = 452324944;
-  v53 = (char**)NgxRoutine_420(8);
+  v53 = (char**)NgxStub_420(8);
   NgxData_2b6ef28 = (__int64)v53;
   NgxData_2b6ef48 = 0;
   NgxData_2b6ef50 = 0;
@@ -6421,7 +6421,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6ef38 = (__int64)(v53 + 1);
   NgxData_2b6ef30 = (__int64)(v53 + 1);
   NgxData_2b6ef40 = (__int64)"swin_enc_2_block_mlp_block_fn_fn_net_0_bias";
-  v54 = (_QWORD*)NgxRoutine_420(8);
+  v54 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6ef48 = (__int64)v54;
   *v54 = 256;
   NgxData_2b6ef58 = (__int64)(v54 + 1);
@@ -6431,7 +6431,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6ef70 = 0;
   NgxData_2b6ef78 = 0;
   NgxData_2b6ef64 = -245484939;
-  v55 = (char**)NgxRoutine_420(8);
+  v55 = (char**)NgxStub_420(8);
   NgxData_2b6ef68 = (__int64)v55;
   NgxData_2b6ef88 = 0;
   NgxData_2b6ef90 = 0;
@@ -6440,7 +6440,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6ef78 = (__int64)(v55 + 1);
   NgxData_2b6ef70 = (__int64)(v55 + 1);
   NgxData_2b6ef80 = (__int64)"swin_enc_2_block_mlp_block_fn_fn_net_2_weight";
-  v56 = (_QWORD*)NgxRoutine_420(16);
+  v56 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6ef88 = (__int64)v56;
   *v56 = 64;
   v56[1] = 256;
@@ -6451,7 +6451,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6ef98 = (__int64)(v56 + 2);
   NgxData_2b6ef90 = (__int64)(v56 + 2);
   NgxData_2b6efa4 = -129970133;
-  v57 = (char**)NgxRoutine_420(8);
+  v57 = (char**)NgxStub_420(8);
   NgxData_2b6efa8 = (__int64)v57;
   NgxData_2b6efc8 = 0;
   NgxData_2b6efd0 = 0;
@@ -6460,7 +6460,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6efb8 = (__int64)(v57 + 1);
   NgxData_2b6efb0 = (__int64)(v57 + 1);
   NgxData_2b6efc0 = (__int64)"swin_enc_2_block_mlp_block_fn_fn_net_2_bias";
-  v58 = (_QWORD*)NgxRoutine_420(8);
+  v58 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6efc8 = (__int64)v58;
   *v58 = 64;
   NgxData_2b6efd8 = (__int64)(v58 + 1);
@@ -6470,7 +6470,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6eff0 = 0;
   NgxData_2b6eff8 = 0;
   NgxData_2b6efe4 = 2137929682;
-  v59 = (char**)NgxRoutine_420(8);
+  v59 = (char**)NgxStub_420(8);
   NgxData_2b6efe8 = (__int64)v59;
   NgxData_2b6f008 = 0;
   NgxData_2b6f010 = 0;
@@ -6480,7 +6480,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6eff0 = (__int64)(v59 + 1);
   NgxData_2b6f000 =
       (__int64)"swin_enc_3_block_attention_block_fn_norm_norm_weight";
-  v60 = (_QWORD*)NgxRoutine_420(8);
+  v60 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6f008 = (__int64)v60;
   NgxData_2b6f020 = 1;
   *v60 = 96;
@@ -6490,7 +6490,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f018 = (__int64)(v60 + 1);
   NgxData_2b6f010 = (__int64)(v60 + 1);
   NgxData_2b6f024 = 1638678655;
-  v61 = (char**)NgxRoutine_420(8);
+  v61 = (char**)NgxStub_420(8);
   NgxData_2b6f028 = (__int64)v61;
   NgxData_2b6f048 = 0;
   NgxData_2b6f050 = 0;
@@ -6500,7 +6500,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f030 = (__int64)(v61 + 1);
   NgxData_2b6f040 =
       (__int64)"swin_enc_3_block_attention_block_fn_fn_pos_embedding";
-  v62 = (_QWORD*)NgxRoutine_420(32);
+  v62 = (_QWORD*)NgxStub_420(32);
   NgxData_2b6f048 = (__int64)v62;
   v62[2] = 19;
   v62[3] = 19;
@@ -6513,7 +6513,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   *v62 = 4;
   v62[1] = 1;
   NgxData_2b6f064 = -1932324900;
-  v63 = (char**)NgxRoutine_420(8);
+  v63 = (char**)NgxStub_420(8);
   NgxData_2b6f068 = (__int64)v63;
   NgxData_2b6f088 = 0;
   NgxData_2b6f090 = 0;
@@ -6523,7 +6523,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f070 = (__int64)(v63 + 1);
   NgxData_2b6f080 =
       (__int64)"swin_enc_3_block_attention_block_fn_fn_to_qkv_weight";
-  v64 = (_QWORD*)NgxRoutine_420(16);
+  v64 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6f088 = (__int64)v64;
   NgxData_2b6f0a0 = 1;
   NgxData_2b6f0a8 = 0;
@@ -6534,7 +6534,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   *v64 = 384;
   v64[1] = 96;
   NgxData_2b6f0a4 = -1319006107;
-  v65 = (char**)NgxRoutine_420(8);
+  v65 = (char**)NgxStub_420(8);
   NgxData_2b6f0a8 = (__int64)v65;
   NgxData_2b6f0c8 = 0;
   NgxData_2b6f0d0 = 0;
@@ -6544,7 +6544,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f0b0 = (__int64)(v65 + 1);
   NgxData_2b6f0c0 =
       (__int64)"swin_enc_3_block_attention_block_fn_fn_to_out_weight";
-  v66 = (_QWORD*)NgxRoutine_420(16);
+  v66 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6f0c8 = (__int64)v66;
   *v66 = 96;
   v66[1] = 128;
@@ -6555,7 +6555,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f0d8 = (__int64)(v66 + 2);
   NgxData_2b6f0d0 = (__int64)(v66 + 2);
   NgxData_2b6f0e4 = 260533276;
-  v67 = (char**)NgxRoutine_420(8);
+  v67 = (char**)NgxStub_420(8);
   NgxData_2b6f0e8 = (__int64)v67;
   NgxData_2b6f108 = 0;
   NgxData_2b6f110 = 0;
@@ -6565,7 +6565,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f0f0 = (__int64)(v67 + 1);
   NgxData_2b6f100 =
       (__int64)"swin_enc_3_block_attention_block_fn_fn_to_out_bias";
-  v68 = (_QWORD*)NgxRoutine_420(8);
+  v68 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6f108 = (__int64)v68;
   *v68 = 96;
   NgxData_2b6f118 = (__int64)(v68 + 1);
@@ -6575,7 +6575,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f130 = 0;
   NgxData_2b6f138 = 0;
   NgxData_2b6f124 = -1389669410;
-  v69 = (char**)NgxRoutine_420(8);
+  v69 = (char**)NgxStub_420(8);
   NgxData_2b6f128 = (__int64)v69;
   NgxData_2b6f148 = 0;
   NgxData_2b6f150 = 0;
@@ -6584,7 +6584,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f138 = (__int64)(v69 + 1);
   NgxData_2b6f130 = (__int64)(v69 + 1);
   NgxData_2b6f140 = (__int64)"swin_enc_3_block_mlp_block_fn_norm_norm_weight";
-  v70 = (_QWORD*)NgxRoutine_420(8);
+  v70 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6f148 = (__int64)v70;
   *v70 = 96;
   NgxData_2b6f158 = (__int64)(v70 + 1);
@@ -6594,7 +6594,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f170 = 0;
   NgxData_2b6f178 = 0;
   NgxData_2b6f164 = 1493712292;
-  v71 = (char**)NgxRoutine_420(8);
+  v71 = (char**)NgxStub_420(8);
   NgxData_2b6f168 = (__int64)v71;
   NgxData_2b6f188 = 0;
   NgxData_2b6f190 = 0;
@@ -6603,7 +6603,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f178 = (__int64)(v71 + 1);
   NgxData_2b6f170 = (__int64)(v71 + 1);
   NgxData_2b6f180 = (__int64)"swin_enc_3_block_mlp_block_fn_fn_net_0_weight";
-  v72 = (_QWORD*)NgxRoutine_420(16);
+  v72 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6f188 = (__int64)v72;
   *v72 = 384;
   v72[1] = 96;
@@ -6614,7 +6614,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f198 = (__int64)(v72 + 2);
   NgxData_2b6f190 = (__int64)(v72 + 2);
   NgxData_2b6f1a4 = 640142774;
-  v73 = (char**)NgxRoutine_420(8);
+  v73 = (char**)NgxStub_420(8);
   NgxData_2b6f1a8 = (__int64)v73;
   NgxData_2b6f1c8 = 0;
   NgxData_2b6f1d0 = 0;
@@ -6623,7 +6623,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f1b8 = (__int64)(v73 + 1);
   NgxData_2b6f1b0 = (__int64)(v73 + 1);
   NgxData_2b6f1c0 = (__int64)"swin_enc_3_block_mlp_block_fn_fn_net_0_bias";
-  v74 = (_QWORD*)NgxRoutine_420(8);
+  v74 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6f1c8 = (__int64)v74;
   *v74 = 384;
   NgxData_2b6f1d8 = (__int64)(v74 + 1);
@@ -6633,7 +6633,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f1f0 = 0;
   NgxData_2b6f1f8 = 0;
   NgxData_2b6f1e4 = 1811989601;
-  v75 = (char**)NgxRoutine_420(8);
+  v75 = (char**)NgxStub_420(8);
   NgxData_2b6f1e8 = (__int64)v75;
   NgxData_2b6f208 = 0;
   NgxData_2b6f210 = 0;
@@ -6642,7 +6642,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f1f8 = (__int64)(v75 + 1);
   NgxData_2b6f1f0 = (__int64)(v75 + 1);
   NgxData_2b6f200 = (__int64)"swin_enc_3_block_mlp_block_fn_fn_net_2_weight";
-  v76 = (_QWORD*)NgxRoutine_420(16);
+  v76 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6f208 = (__int64)v76;
   *v76 = 96;
   v76[1] = 384;
@@ -6653,7 +6653,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f218 = (__int64)(v76 + 2);
   NgxData_2b6f210 = (__int64)(v76 + 2);
   NgxData_2b6f224 = -1651470883;
-  v77 = (char**)NgxRoutine_420(8);
+  v77 = (char**)NgxStub_420(8);
   NgxData_2b6f228 = (__int64)v77;
   NgxData_2b6f248 = 0;
   NgxData_2b6f250 = 0;
@@ -6662,7 +6662,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f238 = (__int64)(v77 + 1);
   NgxData_2b6f230 = (__int64)(v77 + 1);
   NgxData_2b6f240 = (__int64)"swin_enc_3_block_mlp_block_fn_fn_net_2_bias";
-  v78 = (_QWORD*)NgxRoutine_420(8);
+  v78 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6f248 = (__int64)v78;
   *v78 = 96;
   NgxData_2b6f258 = (__int64)(v78 + 1);
@@ -6672,7 +6672,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f270 = 0;
   NgxData_2b6f278 = 0;
   NgxData_2b6f264 = 190601352;
-  v79 = (char**)NgxRoutine_420(8);
+  v79 = (char**)NgxStub_420(8);
   NgxData_2b6f268 = (__int64)v79;
   NgxData_2b6f288 = 0;
   NgxData_2b6f290 = 0;
@@ -6682,7 +6682,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f270 = (__int64)(v79 + 1);
   NgxData_2b6f280 =
       (__int64)"swin_enc_4_block_attention_block_fn_norm_norm_weight";
-  v80 = (_QWORD*)NgxRoutine_420(8);
+  v80 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6f288 = (__int64)v80;
   *v80 = 128;
   NgxData_2b6f298 = (__int64)(v80 + 1);
@@ -6692,7 +6692,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f2b0 = 0;
   NgxData_2b6f2b8 = 0;
   NgxData_2b6f2a4 = -1659349442;
-  v81 = (char**)NgxRoutine_420(8);
+  v81 = (char**)NgxStub_420(8);
   NgxData_2b6f2a8 = (__int64)v81;
   NgxData_2b6f2c8 = 0;
   NgxData_2b6f2d0 = 0;
@@ -6702,7 +6702,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f2b0 = (__int64)(v81 + 1);
   NgxData_2b6f2c0 =
       (__int64)"swin_enc_4_block_attention_block_fn_fn_pos_embedding";
-  v82 = (_QWORD*)NgxRoutine_420(32);
+  v82 = (_QWORD*)NgxStub_420(32);
   NgxData_2b6f2c8 = (__int64)v82;
   *v82 = 4;
   v82[1] = 1;
@@ -6715,7 +6715,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f2d8 = (__int64)(v82 + 4);
   NgxData_2b6f2d0 = (__int64)(v82 + 4);
   NgxData_2b6f2e4 = 476117087;
-  v83 = (char**)NgxRoutine_420(8);
+  v83 = (char**)NgxStub_420(8);
   NgxData_2b6f2e8 = (__int64)v83;
   NgxData_2b6f308 = 0;
   NgxData_2b6f310 = 0;
@@ -6725,7 +6725,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f2f0 = (__int64)(v83 + 1);
   NgxData_2b6f300 =
       (__int64)"swin_enc_4_block_attention_block_fn_fn_to_qkv_weight";
-  v84 = (_QWORD*)NgxRoutine_420(16);
+  v84 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6f308 = (__int64)v84;
   *v84 = 384;
   v84[1] = 128;
@@ -6736,7 +6736,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f318 = (__int64)(v84 + 2);
   NgxData_2b6f310 = (__int64)(v84 + 2);
   NgxData_2b6f324 = -397505681;
-  v85 = (char**)NgxRoutine_420(8);
+  v85 = (char**)NgxStub_420(8);
   NgxData_2b6f328 = (__int64)v85;
   NgxData_2b6f348 = 0;
   NgxData_2b6f350 = 0;
@@ -6746,7 +6746,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f330 = (__int64)(v85 + 1);
   NgxData_2b6f340 =
       (__int64)"swin_enc_4_block_attention_block_fn_fn_to_out_weight";
-  v86 = (_QWORD*)NgxRoutine_420(16);
+  v86 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6f348 = (__int64)v86;
   *v86 = 128;
   v86[1] = 128;
@@ -6757,7 +6757,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f358 = (__int64)(v86 + 2);
   NgxData_2b6f350 = (__int64)(v86 + 2);
   NgxData_2b6f364 = 2106525436;
-  v87 = (char**)NgxRoutine_420(8);
+  v87 = (char**)NgxStub_420(8);
   NgxData_2b6f368 = (__int64)v87;
   NgxData_2b6f388 = 0;
   NgxData_2b6f390 = 0;
@@ -6767,7 +6767,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f370 = (__int64)(v87 + 1);
   NgxData_2b6f380 =
       (__int64)"swin_enc_4_block_attention_block_fn_fn_to_out_bias";
-  v88 = (_QWORD*)NgxRoutine_420(8);
+  v88 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6f388 = (__int64)v88;
   *v88 = 128;
   NgxData_2b6f398 = (__int64)(v88 + 1);
@@ -6777,7 +6777,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f3b0 = 0;
   NgxData_2b6f3b8 = 0;
   NgxData_2b6f3a4 = 953578515;
-  v89 = (char**)NgxRoutine_420(8);
+  v89 = (char**)NgxStub_420(8);
   NgxData_2b6f3a8 = (__int64)v89;
   NgxData_2b6f3c8 = 0;
   NgxData_2b6f3d0 = 0;
@@ -6786,7 +6786,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f3b8 = (__int64)(v89 + 1);
   NgxData_2b6f3b0 = (__int64)(v89 + 1);
   NgxData_2b6f3c0 = (__int64)"swin_enc_4_block_mlp_block_fn_norm_norm_weight";
-  v90 = (_QWORD*)NgxRoutine_420(8);
+  v90 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6f3c8 = (__int64)v90;
   *v90 = 128;
   NgxData_2b6f3d8 = (__int64)(v90 + 1);
@@ -6796,7 +6796,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f3f0 = 0;
   NgxData_2b6f3f8 = 0;
   NgxData_2b6f3e4 = -1146923854;
-  v91 = (char**)NgxRoutine_420(8);
+  v91 = (char**)NgxStub_420(8);
   NgxData_2b6f3e8 = (__int64)v91;
   NgxData_2b6f408 = 0;
   NgxData_2b6f410 = 0;
@@ -6805,7 +6805,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f3f8 = (__int64)(v91 + 1);
   NgxData_2b6f3f0 = (__int64)(v91 + 1);
   NgxData_2b6f400 = (__int64)"swin_enc_4_block_mlp_block_fn_fn_net_0_weight";
-  v92 = (_QWORD*)NgxRoutine_420(16);
+  v92 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6f408 = (__int64)v92;
   NgxData_2b6f420 = 1;
   NgxData_2b6f428 = 0;
@@ -6816,7 +6816,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   *v92 = 512;
   v92[1] = 128;
   NgxData_2b6f424 = -1019323899;
-  v93 = (char**)NgxRoutine_420(8);
+  v93 = (char**)NgxStub_420(8);
   NgxData_2b6f428 = (__int64)v93;
   NgxData_2b6f448 = 0;
   NgxData_2b6f450 = 0;
@@ -6825,7 +6825,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f438 = (__int64)(v93 + 1);
   NgxData_2b6f430 = (__int64)(v93 + 1);
   NgxData_2b6f440 = (__int64)"swin_enc_4_block_mlp_block_fn_fn_net_0_bias";
-  v94 = (_QWORD*)NgxRoutine_420(8);
+  v94 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6f448 = (__int64)v94;
   *v94 = 512;
   NgxData_2b6f458 = (__int64)(v94 + 1);
@@ -6835,7 +6835,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f470 = 0;
   NgxData_2b6f478 = 0;
   NgxData_2b6f464 = -1726431356;
-  v95 = (char**)NgxRoutine_420(8);
+  v95 = (char**)NgxStub_420(8);
   NgxData_2b6f468 = (__int64)v95;
   NgxData_2b6f488 = 0;
   NgxData_2b6f490 = 0;
@@ -6844,7 +6844,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f478 = (__int64)(v95 + 1);
   NgxData_2b6f470 = (__int64)(v95 + 1);
   NgxData_2b6f480 = (__int64)"swin_enc_4_block_mlp_block_fn_fn_net_2_weight";
-  v96 = (_QWORD*)NgxRoutine_420(16);
+  v96 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6f488 = (__int64)v96;
   *v96 = 128;
   v96[1] = 512;
@@ -6855,7 +6855,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f498 = (__int64)(v96 + 2);
   NgxData_2b6f490 = (__int64)(v96 + 2);
   NgxData_2b6f4a4 = 330096924;
-  v97 = (char**)NgxRoutine_420(8);
+  v97 = (char**)NgxStub_420(8);
   NgxData_2b6f4a8 = (__int64)v97;
   NgxData_2b6f4c8 = 0;
   NgxData_2b6f4d0 = 0;
@@ -6864,7 +6864,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f4b8 = (__int64)(v97 + 1);
   NgxData_2b6f4b0 = (__int64)(v97 + 1);
   NgxData_2b6f4c0 = (__int64)"swin_enc_4_block_mlp_block_fn_fn_net_2_bias";
-  v98 = (_QWORD*)NgxRoutine_420(8);
+  v98 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6f4c8 = (__int64)v98;
   *v98 = 128;
   NgxData_2b6f4d8 = (__int64)(v98 + 1);
@@ -6874,7 +6874,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f4f0 = 0;
   NgxData_2b6f4f8 = 0;
   NgxData_2b6f4e4 = -1885964670;
-  v99 = (char**)NgxRoutine_420(8);
+  v99 = (char**)NgxStub_420(8);
   NgxData_2b6f4e8 = (__int64)v99;
   NgxData_2b6f508 = 0;
   NgxData_2b6f510 = 0;
@@ -6884,7 +6884,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f4f0 = (__int64)(v99 + 1);
   NgxData_2b6f500 =
       (__int64)"swin_dec_5_block_attention_block_fn_norm_norm_weight";
-  v100 = (_QWORD*)NgxRoutine_420(8);
+  v100 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6f508 = (__int64)v100;
   NgxData_2b6f520 = 1;
   NgxData_2b6f528 = 0;
@@ -6894,7 +6894,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f518 = (__int64)(v100 + 1);
   NgxData_2b6f510 = (__int64)(v100 + 1);
   NgxData_2b6f524 = -1972015819;
-  v101 = (char**)NgxRoutine_420(8);
+  v101 = (char**)NgxStub_420(8);
   NgxData_2b6f528 = (__int64)v101;
   NgxData_2b6f548 = 0;
   NgxData_2b6f550 = 0;
@@ -6904,7 +6904,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f530 = (__int64)(v101 + 1);
   NgxData_2b6f540 =
       (__int64)"swin_dec_5_block_attention_block_fn_fn_pos_embedding";
-  v102 = (_QWORD*)NgxRoutine_420(32);
+  v102 = (_QWORD*)NgxStub_420(32);
   NgxData_2b6f548 = (__int64)v102;
   v102[2] = 19;
   v102[3] = 19;
@@ -6917,7 +6917,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   *v102 = 8;
   v102[1] = 1;
   NgxData_2b6f564 = -221044746;
-  v103 = (char**)NgxRoutine_420(8);
+  v103 = (char**)NgxStub_420(8);
   NgxData_2b6f568 = (__int64)v103;
   NgxData_2b6f588 = 0;
   NgxData_2b6f590 = 0;
@@ -6927,7 +6927,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f570 = (__int64)(v103 + 1);
   NgxData_2b6f580 =
       (__int64)"swin_dec_5_block_attention_block_fn_fn_to_qkv_weight";
-  v104 = (_QWORD*)NgxRoutine_420(16);
+  v104 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6f588 = (__int64)v104;
   NgxData_2b6f5a0 = 1;
   NgxData_2b6f5a8 = 0;
@@ -6938,7 +6938,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   *v104 = 768;
   v104[1] = 160;
   NgxData_2b6f5a4 = 712033909;
-  v105 = (char**)NgxRoutine_420(8);
+  v105 = (char**)NgxStub_420(8);
   NgxData_2b6f5a8 = (__int64)v105;
   NgxData_2b6f5c8 = 0;
   NgxData_2b6f5d0 = 0;
@@ -6948,7 +6948,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f5b0 = (__int64)(v105 + 1);
   NgxData_2b6f5c0 =
       (__int64)"swin_dec_5_block_attention_block_fn_fn_to_out_weight";
-  v106 = (_QWORD*)NgxRoutine_420(16);
+  v106 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6f5c8 = (__int64)v106;
   *v106 = 160;
   v106[1] = 256;
@@ -6959,7 +6959,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f5d8 = (__int64)(v106 + 2);
   NgxData_2b6f5d0 = (__int64)(v106 + 2);
   NgxData_2b6f5e4 = -294140228;
-  v107 = (char**)NgxRoutine_420(8);
+  v107 = (char**)NgxStub_420(8);
   NgxData_2b6f5e8 = (__int64)v107;
   NgxData_2b6f608 = 0;
   NgxData_2b6f610 = 0;
@@ -6969,7 +6969,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f5f0 = (__int64)(v107 + 1);
   NgxData_2b6f600 =
       (__int64)"swin_dec_5_block_attention_block_fn_fn_to_out_bias";
-  v108 = (_QWORD*)NgxRoutine_420(8);
+  v108 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6f608 = (__int64)v108;
   *v108 = 160;
   NgxData_2b6f618 = (__int64)(v108 + 1);
@@ -6979,7 +6979,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f630 = 0;
   NgxData_2b6f638 = 0;
   NgxData_2b6f624 = -1626240885;
-  v109 = (char**)NgxRoutine_420(8);
+  v109 = (char**)NgxStub_420(8);
   NgxData_2b6f628 = (__int64)v109;
   NgxData_2b6f648 = 0;
   NgxData_2b6f650 = 0;
@@ -6988,7 +6988,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f638 = (__int64)(v109 + 1);
   NgxData_2b6f630 = (__int64)(v109 + 1);
   NgxData_2b6f640 = (__int64)"swin_dec_5_block_mlp_block_fn_norm_norm_weight";
-  v110 = (_QWORD*)NgxRoutine_420(8);
+  v110 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6f648 = (__int64)v110;
   *v110 = 160;
   NgxData_2b6f658 = (__int64)(v110 + 1);
@@ -6998,7 +6998,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f670 = 0;
   NgxData_2b6f678 = 0;
   NgxData_2b6f664 = -2017434939;
-  v111 = (char**)NgxRoutine_420(8);
+  v111 = (char**)NgxStub_420(8);
   NgxData_2b6f668 = (__int64)v111;
   NgxData_2b6f688 = 0;
   NgxData_2b6f690 = 0;
@@ -7007,7 +7007,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f678 = (__int64)(v111 + 1);
   NgxData_2b6f670 = (__int64)(v111 + 1);
   NgxData_2b6f680 = (__int64)"swin_dec_5_block_mlp_block_fn_fn_net_0_weight";
-  v112 = (_QWORD*)NgxRoutine_420(16);
+  v112 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6f688 = (__int64)v112;
   NgxData_2b6f6a0 = 1;
   NgxData_2b6f6a8 = 0;
@@ -7018,7 +7018,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   *v112 = 640;
   v112[1] = 160;
   NgxData_2b6f6a4 = 987682906;
-  v113 = (char**)NgxRoutine_420(8);
+  v113 = (char**)NgxStub_420(8);
   NgxData_2b6f6a8 = (__int64)v113;
   NgxData_2b6f6c8 = 0;
   NgxData_2b6f6d0 = 0;
@@ -7027,7 +7027,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f6b8 = (__int64)(v113 + 1);
   NgxData_2b6f6b0 = (__int64)(v113 + 1);
   NgxData_2b6f6c0 = (__int64)"swin_dec_5_block_mlp_block_fn_fn_net_0_bias";
-  v114 = (_QWORD*)NgxRoutine_420(8);
+  v114 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6f6c8 = (__int64)v114;
   *v114 = 640;
   NgxData_2b6f6d8 = (__int64)(v114 + 1);
@@ -7037,7 +7037,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f6f0 = 0;
   NgxData_2b6f6f8 = 0;
   NgxData_2b6f6e4 = 1225099098;
-  v115 = (char**)NgxRoutine_420(8);
+  v115 = (char**)NgxStub_420(8);
   NgxData_2b6f6e8 = (__int64)v115;
   NgxData_2b6f708 = 0;
   NgxData_2b6f710 = 0;
@@ -7046,7 +7046,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f6f8 = (__int64)(v115 + 1);
   NgxData_2b6f6f0 = (__int64)(v115 + 1);
   NgxData_2b6f700 = (__int64)"swin_dec_5_block_mlp_block_fn_fn_net_2_weight";
-  v116 = (_QWORD*)NgxRoutine_420(16);
+  v116 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6f708 = (__int64)v116;
   *v116 = 160;
   v116[1] = 640;
@@ -7057,7 +7057,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f718 = (__int64)(v116 + 2);
   NgxData_2b6f710 = (__int64)(v116 + 2);
   NgxData_2b6f724 = -1588210749;
-  v117 = (char**)NgxRoutine_420(8);
+  v117 = (char**)NgxStub_420(8);
   NgxData_2b6f728 = (__int64)v117;
   NgxData_2b6f748 = 0;
   NgxData_2b6f750 = 0;
@@ -7066,7 +7066,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f738 = (__int64)(v117 + 1);
   NgxData_2b6f730 = (__int64)(v117 + 1);
   NgxData_2b6f740 = (__int64)"swin_dec_5_block_mlp_block_fn_fn_net_2_bias";
-  v118 = (_QWORD*)NgxRoutine_420(8);
+  v118 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6f748 = (__int64)v118;
   *v118 = 160;
   NgxData_2b6f758 = (__int64)(v118 + 1);
@@ -7076,7 +7076,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f770 = 0;
   NgxData_2b6f778 = 0;
   NgxData_2b6f764 = 327847594;
-  v119 = (char**)NgxRoutine_420(8);
+  v119 = (char**)NgxStub_420(8);
   NgxData_2b6f768 = (__int64)v119;
   NgxData_2b6f788 = 0;
   NgxData_2b6f790 = 0;
@@ -7086,7 +7086,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f770 = (__int64)(v119 + 1);
   NgxData_2b6f780 =
       (__int64)"swin_dec_4_block_attention_block_fn_norm_norm_weight";
-  v120 = (_QWORD*)NgxRoutine_420(8);
+  v120 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6f788 = (__int64)v120;
   *v120 = 128;
   NgxData_2b6f798 = (__int64)(v120 + 1);
@@ -7096,7 +7096,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f7b0 = 0;
   NgxData_2b6f7b8 = 0;
   NgxData_2b6f7a4 = 1710119976;
-  v121 = (char**)NgxRoutine_420(8);
+  v121 = (char**)NgxStub_420(8);
   NgxData_2b6f7a8 = (__int64)v121;
   NgxData_2b6f7c8 = 0;
   NgxData_2b6f7d0 = 0;
@@ -7106,7 +7106,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f7b0 = (__int64)(v121 + 1);
   NgxData_2b6f7c0 =
       (__int64)"swin_dec_4_block_attention_block_fn_fn_pos_embedding";
-  v122 = (_QWORD*)NgxRoutine_420(32);
+  v122 = (_QWORD*)NgxStub_420(32);
   NgxData_2b6f7c8 = (__int64)v122;
   *v122 = 4;
   v122[1] = 1;
@@ -7119,7 +7119,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f7d8 = (__int64)(v122 + 4);
   NgxData_2b6f7d0 = (__int64)(v122 + 4);
   NgxData_2b6f7e4 = 1862758810;
-  v123 = (char**)NgxRoutine_420(8);
+  v123 = (char**)NgxStub_420(8);
   NgxData_2b6f7e8 = (__int64)v123;
   NgxData_2b6f808 = 0;
   NgxData_2b6f810 = 0;
@@ -7129,7 +7129,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f7f0 = (__int64)(v123 + 1);
   NgxData_2b6f800 =
       (__int64)"swin_dec_4_block_attention_block_fn_fn_to_qkv_weight";
-  v124 = (_QWORD*)NgxRoutine_420(16);
+  v124 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6f808 = (__int64)v124;
   NgxData_2b6f820 = 1;
   NgxData_2b6f828 = 0;
@@ -7140,7 +7140,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   *v124 = 384;
   v124[1] = 128;
   NgxData_2b6f824 = -1774799144;
-  v125 = (char**)NgxRoutine_420(8);
+  v125 = (char**)NgxStub_420(8);
   NgxData_2b6f828 = (__int64)v125;
   NgxData_2b6f848 = 0;
   NgxData_2b6f850 = 0;
@@ -7150,7 +7150,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f830 = (__int64)(v125 + 1);
   NgxData_2b6f840 =
       (__int64)"swin_dec_4_block_attention_block_fn_fn_to_out_weight";
-  v126 = (_QWORD*)NgxRoutine_420(16);
+  v126 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6f848 = (__int64)v126;
   *v126 = 128;
   v126[1] = 128;
@@ -7161,7 +7161,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f858 = (__int64)(v126 + 2);
   NgxData_2b6f850 = (__int64)(v126 + 2);
   NgxData_2b6f864 = -1892035680;
-  v127 = (char**)NgxRoutine_420(8);
+  v127 = (char**)NgxStub_420(8);
   NgxData_2b6f868 = (__int64)v127;
   NgxData_2b6f888 = 0;
   NgxData_2b6f890 = 0;
@@ -7171,7 +7171,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f870 = (__int64)(v127 + 1);
   NgxData_2b6f880 =
       (__int64)"swin_dec_4_block_attention_block_fn_fn_to_out_bias";
-  v128 = (_QWORD*)NgxRoutine_420(8);
+  v128 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6f888 = (__int64)v128;
   *v128 = 128;
   NgxData_2b6f898 = (__int64)(v128 + 1);
@@ -7181,7 +7181,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f8b0 = 0;
   NgxData_2b6f8b8 = 0;
   NgxData_2b6f8a4 = -455512275;
-  v129 = (char**)NgxRoutine_420(8);
+  v129 = (char**)NgxStub_420(8);
   NgxData_2b6f8a8 = (__int64)v129;
   NgxData_2b6f8c8 = 0;
   NgxData_2b6f8d0 = 0;
@@ -7190,7 +7190,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f8b8 = (__int64)(v129 + 1);
   NgxData_2b6f8b0 = (__int64)(v129 + 1);
   NgxData_2b6f8c0 = (__int64)"swin_dec_4_block_mlp_block_fn_norm_norm_weight";
-  v130 = (_QWORD*)NgxRoutine_420(8);
+  v130 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6f8c8 = (__int64)v130;
   *v130 = 128;
   NgxData_2b6f8d8 = (__int64)(v130 + 1);
@@ -7200,7 +7200,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f8f0 = 0;
   NgxData_2b6f8f8 = 0;
   NgxData_2b6f8e4 = 1318279046;
-  v131 = (char**)NgxRoutine_420(8);
+  v131 = (char**)NgxStub_420(8);
   NgxData_2b6f8e8 = (__int64)v131;
   NgxData_2b6f908 = 0;
   NgxData_2b6f910 = 0;
@@ -7209,7 +7209,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f8f8 = (__int64)(v131 + 1);
   NgxData_2b6f8f0 = (__int64)(v131 + 1);
   NgxData_2b6f900 = (__int64)"swin_dec_4_block_mlp_block_fn_fn_net_0_weight";
-  v132 = (_QWORD*)NgxRoutine_420(16);
+  v132 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6f908 = (__int64)v132;
   NgxData_2b6f920 = 1;
   NgxData_2b6f928 = 0;
@@ -7220,7 +7220,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   *v132 = 512;
   v132[1] = 128;
   NgxData_2b6f924 = 775942303;
-  v133 = (char**)NgxRoutine_420(8);
+  v133 = (char**)NgxStub_420(8);
   NgxData_2b6f928 = (__int64)v133;
   NgxData_2b6f948 = 0;
   NgxData_2b6f950 = 0;
@@ -7229,7 +7229,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f938 = (__int64)(v133 + 1);
   NgxData_2b6f930 = (__int64)(v133 + 1);
   NgxData_2b6f940 = (__int64)"swin_dec_4_block_mlp_block_fn_fn_net_0_bias";
-  v134 = (_QWORD*)NgxRoutine_420(8);
+  v134 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6f948 = (__int64)v134;
   *v134 = 512;
   NgxData_2b6f958 = (__int64)(v134 + 1);
@@ -7239,7 +7239,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f970 = 0;
   NgxData_2b6f978 = 0;
   NgxData_2b6f964 = -148084442;
-  v135 = (char**)NgxRoutine_420(8);
+  v135 = (char**)NgxStub_420(8);
   NgxData_2b6f968 = (__int64)v135;
   NgxData_2b6f988 = 0;
   NgxData_2b6f990 = 0;
@@ -7248,7 +7248,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f978 = (__int64)(v135 + 1);
   NgxData_2b6f970 = (__int64)(v135 + 1);
   NgxData_2b6f980 = (__int64)"swin_dec_4_block_mlp_block_fn_fn_net_2_weight";
-  v136 = (_QWORD*)NgxRoutine_420(16);
+  v136 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6f988 = (__int64)v136;
   *v136 = 128;
   v136[1] = 512;
@@ -7259,7 +7259,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f998 = (__int64)(v136 + 2);
   NgxData_2b6f990 = (__int64)(v136 + 2);
   NgxData_2b6f9a4 = -853328482;
-  v137 = (char**)NgxRoutine_420(8);
+  v137 = (char**)NgxStub_420(8);
   NgxData_2b6f9a8 = (__int64)v137;
   NgxData_2b6f9c8 = 0;
   NgxData_2b6f9d0 = 0;
@@ -7268,7 +7268,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f9b8 = (__int64)(v137 + 1);
   NgxData_2b6f9b0 = (__int64)(v137 + 1);
   NgxData_2b6f9c0 = (__int64)"swin_dec_4_block_mlp_block_fn_fn_net_2_bias";
-  v138 = (_QWORD*)NgxRoutine_420(8);
+  v138 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6f9c8 = (__int64)v138;
   *v138 = 128;
   NgxData_2b6f9d8 = (__int64)(v138 + 1);
@@ -7278,7 +7278,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f9f0 = 0;
   NgxData_2b6f9f8 = 0;
   NgxData_2b6f9e4 = 844788262;
-  v139 = (char**)NgxRoutine_420(8);
+  v139 = (char**)NgxStub_420(8);
   NgxData_2b6f9e8 = (__int64)v139;
   NgxData_2b6fa08 = 0;
   NgxData_2b6fa10 = 0;
@@ -7288,7 +7288,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6f9f0 = (__int64)(v139 + 1);
   NgxData_2b6fa00 =
       (__int64)"swin_dec_3_block_attention_block_fn_norm_norm_weight";
-  v140 = (_QWORD*)NgxRoutine_420(8);
+  v140 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6fa08 = (__int64)v140;
   *v140 = 96;
   NgxData_2b6fa18 = (__int64)(v140 + 1);
@@ -7298,7 +7298,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6fa30 = 0;
   NgxData_2b6fa38 = 0;
   NgxData_2b6fa24 = 733168976;
-  v141 = (char**)NgxRoutine_420(8);
+  v141 = (char**)NgxStub_420(8);
   NgxData_2b6fa28 = (__int64)v141;
   NgxData_2b6fa48 = 0;
   NgxData_2b6fa50 = 0;
@@ -7308,7 +7308,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6fa30 = (__int64)(v141 + 1);
   NgxData_2b6fa40 =
       (__int64)"swin_dec_3_block_attention_block_fn_fn_pos_embedding";
-  v142 = (_QWORD*)NgxRoutine_420(32);
+  v142 = (_QWORD*)NgxStub_420(32);
   NgxData_2b6fa48 = (__int64)v142;
   *v142 = 4;
   v142[1] = 1;
@@ -7321,7 +7321,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6fa58 = (__int64)(v142 + 4);
   NgxData_2b6fa50 = (__int64)(v142 + 4);
   NgxData_2b6fa64 = -1831472121;
-  v143 = (char**)NgxRoutine_420(8);
+  v143 = (char**)NgxStub_420(8);
   NgxData_2b6fa68 = (__int64)v143;
   NgxData_2b6fa88 = 0;
   NgxData_2b6fa90 = 0;
@@ -7331,7 +7331,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6fa70 = (__int64)(v143 + 1);
   NgxData_2b6fa80 =
       (__int64)"swin_dec_3_block_attention_block_fn_fn_to_qkv_weight";
-  v144 = (_QWORD*)NgxRoutine_420(16);
+  v144 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6fa88 = (__int64)v144;
   NgxData_2b6faa0 = 1;
   NgxData_2b6faa8 = 0;
@@ -7342,7 +7342,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   *v144 = 384;
   v144[1] = 96;
   NgxData_2b6faa4 = -1912183523;
-  v145 = (char**)NgxRoutine_420(8);
+  v145 = (char**)NgxStub_420(8);
   NgxData_2b6faa8 = (__int64)v145;
   NgxData_2b6fac8 = 0;
   NgxData_2b6fad0 = 0;
@@ -7352,7 +7352,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6fab0 = (__int64)(v145 + 1);
   NgxData_2b6fac0 =
       (__int64)"swin_dec_3_block_attention_block_fn_fn_to_out_weight";
-  v146 = (_QWORD*)NgxRoutine_420(16);
+  v146 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6fac8 = (__int64)v146;
   *v146 = 96;
   v146[1] = 128;
@@ -7363,7 +7363,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6fad8 = (__int64)(v146 + 2);
   NgxData_2b6fad0 = (__int64)(v146 + 2);
   NgxData_2b6fae4 = -585292229;
-  v147 = (char**)NgxRoutine_420(8);
+  v147 = (char**)NgxStub_420(8);
   NgxData_2b6fae8 = (__int64)v147;
   NgxData_2b6fb08 = 0;
   NgxData_2b6fb10 = 0;
@@ -7373,7 +7373,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6faf0 = (__int64)(v147 + 1);
   NgxData_2b6fb00 =
       (__int64)"swin_dec_3_block_attention_block_fn_fn_to_out_bias";
-  v148 = (_QWORD*)NgxRoutine_420(8);
+  v148 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6fb08 = (__int64)v148;
   *v148 = 96;
   NgxData_2b6fb18 = (__int64)(v148 + 1);
@@ -7383,7 +7383,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6fb30 = 0;
   NgxData_2b6fb38 = 0;
   NgxData_2b6fb24 = 520508767;
-  v149 = (char**)NgxRoutine_420(8);
+  v149 = (char**)NgxStub_420(8);
   NgxData_2b6fb28 = (__int64)v149;
   NgxData_2b6fb48 = 0;
   NgxData_2b6fb50 = 0;
@@ -7392,7 +7392,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6fb38 = (__int64)(v149 + 1);
   NgxData_2b6fb30 = (__int64)(v149 + 1);
   NgxData_2b6fb40 = (__int64)"swin_dec_3_block_mlp_block_fn_norm_norm_weight";
-  v150 = (_QWORD*)NgxRoutine_420(8);
+  v150 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6fb48 = (__int64)v150;
   *v150 = 96;
   NgxData_2b6fb58 = (__int64)(v150 + 1);
@@ -7402,7 +7402,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6fb70 = 0;
   NgxData_2b6fb78 = 0;
   NgxData_2b6fb64 = 638534178;
-  v151 = (char**)NgxRoutine_420(8);
+  v151 = (char**)NgxStub_420(8);
   NgxData_2b6fb68 = (__int64)v151;
   NgxData_2b6fb88 = 0;
   NgxData_2b6fb90 = 0;
@@ -7411,7 +7411,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6fb78 = (__int64)(v151 + 1);
   NgxData_2b6fb70 = (__int64)(v151 + 1);
   NgxData_2b6fb80 = (__int64)"swin_dec_3_block_mlp_block_fn_fn_net_0_weight";
-  v152 = (_QWORD*)NgxRoutine_420(16);
+  v152 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6fb88 = (__int64)v152;
   *v152 = 384;
   v152[1] = 96;
@@ -7422,7 +7422,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6fb98 = (__int64)(v152 + 2);
   NgxData_2b6fb90 = (__int64)(v152 + 2);
   NgxData_2b6fba4 = -2039851007;
-  v153 = (char**)NgxRoutine_420(8);
+  v153 = (char**)NgxStub_420(8);
   NgxData_2b6fba8 = (__int64)v153;
   NgxData_2b6fbc8 = 0;
   NgxData_2b6fbd0 = 0;
@@ -7431,7 +7431,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6fbb8 = (__int64)(v153 + 1);
   NgxData_2b6fbb0 = (__int64)(v153 + 1);
   NgxData_2b6fbc0 = (__int64)"swin_dec_3_block_mlp_block_fn_fn_net_0_bias";
-  v154 = (_QWORD*)NgxRoutine_420(8);
+  v154 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6fbc8 = (__int64)v154;
   *v154 = 384;
   NgxData_2b6fbd8 = (__int64)(v154 + 1);
@@ -7441,7 +7441,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6fbf0 = 0;
   NgxData_2b6fbf8 = 0;
   NgxData_2b6fbe4 = 300533730;
-  v155 = (char**)NgxRoutine_420(8);
+  v155 = (char**)NgxStub_420(8);
   NgxData_2b6fbe8 = (__int64)v155;
   NgxData_2b6fc08 = 0;
   NgxData_2b6fc10 = 0;
@@ -7450,7 +7450,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6fbf8 = (__int64)(v155 + 1);
   NgxData_2b6fbf0 = (__int64)(v155 + 1);
   NgxData_2b6fc00 = (__int64)"swin_dec_3_block_mlp_block_fn_fn_net_2_weight";
-  v156 = (_QWORD*)NgxRoutine_420(16);
+  v156 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6fc08 = (__int64)v156;
   *v156 = 96;
   v156[1] = 384;
@@ -7461,7 +7461,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6fc18 = (__int64)(v156 + 2);
   NgxData_2b6fc10 = (__int64)(v156 + 2);
   NgxData_2b6fc24 = -976846308;
-  v157 = (char**)NgxRoutine_420(8);
+  v157 = (char**)NgxStub_420(8);
   NgxData_2b6fc28 = (__int64)v157;
   NgxData_2b6fc48 = 0;
   NgxData_2b6fc50 = 0;
@@ -7470,7 +7470,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6fc38 = (__int64)(v157 + 1);
   NgxData_2b6fc30 = (__int64)(v157 + 1);
   NgxData_2b6fc40 = (__int64)"swin_dec_3_block_mlp_block_fn_fn_net_2_bias";
-  v158 = (_QWORD*)NgxRoutine_420(8);
+  v158 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6fc48 = (__int64)v158;
   *v158 = 96;
   NgxData_2b6fc58 = (__int64)(v158 + 1);
@@ -7480,7 +7480,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6fc70 = 0;
   NgxData_2b6fc78 = 0;
   NgxData_2b6fc64 = -708488281;
-  v159 = (char**)NgxRoutine_420(8);
+  v159 = (char**)NgxStub_420(8);
   NgxData_2b6fc68 = (__int64)v159;
   NgxData_2b6fc88 = 0;
   NgxData_2b6fc90 = 0;
@@ -7490,7 +7490,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6fc70 = (__int64)(v159 + 1);
   NgxData_2b6fc80 =
       (__int64)"swin_dec_2_block_attention_block_fn_norm_norm_weight";
-  v160 = (_QWORD*)NgxRoutine_420(8);
+  v160 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6fc88 = (__int64)v160;
   *v160 = 64;
   NgxData_2b6fc98 = (__int64)(v160 + 1);
@@ -7500,7 +7500,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6fcb0 = 0;
   NgxData_2b6fcb8 = 0;
   NgxData_2b6fca4 = 1714762157;
-  v161 = (char**)NgxRoutine_420(8);
+  v161 = (char**)NgxStub_420(8);
   NgxData_2b6fca8 = (__int64)v161;
   NgxData_2b6fcc8 = 0;
   NgxData_2b6fcd0 = 0;
@@ -7510,7 +7510,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6fcb0 = (__int64)(v161 + 1);
   NgxData_2b6fcc0 =
       (__int64)"swin_dec_2_block_attention_block_fn_fn_pos_embedding";
-  v162 = (_QWORD*)NgxRoutine_420(32);
+  v162 = (_QWORD*)NgxStub_420(32);
   NgxData_2b6fcc8 = (__int64)v162;
   v162[2] = 19;
   v162[3] = 19;
@@ -7523,7 +7523,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   *v162 = 2;
   v162[1] = 1;
   NgxData_2b6fce4 = 1215399049;
-  v163 = (char**)NgxRoutine_420(8);
+  v163 = (char**)NgxStub_420(8);
   NgxData_2b6fce8 = (__int64)v163;
   NgxData_2b6fd08 = 0;
   NgxData_2b6fd10 = 0;
@@ -7533,7 +7533,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6fcf0 = (__int64)(v163 + 1);
   NgxData_2b6fd00 =
       (__int64)"swin_dec_2_block_attention_block_fn_fn_to_qkv_weight";
-  v164 = (_QWORD*)NgxRoutine_420(16);
+  v164 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6fd08 = (__int64)v164;
   NgxData_2b6fd20 = 1;
   NgxData_2b6fd28 = 0;
@@ -7544,7 +7544,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   *v164 = 192;
   v164[1] = 64;
   NgxData_2b6fd24 = -949353917;
-  v165 = (char**)NgxRoutine_420(8);
+  v165 = (char**)NgxStub_420(8);
   NgxData_2b6fd28 = (__int64)v165;
   NgxData_2b6fd48 = 0;
   NgxData_2b6fd50 = 0;
@@ -7554,7 +7554,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6fd30 = (__int64)(v165 + 1);
   NgxData_2b6fd40 =
       (__int64)"swin_dec_2_block_attention_block_fn_fn_to_out_weight";
-  v166 = (_QWORD*)NgxRoutine_420(16);
+  v166 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6fd48 = (__int64)v166;
   *v166 = 64;
   v166[1] = 64;
@@ -7565,7 +7565,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6fd58 = (__int64)(v166 + 2);
   NgxData_2b6fd50 = (__int64)(v166 + 2);
   NgxData_2b6fd64 = -2138467606;
-  v167 = (char**)NgxRoutine_420(8);
+  v167 = (char**)NgxStub_420(8);
   NgxData_2b6fd68 = (__int64)v167;
   NgxData_2b6fd88 = 0;
   NgxData_2b6fd90 = 0;
@@ -7575,7 +7575,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6fd70 = (__int64)(v167 + 1);
   NgxData_2b6fd80 =
       (__int64)"swin_dec_2_block_attention_block_fn_fn_to_out_bias";
-  v168 = (_QWORD*)NgxRoutine_420(8);
+  v168 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6fd88 = (__int64)v168;
   *v168 = 64;
   NgxData_2b6fd98 = (__int64)(v168 + 1);
@@ -7585,7 +7585,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6fdb0 = 0;
   NgxData_2b6fdb8 = 0;
   NgxData_2b6fda4 = -1518323782;
-  v169 = (char**)NgxRoutine_420(8);
+  v169 = (char**)NgxStub_420(8);
   NgxData_2b6fda8 = (__int64)v169;
   NgxData_2b6fdc8 = 0;
   NgxData_2b6fdd0 = 0;
@@ -7594,7 +7594,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6fdb8 = (__int64)(v169 + 1);
   NgxData_2b6fdb0 = (__int64)(v169 + 1);
   NgxData_2b6fdc0 = (__int64)"swin_dec_2_block_mlp_block_fn_norm_norm_weight";
-  v170 = (_QWORD*)NgxRoutine_420(8);
+  v170 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6fdc8 = (__int64)v170;
   *v170 = 64;
   NgxData_2b6fdd8 = (__int64)(v170 + 1);
@@ -7604,7 +7604,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6fdf0 = 0;
   NgxData_2b6fdf8 = 0;
   NgxData_2b6fde4 = -948819510;
-  v171 = (char**)NgxRoutine_420(8);
+  v171 = (char**)NgxStub_420(8);
   NgxData_2b6fde8 = (__int64)v171;
   NgxData_2b6fe08 = 0;
   NgxData_2b6fe10 = 0;
@@ -7613,7 +7613,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6fdf8 = (__int64)(v171 + 1);
   NgxData_2b6fdf0 = (__int64)(v171 + 1);
   NgxData_2b6fe00 = (__int64)"swin_dec_2_block_mlp_block_fn_fn_net_0_weight";
-  v172 = (_QWORD*)NgxRoutine_420(16);
+  v172 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6fe08 = (__int64)v172;
   *v172 = 256;
   v172[1] = 64;
@@ -7624,7 +7624,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6fe18 = (__int64)(v172 + 2);
   NgxData_2b6fe10 = (__int64)(v172 + 2);
   NgxData_2b6fe24 = -1285116014;
-  v173 = (char**)NgxRoutine_420(8);
+  v173 = (char**)NgxStub_420(8);
   NgxData_2b6fe28 = (__int64)v173;
   NgxData_2b6fe48 = 0;
   NgxData_2b6fe50 = 0;
@@ -7633,7 +7633,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6fe38 = (__int64)(v173 + 1);
   NgxData_2b6fe30 = (__int64)(v173 + 1);
   NgxData_2b6fe40 = (__int64)"swin_dec_2_block_mlp_block_fn_fn_net_0_bias";
-  v174 = (_QWORD*)NgxRoutine_420(8);
+  v174 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6fe48 = (__int64)v174;
   *v174 = 256;
   NgxData_2b6fe58 = (__int64)(v174 + 1);
@@ -7643,7 +7643,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6fe70 = 0;
   NgxData_2b6fe78 = 0;
   NgxData_2b6fe64 = -1564464777;
-  v175 = (char**)NgxRoutine_420(8);
+  v175 = (char**)NgxStub_420(8);
   NgxData_2b6fe68 = (__int64)v175;
   NgxData_2b6fe88 = 0;
   NgxData_2b6fe90 = 0;
@@ -7652,7 +7652,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6fe78 = (__int64)(v175 + 1);
   NgxData_2b6fe70 = (__int64)(v175 + 1);
   NgxData_2b6fe80 = (__int64)"swin_dec_2_block_mlp_block_fn_fn_net_2_weight";
-  v176 = (_QWORD*)NgxRoutine_420(16);
+  v176 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6fe88 = (__int64)v176;
   *v176 = 64;
   v176[1] = 256;
@@ -7663,7 +7663,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6fe98 = (__int64)(v176 + 2);
   NgxData_2b6fe90 = (__int64)(v176 + 2);
   NgxData_2b6fea4 = -1425028868;
-  v177 = (char**)NgxRoutine_420(8);
+  v177 = (char**)NgxStub_420(8);
   NgxData_2b6fea8 = (__int64)v177;
   NgxData_2b6fec8 = 0;
   NgxData_2b6fed0 = 0;
@@ -7672,7 +7672,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6feb8 = (__int64)(v177 + 1);
   NgxData_2b6feb0 = (__int64)(v177 + 1);
   NgxData_2b6fec0 = (__int64)"swin_dec_2_block_mlp_block_fn_fn_net_2_bias";
-  v178 = (_QWORD*)NgxRoutine_420(8);
+  v178 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6fec8 = (__int64)v178;
   *v178 = 64;
   NgxData_2b6fed8 = (__int64)(v178 + 1);
@@ -7682,7 +7682,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6fef0 = 0;
   NgxData_2b6fef8 = 0;
   NgxData_2b6fee4 = 1038365612;
-  v179 = (char**)NgxRoutine_420(8);
+  v179 = (char**)NgxStub_420(8);
   NgxData_2b6fee8 = (__int64)v179;
   NgxData_2b6ff08 = 0;
   NgxData_2b6ff10 = 0;
@@ -7692,7 +7692,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6fef0 = (__int64)(v179 + 1);
   NgxData_2b6ff00 =
       (__int64)"swin_dec_1_block_attention_block_fn_norm_norm_weight";
-  v180 = (_QWORD*)NgxRoutine_420(8);
+  v180 = (_QWORD*)NgxStub_420(8);
   NgxData_2b6ff08 = (__int64)v180;
   *v180 = 64;
   NgxData_2b6ff18 = (__int64)(v180 + 1);
@@ -7702,7 +7702,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6ff30 = 0;
   NgxData_2b6ff38 = 0;
   NgxData_2b6ff24 = 1165305928;
-  v181 = (char**)NgxRoutine_420(8);
+  v181 = (char**)NgxStub_420(8);
   NgxData_2b6ff28 = (__int64)v181;
   NgxData_2b6ff48 = 0;
   NgxData_2b6ff50 = 0;
@@ -7712,7 +7712,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6ff30 = (__int64)(v181 + 1);
   NgxData_2b6ff40 =
       (__int64)"swin_dec_1_block_attention_block_fn_fn_pos_embedding";
-  v182 = (_QWORD*)NgxRoutine_420(32);
+  v182 = (_QWORD*)NgxStub_420(32);
   NgxData_2b6ff48 = (__int64)v182;
   *v182 = 2;
   v182[1] = 1;
@@ -7725,7 +7725,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6ff58 = (__int64)(v182 + 4);
   NgxData_2b6ff50 = (__int64)(v182 + 4);
   NgxData_2b6ff64 = 1922129923;
-  v183 = (char**)NgxRoutine_420(8);
+  v183 = (char**)NgxStub_420(8);
   NgxData_2b6ff68 = (__int64)v183;
   NgxData_2b6ff88 = 0;
   NgxData_2b6ff90 = 0;
@@ -7735,7 +7735,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6ff70 = (__int64)(v183 + 1);
   NgxData_2b6ff80 =
       (__int64)"swin_dec_1_block_attention_block_fn_fn_to_qkv_weight";
-  v184 = (_QWORD*)NgxRoutine_420(16);
+  v184 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6ff88 = (__int64)v184;
   *v184 = 192;
   v184[1] = 64;
@@ -7746,7 +7746,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6ff98 = (__int64)(v184 + 2);
   NgxData_2b6ff90 = (__int64)(v184 + 2);
   NgxData_2b6ffa4 = 298590252;
-  v185 = (char**)NgxRoutine_420(8);
+  v185 = (char**)NgxStub_420(8);
   NgxData_2b6ffa8 = (__int64)v185;
   NgxData_2b6ffc8 = 0;
   NgxData_2b6ffd0 = 0;
@@ -7756,7 +7756,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6ffb0 = (__int64)(v185 + 1);
   NgxData_2b6ffc0 =
       (__int64)"swin_dec_1_block_attention_block_fn_fn_to_out_weight";
-  v186 = (_QWORD*)NgxRoutine_420(16);
+  v186 = (_QWORD*)NgxStub_420(16);
   NgxData_2b6ffc8 = (__int64)v186;
   *v186 = 64;
   v186[1] = 64;
@@ -7767,7 +7767,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6ffd8 = (__int64)(v186 + 2);
   NgxData_2b6ffd0 = (__int64)(v186 + 2);
   NgxData_2b6ffe4 = 1994424906;
-  v187 = (char**)NgxRoutine_420(8);
+  v187 = (char**)NgxStub_420(8);
   NgxData_2b6ffe8 = (__int64)v187;
   NgxData_2b70008 = 0;
   NgxData_2b70010 = 0;
@@ -7777,7 +7777,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b6fff0 = (__int64)(v187 + 1);
   NgxData_2b70000 =
       (__int64)"swin_dec_1_block_attention_block_fn_fn_to_out_bias";
-  v188 = (_QWORD*)NgxRoutine_420(8);
+  v188 = (_QWORD*)NgxStub_420(8);
   NgxData_2b70008 = (__int64)v188;
   *v188 = 64;
   NgxData_2b70018 = (__int64)(v188 + 1);
@@ -7787,7 +7787,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b70030 = 0;
   NgxData_2b70038 = 0;
   NgxData_2b70024 = 1231633261;
-  v189 = (char**)NgxRoutine_420(8);
+  v189 = (char**)NgxStub_420(8);
   NgxData_2b70028 = (__int64)v189;
   NgxData_2b70048 = 0;
   NgxData_2b70050 = 0;
@@ -7796,7 +7796,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b70038 = (__int64)(v189 + 1);
   NgxData_2b70030 = (__int64)(v189 + 1);
   NgxData_2b70040 = (__int64)"swin_dec_1_block_mlp_block_fn_norm_norm_weight";
-  v190 = (_QWORD*)NgxRoutine_420(8);
+  v190 = (_QWORD*)NgxStub_420(8);
   NgxData_2b70048 = (__int64)v190;
   *v190 = 64;
   NgxData_2b70058 = (__int64)(v190 + 1);
@@ -7806,7 +7806,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b70070 = 0;
   NgxData_2b70078 = 0;
   NgxData_2b70064 = -372495337;
-  v191 = (char**)NgxRoutine_420(8);
+  v191 = (char**)NgxStub_420(8);
   NgxData_2b70068 = (__int64)v191;
   NgxData_2b70088 = 0;
   NgxData_2b70090 = 0;
@@ -7815,7 +7815,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b70078 = (__int64)(v191 + 1);
   NgxData_2b70070 = (__int64)(v191 + 1);
   NgxData_2b70080 = (__int64)"swin_dec_1_block_mlp_block_fn_fn_net_0_weight";
-  v192 = (_QWORD*)NgxRoutine_420(16);
+  v192 = (_QWORD*)NgxStub_420(16);
   NgxData_2b70088 = (__int64)v192;
   *v192 = 256;
   v192[1] = 64;
@@ -7826,7 +7826,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b70098 = (__int64)(v192 + 2);
   NgxData_2b70090 = (__int64)(v192 + 2);
   NgxData_2b700a4 = 1675707285;
-  v193 = (char**)NgxRoutine_420(8);
+  v193 = (char**)NgxStub_420(8);
   NgxData_2b700a8 = (__int64)v193;
   NgxData_2b700c8 = 0;
   NgxData_2b700d0 = 0;
@@ -7835,7 +7835,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b700b8 = (__int64)(v193 + 1);
   NgxData_2b700b0 = (__int64)(v193 + 1);
   NgxData_2b700c0 = (__int64)"swin_dec_1_block_mlp_block_fn_fn_net_0_bias";
-  v194 = (_QWORD*)NgxRoutine_420(8);
+  v194 = (_QWORD*)NgxStub_420(8);
   NgxData_2b700c8 = (__int64)v194;
   *v194 = 256;
   NgxData_2b700d8 = (__int64)(v194 + 1);
@@ -7845,7 +7845,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b700f0 = 0;
   NgxData_2b700f8 = 0;
   NgxData_2b700e4 = -210818670;
-  v195 = (char**)NgxRoutine_420(8);
+  v195 = (char**)NgxStub_420(8);
   NgxData_2b700e8 = (__int64)v195;
   NgxData_2b70108 = 0;
   NgxData_2b70110 = 0;
@@ -7854,7 +7854,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b700f8 = (__int64)(v195 + 1);
   NgxData_2b700f0 = (__int64)(v195 + 1);
   NgxData_2b70100 = (__int64)"swin_dec_1_block_mlp_block_fn_fn_net_2_weight";
-  v196 = (_QWORD*)NgxRoutine_420(16);
+  v196 = (_QWORD*)NgxStub_420(16);
   NgxData_2b70108 = (__int64)v196;
   *v196 = 64;
   v196[1] = 256;
@@ -7865,7 +7865,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b70118 = (__int64)(v196 + 2);
   NgxData_2b70110 = (__int64)(v196 + 2);
   NgxData_2b70124 = 1181275309;
-  v197 = (char**)NgxRoutine_420(8);
+  v197 = (char**)NgxStub_420(8);
   NgxData_2b70128 = (__int64)v197;
   NgxData_2b70148 = 0;
   NgxData_2b70150 = 0;
@@ -7874,7 +7874,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b70138 = (__int64)(v197 + 1);
   NgxData_2b70130 = (__int64)(v197 + 1);
   NgxData_2b70140 = (__int64)"swin_dec_1_block_mlp_block_fn_fn_net_2_bias";
-  v198 = (_QWORD*)NgxRoutine_420(8);
+  v198 = (_QWORD*)NgxStub_420(8);
   NgxData_2b70148 = (__int64)v198;
   *v198 = 64;
   NgxData_2b70158 = (__int64)(v198 + 1);
@@ -7884,7 +7884,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b70170 = 0;
   NgxData_2b70178 = 0;
   NgxData_2b70164 = 1755789561;
-  v199 = (char**)NgxRoutine_420(8);
+  v199 = (char**)NgxStub_420(8);
   NgxData_2b70168 = (__int64)v199;
   NgxData_2b70188 = 0;
   NgxData_2b70190 = 0;
@@ -7894,7 +7894,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b70170 = (__int64)(v199 + 1);
   NgxData_2b70180 =
       (__int64)"swin_dec_0_block_attention_block_fn_norm_norm_weight";
-  v200 = (_QWORD*)NgxRoutine_420(8);
+  v200 = (_QWORD*)NgxStub_420(8);
   NgxData_2b70188 = (__int64)v200;
   NgxData_2b701a0 = 1;
   *v200 = 32;
@@ -7904,7 +7904,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b70198 = (__int64)(v200 + 1);
   NgxData_2b70190 = (__int64)(v200 + 1);
   NgxData_2b701a4 = -793045495;
-  v201 = (char**)NgxRoutine_420(8);
+  v201 = (char**)NgxStub_420(8);
   NgxData_2b701a8 = (__int64)v201;
   NgxData_2b701c8 = 0;
   NgxData_2b701d0 = 0;
@@ -7914,7 +7914,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b701b0 = (__int64)(v201 + 1);
   NgxData_2b701c0 =
       (__int64)"swin_dec_0_block_attention_block_fn_fn_pos_embedding";
-  v202 = (_QWORD*)NgxRoutine_420(32);
+  v202 = (_QWORD*)NgxStub_420(32);
   NgxData_2b701c8 = (__int64)v202;
   *v202 = 2;
   v202[1] = 1;
@@ -7927,7 +7927,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b701d8 = (__int64)(v202 + 4);
   NgxData_2b701d0 = (__int64)(v202 + 4);
   NgxData_2b701e4 = -776960801;
-  v203 = (char**)NgxRoutine_420(8);
+  v203 = (char**)NgxStub_420(8);
   NgxData_2b701e8 = (__int64)v203;
   NgxData_2b70208 = 0;
   NgxData_2b70210 = 0;
@@ -7937,7 +7937,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b701f0 = (__int64)(v203 + 1);
   NgxData_2b70200 =
       (__int64)"swin_dec_0_block_attention_block_fn_fn_to_qkv_weight";
-  v204 = (_QWORD*)NgxRoutine_420(16);
+  v204 = (_QWORD*)NgxStub_420(16);
   NgxData_2b70208 = (__int64)v204;
   *v204 = 192;
   v204[1] = 32;
@@ -7948,7 +7948,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b70218 = (__int64)(v204 + 2);
   NgxData_2b70210 = (__int64)(v204 + 2);
   NgxData_2b70224 = 1370189936;
-  v205 = (char**)NgxRoutine_420(8);
+  v205 = (char**)NgxStub_420(8);
   NgxData_2b70228 = (__int64)v205;
   NgxData_2b70248 = 0;
   NgxData_2b70250 = 0;
@@ -7958,7 +7958,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b70230 = (__int64)(v205 + 1);
   NgxData_2b70240 =
       (__int64)"swin_dec_0_block_attention_block_fn_fn_to_out_weight";
-  v206 = (_QWORD*)NgxRoutine_420(16);
+  v206 = (_QWORD*)NgxStub_420(16);
   NgxData_2b70248 = (__int64)v206;
   *v206 = 32;
   v206[1] = 64;
@@ -7969,7 +7969,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b70258 = (__int64)(v206 + 2);
   NgxData_2b70250 = (__int64)(v206 + 2);
   NgxData_2b70264 = -1281664271;
-  v207 = (char**)NgxRoutine_420(8);
+  v207 = (char**)NgxStub_420(8);
   NgxData_2b70268 = (__int64)v207;
   NgxData_2b70288 = 0;
   NgxData_2b70290 = 0;
@@ -7979,7 +7979,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b70270 = (__int64)(v207 + 1);
   NgxData_2b70280 =
       (__int64)"swin_dec_0_block_attention_block_fn_fn_to_out_bias";
-  v208 = (_QWORD*)NgxRoutine_420(8);
+  v208 = (_QWORD*)NgxStub_420(8);
   NgxData_2b70288 = (__int64)v208;
   *v208 = 32;
   NgxData_2b70298 = (__int64)(v208 + 1);
@@ -7989,7 +7989,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b702b0 = 0;
   NgxData_2b702b8 = 0;
   NgxData_2b702a4 = -1098048420;
-  v209 = (char**)NgxRoutine_420(8);
+  v209 = (char**)NgxStub_420(8);
   NgxData_2b702a8 = (__int64)v209;
   NgxData_2b702c8 = 0;
   NgxData_2b702d0 = 0;
@@ -7998,7 +7998,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b702b8 = (__int64)(v209 + 1);
   NgxData_2b702b0 = (__int64)(v209 + 1);
   NgxData_2b702c0 = (__int64)"swin_dec_0_block_mlp_block_fn_norm_norm_weight";
-  v210 = (_QWORD*)NgxRoutine_420(8);
+  v210 = (_QWORD*)NgxStub_420(8);
   NgxData_2b702c8 = (__int64)v210;
   *v210 = 32;
   NgxData_2b702d8 = (__int64)(v210 + 1);
@@ -8008,7 +8008,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b702f0 = 0;
   NgxData_2b702f8 = 0;
   NgxData_2b702e4 = 365565974;
-  v211 = (char**)NgxRoutine_420(8);
+  v211 = (char**)NgxStub_420(8);
   NgxData_2b702e8 = (__int64)v211;
   NgxData_2b70308 = 0;
   NgxData_2b70310 = 0;
@@ -8017,7 +8017,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b702f8 = (__int64)(v211 + 1);
   NgxData_2b702f0 = (__int64)(v211 + 1);
   NgxData_2b70300 = (__int64)"swin_dec_0_block_mlp_block_fn_fn_net_0_weight";
-  v212 = (_QWORD*)NgxRoutine_420(16);
+  v212 = (_QWORD*)NgxStub_420(16);
   NgxData_2b70308 = (__int64)v212;
   *v212 = 128;
   v212[1] = 32;
@@ -8028,7 +8028,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b70318 = (__int64)(v212 + 2);
   NgxData_2b70310 = (__int64)(v212 + 2);
   NgxData_2b70324 = -1340030637;
-  v213 = (char**)NgxRoutine_420(8);
+  v213 = (char**)NgxStub_420(8);
   NgxData_2b70328 = (__int64)v213;
   NgxData_2b70348 = 0;
   NgxData_2b70350 = 0;
@@ -8037,7 +8037,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b70338 = (__int64)(v213 + 1);
   NgxData_2b70330 = (__int64)(v213 + 1);
   NgxData_2b70340 = (__int64)"swin_dec_0_block_mlp_block_fn_fn_net_0_bias";
-  v214 = (_QWORD*)NgxRoutine_420(8);
+  v214 = (_QWORD*)NgxStub_420(8);
   NgxData_2b70348 = (__int64)v214;
   *v214 = 128;
   NgxData_2b70358 = (__int64)(v214 + 1);
@@ -8047,7 +8047,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b70370 = 0;
   NgxData_2b70378 = 0;
   NgxData_2b70364 = -1592556050;
-  v215 = (char**)NgxRoutine_420(8);
+  v215 = (char**)NgxStub_420(8);
   NgxData_2b70368 = (__int64)v215;
   NgxData_2b70388 = 0;
   NgxData_2b70390 = 0;
@@ -8056,7 +8056,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b70378 = (__int64)(v215 + 1);
   NgxData_2b70370 = (__int64)(v215 + 1);
   NgxData_2b70380 = (__int64)"swin_dec_0_block_mlp_block_fn_fn_net_2_weight";
-  v216 = (_QWORD*)NgxRoutine_420(16);
+  v216 = (_QWORD*)NgxStub_420(16);
   NgxData_2b70388 = (__int64)v216;
   *v216 = 32;
   v216[1] = 128;
@@ -8067,7 +8067,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b70398 = (__int64)(v216 + 2);
   NgxData_2b70390 = (__int64)(v216 + 2);
   NgxData_2b703a4 = -1636571306;
-  v217 = (char**)NgxRoutine_420(8);
+  v217 = (char**)NgxStub_420(8);
   NgxData_2b703a8 = (__int64)v217;
   NgxData_2b703c8 = 0;
   NgxData_2b703d0 = 0;
@@ -8076,7 +8076,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b703b8 = (__int64)(v217 + 1);
   NgxData_2b703b0 = (__int64)(v217 + 1);
   NgxData_2b703c0 = (__int64)"swin_dec_0_block_mlp_block_fn_fn_net_2_bias";
-  v218 = (_QWORD*)NgxRoutine_420(8);
+  v218 = (_QWORD*)NgxStub_420(8);
   NgxData_2b703c8 = (__int64)v218;
   *v218 = 32;
   NgxData_2b703d8 = (__int64)(v218 + 1);
@@ -8086,7 +8086,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b703f0 = 0;
   NgxData_2b703f8 = 0;
   NgxData_2b703e4 = -1256514266;
-  v219 = (char**)NgxRoutine_420(8);
+  v219 = (char**)NgxStub_420(8);
   NgxData_2b703e8 = (__int64)v219;
   NgxData_2b70408 = 0;
   NgxData_2b70410 = 0;
@@ -8095,7 +8095,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b703f8 = (__int64)(v219 + 1);
   NgxData_2b703f0 = (__int64)(v219 + 1);
   NgxData_2b70400 = (__int64)"pool_0_1_linear_weight";
-  v220 = (_QWORD*)NgxRoutine_420(32);
+  v220 = (_QWORD*)NgxStub_420(32);
   NgxData_2b70408 = (__int64)v220;
   *v220 = 64;
   v220[1] = 128;
@@ -8108,7 +8108,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b70418 = (__int64)(v220 + 4);
   NgxData_2b70410 = (__int64)(v220 + 4);
   NgxData_2b70424 = 208467192;
-  v221 = (char**)NgxRoutine_420(8);
+  v221 = (char**)NgxStub_420(8);
   NgxData_2b70428 = (__int64)v221;
   NgxData_2b70448 = 0;
   NgxData_2b70450 = 0;
@@ -8117,7 +8117,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b70438 = (__int64)(v221 + 1);
   NgxData_2b70430 = (__int64)(v221 + 1);
   NgxData_2b70440 = (__int64)"pool_0_1_linear_bias";
-  v222 = (_QWORD*)NgxRoutine_420(8);
+  v222 = (_QWORD*)NgxStub_420(8);
   NgxData_2b70448 = (__int64)v222;
   *v222 = 64;
   NgxData_2b70458 = (__int64)(v222 + 1);
@@ -8127,7 +8127,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b70470 = 0;
   NgxData_2b70478 = 0;
   NgxData_2b70464 = -841860924;
-  v223 = (char**)NgxRoutine_420(8);
+  v223 = (char**)NgxStub_420(8);
   NgxData_2b70468 = (__int64)v223;
   NgxData_2b70488 = 0;
   NgxData_2b70490 = 0;
@@ -8136,7 +8136,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b70478 = (__int64)(v223 + 1);
   NgxData_2b70470 = (__int64)(v223 + 1);
   NgxData_2b70480 = (__int64)"pool_1_1_linear_weight";
-  v224 = (_QWORD*)NgxRoutine_420(32);
+  v224 = (_QWORD*)NgxStub_420(32);
   NgxData_2b70488 = (__int64)v224;
   *v224 = 64;
   v224[1] = 256;
@@ -8149,7 +8149,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b70498 = (__int64)(v224 + 4);
   NgxData_2b70490 = (__int64)(v224 + 4);
   NgxData_2b704a4 = 1980119187;
-  v225 = (char**)NgxRoutine_420(8);
+  v225 = (char**)NgxStub_420(8);
   NgxData_2b704a8 = (__int64)v225;
   NgxData_2b704c8 = 0;
   NgxData_2b704d0 = 0;
@@ -8158,7 +8158,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b704b8 = (__int64)(v225 + 1);
   NgxData_2b704b0 = (__int64)(v225 + 1);
   NgxData_2b704c0 = (__int64)"pool_1_1_linear_bias";
-  v226 = (_QWORD*)NgxRoutine_420(8);
+  v226 = (_QWORD*)NgxStub_420(8);
   NgxData_2b704c8 = (__int64)v226;
   *v226 = 64;
   NgxData_2b704d8 = (__int64)(v226 + 1);
@@ -8168,7 +8168,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b704f0 = 0;
   NgxData_2b704f8 = 0;
   NgxData_2b704e4 = -1925106122;
-  v227 = (char**)NgxRoutine_420(8);
+  v227 = (char**)NgxStub_420(8);
   NgxData_2b704e8 = (__int64)v227;
   NgxData_2b70508 = 0;
   NgxData_2b70510 = 0;
@@ -8177,7 +8177,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b704f8 = (__int64)(v227 + 1);
   NgxData_2b704f0 = (__int64)(v227 + 1);
   NgxData_2b70500 = (__int64)"pool_2_1_linear_weight";
-  v228 = (_QWORD*)NgxRoutine_420(32);
+  v228 = (_QWORD*)NgxStub_420(32);
   NgxData_2b70508 = (__int64)v228;
   *v228 = 96;
   v228[1] = 256;
@@ -8190,7 +8190,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b70518 = (__int64)(v228 + 4);
   NgxData_2b70510 = (__int64)(v228 + 4);
   NgxData_2b70524 = -1357825024;
-  v229 = (char**)NgxRoutine_420(8);
+  v229 = (char**)NgxStub_420(8);
   NgxData_2b70528 = (__int64)v229;
   NgxData_2b70548 = 0;
   NgxData_2b70550 = 0;
@@ -8199,7 +8199,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b70538 = (__int64)(v229 + 1);
   NgxData_2b70530 = (__int64)(v229 + 1);
   NgxData_2b70540 = (__int64)"pool_2_1_linear_bias";
-  v230 = (_QWORD*)NgxRoutine_420(8);
+  v230 = (_QWORD*)NgxStub_420(8);
   NgxData_2b70548 = (__int64)v230;
   *v230 = 96;
   NgxData_2b70558 = (__int64)(v230 + 1);
@@ -8209,7 +8209,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b70570 = 0;
   NgxData_2b70578 = 0;
   NgxData_2b70564 = -937730277;
-  v231 = (char**)NgxRoutine_420(8);
+  v231 = (char**)NgxStub_420(8);
   NgxData_2b70568 = (__int64)v231;
   NgxData_2b70588 = 0;
   NgxData_2b70590 = 0;
@@ -8218,7 +8218,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b70578 = (__int64)(v231 + 1);
   NgxData_2b70570 = (__int64)(v231 + 1);
   NgxData_2b70580 = (__int64)"pool_3_1_linear_weight";
-  v232 = (_QWORD*)NgxRoutine_420(32);
+  v232 = (_QWORD*)NgxStub_420(32);
   NgxData_2b70588 = (__int64)v232;
   v232[2] = 1;
   v232[3] = 1;
@@ -8231,7 +8231,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   *v232 = 128;
   v232[1] = 384;
   NgxData_2b705a4 = 1630108866;
-  v233 = (char**)NgxRoutine_420(8);
+  v233 = (char**)NgxStub_420(8);
   NgxData_2b705a8 = (__int64)v233;
   NgxData_2b705c8 = 0;
   NgxData_2b705d0 = 0;
@@ -8240,7 +8240,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b705b8 = (__int64)(v233 + 1);
   NgxData_2b705b0 = (__int64)(v233 + 1);
   NgxData_2b705c0 = (__int64)"pool_3_1_linear_bias";
-  v234 = (_QWORD*)NgxRoutine_420(8);
+  v234 = (_QWORD*)NgxStub_420(8);
   NgxData_2b705c8 = (__int64)v234;
   *v234 = 128;
   NgxData_2b705d8 = (__int64)(v234 + 1);
@@ -8250,7 +8250,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b705f0 = 0;
   NgxData_2b705f8 = 0;
   NgxData_2b705e4 = 2026140055;
-  v235 = (char**)NgxRoutine_420(8);
+  v235 = (char**)NgxStub_420(8);
   NgxData_2b705e8 = (__int64)v235;
   NgxData_2b70608 = 0;
   NgxData_2b70610 = 0;
@@ -8259,7 +8259,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b705f8 = (__int64)(v235 + 1);
   NgxData_2b705f0 = (__int64)(v235 + 1);
   NgxData_2b70600 = (__int64)"pool_4_1_linear_weight";
-  v236 = (_QWORD*)NgxRoutine_420(32);
+  v236 = (_QWORD*)NgxStub_420(32);
   NgxData_2b70608 = (__int64)v236;
   v236[2] = 1;
   v236[3] = 1;
@@ -8272,7 +8272,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   *v236 = 160;
   v236[1] = 512;
   NgxData_2b70624 = 1721165471;
-  v237 = (char**)NgxRoutine_420(8);
+  v237 = (char**)NgxStub_420(8);
   NgxData_2b70628 = (__int64)v237;
   NgxData_2b70648 = 0;
   NgxData_2b70650 = 0;
@@ -8281,7 +8281,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b70638 = (__int64)(v237 + 1);
   NgxData_2b70630 = (__int64)(v237 + 1);
   NgxData_2b70640 = (__int64)"pool_4_1_linear_bias";
-  v238 = (_QWORD*)NgxRoutine_420(8);
+  v238 = (_QWORD*)NgxStub_420(8);
   NgxData_2b70648 = (__int64)v238;
   *v238 = 160;
   NgxData_2b70658 = (__int64)(v238 + 1);
@@ -8291,7 +8291,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b70670 = 0;
   NgxData_2b70678 = 0;
   NgxData_2b70664 = 612995607;
-  v239 = (char**)NgxRoutine_420(8);
+  v239 = (char**)NgxStub_420(8);
   NgxData_2b70668 = (__int64)v239;
   NgxData_2b70688 = 0;
   NgxData_2b70690 = 0;
@@ -8300,7 +8300,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b70678 = (__int64)(v239 + 1);
   NgxData_2b70670 = (__int64)(v239 + 1);
   NgxData_2b70680 = (__int64)"up_4_linear_weight";
-  v240 = (_QWORD*)NgxRoutine_420(32);
+  v240 = (_QWORD*)NgxStub_420(32);
   NgxData_2b70688 = (__int64)v240;
   *v240 = 512;
   v240[1] = 160;
@@ -8313,7 +8313,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b70698 = (__int64)(v240 + 4);
   NgxData_2b70690 = (__int64)(v240 + 4);
   NgxData_2b706a4 = -1529049650;
-  v241 = (char**)NgxRoutine_420(8);
+  v241 = (char**)NgxStub_420(8);
   NgxData_2b706a8 = (__int64)v241;
   NgxData_2b706c8 = 0;
   NgxData_2b706d0 = 0;
@@ -8322,7 +8322,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b706b8 = (__int64)(v241 + 1);
   NgxData_2b706b0 = (__int64)(v241 + 1);
   NgxData_2b706c0 = (__int64)"up_4_linear_bias";
-  v242 = (_QWORD*)NgxRoutine_420(8);
+  v242 = (_QWORD*)NgxStub_420(8);
   NgxData_2b706c8 = (__int64)v242;
   *v242 = 512;
   NgxData_2b706d8 = (__int64)(v242 + 1);
@@ -8332,7 +8332,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b706f0 = 0;
   NgxData_2b706f8 = 0;
   NgxData_2b706e4 = 464577147;
-  v243 = (char**)NgxRoutine_420(8);
+  v243 = (char**)NgxStub_420(8);
   NgxData_2b706e8 = (__int64)v243;
   NgxData_2b70708 = 0;
   NgxData_2b70710 = 0;
@@ -8341,7 +8341,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b706f8 = (__int64)(v243 + 1);
   NgxData_2b706f0 = (__int64)(v243 + 1);
   NgxData_2b70700 = (__int64)"up_3_linear_weight";
-  v244 = (_QWORD*)NgxRoutine_420(32);
+  v244 = (_QWORD*)NgxStub_420(32);
   NgxData_2b70708 = (__int64)v244;
   v244[2] = 1;
   v244[3] = 1;
@@ -8354,7 +8354,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   *v244 = 384;
   v244[1] = 128;
   NgxData_2b70724 = -786490312;
-  v245 = (char**)NgxRoutine_420(8);
+  v245 = (char**)NgxStub_420(8);
   NgxData_2b70728 = (__int64)v245;
   NgxData_2b70748 = 0;
   NgxData_2b70750 = 0;
@@ -8363,7 +8363,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b70738 = (__int64)(v245 + 1);
   NgxData_2b70730 = (__int64)(v245 + 1);
   NgxData_2b70740 = (__int64)"up_3_linear_bias";
-  v246 = (_QWORD*)NgxRoutine_420(8);
+  v246 = (_QWORD*)NgxStub_420(8);
   NgxData_2b70748 = (__int64)v246;
   *v246 = 384;
   NgxData_2b70758 = (__int64)(v246 + 1);
@@ -8373,7 +8373,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b70770 = 0;
   NgxData_2b70778 = 0;
   NgxData_2b70764 = 139882295;
-  v247 = (char**)NgxRoutine_420(8);
+  v247 = (char**)NgxStub_420(8);
   NgxData_2b70768 = (__int64)v247;
   NgxData_2b70788 = 0;
   NgxData_2b70790 = 0;
@@ -8382,7 +8382,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b70778 = (__int64)(v247 + 1);
   NgxData_2b70770 = (__int64)(v247 + 1);
   NgxData_2b70780 = (__int64)"up_2_linear_weight";
-  v248 = (_QWORD*)NgxRoutine_420(32);
+  v248 = (_QWORD*)NgxStub_420(32);
   NgxData_2b70788 = (__int64)v248;
   *v248 = 256;
   v248[1] = 96;
@@ -8395,7 +8395,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b70798 = (__int64)(v248 + 4);
   NgxData_2b70790 = (__int64)(v248 + 4);
   NgxData_2b707a4 = -929236403;
-  v249 = (char**)NgxRoutine_420(8);
+  v249 = (char**)NgxStub_420(8);
   NgxData_2b707a8 = (__int64)v249;
   NgxData_2b707c8 = 0;
   NgxData_2b707d0 = 0;
@@ -8404,7 +8404,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b707b8 = (__int64)(v249 + 1);
   NgxData_2b707b0 = (__int64)(v249 + 1);
   NgxData_2b707c0 = (__int64)"up_2_linear_bias";
-  v250 = (_QWORD*)NgxRoutine_420(8);
+  v250 = (_QWORD*)NgxStub_420(8);
   NgxData_2b707c8 = (__int64)v250;
   *v250 = 256;
   NgxData_2b707d8 = (__int64)(v250 + 1);
@@ -8414,7 +8414,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b707f0 = 0;
   NgxData_2b707f8 = 0;
   NgxData_2b707e4 = 1013511810;
-  v251 = (char**)NgxRoutine_420(8);
+  v251 = (char**)NgxStub_420(8);
   NgxData_2b707e8 = (__int64)v251;
   NgxData_2b70808 = 0;
   NgxData_2b70810 = 0;
@@ -8423,7 +8423,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b707f8 = (__int64)(v251 + 1);
   NgxData_2b707f0 = (__int64)(v251 + 1);
   NgxData_2b70800 = (__int64)"up_1_linear_weight";
-  v252 = (_QWORD*)NgxRoutine_420(32);
+  v252 = (_QWORD*)NgxStub_420(32);
   NgxData_2b70808 = (__int64)v252;
   *v252 = 256;
   v252[1] = 64;
@@ -8436,7 +8436,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b70818 = (__int64)(v252 + 4);
   NgxData_2b70810 = (__int64)(v252 + 4);
   NgxData_2b70824 = -1807687782;
-  v253 = (char**)NgxRoutine_420(8);
+  v253 = (char**)NgxStub_420(8);
   NgxData_2b70828 = (__int64)v253;
   NgxData_2b70848 = 0;
   NgxData_2b70850 = 0;
@@ -8445,7 +8445,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b70838 = (__int64)(v253 + 1);
   NgxData_2b70830 = (__int64)(v253 + 1);
   NgxData_2b70840 = (__int64)"up_1_linear_bias";
-  v254 = (_QWORD*)NgxRoutine_420(8);
+  v254 = (_QWORD*)NgxStub_420(8);
   NgxData_2b70848 = (__int64)v254;
   *v254 = 256;
   NgxData_2b70858 = (__int64)(v254 + 1);
@@ -8455,7 +8455,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b70870 = 0;
   NgxData_2b70878 = 0;
   NgxData_2b70864 = -613552645;
-  v255 = (char**)NgxRoutine_420(8);
+  v255 = (char**)NgxStub_420(8);
   NgxData_2b70868 = (__int64)v255;
   NgxData_2b70888 = 0;
   NgxData_2b70890 = 0;
@@ -8464,7 +8464,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b70878 = (__int64)(v255 + 1);
   NgxData_2b70870 = (__int64)(v255 + 1);
   NgxData_2b70880 = (__int64)"up_0_linear_weight";
-  v256 = (_QWORD*)NgxRoutine_420(32);
+  v256 = (_QWORD*)NgxStub_420(32);
   NgxData_2b70888 = (__int64)v256;
   *v256 = 128;
   v256[1] = 64;
@@ -8477,7 +8477,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b70898 = (__int64)(v256 + 4);
   NgxData_2b70890 = (__int64)(v256 + 4);
   NgxData_2b708a4 = -2042832178;
-  v257 = (char**)NgxRoutine_420(8);
+  v257 = (char**)NgxStub_420(8);
   NgxData_2b708a8 = (__int64)v257;
   NgxData_2b708c8 = 0;
   NgxData_2b708d0 = 0;
@@ -8486,7 +8486,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b708b8 = (__int64)(v257 + 1);
   NgxData_2b708b0 = (__int64)(v257 + 1);
   NgxData_2b708c0 = (__int64)"up_0_linear_bias";
-  v258 = (_QWORD*)NgxRoutine_420(8);
+  v258 = (_QWORD*)NgxStub_420(8);
   NgxData_2b708c8 = (__int64)v258;
   *v258 = 128;
   NgxData_2b708d8 = (__int64)(v258 + 1);
@@ -8496,7 +8496,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b708f0 = 0;
   NgxData_2b708f8 = 0;
   NgxData_2b708e4 = -1995409708;
-  v259 = (char**)NgxRoutine_420(8);
+  v259 = (char**)NgxStub_420(8);
   NgxData_2b708e8 = (__int64)v259;
   NgxData_2b70908 = 0;
   NgxData_2b70910 = 0;
@@ -8505,7 +8505,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b708f8 = (__int64)(v259 + 1);
   NgxData_2b708f0 = (__int64)(v259 + 1);
   NgxData_2b70900 = (__int64)"embedding_enc_0_weight";
-  v260 = (_QWORD*)NgxRoutine_420(32);
+  v260 = (_QWORD*)NgxStub_420(32);
   NgxData_2b70908 = (__int64)v260;
   v260[2] = 1;
   v260[3] = 1;
@@ -8518,7 +8518,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   *v260 = 32;
   v260[1] = 16;
   NgxData_2b70924 = 718463247;
-  v261 = (char**)NgxRoutine_420(8);
+  v261 = (char**)NgxStub_420(8);
   NgxData_2b70928 = (__int64)v261;
   NgxData_2b70948 = 0;
   NgxData_2b70950 = 0;
@@ -8527,7 +8527,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b70938 = (__int64)(v261 + 1);
   NgxData_2b70930 = (__int64)(v261 + 1);
   NgxData_2b70940 = (__int64)"embedding_enc_0_bias";
-  v262 = (_QWORD*)NgxRoutine_420(8);
+  v262 = (_QWORD*)NgxStub_420(8);
   NgxData_2b70948 = (__int64)v262;
   *v262 = 32;
   NgxData_2b70958 = (__int64)(v262 + 1);
@@ -8537,7 +8537,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b70970 = 0;
   NgxData_2b70978 = 0;
   NgxData_2b70964 = 1417419190;
-  v263 = (char**)NgxRoutine_420(8);
+  v263 = (char**)NgxStub_420(8);
   NgxData_2b70968 = (__int64)v263;
   NgxData_2b70988 = 0;
   NgxData_2b70990 = 0;
@@ -8546,7 +8546,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b70978 = (__int64)(v263 + 1);
   NgxData_2b70970 = (__int64)(v263 + 1);
   NgxData_2b70980 = (__int64)"pdl_1_weight";
-  v264 = (_QWORD*)NgxRoutine_420(32);
+  v264 = (_QWORD*)NgxStub_420(32);
   NgxData_2b70988 = (__int64)v264;
   v264[2] = 1;
   v264[3] = 1;
@@ -8559,7 +8559,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   *v264 = 40;
   v264[1] = 32;
   NgxData_2b709a4 = -766749214;
-  v265 = (char**)NgxRoutine_420(8);
+  v265 = (char**)NgxStub_420(8);
   NgxData_2b709a8 = (__int64)v265;
   NgxData_2b709c8 = 0;
   NgxData_2b709d0 = 0;
@@ -8568,7 +8568,7 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b709b8 = (__int64)(v265 + 1);
   NgxData_2b709b0 = (__int64)(v265 + 1);
   NgxData_2b709c0 = (__int64)"pdl_1_bias";
-  v266 = (_QWORD*)NgxRoutine_420(8);
+  v266 = (_QWORD*)NgxStub_420(8);
   NgxData_2b709c8 = (__int64)v266;
   *v266 = 40;
   NgxData_2b709d8 = (__int64)(v266 + 1);
@@ -8578,12 +8578,12 @@ __int64 nvidia_dlss_rel_source_9ea40()
   NgxData_2b709f0 = 0;
   NgxData_2b709f8 = 0;
   NgxData_2b709e4 = -458744606;
-  v267 = (_QWORD*)NgxRoutine_420(8);
+  v267 = (_QWORD*)NgxStub_420(8);
   NgxData_2b709e8 = (__int64)v267;
   *v267 = NgxData_9545d8;
   NgxData_2b709f8 = (__int64)(v267 + 1);
   NgxData_2b709f0 = (__int64)(v267 + 1);
-  return NgxRoutine_2b0(nvidia_dlss_rel_source_a2480, 0, &NgxData_94c0b0);
+  return NgxHr_2b0(nvidia_dlss_rel_source_a2480, 0, &NgxData_94c0b0);
 }
 
 #pragma GCC visibility pop

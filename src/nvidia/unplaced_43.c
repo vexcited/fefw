@@ -5,8 +5,8 @@
 __int64 memset_plt(__int64, int, unsigned __int64);
 unsigned __int8 CudaDriverRoutine_9aa30(__int64);
 unsigned __int8 CudaDriverRoutine_9ad80(__int64);
-unsigned __int8 CudaDriverRoutine_9adc0(__int64);
-unsigned __int8 CudaDriverRoutine_9adf0(__int64);
+unsigned __int8 CudaDriverRoutine_9adc0_9adc0(__int64);
+unsigned __int8 CudaDriverRoutine_9adf0_9adf0(__int64);
 __int64 nvidia_53250(__int64* a1);
 
 __int64 nvidia_53250(__int64* a1)
@@ -299,7 +299,7 @@ __int64 nvidia_53250(__int64* a1)
     v35 = *((_DWORD*)a1 + 155);
     g_.v106 = v34;
     g_.v105 = v33;
-    if (CudaDriverRoutine_9adf0(v3)) {
+    if (CudaDriverRoutine_9adf0_9adf0(v3)) {
       if (v35 >= 0x80) {
         v36 = 128;
       }
@@ -317,7 +317,7 @@ __int64 nvidia_53250(__int64* a1)
       DWORDn(g_.v105, sizeof(g_.v105) / 4 - 1) = v36 >> 1;
       DWORDn(g_.v103, sizeof(g_.v103) / 4 - 1) = v37 >> 1;
     }
-    if (CudaDriverRoutine_9adc0(v3)) {
+    if (CudaDriverRoutine_9adc0_9adc0(v3)) {
       if (v35 >= 0x80) {
         v38 = 128;
       }

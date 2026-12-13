@@ -27,7 +27,7 @@ __int64
 CudaDriverRoutine_d84d0_alt1(__int64,
                              __int64) __asm__("CudaDriverRoutine_d84d0");
 __int64 CudaDriverRoutine_d9230(__int64*, __int64, __int64);
-__int64 CudaDriverRoutine_df060(_QWORD);
+__int64 CudaDriverRoutine_df060_df060(_QWORD);
 __int64 CudaDriverStub_112b20(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 CudaDriverStub_112b20_alt1(__int64, __int64*, unsigned int, __int64*,
                                    __int64*) __asm__("CudaDriverStub_112b20");
@@ -2033,7 +2033,7 @@ __int64 cuda_driver_requests_68fa0(_DWORD* a1)
   v17 = 0;
   v18 = 0;
   v20 = 0;
-  result = CudaDriverRoutine_df060(&v21);
+  result = CudaDriverRoutine_df060_df060(&v21);
   if ((_DWORD)result != 0) {
     *a1 = 72;
     return result;
@@ -2287,7 +2287,7 @@ __int64 cuda_driver_requests_69630(__int64 a1, _DWORD* a2, unsigned int* a3,
   __int64 v13;
   int v14;
 
-  result = CudaDriverRoutine_df060(0);
+  result = CudaDriverRoutine_df060_df060(0);
   if ((_DWORD)result == 0) {
     result = 1;
     if (a1 != 0 && a2 != nullptr && a3 != nullptr && a4 != nullptr) {

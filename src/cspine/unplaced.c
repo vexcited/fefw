@@ -34,8 +34,8 @@ __int64 GameHr_ad5280(_QWORD*);
 __int64 memset_alt1(__int64, int, unsigned __int64) __asm__("memset");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
-void GameRoutine_1917fb0_alt1(__int64*,
-                              unsigned __int64) __asm__("game_1917fb0");
+void SpineModel_1917fb0_alt1(__int64*,
+                             unsigned __int64) __asm__("game_1917fb0");
 
 __int64 cspine_1919480(__int64 a1, __int64 a2, unsigned __int64 a3)
 {

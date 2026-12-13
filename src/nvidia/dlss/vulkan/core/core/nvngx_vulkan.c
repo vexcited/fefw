@@ -7,11 +7,11 @@ __attribute__((swiftcall)) void NgxRoutine_b37a0(PSEUDO_X8, __int64, __int64);
 __attribute__((swiftcall)) void
 nvngx_generic_api_ae490(PSEUDO_X8, __int64 result, __int64);
 __int64 NGXValidateIdentifier(__int64);
-__int64 NgxRoutine_39810(_QWORD, _QWORD, _QWORD);
-__int64 NgxRoutine_420(__int64);
-__int64 NgxRoutine_420_alt1(_QWORD) __asm__("NgxRoutine_420");
-__int64 NgxRoutine_430(_QWORD, _QWORD);
-__int64 NgxRoutine_440(__int64, __int64);
+__int64 NgxStub_39810(_QWORD, _QWORD, _QWORD);
+__int64 NgxStub_420(__int64);
+__int64 NgxStub_420_alt1(_QWORD) __asm__("NgxStub_420");
+__int64 NgxStub_430(_QWORD, _QWORD);
+__int64 NgxHr_440(__int64, __int64);
 __int64 NgxRoutine_b0d00(__int64, __int64);
 __int64 NgxRoutine_b1a80(__int64, __int64*, __int64, _QWORD**);
 __int64 NgxRoutine_b1dc0(__int64*);
@@ -110,7 +110,7 @@ __int64 nvngx_vulkan_aeda0(__int64 a1, __int64 a2, __int64 a3, int a4,
   v33 = 0;
   v31 = 0;
   v32 = 0;
-  if ((NgxRoutine_39810(&a13, &v33, &v31) & 1) == 0) {
+  if ((NgxStub_39810(&a13, &v33, &v31) & 1) == 0) {
     v18 = -1160773631;
     goto LABEL_6;
   }
@@ -120,7 +120,7 @@ __int64 nvngx_vulkan_aeda0(__int64 a1, __int64 a2, __int64 a3, int a4,
       v18 = 1;
       goto LABEL_6;
     }
-    v20 = NgxRoutine_420(52328);
+    v20 = NgxStub_420(52328);
     memset_plt(v20, 0, 52328);
     NgxRoutine_b1ec0(v20);
     v22 = a13;
@@ -129,7 +129,7 @@ __int64 nvngx_vulkan_aeda0(__int64 a1, __int64 a2, __int64 a3, int a4,
     *(_QWORD*)(v20 + 35576) = v22;
     *(_DWORD*)(v20 + 32796) = v33;
     if ((_DWORD)v23 != 0) {
-      v24 = NgxRoutine_440(v23, 4);
+      v24 = NgxHr_440(v23, 4);
       v25 = v23;
       if (v24 == 0) {
         goto LABEL_12;
@@ -139,7 +139,7 @@ __int64 nvngx_vulkan_aeda0(__int64 a1, __int64 a2, __int64 a3, int a4,
       v25 = 0;
       v24 = 0;
     }
-    NgxRoutine_430(*(_QWORD*)(v20 + 32824), v21);
+    NgxStub_430(*(_QWORD*)(v20 + 32824), v21);
     v26 = v32;
     *(_QWORD*)(v20 + 32824) = v24;
     *(_DWORD*)(v20 + 32816) = v23;
@@ -148,7 +148,7 @@ __int64 nvngx_vulkan_aeda0(__int64 a1, __int64 a2, __int64 a3, int a4,
     *(_DWORD*)(wcsncpy_plt(v20 + 8, a3, 4096) + 16380) = 0;
     *(_DWORD*)(wcsncat_plt(v20 + 8, &NgxData_f5558, 4096) + 16380) = 0;
     *(_DWORD*)(v20 + 32792) = a4;
-    v27 = (_QWORD*)NgxRoutine_420(88);
+    v27 = (_QWORD*)NgxStub_420(88);
     NgxRoutine_b3ef0(v27, *NgxData_954670);
     v28 = NgxData_954678;
     v29 = *(const wchar_t**)(v20 + 16400);
@@ -179,7 +179,7 @@ __int64 nvngx_vulkan_aeda0(__int64 a1, __int64 a2, __int64 a3, int a4,
     *(_DWORD*)(v20 + 34944) = nvidia_dlss_ad6d0(0x10u, v20);
   }
 LABEL_6:
-  NgxRoutine_430(v32, v17);
+  NgxStub_430(v32, v17);
   return v18;
 }
 
@@ -199,8 +199,8 @@ __int64 nvngx_vulkan_af1d0(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
   v6 = ((__int64 (*)(int*, __int64, __int64, __int64, __int64, _QWORD, _QWORD,
                      _QWORD, _QWORD))nvngx_vulkan_af240_alt1)(
       &v10_.v10, a2, a3, a4, a5, 0, 0, a6, 0);
-  NgxRoutine_430(0, v7);
-  NgxRoutine_430(0, v8);
+  NgxStub_430(0, v7);
+  NgxStub_430(0, v8);
   return v6;
 }
 
@@ -350,7 +350,7 @@ __int64 nvngx_vulkan_af240(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
                         PSEUDO_REGISTER(unsigned long long, "x6", "=r")),
         v14 = COERCE_AS(__typeof__(v14),
                         PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
-    v20 = (_BYTE*)NgxRoutine_420_alt1(88),
+    v20 = (_BYTE*)NgxStub_420_alt1(88),
     v12 = COERCE_AS(__typeof__(v12),
                     PSEUDO_REGISTER(unsigned long long, "x5", "=r")),
     v13 = COERCE_AS(__typeof__(v13),
@@ -507,7 +507,7 @@ __int64 nvngx_vulkan_af240(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
           else {
             v33 = (v30 | 7) + 1;
           }
-          v32 = (char*)NgxRoutine_420_alt1(v33),
+          v32 = (char*)NgxStub_420_alt1(v33),
           v12 = COERCE_AS(__typeof__(v12),
                           PSEUDO_REGISTER(unsigned long long, "x5", "=r")),
           v13 = COERCE_AS(__typeof__(v13),
@@ -581,7 +581,7 @@ __int64 nvngx_vulkan_af240(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
           }
           v48 = v57[3];
           v57[2] = v44;
-          NgxRoutine_430(v46, v48 - v46),
+          NgxStub_430(v46, v48 - v46),
               v12 = COERCE_AS(__typeof__(v12),
                               PSEUDO_REGISTER(unsigned long long, "x5", "=r")),
               v13 = COERCE_AS(__typeof__(v13),
@@ -589,7 +589,7 @@ __int64 nvngx_vulkan_af240(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
               v14 = COERCE_AS(__typeof__(v14),
                               PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
         }
-        NgxRoutine_430(v57, 88),
+        NgxStub_430(v57, 88),
             v12 = COERCE_AS(__typeof__(v12),
                             PSEUDO_REGISTER(unsigned long long, "x5", "=r")),
             v13 = COERCE_AS(__typeof__(v13),
@@ -600,7 +600,7 @@ __int64 nvngx_vulkan_af240(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
         if (NgxData_2b70a48 != 0) {
           v50 = *(_QWORD*)(NgxData_2b70a48 + 32808);
           if (v50 != 0) {
-            NgxRoutine_430(v50, 8),
+            NgxStub_430(v50, 8),
                 v12 =
                     COERCE_AS(__typeof__(v12),
                               PSEUDO_REGISTER(unsigned long long, "x5", "=r")),
@@ -763,7 +763,7 @@ __int64 nvngx_vulkan_af240(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
               else {
                 v43 = (v42 | 7) + 1;
               }
-              v32 = (char*)NgxRoutine_420_alt1(v43),
+              v32 = (char*)NgxStub_420_alt1(v43),
               v12 = COERCE_AS(__typeof__(v12),
                               PSEUDO_REGISTER(unsigned long long, "x5", "=r")),
               v13 = COERCE_AS(__typeof__(v13),
@@ -791,7 +791,7 @@ __int64 nvngx_vulkan_af240(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
                         __typeof__(v14),
                         PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
                 if ((v67_.v67 & 1) != 0) {
-                  NgxRoutine_430(v67_.v69, v67_.v67 & 0xFFFFFFFFFFFFFFFELL),
+                  NgxStub_430(v67_.v69, v67_.v67 & 0xFFFFFFFFFFFFFFFELL),
                       v12 = COERCE_AS(
                           __typeof__(v12),
                           PSEUDO_REGISTER(unsigned long long, "x5", "=r")),
@@ -842,8 +842,8 @@ __int64 nvngx_vulkan_af900(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
   v11_.v12 = a1;
   v11_.v11 = 0;
   v7 = nvngx_vulkan_af240((__int64)&v11_.v11, a2, a3, a4, a5, 0, 0, a6, a7);
-  NgxRoutine_430(0, v8);
-  NgxRoutine_430(0, v9);
+  NgxStub_430(0, v8);
+  NgxStub_430(0, v9);
   return v7;
 }
 
@@ -862,8 +862,8 @@ __int64 nvngx_vulkan_af960(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
   v13_.v14 = a1;
   v13_.v13 = 0;
   v9 = nvngx_vulkan_af240((__int64)&v13_.v13, a2, a3, a4, a5, a6, a7, a8, a9);
-  NgxRoutine_430(0, v10);
-  NgxRoutine_430(0, v11);
+  NgxStub_430(0, v10);
+  NgxStub_430(0, v11);
   return v9;
 }
 
@@ -886,8 +886,8 @@ __int64 nvngx_vulkan_af9c0(__int64 a1, int a2, __int64 a3, __int64 a4,
   v13_.v16 = a3;
   v13_.v13 = 1;
   v9 = nvngx_vulkan_af240((__int64)&v13_.v13, a4, a5, a6, a7, 0, 0, a8, a9);
-  NgxRoutine_430(0, v10);
-  NgxRoutine_430(0, v11);
+  NgxStub_430(0, v10);
+  NgxStub_430(0, v11);
   return v9;
 }
 
@@ -911,8 +911,8 @@ __int64 nvngx_vulkan_afa40(__int64 a1, int a2, __int64 a3, __int64 a4,
   v15_.v15 = 1;
   v11 =
       nvngx_vulkan_af240((__int64)&v15_.v15, a4, a5, a6, a7, a8, a9, a10, a11);
-  NgxRoutine_430(0, v12);
-  NgxRoutine_430(0, v13);
+  NgxStub_430(0, v12);
+  NgxStub_430(0, v13);
   return v11;
 }
 
@@ -985,7 +985,7 @@ __int64 NVSDK_NGX_VULKAN_GetFeatureRequirements_CORE_HOS(__int64 a1, __int64 a2,
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
     v21 = COERCE_AS(__typeof__(v21),
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-    NgxRoutine_430(0, v12),
+    NgxStub_430(0, v12),
         v12 = COERCE_AS(__typeof__(v12),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v13 = COERCE_AS(__typeof__(v13),
@@ -994,7 +994,7 @@ __int64 NVSDK_NGX_VULKAN_GetFeatureRequirements_CORE_HOS(__int64 a1, __int64 a2,
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v21 = COERCE_AS(__typeof__(v21),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-    NgxRoutine_430(0, v13),
+    NgxStub_430(0, v13),
         v12 = COERCE_AS(__typeof__(v12),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v13 = COERCE_AS(__typeof__(v13),
@@ -1033,7 +1033,7 @@ __int64 NVSDK_NGX_VULKAN_GetFeatureRequirements_CORE_HOS(__int64 a1, __int64 a2,
           LABEL_12:
             v19 = *(_QWORD*)(v15 + 32808);
             if (v19 != 0) {
-              NgxRoutine_430(v19, 8),
+              NgxStub_430(v19, 8),
                   v12 = COERCE_AS(
                       __typeof__(v12),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
@@ -1049,7 +1049,7 @@ __int64 NVSDK_NGX_VULKAN_GetFeatureRequirements_CORE_HOS(__int64 a1, __int64 a2,
               v15 = v25;
               *(_QWORD*)(v25 + 32808) = 0;
             }
-            NgxRoutine_430(*(_QWORD*)((char*)&NgxRoutine_4010 + v15), v14),
+            NgxStub_430(*(_QWORD*)((char*)&NgxRoutine_4010 + v15), v14),
                 v12 =
                     COERCE_AS(__typeof__(v12),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
@@ -1064,7 +1064,7 @@ __int64 NVSDK_NGX_VULKAN_GetFeatureRequirements_CORE_HOS(__int64 a1, __int64 a2,
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
             v20 = *(_QWORD*)((char*)&NgxRoutine_4008 + v25);
             *(_QWORD*)((char*)&NgxRoutine_4010 + v25) = 0;
-            NgxRoutine_430(v20, v21),
+            NgxStub_430(v20, v21),
                 v12 =
                     COERCE_AS(__typeof__(v12),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
@@ -1092,7 +1092,7 @@ __int64 NVSDK_NGX_VULKAN_GetFeatureRequirements_CORE_HOS(__int64 a1, __int64 a2,
                 v21 =
                     COERCE_AS(__typeof__(v21),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-            NgxRoutine_430(v22, 52288),
+            NgxStub_430(v22, 52288),
                 v12 =
                     COERCE_AS(__typeof__(v12),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
@@ -1115,7 +1115,7 @@ __int64 NVSDK_NGX_VULKAN_GetFeatureRequirements_CORE_HOS(__int64 a1, __int64 a2,
             goto LABEL_12;
           }
         }
-        NgxRoutine_430(v18, 8),
+        NgxStub_430(v18, 8),
             v12 = COERCE_AS(__typeof__(v12),
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
             v13 = COERCE_AS(__typeof__(v13),
@@ -1156,10 +1156,10 @@ __int64 nvngx_vulkan_b0340(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
   v22 = 0;
   v20 = 0;
   v21 = 0;
-  if ((NgxRoutine_39810(&vars18, &v22, &v20) & 1) != 0) {
+  if ((NgxStub_39810(&vars18, &v22, &v20) & 1) != 0) {
     v11 = NGXValidateIdentifier(a2);
     if ((v11 & 0xFFF00000) != 0xBAD00000 && *a5 == 0) {
-      v12 = NgxRoutine_420(52288);
+      v12 = NgxStub_420(52288);
       v13 = v12 + 0x8000;
       memset_plt(v12, 0, 52288);
       NgxRoutine_b1ec0(v12);
@@ -1169,7 +1169,7 @@ __int64 nvngx_vulkan_b0340(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
       *(_QWORD*)(v12 + 35576) = v14;
       *(_DWORD*)(v12 + 32796) = v22;
       if ((_DWORD)v15 != 0) {
-        v16 = NgxRoutine_440(v15, 4);
+        v16 = NgxHr_440(v15, 4);
         v17 = v15;
         if (v16 == 0) {
           goto LABEL_8;
@@ -1179,7 +1179,7 @@ __int64 nvngx_vulkan_b0340(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
         v17 = 0;
         v16 = 0;
       }
-      NgxRoutine_430(*(_QWORD*)(v13 + 56), v10);
+      NgxStub_430(*(_QWORD*)(v13 + 56), v10);
       v19 = v21;
       *(_QWORD*)(v13 + 56) = v16;
       *(_DWORD*)(v13 + 48) = v15;
@@ -1190,7 +1190,7 @@ __int64 nvngx_vulkan_b0340(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
     v11 = -1160773631;
   }
 LABEL_8:
-  NgxRoutine_430(v21, v10);
+  NgxStub_430(v21, v10);
   return v11;
 }
 
@@ -1258,7 +1258,7 @@ __int64 NVSDK_NGX_VULKAN_GetFeatureDeviceExtensionRequirements_CORE_HOS(
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
     v23 = COERCE_AS(__typeof__(v23),
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-    NgxRoutine_430(0, v14),
+    NgxStub_430(0, v14),
         v14 = COERCE_AS(__typeof__(v14),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v15 = COERCE_AS(__typeof__(v15),
@@ -1267,7 +1267,7 @@ __int64 NVSDK_NGX_VULKAN_GetFeatureDeviceExtensionRequirements_CORE_HOS(
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v23 = COERCE_AS(__typeof__(v23),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-    NgxRoutine_430(0, v15),
+    NgxStub_430(0, v15),
         v14 = COERCE_AS(__typeof__(v14),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v15 = COERCE_AS(__typeof__(v15),
@@ -1306,7 +1306,7 @@ __int64 NVSDK_NGX_VULKAN_GetFeatureDeviceExtensionRequirements_CORE_HOS(
           LABEL_11:
             v21 = *(_QWORD*)(v17 + 32808);
             if (v21 != 0) {
-              NgxRoutine_430(v21, 8),
+              NgxStub_430(v21, 8),
                   v14 = COERCE_AS(
                       __typeof__(v14),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
@@ -1322,7 +1322,7 @@ __int64 NVSDK_NGX_VULKAN_GetFeatureDeviceExtensionRequirements_CORE_HOS(
               v17 = v27;
               *(_QWORD*)(v27 + 32808) = 0;
             }
-            NgxRoutine_430(*(_QWORD*)((char*)&NgxRoutine_4010 + v17), v16),
+            NgxStub_430(*(_QWORD*)((char*)&NgxRoutine_4010 + v17), v16),
                 v14 =
                     COERCE_AS(__typeof__(v14),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
@@ -1337,7 +1337,7 @@ __int64 NVSDK_NGX_VULKAN_GetFeatureDeviceExtensionRequirements_CORE_HOS(
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
             v22 = *(_QWORD*)((char*)&NgxRoutine_4008 + v27);
             *(_QWORD*)((char*)&NgxRoutine_4010 + v27) = 0;
-            NgxRoutine_430(v22, v23),
+            NgxStub_430(v22, v23),
                 v14 =
                     COERCE_AS(__typeof__(v14),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
@@ -1365,7 +1365,7 @@ __int64 NVSDK_NGX_VULKAN_GetFeatureDeviceExtensionRequirements_CORE_HOS(
                 v23 =
                     COERCE_AS(__typeof__(v23),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-            NgxRoutine_430(v24, 52288),
+            NgxStub_430(v24, 52288),
                 v14 =
                     COERCE_AS(__typeof__(v14),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
@@ -1388,7 +1388,7 @@ __int64 NVSDK_NGX_VULKAN_GetFeatureDeviceExtensionRequirements_CORE_HOS(
             goto LABEL_11;
           }
         }
-        NgxRoutine_430(v20, 8),
+        NgxStub_430(v20, 8),
             v14 = COERCE_AS(__typeof__(v14),
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
             v15 = COERCE_AS(__typeof__(v15),

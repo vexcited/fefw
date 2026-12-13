@@ -4,8 +4,8 @@
 
 __int64 NgxRoutine_29320(__int64*, __int64, unsigned __int64);
 __int64 NgxRoutine_29ca0(__int64 result);
-__int64 NgxRoutine_420(_QWORD);
-__int64 NgxRoutine_430(_QWORD, _QWORD);
+__int64 NgxStub_420(_QWORD);
+__int64 NgxStub_430(_QWORD, _QWORD);
 __int64 NgxRoutine_a9080(__int64, const char*);
 __int64 nvidia_29cf0(_DWORD*, int, int, int, int, int);
 __int64 nvidia_dlss_a9960(_QWORD, _QWORD, _QWORD);
@@ -269,14 +269,14 @@ __int64 nvidia_dlss_rel_source_features_dlaa_81900(_QWORD* a1, __int64* a2,
         __asm__ volatile("" ::"r"(v20));
       }
       a4[1] = result;
-      result = NgxRoutine_430(result, v20 - result);
+      result = NgxStub_430(result, v20 - result);
     }
   }
   else {
     if (v13 < 0) {
       nvidia_dlss_rel_source_common_33410();
     }
-    v14 = NgxRoutine_420(v11 - *a2);
+    v14 = NgxStub_420(v11 - *a2);
     v15 = (_QWORD*)(v14 + v13);
     v16 = v13 & 7;
     v17 = v14;
@@ -440,14 +440,14 @@ __int64 nvidia_dlss_rel_source_features_dlaa_8ace0(_QWORD* a1, __int64* a2,
         __asm__ volatile("" ::"r"(v20));
       }
       a4[1] = result;
-      result = NgxRoutine_430(result, v20 - result);
+      result = NgxStub_430(result, v20 - result);
     }
   }
   else {
     if (v13 < 0) {
       nvidia_dlss_rel_source_common_33410();
     }
-    v14 = NgxRoutine_420(v11 - *a2);
+    v14 = NgxStub_420(v11 - *a2);
     v15 = (_QWORD*)(v14 + v13);
     v16 = v13 & 7;
     v17 = v14;
@@ -604,7 +604,7 @@ LABEL_3:
   if (v10 < 0) {
     nvidia_dlss_rel_source_common_33410();
   }
-  v11 = NgxRoutine_420(v10);
+  v11 = NgxStub_420(v10);
   v12 = (_QWORD*)(v11 + v10);
   v13 = v10 & 7;
   v14 = v11;
@@ -627,7 +627,7 @@ LABEL_3:
   LABEL_10:
     v17 = a4[2];
     a4[1] = v16;
-    NgxRoutine_430(v16, v17 - v16);
+    NgxStub_430(v16, v17 - v16);
   }
 LABEL_11:
   *a4 = v14;
@@ -818,14 +818,14 @@ __int64 nvidia_dlss_rel_source_features_dlaa_93c20(_QWORD* a1, __int64* a2,
         __asm__ volatile("" ::"r"(v20));
       }
       a4[1] = result;
-      result = NgxRoutine_430(result, v20 - result);
+      result = NgxStub_430(result, v20 - result);
     }
   }
   else {
     if (v13 < 0) {
       nvidia_dlss_rel_source_common_33410();
     }
-    v14 = NgxRoutine_420(v11 - *a2);
+    v14 = NgxStub_420(v11 - *a2);
     v15 = (_QWORD*)(v14 + v13);
     v16 = v13 & 7;
     v17 = v14;

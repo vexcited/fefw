@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 NgxRoutine_430(_QWORD, _QWORD);
+__int64 NgxStub_430(_QWORD, _QWORD);
 __int64 ngx_cubin_generic_a4110(__int64*);
 __int64 vkDestroyDescriptorSetLayout_plt(_QWORD, _QWORD, _QWORD);
 __int64 vkDestroyPipelineLayout_plt(_QWORD, _QWORD, _QWORD);
@@ -58,7 +58,7 @@ nvidia_dlss_rel_source_frameworks_cubin_b7820(__int64 a1)
                                                         *(_QWORD*)(v12 + 8), 0);
     v13 = i[3];
     if (v13 != 0) {
-      NgxRoutine_430(v13, 4);
+      NgxStub_430(v13, 4);
     }
   }
   if (*(_QWORD*)(a1 + 32) != 0) {
@@ -66,7 +66,7 @@ nvidia_dlss_rel_source_frameworks_cubin_b7820(__int64 a1)
     if (v6 != nullptr) {
       do {
         v7 = (_QWORD*)*v6;
-        NgxRoutine_430(v6, 32);
+        NgxStub_430(v6, 32);
         v6 = v7;
       } while (v7 != nullptr);
     }

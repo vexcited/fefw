@@ -4,13 +4,13 @@
 
 _DWORD* nvidia_dlss_rel_source_39180(_QWORD*);
 _QWORD* nvidia_dlss_rel_source_39900(_QWORD*, _QWORD*);
-__int64 NgxRoutine_27b20(_QWORD, _QWORD);
-__int64 NgxRoutine_33430(void);
+__int64 NgxStub_27b20(_QWORD, _QWORD);
+__int64 NgxStub_33430(void);
 __int64 NgxRoutine_3a180(_QWORD, _QWORD);
 __int64 NgxRoutine_3a300(_QWORD, _QWORD);
-__int64 NgxRoutine_420(_QWORD);
-__int64 NgxRoutine_420_alt1(__int64) __asm__("NgxRoutine_420");
-__int64 NgxRoutine_430(_QWORD, _QWORD);
+__int64 NgxStub_420(_QWORD);
+__int64 NgxStub_420_alt1(__int64) __asm__("NgxStub_420");
+__int64 NgxStub_430(_QWORD, _QWORD);
 __int64 NgxRoutine_5d770(_QWORD);
 __int64 NgxRoutine_b4b90(_QWORD, _QWORD, _QWORD, const char*, ...);
 __int64 NgxRoutine_b4b90_alt1(__int64, __int64, __int64, __int64,
@@ -163,7 +163,7 @@ __int64 ReadValuesFromDRS(__int64 a1)
   v3 = (*(__int64 (**)(__int64))(*(_QWORD*)v2 + 528LL))(v2);
   *(_BYTE*)(a1 + 2364) = 0;
   *(_BYTE*)(a1 + 2346) = v3 & 1;
-  if ((NgxRoutine_27b20(279951208, &v13) & 1) != 0) {
+  if ((NgxStub_27b20(279951208, &v13) & 1) != 0) {
     v4 = v13;
     v5 = 1;
     *(_BYTE*)(a1 + 2348) = 1;
@@ -208,7 +208,7 @@ __int64 ReadValuesFromDRS(__int64 a1)
     goto LABEL_17;
   }
 LABEL_18:
-  if ((NgxRoutine_27b20(279951212, &v13) & 1) != 0) {
+  if ((NgxStub_27b20(279951212, &v13) & 1) != 0) {
     if (v13 == 1) {
       v7 = "true";
     }
@@ -220,9 +220,9 @@ LABEL_18:
                      "drivers/nvn2/dlss/rel/source/features/dlaa/dlaa.cpp",
                      1670, "ReadValuesFromDRS",
                      "read OVERRIDE_PERF_TO_9X from DRS, value = %s", v7);
-    if ((NgxRoutine_27b20(283385332, &v13) & 1) == 0) {
+    if ((NgxStub_27b20(283385332, &v13) & 1) == 0) {
     LABEL_20:
-      if ((NgxRoutine_27b20(283385333, &v13) & 1) == 0) {
+      if ((NgxStub_27b20(283385333, &v13) & 1) == 0) {
         goto LABEL_21;
       }
     LABEL_31:
@@ -234,14 +234,14 @@ LABEL_18:
                        "drivers/nvn2/dlss/rel/source/features/dlaa/dlaa.cpp",
                        1682, "ReadValuesFromDRS",
                        "read scaling ratio from DRS, value = %f", v10);
-      result = NgxRoutine_27b20(283385331, &v13);
+      result = NgxStub_27b20(283385331, &v13);
       if ((result & 1) == 0) {
         return result;
       }
       goto LABEL_32;
     }
   }
-  else if ((NgxRoutine_27b20(283385332, &v13) & 1) == 0) {
+  else if ((NgxStub_27b20(283385332, &v13) & 1) == 0) {
     goto LABEL_20;
   }
   if (v13 == 1) {
@@ -255,11 +255,11 @@ LABEL_18:
                    "nvn2/dlss/rel/source/features/dlaa/dlaa.cpp",
                    1675, "ReadValuesFromDRS",
                    "read FORCE_DLAA from DRS, value = %s", v8);
-  if ((NgxRoutine_27b20(283385333, &v13) & 1) != 0) {
+  if ((NgxStub_27b20(283385333, &v13) & 1) != 0) {
     goto LABEL_31;
   }
 LABEL_21:
-  result = NgxRoutine_27b20(283385331, &v13);
+  result = NgxStub_27b20(283385331, &v13);
   if ((result & 1) == 0) {
     return result;
   }
@@ -3032,7 +3032,7 @@ __int64 dlaa_35780(__int64 a1, __int64 a2, unsigned int* a3, __int64 a4,
         v91 = COERCE_AS(__typeof__(v91),
                         PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
     v92 = *(_DWORD*)(a2 + 128);
-    v93 = (_QWORD*)NgxRoutine_420(96),
+    v93 = (_QWORD*)NgxStub_420(96),
     v101 = COERCE_AS(__typeof__(v101),
                      PSEUDO_REGISTER(unsigned long long, "x6", "=r")),
     v102 = COERCE_AS(__typeof__(v102),
@@ -3222,7 +3222,7 @@ __int64 dlaa_35780(__int64 a1, __int64 a2, unsigned int* a3, __int64 a4,
                         PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
     if (v110_.v110 != nullptr) {
       v110_.v111 = v110_.v110;
-      NgxRoutine_430(v110_.v110, v110_.v112 - (char*)v110_.v110),
+      NgxStub_430(v110_.v110, v110_.v112 - (char*)v110_.v110),
           v101 = COERCE_AS(__typeof__(v101),
                            PSEUDO_REGISTER(unsigned long long, "x6", "=r")),
           v102 = COERCE_AS(__typeof__(v102),
@@ -3288,7 +3288,7 @@ __int64 dlaa_35780(__int64 a1, __int64 a2, unsigned int* a3, __int64 a4,
     return v9;
   }
   v45 = *(_DWORD*)(a2 + 128);
-  v46 = (_QWORD*)NgxRoutine_420(96),
+  v46 = (_QWORD*)NgxStub_420(96),
   v101 = COERCE_AS(__typeof__(v101),
                    PSEUDO_REGISTER(unsigned long long, "x6", "=r")),
   v102 = COERCE_AS(__typeof__(v102),
@@ -3479,7 +3479,7 @@ __int64 dlaa_35780(__int64 a1, __int64 a2, unsigned int* a3, __int64 a4,
                       PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
   if (v110_.v110 != nullptr) {
     v110_.v111 = v110_.v110;
-    NgxRoutine_430(v110_.v110, v110_.v112 - (char*)v110_.v110),
+    NgxStub_430(v110_.v110, v110_.v112 - (char*)v110_.v110),
         v101 = COERCE_AS(__typeof__(v101),
                          PSEUDO_REGISTER(unsigned long long, "x6", "=r")),
         v102 = COERCE_AS(__typeof__(v102),
@@ -3565,7 +3565,7 @@ __int64 dlaa_361d0(__int64 a1)
   __int64 v25;
   unsigned __int64 v26;
 
-  result = NgxRoutine_33430();
+  result = NgxStub_33430();
   if (result != 0) {
     v3 = (__int64 (*)(__int64, unsigned __int64, __int64))result;
     if (*(_BYTE*)(a1 + 2357) == 1) {
@@ -3579,7 +3579,7 @@ __int64 dlaa_361d0(__int64 a1)
           v4 = 1;
         }
       }
-      result = NgxRoutine_420_alt1(24);
+      result = NgxStub_420_alt1(24);
       v5 = *(float*)(a1 + 2360);
       v6 = result + 24;
       v7 = result;
@@ -3638,7 +3638,7 @@ __int64 dlaa_361d0(__int64 a1)
       if (v16 > 0xAAAAAAAAAAAAAAALL) {
         goto LABEL_58;
       }
-      v8 = NgxRoutine_420_alt1(24 * v16);
+      v8 = NgxStub_420_alt1(24 * v16);
     }
     else {
       v8 = 0;
@@ -3652,7 +3652,7 @@ __int64 dlaa_361d0(__int64 a1)
     *(_DWORD*)(v17 + 12) = 2;
     result = memcpy_plt(v8, v7, v13);
     if (v7 != 0) {
-      result = NgxRoutine_430(v7, v13);
+      result = NgxStub_430(v7, v13);
     }
   LABEL_29:
     if (*(_BYTE*)(a1 + 2349) != 1) {
@@ -3709,7 +3709,7 @@ __int64 dlaa_361d0(__int64 a1)
         v6 = v25 + v21 + 24;
         result = memcpy_plt(v25, v8, v21);
         if (v8 != 0) {
-          result = NgxRoutine_430(v8, v23);
+          result = NgxStub_430(v8, v23);
         }
         v8 = v25;
         if (v25 != v6) {
@@ -3718,12 +3718,12 @@ __int64 dlaa_361d0(__int64 a1)
         }
       LABEL_40:
         if (v8 != 0) {
-          return NgxRoutine_430(v8, v9 - v8);
+          return NgxStub_430(v8, v9 - v8);
         }
         return result;
       }
       if (v24 <= 0xAAAAAAAAAAAAAAALL) {
-        v25 = NgxRoutine_420_alt1(24 * v24);
+        v25 = NgxStub_420_alt1(24 * v24);
         goto LABEL_53;
       }
     LABEL_58:
@@ -3772,7 +3772,7 @@ __int64 dlaa_36630(__int64 a1, __int64 a2, char a3)
     v7 = *(_QWORD*)(a2 + 3016);
     if (v7 != 0) {
       nvidia_dlss_rel_source_39180((_QWORD*)(v7 + 168));
-      NgxRoutine_430(v7, 3032);
+      NgxStub_430(v7, 3032);
     }
     *(_QWORD*)(a2 + 3016) = 0;
   }
@@ -4083,7 +4083,7 @@ __int64 dlaa_36ac0(__int64 a1, __int64 a2, int a3, int a4, unsigned __int8 a5,
   }
   v48 = v14;
   v20 = v13;
-  v22 = (__int64**)NgxRoutine_420_alt1(80);
+  v22 = (__int64**)NgxStub_420_alt1(80);
   v22[2] = nullptr;
   v22[3] = nullptr;
   v22[4] = nullptr;
@@ -4098,7 +4098,7 @@ __int64 dlaa_36ac0(__int64 a1, __int64 a2, int a3, int a4, unsigned __int8 a5,
   *((_DWORD*)v22 + 18) = 0;
   *v22 = v24;
   v22[1] = nullptr;
-  v25 = (_DWORD*)NgxRoutine_420_alt1(4);
+  v25 = (_DWORD*)NgxStub_420_alt1(4);
   *v25 = 1;
   nvidia_dlss_rel_source_3a590(v15);
   v26 = *v25;
@@ -4120,17 +4120,17 @@ __int64 dlaa_36ac0(__int64 a1, __int64 a2, int a3, int a4, unsigned __int8 a5,
     if (v29 != nullptr) {
       v30 = v23[8];
       v23[7] = v29;
-      NgxRoutine_430(v29, (char*)v30 - (char*)v29);
+      NgxStub_430(v29, (char*)v30 - (char*)v29);
     }
     v31 = v23[2];
     v8 = a5;
     if (v31 != nullptr) {
       v32 = v23[4];
       v23[3] = v31;
-      NgxRoutine_430(v31, (char*)v32 - (char*)v31);
+      NgxStub_430(v31, (char*)v32 - (char*)v31);
     }
-    NgxRoutine_430(v23, 80);
-    NgxRoutine_430(v25, 4);
+    NgxStub_430(v23, 80);
+    NgxStub_430(v25, 4);
     v23 = *v15;
     v7 = a7;
     if (*((_DWORD*)*v15 + 10) == 9) {

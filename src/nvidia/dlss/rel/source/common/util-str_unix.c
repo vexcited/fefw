@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 NgxRoutine_420(_QWORD);
-__int64 NgxRoutine_430(_QWORD, _QWORD);
+__int64 NgxStub_420(_QWORD);
+__int64 NgxStub_430(_QWORD, _QWORD);
 __int64 NgxRoutine_b4c00(__int64 result, __int64, __int64, __int64, __int64,
                          __int64, __int64, __int64, char);
 __int64 freelocale_plt(_QWORD);
@@ -113,7 +113,7 @@ __attribute__((swiftcall)) void UTF8StrToWStr(PSEUDO_X8 x8_, _BYTE* a1,
       v8 = (result | 1) + 1;
     }
     v39_.v40 = result;
-    v39_.v41 = NgxRoutine_420(4 * v8),
+    v39_.v41 = NgxStub_420(4 * v8),
     v10 = COERCE_AS(__typeof__(v10),
                     PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
     v11 = COERCE_AS(__typeof__(v11),
@@ -335,7 +335,7 @@ __attribute__((swiftcall)) void UTF8StrToWStr(PSEUDO_X8 x8_, _BYTE* a1,
   }
   v18 = ~(_BYTE)v16;
   v19 = 4 * v16 + 4;
-  v20 = NgxRoutine_420(v19),
+  v20 = NgxStub_420(v19),
   v10 = COERCE_AS(__typeof__(v10),
                   PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
   v11 = COERCE_AS(__typeof__(v11),
@@ -450,7 +450,7 @@ __attribute__((swiftcall)) void UTF8StrToWStr(PSEUDO_X8 x8_, _BYTE* a1,
     a3[1] = v35;
     a3[2] = v39_.v41;
     {
-      NgxRoutine_430(v21, 4 * v17 + 4),
+      NgxStub_430(v21, 4 * v17 + 4),
           v10 = COERCE_AS(__typeof__(v10),
                           PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
           v11 = COERCE_AS(__typeof__(v11),
@@ -515,7 +515,7 @@ __attribute__((swiftcall)) void UTF8StrToWStr(PSEUDO_X8 x8_, _BYTE* a1,
     else {
       v36 = (v29 | 1) + 1;
     }
-    v37 = NgxRoutine_420(4 * v36),
+    v37 = NgxStub_420(4 * v36),
     v10 = COERCE_AS(__typeof__(v10),
                     PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
     v11 = COERCE_AS(__typeof__(v11),
@@ -561,7 +561,7 @@ __attribute__((swiftcall)) void UTF8StrToWStr(PSEUDO_X8 x8_, _BYTE* a1,
                         PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
   }
   *(_DWORD*)&v31[4 * v30] = 0;
-  result = NgxRoutine_430(v21, 4 * v17 + 4),
+  result = NgxStub_430(v21, 4 * v17 + 4),
   v10 = COERCE_AS(__typeof__(v10),
                   PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
   v11 = COERCE_AS(__typeof__(v11),
@@ -579,7 +579,7 @@ __attribute__((swiftcall)) void UTF8StrToWStr(PSEUDO_X8 x8_, _BYTE* a1,
   v28 = COERCE_AS(__typeof__(v28),
                   PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
   if ((v39_.v39 & 1) != 0) {
-    NgxRoutine_430(v39_.v41, (4 * v39_.v39) & 0xFFFFFFFFFFFFFFF8LL),
+    NgxStub_430(v39_.v41, (4 * v39_.v39) & 0xFFFFFFFFFFFFFFF8LL),
         v10 = COERCE_AS(__typeof__(v10),
                         PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
         v11 = COERCE_AS(__typeof__(v11),

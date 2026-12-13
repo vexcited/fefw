@@ -5,13 +5,13 @@
 __attribute__((swiftcall)) void NgxRoutine_977c0(PSEUDO_X8, __int64);
 __attribute__((swiftcall)) void
 nvidia_dlss_rel_source_34780(PSEUDO_X8, unsigned __int64 result);
-__int64* NgxRoutine_977a0();
-__int64 NgxRoutine_29c90(_QWORD, _QWORD, _QWORD);
-__int64 NgxRoutine_38db0(void);
-__int64 NgxRoutine_39810(_QWORD, _QWORD, _QWORD);
-__int64 NgxRoutine_420(_QWORD);
-__int64 NgxRoutine_420_alt1(__int64) __asm__("NgxRoutine_420");
-__int64 NgxRoutine_430(_QWORD, _QWORD);
+__int64* NgxStub_977a0();
+__int64 NgxStub_29c90(_QWORD, _QWORD, _QWORD);
+__int64 NgxStub_38db0(void);
+__int64 NgxStub_39810(_QWORD, _QWORD, _QWORD);
+__int64 NgxStub_420(_QWORD);
+__int64 NgxStub_420_alt1(__int64) __asm__("NgxStub_420");
+__int64 NgxStub_430(_QWORD, _QWORD);
 __int64 NgxRoutine_606b0(__int64, __int64, __int64, __int64, __int64, __int64,
                          unsigned __int8*);
 __int64 NgxRoutine_62260(__int64, __int64, __int64, __int64, __int64, __int64);
@@ -724,7 +724,7 @@ LABEL_15:
   v211_.v215 = *(_DWORD*)(v38 + 56);
   v40 = *(_DWORD*)(v38 + 84);
   v41 = *(unsigned __int8*)(v38 + 80);
-  NgxRoutine_29c90(a1, a4, a4 + 168),
+  NgxStub_29c90(a1, a4, a4 + 168),
       v42 = COERCE_AS(__typeof__(v42),
                       PSEUDO_REGISTER(unsigned long long, "x5", "=r")),
       v43 = COERCE_AS(__typeof__(v43),
@@ -1544,7 +1544,7 @@ LABEL_83:
   }
   v80 = -1160773630;
   result = *(_BYTE*)(*(_QWORD*)(a4 + 608) + 104LL) == 1
-               ? NgxRoutine_39810(a4 + 776, a2, *a1)
+               ? NgxStub_39810(a4 + 776, a2, *a1)
                : NgxRoutine_704c0((_QWORD*)(a4 + 768), a2, a4, *a1),
   v42 = COERCE_AS(__typeof__(v42),
                   PSEUDO_REGISTER(unsigned long long, "x5", "=r")),
@@ -2082,7 +2082,7 @@ LABEL_149:
         v146 = v107;
         v149 = 140;
         v150 = 0x1FFFFFFEALL;
-        v111 = NgxRoutine_420(512),
+        v111 = NgxStub_420(512),
         v42 = COERCE_AS(__typeof__(v42),
                         PSEUDO_REGISTER(unsigned long long, "x5", "=r")),
         v43 = COERCE_AS(__typeof__(v43),
@@ -2444,8 +2444,8 @@ LABEL_149:
         v93 = COERCE_AS(__typeof__(v93),
                         PSEUDO_REGISTER(unsigned long long, "x4", "=r"));
         if (((__int64)v139_.v139[0] & 1) != 0) {
-          NgxRoutine_430(v139_.v140, (unsigned __int64)v139_.v139[0] &
-                                         0xFFFFFFFFFFFFFFFELL),
+          NgxStub_430(v139_.v140,
+                      (unsigned __int64)v139_.v139[0] & 0xFFFFFFFFFFFFFFFELL),
               v42 = COERCE_AS(__typeof__(v42),
                               PSEUDO_REGISTER(unsigned long long, "x5", "=r")),
               v43 = COERCE_AS(__typeof__(v43),
@@ -2471,7 +2471,7 @@ LABEL_149:
         }
         if (v151 != 0) {
           v152 = v151;
-          NgxRoutine_430(v151, v153 - v151),
+          NgxStub_430(v151, v153 - v151),
               v42 = COERCE_AS(__typeof__(v42),
                               PSEUDO_REGISTER(unsigned long long, "x5", "=r")),
               v43 = COERCE_AS(__typeof__(v43),
@@ -2891,7 +2891,7 @@ LABEL_11:
                 LABEL_45:
                   if (v68_.v68 != 0) {
                     v68_.v69 = v68_.v68;
-                    NgxRoutine_430(v68_.v68, v68_.v70 - v68_.v68);
+                    NgxStub_430(v68_.v68, v68_.v70 - v68_.v68);
                   }
                 }
                 else {
@@ -2900,7 +2900,7 @@ LABEL_11:
                       a1[1], a3, a1[48], 1024, 8);
                   if (v68_.v68 != 0) {
                     v68_.v69 = v68_.v68;
-                    NgxRoutine_430(v68_.v68, v68_.v70 - v68_.v68);
+                    NgxStub_430(v68_.v68, v68_.v70 - v68_.v68);
                   }
                   if (v67 == 0) {
                     return 1;
@@ -2988,7 +2988,7 @@ LABEL_8:
     v17 = *(_DWORD*)(*(_QWORD*)a2 + 2836LL);
     if (v16) {
       *a3 = v17;
-      NgxRoutine_38db0();
+      NgxStub_38db0();
       nvidia_dlss_rel_source_34780((void*)((__int64)v27_.v27),
                                    (unsigned int)*a3);
       if ((v27_.v27[0] & 1) != 0) {
@@ -3005,7 +3005,7 @@ LABEL_8:
       if ((v27_.v27[0] & 1) == 0) {
         return result;
       }
-      return NgxRoutine_430(v27_.v28, v27_.v27[0] & 0xFFFFFFFFFFFFFFFELL);
+      return NgxStub_430(v27_.v28, v27_.v27[0] & 0xFFFFFFFFFFFFFFFELL);
     }
     NgxRoutine_b4b90(
         (__int64)"C:/dvs/git/dirty/git-master_hos/gpu/drv_secured_g/drivers/"
@@ -3040,7 +3040,7 @@ LABEL_8:
                    "title default Preset %s",
           a7, v22, v23);
       if ((v25_.v25[0] & 1) != 0) {
-        result = NgxRoutine_430(v25_.v26, v25_.v25[0] & 0xFFFFFFFFFFFFFFFELL);
+        result = NgxStub_430(v25_.v26, v25_.v25[0] & 0xFFFFFFFFFFFFFFFELL);
       }
       if ((v27_.v27[0] & 1) == 0) {
         goto LABEL_33;
@@ -3065,7 +3065,7 @@ LABEL_8:
         goto LABEL_33;
       }
     }
-    result = NgxRoutine_430(v27_.v28, v27_.v27[0] & 0xFFFFFFFFFFFFFFFELL);
+    result = NgxStub_430(v27_.v28, v27_.v27[0] & 0xFFFFFFFFFFFFFFFELL);
   LABEL_33:
     *a3 = a6;
     return result;
@@ -3083,7 +3083,7 @@ LABEL_8:
       2925, (__int64)"operator()",
       (__int64)"Info: (%s) Using App hint Preset %s", a7, v20);
   if ((v27_.v27[0] & 1) != 0) {
-    return NgxRoutine_430(v27_.v28, v27_.v27[0] & 0xFFFFFFFFFFFFFFFELL);
+    return NgxStub_430(v27_.v28, v27_.v27[0] & 0xFFFFFFFFFFFFFFFELL);
   }
   return result;
 }
@@ -3320,7 +3320,7 @@ __int64 dltss_64a50(__int64 a1, __int64 a2, __int64 a3, __int64 a4)
     v114 = v10;
     v115 = v6;
     v116 = a4;
-    v14 = (_QWORD*)NgxRoutine_420(64),
+    v14 = (_QWORD*)NgxStub_420(64),
     v109 = COERCE_AS(__typeof__(v109),
                      PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
     v25 = COERCE_AS(__typeof__(v25),
@@ -3393,7 +3393,7 @@ __int64 dltss_64a50(__int64 a1, __int64 a2, __int64 a3, __int64 a4)
                     PSEUDO_REGISTER(unsigned long long, "x6", "=r")),
     v44 = COERCE_AS(__typeof__(v44),
                     PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
-    v23 = (char**)NgxRoutine_420(64),
+    v23 = (char**)NgxStub_420(64),
     v109 = COERCE_AS(__typeof__(v109),
                      PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
     v25 = COERCE_AS(__typeof__(v25),
@@ -3493,7 +3493,7 @@ __int64 dltss_64a50(__int64 a1, __int64 a2, __int64 a3, __int64 a4)
                         PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
     if (v117_.v117 != nullptr) {
       v117_.v118 = v117_.v117;
-      NgxRoutine_430(v117_.v117, v117_.v119 - (char*)v117_.v117),
+      NgxStub_430(v117_.v117, v117_.v119 - (char*)v117_.v117),
           v109 = COERCE_AS(__typeof__(v109),
                            PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
           v25 = COERCE_AS(__typeof__(v25),
@@ -3523,7 +3523,7 @@ __int64 dltss_64a50(__int64 a1, __int64 a2, __int64 a3, __int64 a4)
     }
     if (v120_.v120 != 0) {
       v120_.v121 = v120_.v120;
-      NgxRoutine_430(v120_.v120, &v120_.v122[-v120_.v120]),
+      NgxStub_430(v120_.v120, &v120_.v122[-v120_.v120]),
           v109 = COERCE_AS(__typeof__(v109),
                            PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
           v25 = COERCE_AS(__typeof__(v25),
@@ -3558,7 +3558,7 @@ __int64 dltss_64a50(__int64 a1, __int64 a2, __int64 a3, __int64 a4)
   }
   *(_WORD*)(a2 + 638) = 0;
   *(_DWORD*)(a2 + 616) = v10;
-  v27 = *(_QWORD*)(*NgxRoutine_977a0() + 8LL * *(unsigned int*)(a2 + 616)),
+  v27 = *(_QWORD*)(*NgxStub_977a0() + 8LL * *(unsigned int*)(a2 + 616)),
   v109 = COERCE_AS(__typeof__(v109),
                    PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
   v25 = COERCE_AS(__typeof__(v25),
@@ -3658,7 +3658,7 @@ __int64 dltss_64a50(__int64 a1, __int64 a2, __int64 a3, __int64 a4)
       v44 = COERCE_AS(__typeof__(v44),
                       PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
   if ((v120_.v120 & 1) != 0) {
-    NgxRoutine_430(v120_.v122, v120_.v120 & 0xFFFFFFFFFFFFFFFELL),
+    NgxStub_430(v120_.v122, v120_.v120 & 0xFFFFFFFFFFFFFFFELL),
         v109 = COERCE_AS(__typeof__(v109),
                          PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
         v25 = COERCE_AS(__typeof__(v25),
@@ -3690,7 +3690,7 @@ __int64 dltss_64a50(__int64 a1, __int64 a2, __int64 a3, __int64 a4)
   v120_.v120 = 0;
   v120_.v121 = 0;
   v120_.v122 = nullptr;
-  v34 = (_QWORD*)NgxRoutine_420(32),
+  v34 = (_QWORD*)NgxStub_420(32),
   v109 = COERCE_AS(__typeof__(v109),
                    PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
   v25 = COERCE_AS(__typeof__(v25),
@@ -3786,7 +3786,7 @@ __int64 dltss_64a50(__int64 a1, __int64 a2, __int64 a3, __int64 a4)
                       PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
   if (v120_.v120 != 0) {
     v120_.v121 = v120_.v120;
-    NgxRoutine_430(v120_.v120, &v120_.v122[-v120_.v120]),
+    NgxStub_430(v120_.v120, &v120_.v122[-v120_.v120]),
         v109 = COERCE_AS(__typeof__(v109),
                          PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
         v25 = COERCE_AS(__typeof__(v25),
@@ -4213,7 +4213,7 @@ LABEL_8:
   v13 = *(_DWORD*)(a2 + 580);
   if ((v13 & 2) != 0 && (*(_BYTE*)(a2 + 639) & 1) != 0) {
     v37 = a4;
-    v14 = (_QWORD*)NgxRoutine_420_alt1(64);
+    v14 = (_QWORD*)NgxStub_420_alt1(64);
     v15 = NgxData_94cd20;
     v16 = NgxData_94cd28;
     v17 = NgxData_94cd30;
@@ -4234,7 +4234,7 @@ LABEL_8:
     v14[6] = v21;
     v14[7] = v20;
     v36 = (const char*)nvidia_dlss_rel_source_a3620_alt1(v13, &v38_.v38);
-    v22 = (char**)NgxRoutine_420_alt1(64);
+    v22 = (char**)NgxStub_420_alt1(64);
     v23 = v13 & 0xFFFFFFFD;
     v22[2] = v16;
     v22[3] = (char*)v17;
@@ -4255,11 +4255,11 @@ LABEL_8:
         "Use Neural Pipe overrides fused mode : %s -> %s", v36, v24);
     if (v52 != nullptr) {
       v53 = v52;
-      NgxRoutine_430(v52, v54 - (char*)v52);
+      NgxStub_430(v52, v54 - (char*)v52);
     }
     if (v38_.v38 != 0) {
       v38_.v39 = v38_.v38;
-      NgxRoutine_430(v38_.v38, v40 - v38_.v38);
+      NgxStub_430(v38_.v38, v40 - v38_.v38);
     }
     a4 = v37;
     *(_DWORD*)(a2 + 580) = v23;

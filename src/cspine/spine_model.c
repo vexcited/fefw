@@ -101,8 +101,8 @@ __int64 SpineModel_1918470(_QWORD* a1);
 extern _UNKNOWN* GameData_212c960;
 extern _UNKNOWN* GameData_212fcd8;
 __int64 GameHr_ad5280(_QWORD*);
-void GameRoutine_1917fb0_alt1(__int64*,
-                              unsigned __int64) __asm__("game_1917fb0");
+void SpineModel_1917fb0_rt_alt1(__int64*,
+                                unsigned __int64) __asm__("game_1917fb0");
 _QWORD* GameRoutine_604020_alt1(_QWORD* result) __asm__("GameHr_604020");
 _QWORD* GameRoutine_ad5000_alt1(_QWORD*, __int64, unsigned __int64,
                                 int) __asm__("GameHr_ad5000");
@@ -1995,7 +1995,7 @@ __int64 SpineModel_1911b00(__int64 a1)
   *(_QWORD*)(a1 + 1228) = 0xFF00000000LL;
   *(_QWORD*)(a1 + 1252) = 0xFF00000000LL;
   *(_QWORD*)(a1 + 1260) = 0xFF00000000LL;
-  GameRoutine_1917fb0_alt1((__int64*)(a1 + 952), 2u);
+  SpineModel_1917fb0_rt_alt1((__int64*)(a1 + 952), 2u);
   gfx_shader_Archive_CreateShader_alt1(
       (void*)(&v72_.v72), *(__int64**)(*game_g_frame_clock_ptr[0] + 13408),
       (__int64)"face", 4u, (__int64)"basic", 5u);
@@ -2063,7 +2063,7 @@ __int64 SpineModel_1911b00(__int64 a1)
     }
   }
   else {
-    GameRoutine_1917fb0_alt1((__int64*)(a1 + 976), 16 - v23);
+    SpineModel_1917fb0_rt_alt1((__int64*)(a1 + 976), 16 - v23);
   }
   v26 = 0;
   v27 = 0;
@@ -2132,7 +2132,7 @@ __int64 SpineModel_1911b00(__int64 a1)
   }
   else {
     v40 = (_QWORD***)(a1 + 1000);
-    GameRoutine_1917fb0_alt1(v70, 3 - v39);
+    SpineModel_1917fb0_rt_alt1(v70, 3 - v39);
   }
   gfx_shader_Archive_CreateShader_alt1(
       (void*)(&v72_.v72), *(__int64**)(*game_g_frame_clock_ptr[0] + 13408),

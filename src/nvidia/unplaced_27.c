@@ -8,7 +8,7 @@ __int64 CudaDriverRoutine_116fa0(__int64);
 __int64 CudaDriverRoutine_1197e0(__int64 result);
 __int64 CudaDriverRoutine_12e340(__int64 result);
 __int64 CudaDriverRoutine_12e510(__int64, __int64);
-__int64 CudaDriverRoutine_8ea00(__int64, __int64);
+__int64 CudaDriverRoutine_8ea00_8ea00(__int64, __int64);
 __int64 CudaDriverRoutine_98340(__int64 result);
 __int64 CudaDriverStub_107f90(__int64);
 __int64 CudaDriverStub_108070(__int64);
@@ -19,7 +19,7 @@ __int64 CudaDriverStub_57450(_QWORD);
 __int64 cuda_driver_1084c0(__int64 result);
 __int64 cuda_driver_unplaced_9_1bb6a0(unsigned __int64, unsigned __int64);
 __int64 memset_plt(_QWORD, _QWORD, _QWORD);
-unsigned __int8 CudaDriverRoutine_9ac20(__int64);
+unsigned __int8 CudaDriverRoutine_9ac20_9ac20(__int64);
 extern __int128 CudaDriverData_1115690;
 extern __int64 (*CudaDriverData_14324a0)(_QWORD*);
 void CudaDriverStub_10fdf0();
@@ -114,7 +114,7 @@ __int64 nvidia_f2e00(unsigned int*, __int64, unsigned __int64*, __int64*);
 unsigned __int8 CudaDriverRoutine_11f2f0(__int64);
 unsigned __int8 CudaDriverRoutine_11f690(__int64*);
 unsigned __int8 CudaDriverRoutine_11f6d0(__int64);
-unsigned __int8 CudaDriverRoutine_92440(_QWORD*);
+unsigned __int8 CudaDriverRoutine_92440_92440(_QWORD*);
 unsigned __int8 CudaDriverRoutine_98110(_BOOL8 result);
 unsigned __int8 CudaDriverStub_985a0(__int64);
 unsigned int cuda_driver_12ea30(int*);
@@ -2855,7 +2855,7 @@ __int64 nvidia_105e80(_QWORD* a1, __int64 a2, _QWORD* a3, __int64 a4, int a5)
 LABEL_31:
   v22 = a3[16];
   if ((*(_WORD*)(v22 + 36) & 1) == 0 &&
-      CudaDriverRoutine_92440((_QWORD*)(v22 + 288)) &&
+      CudaDriverRoutine_92440_92440((_QWORD*)(v22 + 288)) &&
       CudaDriverRoutine_98110(a2)) {
     nvidia_ed630((__int64)"CUDA", 0, (__int64)"CDP is not supported on MPS\n");
     goto LABEL_39;
@@ -2869,7 +2869,7 @@ LABEL_31:
     CudaDriverRoutine_1064c0((_WORD*)a4, a2, a3);
     return 0;
   }
-  if (!CudaDriverRoutine_92440((_QWORD*)(v23 + 288))) {
+  if (!CudaDriverRoutine_92440_92440((_QWORD*)(v23 + 288))) {
     v23 = a3[16];
     goto LABEL_42;
   }

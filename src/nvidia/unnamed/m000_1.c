@@ -2,8 +2,8 @@
 #pragma GCC visibility push(hidden)
 
 void __attribute__((noreturn)) NgxRoutine_33410(_QWORD);
-__int64 NgxRoutine_420(_QWORD);
-__int64 NgxRoutine_430(_QWORD, _QWORD);
+__int64 NgxStub_420(_QWORD);
+__int64 NgxStub_430(_QWORD, _QWORD);
 __int64 NgxRoutine_76570(_QWORD);
 __int64 NgxRoutine_97540(_QWORD, _QWORD, _QWORD, _QWORD);
 
@@ -66,14 +66,14 @@ __int64 NgxHr_941e0(__int64 a1, __int64* a2, _QWORD* a3, __int64* a4)
     LABEL_12:
       v19 = a4[2];
       a4[1] = result;
-      result = NgxRoutine_430(result, v19 - result);
+      result = NgxStub_430(result, v19 - result);
     }
   }
   else {
     if (v12 < 0) {
       NgxRoutine_33410(v9);
     }
-    v13 = NgxRoutine_420(v10 - *a2);
+    v13 = NgxStub_420(v10 - *a2);
     v14 = (_QWORD*)(v13 + v12);
     v15 = v12 & 7;
     v16 = v13;

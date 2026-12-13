@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 NgxRoutine_29c90(void);
+__int64 NgxStub_29c90(void);
 __int64 NgxRoutine_33310(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                          _QWORD);
 __int64 NgxRoutine_b42a0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
@@ -37,7 +37,7 @@ __int64 NGXInitLog(__int64 a1, void* a2, unsigned int a3, __int64 a4, char a5,
   _BYTE v27[1048];
 
   v11 = -1160773630;
-  v12 = NgxRoutine_29c90();
+  v12 = NgxStub_29c90();
   v13 = nvidia_dlss_rel_source_3ab70(v12);
   v14 = v13;
   v15 = v13 >> 16;

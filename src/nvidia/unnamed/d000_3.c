@@ -1,13 +1,13 @@
 #include "decomp/pseudo_helpers.h"
 #pragma GCC visibility push(hidden)
 
-void __attribute__((noreturn)) CudaDriverRoutine_0(void);
-__int64 CudaDriverRoutine_102e00(_QWORD);
+void __attribute__((noreturn)) CudaDriverHr_0(void);
+__int64 CudaDriverStub_102e00(_QWORD);
 __int64 CudaDriverRoutine_103e40(__int64, __int64, _QWORD*, __int64, char,
                                  __int64*);
-__int64 CudaDriverRoutine_1db9f0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 CudaDriverStub_1db9f0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 CudaDriverRoutine_1dbe40(_QWORD, _QWORD, _QWORD);
-__int64 CudaDriverRoutine_1dbf90(_QWORD);
+__int64 CudaDriverStub_1dbf90(_QWORD);
 __int64 CudaDriverRoutine_1dbfd0(_QWORD);
 __int64 CudaDriverRoutine_985c0(_QWORD);
 __int64 CudaDriverRoutine_d4600(_QWORD);
@@ -44,12 +44,12 @@ __int64 CudaDriverHr_104fd0(__int64 a1, _QWORD* a2, __int64 a3, __int64* a4,
   }
   v12 = (a2[4] - 1LL) * a2[3] + a2[2] * *((unsigned int*)a2 + 3);
   if ((v11 != 0 || (unsigned __int8)CudaDriverRoutine_985c0(v8) == 0 &&
-                       (v11 = CudaDriverRoutine_1db9f0(*(_QWORD*)(v8 + 80), *a2,
-                                                       v12, 0)) != 0) &&
+                       (v11 = CudaDriverStub_1db9f0(*(_QWORD*)(v8 + 80), *a2,
+                                                    v12, 0)) != 0) &&
       CudaDriverRoutine_1dbfd0(v11) != 0) {
     v13 = *a2 + v12;
-    v14 = CudaDriverRoutine_102e00(v11);
-    if (v13 > CudaDriverRoutine_1dbf90(v11) + v14) {
+    v14 = CudaDriverStub_102e00(v11);
+    if (v13 > CudaDriverStub_1dbf90(v11) + v14) {
       CudaDriverRoutine_ed630((__int64)"CUDA", 0,
                               "Memset crosses allocation boundaries\n");
       return 1;
@@ -114,7 +114,7 @@ __int64* CudaDriverHr_10bee0(__int64* result, _QWORD* a2, _QWORD* a3,
       }
       CudaDriverRoutine_ed630((__int64)"CUDA", 0,
                               "Unknown \"extra\" parameter type %lld\n", v5);
-      return (_QWORD*)(CudaDriverRoutine_0 + 1);
+      return (_QWORD*)(CudaDriverHr_0 + 1);
     }
     else {
       return nullptr;

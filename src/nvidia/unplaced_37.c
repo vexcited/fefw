@@ -7,7 +7,7 @@ __int64 CudaDriverRoutine_202960(__int64, __int64, __int64, __int64,
 __int64 CudaDriverRoutine_7fa50(__int64, int, __int64, __int64, int, __int64,
                                 char, __int64, unsigned int, int);
 __int64 CudaDriverRoutine_98340(__int64 result);
-__int64 CudaDriverRoutine_99f40(__int64, _DWORD*, int);
+__int64 CudaDriverRoutine_99f40_99f40(__int64, _DWORD*, int);
 __int64 CudaDriverRoutine_ba080(__int64, __int64, __int64, __int64, __int64);
 __int64 CudaDriverRoutine_bbd70(__int64 result, _QWORD*);
 __int64 CudaDriverRoutine_f60f0(__int64, __int64, __int64, __int64, __int64,
@@ -619,7 +619,7 @@ __int64 nvidia_21e940(__int64 a1, __int64 a2, unsigned int* a3)
       v17 = *(_QWORD*)(v9 + 64);
       LODWORD(f_.v29) = v11;
       DWORD1(f_.v29) = v16 + v12;
-      v18 = CudaDriverRoutine_99f40(v17, (_DWORD*)v8, v12);
+      v18 = CudaDriverRoutine_99f40_99f40(v17, (_DWORD*)v8, v12);
       *(_QWORD*)&v19 = *(_QWORD*)(a1 + 172);
       *((_QWORD*)&v19 + 1) = *(_QWORD*)(a1 + 144);
       LODWORD(f_.v30[1]) = *(_DWORD*)(a1 + 168);

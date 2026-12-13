@@ -19,7 +19,7 @@ __int64 CudaDriverRoutine_107f40(_QWORD*, __int64, char);
 __int64 CudaDriverRoutine_1085d0(__int64 result);
 __int64 CudaDriverRoutine_1089c0(__int64 result, __int64);
 __int64 CudaDriverRoutine_113ee0(__int64);
-__int64 CudaDriverRoutine_11aed0(__int64, __int64, __int64);
+__int64 CudaDriverRoutine_11aed0_11aed0(__int64, __int64, __int64);
 __int64 CudaDriverRoutine_123f20(_QWORD*, __int64);
 __int64 CudaDriverRoutine_123fd0(__int64, const char*, __int64);
 __int64 CudaDriverRoutine_1240c0(__int64);
@@ -119,9 +119,9 @@ __int64 nvidia_ed630(__int64, __int64, __int64, ...);
 bool CudaDriverRoutine_19b350(__int64, unsigned int, unsigned int,
                               unsigned int);
 unsigned __int8 CudaDriverRoutine_5c090(__int64, unsigned __int64);
-unsigned __int8 CudaDriverRoutine_8f360(__int64);
+unsigned __int8 CudaDriverRoutine_8f360_8f360(__int64);
 unsigned __int8 CudaDriverRoutine_8f480(_QWORD*);
-unsigned __int8 CudaDriverRoutine_943d0(__int64);
+unsigned __int8 CudaDriverRoutine_943d0_943d0(__int64);
 unsigned __int8 CudaDriverRoutine_944a0(__int64);
 unsigned __int8 CudaDriverRoutine_985b0(int);
 bool CudaDriverRoutine_99df0(_DWORD*, __int64, int);
@@ -550,8 +550,8 @@ LABEL_8:
     (*(void(__attribute__((noreturn))**)(void))CudaDriverData_1423080)();
   }
   v60 = v19;
-  CudaDriverRoutine_11aed0(a2 + 40, (__int64)CudaDriverRoutine_816f0,
-                           (__int64)&v60);
+  CudaDriverRoutine_11aed0_11aed0(a2 + 40, (__int64)CudaDriverRoutine_816f0,
+                                  (__int64)&v60);
   v22 = *(_QWORD*)(a2 + 224);
   if (v22 != 0) {
     v51 = v19;
@@ -765,7 +765,7 @@ __int64 nvidia_92980(_QWORD* a1)
                   (__int64)a1)) != 0) {
     if ((*((_BYTE*)&CudaDriverRoutine_4350 + (_QWORD)CudaDriverData_1422118) &
          1) != 0 ||
-        (v3 = *(_QWORD*)(a1[4] + 24LL), !CudaDriverRoutine_943d0(v3))) {
+        (v3 = *(_QWORD*)(a1[4] + 24LL), !CudaDriverRoutine_943d0_943d0(v3))) {
       CudaDriverRoutine_91ae0(a1 + 106);
       if (CudaDriverRoutine_8f480(a1 + 106)) {
       LABEL_9:
@@ -777,7 +777,7 @@ __int64 nvidia_92980(_QWORD* a1)
       }
     }
     else {
-      if (!CudaDriverRoutine_8f360(v3)) {
+      if (!CudaDriverRoutine_8f360_8f360(v3)) {
         CudaDriverRoutine_95cc0(a1 + 106);
       }
       if (CudaDriverRoutine_8f480(a1 + 106)) {

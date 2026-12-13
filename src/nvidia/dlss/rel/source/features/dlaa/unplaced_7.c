@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 NgxRoutine_420(_QWORD);
-__int64 NgxRoutine_430(_QWORD, _QWORD);
+__int64 NgxStub_420(_QWORD);
+__int64 NgxStub_430(_QWORD, _QWORD);
 __int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 nvidia_dlss_rel_source_features_dlaa_76570(__int64*, __int64, __int64,
                                                    unsigned __int64);
@@ -99,14 +99,14 @@ __int64 nvidia_dlss_rel_source_features_dlaa_81ec0(_QWORD* a1, __int64* a2,
         __asm__ volatile("" ::"r"(v19));
       }
       a4[1] = result;
-      result = NgxRoutine_430(result, v19 - result);
+      result = NgxStub_430(result, v19 - result);
     }
   }
   else {
     if (v12 < 0) {
       nvidia_dlss_rel_source_common_33410();
     }
-    v13 = NgxRoutine_420(v10 - *a2);
+    v13 = NgxStub_420(v10 - *a2);
     v14 = (_QWORD*)(v13 + v12);
     v15 = v12 & 7;
     v16 = v13;
@@ -306,7 +306,7 @@ void nvidia_dlss_rel_source_features_dlaa_92ea0(_QWORD* a1, __int64* a2,
       if (v10 < 0) {
         nvidia_dlss_rel_source_common_33410();
       }
-      v11 = NgxRoutine_420(v10);
+      v11 = NgxStub_420(v10);
       v12 = (_QWORD*)(v11 + v10);
       v13 = v10 & 7;
       v14 = v11;
@@ -366,7 +366,7 @@ void nvidia_dlss_rel_source_features_dlaa_92ea0(_QWORD* a1, __int64* a2,
       __asm__ volatile("" ::"r"(v17));
     }
     a4[1] = v16;
-    NgxRoutine_430(v16, v17 - v16);
+    NgxStub_430(v16, v17 - v16);
   }
 LABEL_11:
   *a4 = v14;

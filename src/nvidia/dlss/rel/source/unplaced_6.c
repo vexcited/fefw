@@ -7,8 +7,8 @@ _QWORD* NgxRoutine_bd1d0(_QWORD*, unsigned __int8);
 __attribute__((swiftcall)) void nvidia_be650(PSEUDO_X8, __int64);
 __int64* nvidia_28900(__int64*, __int64, __int64);
 __int64 NgxRoutine_29320(__int64*, __int64, unsigned __int64);
-__int64 NgxRoutine_420(_QWORD);
-__int64 NgxRoutine_430(_QWORD, _QWORD);
+__int64 NgxStub_420(_QWORD);
+__int64 NgxStub_430(_QWORD, _QWORD);
 __int64 NgxRoutine_db240(__int64*);
 __int64 NgxRoutine_db310(__int64*, __int64);
 __int64 atoi_plt(_QWORD);
@@ -185,7 +185,7 @@ _QWORD* nvidia_dlss_rel_source_312c0(__int64 a1, _QWORD* a2)
     else {
       v23 = (v19 | 7) + 1;
     }
-    v22 = (char*)NgxRoutine_420(v23);
+    v22 = (char*)NgxStub_420(v23);
     f_.v65 = v21;
     f_.v66 = v22;
     f_.v64 = v23 | 1;
@@ -232,7 +232,7 @@ _QWORD* nvidia_dlss_rel_source_312c0(__int64 a1, _QWORD* a2)
     else {
       v41 = (v31 | 7) + 1;
     }
-    v32 = (char*)NgxRoutine_420(v41);
+    v32 = (char*)NgxStub_420(v41);
     f_.v68 = v31;
     f_.v69 = v32;
     f_.v67 = v41 | 1;
@@ -252,8 +252,8 @@ _QWORD* nvidia_dlss_rel_source_312c0(__int64 a1, _QWORD* a2)
   v32[v31] = 0;
   if ((*(_BYTE*)v5 & 1) != 0) {
   LABEL_39:
-    NgxRoutine_430(*(_QWORD*)(a1 + 48),
-                   *(_QWORD*)(a1 + 32) & 0xFFFFFFFFFFFFFFFELL);
+    NgxStub_430(*(_QWORD*)(a1 + 48),
+                *(_QWORD*)(a1 + 32) & 0xFFFFFFFFFFFFFFFELL);
   }
 LABEL_40:
   v33 = f_.v68;
@@ -261,7 +261,7 @@ LABEL_40:
   *(_QWORD*)(v5 + 8) = v33;
   *(_QWORD*)(v5 + 16) = f_.v69;
   if ((f_.v64 & 1) != 0) {
-    NgxRoutine_430(f_.v66, f_.v64 & 0xFFFFFFFFFFFFFFFELL);
+    NgxStub_430(f_.v66, f_.v64 & 0xFFFFFFFFFFFFFFFELL);
   }
   v34 = *(unsigned __int8*)a2;
   v35 = a2[1];
@@ -291,7 +291,7 @@ LABEL_40:
     else {
       v42 = (v38 | 7) + 1;
     }
-    v40 = (char*)NgxRoutine_420(v42);
+    v40 = (char*)NgxStub_420(v42);
     f_.v68 = v38;
     f_.v69 = v40;
     f_.v67 = v42 | 1;
@@ -344,7 +344,7 @@ LABEL_63:
         else {
           v61 = (v47 | 7) + 1;
         }
-        v49 = (char*)NgxRoutine_420(v61);
+        v49 = (char*)NgxStub_420(v61);
         f_.v65 = v47;
         f_.v66 = v49;
         f_.v64 = v61 | 1;
@@ -369,11 +369,11 @@ LABEL_63:
       v63 = f_.v64;
       *(_DWORD*)(a1 + 80) = (_DWORD)result;
       if ((v63 & 1) != 0) {
-        result = (_QWORD*)NgxRoutine_430(f_.v66, f_.v64 & 0xFFFFFFFFFFFFFFFELL);
+        result = (_QWORD*)NgxStub_430(f_.v66, f_.v64 & 0xFFFFFFFFFFFFFFFELL);
       }
     LABEL_84:
       if ((f_.v67 & 1) != 0) {
-        return (_QWORD*)NgxRoutine_430(f_.v69, f_.v67 & 0xFFFFFFFFFFFFFFFELL);
+        return (_QWORD*)NgxStub_430(f_.v69, f_.v67 & 0xFFFFFFFFFFFFFFFELL);
       }
       return result;
     }

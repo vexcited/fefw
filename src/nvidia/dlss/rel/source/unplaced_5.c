@@ -3,8 +3,8 @@
 #pragma GCC visibility push(hidden)
 
 _QWORD* NgxRoutine_3ab80(__int64*, unsigned __int64);
-__int64 NgxRoutine_2b0();
-__int64 NgxRoutine_3acf0(_QWORD, _QWORD);
+__int64 NgxHr_2b0();
+__int64 dlss_AppProfiles_Init(_QWORD, _QWORD);
 extern _UNKNOWN NgxData_2b6acf8;
 extern __int64 NgxData_2b6ad00;
 int __cxa_guard_acquire_plt(__int64);
@@ -23,8 +23,8 @@ _QWORD* nvidia_dlss_rel_source_5d770(unsigned __int64 a1)
     v3 = __cxa_guard_acquire_plt((__int64)&NgxData_2b6acf8);
     v1 = a1;
     if (v3 != 0) {
-      NgxRoutine_3acf0(&NgxData_2b6ad00, a1);
-      NgxRoutine_2b0();
+      dlss_AppProfiles_Init(&NgxData_2b6ad00, a1);
+      NgxHr_2b0();
       __cxa_guard_release_plt((__int64)&NgxData_2b6acf8);
       v1 = a1;
     }

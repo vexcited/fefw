@@ -271,7 +271,7 @@ __int64 GameHr_1922310(__int64 result, unsigned __int8* a2, char a3);
 void GameHr_1922460(__int64 a1, __int64 a2);
 __int64 GameHr_19227e0(__int64* a1, char a2);
 __int64 ProcVolunteerInfo_Unknown28(__int64 a1);
-__int64 GameHr_1929960(__int64* a1);
+__int64 ProcTheaterCastingUnitMenu_1929960(__int64* a1);
 void GameHr_19332a0(__int64 a1);
 __int64 IndividualMenu_Unknown39(__int64 a1);
 __int64 IndividualMenu_19353a0(__int64 a1, unsigned __int8 a2, int a3, int a4);

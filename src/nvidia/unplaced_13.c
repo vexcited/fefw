@@ -29,7 +29,7 @@ __int64 CudaDriverRoutine_137750(__int64);
 __int64 CudaDriverRoutine_137830(__int64);
 __int64 CudaDriverRoutine_137900();
 __int64 CudaDriverRoutine_137920();
-__int64 CudaDriverRoutine_18cb30(_QWORD*, _QWORD*, int, char);
+__int64 cuda_driver_DriverTable_SwapEntry(_QWORD*, _QWORD*, int, char);
 __int64 CudaDriverRoutine_19bcb0(__int64, __int64, __int64*, int, char*, char);
 __int64 CudaDriverRoutine_19dbf0(__int64, __int64);
 __int64 CudaDriverRoutine_1a2980(int*, unsigned __int64);
@@ -54,7 +54,7 @@ __int64 CudaDriverRoutine_7eba0(__int64 result, __int64);
 __int64 CudaDriverRoutine_7fe80(__int64 result, __int64, char, int);
 __int64 CudaDriverRoutine_80510(__int64, __int64, __int64, char, int);
 __int64 CudaDriverRoutine_83020(__int64);
-__int64 CudaDriverRoutine_8ea00(__int64, __int64);
+__int64 CudaDriverRoutine_8ea00_8ea00(__int64, __int64);
 __int64 CudaDriverRoutine_98340(__int64 result);
 __int64 CudaDriverRoutine_c5d50();
 __int64 CudaDriverRoutine_c5d80();
@@ -144,7 +144,7 @@ __int64 memset_plt(_QWORD, _QWORD, _QWORD);
 __int64 memset_plt_alt1(__int64, int, unsigned __int64) __asm__("memset_plt");
 unsigned __int8 CudaDriverRoutine_122140(_BOOL8 result);
 unsigned __int8 CudaDriverRoutine_98110(_BOOL8 result);
-unsigned __int8 CudaDriverRoutine_9ac20(__int64);
+unsigned __int8 CudaDriverRoutine_9ac20_9ac20(__int64);
 __int64 CudaDriverStub_985a0(__int64);
 extern _DWORD CudaDriverData_14328d4;
 extern _DWORD CudaDriverData_143bd30[];
@@ -1568,7 +1568,7 @@ __int64 nvidia_e1f00(unsigned __int64* a1, _QWORD* a2, char a3)
     do {
       v15 = (unsigned int)(v14 - 1);
       if (a1[(unsigned int)v15 + 1] != 0) {
-        v16 = CudaDriverRoutine_18cb30(a1, a2, v14, a3 & 2);
+        v16 = cuda_driver_DriverTable_SwapEntry(a1, a2, v14, a3 & 2);
         if (v16 != 0) {
           v17 = v16;
           goto LABEL_15;

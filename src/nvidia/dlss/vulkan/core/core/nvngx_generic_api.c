@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 NgxRoutine_420(__int64);
-__int64 NgxRoutine_430(_QWORD, _QWORD);
+__int64 NgxStub_420(__int64);
+__int64 NgxStub_430(_QWORD, _QWORD);
 __int64 NgxRoutine_b4b90(_QWORD, _QWORD, _QWORD, const char*, ...);
 __int64 NgxRoutine_b4c00(_QWORD, _QWORD, _QWORD, const char*, ...);
 __int64 isxdigit_plt(_QWORD);
@@ -51,7 +51,7 @@ __int64 NVSDK_NGX_DestroyParameters(__int64 a1, __int64 a2)
   v2 = *(_QWORD*)(a1 + 32800);
   if (a2 != v2 || v2 == 0) {
     if (a2 != 0) {
-      NgxRoutine_430(a2, 8);
+      NgxStub_430(a2, 8);
     }
     return 1;
   }
@@ -99,7 +99,7 @@ __int64 NGXStoreCallToReleaseFeature(__int64 a1, __int64* a2)
   __int64 v5;
   _QWORD* v7;
 
-  v4 = (_QWORD*)NgxRoutine_420(32);
+  v4 = (_QWORD*)NgxStub_420(32);
   v5 = *a2;
   *v4 = 0;
   v4[1] = 0;
@@ -232,7 +232,7 @@ __int64 NGXValidateIdentifier(__int64 a1)
     else {
       v7 = (v4 | 7) + 1;
     }
-    v6 = (char*)NgxRoutine_420(v7);
+    v6 = (char*)NgxStub_420(v7);
     v32_.v33 = v5;
     v32_.v34 = (unsigned __int8*)v6;
     v32_.v32 = v7 | 1;
@@ -300,7 +300,7 @@ __int64 NGXValidateIdentifier(__int64 a1)
         else {
           v19 = (v16 | 7) + 1;
         }
-        v18 = (char*)NgxRoutine_420(v19);
+        v18 = (char*)NgxStub_420(v19);
         v29_.v30 = v16;
         v29_.v31 = v18;
         v29_.v29 = v19 | 1;
@@ -321,7 +321,7 @@ __int64 NGXValidateIdentifier(__int64 a1)
       v18[v16] = 0;
       if ((v20 & 1) != 0) {
       LABEL_50:
-        NgxRoutine_430(v32_.v34, v32_.v32 & 0xFFFFFFFFFFFFFFFELL);
+        NgxStub_430(v32_.v34, v32_.v32 & 0xFFFFFFFFFFFFFFFELL);
       }
     LABEL_19:
       v9 = v29_.v30;
@@ -417,7 +417,7 @@ __int64 NGXValidateIdentifier(__int64 a1)
   }
   if (v10 != 0) {
     v28 = result;
-    NgxRoutine_430(v32_.v34, v32_.v32 & 0xFFFFFFFFFFFFFFFELL);
+    NgxStub_430(v32_.v34, v32_.v32 & 0xFFFFFFFFFFFFFFFELL);
     return v28;
   }
   return result;

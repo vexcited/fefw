@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 NgxRoutine_420(__int64);
+__int64 NgxStub_420(__int64);
 __int64 NgxRoutine_b3ef0(_QWORD, _QWORD);
 __int64 NgxRoutine_b4b90(_QWORD, _QWORD, _QWORD, const char*, ...);
 __int64 NgxRoutine_b4c00(_QWORD, _QWORD, _QWORD, const char*, ...);
@@ -26,7 +26,7 @@ __int64 NVSDK_NGX_AllocateParameters(_QWORD* a1)
     return 3134193671LL;
   }
   if (a1 != nullptr) {
-    v2 = (_QWORD*)NgxRoutine_420(88);
+    v2 = (_QWORD*)NgxStub_420(88);
     NgxRoutine_b3ef0(v2, *NgxData_954670);
     v4 = NgxData_954678;
     *a1 = v2;
@@ -73,7 +73,7 @@ __int64 nvngx_generic_api_afc30(__int64 a1, int a2, __int64 a3, _QWORD** a4)
           if ((result & 0xFFF00000) != 0xBAD00000) {
             v11 = a2;
             v12 = result;
-            v13 = (_QWORD*)NgxRoutine_420(32);
+            v13 = (_QWORD*)NgxStub_420(32);
             v14 = *a4;
             *v13 = 0;
             v13[1] = 0;
@@ -156,7 +156,7 @@ __int64 nvngx_generic_api_afe00(__int64 a1, __int64 a2, unsigned int a3,
           result = v12(a1, a2, a3, a4, a5);
           if ((result & 0xFFF00000) != 0xBAD00000) {
             v13 = result;
-            v14 = (_QWORD*)NgxRoutine_420(32);
+            v14 = (_QWORD*)NgxStub_420(32);
             v15 = *a5;
             *v14 = 0;
             v14[1] = 0;

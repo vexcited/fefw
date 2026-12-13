@@ -15,7 +15,7 @@ __int64 CudaDriverRoutine_1fe550(__int64, int**, __int64, unsigned int*,
                                  _DWORD*);
 __int64 CudaDriverRoutine_1fe840(__int64, int**, __int64, unsigned int*,
                                  __int64, unsigned int*);
-__int64 CudaDriverRoutine_205dd0(_QWORD, _QWORD, _QWORD);
+__int64 CudaDriverRoutine_205dd0_205dd0(_QWORD, _QWORD, _QWORD);
 __int64 CudaDriverRoutine_205fa0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 CudaDriverRoutine_206060(__int64, __int64);
 __int64 CudaDriverRoutine_20b420(_QWORD, _QWORD, _QWORD);
@@ -23,7 +23,7 @@ __int64 CudaDriverRoutine_223120(_QWORD*);
 __int64 CudaDriverRoutine_2244b0(_QWORD*);
 __int64 CudaDriverRoutine_224560(unsigned __int8**);
 __int64 CudaDriverRoutine_5b5d0(_QWORD, _QWORD);
-__int64 CudaDriverRoutine_5e9f0(_QWORD);
+__int64 CudaDriverRoutine_5e9f0_5e9f0(_QWORD);
 __int64 CudaDriverRoutine_5f050(_QWORD, _QWORD, _QWORD);
 __int64 CudaDriverRoutine_98340(_QWORD);
 __int64 CudaDriverRoutine_98340_alt1(void) __asm__("CudaDriverRoutine_98340");
@@ -396,7 +396,8 @@ __int64 ZSTD_initDStream_usingDict(__int64 a1, unsigned int a2, __int64 a3,
       v7 = a1;
       v8 = a4;
       v9 = a3;
-      if ((unsigned __int8)CudaDriverRoutine_5e9f0(*(_QWORD*)(a1 + 72)) == 0) {
+      if ((unsigned __int8)CudaDriverRoutine_5e9f0_5e9f0(*(_QWORD*)(a1 + 72)) ==
+          0) {
         return 1;
       }
       a2 = 8;
@@ -519,7 +520,7 @@ __int64 zstd_decompress_221e50(__int64 a1, __int64 a2, __int64 a3)
     v4 = CudaDriverRoutine_5f050(*(_QWORD*)(*(_QWORD*)(a1 + 16) + 72LL), a1, 1);
   }
   v6 = CudaDriverRoutine_5b5d0(v4, 0);
-  CudaDriverRoutine_205dd0(v4, a1, &v10);
+  CudaDriverRoutine_205dd0_205dd0(v4, a1, &v10);
   if (v6 <= 2) {
     if (v6 != 0) {
       if (v6 != 2) {

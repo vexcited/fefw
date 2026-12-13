@@ -7,7 +7,7 @@ __int64 CudaDriverRoutine_12cb10(__int64, __int64*, _QWORD*);
 __int64 CudaDriverRoutine_1db1b0(__int64);
 __int64 CudaDriverRoutine_1dc000(__int64);
 __int64 CudaDriverRoutine_1dd1a0(__int64);
-__int64 CudaDriverRoutine_df060(__int64*);
+__int64 CudaDriverRoutine_df060_df060(__int64*);
 __int64 CudaDriverStub_12dc90(void);
 __int64 CudaDriverStub_1db760(_QWORD);
 __int64 CudaDriverStub_1dbf90(_QWORD);
@@ -56,7 +56,7 @@ __int64 cuda_driver_multicast_45f00(__int64 a1, __int64 a2, unsigned __int64 a3,
   v17 = COERCE_AS(__typeof__(v17), (unsigned long long)(a2));
   v35 = 0;
   v36 = 0;
-  result = CudaDriverRoutine_df060(nullptr),
+  result = CudaDriverRoutine_df060_df060(nullptr),
   v16 = COERCE_AS(__typeof__(v16),
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
   v17 = COERCE_AS(__typeof__(v17),

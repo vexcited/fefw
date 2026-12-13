@@ -2,12 +2,12 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 NgxRoutine_430(_QWORD, _QWORD);
+__int64 NgxStub_430(_QWORD, _QWORD);
 __int64 NgxRoutine_e2db0();
 __int64 NgxRoutine_e2de0();
 __int64 nvidia_dlss_rel_source_b6980(__int64*, __int64*);
 __int64 nvidia_dlss_rel_source_features_dlaa_7c2a0(__int64);
-const char* NgxRoutine_a9d20();
+const char* NgxStub_a9d20();
 extern __int64* NgxData_9547b0[2];
 extern __int64 NgxData_2b88b30;
 extern __int64 NgxData_2b88b38;
@@ -41,7 +41,7 @@ char* nvidia_dlss_rel_source_a3ef0(__int64* a1)
     case 4:
       return "PPE";
     case 5:
-      return NgxRoutine_a9d20();
+      return NgxStub_a9d20();
     default:
       return "n/a";
     }
@@ -101,9 +101,9 @@ nvidia_dlss_rel_source_b59a0()
         v6 = (_QWORD*)*v2;
         nvidia_dlss_rel_source_features_dlaa_7c2a0((__int64)(v2 + 3));
         if ((v2[5] & 1) != 0) {
-          NgxRoutine_430(v2[7], (4LL * v2[5]) & 0xFFFFFFFFFFFFFFF8LL);
+          NgxStub_430(v2[7], (4LL * v2[5]) & 0xFFFFFFFFFFFFFFF8LL);
         }
-        NgxRoutine_430(v2, 136);
+        NgxStub_430(v2, 136);
         v2 = v6;
       } while (v6 != nullptr);
     }
@@ -155,7 +155,7 @@ LABEL_20:
     if (NgxData_2b88b78 != 0) {
       do {
         v12 = (_QWORD*)*v11;
-        NgxRoutine_430(v11, 32);
+        NgxStub_430(v11, 32);
         v11 = v12;
       } while (v12 != nullptr);
     }

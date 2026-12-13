@@ -8,7 +8,7 @@ __int64 CudaDriverRoutine_197480(__int64 result, __int64, unsigned int,
 __int64 CudaDriverRoutine_20f580(__int64 result);
 __int64 CudaDriverRoutine_98340(__int64 result);
 __int64 CudaDriverRoutine_bc3f0(__int64);
-__int64 CudaDriverRoutine_f1f00(_QWORD*, _QWORD*);
+__int64 CudaDriverRoutine_f1f00_f1f00(_QWORD*, _QWORD*);
 __int64 CudaDriverStub_107f90(__int64);
 __int64 CudaDriverStub_108070(__int64);
 __int64 CudaDriverStub_640d0(__int64, __int64, unsigned __int64);
@@ -210,7 +210,7 @@ __int64 nvidia_21c480(unsigned int* a1, __int64 a2)
     if (*v3 != 0) {
       v6 = a1;
       CudaDriverStub_107f90(v3[11]);
-      CudaDriverRoutine_f1f00(v3, v14);
+      CudaDriverRoutine_f1f00_f1f00(v3, v14);
       CudaDriverStub_108070(v3[11]);
       a1 = v6;
       *((_QWORD*)&v15_.v15 + 1) = *(_QWORD*)(v5 + 64);

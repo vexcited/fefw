@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 NgxRoutine_bc9e0(_QWORD);
+__int64 NgxStub_bc9e0(_QWORD);
 
-__int64 NgxRoutine_bc9e0_alt1() __asm__("NgxRoutine_bc9e0");
+__int64 NgxStub_bc9e0_alt1() __asm__("NgxStub_bc9e0");
 
 __int64 NgxRoutine_db240(__int64*);
 

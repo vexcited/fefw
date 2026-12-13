@@ -43,7 +43,7 @@ __int64 GameHr_5c0250();
 __int64 GameRoutine_5c0260_alt1(__int64 result) __asm__("GameHr_5c0260");
 __int64 _Z15GameStub_5c04e0v(_QWORD);
 __int64 _Z15GameStub_5c04f0v(const char*, ...);
-__int64 GameRoutine_5c52f0(__int64 result);
+__int64 System_5c52f0_rt(__int64 result);
 __int64 System_5c5380_rt();
 __int64 System_5ca630_hr(__int64, __int64, unsigned int, unsigned int);
 __int64 System_5cdd50_hr(__int64, __int64, unsigned int, unsigned int);

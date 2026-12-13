@@ -4,7 +4,7 @@
 
 __int64 NgxRoutine_29120(__int64*, unsigned __int64);
 __int64 NgxRoutine_29320(__int64*, __int64, unsigned __int64);
-__int64 NgxRoutine_420(_QWORD);
+__int64 NgxStub_420(_QWORD);
 __int64 NgxRoutine_baf70(__int64, __int64);
 __int64 free_plt(_QWORD);
 __int64 malloc_plt(_QWORD);
@@ -181,7 +181,7 @@ unsigned __int128 nvidia_28d20(float* a1, unsigned __int8* a2, __int64* a3)
     } while (v17 != nullptr);
   }
 LABEL_54:
-  v32 = (_QWORD*)NgxRoutine_420(48);
+  v32 = (_QWORD*)NgxStub_420(48);
   v33 = *a3;
   v34 = a3[1];
   *a3 = 0;
@@ -466,7 +466,7 @@ unsigned __int128 nvidia_b1640(__int64 a1, unsigned __int8* a2, char* a3)
     } while (v17 != nullptr);
   }
 LABEL_54:
-  v32 = (_QWORD*)NgxRoutine_420(56);
+  v32 = (_QWORD*)NgxStub_420(56);
   v33 = *a3;
   v17 = v32;
   *v32 = 0;
@@ -769,7 +769,7 @@ unsigned __int128 nvidia_ba400(__int64 a1, unsigned __int8* a2, __int64 a3,
     } while (v18 != 0);
   }
 LABEL_54:
-  v33 = NgxRoutine_420(48);
+  v33 = NgxStub_420(48);
   v34 = *a4;
   *(_QWORD*)v33 = 0;
   *(_QWORD*)(v33 + 8) = v15;
@@ -1070,7 +1070,7 @@ unsigned __int128 nvidia_ba840(__int64 a1, unsigned __int8* a2, __int64 a3,
     } while (v18 != 0);
   }
 LABEL_54:
-  v33 = NgxRoutine_420(48);
+  v33 = NgxStub_420(48);
   v34 = *a4;
   *(_QWORD*)v33 = 0;
   *(_QWORD*)(v33 + 8) = v15;

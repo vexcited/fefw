@@ -111,7 +111,8 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
 __int64 game_facility_anonymous_ProcTheaterCastingUnitMenu_PlusCall(__int64* a1,
                                                                     __int64 a2);
 __int64 GameHr_1562680(__int64 result, const char*, float);
-__int64 GameRoutine_1929960_alt1(__int64*) __asm__("game_1929960");
+__int64
+ProcTheaterCastingUnitMenu_1929960_rt_alt1(__int64*) __asm__("game_1929960");
 __int64 LayoutAccessor_15635a0(__int64*, __int64, char);
 __int64 game_menu_BasicMenu_Unknown16dd9a0(__int64 result);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
@@ -797,7 +798,7 @@ LABEL_6:
       (LayoutAccessor_15635a0(v6, (__int64)"IconNumOn", 1) & 1) == 0) {
     GameHr_1562680((__int64)v6, "IconNumIn", 0x1.0000000000000p+0f);
   }
-  GameRoutine_1929960_alt1(a1);
+  ProcTheaterCastingUnitMenu_1929960_rt_alt1(a1);
   (*(void (**)(__int64*))(*a1 + 704))(a1);
   return game_menu_BasicMenu_Unknown16dd9a0((__int64)a1);
 }
@@ -837,7 +838,7 @@ LABEL_6:
       (LayoutAccessor_15635a0(v6, (__int64)"IconNumOff", 1) & 1) == 0) {
     GameHr_1562680((__int64)v6, "IconNumOut", 0x1.0000000000000p+0f);
   }
-  GameRoutine_1929960_alt1(a1);
+  ProcTheaterCastingUnitMenu_1929960_rt_alt1(a1);
   (*(void (**)(__int64*))(*a1 + 704))(a1);
   return game_menu_BasicMenu_Unknown16dd9a0((__int64)a1);
 }

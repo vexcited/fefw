@@ -1,7 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 #pragma GCC visibility push(hidden)
 
-__int64 CudaDriverRoutine_102e00(_QWORD);
+__int64 CudaDriverStub_102e00(_QWORD);
 __int64 CudaDriverRoutine_103e40(__int64, __int64, _QWORD*, __int64, char,
                                  __int64*);
 __int64 CudaDriverRoutine_104720(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
@@ -21,7 +21,7 @@ __int64 CudaDriverHr_104cd0(__int64 a1, __int64 a2, __int64 a3, unsigned int a4)
   if (a3 == 0) {
     return 0;
   }
-  v7 = CudaDriverRoutine_102e00(a2);
+  v7 = CudaDriverStub_102e00(a2);
   v11[2] = a3;
   v8 = *(_QWORD*)(a1 + 96);
   v11[0] = v7;

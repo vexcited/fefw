@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 NgxRoutine_420(_QWORD);
-__int64 NgxRoutine_430(_QWORD, _QWORD);
+__int64 NgxStub_420(_QWORD);
+__int64 NgxStub_430(_QWORD, _QWORD);
 __int64 memcpy_plt(__int64, __int64, unsigned __int64);
 void __attribute__((noreturn)) NgxRoutine_27cf0();
 void __attribute__((noreturn)) nvidia_dlss_rel_source_common_33410();
@@ -37,7 +37,7 @@ nvidia_29120(__int64* a1, unsigned __int64 a2)
     result = *a1;
     *a1 = 0;
     if (result != 0) {
-      result = NgxRoutine_430(result, 8 * a1[1]);
+      result = NgxStub_430(result, 8 * a1[1]);
     }
     a1[1] = 0;
     return result;
@@ -45,11 +45,11 @@ nvidia_29120(__int64* a1, unsigned __int64 a2)
   if (a2 >> 61 != 0) {
     NgxRoutine_27cf0();
   }
-  result = NgxRoutine_420(8 * a2);
+  result = NgxStub_420(8 * a2);
   v5 = *a1;
   *a1 = result;
   if (v5 != 0) {
-    NgxRoutine_430(v5, 8 * a1[1]);
+    NgxStub_430(v5, 8 * a1[1]);
     result = *a1;
   }
   v6 = a2 & 7;
@@ -204,7 +204,7 @@ nvidia_3a180(__int64* result, unsigned __int64 a2)
     }
     if (v8 != 0) {
       v9 = a2;
-      v10 = NgxRoutine_420(v8);
+      v10 = NgxStub_420(v8);
       a2 = v9;
       v11 = &v5[v10];
       v12 = v9 & 7;
@@ -240,7 +240,7 @@ nvidia_3a180(__int64* result, unsigned __int64 a2)
     v4[1] = (__int64)v13;
     v4[2] = v15;
     if (v17 != 0) {
-      return (__int64*)NgxRoutine_430(v17, v19 - v17);
+      return (__int64*)NgxStub_430(v17, v19 - v17);
     }
     return result;
   }
@@ -378,7 +378,7 @@ nvidia_3a300(__int64* result, unsigned __int64 a2)
         NgxRoutine_27cf0();
       }
       v9 = a2;
-      v10 = NgxRoutine_420(40 * v8);
+      v10 = NgxStub_420(40 * v8);
       a2 = v9;
     }
     else {
@@ -458,7 +458,7 @@ nvidia_3a300(__int64* result, unsigned __int64 a2)
     v4[1] = v16;
     v4[2] = v20;
     if (v21 != 0) {
-      return (__int64*)NgxRoutine_430(v21, v24 - v21);
+      return (__int64*)NgxStub_430(v21, v24 - v21);
     }
   }
   return result;
@@ -491,7 +491,7 @@ nvidia_bac40(__int64 a1, __int64 a2)
   v3 = *(_QWORD*)(a1 + 8);
   v4 = a2;
   if (v3 != 0) {
-    NgxRoutine_430(v3, a2);
+    NgxStub_430(v3, a2);
   }
   *(_QWORD*)(a1 + 8) = 0;
   if (v4 > 0x3C) {
@@ -500,7 +500,7 @@ nvidia_bac40(__int64 a1, __int64 a2)
   else {
     v5 = 8LL << v4;
   }
-  result = NgxRoutine_420(v5);
+  result = NgxStub_420(v5);
   v7 = 0;
   v8 = 1LL << v4;
   if (v4 >= 3) {

@@ -4,8 +4,8 @@
 
 void __attribute__((noreturn)) NgxRoutine_27cb0();
 __int64 NgxRoutine_29320(__int64*, __int64, unsigned __int64);
-__int64 NgxRoutine_420(_QWORD);
-__int64 NgxRoutine_430(_QWORD, _QWORD);
+__int64 NgxStub_420(_QWORD);
+__int64 NgxStub_430(_QWORD, _QWORD);
 __int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
 __int64 strlen_plt(_QWORD);
 __int64 nvidia_dlss_rel_source_5d6e0(__int64 result, __int64 a2, __int64* a3);
@@ -52,7 +52,7 @@ static inline __attribute__((always_inline)) void
 dlss_String_Destroy(DlssString* string)
 {
   if (*(_BYTE*)string & 1) {
-    NgxRoutine_430((_QWORD)string->data, string->cap & ~1ULL);
+    NgxStub_430((_QWORD)string->data, string->cap & ~1ULL);
   }
 }
 
@@ -78,7 +78,7 @@ dlss_AppProfile_Create(DlssAppProfile* profile, __int64 id, const char* name)
   }
   else {
     capacity = (length | 7) == 23 ? 26 : (length | 7) + 1;
-    data = (char*)NgxRoutine_420(capacity);
+    data = (char*)NgxStub_420(capacity);
     text.size = length;
     text.data = data;
     text.cap = capacity | 1;

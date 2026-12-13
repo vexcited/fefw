@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 NgxRoutine_2b0();
-__int64 NgxRoutine_420(_QWORD);
+__int64 NgxHr_2b0();
+__int64 NgxStub_420(_QWORD);
 extern _UNKNOWN* NgxData_9534e0;
 extern _UNKNOWN* NgxData_9534f0;
 extern _UNKNOWN* NgxData_9534f8;
@@ -201,7 +201,7 @@ LABEL_7:
           v11 = (result | 7) + 1;
         }
       LABEL_13:
-        v12 = NgxRoutine_420(v11);
+        v12 = NgxStub_420(v11);
         a2[1] = v7;
         a2[2] = v12;
         *a2 = v11 | 1;
@@ -372,7 +372,7 @@ __int64 cheerful_wasp_00156_99910()
   *(_QWORD*)&(*(_BYTE(*)[16])0x10LL)[(_QWORD)v1] = 0;
   *(_QWORD*)&(*(_BYTE(*)[16])0x10LL)[(_QWORD)v1 + 8] = 0;
   *(_QWORD*)((char*)((char*)0x20LL) + (_QWORD)v1) = 0;
-  v2 = (__int64*)NgxRoutine_420(544);
+  v2 = (__int64*)NgxStub_420(544);
   v3 = NgxData_2b6bd18;
   v4 = NgxData_2b6bd20;
   v5 = NgxData_2b6bd28;
@@ -508,7 +508,7 @@ __int64 cheerful_wasp_00156_99910()
   *(_QWORD*)&(*(_BYTE(*)[16])0x10LL)[(_QWORD)v1 + 8] = v2 + 68;
   *(_QWORD*)((char*)((char*)0x20LL) + (_QWORD)v1) = v2 + 68;
   *(_QWORD*)((char*)((char*)0x20LL) + (_QWORD)v1 + 8) = 0;
-  return NgxRoutine_2b0();
+  return NgxHr_2b0();
 }
 
 #pragma GCC visibility pop

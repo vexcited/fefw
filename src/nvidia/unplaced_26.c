@@ -6,11 +6,11 @@ _QWORD* NgxRoutine_bf700(_QWORD* result);
 
 __attribute__((swiftcall)) void nvidia_be650(PSEUDO_X8, __int64);
 
-__int64 NgxRoutine_430(_QWORD, _QWORD);
+__int64 NgxStub_430(_QWORD, _QWORD);
 
-__int64 NgxRoutine_baf00(_QWORD);
+__int64 NgxStub_baf00(_QWORD);
 
-__int64 NgxRoutine_baf00_alt1() __asm__("NgxRoutine_baf00");
+__int64 NgxStub_baf00_alt1() __asm__("NgxStub_baf00");
 
 __int64 NgxRoutine_bf010(_QWORD);
 
@@ -209,7 +209,7 @@ nvidia_d5510(__int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5,
   __int64 v43;
 
   if ((a27 & 1) != 0) {
-    NgxRoutine_430(a29, (4 * a27) & 0xFFFFFFFFFFFFFFF8LL);
+    NgxStub_430(a29, (4 * a27) & 0xFFFFFFFFFFFFFFF8LL);
     if ((a30 & 1) == 0) {
     LABEL_3:
       if ((a33 & 1) == 0) {
@@ -221,7 +221,7 @@ nvidia_d5510(__int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5,
   else if ((a30 & 1) == 0) {
     goto LABEL_3;
   }
-  NgxRoutine_430(a32, (4 * a30) & 0xFFFFFFFFFFFFFFF8LL);
+  NgxStub_430(a32, (4 * a30) & 0xFFFFFFFFFFFFFFF8LL);
   if ((a33 & 1) == 0) {
   LABEL_4:
     if ((a36 & 1) == 0) {
@@ -230,7 +230,7 @@ nvidia_d5510(__int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5,
     goto LABEL_11;
   }
 LABEL_10:
-  NgxRoutine_430(a35, (4 * a33) & 0xFFFFFFFFFFFFFFF8LL);
+  NgxStub_430(a35, (4 * a33) & 0xFFFFFFFFFFFFFFF8LL);
   if ((a36 & 1) == 0) {
   LABEL_5:
     if ((a39 & 1) == 0) {
@@ -239,7 +239,7 @@ LABEL_10:
     goto LABEL_12;
   }
 LABEL_11:
-  NgxRoutine_430(a38, (4 * a36) & 0xFFFFFFFFFFFFFFF8LL);
+  NgxStub_430(a38, (4 * a36) & 0xFFFFFFFFFFFFFFF8LL);
   if ((a39 & 1) == 0) {
   LABEL_6:
     if (v41 == 0) {
@@ -252,7 +252,7 @@ LABEL_11:
     goto LABEL_14;
   }
 LABEL_12:
-  NgxRoutine_430(a41, a39 & 0xFFFFFFFFFFFFFFFELL);
+  NgxStub_430(a41, a39 & 0xFFFFFFFFFFFFFFFELL);
   if (v41 == 0) {
     goto LABEL_14;
   }

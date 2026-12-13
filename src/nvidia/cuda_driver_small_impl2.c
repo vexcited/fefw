@@ -75,7 +75,7 @@ __int64 CudaDriverRoutine_d82e0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                                 _QWORD, _QWORD, _DWORD);
 __int64 CudaDriverRoutine_d83a0(__int64*, __int64, __int64, __int64, __int64,
                                 __int64, __int64, __int64);
-__int64 CudaDriverRoutine_df060(_QWORD);
+__int64 CudaDriverRoutine_df060_df060(_QWORD);
 __int64 CudaDriverRoutine_ed630(_QWORD, _QWORD, const char*, ...);
 __int64 CudaDriverRoutine_ed630_alt1(__int64, __int64, __int64,
                                      ...) __asm__("CudaDriverRoutine_ed630");
@@ -163,7 +163,7 @@ __int64 cuda_driver_small_275b0(int a1, unsigned int a2, char a3)
   int v9;
   _BYTE v10[4];
 
-  result = CudaDriverRoutine_df060(0);
+  result = CudaDriverRoutine_df060_df060(0);
   if ((_DWORD)result == 0) {
     if (a1 < 0 || a1 >= CudaDriverData_1434ac0) {
       CudaDriverRoutine_ed630("CUDA", 0,

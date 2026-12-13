@@ -12,7 +12,7 @@ __int64 NgxRoutine_29cc0(_QWORD);
 
 void __attribute__((noreturn)) NgxRoutine_2b250();
 
-__int64 NgxRoutine_430(_QWORD, _QWORD);
+__int64 NgxStub_430(_QWORD, _QWORD);
 
 __int64 NgxRoutine_6aed0(_QWORD, _QWORD);
 
@@ -22,13 +22,13 @@ __int64 NgxRoutine_b4b90(_QWORD, _QWORD, _QWORD, const char*, ...);
 
 __int64 NgxRoutine_baf70(_QWORD, _QWORD);
 
-__int64 NgxRoutine_e30e0(_QWORD, _QWORD, _QWORD);
+__int64 plt_memset(_QWORD, _QWORD, _QWORD);
 
-__int64 NgxRoutine_e30f0(_QWORD);
+__int64 plt_strlen(_QWORD);
 
-__int64 NgxRoutine_e3110(_QWORD, _QWORD);
+__int64 plt_memcmp(_QWORD, _QWORD);
 
-__int64 NgxRoutine_e3130(_QWORD, _QWORD, _QWORD);
+__int64 plt_memchr(_QWORD, _QWORD, _QWORD);
 
 __int64 NgxHr_29ba0(__int64 a1, _DWORD** a2)
 {
@@ -65,7 +65,7 @@ __int64 NgxHr_29cc0(__int64 a1, __int64 a2)
 
   result = *(_QWORD*)(a1 + 8);
   if (result != 0) {
-    result = NgxRoutine_430(result, a2);
+    result = NgxStub_430(result, a2);
     *(_QWORD*)(a1 + 8) = 0;
   }
   return result;
@@ -161,7 +161,7 @@ LABEL_17:
             v29 =
                 (v25 & 1) != 0 ? (__int64*)v16[4] : (__int64*)((char*)v16 + 17);
             v30 = (v27 & 1) != 0 ? *((unsigned __int8**)a2 + 2) : a2 + 1;
-            if ((unsigned int)NgxRoutine_e3110(v29, v30) == 0) {
+            if ((unsigned int)plt_memcmp(v29, v30) == 0) {
               return v16;
             }
           }
@@ -193,7 +193,7 @@ LABEL_17:
         if (v19 == v21) {
           v22 = (v18 & 1) != 0 ? (__int64*)v16[4] : (__int64*)((char*)v16 + 17);
           v23 = (v20 & 1) != 0 ? *((unsigned __int8**)a2 + 2) : a2 + 1;
-          if ((unsigned int)NgxRoutine_e3110(v22, v23) == 0) {
+          if ((unsigned int)plt_memcmp(v22, v23) == 0) {
             return v16;
           }
         }
@@ -244,7 +244,7 @@ __int64 NgxHr_2ca80(unsigned __int8* a1, unsigned __int8* a2,
   else {
     v9 = *((_QWORD*)a1 + 1);
   }
-  v10 = NgxRoutine_e30f0(a2);
+  v10 = plt_strlen(a2);
   v11 = v9 - a3;
   if (v9 < a3) {
     return -1;
@@ -256,12 +256,12 @@ __int64 NgxHr_2ca80(unsigned __int8* a1, unsigned __int8* a2,
       v14 = &v8[a3];
       v15 = *a2;
       do {
-        v16 = NgxRoutine_e3130(v14, v15, v11 - v12 + 1);
+        v16 = plt_memchr(v14, v15, v11 - v12 + 1);
         if (v16 == 0) {
           break;
         }
         v17 = v16;
-        if ((unsigned int)NgxRoutine_e3110(v16, a2) == 0) {
+        if ((unsigned int)plt_memcmp(v16, a2) == 0) {
           goto LABEL_16;
         }
         v14 = (unsigned __int8*)(v17 + 1);
@@ -286,7 +286,7 @@ bool NgxHr_2cc20(__int64 a1, __int64 a2)
   __int64 v5;
   __int64 v6;
 
-  v4 = NgxRoutine_e30f0(a2);
+  v4 = plt_strlen(a2);
   v5 = *(_BYTE*)a1 >> 1;
   if ((*(_BYTE*)a1 & 1) != 0) {
     v5 = *(_QWORD*)(a1 + 8);
@@ -303,7 +303,7 @@ bool NgxHr_2cc20(__int64 a1, __int64 a2)
   else {
     v6 = a1 + 1;
   }
-  return (unsigned int)NgxRoutine_e3110(v6, a2) == 0;
+  return (unsigned int)plt_memcmp(v6, a2) == 0;
 }
 
 __int64 NgxHr_6ac30(__int64 a1, unsigned int a2, __int64 a3, __int64 a4,
@@ -385,7 +385,7 @@ LABEL_17:
     return 0;
   }
   v23 = NgxData_952a48 + 2;
-  NgxRoutine_e30e0(v24, 0, 656);
+  plt_memset(v24, 0, 656);
   v21 = NgxRoutine_6aed0(a1, v24);
   result = 0;
   if ((v21 & 1) != 0) {
@@ -478,7 +478,7 @@ __int64 NgxHr_76440(__int64 a1, unsigned __int8* a2)
       else {
         v16 = *((unsigned __int8**)a2 + 2);
       }
-      v17 = NgxRoutine_e3110(v12, v16);
+      v17 = plt_memcmp(v12, v16);
       if (v10 < v15) {
         v18 = -1;
       }
@@ -535,7 +535,7 @@ __int64 NgxHr_76440(__int64 a1, unsigned __int8* a2)
       else {
         v31 = *(_QWORD*)(v6 + 48);
       }
-      v32 = NgxRoutine_e3110(v27, v31);
+      v32 = plt_memcmp(v27, v31);
       if (v32 != 0) {
         if (v32 >= 0) {
           return v6;
@@ -614,7 +614,7 @@ __int64* NgxHr_a30a0(__int64 a1, _QWORD* a2, unsigned __int8* a3)
       else {
         v18 = v8[6];
       }
-      v19 = NgxRoutine_e3110(v14, v18);
+      v19 = plt_memcmp(v14, v18);
       if (v19 != 0) {
         if ((v19 & 0x80000000) == 0) {
           goto LABEL_20;
@@ -661,7 +661,7 @@ __int64* NgxHr_a30a0(__int64 a1, _QWORD* a2, unsigned __int8* a3)
         else {
           v29 = *((unsigned __int8**)a3 + 2);
         }
-        v30 = NgxRoutine_e3110(v23, v29);
+        v30 = plt_memcmp(v23, v29);
         if (v30 != 0) {
           if ((v30 & 0x80000000) == 0) {
             goto LABEL_39;
@@ -699,7 +699,7 @@ bool NgxHr_a4b40(__int64 a1, _DWORD* a2, __int64 a3)
       (*(_BYTE*)(a1 + 48) & 2) == 0) {
     return false;
   }
-  v6 = NgxRoutine_e30f0(a3);
+  v6 = plt_strlen(a3);
   if (v6 == -1) {
     NgxRoutine_2b250();
   }
@@ -717,7 +717,7 @@ bool NgxHr_a4b40(__int64 a1, _DWORD* a2, __int64 a3)
   else {
     v10 = a1 + 73;
   }
-  return (unsigned int)NgxRoutine_e3110(v10, a3) == 0 && v9 == v8;
+  return (unsigned int)plt_memcmp(v10, a3) == 0 && v9 == v8;
 }
 
 __int64 NgxHr_a8ee0(__int64 result, __int64 a2, __int64 a3)
@@ -753,7 +753,7 @@ __int64 NgxHr_a8ee0(__int64 result, __int64 a2, __int64 a3)
   while (1) {
     if (v10 == 0) {
       v11 = *(_QWORD*)(v3 + 8 * v8);
-      result = NgxRoutine_e30f0(a2);
+      result = plt_strlen(a2);
       v12 = *(_BYTE*)v11 >> 1;
       if ((*(_BYTE*)v11 & 1) != 0) {
         v12 = *(_QWORD*)(v11 + 8);
@@ -763,7 +763,7 @@ __int64 NgxHr_a8ee0(__int64 result, __int64 a2, __int64 a3)
           goto LABEL_36;
         }
         v13 = (*(_BYTE*)v11 & 1) != 0 ? *(_QWORD*)(v11 + 16) : v11 + 1;
-        result = NgxRoutine_e3110(v13, a2);
+        result = plt_memcmp(v13, a2);
         if ((_DWORD)result == 0) {
           break;
         }
@@ -774,7 +774,7 @@ __int64 NgxHr_a8ee0(__int64 result, __int64 a2, __int64 a3)
     }
     v14 = *(_QWORD*)(*(_QWORD*)(v7 + 8) + 8 * v8);
   LABEL_16:
-    result = NgxRoutine_e30f0(a3);
+    result = plt_strlen(a3);
     v15 = *(_BYTE*)v14 >> 1;
     if ((*(_BYTE*)v14 & 1) != 0) {
       v15 = *(_QWORD*)(v14 + 8);
@@ -787,7 +787,7 @@ __int64 NgxHr_a8ee0(__int64 result, __int64 a2, __int64 a3)
       NgxRoutine_2b250();
     }
     v16 = (*(_BYTE*)v14 & 1) != 0 ? *(_QWORD*)(v14 + 16) : v14 + 1;
-    result = NgxRoutine_e3110(v16, a3);
+    result = plt_memcmp(v16, a3);
     if ((_DWORD)result != 0) {
     LABEL_3:
       v9 = nullptr;

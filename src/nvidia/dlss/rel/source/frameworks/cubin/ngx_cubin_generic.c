@@ -10,11 +10,11 @@ __int64** nvidia_dlss_rel_source_frameworks_cubin_a7720(__int64**,
 __int64* nvidia_dlss_rel_source_frameworks_cubin_a7100_alt1(
     __int64**, unsigned __int64*, __int64*,
     __int64*) __asm__("nvidia_dlss_rel_source_frameworks_cubin_a7100");
-__int64 NgxRoutine_27b20(_QWORD, _QWORD);
-__int64 NgxRoutine_29c90(_QWORD);
-__int64 NgxRoutine_420(__int64);
-__int64 NgxRoutine_420_alt1(_QWORD) __asm__("NgxRoutine_420");
-__int64 NgxRoutine_430(_QWORD, _QWORD);
+__int64 NgxStub_27b20(_QWORD, _QWORD);
+__int64 NgxStub_29c90(_QWORD);
+__int64 NgxStub_420(__int64);
+__int64 NgxStub_420_alt1(_QWORD) __asm__("NgxStub_420");
+__int64 NgxStub_430(_QWORD, _QWORD);
 __int64 NgxRoutine_a4b40(_QWORD, _QWORD, _QWORD);
 __int64 NgxRoutine_b4b90(__int64, __int64, __int64, __int64, ...);
 __int64 NgxRoutine_b4b90_alt1(_QWORD, _QWORD, _QWORD, const char*,
@@ -82,7 +82,7 @@ __int64 genericPostInit(__int64 a1)
   int v7;
 
   v7 = 0;
-  if ((NgxRoutine_27b20(279951210, &v7) & 1) != 0) {
+  if ((NgxStub_27b20(279951210, &v7) & 1) != 0) {
     v2 = *(_DWORD*)(a1 + 808);
     if (v2 > 0x16F) {
       if (v2 == 368) {
@@ -353,7 +353,7 @@ __int64 ngx_cubin_generic_a4110(_QWORD* a1)
             "C:/dvs/git/dirty/git-master_hos/gpu/drv_secured_g/drivers/nvn2/"
             "dlss/rel/source/frameworks/cubin/ngx_cubin_generic.cpp",
             248, "Shutdown", "Delayed destroy resource list count %llu", a1[9]);
-        NgxRoutine_29c90(v54);
+        NgxStub_29c90(v54);
         return 0;
       }
     }
@@ -622,9 +622,9 @@ LABEL_44:
     --a1[13];
     nvidia_dlss_rel_source_frameworks_cubin_a6cc0(v27, v19);
     if ((v19[14] & 1) != 0) {
-      NgxRoutine_430(v19[16], v19[14] & 0xFFFFFFFFFFFFFFFELL);
+      NgxStub_430(v19[16], v19[14] & 0xFFFFFFFFFFFFFFFELL);
     }
-    NgxRoutine_430(v19, 144);
+    NgxStub_430(v19, 144);
     nvidia_dlss_rel_source_frameworks_cubin_a7100(a1 + 11, a3, a3, a2);
     if ((a5 & 1) == 0) {
       (*(void (**)(_QWORD*, _QWORD, __int64))(*a1 + 632LL))(a1, *a3, a4);
@@ -691,7 +691,7 @@ __int64 ngx_cubin_generic_a4c60(__int64* a1, __int64 a2, __int64 a3, __int64 a4)
     else {
       v13 = (v10 | 7) + 1;
     }
-    v12 = (char*)NgxRoutine_420(v13);
+    v12 = (char*)NgxStub_420(v13);
     v25[1] = v11;
     v25[2] = (_QWORD)(v12);
     v25[0] = v13 | 1;
@@ -710,7 +710,7 @@ __int64 ngx_cubin_generic_a4c60(__int64* a1, __int64 a2, __int64 a3, __int64 a4)
       v14 + 648))(a1, v17, a3, a4, 1);
   if ((v25[0] & 1) != 0) {
     v16 = result;
-    NgxRoutine_430(((char*)v25[2]), v25[0] & 0xFFFFFFFFFFFFFFFELL);
+    NgxStub_430(((char*)v25[2]), v25[0] & 0xFFFFFFFFFFFFFFFELL);
     return v16;
   }
   return result;
@@ -820,7 +820,7 @@ __int64 CreateBufferResource(__int64* a1, __int64 a2, unsigned __int64* a3,
     else {
       v19 = (v16 | 7) + 1;
     }
-    v18 = (char*)NgxRoutine_420_alt1(v19),
+    v18 = (char*)NgxStub_420_alt1(v19),
     v22 = COERCE_AS(__typeof__(v22),
                     PSEUDO_REGISTER(unsigned long long, "x6", "=r")),
     v23 = COERCE_AS(__typeof__(v23),
@@ -894,7 +894,7 @@ LABEL_21:
   }
   if ((v37_.v37[0] & 1) != 0) {
     v27 = result;
-    NgxRoutine_430(v37_.v38, v37_.v37[0] & 0xFFFFFFFFFFFFFFFELL),
+    NgxStub_430(v37_.v38, v37_.v37[0] & 0xFFFFFFFFFFFFFFFELL),
         v22 = COERCE_AS(__typeof__(v22),
                         PSEUDO_REGISTER(unsigned long long, "x6", "=r")),
         v23 = COERCE_AS(__typeof__(v23),
@@ -1025,7 +1025,7 @@ __int64 CreateTexture2DResourceShared(__int64 a1, unsigned int* a2,
     else {
       v21 = (v15 | 7) + 1;
     }
-    v19 = (char*)NgxRoutine_420_alt1(v21),
+    v19 = (char*)NgxStub_420_alt1(v21),
     v16 = COERCE_AS(__typeof__(v16),
                     PSEUDO_REGISTER(unsigned long long, "x6", "=r")),
     v17 = COERCE_AS(__typeof__(v17),
@@ -1259,13 +1259,13 @@ LABEL_59:
       v17 = COERCE_AS(__typeof__(v17),
                       PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
   if ((v30[14] & 1) != 0) {
-    NgxRoutine_430(v30[16], v30[14] & 0xFFFFFFFFFFFFFFFELL),
+    NgxStub_430(v30[16], v30[14] & 0xFFFFFFFFFFFFFFFELL),
         v16 = COERCE_AS(__typeof__(v16),
                         PSEUDO_REGISTER(unsigned long long, "x6", "=r")),
         v17 = COERCE_AS(__typeof__(v17),
                         PSEUDO_REGISTER(unsigned long long, "x7", "=r"));
   }
-  NgxRoutine_430(v30, 144),
+  NgxStub_430(v30, 144),
       v16 = COERCE_AS(__typeof__(v16),
                       PSEUDO_REGISTER(unsigned long long, "x6", "=r")),
       v17 = COERCE_AS(__typeof__(v17),
@@ -1286,7 +1286,7 @@ LABEL_59:
   if ((v64_.v64[0] & 1) != 0) {
   LABEL_83:
     v45 = result;
-    NgxRoutine_430(v64_.v65, v64_.v64[0] & 0xFFFFFFFFFFFFFFFELL),
+    NgxStub_430(v64_.v65, v64_.v64[0] & 0xFFFFFFFFFFFFFFFELL),
         v16 = COERCE_AS(__typeof__(v16),
                         PSEUDO_REGISTER(unsigned long long, "x6", "=r")),
         v17 = COERCE_AS(__typeof__(v17),
