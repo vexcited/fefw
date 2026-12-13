@@ -4570,51 +4570,57 @@ LABEL_740:
   if (v478 != 3) {
     goto LABEL_1166;
   }
-  v647 = HIDWORD(v840_.v844) - (HIDWORD(v840_.v849) + (int)v840_.v847) / 2;
+  v647 = (int)HIDWORD(v840_.v844) -
+         ((int)HIDWORD(v840_.v849) + (int)v840_.v847) / 2;
   if (v647 < 0) {
-    v647 = (HIDWORD(v840_.v849) + (int)v840_.v847) / 2 - HIDWORD(v840_.v844);
+    v647 = ((int)HIDWORD(v840_.v849) + (int)v840_.v847) / 2 -
+           (int)HIDWORD(v840_.v844);
   }
   if ((unsigned int)v647 > 0x1F) {
     v649 = 0;
   }
   else {
-    v648 = (HIDWORD(v840_.v850[0]) + LODWORD(v840_.v848[0])) / 2;
-    if (v648 - HIDWORD(v840_.v845) <= 32) {
+    v648 = ((int)HIDWORD(v840_.v850[0]) + (int)LODWORD(v840_.v848[0])) / 2;
+    if (v648 - (int)HIDWORD(v840_.v845) <= 32) {
       v649 = 0;
     }
     else {
       v649 = 64;
     }
-    if (HIDWORD(v840_.v845) - v648 > 32) {
+    if ((int)HIDWORD(v840_.v845) - v648 > 32) {
       v649 = -64;
     }
   }
-  v743 = v840_.v847 - (HIDWORD(v840_.v849) + HIDWORD(v840_.v844)) / 2;
+  v743 = (int)v840_.v847 -
+         ((int)HIDWORD(v840_.v849) + (int)HIDWORD(v840_.v844)) / 2;
   if (v743 < 0) {
-    v743 = (HIDWORD(v840_.v849) + HIDWORD(v840_.v844)) / 2 - v840_.v847;
+    v743 = ((int)HIDWORD(v840_.v849) + (int)HIDWORD(v840_.v844)) / 2 -
+           (int)v840_.v847;
   }
   if ((unsigned int)v743 > 0x1F) {
     v745 = 0;
   }
   else {
     result = 1;
-    v744 = (HIDWORD(v840_.v850[0]) + HIDWORD(v840_.v845)) / 2 -
-           LODWORD(v840_.v848[0]);
+    v744 = ((int)HIDWORD(v840_.v850[0]) + (int)HIDWORD(v840_.v845)) / 2 -
+           (int)LODWORD(v840_.v848[0]);
     v12 = v744 <= 32;
     v745 = v744 > 32;
     if (!v12) {
       v649 = 64;
     }
-    if (LODWORD(v840_.v848[0]) -
-            (HIDWORD(v840_.v850[0]) + HIDWORD(v840_.v845)) / 2 >
+    if ((int)LODWORD(v840_.v848[0]) -
+            ((int)HIDWORD(v840_.v850[0]) + (int)HIDWORD(v840_.v845)) / 2 >
         32) {
       v745 = 1;
       v649 = -64;
     }
   }
-  v746 = HIDWORD(v840_.v849) - ((int)v840_.v847 + HIDWORD(v840_.v844)) / 2;
+  v746 = (int)HIDWORD(v840_.v849) -
+         ((int)v840_.v847 + (int)HIDWORD(v840_.v844)) / 2;
   if (v746 < 0) {
-    v746 = ((int)v840_.v847 + HIDWORD(v840_.v844)) / 2 - HIDWORD(v840_.v849);
+    v746 = ((int)v840_.v847 + (int)HIDWORD(v840_.v844)) / 2 -
+           (int)HIDWORD(v840_.v849);
   }
   if ((unsigned int)v746 > 0x1F) {
   LABEL_1159:
@@ -4623,9 +4629,9 @@ LABEL_740:
     }
     goto LABEL_1166;
   }
-  v747 = (LODWORD(v840_.v848[0]) + HIDWORD(v840_.v845)) / 2;
-  if (HIDWORD(v840_.v850[0]) - v747 <= 32) {
-    if (v747 - HIDWORD(v840_.v850[0]) > 32) {
+  v747 = ((int)LODWORD(v840_.v848[0]) + (int)HIDWORD(v840_.v845)) / 2;
+  if ((int)HIDWORD(v840_.v850[0]) - v747 <= 32) {
+    if (v747 - (int)HIDWORD(v840_.v850[0]) > 32) {
       v649 = 64;
       v745 = 2;
       goto LABEL_1160;

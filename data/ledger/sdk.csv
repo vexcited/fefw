@@ -14607,7 +14607,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 444d00,224,verified,src/nn/fontll/itype/unplaced_3.c,internal_get_outline
 444de0,676,verified,src/nn/fontll/itype/unplaced_3.c,FSS_get_gpos_pts
 445090,332,verified,src/nn/fontll/itype/unplaced_3.c,make_outline_ttf
-4451e0,4060,verified,src/nn/fontll/itype/unplaced_6.c,nn_fontll_itype_4451e0
+4451e0,13760,verified,src/nn/fontll/itype/unplaced_6.c,nn_fontll_itype_4451e0
 449700,940,verified,src/nn/fontll/itype/unplaced_3.c,nn_fontll_itype_449700
 449b00,1280,verified,src/nn/fontll/itype/unplaced_3.c,nn_fontll_itype_449b00
 44a800,1144,verified,src/nn/fontll/itype/unplaced_3.c,nn_fontll_itype_44a800
