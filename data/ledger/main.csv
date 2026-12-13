@@ -49918,7 +49918,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1039b40,1184,verified,src/game/hub/quest_icon_list.c,QuestIconList_1039b40
 103a200,532,verified,src/game/unnamed/b014_1.c,GameHr_103a200
 103a420,412,verified,src/game/unplaced_5.c,game_103a420
-103a620,1024,verified,src/game/hub/unplaced_17.c,game_hub_103a620
+103a620,3588,verified,src/game/hub/unplaced_17.c,game_hub_103a620
 103b760,1092,verified,src/game/unplaced_5.c,game_103b760
 103bc20,52,verified,src/game/game_trivial_singletons.cpp,_Z16GameStub_103bc20m
 103bc60,88,verified,src/game/singleton/singletons.cpp,_ZN4game5zview5SoundD0Ev
