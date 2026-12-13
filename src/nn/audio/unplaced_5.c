@@ -26,7 +26,7 @@ extern __int64 SdkData_f17e90;
 extern __int64 SdkData_f1bec8;
 __attribute__((swiftcall)) void nn_audio_234940(PSEUDO_X8 x8_);
 extern _UNKNOWN* SdkData_e4c300;
-__int64 SdkRoutine_e03d0();
+__int64 nn_fs_e03d0();
 
 __attribute__((swiftcall)) void nn_audio_234940(PSEUDO_X8 x8_)
 {
@@ -45,7 +45,7 @@ __attribute__((swiftcall)) void nn_audio_234940(PSEUDO_X8 x8_)
                             memory_order_acquire) &
        1) == 0 &&
       (unsigned int)__cxa_guard_acquire_plt(&SdkData_f1bed0) != 0) {
-    fw_rtld_RegisterCrtDestructor((__int64)SdkRoutine_e03d0,
+    fw_rtld_RegisterCrtDestructor((__int64)nn_fs_e03d0,
                                   (__int64)&SdkData_f1bec8,
                                   (__int64)&SdkData_e4c300);
     __cxa_guard_release_plt(&SdkData_f1bed0);

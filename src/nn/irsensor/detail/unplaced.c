@@ -80,7 +80,7 @@ __int64 nn_irsensor_ResetPulseRateProcessorState(__int64 a1);
 __int64 nn_irsensor_detail_CreateIrSensorServerProxy(__int64 a1);
 __int64 nn_irsensor_detail_CreateIrSensorSystemServerProxy(__int64* a1);
 extern _UNKNOWN* SdkData_e4c300;
-__int64 SdkRoutine_e03d0();
+__int64 nn_fs_e03d0();
 
 __int64 nn_irsensor_detail_GetIrLedProcessorState(__int64 a1)
 {
@@ -837,7 +837,7 @@ __int64 nn_irsensor_detail_CreateIrSensorSystemServerProxy(__int64* a1)
                             memory_order_acquire) &
        1) == 0 &&
       (unsigned int)__cxa_guard_acquire_plt(&SdkData_10513b0) != 0) {
-    fw_rtld_RegisterCrtDestructor((__int64)SdkRoutine_e03d0,
+    fw_rtld_RegisterCrtDestructor((__int64)nn_fs_e03d0,
                                   (__int64)&SdkData_10513a8,
                                   (__int64)&SdkData_e4c300);
     __cxa_guard_release_plt(&SdkData_10513b0);

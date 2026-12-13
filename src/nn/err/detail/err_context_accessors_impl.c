@@ -4,7 +4,9 @@
 
 __attribute__((swiftcall)) void
     nn_err_detail_RawContext_Deserialize_plt(PSEUDO_X8, _QWORD, _QWORD);
-__int64 SdkRoutine_868c50_alt1(__int64, __int64) __asm__("SdkRoutine_868c50");
+__int64 nn_err_detail_MemoryResourceDeleter_op_call_plt_alt1(
+    __int64,
+    __int64) __asm__("nn_err_detail_MemoryResourceDeleter_op_call_plt");
 __int64 nn_err_detail_ContextSeriesEntry_GetRawContext_plt(_QWORD);
 __int64 nn_err_detail_ContextSeriesEntry_Next_plt(_QWORD);
 __int64 nn_err_detail_ContextSeries_CBegin_plt(_QWORD);
@@ -100,7 +102,7 @@ __int64 nn_err_detail_SerializedContextSeries_Initialize_407060(__int64 a1,
       }
     }
     // Every path leaves the old buffer for the deleter.
-    SdkRoutine_868c50_alt1(a1 + 16, v16);
+    nn_err_detail_MemoryResourceDeleter_op_call_plt_alt1(a1 + 16, v16);
   LABEL_16:
     *(_QWORD*)(a1 + 16) = a3;
     *(_QWORD*)(a1 + 24) = v7;
@@ -149,7 +151,8 @@ nn_err_detail_SerializedContextSeries_Initialize_407240(__int64 a1, __int64* a2,
       v11 = v9;
       v17_.v18 = 0;
       if (v10 != 0) {
-        SdkRoutine_868c50_alt1((__int64)v17_.v19, v10);
+        nn_err_detail_MemoryResourceDeleter_op_call_plt_alt1((__int64)v17_.v19,
+                                                             v10);
       }
       v7 += v11;
       ++v8;
@@ -168,7 +171,7 @@ nn_err_detail_SerializedContextSeries_Initialize_407240(__int64 a1, __int64* a2,
     v13 = *(_QWORD*)(a1 + 8);
     *(_QWORD*)(a1 + 8) = v12;
     if (v13 != 0) {
-      SdkRoutine_868c50_alt1(a1 + 16, v13);
+      nn_err_detail_MemoryResourceDeleter_op_call_plt_alt1(a1 + 16, v13);
     }
     v14 = a2[1];
     v15 = a2[2];

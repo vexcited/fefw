@@ -4,8 +4,8 @@
 
 __attribute__((swiftcall)) void
     nn_chat_gsv_MakeImagePreference_plt(PSEUDO_X8, _QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_6b7560(unsigned __int64*, __int64, __int64, __int64,
-                          unsigned __int64*);
+__int64 SdkHr_6b7560(unsigned __int64*, __int64, __int64, __int64,
+                     unsigned __int64*);
 __int64 fw_rtld_RegisterCrtDestructor(__int64, __int64, __int64);
 __int64 memset_plt(void* this_, void*, int, unsigned __int64);
 __int64 nn_chat_detail_ShowAppletForCameraConfiguration_plt(_QWORD);
@@ -122,7 +122,7 @@ __int64 nn_chat_6b73c0(__int64 a1, unsigned int a2);
 __int64 nn_chat_6b7850(__int64 a1, __int64 a2, __int64 a3, unsigned __int64 a4);
 extern _UNKNOWN SdkData_10465e0;
 extern _UNKNOWN* SdkData_e4c300;
-__int64 SdkRoutine_6b5990();
+__int64 nn_chat_6b5990();
 
 __int64 nn_chat_6b3bf0(unsigned int a1, int a2)
 {
@@ -327,11 +327,10 @@ __int64 nn_chat_6b73c0(__int64 a1, unsigned int a2)
     v11 = (__int64 (*)(__int64*, __int64))(((char*)0x0LL) + 1);
     v12 = a2;
     v10 = 0;
-    for (result = SdkRoutine_6b7560(&v10, v4, a1 + 136, a1 + 152,
-                                    (unsigned __int64*)&v11);
-         (result & 1) != 0;
-         result = SdkRoutine_6b7560(&v10, v4, a1 + 136, a1 + 152,
-                                    (unsigned __int64*)&v11)) {
+    for (result = SdkHr_6b7560(&v10, v4, a1 + 136, a1 + 152,
+                               (unsigned __int64*)&v11);
+         (result & 1) != 0; result = SdkHr_6b7560(&v10, v4, a1 + 136, a1 + 152,
+                                                  (unsigned __int64*)&v11)) {
       nn_vi2_5e65a0(a1 + 152, a2);
       v11 = (__int64 (*)(__int64*, __int64))(((char*)0x0LL) + 1);
       v12 = a2;
@@ -463,7 +462,7 @@ __int64 nn_chat_6b7850(__int64 a1, __int64 a2, __int64 a3, unsigned __int64 a4)
   SdkData_1046700 = (__int64)&SdkData_1046700;
   SdkData_1046708 = (__int64)&SdkData_1046700;
   SdkData_1046710 = 0;
-  return fw_rtld_RegisterCrtDestructor((__int64)SdkRoutine_6b5990,
+  return fw_rtld_RegisterCrtDestructor((__int64)nn_chat_6b5990,
                                        (__int64)&SdkData_10465e0,
                                        (__int64)&SdkData_e4c300);
 }

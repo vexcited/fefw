@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_868c50_alt1(__int64, __int64) __asm__("SdkRoutine_868c50");
+__int64 nn_err_detail_MemoryResourceDeleter_op_call_plt_alt1(
+    __int64,
+    __int64) __asm__("nn_err_detail_MemoryResourceDeleter_op_call_plt");
 __int64 nn_err_detail_ContextSeriesArray_FindSeriesHolder_plt(_QWORD, _QWORD,
                                                               _QWORD);
 __int64 nn_err_detail_ContextSeriesArray_ReleaseSeries_plt(_QWORD, _QWORD,
@@ -76,7 +78,8 @@ nn_err_detail_ContextWriterClientImpl_CommitContext_nn_err_context_IWriterForSys
     v18 = v21_.v22;
     v21_.v22 = 0;
     if (v18 != 0) {
-      SdkRoutine_868c50_alt1((__int64)v21_.v23, v18);
+      nn_err_detail_MemoryResourceDeleter_op_call_plt_alt1((__int64)v21_.v23,
+                                                           v18);
     }
     nn_err_detail_ContextSeriesArray_ReleaseSeries_plt(a2, v8, v9);
   }
@@ -138,7 +141,8 @@ nn_err_detail_ContextWriterClientImpl_CommitContext_nn_err_context_IWriterForApp
     v18 = v21_.v22;
     v21_.v22 = 0;
     if (v18 != 0) {
-      SdkRoutine_868c50_alt1((__int64)v21_.v23, v18);
+      nn_err_detail_MemoryResourceDeleter_op_call_plt_alt1((__int64)v21_.v23,
+                                                           v18);
     }
     nn_err_detail_ContextSeriesArray_ReleaseSeries_plt(a2, v8, v9);
   }

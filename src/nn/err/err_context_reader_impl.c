@@ -6,9 +6,12 @@ __attribute__((swiftcall)) void
     nn_err_detail_SerializedContextSeries_CBegin_plt(PSEUDO_X8, _QWORD);
 __attribute__((swiftcall)) void
     nn_err_detail_SerializedContextSeries_CEnd_plt(PSEUDO_X8, _QWORD);
-__int64 SdkRoutine_868c50_alt1(__int64, __int64) __asm__("SdkRoutine_868c50");
-__int64 SdkRoutine_868e90(_QWORD);
-__int64 SdkRoutine_868ea0(_QWORD, _QWORD);
+__int64 nn_err_detail_MemoryResourceDeleter_op_call_plt_alt1(
+    __int64,
+    __int64) __asm__("nn_err_detail_MemoryResourceDeleter_op_call_plt");
+__int64 nn_err_detail_SerializedContextSeries_ConstIterator_op_inc_plt(_QWORD);
+__int64 nn_err_detail_SerializedContextSeries_ConstIterator_op_ne_plt(_QWORD,
+                                                                      _QWORD);
 __int64 nn_err_408050(_QWORD, _QWORD);
 __int64 nn_err_ContextReader_ContextReader_plt(_QWORD);
 __int64 nn_err_detail_RawContext_RawContext_plt_868cd0(_QWORD);
@@ -51,7 +54,8 @@ _QWORD* nn_err_ContextReader_ContextReader(_QWORD* result, unsigned __int8* a2)
       v5 = *((_QWORD*)a2 + 2);
       *((_QWORD*)a2 + 2) = 0;
       if (v5 != 0) {
-        result = (_QWORD*)SdkRoutine_868c50_alt1(a2 + 24, v5);
+        result = (_QWORD*)nn_err_detail_MemoryResourceDeleter_op_call_plt_alt1(
+            a2 + 24, v5);
       }
     }
   }
@@ -73,7 +77,7 @@ _QWORD* nn_err_ContextReader_ContextReader(_QWORD* result, unsigned __int8* a2)
       v8 = v4[11];
       v4[11] = 0;
       if (v8 != 0) {
-        SdkRoutine_868c50_alt1(v4 + 12, v8);
+        nn_err_detail_MemoryResourceDeleter_op_call_plt_alt1(v4 + 12, v8);
       }
     }
     *((_BYTE*)v4 + 56) = 0;
@@ -85,7 +89,8 @@ _QWORD* nn_err_ContextReader_ContextReader(_QWORD* result, unsigned __int8* a2)
       v9 = *((_QWORD*)a2 + 11);
       *((_QWORD*)a2 + 11) = 0;
       if (v9 != 0) {
-        result = (_QWORD*)SdkRoutine_868c50_alt1(a2 + 96, v9);
+        result = (_QWORD*)nn_err_detail_MemoryResourceDeleter_op_call_plt_alt1(
+            a2 + 96, v9);
       }
     }
     a2[56] = 0;
@@ -132,7 +137,7 @@ __int64 ContextReader_407d50(__int64 a1)
       v3 = *(_QWORD*)(a1 + 88);
       *(_QWORD*)(a1 + 88) = 0;
       if (v3 != 0) {
-        SdkRoutine_868c50_alt1(a1 + 96, v3);
+        nn_err_detail_MemoryResourceDeleter_op_call_plt_alt1(a1 + 96, v3);
       }
     }
     *(_BYTE*)(a1 + 56) = 0;
@@ -143,7 +148,8 @@ __int64 ContextReader_407d50(__int64 a1)
       v4 = f_.v14;
       f_.v14 = 0;
       if (v4 != 0) {
-        SdkRoutine_868c50_alt1((__int64)f_.v15, v4);
+        nn_err_detail_MemoryResourceDeleter_op_call_plt_alt1((__int64)f_.v15,
+                                                             v4);
       }
     }
     LOBYTE(f_.v12) = 0;
@@ -156,7 +162,7 @@ __int64 ContextReader_407d50(__int64 a1)
     v7 = f_.v10;
     f_.v10 = 0;
     if (v7 != 0) {
-      SdkRoutine_868c50_alt1((__int64)f_.v11, v7);
+      nn_err_detail_MemoryResourceDeleter_op_call_plt_alt1((__int64)f_.v11, v7);
     }
   }
   return a1;
@@ -187,16 +193,21 @@ __int64 nn_err_ContextReader_Next(void* this_)
   if ((*((_BYTE*)this_ + 56) & 1) != 0) {
     nn_err_detail_SerializedContextSeries_CEnd_plt((void*)(v15_.v15),
                                                    (char*)this_ + 8);
-    if ((SdkRoutine_868ea0((char*)this_ + 64, v15_.v15) & 1) != 0) {
-      v2 = SdkRoutine_868e90((char*)this_ + 64);
+    if ((nn_err_detail_SerializedContextSeries_ConstIterator_op_ne_plt(
+             (char*)this_ + 64, v15_.v15) &
+         1) != 0) {
+      v2 = nn_err_detail_SerializedContextSeries_ConstIterator_op_inc_plt(
+          (char*)this_ + 64);
       nn_err_detail_SerializedContextSeries_CEnd_plt((void*)(v12_.v12),
                                                      (char*)this_ + 8);
-      v3 = SdkRoutine_868ea0(v2, v12_.v12);
+      v3 = nn_err_detail_SerializedContextSeries_ConstIterator_op_ne_plt(
+          v2, v12_.v12);
       v4 = v12_.v13;
       v5 = v3;
       v12_.v13 = 0;
       if (v4 != 0) {
-        SdkRoutine_868c50_alt1((__int64)v12_.v14, v4);
+        nn_err_detail_MemoryResourceDeleter_op_call_plt_alt1((__int64)v12_.v14,
+                                                             v4);
       }
     }
     else {
@@ -205,7 +216,8 @@ __int64 nn_err_ContextReader_Next(void* this_)
     v10 = v15_.v16;
     v15_.v16 = 0;
     if (v10 != 0) {
-      SdkRoutine_868c50_alt1((__int64)v15_.v17, v10);
+      nn_err_detail_MemoryResourceDeleter_op_call_plt_alt1((__int64)v15_.v17,
+                                                           v10);
     }
   }
   else if (*(_BYTE*)this_ == 1) {
@@ -215,7 +227,8 @@ __int64 nn_err_ContextReader_Next(void* this_)
       v6 = *((_QWORD*)this_ + 11);
       *((_QWORD*)this_ + 11) = 0;
       if (v6 != 0) {
-        SdkRoutine_868c50_alt1((char*)this_ + 96, v6);
+        nn_err_detail_MemoryResourceDeleter_op_call_plt_alt1((char*)this_ + 96,
+                                                             v6);
       }
     }
     v7 = v15_.v15[0];
@@ -228,7 +241,8 @@ __int64 nn_err_ContextReader_Next(void* this_)
     v15_.v16 = 0;
     *((_BYTE*)this_ + 56) = 1;
     if (v9 != 0) {
-      SdkRoutine_868c50_alt1((__int64)v15_.v17, v9);
+      nn_err_detail_MemoryResourceDeleter_op_call_plt_alt1((__int64)v15_.v17,
+                                                           v9);
     }
     v5 = 1;
   }

@@ -2,10 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_328a40(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                          _QWORD);
-__int64 SdkRoutine_328c60(_QWORD, _QWORD);
-__int64 SdkRoutine_32a6a0();
+__int64 nn_codec_328a40(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 nn_sf_cmif_client_detail_OutObjectCreator_Create(_QWORD, _QWORD);
+__int64 SdkHr_32a6a0();
 __int64 memset_plt(void* this_, void*, int, unsigned __int64);
 __int64 nn_codec_328510_alt1(_QWORD, _QWORD, _QWORD,
                              _QWORD) __asm__("nn_codec_328510");
@@ -54,7 +53,7 @@ __int64 nn_codec_328100(__int64 a1, __int64 a2, __int64 a3, unsigned __int64 a4)
   if (v5 != 0) {
     if (*(_QWORD*)(a1 + 2576) == 0) {
       *(_QWORD*)(a1 + 2584) = a1;
-      *(_QWORD*)(a1 + 2576) = SdkRoutine_32a6a0;
+      *(_QWORD*)(a1 + 2576) = SdkHr_32a6a0;
     }
     *(_DWORD*)(a1 + 2572) = v5 + 1;
   }
@@ -73,7 +72,7 @@ __int64 nn_codec_328100(__int64 a1, __int64 a2, __int64 a3, unsigned __int64 a4)
     *(_QWORD*)(a1 + 2584) = a1;
     *(_DWORD*)(a1 + 2572) = 1;
     *(_QWORD*)(a1 + 2560) = v12;
-    *(_QWORD*)(a1 + 2576) = SdkRoutine_32a6a0;
+    *(_QWORD*)(a1 + 2576) = SdkHr_32a6a0;
   }
   nn_os_SdkMutexType_Unlock_plt(a1 + 2568);
   v7 = nn_os_SdkMutexType_Lock_plt(a1 + 2288);
@@ -296,7 +295,7 @@ __int64 nn_codec_328620(__int64 a1, __int64* a2, __int64 a3, __int64 a4,
   v16 = 0;
   v14 = v5;
   v15 = &v16;
-  SdkRoutine_328c60(&v14, 0);
+  nn_sf_cmif_client_detail_OutObjectCreator_Create(&v14, 0);
   if (v15 == nullptr) {
     v11 = 5642;
     v12 = v16;
@@ -306,7 +305,7 @@ __int64 nn_codec_328620(__int64 a1, __int64* a2, __int64 a3, __int64 a4,
     goto LABEL_3;
   }
   v14 = *a2;
-  v11 = SdkRoutine_328a40(a1 + 8, &v14, a3, a4, a5, 0, &v16);
+  v11 = nn_codec_328a40(a1 + 8, &v14, a3, a4, a5, 0, &v16);
   v12 = v16;
   if (v16 != 0) {
   LABEL_3:

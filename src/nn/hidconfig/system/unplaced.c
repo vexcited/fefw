@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_6e6c60(_QWORD, _QWORD, _QWORD);
+__int64 SdkHr_6e6c60(_QWORD, _QWORD, _QWORD);
 __int64 nn_hid_system_detail_SetButtonConfigStorage_plt_878910(_QWORD, _QWORD,
                                                                _QWORD);
 __int64 nn_hid_system_detail_SetButtonConfigStorage_plt_878920(_QWORD, _QWORD,
@@ -65,40 +65,32 @@ __int64 nn_hidconfig_system_SetButtonConfigStoragesFull(__int64 result)
       memset(v9, 0, sizeof(v9));
       if ((*(_BYTE*)(v7 + v5) & 1) != 0) {
         v8 = v7 + v5;
-        SdkRoutine_6e6c60(&v11, *(_QWORD*)(v7 + v5 + 456),
-                          *(unsigned int*)(v7 + v5 + 464));
-        SdkRoutine_6e6c60((char*)&v11 + 4, *(_QWORD*)(v8 + 496),
-                          *(unsigned int*)(v8 + 504));
-        SdkRoutine_6e6c60(&v12, *(_QWORD*)(v8 + 536),
-                          *(unsigned int*)(v8 + 544));
-        SdkRoutine_6e6c60((char*)&v12 + 4, *(_QWORD*)(v8 + 576),
-                          *(unsigned int*)(v8 + 584));
-        SdkRoutine_6e6c60(&v13, *(_QWORD*)(v8 + 616),
-                          *(unsigned int*)(v8 + 624));
-        SdkRoutine_6e6c60((char*)&v13 + 4, *(_QWORD*)(v8 + 656),
-                          *(unsigned int*)(v8 + 664));
-        SdkRoutine_6e6c60(&v14, *(_QWORD*)(v8 + 696),
-                          *(unsigned int*)(v8 + 704));
-        SdkRoutine_6e6c60((char*)&v14 + 4, *(_QWORD*)(v8 + 736),
-                          *(unsigned int*)(v8 + 744));
-        SdkRoutine_6e6c60(&v15, *(_QWORD*)(v8 + 776),
-                          *(unsigned int*)(v8 + 784));
-        SdkRoutine_6e6c60((char*)&v15 + 4, *(_QWORD*)(v8 + 816),
-                          *(unsigned int*)(v8 + 824));
-        SdkRoutine_6e6c60(&v16, *(_QWORD*)(v8 + 856),
-                          *(unsigned int*)(v8 + 864));
-        SdkRoutine_6e6c60((char*)&v16 + 4, *(_QWORD*)(v8 + 896),
-                          *(unsigned int*)(v8 + 904));
-        SdkRoutine_6e6c60(&v17, *(_QWORD*)(v8 + 936),
-                          *(unsigned int*)(v8 + 944));
-        SdkRoutine_6e6c60((char*)&v17 + 4, *(_QWORD*)(v8 + 976),
-                          *(unsigned int*)(v8 + 984));
-        SdkRoutine_6e6c60(&v18, *(_QWORD*)(v8 + 1176),
-                          *(unsigned int*)(v8 + 1184));
-        SdkRoutine_6e6c60((char*)&v18 + 4, *(_QWORD*)(v8 + 1216),
-                          *(unsigned int*)(v8 + 1224));
-        SdkRoutine_6e6c60(&v19, *(_QWORD*)(v8 + 1256),
-                          *(unsigned int*)(v8 + 1264));
+        SdkHr_6e6c60(&v11, *(_QWORD*)(v7 + v5 + 456),
+                     *(unsigned int*)(v7 + v5 + 464));
+        SdkHr_6e6c60((char*)&v11 + 4, *(_QWORD*)(v8 + 496),
+                     *(unsigned int*)(v8 + 504));
+        SdkHr_6e6c60(&v12, *(_QWORD*)(v8 + 536), *(unsigned int*)(v8 + 544));
+        SdkHr_6e6c60((char*)&v12 + 4, *(_QWORD*)(v8 + 576),
+                     *(unsigned int*)(v8 + 584));
+        SdkHr_6e6c60(&v13, *(_QWORD*)(v8 + 616), *(unsigned int*)(v8 + 624));
+        SdkHr_6e6c60((char*)&v13 + 4, *(_QWORD*)(v8 + 656),
+                     *(unsigned int*)(v8 + 664));
+        SdkHr_6e6c60(&v14, *(_QWORD*)(v8 + 696), *(unsigned int*)(v8 + 704));
+        SdkHr_6e6c60((char*)&v14 + 4, *(_QWORD*)(v8 + 736),
+                     *(unsigned int*)(v8 + 744));
+        SdkHr_6e6c60(&v15, *(_QWORD*)(v8 + 776), *(unsigned int*)(v8 + 784));
+        SdkHr_6e6c60((char*)&v15 + 4, *(_QWORD*)(v8 + 816),
+                     *(unsigned int*)(v8 + 824));
+        SdkHr_6e6c60(&v16, *(_QWORD*)(v8 + 856), *(unsigned int*)(v8 + 864));
+        SdkHr_6e6c60((char*)&v16 + 4, *(_QWORD*)(v8 + 896),
+                     *(unsigned int*)(v8 + 904));
+        SdkHr_6e6c60(&v17, *(_QWORD*)(v8 + 936), *(unsigned int*)(v8 + 944));
+        SdkHr_6e6c60((char*)&v17 + 4, *(_QWORD*)(v8 + 976),
+                     *(unsigned int*)(v8 + 984));
+        SdkHr_6e6c60(&v18, *(_QWORD*)(v8 + 1176), *(unsigned int*)(v8 + 1184));
+        SdkHr_6e6c60((char*)&v18 + 4, *(_QWORD*)(v8 + 1216),
+                     *(unsigned int*)(v8 + 1224));
+        SdkHr_6e6c60(&v19, *(_QWORD*)(v8 + 1256), *(unsigned int*)(v8 + 1264));
         *(_QWORD*)((char*)&v19 + 4) = 0x1700000016LL;
         DWORD3(v19) = 23;
         LODWORD(v20) = *(_DWORD*)(v8 + 1296);
@@ -159,28 +151,23 @@ __int64 nn_hidconfig_system_SetButtonConfigStoragesLeft(__int64 result)
       memset(v9, 0, sizeof(v9));
       if ((*(_BYTE*)(v7 + v5) & 1) != 0) {
         v8 = v7 + v5;
-        SdkRoutine_6e6c60(&v11, *(_QWORD*)(v7 + v5 + 456),
-                          *(unsigned int*)(v7 + v5 + 464));
-        SdkRoutine_6e6c60((char*)&v11 + 4, *(_QWORD*)(v8 + 496),
-                          *(unsigned int*)(v8 + 504));
-        SdkRoutine_6e6c60(&v12, *(_QWORD*)(v8 + 536),
-                          *(unsigned int*)(v8 + 544));
-        SdkRoutine_6e6c60((char*)&v12 + 4, *(_QWORD*)(v8 + 576),
-                          *(unsigned int*)(v8 + 584));
-        SdkRoutine_6e6c60(&v13, *(_QWORD*)(v8 + 776),
-                          *(unsigned int*)(v8 + 784));
-        SdkRoutine_6e6c60((char*)&v13 + 4, *(_QWORD*)(v8 + 856),
-                          *(unsigned int*)(v8 + 864));
-        SdkRoutine_6e6c60(&v14, *(_QWORD*)(v8 + 936),
-                          *(unsigned int*)(v8 + 944));
-        SdkRoutine_6e6c60(&v15, *(_QWORD*)(v8 + 1016),
-                          *(unsigned int*)(v8 + 1024));
-        SdkRoutine_6e6c60((char*)&v15 + 4, *(_QWORD*)(v8 + 1056),
-                          *(unsigned int*)(v8 + 1064));
-        SdkRoutine_6e6c60((char*)&v14 + 4, *(_QWORD*)(v8 + 1176),
-                          *(unsigned int*)(v8 + 1184));
-        SdkRoutine_6e6c60(&v16, *(_QWORD*)(v8 + 1256),
-                          *(unsigned int*)(v8 + 1264));
+        SdkHr_6e6c60(&v11, *(_QWORD*)(v7 + v5 + 456),
+                     *(unsigned int*)(v7 + v5 + 464));
+        SdkHr_6e6c60((char*)&v11 + 4, *(_QWORD*)(v8 + 496),
+                     *(unsigned int*)(v8 + 504));
+        SdkHr_6e6c60(&v12, *(_QWORD*)(v8 + 536), *(unsigned int*)(v8 + 544));
+        SdkHr_6e6c60((char*)&v12 + 4, *(_QWORD*)(v8 + 576),
+                     *(unsigned int*)(v8 + 584));
+        SdkHr_6e6c60(&v13, *(_QWORD*)(v8 + 776), *(unsigned int*)(v8 + 784));
+        SdkHr_6e6c60((char*)&v13 + 4, *(_QWORD*)(v8 + 856),
+                     *(unsigned int*)(v8 + 864));
+        SdkHr_6e6c60(&v14, *(_QWORD*)(v8 + 936), *(unsigned int*)(v8 + 944));
+        SdkHr_6e6c60(&v15, *(_QWORD*)(v8 + 1016), *(unsigned int*)(v8 + 1024));
+        SdkHr_6e6c60((char*)&v15 + 4, *(_QWORD*)(v8 + 1056),
+                     *(unsigned int*)(v8 + 1064));
+        SdkHr_6e6c60((char*)&v14 + 4, *(_QWORD*)(v8 + 1176),
+                     *(unsigned int*)(v8 + 1184));
+        SdkHr_6e6c60(&v16, *(_QWORD*)(v8 + 1256), *(unsigned int*)(v8 + 1264));
         HIDWORD(v16) = *(_DWORD*)(v8 + 1296);
         LOBYTE(v17) = *(_BYTE*)(v8 + 1300) & 1;
         nn_util_CopyUtf8String_plt(v9, 129, v8 + 8, 129, 128);
@@ -236,26 +223,22 @@ __int64 nn_hidconfig_system_SetButtonConfigStoragesRight(__int64 result)
       memset(v9, 0, sizeof(v9));
       if ((*(_BYTE*)(v7 + v5) & 1) != 0) {
         v8 = v7 + v5;
-        SdkRoutine_6e6c60(&v11, *(_QWORD*)(v7 + v5 + 616),
-                          *(unsigned int*)(v7 + v5 + 624));
-        SdkRoutine_6e6c60((char*)&v11 + 4, *(_QWORD*)(v8 + 656),
-                          *(unsigned int*)(v8 + 664));
-        SdkRoutine_6e6c60(&v12, *(_QWORD*)(v8 + 696),
-                          *(unsigned int*)(v8 + 704));
-        SdkRoutine_6e6c60((char*)&v12 + 4, *(_QWORD*)(v8 + 736),
-                          *(unsigned int*)(v8 + 744));
-        SdkRoutine_6e6c60(&v13, *(_QWORD*)(v8 + 816),
-                          *(unsigned int*)(v8 + 824));
-        SdkRoutine_6e6c60((char*)&v13 + 4, *(_QWORD*)(v8 + 896),
-                          *(unsigned int*)(v8 + 904));
-        SdkRoutine_6e6c60(&v14, *(_QWORD*)(v8 + 976),
-                          *(unsigned int*)(v8 + 984));
-        SdkRoutine_6e6c60(v15, *(_QWORD*)(v8 + 1096),
-                          *(unsigned int*)(v8 + 1104));
-        SdkRoutine_6e6c60((char*)v15 + 4, *(_QWORD*)(v8 + 1136),
-                          *(unsigned int*)(v8 + 1144));
-        SdkRoutine_6e6c60((char*)&v14 + 4, *(_QWORD*)(v8 + 1216),
-                          *(unsigned int*)(v8 + 1224));
+        SdkHr_6e6c60(&v11, *(_QWORD*)(v7 + v5 + 616),
+                     *(unsigned int*)(v7 + v5 + 624));
+        SdkHr_6e6c60((char*)&v11 + 4, *(_QWORD*)(v8 + 656),
+                     *(unsigned int*)(v8 + 664));
+        SdkHr_6e6c60(&v12, *(_QWORD*)(v8 + 696), *(unsigned int*)(v8 + 704));
+        SdkHr_6e6c60((char*)&v12 + 4, *(_QWORD*)(v8 + 736),
+                     *(unsigned int*)(v8 + 744));
+        SdkHr_6e6c60(&v13, *(_QWORD*)(v8 + 816), *(unsigned int*)(v8 + 824));
+        SdkHr_6e6c60((char*)&v13 + 4, *(_QWORD*)(v8 + 896),
+                     *(unsigned int*)(v8 + 904));
+        SdkHr_6e6c60(&v14, *(_QWORD*)(v8 + 976), *(unsigned int*)(v8 + 984));
+        SdkHr_6e6c60(v15, *(_QWORD*)(v8 + 1096), *(unsigned int*)(v8 + 1104));
+        SdkHr_6e6c60((char*)v15 + 4, *(_QWORD*)(v8 + 1136),
+                     *(unsigned int*)(v8 + 1144));
+        SdkHr_6e6c60((char*)&v14 + 4, *(_QWORD*)(v8 + 1216),
+                     *(unsigned int*)(v8 + 1224));
         LODWORD(v15[1]) = 22;
         HIDWORD(v15[1]) = *(_DWORD*)(v8 + 1372);
         LOBYTE(v16) = *(_BYTE*)(v8 + 1376) & 1;

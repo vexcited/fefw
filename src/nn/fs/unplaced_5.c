@@ -4,8 +4,10 @@
 
 __attribute__((swiftcall)) void
     nn_fs_detail_GetFileSystemProxyServiceObject_plt(PSEUDO_X8);
-__int64 SdkRoutine_11fca0(__int64, __int64, __int64, _QWORD*, unsigned int);
-__int64 SdkRoutine_120140(__int64, __int64, __int64, _QWORD*, unsigned int);
+__int64 nn_fs_KeyValueRomStorage_ReadKeyValue_11fca0(__int64, __int64, __int64,
+                                                     _QWORD*, unsigned int);
+__int64 nn_fs_KeyValueRomStorage_ReadKeyValue_120140(__int64, __int64, __int64,
+                                                     _QWORD*, unsigned int);
 __int64 nn_fs_HierarchicalRomFileTable_DumpDirectory_plt(_QWORD, _QWORD,
                                                          _QWORD);
 __int64 nn_fs_IStorage_CheckAccessRange_plt(__int64, __int64, __int64);
@@ -304,8 +306,8 @@ __int64 nn_fs_11f0e0(void* this_, unsigned int a2, int a3)
       v19_.v19 = 0;
       v19_.v20 = 0;
       v19_.v21 = 0;
-      v11 = SdkRoutine_11fca0((__int64)this_, (__int64)&v19_.v19, (__int64)v8,
-                              &v18, a2);
+      v11 = nn_fs_KeyValueRomStorage_ReadKeyValue_11fca0(
+          (__int64)this_, (__int64)&v19_.v19, (__int64)v8, &v18, a2);
       if (v11 == 0) {
         v14 = v19_.v20;
         v13 = HIDWORD(v19_.v20);
@@ -356,8 +358,8 @@ __int64 nn_fs_11f0e0(void* this_, unsigned int a2, int a3)
           v19_.v21 = 0;
           v19_.v22 = 0;
           v19_.v20 = 0;
-          v11 = SdkRoutine_120140((__int64)this_ + 136, (__int64)&v19_.v19,
-                                  (__int64)v8, &v18, v13);
+          v11 = nn_fs_KeyValueRomStorage_ReadKeyValue_120140(
+              (__int64)this_ + 136, (__int64)&v19_.v19, (__int64)v8, &v18, v13);
           if (v11 != 0) {
             break;
           }

@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_4a32b0(__int64*, _QWORD**);
-__int64 SdkRoutine_4a3c40(__int64*, _QWORD**);
-__int64 SdkRoutine_4a4540();
+__int64 SdkHr_4a32b0(__int64*, _QWORD**);
+__int64 SdkHr_4a3c40(__int64*, _QWORD**);
+__int64 SdkHr_4a4540();
 __int64 memset_plt(void* this_, void*, int, unsigned __int64);
 __int64 nn_diag_detail_AbortImpl_plt_858db0(_QWORD);
 __int64 nn_lm_4a3a30();
@@ -40,7 +40,7 @@ __int64 nn_lm_4a31c0(__int64 a1, __int64 a2, __int64 a3, unsigned __int64 a4)
   }
   else {
     v11 = nullptr;
-    v7 = SdkRoutine_4a32b0(v10, &v11);
+    v7 = SdkHr_4a32b0(v10, &v11);
     if (v7 != 0) {
       v9 = v7;
       if (v11 != nullptr) {
@@ -77,13 +77,13 @@ __int64 nn_lm_4a3b50(__int64 a1, __int64 a2, __int64 a3, unsigned __int64 a4)
   if (v6 != 0) {
     if (*(_QWORD*)(a1 + 720) == 0) {
       *(_QWORD*)(a1 + 728) = a1;
-      *(_QWORD*)(a1 + 720) = SdkRoutine_4a4540;
+      *(_QWORD*)(a1 + 720) = SdkHr_4a4540;
     }
     *(_DWORD*)(a1 + 716) = v6 + 1;
   }
   else {
     v11 = nullptr;
-    v7 = SdkRoutine_4a3c40(v10, &v11);
+    v7 = SdkHr_4a3c40(v10, &v11);
     if (v7 != 0) {
       v9 = v7;
       if (v11 != nullptr) {
@@ -96,7 +96,7 @@ __int64 nn_lm_4a3b50(__int64 a1, __int64 a2, __int64 a3, unsigned __int64 a4)
     *(_QWORD*)(a1 + 728) = a1;
     *(_DWORD*)(a1 + 716) = 1;
     *(_QWORD*)(a1 + 704) = v11;
-    *(_QWORD*)(a1 + 720) = SdkRoutine_4a4540;
+    *(_QWORD*)(a1 + 720) = SdkHr_4a4540;
   }
   return nn_os_SdkMutexType_Unlock_plt(a1 + 712);
 }

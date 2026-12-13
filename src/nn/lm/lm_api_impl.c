@@ -2,7 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_86b360(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 nn_lm_impl_SharedQueueWithMemory_Producer_AttachSharedMemory_plt(
+    _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 __cxa_guard_acquire_plt(_QWORD);
 __int64 __cxa_guard_release_plt(_QWORD);
 __int64 fw_rtld_RegisterCrtDestructor(__int64, __int64, __int64);
@@ -54,7 +55,7 @@ __int64 lm_api_4a19d0(__int64 a1);
 __int64 lm_api_4a1b50(__int64 a1, __int64 a2);
 __int64 nn_lm_HashedLogger_HashedLogger(void* this_);
 extern _UNKNOWN* SdkData_e4c300;
-__int64 SdkRoutine_4a1b00();
+__int64 nn_lm_detail_ShimLibraryGlobal_dtor();
 
 __int64 lm_api_4a1290(unsigned int* a1, __int64 a2)
 {
@@ -214,9 +215,9 @@ __int64 lm_api_4a1b50(__int64 a1, __int64 a2)
     if (v6 != 0) {
       nn_lm_detail_ShimLibraryGlobal_ShimLibraryGlobal(
           (__int64*)SdkData_e88168[0]);
-      fw_rtld_RegisterCrtDestructor((__int64)SdkRoutine_4a1b00,
-                                    (__int64)(SdkData_e88168[0]),
-                                    (__int64)&SdkData_e4c300);
+      fw_rtld_RegisterCrtDestructor(
+          (__int64)nn_lm_detail_ShimLibraryGlobal_dtor,
+          (__int64)(SdkData_e88168[0]), (__int64)&SdkData_e4c300);
       __cxa_guard_release_plt(SdkData_e88160);
       a1 = v3;
       a2 = v4;
@@ -277,7 +278,7 @@ __int64 nn_lm_HashedLogger_HashedLogger(void* this_)
       (unsigned int)__cxa_guard_acquire_plt(SdkData_e88160) != 0) {
     nn_lm_detail_ShimLibraryGlobal_ShimLibraryGlobal(
         (__int64*)SdkData_e88168[0]);
-    fw_rtld_RegisterCrtDestructor((__int64)SdkRoutine_4a1b00,
+    fw_rtld_RegisterCrtDestructor((__int64)nn_lm_detail_ShimLibraryGlobal_dtor,
                                   (__int64)(SdkData_e88168[0]),
                                   (__int64)&SdkData_e4c300);
     __cxa_guard_release_plt(SdkData_e88160);
@@ -328,7 +329,8 @@ __int64 nn_lm_HashedLogger_HashedLogger(void* this_)
   if ((_DWORD)v12 != 0) {
     nn_diag_detail_AbortImpl_plt_858db0(&v12);
   }
-  SdkRoutine_86b360(v1, v9, (unsigned int)v10, 0);
+  nn_lm_impl_SharedQueueWithMemory_Producer_AttachSharedMemory_plt(
+      v1, v9, (unsigned int)v10, 0);
   BYTE4(v10) = 0;
   LODWORD(v10) = 0;
   LODWORD(v12) =

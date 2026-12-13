@@ -4,8 +4,8 @@
 
 __attribute__((swiftcall)) void
     nn_chat_detail_CreateUserServiceByHipc_plt(PSEUDO_X8, _QWORD);
-__int64 SdkRoutine_6b1480(__int64*, _QWORD**);
-__int64 SdkRoutine_6b2b10();
+__int64 SdkHr_6b1480(__int64*, _QWORD**);
+__int64 SdkHr_6b2b10();
 __int64 nn_chat_detail_DestroyUserServiceByHipc_plt(__int64);
 __int64
 nn_chat_detail_InitializeUserLayoutCustomizationShimScopedObject_plt(__int64);
@@ -257,7 +257,7 @@ __attribute__((swiftcall)) void nn_chat_6b12b0(PSEUDO_X8 x8_)
   nn_os_SdkMutexType_Lock_plt((__int64)&SdkData_1045c48);
   if (SdkData_1045c4c != 0) {
     if (SdkData_1045c50 == nullptr) {
-      SdkData_1045c50 = SdkRoutine_6b2b10;
+      SdkData_1045c50 = SdkHr_6b2b10;
       SdkData_1045c58 = (__int64)&SdkData_1045c60;
     }
     ++SdkData_1045c4c;
@@ -271,7 +271,7 @@ __attribute__((swiftcall)) void nn_chat_6b12b0(PSEUDO_X8 x8_)
   }
   else {
     v7 = nullptr;
-    v4 = SdkRoutine_6b1480(v6, &v7);
+    v4 = SdkHr_6b1480(v6, &v7);
     if (v4 != 0) {
       v5 = v4;
       if (v7 != nullptr) {
@@ -283,7 +283,7 @@ __attribute__((swiftcall)) void nn_chat_6b12b0(PSEUDO_X8 x8_)
     }
     SdkData_1045c4c = 1;
     SdkData_1045c40 = (__int64)v7;
-    SdkData_1045c50 = SdkRoutine_6b2b10;
+    SdkData_1045c50 = SdkHr_6b2b10;
     SdkData_1045c58 = (__int64)&SdkData_1045c60;
     nn_os_SdkMutexType_Unlock_plt((__int64)&SdkData_1045c48);
     result = (__int64 (***)(_QWORD))SdkData_1045c40;

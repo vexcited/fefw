@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_4bd660(__int64*, _QWORD**);
-__int64 SdkRoutine_4bf2f0();
+__int64 SdkHr_4bd660(__int64*, _QWORD**);
+__int64 SdkHr_4bf2f0();
 __int64 nn_os_SdkMutexType_Lock_plt(_QWORD);
 __int64 nn_os_SdkMutexType_Unlock_plt(_QWORD);
 extern _UNKNOWN* SdkData_f44130;
@@ -45,7 +45,7 @@ __int64 nn_mii_detail_ServiceProviderClient_Initialize(void* this_)
     goto LABEL_4;
   }
   v10[0] = nullptr;
-  if ((unsigned int)SdkRoutine_4bd660(v8_.v8, v10) != 0) {
+  if ((unsigned int)SdkHr_4bd660(v8_.v8, v10) != 0) {
     if (v10[0] != nullptr) {
       (*(void (**)(_QWORD*))(*v10[0] + 8LL))(v10[0]);
     }
@@ -58,14 +58,14 @@ __int64 nn_mii_detail_ServiceProviderClient_Initialize(void* this_)
     if (SdkData_f4412c != 0) {
     LABEL_4:
       if (SdkData_f44130 == nullptr) {
-        SdkData_f44130 = SdkRoutine_4bf2f0;
+        SdkData_f44130 = SdkHr_4bf2f0;
         SdkData_f44138 = (__int64)&SdkData_f44140;
       }
       SdkData_f4412c = v5 + 1;
       goto LABEL_7;
     }
     v10[0] = nullptr;
-    v6 = SdkRoutine_4bd660(v8_.v8, v10);
+    v6 = SdkHr_4bd660(v8_.v8, v10);
     if (v6 != 0) {
       v7 = v6;
       if (v10[0] != nullptr) {
@@ -77,7 +77,7 @@ __int64 nn_mii_detail_ServiceProviderClient_Initialize(void* this_)
   }
   SdkData_f4412c = 1;
   SdkData_f44120 = (__int64)v10[0];
-  SdkData_f44130 = SdkRoutine_4bf2f0;
+  SdkData_f44130 = SdkHr_4bf2f0;
   SdkData_f44138 = (__int64)&SdkData_f44140;
 LABEL_7:
   nn_os_SdkMutexType_Unlock_plt(&SdkData_f44128);

@@ -2,12 +2,14 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_11f810(__int64, _DWORD*, _DWORD*, unsigned int, __int64,
-                          __int64, __int64);
-__int64 SdkRoutine_11fba0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_11fca0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_11ffa0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                          _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 nn_fs_KeyValueRomStorage_Add(__int64, _DWORD*, _DWORD*, unsigned int,
+                                     __int64, __int64, __int64);
+__int64 nn_fs_KeyValueRomStorage_LinkEntry(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 nn_fs_KeyValueRomStorage_ReadKeyValue(_QWORD, _QWORD, _QWORD, _QWORD,
+                                              _QWORD);
+__int64 nn_fs_KeyValueRomStorage_FindImpl(_QWORD, _QWORD, _QWORD, _QWORD,
+                                          _QWORD, _QWORD, _QWORD, _QWORD,
+                                          _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_fs_HierarchicalRomFileTable_CheckSameEntryExists_plt(_QWORD, _QWORD,
                                                                 _QWORD);
 __int64 nn_fs_HierarchicalRomFileTable_FindPathRecursive_plt(_QWORD, _QWORD,
@@ -431,9 +433,9 @@ __int64 nn_fs_HierarchicalRomFileTable_CreateDirectory(void* this_,
           } while (i != &v25_.v26[v25_.v27]);
         }
       }
-      LODWORD(result) =
-          SdkRoutine_11f810((__int64)this_, &v22, &v25_.v25, v6,
-                            (__int64)v25_.v26, v25_.v27, (__int64)&v23_.v23);
+      LODWORD(result) = nn_fs_KeyValueRomStorage_Add(
+          (__int64)this_, &v22, &v25_.v25, v6, (__int64)v25_.v26, v25_.v27,
+          (__int64)&v23_.v23);
       if ((_DWORD)result != 0) {
         if ((result & 0x3FFFFF) == 0x3DC602) {
           return 4048898;
@@ -588,7 +590,7 @@ __int64 fs_hierarchical_rom_file_table_11fa00(__int64* a1, unsigned int* a2,
           v22 = v20;
           while (1) {
             v26 = 0;
-            v23 = SdkRoutine_11fca0(a1, a4, v22, &v26, v21);
+            v23 = nn_fs_KeyValueRomStorage_ReadKeyValue(a1, a4, v22, &v26, v21);
             if (v23 != 0) {
               break;
             }
@@ -636,7 +638,7 @@ __int64 fs_hierarchical_rom_file_table_11fda0(__int64 a1, _DWORD* a2,
   v22 = 0;
   memset(v21, 0, sizeof(v21));
   v14 = ((__int64 (*)(__int64, char*, __int64*, _QWORD*, _DWORD*, _QWORD,
-                      __int64, __int64))SdkRoutine_11ffa0)(
+                      __int64, __int64))nn_fs_KeyValueRomStorage_FindImpl)(
       a1, (char*)&v22 + 4, &v22, v21, a3, a4, a5, a6);
   if (v14 == 0) {
     return 4047874;
@@ -653,7 +655,8 @@ __int64 fs_hierarchical_rom_file_table_11fda0(__int64 a1, _DWORD* a2,
     if ((unsigned __int64)(v19 + 32) <= *(_QWORD*)(a1 + 88)) {
       HIDWORD(v22) = 0;
       *(_QWORD*)(a1 + 120) = (v19 + 35) & 0xFFFFFFFFFFFFFFFCLL;
-      result = SdkRoutine_11fba0(a1, (char*)&v22 + 4, (unsigned int)v18, a4);
+      result = nn_fs_KeyValueRomStorage_LinkEntry(a1, (char*)&v22 + 4,
+                                                  (unsigned int)v18, a4);
       if ((_DWORD)result == 0) {
         LODWORD(v21[0]) = *a3;
         v20 = *(_QWORD*)(a7 + 8);

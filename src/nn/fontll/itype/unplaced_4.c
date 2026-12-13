@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 ScaleFuncCall_plt(_QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_432e00();
+__int64 SdkStub_432e00();
 __int64 memset_plt(void* this_, void*, int, unsigned __int64);
 __int64 nn_fontll_itype_432db0();
 __int64 nn_fontll_itype_432de0();
@@ -74,7 +74,7 @@ __int64 fnt_Execute(__int64 a1, unsigned __int8* a2, unsigned __int64 a3,
   }
   if (*(_BYTE*)(a4 + 276) != 0) {
     v17_.v28 = nn_fontll_itype_432df0;
-    v17_.v29 = SdkRoutine_432e00;
+    v17_.v29 = SdkStub_432e00;
   }
   else {
     v14 = *(unsigned int*)(a4 + 40);

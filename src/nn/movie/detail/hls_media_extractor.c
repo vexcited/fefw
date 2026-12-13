@@ -5,10 +5,10 @@
 __attribute__((swiftcall)) void nandroid_ABuffer_meta_plt(PSEUDO_X8, _QWORD);
 __attribute__((swiftcall)) void nandroid_AMessage_dup_plt(PSEUDO_X8, _QWORD);
 __int64 SdkRoutine_4c3860(__int64, __int64, _QWORD**);
-__int64 SdkRoutine_4d4780(__int64);
-__int64 SdkRoutine_4d9ae0(_QWORD*, __int64*, int, char, char);
-__int64 SdkRoutine_85e050(unsigned __int64);
-__int64 SdkRoutine_86dd50(_QWORD, _QWORD);
+__int64 nn_movie_detail_4d4780(__int64);
+__int64 nn_movie_detail_4d9ae0(_QWORD*, __int64*, int, char, char);
+__int64 operator_new_plt(unsigned __int64);
+__int64 nandroid_sp_op_assign_plt(_QWORD, _QWORD);
 __int64 __cxa_guard_acquire_plt(_QWORD);
 __int64 __cxa_guard_release_plt(_QWORD);
 __int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
@@ -559,10 +559,10 @@ __int64 nn_movie_detail_HlsMediaExtractor_Initialize_4d44a0(void* this_,
     *v26 = v24;
     nandroid_ALooper_setName_plt(v28, "HlsMediaExtractorLooper");
     if ((unsigned int)nandroid_ALooper_start_plt(*v21, 0, 0) == 0) {
-      v29 = SdkRoutine_4d4780(96);
+      v29 = nn_movie_detail_4d4780(96);
       nn_movie_detail_HlsMediaExtractorHandler_HlsMediaExtractorHandler_plt(
           v29, this_);
-      SdkRoutine_86dd50((char*)this_ + 1424, v29);
+      nandroid_sp_op_assign_plt((char*)this_ + 1424, v29);
       v30 = *((_QWORD*)this_ + 178);
       result = 259840;
       if (v30 != 0) {
@@ -3383,7 +3383,7 @@ __int64 nn_movie_detail_HlsMediaExtractor_QueueSamplesLoop(void* this_, char a2)
     v4 = 0;
     v5 = SdkData_e88520 + 16;
     while (1) {
-      v6 = (__int64*)SdkRoutine_85e050(0x38u);
+      v6 = (__int64*)operator_new_plt(0x38u);
       v7 = v6 + 3;
       v8 = v6;
       v6[1] = 0;
@@ -3782,7 +3782,7 @@ LABEL_37:
     if (v59_.v60 != 0) {
       nandroid_RefBase_incStrong_plt(v59_.v60, &v57_.v58);
     }
-    SdkRoutine_4d9ae0(v59_.v59, &v57_.v58, v6, 0, 1);
+    nn_movie_detail_4d9ae0(v59_.v59, &v57_.v58, v6, 0, 1);
     nn_os_LockMutex_plt(a2 + 1528);
     v28 = v59_.v59[0];
     if (*(_DWORD*)v59_.v59[0] != 0 || (*(_BYTE*)(a2 + 1448) & 1) == 0) {
@@ -3846,7 +3846,7 @@ LABEL_75:
     if (v63 != 0) {
       nandroid_RefBase_incStrong_plt(v63, &v56);
     }
-    SdkRoutine_4d9ae0(v57_.v57, &v56, v6, v8, 0);
+    nn_movie_detail_4d9ae0(v57_.v57, &v56, v6, v8, 0);
     nn_os_LockMutex_plt(a2 + 1528);
     v34 = v57_.v57[0];
     if (*(_DWORD*)v57_.v57[0] != 0 || (*(_BYTE*)(a2 + 1448) & 1) == 0) {

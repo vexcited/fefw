@@ -14,7 +14,7 @@ __int64 FS_open_plt(_QWORD, _QWORD);
 __int64 FS_read_plt(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 FS_seek_plt(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 LFNT_map_char_plt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_415a30(__int64, unsigned int);
+__int64 SdkHr_415a30(__int64, unsigned int);
 __int64 check_sfnt_plt(_QWORD);
 __int64 find_advance_in_cache_plt(_QWORD, _QWORD, _QWORD);
 __int64 find_graymap_in_cache_plt(_QWORD, _QWORD, _QWORD);
@@ -326,7 +326,7 @@ __int64 get_ref_lines(__int64 result)
   if ((v15 & 1) == 0) {
     if ((v15 & 0x200) != 0) {
       *(_DWORD*)(v6 + 76) = v12 & 0xDEB83FFD | 0x21400000;
-      v52 = (void*)SdkRoutine_415a30(v6, 0x418u);
+      v52 = (void*)SdkHr_415a30(v6, 0x418u);
       v53 = *(_DWORD*)(v6 + 76) & 0xDFFFFFFF;
       *(_DWORD*)(v6 + 76) = v53;
       if (v52 != nullptr) {
@@ -337,19 +337,19 @@ __int64 get_ref_lines(__int64 result)
         v53 = *(_DWORD*)(v6 + 76);
       }
       *(_DWORD*)(v6 + 76) = v53 & 0xFEBFFFFD | 2;
-      v54 = (int*)SdkRoutine_415a30(v6, 0x415u);
+      v54 = (int*)SdkHr_415a30(v6, 0x415u);
       if (v54 != nullptr) {
         *(_DWORD*)(v1 + 52) = v54[6] >> 10;
         *(_DWORD*)(v1 + 68) = v54[5] >> 10;
         FSS_free_char_plt((void*)v6, v54);
       }
-      v55 = (int*)SdkRoutine_415a30(v6, 0x41Eu);
+      v55 = (int*)SdkHr_415a30(v6, 0x41Eu);
       if (v55 != nullptr) {
         *(_DWORD*)(v1 + 56) = v55[6] >> 10;
         *(_DWORD*)(v1 + 72) = v55[5] >> 10;
         FSS_free_char_plt((void*)v6, v55);
       }
-      v56 = (int*)SdkRoutine_415a30(v6, 0x43Bu);
+      v56 = (int*)SdkHr_415a30(v6, 0x43Bu);
       if (v56 != nullptr) {
         *(_DWORD*)(v1 + 60) = v56[6] >> 10;
         FSS_free_char_plt((void*)v6, v56);
@@ -362,7 +362,7 @@ __int64 get_ref_lines(__int64 result)
         goto LABEL_128;
       }
       *(_DWORD*)(v6 + 76) = v12 & 0xDEB83FFD | 0x21400000;
-      v16 = (void*)SdkRoutine_415a30(v6, 0x399u);
+      v16 = (void*)SdkHr_415a30(v6, 0x399u);
       v17 = *(_DWORD*)(v6 + 76) & 0xDFFFFFFF;
       *(_DWORD*)(v6 + 76) = v17;
       if (v16 != nullptr) {
@@ -373,19 +373,19 @@ __int64 get_ref_lines(__int64 result)
         v17 = *(_DWORD*)(v6 + 76);
       }
       *(_DWORD*)(v6 + 76) = v17 & 0xFEBFFFFD | 2;
-      v18 = (int*)SdkRoutine_415a30(v6, 0x395u);
+      v18 = (int*)SdkHr_415a30(v6, 0x395u);
       if (v18 != nullptr) {
         *(_DWORD*)(v1 + 52) = v18[6] >> 10;
         *(_DWORD*)(v1 + 68) = v18[5] >> 10;
         FSS_free_char_plt((void*)v6, v18);
       }
-      v19 = (int*)SdkRoutine_415a30(v6, 0x39Fu);
+      v19 = (int*)SdkHr_415a30(v6, 0x39Fu);
       if (v19 != nullptr) {
         *(_DWORD*)(v1 + 56) = v19[6] >> 10;
         *(_DWORD*)(v1 + 72) = v19[5] >> 10;
         FSS_free_char_plt((void*)v6, v19);
       }
-      v20 = (int*)SdkRoutine_415a30(v6, 0x3C0u);
+      v20 = (int*)SdkHr_415a30(v6, 0x3C0u);
       if (v20 != nullptr) {
         *(_DWORD*)(v1 + 60) = v20[6] >> 10;
         FSS_free_char_plt((void*)v6, v20);
@@ -393,14 +393,14 @@ __int64 get_ref_lines(__int64 result)
       v21 = 959;
       v22 = v6;
     }
-    result = SdkRoutine_415a30(v22, v21);
+    result = SdkHr_415a30(v22, v21);
     if (result != 0) {
       goto LABEL_127;
     }
     goto LABEL_128;
   }
   *(_DWORD*)(v6 + 76) = v12 & 0xDEB83FFD | 0x21400000;
-  v23 = (void*)SdkRoutine_415a30(v6, 0x6Cu);
+  v23 = (void*)SdkHr_415a30(v6, 0x6Cu);
   v24 = *(_DWORD*)(v6 + 76) & 0xDFFFFFFF;
   *(_DWORD*)(v6 + 76) = v24;
   if (v23 != nullptr) {
@@ -480,7 +480,7 @@ __int64 get_ref_lines(__int64 result)
     }
   LABEL_87:
     *(_DWORD*)(v1 + 68) = v26;
-    v41 = (int*)SdkRoutine_415a30(v6, 0x4Fu);
+    v41 = (int*)SdkHr_415a30(v6, 0x4Fu);
     v7 = v147;
     if (v41 == nullptr) {
       goto LABEL_61;
@@ -497,7 +497,7 @@ __int64 get_ref_lines(__int64 result)
     goto LABEL_87;
   }
 LABEL_59:
-  v41 = (int*)SdkRoutine_415a30(v6, 0x4Fu);
+  v41 = (int*)SdkHr_415a30(v6, 0x4Fu);
   v7 = v147;
   if (v41 != nullptr) {
     goto LABEL_60;
@@ -694,7 +694,7 @@ LABEL_113:
 LABEL_125:
   *(_DWORD*)(v1 + 60) = v48;
 LABEL_126:
-  result = SdkRoutine_415a30(v6, 0x6Fu);
+  result = SdkHr_415a30(v6, 0x6Fu);
   v3 = v152;
   if (result != 0) {
   LABEL_127:
@@ -732,17 +732,17 @@ LABEL_128:
   v95 = *(_DWORD*)(v6 + 76);
   if (v94 == 0) {
     *(_DWORD*)(v6 + 76) = v95 & 0xFEBFFFFD | 2;
-    v96 = (int*)SdkRoutine_415a30(v6, 0x31u);
+    v96 = (int*)SdkHr_415a30(v6, 0x31u);
     if (v96 != nullptr) {
       *(_DWORD*)(v1 + 68) = v96[5] >> 10;
       FSS_free_char_plt((void*)v6, v96);
     }
-    v97 = (int*)SdkRoutine_415a30(v6, 0x37u);
+    v97 = (int*)SdkHr_415a30(v6, 0x37u);
     if (v97 != nullptr) {
       *v5 = v97[6] >> 10;
       FSS_free_char_plt((void*)v6, v97);
     }
-    v98 = (int*)SdkRoutine_415a30(v6, 0x30u);
+    v98 = (int*)SdkHr_415a30(v6, 0x30u);
     if (v98 != nullptr) {
       *(_DWORD*)(v1 + 56) = v98[6] >> 10;
       *(_DWORD*)(v1 + 72) = v98[5] >> 10;
@@ -757,13 +757,13 @@ LABEL_128:
   LABEL_180:
     *(_DWORD*)(v6 + 76) = v95 & 0xFEBFFFFD | 2;
     if ((v13 & 0x1000000) != 0) {
-      v119 = (int*)SdkRoutine_415a30(v6, 0xD4F0u);
+      v119 = (int*)SdkHr_415a30(v6, 0xD4F0u);
       if (v119 != nullptr) {
         *(_DWORD*)(v1 + 100) = v119[6] >> 10;
         *(_DWORD*)(v1 + 104) = v119[5] >> 10;
         FSS_free_char_plt((void*)v6, v119);
       }
-      v120 = (int*)SdkRoutine_415a30(v6, 0xAC00u);
+      v120 = (int*)SdkHr_415a30(v6, 0xAC00u);
       if (v120 != nullptr) {
         *(_DWORD*)(v1 + 108) = v120[6] >> 10;
         *(_DWORD*)(v1 + 112) = v120[5] >> 10;
@@ -771,7 +771,7 @@ LABEL_128:
       }
     }
     if ((v15 & 0x8000) != 0) {
-      v121 = (int*)SdkRoutine_415a30(v6, 0x93Eu);
+      v121 = (int*)SdkHr_415a30(v6, 0x93Eu);
       if (v121 != nullptr) {
         *(_DWORD*)(v1 + 116) = v121[6] >> 10;
         *(_DWORD*)(v1 + 120) = v121[5] >> 10;
@@ -779,7 +779,7 @@ LABEL_128:
       }
     }
     if ((v15 & 0x10000) != 0) {
-      v122 = (int*)SdkRoutine_415a30(v6, 0x995u);
+      v122 = (int*)SdkHr_415a30(v6, 0x995u);
       if (v122 != nullptr) {
         *(_DWORD*)(v1 + 124) = v122[6] >> 10;
         *(_DWORD*)(v1 + 128) = v122[5] >> 10;
@@ -787,7 +787,7 @@ LABEL_128:
       }
     }
     if ((v15 & 0x20000) != 0) {
-      v123 = (int*)SdkRoutine_415a30(v6, 0xA38u);
+      v123 = (int*)SdkHr_415a30(v6, 0xA38u);
       if (v123 != nullptr) {
         *(_DWORD*)(v1 + 132) = v123[6] >> 10;
         *(_DWORD*)(v1 + 136) = v123[5] >> 10;
@@ -795,13 +795,13 @@ LABEL_128:
       }
     }
     if ((v15 & 0x40000) != 0) {
-      v124 = (int*)SdkRoutine_415a30(v6, 0xA9Fu);
+      v124 = (int*)SdkHr_415a30(v6, 0xA9Fu);
       if (v124 != nullptr) {
         *(_DWORD*)(v1 + 240) = v124[6] >> 10;
         *(_DWORD*)(v1 + 248) = v124[5] >> 10;
         FSS_free_char_plt((void*)v6, v124);
       }
-      v125 = (int*)SdkRoutine_415a30(v6, 0xABEu);
+      v125 = (int*)SdkHr_415a30(v6, 0xABEu);
       if (v125 != nullptr) {
         *(_DWORD*)(v1 + 252) = 0;
         *(_DWORD*)(v1 + 244) = v125[6] >> 10;
@@ -815,25 +815,25 @@ LABEL_128:
       }
     }
     if ((v15 & 0x100000) != 0) {
-      v128 = (int*)SdkRoutine_415a30(v6, 0xBAAu);
+      v128 = (int*)SdkHr_415a30(v6, 0xBAAu);
       if (v128 != nullptr) {
         *(_DWORD*)(v1 + 168) = v128[6] >> 10;
         *(_DWORD*)(v1 + 176) = v128[5] >> 10;
         FSS_free_char_plt((void*)v6, v128);
       }
-      v129 = (int*)SdkRoutine_415a30(v6, 0xBB1u);
+      v129 = (int*)SdkHr_415a30(v6, 0xBB1u);
       if (v129 != nullptr) {
         *(_DWORD*)(v1 + 164) = v129[6] >> 10;
         FSS_free_char_plt((void*)v6, v129);
       }
-      v130 = (int*)SdkRoutine_415a30(v6, 0xB95u);
+      v130 = (int*)SdkHr_415a30(v6, 0xB95u);
       if (v130 != nullptr) {
         *(_DWORD*)(v1 + 172) = v130[5] >> 10;
         FSS_free_char_plt((void*)v6, v130);
       }
     }
     if ((v15 & 0x200000) != 0) {
-      v131 = (int*)SdkRoutine_415a30(v6, 0xC05u);
+      v131 = (int*)SdkHr_415a30(v6, 0xC05u);
       if (v131 != nullptr) {
         *(_DWORD*)(v1 + 140) = v131[6] >> 10;
         *(_DWORD*)(v1 + 144) = v131[5] >> 10;
@@ -841,13 +841,13 @@ LABEL_128:
       }
     }
     if ((v15 & 0x800000) != 0) {
-      v132 = (int*)SdkRoutine_415a30(v6, 0xD20u);
+      v132 = (int*)SdkHr_415a30(v6, 0xD20u);
       if (v132 != nullptr) {
         *(_DWORD*)(v1 + 148) = v132[6] >> 10;
         *(_DWORD*)(v1 + 156) = v132[5] >> 10;
         FSS_free_char_plt((void*)v6, v132);
       }
-      v133 = (int*)SdkRoutine_415a30(v6, 0xD1Au);
+      v133 = (int*)SdkHr_415a30(v6, 0xD1Au);
       if (v133 != nullptr) {
         *(_DWORD*)(v1 + 152) = v133[6] >> 10;
         *(_DWORD*)(v1 + 160) = v133[5] >> 10;
@@ -855,13 +855,13 @@ LABEL_128:
       }
     }
     if ((v15 & 0x80000) != 0) {
-      v134 = (int*)SdkRoutine_415a30(v6, 0xB20u);
+      v134 = (int*)SdkHr_415a30(v6, 0xB20u);
       if (v134 != nullptr) {
         *(_DWORD*)(v1 + 180) = v134[6] >> 10;
         *(_DWORD*)(v1 + 188) = v134[5] >> 10;
         FSS_free_char_plt((void*)v6, v134);
       }
-      v135 = (_DWORD*)SdkRoutine_415a30(v6, 0xB3Eu);
+      v135 = (_DWORD*)SdkHr_415a30(v6, 0xB3Eu);
       if (v135 != nullptr) {
         *(_DWORD*)(v1 + 192) = 0;
         if (v135[5] != 0) {
@@ -875,7 +875,7 @@ LABEL_128:
       }
     }
     if ((v14 & 0x200) != 0) {
-      v137 = (int*)SdkRoutine_415a30(v6, 0xDA7u);
+      v137 = (int*)SdkHr_415a30(v6, 0xDA7u);
       *(_QWORD*)(v1 + 196) = 0;
       *(_DWORD*)(v1 + 208) = 0;
       if (v137 != nullptr) {
@@ -884,34 +884,34 @@ LABEL_128:
       }
     }
     if ((v15 & 0x1000000) != 0) {
-      v138 = (int*)SdkRoutine_415a30(v6, 0xE01u);
+      v138 = (int*)SdkHr_415a30(v6, 0xE01u);
       if (v138 != nullptr) {
         *(_DWORD*)(v1 + 212) = v138[6] >> 10;
         FSS_free_char_plt((void*)v6, v138);
       }
-      v139 = (int*)SdkRoutine_415a30(v6, 0xE40u);
+      v139 = (int*)SdkHr_415a30(v6, 0xE40u);
       if (v139 != nullptr) {
         *(_DWORD*)(v1 + 216) = v139[6] >> 10;
         FSS_free_char_plt((void*)v6, v139);
       }
-      v140 = (int*)SdkRoutine_415a30(v6, 0xE07u);
+      v140 = (int*)SdkHr_415a30(v6, 0xE07u);
       if (v140 != nullptr) {
         *(_DWORD*)(v1 + 220) = v140[5] >> 10;
         FSS_free_char_plt((void*)v6, v140);
       }
-      v141 = (int*)SdkRoutine_415a30(v6, 0xE1Au);
+      v141 = (int*)SdkHr_415a30(v6, 0xE1Au);
       if (v141 != nullptr) {
         *(_DWORD*)(v1 + 224) = v141[5] >> 10;
         FSS_free_char_plt((void*)v6, v141);
       }
     }
     if ((v14 & 0x10000) != 0) {
-      v142 = (int*)SdkRoutine_415a30(v6, 0x1783u);
+      v142 = (int*)SdkHr_415a30(v6, 0x1783u);
       if (v142 != nullptr) {
         *(_DWORD*)(v1 + 236) = v142[5] >> 10;
         FSS_free_char_plt((void*)v6, v142);
       }
-      v143 = (int*)SdkRoutine_415a30(v6, 0x1791u);
+      v143 = (int*)SdkHr_415a30(v6, 0x1791u);
       if (v143 != nullptr) {
         *(_DWORD*)(v1 + 232) = v143[5] >> 10;
         *(_DWORD*)(v1 + 228) = v143[6] >> 10;
@@ -919,7 +919,7 @@ LABEL_128:
       }
     }
     if ((v15 & 0x2000 | v13 & 0x80000000 | v14 & 8) != 0) {
-      v144 = (int*)SdkRoutine_415a30(v6, 0x62Au);
+      v144 = (int*)SdkHr_415a30(v6, 0x62Au);
       if (v144 != nullptr) {
         *(_DWORD*)(v1 + 256) = v144[5] >> 10;
         FSS_free_char_plt((void*)v6, v144);
@@ -929,14 +929,14 @@ LABEL_128:
     goto LABEL_14;
   }
   *(_DWORD*)(v6 + 76) = v95 & 0xFEBFFFFD | 0x1400000;
-  v100 = (void*)SdkRoutine_415a30(v6, 0x4E28u);
+  v100 = (void*)SdkHr_415a30(v6, 0x4E28u);
   if (v100 == nullptr ||
       (FSS_free_char_plt((void*)v6, v100),
        *(_WORD*)(*(_QWORD*)(*(_QWORD*)(v1 + 40) + 16LL) + 960LL) != 0)) {
     v149 = v14;
     v151 = v13;
     v153 = v3;
-    v101 = (void*)SdkRoutine_415a30(v6, 0x9748u);
+    v101 = (void*)SdkHr_415a30(v6, 0x9748u);
     if (v101 != nullptr) {
       v102 = *(_QWORD*)(*(_QWORD*)(v1 + 40) + 16LL);
       v103 = *(_DWORD*)(v102 + 952);
@@ -949,7 +949,7 @@ LABEL_128:
       v104 = 0;
       v105 = 0;
     }
-    v111 = (void*)SdkRoutine_415a30(v6, 0x9706u);
+    v111 = (void*)SdkHr_415a30(v6, 0x9706u);
     if (v111 != nullptr) {
       ++v105;
       v112 = *(_QWORD*)(*(_QWORD*)(v1 + 40) + 16LL);
@@ -959,7 +959,7 @@ LABEL_128:
     }
     v113 = v15;
     v114 = v4;
-    v115 = (int*)SdkRoutine_415a30(v6, 0x6797u);
+    v115 = (int*)SdkHr_415a30(v6, 0x6797u);
     if (v115 != nullptr) {
       v116 = v115[6] >> 10;
       v117 = v115[5] >> 10;

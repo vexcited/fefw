@@ -4,12 +4,12 @@
 
 __int64 SdkRoutine_485840();
 __int64 SdkRoutine_485c90();
-__int64 SdkRoutine_4860f0();
+__int64 nn_gs_4860f0_4860f0();
 __int64 SdkRoutine_486550();
 __int64 SdkRoutine_4869b0();
-__int64 SdkRoutine_486e10();
-__int64 SdkRoutine_487270();
-__int64 SdkRoutine_4876d0();
+__int64 nn_gs_486e10_486e10();
+__int64 nn_gs_487270_487270();
+__int64 nn_gs_4876d0_4876d0();
 __int64 SdkRoutine_487b30();
 __int64 nn_gs_47f8a0(__int64 result, char*, __int64, __int64, char);
 void nn_diag_detail_AbortImpl_plt_856170();
@@ -123,7 +123,7 @@ __attribute__((swiftcall)) void nn_gs_484fc0(PSEUDO_X8 x8_, __int64 a1)
   v11 = f_.v48;
   if (f_.v23 <= 3) {
     if (f_.v23 > 1) {
-      v12 = f_.v23 == 2 ? SdkRoutine_4860f0 : SdkRoutine_486550;
+      v12 = f_.v23 == 2 ? nn_gs_4860f0_4860f0 : SdkRoutine_486550;
     }
     else if (f_.v23 != 0) {
       if (f_.v23 != 1) {
@@ -136,15 +136,15 @@ __attribute__((swiftcall)) void nn_gs_484fc0(PSEUDO_X8 x8_, __int64 a1)
     }
   }
   else if (f_.v23 <= 5) {
-    v12 = f_.v23 == 4 ? SdkRoutine_4869b0 : SdkRoutine_486e10;
+    v12 = f_.v23 == 4 ? SdkRoutine_4869b0 : nn_gs_486e10_486e10;
   }
   else {
     switch (f_.v23) {
     case 6LL:
-      v12 = SdkRoutine_487270;
+      v12 = nn_gs_487270_487270;
       break;
     case 7LL:
-      v12 = SdkRoutine_4876d0;
+      v12 = nn_gs_4876d0_4876d0;
       break;
     case 8LL:
       v12 = SdkRoutine_487b30;
@@ -158,7 +158,7 @@ __attribute__((swiftcall)) void nn_gs_484fc0(PSEUDO_X8 x8_, __int64 a1)
   }
   if (f_.v26 <= 3) {
     if (f_.v26 > 1) {
-      v13 = f_.v26 == 2 ? SdkRoutine_4860f0 : SdkRoutine_486550;
+      v13 = f_.v26 == 2 ? nn_gs_4860f0_4860f0 : SdkRoutine_486550;
     }
     else if (f_.v26 != 0) {
       if (f_.v26 != 1) {
@@ -171,15 +171,15 @@ __attribute__((swiftcall)) void nn_gs_484fc0(PSEUDO_X8 x8_, __int64 a1)
     }
   }
   else if (f_.v26 <= 5) {
-    v13 = f_.v26 == 4 ? SdkRoutine_4869b0 : SdkRoutine_486e10;
+    v13 = f_.v26 == 4 ? SdkRoutine_4869b0 : nn_gs_486e10_486e10;
   }
   else {
     switch (f_.v26) {
     case 6LL:
-      v13 = SdkRoutine_487270;
+      v13 = nn_gs_487270_487270;
       break;
     case 7LL:
-      v13 = SdkRoutine_4876d0;
+      v13 = nn_gs_4876d0_4876d0;
       break;
     case 8LL:
       v13 = SdkRoutine_487b30;
@@ -193,7 +193,7 @@ __attribute__((swiftcall)) void nn_gs_484fc0(PSEUDO_X8 x8_, __int64 a1)
   }
   if (f_.v29 <= 3) {
     if (f_.v29 > 1) {
-      v14 = f_.v29 == 2 ? SdkRoutine_4860f0 : SdkRoutine_486550;
+      v14 = f_.v29 == 2 ? nn_gs_4860f0_4860f0 : SdkRoutine_486550;
     }
     else if (f_.v29 != 0) {
       if (f_.v29 != 1) {
@@ -206,15 +206,15 @@ __attribute__((swiftcall)) void nn_gs_484fc0(PSEUDO_X8 x8_, __int64 a1)
     }
   }
   else if (f_.v29 <= 5) {
-    v14 = f_.v29 == 4 ? SdkRoutine_4869b0 : SdkRoutine_486e10;
+    v14 = f_.v29 == 4 ? SdkRoutine_4869b0 : nn_gs_486e10_486e10;
   }
   else {
     switch (f_.v29) {
     case 6LL:
-      v14 = SdkRoutine_487270;
+      v14 = nn_gs_487270_487270;
       break;
     case 7LL:
-      v14 = SdkRoutine_4876d0;
+      v14 = nn_gs_4876d0_4876d0;
       break;
     case 8LL:
       v14 = SdkRoutine_487b30;
@@ -228,7 +228,7 @@ __attribute__((swiftcall)) void nn_gs_484fc0(PSEUDO_X8 x8_, __int64 a1)
   }
   if (f_.v32 <= 3) {
     if (f_.v32 > 1) {
-      v15 = f_.v32 == 2 ? SdkRoutine_4860f0 : SdkRoutine_486550;
+      v15 = f_.v32 == 2 ? nn_gs_4860f0_4860f0 : SdkRoutine_486550;
     }
     else if (f_.v32 != 0) {
       if (f_.v32 != 1) {
@@ -241,15 +241,15 @@ __attribute__((swiftcall)) void nn_gs_484fc0(PSEUDO_X8 x8_, __int64 a1)
     }
   }
   else if (f_.v32 <= 5) {
-    v15 = f_.v32 == 4 ? SdkRoutine_4869b0 : SdkRoutine_486e10;
+    v15 = f_.v32 == 4 ? SdkRoutine_4869b0 : nn_gs_486e10_486e10;
   }
   else {
     switch (f_.v32) {
     case 6LL:
-      v15 = SdkRoutine_487270;
+      v15 = nn_gs_487270_487270;
       break;
     case 7LL:
-      v15 = SdkRoutine_4876d0;
+      v15 = nn_gs_4876d0_4876d0;
       break;
     case 8LL:
       v15 = SdkRoutine_487b30;
@@ -263,7 +263,7 @@ __attribute__((swiftcall)) void nn_gs_484fc0(PSEUDO_X8 x8_, __int64 a1)
   }
   if (f_.v35 <= 3) {
     if (f_.v35 > 1) {
-      v16 = f_.v35 == 2 ? SdkRoutine_4860f0 : SdkRoutine_486550;
+      v16 = f_.v35 == 2 ? nn_gs_4860f0_4860f0 : SdkRoutine_486550;
     }
     else if (f_.v35 != 0) {
       if (f_.v35 != 1) {
@@ -276,15 +276,15 @@ __attribute__((swiftcall)) void nn_gs_484fc0(PSEUDO_X8 x8_, __int64 a1)
     }
   }
   else if (f_.v35 <= 5) {
-    v16 = f_.v35 == 4 ? SdkRoutine_4869b0 : SdkRoutine_486e10;
+    v16 = f_.v35 == 4 ? SdkRoutine_4869b0 : nn_gs_486e10_486e10;
   }
   else {
     switch (f_.v35) {
     case 6LL:
-      v16 = SdkRoutine_487270;
+      v16 = nn_gs_487270_487270;
       break;
     case 7LL:
-      v16 = SdkRoutine_4876d0;
+      v16 = nn_gs_4876d0_4876d0;
       break;
     case 8LL:
       v16 = SdkRoutine_487b30;
@@ -298,7 +298,7 @@ __attribute__((swiftcall)) void nn_gs_484fc0(PSEUDO_X8 x8_, __int64 a1)
   }
   if (f_.v38 <= 3) {
     if (f_.v38 > 1) {
-      v17 = f_.v38 == 2 ? SdkRoutine_4860f0 : SdkRoutine_486550;
+      v17 = f_.v38 == 2 ? nn_gs_4860f0_4860f0 : SdkRoutine_486550;
     }
     else if (f_.v38 != 0) {
       if (f_.v38 != 1) {
@@ -311,15 +311,15 @@ __attribute__((swiftcall)) void nn_gs_484fc0(PSEUDO_X8 x8_, __int64 a1)
     }
   }
   else if (f_.v38 <= 5) {
-    v17 = f_.v38 == 4 ? SdkRoutine_4869b0 : SdkRoutine_486e10;
+    v17 = f_.v38 == 4 ? SdkRoutine_4869b0 : nn_gs_486e10_486e10;
   }
   else {
     switch (f_.v38) {
     case 6LL:
-      v17 = SdkRoutine_487270;
+      v17 = nn_gs_487270_487270;
       break;
     case 7LL:
-      v17 = SdkRoutine_4876d0;
+      v17 = nn_gs_4876d0_4876d0;
       break;
     case 8LL:
       v17 = SdkRoutine_487b30;
@@ -333,7 +333,7 @@ __attribute__((swiftcall)) void nn_gs_484fc0(PSEUDO_X8 x8_, __int64 a1)
   }
   if (f_.v41 <= 3) {
     if (f_.v41 > 1) {
-      v18 = f_.v41 == 2 ? SdkRoutine_4860f0 : SdkRoutine_486550;
+      v18 = f_.v41 == 2 ? nn_gs_4860f0_4860f0 : SdkRoutine_486550;
     }
     else if (f_.v41 != 0) {
       if (f_.v41 != 1) {
@@ -346,15 +346,15 @@ __attribute__((swiftcall)) void nn_gs_484fc0(PSEUDO_X8 x8_, __int64 a1)
     }
   }
   else if (f_.v41 <= 5) {
-    v18 = f_.v41 == 4 ? SdkRoutine_4869b0 : SdkRoutine_486e10;
+    v18 = f_.v41 == 4 ? SdkRoutine_4869b0 : nn_gs_486e10_486e10;
   }
   else {
     switch (f_.v41) {
     case 6LL:
-      v18 = SdkRoutine_487270;
+      v18 = nn_gs_487270_487270;
       break;
     case 7LL:
-      v18 = SdkRoutine_4876d0;
+      v18 = nn_gs_4876d0_4876d0;
       break;
     case 8LL:
       v18 = SdkRoutine_487b30;
@@ -368,7 +368,7 @@ __attribute__((swiftcall)) void nn_gs_484fc0(PSEUDO_X8 x8_, __int64 a1)
   }
   if (f_.v44 <= 3) {
     if (f_.v44 > 1) {
-      v19 = f_.v44 == 2 ? SdkRoutine_4860f0 : SdkRoutine_486550;
+      v19 = f_.v44 == 2 ? nn_gs_4860f0_4860f0 : SdkRoutine_486550;
     }
     else if (f_.v44 != 0) {
       if (f_.v44 != 1) {
@@ -381,15 +381,15 @@ __attribute__((swiftcall)) void nn_gs_484fc0(PSEUDO_X8 x8_, __int64 a1)
     }
   }
   else if (f_.v44 <= 5) {
-    v19 = f_.v44 == 4 ? SdkRoutine_4869b0 : SdkRoutine_486e10;
+    v19 = f_.v44 == 4 ? SdkRoutine_4869b0 : nn_gs_486e10_486e10;
   }
   else {
     switch (f_.v44) {
     case 6LL:
-      v19 = SdkRoutine_487270;
+      v19 = nn_gs_487270_487270;
       break;
     case 7LL:
-      v19 = SdkRoutine_4876d0;
+      v19 = nn_gs_4876d0_4876d0;
       break;
     case 8LL:
       v19 = SdkRoutine_487b30;
@@ -415,7 +415,7 @@ __attribute__((swiftcall)) void nn_gs_484fc0(PSEUDO_X8 x8_, __int64 a1)
       goto LABEL_183;
     }
     if (f_.v47 == 2) {
-      v20 = SdkRoutine_4860f0;
+      v20 = nn_gs_4860f0_4860f0;
     }
     else {
       v20 = SdkRoutine_486550;
@@ -425,10 +425,10 @@ __attribute__((swiftcall)) void nn_gs_484fc0(PSEUDO_X8 x8_, __int64 a1)
     if (f_.v47 > 5) {
       switch (f_.v47) {
       case 6LL:
-        v20 = SdkRoutine_487270;
+        v20 = nn_gs_487270_487270;
         goto LABEL_181;
       case 7LL:
-        v20 = SdkRoutine_4876d0;
+        v20 = nn_gs_4876d0_4876d0;
         goto LABEL_181;
       case 8LL:
         v20 = SdkRoutine_487b30;
@@ -443,7 +443,7 @@ __attribute__((swiftcall)) void nn_gs_484fc0(PSEUDO_X8 x8_, __int64 a1)
       v20 = SdkRoutine_4869b0;
     }
     else {
-      v20 = SdkRoutine_486e10;
+      v20 = nn_gs_486e10_486e10;
     }
   }
 LABEL_181:

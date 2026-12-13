@@ -4,9 +4,11 @@
 
 __int64* nn_movie_detail_4ca840(__int64* result, __int64*, __int64, __int64*);
 __int64 SdkRoutine_4c3860(__int64, __int64, _QWORD**);
-__int64 SdkRoutine_86d6a0(_QWORD, _QWORD);
-__int64 SdkRoutine_86d760(_QWORD, _QWORD);
-__int64 SdkRoutine_86d770(_QWORD, _QWORD);
+__int64 nn_movie_detail_SystemEventManager_ReleaseSystemEvent_plt(_QWORD,
+                                                                  _QWORD);
+__int64 nn_movie_detail_SystemEventManager_AcquireSystemEvent_plt(_QWORD,
+                                                                  _QWORD);
+__int64 nn_movie_detail_EventManager_AcquireEvent_plt(_QWORD, _QWORD);
 __int64 nn_movie_detail_4ca8f0();
 __int64 nn_movie_detail_4cd2c0(__int64 result, _QWORD*);
 __int64 nn_movie_detail_AllocateMemory(__int64, _QWORD**);
@@ -570,7 +572,8 @@ __int64 nn_movie_detail_MediaExtractorImpl_ExtractorWorker(void* this_,
       }
       v55 = *((_QWORD**)this_ + 165);
       for (i = (_QWORD*)v55[1]; i != v55; v55 = *((_QWORD**)this_ + 165)) {
-        SdkRoutine_86d6a0((char*)this_ + 2264, i + 2);
+        nn_movie_detail_SystemEventManager_ReleaseSystemEvent_plt(
+            (char*)this_ + 2264, i + 2);
         i = (_QWORD*)i[1];
       }
       if (v55[2] != 0) {
@@ -613,7 +616,8 @@ __int64 nn_movie_detail_MediaExtractorImpl_ExtractorWorker(void* this_,
         break;
       }
       if (*(_DWORD*)(v29 + 64) == v26) {
-        v27 = SdkRoutine_86d6a0((char*)this_ + 2264, v29 + 16);
+        v27 = nn_movie_detail_SystemEventManager_ReleaseSystemEvent_plt(
+            (char*)this_ + 2264, v29 + 16);
         if (v27 == 0 || (v27 & 0x3FFFFF) == 262400) {
           v31 = *(_QWORD**)(v29 + 8);
           v32 = *((_QWORD*)this_ + 165);
@@ -726,21 +730,22 @@ __int64 nn_movie_detail_MediaExtractorImpl_Initialize_4c9ca0(void* this_,
   *((_BYTE*)this_ + 8) = 0;
   *((_QWORD*)this_ + 216) = a2;
   *((_QWORD*)this_ + 200) = a4;
-  v9 = SdkRoutine_86d760((char*)this_ + 2264, (char*)this_ + 1336);
+  v9 = nn_movie_detail_SystemEventManager_AcquireSystemEvent_plt(
+      (char*)this_ + 2264, (char*)this_ + 1336);
   if (v9 != 0 && (v9 & 0x3FFFFF) != 0x40100) {
     return v9;
   }
-  if (((v9 = SdkRoutine_86d760((char*)this_ + 2264, (char*)this_ + 1384)) ==
-           0 ||
+  if (((v9 = nn_movie_detail_SystemEventManager_AcquireSystemEvent_plt(
+            (char*)this_ + 2264, (char*)this_ + 1384)) == 0 ||
        (v9 & 0x3FFFFF) == 0x40100) &&
-      ((v9 = SdkRoutine_86d760((char*)this_ + 2264, (char*)this_ + 1432)) ==
-           0 ||
+      ((v9 = nn_movie_detail_SystemEventManager_AcquireSystemEvent_plt(
+            (char*)this_ + 2264, (char*)this_ + 1432)) == 0 ||
        (v9 & 0x3FFFFF) == 0x40100) &&
-      ((v9 = SdkRoutine_86d770((char*)this_ + 1736, (char*)this_ + 1480)) ==
-           0 ||
+      ((v9 = nn_movie_detail_EventManager_AcquireEvent_plt(
+            (char*)this_ + 1736, (char*)this_ + 1480)) == 0 ||
        (v9 & 0x3FFFFF) == 0x40100) &&
-      ((v9 = SdkRoutine_86d770((char*)this_ + 1736, (char*)this_ + 1520)) ==
-           0 ||
+      ((v9 = nn_movie_detail_EventManager_AcquireEvent_plt(
+            (char*)this_ + 1736, (char*)this_ + 1520)) == 0 ||
        (v9 & 0x3FFFFF) == 0x40100)) {
     v11 = *((_QWORD***)this_ + 216);
     if (v11 != nullptr) {

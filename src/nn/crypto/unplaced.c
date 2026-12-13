@@ -2,10 +2,12 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_856120(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_8561d0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_856310(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_b20(_QWORD);
+__int64 nn_crypto_detail_AesImpl_Initialize_plt(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 nn_crypto_detail_AesImpl_EncryptBlock_8561d0_plt(_QWORD, _QWORD, _QWORD,
+                                                         _QWORD, _QWORD);
+__int64 nn_crypto_detail_AesImpl_EncryptBlock_856310_plt(_QWORD, _QWORD, _QWORD,
+                                                         _QWORD, _QWORD);
+__int64 nn_crypto_detail_CtrModeImpl_IncrementCounter(_QWORD);
 __int64 nn_crypto_3bc0_alt1(_QWORD, _QWORD, _QWORD) __asm__("nn_crypto_3bc0");
 __int64 nn_crypto_detail_ClearMemoryImpl_plt(_QWORD, _QWORD);
 __int64 nn_crypto_detail_GhashImpl_GetGhash_plt(_QWORD, _QWORD, _QWORD);
@@ -23,11 +25,12 @@ __int64 nn_crypto_3e10(__int64* a1, __int64* a2, __int64 a3);
 __int64 nncryptoAes128GcmEncryptorInitialize(__int64 a1, __int64 a2, __int64 a3,
                                              __int64 a4, __int64 a5)
 {
-  SdkRoutine_856120(a1, a2, a3, 1);
+  nn_crypto_detail_AesImpl_Initialize_plt(a1, a2, a3, 1);
   *(_QWORD*)(a1 + 216) = 0;
   *(_QWORD*)(a1 + 192) = a1;
   *(_QWORD*)(a1 + 224) = 0;
-  SdkRoutine_8561d0(a1, a1 + 216, 16, a1 + 216, 16);
+  nn_crypto_detail_AesImpl_EncryptBlock_8561d0_plt(a1, a1 + 216, 16, a1 + 216,
+                                                   16);
   nn_crypto_detail_GhashImpl_InitializeHashKey_plt(a1 + 200, a1 + 216);
   *(_DWORD*)(a1 + 512) = 1;
   *(_DWORD*)(a1 + 576) = 1;
@@ -64,8 +67,8 @@ __int64 nn_crypto_3bc0(__int64* a1, __int64* a2, __int64 a3)
   a1[45] = v8;
   a1[43] = v7;
   a1[44] = v9;
-  SdkRoutine_8561d0(v7, a1, 16, a1, 16);
-  result = SdkRoutine_b20(a1 + 43);
+  nn_crypto_detail_AesImpl_EncryptBlock_8561d0_plt(v7, a1, 16, a1, 16);
+  result = nn_crypto_detail_CtrModeImpl_IncrementCounter(a1 + 43);
   *((_DWORD*)a1 + 100) = 2;
   return result;
 }
@@ -207,8 +210,8 @@ __int64 nn_crypto_3e10(__int64* a1, __int64* a2, __int64 a3)
   a1[45] = v8;
   a1[43] = v7;
   a1[44] = v9;
-  SdkRoutine_856310(v7, a1, 16, a1, 16);
-  result = SdkRoutine_b20(a1 + 43);
+  nn_crypto_detail_AesImpl_EncryptBlock_856310_plt(v7, a1, 16, a1, 16);
+  result = nn_crypto_detail_CtrModeImpl_IncrementCounter(a1 + 43);
   *((_DWORD*)a1 + 100) = 2;
   return result;
 }

@@ -6,14 +6,14 @@ __attribute__((swiftcall)) void
     nn_fs_detail_FileSystemAccessor_GetMultiCommitTarget_plt(PSEUDO_X8, _QWORD);
 __attribute__((swiftcall)) void
     nn_fs_detail_GetFileSystemProxyServiceObject_plt(PSEUDO_X8, _QWORD);
-__int64 SdkRoutine_85af00(_QWORD, _QWORD);
-__int64 SdkRoutine_85af90(_QWORD, _QWORD);
-__int64 SdkRoutine_85afa0(_QWORD, _QWORD);
-unsigned __int128 SdkRoutine_85afa0_pair(_QWORD,
-                                         _QWORD) __asm__("SdkRoutine_85afa0");
-__int64 SdkRoutine_dbd00(_QWORD);
-__int64 SdkRoutine_f3600(__int64, int);
-__int64 SdkRoutine_f42c0();
+__int64 std_tree_emplace_unique_impl_85af00_plt(_QWORD, _QWORD);
+__int64 std_tree_find_plt(_QWORD, _QWORD);
+__int64 std_tree_emplace_unique_impl_85afa0_plt(_QWORD, _QWORD);
+unsigned __int128 SdkRoutine_85afa0_pair(_QWORD, _QWORD) __asm__(
+    "std_tree_emplace_unique_impl_85afa0_plt");
+__int64 nn_dbd00(_QWORD);
+__int64 SdkHr_f3600(__int64, int);
+__int64 SdkHr_f42c0();
 __int64 __cxa_guard_acquire_plt(_QWORD);
 __int64 __cxa_guard_release_plt(_QWORD);
 __int64 fw_rtld_RegisterCrtDestructor(__int64, __int64, __int64);
@@ -216,7 +216,7 @@ __int64* std___1___tree___emplace_unique_impl_dc000(__int64** a1, int* a2);
 void __attribute__((noreturn)) unplaced_dc4d0();
 void __attribute__((noreturn)) unplaced_dc820();
 __int64 std___1___tree_find(__int64 a1, unsigned __int8* a2);
-__int64 SdkRoutine_85af90_alt1(__int64, __int64);
+__int64 std_tree_find_plt_alt1(__int64, __int64);
 __int64 memmove_plt_alt1(__int64, __int64, unsigned __int64);
 __int64 memset_plt_alt2(__int64, int, unsigned __int64);
 __int64 nn_fs_Path_GetString_plt_alt1(__int64);
@@ -229,7 +229,7 @@ __attribute__((swiftcall)) void nn_fs_dc600_alt1(PSEUDO_X8, __int64,
 __int64 nn_fs_dcb60_alt1(__int64*, const char*, __int64, __int64, __int64);
 __int64 strnlen_plt_alt1(__int64, __int64);
 extern _UNKNOWN* SdkData_e4c300;
-__int64 SdkRoutine_f4430();
+__int64 SdkHr_f4430();
 
 __int64 nn_fs_Commit(void* this_, const char* const* a2)
 {
@@ -2553,7 +2553,7 @@ __int64 nn_fs_da840(__int64 a1)
 
   *(_QWORD*)a1 = SdkData_e86d58 + 16;
   if (*(_BYTE*)(a1 + 156) == 1) {
-    v4 = SdkRoutine_dbd00(a1);
+    v4 = nn_dbd00(a1);
     if (v4 != 0) {
       nn_diag_detail_AbortImpl_plt_858db0(&v4);
       __udf(0);
@@ -2582,7 +2582,7 @@ __int64 nn_fs_da8f0(__int64 a1)
 
   *(_QWORD*)a1 = SdkData_e86d58 + 16;
   if (*(_BYTE*)(a1 + 156) == 1) {
-    v5 = SdkRoutine_dbd00(a1);
+    v5 = nn_dbd00(a1);
     if (v5 != 0) {
       nn_diag_detail_AbortImpl_plt_858db0(&v5);
       __udf(0);
@@ -2670,14 +2670,14 @@ __int64 nn_fs_da9a0(__int64 a1, __int64 a2, __int64 a3)
     f_.v27[0] = f_.v31;
     f_.v27[1] = f_.v32;
     f_.v28 = f_.v33;
-    v9 = SdkRoutine_85af90_alt1(a1 + 40, (__int64)f_.v27);
+    v9 = std_tree_find_plt_alt1(a1 + 40, (__int64)f_.v27);
     if ((f_.v27[0] & 1) == 0) {
       goto LABEL_13;
     }
     goto LABEL_12;
   }
   nn_fs_dcab0(f_.v27, f_.v33, f_.v32);
-  v9 = SdkRoutine_85af90_alt1(a1 + 40, (__int64)f_.v27);
+  v9 = std_tree_find_plt_alt1(a1 + 40, (__int64)f_.v27);
   if ((f_.v27[0] & 1) != 0) {
   LABEL_12:
     (*(void (**)(__int64, __int64, __int64, __int64))(*(_QWORD*)f_.v29 + 24LL))(
@@ -2854,7 +2854,7 @@ __int64 nn_fs_dad00(__int64 a1, __int64 a2)
   memmove_plt(v13, v10, v12);
 LABEL_19:
   v13[v12] = 0;
-  v16 = SdkRoutine_85af90(a1 + 40, v18_.v18);
+  v16 = std_tree_find_plt(a1 + 40, v18_.v18);
   v22[0] = v16;
   if ((v18_.v18[0] & 1) != 0) {
     (*(void (**)(__int64, __int64, unsigned __int64, __int64))(
@@ -2937,14 +2937,14 @@ __int64 nn_fs_daf00(__int64 a1, __int64 a2)
     v16_.v16[0] = v19_.v19;
     v16_.v16[1] = v19_.v20;
     v16_.v17 = v19_.v21;
-    v8 = SdkRoutine_85af90(a1 + 40, v16_.v16);
+    v8 = std_tree_find_plt(a1 + 40, v16_.v16);
     if ((v16_.v16[0] & 1) == 0) {
       goto LABEL_13;
     }
     goto LABEL_12;
   }
   nn_fs_dcab0(v16_.v16, v19_.v21, v19_.v20);
-  v8 = SdkRoutine_85af90(a1 + 40, v16_.v16);
+  v8 = std_tree_find_plt(a1 + 40, v16_.v16);
   if ((v16_.v16[0] & 1) != 0) {
   LABEL_12:
     (*(void (**)(__int64, __int64, unsigned __int64, __int64))(
@@ -3100,7 +3100,7 @@ LABEL_15:
   f_.v20[1] = f_.v25;
   f_.v21 = f_.v26;
 LABEL_23:
-  v18 = SdkRoutine_85af90_alt1(a1 + 40, (__int64)f_.v20);
+  v18 = std_tree_find_plt_alt1(a1 + 40, (__int64)f_.v20);
   f_.v23 = v18;
   if ((f_.v20[0] & 1) != 0) {
     (*(void (**)(__int64, __int64, __int64, __int64))(*(_QWORD*)f_.v22 + 24LL))(
@@ -3286,7 +3286,7 @@ __int64 nn_fs_db610(__int64 a1, _DWORD* a2, __int64 a3)
       }
     LABEL_13:
       nn_fs_dcab0(v19_.v19, v22_.v24, v22_.v23);
-      v14 = SdkRoutine_85af90(a1 + 40, v19_.v19);
+      v14 = std_tree_find_plt(a1 + 40, v19_.v19);
       if ((v19_.v19[0] & 1) == 0) {
         goto LABEL_15;
       }
@@ -3305,7 +3305,7 @@ LABEL_5:
   v19_.v19[0] = v22_.v22;
   v19_.v19[1] = v22_.v23;
   v19_.v20 = v22_.v24;
-  v14 = SdkRoutine_85af90(a1 + 40, v19_.v19);
+  v14 = std_tree_find_plt(a1 + 40, v19_.v19);
   if ((v19_.v19[0] & 1) != 0) {
   LABEL_14:
     (*(void (**)(__int64, __int64, unsigned __int64, __int64))(
@@ -3424,7 +3424,7 @@ __int64 nn_fs_db7e0(__int64 a1, __int64* a2, __int64 a3, int a4)
   memmove_plt(v17, v14, v16);
 LABEL_21:
   v17[v16] = 0;
-  v20 = SdkRoutine_85af90(a1 + 40, v31_.v31);
+  v20 = std_tree_find_plt(a1 + 40, v31_.v31);
   if ((v31_.v31[0] & 1) != 0) {
     (*(void (**)(__int64, __int64, unsigned __int64, __int64))(
         *(_QWORD*)v31_.v33 + 24LL))(v31_.v33, v31_.v32,
@@ -3561,7 +3561,7 @@ __int64 nn_fs_dba80(__int64 a1, __int64* a2, __int64 a3, int a4)
     v29_.v29[0] = v32_.v32;
     v29_.v29[1] = v32_.v33;
     v29_.v30 = v32_.v34;
-    v16 = SdkRoutine_85af90(a1 + 40, v29_.v29);
+    v16 = std_tree_find_plt(a1 + 40, v29_.v29);
     if ((v29_.v29[0] & 1) == 0) {
       goto LABEL_15;
     }
@@ -3569,7 +3569,7 @@ __int64 nn_fs_dba80(__int64 a1, __int64* a2, __int64 a3, int a4)
   }
 LABEL_13:
   nn_fs_dcab0(v29_.v29, v32_.v34, v32_.v33);
-  v16 = SdkRoutine_85af90(a1 + 40, v29_.v29);
+  v16 = std_tree_find_plt(a1 + 40, v29_.v29);
   if ((v29_.v29[0] & 1) != 0) {
   LABEL_14:
     (*(void (**)(__int64, __int64, unsigned __int64, __int64))(
@@ -5767,7 +5767,7 @@ LABEL_49:
   v80_.v82 = v90;
   if ((v87_.v87 & 1) != 0) {
     nn_fs_dcab0_alt1(v80_.v80, v87_.v89, v87_.v88);
-    v34 = SdkRoutine_85af90(a1 + 40, v80_.v80);
+    v34 = std_tree_find_plt(a1 + 40, v80_.v80);
     if ((v80_.v80[0] & 1) == 0) {
       goto LABEL_54;
     }
@@ -5776,7 +5776,7 @@ LABEL_49:
   v80_.v80[0] = v87_.v87;
   v80_.v80[1] = v87_.v88;
   v80_.v81 = v87_.v89;
-  v34 = SdkRoutine_85af90(a1 + 40, v80_.v80);
+  v34 = std_tree_find_plt(a1 + 40, v80_.v80);
   if ((v80_.v80[0] & 1) != 0) {
   LABEL_53:
     (*(void (**)(__int64, unsigned __int8*, unsigned __int64, __int64))(
@@ -5818,7 +5818,7 @@ LABEL_54:
   }
 LABEL_68:
   nn_fs_dcab0_alt1(v76, v38, v39);
-  v42 = SdkRoutine_85af90(a1 + 40, v76);
+  v42 = std_tree_find_plt(a1 + 40, v76);
   v79 = v42;
   if ((v76[0] & 1) == 0) {
     goto LABEL_70;
@@ -5931,7 +5931,7 @@ LABEL_69:
     v76[0] = v87_.v87;
     v76[1] = v87_.v88;
     v77 = v87_.v89;
-    v42 = SdkRoutine_85af90(a1 + 40, v76);
+    v42 = std_tree_find_plt(a1 + 40, v76);
     v79 = v42;
     if ((v76[0] & 1) != 0) {
       goto LABEL_69;
@@ -6016,7 +6016,7 @@ LABEL_125:
       v73_.v73[1] = v87_.v88;
       v73_.v74 = v87_.v89;
     }
-    v79 = SdkRoutine_85af90(v70 + 40, v73_.v73);
+    v79 = std_tree_find_plt(v70 + 40, v73_.v73);
     if ((v73_.v73[0] & 1) != 0) {
       (*(void (**)(__int64, unsigned __int8*, unsigned __int64, __int64))(
           *(_QWORD*)v73_.v75 + 24LL))(v73_.v75, v73_.v74,
@@ -7483,7 +7483,7 @@ __int64 nn_fs_df530(__int64 a1, __int64 a2, __int64 a3, unsigned __int64 a4)
     *(_QWORD*)(v5 + 112) = v5 + 120;
     v14_.v14[0] = 0;
     v14_.v14[1] = 0x10000000000LL;
-    SdkRoutine_85af00(v5 + 112, v14_.v14);
+    std_tree_emplace_unique_impl_85af00_plt(v5 + 112, v14_.v14);
     LODWORD(v14_.v14[0]) = nn_fs_dbe80((__int64*)(v5 + 32), (__int64)"/",
                                        (__int64)&SdkData_bbbd5c);
     if (LODWORD(v14_.v14[0]) != 0) {
@@ -7554,8 +7554,8 @@ nn_fs_detail_DisableSessionForRealtimeOnlyAndChangeSessionCount(void* this_)
                             memory_order_acquire) &
        1) == 0 &&
       (unsigned int)__cxa_guard_acquire_plt(&SdkData_eaf490) != 0) {
-    SdkRoutine_f42c0();
-    fw_rtld_RegisterCrtDestructor((__int64)SdkRoutine_f4430,
+    SdkHr_f42c0();
+    fw_rtld_RegisterCrtDestructor((__int64)SdkHr_f4430,
                                   (__int64)&SdkData_eaf8b0,
                                   (__int64)&SdkData_e4c300);
     __cxa_guard_release_plt(&SdkData_eaf490);
@@ -7569,7 +7569,7 @@ nn_fs_detail_DisableSessionForRealtimeOnlyAndChangeSessionCount(void* this_)
   if (v1 > (int)SdkData_eaf8e8) {
     nn_diag_detail_AbortImpl_plt_856170(v3);
   }
-  v4 = SdkRoutine_f3600((__int64)&SdkData_eaf8b0, v1);
+  v4 = SdkHr_f3600((__int64)&SdkData_eaf8b0, v1);
   result = nn_os_SdkMutexType_Unlock_plt(&SdkData_eaf8f0);
   v6 = v4;
   if (v4 != 0) {
@@ -7593,8 +7593,8 @@ __int64 nn_fs_detail_EnableSessionForRealtimeOnly(void* this_)
                             memory_order_acquire) &
        1) == 0 &&
       (unsigned int)__cxa_guard_acquire_plt(&SdkData_eaf490) != 0) {
-    SdkRoutine_f42c0();
-    fw_rtld_RegisterCrtDestructor((__int64)SdkRoutine_f4430,
+    SdkHr_f42c0();
+    fw_rtld_RegisterCrtDestructor((__int64)SdkHr_f4430,
                                   (__int64)&SdkData_eaf8b0,
                                   (__int64)&SdkData_e4c300);
     __cxa_guard_release_plt(&SdkData_eaf490);
@@ -7608,7 +7608,7 @@ __int64 nn_fs_detail_EnableSessionForRealtimeOnly(void* this_)
   if ((int)SdkData_eaf8e8 <= 4) {
     nn_diag_detail_AbortImpl_plt_856170(v2);
   }
-  v3 = SdkRoutine_f3600((__int64)&SdkData_eaf8b0, 5);
+  v3 = SdkHr_f3600((__int64)&SdkData_eaf8b0, 5);
   result = nn_os_SdkMutexType_Unlock_plt(&SdkData_eaf8f0);
   v5 = v3;
   if (v3 != 0) {

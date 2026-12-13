@@ -2,7 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_856460(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 nn_crypto_detail_EccOperations_EcdsaVerify_plt(_QWORD, _QWORD, _QWORD,
+                                                       _QWORD, _QWORD);
 __int64 nn_crypto_detail_ClearMemoryImpl_plt(_QWORD, _QWORD);
 __int64 nn_crypto_detail_DigitsFromOctetString_plt(_QWORD, _QWORD, _QWORD,
                                                    _QWORD);
@@ -51,7 +52,7 @@ bool nn_ec_400d50(__int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5,
   nn_crypto_detail_DigitsFromOctetString_plt(v21, 8, a2, 32);
   nn_crypto_detail_DigitsFromOctetString_plt(v22, 8, a2 + 32, 32);
   v20[0] = 0;
-  v12 = SdkRoutine_856460(v20, v21, v14, 32, v16);
+  v12 = nn_crypto_detail_EccOperations_EcdsaVerify_plt(v20, v21, v14, 32, v16);
   nn_crypto_detail_Sha256Impl_Destroy_Sha256Impl_plt(v15);
   if (BYTE1(v19) == 1) {
     nn_crypto_detail_ClearMemoryImpl_plt(v18, 32);

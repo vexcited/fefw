@@ -2,8 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_868c50_alt1(__int64, __int64) __asm__("SdkRoutine_868c50");
-__int64 SdkRoutine_868f30(_QWORD, _QWORD);
+__int64 nn_err_detail_MemoryResourceDeleter_op_call_plt_alt1(
+    __int64,
+    __int64) __asm__("nn_err_detail_MemoryResourceDeleter_op_call_plt");
+__int64 nn_err_ContextReader_op_assign_plt(_QWORD, _QWORD);
 __int64 nn_err_ContextReader_SetSerializedContextSeries_plt(_QWORD, _QWORD);
 __int64 nn_err_ContextReader_SetTotalCount_plt(_QWORD, _QWORD);
 __int64 nn_err_detail_SerializedContextSeries_Initialize_plt_868e40(_QWORD,
@@ -115,7 +117,8 @@ nn_err_detail_ContextReaderClientImpl_PullContext_nn_err_context_IReaderForSyste
     v21 = v16;
   LABEL_22:
     v26 = result;
-    SdkRoutine_868c50_alt1((__int64)&v46_.v47, v21);
+    nn_err_detail_MemoryResourceDeleter_op_call_plt_alt1((__int64)&v46_.v47,
+                                                         v21);
     return v26;
   }
   v34_.v42 = 0;
@@ -131,7 +134,7 @@ nn_err_detail_ContextReaderClientImpl_PullContext_nn_err_context_IReaderForSyste
   nn_err_ContextReader_SetTotalCount_plt(&v34_.v34, HIDWORD(v45));
   if (v44 == 0) {
   LABEL_15:
-    SdkRoutine_868f30(a1, &v34_.v34);
+    nn_err_ContextReader_op_assign_plt(a1, &v34_.v34);
     result = 0;
     v21 = v16;
     if ((unsigned __int8)v34_.v38 != 1) {
@@ -152,7 +155,8 @@ nn_err_detail_ContextReaderClientImpl_PullContext_nn_err_context_IReaderForSyste
   v29_.v29 = 0;
   if (v18 != 0) {
     v19 = v17;
-    SdkRoutine_868c50_alt1((__int64)v29_.v30, v18);
+    nn_err_detail_MemoryResourceDeleter_op_call_plt_alt1((__int64)v29_.v30,
+                                                         v18);
     v17 = v19;
   }
   if (v17 == 0) {
@@ -160,7 +164,8 @@ nn_err_detail_ContextReaderClientImpl_PullContext_nn_err_context_IReaderForSyste
     v20 = v31_.v32;
     v31_.v32 = 0;
     if (v20 != 0) {
-      SdkRoutine_868c50_alt1((__int64)v31_.v33, v20);
+      nn_err_detail_MemoryResourceDeleter_op_call_plt_alt1((__int64)v31_.v33,
+                                                           v20);
     }
     v16 = 0;
     goto LABEL_15;
@@ -169,7 +174,8 @@ nn_err_detail_ContextReaderClientImpl_PullContext_nn_err_context_IReaderForSyste
   v28 = v17;
   v31_.v32 = 0;
   if (v27 != 0) {
-    SdkRoutine_868c50_alt1((__int64)v31_.v33, v27);
+    nn_err_detail_MemoryResourceDeleter_op_call_plt_alt1((__int64)v31_.v33,
+                                                         v27);
   }
   v16 = 0;
   result = v28;
@@ -180,7 +186,8 @@ nn_err_detail_ContextReaderClientImpl_PullContext_nn_err_context_IReaderForSyste
     v34_.v42 = 0;
     if (v22 != 0) {
       v23 = result;
-      SdkRoutine_868c50_alt1((__int64)v34_.v43, v22);
+      nn_err_detail_MemoryResourceDeleter_op_call_plt_alt1((__int64)v34_.v43,
+                                                           v22);
       result = v23;
       v21 = v16;
     }
@@ -191,7 +198,8 @@ LABEL_18:
     v34_.v36 = 0;
     if (v24 != 0) {
       v25 = result;
-      SdkRoutine_868c50_alt1((__int64)v34_.v37, v24);
+      nn_err_detail_MemoryResourceDeleter_op_call_plt_alt1((__int64)v34_.v37,
+                                                           v24);
       result = v25;
       v21 = v16;
     }

@@ -145,7 +145,7 @@ __int64 nn_mii_4bd1e0(_QWORD* a1);
 __int64 nn_mii_ConvertCharInfoToCoreData(__int64 a1, __int64 a2);
 __int64 nn_mii_4bf4e0(__int64* a1, __int64* a2);
 extern _UNKNOWN* SdkData_e4c300;
-__int64 SdkRoutine_e03d0();
+__int64 nn_fs_e03d0();
 
 __int64 nn_mii_CompareCharInfo(_DWORD* a1, unsigned int a2, __int64 a3,
                                __int64 a4)
@@ -679,7 +679,7 @@ __int64 nn_mii_4bd1e0(_QWORD* a1)
                             memory_order_acquire) &
        1) == 0 &&
       (unsigned int)__cxa_guard_acquire_plt(&SdkData_f44110) != 0) {
-    fw_rtld_RegisterCrtDestructor((__int64)SdkRoutine_e03d0,
+    fw_rtld_RegisterCrtDestructor((__int64)nn_fs_e03d0,
                                   (__int64)&SdkData_f44108,
                                   (__int64)&SdkData_e4c300);
     __cxa_guard_release_plt(&SdkData_f44110);

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_132de0(void);
+__int64 SdkHr_132de0(void);
 __int64 __cxa_guard_acquire_plt(_QWORD);
 __int64 __cxa_guard_release_plt(_QWORD);
 __int64 fw_rtld_RegisterCrtDestructor(__int64, __int64, __int64);
@@ -11,7 +11,7 @@ extern _UNKNOWN SdkData_eb0b78;
 extern __int64 SdkData_eb0b70;
 __int64 htc_target_environment_variable_132aa0(__int64* a1);
 extern _UNKNOWN* SdkData_e4c300;
-__int64 SdkRoutine_e03d0();
+__int64 nn_fs_e03d0();
 
 __int64 htc_target_environment_variable_132aa0(__int64* a1)
 {
@@ -23,8 +23,8 @@ __int64 htc_target_environment_variable_132aa0(__int64* a1)
                             memory_order_acquire) &
        1) == 0 &&
       (unsigned int)__cxa_guard_acquire_plt(&SdkData_eb0b78) != 0) {
-    SdkRoutine_132de0();
-    fw_rtld_RegisterCrtDestructor((__int64)SdkRoutine_e03d0,
+    SdkHr_132de0();
+    fw_rtld_RegisterCrtDestructor((__int64)nn_fs_e03d0,
                                   (__int64)&SdkData_eb0b70,
                                   (__int64)&SdkData_e4c300);
     __cxa_guard_release_plt(&SdkData_eb0b78);

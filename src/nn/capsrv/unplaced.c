@@ -2,10 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_1d3d98(_QWORD);
-__int64 SdkRoutine_2c507c(_QWORD);
-__int64 SdkRoutine_2c57f8(_DWORD*);
-__int64 SdkRoutine_2c8538(_DWORD*);
+__int64 SdkHr_1d3d98(_QWORD);
+__int64 SdkHr_2c507c(_QWORD);
+__int64 SdkStub_2c57f8(_DWORD*);
+__int64 SdkStub_2c8538(_DWORD*);
 __int64 am_interface_accessors_1c6b88(_QWORD*);
 __int64 nn_applet_GetAppletResourceUserId_plt(void* this_);
 __int64 nn_capsrv_2c4da8_alt1(_QWORD, _QWORD) __asm__("nn_capsrv_2c4da8");
@@ -68,7 +68,7 @@ __int64 nn_capsrv_InitializeForApplication(void* this_)
     v7[1] = "caps:su";
     result =
         nn_capsrv_2c4cf0((__int64)&SdkData_f29940, (__int64)v7,
-                         (__int64)SdkRoutine_2c57f8, (__int64)&SdkData_f29810);
+                         (__int64)SdkStub_2c57f8, (__int64)&SdkData_f29810);
     if ((_DWORD)result != 0) {
       return result;
     }
@@ -179,7 +179,7 @@ __int64 nn_capsrv_2c4da8(_QWORD* a1, __int64* a2)
   v8 = nn_sf_hipc_ConnectToHipcService_plt(&v15, v7);
   nn_sf_hipc_FinalizeHipcServiceResolution_plt();
   if (v8 != 0) {
-    SdkRoutine_1d3d98(v2);
+    SdkHr_1d3d98(v2);
   }
   else {
     v9 = v15;
@@ -240,7 +240,7 @@ __int64 nn_capsrv_2c4f2c(__int64 a1)
   result = nn_sf_impl_detail_ServiceObjectImplBase2_ReleaseImpl_plt(a1 + 24);
   if ((result & 1) != 0) {
     v3 = *(_QWORD*)(a1 + 32);
-    SdkRoutine_2c507c(a1 + 8);
+    SdkHr_2c507c(a1 + 8);
     return (*(__int64 (**)(__int64, __int64, __int64, __int64))(
         *(_QWORD*)v3 + 24LL))(v3, a1, 40, 8);
   }
@@ -280,7 +280,7 @@ __int64 nn_capsrv_InitializeAlbumAccessForApplication(void* this_)
     v7[1] = "caps:u";
     result =
         nn_capsrv_2c69d0((__int64)&SdkData_f29b30, (__int64)v7,
-                         (__int64)SdkRoutine_2c8538, (__int64)&SdkData_f29980);
+                         (__int64)SdkStub_2c8538, (__int64)&SdkData_f29980);
     if ((_DWORD)result != 0) {
       return result;
     }
@@ -411,7 +411,7 @@ __int64 nn_capsrv_2c6a88(_QWORD* a1, __int64* a2)
   v8 = nn_sf_hipc_ConnectToHipcService_plt(&v15, v7);
   nn_sf_hipc_FinalizeHipcServiceResolution_plt();
   if (v8 != 0) {
-    SdkRoutine_1d3d98(v2);
+    SdkHr_1d3d98(v2);
   }
   else {
     v9 = v15;

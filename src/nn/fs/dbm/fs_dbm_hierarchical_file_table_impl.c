@@ -2,14 +2,26 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_85ac20(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_85ac80(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_85ac90(_QWORD, _QWORD);
-__int64 SdkRoutine_85ad00(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_85ad30(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_85ad90(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_d4340(__int64*, __int64, __int64, unsigned int);
-__int64 SdkRoutine_d6240(_QWORD, _QWORD, _QWORD);
+__int64 nn_fs_dbm_HierarchicalFileTableTemplate_GetDirectoryEntry_plt(_QWORD,
+                                                                      _QWORD,
+                                                                      _QWORD,
+                                                                      _QWORD);
+__int64 nn_fs_dbm_HierarchicalFileTableTemplate_FindDirectoryRecursive_plt(
+    _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 nn_fs_dbm_HierarchicalFileTableTemplate_RemoveDirectoryLink_plt(_QWORD,
+                                                                        _QWORD);
+__int64 nn_fs_dbm_HierarchicalFileTableTemplate_CheckSameEntryExists_plt(
+    _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 nn_fs_dbm_HierarchicalFileTableTemplate_CheckSubDirectory_plt(_QWORD,
+                                                                      _QWORD,
+                                                                      _QWORD,
+                                                                      _QWORD);
+__int64
+    nn_fs_dbm_HierarchicalFileTableTemplate_FindParentDirectoryRecursive_plt(
+        _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 nn_fs_dbm_KeyValueListTemplate_GetByIndex(__int64*, __int64, __int64,
+                                                  unsigned int);
+__int64 nn_fs_dbm_KeyValueListTemplate_ModifyKey(_QWORD, _QWORD, _QWORD);
 __int64 nn_fs_dbm_BufferedAllocationTableStorage_EnterHoldingCacheSection_plt(
     _QWORD);
 __int64 nn_fs_dbm_BufferedAllocationTableStorage_LeaveHoldingCacheSection_plt(
@@ -104,15 +116,18 @@ __int64 nn_fs_dbm_HierarchicalFileTableTemplate_RenameDirectory(
   memset(v49, 0, 68);
   nn_fs_dbm_BufferedAllocationTableStorage_EnterHoldingCacheSection_plt(v12);
   nn_fs_dbm_BufferedAllocationTableStorage_EnterHoldingCacheSection_plt(*a1);
-  v13 = SdkRoutine_85ac80(a1, v59, v58, v57, a6);
+  v13 = nn_fs_dbm_HierarchicalFileTableTemplate_FindDirectoryRecursive_plt(
+      a1, v59, v58, v57, a6);
   if (v13 != 0) {
     goto LABEL_2;
   }
-  v13 = SdkRoutine_85ac20(a1, &v56, &v54, v57);
+  v13 = nn_fs_dbm_HierarchicalFileTableTemplate_GetDirectoryEntry_plt(
+      a1, &v56, &v54, v57);
   if (v13 != 0) {
     goto LABEL_2;
   }
-  v15 = SdkRoutine_85ac80(a1, v53, &v50_.v50, v49, a5);
+  v15 = nn_fs_dbm_HierarchicalFileTableTemplate_FindDirectoryRecursive_plt(
+      a1, v53, &v50_.v50, v49, a5);
   if (v15 != 0) {
     if (LODWORD(v57[0]) == LODWORD(v59[0])) {
       v14 = 3088386;
@@ -211,14 +226,16 @@ __int64 nn_fs_dbm_HierarchicalFileTableTemplate_RenameDirectory(
       } while ((_DWORD)v60_.v60 != 0);
     }
     qmemcpy(v47, v59, 68);
-    v35 = SdkRoutine_85ad30(a1, v49, v47, 3088386);
+    v35 = nn_fs_dbm_HierarchicalFileTableTemplate_CheckSubDirectory_plt(
+        a1, v49, v47, 3088386);
     if (v35 != 0) {
       v14 = v35;
       goto LABEL_67;
     }
     v36 = v49[0];
     v37 = nn_fs_dbm_PathTool_GetDirectoryNameLength_plt((char*)v49 + 4);
-    v13 = SdkRoutine_85ad00(a1, a2, v36, (char*)v49 + 4, v37, 1537538);
+    v13 = nn_fs_dbm_HierarchicalFileTableTemplate_CheckSameEntryExists_plt(
+        a1, a2, v36, (char*)v49 + 4, v37, 1537538);
     if (v13 == 0) {
       v38 = v49[0];
       if (LODWORD(v57[0]) != LODWORD(v49[0])) {
@@ -227,7 +244,8 @@ __int64 nn_fs_dbm_HierarchicalFileTableTemplate_RenameDirectory(
           LODWORD(v50_.v50) = v54;
         }
         else {
-          v13 = SdkRoutine_85ac90(a1, v58);
+          v13 = nn_fs_dbm_HierarchicalFileTableTemplate_RemoveDirectoryLink_plt(
+              a1, v58);
           if (v13 != 0) {
             goto LABEL_2;
           }
@@ -309,7 +327,7 @@ __int64 nn_fs_dbm_HierarchicalFileTableTemplate_RenameDirectory(
           goto LABEL_2;
         }
       }
-      v13 = SdkRoutine_d6240(a1, v49, v57);
+      v13 = nn_fs_dbm_KeyValueListTemplate_ModifyKey(a1, v49, v57);
     }
   LABEL_2:
     v14 = v13;
@@ -366,7 +384,9 @@ __int64 nn_fs_dbm_HierarchicalFileTableTemplate_FindDirectoryRecursive(
     goto LABEL_22;
   }
   v41 = 0;
-  v10 = SdkRoutine_85ad90(a1, &v41, a2, a3, v31);
+  v10 =
+      nn_fs_dbm_HierarchicalFileTableTemplate_FindParentDirectoryRecursive_plt(
+          a1, &v41, a2, a3, v31);
   if (v10 != 0) {
     goto LABEL_22;
   }
@@ -453,10 +473,11 @@ __int64 nn_fs_dbm_HierarchicalFileTableTemplate_FindDirectoryRecursive(
     v32_.v33 = 0;
     v32_.v34 = 0;
     v32_.v32 = 0;
-    v10 = SdkRoutine_d4340(a1, (__int64)a4, (__int64)&v32_.v32, v18);
+    v10 = nn_fs_dbm_KeyValueListTemplate_GetByIndex(a1, (__int64)a4,
+                                                    (__int64)&v32_.v32, v18);
     if (v10 == 0) {
       if (*a4 != 0) {
-        v10 = SdkRoutine_d4340(a1, a2, a3, *a4);
+        v10 = nn_fs_dbm_KeyValueListTemplate_GetByIndex(a1, a2, a3, *a4);
         if (v10 != 0) {
           goto LABEL_22;
         }

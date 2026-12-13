@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_857220(_QWORD, _QWORD);
+__int64 operator_delete_sized_plt(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak_plt(_QWORD);
 extern __int64 SdkData_e86ce0;
 extern __int64 SdkData_e86ce8;
@@ -46,11 +46,11 @@ __int64 fs_dbm_allocation_table_storage_c0440(_QWORD* a1)
   a1[2] = SdkData_e86ce0 + 16;
   if (v1 == 0 || atomic_fetch_add((atomic_ullong* volatile)(v1 + 8),
                                   0xFFFFFFFFFFFFFFFFLL) != 0) {
-    return SdkRoutine_857220(a1, 96);
+    return operator_delete_sized_plt(a1, 96);
   }
   (*(void (**)(__int64))(*(_QWORD*)v1 + 16LL))(v1);
   std___1___shared_weak_count___release_weak_plt(v1);
-  return SdkRoutine_857220(a1, 96);
+  return operator_delete_sized_plt(a1, 96);
 }
 
 #pragma GCC visibility pop

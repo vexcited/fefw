@@ -4,7 +4,7 @@
 
 __int64 ScaleFuncCall_plt(_QWORD, _QWORD, _QWORD);
 
-__int64 SdkRoutine_432e00();
+__int64 SdkStub_432e00();
 
 __int64 memset_plt(void* this_, void*, int, unsigned __int64);
 

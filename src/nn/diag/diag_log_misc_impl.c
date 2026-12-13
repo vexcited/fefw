@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 _QWORD* nn_diag_bbbf0(_QWORD* result);
-__int64 SdkRoutine_bd990(_QWORD);
+__int64 SdkHr_bd990(_QWORD);
 __int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
 __int64 memmove_plt(_QWORD, _QWORD, _QWORD);
 __int64 nn_diag_detail_Backtrace_GetReturnAddress_plt(_QWORD);
@@ -244,7 +244,7 @@ bool diag_log_misc_bd660(unsigned __int64 a1, unsigned __int64* a2)
   v6 = a2;
   if ((*a2 > a1 || v7 >= *v6 + v6[1]) &&
       (v5 = 0, v2 = SdkRoutine_1a5380((__int64)v6, &v5, v7), v4 = v2,
-       (SdkRoutine_bd990(&v4) & 1) != 0)) {
+       (SdkHr_bd990(&v4) & 1) != 0)) {
     return false;
   }
   else {

@@ -2,8 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_868c50_alt1(__int64, __int64) __asm__("SdkRoutine_868c50");
-__int64 SdkRoutine_869080(_QWORD, _QWORD);
+__int64 nn_err_detail_MemoryResourceDeleter_op_call_plt_alt1(
+    __int64,
+    __int64) __asm__("nn_err_detail_MemoryResourceDeleter_op_call_plt");
+__int64 nn_err_detail_ContextRegistrarClient_op_assign_plt(_QWORD, _QWORD);
 __int64 err_context_api_409fc0_alt1(_QWORD, _QWORD, _QWORD,
                                     _QWORD) __asm__("err_context_api_409fc0");
 __int64 nn_err_40a180(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -90,11 +92,12 @@ __int64 err_context_api_409fc0(__int64* a1, __int64* a2, _BYTE* a3, __int64 a4)
     memset(v23_.v23, 0, sizeof(v23_.v23));
     nn_err_detail_ContextRegistrarClient_Initialize_plt(v23_.v23, v26, v11,
                                                         v12);
-    SdkRoutine_869080(v20_.v20, v23_.v23);
+    nn_err_detail_ContextRegistrarClient_op_assign_plt(v20_.v20, v23_.v23);
     v14 = v23_.v24;
     v23_.v24 = 0;
     if (v14 != 0) {
-      SdkRoutine_868c50_alt1((__int64)v23_.v25, v14);
+      nn_err_detail_MemoryResourceDeleter_op_call_plt_alt1((__int64)v23_.v25,
+                                                           v14);
     }
     if (v23_.v23[0] != 0) {
       (*(void (**)(_QWORD))(*(_QWORD*)v23_.v23[0] + 8LL))(v23_.v23[0]);
@@ -119,7 +122,8 @@ __int64 err_context_api_409fc0(__int64* a1, __int64* a2, _BYTE* a3, __int64 a4)
   v20_.v21 = 0;
   if (v16 != 0) {
   LABEL_11:
-    SdkRoutine_868c50_alt1((__int64)v20_.v22, v16);
+    nn_err_detail_MemoryResourceDeleter_op_call_plt_alt1((__int64)v20_.v22,
+                                                         v16);
   }
 LABEL_12:
   if (v20_.v20[0] != 0) {

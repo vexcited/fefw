@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void SdkRoutine_47f460(PSEUDO_X8, __int64);
-__attribute__((swiftcall)) void SdkRoutine_484fc0(PSEUDO_X8, __int64);
+__attribute__((swiftcall)) void nn_gs_47f460(PSEUDO_X8, __int64);
+__attribute__((swiftcall)) void nn_gs_484fc0(PSEUDO_X8, __int64);
 __int64 __cxa_guard_acquire_plt(_QWORD);
 __int64 __cxa_guard_release_plt(_QWORD);
 __int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
@@ -56,7 +56,7 @@ __int64 nn_gs_47f180(__int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5)
   *(_QWORD*)(a1 + 72) = a1;
   *(_QWORD*)(a1 + 80) = v11;
   *(_QWORD*)(a1 + 128) = a1 + 80;
-  SdkRoutine_47f460((void*)((__int64)v28), v11);
+  nn_gs_47f460((void*)((__int64)v28), v11);
   v12 = (_QWORD*)(a1 + 536);
   v13 = memcpy_plt(a1 + 536, v28, 312);
   v14 = 13;
@@ -99,7 +99,7 @@ __int64 nn_gs_47f180(__int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5)
   atomic_store(1u, v19);
   *(_QWORD*)(a1 + 952) = v19;
   *(_QWORD*)(a1 + 960) = a1 + 952;
-  SdkRoutine_484fc0((void*)(v28), a1 + 952);
+  nn_gs_484fc0((void*)(v28), a1 + 952);
   v20 = (_QWORD*)(a1 + 1272);
   result = memcpy_plt(a1 + 1272, v28, 216);
   v22 = 9;

@@ -2,8 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_1dea80(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_6ef810(_QWORD, _QWORD);
+__int64 nn_sf_hipc_client_Hipc2ProxyKindBase_ProcessWithObjects(_QWORD, _QWORD,
+                                                                _QWORD, _QWORD,
+                                                                _QWORD);
+__int64 nn_sf_cmif_client_detail_OutObjectCreator_Create(_QWORD, _QWORD);
 __int64 memset_plt(void* this_, void*, int);
 __int64 nn_applet_CloseLibraryApplet_plt(_QWORD);
 __int64 nn_applet_CreateLibraryApplet_plt(_QWORD, _QWORD, _QWORD);
@@ -348,7 +350,7 @@ __int64 nn_hid_6ee900(__int64 a1, __int64* a2, __int64 a3)
   v12 = 0;
   v10 = v3;
   v11 = &v12;
-  SdkRoutine_6ef810(&v10, 0);
+  nn_sf_cmif_client_detail_OutObjectCreator_Create(&v10, 0);
   if (v11 == nullptr) {
     v7 = 5642;
     v8 = v12;
@@ -358,7 +360,8 @@ __int64 nn_hid_6ee900(__int64 a1, __int64* a2, __int64 a3)
     goto LABEL_3;
   }
   v10 = *a2;
-  v7 = SdkRoutine_1dea80(a1 + 8, &v10, a3, 0, &v12);
+  v7 = nn_sf_hipc_client_Hipc2ProxyKindBase_ProcessWithObjects(a1 + 8, &v10, a3,
+                                                               0, &v12);
   v8 = v12;
   if (v12 != 0) {
   LABEL_3:

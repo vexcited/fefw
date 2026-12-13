@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_2c1dd0(__int64*, _QWORD**);
+__int64 SdkHr_2c1dd0(__int64*, _QWORD**);
 __int64 nn_bcat_detail_2c3b10();
 __int64 nn_diag_detail_AbortImpl_plt_856170(_QWORD);
 __int64 nn_diag_detail_AbortImpl_plt_858db0(_QWORD);
@@ -48,7 +48,7 @@ __int64 nn_bcat_ipc_Initialize(void* this_)
     goto LABEL_2;
   }
   v13 = nullptr;
-  v5 = SdkRoutine_2c1dd0(v11_.v11, &v13);
+  v5 = SdkHr_2c1dd0(v11_.v11, &v13);
   if (v5 == 0) {
     goto LABEL_24;
   }
@@ -67,7 +67,7 @@ __int64 nn_bcat_ipc_Initialize(void* this_)
   v1 = SdkData_f28e14;
   if (SdkData_f28e14 == 0) {
     v13 = nullptr;
-    v7 = SdkRoutine_2c1dd0(v11_.v11, &v13);
+    v7 = SdkHr_2c1dd0(v11_.v11, &v13);
     if (v7 != 0) {
       v6 = v7;
       if (v13 != nullptr) {
@@ -86,7 +86,7 @@ __int64 nn_bcat_ipc_Initialize(void* this_)
         goto LABEL_2;
       }
       v13 = nullptr;
-      v8 = SdkRoutine_2c1dd0(v11_.v11, &v13);
+      v8 = SdkHr_2c1dd0(v11_.v11, &v13);
       if (v8 != 0) {
         v6 = v8;
         if (v13 != nullptr) {
@@ -103,7 +103,7 @@ __int64 nn_bcat_ipc_Initialize(void* this_)
         v1 = SdkData_f28e14;
         if (SdkData_f28e14 == 0) {
           v13 = nullptr;
-          v9 = SdkRoutine_2c1dd0(v11_.v11, &v13);
+          v9 = SdkHr_2c1dd0(v11_.v11, &v13);
           if (v9 == 0) {
             goto LABEL_24;
           }

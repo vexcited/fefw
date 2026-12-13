@@ -2,8 +2,11 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_460950(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_460b70(_QWORD, _QWORD);
+__int64 nn_sf_cmif_client_CmifDomainProxyKind_ProcessWithObjects(_QWORD, _QWORD,
+                                                                 _QWORD, _QWORD,
+                                                                 _QWORD,
+                                                                 _QWORD);
+__int64 nn_sf_cmif_client_detail_OutObjectCreator_Create(_QWORD, _QWORD);
 __int64 friends_service_proxy_45b900(__int64 a1, __int64* a2, __int64 a3,
                                      __int64 a4);
 
@@ -21,7 +24,7 @@ __int64 friends_service_proxy_45b900(__int64 a1, __int64* a2, __int64 a3,
   v14 = 0;
   v12 = v4;
   v13 = &v14;
-  SdkRoutine_460b70(&v12, 0);
+  nn_sf_cmif_client_detail_OutObjectCreator_Create(&v12, 0);
   if (v13 == nullptr) {
     v9 = 5642;
     v10 = v14;
@@ -31,7 +34,8 @@ __int64 friends_service_proxy_45b900(__int64 a1, __int64* a2, __int64 a3,
     goto LABEL_3;
   }
   v12 = *a2;
-  v9 = SdkRoutine_460950(a1 + 8, &v12, a3, a4, 31000, &v14);
+  v9 = nn_sf_cmif_client_CmifDomainProxyKind_ProcessWithObjects(
+      a1 + 8, &v12, a3, a4, 31000, &v14);
   v10 = v14;
   if (v14 != 0) {
   LABEL_3:

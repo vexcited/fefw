@@ -5,7 +5,7 @@
 __int64 FSS_free_plt(_QWORD, _QWORD);
 __int64 FsScratchSpace_release_plt(_QWORD, _QWORD, _QWORD);
 __int64 FsScratchSpace_reserve_plt(_QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_41efe0(_QWORD, _QWORD, _QWORD);
+__int64 nn_fontll_itype_41efe0(_QWORD, _QWORD, _QWORD);
 __int64 apply_transMatrix_plt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fnt_Execute_plt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fs_cff_args_41e120_alt1(_QWORD, _QWORD, _QWORD, _QWORD,
@@ -786,7 +786,7 @@ __int64 loadGlyph(__int64 a1, __int64 a2, __int64 a3, unsigned int a4)
     v13 = fs_cff_args_41e120(a1, a2, (unsigned int)(v12 + v11), a4, &v79);
     if (v13 != 0 && v79 >= 1) {
       v15 = v13;
-      v16 = SdkRoutine_41efe0(a1, a2, v13);
+      v16 = nn_fontll_itype_41efe0(a1, a2, v13);
       if (v16 != 0) {
         *(_DWORD*)(a1 + 72) = v16;
         FSS_free_plt(a1, v15);

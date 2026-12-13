@@ -2,17 +2,17 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_4811f0();
-__int64 SdkRoutine_481ce0();
-__int64 SdkRoutine_482120();
+__int64 nn_gs_4811f0();
+__int64 nn_gs_481ce0();
+__int64 nn_gs_482120();
 __int64 SdkRoutine_482560();
 __int64 SdkRoutine_4829a0();
-__int64 SdkRoutine_482de0();
+__int64 nn_gs_482de0();
 __int64 SdkRoutine_483220();
 __int64 SdkRoutine_483650();
-__int64 SdkRoutine_483ed0();
+__int64 nn_gs_483ed0();
 __int64 SdkRoutine_484310();
-__int64 SdkRoutine_484750();
+__int64 nn_gs_484750();
 __int64 SdkRoutine_484b80();
 __int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 memset_plt(__int64, int, unsigned __int64);
@@ -367,7 +367,7 @@ __attribute__((swiftcall)) void nn_gs_47f460(PSEUDO_X8 x8_, __int64 a1)
     f_.v19[i] = *(_QWORD*)&f_.v18[i * 8 + 16];
     if (v11 != 0) {
       if (v11 == 1) {
-        v12 = SdkRoutine_4811f0;
+        v12 = nn_gs_4811f0;
         v13 = v5;
         switch (v10) {
         case 0LL:
@@ -376,7 +376,7 @@ __attribute__((swiftcall)) void nn_gs_47f460(PSEUDO_X8 x8_, __int64 a1)
           v14 = &f_.v19[i];
           __asm__ volatile("" ::"r"(v14));
         }
-          v14[1] = SdkRoutine_481ce0;
+          v14[1] = nn_gs_481ce0;
           v14[2] = v5;
           if (i == 36) {
             memcpy_plt(a2, (__int64)f_.v19, 0x138u),
@@ -392,7 +392,7 @@ __attribute__((swiftcall)) void nn_gs_47f460(PSEUDO_X8 x8_, __int64 a1)
           v14 = &f_.v19[i];
           __asm__ volatile("" ::"r"(v14));
         }
-          v14[1] = SdkRoutine_482120;
+          v14[1] = nn_gs_482120;
           v14[2] = v5;
           if (i == 36) {
             memcpy_plt(a2, (__int64)f_.v19, 0x138u),
@@ -440,7 +440,7 @@ __attribute__((swiftcall)) void nn_gs_47f460(PSEUDO_X8 x8_, __int64 a1)
           v14 = &f_.v19[i];
           __asm__ volatile("" ::"r"(v14));
         }
-          v14[1] = SdkRoutine_482de0;
+          v14[1] = nn_gs_482de0;
           v14[2] = v5;
           if (i == 36) {
             memcpy_plt(a2, (__int64)f_.v19, 0x138u),
@@ -506,7 +506,7 @@ __attribute__((swiftcall)) void nn_gs_47f460(PSEUDO_X8 x8_, __int64 a1)
           v14 = &f_.v19[i];
           __asm__ volatile("" ::"r"(v14));
         }
-          v14[1] = SdkRoutine_483ed0;
+          v14[1] = nn_gs_483ed0;
           v14[2] = v5;
           if (i == 36) {
             memcpy_plt(a2, (__int64)f_.v19, 0x138u),
@@ -538,7 +538,7 @@ __attribute__((swiftcall)) void nn_gs_47f460(PSEUDO_X8 x8_, __int64 a1)
           v14 = &f_.v19[i];
           __asm__ volatile("" ::"r"(v14));
         }
-          v14[1] = SdkRoutine_484750;
+          v14[1] = nn_gs_484750;
           v14[2] = v5;
           if (i == 36) {
             memcpy_plt(a2, (__int64)f_.v19, 0x138u),
@@ -597,16 +597,16 @@ __attribute__((swiftcall)) void nn_gs_47f460(PSEUDO_X8 x8_, __int64 a1)
     }
     v14[3] = *(_QWORD*)&f_.v18[i * 8 + 40];
     if (v16 == 1) {
-      v7 = SdkRoutine_4811f0;
+      v7 = nn_gs_4811f0;
       v8 = v5;
       switch (v15) {
       case 0LL:
         goto LABEL_4;
       case 1LL:
-        v7 = SdkRoutine_481ce0;
+        v7 = nn_gs_481ce0;
         goto LABEL_3;
       case 2LL:
-        v7 = SdkRoutine_482120;
+        v7 = nn_gs_482120;
         goto LABEL_3;
       case 3LL:
         v7 = SdkRoutine_482560;
@@ -615,7 +615,7 @@ __attribute__((swiftcall)) void nn_gs_47f460(PSEUDO_X8 x8_, __int64 a1)
         v7 = SdkRoutine_4829a0;
         goto LABEL_3;
       case 5LL:
-        v7 = SdkRoutine_482de0;
+        v7 = nn_gs_482de0;
         goto LABEL_3;
       case 6LL:
         v7 = SdkRoutine_483220;
@@ -631,13 +631,13 @@ __attribute__((swiftcall)) void nn_gs_47f460(PSEUDO_X8 x8_, __int64 a1)
                        PSEUDO_REGISTER(unsigned long long, "x6", "=r"));
         goto LABEL_3;
       case 9LL:
-        v7 = SdkRoutine_483ed0;
+        v7 = nn_gs_483ed0;
         goto LABEL_3;
       case 10LL:
         v7 = SdkRoutine_484310;
         goto LABEL_3;
       case 11LL:
-        v7 = SdkRoutine_484750;
+        v7 = nn_gs_484750;
       LABEL_3:
         v8 = v5;
         goto LABEL_4;

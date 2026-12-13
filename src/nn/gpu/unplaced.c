@@ -3,8 +3,10 @@
 #pragma GCC visibility push(hidden)
 
 __int64 NvRmMemGetSize_plt(_QWORD);
-__int64 SdkRoutine_4737c0(__int64, _QWORD*, __int64*, __int64);
-__int64 SdkRoutine_4743e0(__int64, _QWORD*, __int64*, __int64);
+__int64 nn_gpu_sdk_util_detail_MappingMap_Insert_4737c0(__int64, _QWORD*,
+                                                        __int64*, __int64);
+__int64 nn_gpu_sdk_util_detail_MappingMap_Insert_4743e0(__int64, _QWORD*,
+                                                        __int64*, __int64);
 __int64 memset_plt(void* this_, void*, int, unsigned __int64);
 __int64 memset_plt_alt1(void* this_, void*, int) __asm__("memset_plt");
 __int64 nn_diag_detail_AbortImpl_plt_856170(_QWORD);
@@ -1986,7 +1988,8 @@ LABEL_13:
         goto LABEL_32;
       }
       v20 = *(__int64*)((char*)((__int64*)0x48LL) + (_QWORD)v30);
-      SdkRoutine_4743e0((__int64)(a1 + 6), nullptr, v30 + 4, (__int64)a1);
+      nn_gpu_sdk_util_detail_MappingMap_Insert_4743e0(
+          (__int64)(a1 + 6), nullptr, v30 + 4, (__int64)a1);
       v21 = v28[0];
       if (v28[0] == *(unsigned __int8*)(a3 + 4)) {
       LABEL_27:
@@ -2015,7 +2018,8 @@ LABEL_13:
       goto LABEL_32;
     }
     v20 = *(__int64*)((char*)((__int64*)0x50LL) + (_QWORD)v30);
-    SdkRoutine_4737c0((__int64)(a1 + 6), nullptr, v30 + 5, (__int64)a1);
+    nn_gpu_sdk_util_detail_MappingMap_Insert_4737c0((__int64)(a1 + 6), nullptr,
+                                                    v30 + 5, (__int64)a1);
     v21 = v28[0];
     if (v28[0] == *(unsigned __int8*)(a3 + 4)) {
       goto LABEL_27;

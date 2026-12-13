@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_4c0000();
+__int64 SdkHr_4c0000();
 __int64 nn_mii_4bf4e0(_QWORD, _QWORD);
 __int64 nn_os_SdkMutexType_Lock_plt(_QWORD);
 __int64 nn_os_SdkMutexType_Unlock_plt(_QWORD);
@@ -33,7 +33,7 @@ nn_mii_detail_ImageServiceProviderClient_GetImageDatabaseServiceSharedPointer(
   nn_os_SdkMutexType_Lock_plt(&SdkData_f44748);
   if (SdkData_f4474c != 0) {
     if (SdkData_f44750 == 0) {
-      SdkData_f44750 = (__int64)SdkRoutine_4c0000;
+      SdkData_f44750 = (__int64)SdkHr_4c0000;
       SdkData_f44758 = (__int64)&SdkData_f44760;
     }
     ++SdkData_f4474c;
@@ -49,7 +49,7 @@ nn_mii_detail_ImageServiceProviderClient_GetImageDatabaseServiceSharedPointer(
   if (v5 == 0) {
     SdkData_f4474c = 1;
     SdkData_f44740 = v8;
-    SdkData_f44750 = (__int64)SdkRoutine_4c0000;
+    SdkData_f44750 = (__int64)SdkHr_4c0000;
     SdkData_f44758 = (__int64)&SdkData_f44760;
     nn_os_SdkMutexType_Unlock_plt(&SdkData_f44748);
     v3 = (void (***)(_QWORD))SdkData_f44740;

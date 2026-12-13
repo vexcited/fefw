@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_6b6370(__int64, __int64, unsigned int, __int64);
-__int64 SdkRoutine_6b7130();
+__int64 SdkHr_6b6370(__int64, __int64, unsigned int, __int64);
+__int64 SdkHr_6b7130();
 __int64 nn_chat_6b73c0(__int64, unsigned int);
 __int64 nn_diag_detail_AbortImpl_plt_856170(_QWORD);
 __int64 nn_diag_detail_AbortImpl_plt_858db0(_QWORD);
@@ -261,7 +261,7 @@ __int64 nn_chat_6b6200(__int64* a1, __int64 a2)
                                 memory_order_relaxed);
     }
     nn_os_SdkMutexType_Unlock_plt(a2 + 520);
-    v10 = SdkRoutine_6b6370(a2 + 136, v9, v8, 1000000000);
+    v10 = SdkHr_6b6370(a2 + 136, v9, v8, 1000000000);
     if (v9 != 0 && atomic_fetch_add_explicit((atomic_ullong* volatile)(v9 + 64),
                                              0xFFFFFFFFFFFFFFFFLL,
                                              memory_order_release) == 1) {
@@ -485,7 +485,7 @@ __int64 nn_chat_6b6b00(__int64 a1, __int64 a2, unsigned int a3)
                                 memory_order_relaxed);
     }
     nn_os_SdkMutexType_Unlock_plt(a1 + 520);
-    v10 = SdkRoutine_6b6370(a1 + 136, v9, a3, 1000000000);
+    v10 = SdkHr_6b6370(a1 + 136, v9, a3, 1000000000);
     if (v9 != 0 && atomic_fetch_add_explicit((atomic_ullong* volatile)(v9 + 64),
                                              0xFFFFFFFFFFFFFFFFLL,
                                              memory_order_release) == 1) {
@@ -588,7 +588,7 @@ __int64 nn_chat_6b6c50(__int64 a1)
       nn_diag_detail_AbortImpl_plt_856170(v14);
     }
     *(_QWORD*)(a1 + 512) = 1;
-    *(_QWORD*)(a1 + 496) = SdkRoutine_6b7130;
+    *(_QWORD*)(a1 + 496) = SdkHr_6b7130;
     *(_QWORD*)(a1 + 504) = a1;
     nn_vi2_5e59a0(a1 + 152);
     *(_QWORD*)(a1 + 304) = v2;

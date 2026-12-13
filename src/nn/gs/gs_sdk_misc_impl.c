@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_4772e0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 nn_gs_4772e0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 gs_sdk_misc_476f10(__int64* a1, unsigned __int64* a2, unsigned int a3);
 
 __int64 gs_sdk_misc_476f10(__int64* a1, unsigned __int64* a2, unsigned int a3)
@@ -124,7 +124,7 @@ __int64 gs_sdk_misc_476f10(__int64* a1, unsigned __int64* a2, unsigned int a3)
   }
   v12 = a1;
   v39 = 0;
-  v5 = SdkRoutine_4772e0(&v39, v38, v31_.v31, a3);
+  v5 = nn_gs_4772e0(&v39, v38, v31_.v31, a3);
   if (v5 != 0) {
     return v5;
   }

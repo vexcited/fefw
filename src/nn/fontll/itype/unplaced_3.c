@@ -14,7 +14,7 @@ __int64 FS_read_plt(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 FS_seek_plt(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 FsLttComponent_init_plt(_QWORD, _QWORD);
 __int64 IDIV_plt(_QWORD, _QWORD);
-__int64 SdkRoutine_44dba0(int, int, unsigned int, __int64);
+__int64 nn_fontll_itype_44dba0(int, int, unsigned int, __int64);
 __int64 Soften_plt(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 cff_GridFit_plt(_QWORD, _QWORD, _QWORD);
 __int64 check_sfnt_plt(_QWORD);
@@ -9951,7 +9951,7 @@ __int64 nn_fontll_itype_44b8a0(__int64 result, _DWORD* a2)
           }
         }
       LABEL_35:
-        result = SdkRoutine_44dba0(i, v30, v4, (__int64)a2);
+        result = nn_fontll_itype_44dba0(i, v30, v4, (__int64)a2);
         if ((_DWORD)result == 0) {
           result = nn_fontll_itype_44e2c0(i, v30, v3, a2);
           if ((_DWORD)result == 0) {

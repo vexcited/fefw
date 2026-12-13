@@ -43,7 +43,7 @@ __int64 movie_thread_manager_4c4c20(__int64 a1, _QWORD* a2, __int64 a3,
                                     unsigned int a7, __int64 a8, __int64 a9,
                                     __int64 a10);
 extern _UNKNOWN* SdkData_e4c300;
-__int64 SdkRoutine_4c49e0();
+__int64 movie_thread_manager_4c49e0_4c49e0();
 
 __int64* nn_movie_detail_ThreadManager_GetInstance(void* this_)
 {
@@ -54,7 +54,7 @@ __int64* nn_movie_detail_ThreadManager_GetInstance(void* this_)
   }
   if ((unsigned int)__cxa_guard_acquire_plt(&SdkData_f4ca40) != 0) {
     movie_thread_manager_4c48e0(SdkData_f4caa8, (__int64)&SdkData_f4ca50);
-    fw_rtld_RegisterCrtDestructor((__int64)SdkRoutine_4c49e0,
+    fw_rtld_RegisterCrtDestructor((__int64)movie_thread_manager_4c49e0_4c49e0,
                                   (__int64)SdkData_f4caa8,
                                   (__int64)&SdkData_e4c300);
     __cxa_guard_release_plt(&SdkData_f4ca40);
@@ -215,9 +215,9 @@ __int64 nn_movie_detail_ThreadManager__StaticCreate(int a1, __int64 a2,
       v20 = a10;
       if (v22 != 0) {
         movie_thread_manager_4c48e0(SdkData_f4caa8, (__int64)&SdkData_f4ca50);
-        fw_rtld_RegisterCrtDestructor((__int64)SdkRoutine_4c49e0,
-                                      (__int64)SdkData_f4caa8,
-                                      (__int64)&SdkData_e4c300);
+        fw_rtld_RegisterCrtDestructor(
+            (__int64)movie_thread_manager_4c49e0_4c49e0,
+            (__int64)SdkData_f4caa8, (__int64)&SdkData_e4c300);
         __cxa_guard_release_plt(&SdkData_f4ca40);
         v19 = a9;
         v20 = a10;

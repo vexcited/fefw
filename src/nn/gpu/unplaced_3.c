@@ -31,18 +31,17 @@ __int64 nn_gpu_46b7f0();
 extern _UNKNOWN* SdkData_e4c300;
 extern _UNKNOWN SdkData_f38d2c;
 extern _UNKNOWN SdkData_f38d34;
-__int64 SdkRoutine_466b90();
+__int64 SdkHr_466b90();
 
 __int64 nn_gpu_46b7f0()
 {
 
-  fw_rtld_RegisterCrtDestructor((__int64)SdkRoutine_466b90,
-                                (__int64)&SdkData_f38d2c,
+  fw_rtld_RegisterCrtDestructor((__int64)SdkHr_466b90, (__int64)&SdkData_f38d2c,
                                 (__int64)&SdkData_e4c300);
   memset_plt_alt1((void*)&nn_gpu_impl_user_g_KEventPool, nullptr, 3112);
   nn_os_SdkConditionVariableType_Initialize_plt(&SdkData_f38eb4);
   memset_plt_alt1((void*)&SdkData_f38eb8, nullptr, 3088);
-  return fw_rtld_RegisterCrtDestructor((__int64)SdkRoutine_466b90,
+  return fw_rtld_RegisterCrtDestructor((__int64)SdkHr_466b90,
                                        (__int64)&SdkData_f38d34,
                                        (__int64)&SdkData_e4c300);
 }

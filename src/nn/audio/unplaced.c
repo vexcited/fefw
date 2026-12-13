@@ -8,16 +8,19 @@ __attribute__((swiftcall)) void
     nn_audio_CreateUserClientSessionByHipc_plt(PSEUDO_X8);
 __attribute__((swiftcall)) void
     nn_audio_sysdev_server_CreateSessionManagerByHipc_plt(PSEUDO_X8);
-__int64 (***SdkRoutine_1e6c20_alt1(_QWORD*))(_QWORD) __asm__(
-    "SdkRoutine_1e6c20");
-__int64 SdkRoutine_1e6c20(_QWORD);
-__int64 SdkRoutine_1ec370(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                          _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_1ecc10(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_1ed830(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                          _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_857220(_QWORD, _QWORD);
-__int64 SdkRoutine_b8c00(__int64, unsigned int*);
+__int64 (***unplaced_1e6c20_1e6c20_alt1(_QWORD*))(_QWORD) __asm__(
+    "unplaced_1e6c20_1e6c20");
+__int64 unplaced_1e6c20_1e6c20(_QWORD);
+__int64 nn_sf_hipc_client_Hipc2ProxyKindBase_ProcessWithObjects_1ec370(
+    _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+    _QWORD);
+__int64 nn_sf_hipc_client_Hipc2ProxyKindBase_ProcessWithObjects_1ecc10(
+    _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 nn_sf_hipc_client_Hipc2ProxyKindBase_ProcessWithObjects_1ed830(
+    _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+    _QWORD);
+__int64 operator_delete_sized_plt(_QWORD, _QWORD);
+__int64 nn_sf_hipc_detail_b8c00(__int64, unsigned int*);
 __int64 __cxa_guard_acquire_plt(_QWORD);
 __int64 __cxa_guard_release_plt(_QWORD);
 __int64 cos_plt(double);
@@ -108,8 +111,8 @@ extern _UNKNOWN SdkData_f2847c;
 extern __int64 (*SdkData_e5f940[])();
 extern char __dso_handle;
 __int64 nn_fs_e03d0(__int64*);
-void SdkRoutine_22f670(void*);
-void SdkRoutine_2346b0(void*);
+void SdkStub_22f670(void*);
+void SdkStub_2346b0(void*);
 extern __int64 SdkData_e873c0;
 extern __int64 SdkData_e873c8;
 extern __int64 SdkData_e873d8;
@@ -226,7 +229,7 @@ __int64 nn_audio_ListAudioIns(__int64 a1, int a2)
     v5 = 0;
     v6[0] = a1;
     v6[1] = (unsigned __int64)(unsigned int)a2 << 8;
-    SdkRoutine_1e6c20(&v5);
+    unplaced_1e6c20_1e6c20(&v5);
     v2 = v5;
     v3 = (*(__int64 (**)(__int64, _QWORD*, unsigned int*))(*(_QWORD*)v5 +
                                                            64LL))(v5, v6, &v7);
@@ -353,7 +356,7 @@ LABEL_8:
   v11 = (unsigned int)v10;
   v12 = nn_applet_GetAppletResourceUserId_plt(v10);
   v33 = 0;
-  SdkRoutine_1e6c20_alt1(&v33);
+  unplaced_1e6c20_1e6c20_alt1(&v33);
   v13 = v33;
   v31_.v31 = v11;
   v31_.v32 = 0;
@@ -655,7 +658,7 @@ __int64 nn_audio_1ee110(__int64 a1, _QWORD* a2, __int64* a3)
     v17_.v18 = 0;
     v17_.v19 = 0;
     v17_.v17 = 0;
-    SdkRoutine_b8c00((__int64)&v17_.v17, v12);
+    nn_sf_hipc_detail_b8c00((__int64)&v17_.v17, v12);
     if (*(_DWORD*)((v17_.v17 + 4LL * BYTE1(v17_.v21) + 15) &
                    0xFFFFFFFFFFFFFFF0LL) == 1329808979) {
       v15 = *(__int64*)((char*)((__int64*)0x4LL) +
@@ -6282,7 +6285,7 @@ __int64 nn_audio_OpenAudioRenderer_22fbf0(__int64* a1, __int64 a2, __int64 a3,
 __int64 nn_audio_2302f0()
 {
   nn_os_InitializeSemaphore_plt(SdkData_e873c0, 2, 2);
-  return fw_rtld_RegisterCrtDestructor(SdkRoutine_22f670, (void*)SdkData_e873c0,
+  return fw_rtld_RegisterCrtDestructor(SdkStub_22f670, (void*)SdkData_e873c0,
                                        &__dso_handle);
 }
 
@@ -6376,7 +6379,7 @@ __int64 nn_audio_234850(__int64 a1)
 {
   nn_audio_server_AudioRendererManagerImpl_Destroy_AudioRendererManagerImpl_plt(
       a1 + 16);
-  return SdkRoutine_857220(a1, 6720);
+  return operator_delete_sized_plt(a1, 6720);
 }
 
 __int64 nn_audio_2348a0(__int64 a1)
@@ -6386,7 +6389,7 @@ __int64 nn_audio_2348a0(__int64 a1)
   v1 = a1 - 16;
   nn_audio_server_AudioRendererManagerImpl_Destroy_AudioRendererManagerImpl_plt(
       a1);
-  return SdkRoutine_857220(v1, 6720);
+  return operator_delete_sized_plt(v1, 6720);
 }
 
 __int64 nn_audio_2348d0()
@@ -6402,7 +6405,7 @@ __int64 nn_audio_2348d0()
   v2 = SdkData_e873e0 + 120;
   *(_QWORD*)v0 = SdkData_e873e0 + 16;
   *(__int64*)((char*)((__int64*)0xCLL) + (_QWORD)v0 + 4) = v2;
-  return fw_rtld_RegisterCrtDestructor(SdkRoutine_2346b0, (void*)v0,
+  return fw_rtld_RegisterCrtDestructor(SdkStub_2346b0, (void*)v0,
                                        &__dso_handle);
 }
 
@@ -6450,8 +6453,9 @@ __int64 nn_audio_234b60(__int64 a1, __int64* a2, __int64 a3, __int64 a4,
     goto LABEL_3;
   }
   v17 = *a2;
-  v14 = ((__int64 (*)(__int64, __int64*, __int64, __int64, __int64, __int64,
-                      __int64, _QWORD, __int64*))SdkRoutine_1ec370)(
+  v14 = ((__int64 (*)(
+      __int64, __int64*, __int64, __int64, __int64, __int64, __int64, _QWORD,
+      __int64*))nn_sf_hipc_client_Hipc2ProxyKindBase_ProcessWithObjects_1ec370)(
       a1 + 8, &v17, a3, a4, a5, a6, a7, 0, &v19);
   v15 = v19;
   if (v19 != 0) {
@@ -6482,7 +6486,8 @@ __int64 nn_audio_234c30(__int64 a1, __int64* a2, __int64 a3)
     goto LABEL_3;
   }
   v9 = *a2;
-  v6 = SdkRoutine_1ecc10(a1 + 8, &v9, a3, 2, &v11);
+  v6 = nn_sf_hipc_client_Hipc2ProxyKindBase_ProcessWithObjects_1ecc10(
+      a1 + 8, &v9, a3, 2, &v11);
   v7 = v11;
   if (v11 != 0) {
   LABEL_3:
@@ -6513,8 +6518,9 @@ __int64 nn_audio_234cd0(__int64 a1, __int64* a2, __int64 a3, __int64 a4,
     goto LABEL_3;
   }
   v17 = *a2;
-  v14 = ((__int64 (*)(__int64, __int64*, __int64, __int64, __int64, __int64,
-                      __int64, __int64, __int64*))SdkRoutine_1ed830)(
+  v14 = ((__int64 (*)(
+      __int64, __int64*, __int64, __int64, __int64, __int64, __int64, __int64,
+      __int64*))nn_sf_hipc_client_Hipc2ProxyKindBase_ProcessWithObjects_1ed830)(
       a1 + 8, &v17, a3, a4, a5, a6, a7, 3, &v19);
   v15 = v19;
   if (v19 != 0) {

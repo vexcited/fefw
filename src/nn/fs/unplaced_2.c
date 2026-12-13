@@ -4,9 +4,10 @@
 
 __attribute__((swiftcall)) void
     nn_fs_detail_GetFileSystemProxyServiceObject_plt(PSEUDO_X8, _QWORD);
-__int64 SdkRoutine_10dae0(_QWORD);
-__int64 SdkRoutine_856490(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                          _QWORD);
+__int64 nn_fs_10dae0(_QWORD);
+__int64 nn_crypto_detail_EccOperations_EcdsaSign_plt(_QWORD, _QWORD, _QWORD,
+                                                     _QWORD, _QWORD, _QWORD,
+                                                     _QWORD);
 __int64 __cxa_guard_acquire_plt(_QWORD);
 __int64 __cxa_guard_release_plt(_QWORD);
 __int64 fw_rtld_RegisterCrtDestructor(__int64, __int64, __int64);
@@ -332,7 +333,7 @@ __int64 nn_fs_OpenCacheStorageList(_QWORD* a1)
   if ((nn_fs_detail_IsEnabledAccessLog_plt_85a3e0(a1) & 1) != 0 &&
       ((v1 = nn_fs_detail_IsEnabledHandleAccessLog_plt_85a9a0(0)) & 1) != 0) {
     v2 = nn_os_GetSystemTick_plt(v1);
-    v3 = SdkRoutine_10dae0(v12);
+    v3 = nn_fs_10dae0(v12);
     v4 = v3;
     v5 = nn_os_GetSystemTick_plt(v3);
     v6 = v4;
@@ -341,7 +342,7 @@ __int64 nn_fs_OpenCacheStorageList(_QWORD* a1)
         ", cachestoragelist_handle: 0x%p", v13);
   }
   else {
-    v4 = SdkRoutine_10dae0(v12);
+    v4 = nn_fs_10dae0(v12);
     v6 = v4;
   }
   if ((nn_fs_detail_IsAbortNeeded_plt(v6) & 1) != 0) {
@@ -597,7 +598,8 @@ bool nn_fs_10d5d0(__int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5,
   memset(v22, 0, sizeof(v22));
   memset(v21, 0, sizeof(v21));
   v20[0] = 0;
-  v14 = SdkRoutine_856490(v20, v21, v16, 32, v18, v23, 8);
+  v14 = nn_crypto_detail_EccOperations_EcdsaSign_plt(v20, v21, v16, 32, v18,
+                                                     v23, 8);
   if (v14 == 0) {
     nn_crypto_detail_OctetStringFromDigits_plt(a2, 32, v21, 8);
     nn_crypto_detail_OctetStringFromDigits_plt(a2 + 32, 32, v22, 8);
