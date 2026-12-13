@@ -17928,7 +17928,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 632a80,552,verified,src/fs/manager.c,Manager_632a80
 632cc0,8,verified,src/fs/manager.c,Manager_ThreadExecutor_Unknown4
 632cd0,188,verified,src/game/unnamed/b004_1.c,GameHr_632cd0
-632da0,1840,disputed,src/fs/resource_files.cpp,_ZN2fw2fs17ReadResourceFilesEPNS0_8ResourceEj
+632da0,1840,verified,src/fs/resource_files.cpp,_ZN2fw2fs17ReadResourceFilesEPNS0_8ResourceEj
 633840,320,verified,src/game/unnamed/e001_1.c,GameHr_633840
 633980,324,verified,src/game/unnamed/e001_1.c,GameHr_633980
 633ae0,1248,verified,src/fs/unplaced_11.c,fs_633ae0
@@ -18038,7 +18038,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 6435d0,32,verified,src/fs/manager.c,fs_Manager_setCacheType_lambda0_Invoke
 6435f0,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<fs::Manager::setCacheType(fs::Manager::CacheType)::$_0, void (unsigned char*)>::target(std::type_info const&)"
 643610,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<fs::Manager::setCacheType(fs::Manager::CacheType)::$_0, void (unsigned char*)>::target_type()"
-643620,2416,disputed,src/fs/manager.c,Manager_643620
+643620,3084,verified,src/fs/manager.c,Manager_643620
 644300,384,verified,src/fs/unplaced_3.c,fs_644300
 644480,628,verified,src/fs/unplaced_3.c,fs_644480
 644700,756,verified,src/fs/unplaced_3.c,fs_644700
@@ -31184,7 +31184,7 @@ a49f70,320,verified,src/game/templates/function.cpp,_ZNSt3__110__function12__val
 a4a0b0,24,verified,src/game/unnamed/b008_2.c,GameHr_a4a0b0
 a4a0e0,688,verified,src/msg/message_file.c,MessageFile_a4a0e0
 a4a400,276,verified,src/game/unnamed/b008_2.c,GameHr_a4a400
-a4a540,320,disputed,src/fs/manager.c,Manager_a4a540
+a4a540,320,verified,src/fs/manager.c,Manager_a4a540
 a4a6a0,1164,verified,src/msg/project_file.c,ProjectFile_a4a6a0
 a4ac60,276,verified,src/task/registration_impl.c,Registration_a4ac60
 a4ada0,232,verified,src/game/unnamed/b008_2.c,GameHr_a4ada0
@@ -36513,7 +36513,7 @@ bcdac0,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vect
 bcdae0,32,verified,src/eft/res/resource.c,Resource_Destructor_bcdae0
 bcdb00,104,verified,src/eft/res/resource.c,Resource_DeletingDestructor
 bcdb80,800,verified,src/eft/res/resource.c,Resource_Unknown2
-bcdf20,440,disputed,src/fs/manager.c,fs_Manager_createFileSync_fs_GfxFile
+bcdf20,780,verified,src/fs/manager.c,fs_Manager_createFileSync_fs_GfxFile
 bce260,132,verified,src/eft/res/model_resource.c,ModelResource_Destructor
 bce2f0,164,verified,src/eft/res/model_resource.c,ModelResource_DeletingDestructor
 bce3a0,444,verified,src/eft/res/model_resource.c,ModelResource_Unknown2
@@ -40218,7 +40218,7 @@ d32b20,592,verified,src/game/zview/camera_state_first_person.c,CameraStateFirstP
 d32de0,8,verified,src/game/game_trivial.cpp,_Z15GameStub_d32de0v
 d32e00,272,verified,src/game/zview/character_look_to.c,CharacterLookTo_Destructor
 d32f20,80,verified,src/memory/new_delete.cpp,deleting destructor at 0xd32f20
-d32f80,1928,verified,src/game/zview/unplaced.c,game_zview_d32f80
+d32f80,1956,verified,src/game/zview/unplaced.c,game_zview_d32f80
 d33890,100,verified,src/game/unnamed/b011_0.c,GameHr_d33890
 d33900,384,verified,src/game/zview/unplaced_9.c,game_zview_d33900
 d33ac0,676,verified,src/game/zview/unplaced_6.c,game_zview_d33ac0
@@ -60216,7 +60216,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 134cdc0,672,verified,src/game/gmap/troop_mgr.c,game_gmap_TroopMgr_EachEncountTroop
 134d080,560,verified,src/game/gmap/troop_mgr.c,TroopMgr_134d080
 134d2b0,20,verified,src/game/game_trivial_wrappers.cpp,_Z16GameStub_134d2b0m
-134d2e0,1200,disputed,src/game/gmap/troop_mgr.c,TroopMgr_134d2e0
+134d2e0,1208,disputed,src/game/gmap/troop_mgr.c,TroopMgr_134d2e0
 134e220,348,verified,src/game/gmap/troop_mgr.c,TroopMgr_134e220
 134e390,596,verified,src/game/gmap/troop_mgr.c,TroopMgr_134e390
 134e600,428,verified,src/game/gmap/troop_mgr.cpp,_ZN4game4gmap8TroopMgr10CountTroopEPKNS0_4SpotERKNSt3__18functionIFbPNS0_5TroopEEEE
@@ -60225,7 +60225,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 134ebe0,628,verified,src/game/gmap/troop_mgr.c,TroopMgr_134ebe0
 134eea0,272,verified,src/game/gmap/troop_mgr.c,game_gmap_TroopMgr_OnUpdateChapter
 134efc0,1300,verified,src/game/gmap/troop_mgr.c,TroopMgr_134efc0
-134fb00,1744,disputed,src/game/gmap/troop_mgr.c,TroopMgr_134fb00
+134fb00,1988,verified,src/game/gmap/troop_mgr.c,TroopMgr_134fb00
 13504e0,176,verified,src/game/unnamed/b018_0.c,GameHr_13504e0
 13505a0,80,verified,src/game/singleton/singletons.cpp,_ZN4game4gmap8TroopMgrD0Ev
 13505f0,184,verified,src/game/gmap/troop_mgr/impl.c,Impl_Destructor_13505f0
@@ -60286,7 +60286,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1354fc0,116,verified,src/game/gmap/troop_mgr.c,game_gmap_TroopMgr_Impl_UpdateCorps_closure_Invoke_1354fc0
 1355040,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::gmap::TroopMgr::Impl::UpdateCorps()::'lambda'(int), void (int)>::target(std::type_info const&)"
 1355060,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::gmap::TroopMgr::Impl::UpdateCorps()::'lambda'(int), void (int)>::target_type()"
-1355080,1928,disputed,src/game/gmap/troop_mgr.c,TroopMgr_1355080
+1355080,1928,verified,src/game/gmap/troop_mgr.c,TroopMgr_1355080
 1355880,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::gmap::TroopMgr::Impl::UpdateVisibleTroops()::'lambda'(game::gmap::Troop*), void (game::gmap::Troop*)>::deleting destructor"
 13558b0,92,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::gmap::TroopMgr::Impl::UpdateVisibleTroops()::'lambda'(game::gmap::Troop*), void (game::gmap::Troop*)>::__clone()"
 1355910,40,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::gmap::TroopMgr::Impl::UpdateVisibleTroops()::'lambda'(game::gmap::Troop*), void (game::gmap::Troop*)>::__clone(__base*)"

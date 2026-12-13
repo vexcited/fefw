@@ -5678,51 +5678,56 @@ __int64 TroopMgr_134d2e0(__int64 a1)
   __int64 (****v172)();
   __int64 (**v173)();
   struct __attribute__((aligned(16))) {
-    _QWORD v174[4];
-    _QWORD* v175;
-  } v174_;
-  struct {
-    __int64 v176;
-    __int64 v177;
-    __int64 v178;
-  } v176_;
-  struct {
-    __int64 v179;
-    __int64 v180;
-    __int64 v181;
-  } v179_;
+    char pad0_[28];
+    int v199;
+    char pad1_[8];
+    __int64 (***v200)();
+  } v199_;
+  __int64 (***v198)();
+  // The function buffer keeps its third capture at +16.
+  struct __attribute__((aligned(16))) {
+    _QWORD v195[2];
+    __int64 (**v196)();
+    char gap24_[8];
+    _QWORD* v197;
+    char gap40_[8];
+  } v195_;
+  unsigned __int8 v194;
   // The four vectors the lambda fills, each one record.
   struct {
-    __int64 v182;
-    __int64 v183;
-    __int64 v184;
-  } v182_;
-  struct {
-    _QWORD* v185;
-    _QWORD* v186;
-    __int64 v187;
-  } v185_;
+    char* v191;
+    char* v192;
+    __int64 v193;
+  } v191_;
   struct {
     __int64 v188;
     __int64 v189;
     __int64 v190;
   } v188_;
   struct {
-    char* v191;
-    char* v192;
-    __int64 v193;
-  } v191_;
-  unsigned __int8 v194;
-  // The function buffer keeps its third capture at +16.
+    _QWORD* v185;
+    _QWORD* v186;
+    __int64 v187;
+  } v185_;
   struct {
-    _QWORD v195[2];
-    __int64 (**v196)();
-    char gap24_[8];
-    _QWORD* v197;
-  } v195_;
-  __int64 (***v198)();
-  int v199;
-  __int64 (***v200)();
+    __int64 v182;
+    __int64 v183;
+    __int64 v184;
+  } v182_;
+  struct {
+    __int64 v179;
+    __int64 v180;
+    __int64 v181;
+  } v179_;
+  struct {
+    __int64 v176;
+    __int64 v177;
+    __int64 v178;
+  } v176_;
+  struct __attribute__((aligned(16))) {
+    _QWORD v174[4];
+    _QWORD* v175;
+  } v174_;
 
   v2 = *(__int64 (*****)())(a1 + 8);
   v1 = *(__int64 (*****)())(a1 + 16);
@@ -6195,17 +6200,17 @@ __int64 TroopMgr_134d2e0(__int64 a1)
               v119 = *(unsigned __int8*)(v113 + 546);
               v120 = *v8;
               v174_.v175 = v174_.v174;
-              v199 = 0;
+              v199_.v199 = 0;
               v198 = v9;
               v174_.v174[0] = GameData_202cd88;
-              v195_.v195[0] = &v199;
+              v195_.v195[0] = &v199_.v199;
               v195_.v196 = GameData_202cd88;
               v121 = (__int64 (***)())fw_memory_HeapManager_Allocate(v120, 80,
                                                                      16, 0);
               v122 = v173;
               v121[4] = GameData_202cd88;
               v123 = v121;
-              v121[2] = (__int64 (**)())&v199;
+              v121[2] = (__int64 (**)())&v199_.v199;
               *v121 = GameData_202d848;
               v121[8] = (__int64 (**)())(v121 + 4);
               if (v173 != nullptr) {
@@ -6222,9 +6227,9 @@ __int64 TroopMgr_134d2e0(__int64 a1)
                 else {
                   do {
                     if (**v130 == v122) {
-                      v200 = *v130;
+                      v199_.v200 = *v130;
                       ((void (*)(__int64 (***)(), __int64 (****)()))(*v123)[6])(
-                          v123, &v200);
+                          v123, &v199_.v200);
                       v122 = v173;
                     }
                     ++v130;
@@ -6249,7 +6254,7 @@ __int64 TroopMgr_134d2e0(__int64 a1)
                 v141 = 5;
                 goto LABEL_224;
               }
-              v142 = v199;
+              v142 = v199_.v199;
               v143 = (__int64)v174_.v175;
               if (v174_.v175 == v174_.v174) {
                 v144 = 32;
@@ -8087,7 +8092,7 @@ void TroopMgr_134fb00()
   __int64 v106;
   __int64 v107;
   __int64 v108;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD* v109;
     _QWORD* v110;
     __int64 v111;
@@ -9725,15 +9730,15 @@ __int64 TroopMgr_1355080(__int64 result, __int64** a2)
   int v82;
   bool v83;
   unsigned __int64 v84;
+  _QWORD* v90;
   // One record in the original frame.
-  struct __attribute__((packed, aligned(16))) {
+  struct __attribute__((packed, aligned(8))) {
     __int64 v85;
     unsigned __int64 v86;
     _QWORD* v87;
     unsigned __int64 v88;
     float v89;
   } v85_;
-  _QWORD* v90;
 
   v6 = result;
   if ((*(_BYTE*)(*(_QWORD*)result + 60LL) & 1) == 0) {

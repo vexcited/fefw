@@ -164,7 +164,9 @@ void Merge(ResourceFiles* files) {
     Release(&split.end->buffer);
   }
 
-  Free(split.first);
+  if (split.first != nullptr) {
+    Free(split.first);
+  }
 }
 
 }

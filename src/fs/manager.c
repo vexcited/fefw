@@ -251,6 +251,17 @@ void __attribute__((noreturn))
 String_60a1d0_alt4(_QWORD) __asm__("String_60a1d0");
 void __attribute__((noreturn)) String_60a230(_QWORD);
 void fs_Manager_setCacheType_lambda0_Invoke(__int64 a1, __int64* a2);
+static inline __attribute__((always_inline)) bool
+fs_compare_744_lt(__int64 a, __int64 b)
+{
+  __int64 a_hi = *(__int64*)(a + 752);
+  __int64 b_hi = *(__int64*)(b + 752);
+  if (a_hi != b_hi) {
+    return a_hi < b_hi;
+  }
+  return *(__int64*)(a + 744) < *(__int64*)(b + 744);
+}
+
 __int64 Manager_643620(__int64 result, __int64* a2, __int64 a3, char a4);
 __int64 Manager_644a20(__int64 result, __int64* a2, __int64 a3, char a4);
 __int64 fs_Manager_createFileAsync_fs_File(__int64 a1, __int64 a2);
@@ -863,7 +874,7 @@ LABEL_2:
   k = v7;
   while (1) {
     v7 = k;
-    v10 = a2 - k;
+    v10 = ((__int64)a2 - (__int64)k) >> 3;
     if (v10 > 2) {
       switch (v10) {
       case 3LL:
@@ -1176,7 +1187,7 @@ LABEL_2:
           if (v116 != v115) {
             break;
           }
-          if (*(_OWORD*)(v114 + 744) < *(_OWORD*)(v103 + 93)) {
+          if (fs_compare_744_lt(v114, (__int64)v103)) {
             goto LABEL_156;
           }
         LABEL_176:
@@ -1211,7 +1222,7 @@ LABEL_2:
               v127 = *(_QWORD*)(v126 + 576);
               if (v127 == result) {
                 result = *(_QWORD*)(v124 + 752);
-                if (*(_OWORD*)(v126 + 744) >= *(_OWORD*)(v124 + 744)) {
+                if (!fs_compare_744_lt(v126, v124)) {
                   goto LABEL_198;
                 }
               }
@@ -1255,7 +1266,7 @@ LABEL_2:
                     v139 = *v117;
                     v140 = *(_QWORD*)(*v117 + 576);
                     if (v140 == v138) {
-                      if (*(_OWORD*)(v139 + 744) >= *(_OWORD*)(v118 + 744)) {
+                      if (!fs_compare_744_lt(v139, v118)) {
                         break;
                       }
                     }
@@ -1339,7 +1350,7 @@ LABEL_2:
         }
       LABEL_24:;
       }
-      if (*(_OWORD*)(v21 + 744) < *(_OWORD*)(v13 + 744)) {
+      if (fs_compare_744_lt(v21, v13)) {
         goto LABEL_24;
       }
     LABEL_27:
@@ -1350,7 +1361,7 @@ LABEL_2:
         while (1) {
           v26 = *(_QWORD*)(*j + 576);
           if (v26 == v14) {
-            if (*(_OWORD*)(*j + 744) < *(_OWORD*)(v13 + 744)) {
+            if (fs_compare_744_lt(*j, v13)) {
               goto LABEL_34;
             }
           }
@@ -1409,7 +1420,7 @@ LABEL_2:
           }
           break;
         }
-        if (*(_OWORD*)(v21 + 744) < *(_OWORD*)(v13 + 744)) {
+        if (fs_compare_744_lt(v21, v13)) {
           goto LABEL_39;
         }
         do {
@@ -1510,7 +1521,7 @@ LABEL_2:
           for (k = v7 + 1;; ++k) {
             v45 = *(_QWORD*)(*k + 576);
             if (v16 == v45) {
-              if (*(_OWORD*)(v13 + 744) < *(_OWORD*)(*k + 744)) {
+              if (fs_compare_744_lt(v13, *k)) {
                 goto LABEL_88;
               }
             }
@@ -1526,7 +1537,7 @@ LABEL_2:
       for (k = v7 + 1; k < a2; ++k) {
         v46 = *(_QWORD*)(*k + 576);
         if (v16 == v46) {
-          if (*(_OWORD*)(v13 + 744) < *(_OWORD*)(*k + 744)) {
+          if (fs_compare_744_lt(v13, *k)) {
             break;
           }
         }
@@ -1539,7 +1550,7 @@ LABEL_2:
       if (k < a2) {
         for (m = a2 - 1;; --m) {
           if (v16 == v42) {
-            if (*(_OWORD*)(v13 + 744) >= *(_OWORD*)(v41 + 744)) {
+            if (!fs_compare_744_lt(v13, v41)) {
               break;
             }
           }
@@ -1570,7 +1581,7 @@ LABEL_2:
           LABEL_99:
             ++k;
           }
-          if (*(_OWORD*)(v13 + 744) >= *(_OWORD*)(v49 + 744)) {
+          if (!fs_compare_744_lt(v13, v49)) {
             goto LABEL_99;
           }
           do {
@@ -5278,11 +5289,8 @@ __int64 fs_Manager_createFileSync_fs_GfxFile(__int64 a1)
   __int64 v21;
   int v22;
   __int64 v24;
-  struct {
-    __int64 v25[2];
-    __int64 v26;
-    unsigned int v27;
-    char gap28_[132];
+  __int64 v35;
+  struct __attribute__((aligned(16))) {
     __int64 (**v29)();
     __int64 (**v30)();
     __int64 v31;
@@ -5294,7 +5302,11 @@ __int64 fs_Manager_createFileSync_fs_GfxFile(__int64 a1)
     __int64* v34;
   } f_;
   char v28[128];
-  __int64 v35;
+  struct {
+    __int64 v25[2];
+    __int64 v26;
+    unsigned int v27;
+  } v25_;
 
   v5 = COERCE_AS(__typeof__(v5),
                  PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
@@ -5321,15 +5333,15 @@ __int64 fs_Manager_createFileSync_fs_GfxFile(__int64 a1)
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v9 = COERCE_AS(__typeof__(v9),
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  f_.v25[0] = (__int64)v28;
+  v25_.v25[0] = (__int64)v28;
   v4 = *snd_g_fileIndex_ptr[0];
-  f_.v25[1] = strlen_alt1(v28),
+  v25_.v25[1] = strlen_alt1(v28),
   v5 = COERCE_AS(__typeof__(v5),
                  PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
   v9 = COERCE_AS(__typeof__(v9),
                  PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  f_.v26 = GameData_2203100;
-  f_.v27 = 1;
+  v25_.v26 = GameData_2203100;
+  v25_.v27 = 1;
   nn_os_LockMutex_alt1(v4 + 4456),
       v5 = COERCE_AS(__typeof__(v5),
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
@@ -5337,7 +5349,7 @@ __int64 fs_Manager_createFileSync_fs_GfxFile(__int64 a1)
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   f_.v31 = v4;
   f_.v32 = (__int64*)&f_.v29;
-  v35 = f_.v26;
+  v35 = v25_.v26;
   f_.v29 = GameData_1fd07d8;
   f_.v30 = (__int64 (**)(void))&v35,
   v5 = COERCE_AS(__typeof__(v5),
@@ -5346,7 +5358,7 @@ __int64 fs_Manager_createFileSync_fs_GfxFile(__int64 a1)
                  PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   v2 = ({
     unsigned __int128 r_ =
-        GameRoutine_635a60_alt2_pair(v4, f_.v25, 1, 0, 0, (__int64)&f_.v29);
+        GameRoutine_635a60_alt2_pair(v4, v25_.v25, 1, 0, 0, (__int64)&f_.v29);
     v5 = COERCE_AS(__typeof__(v5), (unsigned long long)(r_ >> 64));
     v9 = COERCE_AS(__typeof__(v9), (unsigned long long)(r_ >> 64));
     (__int64)(unsigned long long)r_;
@@ -5381,7 +5393,7 @@ LABEL_11:
   if ((v6 & 1) == 0) {
     goto LABEL_40;
   }
-  GameRoutine_632da0_alt1((void*)(&f_.v29), v2, f_.v27),
+  GameRoutine_632da0_alt1((void*)(&f_.v29), v2, v25_.v27),
       v5 = COERCE_AS(__typeof__(v5),
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v9 = COERCE_AS(__typeof__(v9),

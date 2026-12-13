@@ -8590,7 +8590,7 @@ void game_zview_d32f80(__int64 a1, double a2, double a3, long double a4,
         (float)((float)(v41 - *(float*)(*(_QWORD*)(v45 + 16) + 292LL)) *
                 (float)(v41 - *(float*)(*(_QWORD*)(v45 + 16) + 292LL)));
     v46 = sqrtf(*(float*)&a5);
-    if (*(float*)&a5 <= (float)(*(float*)&a4 * *(float*)&a4)) {
+    if (!(*(float*)&a5 > (float)(*(float*)&a4 * *(float*)&a4))) {
       v28 = v44;
       *(float*)&a4 = v46;
     }
@@ -8809,7 +8809,7 @@ LABEL_74:
   v80 = fabsf(*(float*)(*(_QWORD*)(*(_QWORD*)(a1 + 8) + 8LL) + 228LL));
   if (v79 > 0x0.0p+0f) {
     v79 = v79 - v80;
-    if (v79 >= 0x0.0p+0f) {
+    if (!(v79 < 0x0.0p+0f)) {
       goto LABEL_109;
     }
   LABEL_108:
@@ -8840,9 +8840,8 @@ LABEL_109:
     v82 = *(_OWORD*)(v81 + 208);
   }
   if (*((float*)&v82 + 3) != 0x1.0000000000000p+0f ||
-      LANES128_OF(((__n128 (*)(unsigned __int64, float)) *
-                   (_QWORD*)(*(_QWORD*)(v81 + 160) + 16LL))(
-                      v81 + 160, *((float*)&v82 + 3)))
+      LANES128_OF(((__n128 (*)(unsigned __int64)) *
+                   (_QWORD*)(*(_QWORD*)(v81 + 160) + 16LL))(v81 + 160))
               .n128_f32[3] != 0x1.0000000000000p+0f) {
     v79 = *(float*)(a1 + 480);
   LABEL_119:
