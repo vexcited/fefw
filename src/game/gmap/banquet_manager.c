@@ -309,15 +309,15 @@ __attribute__((swiftcall)) void game_gmap_BanquetManager_GetFood(PSEUDO_X8 x8_,
   __int64 v41;
   __int64 v42;
   __int64 v43;
-  struct __attribute__((aligned(16))) {
-    _QWORD v44[4];
-    _QWORD* v45;
-  } v44_;
   struct {
     __int64 v46;
     __int64 v47;
     __int64 v48;
   } v46_;
+  struct __attribute__((aligned(16))) {
+    _QWORD v44[4];
+    _QWORD* v45;
+  } v44_;
 
   v4 = (__int64*)fw_memory_g_heap_manager_ptr;
   v5 = (_DWORD*)fw_memory_HeapManager_Allocate_alt1(
@@ -550,15 +550,15 @@ __attribute__((swiftcall)) void game_gmap_BanquetManager_GetTaste(PSEUDO_X8 x8_,
   __int64 v41;
   __int64 v42;
   __int64 v43;
-  struct __attribute__((aligned(16))) {
-    _QWORD v44[4];
-    _QWORD* v45;
-  } v44_;
   struct {
     __int64 v46;
     __int64 v47;
     __int64 v48;
   } v46_;
+  struct __attribute__((aligned(16))) {
+    _QWORD v44[4];
+    _QWORD* v45;
+  } v44_;
 
   v4 = (__int64*)fw_memory_g_heap_manager_ptr;
   v5 = (_DWORD*)fw_memory_HeapManager_Allocate_alt1(
@@ -1279,13 +1279,13 @@ __int64 BanquetManager_96b520(__int64 a1, __int64 a2, __int64 a3,
   int v54;
   int v55;
   unsigned int v56;
-  struct {
+  int v60;
+  struct __attribute__((aligned(16))) {
     __int64 (**v57)();
     char* v58;
     char gap16_[16];
     unsigned __int64* v59;
   } v57_;
-  int v60;
 
   v60 = 0;
   v57_.v57 = GameData_1fb0690;

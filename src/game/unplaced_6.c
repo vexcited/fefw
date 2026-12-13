@@ -3078,6 +3078,8 @@ __int64 game_11de320(__int64 a1)
   char v10;
   __int64 v11;
   __int64 v12;
+  char v19;
+  __int64 v18;
   struct __attribute__((aligned(16))) {
     __int64 (**v14)();
     __int64* v15;
@@ -3085,8 +3087,6 @@ __int64 game_11de320(__int64 a1)
     char gap24_[8];
     __int64 (***v17)();
   } v14_;
-  __int64 v18;
-  char v19;
 
   if (GameHr_11dde90(a1) && game_map_11ddc40(a1)) {
     goto LABEL_33;
@@ -6726,11 +6726,11 @@ bool game_120d470(unsigned __int16* a1)
   __int64 v15;
   _QWORD* v16;
   __int64 v17;
+  int v20;
   struct __attribute__((aligned(16))) {
     _QWORD v18[4];
     _QWORD* v19;
   } v18_;
-  int v20;
 
   v3 = *a1;
   if (*a1 == 0 || (*((_BYTE*)a1 + 3) & 8) == 0 && *((_BYTE*)a1 + 2) == 0) {

@@ -791,6 +791,7 @@ __int64 game_gmap_1729620(__int64 a1)
   __int64 v31;
   __int64 v32;
   int v33;
+  int v39;
   struct __attribute__((aligned(16))) {
     __int64 (**v35)();
     int* v36;
@@ -798,7 +799,6 @@ __int64 game_gmap_1729620(__int64 a1)
     char gap24_[8];
     __int64 (***v38)();
   } v35_;
-  int v39;
 
   v2 = fw_memory_HeapManager_Allocate_alt1(
       *(_QWORD*)fw_memory_g_heap_manager_ptr, 1072, 16, 0);

@@ -664,7 +664,8 @@ __int64 fs_a52b40(__int64 a1, __int64 a2)
   __int64 v18;
   __int64 (**v19)();
   __int64 v20;
-  struct {
+  __int64* v28;
+  struct __attribute__((aligned(16))) {
     __int64 (**v22)();
     __int64 (**v23)();
     __int64 v24;
@@ -675,7 +676,6 @@ __int64 fs_a52b40(__int64 a1, __int64 a2)
     char gap56_[24];
     __int64* v27;
   } f_;
-  __int64* v28;
 
   v6 = COERCE_AS(__typeof__(v6),
                  PSEUDO_REGISTER(unsigned long long, "x1", "=r"));

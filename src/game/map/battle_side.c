@@ -1647,14 +1647,14 @@ void game_map_BattleSide_UpdateCoop(__int64 a1)
   __int64 v37;
   __int64 v38;
   __int64 v39;
-  struct {
+  __int64 (**v44)();
+  struct __attribute__((aligned(16))) {
     __int64 (**v40)();
     __int64 (***v41)();
     __int64 v42;
     char gap24_[8];
     __int64* v43;
   } v40_;
-  __int64 (**v44)();
 
   v1 = *(_QWORD*)(a1 + 24);
   *(_QWORD*)(a1 + 720) = *(_QWORD*)(a1 + 712);

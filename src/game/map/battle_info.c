@@ -637,18 +637,18 @@ void BattleInfo_795920(__int64 a1, _DWORD* a2, __int64 a3, __int64 a4)
   unsigned __int8* v21;
   unsigned __int8 v22;
   __int64 v23;
-  struct {
-    __int64 v24;
-    unsigned __int64 v25;
-    __int64 v26;
-  } v24_;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v27[2];
     char v28;
     char gap49_[7];
     __int64 v29;
     _QWORD* v30;
   } v27_;
+  struct {
+    __int64 v24;
+    unsigned __int64 v25;
+    __int64 v26;
+  } v24_;
 
   if ((*(_BYTE*)(a1 + 11276) & 0x22) != 0) {
     return;

@@ -861,13 +861,13 @@ void ProcEquipUnitSelectMenu_17ac480(_QWORD* a1)
   __int64 v75;
   __int64 v76;
   __int64 v77;
-  struct {
+  int v82;
+  struct __attribute__((aligned(16))) {
     __int64 (**v79)();
     int* v80;
     char gap48_[16];
     __int64 (**v81)(__int64*, __int64*);
   } v79_;
-  int v82;
 
   if (game_GameModeData_instance_ == 0 ||
       *(_DWORD*)(game_GameModeData_instance_ + 60) != 3 ||

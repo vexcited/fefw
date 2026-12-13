@@ -2454,13 +2454,13 @@ _DWORD* game_facility_187c5b0(__int64* a1, unsigned __int16* a2, int a3,
   int v26;
   _DWORD* v27;
   int v28;
-  struct {
+  int v32;
+  struct __attribute__((aligned(16))) {
     __int64* v29;
     int* v30;
     char gap16_[16];
     __int64** v31;
   } v29_;
-  int v32;
 
   Util_15792c0(a1, a2, 0, 0, 0, "L_Icon", (__int64)"T_Txt", (a5 & 1) == 0);
   v32 = 0;
@@ -2568,12 +2568,12 @@ _QWORD* game_facility_187c870(unsigned __int16* a1, char a2, __int64 a3)
 {
   _QWORD* result;
   __int64 v5;
+  char v9;
+  _QWORD v8[2];
   struct __attribute__((aligned(16))) {
     _QWORD v6[4];
     _QWORD* v7;
   } v6_;
-  _QWORD v8[2];
-  char v9;
 
   v9 = a2;
   v8[0] = &v9;

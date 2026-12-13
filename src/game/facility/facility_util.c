@@ -724,13 +724,13 @@ __int64 FacilityUtil_948d00(__int64 a1)
   int v12;
   __int16* v13;
   unsigned int v14;
-  struct {
+  int v19;
+  struct __attribute__((aligned(16))) {
     __int64 (**v16)();
     int* v17;
     char gap16_[16];
     unsigned __int64* v18;
   } v16_;
-  int v19;
 
   v1 = *(_BYTE*)(a1 + 82);
   v2 = game_821090(5);
@@ -1149,21 +1149,21 @@ __int64 FacilityUtil_9495e0()
   __int64 v22;
   __int64 v23;
   struct __attribute__((aligned(16))) {
-    _QWORD v25[4];
-    _QWORD* v26;
-  } v25_;
-  unsigned int v27;
-  struct __attribute__((aligned(16))) {
-    _QWORD v28[4];
-    _QWORD* v29;
-  } v28_;
-  struct {
     __int64* v30;
     _QWORD* v31;
     _QWORD* v32;
     char gap136_[8];
     unsigned __int64* v33;
   } v30_;
+  struct __attribute__((aligned(16))) {
+    _QWORD v28[4];
+    _QWORD* v29;
+  } v28_;
+  unsigned int v27;
+  struct __attribute__((aligned(16))) {
+    _QWORD v25[4];
+    _QWORD* v26;
+  } v25_;
 
   v10 = COERCE_AS(__typeof__(v10),
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r")),

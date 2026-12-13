@@ -2247,19 +2247,19 @@ __int64 game_hub_CharacterSituation_GetCorpsTroop(__int64 a1, __int64 a2)
   __int64* v17;
   __int64* v18;
   __int64 v19;
+  _QWORD* v28;
   struct {
+    int v26;
+    char v27;
+  } v26_;
+  unsigned int v25;
+  struct __attribute__((aligned(16))) {
     __int64 (**v20)();
     _QWORD* v21;
     int* v22;
     unsigned int* v23;
     unsigned __int64* v24;
   } v20_;
-  unsigned int v25;
-  struct {
-    int v26;
-    char v27;
-  } v26_;
-  _QWORD* v28;
 
   if (a2 == 0) {
     return 0;

@@ -1154,13 +1154,13 @@ _QWORD* game_map_DeployData_TargetEnumerateSubTarget(__int64 a1, __int64* a2,
   unsigned int v25;
   bool v26;
   __int64 v27;
-  struct {
+  int v31;
+  struct __attribute__((aligned(16))) {
     _QWORD v28[2];
     __int64* v29;
     char gap24_[8];
     _QWORD* v30;
   } v28_;
-  int v31;
 
   result = (_QWORD*)DeployData_f25050_alt1(a1);
   if ((_DWORD)result != a3) {

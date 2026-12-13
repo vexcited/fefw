@@ -3155,7 +3155,12 @@ void game_script_ed6550(int a1, __int128* a2, float a3, float a4, float a5,
   __int128 v23;
   __int128 v24;
   __int64 v25;
+  int v39;
   struct {
+    __int64 (**v37)();
+    __int64 v38;
+  } v37_;
+  struct __attribute__((aligned(16))) {
     __int64 (**v26)();
     __int64 (***v27)();
     int* v28;
@@ -3172,11 +3177,6 @@ void game_script_ed6550(int a1, __int128* a2, float a3, float a4, float a5,
     float v35;
     char v36;
   } v26_;
-  struct {
-    __int64 (**v37)();
-    __int64 v38;
-  } v37_;
-  int v39;
 
   v12 = *as_g_script_manager_ptr;
   v13 = *(

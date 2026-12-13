@@ -20189,13 +20189,13 @@ __int64 game_AIThink_EntrustMoveGimmick(__int64 a1, int a2)
   int v17;
   __int64 v18;
   __int64 v19;
+  unsigned int v25;
+  int v24;
+  int v23;
   struct __attribute__((aligned(16))) {
     _QWORD v21[4];
     _QWORD* v22;
   } v21_;
-  int v23;
-  int v24;
-  unsigned int v25;
 
   v3 = *(_QWORD*)(a1 + 8);
   v4 = a1;

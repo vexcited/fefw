@@ -3425,12 +3425,12 @@ void game_gameui_158dbc0(__int64* a1, _WORD* a2, __int64 a3, char a4)
   __int64 v40;
   __int64 v41;
   __int64 v42;
+  _WORD* v46;
+  __int64 v45;
   struct __attribute__((aligned(16))) {
     _QWORD v43[4];
     _QWORD* v44;
   } v43_;
-  __int64 v45;
-  _WORD* v46;
 
   if (a2 == nullptr) {
     return;

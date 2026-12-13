@@ -3004,11 +3004,11 @@ bool game_8a2260(__int64 a1)
   __int64 v52;
   _BOOL8 result;
   bool v54;
+  int v57;
   struct __attribute__((aligned(16))) {
     _QWORD v55[4];
     _QWORD* v56;
   } v55_;
-  int v57;
 
   v1 = *(__int64**)a1;
   v2 = *(__int64**)(a1 + 8);
@@ -11510,11 +11510,11 @@ __int64 game_95e950(__int64 a1, __int64 a2)
   __int64 v14;
   __int64 v15;
   __int64 v16;
+  int v19;
   struct __attribute__((aligned(16))) {
     _QWORD v17[4];
     _QWORD* v18;
   } v17_;
-  int v19;
 
   if (a2 == 0) {
     return 0xFFFFFFFFLL;
@@ -13002,13 +13002,13 @@ __int64 game_972b70(__int64 a1, __int64 a2)
   int v8;
   int v9;
   __int64 v10;
-  struct {
+  int v17;
+  struct __attribute__((aligned(16))) {
     __int64 (**v12)();
     int* v13;
     char gap16_[16];
     unsigned __int64* v14;
   } v12_;
-  int v17;
 
   v4 = 0;
   if (a2 != 0) {

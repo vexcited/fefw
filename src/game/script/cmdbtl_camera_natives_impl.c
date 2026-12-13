@@ -55,7 +55,12 @@ __int64 cmdbtl_camera_StartSelfie(int a1, __int128* a2, float a3, float a4,
   __int128 v24;
   __int64 result;
   __int64 v26;
+  int v40;
   struct {
+    __int64 (**v38)();
+    __int64 v39;
+  } v38_;
+  struct __attribute__((aligned(16))) {
     __int64 (**v27)();
     _QWORD* v28;
     int* v29;
@@ -72,11 +77,6 @@ __int64 cmdbtl_camera_StartSelfie(int a1, __int128* a2, float a3, float a4,
     float v36;
     char v37;
   } v27_;
-  struct {
-    __int64 (**v38)();
-    __int64 v39;
-  } v38_;
-  int v40;
 
   v12 = *as_g_script_manager_ptr;
   v13 = *(

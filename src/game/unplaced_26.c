@@ -11077,19 +11077,7 @@ __int64 game_1366260(const char* a1, char a2)
   __int64 v54;
   char v55;
   __int64* v56;
-  struct {
-    __int64 v58[2];
-    __int64 v59;
-    __int64 v60;
-    __int64 v61;
-    int v62;
-  } v58_;
-  struct {
-    __int64 (**v63)();
-    __int64 v64;
-  } v63_;
-  __int64 v65;
-  struct {
+  struct __attribute__((aligned(16))) {
     __int64 (**v66)();
     __int64 (***v67)();
     __int64 v68;
@@ -11100,6 +11088,18 @@ __int64 game_1366260(const char* a1, char a2)
     char gap38_[24];
     __int64* v72;
   } v66_;
+  __int64 v65;
+  struct {
+    __int64 (**v63)();
+    __int64 v64;
+  } v63_;
+  struct {
+    __int64 v58[2];
+    __int64 v59;
+    __int64 v60;
+    __int64 v61;
+    int v62;
+  } v58_;
 
   v30 = COERCE_AS(__typeof__(v30),
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
