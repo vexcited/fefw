@@ -1,5 +1,8 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "msg/tag_selector.h"
+#include "decomp/pseudo_float.h"
+
 #pragma GCC visibility push(hidden)
 
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
@@ -39,6 +42,14 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void TroopUnitList_Destructor(_QWORD* a1);
 void TroopUnitList_DeletingDestructor(_QWORD* a1);
+
+extern __int64 (*GameData_1fb2880[])();
+extern __int64 GameData_21c9988;
+__int64 TroopUnitList_995fc0_alt1(_QWORD);
+__int64 Unit_6dcb40(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 _ZN4game4UnitD2Ev(_QWORD);
+__int64 game_gmap_9964e0_alt1(_QWORD, _QWORD);
+__int64 TroopUnitList_995da0(_QWORD* a1, __int64 a2, unsigned int a3);
 
 void TroopUnitList_Destructor(_QWORD* a1)
 {
@@ -332,6 +343,123 @@ __int64 game_gmap_TroopUnitList_CreateReinforce(__int64 result, __int64 a2,
     return Troop_133e6e0(v4);
   }
   return result;
+}
+
+__int64 TroopUnitList_995da0(_QWORD* a1, __int64 a2, unsigned int a3)
+{
+  void (***v3)(_QWORD);
+  _QWORD* v4;
+  void (***v5)(_QWORD);
+  void (***v9)(_QWORD);
+  bool v10;
+  __int64 v11;
+  __int64 v12;
+  __int64 v13;
+  __int64 v14;
+  int v15;
+  _QWORD* v16;
+  __int64 v18;
+  __int64 i;
+  __int64 v20;
+  __int64 v21;
+  int v22;
+  _QWORD* v23;
+  _QWORD v24[278];
+
+  v5 = (void (***)(_QWORD))a1[1];
+  v3 = (void (***)(_QWORD))a1[2];
+  v4 = a1 + 1;
+  if (v5 != v3) {
+    v9 = v3 - 278;
+    do {
+      (**v9)(v9);
+      v10 = v9 == v5;
+      v9 -= 278;
+    } while (!v10);
+  }
+  a1[2] = v5;
+  if (a2 != 0) {
+    v11 = *(unsigned __int16*)(a2 + 136);
+    if (*(_WORD*)(a2 + 136) != 0) {
+      v12 = 8;
+      while (1) {
+        v14 = *(_QWORD*)(*(_QWORD*)(a2 + 144) + v12);
+        if (v14 == 0) {
+          goto LABEL_11;
+        }
+        GameHr_6c2b50(v24);
+        v15 = *(unsigned __int8*)(a2 + 32);
+        v24[0] = GameData_1fb2880;
+        if (v15 == 2) {
+          break;
+        }
+        if (v15 == 1) {
+          GameHr_6d7010(v24, v14, a3);
+        LABEL_17:
+          v16 = (_QWORD*)a1[2];
+          if ((unsigned __int64)v16 >= a1[3]) {
+            v13 = game_gmap_9964e0_alt1(v4, v24);
+          }
+          else {
+            GameHr_6c3470(a1[2], v24);
+            *v16 = GameData_1fb2880;
+            v13 = (__int64)(v16 + 278);
+          }
+          a1[2] = v13;
+        }
+        _ZN4game4UnitD2Ev(v24);
+      LABEL_11:
+        --v11;
+        v12 += 16;
+        if (v11 == 0) {
+          v5 = (void (***)(_QWORD))a1[2];
+          goto LABEL_20;
+        }
+      }
+      Unit_6dcb40(v24, v14, GameData_21c9988, 0);
+      goto LABEL_17;
+    }
+  LABEL_20:
+    if (v5 == (void (***)(_QWORD))*v4) {
+      v18 = *(unsigned __int16*)(a2 + 152);
+      if (*(_WORD*)(a2 + 152) != 0) {
+        for (i = 8;; i += 16) {
+          v21 = *(_QWORD*)(*(_QWORD*)(a2 + 160) + i);
+          if (v21 == 0) {
+            goto LABEL_27;
+          }
+          GameHr_6c2b50(v24);
+          v22 = *(unsigned __int8*)(a2 + 32);
+          v24[0] = GameData_1fb2880;
+          if (v22 == 2) {
+            break;
+          }
+          if (v22 == 1) {
+            GameHr_6d7010(v24, v21, a3);
+          LABEL_33:
+            v23 = (_QWORD*)a1[2];
+            if ((unsigned __int64)v23 < a1[3]) {
+              GameHr_6c3470(a1[2], v24);
+              *v23 = GameData_1fb2880;
+              v20 = (__int64)(v23 + 278);
+            }
+            else {
+              v20 = game_gmap_9964e0_alt1(v4, v24);
+            }
+            a1[2] = v20;
+          }
+          _ZN4game4UnitD2Ev(v24);
+        LABEL_27:
+          if (--v18 == 0) {
+            return TroopUnitList_995fc0_alt1(a1) & 1;
+          }
+        }
+        Unit_6dcb40(v24, v21, GameData_21c9988, 0);
+        goto LABEL_33;
+      }
+    }
+  }
+  return TroopUnitList_995fc0_alt1(a1) & 1;
 }
 
 #pragma GCC visibility pop

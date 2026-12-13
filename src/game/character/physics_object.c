@@ -65,6 +65,9 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
 void PhysicsObject_DeletingDestructor(_QWORD* a1);
 extern _UNKNOWN* GameData_1f50948;
 
+extern __int64 GameData_21c9c48;
+__int64 PhysicsObject_10fa840(unsigned __int64* a1);
+
 __int64 PhysicsObject_10f9fe0(__int64 result, _OWORD* a2)
 {
   __int64 v2;
@@ -730,6 +733,78 @@ __n128 game_character_PhysicsObject_PhysicsObject_lambda0_Invoke(__int64 a1,
     }
   }
   return result;
+}
+
+__int64 PhysicsObject_10fa840(unsigned __int64* a1)
+{
+  unsigned __int64 v1;
+  unsigned __int64 v2;
+  unsigned __int64 v4;
+  unsigned __int64 v5;
+  _QWORD* v6;
+  _QWORD* v7;
+  unsigned __int64 v8;
+  __int64 result;
+  __int64 v10;
+
+  v1 = *a1;
+  if (*a1 != 0) {
+    v2 = *(_QWORD*)(GameData_21c9c48 + 96);
+    if (v2 != 0 && *(_QWORD*)(GameData_21c9c48 + 112) != 0) {
+      v4 = v2 - 1;
+      if ((v2 & (v2 - 1)) != 0) {
+        v5 = *a1;
+        if (v1 >= v2) {
+          v5 = v1 % v2;
+        }
+      }
+      else {
+        v5 = v4 & v1;
+      }
+      v6 = *(_QWORD**)(*(_QWORD*)(GameData_21c9c48 + 88) + 8 * v5);
+      if (v6 != nullptr) {
+        v7 = (_QWORD*)*v6;
+        if (v7 != nullptr) {
+          if ((v2 & v4) == 0) {
+            while (1) {
+              v10 = v7[1];
+              if (v10 == v1) {
+                if (v7[2] == v1) {
+                  return v7[3];
+                }
+              }
+              else if ((v10 & v4) != v5) {
+                return 0;
+              }
+              v7 = (_QWORD*)*v7;
+              result = 0;
+              if (v7 == nullptr) {
+                return result;
+              }
+            }
+          }
+          do {
+            v8 = v7[1];
+            if (v8 == v1) {
+              if (v7[2] == v1) {
+                return v7[3];
+              }
+            }
+            else {
+              if (v8 >= v2) {
+                v8 %= v2;
+              }
+              if (v8 != v5) {
+                return 0;
+              }
+            }
+            v7 = (_QWORD*)*v7;
+          } while (v7 != nullptr);
+        }
+      }
+    }
+  }
+  return 0;
 }
 
 #pragma GCC visibility pop

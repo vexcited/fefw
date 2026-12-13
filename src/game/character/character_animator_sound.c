@@ -1,5 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "decomp/pseudo_float.h"
+
 #pragma GCC visibility push(hidden)
 
 __int64 snd_Fade_Destroy_Fade(_QWORD);
@@ -89,6 +91,13 @@ void __attribute__((noreturn))
 GameRoutine_10f7bc0_alt1() __asm__("GameRoutine_10f7bc0");
 __int64 CharacterAnimatorSound_10f7820(__int64* a1, int* a2, __int64* a3,
                                        __int64 a4);
+
+__int64 CharacterAnimatorSound_10f7520_alt1(_QWORD, _QWORD, _QWORD);
+__int64 CharacterAnimatorSound_10f76e0_alt1(__int64, __int64);
+__int64 CharacterAnimatorSound_10f7820_alt2(_QWORD, _QWORD, _QWORD, _QWORD);
+__n128 _ZNSt3__119__shared_weak_count14__release_weakEv_plt(_QWORD);
+__int64 CharacterAnimatorSound_fn_10f73b0(_QWORD* a1, __int64* a2, __int64 a3,
+                                          int a4);
 
 _QWORD* game_character_CharacterAnimatorSound_CharacterAnimatorSound(_QWORD* a1,
                                                                      _QWORD* a2,
@@ -1380,6 +1389,77 @@ game_character_CharacterAnimatorSound_CharacterAnimatorSound_lambda2_Invoke(
       } while (v6 != v7);
     }
   }
+  return result;
+}
+
+__int64 CharacterAnimatorSound_fn_10f73b0(_QWORD* a1, __int64* a2, __int64 a3,
+                                          int a4)
+{
+  int v7;
+  __int64 v8;
+  __int64 v9;
+  int v10;
+  unsigned __int64 v11;
+  unsigned __int64 v12;
+  __int64 v13;
+  __int64 v14;
+  unsigned int v15;
+  __int64 result;
+  __int64 v17;
+  unsigned int v18;
+
+  if (*(_QWORD*)(a3 + 32) == 0) {
+    return 0;
+  }
+  if (0xCCCCCCCCCCCCCCCDLL * ((__int64)(a1[1] - *a1) >> 4) >= 0x40) {
+    v7 = a4;
+    v8 = CharacterAnimatorSound_10f76e0_alt1(*a1, a1[1]);
+    CharacterAnimatorSound_10f7520_alt1(a1, v8, a1[1]);
+    a4 = v7;
+  }
+  v9 = a2[1];
+  if (v9 == 0 || *(_QWORD*)(v9 + 8) == -1) {
+    return 0;
+  }
+  v10 = ++GameData_2235744 * a4;
+  v12 = a1[1];
+  v11 = a1[2];
+  v18 = GameData_2235744 * a4;
+  if (v12 >= v11) {
+    v17 = CharacterAnimatorSound_10f7820_alt2(a1, &v18, a2, a3);
+    result = v18;
+  }
+  else {
+    v13 = *a2;
+    atomic_fetch_add_explicit((atomic_ullong* volatile)(v9 + 16), 1u,
+                              memory_order_relaxed);
+    *(_DWORD*)v12 = v10;
+    *(_QWORD*)(v12 + 8) = v13;
+    *(_QWORD*)(v12 + 16) = v9;
+    atomic_fetch_add_explicit((atomic_ullong* volatile)(v9 + 16), 1u,
+                              memory_order_relaxed);
+    v14 = *(_QWORD*)(a3 + 32);
+    if (v14 != 0) {
+      v15 = v10;
+      if (v14 == a3) {
+        *(_QWORD*)(v12 + 64) = v12 + 32;
+        (*(void (**)(_QWORD, _QWORD))(**(_QWORD**)(a3 + 32) + 24LL))(
+            *(_QWORD*)(a3 + 32), (_QWORD)(v12 + 32));
+      }
+      else {
+        *(_QWORD*)(v12 + 64) =
+            (*(__int64 (**)(__int64))(*(_QWORD*)v14 + 16LL))(v14);
+      }
+    }
+    else {
+      v15 = v10;
+      *(_QWORD*)(v12 + 64) = 0;
+    }
+    _ZNSt3__119__shared_weak_count14__release_weakEv_plt(v9);
+    v17 = v12 + 80;
+    result = v15;
+  }
+  a1[1] = v17;
   return result;
 }
 

@@ -106,6 +106,15 @@ void GmapTalkCommandMenu_e95140(_QWORD* a1);
 _QWORD* GmapTalkCommandMenu_Unknown69(__int64 a1);
 _QWORD* GmapTalkCommandMenu_Unknown72(__int64 a1);
 
+extern _UNKNOWN GameData_1a99856;
+extern __int64 GameData_21ca310;
+extern __int64 GameData_21caab0;
+__int64 GmapTalkCommandMenu_e94b60_alt1();
+__int64 _ZN4game10HashStringEPKc(_QWORD);
+__int64 _ZNK4game17GameVariableTable4FindERKNS_12HashedStringE(_QWORD, _QWORD);
+__int64 strcmp_plt(_QWORD, _QWORD);
+__int64 GmapTalkCommandMenu_e94ce0(__int64 result);
+
 __int64 GmapTalkCommandMenu_e94b60()
 {
   __int64 v0;
@@ -1058,6 +1067,127 @@ game_menu_anonymous_GmapTalkCommandMenu_CreateBind_closure_Invoke(__int64 a1,
     goto LABEL_16;
   }
   return 0;
+}
+
+__int64 GmapTalkCommandMenu_e94ce0(__int64 result)
+{
+  __int64 v1;
+  __int64 v2;
+  int v3;
+  __int64 v4;
+  int v5;
+  __int64 v6;
+  char v7;
+  _QWORD* v8;
+  __int64 v9;
+  __int64 v10;
+  int v11;
+  __int64 v12;
+  __int64 v13;
+  __int64 v14;
+  __int64 v15;
+  _QWORD v16[2];
+
+  if (result == 0) {
+    return result;
+  }
+  if (*(_QWORD*)(result + 272) == 0) {
+    return 0;
+  }
+  if (GameData_21caab0 != 0) {
+    v1 = *(_QWORD*)(GameData_21caab0 + 96);
+    if (v1 != 0 && *(_QWORD*)(*(_QWORD*)(result + 24) + 1672LL) ==
+                       *(_QWORD*)(*(_QWORD*)(v1 + 24) + 1672LL)) {
+      return 0;
+    }
+    if (*(_DWORD*)(GameData_21caab0 + 60) == 2) {
+      return 0;
+    }
+  }
+  if (*(_QWORD*)(result + 40) != 0) {
+    v2 = result;
+    v3 = strcmp_plt(*(_QWORD*)(result + 40), "Max");
+    result = v2;
+    if (v3 == 0) {
+      v16[1] = &GameData_1a99856;
+      v16[0] = _ZN4game10HashStringEPKc(&GameData_1a99856);
+      if (GameData_21caab0 == 0 ||
+          (v4 = _ZNK4game17GameVariableTable4FindERKNS_12HashedStringE(
+               *(_QWORD*)(GameData_21caab0 + 48), v16)) == 0) {
+        result = v2;
+        goto LABEL_16;
+      }
+      v5 = *(_DWORD*)(v4 + 32);
+      result = v2;
+      if (v5 > 0) {
+        return 0;
+      }
+    }
+  }
+LABEL_16:
+  if (GameData_21caab0 != 0 && *(_DWORD*)(GameData_21caab0 + 60) == 1) {
+    v6 = result;
+    v7 = GmapTalkCommandMenu_e94b60_alt1();
+    result = v6;
+    if ((v7 & 1) == 0) {
+      return 0;
+    }
+  }
+  if ((*(_BYTE*)(result + 49) & 0x10) == 0) {
+    return 1;
+  }
+  v8 = *(_QWORD**)(GameData_21ca310 + 56);
+  if (v8 == nullptr) {
+    return 0;
+  }
+  v9 = 250;
+  while (1) {
+    v10 = v8[55];
+    if (v10 != 0) {
+      v11 = *(unsigned __int8*)(v10 + 16);
+      if (v11 != 9 && v8[49] == result) {
+        break;
+      }
+    }
+    v12 = v8[333];
+    if (v12 != 0) {
+      v11 = *(unsigned __int8*)(v12 + 16);
+      if (v11 != 9 && v8[327] == result) {
+        break;
+      }
+    }
+    v13 = v8[611];
+    if (v13 != 0) {
+      v11 = *(unsigned __int8*)(v13 + 16);
+      if (v11 != 9 && v8[605] == result) {
+        break;
+      }
+    }
+    v14 = v8[889];
+    if (v14 != 0) {
+      v11 = *(unsigned __int8*)(v14 + 16);
+      if (v11 != 9 && v8[883] == result) {
+        break;
+      }
+    }
+    v15 = v8[1167];
+    if (v15 != 0) {
+      v11 = *(unsigned __int8*)(v15 + 16);
+      if (v11 != 9 && v8[1161] == result) {
+        break;
+      }
+    }
+    v8 += 1390;
+    v9 -= 5;
+    if (v9 == 0) {
+      return 0;
+    }
+  }
+  result = 1;
+  if (((1 << v11) & 0xF1) == 0) {
+    return 0;
+  }
+  return result;
 }
 
 #pragma GCC visibility pop

@@ -170,6 +170,11 @@ __int64 game_map_DeployData_BuildDeploy_Trick_lambda0_Invoke(__int64 result,
                                                              _DWORD* a2,
                                                              _DWORD* a3);
 
+__int64 DeployData_f25050_alt2(__int64);
+bool GameHr_f23ea0_alt1(__int64);
+__int64 DeployData_f25920(__int64 a1, int a2, int a3, unsigned int a4,
+                          __int16 a5);
+
 __int64 game_map_DeployData_TargetEnumerate(__int64 a1, __int64* a2, int a3)
 {
   __int64 result;
@@ -4621,6 +4626,61 @@ game_map_DeployData_CommitMindSummonTargetData_lambda0_Invoke(__int64 result,
   }
   v3[58] = v7;
   return result;
+}
+
+__int64 DeployData_f25920(__int64 a1, int a2, int a3, unsigned int a4,
+                          __int16 a5)
+{
+  int v10;
+  __int64 v11;
+  unsigned int v12;
+  __int64 v13;
+  __int64 v14;
+  int v15;
+  __int64 v17;
+  int v18;
+
+  v10 = DeployData_f25050_alt2(a1);
+  if (v10 != 4) {
+    if (a4 == v10) {
+      v13 = (__int64)(a2 + 32 * a3) >> 5;
+      if ((a5 & 0x100) != 0) {
+        v17 = a1 + 13256LL * a4 + 4 * v13;
+        if ((_BYTE)a5 != 0) {
+          v18 = *(_DWORD*)(v17 + 13136);
+        }
+        else {
+          v18 = *(_DWORD*)(v17 + 13008);
+        }
+        v15 = (v18 & (1 << a2)) != 0;
+        goto LABEL_12;
+      }
+      v14 = a1 + 13256LL * a4 + 4 * v13;
+      v12 = *(_DWORD*)(v14 + 13136) | *(_DWORD*)(v14 + 13008);
+      goto LABEL_11;
+    }
+    goto LABEL_9;
+  }
+  v11 = a1 + 13256LL * (int)a4;
+  if (a4 == 2 || a4 == 1) {
+    v12 = *(_DWORD*)(*(_QWORD*)(v11 + 16) + 4LL * ((a2 + 32 * a3) >> 5) + 2248);
+    goto LABEL_11;
+  }
+  if (a4 != 0) {
+  LABEL_9:
+    v15 = 0;
+    goto LABEL_12;
+  }
+  v12 = *(_DWORD*)(*(_QWORD*)(v11 + 16) + 4LL * ((a2 + 32 * a3) >> 5) + 2120);
+LABEL_11:
+  v15 = (v12 >> a2) & 1;
+LABEL_12:
+  if (!GameHr_f23ea0_alt1(a1)) {
+    v15 |= *(_DWORD*)(a1 + 13256LL * (int)a4 + 4LL * ((a2 + 32 * a3) >> 5) +
+                      12880) >>
+           a2;
+  }
+  return v15 & 1;
 }
 
 #pragma GCC visibility pop

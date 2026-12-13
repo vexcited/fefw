@@ -6569,17 +6569,6 @@ __int64 GameHr_823d90(__int64 a1)
   return result;
 }
 
-__int64 GameHr_825770()
-{
-  __int64 result;
-
-  result = GameData_21cd128;
-  if (GameData_21cd128 != 0) {
-    return MapInfo_825790((_QWORD*)GameData_21cd128);
-  }
-  return result;
-}
-
 __int64 GameHr_82ce80(__int64 a1, __int16* a2)
 {
   __int64 v2;

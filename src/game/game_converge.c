@@ -272,6 +272,11 @@ char* GameConverge_8ef5a0(char** a1);
 __int64 GameRoutine_8ee960_alt2(__int64 result, unsigned int*);
 _QWORD* game_GameConverge_Impl_CommonInfo_Merge(__int64 a1, char a2, int a3);
 
+_QWORD* GameConverge_8f24c0_alt1(_QWORD*, __int64*);
+extern __int64 GameData_212bf68;
+__int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
+_QWORD* GameConverge_8f27e0(_QWORD* result, _QWORD* a2);
+
 __int64 GameConverge_Destructor(_QWORD* a1)
 {
   __int64 result;
@@ -5532,6 +5537,39 @@ game_GameConverge_Impl_GetMaxClearDifficulty_closure_Invoke(__int64 result,
     LOBYTE(v3) = v5;
   }
   *v2 = v3;
+  return result;
+}
+
+_QWORD* GameConverge_8f27e0(_QWORD* result, _QWORD* a2)
+{
+  __int64* v2;
+  __int64* v3;
+  __int64 v4;
+  _QWORD* v6;
+
+  a2[2] = 0;
+  a2[3] = 0;
+  *a2 = GameData_1fabf20;
+  a2[1] = 0;
+  v2 = (__int64*)result[1];
+  v3 = (__int64*)result[2];
+  v4 = (char*)v3 - (char*)v2;
+  if (v3 != v2) {
+    if (0xAAAAAAAAAAAAAAABLL * (v4 >> 4) >= 0x555555555555556LL) {
+      GameRoutine_8f2260();
+    }
+    v6 = (_QWORD*)GameRoutine_651b90(*(_QWORD*)GameData_212bf68,
+                                     (char*)v3 - (char*)v2, 16, 0);
+    a2[1] = v6;
+    a2[2] = v6;
+    a2[3] = (char*)v6 + v4;
+    do {
+      result = GameConverge_8f24c0_alt1(v6, v2);
+      v2 += 6;
+      v6 += 6;
+    } while (v2 != v3);
+    a2[2] = v6;
+  }
   return result;
 }
 

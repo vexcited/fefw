@@ -74,6 +74,10 @@ float atan2f_alt1(float, float) __asm__("atan2f");
 void game_f6af20(unsigned __int64*, unsigned int);
 float ProcHubSeqAreaChangePlayer_f6ad50(_OWORD* a1);
 
+__int64 _ZNSt3__119__shared_weak_count14__release_weakEv_plt(_QWORD);
+__int64 _ZNSt3__119__shared_weak_count4lockEv_plt(_QWORD);
+__int64 ProcHubSeqAreaChangePlayer_f699d0(__int64 a1);
+
 __int64 ProcHubSeqAreaChangePlayer_f691e0(__int64 a1)
 {
   const char* v1;
@@ -1288,6 +1292,66 @@ float ProcHubSeqAreaChangePlayer_Unknown3(__int64 a1)
                              0x1.0aef000000000p+4f) /
                      0x1.f400000000000p+9f);
     *(float*)(a1 + 184) = result;
+  }
+  return result;
+}
+
+__int64 ProcHubSeqAreaChangePlayer_f699d0(__int64 a1)
+{
+  __int64 v3;
+  __int64 v4;
+  __int64 v5;
+  __int64 v6;
+  float* v7;
+  bool v8;
+  __int64 result;
+  __int64 v10;
+  __int64 v11;
+  int v12;
+  __int64 v13;
+  __int64 v15;
+  __int64 v16;
+
+  if (*(_BYTE*)(a1 + 188) == 1 && *(float*)(a1 + 184) >= 3.0) {
+    return 0;
+  }
+  v3 = *(_QWORD*)GameData_212dc60[0];
+  v4 = *(_QWORD*)(*(_QWORD*)GameData_212dc60[0] + 16LL);
+  v5 = *(_QWORD*)(v4 + 24);
+  if (v5 != 0 && (v6 = _ZNSt3__119__shared_weak_count4lockEv_plt(v5)) != 0) {
+    v7 = *(float**)(v4 + 16);
+    v8 = v7 != nullptr && ((*(_BYTE*)(*(_QWORD*)v7 + 12LL) & 1) != 0 ||
+                           v7[8] < *(float*)(*(_QWORD*)v7 + 8LL));
+    if (atomic_fetch_add((atomic_ullong* volatile)(v6 + 8),
+                         0xFFFFFFFFFFFFFFFFLL) == 0) {
+      v10 = v6;
+      (*(void (**)(__int64))(*(_QWORD*)v6 + 16LL))(v6);
+      _ZNSt3__119__shared_weak_count14__release_weakEv_plt(v10);
+    }
+  }
+  else {
+    v8 = false;
+  }
+  result = 1;
+  if (!v8 && *(float*)(v3 + 8) <= 0.0) {
+    v11 = *(_QWORD*)(a1 + 168);
+    v12 = *(_DWORD*)(v11 + 1112);
+    v13 = *(_QWORD*)(v11 + 56);
+    if (v12 == 2 && v13 != 0) {
+      v15 = *(_QWORD*)(v13 + 40);
+      if ((v15 & 0x100000000LL) == 0) {
+        LODWORD(v15) = 0;
+      }
+      if ((_DWORD)v15 == 0) {
+        return 0;
+      }
+      if ((_DWORD)v15 == 1) {
+        v16 = *(_QWORD*)(*(_QWORD*)(v13 + 56) + 8LL);
+        if (v16 != 0 && *(_BYTE*)(v16 + 33) == 1) {
+          return 0;
+        }
+      }
+    }
   }
   return result;
 }

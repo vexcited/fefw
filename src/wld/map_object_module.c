@@ -73,6 +73,11 @@ __int64 memmove(__int64, __int64, unsigned __int64);
 extern __int64 fw_memory_g_heap_manager;
 void MapObjectModule_a7d8a0(__int64 a1, _QWORD* a2);
 
+__attribute__((swiftcall)) void MapObjectModule_a7d410_alt1(PSEUDO_X8,
+                                                            __int64 result);
+_QWORD* MapObjectModule_a7dcc0_alt2(__int64);
+_QWORD* MapObjectModule_fn_a7d120(_QWORD* result);
+
 __int64 MapObjectModule_Destructor(__int64 result)
 {
   __int64 v1;
@@ -1057,6 +1062,62 @@ __int64* MapObjectModule_a7dcc0(__int64 a1)
     }
   }
   return v1;
+}
+
+_QWORD* MapObjectModule_fn_a7d120(_QWORD* result)
+{
+  char v3;
+  unsigned __int64 v4;
+  unsigned __int64 v5;
+  _QWORD* v6;
+  __int64 v7;
+  __int64* v8;
+  __int64* v9;
+  __int64 v10;
+  struct {
+    __int64 v11;
+    __int64 v12;
+  } v11_;
+
+  if (*((_BYTE*)result + 155) == 1) {
+    v3 = result[19] & (*((_BYTE*)result + 156) ^ 1);
+    v4 = *((unsigned __int8*)result + 72);
+    if ((v4 & 1) != 0) {
+      v5 = result[10];
+    }
+    else {
+      v5 = v4 >> 1;
+    }
+    if (v5 != 0) {
+      v6 = result;
+      MapObjectModule_a7d410_alt1((void*)(&v11_.v11), (__int64)result);
+      if (v11_.v11 != 0) {
+        *(_BYTE*)(v11_.v11 + 184) = v3 & 1;
+      }
+      v7 = v11_.v12;
+      result = v6;
+      if (v11_.v12 != 0 &&
+          atomic_fetch_add((atomic_ullong* volatile)(v11_.v12 + 8),
+                           0xFFFFFFFFFFFFFFFFLL) == 0) {
+        (*(void (**)(__int64))(*(_QWORD*)v7 + 16LL))(v7);
+        std___1___shared_weak_count___release_weak(v7);
+        result = v6;
+      }
+    }
+    if (result[24] != result[25]) {
+      result = MapObjectModule_a7dcc0_alt2((__int64)result);
+      v8 = (__int64*)*result;
+      v9 = (__int64*)result[1];
+      if ((__int64*)*result != v9) {
+        do {
+          v10 = *v8;
+          v8 += 2;
+          *(_BYTE*)(v10 + 184) = v3 & 1;
+        } while (v8 != v9);
+      }
+    }
+  }
+  return result;
 }
 
 #pragma GCC visibility pop

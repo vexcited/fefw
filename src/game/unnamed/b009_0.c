@@ -234,7 +234,7 @@ void LodModule_a9a960(__int64, __int64);
 void __attribute__((noreturn)) String_60a1d0();
 __int64 GameHr_a7c8e0(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
                       unsigned __int64 a5, int a6, __int64** a7);
-_QWORD* GameHr_a7d120(_QWORD* result);
+
 void GameHr_a9a7e0(__int64 a1, __int64** a2, unsigned int** a3);
 __int64* fw_containers_BalanceAfterInsert(__int64* result, __int64*);
 __int64 GameHr_a867a0_alt1(__int64 result) __asm__("GameHr_a867a0");
@@ -3884,62 +3884,6 @@ __int64 GameHr_a7c8e0(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
   LABEL_65:
     *(_BYTE*)(a1 + 20) = v47 | 1;
     *(_BYTE*)(*(_QWORD*)(a1 + 8) + 728LL) = 0;
-  }
-  return result;
-}
-
-_QWORD* GameHr_a7d120(_QWORD* result)
-{
-  char v3;
-  unsigned __int64 v4;
-  unsigned __int64 v5;
-  _QWORD* v6;
-  __int64 v7;
-  __int64* v8;
-  __int64* v9;
-  __int64 v10;
-  struct {
-    __int64 v11;
-    __int64 v12;
-  } v11_;
-
-  if (*((_BYTE*)result + 155) == 1) {
-    v3 = result[19] & (*((_BYTE*)result + 156) ^ 1);
-    v4 = *((unsigned __int8*)result + 72);
-    if ((v4 & 1) != 0) {
-      v5 = result[10];
-    }
-    else {
-      v5 = v4 >> 1;
-    }
-    if (v5 != 0) {
-      v6 = result;
-      MapObjectModule_a7d410((void*)(&v11_.v11), (__int64)result);
-      if (v11_.v11 != 0) {
-        *(_BYTE*)(v11_.v11 + 184) = v3 & 1;
-      }
-      v7 = v11_.v12;
-      result = v6;
-      if (v11_.v12 != 0 &&
-          atomic_fetch_add((atomic_ullong* volatile)(v11_.v12 + 8),
-                           0xFFFFFFFFFFFFFFFFLL) == 0) {
-        (*(void (**)(__int64))(*(_QWORD*)v7 + 16LL))(v7);
-        std___1___shared_weak_count___release_weak(v7);
-        result = v6;
-      }
-    }
-    if (result[24] != result[25]) {
-      result = MapObjectModule_a7dcc0((__int64)result);
-      v8 = (__int64*)*result;
-      v9 = (__int64*)result[1];
-      if ((__int64*)*result != v9) {
-        do {
-          v10 = *v8;
-          v8 += 2;
-          *(_BYTE*)(v10 + 184) = v3 & 1;
-        } while (v8 != v9);
-      }
-    }
   }
   return result;
 }

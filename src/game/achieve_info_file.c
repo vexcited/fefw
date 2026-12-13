@@ -1,5 +1,8 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "msg/tag_selector.h"
+#include "decomp/pseudo_float.h"
+
 #pragma GCC visibility push(hidden)
 
 __int64 game_9afc60(void);
@@ -64,6 +67,11 @@ void GameRoutine_66d660_alt1(__int64*) __asm__(
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void AchieveInfoFile_991460(__int64 a1);
+
+__int64 AchieveInfoFile_994860_alt1(__int64 result, __int64*, __int64, __int64*,
+                                    __int64);
+__int64 AchieveInfoFile_994a80(__int64 result, __int64* a2, unsigned __int64 a3,
+                               __int64* a4);
 
 __int64 AchieveInfoFile_Unknown4()
 {
@@ -1100,6 +1108,153 @@ char* AchieveInfoFile_994cc0(char* result, char* a2, char* a3, __int64 a4,
           *(_QWORD*)&a3[v76] = v77;
           v76 -= 8;
         } while (v65 != a6);
+      }
+    }
+  }
+  return result;
+}
+
+__int64 AchieveInfoFile_994a80(__int64 result, __int64* a2, unsigned __int64 a3,
+                               __int64* a4)
+{
+  __int64 v4;
+  __int64 v5;
+  __int64 v6;
+  __int64 v7;
+  __int64* v8;
+  __int64* v9;
+  __int64 v10;
+  __int64 v11;
+  __int64* v12;
+  __int64 v13;
+  __int64 v14;
+  __int64 v15;
+  __int64 v16;
+  __int64* v20;
+  __int64 v21;
+  __int64* v22;
+  __int64* v23;
+  __int64* v24;
+  __int64* v25;
+  __int64 v26;
+  unsigned int v27;
+  unsigned int v28;
+  __int64 v29;
+  __int64 v30;
+  __int64 v31;
+  __int64 v32;
+
+  if (a3 != 0) {
+    if (a3 == 2) {
+      v4 = *(a2 - 1);
+      if (*(unsigned __int16*)(v4 + 22) >=
+          (unsigned int)*(unsigned __int16*)(*(_QWORD*)result + 22LL)) {
+        *a4 = *(_QWORD*)result;
+        v5 = *(a2 - 1);
+      }
+      else {
+        *a4 = v4;
+        v5 = *(_QWORD*)result;
+      }
+      a4[1] = v5;
+    }
+    else if (a3 == 1) {
+      *a4 = *(_QWORD*)result;
+    }
+    else if ((__int64)a3 > 8) {
+      v15 = a3 >> 1;
+      v16 = result;
+      v20 = (__int64*)(result + 8 * (a3 >> 1));
+      v21 = 8 * (a3 >> 1);
+      AchieveInfoFile_994860_alt1(result, v20, v15, a4, v15);
+      result = AchieveInfoFile_994860_alt1((__int64)v20, a2, a3 - v15, &a4[v15],
+                                           a3 - v15);
+      if (v21 != 0) {
+        v22 = v20;
+        v23 = a4;
+        v24 = a2;
+        v25 = (__int64*)v16;
+        while (v22 != a2) {
+          v26 = *v22;
+          v27 = *(unsigned __int16*)(*v22 + 22);
+          v28 = *(unsigned __int16*)(*v25 + 22);
+          if (v27 < v28) {
+            v29 = 8;
+          }
+          else {
+            v26 = *v25;
+            v29 = 0;
+          }
+          v22 = (__int64*)((char*)v22 + v29);
+          if (v27 >= v28) {
+            v30 = 8;
+          }
+          else {
+            v30 = 0;
+          }
+          *v23++ = v26;
+          v25 = (__int64*)((char*)v25 + v30);
+          if (v25 == v20) {
+            goto LABEL_38;
+          }
+        }
+        while (v25 != v20) {
+          v31 = *v25++;
+          *v23++ = v31;
+        }
+      }
+      else {
+        v22 = v20;
+        v23 = a4;
+        v24 = a2;
+      LABEL_38:
+        while (v22 != v24) {
+          v32 = *v22++;
+          *v23++ = v32;
+        }
+      }
+    }
+    else if ((__int64*)result != a2) {
+      v6 = *(_QWORD*)result;
+      result += 8;
+      *a4 = v6;
+      if ((__int64*)result != a2) {
+        v7 = 0;
+        v8 = a4;
+        v9 = a4;
+        do {
+          v11 = *v9++;
+          v10 = v11;
+          if (*(unsigned __int16*)(*(_QWORD*)result + 22LL) >=
+              (unsigned int)*(unsigned __int16*)(v11 + 22)) {
+            *v9 = *(_QWORD*)result;
+          }
+          else {
+            v8[1] = v10;
+            v12 = a4;
+            if (v8 != a4) {
+              v13 = v7;
+              while (1) {
+                v12 = (__int64*)((char*)a4 + v13);
+                v14 = *(__int64*)((char*)a4 + v13 - 8);
+                if (*(unsigned __int16*)(*(_QWORD*)result + 22LL) >=
+                    (unsigned int)*(unsigned __int16*)(v14 + 22)) {
+                  break;
+                }
+                v13 -= 8;
+                *v12 = v14;
+                if (v13 == 0) {
+                  v12 = a4;
+                  break;
+                }
+              }
+            }
+            *v12 = *(_QWORD*)result;
+          }
+          result += 8;
+          v7 += 8;
+          v8 = v9;
+        } while ((__int64*)result != a2);
       }
     }
   }

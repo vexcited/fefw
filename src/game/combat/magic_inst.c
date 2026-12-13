@@ -104,6 +104,11 @@ void GameRoutine_658c00_alt1(__int64*) __asm__(
     "EEED2B8nn210108Ev");
 void MagicInst_Destructor(__int64 a1);
 
+__int64 game_map_18c66b0_alt1(_QWORD, _QWORD);
+__int64 game_map_MapBattleHUD_DamagePopupFactory_alt1(_QWORD, _QWORD, _QWORD,
+                                                      _QWORD);
+__int64 MagicInst_10a4c70(__int64 result, unsigned int a2, unsigned int a3);
+
 void game_combat_MagicInst_MagicInst(__int64 a1, __int64 a2)
 {
 
@@ -3035,6 +3040,63 @@ __n128 MagicInst_10a4fe0(__int64 a1, int a2)
       v22 = *(_QWORD*)(v20 + 128);
       if (v22 != 0) {
         *(_DWORD*)(v22 + 464) = 1062557013;
+      }
+    }
+  }
+  return result;
+}
+
+__int64 MagicInst_10a4c70(__int64 result, unsigned int a2, unsigned int a3)
+{
+  __int64 v3;
+  __int64 v4;
+  __int64* v5;
+  __int64 v6;
+  _BOOL4 v7;
+  __int64 v8;
+  __int64* v9;
+  unsigned int v10;
+  unsigned int v11;
+  __int64 v12;
+
+  v4 = result;
+  v5 = GameData_212d448[0];
+  v6 = *GameData_212d448[0];
+  if (*GameData_212d448[0] != 0) {
+    v3 = *(_QWORD*)(v6 + 8);
+    if (v3 != 0) {
+      LODWORD(v3) = (*(_BYTE*)(v3 + 113) & 0x40) != 0;
+    }
+  }
+  v7 = v6 != 0;
+  if ((a3 | a2) != 0 && (v7 & (unsigned int)v3 & 1) == 0) {
+    v8 = a3;
+    v9 = GameData_212d570[0];
+    if ((a3 & 0xC00) != 0) {
+      if (*GameData_212d570[0] != 0) {
+        v10 = a2;
+        v11 = a3;
+        game_map_MapBattleHUD_DamagePopupFactory_alt1(*GameData_212d570[0],
+                                                      result, 0, a3 & 0xC00);
+        a3 = v11;
+        a2 = v10;
+      }
+      v8 = a3 & 0xFFFFF3FF;
+    }
+    result = *v9;
+    if (a3 == 0x2000) {
+      if (result != 0) {
+        result = game_map_18c66b0_alt1(result, v4);
+      }
+    }
+    else if (result != 0) {
+      result =
+          game_map_MapBattleHUD_DamagePopupFactory_alt1(result, v4, a2, v8);
+    }
+    if (*v5 != 0) {
+      v12 = *(_QWORD*)(*v5 + 128);
+      if (v12 != 0) {
+        *(_DWORD*)(v12 + 464) = 1062557013;
       }
     }
   }

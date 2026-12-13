@@ -2,6 +2,8 @@
 
 #include "decomp/pseudo_float.h"
 
+#include "msg/tag_selector.h"
+
 #pragma GCC visibility push(hidden)
 
 __int64 AssetTableFile_7e8000(_QWORD);
@@ -167,6 +169,10 @@ double cos_plt(double);
 float CharacterAnimator_1079580_alt1(__int64, int, float, float, float);
 void GameRoutine_fb16c0_alt1(__int64*, _DWORD*);
 void game_zview_d12d30_alt1(__int64, int32x2_t*, char);
+
+__int64 EventFocusCharacter_e5ee20(_QWORD, _QWORD);
+extern __int64 GameData_21cd138;
+__int64 ProcMapSeqZoomViewer_fafe80(__int64 a1);
 
 __int64 game_map_ProcMapSeqZoomViewer_ViewerZoomIn(__int64 a1)
 {
@@ -1583,6 +1589,14 @@ __int64 ProcMapSeqZoomViewer_fb13e0(__int64 result, char a2)
     *(_BYTE*)(v3 + 284) = 0;
   }
   return result;
+}
+
+__int64 ProcMapSeqZoomViewer_fafe80(__int64 a1)
+{
+  __int64 v2;
+
+  v2 = *(_QWORD*)(a1 + 240);
+  return EventFocusCharacter_e5ee20(**(_QWORD**)(GameData_21cd138 + 48), &v2);
 }
 
 #pragma GCC visibility pop

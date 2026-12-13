@@ -83,6 +83,9 @@ extern __int64* GameData_212cfc0[10];
 void memory_18e8280(__int64, __int64);
 void MapInfo_8247c0(__int64 a1);
 
+__int64 MapInfo_825790_alt1(_QWORD*);
+__int64 MapInfo_825770();
+
 __int64 MapInfo_Destructor(_QWORD* a1)
 {
   _QWORD* v2;
@@ -1463,6 +1466,17 @@ __int64 MapInfo_DeletingDestructor()
         return LayoutAccessor_155e830(v9 + 40, 1);
       }
     }
+  }
+  return result;
+}
+
+__int64 MapInfo_825770()
+{
+  __int64 result;
+
+  result = GameData_21cd128;
+  if (GameData_21cd128 != 0) {
+    return MapInfo_825790_alt1((_QWORD*)GameData_21cd128);
   }
   return result;
 }

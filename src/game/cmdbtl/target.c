@@ -39,6 +39,14 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
 void Target_Destructor(_QWORD* a1);
 void Target_DeletingDestructor(_QWORD* a1);
 
+__int64 Target_f476f0_alt1(_QWORD, _QWORD);
+__int64 _ZNSt3__119__shared_weak_count14__release_weakEv_plt(_QWORD);
+__int64 _ZNSt3__119__shared_weak_count4lockEv_plt(_QWORD);
+__int64
+    _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm4ELm4EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+        _QWORD, _QWORD);
+__int64 Target_f47000(__int64 a1);
+
 void Target_Destructor(_QWORD* a1)
 {
   __int64 v1;
@@ -874,6 +882,53 @@ LABEL_39:
                                   0xFFFFFFFFFFFFFFFFLL) == 0) {
     (*(void (**)(__int64))(*(_QWORD*)v2 + 16LL))(v2);
     return std___1___shared_weak_count___release_weak(v2);
+  }
+  return result;
+}
+
+__int64 Target_f47000(__int64 a1)
+{
+  __int64 v2;
+  __int64 v3;
+  __int64 v4;
+  __int64 v5;
+  __int64 v6;
+  int v7;
+  int v8;
+  __int64 result;
+  int v10;
+
+  v2 = (*(__int64 (**)(_QWORD))(**(_QWORD**)(a1 + 8) + 16LL))(
+      *(_QWORD*)(a1 + 8));
+  v3 = *(_QWORD*)(v2 + 88);
+  if (v3 != 0) {
+    v4 = *(_QWORD*)(v2 + 80);
+    v5 = *(_QWORD*)(v2 + 88);
+    atomic_fetch_add_explicit((atomic_ullong* volatile)(v3 + 16), 1u,
+                              memory_order_relaxed);
+    v6 = _ZNSt3__119__shared_weak_count4lockEv_plt(v5);
+    _ZNSt3__119__shared_weak_count14__release_weakEv_plt(v3);
+  }
+  else {
+    v6 = 0;
+    v4 = 0;
+  }
+  v7 = 0;
+  v10 = 0;
+  do {
+    result = Target_f476f0_alt1(a1, *(_QWORD*)(v4 + 16) + 8LL * v7 + 828);
+    if ((result & 1) != 0) {
+      result =
+          _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm4ELm4EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
+              a1 + 16, &v10);
+    }
+    v8 = v10;
+    v7 = ++v10;
+  } while (v8 < 29);
+  if (v6 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v6 + 8),
+                                  0xFFFFFFFFFFFFFFFFLL) == 0) {
+    (*(void (**)(__int64))(*(_QWORD*)v6 + 16LL))(v6);
+    return _ZNSt3__119__shared_weak_count14__release_weakEv_plt(v6);
   }
   return result;
 }

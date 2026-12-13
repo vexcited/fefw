@@ -7587,40 +7587,6 @@ LABEL_19:
   return v19;
 }
 
-__int64 GameHr_8b5110()
-{
-  __int64 result;
-
-  if (GameData_2258a58 != 0) {
-    GameHr_1566d90(GameData_2258a58, 1);
-  }
-  if (GameData_2258ba8 != 0) {
-    GameHr_1567000(GameData_2258ba8, 1);
-  }
-  if ((GameData_2263bf0 & 1) != 0) {
-    *(_BYTE*)GameData_2263c00 = 0;
-    GameData_2263bf8 = 0;
-  }
-  else {
-    LOWORD(GameData_2263bf0) = 0;
-  }
-  if ((GameData_2263c08 & 1) != 0) {
-    *(_BYTE*)GameData_2263c18 = 0;
-    GameData_2263c10 = 0;
-  }
-  else {
-    LOWORD(GameData_2263c08) = 0;
-  }
-  if (GameData_2241720 != 0) {
-    GameHr_17ccc20(GameData_2241720, 0, 0);
-  }
-  result = GameData_21f1de8;
-  if (GameData_21f1de8 != 0) {
-    return Log_112fce0(GameData_21f1de8);
-  }
-  return result;
-}
-
 __int64 GameHr_8b6940(__int64 a1, __int16* a2, __int64 a3)
 {
   __int16* v5;

@@ -10803,14 +10803,6 @@ void GameHr_faf630()
   *(_DWORD*)(v0 + 192) = 0;
 }
 
-__int64 GameHr_fafe80(__int64 a1)
-{
-  __int64 v2;
-
-  v2 = *(_QWORD*)(a1 + 240);
-  return EventFocusCharacter_e5ee20(**(_QWORD**)(GameData_21cd138 + 48), &v2);
-}
-
 __int64 GameHr_fb09b0(__int64 a1)
 {
   __int64 v2;
