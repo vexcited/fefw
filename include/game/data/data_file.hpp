@@ -338,6 +338,9 @@ struct Local {
   T value;
 };
 
+template<typename T>
+struct LocalHash : std::hash<T> {};
+
 // The short hash index hashes its keys like std::hash.
 struct ShortHash : std::hash<uint32_t> {};
 

@@ -3468,6 +3468,8 @@ static_assert(sizeof(SkillData) == 0x388);
 
 // The skill lists of a job, built from its row.
 struct JobLink {
+  [[gnu::always_inline]] ~JobLink() = default;
+
   Unit::SkillList skill_lists[10];
   std::vector<const void*> unknown_3c0;
   std::vector<const void*> unknown_3d8;
@@ -3530,6 +3532,8 @@ struct ItemLinkEntry {
 
 // The skills an item grants, built from its row.
 struct ItemLink {
+  [[gnu::always_inline]] ~ItemLink() = default;
+
   UnitItem item;
   Unit::SkillList skill_lists[5];
   // Each byte of the row that is set, its index and its value above it.
@@ -3594,13 +3598,15 @@ struct PersonLinkItem {
 };
 
 struct PersonLink {
+  [[gnu::always_inline]] ~PersonLink() = default;
+
   Unit::SkillList skill_lists[7];
 
   // A bit for each item of the items at 0xc8.
   uint32_t item_bits[64];
 
   std::vector<LearnData*> learns;
-  std::unordered_map<uint64_t, LearnData*> learns_by_skill;
+  std::unordered_map<uint64_t, LearnData*, LocalHash<uint64_t>> learns_by_skill;
 
   // The keys of the game variables of the person, a prefix joined to the name
   // of the row past its first underscore.
@@ -3758,6 +3764,8 @@ static_assert(sizeof(GmapDispatchDungeonData) == 0x38);
 // The layout comes from the inlined destructor of the unbuild, the build that
 // fills it is out of line.
 struct TimelineDataState {
+  [[gnu::always_inline]] ~TimelineDataState() = default;
+
   struct VectorPair {
     std::vector<const void*> first;
     std::vector<const void*> second;
@@ -3927,6 +3935,8 @@ static_assert(sizeof(RangeMap) == 0x30);
 }
 
 struct RangeGroupState {
+  [[gnu::always_inline]] ~RangeGroupState() = default;
+
   static constexpr int kTurnCount = 4;
   static constexpr int kKindCount = 4;
 
@@ -3998,6 +4008,8 @@ static_assert(sizeof(ShopData) == 0x70);
 // The rows sharing a label form a group, in the order the labels first
 // appear. Each group is indexed by the key of the item of its first row.
 struct ShopGroupState {
+  [[gnu::always_inline]] ~ShopGroupState() = default;
+
   std::vector<std::vector<ShopData*>> groups;
   std::unordered_map<uint64_t, int32_t> indices;
   uint8_t kind;
@@ -4040,6 +4052,11 @@ class ConditionMap;
 // The required and excluded flags of one condition, matched by the function
 // the build picks for their counts.
 struct AssetTableCondition {
+  AssetTableCondition() = default;
+  AssetTableCondition(AssetTableCondition&&) noexcept = default;
+  AssetTableCondition& operator=(AssetTableCondition&&) noexcept = default;
+  [[gnu::noinline]] ~AssetTableCondition() = default;
+
   using Match = bool (AssetTableCondition::*)(const ConditionMap&) const;
 
   bool HasOne(const ConditionMap& map) const;

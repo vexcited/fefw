@@ -318,7 +318,9 @@ inline void UnitItem::Set(uint16_t index) {
   index_ = index;
 
   if (ItemFile::GetInstance()->At(index)->type == 17) {
-    level_ = map::MapRandom::instance_.GetSeed().GetRange(1, 1000);
+    level_ = static_cast<int>(
+      map::MapRandom::instance_.GetSeed().Next() & 0x7fffffff
+    ) % 1000 + 1;
   }
 }
 
@@ -603,7 +605,9 @@ inline void PersonData::Build() {
       }
 
       link->learns.push_back(learn);
-      link->learns_by_skill.emplace(skill->key, learn);
+      link->learns_by_skill.emplace(
+        Local<uint64_t>{skill->key}, Local<LearnData*>{learn}
+      );
       AddLinked(lists[5], GetSkillKey(skill));
     }
   }
@@ -1366,22 +1370,30 @@ inline void ShopData::Build() {
 
   if (items_48.size() != 0) {
     label.clear();
-    label += "交換_";
-    label += key.text;
-    label += "_";
-    label += StripPrefix(item_28.data_->key.text);
+    [[clang::noinline]] label.append("交換_", 7);
+    const size_t key_len = strlen(key.text);
+    [[clang::noinline]] label.append(key.text, key_len);
+    [[clang::noinline]] label.append("_", 1);
+    const char* item_name = StripPrefix(item_28.data_->key.text);
+    const size_t item_len = strlen(item_name);
+    [[clang::noinline]] label.append(item_name, item_len);
 
     for (const DataRef<ItemData>& reference : items_48) {
-      label += "_";
-      label += StripPrefix(reference.data_->key.text);
+      [[clang::noinline]] label.append("_", 1);
+      const char* ref_name = StripPrefix(reference.data_->key.text);
+      const size_t ref_len = strlen(ref_name);
+      [[clang::noinline]] label.append(ref_name, ref_len);
     }
   }
   else {
     label.clear();
-    label += "購入_";
-    label += key.text;
-    label += "_";
-    label += StripPrefix(item_28.data_->key.text);
+    [[clang::noinline]] label.append("購入_", 7);
+    const size_t key_len = strlen(key.text);
+    [[clang::noinline]] label.append(key.text, key_len);
+    [[clang::noinline]] label.append("_", 1);
+    const char* item_name = StripPrefix(item_28.data_->key.text);
+    const size_t item_len = strlen(item_name);
+    [[clang::noinline]] label.append(item_name, item_len);
   }
 
   state->label_key = HashedString(label.c_str());
@@ -1408,7 +1420,8 @@ inline void ShopGroup::Build() {
 
   state->groups.clear();
   state->indices.clear();
-  std::unordered_map<uint64_t, std::vector<ShopData*>> by_label;
+  std::unordered_map<uint64_t, std::vector<ShopData*>, LocalHash<uint64_t>>
+    by_label;
   std::vector<uint64_t> labels;
 
   for (ShopData* element : *list) {
