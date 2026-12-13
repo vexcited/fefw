@@ -734,6 +734,7 @@ void BladeResonance_14b7400(__int64 a1)
   __int64 v18;
   __int64 v19;
   __int64 v20;
+  char v25;
   struct __attribute__((aligned(16))) {
     __int64 (**v21)();
     char* v22;
@@ -741,7 +742,6 @@ void BladeResonance_14b7400(__int64 a1)
     char gap24_[8];
     __int64 (***v24)();
   } v21_;
-  char v25;
 
   if ((game_gmap_1536e70(5) & 1) == 0) {
     return;

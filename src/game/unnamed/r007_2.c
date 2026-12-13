@@ -1252,11 +1252,11 @@ __int64 GameHr_1354d40(__int64 a1, __int64* a2)
   unsigned __int64 v17;
   __int64 v18;
   __int64 v19;
+  int v22;
   struct __attribute__((aligned(16))) {
     _QWORD v20[4];
     _QWORD* v21;
   } v20_;
-  int v22;
 
   v2 = *a2;
   v22 = 0;

@@ -2046,11 +2046,11 @@ __int64 game_evt_demo_11545e0(__int64 a1)
   __int64 v7;
   __int64* v8;
   __int64 result;
+  __int64 v12;
   struct __attribute__((aligned(16))) {
     _QWORD v10[4];
     _QWORD* v11;
   } v10_;
-  __int64 v12;
 
   if (game_ProcGameSkipView_instance_ != 0 &&
       *(_BYTE*)(game_ProcGameSkipView_instance_ + 152) == 3) {
@@ -2199,20 +2199,20 @@ __int64 game_evt_demo_11547e0(__int64 a1)
   __int64 v69;
   __int64 v70;
   struct {
-    __int64 v72;
-    unsigned __int64 v73;
-    char* v74;
-  } v72_;
-  struct {
-    __int64 v75;
-    int v76;
-  } v75_;
-  int v77;
-  struct {
     __int64 v78;
     unsigned __int64 v79;
     char* v80;
   } v78_;
+  int v77;
+  struct __attribute__((packed, aligned(4))) {
+    __int64 v75;
+    int v76;
+  } v75_;
+  struct {
+    __int64 v72;
+    unsigned __int64 v73;
+    char* v74;
+  } v72_;
 
   v1 = GameData_22336e0;
   if (GameData_22336e0 == 0) {

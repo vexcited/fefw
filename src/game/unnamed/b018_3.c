@@ -1199,11 +1199,11 @@ void GameHr_135a070(__int64 a1, __int64* a2)
   unsigned __int64 v26;
   __int64 v27;
   __int64 v28;
+  int v31;
   struct __attribute__((aligned(16))) {
     _QWORD v29[4];
     _QWORD* v30;
   } v29_;
-  int v31;
 
   v2 = *a2;
   v31 = 0;
