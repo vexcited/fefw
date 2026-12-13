@@ -6172,11 +6172,6 @@ __int64 game_cf90a0(__int64 a1)
   int v155;
   __int64 v156;
   int v157;
-  struct {
-    __int64 v158;
-    __int64 v159;
-  } v158_;
-  // One record in the original frame.
   struct __attribute__((packed, aligned(16))) {
     float32x4_t v160;
     int v161[4];
@@ -6186,6 +6181,11 @@ __int64 game_cf90a0(__int64 a1)
     char gap74_[24];
     _BYTE v164[4];
   } v160_;
+  struct {
+    __int64 v158;
+    __int64 v159;
+  } v158_;
+  // One record in the original frame.
 
   v94 = COERCE_AS(__typeof__(v94), PSEUDO_REGISTER(__n128, "v0", "=w"));
   v1 = *(_QWORD*)(a1 + 8);

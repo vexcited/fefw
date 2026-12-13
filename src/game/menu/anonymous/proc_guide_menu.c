@@ -896,6 +896,14 @@ void game_menu_anonymous_ProcGuideMenu_CreateBindMenuImpl(__int64 a1, int a2)
   __int64 v18;
   __int64 v19;
   __int64 v20;
+  __int64 v29[3];
+  struct {
+    __int16 v26;
+    char gap66_[6];
+    unsigned __int64 v27;
+    const char* v28;
+  } v26_;
+  char v25;
   struct __attribute__((aligned(16))) {
     __int64 v21;
     char* v22;
@@ -903,14 +911,6 @@ void game_menu_anonymous_ProcGuideMenu_CreateBindMenuImpl(__int64 a1, int a2)
     char gap24_[8];
     __int64* v24;
   } v21_;
-  char v25;
-  struct {
-    __int16 v26;
-    char gap66_[6];
-    unsigned __int64 v27;
-    const char* v28;
-  } v26_;
-  __int64 v29[3];
 
   LOWORD(v29[0]) = 0;
   v26_.v26 = 0;

@@ -470,6 +470,11 @@ __int64 ShopMenuItem_Sell_Unknown80(__int64 result, __int64 a2)
   _BYTE* v26;
   __int64 v27;
   // One object of the frame, the callees read it through its first field.
+  __int64 v42;
+  struct __attribute__((aligned(16))) {
+    _QWORD v40[4];
+    _QWORD* v41;
+  } v40_;
   struct __attribute__((aligned(16))) {
     _BYTE v28[20];
     __int64 v29;
@@ -484,11 +489,6 @@ __int64 ShopMenuItem_Sell_Unknown80(__int64 result, __int64 a2)
     int v38;
     int v39;
   } v28_;
-  struct __attribute__((aligned(16))) {
-    _QWORD v40[4];
-    _QWORD* v41;
-  } v40_;
-  __int64 v42;
 
   v2 = *(_QWORD*)(result + 8);
   v42 = a2;

@@ -200,6 +200,15 @@ __int64 ThermaeThermaeMenuItem_15e69c0(__int64 a1)
   __int64 v17;
   int v18;
   // One record in the original frame.
+  int v35;
+  struct __attribute__((aligned(16))) {
+    _QWORD v29[2];
+    char v30;
+    int v31;
+    int v32;
+    char v33;
+    _QWORD* v34;
+  } v29_;
   struct __attribute__((packed, aligned(8))) {
     _BYTE v20[92];
     int v21;
@@ -212,15 +221,6 @@ __int64 ThermaeThermaeMenuItem_15e69c0(__int64 a1)
     bool v27;
     char v28;
   } v20_;
-  struct __attribute__((aligned(16))) {
-    _QWORD v29[2];
-    char v30;
-    int v31;
-    int v32;
-    char v33;
-    _QWORD* v34;
-  } v29_;
-  int v35;
 
   v1 = *(_QWORD*)(a1 + 8);
   if (v1 != 0 && (v3 = __dynamic_cast(*(_QWORD*)(a1 + 8), GameData_212e030[0],

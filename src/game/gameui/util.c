@@ -8885,16 +8885,14 @@ __int64 game_gameui_Util_SetSkillInfo(__int64 result, __int64 a2)
   __int64* v33;
   __int64 v34;
   struct {
-    __int64 (**v35)();
-    __int64* v36;
-    const char** v37;
-    __int64* v38;
-    __int64* v39;
-  } v35_;
+    __int64 v57;
+    __int64 v58;
+  } v57_;
   struct {
-    __int64* v40;
-    __int64* v41;
-  } v40_;
+    __int64 v55;
+    __int64 v56;
+  } v55_;
+  __int64 v54;
   struct {
     _BYTE v42[8];
     const char* v43;
@@ -8914,15 +8912,17 @@ __int64 game_gameui_Util_SetSkillInfo(__int64 result, __int64 a2)
     const char* v52;
     int v53;
   } v42_;
-  __int64 v54;
   struct {
-    __int64 v55;
-    __int64 v56;
-  } v55_;
+    __int64* v40;
+    __int64* v41;
+  } v40_;
   struct {
-    __int64 v57;
-    __int64 v58;
-  } v57_;
+    __int64 (**v35)();
+    __int64* v36;
+    const char** v37;
+    __int64* v38;
+    __int64* v39;
+  } v35_;
 
   v54 = a2;
   if (a2 != 0) {
@@ -15687,12 +15687,12 @@ void game_gameui_Util_SetGrowthRateForUnitInfo(__int64 a1, __int64 a2)
   __int64 v27;
   __int64 v28;
   __int64* v29;
+  int v33;
+  __int64 v32;
   struct __attribute__((aligned(16))) {
     _QWORD v30[4];
     _QWORD* v31;
   } v30_;
-  __int64 v32;
-  int v33;
 
   v32 = a2;
   if (a2 != 0) {
@@ -18404,18 +18404,18 @@ game_gameui_Util_CollectBlazeArtsInfo_159c780(PSEUDO_X8 x8_, __int64 a1)
   __int64 v41;
   __int64 v42;
   _DWORD* v43;
+  struct {
+    _DWORD* v48;
+    __int64 v49;
+    __int64 v50;
+  } v48_;
+  _WORD v47[2];
   struct __attribute__((aligned(16))) {
     __int64 (**v44)();
     __int64* v45;
     char gap48_[16];
     __int64 (***v46)();
   } v44_;
-  _WORD v47[2];
-  struct {
-    _DWORD* v48;
-    __int64 v49;
-    __int64 v50;
-  } v48_;
 
   if (a1 == 0) {
     a2[7] = 0;
