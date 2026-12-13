@@ -27,7 +27,7 @@ __int64 strlen_plt(_QWORD);
 __int64 _ZN2nn3mem17StandardAllocator4FreeEPv_plt(_QWORD, _QWORD);
 __int64 memmove_plt(_QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn)) String_60a1d0(void);
-__int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64
     _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
         _QWORD, _QWORD);
@@ -163,7 +163,7 @@ _QWORD* GameHr_d626e0(__int64 a1, unsigned __int8* a2, __int64 a3)
     else {
       v30 = (v27 | 7) + 1;
     }
-    v29 = (char*)GameRoutine_651b90(GameData_2265ee0, v30, 16, 0);
+    v29 = (char*)fw_memory_HeapManager_Allocate(GameData_2265ee0, v30, 16, 0);
     v32_.v32[1] = v28;
     v32_.v33 = v29;
     v32_.v32[0] = v30 | 1;

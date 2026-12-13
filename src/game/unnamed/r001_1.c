@@ -34,7 +34,7 @@ _QWORD* GameRoutine_74d660_alt1(__int64, int, char,
 bool MapUtil_7545a0(unsigned int*, unsigned int*, unsigned int, __int64,
                     unsigned int, unsigned int, __int64);
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void GameHr_757f60(__int64 a1, _DWORD* a2, unsigned int a3, unsigned int a4,
@@ -42,7 +42,7 @@ void GameHr_757f60(__int64 a1, _DWORD* a2, unsigned int a3, unsigned int a4,
 __int64* game_UnitPool_Get(_BYTE*);
 __int64 BattleInfo_790b00(__int64, __int64);
 __int64 GameHr_15c5b40(__int64, __int64);
-__int64 GameHr_f09ad0(__int64 result, __int64, char);
+__int64 MapDrawManager_f09ad0(__int64 result, __int64, char);
 __int64 GameHr_7992e0(__int64);
 __int64 VTarget_77a640(__int64);
 __int64 game_map_78d280(__int64, _BYTE*);
@@ -548,7 +548,7 @@ LABEL_18:
         v62_.v68 = *(unsigned __int8*)(v9 + 417);
         v26 = *(_QWORD*)(a5 + 32);
         if (v26 == 0) {
-          GameRoutine_60a310_alt1();
+          std_throw_bad_function_call_alt1();
         }
         (*(void (**)(__int64, __int64*))(*(_QWORD*)v26 + 48LL))(v26, &v62_.v62);
         v27 = *(unsigned __int8*)(v9 + 417);
@@ -1179,7 +1179,7 @@ LABEL_entry:
         game_map_790ba0(a1 + 11600);
         *(_BYTE*)(a1 + 22873) |= 1u;
         if (GameData_21cd120 != 0) {
-          GameHr_f09ad0(GameData_21cd120, a1 + 288, 1);
+          MapDrawManager_f09ad0(GameData_21cd120, a1 + 288, 1);
         }
         goto LABEL_85;
       }

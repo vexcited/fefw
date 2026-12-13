@@ -13,8 +13,9 @@ extern _UNKNOWN GameData_2167580;
 extern int GameData_2236590;
 extern _UNKNOWN GameData_2236598;
 __int64 GameHr_10adb80(_QWORD, _QWORD, long double);
-void GameRoutine_10b2280(__int64, unsigned int, float);
-__int64 GameRoutine_1129780(_QWORD, _QWORD, long double);
+void CharacterFacialController_10b2280_rt(__int64, unsigned int, float);
+__int64 game_character_FootprintModule2_Start_1129780(_QWORD, _QWORD,
+                                                      long double);
 __int64 _ZN2nn2os9LockMutexEPNS0_9MutexTypeE_plt(_QWORD);
 __n128 _ZN2nn2os11UnlockMutexEPNS0_9MutexTypeE_plt(_QWORD);
 __n128 _ZNSt3__119__shared_weak_count14__release_weakEv_plt(_QWORD);
@@ -25,11 +26,11 @@ __int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
 __int64 _ZN3wld5Crc32EjPKcm(_QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-__int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 fw_memory_HeapManager_Allocate_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64
     _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm16ELm8EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
         _QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_98f290(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 __int64 GameHr_a8c0c0(_QWORD);
 __int64 GameRoutine_10adb80_alt1(_DWORD*, _BYTE*) __asm__("GameHr_10adb80");
 __int64 std___1___shared_weak_count___release_weak(__int64);
@@ -44,14 +45,14 @@ __int64 wld_Crc32(int, unsigned __int8*, unsigned __int64);
 extern __int64 (*game_character_FootprintModule2_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 int __cxa_guard_acquire(__int64);
-void GameRoutine_98f140_alt1(__int64*, _QWORD*) __asm__(
+void std_vector_push_back_alt1(__int64*, _QWORD*) __asm__(
     "_ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm16ELm8EEENS_9allocatorIS3_"
     "EEE9push_backB8nn210108ERKS3_");
 void GameRoutine_a8c0c0_alt1(__int64) __asm__("GameHr_a8c0c0");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_98f290_alt1() __asm__("GameRoutine_98f290");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void __cxa_guard_release(__int64);
 void game_character_FootprintModule2_Start(_QWORD*, _QWORD*);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -401,7 +402,7 @@ void GameHr_10e9660(_QWORD* a1)
               nn_mem_StandardAllocator_Free(*v11 + v19, v14);
             }
           }
-          GameRoutine_98f140_alt1((__int64*)(v4 + 504), v51);
+          std_vector_push_back_alt1((__int64*)(v4 + 504), v51);
           if ((v12[2] & 1) == 0) {
           LABEL_33:
             *((_BYTE*)v12 + 16) = 1;
@@ -527,10 +528,10 @@ void GameHr_10e9660(_QWORD* a1)
               goto LABEL_67;
             }
           LABEL_77:
-            GameRoutine_60a210_alt1();
+            std_throw_bad_array_new_length_alt1();
           }
         LABEL_74:
-          GameRoutine_98f290_alt1();
+          std_vector_throw_length_error_alt1();
         }
       }
     }

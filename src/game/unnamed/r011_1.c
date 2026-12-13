@@ -51,8 +51,8 @@ __int64 strcmp_plt(_QWORD, _QWORD);
 __int64 __cxa_guard_acquire_plt(_QWORD);
 __int64 __cxa_guard_release_plt(_QWORD);
 __int64 _ZN2nn3mem17StandardAllocator4FreeEPv_plt(_QWORD, _QWORD);
-__int64 GameRoutine_60a020(_QWORD, _QWORD);
-__int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
+__int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 _ZN4game8ProcInst8RegisterEv(_QWORD);
 __int64 _ZNK4game17GameVariableTable4FindERKNS_12HashedStringE(_QWORD, _QWORD);
 __int64 GameHr_682bc0(_QWORD, _QWORD);
@@ -294,7 +294,7 @@ __int64 GameHr_19b6b20(_QWORD* a1)
     v184 = (v7 >> 3) & 0x7FFFFFFF;
     do {
       v9 = *(_QWORD*)(*(_QWORD*)(*GameData_212cdf0[0] + 64) + 8 * v8);
-      v10 = GameRoutine_651b90(*v1, 224, 16, 0);
+      v10 = fw_memory_HeapManager_Allocate(*v1, 224, 16, 0);
       *(_QWORD*)(v10 + 8) = 0;
       v11 = (atomic_ullong*)(v10 + 8);
       *(_QWORD*)(v10 + 24) = 0;
@@ -605,7 +605,7 @@ __int64 GameHr_19b6b20(_QWORD* a1)
       *v15 = v62;
       v15[1] = v63;
       v64 = game_anonymous_19b9520(v12);
-      GameRoutine_60a020(v18, v64);
+      fw_text_String_Assign_terminated_text(v18, v64);
       v65 = *(_QWORD*)(v14 + 24);
       v1 = (_QWORD*)GameData_212bf68;
       if (v65 != 0) {
@@ -614,7 +614,7 @@ __int64 GameHr_19b6b20(_QWORD* a1)
         if (((GameConverge_8e7ca0(*(_QWORD*)(v66 + 176), v191) & 1) == 0 ||
              *(_QWORD*)(v14 + 40) != 0) &&
             *(_OWORD*)(v14 + 32) != 0) {
-          v67 = (_QWORD*)GameRoutine_651b90(*v1, 32, 16, 0);
+          v67 = (_QWORD*)fw_memory_HeapManager_Allocate(*v1, 32, 16, 0);
           v67[2] = v12;
           v67[3] = v14;
           atomic_fetch_add_explicit((atomic_ullong* volatile)(v14 + 8), 1u,
@@ -647,7 +647,7 @@ __int64 GameHr_19b6b20(_QWORD* a1)
       v73 = *(_QWORD*)(v70 + 8 * v71);
       v74 = *(_QWORD*)(v73 + 32);
       v75 = *(_QWORD*)(v73 + 40);
-      v76 = GameRoutine_651b90(*v1, 48, 16, 0);
+      v76 = fw_memory_HeapManager_Allocate(*v1, 48, 16, 0);
       *(_QWORD*)(v76 + 8) = 0;
       *(_QWORD*)(v76 + 16) = 0;
       *(_QWORD*)(v76 + 24) = v74;
@@ -1138,7 +1138,7 @@ __int64 GameHr_19b6b20(_QWORD* a1)
     LABEL_352:
       v154 = *v1;
       *(_QWORD*)(v76 + 40) = v98;
-      v155 = (_QWORD*)GameRoutine_651b90(v154, 32, 16, 0);
+      v155 = (_QWORD*)fw_memory_HeapManager_Allocate(v154, 32, 16, 0);
       v155[2] = v76 + 24;
       v155[3] = v76;
       atomic_fetch_add_explicit((atomic_ullong* volatile)(v76 + 8), 1u,
@@ -1255,7 +1255,7 @@ LABEL_361:
   }
   v178 = *(_QWORD*)v172;
   a1[23] = a1[21];
-  v179 = GameRoutine_651b90(v178, 152, 16, 0);
+  v179 = fw_memory_HeapManager_Allocate(v178, 152, 16, 0);
   v180 = GameData_212c608[0];
   *(_QWORD*)(v179 + 96) = 0;
   *(_QWORD*)(v179 + 104) = 0;

@@ -37,18 +37,20 @@ __int64 __cxa_guard_release_plt(_QWORD);
 __int64 _ZNSt3__119__shared_weak_count4lockEv_plt(_QWORD);
 __int64 _ZN2nn3mem17StandardAllocator4FreeEPv_plt(_QWORD);
 __int64 _ZN3wld5Crc32EjPKcm(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 fw_memory_HeapManager_Allocate_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 _ZNK4game17GameVariableTable4FindERKNS_12HashedStringE(_QWORD, _QWORD);
 __int64 _ZN4game15VariableManager7SetFlagERKNS_12HashedStringEi(_QWORD, _QWORD);
 __int64 _ZN4game4util6FormatEPKcz(const char*, ...);
 __int64 game_8224a0(_QWORD);
 __int64 GameHr_8c9820(_QWORD, _QWORD, _QWORD);
-__attribute__((swiftcall)) void
-GameRoutine_15733c0_alt1(PSEUDO_X8, __int64*, _QWORD*) __asm__(
-    "_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control10StatusItemEEENSt"
-    "3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE");
-__int64 GameRoutine_188df50_alt1(__int64*, unsigned int*, char,
-                                 char) __asm__("StatusItem_188df50");
+__attribute__((swiftcall)) void std_weak_ptr_ui_LayoutAccessor_GetControl_alt1(
+    PSEUDO_X8, __int64*,
+    _QWORD*) __asm__("_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control1"
+                     "0StatusItemEEENSt"
+                     "3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_"
+                     "traitsIcEEEE");
+__int64 StatusItem_188df50_rt_alt1(__int64*, unsigned int*, char,
+                                   char) __asm__("StatusItem_188df50");
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 std___1___shared_weak_count_lock(__int64);
 char* game_util_Format(__int64, ...);
@@ -57,7 +59,7 @@ unsigned __int64 strlen(const char*);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void GameHr_1839f80(__int64 a1, _DWORD* a2, int a3);
 __attribute__((swiftcall)) void
-GameRoutine_190bad0_alt1(PSEUDO_X8, __int64*, __int64) __asm__("spine_190bad0");
+spine_190bad0_rt_alt1(PSEUDO_X8, __int64*, __int64) __asm__("spine_190bad0");
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 extern __int64 (*game_SpineBuildArgument_vtable[])();
 extern __int64 (*game_SpineBuildCallbackForTalk_vtable[])();
@@ -176,9 +178,9 @@ void GameHr_17d27a0(_QWORD* a1, __int64 a2)
         (*(void (**)(__int64))(*(_QWORD*)v6 + 16LL))(v6);
         std___1___shared_weak_count___release_weak(v6);
       }
-      GameRoutine_190bad0_alt1((void*)(&v18_.v18),
-                               (__int64*)*game_spine_g_resource_releaser_ptr,
-                               (__int64)&v20_.v20);
+      spine_190bad0_rt_alt1((void*)(&v18_.v18),
+                            (__int64*)*game_spine_g_resource_releaser_ptr,
+                            (__int64)&v20_.v20);
       v14 = v18_.v18;
       v15 = v18_.v19;
       v16 = a1[1];
@@ -462,7 +464,8 @@ void GameHr_1839f80(__int64 a1, _DWORD* a2, int a3)
   v7 = *(_QWORD*)(a1 + 16);
   v26[0] = game_util_Format((__int64)"L_CommandInfo_Status%02d", v3);
   v26[1] = (const char*)strlen(v26[0]);
-  GameRoutine_15733c0_alt1((void*)(&v17_.v17), (__int64*)(v7 + 24), v26);
+  std_weak_ptr_ui_LayoutAccessor_GetControl_alt1((void*)(&v17_.v17),
+                                                 (__int64*)(v7 + 24), v26);
   if (v17_.v18 != 0) {
     v11 = std___1___shared_weak_count_lock(v17_.v18);
     v12 = v17_.v17;
@@ -484,7 +487,7 @@ void GameHr_1839f80(__int64 a1, _DWORD* a2, int a3)
         WORD2(v17_.v17) = 1;
         LODWORD(v17_.v18) = -1;
         v17_.v21 = -1;
-        GameRoutine_188df50_alt1(v12, (unsigned int*)&v17_.v17, 1, 1);
+        StatusItem_188df50_rt_alt1(v12, (unsigned int*)&v17_.v17, 1, 1);
         if (v17_.v22 != 0) {
           v17_.v23 = v17_.v22;
           v16 = 128;

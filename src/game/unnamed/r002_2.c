@@ -8,20 +8,20 @@ __int64 _ZN2nn3mem17StandardAllocator4FreeEPv_plt(_QWORD, _QWORD);
 __int64 memset_plt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-__int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 fw_memory_HeapManager_Allocate_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_6c2b50(_QWORD);
 __int64 GameHr_6c3470(_QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_996680(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 __int64 GameRoutine_6c2b50_alt1(__int64) __asm__("GameHr_6c2b50");
 __int64 GameRoutine_6c3470_alt1(__int64, __int64) __asm__("GameHr_6c3470");
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memset(__int64, int, unsigned __int64);
 extern __int64 (*game_gmap_TroopUnit_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_996680_alt1() __asm__("GameRoutine_996680");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void GameHr_9966a0(__int64* a1, unsigned __int64 a2);
 
@@ -72,7 +72,7 @@ void GameHr_9966a0(__int64* a1, unsigned __int64 a2)
     v5 = (__int64)v3 - *a1;
     v6 = a2 + 0x3AEF6CA970586723LL * (v5 >> 4);
     if (v6 > 0x1D77B654B82C33LL) {
-      GameRoutine_996680_alt1();
+      std_vector_throw_length_error_alt1();
     }
     v7 = fw_memory_g_heap_manager_ptr;
     v8 = 0x3AEF6CA970586723LL * ((v2 - *a1) >> 4);
@@ -88,7 +88,7 @@ void GameHr_9966a0(__int64* a1, unsigned __int64 a2)
     }
     if (v10 != 0) {
       if (v10 > 0x1D77B654B82C33LL) {
-        GameRoutine_60a210_alt1();
+        std_throw_bad_array_new_length_alt1();
       }
       v11 = a2;
       v12 = fw_memory_HeapManager_Allocate(

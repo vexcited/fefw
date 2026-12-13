@@ -20,11 +20,11 @@ __int64
 __int64 memcmp_plt(_QWORD, _QWORD, _QWORD);
 __int64 _ZN2nn3mem17StandardAllocator4FreeEPv_plt(_QWORD, void*);
 __int64 memmove_plt(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_60a060(_QWORD, _QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_60a1d0(_QWORD);
+__int64 fw_text_String_Assign_explicit_length(_QWORD, _QWORD, _QWORD);
+void __attribute__((noreturn)) String_60a1d0_rt(_QWORD);
 void __attribute__((noreturn)) fs_60a230(_QWORD);
 __int64 GameHr_634d80(_QWORD, _QWORD);
-__int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 fw_memory_HeapManager_Allocate_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_adc400(_QWORD, unsigned long long, unsigned long long,
                     unsigned long long, unsigned long long, __int64, __int64*,
                     __int64);
@@ -46,8 +46,9 @@ __int64 memmove(__int64, __int64, unsigned __int64);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 wld_GfxLoader_loadFile(__int64, unsigned __int8*, unsigned int, __int64,
                                char);
-char* GameRoutine_60a060_alt1(char*, __int64,
-                              unsigned __int64) __asm__("GameRoutine_60a060");
+char* fw_text_String_Assign_explicit_length_alt1(
+    char*, __int64,
+    unsigned __int64) __asm__("fw_text_String_Assign_explicit_length");
 extern __int64* as_g_script_manager_ptr;
 extern __int64* game_g_frame_clock_ptr[3];
 extern __int64 as_g_thread_info;
@@ -105,13 +106,14 @@ __int64 GameHr_aa1b50(__int64 a1, unsigned __int64 a2)
   } v34_;
 
   v4 = (_QWORD*)GameData_212bf68;
-  v5 = (char*)GameRoutine_651b90(*(_QWORD*)GameData_212bf68, 32, 16, 0);
+  v5 = (char*)fw_memory_HeapManager_Allocate_651b90(*(_QWORD*)GameData_212bf68,
+                                                    32, 16, 0);
   v30_.v30[0] = 33;
   v30_.v30[1] = 28;
   v30_.v31 = v5;
   strcpy(v5, "Contents:/Graphics/Settings/");
   if (a2 >= 0xFFFFFFFFFFFFFFF7LL) {
-    GameRoutine_60a1d0(v5);
+    String_60a1d0_rt(v5);
   }
   if (a2 >= 0x17) {
     if ((a2 | 7) == 0x17) {
@@ -120,7 +122,7 @@ __int64 GameHr_aa1b50(__int64 a1, unsigned __int64 a2)
     else {
       v7 = (a2 | 7) + 1;
     }
-    v6 = (char*)GameRoutine_651b90(*v4, v7, 16, 0);
+    v6 = (char*)fw_memory_HeapManager_Allocate_651b90(*v4, v7, 16, 0);
     v27_.v28 = a2;
     v27_.v29 = v6;
     v27_.v27 = v7 | 1;
@@ -270,7 +272,7 @@ __int64 GameHr_adc200(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
   *(_QWORD*)(a1 + 320) = a8;
   if (a5 >= 0xFFFFFFFFFFFFFFF7LL) {
   LABEL_20:
-    GameRoutine_60a1d0(a1);
+    String_60a1d0_rt(a1);
   }
   v12 = a1;
   if (a5 >= 0x17) {
@@ -280,7 +282,7 @@ __int64 GameHr_adc200(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
     else {
       v14 = (a5 | 7) + 1;
     }
-    v13 = GameRoutine_651b90(GameData_2265ee0, v14, 16, 0);
+    v13 = fw_memory_HeapManager_Allocate_651b90(GameData_2265ee0, v14, 16, 0);
     *(_QWORD*)(v12 + 336) = a5;
     *(_QWORD*)(v12 + 344) = v13;
     *(_QWORD*)(v12 + 328) = v14 | 1;
@@ -303,7 +305,7 @@ __int64 GameHr_adc200(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
     else {
       v16 = (a7 | 7) + 1;
     }
-    v15 = GameRoutine_651b90(GameData_2265ee0, v16, 16, 0);
+    v15 = fw_memory_HeapManager_Allocate_651b90(GameData_2265ee0, v16, 16, 0);
     *(_QWORD*)(v12 + 360) = a7;
     *(_QWORD*)(v12 + 368) = v15;
     *(_QWORD*)(v12 + 352) = v16 | 1;
@@ -439,7 +441,7 @@ void GameHr_c44b50(__int64 a1, __int64 a2, unsigned __int64 a3)
     wld_GfxLoader_loadFile(a1, (unsigned __int8*)v28_.v28, 1u,
                            (__int64)v26_.v26, 0);
     if (*(_BYTE*)(a1 + 192) == 1) {
-      GameRoutine_60a060_alt1((char*)(a1 + 168), a2, a3);
+      fw_text_String_Assign_explicit_length_alt1((char*)(a1 + 168), a2, a3);
     LABEL_37:
       *(_DWORD*)(a1 + 12) = 1;
       GfxLoader_c45e30(v24_.v24, a2, a3, (__int64)"_Look.sky", 9u);
@@ -633,7 +635,8 @@ LABEL_9:
     else {
       v19 = (v16 | 7) + 1;
     }
-    v18 = (char*)GameRoutine_651b90(*(_QWORD*)GameData_212bf68, v19, 16, 0);
+    v18 = (char*)fw_memory_HeapManager_Allocate_651b90(
+        *(_QWORD*)GameData_212bf68, v19, 16, 0);
     v54[1] = v17;
     v54[2] = (_QWORD)(v18);
     v54[0] = v19 | 1;
@@ -719,7 +722,8 @@ LABEL_34:
           v37 = (v16 | 7) + 1;
         }
         v30 = v53;
-        v36 = (char*)GameRoutine_651b90(*(_QWORD*)GameData_212bf68, v37, 16, 0);
+        v36 = (char*)fw_memory_HeapManager_Allocate_651b90(
+            *(_QWORD*)GameData_212bf68, v37, 16, 0);
         v54[1] = v35;
         v54[2] = (_QWORD)(v36);
         v54[0] = v37 | 1;
@@ -776,7 +780,7 @@ LABEL_34:
       goto LABEL_57;
     }
   LABEL_89:
-    GameRoutine_60a1d0(v16);
+    String_60a1d0_rt(v16);
   }
 LABEL_72:
   strcpy((char*)v54 + 1, "Facility");

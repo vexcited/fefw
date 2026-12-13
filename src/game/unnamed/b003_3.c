@@ -26,10 +26,11 @@ __int64 _ZNK2nn4util16BinaryFileHeader15IsEndianReverseEv_plt(_QWORD);
 __int64 GameHr_579180(__int64);
 _BYTE* GameHr_58d200(_BYTE* result, _BYTE*);
 __int64 Pane_590fe0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameHr_5cc370(__int64, _QWORD*, unsigned int, __int64, __int64,
-                      __int64);
-__int64 GameHr_5cc460(__int64, __int64, __int64, _DWORD*, __int64);
-__int64 GameHr_5cc670(__int64, __int64, __int64, unsigned int*, __int64);
+__int64 StripeSystem_5cc370(__int64, _QWORD*, unsigned int, __int64, __int64,
+                            __int64);
+__int64 StripeSystem_5cc460(__int64, __int64, __int64, _DWORD*, __int64);
+__int64 StripeSystem_5cc670_hr(__int64, __int64, __int64, unsigned int*,
+                               __int64);
 __int64 GameHr_5cd1a0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_5d10a0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                       _QWORD);
@@ -38,7 +39,7 @@ __int64 GameHr_5df120(_QWORD, _QWORD);
 __int64 GameHr_5dfe30(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_5dffd0(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_5dfff0(__int64 result, int, char);
-float GameHr_5e52c0(__int64, __int64, long double);
+float CameraAnimObj_5e52c0(__int64, __int64, long double);
 __int64 GameRoutine_5e6720(__int64 result);
 __int64 GameRoutine_5e6b00(__int64, char, __int64, __int64, __int64, __int64);
 __int64 GameRoutine_5e7820(_QWORD);
@@ -66,10 +67,10 @@ __int64 game_5fca10(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 RectDrawer_5fcb10(_QWORD, _QWORD);
 __int64 GameHr_5fcc00(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_5fccc0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameHr_5fd120(_QWORD, _QWORD);
-__int64 GameHr_5fd220(_QWORD, _QWORD);
-__int64 GameHr_5fd2e0(_QWORD, _QWORD);
-__int64 GameRoutine_5fd5f0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 RectDrawer_5fd120_hr(_QWORD, _QWORD);
+__int64 RectDrawer_5fd220_hr(_QWORD, _QWORD);
+__int64 RectDrawer_5fd2e0_hr(_QWORD, _QWORD);
+__int64 RectDrawer_5fd5f0_rt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 _Z15GameStub_5fe2f0m(_QWORD);
 __int64 _Z15GameStub_5fe300v(_QWORD);
 __int64 GameHr_5fe310(_QWORD, _QWORD, _QWORD);
@@ -80,16 +81,19 @@ __int64 _Z15GameStub_604050v(_QWORD);
 __int64 game_604060(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_6040f0(_QWORD, _QWORD);
 __int64 GameHr_604130(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_5cc670_alt1(__int64, __int64, __int64, _DWORD*,
-                                __int64) __asm__("GameHr_5cc670");
+__int64 StripeSystem_5cc670_rt_alt1(__int64, __int64, __int64, _DWORD*,
+                                    __int64) __asm__("StripeSystem_5cc670_hr");
 __int64 GameRoutine_5d3e00_alt1(__int64, __int64, __int64, unsigned int,
                                 __int64, int*) __asm__("GameHr_5d3e00");
 __int64 GameRoutine_5fccc0_alt1(__int64, unsigned int, unsigned int,
                                 unsigned int, unsigned int,
                                 unsigned int) __asm__("GameHr_5fccc0");
-__int64 GameRoutine_5fd120_alt1(__int64, __int64) __asm__("GameHr_5fd120");
-__int64 GameRoutine_5fd220_alt1(__int64, __int64*) __asm__("GameHr_5fd220");
-__int64 GameRoutine_5fd2e0_alt1(__int64, __int64) __asm__("GameHr_5fd2e0");
+__int64 RectDrawer_5fd120_rt_alt1(__int64,
+                                  __int64) __asm__("RectDrawer_5fd120_hr");
+__int64 RectDrawer_5fd220_rt_alt1(__int64,
+                                  __int64*) __asm__("RectDrawer_5fd220_hr");
+__int64 RectDrawer_5fd2e0_rt_alt1(__int64,
+                                  __int64) __asm__("RectDrawer_5fd2e0_hr");
 __int64 RectDrawer_5fd3c0(__int64, __int64);
 __int64 RectDrawer_5fd5f0(__int64, unsigned int, _QWORD*, __int64, __int64);
 bool GameRoutine_5cd1a0_alt1(__int64*, __int64, __int64, __int64, __int64,
@@ -321,19 +325,19 @@ __int64 GameHr_5cccc0(__int64* a1, __int64 a2, __int64 a3, _DWORD* a4,
   _QWORD v57[2];
 
   v54 = COERCE_AS(__typeof__(v54), (unsigned long long)(a4));
-  GameRoutine_5fd220_alt1(a2, (__int64*)(*(_QWORD*)(a3 + 568) + 288LL)),
+  RectDrawer_5fd220_rt_alt1(a2, (__int64*)(*(_QWORD*)(a3 + 568) + 288LL)),
       v54 = COERCE_AS(__typeof__(v54),
                       PSEUDO_REGISTER(unsigned long long, "x3", "=r"));
-  GameRoutine_5fd2e0_alt1(a2, *(_QWORD*)(a3 + 568) + 328LL),
+  RectDrawer_5fd2e0_rt_alt1(a2, *(_QWORD*)(a3 + 568) + 328LL),
       v54 = COERCE_AS(__typeof__(v54),
                       PSEUDO_REGISTER(unsigned long long, "x3", "=r"));
-  GameRoutine_5fd120_alt1(a2, *(_QWORD*)(a3 + 568) + 356LL),
+  RectDrawer_5fd120_rt_alt1(a2, *(_QWORD*)(a3 + 568) + 356LL),
       v54 = COERCE_AS(__typeof__(v54),
                       PSEUDO_REGISTER(unsigned long long, "x3", "=r"));
-  v12 = GameHr_5cc460((__int64)a1, a2, a3, a4, a6),
+  v12 = StripeSystem_5cc460((__int64)a1, a2, a3, a4, a6),
   v54 = COERCE_AS(__typeof__(v54),
                   PSEUDO_REGISTER(unsigned long long, "x3", "=r"));
-  GameRoutine_5cc670_alt1(v12, a2, a3, a4, a6),
+  StripeSystem_5cc670_rt_alt1(v12, a2, a3, a4, a6),
       v54 = COERCE_AS(__typeof__(v54),
                       PSEUDO_REGISTER(unsigned long long, "x3", "=r"));
   v13 = GameRoutine_5d3e00_alt1(*a1, a2, a3, *(_DWORD*)(a6 + 20), a5, (int*)a6),
@@ -529,11 +533,11 @@ __int64 GameHr_5d0f20(__int64 a1, __int64 a2, __int64 a3, unsigned int a4,
   v11 = *(_QWORD*)(v6 + 824);
   v12 = *(_QWORD*)(a2 + 56);
   v13 = *(_QWORD*)(a6 + 48);
-  result = GameHr_5cc370(a1, (_QWORD*)a3, a4, v9, a5, a6);
+  result = StripeSystem_5cc370(a1, (_QWORD*)a3, a4, v9, a5, a6);
   if ((result & 1) != 0) {
     v15 = *(_DWORD*)(*(_QWORD*)(a3 + 568) + 976LL);
     v16 = GameHr_5df120(a3 + 1960, *(unsigned int*)(v10 + 56));
-    result = GameRoutine_5fd5f0(a1, v15, v16, 80, *(_QWORD*)(a3 + 2072));
+    result = RectDrawer_5fd5f0_rt(a1, v15, v16, 80, *(_QWORD*)(a3 + 2072));
     for (i = *(_QWORD*)(v10 + 24); i != 0; i = *(_QWORD*)(i + 104)) {
       if (*(int*)(i + 120) >= 1) {
         result = GameHr_5d10a0(a1, v12, v13, a3, v9, v11, v10, i);
@@ -1243,7 +1247,7 @@ void GameHr_5e7340(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
           v16 = (float*)(a2 + (unsigned int)(4 * (v10 + v11)));
           do {
             a5 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v7));
-            *v16++ = GameHr_5e52c0(v12, a4, a5);
+            *v16++ = CameraAnimObj_5e52c0(v12, a4, a5);
             v12 += 48;
             a4 += 12;
             --v13;
@@ -1304,7 +1308,7 @@ void GameHr_5e7480(__int64 a1, __int64 a2, __int64 a3, long double a4)
             v16[0] = 0x7F800000;
             v16[1] = 0;
             v16[2] = 0;
-            *v14++ = GameHr_5e52c0(v10, (__int64)v16, a4);
+            *v14++ = CameraAnimObj_5e52c0(v10, (__int64)v16, a4);
             v10 += 48;
             --v11;
           } while (v11 != 0);
@@ -1791,7 +1795,7 @@ void GameHr_5e7fc0(__int64 a1, __int64 a2, long double a3)
       v10[0] = 0x7F800000;
       v10[1] = 0;
       v10[2] = 0;
-      *(float*)(a2 + v9) = GameHr_5e52c0(v8, (__int64)v10, a3);
+      *(float*)(a2 + v9) = CameraAnimObj_5e52c0(v8, (__int64)v10, a3);
     } while (v7 != v6);
   }
 }
@@ -1813,7 +1817,7 @@ void GameHr_5e8060(__int64 a1, __int64 a2, __int64 a3, long double a4)
       v10 = *(_QWORD*)(a1 + 16) + v8;
       v11 = *(unsigned int*)(v10 + 20);
       v8 += 48;
-      *(float*)(a2 + v11) = GameHr_5e52c0(v10, a3, a4);
+      *(float*)(a2 + v11) = CameraAnimObj_5e52c0(v10, a3, a4);
       a3 += 12;
     } while (v9 != v8);
   }

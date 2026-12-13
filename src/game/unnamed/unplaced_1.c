@@ -40,7 +40,7 @@ __int64 GameHr_15154c0();
 __int64 GameHr_1840a20(__int64, unsigned int, __int64*, unsigned __int8, char);
 __int64 GameHr_1944880(__int64, __int64);
 __int64 memchr_plt(__int64, int, unsigned __int64);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 GameHr_a08060(_QWORD*);
 __int64 GameHr_d55fd0(__int64, __int64);
 __int64 GameHr_d56220(__int64);

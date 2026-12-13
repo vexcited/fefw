@@ -28,7 +28,7 @@ __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
         _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 fw_memory_HeapManager_Allocate_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_662560(_QWORD);
 __int64* GameHr_674b80(__int64* result, __int64*, __int64*, __int64*, __int64*);
 __int64* DisposFile_6bde00(__int64* result, __int64*, unsigned __int64,
@@ -48,14 +48,14 @@ __int64 GameHr_7fc5c0(_QWORD, _QWORD, _QWORD);
 __int64 _ZN4game14HasActiveSkillERKNS_8SkillKeyERKNS_4Unit9SkillListE(_QWORD,
                                                                       _QWORD);
 __int64 GameHr_84cf20(_QWORD, _QWORD, _QWORD);
-__int64 GameHr_936cf0(_QWORD, _QWORD);
+__int64 LegionPool_fn_936cf0(_QWORD, _QWORD);
 __int64 GameHr_a82380(_QWORD);
 __int64 GameHr_6c1f80(__int64 result, __int64*, __int64, unsigned __int64,
                       __int64*, __int64);
 unsigned __int8* fs_638380(unsigned __int8* result, unsigned __int8*, __int64);
 unsigned __int128 fs_638380_pair(unsigned __int8* result, unsigned __int8*,
                                  __int64) __asm__("fs_638380");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 bool GameHr_6390c0(__int64 a1, unsigned __int8** a2, unsigned __int8* a3,
                    __int64 a4);
@@ -1164,7 +1164,7 @@ __int64 GameHr_6c2240(__int64 result, __int64* a2, __int64 a3,
             }
           }
         LABEL_48:
-          GameRoutine_60a310_alt1();
+          std_throw_bad_function_call_alt1();
         }
       }
     }

@@ -20,13 +20,13 @@ extern __int64 GameData_21caab0;
 
 __int64 GameHr_11f0040(__int64 result, int);
 
-void __attribute__((noreturn)) GameRoutine_11f1220(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_out_of_range(_QWORD);
 
 __int64 GameHr_11f2730(__int64 result, __int64, int);
 
 __int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
 
-__int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 
 __int64 Unit_6c8300(_QWORD, _QWORD);
 
@@ -34,7 +34,7 @@ __int64 _ZNK4game4Unit6GetJobEv(_QWORD);
 
 __int64 _ZNK4game4Unit8GetParamERKhi(_QWORD, _QWORD, _QWORD);
 
-void __attribute__((noreturn)) GameRoutine_6e3e20(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 
 __int64 _ZN4game8UnitPool3GetERKh(_QWORD);
 
@@ -77,7 +77,7 @@ __int64 GameHr_11f0320(__int64 a1, unsigned int a2)
     do {
       v9 = **(_QWORD**)(v4 + 40);
       if (v7 >= (*(_QWORD*)(*(_QWORD*)(v4 + 40) + 8LL) - v9) >> 3) {
-        GameRoutine_11f1220(a1);
+        std_vector_throw_out_of_range(a1);
       }
       v10 = *(_QWORD*)(v9 + 8 * v7);
       if (*(_BYTE*)(v10 + 33) == 0) {
@@ -451,7 +451,8 @@ __int64 GameHr_11fe0c0(__int64 a1, __int64 a2)
     if (v9 < 0) {
       goto LABEL_10;
     }
-    v10 = GameRoutine_651b90(*(_QWORD*)GameData_212bf68, v7 - v6, 16, 0);
+    v10 = fw_memory_HeapManager_Allocate(*(_QWORD*)GameData_212bf68, v7 - v6,
+                                         16, 0);
     v11 = v10 + v9;
     *(_QWORD*)(a1 + 40) = v10;
     *(_QWORD*)(a1 + 48) = v10;
@@ -467,7 +468,7 @@ __int64 GameHr_11fe0c0(__int64 a1, __int64 a2)
   v14 = v13 - v12;
   if (v13 != v12) {
     if ((v14 & 0x8000000000000000LL) == 0) {
-      v15 = GameRoutine_651b90(*v8, v13 - v12, 16, 0);
+      v15 = fw_memory_HeapManager_Allocate(*v8, v13 - v12, 16, 0);
       v16 = v15 + v14;
       *(_QWORD*)(a1 + 64) = v15;
       *(_QWORD*)(a1 + 72) = v15;
@@ -477,7 +478,7 @@ __int64 GameHr_11fe0c0(__int64 a1, __int64 a2)
       goto LABEL_9;
     }
   LABEL_10:
-    GameRoutine_6e3e20(result);
+    std_vector_throw_length_error(result);
   }
 LABEL_9:
   v17 = *(_QWORD*)(a2 + 1736);

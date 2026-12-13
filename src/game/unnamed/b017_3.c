@@ -20,7 +20,7 @@ _QWORD* game_1244680(float*, unsigned __int64*, __int64*);
 __int64 AiInterferenceSimulator_128e990(__int64 result, _DWORD*);
 __int64 GameHr_128f580(__int64);
 __int64 GameHr_1290c20(__int64, __int64, int);
-void __attribute__((noreturn)) GameRoutine_12b6e10(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 __int64 GameHr_12b7f80(__int64 result, _QWORD*, unsigned __int64, __int64*,
                        signed __int64);
 __int64 GameHr_12c4780(_QWORD*, __int64, __int64);
@@ -35,7 +35,7 @@ void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
-__int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 fw_memory_HeapManager_Allocate_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 _ZN4game7GetHeroEh(_QWORD);
 __int64 UnitItem_6e8bc0(_QWORD, _QWORD);
 __int64 _ZN4game8UnitPool8GetFirstERKNS_9ForceMaskE(_QWORD);
@@ -56,7 +56,7 @@ void AIDeploy_1274f90(_QWORD*, __int64, unsigned int, _DWORD*);
 void AIThink_121d220(__int64, __int64, int);
 void GameRoutine_1226120_alt1(__int64, __int64) __asm__("GameHr_1226120");
 void GameRoutine_12a1580_alt1(__int64) __asm__("GameHr_12a1580");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __int64 GameHr_1292300(__int64 a1, int a2, __int64 a3);
@@ -1306,7 +1306,8 @@ __int64* GameHr_12b3420(__int64* result, __int64 a2)
   v11 = GameData_212bf68;
   if (v10 > (result[2] - *result) >> 3) {
     v12 = result[1] - v9;
-    v13 = GameRoutine_651b90(*(_QWORD*)GameData_212bf68, 8 * v10, 16, 0);
+    v13 = fw_memory_HeapManager_Allocate_651b90(*(_QWORD*)GameData_212bf68,
+                                                8 * v10, 16, 0);
     result = (__int64*)memcpy_plt(v13, v9, v12);
     *v4 = v13;
     v4[1] = v13 + v12;
@@ -1421,7 +1422,7 @@ LABEL_12:
         v37 = (__int64)v34 - *v4;
         v38 = (v37 >> 3) + 1;
         if (v38 >> 61 != 0) {
-          GameRoutine_12b6e10(result);
+          std_vector_throw_length_error(result);
         }
         v39 = v33 - (_QWORD)v36;
         if (v39 >> 2 > v38) {
@@ -1437,7 +1438,8 @@ LABEL_12:
           if (v40 >> 61 != 0) {
             _ZSt28__throw_bad_array_new_lengthB8nn210108v(result);
           }
-          v41 = GameRoutine_651b90(*(_QWORD*)GameData_212bf68, 8 * v40, 16, 0);
+          v41 = fw_memory_HeapManager_Allocate_651b90(
+              *(_QWORD*)GameData_212bf68, 8 * v40, 16, 0);
         }
         else {
           v41 = 0;
@@ -2235,7 +2237,7 @@ __int64 GameHr_12f4020(__int64 a1)
         v10 = *(_QWORD*)(a1 + 32);
         v15 = v4;
         if (v10 == 0) {
-          GameRoutine_60a310_alt1();
+          std_throw_bad_function_call_alt1();
         }
         result = (*(__int64 (**)(__int64, __int64*))(*(_QWORD*)v10 + 48LL))(
             v10, &v15);

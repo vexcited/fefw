@@ -13,11 +13,13 @@ __int64
 __int64 _ZN4game8UnitPool8GetFirstERKNS_9ForceMaskE(_QWORD);
 __int64 _ZN4game8HasSkillERKNS_4Unit9SkillListERKNS_8SkillKeyE(_QWORD, _QWORD);
 __int64 GameHr_975940(_QWORD, _QWORD);
-_QWORD* GameRoutine_64df20_alt1(_QWORD*, __int64, unsigned __int64) __asm__(
-    "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_"
-    "no_aliasILb1EEERS5_PKcm");
+_QWORD* std_basic_string_std_basic_string_assign_no_alias_alt1(
+    _QWORD*, __int64,
+    unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
+                              "9allocatorIcEEE17__assign_"
+                              "no_aliasILb1EEERS5_PKcm");
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
-__int64 GameHr_7e74e0(__int64);
+__int64 AssetTableFile_7e74e0(__int64);
 __int64 GameRoutine_975940_alt1(__int64) __asm__("GameHr_975940");
 __int64 Situation_764060(__int64, __int64);
 __int64 Situation_7645e0(__int64);
@@ -134,7 +136,7 @@ LABEL_13:
       v10 = 0;
     }
     *(_QWORD*)(a1 + 32) = v10;
-    *(_QWORD*)(a1 + 40) = GameHr_7e74e0(v8);
+    *(_QWORD*)(a1 + 40) = AssetTableFile_7e74e0(v8);
     if (*(_BYTE*)(v8 + 2136) != 0) {
       if (a1 + 48 != v8 + 2104) {
         v11 = *(unsigned __int8*)(v8 + 2112);
@@ -156,8 +158,8 @@ LABEL_13:
           SpineModel_64dde0(v2, v16, v17);
         }
         else if ((v11 & 1) != 0) {
-          GameRoutine_64df20_alt1(v2, *(_QWORD*)(v8 + 2128),
-                                  *(_QWORD*)(v8 + 2120));
+          std_basic_string_std_basic_string_assign_no_alias_alt1(
+              v2, *(_QWORD*)(v8 + 2128), *(_QWORD*)(v8 + 2120));
         }
         else {
           v12 = *(_QWORD*)(v8 + 2112);

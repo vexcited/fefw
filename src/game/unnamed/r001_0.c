@@ -73,7 +73,7 @@ void nn_mem_StandardAllocator_Free(__int64, __int64);
 _DWORD* GameHr_5d76e0(float* a1, unsigned __int64 a2);
 void GameHr_660820(__int64 a1, __int64 a2);
 _QWORD* Image_72b6c0(_QWORD*);
-__int64 GameRoutine_603640_alt1(int) __asm__("_Z15GameStub_603640j");
+__int64 GameStub_603640_alt1(int) __asm__("_Z15GameStub_603640j");
 __int64 Image_72b4a0(__int64);
 int memcmp(__int64, __int64, unsigned __int64);
 int strncmp(const char*, const char*, unsigned __int64);
@@ -881,7 +881,7 @@ __int64 GameHr_604e40(__int64 a1, unsigned int a2, unsigned int a3,
   v9 = *(unsigned int*)(v7 + 4);
   v10 = v8 + v9;
   v11 = v8 + v9 + *(unsigned int*)(v7 + 104);
-  v12 = GameRoutine_603640_alt1(a2);
+  v12 = GameStub_603640_alt1(a2);
   result = 0xFFFFFFFFLL;
   if (v6 <= 3) {
     if (v6 > 1) {

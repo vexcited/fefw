@@ -37,7 +37,7 @@ __int64 _Z16GameStub_15154a0v();
 __int64 GameHr_15154c0();
 __int64 GameHr_1840a20(__int64, unsigned int, __int64*, unsigned __int8, char);
 __int64 GameHr_18e4620(__int64 result, __int64);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 GameHr_d55fd0(__int64, __int64);
 __int64 GameHr_d56220(__int64);
 __int64 GameHr_e9fce0(__int64*, __int64, _BYTE*);
@@ -3161,8 +3161,8 @@ LABEL_14:
                 BYTE5(v47_.v47) = 0;
                 LOBYTE(v47_.v47) = 8;
                 *(_DWORD*)((char*)&v47_.v47 + 1) = 1853321028;
-                GameRoutine_60a020((__int64)v45_.v45,
-                                   "MID_Sys_InfoTelop_ReliancePt_Down");
+                fw_text_String_Assign_terminated_text(
+                    (__int64)v45_.v45, "MID_Sys_InfoTelop_ReliancePt_Down");
                 v30 = 2;
               }
               else {
@@ -3175,7 +3175,7 @@ LABEL_14:
                 else {
                   v31 = "MID_Sys_InfoTelop_ReliancePt_Up";
                 }
-                GameRoutine_60a020((__int64)v45_.v45, v31);
+                fw_text_String_Assign_terminated_text((__int64)v45_.v45, v31);
                 v30 = *(unsigned __int8*)(a1 + 100) ^ 1LL;
               }
               LayoutAccessor_1562680((__int64)v13, (const char*)&v47_.v47 + 1,

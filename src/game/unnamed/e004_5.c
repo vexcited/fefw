@@ -28,10 +28,10 @@ __n128 _ZN2nn3mem17StandardAllocator4FreeEPv_plt(_QWORD, _QWORD);
 __int64 memmove_plt(_QWORD, _QWORD, _QWORD);
 __int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
 __int64 memset_plt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_60a1d0(_QWORD);
-__int64 GameRoutine_60a270(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_60abc0(_QWORD, _QWORD);
-__int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
+void __attribute__((noreturn)) String_60a1d0_rt(_QWORD);
+__int64 fw_text_String_CopyTerminated_60a270(_QWORD, _QWORD, _QWORD);
+__int64 fw_containers_BalanceAfterInsert_60abc0(_QWORD, _QWORD);
+__int64 fw_memory_HeapManager_Allocate_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64
     _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
         _QWORD);
@@ -39,7 +39,7 @@ __int64 _ZN4game8ProcInst10UnregisterEv(_QWORD);
 __int64 GameHr_667c80(_QWORD);
 __int64 GameHr_7a8220(_QWORD, _QWORD);
 __int64 GameHr_876a40(_QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_a78a90(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 __int64 GameHr_e29460(_QWORD, _QWORD);
 __int64
     _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj4EEEEENS_19__map_value_compareIS7_NS_4pairIKS7_SB_EENS_4lessIS7_EELb1EEENS5_ISG_EEE4findIS7_EENS_15__tree_iteratorISC_PNS_11__tree_nodeISC_PvEElEERKT_(
@@ -59,7 +59,7 @@ __int64* GameRoutine_e29460_alt1(__int64* result,
 __int64* fw_containers_BalanceAfterInsert(__int64* result, __int64*);
 __int64 GameHr_e291a0(__int64*, __int64);
 __int64 GameRoutine_108cfd0_alt1(int) __asm__("game_108cfd0");
-__int64 GameRoutine_e299e0_alt1(__int64, unsigned __int8*) __asm__(
+__int64 std_tree_iterator_std_tree_find_alt1(__int64, unsigned __int8*) __asm__(
     "_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_"
     "traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj4EEEEENS_19__map_"
     "value_compareIS7_NS_4pairIKS7_SB_EENS_4lessIS7_EELb1EEENS5_ISG_"
@@ -76,7 +76,7 @@ unsigned __int64 strlen(const char*);
 void GameHr_e273d0(__int64);
 void GameRoutine_7a8220_alt1(__int64*, _QWORD*) __asm__("GameHr_7a8220");
 void __attribute__((noreturn))
-GameRoutine_a78a90_alt1() __asm__("GameRoutine_a78a90");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void __attribute__((noreturn)) String_60a1d0();
 __int64 GameHr_e27700(__int64* a1, const char* a2, unsigned __int64 a3,
                       const char* a4, unsigned __int64 a5, __int64* a6,
@@ -528,8 +528,8 @@ LABEL_63:
       memmove((__int64)v65, (__int64)v54, v64);
     LABEL_92:
       v65[v64] = 0;
-      v69 = GameRoutine_e299e0_alt1((__int64)(a1 + 25),
-                                    (unsigned __int8*)&v191_.v191);
+      v69 = std_tree_iterator_std_tree_find_alt1((__int64)(a1 + 25),
+                                                 (unsigned __int8*)&v191_.v191);
       v51 = (__int64*)fw_memory_g_heap_manager_ptr;
       if (((unsigned __int8)v191_.v191 & 1) != 0 && v191_.v193 != nullptr) {
         v70 = v69;
@@ -1072,7 +1072,7 @@ float GameHr_e330c0(__int64 a1, unsigned int a2)
     }
     else {
       if ((v11 & 0x8000000000000000LL) != 0) {
-        GameRoutine_a78a90_alt1();
+        std_vector_throw_length_error_alt1();
       }
       v13 = fw_memory_HeapManager_Allocate(
           *(_QWORD*)fw_memory_g_heap_manager_ptr, v9 - v10, 16, 0);

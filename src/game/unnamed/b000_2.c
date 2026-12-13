@@ -49,7 +49,7 @@ __int64
     _ZN2nn5audio6detail25FftInitializeInternalImplERNS1_13FftWorkBufferEj_plt(
         _QWORD, _QWORD);
 __int64 GameHr_2af320(__int64);
-__int64 GameRoutine_60abc0(_QWORD, _QWORD);
+__int64 fw_containers_BalanceAfterInsert(_QWORD, _QWORD);
 __int64 GameRoutine_2af320_alt1(__int64 result) __asm__("GameHr_2af320");
 __int64 Obj_1261b0(__int64);
 __int64 memset(__int64, int, unsigned __int64);
@@ -526,7 +526,7 @@ LABEL_29:
     *a1 = v40;
     v25 = *v4;
   }
-  GameRoutine_60abc0(a1[1], v25);
+  fw_containers_BalanceAfterInsert(a1[1], v25);
   a1[2] = (__int64*)((char*)a1[2] + 1);
   return v12;
 }

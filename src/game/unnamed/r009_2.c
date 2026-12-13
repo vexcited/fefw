@@ -28,11 +28,11 @@ __int64 _ZN2nn3mem17StandardAllocator4FreeEPv_plt(_QWORD, _QWORD);
 
 __int64 memmove_plt(_QWORD, _QWORD, _QWORD);
 
-__int64 GameRoutine_60a060(_QWORD, _QWORD, _QWORD);
+__int64 fw_text_String_Assign_explicit_length(_QWORD, _QWORD, _QWORD);
 
 void __attribute__((noreturn)) String_60a1d0(_QWORD);
 
-__int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 
 __int64 _ZNK4game17GameVariableTable4FindERKNS_12HashedStringE(_QWORD, _QWORD);
 
@@ -40,7 +40,7 @@ __int64 _ZN4game10HashStringEPKc(_QWORD);
 
 __int64 Se_80e330(_QWORD, _QWORD);
 
-__int64 GameHr_ee23a0(_QWORD);
+__int64 FastTravelManager_ee23a0(_QWORD);
 
 __int64 GameHr_16962f0()
 {
@@ -127,7 +127,7 @@ __int64 GameHr_16962f0()
           LABEL_37:
             v0 = (_QWORD*)v9[3];
             if (v0 != nullptr) {
-              LOBYTE(v0) = GameHr_ee23a0(GameData_220d618);
+              LOBYTE(v0) = FastTravelManager_ee23a0(GameData_220d618);
             }
             return (unsigned __int8)v0 & 1;
           }
@@ -202,7 +202,7 @@ unsigned __int64 GameHr_1761b30(__int64 a1, int a2, char a3, _QWORD* a4,
     return LayoutAccessor_1562cf0(a1 + 168, "Type_TitleOff");
   }
   LayoutAccessor_1562cf0(a1 + 168, "Type_TitleOn");
-  GameRoutine_60a060(a1 + 960, *a6, a6[1]);
+  fw_text_String_Assign_explicit_length(a1 + 960, *a6, a6[1]);
   v33_.v33[1] = 0;
   v33_.v34 = 0;
   v33_.v33[0] = 0;
@@ -246,7 +246,7 @@ unsigned __int64 GameHr_1761b30(__int64 a1, int a2, char a3, _QWORD* a4,
     else {
       v21 = (result | 7) + 1;
     }
-    v20 = (char*)GameRoutine_651b90(GameData_2265ee0, v21, 16, 0);
+    v20 = (char*)fw_memory_HeapManager_Allocate(GameData_2265ee0, v21, 16, 0);
     v28_.v29 = v19;
     v28_.v30 = v20;
     v28_.v28 = v21 | 1;

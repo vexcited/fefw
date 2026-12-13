@@ -40,9 +40,9 @@ __int64 ui_text_190a0c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 _ZNSt3__119__shared_weak_count14__release_weakEv_plt(_QWORD);
 __int64 _ZNSt3__119__shared_weak_count4lockEv_plt(_QWORD);
 __int64 __dynamic_cast_plt(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_56b600(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                           _QWORD, _QWORD);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 Alignment_56b600_rt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+                            _QWORD, _QWORD);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 extern char** msg_MessageManager_empty_text__ptr;
 char* GameHr_67ed20(_QWORD);
 __int64 Unit_6c8300(_QWORD, _QWORD);
@@ -337,7 +337,7 @@ LABEL_86:
         name_ = GameHr_67ed20(*(_QWORD*)(v13 + 392));
       LABEL_106:
         v49 = GameData_212c738[0];
-        GameRoutine_60a020(
+        fw_text_String_Assign_terminated_text(
             *GameData_212c738[0] + 14704,
             name_ != nullptr ? name_ : *msg_MessageManager_empty_text__ptr);
         v50 = *v49;
@@ -381,7 +381,7 @@ LABEL_86:
         }
         v55 = _ZN2ui14LayoutAccessor13FindAlignmentEPKc(v9, "A_Name");
         if (v55 != 0) {
-          GameRoutine_56b600(v55, v56, v57, v58, v59, v60, v61, v62);
+          Alignment_56b600_rt(v55, v56, v57, v58, v59, v60, v61, v62);
         }
         goto LABEL_18;
       }

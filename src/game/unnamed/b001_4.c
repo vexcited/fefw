@@ -29,8 +29,8 @@ __int64 GameHr_28b6d0(__int64, int, int, int, long double);
 __int64 _Z15GameStub_28e580mf(_QWORD, float);
 __int64 _Z15GameStub_28e590mh(_QWORD, _QWORD);
 __int64 _Z15GameStub_28e5a0mh(_QWORD, _QWORD);
-__int64 GameHr_290840(__int64, __int64*);
-__int64 GameHr_2909c0(__int64, __int64*, __int64*);
+__int64 SequenceSoundPlayer_290840(__int64, __int64*);
+__int64 SequenceSoundPlayer_2909c0(__int64, __int64*, __int64*);
 void* GameHr_2910d0();
 __int64 GameHr_291150(__int64 result, __int64);
 __int64 GameHr_291170(__int64 result, __int64);
@@ -89,11 +89,10 @@ __int64 BaseNx_2b6380(_QWORD*, int);
 __int64 BaseNx_2b72e0(__int64, int, int, unsigned int, unsigned int);
 __int64 BasicSoundPlayer_282aa0(__int64 result, char, float);
 __int64 GameHr_2b60e0(_QWORD*, __int64*, int);
-__int64 GameHr_2b7580(__int64);
-__int64 GameRoutine_283c70_alt1(__int64,
-                                __int64) __asm__("_Z15GameStub_283c70mm");
-__int64 GameRoutine_299a40_alt1(__int64, __int64, __int64,
-                                __int64) __asm__("_Z15GameStub_299a40mmmm");
+__int64 SubMix_2b7580(__int64);
+__int64 GameStub_283c70_alt1(__int64, __int64) __asm__("_Z15GameStub_283c70mm");
+__int64 GameStub_299a40_alt1(__int64, __int64, __int64,
+                             __int64) __asm__("_Z15GameStub_299a40mmmm");
 __int64 SequenceSoundPlayer_28e2a0(_QWORD*, _QWORD*);
 __int64 SequenceSoundPlayer_28e3c0(__int64, int);
 __int64 SequenceSoundPlayer_28e5b0(_QWORD, _QWORD, _QWORD);
@@ -139,10 +138,10 @@ __int64 StreamSoundPlayer_29b6a0(__int64 result, unsigned int, int, float);
 __int64 WaveSoundPlayer_2ad2d0(__int64, __int64, __int64);
 __int64 WaveSoundPlayer_2ad400(__int64, __int64, __int64*);
 __int64 rcContext_doStartTimer_283ce0(_QWORD);
-bool GameRoutine_283920_alt1(_QWORD*) __asm__("_Z15GameStub_283920m");
-bool GameRoutine_283b10_alt1(__int64) __asm__("_Z15GameStub_283b10m");
-bool GameRoutine_283cd0_alt1(__int64) __asm__("_Z15GameStub_283cd0m");
-bool GameRoutine_283d50_alt1(__int64) __asm__("_Z15GameStub_283d50m");
+bool GameStub_283920_alt1(_QWORD*) __asm__("_Z15GameStub_283920m");
+bool GameStub_283b10_alt1(__int64) __asm__("_Z15GameStub_283b10m");
+bool GameStub_283cd0_alt1(__int64) __asm__("_Z15GameStub_283cd0m");
+bool GameStub_283d50_alt1(__int64) __asm__("_Z15GameStub_283d50m");
 float SequenceSoundPlayer_28e540(__int64, int, int);
 unsigned __int64 SoundArchivePlayer_27dc10();
 unsigned __int128
@@ -668,7 +667,7 @@ void GameHr_2a0f40(__int64* a1)
         v27 = *((_DWORD*)i + 8);
         qmemcpy(v51, (char*)i + 36, sizeof(v51));
         v28 = *(_QWORD**)(v26 + 184);
-        if (v28 != nullptr && GameRoutine_283920_alt1(v28)) {
+        if (v28 != nullptr && GameStub_283920_alt1(v28)) {
           v29 = *(_QWORD*)(v26 + 184);
           qmemcpy(v52, v51, sizeof(v52));
           BaseNx_283a20(v29, v27, v52);
@@ -680,7 +679,7 @@ void GameHr_2a0f40(__int64* a1)
         if (v38 != 0) {
           v39 = *((float*)i + 9);
           v40 = *((_DWORD*)i + 8);
-          if (GameRoutine_283b10_alt1(v38)) {
+          if (GameStub_283b10_alt1(v38)) {
             BaseNx_283b20(*(_QWORD*)(v37 + 184), v40, v39);
           }
         }
@@ -690,7 +689,7 @@ void GameHr_2a0f40(__int64* a1)
         v22 = *(_QWORD*)(v21 + 184);
         if (v22 != 0) {
           v23 = *((_BYTE*)i + 32);
-          if (GameRoutine_283cd0_alt1(v22)) {
+          if (GameStub_283cd0_alt1(v22)) {
             BaseNx_283c90(*(_QWORD*)(v21 + 184), v23);
           }
         }
@@ -698,8 +697,8 @@ void GameHr_2a0f40(__int64* a1)
       case 0xE:
         v24 = i[3];
         v25 = *(_QWORD*)(v24 + 184);
-        if (v25 != 0 && GameRoutine_283cd0_alt1(v25)) {
-          GameRoutine_283c70_alt1(*(_QWORD*)(v24 + 184), (__int64)(i + 4));
+        if (v25 != 0 && GameStub_283cd0_alt1(v25)) {
+          GameStub_283c70_alt1(*(_QWORD*)(v24 + 184), (__int64)(i + 4));
         }
         continue;
       case 0xF:
@@ -708,7 +707,7 @@ void GameHr_2a0f40(__int64* a1)
         if (v34 != 0) {
           v35 = *((_DWORD*)i + 8);
           v36 = *((_BYTE*)i + 36);
-          if (GameRoutine_283cd0_alt1(v34)) {
+          if (GameStub_283cd0_alt1(v34)) {
             BaseNx_283cb0(*(_QWORD*)(v33 + 184), v35, v36);
           }
         }
@@ -718,7 +717,7 @@ void GameHr_2a0f40(__int64* a1)
         v19 = *(_QWORD*)(v18 + 184);
         if (v19 != 0) {
           v20 = *((float*)i + 8);
-          if (GameRoutine_283d50_alt1(v19)) {
+          if (GameStub_283d50_alt1(v19)) {
             BaseNx_283d10(*(_QWORD*)(v18 + 184), v20);
           }
         }
@@ -728,7 +727,7 @@ void GameHr_2a0f40(__int64* a1)
         v31 = *(_QWORD*)(v30 + 184);
         if (v31 != 0) {
           v32 = *((_BYTE*)i + 32);
-          if (GameRoutine_283d50_alt1(v31)) {
+          if (GameStub_283d50_alt1(v31)) {
             BaseNx_283d80(*(_QWORD*)(v30 + 184), v32);
           }
         }
@@ -739,7 +738,7 @@ void GameHr_2a0f40(__int64* a1)
         if (v13 != 0) {
           v14 = *((unsigned int*)i + 8);
           v15 = *((_BYTE*)i + 36);
-          if (GameRoutine_283d50_alt1(v13)) {
+          if (GameStub_283d50_alt1(v13)) {
             v16 = rcContext_doStartTimer_283ce0(*(_QWORD*)(v12 + 184));
             if ((v14 & 0x80000000) == 0 &&
                 (int)v14 < (signed __int32)*(_DWORD*)(v16 + 8)) {
@@ -871,8 +870,8 @@ void GameHr_2a0f40(__int64* a1)
                                  (__int64)(i + 4), *((_WORD*)i + 81));
         continue;
       case 0x37:
-        GameRoutine_299a40_alt1(i[3], *((unsigned __int8*)i + 184),
-                                (__int64)(i + 4), *((unsigned __int16*)i + 93));
+        GameStub_299a40_alt1(i[3], *((unsigned __int8*)i + 184),
+                             (__int64)(i + 4), *((unsigned __int16*)i + 93));
         continue;
       case 0x38:
         *(_BYTE*)(i[3] + 67) = 1;
@@ -951,7 +950,7 @@ void GameHr_2a0f40(__int64* a1)
           goto LABEL_122;
         }
         v11 = i[3];
-        GameHr_2b7580(v11);
+        SubMix_2b7580(v11);
         goto LABEL_73;
       case 0x4E:
         if ((**(unsigned int (***)(__int64))i[3])(i[3]) != 0) {

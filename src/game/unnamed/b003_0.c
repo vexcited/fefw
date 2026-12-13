@@ -126,7 +126,7 @@ __int64 _Z15GameStub_58c820mmm(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_58c830(_QWORD*);
 __int64 nn_ui2d_58d1d0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_58d880(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_58ed60(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 Pane_58ed60_rt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 Pane_5902c0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_591f80(__int64, _QWORD*, __int64);
 __int64 game_592160(_QWORD, _QWORD, _QWORD);
@@ -240,11 +240,11 @@ __int64* nn_ui2d_detail_DynamicRenderingTexture_GetRuntimeTypeInfoStatic();
 __int64 GameHr_569f50(__int64);
 __int64 GameHr_577630_alt1(__int64, __int64, __int64,
                            __int64) __asm__("GameHr_577630");
-__int64 GameRoutine_569f40_alt1() __asm__("_Z15GameStub_569f40v");
+__int64 GameStub_569f40_alt1() __asm__("_Z15GameStub_569f40v");
 __int64 GameRoutine_56a040_alt1(__int64) __asm__("GameHr_56a040");
 __int64 GameRoutine_56a1c0_alt1(__int64) __asm__("GameHr_56a1c0");
-__int64 GameRoutine_597d60_alt1(__int64, __int64,
-                                __int64) __asm__("_Z15GameStub_597d60mmm");
+__int64 GameStub_597d60_alt1(__int64, __int64,
+                             __int64) __asm__("_Z15GameStub_597d60mmm");
 __int64 GameRoutine_5fc230_alt1(__int64 result) __asm__("GameHr_5fc230");
 __int64 GameRoutine_604060_alt1(__int64, __int64*,
                                 __int64) __asm__("game_604060");
@@ -276,7 +276,7 @@ unsigned __int64 GameHr_59feb0(__int64, _OWORD*);
 __int64 GameHr_591b40(__int64 a1, __int64 a2);
 _BYTE* LayoutEx_58d200(_BYTE* result, _BYTE*);
 __int64* nn_ui2d_Pane_GetRuntimeTypeInfoStatic();
-__int64 GameRoutine_1a0b950_alt1(__int64, __int64, unsigned __int64);
+__int64 plt_memcpy_alt1(__int64, __int64, unsigned __int64);
 __int64 LayoutEx_58d460(__int64 result, __int64);
 __int64 Pane_58ed60(__int64 result, int, __int64, unsigned int, char);
 extern _UNKNOWN* GameData_212dfd0;
@@ -381,7 +381,7 @@ __int64 GameHr_576fc0(__int64 a1, __int64* a2, unsigned int a3, __int64 a4,
   v16 = LayoutEx_579160(115752, AlignmentEv);
   *(_QWORD*)(a1 + 64) = v16;
   memcpy(v16, (__int64)GameData_214a000, 0x1C428u);
-  GameRoutine_597d60_alt1(a1, (__int64)a2, *(_QWORD*)(a1 + 64));
+  GameStub_597d60_alt1(a1, (__int64)a2, *(_QWORD*)(a1 + 64));
   if (a4 == 0) {
     if (a8 != 0) {
       *(_QWORD*)(a1 + 128) = a8;
@@ -397,7 +397,7 @@ __int64 GameHr_576fc0(__int64 a1, __int64* a2, unsigned int a3, __int64 a4,
     }
     *(_QWORD*)(a1 + 128) = v19;
     *(_BYTE*)(a1 + 1069) = 1;
-    v20 = GameRoutine_569f40_alt1();
+    v20 = GameStub_569f40_alt1();
     v21 = GameHr_569f50((__int64)a2);
     if (a4 != 0) {
       v22 = *(_QWORD*)(a1 + 128);
@@ -6398,7 +6398,7 @@ __int64 GameHr_58c960(__int64 a1, __int64 a2, __int64 a3, _BYTE* a4, __int64 a5)
   v19 = *(_QWORD*)(a5 + 192);
   if (v19 != 0) {
     v20 = LayoutEx_579180(*(unsigned int*)(v19 + 4));
-    GameRoutine_1a0b950_alt1(v20, v19, *(unsigned int*)(v19 + 4));
+    plt_memcpy_alt1(v20, v19, *(unsigned int*)(v19 + 4));
     *(_QWORD*)(a1 + 168) = v20;
     if (v20 == 0) {
       goto LABEL_61;
@@ -6892,9 +6892,9 @@ __int64 GameHr_58d460(__int64 result, __int64 a2)
             v17[0] = 21;
             *(_QWORD*)&v17[1] = -1;
             *(_QWORD*)((char*)&v17[2] + 1) = -1;
-            GameRoutine_58ed60(v8, 21, v17, 20, 1);
+            Pane_58ed60_rt(v8, 21, v17, 20, 1);
           }
-          result = GameRoutine_58ed60(v8, 6, (char*)v5 + v10, 252, 0);
+          result = Pane_58ed60_rt(v8, 6, (char*)v5 + v10, 252, 0);
         }
       LABEL_6:
         ++v9;
@@ -6955,13 +6955,13 @@ __int64 GameHr_58d610(__int64 a1, __int64 a2, __int64 a3, __int64 a4)
     v9 = 21;
     *(_QWORD*)&v10 = -1;
     *(_QWORD*)((char*)&v10 + 5) = -1;
-    GameRoutine_58ed60(a1, 21, &v9, 20, 1);
+    Pane_58ed60_rt(a1, 21, &v9, 20, 1);
     a1 = v7;
     a2 = v5;
     a3 = v4;
     a4 = v6;
   }
-  return GameRoutine_58ed60(a1, a2, a3, a4, 0);
+  return Pane_58ed60_rt(a1, a2, a3, a4, 0);
 }
 
 __int64 GameHr_58d820(__int64 a1, int a2)

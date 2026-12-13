@@ -9,9 +9,11 @@ extern __int64 (***GameData_212c3c8)();
 extern __int64* GameData_212c878[6];
 extern __int64* GameData_212cea0;
 extern __int64 GameData_2265ee0;
-void __attribute__((noreturn)) GameRoutine_135bf80(long double, long double);
-void __attribute__((noreturn)) GameRoutine_14cfad0(long double);
-void __attribute__((noreturn)) GameRoutine_14cfaf0(void);
+void __attribute__((noreturn))
+std_vector_throw_length_error_135bf80(long double, long double);
+void __attribute__((noreturn))
+std_vector_throw_length_error_14cfad0(long double);
+void __attribute__((noreturn)) std_vector_throw_length_error_14cfaf0(void);
 __int64 game_gameui_158d440(__int64 result, __int64*, __int64, char);
 __int64 game_gameui_158dbc0(__int64 result, _WORD*, __int64, char);
 __int64 strlen_plt(_QWORD);
@@ -20,15 +22,15 @@ __int64 memmove_plt(_QWORD, _QWORD, _QWORD);
 __int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-__int64 GameRoutine_60a270(_QWORD, _QWORD);
+__int64 fw_text_String_CopyTerminated_60a270(_QWORD, _QWORD);
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 __int64 GameHr_634d80(_QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_64aa00(void);
-__int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error_64aa00(void);
+__int64 fw_memory_HeapManager_Allocate_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 as_6544c0(_QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_cdcc10(_QWORD);
-_DWORD* GameRoutine_6544c0_alt1(__int64, __int64) __asm__("as_6544c0");
+void __attribute__((noreturn)) std_vector_throw_length_error_cdcc10(_QWORD);
+_DWORD* as_6544c0_rt_alt1(__int64, __int64) __asm__("as_6544c0");
 __int64 GameRoutine_634d80_alt1(__int64, __int64) __asm__("GameHr_634d80");
 __int64 SpotMgr_13381e0(__int64 result);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -41,17 +43,22 @@ extern __int64* snd_g_fileIndex_ptr[2];
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn))
-GameRoutine_135bf80_alt1() __asm__("GameRoutine_135bf80");
+std_vector_throw_length_error_135bf80_alt1() __asm__(
+    "std_vector_throw_length_error_135bf80");
 void __attribute__((noreturn))
-GameRoutine_14cfad0_alt1() __asm__("GameRoutine_14cfad0");
+std_vector_throw_length_error_14cfad0_alt1() __asm__(
+    "std_vector_throw_length_error_14cfad0");
 void __attribute__((noreturn))
-GameRoutine_14cfaf0_alt1() __asm__("GameRoutine_14cfaf0");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+std_vector_throw_length_error_14cfaf0_alt1() __asm__(
+    "std_vector_throw_length_error_14cfaf0");
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_64aa00_alt1() __asm__("GameRoutine_64aa00");
+std_vector_throw_length_error_64aa00_alt1() __asm__(
+    "std_vector_throw_length_error_64aa00");
 void __attribute__((noreturn))
-GameRoutine_cdcc10_alt1() __asm__("GameRoutine_cdcc10");
+std_vector_throw_length_error_cdcc10_alt1() __asm__(
+    "std_vector_throw_length_error_cdcc10");
 __int64 GameHr_14ce840_alt1(__int64* a1, __int64 a2) __asm__("GameHr_14ce840");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
@@ -312,7 +319,7 @@ __int64 GameHr_14ce840(__int64* a1, const char* a2)
   v237_.v238 = strlen_alt1(a2);
   v237_.v240 = 0;
   v237_.v239 = GameData_212c3c8;
-  v4 = GameRoutine_6544c0_alt1(v3, (__int64)&v237_.v237);
+  v4 = as_6544c0_rt_alt1(v3, (__int64)&v237_.v237);
   v6 = *((unsigned __int8**)v4 + 74);
   v206 = (__int64)v4;
   if (v6 != nullptr) {
@@ -538,7 +545,7 @@ __int64 GameHr_14ce840(__int64* a1, const char* a2)
           v56 = v54 - *v213;
           v57 = (v56 >> 6) + 1;
           if (v57 >> 58 != 0) {
-            GameRoutine_14cfad0_alt1();
+            std_vector_throw_length_error_14cfad0_alt1();
           }
           v58 = v55 - *v213;
           v223 = v5;
@@ -550,7 +557,7 @@ __int64 GameHr_14ce840(__int64* a1, const char* a2)
           }
           if (v57 >> 58 != 0) {
           LABEL_239:
-            GameRoutine_60a210_alt1();
+            std_throw_bad_array_new_length_alt1();
           }
           v59 = v57 << 6;
           v60 = fw_memory_HeapManager_Allocate(
@@ -1022,7 +1029,7 @@ __int64 GameHr_14ce840(__int64* a1, const char* a2)
         else {
           if (0xAAAAAAAAAAAAAAABLL * (v158 >> 3) > 0xAAAAAAAAAAAAAAALL) {
           LABEL_240:
-            GameRoutine_64aa00_alt1();
+            std_vector_throw_length_error_64aa00_alt1();
           }
           v159 = fw_memory_HeapManager_Allocate(
               *(_QWORD*)fw_memory_g_heap_manager_ptr, (__int64)v98 - v97, 16,
@@ -1056,7 +1063,7 @@ __int64 GameHr_14ce840(__int64* a1, const char* a2)
         }
         if (v165 < 0) {
         LABEL_241:
-          GameRoutine_cdcc10_alt1();
+          std_vector_throw_length_error_cdcc10_alt1();
         }
         v166 = fw_memory_HeapManager_Allocate(
             *(_QWORD*)fw_memory_g_heap_manager_ptr, v165, 16, 0);
@@ -1080,7 +1087,7 @@ __int64 GameHr_14ce840(__int64* a1, const char* a2)
         else {
           if ((v171 & 0x8000000000000000LL) != 0) {
           LABEL_242:
-            GameRoutine_135bf80_alt1();
+            std_vector_throw_length_error_135bf80_alt1();
           }
           v172 = v159;
           v173 = fw_memory_HeapManager_Allocate(
@@ -1109,7 +1116,7 @@ __int64 GameHr_14ce840(__int64* a1, const char* a2)
           v187 = (char*)v181 - v186;
           v188 = 1 - 0x71C71C71C71C71C7LL * (((__int64)v181 - v186) >> 3);
           if (v188 > 0x38E38E38E38E38ELL) {
-            GameRoutine_14cfaf0_alt1();
+            std_vector_throw_length_error_14cfaf0_alt1();
           }
           v189 = 0x8E38E38E38E38E39LL * ((__int64)(v182 - v186) >> 3);
           if (2 * v189 > v188) {

@@ -14,8 +14,8 @@ float task_618640(_QWORD, float, float, float, float);
 __int64 Dir_70df40(_QWORD, _QWORD);
 __int64 game_character_1084940(__int64 result, char, float);
 __int64 wld_Crc32(int, unsigned __int8*, unsigned __int64);
-float GameRoutine_618640_alt1(int, float result, float, float,
-                              float) __asm__("task_618640");
+float task_618640_rt_alt1(int, float result, float, float,
+                          float) __asm__("task_618640");
 int __cxa_guard_acquire(__int64);
 void __cxa_guard_release(__int64);
 __int64 GameHr_179af60(__int64 a1, char a2, char a3);
@@ -23,7 +23,7 @@ __int64 memcpy(__int64, __int64, unsigned __int64);
 void GameHr_17c4f00(__int64*, unsigned __int64);
 void GameHr_17c4d00(__int64* result, _QWORD* a2, __int64 a3,
                     unsigned __int64 a4);
-__int64 GameRoutine_1a0b950_alt1(__int64, __int64, unsigned __int64);
+__int64 plt_memcpy_alt1(__int64, __int64, unsigned __int64);
 void CmdBtlCombatWindow_17c4f00(__int64*, unsigned __int64);
 
 __int64 GameHr_179af60(__int64 a1, char a2, char a3)
@@ -96,8 +96,8 @@ LABEL_10:
   if ((a2 & 1) == 0) {
     v12 = 0x1.0000000000000p+0f;
   }
-  v14 = GameRoutine_618640_alt1(4, v13, v12, *(float*)(a1 + 184),
-                                0x1.9000000000000p+6f);
+  v14 = task_618640_rt_alt1(4, v13, v12, *(float*)(a1 + 184),
+                            0x1.9000000000000p+6f);
   return game_character_1084940(v11, 0, v14);
 }
 
@@ -263,7 +263,7 @@ LABEL_8:
     else {
       v21 = v15;
       do {
-        GameRoutine_1a0b950_alt1(v21, a3, 0xF4u);
+        plt_memcpy_alt1(v21, a3, 0xF4u);
         a3 += 244;
         if (a3 - *a2 == 3904) {
           v22 = a2[1];

@@ -30,17 +30,17 @@ __int64 strtol_plt(_QWORD, _QWORD, _QWORD);
 
 __int64 memmove_plt(_QWORD, _QWORD, _QWORD);
 
-__int64 GameRoutine_60a020(_QWORD, _QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 
 void __attribute__((noreturn)) String_60a1d0(_QWORD);
 
-__int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 
 __int64 _ZN4game10HashStringEPKc(_QWORD);
 
 __int64 GameRoutine_d9d380(_QWORD, _QWORD, _QWORD);
 
-void __attribute__((noreturn)) GameRoutine_d9e110(void);
+void __attribute__((noreturn)) std_vector_throw_out_of_range(void);
 
 __int64 llvm_libcxx_21_libcxx_include___vector_d9e140(_QWORD, _QWORD, _QWORD,
                                                       _QWORD, _QWORD);
@@ -191,7 +191,7 @@ __int64 GameHr_d98e20(__int64 result)
           }
           _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*v4 + v38, v47[2]);
         }
-        v39 = GameRoutine_651b90(*v4, 26, 16, 0);
+        v39 = fw_memory_HeapManager_Allocate(*v4, 26, 16, 0);
         *(_BYTE*)(v39 + 23) = 0;
         v47[0] = 27;
         v47[1] = 23;
@@ -217,7 +217,7 @@ __int64 GameHr_d98e20(__int64 result)
         *(_QWORD*)((char*)&v47[1] + 1) = 0x289CBDE4958BE5A9LL;
         break;
       case 2:
-        v44 = GameRoutine_651b90(*v4, 56, 16, 0);
+        v44 = fw_memory_HeapManager_Allocate(*v4, 56, 16, 0);
         *(_BYTE*)(v44 + 51) = 0;
         v47[0] = 57;
         v42 = 2;
@@ -233,7 +233,7 @@ __int64 GameHr_d98e20(__int64 result)
         v41 = v2;
         break;
       case 3:
-        v20 = GameRoutine_651b90(*v4, 56, 16, 0);
+        v20 = fw_memory_HeapManager_Allocate(*v4, 56, 16, 0);
         *(_BYTE*)(v20 + 54) = 0;
         v47[0] = 57;
         v19 = 3;
@@ -284,7 +284,7 @@ __int64 GameHr_d98e20(__int64 result)
                   else {
                     v33 = (v30 | 7) + 1;
                   }
-                  v34 = GameRoutine_651b90(*v4, v33, 16, 0);
+                  v34 = fw_memory_HeapManager_Allocate(*v4, v33, 16, 0);
                   v35 = v33 | 1;
                   v2 = v45;
                   v32 = (char*)v34;
@@ -305,7 +305,7 @@ __int64 GameHr_d98e20(__int64 result)
                 v49 = v47;
                 v36 = llvm_libcxx_21_libcxx_include___vector_d9e140(
                     v5, v47, GameData_212c028, &v49, &v48);
-                result = GameRoutine_60a020(v36 + 40, v29);
+                result = fw_text_String_Assign_terminated_text(v36 + 40, v29);
                 if ((v47[0] & 1) != 0 && v47[2] != 0) {
                   v37 = 128;
                   if (*(_QWORD*)(*v4 + 200LL) == 0) {
@@ -501,7 +501,7 @@ unsigned __int64 GameHr_d9d380(__int64 a1, unsigned int a2, __int64 a3)
               v21 = a1 + 40LL * a2;
               while (1) {
                 if (v19 >= v18 >> 3) {
-                  GameRoutine_d9e110();
+                  std_vector_throw_out_of_range();
                 }
                 v22 = *(_QWORD*)(v17 + 8 * v19);
                 if (v22 == 0) {
@@ -536,7 +536,7 @@ unsigned __int64 GameHr_d9d380(__int64 a1, unsigned int a2, __int64 a3)
                 v37 = v34;
                 v32 = llvm_libcxx_21_libcxx_include___vector_d9e140(
                     v21 + 160, v34, v20, &v37, &v36);
-                result = GameRoutine_60a020(v32 + 40, v24);
+                result = fw_text_String_Assign_terminated_text(v32 + 40, v24);
                 if ((v34[0] & 1) != 0 && ((__int64)v34[2]) != 0) {
                   v33 = 128;
                   if (*(_QWORD*)(*(_QWORD*)GameData_212bf68 + 200LL) == 0) {
@@ -561,7 +561,8 @@ unsigned __int64 GameHr_d9d380(__int64 a1, unsigned int a2, __int64 a3)
               else {
                 v29 = (v25 | 7) + 1;
               }
-              v30 = GameRoutine_651b90(GameData_2265ee0, v29, 16, 0);
+              v30 =
+                  fw_memory_HeapManager_Allocate(GameData_2265ee0, v29, 16, 0);
               v31 = v29 | 1;
               v27 = (char*)v30;
               v34[1] = v26;
@@ -666,7 +667,7 @@ LABEL_9:
     else {
       v20 = (v17 | 7) + 1;
     }
-    v19 = (char*)GameRoutine_651b90(GameData_2265ee0, v20, 16, 0);
+    v19 = (char*)fw_memory_HeapManager_Allocate(GameData_2265ee0, v20, 16, 0);
     v31_.v32 = v18;
     v31_.v33 = v19;
     v31_.v31 = v20 | 1;

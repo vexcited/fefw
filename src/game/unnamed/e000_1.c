@@ -10,7 +10,7 @@ extern __int64* GameData_2134208[5];
 __int64 memset_plt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 rand_plt(_QWORD);
 __n128 GameHr_599ea0(_QWORD);
-void __attribute__((noreturn)) GameRoutine_ee1b0(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 __int64 GameRoutine_f35a0(__int64, __int64, __int64, __int64, __int64, __int64);
 __int64 snd_data_f77e0(__int64, unsigned __int64);
 __int64 GameHr_f8300(_QWORD, _QWORD, _QWORD);
@@ -84,7 +84,7 @@ __int64 GameHr_f35a0(__int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5,
       goto LABEL_21;
     }
     if ((v7 & 0x80000000) != 0) {
-      GameRoutine_ee1b0();
+      std_vector_throw_length_error();
     }
     v14 = v13 - (_QWORD)v10;
     v15 = GameData_212d480[0];

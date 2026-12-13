@@ -27,11 +27,11 @@ void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD);
 __int64 ProcInst_657a50(_QWORD, _QWORD);
 __int64 game_809ba0(__int64, float);
-void __attribute__((noreturn)) GameRoutine_d38e30(long double);
+void __attribute__((noreturn)) std_vector_throw_out_of_range(long double);
 __int64* CharacterModel_1070c00(__int64, __int64);
 __int64 CombatCamera_1097e40(__int64);
 __int64 GameRoutine_106dcd0_alt1(_QWORD*, char, char) __asm__("GameHr_106dcd0");
-__int64 GameRoutine_106e320_alt1(_QWORD*) __asm__("game_combat_106e320");
+__int64 game_combat_106e320_rt_alt1(_QWORD*) __asm__("game_combat_106e320");
 __int64 GameRoutine_10f0fa0_alt1(__int64) __asm__("GameHr_10f0fa0");
 __int64 GameRoutine_10f1a20_alt1(_BYTE*, char) __asm__("GameHr_10f1a20");
 __int64 game_10f0680(__int64);
@@ -39,7 +39,7 @@ __int64 game_10f0920(__int64);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 float* LegionGambitCamera_e5a880(float* result, _BYTE*);
 void __attribute__((noreturn))
-GameRoutine_d38e30_alt1() __asm__("GameRoutine_d38e30");
+std_vector_throw_out_of_range_alt1() __asm__("std_vector_throw_out_of_range");
 __int64 GameHr_106e1a0(__int64 result);
 __int64 GameHr_10f1120(__int64 a1, char a2);
 __int64 GameHr_10f16c0(__int64 result);
@@ -113,7 +113,7 @@ __int64 GameHr_106e1a0(__int64 result)
         }
       }
     }
-    GameRoutine_106e320_alt1(v1);
+    game_combat_106e320_rt_alt1(v1);
     return GameRoutine_106dcd0_alt1(
         v1, *(_BYTE*)(v1[1] + 185LL) & *(_BYTE*)(v1[1] + 184LL),
         (*(_BYTE*)(v1[1] + 196LL) & 1) == 0);
@@ -792,7 +792,7 @@ __int64 GameHr_10f1120(__int64 a1, char a2)
                   return (game_1096780(result, v62, v19 ^ 1u) & 1) != 0;
                 }
               LABEL_117:
-                GameRoutine_d38e30_alt1();
+                std_vector_throw_out_of_range_alt1();
               }
               v41 = *(_QWORD*)(*v10 + 128);
               if (v41 != 0) {
@@ -1071,7 +1071,7 @@ __int64 GameHr_10f16c0(__int64 result)
   else {
     if (0x4EC4EC4EC4EC4EC5LL * (v29 >> 3) <=
         (unsigned __int64)(unsigned int)v31) {
-      GameRoutine_d38e30_alt1();
+      std_vector_throw_out_of_range_alt1();
     }
     v34 = (unsigned __int8*)(v28 + 104LL * (unsigned int)v31);
   }

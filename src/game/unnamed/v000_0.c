@@ -15,7 +15,7 @@ extern char GameData_219d028;
 extern _UNKNOWN* GameData_219d0a0;
 extern _UNKNOWN GameData_21a3768;
 extern _UNKNOWN GameData_21a3788;
-__int64 GameHr_1050();
+__int64 Value_1050();
 __attribute__((swiftcall)) void snd_11c560(PSEUDO_X8, _QWORD, _QWORD, _QWORD,
                                            _QWORD, _QWORD, float, float, float);
 __int64 _ZN2nn2os11FreeTlsSlotENS0_7TlsSlotE_plt(_QWORD);
@@ -32,7 +32,7 @@ __int64 nn_atk_detail_2aae00(__int64, __int64, int);
 __int64 FinalMix_2b51f0(_QWORD, _QWORD);
 void __attribute__((noreturn)) GameHr_4c20(__int64);
 __int64 GameHr_d5b0(int, int, int, unsigned __int64);
-__int64 GameHr_f30();
+__int64 Value_f30();
 void __attribute__((noreturn)) GameHr_4c20(__int64);
 void __attribute__((noreturn)) GameHr_d5ac(__int64 a1);
 

@@ -24,7 +24,7 @@ __int64 game_telop_176c370(_QWORD, _QWORD);
 __int64 _ZNSt3__119__shared_weak_count14__release_weakEv_plt(_QWORD);
 __int64 _ZNSt3__119__shared_weak_count4lockEv_plt(_QWORD);
 __int64 _ZN2nn3mem17StandardAllocator4FreeEPv_plt(_QWORD);
-__int64 GameRoutine_60a020(_QWORD, _QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD, _QWORD);
 __int64 SpineModel_64dde0(_QWORD, _QWORD, _QWORD);
@@ -38,8 +38,8 @@ __int64 GameHr_f90cd0(_QWORD);
 __attribute__((swiftcall)) void
 _ZN3snd4playEPKcS1_RKNS_4FadeEiiiff(PSEUDO_X8, _QWORD, _QWORD, _QWORD, _QWORD,
                                     _QWORD, _QWORD, double, float);
-__int64 GameRoutine_60a020_alt1(__int64,
-                                const char*) __asm__("GameRoutine_60a020");
+__int64 fw_text_String_Assign_terminated_text_alt1(
+    __int64, const char*) __asm__("fw_text_String_Assign_terminated_text");
 __int64 snd_Fade_Destroy_Fade(_QWORD*);
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, __int64, __int64,
                                                __int64, unsigned int,
@@ -348,7 +348,7 @@ void GameHr_f3e780()
         v9 = *(_DWORD*)(v7 + 11784);
       }
       if ((unsigned int)(v9 - 2) <= 4) {
-        GameRoutine_60a020_alt1(
+        fw_text_String_Assign_terminated_text_alt1(
             (__int64)&v14_.v14,
             (const char*)&GameData_1b9abf0_alt1 +
                 *((int*)&GameData_1b9abf0_alt1 + (unsigned int)(v9 - 2)));

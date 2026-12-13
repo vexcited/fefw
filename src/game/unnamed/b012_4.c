@@ -9,7 +9,7 @@ extern __int64* GameData_212f628[9];
 extern __int64 GameData_2216820;
 extern char GameData_2216858;
 __int64 CmdBtlInfoWindow_17c6540(_QWORD, _QWORD);
-__int64 GameRoutine_19f2a10(_QWORD, _QWORD, _QWORD);
+__int64 MapCombatPrediction_19f2a10_rt(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_19f3620(_QWORD, _QWORD);
 __int64 _ZNSt3__119__shared_weak_count14__release_weakEv_plt(__int64);
 __int64 _ZNSt3__119__shared_weak_count4lockEv_plt(_QWORD);
@@ -20,19 +20,20 @@ __int64 _ZN4game4Unit9EquipItemEi(void);
 __int64 _ZNK4game4Unit8GetParamERKhi(_QWORD, _QWORD, _QWORD);
 __attribute__((swiftcall)) void GameRoutine_80c770(PSEUDO_X8, _QWORD);
 void __attribute__((noreturn)) GameHr_8123d0(_QWORD);
-__int64 GameRoutine_e70790(__int64);
-__int64 GameRoutine_e734e0(__int64 result);
-__int64 GameRoutine_e73d00(__int64, __int64);
+__int64 game_cmdbtl_anonymous_e70790_rt(__int64);
+__int64 CmdBtlParty_e734e0_rt(__int64 result);
+__int64 CmdbtlPartyNatives_e73d00_rt(__int64, __int64);
 __int64 game_cmdbtl_e749a0(_QWORD, _QWORD);
 __int64 game_cmdbtl_e76770(__int64, __int64, unsigned __int16*);
-__int64 GameRoutine_e7d890(_QWORD);
+__int64 CmdBtlUnit_e7d890_rt(_QWORD);
 __int64 GameHr_e7fde0(__int64, __int64*, _QWORD*, int, float, float);
 __int64 game_e803d0(_QWORD, _QWORD);
 __attribute__((swiftcall)) void game_80c770(PSEUDO_X8, __int64 result);
 __int64 CmdBtlUnit_e7d890(__int64);
 __int64 CmdbtlPartyNatives_e73d00(__int64);
 __int64 CmdbtlPartyNatives_e749a0(__int64 result, _QWORD*);
-__int64 GameRoutine_17c6540_alt1(__int64,
+__int64
+CmdBtlInfoWindow_17c6540_rt_alt1(__int64,
                                  char) __asm__("CmdBtlInfoWindow_17c6540");
 __int64 MapCombatPrediction_19f2a10(__int64, __int64, __int64*);
 __int64 game_19f3620(__int64, char);
@@ -305,7 +306,7 @@ LABEL_10:
             v18 = COERCE_AS(__typeof__(v18),
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
         v41 = GameData_212f628[0];
-        GameRoutine_17c6540_alt1(*GameData_212f628[0], a2 & 1),
+        CmdBtlInfoWindow_17c6540_rt_alt1(*GameData_212f628[0], a2 & 1),
             v18 = COERCE_AS(__typeof__(v18),
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
         *(_BYTE*)(v39 + 8) = 1;
