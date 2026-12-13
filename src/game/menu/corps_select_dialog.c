@@ -422,16 +422,7 @@ void CorpsSelectDialog_Unknown88(__int64 a1)
   int v83;
   __int64 v84;
   __int64 v85;
-  struct {
-    __int64 v86;
-    char* v87;
-    __int64 v88;
-  } v86_;
-  __int64 v89;
-  __int64 v90;
-  unsigned int v91;
-  int v92;
-  struct {
+  struct __attribute__((aligned(16))) {
     __int64 (**v93)();
     __int64* v94;
     unsigned __int64 v95;
@@ -451,6 +442,15 @@ void CorpsSelectDialog_Unknown88(__int64 a1)
     __int64 v109;
     __int64 v110;
   } v93_;
+  int v92;
+  unsigned int v91;
+  __int64 v90;
+  __int64 v89;
+  struct {
+    __int64 v86;
+    char* v87;
+    __int64 v88;
+  } v86_;
 
   v1 = *(_QWORD*)(a1 + 336);
   if (v1 == 0) {

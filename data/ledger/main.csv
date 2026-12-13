@@ -40097,7 +40097,7 @@ d28c30,228,verified,src/wld/unplaced.c,wld_d28c30
 d28d20,416,verified,src/wld/animctrl/graph.c,Graph_Destructor
 d28ec0,80,verified,src/memory/new_delete.cpp,deleting destructor at 0xd28ec0
 d28f20,300,verified,src/game/unnamed/b011_0.c,GameHr_d28f20
-d29060,1164,disputed,src/wld/animctrl/graph.c,Graph_d29060
+d29060,1528,verified,src/wld/animctrl/graph.c,Graph_d29060
 d29910,340,verified,src/game/unnamed/b011_1.c,GameHr_d29910
 d29a80,456,verified,src/game/unnamed/b011_0.c,GameHr_d29a80
 d29c80,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
@@ -57063,7 +57063,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1257e40,1440,verified,src/game/game_subquest_data.c,GameSubquestData_1257e40
 1258420,352,verified,src/game/game_subquest_data.c,GameSubquestData_1258420
 1258640,460,verified,src/game/game_subquest_data.c,GameSubquestData_1258640
-1258820,1512,disputed,src/game/unplaced_39.c,game_1258820
+1258820,2764,verified,src/game/unplaced_39.c,game_1258820
 1259360,592,verified,src/game/game_subquest_data.c,GameSubquestData_Destructor
 12595b0,8,verified,src/game/game_trivial.cpp,_Z16GameStub_12595b0m
 12595c0,80,verified,src/memory/new_delete.cpp,deleting destructor at 0x12595c0
@@ -67499,7 +67499,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 157e3a0,2336,verified,src/game/gameui/unplaced_4.c,game_gameui_157e3a0
 157ecd0,328,verified,src/game/unnamed/b020_1.c,GameHr_157ecd0
 157ee20,288,verified,src/game/gameui/util.c,Util_157ee20
-157ef40,1152,disputed,src/game/gameui/util.c,game_gameui_Util_SetSkillInfo
+157ef40,1152,verified,src/game/gameui/util.c,game_gameui_Util_SetSkillInfo
 157f3e0,228,verified,src/game/gameui/util.c,Util_157f3e0
 157f4e0,800,verified,src/game/gameui/util.c,Util_157f4e0
 1580a10,480,verified,src/game/gameui/util.c,Util_1580a10
@@ -71192,7 +71192,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 164ec80,156,verified,src/game/menu/corps_select_dialog.c,game_menu_CorpsSelectDialog_SortAndFilter
 164ed20,108,verified,src/game/menu/corps_select_dialog.c,CorpsSelectDialog_Unknown100
 164ed90,636,verified,src/game/menu/corps_select_dialog.c,CorpsSelectDialog_Unknown85
-164f020,1028,disputed,src/game/menu/corps_select_dialog.c,CorpsSelectDialog_Unknown88
+164f020,1652,verified,src/game/menu/corps_select_dialog.c,CorpsSelectDialog_Unknown88
 164fa00,136,verified,src/game/menu/corps_select_dialog.cpp,_ZN4game4menu17CorpsSelectDialogD2Ev
 164fa90,172,verified,src/game/menu/corps_select_dialog.cpp,_ZN4game4menu17CorpsSelectDialogD0Ev
 164fb40,12,verified,src/game/menu/corps_select_dialog.cpp,_ZN4game4menu17CorpsSelectDialog9Unknown32Ev

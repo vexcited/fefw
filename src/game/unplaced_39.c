@@ -181,8 +181,8 @@ void game_1258820(__int64 a1)
     _QWORD v141[2];
     _QWORD v142[2];
     _QWORD v143[2];
+    __int64 v144[64];
   } f_;
-  __int64 v144[65];
 
   f_.v143[0] = 0;
   f_.v143[1] = 0;
@@ -375,17 +375,17 @@ void game_1258820(__int64 a1)
       if (*(_BYTE*)(*v27 + 216) == 0) {
         break;
       }
-      nn_util_SNPrintf(v144, 512, "%s_%d", *(_QWORD*)(v30 + 8));
-      v36 = game_HashString((__int64)v144);
+      nn_util_SNPrintf(f_.v144, 512, "%s_%d", *(_QWORD*)(v30 + 8));
+      v36 = game_HashString((__int64)f_.v144);
       v37 = *(_QWORD*)(a1 + 16);
       v38 = *(_BYTE*)(v30 + 216);
-      v144[0] = v36;
+      f_.v144[0] = v36;
       v39 = v37 + 16LL * v29;
       f_.v133 = v39;
       *(_QWORD*)v39 = v30;
       *(_WORD*)(v39 + 8) = v38;
       *(_BYTE*)(v39 + 11) = 0;
-      GameSubquestData_1269cc0(a1 + 32, (unsigned __int64*)v144, v144,
+      GameSubquestData_1269cc0(a1 + 32, (unsigned __int64*)f_.v144, f_.v144,
                                &f_.v133);
       v40 = &f_.v134[2 * v32];
       ++*(_DWORD*)v40;
@@ -435,17 +435,17 @@ void game_1258820(__int64 a1)
       else if (v41 == 9) {
         goto LABEL_55;
       }
-      nn_util_SNPrintf(v144, 512, "%s_%d", *(_QWORD*)(v30 + 8));
-      v46 = game_HashString((__int64)v144);
+      nn_util_SNPrintf(f_.v144, 512, "%s_%d", *(_QWORD*)(v30 + 8));
+      v46 = game_HashString((__int64)f_.v144);
       v47 = *(_QWORD*)(a1 + 16);
-      v144[0] = v46;
+      f_.v144[0] = v46;
       v48 = v47 + 16LL * v29;
       f_.v133 = v48;
       *(_QWORD*)v48 = v30;
       *(_BYTE*)(v48 + 8) = v41;
       *(_BYTE*)(v48 + 9) = 0;
       *(_BYTE*)(v48 + 11) = 0;
-      GameSubquestData_1269cc0(a1 + 32, (unsigned __int64*)v144, v144,
+      GameSubquestData_1269cc0(a1 + 32, (unsigned __int64*)f_.v144, f_.v144,
                                &f_.v133);
       v49 = &f_.v134[2 * v41];
       ++*(_DWORD*)v49;
@@ -769,7 +769,7 @@ LABEL_89:
   v120 = GameData_212c060;
   do {
     v123 = (__int64*)(v50 + 136 * v119);
-    LODWORD(v144[0]) = v119;
+    LODWORD(f_.v144[0]) = v119;
     v124 = *v123;
     v125 = (__int64*)v123[1];
     v126 = (__int64)v125 - *v123;
@@ -777,7 +777,7 @@ LABEL_89:
     if (v126 >> 3 < 129) {
       v130 = 0;
     LABEL_185:
-      GameHr_1268b60(v124, v125, (int*)v144, v127, nullptr, v130);
+      GameHr_1268b60(v124, v125, (int*)f_.v144, v127, nullptr, v130);
     }
     else {
       v128 = v126 >> 3;
@@ -794,7 +794,7 @@ LABEL_89:
         }
       }
       v121 = (__int64)v129;
-      GameHr_1268b60(v124, v125, (int*)v144, v127, v129, v128);
+      GameHr_1268b60(v124, v125, (int*)f_.v144, v127, v129, v128);
       v122 = 128;
       if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
         v122 = 56;

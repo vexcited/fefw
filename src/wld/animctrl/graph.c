@@ -13,7 +13,7 @@ _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) std_vector_throw_length_error_d29ca0(void);
 void __attribute__((noreturn))
 std_vector_throw_length_error_d29cc0(long double, long double);
-_QWORD* Graph_d29060(_QWORD* result);
+void Graph_d29060(_QWORD* result);
 void Graph_d29060_alt1(_QWORD*) __asm__("Graph_d29060");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -120,7 +120,7 @@ void Graph_Destructor(_QWORD* a1, long double a2, double a3, double a4,
   }
 }
 
-_QWORD* Graph_d29060(_QWORD* result)
+void Graph_d29060(_QWORD* result)
 {
   // v0 and v4 are scratch here, never read on entry.
   long double a2 = 0;
@@ -365,18 +365,18 @@ _QWORD* Graph_d29060(_QWORD* result)
     *(int8x8_t*)&a6 =
         vbsl_s8(vdup_lane_s32(vcgt_f32(*(float32x2_t*)&v33, v34), 0), v34,
                 *(int8x8_t*)&v33);
-    if (LANES64(v34).n64_f32[1] >= *((float*)&v33 + 1)) {
-      v37 = *((float*)&v33 + 1);
-    }
-    else {
+    if (v35 < *((float*)&v33 + 1)) {
       v37 = v35;
     }
+    else {
+      v37 = *((float*)&v33 + 1);
+    }
     v33 = a6;
-    if (LANES64(v30).n64_f32[1] >= v35) {
-      v38 = LANES64(v30).n64_f32[1];
+    if (LANES64(v30).n64_f32[1] < v35) {
+      v38 = v35;
     }
     else {
-      v38 = v35;
+      v38 = LANES64(v30).n64_f32[1];
     }
     LANES64(v30).n64_u64[0] = __PAIR64__(LODWORD(v38), LANES64(v36).n64_u32[0]);
     *((float*)&v33 + 1) = v37;
@@ -395,23 +395,20 @@ _QWORD* Graph_d29060(_QWORD* result)
     v40 = v38;
   }
   v41 = v7;
-  if (v37 <= v31) {
-    v42 = v40;
-  }
-  else {
+  if (v37 > v31) {
     v42 = v37;
   }
+  else {
+    v42 = v40;
+  }
   do {
+    float dy = COERCE_FLOAT(HIDWORD(LANES64(*(v41)).n64_u64[0])) - v42;
     v43 = LANES64_OF(
               vsub_f32(COERCE_AS(float32x2_t, LANES64(*(v41)).n64_u64[0]), v39))
               .n64_f32[0];
-    if ((float)((float)((float)(COERCE_FLOAT(
-                                    HIDWORD(LANES64(*(v41)).n64_u64[0])) -
-                                v42) *
-                        (float)(COERCE_FLOAT(
-                                    HIDWORD(LANES64(*(v41)).n64_u64[0])) -
-                                v42)) +
-                (float)(v43 * v43)) <= 0x1.a36e2e0000000p-14) {
+    if (vget_lane_f32(
+            vfma_f32(vdup_n_f32(dy * dy), vdup_n_f32(v43), vdup_n_f32(v43)),
+            0) <= 0x1.a36e2e0000000p-14f) {
       v89 = LANES64(v41[1]).n64_u32[0];
       do {
         if (LANES64(v7[1]).n64_u32[0] == v89) {
@@ -423,7 +420,7 @@ _QWORD* Graph_d29060(_QWORD* result)
         LANES64(v7[1]).n64_f32[1] = v90;
         v7 += 6;
       } while (v7 != v8);
-      return result;
+      return;
     }
     v41 += 6;
   } while (v41 != v8);
@@ -475,10 +472,10 @@ _QWORD* Graph_d29060(_QWORD* result)
             v78 = (float)((float)(v76 * (float)-*(float*)&a2) +
                           (float)(v77 * *(float*)&v33)) /
                   v75;
-            if (v78 <= 1.0 && v78 >= 0.0) {
+            if (!(v78 > 1.0f) && !(v78 < 0.0f)) {
               v79 = (float)((float)(v76 * (float)-v73) + (float)(v77 * v74)) /
                     v75;
-              if (v79 >= 0.0 && v79 <= 1.0) {
+              if (!(v79 < 0.0f) && !(v79 > 1.0f)) {
                 goto LABEL_74;
               }
             }
@@ -585,7 +582,7 @@ LABEL_99:
     if (v44 != nullptr) {
       goto LABEL_153;
     }
-    return result;
+    return;
   }
   if (v91 != 1) {
     if (v91 == 2) {
@@ -754,7 +751,7 @@ LABEL_153:
   if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
     v127 = 56;
   }
-  return (_QWORD*)nn_mem_StandardAllocator_Free(
+  nn_mem_StandardAllocator_Free(
       *(_QWORD*)fw_memory_g_heap_manager_ptr + v127, v44);
 }
 
