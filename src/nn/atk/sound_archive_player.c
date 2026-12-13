@@ -257,6 +257,12 @@ __int64 BasicSound_2826d0(__int64, char);
 __int64 BasicSound_282750(__int64, char);
 __int64 SoundArchivePlayer_27b070(__int64 a2, __int64 a3, __int64 a4);
 
+extern char GameData_219d028;
+__int64 SoundArchivePlayer_fn_27db80();
+__int64 SoundArchivePlayer_fn_27e460(__int64 result);
+__int64 SoundArchivePlayer_fn_27e590(__int64 result, _QWORD* a2);
+__int64 SoundArchivePlayer_fn_285f80(__int64 result, __int64 a2);
+
 _BYTE* SoundArchivePlayer_279260(__int64 a1, _BYTE* a2, _BYTE* a3,
                                  unsigned __int64 a4)
 {
@@ -2028,6 +2034,58 @@ __int64 SoundArchivePlayer_Unknown4(__int64 a1, __int64 a2, __int64 a3)
 {
   GameHr_285f80(a1 + 8, a3);
   return nn_atk_278700_rt(*(_QWORD*)(a1 + 40), a2);
+}
+
+__int64 SoundArchivePlayer_fn_27db80()
+{
+  return (unsigned __int8)GameData_219d028;
+}
+
+__int64 SoundArchivePlayer_fn_27e460(__int64 result)
+{
+  *(_BYTE*)(result + 16) = 0;
+  *(_QWORD*)(result + 24) = 0;
+  *(_QWORD*)(result + 32) = 0;
+  *(_BYTE*)(result + 40) = 0;
+  return result;
+}
+
+__int64 SoundArchivePlayer_fn_27e590(__int64 result, _QWORD* a2)
+{
+  *(_QWORD*)(result + 104) = *a2;
+  return result;
+}
+
+__int64 SoundArchivePlayer_fn_285f80(__int64 result, __int64 a2)
+{
+  __int64 v2;
+  _QWORD* v3;
+  _QWORD* v4;
+  __int64 v5;
+
+  v2 = *(_QWORD*)(result + 8);
+  *(_QWORD*)(result + 32) = *(_QWORD*)result;
+  *(_QWORD*)(result + 40) = v2;
+  if (a2 != 0) {
+    v3 = *(_QWORD**)(result + 24);
+    v4 = (_QWORD*)(result + 16);
+    v5 = result;
+    if (v3 != (_QWORD*)(result + 16)) {
+      while (1) {
+        result = GameHr_27e480(v3, a2);
+        if ((result & 1) != 0) {
+          break;
+        }
+        v3 = (_QWORD*)v3[1];
+        if (v3 == v4) {
+          return result;
+        }
+      }
+      *(_QWORD*)(v5 + 32) = v3[3];
+      *(_QWORD*)(v5 + 40) = v3[4];
+    }
+  }
+  return result;
 }
 
 #pragma GCC visibility pop

@@ -1,5 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "decomp/pseudo_float.h"
+
 #pragma GCC visibility push(hidden)
 
 __int64 CharacterTrailModule_d3d7a0(_QWORD, _QWORD, _QWORD);
@@ -83,6 +85,18 @@ float CharacterFacialController_10b4280_alt1(__int64 result, float);
 float powf_plt(float, float);
 float game_109d070();
 void game_character_10b3d80(__int64);
+
+extern __int64 fw_memory_g_heap_manager_ptr;
+int memcmp(__int64, __int64, unsigned __int64);
+__attribute__((swiftcall)) void
+memory_a6ea10_rt_alt1(PSEUDO_X8, __int64, int) __asm__("memory_a6ea10");
+void nn_mem_StandardAllocator_Free(__int64, __int64);
+void CharacterFacialController_10adda0(__int64 a1, __int64 a2);
+__int64 BlendLayer_d2ae40(_QWORD);
+__int64 SkeletalBlendCallback_ce45a0(_QWORD, __int64);
+__int64 CharacterFacialController_10b39a0(__int64 result);
+__int64 AnimLayerCtrlModule_ce3880(_QWORD, _QWORD, _QWORD, float);
+__int64 CharacterFacialController_10b3cb0(__int64 a1, __int64 a2, float a3);
 
 void game_character_CharacterFacialController_Startup(__int64 a1)
 {
@@ -1579,6 +1593,293 @@ void CharacterFacialController_10b4440(float* a1, char a2, float a3)
     (*(void (**)(__int64))(*v46_.v47 + v44))((__int64)v46_.v47);
     goto LABEL_55;
   }
+}
+
+void CharacterFacialController_10adda0(__int64 a1, __int64 a2)
+{
+  __int64 v2;
+  const char* v3;
+  unsigned __int64 v6;
+  __int64 v7;
+  __int64 v8;
+  __int64 v9;
+  int v10;
+  __int64 v11;
+  bool v12;
+  unsigned __int64 v13;
+  unsigned __int16* v14;
+  unsigned __int64 v15;
+  __int64 v16;
+  __int64 v17;
+  __int64 v18;
+  __int64 v19;
+  __int64 v20;
+  __int64 v21;
+  __int64 v22;
+  __int64 v23;
+  __int64 v24;
+  struct {
+    _QWORD v25[9];
+    char gap72_[164];
+  } v25_;
+
+  v2 = *(_QWORD*)(a1 + 96);
+  if ((*(_BYTE*)a2 & 1) != 0) {
+    v3 = *(const char**)(a2 + 16);
+  }
+  else {
+    v3 = (const char*)(a2 + 1);
+  }
+  if (v2 != 0) {
+    if (v3 != nullptr) {
+      v6 = strlen(v3);
+    }
+    else {
+      v6 = 0;
+    }
+    v7 = v2 + 8;
+    v8 = *(unsigned __int16*)(v2 + 12);
+    v9 = v2 + 8 + 16 * v8;
+    v10 = *(_DWORD*)v9;
+    if ((signed __int32)*(_DWORD*)(v2 + 8) < (signed __int32)*(_DWORD*)v9) {
+      do {
+        v13 = (__int64)v10 >> 3;
+        if (v6 > v13) {
+          v11 = ((unsigned __int8)v3[v6 + ~v13] >> (v10 & 7)) & 1;
+        }
+        else {
+          v11 = 0;
+        }
+        v8 = *(unsigned __int16*)(v2 + 12 + 16 * v8 + 2 * v11);
+        v12 = v10 < (signed __int32)*(_DWORD*)(v7 + 16 * v8);
+        v10 = *(_DWORD*)(v7 + 16 * v8);
+      } while (v12);
+      v9 = v7 + 16 * v8;
+    }
+    v14 = *(unsigned __int16**)(v9 + 8);
+    if (v6 == *v14 && memcmp((__int64)(v14 + 1), (__int64)v3, v6) == 0) {
+      v15 = (unsigned __int64)(v9 - v2 - 24) >> 4;
+      if ((_DWORD)v15 != -1) {
+        memory_a6ea10_rt_alt1((void*)(v25_.v25), a1, v15);
+        if ((*(_BYTE*)(a2 + 24) & 1) != 0) {
+          v16 = *(_QWORD*)(a2 + 40);
+          if (v16 != 0) {
+            v17 = 128;
+            if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) ==
+                0) {
+              v17 = 56;
+            }
+            nn_mem_StandardAllocator_Free(
+                *(_QWORD*)fw_memory_g_heap_manager_ptr + v17, v16);
+          }
+        }
+        v18 = v25_.v25[1];
+        v19 = v25_.v25[2];
+        v20 = v25_.v25[3];
+        *(_QWORD*)(a2 + 24) = v25_.v25[0];
+        *(_QWORD*)(a2 + 32) = v18;
+        *(_QWORD*)(a2 + 40) = v19;
+        v21 = v25_.v25[6];
+        v22 = v25_.v25[7];
+        v23 = v25_.v25[4];
+        *(_QWORD*)(a2 + 64) = v25_.v25[5];
+        *(_QWORD*)(a2 + 72) = v21;
+        v24 = v25_.v25[8];
+        *(_QWORD*)(a2 + 48) = v20;
+        *(_QWORD*)(a2 + 56) = v23;
+        *(_QWORD*)(a2 + 80) = v22;
+        *(_QWORD*)(a2 + 88) = v24;
+      }
+    }
+  }
+}
+
+__int64 CharacterFacialController_10b39a0(__int64 result)
+{
+  __int64 v1;
+  __int64 v2;
+  __int64 v3;
+  __int64 v4;
+  __int64 i;
+  __int64 v6;
+  __int64 v7;
+  __int64 j;
+  __int64 v9;
+  __int64 v10;
+  __int64 k;
+  __int64 v12;
+  __int64 v13;
+  __int64 m;
+  __int64 v15;
+  __int64 v16;
+  __int64 n;
+  __int64 v18;
+  __int64 v19;
+  __int64 ii;
+  __int64 v21;
+  __int64 v22;
+  __int64 jj;
+  __int64 v24;
+  __int64 v25;
+  __int64 kk;
+  _QWORD* v27;
+  __int64 v28;
+  _QWORD* v29;
+  __int64 v30;
+  __int64 v31;
+  __int64 v32;
+
+  v1 = *(_QWORD*)(result + 16);
+  v2 = result;
+  if (v1 != 0) {
+    v3 = *(_QWORD*)(v1 + 32);
+    if (*(_BYTE*)(v3 + 52) == 1) {
+      *(_BYTE*)(v3 + 52) = 0;
+    }
+    v4 = *(_QWORD*)(v3 + 24);
+    for (i = *(_QWORD*)(v3 + 32); v4 != i; v4 += 56) {
+      result = BlendLayer_d2ae40(v4);
+    }
+    v6 = *(_QWORD*)(*(_QWORD*)(v2 + 16) + 32LL);
+    if (*(_BYTE*)(v6 + 124) == 1) {
+      *(_BYTE*)(v6 + 124) = 0;
+    }
+    v7 = *(_QWORD*)(v6 + 96);
+    for (j = *(_QWORD*)(v6 + 104); v7 != j; v7 += 56) {
+      result = BlendLayer_d2ae40(v7);
+    }
+    v9 = *(_QWORD*)(*(_QWORD*)(v2 + 16) + 32LL);
+    if (*(_BYTE*)(v9 + 196) == 1) {
+      *(_BYTE*)(v9 + 196) = 0;
+    }
+    v10 = *(_QWORD*)(v9 + 168);
+    for (k = *(_QWORD*)(v9 + 176); v10 != k; v10 += 56) {
+      result = BlendLayer_d2ae40(v10);
+    }
+    v12 = *(_QWORD*)(*(_QWORD*)(v2 + 16) + 32LL);
+    if (*(_BYTE*)(v12 + 268) == 1) {
+      *(_BYTE*)(v12 + 268) = 0;
+    }
+    v13 = *(_QWORD*)(v12 + 240);
+    for (m = *(_QWORD*)(v12 + 248); v13 != m; v13 += 56) {
+      result = BlendLayer_d2ae40(v13);
+    }
+    v15 = *(_QWORD*)(*(_QWORD*)(v2 + 16) + 32LL);
+    if (*(_BYTE*)(v15 + 340) == 1) {
+      *(_BYTE*)(v15 + 340) = 0;
+    }
+    v16 = *(_QWORD*)(v15 + 312);
+    for (n = *(_QWORD*)(v15 + 320); v16 != n; v16 += 56) {
+      result = BlendLayer_d2ae40(v16);
+    }
+    v18 = *(_QWORD*)(*(_QWORD*)(v2 + 16) + 32LL);
+    if (*(_BYTE*)(v18 + 412) == 1) {
+      *(_BYTE*)(v18 + 412) = 0;
+    }
+    v19 = *(_QWORD*)(v18 + 384);
+    for (ii = *(_QWORD*)(v18 + 392); v19 != ii; v19 += 56) {
+      result = BlendLayer_d2ae40(v19);
+    }
+    v21 = *(_QWORD*)(*(_QWORD*)(v2 + 16) + 32LL);
+    if (*(_BYTE*)(v21 + 484) == 1) {
+      *(_BYTE*)(v21 + 484) = 0;
+    }
+    v22 = *(_QWORD*)(v21 + 456);
+    for (jj = *(_QWORD*)(v21 + 464); v22 != jj; v22 += 56) {
+      result = BlendLayer_d2ae40(v22);
+    }
+    v24 = *(_QWORD*)(*(_QWORD*)(v2 + 16) + 32LL);
+    if (*(_BYTE*)(v24 + 556) == 1) {
+      *(_BYTE*)(v24 + 556) = 0;
+    }
+    v25 = *(_QWORD*)(v24 + 528);
+    for (kk = *(_QWORD*)(v24 + 536); v25 != kk; v25 += 56) {
+      result = BlendLayer_d2ae40(v25);
+    }
+    v27 = *(_QWORD**)(v2 + 16);
+    v29 = v27 + 11;
+    v28 = v27[11];
+    v30 = v27[12];
+    v31 = v28;
+    if (v28 != v30) {
+      v31 = v27[11];
+      while (*(_DWORD*)(v31 + 48) != 4) {
+        v31 += 64;
+        if (v31 == v30) {
+          goto LABEL_41;
+        }
+      }
+    }
+    if (v31 != v30) {
+      result = SkeletalBlendCallback_ce45a0(v29, v31);
+      v28 = v27[11];
+      v30 = v27[12];
+    }
+  LABEL_41:
+    if (v28 == v30) {
+      *(_QWORD*)(v27[3] + 392LL) = 0;
+      v28 = v27[11];
+      v30 = v27[12];
+    }
+    v32 = v28;
+    if (v28 != v30) {
+      v32 = v28;
+      while (*(_DWORD*)(v32 + 48) != 5) {
+        v32 += 64;
+        if (v32 == v30) {
+          goto LABEL_50;
+        }
+      }
+    }
+    if (v32 != v30) {
+      result = SkeletalBlendCallback_ce45a0(v29, v32);
+      v28 = v27[11];
+      v30 = v27[12];
+    }
+  LABEL_50:
+    if (v28 == v30) {
+      *(_QWORD*)(v27[3] + 392LL) = 0;
+    }
+    *(_QWORD*)(v2 + 16) = 0;
+  }
+  *(_DWORD*)(v2 + 64) = 0;
+  *(_DWORD*)(v2 + 84) = 0;
+  *(_QWORD*)(v2 + 24) = 0;
+  *(_QWORD*)(v2 + 32) = 0;
+  *(_QWORD*)(v2 + 40) = 0;
+  return result;
+}
+
+__int64 CharacterFacialController_10b3cb0(__int64 a1, __int64 a2, float a3)
+{
+  unsigned int v3;
+  __int64 v4;
+  __int64 v7;
+  float v9;
+
+  v3 = 0;
+  if (a2 != 0) {
+    v4 = *(_QWORD*)(a1 + 16);
+    if (v4 != 0) {
+      if (**(_DWORD**)a1 != 0) {
+        return 0;
+      }
+      *(_QWORD*)(a1 + 32) = a2;
+      v7 = a2 + 40;
+      if (a3 >= 0.0f) {
+        v9 = a3;
+      }
+      else {
+        v9 = 0x1.555556p-3f;
+      }
+      AnimLayerCtrlModule_ce3880(v4, v7, 1, v9);
+      AnimLayerCtrlModule_ce3880(*(_QWORD*)(a1 + 16), a2 + 40, 3, v9);
+      AnimLayerCtrlModule_ce3880(*(_QWORD*)(a1 + 16), a2 + 232, 4, v9);
+      AnimLayerCtrlModule_ce3880(*(_QWORD*)(a1 + 16), a2 + 328, 5, v9);
+      return 1;
+    }
+  }
+  return v3;
 }
 
 #pragma GCC visibility pop

@@ -1,5 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "decomp/pseudo_types.h"
+
 #pragma GCC visibility push(hidden)
 
 __int64 _Z15GameStub_29ec30m(__int64);
@@ -26,6 +28,11 @@ __int64 StreamSoundPrefetchFileReader_29ea40(__int64 a1, __int64 a2,
                                              unsigned int a3);
 __int64 StreamSoundPrefetchFileReader_Unknown2(__int64 a1, __int64 a2,
                                                unsigned int a3);
+
+__int64 StreamSoundPrefetchFileReader_29eae0(__int64 a1);
+__int64 StreamSoundPrefetchFileReader_29eb20(__int64 a1);
+bool StreamSoundPrefetchFileReader_29eb80(__int64 a1);
+__int64 StreamSoundPrefetchFileReader_29ebe0(__int64 a1);
 
 _QWORD* StreamSoundPrefetchFileReader_Destructor(_QWORD* result)
 {
@@ -196,6 +203,88 @@ __int64 StreamSoundPrefetchFileReader_Unknown2(__int64 a1, __int64 a2,
              *(unsigned __int16*)(a1 + 36) * (unsigned __int64)a3 + v3,
          256);
   return 1;
+}
+
+__int64 StreamSoundPrefetchFileReader_29eae0(__int64 a1)
+{
+  __int64 v1;
+  int* i;
+  __int64 v3;
+
+  v1 = *(unsigned __int16*)(a1 + 16);
+  if (*(_WORD*)(a1 + 16) == 0) {
+    return 0;
+  }
+  for (i = (int*)(a1 + 24); *((_WORD*)i - 2) != 0x4000; i += 3) {
+    if (--v1 == 0) {
+      return 0;
+    }
+  }
+  v3 = *i;
+  if ((_DWORD)v3 != 0) {
+    return a1 + v3;
+  }
+  else {
+    return 0;
+  }
+}
+
+__int64 StreamSoundPrefetchFileReader_29eb20(__int64 a1)
+{
+  __int64 v1;
+  int* i;
+  __int64 v3;
+
+  v1 = *(unsigned __int16*)(a1 + 16);
+  if (*(_WORD*)(a1 + 16) == 0) {
+    return 0;
+  }
+  for (i = (int*)(a1 + 24); *((_WORD*)i - 2) != 16388; i += 3) {
+    if (--v1 == 0) {
+      return 0;
+    }
+  }
+  v3 = *i;
+  if ((_DWORD)v3 != 0) {
+    return a1 + v3;
+  }
+  else {
+    return 0;
+  }
+}
+
+bool StreamSoundPrefetchFileReader_29eb80(__int64 a1)
+{
+  __int64 v1;
+  _DWORD* i;
+
+  v1 = *(unsigned __int16*)(a1 + 16);
+  if (*(_WORD*)(a1 + 16) == 0) {
+    return false;
+  }
+  for (i = (_DWORD*)(a1 + 24); *((_WORD*)i - 2) != 16387; i += 3) {
+    if (--v1 == 0) {
+      return false;
+    }
+  }
+  return *i != 0;
+}
+
+__int64 StreamSoundPrefetchFileReader_29ebe0(__int64 a1)
+{
+  __int64 v1;
+  unsigned int* i;
+
+  v1 = *(unsigned __int16*)(a1 + 16);
+  if (*(_WORD*)(a1 + 16) == 0) {
+    return 0;
+  }
+  for (i = (unsigned int*)(a1 + 24); *((_WORD*)i - 2) != 16387; i += 3) {
+    if (--v1 == 0) {
+      return 0;
+    }
+  }
+  return *i;
 }
 
 #pragma GCC visibility pop

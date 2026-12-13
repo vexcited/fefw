@@ -95,8 +95,6 @@ __int64 GameHr_263990(__int64 result)
   return result;
 }
 
-__int64 GameHr_27db80() { return (unsigned __int8)GameData_219d028; }
-
 void* GameHr_27dfd0(void* result)
 {
   GameData_219d0a0 = result;
@@ -111,21 +109,6 @@ __int64 GameHr_27e290(__int64 result)
   *(_QWORD*)(result + 104) = 0;
   *(_QWORD*)(result + 24) = 0;
   *(_QWORD*)(result + 32) = 0;
-  return result;
-}
-
-__int64 GameHr_27e460(__int64 result)
-{
-  *(_BYTE*)(result + 16) = 0;
-  *(_QWORD*)(result + 24) = 0;
-  *(_QWORD*)(result + 32) = 0;
-  *(_BYTE*)(result + 40) = 0;
-  return result;
-}
-
-__int64 GameHr_27e590(__int64 result, _QWORD* a2)
-{
-  *(_QWORD*)(result + 104) = *a2;
   return result;
 }
 

@@ -6433,36 +6433,4 @@ __int64 GameHr_285cb0(__int64 a1, __int64 a2, _DWORD* a3)
   return result;
 }
 
-__int64 GameHr_285f80(__int64 result, __int64 a2)
-{
-  __int64 v2;
-  _QWORD* v3;
-  _QWORD* v4;
-  __int64 v5;
-
-  v2 = *(_QWORD*)(result + 8);
-  *(_QWORD*)(result + 32) = *(_QWORD*)result;
-  *(_QWORD*)(result + 40) = v2;
-  if (a2 != 0) {
-    v3 = *(_QWORD**)(result + 24);
-    v4 = (_QWORD*)(result + 16);
-    v5 = result;
-    if (v3 != (_QWORD*)(result + 16)) {
-      while (1) {
-        result = GameHr_27e480(v3, a2);
-        if ((result & 1) != 0) {
-          break;
-        }
-        v3 = (_QWORD*)v3[1];
-        if (v3 == v4) {
-          return result;
-        }
-      }
-      *(_QWORD*)(v5 + 32) = v3[3];
-      *(_QWORD*)(v5 + 40) = v3[4];
-    }
-  }
-  return result;
-}
-
 #pragma GCC visibility pop
