@@ -16,7 +16,7 @@ extern __int64 GameData_221b2e8;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212f628[9];
 extern int GameData_2265770;
-void __attribute__((noreturn)) GameRoutine_17c88f0(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64 CmdBtlWindow_Destructor(_QWORD* a1);
@@ -528,7 +528,7 @@ _QWORD* CmdBtlWindow_17c8620(_QWORD* result, __int64* a2, char a3, char a4)
     v12 = v6 - v11;
     v13 = 1 - 0x5555555555555555LL * ((__int64)(v6 - v11) >> 2);
     if (v13 > 0x1555555555555555LL) {
-      GameRoutine_17c88f0();
+      std_vector_throw_length_error();
     }
     v14 = fw_memory_g_heap_manager_ptr;
     v15 = 0xAAAAAAAAAAAAAAABLL * ((__int64)(v5 - v11) >> 2);

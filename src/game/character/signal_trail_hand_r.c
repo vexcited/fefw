@@ -28,7 +28,7 @@ bool timeline_Cursor_HasNext_alt1(_DWORD*) __asm__("timeline_Cursor_HasNext");
 double timeline_Value_ToDouble_alt1(__int64) __asm__("timeline_Value_ToDouble");
 unsigned __int64
 timeline_Value_ToInt_alt1(__int64) __asm__("timeline_Value_ToInt");
-void GameRoutine_bdff40_alt1(__int64*, unsigned __int64) __asm__(
+void std_vector_append_alt1(__int64*, unsigned __int64) __asm__(
     "_ZNSt3__16vectorIN4game16UnrecoveredValueILj0ELm4ELm4EEENS_9allocatorIS3_"
     "EEE8__appendEm");
 void Signal_TrailHandR_Unknown5(__int64 a1, __int64 a2, __int64* a3);
@@ -93,7 +93,7 @@ void Signal_TrailHandR_Unknown5(__int64 a1, __int64 a2, __int64* a3)
     v10 = *(int*)(a1 + 32);
     *(_QWORD*)(a1 + 48) = v9;
     if ((_DWORD)v10 != 0) {
-      GameRoutine_bdff40_alt1((__int64*)(a1 + 40), v10),
+      std_vector_append_alt1((__int64*)(a1 + 40), v10),
           v15 = COERCE_AS(__typeof__(v15),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       v11 = *(_QWORD*)(a1 + 40);

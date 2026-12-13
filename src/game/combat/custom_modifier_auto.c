@@ -29,7 +29,7 @@ extern __int64 GameData_2235e68;
 extern __int64 game_script_hub_g_frame_counter_ptr[3];
 __int64 CustomModifier_Auto_110c660(__int64 a1);
 float CustomModifier_Auto_Unknown4(__int64 a1);
-__int64 GameRoutine_18c8060_alt1(__int64) __asm__(
+__int64 void_game_ProcManager_EachByClass_alt1(__int64) __asm__(
     "_ZN4game11ProcManager11EachByClassINS_3map9ProcPopupEEEvRKNSt3__"
     "18functionIFvPT_EEE");
 __int64 nn_os_LockMutex_alt1(__int64) __asm__("nn_os_LockMutex");
@@ -668,7 +668,7 @@ LABEL_61:
   if (v98 != 0 && (*(_BYTE*)(v98 + 488) & 1) == 0) {
     v127_.v128 = v127_.v127;
     v127_.v127[0] = GameData_21320e8 + 2;
-    GameRoutine_18c8060_alt1((__int64)v127_.v127);
+    void_game_ProcManager_EachByClass_alt1((__int64)v127_.v127);
     if (v127_.v128 == v127_.v127) {
       v99 = 32;
     LABEL_67:

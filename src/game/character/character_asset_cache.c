@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_109b560(_QWORD);
+__int64 CharacterAssetCache_109b560_rt(_QWORD);
 extern __int64 (*GameData_2008090[])();
 extern __int64 (*game_character_CharacterAssetCache_vtable[])();
 extern __int64 GameData_2235618;
@@ -24,7 +24,7 @@ __int64 CharacterAssetCache_Destructor(_QWORD* a1)
   __int64 result;
 
   *a1 = game_character_CharacterAssetCache_vtable;
-  result = GameRoutine_109b560(a1 + 1);
+  result = CharacterAssetCache_109b560_rt(a1 + 1);
   *a1 = GameData_2008090;
   if ((_QWORD*)GameData_2235618 == a1) {
     GameData_2235618 = 0;

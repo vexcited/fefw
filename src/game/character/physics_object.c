@@ -15,7 +15,7 @@ __int64 PhysicsObject_DeletingDestructor_alt1(_QWORD* a1) __asm__(
 __attribute__((swiftcall)) void
 CharacterSound_1096110(PSEUDO_X8, __int64 result, unsigned __int8*, const char*,
                        __int64, long double);
-__int64 GameHr_10fa840(_QWORD);
+__int64 PhysicsObject_10fa840_hr(_QWORD);
 __int64 game_14a0820(_QWORD);
 __int64 GameHr_2b0(_QWORD, __int64, __int64);
 __int64 __cxa_guard_acquire(_QWORD);
@@ -49,9 +49,11 @@ void game_character_PhysicsObject_PhysicsObject_lambda0_Invoke_alt1(
     __int64 a1, __int64* a2) __asm__("game_character_PhysicsObject_"
                                      "PhysicsObject_lambda0_Invoke");
 __attribute__((swiftcall)) void
-GameRoutine_1096110_alt1(PSEUDO_X8, __int64, const char*, const char*,
-                         int8x16_t*, float) __asm__("CharacterSound_1096110");
-__int64 GameRoutine_10fa840_alt1(unsigned __int64*) __asm__("GameHr_10fa840");
+CharacterSound_1096110_rt_alt1(PSEUDO_X8, __int64, const char*, const char*,
+                               int8x16_t*,
+                               float) __asm__("CharacterSound_1096110");
+__int64 PhysicsObject_10fa840_rt_alt1(unsigned __int64*) __asm__(
+    "PhysicsObject_10fa840_hr");
 __int64 game_HashString_alt1(__int64 result) __asm__("game_HashString");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
@@ -701,7 +703,7 @@ __n128 game_character_PhysicsObject_PhysicsObject_lambda0_Invoke(__int64 a1,
                   v14 = COERCE_AS(
                       __typeof__(v14),
                       PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
-                  v22 = GameRoutine_10fa840_alt1(v33_.v33),
+                  v22 = PhysicsObject_10fa840_rt_alt1(v33_.v33),
                   v14 = COERCE_AS(
                       __typeof__(v14),
                       PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
@@ -722,8 +724,9 @@ __n128 game_character_PhysicsObject_PhysicsObject_lambda0_Invoke(__int64 a1,
               LODWORD(v25) = v33_.v34;
               LANES128(v24).n128_u64[1] = v25;
               v26 = v24;
-              GameRoutine_1096110_alt1((void*)((__int64)v33_.v33), v23, v17,
-                                       nullptr, &v26, 0x1.0000000000000p+0f),
+              CharacterSound_1096110_rt_alt1((void*)((__int64)v33_.v33), v23,
+                                             v17, nullptr, &v26,
+                                             0x1.0000000000000p+0f),
                   result = COERCE_AS(__typeof__(result),
                                      PSEUDO_REGISTER(__n128, "v0", "=w"));
             }

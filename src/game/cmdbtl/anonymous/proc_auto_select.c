@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameHr_15e5e00(__int64);
+_QWORD* BasicInfo_15e5e00_hr(__int64);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*game_cmdbtl_anonymous_ProcAutoSelect_vtable[])();
@@ -13,7 +13,7 @@ __int64 ProcAutoSelect_DeletingDestructor_alt1(_QWORD* a1) __asm__(
     "ProcAutoSelect_DeletingDestructor");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
-void GameRoutine_15e5e00_alt1(__int64) __asm__("GameHr_15e5e00");
+void BasicInfo_15e5e00_rt_alt1(__int64) __asm__("BasicInfo_15e5e00_hr");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void ProcAutoSelect_Destructor(_QWORD* a1);
@@ -110,7 +110,7 @@ LABEL_8:
     (*(void (**)(__int64))(*(_QWORD*)v7 + 16LL))(v7);
     std___1___shared_weak_count___release_weak_alt1(v7);
   }
-  GameRoutine_15e5e00_alt1((__int64)a1);
+  BasicInfo_15e5e00_rt_alt1((__int64)a1);
 }
 
 void ProcAutoSelect_DeletingDestructor(_QWORD* a1)
@@ -159,7 +159,7 @@ LABEL_8:
     (*(void (**)(__int64))(*(_QWORD*)v9 + 16LL))(v9);
     std___1___shared_weak_count___release_weak_alt1(v9);
   }
-  GameRoutine_15e5e00_alt1((__int64)a1);
+  BasicInfo_15e5e00_rt_alt1((__int64)a1);
   v10 = 128;
   if (*(_QWORD*)(*(_QWORD*)v6 + 200LL) == 0) {
     v10 = 56;

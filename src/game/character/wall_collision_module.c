@@ -40,7 +40,7 @@ extern _UNKNOWN* GameData_212deb8;
 extern int* GameData_212deb0;
 float WallCollisionModule_Unknown5(__int64 a1, double a2, double a3);
 __attribute__((swiftcall)) void
-    GameRoutine_1085a10_alt1(PSEUDO_X8, _QWORD, _QWORD, _QWORD, _QWORD);
+    game_character_1085a10_rt_alt1(PSEUDO_X8, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 WallCollisionModule_1106720_alt2(float*, float*, float*, float, float,
                                          float);
 int __cxa_guard_acquire_alt2(__int64);
@@ -351,8 +351,8 @@ float WallCollisionModule_Unknown5(__int64 a1, double a2, double a3)
                   *(_QWORD*)&v45 = v16 | 0xC2C8000000000000LL;
                   *((_QWORD*)&v45 + 1) = v44;
                   v64 = v45;
-                  GameRoutine_1085a10_alt1((void*)(&v62), v37 + 160, &v65, &v64,
-                                           0);
+                  game_character_1085a10_rt_alt1((void*)(&v62), v37 + 160, &v65,
+                                                 &v64, 0);
                   v16 = v51;
                   v15 = v54;
                   v14 = v61;

@@ -32,7 +32,7 @@ __int64 Target_f477e0(__int64 a1, __int64 a2, __int64* a3);
 __int64 game_cmdbtl_Target_CalcLink_lambda0_Invoke(_QWORD* a1, __int64* a2);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -195,7 +195,7 @@ unsigned __int8* game_cmdbtl_Target_CalcLink(__int64 a1)
                                     memory_order_relaxed);
         }
         if (v15_.v16 == nullptr) {
-          GameRoutine_60a310_alt1(),
+          std_throw_bad_function_call_alt1(),
               v4 = COERCE_AS(__typeof__(v4),
                              PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
               v5 = COERCE_AS(__typeof__(v5),

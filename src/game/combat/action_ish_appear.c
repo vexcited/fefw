@@ -26,8 +26,8 @@ void game_combat_1068b40(__int64, char);
 void Registration_a5aca0(__int64);
 __int64 ActionIshAppear_Unknown6_alt1(__int64 result, long double a2) __asm__(
     "ActionIshAppear_Unknown6");
-_QWORD* GameRoutine_1108d00_alt1(_QWORD*,
-                                 __int64) __asm__("CharacterIshAppear_1108d00");
+_QWORD* CharacterIshAppear_1108d00_rt_alt1(_QWORD*, __int64) __asm__(
+    "CharacterIshAppear_1108d00");
 __attribute__((swiftcall)) void game_combat_10690a0(PSEUDO_X8, __int64);
 __int64 GameHr_11085c0(__int64);
 __int64 nn_os_ConvertToTimeSpan_alt1(_QWORD) __asm__("nn_os_ConvertToTimeSpan");
@@ -322,7 +322,8 @@ __int64 ActionIshAppear_Unknown6(__int64 result)
       LODWORD(v17) = *(_DWORD*)(v7 + 40);
       DWORD2(v17) = *(_DWORD*)(v7 + 44);
       *(_OWORD*)v66_.v66 = v17;
-      result = (__int64)GameRoutine_1108d00_alt1(v28, (__int64)v66_.v66);
+      result =
+          (__int64)CharacterIshAppear_1108d00_rt_alt1(v28, (__int64)v66_.v66);
       v29 = *(_DWORD*)(v2 + 16);
       if (v29 != 1 && v29 != 3) {
         if (v29 == 2) {

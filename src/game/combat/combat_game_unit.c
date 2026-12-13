@@ -43,7 +43,7 @@ __int64 game_combat_CombatGameUnit_CreateIshPhantom_lambda0_Invoke(__int64 a1,
 __attribute__((swiftcall)) void game_character_1085a10(PSEUDO_X8, _QWORD,
                                                        _QWORD, _QWORD, _QWORD);
 __int64 CharacterBuilder_1083e90(_QWORD*, __int64);
-__int64 GameHr_1083840(__int64 result);
+__int64 CharacterBuilder_fn_1083840(__int64 result);
 __int64 GameHr_a7c6a0(__int64 result, __int64);
 extern __int64 (*GameData_20076d8[])();
 extern __int64 (*GameData_2007758[])();
@@ -438,7 +438,7 @@ _QWORD* CombatGameUnit_108f600(__int64 a1, int a2, int a3)
         GameHr_a7c6a0(v23, v21);
       } while (v19 != v20);
     }
-    result = (_QWORD*)GameHr_1083840(a1);
+    result = (_QWORD*)CharacterBuilder_fn_1083840(a1);
   }
   if (*(float*)(a1 + 348) == 0x0.0p+0f) {
     goto LABEL_26;

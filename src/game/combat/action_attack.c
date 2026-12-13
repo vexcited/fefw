@@ -29,7 +29,7 @@ __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*GameData_2005ce0[])();
 extern __int64 fw_memory_g_heap_manager;
 extern __int64* GameData_212d448[9];
-void __attribute__((noreturn)) GameRoutine_1063f60(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 char** ActionAttack_1063100_alt2(char** result) __asm__("ActionAttack_1063100");
@@ -85,7 +85,7 @@ void ActionAttack_1061280_alt1(__int64, unsigned __int8, int, __int64,
                                long double) __asm__("ActionAttack_1061280");
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev(void);
-void __attribute__((noreturn)) GameRoutine_60a310_alt1(_QWORD) __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1(_QWORD) __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64 ActionAttack_Unknown5(__int64 a1);
 __int64 ActionAttack_1061280(__int64 result, unsigned __int8 a2, int a3,
@@ -100,29 +100,33 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
-void GameRoutine_1063460_alt1(__int64*, _QWORD*) __asm__(
-    "_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj15EEENS_9allocatorIS5_"
-    "EEE13emplace_frontIJRS5_EEEvDpOT_");
-void GameRoutine_10635c0_alt1(__int64*, _QWORD*) __asm__(
-    "_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj16EEENS_9allocatorIS5_"
-    "EEE13emplace_frontIJRS5_EEEvDpOT_");
-void GameRoutine_1063720_alt1(__int64*, _QWORD*) __asm__(
+void void_std_split_buffer_emplace_front_1063460_alt1(
+    __int64*,
+    _QWORD*) __asm__("_ZNSt3__114__split_"
+                     "bufferIPPN4game11UnrecoveredILj15EEENS_9allocatorIS5_"
+                     "EEE13emplace_frontIJRS5_EEEvDpOT_");
+void void_std_split_buffer_emplace_front_10635c0_alt1(
+    __int64*,
+    _QWORD*) __asm__("_ZNSt3__114__split_"
+                     "bufferIPPN4game11UnrecoveredILj16EEENS_9allocatorIS5_"
+                     "EEE13emplace_frontIJRS5_EEEvDpOT_");
+void void_std_split_buffer_emplace_back_alt1(__int64*, _QWORD*) __asm__(
     "_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj41EEENS_9allocatorIS5_"
     "EEE12emplace_backIJRS5_EEEvDpOT_");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void ActionAttack_Unknown2(_QWORD* a1);
 void ActionAttack_1063100(__int64* a1);
-_QWORD* GameRoutine_106aeb0_alt1(_QWORD* result, _QWORD*);
+_QWORD* std_function_value_func_swap_alt1(_QWORD* result, _QWORD*);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate_alt2(__int64, __int64, __int64,
                                             unsigned int);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64);
 extern __int64* GameData_212ecb0[8];
 unsigned __int64 GameRoutine_d2b5f0_alt1(__int64);
-void __attribute__((noreturn)) GameRoutine_1063f60_alt1();
+void __attribute__((noreturn)) std_vector_throw_length_error_alt1();
 __attribute__((swiftcall)) void game_combat_10691b0(PSEUDO_X8, __int64 result);
 float game_character_CharacterAim_Start(__int64, _DWORD*, float);
 float game_combat_ActionAttack_OnEnter_lambda3_Invoke(__int64 a1);
@@ -1430,7 +1434,7 @@ __int64 ActionAttack_1061280(__int64 result, unsigned __int8 a2, int a3,
                         v103[0] = v4;
                         v39 = *(_QWORD*)(v36 + 64);
                         if (v39 == 0) {
-                          GameRoutine_60a310_alt1(0);
+                          std_throw_bad_function_call_alt1(0);
                         }
                         (*(void (**)(__int64, _QWORD*))(*(_QWORD*)v39 + 48LL))(
                             v39, v103);
@@ -2512,7 +2516,7 @@ void ActionAttack_1063100(__int64* a1)
       }
       if (v10 >> 61 != 0) {
       LABEL_49:
-        GameRoutine_60a210_alt1();
+        std_throw_bad_array_new_length_alt1();
       }
       v11 = (__int64*)fw_memory_g_heap_manager_ptr;
       v12 = (char*)fw_memory_HeapManager_Allocate_alt1(
@@ -2625,17 +2629,17 @@ void ActionAttack_1063100(__int64* a1)
       if (v2 == (char*)v8) {
         v38 = fw_memory_HeapManager_Allocate_alt1(fw_memory_g_heap_manager,
                                                   4096, 16, 0);
-        GameRoutine_1063720_alt1(a1, &v38);
+        void_std_split_buffer_emplace_back_alt1(a1, &v38);
         v15 = a1[2];
         v16 = *(_QWORD*)(v15 - 8);
         a1[2] = v15 - 8;
         v38 = v16;
-        GameRoutine_1063460_alt1(a1, &v38);
+        void_std_split_buffer_emplace_front_1063460_alt1(a1, &v38);
       }
       else {
         v38 = fw_memory_HeapManager_Allocate_alt1(fw_memory_g_heap_manager,
                                                   4096, 16, 0);
-        GameRoutine_10635c0_alt1(a1, &v38);
+        void_std_split_buffer_emplace_front_10635c0_alt1(a1, &v38);
       }
       v17 = 256;
       if (a1[2] - a1[1] != 8) {
@@ -2649,7 +2653,7 @@ void ActionAttack_1063100(__int64* a1)
     v6 = *((_QWORD*)v1 - 1);
     a1[2] = (__int64)(v1 - 8);
     v38 = v6;
-    GameRoutine_1063460_alt1(a1, &v38);
+    void_std_split_buffer_emplace_front_1063460_alt1(a1, &v38);
   }
 }
 
@@ -2926,7 +2930,7 @@ __int64 game_combat_ActionAttack_OnEnter_lambda2_Invoke(__int64 result,
     }
     else {
       if (0xAAAAAAAAAAAAAAABLL * (v32 >> 3) >= 0xAAAAAAAAAAAAAABLL) {
-        GameRoutine_1063f60_alt1(),
+        std_vector_throw_length_error_alt1(),
             v49 = COERCE_AS(__typeof__(v49),
                             PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
       }
@@ -2989,7 +2993,7 @@ __int64 game_combat_ActionAttack_OnEnter_lambda2_Invoke(__int64 result,
     *(_DWORD*)(v30 + 680) = v48;
     v49 = game_combat_ActionAttack_OnEnter_lambda2_Clone(v40);
     f_.v60 = v49;
-    GameRoutine_106aeb0_alt1(f_.v59, (_QWORD*)(v30 + 688)),
+    std_function_value_func_swap_alt1(f_.v59, (_QWORD*)(v30 + 688)),
         v49 = COERCE_AS(__typeof__(v49),
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
     if (f_.v60 == f_.v59) {
@@ -3052,7 +3056,7 @@ __int64 game_combat_ActionAttack_OnEnter_lambda2_Clone(__int64 a1)
   *(_QWORD*)(v3 + 88) = 0;
   if (v4 != v8) {
     if (0xAAAAAAAAAAAAAAABLL * (v9 >> 3) >= 0xAAAAAAAAAAAAAABLL) {
-      GameRoutine_1063f60(v3);
+      std_vector_throw_length_error(v3);
     }
     v10 = (_QWORD*)v3;
     v11 = fw_memory_HeapManager_Allocate(*v2, v4 - v8, 16, 0);
@@ -3131,7 +3135,7 @@ float game_combat_ActionAttack_OnEnter_lambda2_CloneInto(__int64 a1, __int64 a2)
   v12 = v11 - v10;
   if (v11 != v10) {
     if (0xAAAAAAAAAAAAAAABLL * (v12 >> 3) >= 0xAAAAAAAAAAAAAABLL) {
-      GameRoutine_1063f60(a1);
+      std_vector_throw_length_error(a1);
     }
     v13 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                          v11 - v10, 16, 0);

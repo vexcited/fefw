@@ -27,8 +27,9 @@ __int64
         _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_67ed20(_QWORD);
 __int64 GameHr_790080(_QWORD);
-__int64 GameRoutine_790ba0(_QWORD);
-__int64 GameRoutine_7a2a60(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_map_790ba0_rt(_QWORD);
+__int64 game_map_BattleSide_EachMaskSkill_7a2a60(_QWORD, _QWORD, _QWORD,
+                                                 _QWORD);
 __int64 GameRoutine_97b2f0(_QWORD);
 __int64 HistoryLogInfo_6fb810(_QWORD);
 __int64 ProcList_9bd480(_QWORD);
@@ -63,11 +64,13 @@ CmdbtlPartyNatives_e9a800_alt1(_QWORD*,
                                __int64) __asm__("CmdbtlPartyNatives_e9a800");
 __int64 BattleInfo_790460_alt1(__int64 result,
                                __int64) __asm__("BattleInfo_790460");
-__int64 GameRoutine_1a09ce0_alt1(
+__int64
+plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
     __int64, const char*,
     unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
                               "9allocatorIcEEE6appendEPKcm_plt");
-__int64 GameRoutine_1a0a680_alt1(
+__int64
+plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_alt1(
     __int64, unsigned __int64, const char*,
     unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
                               "9allocatorIcEEE6insertEmPKcm_plt");
@@ -677,7 +680,9 @@ game_cmdbtl_CmdBtlSeqActionSkill_SkillEnumerateBind_lambda1_Invoke(__int64 a1,
     memmove_alt1((__int64)v14, (__int64)v11, v13);
   }
   v14[v13] = 0;
-  v16 = (__int64*)GameRoutine_1a0a680_alt1((__int64)v25_.v25, 0, ":", 1u);
+  v16 = (__int64*)
+      plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_alt1(
+          (__int64)v25_.v25, 0, ":", 1u);
   v18 = v16[1];
   v17 = v16[2];
   v27_.v27 = *v16;
@@ -698,7 +703,8 @@ game_cmdbtl_CmdBtlSeqActionSkill_SkillEnumerateBind_lambda1_Invoke(__int64 a1,
   else {
     v20 = (unsigned __int64)(unsigned __int8)v27_.v27 >> 1;
   }
-  GameRoutine_1a09ce0_alt1((__int64)v30_.v30, v19, v20);
+  plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
+      (__int64)v30_.v30, v19, v20);
   if ((v27_.v27 & 1) != 0 && v27_.v29 != nullptr) {
     v21 = 128;
     if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {

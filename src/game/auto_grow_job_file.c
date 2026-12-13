@@ -16,7 +16,7 @@ __int64
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 memset(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
-void __attribute__((noreturn)) GameRoutine_12c60f0(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64
@@ -29,14 +29,14 @@ __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 __int64 memset_alt1(__int64, int, unsigned __int64) __asm__("memset");
 __int64
 std___1___next_prime_alt1(unsigned __int64) __asm__("std___1___next_prime");
-void GameRoutine_7d0c20_alt1(__int64*, unsigned __int64) __asm__(
+void void_std_hash_table_do_rehash_alt1(__int64*, unsigned __int64) __asm__(
     "_ZNSt3__112__hash_tableINS_17__hash_value_"
     "typeImPN4game11UnrecoveredILj9EEEEENS_22__unordered_map_hasherImNS_"
     "4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_"
     "equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm");
 void __attribute__((noreturn))
-GameRoutine_12c60f0_alt1() __asm__("GameRoutine_12c60f0");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -714,7 +714,7 @@ void AutoGrowJobFile_12c0bc0(__int64 a1, __int64 a2, char** a3)
               }
               if (v45 < v30) {
               LABEL_65:
-                GameRoutine_7d0c20_alt1(&v133_.v133, v45);
+                void_std_hash_table_do_rehash_alt1(&v133_.v133, v45);
               }
             }
             v30 = v133_.v134;
@@ -934,7 +934,7 @@ LABEL_89:
       goto LABEL_144;
     }
   LABEL_199:
-    GameRoutine_12c60f0_alt1();
+    std_vector_throw_length_error_alt1();
   }
 LABEL_144:
   if ((int)v12 > 0) {
@@ -1026,7 +1026,7 @@ LABEL_144:
         }
         if (v119 != 0) {
           if (v119 >> 61 != 0) {
-            GameRoutine_60a210_alt1();
+            std_throw_bad_array_new_length_alt1();
           }
           v120 = fw_memory_HeapManager_Allocate_alt1(*v107, 8 * v119, 16, 0);
         }

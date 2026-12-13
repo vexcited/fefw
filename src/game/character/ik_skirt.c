@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_fc5ce0(PSEUDO_X8, _QWORD, _QWORD,
-                                                   _QWORD, _QWORD, _QWORD,
-                                                   _QWORD, _QWORD);
+__attribute__((swiftcall)) void IKSkirt_fc5ce0_rt(PSEUDO_X8, _QWORD, _QWORD,
+                                                  _QWORD, _QWORD, _QWORD,
+                                                  _QWORD, _QWORD);
 __attribute__((swiftcall)) void game_fc45a0(PSEUDO_X8, __int64);
 __int64 game_character_fc6740(_QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -40,8 +40,8 @@ extern __int128 GameData_1a83800;
 extern __int128 GameData_21a5670;
 extern __int128 GameData_21a6120;
 float32x4_t
-GameRoutine_fc6740_alt1(_QWORD*, int,
-                        int8x16_t*) __asm__("game_character_fc6740");
+game_character_fc6740_rt_alt1(_QWORD*, int,
+                              int8x16_t*) __asm__("game_character_fc6740");
 int __cxa_guard_acquire(__int64);
 void __cxa_guard_release(__int64);
 __attribute__((swiftcall)) void IKSkirt_fc5ce0(PSEUDO_X8 x8_, __int64 a1,
@@ -699,16 +699,16 @@ float32x4_t IKSkirt_Unknown4(__int64 a1)
     }
     goto LABEL_5;
   }
-  GameRoutine_fc5ce0((void*)(&v23_.v23), a1, 1, v2, *(unsigned int*)(a1 + 80),
-                     *(unsigned int*)(a1 + 84), *(unsigned int*)(a1 + 88),
-                     *(unsigned int*)(a1 + 92));
+  IKSkirt_fc5ce0_rt((void*)(&v23_.v23), a1, 1, v2, *(unsigned int*)(a1 + 80),
+                    *(unsigned int*)(a1 + 84), *(unsigned int*)(a1 + 88),
+                    *(unsigned int*)(a1 + 92));
   v5 = *(unsigned int*)(a1 + 76);
   v23_.v24 = 1;
   if ((_DWORD)v5 != -1) {
   LABEL_5:
-    GameRoutine_fc5ce0((void*)(&v22), a1, 0, v5, *(unsigned int*)(a1 + 108),
-                       *(unsigned int*)(a1 + 104), *(unsigned int*)(a1 + 100),
-                       *(unsigned int*)(a1 + 96));
+    IKSkirt_fc5ce0_rt((void*)(&v22), a1, 0, v5, *(unsigned int*)(a1 + 108),
+                      *(unsigned int*)(a1 + 104), *(unsigned int*)(a1 + 100),
+                      *(unsigned int*)(a1 + 96));
     if (v2 == -1) {
       v23_.v23 = v22;
       v23_.v24 = 1;
@@ -1440,12 +1440,12 @@ __attribute__((swiftcall)) void IKSkirt_fc5ce0(PSEUDO_X8 x8_, __int64 a1,
     }
     math_Quat_Slerp((void*)(&v138), (float32x4_t*)&GameData_21a5670, &v137,
                     v132);
-    GameRoutine_fc6740_alt1(v15, a4, a8);
+    game_character_fc6740_rt_alt1(v15, a4, a8);
     v136 = vmlaq_n_f32(v139_.v139, vsubq_f32(*a8, v139_.v139), v128);
-    GameRoutine_fc6740_alt1(v15, a5, &v136);
+    game_character_fc6740_rt_alt1(v15, a5, &v136);
     v136 = vmlaq_n_f32(v139_.v139, vsubq_f32(v138, v139_.v139), v132);
-    GameRoutine_fc6740_alt1(v15, a6, &v136);
-    GameRoutine_fc6740_alt1(v15, a7, &v138);
+    game_character_fc6740_rt_alt1(v15, a6, &v136);
+    game_character_fc6740_rt_alt1(v15, a7, &v138);
   }
   else {
     if ((atomic_load_explicit((atomic_uchar* volatile)&GameData_21a5680,

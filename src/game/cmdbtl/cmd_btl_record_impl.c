@@ -56,7 +56,7 @@ extern int GameData_221d518;
 extern int GameData_221d528;
 extern int GameData_221d558;
 extern int GameData_221d568;
-void __attribute__((noreturn)) GameRoutine_ebd590(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 __int64 CmdBtlRecord_ebc930(__int64 a1);
 __int64 CmdBtlRecord_ebccc0(__int64 a1, int a2, int a3, char a4);
 _QWORD* CmdBtlRecord_ebd060(_QWORD* result, __int64 a2);
@@ -71,7 +71,7 @@ __int64 Manager_e9c990(__int64, int);
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
 void __attribute__((noreturn))
-GameRoutine_ebd590_alt1() __asm__("GameRoutine_ebd590");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 
@@ -661,7 +661,7 @@ LABEL_32:
                                                           : v41;
       if (v42 >> 61 != 0) {
       LABEL_62:
-        GameRoutine_ebd590_alt1();
+        std_vector_throw_length_error_alt1();
       }
       result = fw_memory_HeapManager_Allocate_alt1(*v38, 8 * v42, 16, 0);
       v32 = result;

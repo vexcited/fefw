@@ -9,7 +9,7 @@ __int64 game_combat_CombatCharacter_CombatCharacter_lambda0_Invoke(__int64 a1,
                                                                    __int64* a2);
 void game_combat_CombatCharacter_CombatCharacter_lambda1_Invoke(__int64 a1,
                                                                 _DWORD* a2);
-_QWORD* GameHr_1105d80(_QWORD* result, char, float*);
+_QWORD* WallCollisionModule_1105d80(_QWORD* result, char, float*);
 __int64 CharacterBuilder_1083e90(_QWORD*, __int64);
 __int64 GameRoutine_112ad00_alt1(_QWORD*) __asm__("GameHr_112ad00");
 __n128 ActionStateMachine_Destructor(_QWORD*);
@@ -78,7 +78,7 @@ __n128 CombatCharacter_Destructor(_QWORD* a1)
       (*(_BYTE*)(v6 + 112) & 0x40) == 0) {
     *(_DWORD*)(v4[14] + 160LL) = 0;
   }
-  GameHr_1105d80(v4, 0, nullptr);
+  WallCollisionModule_1105d80(v4, 0, nullptr);
   v33_.v33 = GameData_2007458;
   v33_.v35 = &v33_.v33;
   v33_.v34 = 1;

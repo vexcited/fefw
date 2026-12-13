@@ -48,7 +48,7 @@ float game_combat_110daa0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 float32x4_t game_1102cc0(__int64);
 void CharacterAnimator_107a920(__int64, float);
 void game_combat_1068b40(__int64, char);
-void __attribute__((noreturn)) GameRoutine_d38e30(void);
+void __attribute__((noreturn)) std_vector_throw_out_of_range(void);
 __int64 game_combat_CombatUniverse_Setup(__int64 a1, __int64* a2);
 __n128 CombatUniverse_106bbf0(_QWORD* a1);
 void CombatUniverse_10ddb30(_QWORD* a1);
@@ -72,7 +72,7 @@ float32x4_t
 GameRoutine_1102cc0_alt1(__int64, float32x4_t result) __asm__("game_1102cc0");
 void GameHr_106dcd0(_QWORD*, char, char);
 void GameRoutine_14a4d00_alt1(__int64**) __asm__("GameHr_14a4d00");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void game_10d43c0(__int64);
 void game_combat_106e570(_QWORD*);
@@ -82,7 +82,7 @@ __int64* CharacterModel_1070c00_alt1(__int64,
 __int64 game_character_CharacterSelfie_Start(__int64 result, char, __int64*);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
-void GameRoutine_10685c0_alt1(_QWORD*) __asm__("game_combat_10685c0");
+void game_combat_10685c0_rt_alt1(_QWORD*) __asm__("game_combat_10685c0");
 void game_combat_CombatUniverse_MakeLastSituationOnSkip_lambda0_Invoke(
     __int64 a1, int* a2, __int64 a3);
 __int64
@@ -90,11 +90,11 @@ CombatLegionManager_e2fc00_alt1(__int64*, __int64*, __int64,
                                 int) __asm__("CombatLegionManager_e2fc00");
 __int64 game_combat_d360c0_alt1(__int64, int,
                                 __int64*) __asm__("game_combat_d360c0");
-float GameRoutine_110daa0_alt1(__int64, int8x16_t*, __int64, float32x4_t*,
-                               __int64) __asm__("game_combat_110daa0");
+float game_combat_110daa0_rt_alt1(__int64, int8x16_t*, __int64, float32x4_t*,
+                                  __int64) __asm__("game_combat_110daa0");
 float game_combat_1068a00(__int64);
 void __attribute__((noreturn))
-GameRoutine_d38e30_alt1() __asm__("GameRoutine_d38e30");
+std_vector_throw_out_of_range_alt1() __asm__("std_vector_throw_out_of_range");
 void game_combat_1069600(__int64, float);
 __int64
 CharacterBuilder_1083e90_alt1(_QWORD*,
@@ -975,7 +975,7 @@ __int64 game_combat_CombatUniverse_MakeLastSituationOnSkip(_QWORD* a1)
       }
       v10 = *(_QWORD*)(v5 + 64);
       if (v10 == 0) {
-        GameRoutine_60a310_alt1();
+        std_throw_bad_function_call_alt1();
       }
       (*(void (**)(__int64, __int64*))(*(_QWORD*)v10 + 48LL))(v10, v8);
       if ((*(_DWORD*)v5 & 0x80000000) != 0) {
@@ -1360,7 +1360,7 @@ void CombatUniverse_10ddb30(_QWORD* a1)
       if (0x4EC4EC4EC4EC4EC5LL *
               ((*(_QWORD*)(GameData_220f8c8 + 16) - v39) >> 3) <=
           (unsigned __int64)v33) {
-        GameRoutine_d38e30_alt1();
+        std_vector_throw_out_of_range_alt1();
       }
       if (v39 != 0) {
         v40 = (_QWORD*)v8[16];
@@ -1373,7 +1373,8 @@ void CombatUniverse_10ddb30(_QWORD* a1)
         LANES128(v78).n128_u32[0] = v40[28];
         LANES128(v78).n128_u64[1] = v42;
         LANES128(v78).n128_u32[1] = LANES128(v79).n128_u32[1];
-        v44 = GameRoutine_110daa0_alt1(v39 + 104LL * v33, &v79, v43, &v78, v43);
+        v44 = game_combat_110daa0_rt_alt1(v39 + 104LL * v33, &v79, v43, &v78,
+                                          v43);
         if (v44 != 0x0.0p+0f) {
           v45 = v44;
           game_combat_1069600(v16, v44);
@@ -1619,7 +1620,7 @@ void game_combat_CombatUniverse_MakeLastSituationOnSkip_lambda0_Invoke(
       v20_.v20 = 0;
       v9 = *(_QWORD*)(v6 + 64);
       if (v9 == 0) {
-        GameRoutine_60a310_alt1();
+        std_throw_bad_function_call_alt1();
       }
       (*(void (**)(__int64, __int64*))(*(_QWORD*)v9 + 48LL))(v9, &v20_.v20);
       if ((*(_DWORD*)v6 & 0x80000000) != 0) {
@@ -1630,7 +1631,7 @@ void game_combat_CombatUniverse_MakeLastSituationOnSkip_lambda0_Invoke(
     v6 += 80;
   }
   *(_BYTE*)(v5 + 272) = 0;
-  GameRoutine_10685c0_alt1(v3);
+  game_combat_10685c0_rt_alt1(v3);
   v10 = (_QWORD*)v3[11];
   v11 = *(_DWORD*)(v10[9] + 120LL);
   if (v11 > -972548317) {

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_e779a0(_QWORD, _QWORD, _QWORD);
+__int64 game_cmdbtl_CmdBtlParty_GetLinkCause_e779a0(_QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 extern __int64 GameData_2203490;
@@ -38,7 +38,7 @@ void game_cmdbtl_anonymous_LinkMenuItem_CreateSubMenu(int** a1, int a2);
 __int64* LayoutAccessor_155fbe0(__int64*, const char*);
 __int64 GameHr_16ef760(__int64);
 __int64 GameHr_16ef880(__int64, __int64);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 double ui_LayoutAccessor_GetTranslate(__int64*);
 extern _UNKNOWN GameData_1be8524;
 extern __int64 ui_LayoutAccessor_empty_;
@@ -265,7 +265,7 @@ LABEL_26:
     v77 = 0;
     v21 = 1;
   }
-  v25 = GameRoutine_e779a0(v13, &v76, 0);
+  v25 = game_cmdbtl_CmdBtlParty_GetLinkCause_e779a0(v13, &v76, 0);
   v26 = v77;
   v27 = v25;
   if (v77 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v77 + 8),
@@ -373,7 +373,7 @@ LABEL_54:
     v77 = 0;
     v44 = 1;
   }
-  v48 = GameRoutine_e779a0(v36, &v76, 1);
+  v48 = game_cmdbtl_CmdBtlParty_GetLinkCause_e779a0(v36, &v76, 1);
   v49 = v77;
   v50 = v48;
   if (v77 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v77 + 8),
@@ -481,7 +481,7 @@ LABEL_80:
     v77 = 0;
     v69 = 1;
   }
-  v73 = GameRoutine_e779a0(v61, &v76, 2);
+  v73 = game_cmdbtl_CmdBtlParty_GetLinkCause_e779a0(v61, &v76, 2);
   v74 = v77;
   v75 = v73;
   if (v77 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v77 + 8),
@@ -1047,13 +1047,14 @@ void game_cmdbtl_anonymous_LinkMenuItem_CreateSubMenu_closure_Invoke(
   v39_.v52 = 5;
   v5 = (char*)&v36_.v36 + 1;
   if ((unsigned int)v3 <= 2) {
-    GameRoutine_60a020((__int64)&v36_.v36, (const char*)&GameData_1be8524 +
-                                               *((int*)&GameData_1be8524 + v3));
+    fw_text_String_Assign_terminated_text((__int64)&v36_.v36,
+                                          (const char*)&GameData_1be8524 +
+                                              *((int*)&GameData_1be8524 + v3));
     if ((v36_.v36 & 1) != 0) {
       v5 = v36_.v38;
     }
   }
-  GameRoutine_60a020((__int64)v39_.v40, v5);
+  fw_text_String_Assign_terminated_text((__int64)v39_.v40, v5);
   if ((v36_.v36 & 1) != 0 && v36_.v38 != nullptr) {
     v6 = 128;
     if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
@@ -1182,7 +1183,7 @@ LABEL_33:
     v27 = "MID_CmdMenu_Link_Cause_NotLp";
   }
 LABEL_41:
-  GameRoutine_60a020((__int64)&v36_.v36, v27);
+  fw_text_String_Assign_terminated_text((__int64)&v36_.v36, v27);
 LABEL_42:
   if ((v36_.v36 & 1) != 0) {
     v29 = v36_.v37;
@@ -1197,7 +1198,7 @@ LABEL_42:
     else {
       v30 = (char*)&v36_.v36 + 1;
     }
-    GameRoutine_60a020((__int64)v39_.v42, v30);
+    fw_text_String_Assign_terminated_text((__int64)v39_.v42, v30);
   }
   if ((v36_.v36 & 1) != 0 && v36_.v38 != nullptr) {
     v31 = 128;

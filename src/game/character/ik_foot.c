@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_10e4bc0(_QWORD, _QWORD);
+__int64 IKFoot_10e4bc0_rt(_QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, long double);
 extern __int64 fw_memory_g_heap_manager_ptr;
 _QWORD* IKFoot_10e4480(_QWORD* result, unsigned __int64 a2);
@@ -18,9 +18,8 @@ __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 wld_Crc32(int, unsigned __int8*, unsigned __int64);
-__n128
-GameRoutine_10e4bc0_alt1(__int64*,
-                         unsigned __int64) __asm__("GameRoutine_10e4bc0");
+__n128 IKFoot_10e4bc0_rt_alt1(__int64*,
+                              unsigned __int64) __asm__("IKFoot_10e4bc0_rt");
 __n128 nn_mem_StandardAllocator_Free_alt2(_QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
 extern _DWORD* GameData_212ec98;
@@ -104,7 +103,7 @@ extern char* GameData_200c370[4];
 extern char* GameData_200c470[4];
 extern int* GameData_212df08;
 void IKFoot_10e4480_alt1(__int64*, unsigned __int64) __asm__("IKFoot_10e4480");
-void __attribute__((noreturn)) GameRoutine_10e5410();
+void __attribute__((noreturn)) std_vector_throw_length_error_10e5410();
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void game_character_IKFoot_IKFoot(__int64 a1, _QWORD* a2, __int64 a3);
 float IKFoot_Unknown3(__int64 a1);
@@ -124,10 +123,10 @@ void IKFoot_Unknown4(__int64 a1);
 __int64 game_109f0c0(__int64 result, const char*);
 __int64 game_character_10b4f00(__int64 result, __int64, __int64);
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
-void GameRoutine_10e4bc0_alt2(__int64*,
-                              unsigned __int64) __asm__("GameRoutine_10e4bc0");
+void IKFoot_10e4bc0_rt_alt2(__int64*,
+                            unsigned __int64) __asm__("IKFoot_10e4bc0_rt");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
-void __attribute__((noreturn)) GameRoutine_10e53f0();
+void __attribute__((noreturn)) std_vector_throw_length_error_10e53f0();
 void IKFoot_10e4bc0(__int64* a1, unsigned __int64 a2);
 
 void game_character_IKFoot_IKFoot(__int64 a1, _QWORD* a2, __int64 a3)
@@ -380,7 +379,7 @@ void game_character_IKFoot_IKFoot(__int64 a1, _QWORD* a2, __int64 a3)
             }
           }
           else {
-            GameRoutine_10e4bc0_alt2((__int64*)(a1 + 80), 2 - v35);
+            IKFoot_10e4bc0_rt_alt2((__int64*)(a1 + 80), 2 - v35);
           }
           v59 = *v9;
           goto LABEL_73;
@@ -424,7 +423,7 @@ void game_character_IKFoot_IKFoot(__int64 a1, _QWORD* a2, __int64 a3)
             }
           }
           else {
-            GameRoutine_10e4bc0_alt2((__int64*)(a1 + 80), 4 - v26);
+            IKFoot_10e4bc0_rt_alt2((__int64*)(a1 + 80), 4 - v26);
           }
           v36 = *v9;
           v125_.v125[0] = GameData_200c210[0];
@@ -834,7 +833,7 @@ void game_character_IKFoot_IKFoot(__int64 a1, _QWORD* a2, __int64 a3)
               v101 = v83 - v100;
               v102 = 1 - 0x3333333333333333LL * (v101 >> 4);
               if (v102 > 0x333333333333333LL) {
-                GameRoutine_10e5410();
+                std_vector_throw_length_error_10e5410();
               }
               v103 = 0xCCCCCCCCCCCCCCCDLL * ((__int64)(v95 - v100) >> 4);
               v104 = 2 * v103;
@@ -1041,7 +1040,7 @@ _QWORD* IKFoot_10e4480(_QWORD* result, unsigned __int64 a2)
   v6 = a2 >= v5;
   v7 = a2 - v5;
   if (v7 != 0 && v6) {
-    return (_QWORD*)GameRoutine_10e4bc0(result, v7);
+    return (_QWORD*)IKFoot_10e4bc0_rt(result, v7);
   }
   if (!v6) {
     v8 = *result + 192 * a2;
@@ -1688,7 +1687,7 @@ void IKFoot_10e4bc0(__int64* a1, unsigned __int64 a2)
     v5 = v2 - *a1;
     v6 = a2 - 0x5555555555555555LL * (v5 >> 6);
     if (v6 > 0x155555555555555LL) {
-      GameRoutine_10e53f0();
+      std_vector_throw_length_error_10e53f0();
     }
     v7 = fw_memory_g_heap_manager_ptr;
     v8 = 0xAAAAAAAAAAAAAAABLL * ((v3 - *a1) >> 6);

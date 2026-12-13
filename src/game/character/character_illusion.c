@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_11032f0(_QWORD*);
+__int64 CharacterIllusion_11032f0_rt(_QWORD*);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*game_character_CharacterBaseModule_vtable)();
@@ -598,7 +598,7 @@ __int64 CharacterIllusion_Destructor(_QWORD* a1)
       v5 = v6;
       *v3 = 0;
       if (v6 != nullptr) {
-        GameRoutine_11032f0(v5);
+        CharacterIllusion_11032f0_rt(v5);
         if (*(_QWORD*)(*(_QWORD*)v4 + 200LL) != 0) {
           v7 = 128;
         }
@@ -654,7 +654,7 @@ __int64 CharacterIllusion_DeletingDestructor(_QWORD* a1)
       v5 = v6;
       *v4 = 0;
       if (v6 != nullptr) {
-        GameRoutine_11032f0(v5);
+        CharacterIllusion_11032f0_rt(v5);
         if (*(_QWORD*)(*(_QWORD*)v3 + 200LL) != 0) {
           v7 = 128;
         }

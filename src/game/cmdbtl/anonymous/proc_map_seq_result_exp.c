@@ -13,7 +13,7 @@ extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_8c43b0(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 __int64 game_cmdbtl_anonymous_ProcMapSeqResultExp_Open_alt1(
     __int64 result) __asm__("game_cmdbtl_anonymous_ProcMapSeqResultExp_Open");
 _QWORD* CmdbtlPartyNatives_e9a800(_QWORD*, __int64);
@@ -33,10 +33,10 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 void CmdBtlSkipInput_1006e20(__int64);
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_8c43b0_alt1() __asm__("GameRoutine_8c43b0");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void game_telop_17549a0(__int64, __int64**, unsigned int, __int64);
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -107,7 +107,7 @@ void game_cmdbtl_anonymous_ProcMapSeqResultExp_Open(__int64 a1)
         v12 =
             0xAAAAAAAAAAAAAAABLL * ((__int64)(v4 - (_QWORD)v24_.v24) >> 3) + 1;
         if (v12 > 0xAAAAAAAAAAAAAAALL) {
-          GameRoutine_8c43b0_alt1();
+          std_vector_throw_length_error_alt1();
         }
         if (0x5555555555555556LL *
                 ((__int64)(v24_.v26 - (_QWORD)v24_.v24) >> 3) >
@@ -125,7 +125,7 @@ void game_cmdbtl_anonymous_ProcMapSeqResultExp_Open(__int64 a1)
         }
         if (v13 != 0) {
           if (v13 > 0xAAAAAAAAAAAAAAALL) {
-            GameRoutine_60a210_alt1();
+            std_throw_bad_array_new_length_alt1();
           }
           v14 = (__int64*)fw_memory_HeapManager_Allocate_alt1(
               fw_memory_g_heap_manager, 24 * v13, 16, 0);

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_e7e340(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void CmdBtlUnit_e7e340_rt(PSEUDO_X8, _QWORD, _QWORD);
 __int64 BelongingMenu_16ca580(_QWORD);
 __int64 LayoutAccessor_155e140(_QWORD);
 __int64 LayoutAccessor_155fbe0(_QWORD, _QWORD);
@@ -14,7 +14,7 @@ __int64
     _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrIN2ui14LayoutAccessorEEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENSA_8NameHashENS_8equal_toIvEELb1EEENS_21__unordered_map_equalIS7_SG_SJ_SH_Lb1EEENS5_ISG_EEED2Ev(
         _QWORD);
 __int64 GameHr_157e0f0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_15d2830(__int64, unsigned __int16*, __int64);
+__int64 game_gameui_anonymous_15d2830_rt(__int64, unsigned __int16*, __int64);
 __int64 game_menu_BelongingMenu_OnInit(__int64);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_menu_BasicMenu_Destroy_BasicMenu(_QWORD);

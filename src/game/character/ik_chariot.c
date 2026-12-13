@@ -52,8 +52,8 @@ long double game_character_IKChariot_IKChariot_lambda4_Invoke(__int64 a1,
                                                               __int64 a2,
                                                               _DWORD** a3);
 __attribute__((swiftcall)) void
-    GameRoutine_1085a10_alt1(PSEUDO_X8, _QWORD, _QWORD, _QWORD,
-                             _QWORD) __asm__("game_character_1085a10");
+    game_character_1085a10_rt_alt1(PSEUDO_X8, _QWORD, _QWORD, _QWORD,
+                                   _QWORD) __asm__("game_character_1085a10");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 extern _UNKNOWN* GameData_212c188;
@@ -797,7 +797,7 @@ void game_character_IKChariot_IKChariot_lambda1_Invoke(__int64 a1, __int64 a2,
   LANES128(v20).n128_u32[1] = -1027080192;
   LANES128(v20).n128_u64[1] = LANES128(v21).n128_u64[1];
   v100 = v20;
-  GameRoutine_1085a10_alt1((void*)(&v99), v7 + 160, &v101, &v100, 0);
+  game_character_1085a10_rt_alt1((void*)(&v99), v7 + 160, &v101, &v100, 0);
   v23 = v99;
   v22 = *(_QWORD*)(v3 + 24);
   LANES128(v23).n128_u32[3] = 0;
@@ -813,7 +813,7 @@ void game_character_IKChariot_IKChariot_lambda1_Invoke(__int64 a1, __int64 a2,
   LANES128(v24).n128_u32[1] = -1027080192;
   LANES128(v24).n128_u64[1] = LANES128(v25).n128_u64[1];
   v100 = v24;
-  GameRoutine_1085a10_alt1((void*)(&v99), v22 + 160, &v101, &v100, 0);
+  game_character_1085a10_rt_alt1((void*)(&v99), v22 + 160, &v101, &v100, 0);
   v27 = v99;
   v26 = *(_QWORD*)(v3 + 24);
   LANES128(v27).n128_u32[3] = 0;
@@ -836,7 +836,7 @@ void game_character_IKChariot_IKChariot_lambda1_Invoke(__int64 a1, __int64 a2,
   LANES128(v29).n128_u32[1] = -1027080192;
   LANES128(v29).n128_u64[1] = LANES128(v28).n128_u64[1];
   v100 = v29;
-  GameRoutine_1085a10_alt1((void*)(&v99), v26 + 160, &v101, &v100, 0);
+  game_character_1085a10_rt_alt1((void*)(&v99), v26 + 160, &v101, &v100, 0);
   v30 = v99;
   LANES128(v30).n128_u32[3] = 0;
   if (LANES128(v99).n128_f32[1] == -0x1.9000000000000p+6f) {
@@ -1448,7 +1448,8 @@ void IKChariot_10e65a0(__int64 a1, int8x16_t** a2, unsigned int a3)
       LANES128(v13).n128_u32[1] = -1027080192;
       LANES128(v13).n128_u64[1] = LANES128(v16).n128_u64[1];
       v71 = v13;
-      GameRoutine_1085a10_alt1((void*)(&v68_.v68), v15, &v65_.v65, &v71, 0);
+      game_character_1085a10_rt_alt1((void*)(&v68_.v68), v15, &v65_.v65, &v71,
+                                     0);
       v17 = *((float*)&v68_.v68 + 1);
       v18 = *(_QWORD*)(a1 + 24);
       v62 = v68_.v69;
@@ -1464,7 +1465,8 @@ void IKChariot_10e65a0(__int64 a1, int8x16_t** a2, unsigned int a3)
       LANES128(v19).n128_u32[1] = -1027080192;
       LANES128(v19).n128_u64[1] = LANES128(v20).n128_u64[1];
       v70 = v19;
-      GameRoutine_1085a10_alt1((void*)(&v65_.v65), v18 + 160, &v71, &v70, 0);
+      game_character_1085a10_rt_alt1((void*)(&v65_.v65), v18 + 160, &v71, &v70,
+                                     0);
       v21 = vaddq_f32(v62, v65_.v66);
       v22 = vmulq_f32(v21, v21);
       LANES128(v22).n128_u64[0] =

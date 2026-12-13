@@ -6,7 +6,7 @@
 
 __int64 CombatLegionGroup_e58ae0(_QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
-float32x4_t GameRoutine_e4c8c0(__int64, _QWORD*, _QWORD*, char);
+float32x4_t LegionGambit_e4c8c0_rt(__int64, _QWORD*, _QWORD*, char);
 __int64 game_combat_LegionGambit_MakeTimeline_TemplateBase_lambda0_Invoke(
     __int64 result);
 void game_combat_LegionGambit_MakeTimeline_GambitCharacter_lambda1_Invoke(
@@ -132,8 +132,8 @@ extern _BYTE GameData_1abbaec_alt1[] __asm__("GameData_1abbaec");
 extern __int64* GameData_212ee68[4];
 __int64 GameRoutine_10adb80_alt1(_DWORD*, _BYTE*) __asm__("GameHr_10adb80");
 void __attribute__((noreturn))
-GameRoutine_d38e30_alt1() __asm__("GameRoutine_d38e30");
-void GameRoutine_e3f8b0_alt1(_QWORD*) __asm__("game_combat_e3f8b0");
+std_vector_throw_out_of_range_alt1() __asm__("std_vector_throw_out_of_range");
+void game_combat_e3f8b0_rt_alt1(_QWORD*) __asm__("game_combat_e3f8b0");
 __int64 GameRoutine_e5ccc0_alt1(__int64 result) __asm__("GameHr_e5ccc0");
 __int64 LegionGambitCamera_e5a5e0(__int64 result, __int64, __int64);
 __attribute__((swiftcall)) void LegionGambit_e4c790_alt1(PSEUDO_X8, _DWORD*,
@@ -1162,7 +1162,7 @@ void game_combat_LegionGambit_MakeTimeline_GambitCharacter_lambda1_Invoke(
   v3 = *a2;
   v9 = 0u;
   v10 = 0u;
-  GameRoutine_e4c8c0(v2, &v10, &v9, 1);
+  LegionGambit_e4c8c0_rt(v2, &v10, &v9, 1);
   v4 = *(_QWORD*)(v3 + 128);
   if (*(_DWORD*)(v4 + 84) == 5) {
     v5 = *(unsigned __int8*)(v4 + 64);
@@ -2349,7 +2349,7 @@ __int64 LegionGambit_e4bf40(__int64 result)
     }
     else {
       if (v17 <= (unsigned int)v16) {
-        GameRoutine_d38e30_alt1(),
+        std_vector_throw_out_of_range_alt1(),
             v89 =
                 COERCE_AS(__typeof__(v89), PSEUDO_REGISTER(__n128, "v0", "=w"));
       }
@@ -2464,7 +2464,7 @@ __int64 LegionGambit_e4bf40(__int64 result)
           *(_QWORD*)(v37 + 88) = 0;
           *(_QWORD*)(v37 + 24) = __PAIR64__(LODWORD(v39), LODWORD(v38));
           *(_QWORD*)(v37 + 16) = __PAIR64__(LODWORD(v39), LODWORD(v38));
-          GameRoutine_e3f8b0_alt1(v40),
+          game_combat_e3f8b0_rt_alt1(v40),
               v89 = COERCE_AS(__typeof__(v89),
                               PSEUDO_REGISTER(__n128, "v0", "=w"));
         }

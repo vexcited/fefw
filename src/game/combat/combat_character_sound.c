@@ -31,11 +31,9 @@ CharacterSound_1095750_alt1(PSEUDO_X8, __int64, __int64, __int64,
                             float) __asm__("CharacterSound_1095750");
 __int64 CombatCharacterSound_1091900_alt1(_QWORD, long double) __asm__(
     "CombatCharacterSound_1091900");
-__int64
-GameRoutine_112180_alt1(__int64,
-                        __int64) __asm__("_ZN3snd3fnd10WeakHandleaSERKS1_");
-__int64 GameRoutine_a19f00_alt1(__int64 result,
-                                __int64) __asm__("memory_a19f00");
+__int64 snd_fnd_WeakHandle_op_assign_alt1(__int64, __int64) __asm__(
+    "_ZN3snd3fnd10WeakHandleaSERKS1_");
+__int64 memory_a19f00_rt_alt1(__int64 result, __int64) __asm__("memory_a19f00");
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memmove(_QWORD, _QWORD, _QWORD);
 __int64
@@ -430,17 +428,20 @@ __int64 CombatCharacterSound_1091c00(__int64 result, int* a2)
                   CharacterSound_1095750_alt2(
                       (void*)((__int64)&v25_.v25), v19, "V_AV_<VoiceID>_<Arg>",
                       (__int64)v15, 0x1.0000000000000p+0f);
-                  GameRoutine_112180_alt1(v19 + 104, (__int64)&v25_.v25);
+                  snd_fnd_WeakHandle_op_assign_alt1(v19 + 104,
+                                                    (__int64)&v25_.v25);
                   v25_.v25 = 0;
                   v25_.v26 = 0x2000;
-                  GameRoutine_112180_alt1((__int64)&v25_.v25, v19 + 104);
+                  snd_fnd_WeakHandle_op_assign_alt1((__int64)&v25_.v25,
+                                                    v19 + 104);
                 }
                 result = snd_fnd_WeakHandle_isValid_alt1(&v25_.v25);
                 if ((result & 1) != 0) {
                   v24 = *(_QWORD*)(v17 + 88);
                   if (*(_DWORD*)(v24 + 96) <= 1u) {
-                    GameRoutine_112180_alt1(v24 + 320, (__int64)&v25_.v25);
-                    return GameRoutine_a19f00_alt1(v24 + 272, v24 + 320);
+                    snd_fnd_WeakHandle_op_assign_alt1(v24 + 320,
+                                                      (__int64)&v25_.v25);
+                    return memory_a19f00_rt_alt1(v24 + 272, v24 + 320);
                   }
                 }
               }
@@ -598,16 +599,17 @@ void game_combat_CombatCharacterSound_CombatCharacterSound_lambda0_Invoke(
               CharacterSound_1095750_alt2((void*)((__int64)&v39_.v39), v29,
                                           "V_AV_<VoiceID>_<Arg>", (__int64)v31,
                                           v26);
-              GameRoutine_112180_alt1(v29 + 104, (__int64)&v39_.v39);
+              snd_fnd_WeakHandle_op_assign_alt1(v29 + 104, (__int64)&v39_.v39);
               v39_.v39 = 0;
               v39_.v40 = 0x2000;
-              GameRoutine_112180_alt1((__int64)&v39_.v39, v29 + 104);
+              snd_fnd_WeakHandle_op_assign_alt1((__int64)&v39_.v39, v29 + 104);
             }
             if ((snd_fnd_WeakHandle_isValid_alt1(&v39_.v39) & 1) != 0) {
               v34 = *(_QWORD*)(v27 + 88);
               if (*(_DWORD*)(v34 + 96) <= 1u) {
-                GameRoutine_112180_alt1(v34 + 320, (__int64)&v39_.v39);
-                GameRoutine_a19f00_alt1(v34 + 272, v34 + 320);
+                snd_fnd_WeakHandle_op_assign_alt1(v34 + 320,
+                                                  (__int64)&v39_.v39);
+                memory_a19f00_rt_alt1(v34 + 272, v34 + 320);
               }
             }
           }
@@ -643,16 +645,16 @@ void game_combat_CombatCharacterSound_CombatCharacterSound_lambda0_Invoke(
       else {
         CharacterSound_1095750_alt2((void*)((__int64)&v36_.v36), v20,
                                     "V_AV_<VoiceID>_<Arg>", v21, v17);
-        GameRoutine_112180_alt1(v20 + 104, (__int64)&v36_.v36);
+        snd_fnd_WeakHandle_op_assign_alt1(v20 + 104, (__int64)&v36_.v36);
         v36_.v36 = 0;
         LODWORD(v36_.v37) = 0x2000;
-        GameRoutine_112180_alt1((__int64)&v36_.v36, v20 + 104);
+        snd_fnd_WeakHandle_op_assign_alt1((__int64)&v36_.v36, v20 + 104);
       }
       if ((snd_fnd_WeakHandle_isValid_alt1(&v36_.v36) & 1) != 0) {
         v33 = *(_QWORD*)(v18 + 88);
         if (*(_DWORD*)(v33 + 96) <= 1u) {
-          GameRoutine_112180_alt1(v33 + 320, (__int64)&v36_.v36);
-          GameRoutine_a19f00_alt1(v33 + 272, v33 + 320);
+          snd_fnd_WeakHandle_op_assign_alt1(v33 + 320, (__int64)&v36_.v36);
+          memory_a19f00_rt_alt1(v33 + 272, v33 + 320);
         }
       }
     }

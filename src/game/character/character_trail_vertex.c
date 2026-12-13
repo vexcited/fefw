@@ -8,7 +8,7 @@ __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_a78a90(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 __int64* CharacterTrailVertex_d35160(__int64* result, _DWORD* a2);
 __attribute__((swiftcall)) void math_Quat_Slerp(PSEUDO_X8, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -50,7 +50,7 @@ __int64* CharacterTrailVertex_d35160(__int64* result, _DWORD* a2)
     v7 = (__int64)v3 - *result;
     v8 = (v7 >> 2) + 1;
     if (v8 >> 62 != 0) {
-      GameRoutine_a78a90(result);
+      std_vector_throw_length_error(result);
     }
     v9 = v2 - v6;
     v10 = fw_memory_g_heap_manager_ptr;

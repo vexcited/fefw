@@ -12,7 +12,8 @@ extern __int64 GameData_21f42d0;
 __int64 game_CarryMap_RideMap_Restore_closure_Invoke_alt1(
     __int64 result,
     int* a2) __asm__("game_CarryMap_RideMap_Restore_closure_Invoke");
-_QWORD* GameRoutine_6e36c0_alt1(_QWORD* result, _QWORD*, _QWORD*) __asm__(
+_QWORD*
+void_std_tree_assign_multi_alt1(_QWORD* result, _QWORD*, _QWORD*) __asm__(
     "_ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_"
     "4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE14__assign_multiINS_21__"
     "tree_const_iteratorIS2_PNS_11__tree_nodeIS2_PvEElEEEEvT_SK_");
@@ -27,12 +28,11 @@ extern __int64 GameData_212cf88[4];
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 __int64 game_CarryMap_RideMap_Store_closure_Invoke(__int64 result, int* a2);
-__int64
-GameRoutine_930b90_alt1(__int64,
-                        __int64) __asm__("_ZN4game4Unit9VariablesaSERKS1_");
+__int64 game_Unit_Variables_op_assign_alt1(__int64, __int64) __asm__(
+    "_ZN4game4Unit9VariablesaSERKS1_");
 __int64 RidePool_93c4f0_alt1(__int64 result, unsigned int,
                              unsigned __int8*) __asm__("RidePool_93c4f0");
-void GameRoutine_6e36c0_alt2(__int64, _QWORD*, _QWORD*) __asm__(
+void void_std_tree_assign_multi_alt2(__int64, _QWORD*, _QWORD*) __asm__(
     "_ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_"
     "4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE14__assign_multiINS_21__"
     "tree_const_iteratorIS2_PNS_11__tree_nodeIS2_PvEElEEEEvT_SK_");
@@ -127,8 +127,8 @@ __int64 game_CarryMap_RideMap_Store_closure_Invoke(__int64 result, int* a2)
   LOBYTE(v65) = v5;
   HIBYTE(v65) = *(_BYTE*)(v4 + 1);
   if (&v66_.v66 != (_QWORD***)(v4 + 16)) {
-    GameRoutine_6e36c0_alt1(&v66_.v66, *(_QWORD**)(v4 + 16),
-                            (_QWORD*)(v4 + 24));
+    void_std_tree_assign_multi_alt1(&v66_.v66, *(_QWORD**)(v4 + 16),
+                                    (_QWORD*)(v4 + 24));
   }
   v7 = *((_QWORD*)v6 + 1);
   if (v7 != 0) {
@@ -666,15 +666,16 @@ LABEL_25:
       v26_.v28 = 0;
       v26_.v29 = v26_.v30;
       memset(v26_.v30, 0, sizeof(v26_.v30));
-      GameRoutine_930b90_alt1((__int64)v26_.v26, (__int64)v12);
+      game_Unit_Variables_op_assign_alt1((__int64)v26_.v26, (__int64)v12);
       if (&v26_.v29 != v13) {
-        GameRoutine_6e36c0_alt2((__int64)&v26_.v29, (_QWORD*)v9[4], v9 + 5);
+        void_std_tree_assign_multi_alt2((__int64)&v26_.v29, (_QWORD*)v9[4],
+                                        v9 + 5);
       }
       v21_.v22 = 0;
       v21_.v23 = 0;
       v21_.v24 = v21_.v25;
       memset(v21_.v25, 0, sizeof(v21_.v25));
-      GameRoutine_930b90_alt1((__int64)v21_.v21, (__int64)v12);
+      game_Unit_Variables_op_assign_alt1((__int64)v21_.v21, (__int64)v12);
       UnitVariables_930e20_alt1((__int64)v26_.v26);
       RidePool_93c4f0_alt1(*(_QWORD*)(GameData_21f42d0 + 8), v5, v21_.v21);
       UnitVariables_930e20_alt1((__int64)v21_.v21);

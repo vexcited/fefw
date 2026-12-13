@@ -80,16 +80,16 @@ extern char GameData_21f8530;
 extern char GameData_21f8548;
 __int64 CausationFile_9dbdc0(__int64 result);
 bool CausationFile_9dc200(__int64 a1);
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64
 game_PrefixedLabel_Set_alt1(__int64, const char*,
                             const char*) __asm__("game_PrefixedLabel_Set");
 extern char GameData_1ab3d3e_alt1[] __asm__("GameData_1ab3d3e");
 extern char GameData_1af1597_alt1[] __asm__("GameData_1af1597");
-void GameRoutine_9ddee0_alt1(_QWORD*) __asm__(
+void game_DataFile_Unload_alt1(_QWORD*) __asm__(
     "_ZN4game8DataFileINS_13CausationDataES1_E6UnloadEv");
-void GameRoutine_9de4c0_alt1(_QWORD*) __asm__(
+void game_DataFile_dtor_alt1(_QWORD*) __asm__(
     "_ZN4game8DataFileINS_13CausationDataES1_ED2Ev");
 void GameRoutine_9e1220_alt1(__int64, unsigned __int8*, char*,
                              _QWORD*) __asm__("game_9e1220");
@@ -102,8 +102,7 @@ void CausationFile_DeletingDestructor_9dcf40(_QWORD* a1);
 
 extern __int64* GameData_212e348;
 void GameHr_a51e10(__int64, unsigned int, unsigned int, int);
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt1(__int64, _BYTE*, char, void*) __asm__("task_a4dbe0");
 extern __int64* msg_MessageManager_instance__ptr[2];
 char* CausationFile_DeletingDestructor_9dc060(__int64 a1);
 char* CausationFile_DeletingDestructor_9dc130(__int64 a1, unsigned int a2);
@@ -340,7 +339,7 @@ _QWORD* game_CausationFile_EachFlag(__int64 a1)
     v12[0] = v2++;
     if (v10_.v11 == nullptr) {
     LABEL_13:
-      GameRoutine_60a310_alt1(),
+      std_throw_bad_function_call_alt1(),
           v4 = COERCE_AS(__typeof__(v4),
                          PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
           v8 = COERCE_AS(__typeof__(v8),
@@ -828,8 +827,8 @@ void CausationFile_DeletingDestructor_9dce10(_QWORD* a1)
   *a1 = GameData_1fb99d8;
   a1[1] = GameData_1fb9a08;
   v2 = a1 + 1;
-  GameRoutine_9ddee0_alt1(a1 + 1);
-  GameRoutine_9de4c0_alt1(v2);
+  game_DataFile_Unload_alt1(a1 + 1);
+  game_DataFile_dtor_alt1(v2);
   if ((_QWORD*)GameData_21c9ca8 == a1) {
     GameData_21c9ca8 = 0;
     GameData_21f8568 = 0;
@@ -868,8 +867,8 @@ void CausationFile_DeletingDestructor_9dcf40(_QWORD* a1)
   *(a1 - 1) = GameData_1fb99d8;
   v2 = (__int64)(a1 - 1);
   *a1 = GameData_1fb9a08;
-  GameRoutine_9ddee0_alt1(a1);
-  GameRoutine_9de4c0_alt1(a1);
+  game_DataFile_Unload_alt1(a1);
+  game_DataFile_dtor_alt1(a1);
   if (GameData_21c9ca8 == v2) {
     GameData_21c9ca8 = 0;
     GameData_21f8568 = 0;
@@ -920,7 +919,7 @@ char* CausationFile_DeletingDestructor_9dc060(__int64 a1)
   v2 = msg_MessageManager_instance__ptr[0];
   GameHr_a51e10(*msg_MessageManager_instance__ptr[0] + 14704, 0,
                 *(unsigned __int8*)(a1 + 58), 0);
-  return GameRoutine_a4dbe0_alt1(*v2, *(_BYTE**)(a1 + 40), 0, &tag_);
+  return task_a4dbe0_rt_alt1(*v2, *(_BYTE**)(a1 + 40), 0, &tag_);
 }
 
 char* CausationFile_DeletingDestructor_9dc130(__int64 a1, unsigned int a2)
@@ -934,7 +933,7 @@ char* CausationFile_DeletingDestructor_9dc130(__int64 a1, unsigned int a2)
   }
   v3 = msg_MessageManager_instance__ptr[0];
   GameHr_a51e10(*msg_MessageManager_instance__ptr[0] + 14704, 0, a2, 0);
-  return GameRoutine_a4dbe0_alt1(*v3, *(_BYTE**)(a1 + 40), 0, &tag_);
+  return task_a4dbe0_rt_alt1(*v3, *(_BYTE**)(a1 + 40), 0, &tag_);
 }
 
 #pragma GCC visibility pop

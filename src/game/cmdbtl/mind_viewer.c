@@ -10,8 +10,8 @@ __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_ea6540(_QWORD);
-void __attribute__((noreturn)) GameRoutine_ebd590(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error_ea6540(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error_ebd590(_QWORD);
 __int64* MindViewer_ed9d60(__int64* result, _QWORD* a2);
 __int64 MindViewer_eda030(__int64 a1, __int64* a2);
 __int64 MindViewer_eda160(__int64 a1, __int64* a2);
@@ -62,7 +62,7 @@ __int64* MindViewer_ed9d60(__int64* result, _QWORD* a2)
     v9 = (__int64)v2 - *result;
     v10 = 1 - 0x5555555555555555LL * (v9 >> 3);
     if (v10 > 0xAAAAAAAAAAAAAAALL) {
-      GameRoutine_ea6540(result);
+      std_vector_throw_length_error_ea6540(result);
     }
     v11 = 0xAAAAAAAAAAAAAAABLL * ((__int64)(v3 - v8) >> 3);
     if (2 * v11 > v10) {
@@ -269,7 +269,7 @@ _QWORD* MindViewer_eda380(_QWORD* result, __int64 a2, __int64 a3)
     v22 = ((__int64)v18 - v20) >> 3;
     v23 = v22 + 1;
     if ((unsigned __int64)(v22 + 1) >> 61 != 0) {
-      GameRoutine_ebd590(result);
+      std_vector_throw_length_error_ebd590(result);
     }
     v24 = v17 - v20;
     v25 = fw_memory_g_heap_manager_ptr;

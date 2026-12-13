@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_a7c2c0(_QWORD, _QWORD);
-__int64 GameRoutine_d3d7a0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_d3d960(void);
+__int64 LocatorModule_a7c2c0_rt(_QWORD, _QWORD);
+__int64 CharacterTrailModule_d3d7a0_rt(_QWORD, _QWORD, _QWORD);
+__int64 CharacterTrailModule_d3d960_rt(void);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*game_character_CharacterTrailModule_vtable[])();
@@ -16,7 +16,7 @@ __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_d3de40(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_d3de40(void);
 __int64 CharacterTrailModule_d3d7a0(__int64* a1, __int64 a2, __int64 a3);
 __int64 CharacterTrailModule_d3d960(__int64 a1, __int64 a2);
 __int64 CharacterTrailModule_d3daa0(__int64* a1, int* a2, __int64* a3,
@@ -30,10 +30,11 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 void LocatorModule_a7c2c0(__int64, __int64);
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_d3de40_alt1() __asm__("GameRoutine_d3de40");
+std_vector_throw_length_error_d3de40_alt1() __asm__(
+    "std_vector_throw_length_error_d3de40");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __attribute__((swiftcall)) void Model_a66f60(PSEUDO_X8, __int64, __int64,
@@ -45,7 +46,7 @@ __int64 LocatorModule_a7bee0(__int64, const char*);
 __int64 Model_a661a0(__int64, int, __int64, int);
 __int64 memcpy(__int64, __int64, unsigned __int64);
 __int64 std___1___shared_weak_count_lock(__int64);
-bool GameHr_ad7390(_QWORD*);
+bool ResFile_ad7390(_QWORD*);
 extern _UNKNOWN* GameData_212c540;
 extern _UNKNOWN* GameData_212c548;
 extern _UNKNOWN GameData_21a6130;
@@ -60,7 +61,7 @@ int sprintf(__int64, const char*, ...);
 unsigned __int64 strlen(const char*);
 void LocatorModule_a7c2c0_alt1(_QWORD*,
                                __int64) __asm__("LocatorModule_a7c2c0");
-void __attribute__((noreturn)) GameRoutine_d3d610();
+void __attribute__((noreturn)) std_vector_throw_length_error_d3d610();
 void __cxa_guard_release(__int64);
 void CharacterTrailModule_d3b6a0(__int64 a1);
 _QWORD* GameHr_a7e4a0(__int64, __int64, _QWORD*, __int64, int);
@@ -74,7 +75,7 @@ extern int* GameData_212df08;
 void _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm16ELm8EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
     __int64*, _QWORD*);
 void GameHr_a8c0c0(__int64);
-void __attribute__((noreturn)) GameRoutine_98f290();
+void __attribute__((noreturn)) std_vector_throw_length_error_98f290();
 __int64 CharacterTrailModule_d3d1c0(__int64 a1, __int64 a2, int* a3);
 
 void CharacterTrailModule_d3b6a0(__int64 a1)
@@ -235,7 +236,7 @@ void CharacterTrailModule_d3b6a0(__int64 a1)
     v13 = 0;
   }
   std___1___shared_weak_count___release_weak_alt1(v14);
-  if (*(_BYTE*)(v13 + 165) == 1 && GameHr_ad7390((_QWORD*)v13)) {
+  if (*(_BYTE*)(v13 + 165) == 1 && ResFile_ad7390((_QWORD*)v13)) {
     v15 = *(_QWORD*)(a1 + 8);
     LODWORD(v93_.v93) = 0;
     v16 = CharacterTrailModule_d3d1c0_alt1(v15, (__int64)&v91_.v91,
@@ -262,7 +263,7 @@ void CharacterTrailModule_d3b6a0(__int64 a1)
           v30 = ((__int64)v26 - v28) >> 4;
           v31 = v30 + 1;
           if ((unsigned __int64)(v30 + 1) >> 60 != 0) {
-            GameRoutine_d3d610();
+            std_vector_throw_length_error_d3d610();
           }
           v32 = v25 - v28;
           if (v32 >> 3 > v31) {
@@ -276,7 +277,7 @@ void CharacterTrailModule_d3b6a0(__int64 a1)
           }
           if (v33 != 0) {
             if (v33 >> 60 != 0) {
-              GameRoutine_60a210_alt1();
+              std_throw_bad_array_new_length_alt1();
             }
             v34 = v21;
             v35 = fw_memory_HeapManager_Allocate_alt1(
@@ -1013,7 +1014,7 @@ LABEL_23:
   v44 = v43 + 1;
   if ((unsigned __int64)(v43 + 1) >> 61 != 0) {
   LABEL_58:
-    GameRoutine_98f290();
+    std_vector_throw_length_error_98f290();
   }
   v45 = v39 - v41;
   if (v45 >> 2 > v44) {
@@ -1031,7 +1032,7 @@ LABEL_23:
       goto LABEL_51;
     }
   LABEL_59:
-    GameRoutine_60a210_alt1();
+    std_throw_bad_array_new_length_alt1();
   }
   v47 = 0;
 LABEL_51:
@@ -1293,7 +1294,7 @@ __int64 CharacterTrailModule_d3daa0(__int64* a1, int* a2, __int64* a3,
   v5 = a1[1] - *a1;
   v6 = 1 - 0x3333333333333333LL * (v5 >> 4);
   if (v6 > 0x333333333333333LL) {
-    GameRoutine_d3de40_alt1();
+    std_vector_throw_length_error_d3de40_alt1();
   }
   v7 = a1[2];
   v29_.v33 = a1 + 2;
@@ -1310,7 +1311,7 @@ __int64 CharacterTrailModule_d3daa0(__int64* a1, int* a2, __int64* a3,
   }
   if (v14 != 0) {
     if (v14 > 0x333333333333333LL) {
-      GameRoutine_60a210_alt1();
+      std_throw_bad_array_new_length_alt1();
     }
     v15 = fw_memory_HeapManager_Allocate_alt1(
         *(_QWORD*)fw_memory_g_heap_manager_ptr, 80 * v14, 16, 0);

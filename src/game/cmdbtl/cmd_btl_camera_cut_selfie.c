@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 CmdBtlUnit_e7d0a0(_QWORD, _QWORD);
-__int64 GameRoutine_edf9f0(_QWORD);
+__int64 CmdBtlCameraCutSelfie_edf9f0_rt(_QWORD);
 __int64 game_ff7720(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
@@ -159,7 +159,7 @@ __int64 CmdBtlCameraCutSelfie_Unknown2(__int64 a1)
       }
     }
   }
-  return GameRoutine_edf9f0(a1);
+  return CmdBtlCameraCutSelfie_edf9f0_rt(a1);
 }
 
 void CmdBtlCameraCutSelfie_edf9f0(__int64 a1)
@@ -606,7 +606,7 @@ __int64 CmdBtlCameraCutSelfie_edfe30(__int64 a1, __int64* a2, __int64 a3,
       }
     }
   }
-  return GameRoutine_edf9f0(a1);
+  return CmdBtlCameraCutSelfie_edf9f0_rt(a1);
 }
 
 #pragma GCC visibility pop

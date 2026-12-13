@@ -52,11 +52,11 @@ extern __int128 GameData_1a83610;
 extern __int128 GameData_1a837f0;
 extern __int128 GameData_1a83800;
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_9baea0();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void Field_1013090(_QWORD* a1, int8x16_t* a2, float a3, float a4, float a5);
 __int16* game_8697c0(__int16* result, char, float);
 __int64 GameHr_f41c80();
-__int64 GameHr_eb9120(__int64);
+__int64 CmdbtlPartyNatives_eb9120(__int64);
 __int64 ObjectBuildCreate_c21360(__int64, __int64, unsigned __int64);
 __int64 ObjectTransparent_f38dc0(__int64 result);
 extern _UNKNOWN GameData_2216780;
@@ -588,7 +588,7 @@ void Field_1013090(_QWORD* a1, int8x16_t* a2, float a3, float a4, float a5)
     v42 = ((__int64)v36 - v40) >> 4;
     v43 = v42 + 1;
     if ((unsigned __int64)(v42 + 1) >> 60 != 0) {
-      GameRoutine_9baea0();
+      std_vector_throw_length_error();
     }
     v44 = v37 - v40;
     if (v44 >> 3 > v43) {
@@ -693,7 +693,7 @@ void game_cmdbtl_Field_LoadMap_lambda0_Invoke(__int64 a1)
   if ((GameData_2216858 & 1) == 0) {
     GameHr_8123d0();
   }
-  v4 = GameHr_eb9120((__int64)&GameData_2216780);
+  v4 = CmdbtlPartyNatives_eb9120((__int64)&GameData_2216780);
   GameHr_f41f00((unsigned __int16*)(v4 + 64));
   v5 = *(unsigned __int16*)(v4 + 80);
   if (*(_WORD*)(v4 + 80) != 0) {

@@ -47,7 +47,7 @@ __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
 __int64 memcpy(__int64, __int64, unsigned __int64);
 extern __int64 (*GameData_2010f40[])();
 extern int GameData_2235744;
-void __attribute__((noreturn)) GameRoutine_112a300();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void game_character_FootprintModule2_Start(_QWORD* a1, _QWORD* a2);
 void game_10e91c0_alt1(_QWORD*, float32x4_t*,
@@ -319,7 +319,7 @@ LABEL_27:
           v43 = v26 - v42;
           v44 = 1 - 0x3333333333333333LL * ((__int64)(v26 - v42) >> 4);
           if (v44 > 0x333333333333333LL) {
-            GameRoutine_112a300();
+            std_vector_throw_length_error();
           }
           v45 = fw_memory_g_heap_manager_ptr;
           v46 = 0xCCCCCCCCCCCCCCCDLL * ((__int64)(v37 - v42) >> 4);

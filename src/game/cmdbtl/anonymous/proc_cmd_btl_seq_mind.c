@@ -4,7 +4,7 @@
 
 __int64 CmdbtlPartyNatives_e9a800(_QWORD, _QWORD, long double);
 __int64 GameHr_9b11a0(_QWORD, _QWORD, _QWORD);
-__int64 GameHr_ebd860(_QWORD);
+__int64 CmdbtlRecordNatives_ebd860_hr(_QWORD);
 __int64 Unit_6cef00(_QWORD, _QWORD);
 __int64 game_HashString(_QWORD);
 __int64 std___1___shared_weak_count___release_weak();
@@ -33,7 +33,8 @@ game_cmdbtl_anonymous_ProcCmdBtlSeqMind_EndShowControlMind_closure_Invoke(
     __int64 a1, __int64* a2);
 __int64 GameRoutine_9b11a0_alt1(_QWORD*, unsigned __int64*,
                                 int) __asm__("GameHr_9b11a0");
-__int64 GameRoutine_ebd860_alt1(__int64 result) __asm__("GameHr_ebd860");
+__int64 CmdbtlRecordNatives_ebd860_rt_alt1(__int64 result) __asm__(
+    "CmdbtlRecordNatives_ebd860_hr");
 __int64 Unit_6cef00_alt1(__int64, __int64) __asm__("Unit_6cef00");
 __int64 game_HashString_alt1(__int64 result) __asm__("game_HashString");
 __int64 std___1___shared_weak_count___release_weak_alt2(__int64) __asm__(
@@ -114,7 +115,7 @@ void ProcCmdBtlSeqMind_e6ef20()
   }
 LABEL_6:
   if ((*(_BYTE*)(v2 + 56) & 4) != 0) {
-    GameRoutine_ebd860_alt1(GameData_2203490 + 576);
+    CmdbtlRecordNatives_ebd860_rt_alt1(GameData_2203490 + 576);
   }
 }
 

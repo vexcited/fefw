@@ -20,8 +20,8 @@ __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free_alt1(_QWORD, long double) __asm__(
     "nn_mem_StandardAllocator_Free");
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_10f7bc0(void);
-void __attribute__((noreturn)) GameRoutine_10f8190(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_10f7bc0(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_10f8190(void);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64 CharacterAnimatorSound_10f7820_alt1(
@@ -62,15 +62,15 @@ game_character_CharacterAnimatorSound_CharacterAnimatorSound_lambda0_Invoke(
 __int64
 game_character_CharacterAnimatorSound_CharacterAnimatorSound_lambda2_Invoke(
     __int64 result, float* a2);
-__int64
-GameRoutine_112180_alt1(__int64,
-                        __int64) __asm__("_ZN3snd3fnd10WeakHandleaSERKS1_");
+__int64 snd_fnd_WeakHandle_op_assign_alt1(__int64, __int64) __asm__(
+    "_ZN3snd3fnd10WeakHandleaSERKS1_");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 void __attribute__((noreturn))
-GameRoutine_10f8190_alt1() __asm__("GameRoutine_10f8190");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+std_vector_throw_length_error_10f8190_alt1() __asm__(
+    "std_vector_throw_length_error_10f8190");
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -82,13 +82,14 @@ extern __int64 (*GameData_200da38[])();
 extern __int64 (*GameData_200dac8[])();
 extern __int64 (*GameData_200db48[])();
 extern int GameData_2235744;
-void __attribute__((noreturn)) GameRoutine_10f8320();
+void __attribute__((noreturn)) std_vector_throw_length_error_10f8320();
 _QWORD* game_character_CharacterAnimatorSound_CharacterAnimatorSound(
     _QWORD* a1, _QWORD* a2, _QWORD* a3);
 __int64* CharacterAnimatorSound_10f7a60_alt2(__int64* result, _QWORD*) __asm__(
     "CharacterAnimatorSound_10f7a60");
 void __attribute__((noreturn))
-GameRoutine_10f7bc0_alt1() __asm__("GameRoutine_10f7bc0");
+std_vector_throw_length_error_10f7bc0_alt1() __asm__(
+    "std_vector_throw_length_error_10f7bc0");
 __int64 CharacterAnimatorSound_10f7820(__int64* a1, int* a2, __int64* a3,
                                        __int64 a4);
 
@@ -348,7 +349,7 @@ LABEL_23:
           v34 = v17 - v33;
           v35 = 1 - 0x3333333333333333LL * ((__int64)(v17 - v33) >> 4);
           if (v35 > 0x333333333333333LL) {
-            GameRoutine_10f8320();
+            std_vector_throw_length_error_10f8320();
           }
           v36 = fw_memory_g_heap_manager_ptr;
           v37 = 0xCCCCCCCCCCCCCCCDLL * ((__int64)(v28 - v33) >> 4);
@@ -364,7 +365,7 @@ LABEL_23:
           }
           if (v39 != 0) {
             if (v39 > 0x333333333333333LL) {
-              GameRoutine_60a210_alt1();
+              std_throw_bad_array_new_length_alt1();
             }
             v40 = 5 * v39;
             v41 = fw_memory_HeapManager_Allocate_alt1(
@@ -843,7 +844,7 @@ __int64 CharacterAnimatorSound_10f7820(__int64* a1, int* a2, __int64* a3,
   v5 = a1[1] - *a1;
   v6 = 1 - 0x3333333333333333LL * (v5 >> 4);
   if (v6 > 0x333333333333333LL) {
-    GameRoutine_10f7bc0_alt1();
+    std_vector_throw_length_error_10f7bc0_alt1();
   }
   v7 = a1[2];
   v29_.v33 = a1 + 2;
@@ -860,7 +861,7 @@ __int64 CharacterAnimatorSound_10f7820(__int64* a1, int* a2, __int64* a3,
   }
   if (v14 != 0) {
     if (v14 > 0x333333333333333LL) {
-      GameRoutine_60a210_alt1();
+      std_throw_bad_array_new_length_alt1();
     }
     v15 = fw_memory_HeapManager_Allocate_alt1(
         *(_QWORD*)fw_memory_g_heap_manager_ptr, 80 * v14, 16, 0);
@@ -1254,7 +1255,7 @@ __int64 CharacterAnimatorSound_10f8000(__int64* a1, int* a2, __int64 a3)
   v3 = a1[1] - *a1;
   v4 = 1 - 0x5555555555555555LL * (v3 >> 3);
   if (v4 > 0xAAAAAAAAAAAAAAALL) {
-    GameRoutine_10f8190_alt1();
+    std_vector_throw_length_error_10f8190_alt1();
   }
   if (0x5555555555555556LL * ((a1[2] - *a1) >> 3) > v4) {
     v4 = 0x5555555555555556LL * ((a1[2] - *a1) >> 3);
@@ -1266,7 +1267,7 @@ __int64 CharacterAnimatorSound_10f8000(__int64* a1, int* a2, __int64 a3)
     v6 = v4;
   }
   if (v6 > 0xAAAAAAAAAAAAAAALL) {
-    GameRoutine_60a210_alt1();
+    std_throw_bad_array_new_length_alt1();
   }
   v7 = 3 * v6;
   v10 = fw_memory_g_heap_manager_ptr;
@@ -1278,7 +1279,7 @@ __int64 CharacterAnimatorSound_10f8000(__int64* a1, int* a2, __int64 a3)
   *(_QWORD*)(v13 + 8) = 0;
   *(_DWORD*)(v13 + 16) = 0x2000;
   *(_DWORD*)v13 = v12;
-  GameRoutine_112180_alt1(v13 + 8, a3);
+  snd_fnd_WeakHandle_op_assign_alt1(v13 + 8, a3);
   v15 = *a1;
   v16 = (int*)a1[1];
   v17 = v13 + 24;
@@ -1292,7 +1293,7 @@ __int64 CharacterAnimatorSound_10f8000(__int64* a1, int* a2, __int64 a3)
       *(_QWORD*)(v19 + 8) = 0;
       *(_DWORD*)(v19 + 16) = 0x2000;
       *(_DWORD*)v19 = v21;
-      GameRoutine_112180_alt1(v19 + 8, v15 + 8);
+      snd_fnd_WeakHandle_op_assign_alt1(v19 + 8, v15 + 8);
       v19 += 24;
       v15 = (__int64)v20;
     } while (v20 != v16);

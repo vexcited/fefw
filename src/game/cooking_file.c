@@ -10,7 +10,7 @@ extern __int64 GameData_21c9f98;
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_925790(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 __int64 CookingFile_9249e0_alt1(__int64 result,
                                 char a2) __asm__("CookingFile_9249e0");
 __int64 GameRoutine_715440_alt1() __asm__("GameHr_715440");
@@ -18,10 +18,10 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_925790_alt1() __asm__("GameRoutine_925790");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void CookingFile_9249e0(__int64* a1, char a2);
@@ -64,7 +64,7 @@ void CookingFile_9249e0(__int64* a1, char a2)
           v12 = (signed __int64)v10 - *a1;
           v13 = (v12 >> 3) + 1;
           if (v13 >> 61 != 0) {
-            GameRoutine_925790_alt1();
+            std_vector_throw_length_error_alt1();
           }
           v14 = v9 - v11;
           if (v14 >> 2 > v13) {
@@ -78,7 +78,7 @@ void CookingFile_9249e0(__int64* a1, char a2)
           }
           if (v15 != 0) {
             if (v15 >> 61 != 0) {
-              GameRoutine_60a210_alt1();
+              std_throw_bad_array_new_length_alt1();
             }
             v16 = fw_memory_HeapManager_Allocate_alt1(
                 *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v15, 16, 0);

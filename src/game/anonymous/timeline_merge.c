@@ -8,7 +8,7 @@ __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_892b20(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 __int64 game_anonymous_TimelineMerge_Build_closure_Invoke_alt1(
     __int64 result,
     __int64* a2) __asm__("game_anonymous_TimelineMerge_Build_closure_Invoke");
@@ -19,10 +19,10 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_892b20_alt1() __asm__("GameRoutine_892b20");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void game_anonymous_TimelineMerge_Build_closure_Invoke(__int64 a1, __int64* a2);
@@ -67,7 +67,7 @@ void game_anonymous_TimelineMerge_Build_closure_Invoke(__int64 a1, __int64* a2)
         v12 = (signed __int64)v9 - *v7;
         v13 = (v12 >> 3) + 1;
         if (v13 >> 61 != 0) {
-          GameRoutine_892b20_alt1();
+          std_vector_throw_length_error_alt1();
         }
         v14 = v8 - v11;
         v15 = fw_memory_g_heap_manager_ptr;
@@ -82,7 +82,7 @@ void game_anonymous_TimelineMerge_Build_closure_Invoke(__int64 a1, __int64* a2)
         }
         if (v16 != 0) {
           if (v16 >> 61 != 0) {
-            GameRoutine_60a210_alt1();
+            std_throw_bad_array_new_length_alt1();
           }
           v17 = fw_memory_HeapManager_Allocate_alt1(
               *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v16, 16, 0);
@@ -147,7 +147,7 @@ void game_anonymous_TimelineMerge_Build_closure0_Invoke(__int64 a1, __int64* a2)
       v8 = (signed __int64)v5 - *v3;
       v9 = (v8 >> 3) + 1;
       if (v9 >> 61 != 0) {
-        GameRoutine_892b20_alt1();
+        std_vector_throw_length_error_alt1();
       }
       v10 = v4 - v7;
       v11 = fw_memory_g_heap_manager_ptr;
@@ -162,7 +162,7 @@ void game_anonymous_TimelineMerge_Build_closure0_Invoke(__int64 a1, __int64* a2)
       }
       if (v12 != 0) {
         if (v12 >> 61 != 0) {
-          GameRoutine_60a210_alt1();
+          std_throw_bad_array_new_length_alt1();
         }
         v13 = fw_memory_HeapManager_Allocate_alt1(
             *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v12, 16, 0);

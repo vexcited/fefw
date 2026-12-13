@@ -5,7 +5,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 CharacterAppearance_10735d0(_QWORD);
-__int64 GameRoutine_1015950(__int64);
+__int64 FieldUnit_1015950_rt(__int64);
 __int64 game_character_CharacterAppearance_Setup(_QWORD, _QWORD);
 __int64 GameHr_10784f0(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_a867a0(_QWORD);
@@ -271,7 +271,7 @@ void FieldUnit_1015950(__int64 a1, long double a2)
 __int64 game_cmdbtl_FieldUnit_Build_lambda0_Invoke(__int64 a1, _QWORD* a2)
 {
   *(_QWORD*)(*(_QWORD*)(a1 + 8) + 32LL) = *a2;
-  return GameRoutine_1015950(*(_QWORD*)(a1 + 8));
+  return FieldUnit_1015950_rt(*(_QWORD*)(a1 + 8));
 }
 
 #pragma GCC visibility pop

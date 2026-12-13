@@ -7,7 +7,7 @@ extern __int64 (*game_combat_GambitCameraSpotName_vtable[])();
 extern __int64 (*game_combat_IGambitKey_vtable)();
 extern __int64 GameData_220f8c8;
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_d38e30(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_out_of_range(_QWORD);
 __int64 GambitCameraSpotName_Dispatch(__int64 a1);
 __int64 GambitCameraSpotName_Destructor_alt1(__int64 result) __asm__(
     "GambitCameraSpotName_Destructor");
@@ -16,7 +16,7 @@ __int64 GambitCameraSpotName_DeletingDestructor_alt1(__int64 a1) __asm__(
 __attribute__((swiftcall)) void GambitCameraSpotName_Unknown3(PSEUDO_X8 x8_);
 __int64 LegionGambitCamera_e5a5e0(__int64 result, __int64, __int64);
 void __attribute__((noreturn))
-GameRoutine_d38e30_alt1() __asm__("GameRoutine_d38e30");
+std_vector_throw_out_of_range_alt1() __asm__("std_vector_throw_out_of_range");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void GambitCameraSpotName_Destructor(__int64 a1);
@@ -108,7 +108,7 @@ __int64 GambitCameraSpotName_Dispatch(__int64 a1)
   }
   else {
     if (v18 <= (unsigned int)v17) {
-      GameRoutine_d38e30_alt1();
+      std_vector_throw_out_of_range_alt1();
     }
     v21 = v14 + 104LL * (unsigned int)v17;
   }

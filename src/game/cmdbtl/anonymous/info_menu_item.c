@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_16e0c00(_QWORD, _QWORD);
+__int64 BasicMenuCursor_16e0c00_rt(_QWORD, _QWORD);
 __int64 GameHr_16eb960(_QWORD, _QWORD);
 __int64 game_menu_InfoSubMenuItem_Miracle_InfoSubMenuItem_Miracle(_QWORD,
                                                                   _QWORD);
@@ -21,12 +21,13 @@ extern __int64* GameData_212d658[6];
 extern __int64* GameData_212d6a0[2];
 extern __int64* GameData_212d6c8[2];
 extern __int64* GameData_212e030[4];
-void __attribute__((noreturn)) GameRoutine_688200(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 __int64 InfoMenuItem_Unknown25(__int64 a1);
 __int64* game_820d50(int);
 __int64 GameRoutine_16eb960_alt1(__int64, _QWORD*) __asm__("GameHr_16eb960");
-__int64 GameRoutine_1855a20_alt1(__int64) __asm__(
-    "game_menu_InfoSubMenuItem_Miracle_InfoSubMenuItem_Miracle");
+__int64 game_menu_InfoSubMenuItem_Miracle_InfoSubMenuItem_Miracle_1855a20_alt1(
+    __int64) __asm__("game_menu_InfoSubMenuItem_Miracle_InfoSubMenuItem_"
+                     "Miracle");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -35,7 +36,7 @@ __int64 game_GameVariableTable_Find_alt1(_QWORD*, unsigned __int64*) __asm__(
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 void BasicMenuCursor_16e0c00(_QWORD*, __int64);
 void __attribute__((noreturn))
-GameRoutine_688200_alt1() __asm__("GameRoutine_688200");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 
 __int64 InfoMenuItem_Unknown25(__int64 a1)
 {
@@ -250,7 +251,8 @@ __int64 InfoMenuItem_Unknown25(__int64 a1)
         if (v39 != 0) {
           __dynamic_cast(v39, GameData_212e030[0], GameData_212d6a0[0], 0);
         }
-        GameRoutine_1855a20_alt1(v38);
+        game_menu_InfoSubMenuItem_Miracle_InfoSubMenuItem_Miracle_1855a20_alt1(
+            v38);
         BasicMenuCursor_16e0c00(v12, v38);
       }
       v40 = fw_memory_HeapManager_Allocate_alt1(*v13, 144, 16, 0);
@@ -311,7 +313,7 @@ __int64 InfoMenuItem_Unknown25(__int64 a1)
       goto LABEL_22;
     }
   LABEL_28:
-    GameRoutine_688200_alt1();
+    std_vector_throw_length_error_alt1();
   }
   return result;
 }

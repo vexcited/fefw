@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1637be0(__int64);
+__int64 CmdbtlUnitSelectMenu_1637be0_rt(__int64);
 __int64 game_cmdbtl_CmdBtlUnitSelectMenu_SetupCmdBtlForce(_QWORD);
 __int64 GameHr_178a2c0(void);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -14,7 +14,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern char GameData_1a9f09e;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_874520(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error_874520(_QWORD);
 __int64 ProcSystemUnitSelectMenu_Unknown101(__int64 a1);
 __int64 ProcSystemUnitSelectMenu_Unknown139_alt1(
     __int64 a1, __int64* a2) __asm__("ProcSystemUnitSelectMenu_Unknown139");
@@ -34,10 +34,11 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 void GameRoutine_178a2c0_alt1(__int64, __int64*) __asm__("GameHr_178a2c0");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_874520_alt1() __asm__("GameRoutine_874520");
+std_vector_throw_length_error_874520_alt1() __asm__(
+    "std_vector_throw_length_error_874520");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void ProcSystemUnitSelectMenu_Unknown139(__int64 a1, __int64* a2);
@@ -52,8 +53,8 @@ extern __int64* GameData_212e0c8[6];
 extern __int64* GameData_2130240[8];
 extern _UNKNOWN* GameData_21319e0;
 extern __int64 GameData_21caab0;
-__int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_688200(_QWORD);
+__int64 fw_memory_HeapManager_Allocate_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error_688200(_QWORD);
 __int64 ProcInst_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 _ZN4game10HashStringEPKc(_QWORD);
 __int64 _ZN4game8ProcInst8RegisterEv(_QWORD);
@@ -64,7 +65,7 @@ __int64 ProcSystemUnitSelectMenu_18fe2f0(__int64 a1);
 
 __int64 ProcSystemUnitSelectMenu_Unknown101(__int64 a1)
 {
-  if ((int)GameRoutine_1637be0(a1) < 1) {
+  if ((int)CmdbtlUnitSelectMenu_1637be0_rt(a1) < 1) {
     return 1;
   }
   game_cmdbtl_CmdBtlUnitSelectMenu_SetupCmdBtlForce(a1);
@@ -231,7 +232,7 @@ void ProcSystemUnitSelectMenu_Unknown139(__int64 a1, __int64* a2)
   v25 = 1 - 0x3333333333333333LL * (v24 >> 3);
   if (v25 > 0x666666666666666LL) {
   LABEL_34:
-    GameRoutine_874520_alt1();
+    std_vector_throw_length_error_874520_alt1();
   }
   v26 = 0xCCCCCCCCCCCCCCCDLL * ((__int64)(v21 - v23) >> 3);
   if (2 * v26 > v25) {
@@ -252,7 +253,7 @@ void ProcSystemUnitSelectMenu_Unknown139(__int64 a1, __int64* a2)
       goto LABEL_29;
     }
   LABEL_35:
-    GameRoutine_60a210_alt1();
+    std_throw_bad_array_new_length_alt1();
   }
   v29 = 0;
 LABEL_29:
@@ -341,7 +342,8 @@ __int64 ProcSystemUnitSelectMenu_18fe2f0(__int64 a1)
       }
       v7 = *(_QWORD*)(v4 + 32);
       v8 = (_QWORD*)GameData_212bf68;
-      v9 = GameRoutine_651b90(*(_QWORD*)GameData_212bf68, 544, 16, 0);
+      v9 = fw_memory_HeapManager_Allocate_651b90(*(_QWORD*)GameData_212bf68,
+                                                 544, 16, 0);
       v10 = GameData_212c608[0];
       *(_QWORD*)(v9 + 96) = 0;
       *(_QWORD*)(v9 + 104) = 0;
@@ -413,9 +415,9 @@ __int64 ProcSystemUnitSelectMenu_18fe2f0(__int64 a1)
       v15 = v14 - v13;
       if (v14 != v13) {
         if (v15 < 0) {
-          GameRoutine_688200(v11);
+          std_vector_throw_length_error_688200(v11);
         }
-        v16 = GameRoutine_651b90(*v8, v14 - v13, 16, 0);
+        v16 = fw_memory_HeapManager_Allocate_651b90(*v8, v14 - v13, 16, 0);
         v17 = v16 + v15;
         *(_QWORD*)(v9 + 512) = v16;
         *(_QWORD*)(v9 + 520) = v16;

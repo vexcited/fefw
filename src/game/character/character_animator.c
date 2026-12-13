@@ -3,10 +3,10 @@
 #pragma GCC visibility push(hidden)
 
 _BYTE* CharacterModel_1070320(__int64, unsigned int);
-__attribute__((swiftcall)) void GameRoutine_d2b700(PSEUDO_X8, _QWORD);
+__attribute__((swiftcall)) void BlendLayer_d2b700_rt(PSEUDO_X8, _QWORD);
 __int64 AnimLayerCtrlModule_ce3880(_QWORD, _QWORD, _QWORD, float);
 __int64 CharacterModel_1070c00(_QWORD, _QWORD);
-__int64 GameRoutine_1079580(_QWORD, _QWORD, float, float, float);
+__int64 CharacterAnimator_1079580_rt(_QWORD, _QWORD, float, float, float);
 __int64 game_108c760(_QWORD);
 __int64 SkeletalBlendCallback_ce4b70(_QWORD, _QWORD, float);
 __int64 SkeletalBlendCallback_ce4ec0(_QWORD, _QWORD, float);
@@ -77,7 +77,7 @@ __int64* CharacterAnimator_107a7e0(__int64 a1);
 
 __int64 CharacterAnimator_Unknown8(__int64 a1)
 {
-  return GameRoutine_1079580(a1, 119788728, -1.0, -1.0, 1.0);
+  return CharacterAnimator_1079580_rt(a1, 119788728, -1.0, -1.0, 1.0);
 }
 
 float CharacterAnimator_1079580(__int64 a1, int a2, long double a3, float a4,

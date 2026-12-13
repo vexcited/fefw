@@ -26,7 +26,7 @@ __int64* game_FlagConditionList_Assign(__int64*, unsigned __int16*);
 __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
         _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_60a020(__int64, __int64);
+__int64 fw_text_String_Assign_terminated_text(__int64, __int64);
 __int64
 _ZNSt3__16vectorIN4game12HashedStringENS_9allocatorIS2_EEE24__emplace_back_slow_pathIJRKS2_EEEPS2_DpOT_(
     __int64*, __int64*);
@@ -68,16 +68,16 @@ void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 void __attribute__((noreturn)) GameHr_65c760();
-void __attribute__((noreturn)) GameRoutine_688200();
-void __attribute__((noreturn)) GameRoutine_693e60();
-void __attribute__((noreturn)) GameRoutine_6e56b0();
-void __attribute__((noreturn)) GameRoutine_6e5c60();
-void __attribute__((noreturn)) GameRoutine_6f93f0();
-void __attribute__((noreturn)) GameRoutine_8926e0();
-void __attribute__((noreturn)) GameRoutine_892700();
-void __attribute__((noreturn)) GameRoutine_892720();
-void __attribute__((noreturn)) GameRoutine_892740();
-void __attribute__((noreturn)) GameRoutine_8999c0();
+void __attribute__((noreturn)) std_vector_throw_length_error_688200();
+void __attribute__((noreturn)) std_vector_throw_length_error_693e60();
+void __attribute__((noreturn)) std_vector_throw_length_error_6e56b0();
+void __attribute__((noreturn)) std_vector_throw_length_error_6e5c60();
+void __attribute__((noreturn)) std_vector_throw_length_error_6f93f0();
+void __attribute__((noreturn)) std_vector_throw_length_error_8926e0();
+void __attribute__((noreturn)) std_vector_throw_length_error_892700();
+void __attribute__((noreturn)) std_vector_throw_length_error_892720();
+void __attribute__((noreturn)) std_vector_throw_length_error_892740();
+void __attribute__((noreturn)) std_vector_throw_out_of_range();
 void __attribute__((noreturn)) String_60a1d0_alt1() __asm__("String_60a1d0");
 void __attribute__((noreturn)) String_60a250(_QWORD);
 __int64 (***game_anonymous_RuntimeBuffer_Build(__int64 a1))();
@@ -959,7 +959,7 @@ LABEL_31:
         }
         goto LABEL_106;
       }
-      GameRoutine_60a020(v2 + 72, v34);
+      fw_text_String_Assign_terminated_text(v2 + 72, v34);
       v35 = *(unsigned __int8*)(v2 + 72);
       v36 = v2 + 73;
       v9 = (v35 & 1) == 0;
@@ -1534,7 +1534,7 @@ LABEL_31:
                     v170 = ((__int64)v167 - v168) >> 3;
                     v171 = v170 + 1;
                     if ((unsigned __int64)(v170 + 1) >> 61 != 0) {
-                      GameRoutine_688200();
+                      std_vector_throw_length_error_688200();
                     }
                     v172 = v166 - v168;
                     if (v172 >> 2 > v171) {
@@ -1673,7 +1673,7 @@ LABEL_31:
                     v456 = ((__int64)v453 - v454) >> 3;
                     v457 = v456 + 1;
                     if ((unsigned __int64)(v456 + 1) >> 61 != 0) {
-                      GameRoutine_6e5c60();
+                      std_vector_throw_length_error_6e5c60();
                     }
                     v458 = v452 - v454;
                     if (v458 >> 2 > v457) {
@@ -1821,7 +1821,7 @@ LABEL_31:
                   v481 = ((__int64)v478 - v479) >> 3;
                   v482 = v481 + 1;
                   if ((unsigned __int64)(v481 + 1) >> 61 != 0) {
-                    GameRoutine_8926e0();
+                    std_vector_throw_length_error_8926e0();
                   }
                   v483 = v477 - v479;
                   if (v483 >> 2 > v482) {
@@ -1943,7 +1943,7 @@ LABEL_31:
                   v501 = ((__int64)v497 - v499) >> 3;
                   v502 = v501 + 1;
                   if ((unsigned __int64)(v501 + 1) >> 61 != 0) {
-                    GameRoutine_892700();
+                    std_vector_throw_length_error_892700();
                   }
                   v503 = v496 - v499;
                   if (v503 >> 2 > v502) {
@@ -2077,7 +2077,7 @@ LABEL_31:
                     v553 = ((__int64)v550 - v551) >> 3;
                     v554 = v553 + 1;
                     if ((unsigned __int64)(v553 + 1) >> 61 != 0) {
-                      GameRoutine_6e56b0();
+                      std_vector_throw_length_error_6e56b0();
                     }
                     v555 = v549 - v551;
                     if (v555 >> 2 > v554) {
@@ -2214,7 +2214,7 @@ LABEL_31:
                     v529 = ((__int64)v526 - v527) >> 3;
                     v530 = v529 + 1;
                     if ((unsigned __int64)(v529 + 1) >> 61 != 0) {
-                      GameRoutine_6f93f0();
+                      std_vector_throw_length_error_6f93f0();
                     }
                     v531 = v525 - v527;
                     if (v531 >> 2 > v530) {
@@ -2408,7 +2408,7 @@ LABEL_31:
                         v389 = (((__int64)v385 - v387) >> 4) + 1;
                         if (v389 >> 60 != 0) {
                         LABEL_914:
-                          GameRoutine_693e60();
+                          std_vector_throw_length_error_693e60();
                         }
                         v390 = v384 - v387;
                         if (v390 >> 3 > v389) {
@@ -2746,7 +2746,7 @@ LABEL_31:
                                   goto LABEL_536;
                                 }
                               LABEL_919:
-                                GameRoutine_892720();
+                                std_vector_throw_length_error_892720();
                               }
                             LABEL_405:
                               v566_.v567 = nullptr;
@@ -3002,7 +3002,7 @@ LABEL_31:
                                       goto LABEL_441;
                                     }
                                   LABEL_916:
-                                    GameRoutine_892740();
+                                    std_vector_throw_length_error_892740();
                                   }
                                   v279 = *(_QWORD*)(v2 + 232);
                                   v280 = (char*)v269 - v279;
@@ -3545,7 +3545,7 @@ LABEL_31:
       GameHr_65c760();
     }
   }
-  GameRoutine_8999c0();
+  std_vector_throw_out_of_range();
 }
 
 __int64 RuntimeBuffer_8920a0(__int64* a1, __int64 a2, __int64 a3, char a4)

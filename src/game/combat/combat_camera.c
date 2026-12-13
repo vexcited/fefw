@@ -10,7 +10,7 @@ __int64 GameHr_1115cc0(_QWORD, _QWORD, _QWORD);
 __int64 strcmp(_QWORD, _QWORD);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64* GameData_212ee68[4];
-void __attribute__((noreturn)) GameRoutine_d38e30(_QWORD, _QWORD);
+void __attribute__((noreturn)) std_vector_throw_out_of_range(_QWORD, _QWORD);
 __int64 CombatCamera_1097e40(__int64 a1);
 __int64 CombatCamera_1098000(__int64 a1, __int64 a2, char a3);
 __int64 game_combat_CombatCamera_SubscribeSignals_lambda1_Invoke(__int64 a1,
@@ -26,7 +26,7 @@ __int64 CombatCamera_1098ae0_alt1(_QWORD, _QWORD,
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_1098c40(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_1098c40(void);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64 CombatCamera_10988a0_alt1(__int64* a1, int* a2, __int64* a3, __int64 a4,
@@ -71,16 +71,17 @@ extern __int64 (*GameData_2007e38[])();
 extern __int64 (*GameData_2007ec8[])();
 extern __int64 fw_memory_g_heap_manager;
 extern int GameData_2235744;
-void __attribute__((noreturn)) GameRoutine_1098070();
-void __attribute__((noreturn)) GameRoutine_10982c0();
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_vector_throw_length_error_1098070();
+void __attribute__((noreturn)) std_vector_throw_length_error_10982c0();
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64 (***game_combat_CombatCamera_SubscribeSignals(__int64 a1,
                                                       __int64 a2))();
 void __attribute__((noreturn))
-GameRoutine_1098c40_alt1() __asm__("GameRoutine_1098c40");
+std_vector_throw_length_error_1098c40_alt1() __asm__(
+    "std_vector_throw_length_error_1098c40");
 __int64 CombatCamera_Destructor(_QWORD* a1);
 __int64 CombatCamera_10988a0(__int64* a1, int* a2, __int64* a3, __int64 a4);
 
@@ -477,7 +478,7 @@ LABEL_37:
       v26 = v9 - v25;
       v27 = 1 - 0x3333333333333333LL * ((__int64)(v9 - v25) >> 4);
       if (v27 > 0x333333333333333LL) {
-        GameRoutine_1098070();
+        std_vector_throw_length_error_1098070();
       }
       v28 = 0xCCCCCCCCCCCCCCCDLL * ((__int64)(v20 - v25) >> 4);
       v29 = 2 * v28;
@@ -506,7 +507,7 @@ LABEL_37:
           goto LABEL_62;
         }
       LABEL_214:
-        GameRoutine_60a210_alt1();
+        std_throw_bad_array_new_length_alt1();
       }
       v36 = 0;
     LABEL_62:
@@ -802,7 +803,7 @@ LABEL_139:
   v76 = v59 - v75;
   v77 = 1 - 0x3333333333333333LL * (v76 >> 4);
   if (v77 > 0x333333333333333LL) {
-    GameRoutine_10982c0();
+    std_vector_throw_length_error_10982c0();
   }
   v78 = 0xCCCCCCCCCCCCCCCDLL * ((__int64)(v70 - v75) >> 4);
   v79 = 2 * v78;
@@ -1419,7 +1420,7 @@ __int64 CombatCamera_1098000(__int64 a1, __int64 a2, char a3)
     if (0x4EC4EC4EC4EC4EC5LL *
             ((*(_QWORD*)(*GameData_212ee68[0] + 16) - v3) >> 3) <=
         (unsigned __int64)(unsigned int)a2) {
-      GameRoutine_d38e30(a1, a2);
+      std_vector_throw_out_of_range(a1, a2);
     }
     v4 = a3 & 1;
     v5 = (unsigned __int8*)(v3 + 104LL * (unsigned int)a2);
@@ -1759,7 +1760,7 @@ __int64 CombatCamera_10988a0(__int64* a1, int* a2, __int64* a3, __int64 a4)
   v5 = a1[1] - *a1;
   v6 = 1 - 0x3333333333333333LL * (v5 >> 4);
   if (v6 > 0x333333333333333LL) {
-    GameRoutine_1098c40_alt1();
+    std_vector_throw_length_error_1098c40_alt1();
   }
   v7 = a1[2];
   v29_.v33 = a1 + 2;
@@ -1776,7 +1777,7 @@ __int64 CombatCamera_10988a0(__int64* a1, int* a2, __int64* a3, __int64 a4)
   }
   if (v14 != 0) {
     if (v14 > 0x333333333333333LL) {
-      GameRoutine_60a210_alt1();
+      std_throw_bad_array_new_length_alt1();
     }
     v15 = fw_memory_HeapManager_Allocate_alt1(
         *(_QWORD*)fw_memory_g_heap_manager_ptr, 80 * v14, 16, 0);

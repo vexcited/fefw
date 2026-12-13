@@ -23,7 +23,8 @@ void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_d28710(_QWORD, long double);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD,
+                                                             long double);
 void game_combat_CombatTransparent_Tick();
 void game_combat_CombatTransparent_Tick_lambda0_Invoke(__int64 a1,
                                                        float32x4_t** a2);
@@ -34,12 +35,12 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
 __int64 game_combat_106c820(_QWORD*, __int64);
 __int64 std___1___shared_weak_count___release_weak_alt2(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void __attribute__((noreturn))
-GameRoutine_d28710_alt1() __asm__("GameRoutine_d28710");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 
@@ -206,7 +207,7 @@ LABEL_10:
         v106[0] = *v15;
         if (v101_.v102 == nullptr) {
         LABEL_150:
-          GameRoutine_60a310_alt1();
+          std_throw_bad_function_call_alt1();
         }
         (*(void (**)(_QWORD*, _QWORD*))(*v101_.v102 + 48LL))(v101_.v102, v106);
       }
@@ -478,7 +479,7 @@ LABEL_54:
                 v74 = v73 + 1;
                 if ((unsigned __int64)(v73 + 1) >> 59 != 0) {
                 LABEL_149:
-                  GameRoutine_d28710_alt1();
+                  std_vector_throw_length_error_alt1();
                 }
                 v75 = v103_.v105 - v103_.v103;
                 v97 = v71;
@@ -494,7 +495,7 @@ LABEL_54:
                 }
                 if (v76 >> 59 != 0) {
                 LABEL_148:
-                  GameRoutine_60a210_alt1();
+                  std_throw_bad_array_new_length_alt1();
                 }
                 v77 = 32 * v76;
                 v78 =

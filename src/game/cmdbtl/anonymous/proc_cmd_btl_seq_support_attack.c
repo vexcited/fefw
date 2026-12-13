@@ -63,12 +63,12 @@ __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
 float atan2f_alt1(float, float) __asm__("atan2f");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
-void GameRoutine_e7bed0_alt1(__int64, char) __asm__("CmdBtlUnit_e7bed0");
+void CmdBtlUnit_e7bed0_rt_alt1(__int64, char) __asm__("CmdBtlUnit_e7bed0");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 __int64 ProcCmdBtlSeqSupportAttack_f9ddf0(__int64 result);
 __int64 game_ProcInst_Unregister_alt1(__int64 result) __asm__(
     "game_ProcInst_Unregister");
-void GameRoutine_658c00_alt1(__int64*) __asm__(
+void std_deque_dtor_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
     "EEED2B8nn210108Ev");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -742,7 +742,7 @@ void ProcCmdBtlSeqSupportAttack_f9da60()
       if (v17 != 0) {
         std___1___shared_weak_count___release_weak_alt2(v17);
       }
-      GameRoutine_e7bed0_alt1(v1, 1);
+      CmdBtlUnit_e7bed0_rt_alt1(v1, 1);
       CmdBtlUnit_e7df20(v1, 1, 0x0.0p+0f);
     }
     if (atomic_fetch_add((atomic_ullong* volatile)(v3 + 8),
@@ -1109,7 +1109,7 @@ void ProcCmdBtlSeqSupportAttack_DeletingDestructor(__int64 a1)
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister_alt1(a1);
-  GameRoutine_658c00_alt1((__int64*)(a1 + 88));
+  std_deque_dtor_alt1((__int64*)(a1 + 88));
   v3 = 128;
   if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
     v3 = 56;

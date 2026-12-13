@@ -16,7 +16,7 @@ _QWORD* GameHr_e9f560(_QWORD* result);
 __int64
     _ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj6EEEEENS_9allocatorIS5_EEE9push_backB8nn210108EOS5_(
         _QWORD, _QWORD);
-__int64 GameRoutine_ea2430(_QWORD);
+__int64 JostleManager_ea2430_rt(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 _QWORD* JostleManager_ea0ec0(__int64 a1);
 _QWORD* JostleManager_ea1560(_QWORD* result, _QWORD* a2);
@@ -64,7 +64,7 @@ void game_unnamed_e9f860();
 void GameRoutine_ea2620(float*);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_e2fbe0(long double);
+void __attribute__((noreturn)) std_vector_throw_length_error(long double);
 __int64 JostleManager_ea0220(__int64** a1, __int64 a2, float* a3, _BYTE* a4,
                              float a5);
 __attribute__((swiftcall)) void JostleManager_ea1180(PSEUDO_X8 x8_, _QWORD* a1,
@@ -78,14 +78,14 @@ __attribute__((swiftcall)) void
 GameRoutine_e9fe30_alt1(PSEUDO_X8, __int64*) __asm__("game_e9fe30");
 __int64 GameRoutine_e9f200_alt1(__int64 result) __asm__("game_e9f200");
 __int64 GameRoutine_e9f360_alt1(__int64 result) __asm__("game_e9f360");
-__int64 GameRoutine_ea3720_alt1(__int64 result) __asm__(
+__int64 std_shared_ptr_dtor_alt1(__int64 result) __asm__(
     "_ZNSt3__110shared_ptrIN4game11UnrecoveredILj51EEEED2B8nn210108Ev");
 __int64 std___1___shared_weak_count___release_weak_alt2(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
-void GameRoutine_ea1850_alt1(__int64*, _QWORD*) __asm__(
+void std_vector_push_back_alt1(__int64*, _QWORD*) __asm__(
     "_ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj6EEEEENS_"
     "9allocatorIS5_EEE9push_backB8nn210108EOS5_");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
@@ -1257,7 +1257,7 @@ LABEL_38:
       v36 = (char*)v31 - v35;
       v37 = (((__int64)v31 - v35) >> 4) + 1;
       if (v37 >> 60 != 0) {
-        GameRoutine_e2fbe0(v29);
+        std_vector_throw_length_error(v29);
       }
       v38 = v32 - v35;
       if (v38 >> 3 > v37) {
@@ -1429,7 +1429,7 @@ __int64 JostleManager_ea16c0(__int64 result, __int64** a2)
         atomic_fetch_add_explicit((atomic_ullong* volatile)(v9 + 16), 1u,
                                   memory_order_relaxed);
       }
-      GameRoutine_ea1850_alt1(v2, &v14_.v14);
+      std_vector_push_back_alt1(v2, &v14_.v14);
       result = v14_.v15;
       if (v14_.v15 != 0) {
         result = std___1___shared_weak_count___release_weak_alt2(v14_.v15);
@@ -1639,7 +1639,7 @@ __int64 game_combat_JostleManager_JostleManager_lambda1_Invoke(__int64 result)
   v3 = *(_QWORD*)(v1 + 56);
   while (v2 != v3) {
     if (*(_QWORD*)v2 != 0) {
-      result = GameRoutine_ea2430(*(_QWORD*)(*(_QWORD*)v2 + 40LL));
+      result = JostleManager_ea2430_rt(*(_QWORD*)(*(_QWORD*)v2 + 40LL));
     }
     v2 += 16;
   }
@@ -2578,7 +2578,7 @@ void JostleManager_ea2a20(__int64 a1)
               }
             }
             if (v137 < (float)((float)(v21 + v122) * (float)(v21 + v122))) {
-              GameRoutine_ea3720_alt1((__int64)v167_.v167),
+              std_shared_ptr_dtor_alt1((__int64)v167_.v167),
                   v117 = COERCE_AS(__typeof__(v117),
                                    PSEUDO_REGISTER(float, "s0", "=w")),
                   v119 = COERCE_AS(__typeof__(v119),
@@ -2598,7 +2598,7 @@ void JostleManager_ea2a20(__int64 a1)
               goto LABEL_148;
             }
           }
-          GameRoutine_ea3720_alt1((__int64)v167_.v167),
+          std_shared_ptr_dtor_alt1((__int64)v167_.v167),
               v117 = COERCE_AS(__typeof__(v117),
                                PSEUDO_REGISTER(float, "s0", "=w")),
               v119 = COERCE_AS(__typeof__(v119),

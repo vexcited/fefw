@@ -57,8 +57,9 @@ void CombatSettings_Footprint_t_Destructor(float* a1, __int64 a2);
 void CombatSettings_LookAt_t_Destructor(float* a1, __int64 a2);
 void CombatSettings_Illusion_t_Destructor(__int64 a1, __int64 a2);
 void CombatSettings_Physics_t_Destructor(float* a1, __int64 a2);
-__int64 GameRoutine_10aa280_alt1(__int64, __int64, __int64, float) __asm__(
-    "llvm_libcxx_21_libcxx_include___functional_10aa280");
+__int64 llvm_libcxx_21_libcxx_include_functional_10aa280_alt1(
+    __int64, __int64, __int64,
+    float) __asm__("llvm_libcxx_21_libcxx_include___functional_10aa280");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 
@@ -458,8 +459,9 @@ __int64 game_combat_CombatSettings_RadialBlur_t_Play(__int64 a1, float a2)
   v18_.v18[0] = GameData_20089d0;
   v18_.v18[1] = v12 | ((unsigned __int64)LODWORD(v8) << 32);
   v18_.v20 = v18_.v18;
-  GameRoutine_10aa280_alt1(0, (__int64)v18_.v18, (__int64)v16_.v16,
-                           (float)v9 / 0x1.e000000000000p+5f);
+  llvm_libcxx_21_libcxx_include_functional_10aa280_alt1(
+      0, (__int64)v18_.v18, (__int64)v16_.v16,
+      (float)v9 / 0x1.e000000000000p+5f);
   if (v16_.v17 == v16_.v16) {
     v13 = 32;
   }

@@ -29,7 +29,8 @@ void game_combat_e3e720(__int64, __int64*, __int64, __int64, unsigned __int64,
                         char, unsigned __int64);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_e58e80(_QWORD, long double);
+void __attribute__((noreturn))
+std_vector_throw_length_error_e58e80(_QWORD, long double);
 _QWORD* game_combat_CombatLegionGroup_AddCharacter_alt1(
     _QWORD* a1, __int64 a2, __int64 a3, __int64 a4, unsigned __int64 a5,
     long double a6) __asm__("game_combat_CombatLegionGroup_AddCharacter");
@@ -71,19 +72,21 @@ CombatLegionGroup_e57320(PSEUDO_X8 x8_, __int64 a1, unsigned __int8* a2,
 void CombatLegionGroup_e58720(__int64 a1);
 __int64* GameHr_a867a0(__int64* result);
 __int64 GameHr_10784f0(__int64, int, __int64);
-__int64 GameRoutine_e3e720_alt1(__int64, __int64*, __int64, __int64,
-                                unsigned __int64, char,
-                                unsigned __int64) __asm__("game_combat_e3e720");
+__int64
+game_combat_e3e720_rt_alt1(__int64, __int64*, __int64, __int64,
+                           unsigned __int64, char,
+                           unsigned __int64) __asm__("game_combat_e3e720");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 __int64 std___1___shared_weak_count___release_weak_alt2(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 int memcmp_alt1(__int64, __int64, unsigned __int64) __asm__("memcmp");
 void GameRoutine_e56ec0_alt1(__int64, _QWORD*, __int64,
                              unsigned __int64) __asm__("GameHr_e56ec0");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_e58e80_alt1() __asm__("GameRoutine_e58e80");
+std_vector_throw_length_error_e58e80_alt1() __asm__(
+    "std_vector_throw_length_error_e58e80");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void CombatLegionGroup_Destructor(_QWORD* a1);
@@ -107,14 +110,14 @@ extern _UNKNOWN game_g_random_mutex;
 extern __int64* GameData_212c890[3];
 extern __int64* game_map_MapRandom_instance__ptr[3];
 void TrickEntity_7d1480_alt1(__int64) __asm__("TrickEntity_7d1480");
-void __attribute__((noreturn)) GameRoutine_e58ea0();
-void __attribute__((noreturn)) GameRoutine_e58fb0();
-void __attribute__((noreturn)) GameRoutine_e58fd0();
+void __attribute__((noreturn)) std_vector_throw_length_error_e58ea0();
+void __attribute__((noreturn)) std_vector_throw_length_error_e58fb0();
+void __attribute__((noreturn)) std_vector_throw_length_error_e58fd0();
 void game_character_CharacterAppearance_Setup_alt1(
     unsigned __int64,
     __int64) __asm__("game_character_CharacterAppearance_Setup");
 void CombatLegionGroup_e57880(_QWORD* a1);
-__int64 GameHr_1083840(__int64 result);
+__int64 CharacterBuilder_fn_1083840(__int64 result);
 __int64 GameHr_a7c6a0(__int64 result, __int64);
 __int64 game_combat_CombatLegionGroup_AddCharacter_lambda0_Invoke(__int64 a3,
                                                                   __int64* a4);
@@ -676,7 +679,7 @@ void CombatLegionGroup_e57880(_QWORD* a1)
             v11 = ((__int64)v5 - v6) >> 3;
             v12 = v11 + 1;
             if ((unsigned __int64)(v11 + 1) >> 61 != 0) {
-              GameRoutine_e58fb0();
+              std_vector_throw_length_error_e58fb0();
             }
             v13 = v4 - v10;
             v14 = v10;
@@ -693,7 +696,7 @@ void CombatLegionGroup_e57880(_QWORD* a1)
             if (v16 != 0) {
               if (v16 >> 61 != 0) {
               LABEL_243:
-                GameRoutine_60a210_alt1();
+                std_throw_bad_array_new_length_alt1();
               }
               v17 = fw_memory_HeapManager_Allocate_alt1(
                   *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v16, 16, 0);
@@ -772,7 +775,7 @@ void CombatLegionGroup_e57880(_QWORD* a1)
                       v35 = ((__int64)v30 - v29) >> 4;
                       v36 = v35 + 1;
                       if ((unsigned __int64)(v35 + 1) >> 60 != 0) {
-                        GameRoutine_e58ea0();
+                        std_vector_throw_length_error_e58ea0();
                       }
                       if ((__int64)(v31 - v29) >> 3 > v36) {
                         v36 = (__int64)(v31 - v29) >> 3;
@@ -1111,7 +1114,7 @@ void CombatLegionGroup_e57880(_QWORD* a1)
             v100 = (__int64)&v94[-v96] >> 3;
             v101 = v100 + 1;
             if ((unsigned __int64)(v100 + 1) >> 61 != 0) {
-              GameRoutine_e58fd0();
+              std_vector_throw_length_error_e58fd0();
             }
             if ((__int64)(v95 - v96) >> 2 > v101) {
               v101 = (__int64)(v95 - v96) >> 2;
@@ -1891,8 +1894,8 @@ LABEL_6:
   *v14 = GameData_1fe6cf0;
   v14[1] = 0;
   v17 = (atomic_ullong*)(v14 + 1);
-  GameRoutine_e3e720_alt1((__int64)(v14 + 4), v35_.v35, (__int64)a1, a4, a5, 1,
-                          v13);
+  game_combat_e3e720_rt_alt1((__int64)(v14 + 4), v35_.v35, (__int64)a1, a4, a5,
+                             1, v13);
   v19 = (_QWORD*)a1[9];
   v18 = a1[10];
   if ((unsigned __int64)v19 >= v18) {
@@ -1902,7 +1905,7 @@ LABEL_6:
     v23 = ((__int64)v19 - v21) >> 3;
     v24 = v23 + 1;
     if ((unsigned __int64)(v23 + 1) >> 61 != 0) {
-      GameRoutine_e58e80_alt1();
+      std_vector_throw_length_error_e58e80_alt1();
     }
     v25 = v18 - v21;
     if (v25 >> 2 > v24) {
@@ -1916,7 +1919,7 @@ LABEL_6:
     }
     if (v26 != 0) {
       if (v26 >> 61 != 0) {
-        GameRoutine_60a210_alt1();
+        std_throw_bad_array_new_length_alt1();
       }
       v27 = fw_memory_HeapManager_Allocate_alt1(
           *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v26, 16, 0);
@@ -2082,7 +2085,7 @@ __int64 game_combat_CombatLegionGroup_AddCharacter_lambda0_Invoke(__int64 a3,
                             PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
         } while (v11 != v12);
       }
-      return GameHr_1083840(v4);
+      return CharacterBuilder_fn_1083840(v4);
     }
   }
   return result;

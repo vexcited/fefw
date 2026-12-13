@@ -17,7 +17,7 @@ __int64 CmdBtlUnit_e7c3f0(__int64, int, __int16, float);
 __int64 CmdBtlUnit_e7da80(__int64, _QWORD*, float);
 __int64 GameHr_e80600(_QWORD*, __int64*, __int64*, __int64, float);
 __int64 game_e9f200(__int64 result);
-__int64 GameHr_eb9120(__int64);
+__int64 CmdbtlPartyNatives_eb9120(__int64);
 __int64 game_cmdbtl_Manager_UnitRelocationImpl(_QWORD*, __int64);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
@@ -312,7 +312,7 @@ void game_cmdbtl_anonymous_ProcCmdBtlSeqCaptureComplete_SuccessPerformance1()
               v67 = COERCE_AS(__typeof__(v67),
                               PSEUDO_REGISTER(float, "s0", "=w"));
         }
-        v20 = (_DWORD*)GameHr_eb9120((__int64)&GameData_2216780),
+        v20 = (_DWORD*)CmdbtlPartyNatives_eb9120((__int64)&GameData_2216780),
         v62 = COERCE_AS(__typeof__(v62), PSEUDO_REGISTER(float, "s0", "=w")),
         v67 = COERCE_AS(__typeof__(v67), PSEUDO_REGISTER(float, "s0", "=w"));
         if (v20 != nullptr) {

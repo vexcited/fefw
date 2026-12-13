@@ -19,7 +19,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212c880[5];
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_6881c0(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_6881c0(void);
 __int64
 game_cmdbtl_anonymous_ProcCmdBtlSeqBattleGrow_UpdateLearn_closure_Invoke(
     __int64 result, __int64* a2);
@@ -47,14 +47,15 @@ extern __int64 (*GameData_1ff9390[])();
 extern __int64* GameData_212ea58;
 extern __int64 GameData_22190c0;
 void __attribute__((noreturn))
-GameRoutine_6881c0_alt1() __asm__("GameRoutine_6881c0");
-void __attribute__((noreturn)) GameRoutine_6e3e20();
+std_vector_throw_length_error_6881c0_alt1() __asm__(
+    "std_vector_throw_length_error_6881c0");
+void __attribute__((noreturn)) std_vector_throw_length_error_6e3e20();
 __int64 game_cmdbtl_anonymous_ProcCmdBtlSeqBattleGrow_UpdateLearn_alt1(
     __int64* a1) __asm__("game_cmdbtl_anonymous_ProcCmdBtlSeqBattleGrow_"
                          "UpdateLearn");
 _QWORD* ProcCmdBtlSeqBattleGrow_fa5db0_alt1(_QWORD* result) __asm__(
     "ProcCmdBtlSeqBattleGrow_fa5db0");
-__int64* GameRoutine_7fb7c0_alt1(
+__int64* void_std_vector_assign_with_size_alt1(
     __int64* result, __int64, __int64,
     unsigned __int64) __asm__("_ZNSt3__"
                               "16vectorIN4game16UnrecoveredValueILj0ELm4ELm4EEE"
@@ -74,10 +75,10 @@ __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 __int64 std___1___shared_weak_count___release_weak_alt2(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 GameRoutine_6fcb20_alt1(__int64, _QWORD*) __asm__("GameHr_6fcb20");
-void GameRoutine_658c00_alt1(__int64*) __asm__(
+void std_deque_dtor_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
     "EEED2B8nn210108Ev");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -245,7 +246,7 @@ __int64 game_cmdbtl_anonymous_ProcCmdBtlSeqBattleGrow_UpdateLearn(__int64* a1)
   if (v11 != v12) {
     if (v13 < 0) {
     LABEL_45:
-      GameRoutine_6e3e20();
+      std_vector_throw_length_error_6e3e20();
     }
     v14 = fw_memory_HeapManager_Allocate_alt2(*v7, v11 - v12, 16, 0);
     v15 = v14 + v13;
@@ -430,7 +431,7 @@ void ProcCmdBtlSeqBattleGrow_fa5db0(_QWORD* a1)
     v6 = (__int64*)fw_memory_g_heap_manager_ptr;
     if (v1 != v2) {
       if ((v4 & 0x8000000000000000LL) != 0) {
-        GameRoutine_6881c0_alt1();
+        std_vector_throw_length_error_6881c0_alt1();
       }
       v7 = fw_memory_HeapManager_Allocate_alt1(
           *(_QWORD*)fw_memory_g_heap_manager_ptr, v1 - v2, 16, 0);
@@ -544,7 +545,7 @@ game_cmdbtl_anonymous_ProcCmdBtlSeqBattleGrow_UpdateLearn_closure_Invoke(
       v10 = ((__int64)v6 - v8) >> 3;
       v11 = v10 + 1;
       if ((unsigned __int64)(v10 + 1) >> 61 != 0) {
-        GameRoutine_6881c0_alt1();
+        std_vector_throw_length_error_6881c0_alt1();
       }
       v12 = v5 - v8;
       v13 = fw_memory_g_heap_manager_ptr;
@@ -559,7 +560,7 @@ game_cmdbtl_anonymous_ProcCmdBtlSeqBattleGrow_UpdateLearn_closure_Invoke(
       }
       if (v14 != 0) {
         if (v14 >> 61 != 0) {
-          GameRoutine_60a210_alt1();
+          std_throw_bad_array_new_length_alt1();
         }
         v15 = result;
         v16 = fw_memory_HeapManager_Allocate_alt1(
@@ -729,7 +730,7 @@ void ProcCmdBtlSeqBattleGrow_Destructor(__int64 a1)
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister_alt1(a1);
-  GameRoutine_658c00_alt1((__int64*)(a1 + 88));
+  std_deque_dtor_alt1((__int64*)(a1 + 88));
 }
 
 #pragma GCC visibility pop

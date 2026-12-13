@@ -49,7 +49,7 @@ const char*
 game_HashString32_alt1(const char* result) __asm__("game_HashString32");
 void GameRoutine_111f220_alt1(__int64, const char*, float*,
                               float) __asm__("GameHr_111f220");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -423,7 +423,7 @@ void game_combat_PhotoSpots_PhotoSpots_lambda0_Invoke(__int64 a1, __int64 a2)
         v14 = v8;
       }
       if (v14 > 0x276276276276276LL) {
-        GameRoutine_60a210_alt1();
+        std_throw_bad_array_new_length_alt1();
       }
       v15 = fw_memory_g_heap_manager_ptr;
       v16 = fw_memory_HeapManager_Allocate_alt1(

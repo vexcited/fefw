@@ -27,7 +27,7 @@ __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 wld_Crc32(int, unsigned __int8*, unsigned __int64);
 __n128 IKLeftArm_10e5930_alt1(_QWORD*, __int64*,
                               __int64) __asm__("IKLeftArm_10e5930");
-bool GameHr_ad7390(_QWORD*);
+bool ResFile_ad7390(_QWORD*);
 extern _UNKNOWN* GameData_200c5b0;
 extern _UNKNOWN* GameData_212df10;
 extern __int64 (*GameData_200c608[])();
@@ -157,7 +157,7 @@ void game_character_IKLeftArm_IKLeftArm(__int64 a1, _QWORD* a2, __int64 a3)
   }
   v13 = *(_QWORD*)(v11 + 448);
   if (v13 != 0 && *(_BYTE*)(v13 + 165) == 1) {
-    v14 = GameHr_ad7390((_QWORD*)v13);
+    v14 = ResFile_ad7390((_QWORD*)v13);
     if (v12 == 0) {
       goto LABEL_17;
     }

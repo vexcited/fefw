@@ -4,7 +4,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_bd7800(__int64);
+__int64 CharacterMaterial_bd7800_rt(__int64);
 __int64 game_character_bd7d60(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -117,7 +117,7 @@ __int64 CharacterMaterial_Unknown7(__int64 a1)
   __int64* v6;
   __int64 v7;
 
-  GameRoutine_bd7800(a1);
+  CharacterMaterial_bd7800_rt(a1);
   v2 = *(_QWORD*)(a1 + 264);
   v3 = *(_QWORD*)(*(_QWORD*)(a1 + 240) + 24LL);
   if (v2 != 0) {

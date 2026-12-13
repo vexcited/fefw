@@ -5,14 +5,14 @@
 extern __int64 ui_LayoutAccessor_empty_;
 __int64 ProcHpInfo_Unknown28(__int64 a1);
 __int64 ProcHpInfo_Unknown29(__int64 a1);
-_QWORD* GameHr_15e5e00(__int64);
+_QWORD* BasicInfo_15e5e00_hr(__int64);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 (*game_cmdbtl_anonymous_ProcHpInfo_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 _QWORD* ProcHpInfo_Destructor(_QWORD* a1);
 __int64 ProcHpInfo_DeletingDestructor_alt1(_QWORD* a1) __asm__(
     "ProcHpInfo_DeletingDestructor");
-void GameRoutine_15e5e00_alt1(__int64) __asm__("GameHr_15e5e00");
+void BasicInfo_15e5e00_rt_alt1(__int64) __asm__("BasicInfo_15e5e00_hr");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void ProcHpInfo_DeletingDestructor(_QWORD* a1);
@@ -35,7 +35,7 @@ _QWORD* ProcHpInfo_Destructor(_QWORD* a1)
   LABEL_5:
     (*(void (**)(__int64))(*v3 + v4))((__int64)v3);
   }
-  return GameHr_15e5e00((__int64)a1);
+  return BasicInfo_15e5e00_hr((__int64)a1);
 }
 
 void ProcHpInfo_DeletingDestructor(_QWORD* a1)
@@ -59,7 +59,7 @@ void ProcHpInfo_DeletingDestructor(_QWORD* a1)
   }
   (*(void (**)(__int64))(*v3 + v4))((__int64)v3);
 LABEL_6:
-  GameRoutine_15e5e00_alt1((__int64)a1);
+  BasicInfo_15e5e00_rt_alt1((__int64)a1);
   v5 = 128;
   if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
     v5 = 56;

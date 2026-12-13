@@ -20,7 +20,7 @@ __int64 CalendarDetailFile_12c7c80_alt1(_QWORD, _QWORD, _QWORD) __asm__(
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 std___1___next_prime(_QWORD);
 extern __int64 GameData_21c9c98;
-void __attribute__((noreturn)) GameRoutine_12cc9b0(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) String_60a250(_QWORD);
@@ -38,8 +38,8 @@ __int64
 std___1___next_prime_alt1(unsigned __int64) __asm__("std___1___next_prime");
 void GameHr_12d65a0(__int64*);
 void __attribute__((noreturn))
-GameRoutine_12cc9b0_alt1() __asm__("GameRoutine_12cc9b0");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 String_60a250_alt1(const char*) __asm__("String_60a250");
@@ -541,7 +541,7 @@ void CalendarDetailFile_12c7260(__int64 a1)
             goto LABEL_144;
           }
         LABEL_184:
-          GameRoutine_60a210_alt1();
+          std_throw_bad_array_new_length_alt1();
         }
         v70 = 0;
       LABEL_144:
@@ -655,7 +655,7 @@ void CalendarDetailFile_12c7260(__int64 a1)
       v94 = v93 + 1;
       if ((unsigned __int64)(v93 + 1) >> 61 != 0) {
       LABEL_185:
-        GameRoutine_12cc9b0_alt1();
+        std_vector_throw_length_error_alt1();
       }
       v95 = v90 - v91;
       if (v95 >> 2 > v94) {
@@ -1110,10 +1110,10 @@ void CalendarDetailFile_12c7c80(__int64 a1, unsigned __int16* a2, __int64* a3)
         goto LABEL_100;
       }
     LABEL_108:
-      GameRoutine_60a210_alt1();
+      std_throw_bad_array_new_length_alt1();
     }
   LABEL_107:
-    GameRoutine_12cc9b0_alt1();
+    std_vector_throw_length_error_alt1();
   }
 }
 

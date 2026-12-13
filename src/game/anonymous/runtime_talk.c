@@ -18,7 +18,7 @@ void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_8cf5b0(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 __int64 game_anonymous_RuntimeTalk_GetCondition(__int64 a1, __int64 a2);
 __int64 game_anonymous_RuntimeTalk_GetCondition_closure_Invoke_alt1(
     __int64 a1,
@@ -34,12 +34,12 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
 __int64 game_GameVariableTable_Find_alt1(_QWORD*, unsigned __int64*) __asm__(
     "game_GameVariableTable_Find");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void __attribute__((noreturn))
-GameRoutine_8cf5b0_alt1() __asm__("GameRoutine_8cf5b0");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void game_anonymous_RuntimeTalk_GetCondition_closure_Invoke(__int64 a1,
@@ -96,7 +96,7 @@ __int64 game_anonymous_RuntimeTalk_GetCondition(__int64 a1, __int64 a2)
     }
     v23 = v4;
     if (v18_.v19 == nullptr) {
-      GameRoutine_60a310_alt1();
+      std_throw_bad_function_call_alt1();
     }
   }
   if (v18_.v19 == v18_.v18) {
@@ -520,7 +520,7 @@ LABEL_99:
     v63 = (signed __int64)v60 - *v3;
     v64 = (v63 >> 2) + 1;
     if (v64 >> 62 != 0) {
-      GameRoutine_8cf5b0_alt1();
+      std_vector_throw_length_error_alt1();
     }
     v65 = v59 - v62;
     v66 = fw_memory_g_heap_manager_ptr;
@@ -535,7 +535,7 @@ LABEL_99:
     }
     if (v67 != 0) {
       if (v67 >> 62 != 0) {
-        GameRoutine_60a210_alt1();
+        std_throw_bad_array_new_length_alt1();
       }
       v68 = fw_memory_HeapManager_Allocate_alt1(
           *(_QWORD*)fw_memory_g_heap_manager_ptr, 4 * v67, 16, 0);
