@@ -2,13 +2,17 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void SdkRoutine_879ef0(PSEUDO_X8, _QWORD);
+__attribute__((swiftcall)) void
+    nerd_linear_algebra_NormalizeDiagonal_plt(PSEUDO_X8, _QWORD);
 
-__attribute__((swiftcall)) void SdkRoutine_87a270(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void
+    nerd_linear_algebra_op_mul_87a270_plt(PSEUDO_X8, _QWORD, _QWORD);
 
-__attribute__((swiftcall)) void SdkRoutine_87a2e0(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void
+    nerd_linear_algebra_op_mul_87a2e0_plt(PSEUDO_X8, _QWORD, _QWORD);
 
-__attribute__((swiftcall)) void SdkRoutine_87a2f0(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void
+    nerd_linear_algebra_op_mul_87a2f0_plt(PSEUDO_X8, _QWORD, _QWORD);
 
 __attribute__((swiftcall)) void
 math_702080_alt1(PSEUDO_X8, __int64, __int64*, __int64*) __asm__("math_702080");
@@ -16,9 +20,11 @@ math_702080_alt1(PSEUDO_X8, __int64, __int64*, __int64*) __asm__("math_702080");
 __attribute__((swiftcall)) void math_71ec60(PSEUDO_X8, __int64, _QWORD*,
                                             __int64, unsigned __int64);
 
-__int64 SdkRoutine_87a260(__int64);
+__int64 nerd_linear_algebra_LInverseSymmetricPositiveDefiniteInPlace_87a260_plt(
+    __int64);
 
-__int64 SdkRoutine_87a2d0(_QWORD);
+__int64 nerd_linear_algebra_LInverseSymmetricPositiveDefiniteInPlace_87a2d0_plt(
+    _QWORD);
 
 __int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
 

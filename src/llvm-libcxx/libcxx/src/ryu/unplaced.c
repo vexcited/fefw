@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_85e050(unsigned __int64);
+__int64 operator_new_plt(unsigned __int64);
 
 __int64 _Unwind_Resume_plt(_QWORD);
 
@@ -30,7 +30,7 @@ __int64 llvm_libcxx_libcxx_src_ryu_7dbcf0(_QWORD* a1, __int64 a2)
 
   *a1 = SdkData_e89398 + 16;
   v4 = strlen_plt(a2);
-  v5 = SdkRoutine_85e050(v4 + 25);
+  v5 = operator_new_plt(v4 + 25);
   v6 = v5 + 24;
   *(_QWORD*)v5 = v4;
   *(_QWORD*)(v5 + 8) = v4;

@@ -2,13 +2,13 @@
 
 #pragma GCC visibility push(hidden)
 
-__int128* SdkRoutine_7cd000(__int128*, __int128*, __int128*);
-__int16* SdkRoutine_7c6240(char*, char*, __int16*);
-__int64* SdkRoutine_7c8d40(__int64*, __int64*, __int64*);
-__int64 SdkRoutine_7bfcc0(__int64, __int64, __int64, __int64, char);
-__int64 SdkRoutine_7c0300(__int64, __int64, __int64, __int64, char);
-__int64 SdkRoutine_7c0940(__int64, __int64, __int64, __int64, char);
-__int64 SdkRoutine_7c0f80(__int64, __int64, __int64, __int64, char);
+__int128* std_partial_sort_impl_7cd000(__int128*, __int128*, __int128*);
+__int16* std_partial_sort_impl_7c6240(char*, char*, __int16*);
+__int64* std_partial_sort_impl_7c8d40(__int64*, __int64*, __int64*);
+__int64 llvm_libcxx_libcxx_src_7bfcc0(__int64, __int64, __int64, __int64, char);
+__int64 llvm_libcxx_libcxx_src_7c0300(__int64, __int64, __int64, __int64, char);
+__int64 llvm_libcxx_libcxx_src_7c0940(__int64, __int64, __int64, __int64, char);
+__int64 llvm_libcxx_libcxx_src_7c0f80(__int64, __int64, __int64, __int64, char);
 __int64 __netf2();
 __int64 __netf2_alt1(long double, long double) __asm__("__netf2");
 __int64
@@ -32,14 +32,17 @@ __int64 algorithm_7c6e00_alt1(unsigned __int16*,
                               unsigned __int16*) __asm__("algorithm_7c6e00");
 __int64 algorithm_7c7c40_alt1(int*, int*) __asm__("algorithm_7c7c40");
 __int64 algorithm_7c8a60_alt1(__int64*, __int64*) __asm__("algorithm_7c8a60");
-char* SdkRoutine_7c5220(char*, char*, char*);
-double* SdkRoutine_7cc740(double*, double*, double*);
-int* SdkRoutine_7c7f20(int*, int*, int*);
-unsigned __int16* SdkRoutine_7c7100(unsigned __int16*, unsigned __int16*,
-                                    unsigned __int16*);
-unsigned __int8* SdkRoutine_7c3400(unsigned __int8*, unsigned __int8*,
-                                   unsigned __int8*);
-unsigned int* SdkRoutine_7c4380(unsigned int*, unsigned int*, unsigned int*);
+char* std_partial_sort_impl_7c5220(char*, char*, char*);
+double* std_partial_sort_impl_7cc740(double*, double*, double*);
+int* std_partial_sort_impl_7c7f20(int*, int*, int*);
+unsigned __int16* std_partial_sort_impl_7c7100(unsigned __int16*,
+                                               unsigned __int16*,
+                                               unsigned __int16*);
+unsigned __int8* std_partial_sort_impl_7c3400(unsigned __int8*,
+                                              unsigned __int8*,
+                                              unsigned __int8*);
+unsigned int* std_partial_sort_impl_7c4380(unsigned int*, unsigned int*,
+                                           unsigned int*);
 __int64 std___1___introsort_7bc8c0(__int64 result, unsigned __int8* a2,
                                    __int64 a3, __int64 a4, char a5);
 void std___1___introsort_7bd280(unsigned int* result, unsigned int* a2,
@@ -495,7 +498,7 @@ LABEL_3:
     }
     if (v9 == 1) {
       if (v8 != a2) {
-        return (__int64)SdkRoutine_7c3400(v8, a2, a2);
+        return (__int64)std_partial_sort_impl_7c3400(v8, a2, a2);
       }
       return result;
     }
@@ -1406,8 +1409,8 @@ LABEL_3:
     }
     if (v9 == 1) {
       if (v8 != a2) {
-        SdkRoutine_7c4380(v8, a2, a2);
-  return;
+        std_partial_sort_impl_7c4380(v8, a2, a2);
+        return;
       }
       return;
     }
@@ -2149,7 +2152,7 @@ LABEL_3:
     }
     if (v9 == 1) {
       if (v8 != a2) {
-        return (__int64)SdkRoutine_7c5220(v8, a2, a2);
+        return (__int64)std_partial_sort_impl_7c5220(v8, a2, a2);
       }
       return result;
     }
@@ -3082,7 +3085,8 @@ LABEL_3:
     }
     if (v9 == 1) {
       if ((char*)v8 != a2) {
-        return (__int64)SdkRoutine_7c6240((char*)v8, a2, (__int16*)a2);
+        return (__int64)std_partial_sort_impl_7c6240((char*)v8, a2,
+                                                     (__int16*)a2);
       }
       return result;
     }
@@ -3788,7 +3792,7 @@ LABEL_3:
     }
     if (v9 == 1) {
       if (v8 != a2) {
-        return (__int64)SdkRoutine_7c7100(v8, a2, a2);
+        return (__int64)std_partial_sort_impl_7c7100(v8, a2, a2);
       }
       return result;
     }
@@ -4478,7 +4482,7 @@ LABEL_3:
     }
     if (v9 == 1) {
       if (v8 != a2) {
-        return SdkRoutine_7c7f20(v8, a2, a2);
+        return std_partial_sort_impl_7c7f20(v8, a2, a2);
       }
       return result;
     }
@@ -5175,7 +5179,7 @@ LABEL_3:
     }
     if (v9 == 1) {
       if (v8 != a2) {
-        return SdkRoutine_7c8d40(v8, a2, a2);
+        return std_partial_sort_impl_7c8d40(v8, a2, a2);
       }
       return result;
     }
@@ -5513,7 +5517,7 @@ LABEL_3:
 __int64 std___1___sort_7bfc90(__int64 result, __int64 a2, __int64 a3)
 {
   if (result != a2) {
-    return SdkRoutine_7bfcc0(
+    return llvm_libcxx_libcxx_src_7bfcc0(
         result, a2, a3,
         (2 * __clz((unsigned __int64)((a2 - result) >> 3))) ^ 0x7E, 1);
   }
@@ -5523,7 +5527,7 @@ __int64 std___1___sort_7bfc90(__int64 result, __int64 a2, __int64 a3)
 __int64 std___1___sort_7c02d0(__int64 result, __int64 a2, __int64 a3)
 {
   if (result != a2) {
-    return SdkRoutine_7c0300(
+    return llvm_libcxx_libcxx_src_7c0300(
         result, a2, a3,
         (2 * __clz((unsigned __int64)((a2 - result) >> 3))) ^ 0x7E, 1);
   }
@@ -5533,7 +5537,7 @@ __int64 std___1___sort_7c02d0(__int64 result, __int64 a2, __int64 a3)
 __int64 std___1___sort_7c0910(__int64 result, __int64 a2, __int64 a3)
 {
   if (result != a2) {
-    return SdkRoutine_7c0940(
+    return llvm_libcxx_libcxx_src_7c0940(
         result, a2, a3,
         (2 * __clz((unsigned __int64)((a2 - result) >> 3))) ^ 0x7E, 1);
   }
@@ -5543,7 +5547,7 @@ __int64 std___1___sort_7c0910(__int64 result, __int64 a2, __int64 a3)
 __int64 std___1___sort_7c0f50(__int64 result, __int64 a2, __int64 a3)
 {
   if (result != a2) {
-    return SdkRoutine_7c0f80(
+    return llvm_libcxx_libcxx_src_7c0f80(
         result, a2, a3,
         (2 * __clz((unsigned __int64)((a2 - result) >> 2))) ^ 0x7E, 1);
   }
@@ -5899,7 +5903,7 @@ LABEL_3:
     }
     if (v9 == 1) {
       if (v8 != a2) {
-        return SdkRoutine_7cc740(v8, a2, a2);
+        return std_partial_sort_impl_7cc740(v8, a2, a2);
       }
       return result;
     }
@@ -6466,7 +6470,7 @@ LABEL_1:
     }
     if (a5 == 0) {
       if (v10 != a2) {
-        SdkRoutine_7cd000(v10, a2, a2),
+        std_partial_sort_impl_7cd000(v10, a2, a2),
             v18 = COERCE_AS(__typeof__(v18),
                             PSEUDO_REGISTER(unsigned long long, "x2", "=r"));
       }

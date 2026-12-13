@@ -2,13 +2,18 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void SdkRoutine_87a270(PSEUDO_X8, _QWORD, _QWORD);
-__attribute__((swiftcall)) void SdkRoutine_87a2e0(PSEUDO_X8, _QWORD, _QWORD);
-__attribute__((swiftcall)) void SdkRoutine_87a2f0(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void
+    nerd_linear_algebra_op_mul_87a270_plt(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void
+    nerd_linear_algebra_op_mul_87a2e0_plt(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void
+    nerd_linear_algebra_op_mul_87a2f0_plt(PSEUDO_X8, _QWORD, _QWORD);
 __attribute__((swiftcall)) void math_71ec60(PSEUDO_X8, __int64, _QWORD*,
                                             __int64);
-__int64 SdkRoutine_87a260(__int64);
-__int64 SdkRoutine_87a2d0(__int64);
+__int64 nerd_linear_algebra_LInverseSymmetricPositiveDefiniteInPlace_87a260_plt(
+    __int64);
+__int64 nerd_linear_algebra_LInverseSymmetricPositiveDefiniteInPlace_87a2d0_plt(
+    __int64);
 __int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 memset_plt(__int64, int, unsigned __int64);
 unsigned __int64* fw_math_LookupStateIndex(unsigned __int64*, __int64*);
@@ -601,7 +606,8 @@ LABEL_32:
   memset_plt((__int64)&v204_.v204, 0, 0xE20u);
 LABEL_37:
   memcpy_plt((__int64)v189, (__int64)&v204_.v204, 0xE20u);
-  SdkRoutine_87a260((__int64)v189);
+  nerd_linear_algebra_LInverseSymmetricPositiveDefiniteInPlace_87a260_plt(
+      (__int64)v189);
   memcpy_plt((__int64)v190_.v190, (__int64)v189, 0xE20u);
   v21 = v190_.v191;
   v204_.v204 = v190_.v191;
@@ -845,7 +851,8 @@ LABEL_105:
   }
 LABEL_114:
   memcpy_plt((__int64)&v188, (__int64)&v204_.v204, 0x170u);
-  return X8CALL_X0(void*, SdkRoutine_87a270((void*)(&v204_.v204), v196, &v188));
+  return X8CALL_X0(void*, nerd_linear_algebra_op_mul_87a270_plt(
+                              (void*)(&v204_.v204), v196, &v188));
 }
 
 __attribute__((swiftcall)) void math_71d560(PSEUDO_X8 x8_, unsigned __int64* a1,
@@ -1205,9 +1212,10 @@ LABEL_32:
   }
 LABEL_44:
   memcpy_plt((__int64)v90, (__int64)&v109_.v109, 0xB78u);
-  SdkRoutine_87a2d0((__int64)v90);
+  nerd_linear_algebra_LInverseSymmetricPositiveDefiniteInPlace_87a2d0_plt(
+      (__int64)v90);
   memcpy_plt((__int64)&v109_.v109, (__int64)v90, 0xB78u);
-  SdkRoutine_87a2e0((void*)(v92), v91, &v109_.v109);
+  nerd_linear_algebra_op_mul_87a2e0_plt((void*)(v92), v91, &v109_.v109);
   v55 = v95_.v96;
   v109_.v113 = v95_.v96;
   memset_plt((__int64)v109_.v114, 0, 0x288u);
@@ -1274,7 +1282,8 @@ LABEL_44:
   }
 LABEL_51:
   memcpy_plt((__int64)v89, (__int64)&v109_.v113, 0x290u);
-  result = X8CALL_X0(void*, SdkRoutine_87a2f0((void*)(&v109_.v113), v92, v89));
+  result = X8CALL_X0(void*, nerd_linear_algebra_op_mul_87a2f0_plt(
+                                (void*)(&v109_.v113), v92, v89));
   v84 = sqrtf(v25 - v109_.v115[0]);
   v85 = sqrtf(v26 - v109_.v115[7]);
   v86 = sqrtf(v27 - v109_.v115[14]);

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_857220(_QWORD, _QWORD);
+__int64 operator_delete_sized_plt(_QWORD, _QWORD);
 __int64 _Unwind_Resume_plt_alt1(_QWORD) __asm__("_Unwind_Resume_plt");
 __int64 __cxa_guard_abort_plt(_QWORD);
 __int64 __cxa_guard_acquire_plt(_QWORD);
@@ -40,7 +40,7 @@ __int64 iostream_7f7440(__int64 a1);
 __int64 iostream_7f7450(__int64 a1);
 extern _UNKNOWN SdkData_1060828;
 extern _UNKNOWN* SdkData_e4c300;
-__int64 SdkRoutine_7f7290();
+__int64 std_DoIOSInit_dtor();
 
 void std___1_ios_base_Init_Init(void* this_)
 {
@@ -49,7 +49,7 @@ void std___1_ios_base_Init_Init(void* this_)
        1) == 0 &&
       (unsigned int)__cxa_guard_acquire_plt(&SdkData_1060830) != 0) {
     locale_7f6d40();
-    fw_rtld_RegisterCrtDestructor((__int64)SdkRoutine_7f7290,
+    fw_rtld_RegisterCrtDestructor((__int64)std_DoIOSInit_dtor,
                                   (__int64)&SdkData_1060828,
                                   (__int64)&SdkData_e4c300);
     __cxa_guard_release_plt(&SdkData_1060830);
@@ -67,7 +67,7 @@ __int64 std___1___stdinbuf_Destroy___stdinbuf_7f7380(_QWORD* a1)
 {
   *a1 = SdkData_e888e8 + 16;
   std___1_locale_Destroy_locale_plt(a1 + 1);
-  return SdkRoutine_857220(a1, 104);
+  return operator_delete_sized_plt(a1, 104);
 }
 
 __int64 iostream_7f7440(__int64 a1) { return SdkRoutine_7f75a0(a1, 0); }
@@ -121,14 +121,14 @@ __int64 std___1___stdoutbuf_Destroy___stdoutbuf_7f7830(_QWORD* a1)
 {
   *a1 = SdkData_e888e8 + 16;
   std___1_locale_Destroy_locale_plt(a1 + 1);
-  return SdkRoutine_857220(a1, 96);
+  return operator_delete_sized_plt(a1, 96);
 }
 
 __int64 std___1___stdinbuf_Destroy___stdinbuf_7f7ba0(_QWORD* a1)
 {
   *a1 = SdkData_e89470 + 16;
   std___1_locale_Destroy_locale_plt(a1 + 1);
-  return SdkRoutine_857220(a1, 104);
+  return operator_delete_sized_plt(a1, 104);
 }
 
 __int64 iostream_7f7f70(__int64 a1, __int64 a2, __int64 a3)
@@ -178,7 +178,7 @@ __int64 std___1___stdoutbuf_Destroy___stdoutbuf_7f8040(_QWORD* a1)
 {
   *a1 = SdkData_e89470 + 16;
   std___1_locale_Destroy_locale_plt(a1 + 1);
-  return SdkRoutine_857220(a1, 96);
+  return operator_delete_sized_plt(a1, 96);
 }
 
 #pragma GCC visibility pop

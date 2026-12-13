@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_1ff00();
+__int64 libjpegturbonx_1ff00();
 __int64 forward_DCT();
 __int64 forward_DCT_float();
 extern __int64 SdkData_e86908;
@@ -35,7 +35,7 @@ __int64 nndetailImageJpeg_jinit_forward_dct(__int64 a1)
   v2 = (_QWORD*)(**(__int64 (***)(void))(a1 + 8))();
   *(_QWORD*)(a1 + 560) = v2;
   v3 = v2;
-  *v2 = SdkRoutine_1ff00;
+  *v2 = libjpegturbonx_1ff00;
   v4 = *(_DWORD*)(a1 + 320);
   switch (v4) {
   case 2:

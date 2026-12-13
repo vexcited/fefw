@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_8412e0(__int64, __int64**, unsigned int);
+__int64 SdkHr_8412e0(__int64, __int64**, unsigned int);
 __int64 anonymous_itanium_demangle_AbstractManglingParser_make_841430(__int64,
                                                                       __int64);
 __int64 llvm_libcxx_libcxxabi_src_833e70(__int64);
@@ -10,7 +10,7 @@ __int64 llvm_libcxx_libcxxabi_src_835780(unsigned __int8**, __int64, __int64);
 __int64 malloc_plt(unsigned __int64);
 __int64 memmove_plt(__int64, __int64, unsigned __int64);
 __int64 realloc_plt(__int64, unsigned __int64);
-char* SdkRoutine_8393e0(unsigned __int16**);
+char* llvm_libcxx_libcxxabi_src_8393e0(unsigned __int16**);
 extern __int64 (*SdkData_e839a0[])();
 extern __int64 (*SdkData_e83a18[])();
 extern __int64 (*SdkData_e83a90[])();
@@ -102,7 +102,7 @@ __int64 llvm_libcxx_libcxxabi_src_840a60(__int64 a1, __int64* a2, __int64 a3)
   switch (*(_WORD*)v3) {
   case 0x7954:
     *(_QWORD*)a1 = v3 + 2;
-    v9 = SdkRoutine_8412e0(a1, &v60, 0),
+    v9 = SdkHr_8412e0(a1, &v60, 0),
     v28 = COERCE_AS(__typeof__(v28),
                     PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
     v35 = COERCE_AS(__typeof__(v35),
@@ -157,7 +157,7 @@ __int64 llvm_libcxx_libcxxabi_src_840a60(__int64 a1, __int64* a2, __int64 a3)
       *(_BYTE*)(a1 + 778) = v15;
       return 0;
     }
-    v17 = SdkRoutine_8412e0(a1, &v60, 0),
+    v17 = SdkHr_8412e0(a1, &v60, 0),
     v28 = COERCE_AS(__typeof__(v28),
                     PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
     v35 = COERCE_AS(__typeof__(v35),
@@ -201,7 +201,7 @@ __int64 llvm_libcxx_libcxxabi_src_840a60(__int64 a1, __int64* a2, __int64 a3)
     return result;
   case 0x6E54:
     *(_QWORD*)a1 = v3 + 2;
-    v22 = SdkRoutine_8412e0(a1, &v60, 1u),
+    v22 = SdkHr_8412e0(a1, &v60, 1u),
     v28 = COERCE_AS(__typeof__(v28),
                     PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
     v35 = COERCE_AS(__typeof__(v35),
@@ -252,7 +252,7 @@ __int64 llvm_libcxx_libcxxabi_src_840a60(__int64 a1, __int64* a2, __int64 a3)
     return result;
   case 0x7454:
     *(_QWORD*)a1 = v3 + 2;
-    v27 = SdkRoutine_8412e0(a1, &v60, 2u),
+    v27 = SdkHr_8412e0(a1, &v60, 2u),
     v28 = COERCE_AS(__typeof__(v28),
                     PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
     v35 = COERCE_AS(__typeof__(v35),
@@ -408,7 +408,7 @@ __int64 llvm_libcxx_libcxxabi_src_840a60(__int64 a1, __int64* a2, __int64 a3)
     }
     *(_QWORD*)a1 = v40 + 1;
     *(_BYTE*)(a1 + 778) = 1;
-    v50 = SdkRoutine_8393e0((unsigned __int16**)a1),
+    v50 = llvm_libcxx_libcxxabi_src_8393e0((unsigned __int16**)a1),
     v28 = COERCE_AS(__typeof__(v28),
                     PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
     v35 = COERCE_AS(__typeof__(v35),

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64* SdkRoutine_55daf0(__int64* result);
+__int64* libwebm_mkvparser_55daf0(__int64* result);
 __int64 SdkRoutine_4c3860(__int64, __int64, _QWORD**);
 __int64 __cxa_guard_acquire_plt(_QWORD);
 __int64 __cxa_guard_release_plt(_QWORD);
@@ -288,7 +288,7 @@ __int64 mkvparser_MasteringMetadata_Parse(__int64 result, __int64 a2,
     a2 = v23 + v24;
     v43 = a2;
   } while (a2 <= v17);
-  SdkRoutine_55daf0((__int64*)v18);
+  libwebm_mkvparser_55daf0((__int64*)v18);
   if ((atomic_load_explicit((atomic_uchar* volatile)SdkData_e88330,
                             memory_order_acquire) &
        1) == 0 &&

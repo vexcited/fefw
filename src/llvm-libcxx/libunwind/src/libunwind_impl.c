@@ -2,10 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_850980(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                          _QWORD);
+__int64 llvm_libcxx_libunwind_src_850980(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+                                         _QWORD, _QWORD);
 __int64 libunwind_LocalAddressSpace_getULEB128(_QWORD, _QWORD);
-void __attribute__((noreturn)) SdkRoutine_aeb60(const char*, ...);
+void __attribute__((noreturn)) nn_aeb60(const char*, ...);
 __int64 libunwind_UnwindCursor_step(__int64 a1, char a2);
 __int64 libunwind_850760(__int64 a1);
 __int64 libunwind_LocalAddressSpace_getEncodedP(__int64 a1,
@@ -24,8 +24,9 @@ __int64 libunwind_UnwindCursor_step(__int64 a1, char a2)
   }
   v5 = (*(__int64 (**)(__int64, __int64))(*(_QWORD*)a1 + 24LL))(a1,
                                                                 0xFFFFFFFFLL);
-  result = SdkRoutine_850980(*(_QWORD*)(a1 + 8), v5, *(_QWORD*)(a1 + 600),
-                             *(_QWORD*)(a1 + 584), a1 + 16, a1 + 617, a2 & 1);
+  result = llvm_libcxx_libunwind_src_850980(
+      *(_QWORD*)(a1 + 8), v5, *(_QWORD*)(a1 + 600), *(_QWORD*)(a1 + 584),
+      a1 + 16, a1 + 617, a2 & 1);
   if ((_DWORD)result == 1) {
     (*(void (**)(__int64, __int64))(*(_QWORD*)a1 + 104LL))(a1, 1);
     return (*(_BYTE*)(a1 + 616) & 1) == 0;
@@ -118,10 +119,10 @@ __int64 libunwind_LocalAddressSpace_getEncodedP(__int64 a1,
       v16 = *a2;
       do {
         if (v16 == a3) {
-          SdkRoutine_aeb60("libunwind: %s %s:%d - %s\n", "getSLEB128",
-                           "D:/bb/ntd/ryn-flt-lto/llvm-project/libunwind/"
-                           "src\\AddressSpace.hpp",
-                           265, "truncated sleb128 expression");
+          nn_aeb60("libunwind: %s %s:%d - %s\n", "getSLEB128",
+                   "D:/bb/ntd/ryn-flt-lto/llvm-project/libunwind/"
+                   "src\\AddressSpace.hpp",
+                   265, "truncated sleb128 expression");
         }
         v18 = *v16++;
         v17 = v18;
@@ -158,7 +159,7 @@ __int64 libunwind_LocalAddressSpace_getEncodedP(__int64 a1,
   if (v7 != 11) {
     if (v7 != 12) {
     LABEL_55:
-      SdkRoutine_aeb60(
+      nn_aeb60(
           "libunwind: %s %s:%d - %s\n", "getEncodedP",
           "D:/bb/ntd/ryn-flt-lto/llvm-project/libunwind/src\\AddressSpace.hpp",
           330, "unknown pointer encoding");
@@ -180,30 +181,29 @@ __int64 libunwind_LocalAddressSpace_getEncodedP(__int64 a1,
     if ((int)v12 > 3) {
       if (v12 != 4) {
         if (v12 == 5) {
-          SdkRoutine_aeb60("libunwind: %s %s:%d - %s\n", "getEncodedP",
-                           "D:/bb/ntd/ryn-flt-lto/llvm-project/libunwind/"
-                           "src\\AddressSpace.hpp",
-                           356,
-                           "DW_EH_PE_aligned pointer encoding not supported");
+          nn_aeb60("libunwind: %s %s:%d - %s\n", "getEncodedP",
+                   "D:/bb/ntd/ryn-flt-lto/llvm-project/libunwind/"
+                   "src\\AddressSpace.hpp",
+                   356, "DW_EH_PE_aligned pointer encoding not supported");
         }
-        SdkRoutine_aeb60("libunwind: %s %s:%d - %s\n", "getEncodedP",
-                         "D:/bb/ntd/ryn-flt-lto/llvm-project/libunwind/"
-                         "src\\AddressSpace.hpp",
-                         359, "unknown pointer encoding");
+        nn_aeb60("libunwind: %s %s:%d - %s\n", "getEncodedP",
+                 "D:/bb/ntd/ryn-flt-lto/llvm-project/libunwind/"
+                 "src\\AddressSpace.hpp",
+                 359, "unknown pointer encoding");
       }
-      SdkRoutine_aeb60(
+      nn_aeb60(
           "libunwind: %s %s:%d - %s\n", "getEncodedP",
           "D:/bb/ntd/ryn-flt-lto/llvm-project/libunwind/src\\AddressSpace.hpp",
           353, "DW_EH_PE_funcrel pointer encoding not supported");
     }
     if (v12 != 3) {
-      SdkRoutine_aeb60(
+      nn_aeb60(
           "libunwind: %s %s:%d - %s\n", "getEncodedP",
           "D:/bb/ntd/ryn-flt-lto/llvm-project/libunwind/src\\AddressSpace.hpp",
           342, "DW_EH_PE_textrel pointer encoding not supported");
     }
     if (a5 == 0) {
-      SdkRoutine_aeb60(
+      nn_aeb60(
           "libunwind: %s %s:%d - %s\n", "getEncodedP",
           "D:/bb/ntd/ryn-flt-lto/llvm-project/libunwind/src\\AddressSpace.hpp",
           349, "DW_EH_PE_datarel is invalid with a datarelBase of 0");

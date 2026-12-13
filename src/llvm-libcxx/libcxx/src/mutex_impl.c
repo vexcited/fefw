@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_7e7180(__int64 result);
+__int64 std_unique_lock_dtor(__int64 result);
 __int64 _Unwind_Resume_plt(_QWORD);
 __int64 pthread_mutex_lock_plt(_QWORD);
 __int64 pthread_mutex_trylock_plt(__int64);
@@ -13,7 +13,7 @@ __int64 pthread_self_plt(void);
 __int64 std___1___throw_system_error_plt(_QWORD, _QWORD);
 __int64 std___1_condition_variable_notify_one_plt(_QWORD);
 __int64 std___1_condition_variable_wait_plt(_QWORD, _QWORD);
-void __attribute__((noreturn)) SdkRoutine_7cd620();
+void __attribute__((noreturn)) SdkHr_7cd620();
 __int64 std___1_timed_mutex_timed_mutex(__int64 result);
 void std___1_timed_mutex_Destroy_timed_mutex(void* this_);
 __int64 std___1_timed_mutex_lock(void* this_);
@@ -43,7 +43,7 @@ void std___1_timed_mutex_Destroy_timed_mutex(void* this_)
   v2 = pthread_mutex_lock_plt(this_);
   if ((_DWORD)v2 != 0) {
     std___1___throw_system_error_plt(v2, "mutex lock failed");
-    SdkRoutine_7cd620();
+    SdkHr_7cd620();
   }
   pthread_mutex_unlock_plt(this_);
 }
@@ -63,7 +63,7 @@ __int64 std___1_timed_mutex_lock(void* this_)
   v2 = pthread_mutex_lock_plt(this_);
   if ((_DWORD)v2 != 0) {
     std___1___throw_system_error_plt(v2, "mutex lock failed");
-    SdkRoutine_7cd620();
+    SdkHr_7cd620();
   }
   if ((*((_BYTE*)this_ + 16) & 1) == 0) {
     *((_BYTE*)this_ + 16) = 1;
@@ -102,14 +102,14 @@ __int64 std___1_timed_mutex_unlock(void* this_)
   v2 = pthread_mutex_lock_plt(this_);
   if ((_DWORD)v2 != 0) {
     std___1___throw_system_error_plt(v2, "mutex lock failed");
-    SdkRoutine_7cd620();
+    SdkHr_7cd620();
   }
   *((_BYTE*)this_ + 16) = 0;
   std___1_condition_variable_notify_one_plt((char*)this_ + 8);
   return pthread_mutex_unlock_plt(this_);
 }
 
-void __attribute__((noreturn)) mutex_7e725c() { SdkRoutine_7cd620(); }
+void __attribute__((noreturn)) mutex_7e725c() { SdkHr_7cd620(); }
 
 __int64 std___1_recursive_timed_mutex_recursive_timed_mutex(__int64 this_)
 {
@@ -130,7 +130,7 @@ void std___1_recursive_timed_mutex_Destroy_recursive_timed_mutex(void* this_)
   v2 = pthread_mutex_lock_plt(this_);
   if ((_DWORD)v2 != 0) {
     std___1___throw_system_error_plt(v2, "mutex lock failed");
-    SdkRoutine_7cd620();
+    SdkHr_7cd620();
   }
   pthread_mutex_unlock_plt(this_);
 }
@@ -165,9 +165,9 @@ __int64 std___1_recursive_timed_mutex_lock(void* this_)
   LABEL_13:
     v7 = std___1___throw_system_error_plt(
         11, "recursive_timed_mutex lock limit reached");
-    SdkRoutine_7e7180((__int64)&v8_.v8);
+    std_unique_lock_dtor((__int64)&v8_.v8);
     _Unwind_Resume_plt(v7);
-    SdkRoutine_7cd620();
+    SdkHr_7cd620();
   }
   if (v4 == 0) {
     *((_QWORD*)this_ + 2) = 1;
@@ -214,7 +214,7 @@ __int64 std___1_recursive_timed_mutex_unlock(void* this_)
   v2 = pthread_mutex_lock_plt(this_);
   if ((_DWORD)v2 != 0) {
     std___1___throw_system_error_plt(v2, "mutex lock failed");
-    SdkRoutine_7cd620();
+    SdkHr_7cd620();
   }
   v3 = *((_QWORD*)this_ + 2) - 1LL;
   *((_QWORD*)this_ + 2) = v3;

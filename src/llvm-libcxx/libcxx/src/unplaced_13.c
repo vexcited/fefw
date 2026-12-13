@@ -6,7 +6,7 @@ __int64 getc_plt(_QWORD);
 __int64 getwc_plt(_QWORD);
 __int64 ungetc_plt(__int64, __int64);
 __int64 ungetwc_plt(unsigned int, __int64);
-void __attribute__((noreturn)) SdkRoutine_7cd620(__int64);
+void __attribute__((noreturn)) SdkHr_7cd620(__int64);
 void __attribute__((noreturn)) llvmlibcxx_libcxx_7d7da4(__int64 a1);
 __int64 llvmlibcxx_libcxx_7f7c60(__int64 a1);
 __int64 llvmlibcxx_libcxx_7f7c70(__int64 a1);
@@ -14,7 +14,7 @@ __int64 llvmlibcxx_libcxx_7f7dc0(__int64 a1, char a2);
 
 void __attribute__((noreturn)) llvmlibcxx_libcxx_7d7da4(__int64 a1)
 {
-  SdkRoutine_7cd620(a1);
+  SdkHr_7cd620(a1);
 }
 
 __int64 llvmlibcxx_libcxx_7f7c60(__int64 a1)

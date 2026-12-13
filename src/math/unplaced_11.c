@@ -4,9 +4,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void SdkRoutine_879ef0(PSEUDO_X8, _QWORD);
-__attribute__((swiftcall)) void SdkRoutine_87a3f0(PSEUDO_X8, _QWORD, _QWORD,
-                                                  _QWORD);
+__attribute__((swiftcall)) void
+    nerd_linear_algebra_NormalizeDiagonal_plt(PSEUDO_X8, _QWORD);
+__attribute__((swiftcall)) void
+    nerd_statistics_AutoCorrelationRange_plt(PSEUDO_X8, _QWORD, _QWORD, _QWORD);
 __attribute__((swiftcall)) void math_702080(PSEUDO_X8, __int64, __int64*,
                                             __int64*);
 __int64 gyro_pointing_kalman_filter_729580(unsigned __int64*, __int64*,
@@ -287,10 +288,11 @@ _QWORD* math_7022a0(_QWORD* a1, _QWORD* a2)
   } while (v20 != 3024);
   memset_plt((__int64)f_.v68, 0, 0xB64u);
   memcpy_plt((__int64)f_.v67, (__int64)f_.v70, 0xB64u);
-  SdkRoutine_879ef0((void*)(f_.v68), f_.v67);
+  nerd_linear_algebra_NormalizeDiagonal_plt((void*)(f_.v68), f_.v67);
   memset_plt((__int64)f_.v66, 0, 0xB64u);
   memcpy_plt((__int64)&f_.v65, (__int64)f_.v69, 0xB64u);
-  result = X8CALL_X0(void*, SdkRoutine_879ef0((void*)(f_.v66), &f_.v65));
+  result = X8CALL_X0(void*, nerd_linear_algebra_NormalizeDiagonal_plt(
+                                (void*)(f_.v66), &f_.v65));
   v35 = 0;
   do {
     v36 = (float*)((char*)f_.v68 + v35);
@@ -2276,7 +2278,8 @@ LABEL_240:
     for (i = v200; i != 0; --i) {
       memset_plt((__int64)&f_.v268, 0, 0x208u);
       memcpy_plt((__int64)f_.v267, (__int64)v258, 0x200u);
-      SdkRoutine_87a3f0((void*)(&f_.v268), f_.v267, 1, 3);
+      nerd_statistics_AutoCorrelationRange_plt((void*)(&f_.v268), f_.v267, 1,
+                                               3);
       v258 += 512;
       v257 = v257 +
              PSEUDO_UNFUSED(f_.v268 * 0x1.0000000000000p+6) * f_.v268 +

@@ -18,7 +18,7 @@ unsigned __int64 __cxxabiv1_readEncodedPointer(unsigned __int16**,
                                                unsigned __int8);
 void SdkRoutine_aec10();
 void _Unwind_Resume_plt(__int64);
-void __attribute__((noreturn)) SdkRoutine_7cd620();
+void __attribute__((noreturn)) SdkHr_7cd620();
 void __attribute__((noreturn)) std___terminate(void (*)(void));
 void __attribute__((noreturn)) std_terminate_plt(_QWORD);
 void __cxa_end_catch_plt();
@@ -57,7 +57,7 @@ llvmlibcxx_libcxxabi_84b56c(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
   __cxxabiv1_((__int64)&a9);
   v9(v10);
   _Unwind_Resume_plt(a1);
-  SdkRoutine_7cd620();
+  SdkHr_7cd620();
 }
 
 void __attribute__((noreturn))
@@ -73,7 +73,7 @@ llvmlibcxx_libcxxabi_84b730(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
   __cxxabiv1_((__int64)&a10);
   v10(v12, v11);
   _Unwind_Resume_plt(a1);
-  SdkRoutine_7cd620();
+  SdkHr_7cd620();
 }
 
 void __attribute__((noreturn))
@@ -92,7 +92,7 @@ llvmlibcxx_libcxxabi_84bb6c(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
   __cxxabiv1_((__int64)&a9);
   v11(v9);
   _Unwind_Resume_plt(a1);
-  SdkRoutine_7cd620();
+  SdkHr_7cd620();
 }
 
 void __attribute__((noreturn))
@@ -112,7 +112,7 @@ llvmlibcxx_libcxxabi_84bc7c(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
   __cxxabiv1_((__int64)&a10);
   v13(v10, v11);
   _Unwind_Resume_plt(a1);
-  SdkRoutine_7cd620();
+  SdkHr_7cd620();
 }
 
 void __attribute__((noreturn)) llvmlibcxx_libcxxabi_84c1f0(__int64 a1, ...)
@@ -225,7 +225,7 @@ llvmlibcxx_libcxxabi_84f214(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
         _Unwind_Resume_plt(v33),
             v32 = COERCE_AS(__typeof__(v32),
                             PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
-        SdkRoutine_7cd620(),
+        SdkHr_7cd620(),
             v32 = COERCE_AS(__typeof__(v32),
                             PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
       }

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_3a0840(unsigned int*);
+__int64 fdk_aac_libMpegTPDec_src_3a0840(unsigned int*);
 __int64 nn_codec_CProgramConfig_Read_plt(_QWORD, _QWORD, _QWORD);
 __int64 nn_codec_FDK_getValidBits_plt(_QWORD);
 __int64 nn_codec_FDK_get_plt(_QWORD, _QWORD);
@@ -2047,7 +2047,7 @@ __int64 nn_codec_AudioSpecificConfig_Parse(unsigned __int8* a1,
   a1[525] = -1;
   nn_codec_FDKmemclear_plt(a1 + 32, 465);
   a1[34] = 15;
-  *((_DWORD*)a1 + 125) = SdkRoutine_3a0840(a2);
+  *((_DWORD*)a1 + 125) = fdk_aac_libMpegTPDec_src_3a0840(a2);
   v9 = nn_codec_getSampleRate(a2, a1 + 531);
   *((_DWORD*)a1 + 126) = v9;
   if (v9 == 0) {
@@ -2094,7 +2094,7 @@ LABEL_13:
       a1[530] = 1;
     }
     *((_DWORD*)a1 + 130) = nn_codec_getSampleRate(a2, a1 + 532);
-    v21 = SdkRoutine_3a0840(a2);
+    v21 = fdk_aac_libMpegTPDec_src_3a0840(a2);
     *((_DWORD*)a1 + 125) = v21;
     result = 1026;
     if (v21 > 0x27) {
@@ -3121,7 +3121,7 @@ LABEL_13:
                 if (v269 < 0x10 || *((_DWORD*)a1 + 129) == 5) {
                   goto LABEL_278;
                 }
-                v290 = SdkRoutine_3a0840(a2);
+                v290 = fdk_aac_libMpegTPDec_src_3a0840(a2);
                 *((_DWORD*)a1 + 129) = v290;
                 if (v290 != 22 && v290 != 5) {
                   goto LABEL_275;

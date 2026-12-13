@@ -4,25 +4,25 @@
 
 __attribute__((swiftcall)) void std___1_ios_base_getloc_plt(PSEUDO_X8, _QWORD);
 
-__int64 SdkRoutine_8225a0();
+__int64 std_numpunct_dtor_8225a0();
 
-__int64 SdkRoutine_822630();
+__int64 std_numpunct_dtor_822630();
 
-__int64 SdkRoutine_829dc0(_QWORD);
+__int64 std_time_get_storage_ctor(_QWORD);
 
-__int64 SdkRoutine_82ad70(_QWORD*);
+__int64 std_ctype_byname_dtor(_QWORD*);
 
-__int64 SdkRoutine_82dd20(__int64*);
+__int64 std_libcpp_locale_guard_dtor(__int64*);
 
-__int64 SdkRoutine_82f0b0();
+__int64 std_call_once_proxy();
 
-__int64 SdkRoutine_82f620(_QWORD);
+__int64 std_num_get_signed_integral(_QWORD);
 
-__int64 SdkRoutine_830970(_QWORD);
+__int64 std_time_get_storage_dtor(_QWORD);
 
-__int64 SdkRoutine_857220(_QWORD, _QWORD);
+__int64 operator_delete_sized_plt(_QWORD, _QWORD);
 
-__int64 SdkRoutine_87cb10(_QWORD);
+__int64 std_wstring_dtor_plt(_QWORD);
 
 __int64 _Unwind_Resume_plt(_QWORD);
 
@@ -113,7 +113,7 @@ __int64 llvm_libcxx_libcxx_src_83095c(__int64 a1);
 void __attribute__((noreturn)) llvm_libcxx_libcxx_src_822928(__int64 a1)
 {
 
-  SdkRoutine_8225a0();
+  std_numpunct_dtor_8225a0();
   _Unwind_Resume_plt(a1);
   __udf(0);
 }
@@ -121,7 +121,7 @@ void __attribute__((noreturn)) llvm_libcxx_libcxx_src_822928(__int64 a1)
 void __attribute__((noreturn)) llvm_libcxx_libcxx_src_822ce8(__int64 a1)
 {
 
-  SdkRoutine_822630();
+  std_numpunct_dtor_822630();
   _Unwind_Resume_plt(a1);
   __udf(0);
 }
@@ -146,7 +146,7 @@ __int64 llvm_libcxx_libcxx_src_8301b0(__int64 a1, __int64 a2, __int64 a3)
                            memory_order_acquire) != -1) {
     v13 = &v11;
     v12 = &v13;
-    std___1___call_once_plt(SdkData_e89480[0], &v12, SdkRoutine_82f0b0);
+    std___1___call_once_plt(SdkData_e89480[0], &v12, std_call_once_proxy);
   }
   v6 = *(_QWORD*)(v4 + 16);
   v7 = *(int*)((char*)((__int64*)0x4LL) + (_QWORD)v5 + 4) - 1LL;

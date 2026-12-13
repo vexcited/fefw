@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 int __netf2(long double, long double);
-long double SdkRoutine_854fd0(long double, long double);
+long double multf3(long double, long double);
 long double __addtf3(long double, long double);
 long double __subtf3(long double, long double);
 _Complex long double compilerrt1818_lib_builtins_8549e0(long double a,
@@ -30,10 +30,10 @@ _Complex long double compilerrt1818_lib_builtins_8549e0(long double a,
   bool inf_ad;
   bool inf_bc;
 
-  ac = SdkRoutine_854fd0(a, c);
-  bd = SdkRoutine_854fd0(b, d);
-  ad = SdkRoutine_854fd0(a, d);
-  bc = SdkRoutine_854fd0(b, c);
+  ac = multf3(a, c);
+  bd = multf3(b, d);
+  ad = multf3(a, d);
+  bc = multf3(b, c);
   __real__ z = __subtf3(ac, bd);
   __imag__ z = __addtf3(bc, ad);
   if (__builtin_isnan(__real__ z) && __builtin_isnan(__imag__ z)) {
@@ -84,12 +84,12 @@ _Complex long double compilerrt1818_lib_builtins_8549e0(long double a,
       }
     }
     if (recalc) {
-      bd = SdkRoutine_854fd0(b, d);
-      ac = SdkRoutine_854fd0(a, c);
-      __real__ z = SdkRoutine_854fd0(__subtf3(ac, bd), __builtin_huge_vall());
-      bc = SdkRoutine_854fd0(c, b);
-      ad = SdkRoutine_854fd0(a, d);
-      __imag__ z = SdkRoutine_854fd0(__addtf3(ad, bc), __builtin_huge_vall());
+      bd = multf3(b, d);
+      ac = multf3(a, c);
+      __real__ z = multf3(__subtf3(ac, bd), __builtin_huge_vall());
+      bc = multf3(c, b);
+      ad = multf3(a, d);
+      __imag__ z = multf3(__addtf3(ad, bc), __builtin_huge_vall());
     }
   }
   return z;

@@ -2,10 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_65f150(__int64, _DWORD*, _DWORD*);
-__int64 SdkRoutine_691990(int, __int64);
-bool SdkRoutine_65f080(__int64, __int128*, __int128*, int);
-bool SdkRoutine_65f240(__int64, unsigned int, _OWORD*, _OWORD*, _DWORD*);
+__int64 SdkHr_65f150(__int64, _DWORD*, _DWORD*);
+__int64 SdkHr_691990(int, __int64);
+bool SdkHr_65f080(__int64, __int128*, __int128*, int);
+bool SdkHr_65f240(__int64, unsigned int, _OWORD*, _OWORD*, _DWORD*);
 extern _UNKNOWN* SdkData_e89ba0;
 int8x16_t* nn_691a40(int8x16_t* result);
 __int64 graphics_691060(__int64 a1, __int64 a2, int a3, char a4);
@@ -115,16 +115,16 @@ LABEL_37:
   LABEL_46:
     *((_QWORD*)&v27_.v27 + 1) = __PAIR64__(LODWORD(v8), LODWORD(v10));
   }
-  if ((unsigned __int8)SdkRoutine_691990(a3, (__int64)&v26) == 0) {
+  if ((unsigned __int8)SdkHr_691990(a3, (__int64)&v26) == 0) {
     return 0xFFFFFFFFLL;
   }
   nn_691a40(&v26);
   v20 = v27_.v28;
 LABEL_49:
-  v21 = SdkRoutine_65f080(a1 + 2520, (__int128*)&v26, &v27_.v27, v20);
+  v21 = SdkHr_65f080(a1 + 2520, (__int128*)&v26, &v27_.v27, v20);
   result = (unsigned int)v21 - 1;
   if ((a4 & 1) != 0 && v21) {
-    if ((SdkRoutine_65f150(a1 + 2520, &v29_.v30, &v29_.v29) & 1) == 0) {
+    if ((SdkHr_65f150(a1 + 2520, &v29_.v30, &v29_.v29) & 1) == 0) {
       return 0xFFFFFFFFLL;
     }
     v22 = v29_.v30;
@@ -139,8 +139,8 @@ LABEL_49:
       if (v29_.v30 < v29_.v29) {
         for (i = (_DWORD*)(a1 + 36LL * v29_.v30 + 7844);; i += 9) {
           if (*(_DWORD*)i == 0) {
-            if (SdkRoutine_65f240(a1 + 2520, v22, (_OWORD*)i - 2,
-                                  (_OWORD*)i - 1, i)) {
+            if (SdkHr_65f240(a1 + 2520, v22, (_OWORD*)i - 2, (_OWORD*)i - 1,
+                             i)) {
               if (*(i - 8) == LANES128(v26).n128_u32[0] &&
                   *(_QWORD*)(i - 7) ==
                       *(unsigned __int64*)((char*)LANES128(v26).n128_u64 + 4) &&

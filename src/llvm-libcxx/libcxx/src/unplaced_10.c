@@ -2,29 +2,29 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_801970(_QWORD);
+__int64 std_num_get_stage2_int_loop(_QWORD);
 
-__int64 SdkRoutine_807eb0(_QWORD);
+__int64 std_time_get_get_day(_QWORD);
 
-__int64 SdkRoutine_815340();
+__int64 std_vector_dtor();
 
-__int64 SdkRoutine_81add0(_QWORD);
+__int64 std_locale_ctor(_QWORD);
 
-__int64 SdkRoutine_81b480(_QWORD);
+__int64 std_locale_global(_QWORD);
 
-__int64 SdkRoutine_829dc0(_QWORD);
+__int64 std_time_get_storage_ctor(_QWORD);
 
-__int64 SdkRoutine_82ad70(_QWORD*);
+__int64 std_ctype_byname_dtor(_QWORD*);
 
-__int64 SdkRoutine_82dd20(__int64*);
+__int64 std_libcpp_locale_guard_dtor(__int64*);
 
-__int64 SdkRoutine_82f620(_QWORD);
+__int64 std_num_get_signed_integral(_QWORD);
 
-__int64 SdkRoutine_830970(_QWORD);
+__int64 std_time_get_storage_dtor(_QWORD);
 
-__int64 SdkRoutine_857220(_QWORD, _QWORD);
+__int64 operator_delete_sized_plt(_QWORD, _QWORD);
 
-__int64 SdkRoutine_87cb10(_QWORD);
+__int64 std_wstring_dtor_plt(_QWORD);
 
 __int64 _Unwind_Resume_plt(_QWORD);
 
@@ -74,7 +74,7 @@ extern _UNKNOWN SdkData_1060b90;
 
 extern _UNKNOWN SdkData_1060ba0;
 
-void __attribute__((noreturn)) SdkRoutine_7cd620();
+void __attribute__((noreturn)) SdkHr_7cd620();
 
 __int64 llvm_libcxx_libcxx_src_801910(__int64 a1, __int64 a2, __int64 a3,
                                       __int64 a4, __int64 a5, __int64 a6,
@@ -242,7 +242,7 @@ void __attribute__((noreturn)) llvm_libcxx_libcxx_src_80f6d0(
   __int64 v41;
 
   if ((a27 & 1) != 0) {
-    SdkRoutine_857220(a29, (4 * a27) & 0xFFFFFFFFFFFFFFF8LL);
+    operator_delete_sized_plt(a29, (4 * a27) & 0xFFFFFFFFFFFFFFF8LL);
     if ((a30 & 1) == 0) {
     LABEL_3:
       if ((a33 & 1) == 0) {
@@ -254,7 +254,7 @@ void __attribute__((noreturn)) llvm_libcxx_libcxx_src_80f6d0(
   else if ((a30 & 1) == 0) {
     goto LABEL_3;
   }
-  SdkRoutine_857220(a32, (4 * a30) & 0xFFFFFFFFFFFFFFF8LL);
+  operator_delete_sized_plt(a32, (4 * a30) & 0xFFFFFFFFFFFFFFF8LL);
   if ((a33 & 1) == 0) {
   LABEL_4:
     if ((a36 & 1) == 0) {
@@ -263,7 +263,7 @@ void __attribute__((noreturn)) llvm_libcxx_libcxx_src_80f6d0(
     goto LABEL_11;
   }
 LABEL_10:
-  SdkRoutine_857220(a35, (4 * a33) & 0xFFFFFFFFFFFFFFF8LL);
+  operator_delete_sized_plt(a35, (4 * a33) & 0xFFFFFFFFFFFFFFF8LL);
   if ((a36 & 1) == 0) {
   LABEL_5:
     if ((a39 & 1) == 0) {
@@ -272,20 +272,20 @@ LABEL_10:
     goto LABEL_12;
   }
 LABEL_11:
-  SdkRoutine_857220(a38, (4 * a36) & 0xFFFFFFFFFFFFFFF8LL);
+  operator_delete_sized_plt(a38, (4 * a36) & 0xFFFFFFFFFFFFFFF8LL);
   if ((a39 & 1) == 0) {
   LABEL_6:
     if (v41 == 0) {
     LABEL_14:
       _Unwind_Resume_plt(a1);
-      SdkRoutine_7cd620();
+      SdkHr_7cd620();
     }
   LABEL_13:
     a19(v41);
     goto LABEL_14;
   }
 LABEL_12:
-  SdkRoutine_857220(a41, a39 & 0xFFFFFFFFFFFFFFFELL);
+  operator_delete_sized_plt(a41, a39 & 0xFFFFFFFFFFFFFFFELL);
   if (v41 == 0) {
     goto LABEL_14;
   }

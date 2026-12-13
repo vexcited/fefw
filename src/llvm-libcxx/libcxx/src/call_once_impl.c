@@ -8,7 +8,7 @@ __int64 pthread_mutex_lock_plt(_QWORD);
 __int64 pthread_mutex_unlock_plt(_QWORD);
 extern _UNKNOWN SdkData_ea91e0;
 extern _UNKNOWN SdkData_ea91e8;
-void __attribute__((noreturn)) SdkRoutine_7cd620();
+void __attribute__((noreturn)) SdkHr_7cd620();
 void __attribute__((noreturn)) call_once_7cd5b4(__int64 a1);
 __int64 call_once_7cd5d0(__int64 result, char a2);
 void __attribute__((noreturn)) call_once_7cd61c();
@@ -36,6 +36,6 @@ __int64 call_once_7cd5d0(__int64 result, char a2)
   return result;
 }
 
-void __attribute__((noreturn)) call_once_7cd61c() { SdkRoutine_7cd620(); }
+void __attribute__((noreturn)) call_once_7cd61c() { SdkHr_7cd620(); }
 
 #pragma GCC visibility pop

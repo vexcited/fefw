@@ -9,7 +9,7 @@ __int64 __cxa_get_globals_plt(_QWORD);
 __int64 __cxxabiv1___aligned_free_with_fallback(unsigned __int64);
 void* __cxa_begin_catch(void*);
 __int64 std_terminate_plt(_QWORD);
-void __attribute__((noreturn)) SdkRoutine_7cd620(_QWORD);
+void __attribute__((noreturn)) SdkHr_7cd620(_QWORD);
 void __attribute__((noreturn)) std___terminate(void (*)(void));
 __int64 __cxa_free_exception(__int64 a1);
 void __attribute__((noreturn)) cxa_exception_84e3cc(__int64 a1);
@@ -30,7 +30,7 @@ __int64 __cxa_free_exception(__int64 a1)
 
 void __attribute__((noreturn)) cxa_exception_84e3cc(__int64 a1)
 {
-  SdkRoutine_7cd620(a1);
+  SdkHr_7cd620(a1);
 }
 
 __int64 __cxxabiv1_exception_cleanup_func(__int64 result, __int64 a2)

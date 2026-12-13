@@ -8,15 +8,18 @@ typedef struct {
   unsigned __int64 size;
 } std_string_view;
 
-__int64 SdkRoutine_8365b0(_QWORD);
-__int64 SdkRoutine_837c80(unsigned __int8**, char, __int64, __int64, __int64,
-                          __int64, __int64, __int64);
-__int64 SdkRoutine_8387c0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_8393e0(_QWORD);
-__int64 SdkRoutine_83d850(_QWORD);
-__int64 SdkRoutine_83db20(__int64, __int64, unsigned __int8, char);
-__int64 SdkRoutine_842ba0(__int64, __int64);
-__int64 SdkRoutine_8445e0(_QWORD);
+__int64
+    anonymous_itanium_demangle_AbstractManglingParser_SaveTemplateParams_dtor(
+        _QWORD);
+__int64 SdkHr_837c80(unsigned __int8**, char, __int64, __int64, __int64,
+                     __int64, __int64, __int64);
+__int64 SdkHr_8387c0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 llvm_libcxx_libcxxabi_src_8393e0(_QWORD);
+__int64 SdkHr_83d850(_QWORD);
+__int64 SdkHr_83db20(__int64, __int64, unsigned __int8, char);
+__int64 SdkHr_842ba0(__int64, __int64);
+__int64 anonymous_itanium_demangle_AbstractManglingParser_parseUnresolvedType(
+    _QWORD);
 __int64 anonymous_itanium_demangle_AbstractManglingParser_make_8364d0_alt1(
     _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
     _QWORD) __asm__("anonymous_itanium_demangle_AbstractManglingParser_make_"
@@ -333,8 +336,8 @@ __int64 anonymous_itanium_demangle_ArrayType_printLeft(__int64 a1, __int64 a2);
 char* anonymous_itanium_demangle_AbstractManglingParser_make_84a0d0(__int64 a1,
                                                                     __int64 a2,
                                                                     __int64 a3);
-__int64 SdkRoutine_8332c0(__int64);
-__int64 SdkRoutine_837c80_alt1(_QWORD, _QWORD) __asm__("SdkRoutine_837c80");
+__int64 SdkHr_8332c0(__int64);
+__int64 SdkHr_837c80_alt1(_QWORD, _QWORD) __asm__("SdkHr_837c80");
 __int64 _Unwind_Resume_plt(_QWORD);
 __int64 anonymous_itanium_demangle_AbstractManglingParser_parseType_alt1(
     unsigned __int8**) __asm__("anonymous_itanium_demangle_"
@@ -515,7 +518,7 @@ __int64 __cxa_demangle(__int64 a1, __int64 a2, unsigned __int64* a3, int* a4)
           v31 = 5;
         }
         v48_.v48 = (unsigned __int8*)(a1 + v31);
-        v32 = SdkRoutine_8332c0((__int64)&v48_.v48);
+        v32 = SdkHr_8332c0((__int64)&v48_.v48);
         if (v32 != 0) {
           v33 = v48_.v48;
           if ((unsigned __int64)(v48_.v49 - v48_.v48) >= 0xD &&
@@ -576,7 +579,7 @@ __int64 __cxa_demangle(__int64 a1, __int64 a2, unsigned __int64* a3, int* a4)
       v16 = 3;
     }
     v48_.v48 = (unsigned __int8*)(a1 + v16);
-    v14 = SdkRoutine_8332c0((__int64)&v48_.v48);
+    v14 = SdkHr_8332c0((__int64)&v48_.v48);
     if (v14 != 0) {
       v24 = v48_.v48;
       v25 = v48_.v49 - v48_.v48;
@@ -927,7 +930,8 @@ __int64 anonymous_itanium_demangle_AbstractManglingParser_make_8364d0(
     return result;
   }
   v24 = std_terminate_plt(0);
-  return SdkRoutine_8365b0(v24);
+  return anonymous_itanium_demangle_AbstractManglingParser_SaveTemplateParams_dtor(
+      v24);
 }
 
 __int64
@@ -1584,7 +1588,7 @@ __int64 anonymous_itanium_demangle_AbstractManglingParser_parseUnscopedName(
   v7 = a3;
   v8 = a2;
   v9 = a1;
-  result = SdkRoutine_8387c0(a1, a2, a3, a4);
+  result = SdkHr_8387c0(a1, a2, a3, a4);
   v11 = result;
   if (result == 0) {
     return v11;
@@ -1661,7 +1665,7 @@ __int64 anonymous_itanium_demangle_AbstractManglingParser_parseDecltype(
     *a1 = v1 + 1;
     if (v1 + 1 != v2 && (*v3 == 116 || *v3 == 84)) {
       *a1 = v1 + 2;
-      result = SdkRoutine_8393e0(a1);
+      result = llvm_libcxx_libcxxabi_src_8393e0(a1);
       if (result == 0) {
         return result;
       }
@@ -2352,13 +2356,13 @@ anonymous_itanium_demangle_AbstractManglingParser_parseBracedExpr(__int64 a1)
 
   v1 = *(unsigned __int8**)a1;
   if (*(_QWORD*)(a1 + 8) - *(_QWORD*)a1 < 2u || *v1 != 100) {
-    return SdkRoutine_8393e0(a1);
+    return llvm_libcxx_libcxxabi_src_8393e0(a1);
   }
   v2 = v1[1];
   if (v2 != 88) {
     if (v2 == 120) {
       *(_QWORD*)a1 = v1 + 2;
-      result = SdkRoutine_8393e0(a1);
+      result = llvm_libcxx_libcxxabi_src_8393e0(a1);
       if (result != 0) {
         v12 = result;
         result =
@@ -2436,13 +2440,13 @@ anonymous_itanium_demangle_AbstractManglingParser_parseBracedExpr(__int64 a1)
       }
       return result;
     }
-    return SdkRoutine_8393e0(a1);
+    return llvm_libcxx_libcxxabi_src_8393e0(a1);
   }
   *(_QWORD*)a1 = v1 + 2;
-  result = SdkRoutine_8393e0(a1);
+  result = llvm_libcxx_libcxxabi_src_8393e0(a1);
   if (result != 0) {
     v18 = result;
-    result = SdkRoutine_8393e0(a1);
+    result = llvm_libcxx_libcxxabi_src_8393e0(a1);
     if (result != 0) {
       v19 = result;
       result =
@@ -2528,7 +2532,7 @@ anonymous_itanium_demangle_AbstractManglingParser_parsePointerToMemberConversion
   result = anonymous_itanium_demangle_AbstractManglingParser_parseType(v11);
   if (result != 0) {
     v12 = result;
-    result = SdkRoutine_8393e0(v11);
+    result = llvm_libcxx_libcxxabi_src_8393e0(v11);
     if (result != 0) {
       v14 = *(_BYTE**)v11;
       v13 = *(_BYTE**)(v11 + 8);
@@ -2919,14 +2923,16 @@ __int64 anonymous_itanium_demangle_AbstractManglingParser_parseUnresolvedName(
   if (v6 >= 3) {
     if (*(_WORD*)v2 == 29299 && v2[2] == 78) {
       *(_QWORD*)a1 = v2 + 3;
-      result = SdkRoutine_8445e0(a1);
+      result =
+          anonymous_itanium_demangle_AbstractManglingParser_parseUnresolvedType(
+              a1);
       if (result == 0) {
         return result;
       }
       v18 = result;
       if (*(_QWORD*)(a1 + 8) != *(_QWORD*)a1 && **(_BYTE**)a1 == 73) {
-        result = SdkRoutine_837c80((unsigned __int8**)a1, 0, v25, v26, v27, v28,
-                                   v29, v30);
+        result = SdkHr_837c80((unsigned __int8**)a1, 0, v25, v26, v27, v28, v29,
+                              v30);
         if (result != 0) {
           v31 = *(_QWORD**)(a1 + 4912);
           v32 = v31[1];
@@ -3166,14 +3172,16 @@ __int64 anonymous_itanium_demangle_AbstractManglingParser_parseUnresolvedName(
         }
       }
     }
-    result = SdkRoutine_8445e0(a1);
+    result =
+        anonymous_itanium_demangle_AbstractManglingParser_parseUnresolvedType(
+            a1);
     if (result == 0) {
       return result;
     }
     v18 = result;
     if (*(_QWORD*)(a1 + 8) != *(_QWORD*)a1 && **(_BYTE**)a1 == 73) {
-      result = SdkRoutine_837c80((unsigned __int8**)a1, 0, v44, v45, v46, v47,
-                                 v48, v49);
+      result =
+          SdkHr_837c80((unsigned __int8**)a1, 0, v44, v45, v46, v47, v48, v49);
       if (result != 0) {
         v50 = *(_QWORD**)(a1 + 4912);
         v51 = v50[1];
@@ -3310,7 +3318,7 @@ __int64 anonymous_itanium_demangle_AbstractManglingParser_make_83d790(
     return result;
   }
   v17 = std_terminate_plt(0);
-  return SdkRoutine_83d850(v17);
+  return SdkHr_83d850(v17);
 }
 
 __int64 anonymous_itanium_demangle_AbstractManglingParser_make_83dca0(
@@ -4057,7 +4065,7 @@ __int64 anonymous_itanium_demangle_FoldExpr_printLeft_8427a0(__int64 a1,
   v11 = *(_QWORD*)(a1 + 24);
   if (*(_BYTE*)(a1 + 48) != 1 || v11 != 0) {
     if (*(_BYTE*)(a1 + 48) != 0) {
-      SdkRoutine_83db20(v11, a2, 3u, 1);
+      SdkHr_83db20(v11, a2, 3u, 1);
       v13 = *(_QWORD*)(a2 + 16);
       v14 = *(_QWORD*)(a2 + 24);
       if (v13 + 1 <= v14) {
@@ -4067,7 +4075,7 @@ __int64 anonymous_itanium_demangle_FoldExpr_printLeft_8427a0(__int64 a1,
       }
     }
     else {
-      SdkRoutine_842ba0(a2, a1);
+      SdkHr_842ba0(a2, a1);
       v13 = *(_QWORD*)(a2 + 16);
       v14 = *(_QWORD*)(a2 + 24);
       if (v13 + 1 <= v14) {
@@ -4262,10 +4270,10 @@ LABEL_45:
     *(_BYTE*)(result + v44) = 32;
     ++*(_QWORD*)(a2 + 16);
     if (*(_BYTE*)(a1 + 48) == 1) {
-      SdkRoutine_842ba0(a2, a1);
+      SdkHr_842ba0(a2, a1);
     }
     else {
-      SdkRoutine_83db20(*(_QWORD*)(a1 + 24), a2, 3u, 1);
+      SdkHr_83db20(*(_QWORD*)(a1 + 24), a2, 3u, 1);
     }
   }
   --*(_DWORD*)(a2 + 40);
@@ -4323,8 +4331,7 @@ anonymous_itanium_demangle_AbstractManglingParser_parseSimpleId(__int64 a1)
   if (result != 0 && *(_QWORD*)(a1 + 8) != *(_QWORD*)a1 &&
       **(_BYTE**)a1 == 73) {
     v9 = result;
-    result =
-        SdkRoutine_837c80((unsigned __int8**)a1, 0, v3, v4, v5, v6, v7, v8);
+    result = SdkHr_837c80((unsigned __int8**)a1, 0, v3, v4, v5, v6, v7, v8);
     if (result != 0) {
       v10 = *(_QWORD**)(a1 + 4912);
       v11 = v10[1];
@@ -4401,7 +4408,9 @@ anonymous_itanium_demangle_AbstractManglingParser_parseBaseUnresolvedName(
         v20 = v1 + 2;
         *(_QWORD*)a1 = v20;
         if (v2 == v20 || (unsigned int)*v20 - 48 > 9) {
-          v21 = SdkRoutine_8445e0(a1);
+          v21 =
+              anonymous_itanium_demangle_AbstractManglingParser_parseUnresolvedType(
+                  a1);
         }
         else {
           v21 = anonymous_itanium_demangle_AbstractManglingParser_parseSimpleId(
@@ -4448,8 +4457,7 @@ anonymous_itanium_demangle_AbstractManglingParser_parseBaseUnresolvedName(
   if (result != 0 && *(_QWORD*)(a1 + 8) != *(_QWORD*)a1 &&
       **(_BYTE**)a1 == 73) {
     v13 = result;
-    result =
-        SdkRoutine_837c80((unsigned __int8**)a1, 0, v7, v8, v9, v10, v11, v12);
+    result = SdkHr_837c80((unsigned __int8**)a1, 0, v7, v8, v9, v10, v11, v12);
     if (result != 0) {
       v14 = *(_QWORD**)(a1 + 4912);
       v15 = v14[1];
@@ -5478,7 +5486,7 @@ anonymous_itanium_demangle_AbstractManglingParser_parseQualifiedType(__int64 a1)
             v22 = 0;
           }
           else {
-            result = SdkRoutine_837c80_alt1(a1, 0);
+            result = SdkHr_837c80_alt1(a1, 0);
             v22 = result;
             if (result == 0) {
               return result;

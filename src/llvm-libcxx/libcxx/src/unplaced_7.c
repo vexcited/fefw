@@ -6,12 +6,13 @@ __int64 vfprintf_plt(_QWORD, _QWORD, _QWORD);
 bool algorithm_7c9880(unsigned __int64*, unsigned __int64*);
 bool algorithm_7cb660(float*, float*);
 extern void (*SdkData_e86b68[37])();
-float* SdkRoutine_7cb940(float*, float*, float*);
+float* std_partial_sort_impl_7cb940(float*, float*, float*);
 float* algorithm_7cae80(float*, float*);
 unsigned __int128 algorithm_7cae80_pair(float*,
                                         float*) __asm__("algorithm_7cae80");
-unsigned __int64* SdkRoutine_7c9b60(unsigned __int64*, unsigned __int64*,
-                                    unsigned __int64*);
+unsigned __int64* std_partial_sort_impl_7c9b60(unsigned __int64*,
+                                               unsigned __int64*,
+                                               unsigned __int64*);
 unsigned __int64* algorithm_7ca6a0(unsigned __int64*, char*);
 unsigned __int128 algorithm_7ca6a0_pair(unsigned __int64*,
                                         char*) __asm__("algorithm_7ca6a0");
@@ -485,7 +486,7 @@ LABEL_3:
     }
     if (v9 == 1) {
       if (v8 != a2) {
-        return SdkRoutine_7c9b60(v8, a2, a2);
+        return std_partial_sort_impl_7c9b60(v8, a2, a2);
       }
       return result;
     }
@@ -1421,7 +1422,7 @@ LABEL_3:
     }
     if (v9 == 1) {
       if (v8 != a2) {
-        return SdkRoutine_7cb940(v8, a2, a2);
+        return std_partial_sort_impl_7cb940(v8, a2, a2);
       }
       return result;
     }

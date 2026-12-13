@@ -2,7 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_8393e0_alt1(unsigned __int16**) __asm__("SdkRoutine_8393e0");
+__int64 llvm_libcxx_libcxxabi_src_8393e0_alt1(unsigned __int16**) __asm__(
+    "llvm_libcxx_libcxxabi_src_8393e0");
 
 __int64 _Unwind_Resume_plt(_QWORD);
 
@@ -24,7 +25,7 @@ __int64 memmove_plt(__int64, __int64, unsigned __int64);
 
 __int64 realloc_plt(__int64, unsigned __int64);
 
-char* SdkRoutine_8393e0(unsigned __int16**);
+char* llvm_libcxx_libcxxabi_src_8393e0(unsigned __int16**);
 
 extern __int64 (*SdkData_e82ae8[])();
 
@@ -44,7 +45,7 @@ extern __int64 (*SdkData_e85020[])();
 
 void SdkRoutine_aec10();
 
-void __attribute__((noreturn)) SdkRoutine_7cd620();
+void __attribute__((noreturn)) SdkHr_7cd620();
 
 void __attribute__((noreturn)) std_terminate_plt(_QWORD);
 
@@ -320,7 +321,7 @@ __int64 llvm_libcxx_libcxxabi_src_83c500(unsigned __int16** a1)
   v63 = ((char*)a1[3] - (char*)a1[2]) >> 3;
   while (*(_BYTE*)v4 == 88) {
     *a1 = (unsigned __int16*)((char*)v4 + 1);
-    result = (__int64)SdkRoutine_8393e0(a1),
+    result = (__int64)llvm_libcxx_libcxxabi_src_8393e0(a1),
     v12 = COERCE_AS(__typeof__(v12),
                     PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
     v21 = COERCE_AS(__typeof__(v21),
@@ -506,7 +507,7 @@ __int64 llvm_libcxx_libcxxabi_src_83c500(unsigned __int16** a1)
       return 0;
     }
     *a1 = v40;
-    result = (__int64)SdkRoutine_8393e0(a1),
+    result = (__int64)llvm_libcxx_libcxxabi_src_8393e0(a1),
     v12 = COERCE_AS(__typeof__(v12),
                     PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
     v21 = COERCE_AS(__typeof__(v21),
@@ -740,7 +741,7 @@ LABEL_8:
   }
   else if (*v2 == 20292) {
     *(_QWORD*)a1 = v2 + 1;
-    result = SdkRoutine_8393e0_alt1((unsigned __int16**)a1),
+    result = llvm_libcxx_libcxxabi_src_8393e0_alt1((unsigned __int16**)a1),
     v12 = COERCE_AS(__typeof__(v12),
                     PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
     v48 = COERCE_AS(__typeof__(v48),

@@ -6,37 +6,39 @@ _QWORD* locale_80fb50(_QWORD*, unsigned __int64, __int64);
 
 __attribute__((swiftcall)) void std___1_ios_base_getloc_plt(PSEUDO_X8, _QWORD);
 
-__int64* SdkRoutine_82dbb0(__int64* result, unsigned __int64, __int64,
+__int64* std_vector_append(__int64* result, unsigned __int64, __int64,
                            unsigned __int64);
 
-__int64 SdkRoutine_807eb0(_QWORD);
+__int64 std_time_get_get_day(_QWORD);
 
-__int64 SdkRoutine_80a740(_QWORD*, _QWORD*, _DWORD*, __int64, int);
+__int64 std_get_up_to_n_digits(_QWORD*, _QWORD*, _DWORD*, __int64, int);
 
-__int64 SdkRoutine_815340();
+__int64 std_vector_dtor();
 
-__int64 SdkRoutine_81add0(_QWORD);
+__int64 std_locale_ctor(_QWORD);
 
-__int64 SdkRoutine_81b480(_QWORD);
+__int64 std_locale_global(_QWORD);
 
-__int64 SdkRoutine_82dd20(__int64*);
+__int64 std_libcpp_locale_guard_dtor(__int64*);
 
-__int64 SdkRoutine_82f0b0();
+__int64 std_call_once_proxy();
 
-__int64 SdkRoutine_857220(_QWORD, _QWORD);
+__int64 operator_delete_sized_plt(_QWORD, _QWORD);
 
-__int64 SdkRoutine_85e050(unsigned __int64);
+__int64 operator_new_plt(unsigned __int64);
 
-__int64 SdkRoutine_87cb10(_QWORD);
+__int64 std_wstring_dtor_plt(_QWORD);
 
-__int64 SdkRoutine_87cb20(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                          _QWORD);
+__int64 std_wstring_grow_by_plt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+                                _QWORD);
 
-__int64 SdkRoutine_87d120(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                          _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 std_money_get_do_get_87d120_plt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+                                        _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+                                        _QWORD);
 
-__int64 SdkRoutine_87d140(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                          _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 std_money_get_do_get_87d140_plt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+                                        _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+                                        _QWORD);
 
 __int64 _Unwind_Resume_plt(_QWORD);
 
@@ -129,13 +131,15 @@ extern void (*SdkData_e896c8[56])();
 
 unsigned __int64* locale_80d8a0(unsigned __int64*, unsigned __int64, __int64);
 
-unsigned __int8* SdkRoutine_7f8a00(_QWORD**, _QWORD*, unsigned __int8*,
-                                   unsigned __int8*, __int64, _DWORD*, char);
+unsigned __int8* std_scan_keyword_7f8a00(_QWORD**, _QWORD*, unsigned __int8*,
+                                         unsigned __int8*, __int64, _DWORD*,
+                                         char);
 
-unsigned __int8* SdkRoutine_7fd440(_QWORD**, _QWORD*, unsigned __int8*,
-                                   unsigned __int8*, __int64, _DWORD*, char);
+unsigned __int8* std_scan_keyword_7fd440(_QWORD**, _QWORD*, unsigned __int8*,
+                                         unsigned __int8*, __int64, _DWORD*,
+                                         char);
 
-void __attribute__((noreturn)) SdkRoutine_7cd620();
+void __attribute__((noreturn)) SdkHr_7cd620();
 
 void __attribute__((noreturn)) locale_7f6090();
 
@@ -372,7 +376,7 @@ _QWORD* llvm_libcxx_libcxx_src_806ce0(__int64 a1, _QWORD* a2, _QWORD* a3,
                            memory_order_acquire) != -1) {
     v50 = &v48;
     v49 = &v50;
-    std___1___call_once_plt(SdkData_e89440[0], &v49, SdkRoutine_82f0b0);
+    std___1___call_once_plt(SdkData_e89440[0], &v49, std_call_once_proxy);
   }
   v18 = *(_QWORD*)(v16 + 16);
   v19 = *(int*)((char*)((__int64*)0x4LL) + (_QWORD)v17 + 4) - 1LL;
@@ -648,7 +652,7 @@ _QWORD* llvm_libcxx_libcxx_src_8072d0(__int64 a1, _QWORD* a2, _QWORD* a3,
                            memory_order_acquire) != -1) {
     v22 = &v20;
     v21 = &v22;
-    std___1___call_once_plt(SdkData_e89440[0], &v21, SdkRoutine_82f0b0);
+    std___1___call_once_plt(SdkData_e89440[0], &v21, std_call_once_proxy);
   }
   v12 = *(_QWORD*)(v10 + 16);
   v13 = *(int*)((char*)((__int64*)0x4LL) + (_QWORD)v11 + 4) - 1LL;
@@ -658,7 +662,7 @@ _QWORD* llvm_libcxx_libcxx_src_8072d0(__int64 a1, _QWORD* a2, _QWORD* a3,
   }
   std___1_locale_Destroy_locale_plt(&v18);
   v15 = (unsigned __int8*)(**(__int64 (***)(__int64))(a1 + 16))(a1 + 16);
-  v16 = SdkRoutine_7f8a00(&v19, a3, v15, v15 + 336, v14, a5, 0);
+  v16 = std_scan_keyword_7f8a00(&v19, a3, v15, v15 + 336, v14, a5, 0);
   if (v16 - v15 <= 335) {
     *(_DWORD*)(a6 + 24) =
         (__int64)(0xAAAAAAAAAAAAAAABLL * ((v16 - v15) >> 3)) % 7;
@@ -691,7 +695,7 @@ _QWORD* llvm_libcxx_libcxx_src_8074f0(__int64 a1, _QWORD* a2, _QWORD* a3,
                            memory_order_acquire) != -1) {
     v22 = &v20;
     v21 = &v22;
-    std___1___call_once_plt(SdkData_e89440[0], &v21, SdkRoutine_82f0b0);
+    std___1___call_once_plt(SdkData_e89440[0], &v21, std_call_once_proxy);
   }
   v12 = *(_QWORD*)(v10 + 16);
   v13 = *(int*)((char*)((__int64*)0x4LL) + (_QWORD)v11 + 4) - 1LL;
@@ -702,7 +706,7 @@ _QWORD* llvm_libcxx_libcxx_src_8074f0(__int64 a1, _QWORD* a2, _QWORD* a3,
   std___1_locale_Destroy_locale_plt(&v18);
   v15 = (unsigned __int8*)(*(__int64 (**)(__int64))(*(_QWORD*)(a1 + 16) + 8LL))(
       a1 + 16);
-  v16 = SdkRoutine_7f8a00(&v19, a3, v15, v15 + 576, v14, a5, 0);
+  v16 = std_scan_keyword_7f8a00(&v19, a3, v15, v15 + 576, v14, a5, 0);
   if (v16 - v15 <= 575) {
     *(_DWORD*)(a6 + 16) =
         -1431655765 * ((v16 - v15) >> 3) -
@@ -748,7 +752,7 @@ __int64 llvm_libcxx_libcxx_src_8076f0(__int64 a1, __int64 a2, _QWORD* a3,
                            memory_order_acquire) != -1) {
     v22 = &v20;
     v21 = &v22;
-    std___1___call_once_plt(SdkData_e89440[0], &v21, SdkRoutine_82f0b0);
+    std___1___call_once_plt(SdkData_e89440[0], &v21, std_call_once_proxy);
   }
   v11 = *(_QWORD*)(v9 + 16);
   v12 = *(int*)((char*)((__int64*)0x4LL) + (_QWORD)v10 + 4) - 1LL;
@@ -827,7 +831,7 @@ _QWORD* llvm_libcxx_libcxx_src_808b20(__int64 a1, _QWORD* a2, _QWORD* a3,
                            memory_order_acquire) != -1) {
     v57 = &v55;
     v56 = &v57;
-    std___1___call_once_plt(SdkData_e89480[0], &v56, SdkRoutine_82f0b0);
+    std___1___call_once_plt(SdkData_e89480[0], &v56, std_call_once_proxy);
   }
   v18 = *(_QWORD*)(v16 + 16);
   v19 = *(int*)((char*)((__int64*)0x4LL) + (_QWORD)v17 + 4) - 1LL;
@@ -1117,7 +1121,7 @@ _QWORD* llvm_libcxx_libcxx_src_8091c0(__int64 a1, _QWORD* a2, _QWORD* a3,
                            memory_order_acquire) != -1) {
     v22 = &v20;
     v21 = &v22;
-    std___1___call_once_plt(SdkData_e89480[0], &v21, SdkRoutine_82f0b0);
+    std___1___call_once_plt(SdkData_e89480[0], &v21, std_call_once_proxy);
   }
   v12 = *(_QWORD*)(v10 + 16);
   v13 = *(int*)((char*)((__int64*)0x4LL) + (_QWORD)v11 + 4) - 1LL;
@@ -1127,7 +1131,7 @@ _QWORD* llvm_libcxx_libcxx_src_8091c0(__int64 a1, _QWORD* a2, _QWORD* a3,
   }
   std___1_locale_Destroy_locale_plt(&v18);
   v15 = (unsigned __int8*)(**(__int64 (***)(__int64))(a1 + 16))(a1 + 16);
-  v16 = SdkRoutine_7fd440(&v19, a3, v15, v15 + 336, v14, a5, 0);
+  v16 = std_scan_keyword_7fd440(&v19, a3, v15, v15 + 336, v14, a5, 0);
   if (v16 - v15 <= 335) {
     *(_DWORD*)(a6 + 24) =
         (__int64)(0xAAAAAAAAAAAAAAABLL * ((v16 - v15) >> 3)) % 7;
@@ -1160,7 +1164,7 @@ _QWORD* llvm_libcxx_libcxx_src_8093e0(__int64 a1, _QWORD* a2, _QWORD* a3,
                            memory_order_acquire) != -1) {
     v22 = &v20;
     v21 = &v22;
-    std___1___call_once_plt(SdkData_e89480[0], &v21, SdkRoutine_82f0b0);
+    std___1___call_once_plt(SdkData_e89480[0], &v21, std_call_once_proxy);
   }
   v12 = *(_QWORD*)(v10 + 16);
   v13 = *(int*)((char*)((__int64*)0x4LL) + (_QWORD)v11 + 4) - 1LL;
@@ -1171,7 +1175,7 @@ _QWORD* llvm_libcxx_libcxx_src_8093e0(__int64 a1, _QWORD* a2, _QWORD* a3,
   std___1_locale_Destroy_locale_plt(&v18);
   v15 = (unsigned __int8*)(*(__int64 (**)(__int64))(*(_QWORD*)(a1 + 16) + 8LL))(
       a1 + 16);
-  v16 = SdkRoutine_7fd440(&v19, a3, v15, v15 + 576, v14, a5, 0);
+  v16 = std_scan_keyword_7fd440(&v19, a3, v15, v15 + 576, v14, a5, 0);
   if (v16 - v15 <= 575) {
     *(_DWORD*)(a6 + 16) =
         -1431655765 * ((v16 - v15) >> 3) -
@@ -1217,7 +1221,7 @@ __int64 llvm_libcxx_libcxx_src_8095e0(__int64 a1, __int64 a2, _QWORD* a3,
                            memory_order_acquire) != -1) {
     v22 = &v20;
     v21 = &v22;
-    std___1___call_once_plt(SdkData_e89480[0], &v21, SdkRoutine_82f0b0);
+    std___1___call_once_plt(SdkData_e89480[0], &v21, std_call_once_proxy);
   }
   v11 = *(_QWORD*)(v9 + 16);
   v12 = *(int*)((char*)((__int64*)0x4LL) + (_QWORD)v10 + 4) - 1LL;
@@ -1226,7 +1230,7 @@ __int64 llvm_libcxx_libcxx_src_8095e0(__int64 a1, __int64 a2, _QWORD* a3,
     locale_7f6090();
   }
   std___1_locale_Destroy_locale_plt(&v18);
-  v14 = SdkRoutine_80a740(&v19, a3, a5, v13, 4);
+  v14 = std_get_up_to_n_digits(&v19, a3, a5, v13, 4);
   if ((*(_BYTE*)a5 & 4) == 0) {
     v15 = v14 + 1900;
     v16 = v14 + 2000;
@@ -1274,7 +1278,7 @@ _QWORD* llvm_libcxx_libcxx_src_80aae0(__int64 a1, _QWORD* a2, __int64 a3,
                            memory_order_acquire) != -1) {
     v34 = &v32;
     v33 = &v34;
-    std___1___call_once_plt(SdkData_e89440[0], &v33, SdkRoutine_82f0b0);
+    std___1___call_once_plt(SdkData_e89440[0], &v33, std_call_once_proxy);
   }
   v15 = *(_QWORD*)(v13 + 16);
   v16 = *(int*)((char*)((__int64*)0x4LL) + (_QWORD)v14 + 4) - 1LL;
@@ -1410,7 +1414,7 @@ _QWORD* llvm_libcxx_libcxx_src_80af00(__int64 a1, _QWORD* a2, __int64 a3,
                            memory_order_acquire) != -1) {
     v33 = &v31;
     v32 = &v33;
-    std___1___call_once_plt(SdkData_e89480[0], &v32, SdkRoutine_82f0b0);
+    std___1___call_once_plt(SdkData_e89480[0], &v32, std_call_once_proxy);
   }
   v15 = *(_QWORD*)(v13 + 16);
   v16 = *(int*)((char*)((__int64*)0x4LL) + (_QWORD)v14 + 4) - 1LL;
@@ -1568,7 +1572,7 @@ _QWORD* llvm_libcxx_libcxx_src_80d460(__int64 a1, _QWORD* a2, _QWORD* a3,
                            memory_order_acquire) != -1) {
     *(_QWORD*)v49 = &v47;
     v48 = v49;
-    std___1___call_once_plt(SdkData_e89440[0], &v48, SdkRoutine_82f0b0);
+    std___1___call_once_plt(SdkData_e89440[0], &v48, std_call_once_proxy);
   }
   v14 = *(_QWORD*)(v12 + 16);
   v15 = *(int*)((char*)((__int64*)0x4LL) + (_QWORD)v13 + 4) - 1LL;
@@ -1578,8 +1582,8 @@ _QWORD* llvm_libcxx_libcxx_src_80d460(__int64 a1, _QWORD* a2, _QWORD* a3,
   }
   v17 = *(unsigned int*)(a5 + 8);
   v49[0] = 0;
-  if ((SdkRoutine_87d120(&v46, a3, a4 & 1, &v41, v17, a6, v49, v16, &v43_.v43,
-                         &v42, &v46) &
+  if ((std_money_get_do_get_87d120_plt(&v46, a3, a4 & 1, &v41, v17, a6, v49,
+                                       v16, &v43_.v43, &v42, &v46) &
        1) != 0) {
     if ((*a7 & 1) != 0) {
       **((_BYTE**)a7 + 2) = 0;
@@ -1700,10 +1704,10 @@ _QWORD* llvm_libcxx_libcxx_src_80d460(__int64 a1, _QWORD* a2, _QWORD* a3,
     v25 = v23 + 1;
   LABEL_24:
     v24 = v23;
-    v29 = SdkRoutine_85e050(v22);
+    v29 = operator_new_plt(v22);
     memmove_plt(v29, v21, v24);
     if (v25 != 23) {
-      SdkRoutine_857220(v21, v25);
+      operator_delete_sized_plt(v21, v25);
     }
     *((_QWORD*)a7 + 2) = v29;
     *(_QWORD*)a7 = v22 | 1;
@@ -1773,7 +1777,7 @@ void __attribute__((noreturn)) llvm_libcxx_libcxx_src_80f6d0(
   __int64 v41;
 
   if ((a27 & 1) != 0) {
-    SdkRoutine_857220(a29, (4 * a27) & 0xFFFFFFFFFFFFFFF8LL);
+    operator_delete_sized_plt(a29, (4 * a27) & 0xFFFFFFFFFFFFFFF8LL);
     if ((a30 & 1) == 0) {
     LABEL_3:
       if ((a33 & 1) == 0) {
@@ -1785,7 +1789,7 @@ void __attribute__((noreturn)) llvm_libcxx_libcxx_src_80f6d0(
   else if ((a30 & 1) == 0) {
     goto LABEL_3;
   }
-  SdkRoutine_857220(a32, (4 * a30) & 0xFFFFFFFFFFFFFFF8LL);
+  operator_delete_sized_plt(a32, (4 * a30) & 0xFFFFFFFFFFFFFFF8LL);
   if ((a33 & 1) == 0) {
   LABEL_4:
     if ((a36 & 1) == 0) {
@@ -1794,7 +1798,7 @@ void __attribute__((noreturn)) llvm_libcxx_libcxx_src_80f6d0(
     goto LABEL_11;
   }
 LABEL_10:
-  SdkRoutine_857220(a35, (4 * a33) & 0xFFFFFFFFFFFFFFF8LL);
+  operator_delete_sized_plt(a35, (4 * a33) & 0xFFFFFFFFFFFFFFF8LL);
   if ((a36 & 1) == 0) {
   LABEL_5:
     if ((a39 & 1) == 0) {
@@ -1803,20 +1807,20 @@ LABEL_10:
     goto LABEL_12;
   }
 LABEL_11:
-  SdkRoutine_857220(a38, (4 * a36) & 0xFFFFFFFFFFFFFFF8LL);
+  operator_delete_sized_plt(a38, (4 * a36) & 0xFFFFFFFFFFFFFFF8LL);
   if ((a39 & 1) == 0) {
   LABEL_6:
     if (v41 == 0) {
     LABEL_14:
       _Unwind_Resume_plt(a1);
-      SdkRoutine_7cd620();
+      SdkHr_7cd620();
     }
   LABEL_13:
     a19(v41);
     goto LABEL_14;
   }
 LABEL_12:
-  SdkRoutine_857220(a41, a39 & 0xFFFFFFFFFFFFFFFELL);
+  operator_delete_sized_plt(a41, a39 & 0xFFFFFFFFFFFFFFFELL);
   if (v41 == 0) {
     goto LABEL_14;
   }
@@ -1872,7 +1876,7 @@ _QWORD* llvm_libcxx_libcxx_src_80f820(__int64 a1, _QWORD* a2, _QWORD* a3,
                            memory_order_acquire) != -1) {
     v43 = &v41;
     v42 = &v43;
-    std___1___call_once_plt(SdkData_e89480[0], &v42, SdkRoutine_82f0b0);
+    std___1___call_once_plt(SdkData_e89480[0], &v42, std_call_once_proxy);
   }
   v14 = *(_QWORD*)(v12 + 16);
   v15 = *(int*)((char*)((__int64*)0x4LL) + (_QWORD)v13 + 4) - 1LL;
@@ -1882,8 +1886,8 @@ _QWORD* llvm_libcxx_libcxx_src_80f820(__int64 a1, _QWORD* a2, _QWORD* a3,
   }
   v17 = *(unsigned int*)(a5 + 8);
   LOBYTE(v43) = 0;
-  if ((SdkRoutine_87d140(&v40, a3, a4 & 1, &v35, v17, a6, &v43, v16, &v37_.v37,
-                         &v36, &v40) &
+  if ((std_money_get_do_get_87d140_plt(&v40, a3, a4 & 1, &v35, v17, a6, &v43,
+                                       v16, &v37_.v37, &v36, &v40) &
        1) != 0) {
     if ((*a7 & 1) != 0) {
       **((_DWORD**)a7 + 2) = 0;
@@ -1934,7 +1938,7 @@ _QWORD* llvm_libcxx_libcxx_src_80f820(__int64 a1, _QWORD* a2, _QWORD* a3,
       }
       v21 = 4;
     }
-    SdkRoutine_87cb20(a7, v21, 1, v21, v21, 0, 0);
+    std_wstring_grow_by_plt(a7, v21, 1, v21, v21, 0, 0);
     v22 = v21;
     goto LABEL_15;
   }
@@ -2008,8 +2012,8 @@ __int64 llvm_libcxx_libcxx_src_818500(__int64 a1, __int64 a2, __int64 a3,
                            memory_order_acquire) != -1) {
     v16 = &v14;
     v15 = &v16;
-    std___1___call_once_plt(SdkData_e89658[0], &v15, SdkRoutine_82f0b0);
-    a3 = (__int64)SdkRoutine_82f0b0;
+    std___1___call_once_plt(SdkData_e89658[0], &v15, std_call_once_proxy);
+    a3 = (__int64)std_call_once_proxy;
   }
   v7 = *(int*)((char*)((__int64*)0x4LL) + (_QWORD)v6 + 4) - 1LL;
   v8 = *(_QWORD*)(a2 + 16);
@@ -2029,7 +2033,7 @@ __int64 llvm_libcxx_libcxx_src_818500(__int64 a1, __int64 a2, __int64 a3,
       }
     }
     else {
-      SdkRoutine_82dbb0((__int64*)(a1 + 16), v7 + 1 - v12, a3, a4);
+      std_vector_append((__int64*)(a1 + 16), v7 + 1 - v12, a3, a4);
       v10 = *v11;
     }
   }
@@ -2063,8 +2067,8 @@ __int64 llvm_libcxx_libcxx_src_818780(__int64 a1, __int64 a2, __int64 a3,
                            memory_order_acquire) != -1) {
     v16 = &v14;
     v15 = &v16;
-    std___1___call_once_plt(SdkData_e89480[0], &v15, SdkRoutine_82f0b0);
-    a3 = (__int64)SdkRoutine_82f0b0;
+    std___1___call_once_plt(SdkData_e89480[0], &v15, std_call_once_proxy);
+    a3 = (__int64)std_call_once_proxy;
   }
   v7 = *(int*)((char*)((__int64*)0x4LL) + (_QWORD)v6 + 4) - 1LL;
   v8 = *(_QWORD*)(a2 + 16);
@@ -2084,7 +2088,7 @@ __int64 llvm_libcxx_libcxx_src_818780(__int64 a1, __int64 a2, __int64 a3,
       }
     }
     else {
-      SdkRoutine_82dbb0((__int64*)(a1 + 16), v7 + 1 - v12, a3, a4);
+      std_vector_append((__int64*)(a1 + 16), v7 + 1 - v12, a3, a4);
       v10 = *v11;
     }
   }
@@ -2118,8 +2122,8 @@ __int64 llvm_libcxx_libcxx_src_8188c0(__int64 a1, __int64 a2, __int64 a3,
                            memory_order_acquire) != -1) {
     v16 = &v14;
     v15 = &v16;
-    std___1___call_once_plt(SdkData_e894c0[0], &v15, SdkRoutine_82f0b0);
-    a3 = (__int64)SdkRoutine_82f0b0;
+    std___1___call_once_plt(SdkData_e894c0[0], &v15, std_call_once_proxy);
+    a3 = (__int64)std_call_once_proxy;
   }
   v7 = *(int*)((char*)((__int64*)0x4LL) + (_QWORD)v6 + 4) - 1LL;
   v8 = *(_QWORD*)(a2 + 16);
@@ -2139,7 +2143,7 @@ __int64 llvm_libcxx_libcxx_src_8188c0(__int64 a1, __int64 a2, __int64 a3,
       }
     }
     else {
-      SdkRoutine_82dbb0((__int64*)(a1 + 16), v7 + 1 - v12, a3, a4);
+      std_vector_append((__int64*)(a1 + 16), v7 + 1 - v12, a3, a4);
       v10 = *v11;
     }
   }
@@ -2173,8 +2177,8 @@ __int64 llvm_libcxx_libcxx_src_818a00(__int64 a1, __int64 a2, __int64 a3,
                            memory_order_acquire) != -1) {
     v16 = &v14;
     v15 = &v16;
-    std___1___call_once_plt(SdkData_e89660[0], &v15, SdkRoutine_82f0b0);
-    a3 = (__int64)SdkRoutine_82f0b0;
+    std___1___call_once_plt(SdkData_e89660[0], &v15, std_call_once_proxy);
+    a3 = (__int64)std_call_once_proxy;
   }
   v7 = *(int*)((char*)((__int64*)0x4LL) + (_QWORD)v6 + 4) - 1LL;
   v8 = *(_QWORD*)(a2 + 16);
@@ -2194,7 +2198,7 @@ __int64 llvm_libcxx_libcxx_src_818a00(__int64 a1, __int64 a2, __int64 a3,
       }
     }
     else {
-      SdkRoutine_82dbb0((__int64*)(a1 + 16), v7 + 1 - v12, a3, a4);
+      std_vector_append((__int64*)(a1 + 16), v7 + 1 - v12, a3, a4);
       v10 = *v11;
     }
   }
@@ -2228,8 +2232,8 @@ __int64 llvm_libcxx_libcxx_src_818b40(__int64 a1, __int64 a2, __int64 a3,
                            memory_order_acquire) != -1) {
     v16 = &v14;
     v15 = &v16;
-    std___1___call_once_plt(SdkData_e89668[0], &v15, SdkRoutine_82f0b0);
-    a3 = (__int64)SdkRoutine_82f0b0;
+    std___1___call_once_plt(SdkData_e89668[0], &v15, std_call_once_proxy);
+    a3 = (__int64)std_call_once_proxy;
   }
   v7 = *(int*)((char*)((__int64*)0x4LL) + (_QWORD)v6 + 4) - 1LL;
   v8 = *(_QWORD*)(a2 + 16);
@@ -2249,7 +2253,7 @@ __int64 llvm_libcxx_libcxx_src_818b40(__int64 a1, __int64 a2, __int64 a3,
       }
     }
     else {
-      SdkRoutine_82dbb0((__int64*)(a1 + 16), v7 + 1 - v12, a3, a4);
+      std_vector_append((__int64*)(a1 + 16), v7 + 1 - v12, a3, a4);
       v10 = *v11;
     }
   }
@@ -2283,8 +2287,8 @@ __int64 llvm_libcxx_libcxx_src_818c80(__int64 a1, __int64 a2, __int64 a3,
                            memory_order_acquire) != -1) {
     v16 = &v14;
     v15 = &v16;
-    std___1___call_once_plt(SdkData_e89670[0], &v15, SdkRoutine_82f0b0);
-    a3 = (__int64)SdkRoutine_82f0b0;
+    std___1___call_once_plt(SdkData_e89670[0], &v15, std_call_once_proxy);
+    a3 = (__int64)std_call_once_proxy;
   }
   v7 = *(int*)((char*)((__int64*)0x4LL) + (_QWORD)v6 + 4) - 1LL;
   v8 = *(_QWORD*)(a2 + 16);
@@ -2304,7 +2308,7 @@ __int64 llvm_libcxx_libcxx_src_818c80(__int64 a1, __int64 a2, __int64 a3,
       }
     }
     else {
-      SdkRoutine_82dbb0((__int64*)(a1 + 16), v7 + 1 - v12, a3, a4);
+      std_vector_append((__int64*)(a1 + 16), v7 + 1 - v12, a3, a4);
       v10 = *v11;
     }
   }
@@ -2338,8 +2342,8 @@ __int64 llvm_libcxx_libcxx_src_818dc0(__int64 a1, __int64 a2, __int64 a3,
                            memory_order_acquire) != -1) {
     v16 = &v14;
     v15 = &v16;
-    std___1___call_once_plt(SdkData_e89678[0], &v15, SdkRoutine_82f0b0);
-    a3 = (__int64)SdkRoutine_82f0b0;
+    std___1___call_once_plt(SdkData_e89678[0], &v15, std_call_once_proxy);
+    a3 = (__int64)std_call_once_proxy;
   }
   v7 = *(int*)((char*)((__int64*)0x4LL) + (_QWORD)v6 + 4) - 1LL;
   v8 = *(_QWORD*)(a2 + 16);
@@ -2359,7 +2363,7 @@ __int64 llvm_libcxx_libcxx_src_818dc0(__int64 a1, __int64 a2, __int64 a3,
       }
     }
     else {
-      SdkRoutine_82dbb0((__int64*)(a1 + 16), v7 + 1 - v12, a3, a4);
+      std_vector_append((__int64*)(a1 + 16), v7 + 1 - v12, a3, a4);
       v10 = *v11;
     }
   }
@@ -2393,8 +2397,8 @@ __int64 llvm_libcxx_libcxx_src_818f00(__int64 a1, __int64 a2, __int64 a3,
                            memory_order_acquire) != -1) {
     v16 = &v14;
     v15 = &v16;
-    std___1___call_once_plt(SdkData_e89530[0], &v15, SdkRoutine_82f0b0);
-    a3 = (__int64)SdkRoutine_82f0b0;
+    std___1___call_once_plt(SdkData_e89530[0], &v15, std_call_once_proxy);
+    a3 = (__int64)std_call_once_proxy;
   }
   v7 = *(int*)((char*)((__int64*)0x4LL) + (_QWORD)v6 + 4) - 1LL;
   v8 = *(_QWORD*)(a2 + 16);
@@ -2414,7 +2418,7 @@ __int64 llvm_libcxx_libcxx_src_818f00(__int64 a1, __int64 a2, __int64 a3,
       }
     }
     else {
-      SdkRoutine_82dbb0((__int64*)(a1 + 16), v7 + 1 - v12, a3, a4);
+      std_vector_append((__int64*)(a1 + 16), v7 + 1 - v12, a3, a4);
       v10 = *v11;
     }
   }
@@ -2448,8 +2452,8 @@ __int64 llvm_libcxx_libcxx_src_819040(__int64 a1, __int64 a2, __int64 a3,
                            memory_order_acquire) != -1) {
     v16 = &v14;
     v15 = &v16;
-    std___1___call_once_plt(SdkData_e89560[0], &v15, SdkRoutine_82f0b0);
-    a3 = (__int64)SdkRoutine_82f0b0;
+    std___1___call_once_plt(SdkData_e89560[0], &v15, std_call_once_proxy);
+    a3 = (__int64)std_call_once_proxy;
   }
   v7 = *(int*)((char*)((__int64*)0x4LL) + (_QWORD)v6 + 4) - 1LL;
   v8 = *(_QWORD*)(a2 + 16);
@@ -2469,7 +2473,7 @@ __int64 llvm_libcxx_libcxx_src_819040(__int64 a1, __int64 a2, __int64 a3,
       }
     }
     else {
-      SdkRoutine_82dbb0((__int64*)(a1 + 16), v7 + 1 - v12, a3, a4);
+      std_vector_append((__int64*)(a1 + 16), v7 + 1 - v12, a3, a4);
       v10 = *v11;
     }
   }
@@ -2503,8 +2507,8 @@ __int64 llvm_libcxx_libcxx_src_819180(__int64 a1, __int64 a2, __int64 a3,
                            memory_order_acquire) != -1) {
     v16 = &v14;
     v15 = &v16;
-    std___1___call_once_plt(SdkData_e89558[0], &v15, SdkRoutine_82f0b0);
-    a3 = (__int64)SdkRoutine_82f0b0;
+    std___1___call_once_plt(SdkData_e89558[0], &v15, std_call_once_proxy);
+    a3 = (__int64)std_call_once_proxy;
   }
   v7 = *(int*)((char*)((__int64*)0x4LL) + (_QWORD)v6 + 4) - 1LL;
   v8 = *(_QWORD*)(a2 + 16);
@@ -2524,7 +2528,7 @@ __int64 llvm_libcxx_libcxx_src_819180(__int64 a1, __int64 a2, __int64 a3,
       }
     }
     else {
-      SdkRoutine_82dbb0((__int64*)(a1 + 16), v7 + 1 - v12, a3, a4);
+      std_vector_append((__int64*)(a1 + 16), v7 + 1 - v12, a3, a4);
       v10 = *v11;
     }
   }
@@ -2558,8 +2562,8 @@ __int64 llvm_libcxx_libcxx_src_8192c0(__int64 a1, __int64 a2, __int64 a3,
                            memory_order_acquire) != -1) {
     v16 = &v14;
     v15 = &v16;
-    std___1___call_once_plt(SdkData_e89570[0], &v15, SdkRoutine_82f0b0);
-    a3 = (__int64)SdkRoutine_82f0b0;
+    std___1___call_once_plt(SdkData_e89570[0], &v15, std_call_once_proxy);
+    a3 = (__int64)std_call_once_proxy;
   }
   v7 = *(int*)((char*)((__int64*)0x4LL) + (_QWORD)v6 + 4) - 1LL;
   v8 = *(_QWORD*)(a2 + 16);
@@ -2579,7 +2583,7 @@ __int64 llvm_libcxx_libcxx_src_8192c0(__int64 a1, __int64 a2, __int64 a3,
       }
     }
     else {
-      SdkRoutine_82dbb0((__int64*)(a1 + 16), v7 + 1 - v12, a3, a4);
+      std_vector_append((__int64*)(a1 + 16), v7 + 1 - v12, a3, a4);
       v10 = *v11;
     }
   }
@@ -2613,8 +2617,8 @@ __int64 llvm_libcxx_libcxx_src_819400(__int64 a1, __int64 a2, __int64 a3,
                            memory_order_acquire) != -1) {
     v16 = &v14;
     v15 = &v16;
-    std___1___call_once_plt(SdkData_e89568[0], &v15, SdkRoutine_82f0b0);
-    a3 = (__int64)SdkRoutine_82f0b0;
+    std___1___call_once_plt(SdkData_e89568[0], &v15, std_call_once_proxy);
+    a3 = (__int64)std_call_once_proxy;
   }
   v7 = *(int*)((char*)((__int64*)0x4LL) + (_QWORD)v6 + 4) - 1LL;
   v8 = *(_QWORD*)(a2 + 16);
@@ -2634,7 +2638,7 @@ __int64 llvm_libcxx_libcxx_src_819400(__int64 a1, __int64 a2, __int64 a3,
       }
     }
     else {
-      SdkRoutine_82dbb0((__int64*)(a1 + 16), v7 + 1 - v12, a3, a4);
+      std_vector_append((__int64*)(a1 + 16), v7 + 1 - v12, a3, a4);
       v10 = *v11;
     }
   }
@@ -2668,8 +2672,8 @@ __int64 llvm_libcxx_libcxx_src_819540(__int64 a1, __int64 a2, __int64 a3,
                            memory_order_acquire) != -1) {
     v16 = &v14;
     v15 = &v16;
-    std___1___call_once_plt(SdkData_e89680[0], &v15, SdkRoutine_82f0b0);
-    a3 = (__int64)SdkRoutine_82f0b0;
+    std___1___call_once_plt(SdkData_e89680[0], &v15, std_call_once_proxy);
+    a3 = (__int64)std_call_once_proxy;
   }
   v7 = *(int*)((char*)((__int64*)0x4LL) + (_QWORD)v6 + 4) - 1LL;
   v8 = *(_QWORD*)(a2 + 16);
@@ -2689,7 +2693,7 @@ __int64 llvm_libcxx_libcxx_src_819540(__int64 a1, __int64 a2, __int64 a3,
       }
     }
     else {
-      SdkRoutine_82dbb0((__int64*)(a1 + 16), v7 + 1 - v12, a3, a4);
+      std_vector_append((__int64*)(a1 + 16), v7 + 1 - v12, a3, a4);
       v10 = *v11;
     }
   }
@@ -2723,8 +2727,8 @@ __int64 llvm_libcxx_libcxx_src_819680(__int64 a1, __int64 a2, __int64 a3,
                            memory_order_acquire) != -1) {
     v16 = &v14;
     v15 = &v16;
-    std___1___call_once_plt(SdkData_e89688[0], &v15, SdkRoutine_82f0b0);
-    a3 = (__int64)SdkRoutine_82f0b0;
+    std___1___call_once_plt(SdkData_e89688[0], &v15, std_call_once_proxy);
+    a3 = (__int64)std_call_once_proxy;
   }
   v7 = *(int*)((char*)((__int64*)0x4LL) + (_QWORD)v6 + 4) - 1LL;
   v8 = *(_QWORD*)(a2 + 16);
@@ -2744,7 +2748,7 @@ __int64 llvm_libcxx_libcxx_src_819680(__int64 a1, __int64 a2, __int64 a3,
       }
     }
     else {
-      SdkRoutine_82dbb0((__int64*)(a1 + 16), v7 + 1 - v12, a3, a4);
+      std_vector_append((__int64*)(a1 + 16), v7 + 1 - v12, a3, a4);
       v10 = *v11;
     }
   }
@@ -2778,8 +2782,8 @@ __int64 llvm_libcxx_libcxx_src_819a40(__int64 a1, __int64 a2, __int64 a3,
                            memory_order_acquire) != -1) {
     v16 = &v14;
     v15 = &v16;
-    std___1___call_once_plt(SdkData_e89540[0], &v15, SdkRoutine_82f0b0);
-    a3 = (__int64)SdkRoutine_82f0b0;
+    std___1___call_once_plt(SdkData_e89540[0], &v15, std_call_once_proxy);
+    a3 = (__int64)std_call_once_proxy;
   }
   v7 = *(int*)((char*)((__int64*)0x4LL) + (_QWORD)v6 + 4) - 1LL;
   v8 = *(_QWORD*)(a2 + 16);
@@ -2799,7 +2803,7 @@ __int64 llvm_libcxx_libcxx_src_819a40(__int64 a1, __int64 a2, __int64 a3,
       }
     }
     else {
-      SdkRoutine_82dbb0((__int64*)(a1 + 16), v7 + 1 - v12, a3, a4);
+      std_vector_append((__int64*)(a1 + 16), v7 + 1 - v12, a3, a4);
       v10 = *v11;
     }
   }
@@ -2833,8 +2837,8 @@ __int64 llvm_libcxx_libcxx_src_819b80(__int64 a1, __int64 a2, __int64 a3,
                            memory_order_acquire) != -1) {
     v16 = &v14;
     v15 = &v16;
-    std___1___call_once_plt(SdkData_e89550[0], &v15, SdkRoutine_82f0b0);
-    a3 = (__int64)SdkRoutine_82f0b0;
+    std___1___call_once_plt(SdkData_e89550[0], &v15, std_call_once_proxy);
+    a3 = (__int64)std_call_once_proxy;
   }
   v7 = *(int*)((char*)((__int64*)0x4LL) + (_QWORD)v6 + 4) - 1LL;
   v8 = *(_QWORD*)(a2 + 16);
@@ -2854,7 +2858,7 @@ __int64 llvm_libcxx_libcxx_src_819b80(__int64 a1, __int64 a2, __int64 a3,
       }
     }
     else {
-      SdkRoutine_82dbb0((__int64*)(a1 + 16), v7 + 1 - v12, a3, a4);
+      std_vector_append((__int64*)(a1 + 16), v7 + 1 - v12, a3, a4);
       v10 = *v11;
     }
   }
@@ -2888,8 +2892,8 @@ __int64 llvm_libcxx_libcxx_src_81a080(__int64 a1, __int64 a2, __int64 a3,
                            memory_order_acquire) != -1) {
     v16 = &v14;
     v15 = &v16;
-    std___1___call_once_plt(SdkData_e89498[0], &v15, SdkRoutine_82f0b0);
-    a3 = (__int64)SdkRoutine_82f0b0;
+    std___1___call_once_plt(SdkData_e89498[0], &v15, std_call_once_proxy);
+    a3 = (__int64)std_call_once_proxy;
   }
   v7 = *(int*)((char*)((__int64*)0x4LL) + (_QWORD)v6 + 4) - 1LL;
   v8 = *(_QWORD*)(a2 + 16);
@@ -2909,7 +2913,7 @@ __int64 llvm_libcxx_libcxx_src_81a080(__int64 a1, __int64 a2, __int64 a3,
       }
     }
     else {
-      SdkRoutine_82dbb0((__int64*)(a1 + 16), v7 + 1 - v12, a3, a4);
+      std_vector_append((__int64*)(a1 + 16), v7 + 1 - v12, a3, a4);
       v10 = *v11;
     }
   }
@@ -2943,8 +2947,8 @@ __int64 llvm_libcxx_libcxx_src_81a1c0(__int64 a1, __int64 a2, __int64 a3,
                            memory_order_acquire) != -1) {
     v16 = &v14;
     v15 = &v16;
-    std___1___call_once_plt(SdkData_e896a0[0], &v15, SdkRoutine_82f0b0);
-    a3 = (__int64)SdkRoutine_82f0b0;
+    std___1___call_once_plt(SdkData_e896a0[0], &v15, std_call_once_proxy);
+    a3 = (__int64)std_call_once_proxy;
   }
   v7 = *(int*)((char*)((__int64*)0x4LL) + (_QWORD)v6 + 4) - 1LL;
   v8 = *(_QWORD*)(a2 + 16);
@@ -2964,7 +2968,7 @@ __int64 llvm_libcxx_libcxx_src_81a1c0(__int64 a1, __int64 a2, __int64 a3,
       }
     }
     else {
-      SdkRoutine_82dbb0((__int64*)(a1 + 16), v7 + 1 - v12, a3, a4);
+      std_vector_append((__int64*)(a1 + 16), v7 + 1 - v12, a3, a4);
       v10 = *v11;
     }
   }
@@ -2998,8 +3002,8 @@ __int64 llvm_libcxx_libcxx_src_81a440(__int64 a1, __int64 a2, __int64 a3,
                            memory_order_acquire) != -1) {
     v16 = &v14;
     v15 = &v16;
-    std___1___call_once_plt(SdkData_e896b0[0], &v15, SdkRoutine_82f0b0);
-    a3 = (__int64)SdkRoutine_82f0b0;
+    std___1___call_once_plt(SdkData_e896b0[0], &v15, std_call_once_proxy);
+    a3 = (__int64)std_call_once_proxy;
   }
   v7 = *(int*)((char*)((__int64*)0x4LL) + (_QWORD)v6 + 4) - 1LL;
   v8 = *(_QWORD*)(a2 + 16);
@@ -3019,7 +3023,7 @@ __int64 llvm_libcxx_libcxx_src_81a440(__int64 a1, __int64 a2, __int64 a3,
       }
     }
     else {
-      SdkRoutine_82dbb0((__int64*)(a1 + 16), v7 + 1 - v12, a3, a4);
+      std_vector_append((__int64*)(a1 + 16), v7 + 1 - v12, a3, a4);
       v10 = *v11;
     }
   }
@@ -3053,8 +3057,8 @@ __int64 llvm_libcxx_libcxx_src_81a580(__int64 a1, __int64 a2, __int64 a3,
                            memory_order_acquire) != -1) {
     v16 = &v14;
     v15 = &v16;
-    std___1___call_once_plt(SdkData_e896b8[0], &v15, SdkRoutine_82f0b0);
-    a3 = (__int64)SdkRoutine_82f0b0;
+    std___1___call_once_plt(SdkData_e896b8[0], &v15, std_call_once_proxy);
+    a3 = (__int64)std_call_once_proxy;
   }
   v7 = *(int*)((char*)((__int64*)0x4LL) + (_QWORD)v6 + 4) - 1LL;
   v8 = *(_QWORD*)(a2 + 16);
@@ -3074,7 +3078,7 @@ __int64 llvm_libcxx_libcxx_src_81a580(__int64 a1, __int64 a2, __int64 a3,
       }
     }
     else {
-      SdkRoutine_82dbb0((__int64*)(a1 + 16), v7 + 1 - v12, a3, a4);
+      std_vector_append((__int64*)(a1 + 16), v7 + 1 - v12, a3, a4);
       v10 = *v11;
     }
   }
@@ -3108,8 +3112,8 @@ __int64 llvm_libcxx_libcxx_src_81a6c0(__int64 a1, __int64 a2, __int64 a3,
                            memory_order_acquire) != -1) {
     v16 = &v14;
     v15 = &v16;
-    std___1___call_once_plt(SdkData_e896c0[0], &v15, SdkRoutine_82f0b0);
-    a3 = (__int64)SdkRoutine_82f0b0;
+    std___1___call_once_plt(SdkData_e896c0[0], &v15, std_call_once_proxy);
+    a3 = (__int64)std_call_once_proxy;
   }
   v7 = *(int*)((char*)((__int64*)0x4LL) + (_QWORD)v6 + 4) - 1LL;
   v8 = *(_QWORD*)(a2 + 16);
@@ -3129,7 +3133,7 @@ __int64 llvm_libcxx_libcxx_src_81a6c0(__int64 a1, __int64 a2, __int64 a3,
       }
     }
     else {
-      SdkRoutine_82dbb0((__int64*)(a1 + 16), v7 + 1 - v12, a3, a4);
+      std_vector_append((__int64*)(a1 + 16), v7 + 1 - v12, a3, a4);
       v10 = *v11;
     }
   }
@@ -3163,8 +3167,8 @@ __int64 llvm_libcxx_libcxx_src_81a800(__int64 a1, __int64 a2, __int64 a3,
                            memory_order_acquire) != -1) {
     v16 = &v14;
     v15 = &v16;
-    std___1___call_once_plt(SdkData_e896c8[0], &v15, SdkRoutine_82f0b0);
-    a3 = (__int64)SdkRoutine_82f0b0;
+    std___1___call_once_plt(SdkData_e896c8[0], &v15, std_call_once_proxy);
+    a3 = (__int64)std_call_once_proxy;
   }
   v7 = *(int*)((char*)((__int64*)0x4LL) + (_QWORD)v6 + 4) - 1LL;
   v8 = *(_QWORD*)(a2 + 16);
@@ -3184,7 +3188,7 @@ __int64 llvm_libcxx_libcxx_src_81a800(__int64 a1, __int64 a2, __int64 a3,
       }
     }
     else {
-      SdkRoutine_82dbb0((__int64*)(a1 + 16), v7 + 1 - v12, a3, a4);
+      std_vector_append((__int64*)(a1 + 16), v7 + 1 - v12, a3, a4);
       v10 = *v11;
     }
   }

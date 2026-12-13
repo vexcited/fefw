@@ -2,35 +2,35 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void SdkRoutine_87cb90(PSEUDO_X8, _QWORD);
+__attribute__((swiftcall)) void std_op_add_plt(PSEUDO_X8, _QWORD);
 
-__int64 SdkRoutine_7e6b70(_QWORD);
+__int64 std_promise_get_future(_QWORD);
 
-__int64 SdkRoutine_7ee190(_QWORD);
+__int64 std_ostream_seekp(_QWORD);
 
-__int64 SdkRoutine_7ee260(_QWORD);
+__int64 std_iostream_basic_iostream(_QWORD);
 
-__int64 SdkRoutine_7f3820(_QWORD);
+__int64 std_wostream_seekp(_QWORD);
 
-__int64 SdkRoutine_7f38f0(_QWORD);
+__int64 std_basic_stringbuf_ctor(_QWORD);
 
-__int64 SdkRoutine_7f3b80(_QWORD);
+__int64 std_basic_stringbuf_op_assign(_QWORD);
 
-__int64 SdkRoutine_857220(_QWORD, _QWORD);
+__int64 operator_delete_sized_plt(_QWORD, _QWORD);
 
-__int64 SdkRoutine_86ee80(_QWORD);
+__int64 std_basic_ios_dtor_86ee80_plt(_QWORD);
 
-__int64 SdkRoutine_87cb10(_QWORD);
+__int64 std_wstring_dtor_87cb10_plt(_QWORD);
 
-__int64 SdkRoutine_87cba0(_QWORD);
+__int64 std_string_dtor_plt(_QWORD);
 
-__int64 SdkRoutine_87cbb0(_QWORD);
+__int64 std_wstring_dtor_87cbb0_plt(_QWORD);
 
-__int64 SdkRoutine_87ce80(_QWORD);
+__int64 std_ostream_sentry_dtor_plt(_QWORD);
 
-__int64 SdkRoutine_87cef0(_QWORD);
+__int64 std_basic_ios_dtor_87cef0_plt(_QWORD);
 
-__int64 SdkRoutine_87cf40(_QWORD);
+__int64 std_wostream_sentry_dtor_plt(_QWORD);
 
 __int64 _Unwind_Resume_plt(_QWORD);
 
@@ -64,7 +64,7 @@ __int64 std_runtime_error_runtime_error_7dbea0(_QWORD);
 
 extern char SdkData_bbbd5c;
 
-void __attribute__((noreturn)) SdkRoutine_7cd620();
+void __attribute__((noreturn)) SdkHr_7cd620();
 
 void std___1_system_error_Destroy_system_error_7e50b0(void* this_);
 

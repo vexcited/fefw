@@ -4,10 +4,12 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void SdkRoutine_87a1a0(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void nerd_linear_algebra_op_mul_plt(PSEUDO_X8,
+                                                               _QWORD, _QWORD);
 __attribute__((swiftcall)) void math_716760(PSEUDO_X8, float*);
-__int64 SdkRoutine_87a100(_QWORD);
-__int64 SdkRoutine_87a110(_QWORD);
+__int64 nerd_linear_algebra_LLowerCholeskyDecompositionInPlace_plt(_QWORD);
+__int64
+    nerd_linear_algebra_LInverseSymmetricPositiveDefiniteInPlace_plt(_QWORD);
 __int64 math_722a20(void*, double, double);
 __int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
 __int64 memset_plt(void* this_, void*, int);
@@ -31,7 +33,7 @@ __attribute__((swiftcall)) void kalman_transition_70f9d0(PSEUDO_X8 x8_,
                                                          float* a1, float* a2);
 bool nerd_kalman_ExtendedKalmanFilter_ObservationUpdate_7104e0(
     _QWORD* a1, float* a2, float* a3, float* a4, __int64* a5, float a6);
-__int64 SdkRoutine_87a1a0_alt1();
+__int64 nerd_linear_algebra_op_mul_plt_alt1();
 __int64 memcpy_plt_alt1(__int64, __int64, unsigned __int64);
 __int64 memset_plt_alt1(__int64, int, unsigned __int64);
 double math_722a20_alt1(double, double);
@@ -665,7 +667,7 @@ LABEL_23:
   qmemcpy(v392, vk_.v404_.v404, sizeof(v392));
   v390_.v391 = vk_.v402_.v403;
   v390_.v390 = vk_.v402_.v402;
-  SdkRoutine_87a100(&v390_.v390),
+  nerd_linear_algebra_LLowerCholeskyDecompositionInPlace_plt(&v390_.v390),
       v173 = COERCE_AS(__typeof__(v173), PSEUDO_REGISTER(double, "d0", "=w")),
       v284 = COERCE_AS(__typeof__(v284), PSEUDO_REGISTER(double, "d0", "=w"));
   v85 = v390_.v390;
@@ -832,7 +834,9 @@ LABEL_51:
   qmemcpy(v393_.v395, vk_.v404_.v404, sizeof(v393_.v395));
   v393_.v394 = vk_.v402_.v403;
   v393_.v393 = vk_.v402_.v402;
-  v143 = (void*)SdkRoutine_87a110(&v393_.v393),
+  v143 =
+      (void*)nerd_linear_algebra_LInverseSymmetricPositiveDefiniteInPlace_plt(
+          &v393_.v393),
   v173 = COERCE_AS(__typeof__(v173), PSEUDO_REGISTER(double, "d0", "=w")),
   v284 = COERCE_AS(__typeof__(v284), PSEUDO_REGISTER(double, "d0", "=w"));
   v145 = v393_.v394;
@@ -3189,7 +3193,7 @@ LABEL_57:
   f_.v257[0] = f_.v264;
   f_.v256 = 33;
   f_.v257[1] = v111;
-  SdkRoutine_87a1a0((void*)(&f_.v265), a3, &f_.v254);
+  nerd_linear_algebra_op_mul_plt((void*)(&f_.v265), a3, &f_.v254);
   v112 = f_.v265;
   f_.v258 = f_.v265;
   memset_plt_alt1((__int64)f_.v259, 0, 0x18Cu);

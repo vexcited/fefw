@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_20700();
+__int64 SdkHr_20700();
 __int64 nndetailImageJpeg_jzero_far_plt(_QWORD, _QWORD);
 extern _UNKNOWN SdkData_bb70e8;
 extern __int16 SdkData_bb7068[4];
@@ -320,7 +320,7 @@ __int64 libjpegturbonx_1ff00(__int64 result, double a2, double a3)
           v45[192] = v48;
           v45[128] = 1 << v46;
           if ((v48 == 0 | !v47) && *(_QWORD*)(v3 + 32) == v7) {
-            *(_QWORD*)(v3 + 32) = SdkRoutine_20700;
+            *(_QWORD*)(v3 + 32) = SdkHr_20700;
             v49 = *(_WORD*)(v9 + v23 + 2);
             v50 = 8 * (v49 & 0x1FFF);
             if (v50 != 0) {
@@ -395,7 +395,7 @@ __int64 libjpegturbonx_1ff00(__int64 result, double a2, double a3)
           v67[129] = 1 << ((-(char)v60) & 63);
           v67[193] = v60 - 16;
           if (v60 <= 0x10 && *(_QWORD*)(v3 + 32) == v7) {
-            *(_QWORD*)(v3 + 32) = SdkRoutine_20700;
+            *(_QWORD*)(v3 + 32) = SdkHr_20700;
           }
           v23 += 4;
           if (v23 == 128) {
@@ -436,7 +436,7 @@ __int64 libjpegturbonx_1ff00(__int64 result, double a2, double a3)
           v69[64] = -16;
         LABEL_104:
           if (*(_QWORD*)(v3 + 32) == v7) {
-            *(_QWORD*)(v3 + 32) = SdkRoutine_20700;
+            *(_QWORD*)(v3 + 32) = SdkHr_20700;
           }
           goto LABEL_78;
         }

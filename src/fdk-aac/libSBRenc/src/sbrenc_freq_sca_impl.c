@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_3e7d00(int, int);
+__int64 nn_codec_getStopFreq(int, int);
 __int64 nn_codec_fDivNorm_plt_866980(_QWORD);
 __int64 nn_codec_fPow_plt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 extern _UNKNOWN SdkData_c37124;
@@ -208,7 +208,7 @@ LABEL_33:
   if (a5 <= 13) {
     v11 = a2;
     v12 = a6;
-    v15 = SdkRoutine_3e7d00(a2, a5);
+    v15 = nn_codec_getStopFreq(a2, a5);
     a2 = v11;
     a6 = v12;
     if (v15 >= a3) {

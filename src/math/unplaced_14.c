@@ -6,16 +6,19 @@
 
 __attribute__((swiftcall)) void math_702080(PSEUDO_X8, __int64, __int64*,
                                             __int64*);
-__int64 SdkRoutine_879f00(__int64);
-__int64 SdkRoutine_879f10();
-__int64 SdkRoutine_87a3d0();
+__int64
+nerd_linear_algebra_LInverseSymmetricPositiveDefiniteInPlace_plt(__int64);
+__int64 nerd_linear_algebra_op_mul_plt();
+__int64 nerd_linear_algebra_LTridiagonalDecomposition_plt();
 __int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 memset_plt(__int64, int, unsigned __int64);
 bool math_726b80(float*, __int64);
 bool math_727520(_QWORD*, __int64, int);
 float atan2f_plt(float, float);
-unsigned __int64 SdkRoutine_87a1f0(unsigned __int64, __int64, __int64,
-                                   unsigned __int64, __int64, __int64, __int64);
+unsigned __int64
+nerd_linear_algebra_Detail_LEigenDecompositionSymmetricTridiagonal_plt(
+    unsigned __int64, __int64, __int64, unsigned __int64, __int64, __int64,
+    __int64);
 unsigned int math_7035b0(__int64 a1, __int64 a2);
 __int64 math_7264c0(__int64 a1, __int64 a2);
 __attribute__((swiftcall)) void math_732db0(PSEUDO_X8 x8_, __int64 a1,
@@ -453,9 +456,10 @@ unsigned int math_7035b0(__int64 a1, __int64 a2)
   v248_.v274 = v76 - v71;
   v248_.v275 = v77 - v79;
   math_702080((void*)((__int64)v220_.v247), a1 + 176, v276, v276);
-  SdkRoutine_879f00((__int64)v220_.v247);
+  nerd_linear_algebra_LInverseSymmetricPositiveDefiniteInPlace_plt(
+      (__int64)v220_.v247);
   memcpy_plt((__int64)v248_.v248, (__int64)v220_.v247, 0xB64u);
-  SdkRoutine_879f10();
+  nerd_linear_algebra_op_mul_plt();
   v80 = *(float*)(a1 + 12);
   v81 = *(float*)(a2 + 20);
   v82 = *(float*)(a2 + 24);
@@ -726,9 +730,10 @@ unsigned int math_7035b0(__int64 a1, __int64 a2)
   v194_.v218 = v167 - v159;
   v194_.v219 = v168 - v170;
   math_702080((void*)((__int64)v193), a2 + 176, &v220_.v220, &v220_.v220);
-  SdkRoutine_879f00((__int64)v193);
+  nerd_linear_algebra_LInverseSymmetricPositiveDefiniteInPlace_plt(
+      (__int64)v193);
   memcpy_plt((__int64)v248_.v248, (__int64)v193, 0xB64u);
-  SdkRoutine_879f10();
+  nerd_linear_algebra_op_mul_plt();
   // The result comes back as its float bits in w0.
   return COERCE_AS(unsigned int, (
                                      float)(v116 +
@@ -1009,7 +1014,7 @@ __attribute__((swiftcall)) void math_732db0(PSEUDO_X8 x8_, __int64 a1,
 
   memset_plt((__int64)v26_.v27, 0, 0x6E4u);
   memcpy_plt((__int64)v26_.v26, a1, 0x6E4u);
-  SdkRoutine_87a3d0();
+  nerd_linear_algebra_LTridiagonalDecomposition_plt();
   v15 = __PAIR64__(v26_.v27[22], v26_.v27[0]);
   v17 = __PAIR64__(v26_.v27[110], v26_.v27[88]);
   v18 = __PAIR64__(v26_.v27[154], v26_.v27[132]);
@@ -1041,7 +1046,9 @@ __attribute__((swiftcall)) void math_732db0(PSEUDO_X8 x8_, __int64 a1,
   v14[11] = v26_.v27[263];
   v14[18] = v26_.v27[417];
   v14[19] = v26_.v27[439];
-  result = SdkRoutine_87a1f0(0x15u, (__int64)&v15, (__int64)v14, 1u, 21, 1, a2);
+  result =
+      nerd_linear_algebra_Detail_LEigenDecompositionSymmetricTridiagonal_plt(
+          0x15u, (__int64)&v15, (__int64)v14, 1u, 21, 1, a2);
   v7 = v24;
   v8 = v25;
   *(_QWORD*)(a3 + 64) = v23;

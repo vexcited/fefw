@@ -14,7 +14,7 @@ extern _UNKNOWN* SdkData_ea9430;
 extern __int64 SdkData_e89418;
 extern __int64 SdkData_e89428;
 extern __int64 SdkData_e89430;
-void __attribute__((noreturn)) SdkRoutine_7cd620();
+void __attribute__((noreturn)) SdkHr_7cd620();
 void std___1_ios_base_Destroy_ios_base_7e87c0(void* this_);
 void __attribute__((noreturn)) ios_7e886c();
 void __attribute__((noreturn)) ios_7e88e0(__int64 a1);
@@ -49,7 +49,7 @@ void std___1_ios_base_Destroy_ios_base_7e87c0(void* this_)
   }
 }
 
-void __attribute__((noreturn)) ios_7e886c() { SdkRoutine_7cd620(); }
+void __attribute__((noreturn)) ios_7e886c() { SdkHr_7cd620(); }
 
 void __attribute__((noreturn)) ios_7e88e0(__int64 a1)
 {

@@ -11,7 +11,7 @@ __int64 mkvparser_ParseElementHeader_plt(_QWORD, _QWORD, _QWORD, _QWORD,
 __int64 nn_os_GetTlsValue_plt(_QWORD);
 extern __int64 SdkData_e88330;
 extern void (*SdkData_e88338[493])();
-void SdkRoutine_55dc80(__int64, __int64);
+void libwebm_mkvparser_55dc80(__int64, __int64);
 bool mkvparser_Colour_Parse(__int64 (***a1)(_QWORD, __int64, __int64, _BYTE*),
                             __int64 a2, __int64 a3, _QWORD* a4);
 
@@ -1654,7 +1654,7 @@ bool mkvparser_Colour_Parse(__int64 (***a1)(_QWORD, __int64, __int64, _BYTE*),
     LABEL_346:
       v199 = nullptr;
       if (v13 != nullptr) {
-        SdkRoutine_55dc80((__int64)&v199, (__int64)v13);
+        libwebm_mkvparser_55dc80((__int64)&v199, (__int64)v13);
       }
       return v5;
     case 21968LL:

@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 __int64 SdkHr_7cd620();
 
-__int64 SdkRoutine_857220(_QWORD, _QWORD);
+__int64 operator_delete_sized_plt(_QWORD, _QWORD);
 __int64 _Unwind_Resume_plt(_QWORD);
 __int64 std___1_mutex_lock_plt(_QWORD);
 __int64 std___1_mutex_unlock_plt(_QWORD);
@@ -53,7 +53,7 @@ std___1_pmr_synchronized_pool_resource_Destroy_synchronized_pool_resource_7d7e90
   *a1 = SdkData_e89378 + 16;
   a1[2] = SdkData_e89368 + 16;
   std___1_pmr_unsynchronized_pool_resource_release((__int64)(a1 + 2));
-  return SdkRoutine_857220(a1, 56);
+  return operator_delete_sized_plt(a1, 56);
 }
 
 __int64 std___1_pmr_synchronized_pool_resource_do_allocate(__int64 a1,

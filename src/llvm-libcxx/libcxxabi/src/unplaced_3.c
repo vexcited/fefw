@@ -2,25 +2,32 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64* SdkRoutine_836230(__int64* result, _QWORD*);
+__int64* anonymous_itanium_demangle_PODSmallVector_push_back(__int64* result,
+                                                             _QWORD*);
 
-__int64 SdkRoutine_833240(_QWORD*, __int64, unsigned __int64);
+__int64
+anonymous_itanium_demangle_AbstractManglingParser_consumeIf(_QWORD*, __int64,
+                                                            unsigned __int64);
 
-__int64 SdkRoutine_8332c0(__int64);
+__int64 SdkHr_8332c0(__int64);
 
-__int64 SdkRoutine_8355a0(_QWORD*, _QWORD*);
+__int64
+anonymous_itanium_demangle_AbstractManglingParser_SaveTemplateParams_ctor(
+    _QWORD*, _QWORD*);
 
-__int64 SdkRoutine_8365b0(char*);
+__int64
+anonymous_itanium_demangle_AbstractManglingParser_SaveTemplateParams_dtor(
+    char*);
 
-bool SdkRoutine_837160(__int64, char**);
+bool SdkHr_837160(__int64, char**);
 
-__int64 SdkRoutine_837c80(unsigned __int8**, char);
+__int64 SdkHr_837c80(unsigned __int8**, char);
 
-__int64 SdkRoutine_8382a0(__int64);
+__int64 SdkHr_8382a0(__int64);
 
-__int64 SdkRoutine_8387c0(_QWORD*);
+__int64 SdkHr_8387c0(_QWORD*);
 
-__int64 SdkRoutine_8393e0(__int64);
+__int64 llvm_libcxx_libcxxabi_src_8393e0(__int64);
 
 __int64 _Unwind_Resume_plt(_QWORD);
 char* __dynamic_cast(_QWORD*, _QWORD*, _QWORD*, __int64);
@@ -112,9 +119,10 @@ __int64 memmove_plt(_QWORD, _QWORD, _QWORD);
 
 __int64 realloc_plt(_QWORD, _QWORD);
 
-char* SdkRoutine_8393e0_alt1(unsigned __int16**) __asm__("SdkRoutine_8393e0");
+char* llvm_libcxx_libcxxabi_src_8393e0_alt1(unsigned __int16**) __asm__(
+    "llvm_libcxx_libcxxabi_src_8393e0");
 
-char* SdkRoutine_83f360(__int64, __int64);
+char* SdkHr_83f360(__int64, __int64);
 
 char* anonymous_itanium_demangle_AbstractManglingParser_make_8377c0(__int64,
                                                                     __int64);
@@ -158,14 +166,18 @@ extern __int64 SdkData_e89858;
 
 int strcmp_plt(const char*, const char*);
 
-unsigned __int8* SdkRoutine_833d40(unsigned __int8**, char);
+unsigned __int8*
+anonymous_itanium_demangle_AbstractManglingParser_parseNumber(unsigned __int8**,
+                                                              char);
 
-unsigned __int128 SdkRoutine_833d40_pair(unsigned __int8**,
-                                         char) __asm__("SdkRoutine_833d40");
+unsigned __int128 SdkRoutine_833d40_pair(unsigned __int8**, char) __asm__(
+    "anonymous_itanium_demangle_AbstractManglingParser_parseNumber");
 
-unsigned __int8* SdkRoutine_845fc0(unsigned __int8* result, unsigned __int8*);
+unsigned __int8*
+anonymous_itanium_demangle_parse_discriminator(unsigned __int8* result,
+                                               unsigned __int8*);
 
-void __attribute__((noreturn)) SdkRoutine_7cd620();
+void __attribute__((noreturn)) SdkHr_7cd620();
 
 void __attribute__((noreturn)) abort_plt(_QWORD);
 
@@ -385,7 +397,7 @@ char* llvm_libcxx_libcxxabi_src_833e70(unsigned __int8** a1, __int64 a2,
         goto LABEL_187;
       }
     LABEL_183:
-      result = (char*)SdkRoutine_8393e0((__int64)a1),
+      result = (char*)llvm_libcxx_libcxxabi_src_8393e0((__int64)a1),
       v10 = COERCE_AS(__typeof__(v10),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v117 = COERCE_AS(__typeof__(v117),
@@ -636,7 +648,7 @@ char* llvm_libcxx_libcxxabi_src_833e70(unsigned __int8** a1, __int64 a2,
       v67 = v65 == 66;
       *a1 = v66;
       if (v4 == v66 || (unsigned int)*v66 - 48 > 9) {
-        result = (char*)SdkRoutine_8393e0((__int64)a1),
+        result = (char*)llvm_libcxx_libcxxabi_src_8393e0((__int64)a1),
         v10 = COERCE_AS(__typeof__(v10),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v117 = COERCE_AS(__typeof__(v117),
@@ -704,7 +716,9 @@ char* llvm_libcxx_libcxxabi_src_833e70(unsigned __int8** a1, __int64 a2,
       goto LABEL_144;
     case 'F':
       *a1 = v3 + 2;
-      if ((SdkRoutine_833240(a1, (__int64)"16b", 3u) & 1) != 0) {
+      if ((anonymous_itanium_demangle_AbstractManglingParser_consumeIf(
+               a1, (__int64)"16b", 3u) &
+           1) != 0) {
         v108 = "std::bfloat16_t";
         goto LABEL_243;
       }
@@ -1266,7 +1280,8 @@ char* llvm_libcxx_libcxxabi_src_833e70(unsigned __int8** a1, __int64 a2,
     if ((_BYTE)v124_.v124 == 0 || ((_BYTE)a1[97] & 1) != 0) {
       v95 = result;
       if (((unsigned __int8)v124_.v124 & 1) == 0) {
-        SdkRoutine_836230((__int64*)a1 + 37, &v126),
+        anonymous_itanium_demangle_PODSmallVector_push_back((__int64*)a1 + 37,
+                                                            &v126),
             v10 = COERCE_AS(__typeof__(v10),
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
             v117 = COERCE_AS(__typeof__(v117),
@@ -1278,7 +1293,7 @@ char* llvm_libcxx_libcxxabi_src_833e70(unsigned __int8** a1, __int64 a2,
             v73 = COERCE_AS(__typeof__(v73),
                             PSEUDO_REGISTER(unsigned long long, "x2", "=r"));
       }
-      v96 = SdkRoutine_837c80(a1, 0),
+      v96 = SdkHr_837c80(a1, 0),
       v10 = COERCE_AS(__typeof__(v10),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v117 = COERCE_AS(__typeof__(v117),
@@ -1317,7 +1332,7 @@ char* llvm_libcxx_libcxxabi_src_833e70(unsigned __int8** a1, __int64 a2,
         goto LABEL_142;
       }
     }
-    result = (char*)SdkRoutine_8382a0((__int64)a1),
+    result = (char*)SdkHr_8382a0((__int64)a1),
     v10 = COERCE_AS(__typeof__(v10),
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
     v117 = COERCE_AS(__typeof__(v117),
@@ -1336,7 +1351,8 @@ char* llvm_libcxx_libcxxabi_src_833e70(unsigned __int8** a1, __int64 a2,
       goto LABEL_144;
     }
     v64 = result;
-    SdkRoutine_836230((__int64*)a1 + 37, &v126),
+    anonymous_itanium_demangle_PODSmallVector_push_back((__int64*)a1 + 37,
+                                                        &v126),
         v10 = COERCE_AS(__typeof__(v10),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v117 = COERCE_AS(__typeof__(v117),
@@ -1347,7 +1363,7 @@ char* llvm_libcxx_libcxxabi_src_833e70(unsigned __int8** a1, __int64 a2,
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v73 = COERCE_AS(__typeof__(v73),
                         PSEUDO_REGISTER(unsigned long long, "x2", "=r"));
-    result = (char*)SdkRoutine_837c80(a1, 0),
+    result = (char*)SdkHr_837c80(a1, 0),
     v10 = COERCE_AS(__typeof__(v10),
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
     v117 = COERCE_AS(__typeof__(v117),
@@ -2384,7 +2400,7 @@ __int64 llvm_libcxx_libcxxabi_src_835780(unsigned __int8** a1, __int64 a2,
       a1[38] = v12 + 8;
     }
     v57 = v11;
-    v58 = SdkRoutine_837c80(a1, a2 != 0),
+    v58 = SdkHr_837c80(a1, a2 != 0),
     v46 = COERCE_AS(__typeof__(v46),
                     PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
     v50 = COERCE_AS(__typeof__(v50),
@@ -2436,7 +2452,7 @@ __int64 llvm_libcxx_libcxxabi_src_835780(unsigned __int8** a1, __int64 a2,
   v7 = *v4;
   if (v7 == 90) {
     *a1 = v4 + 1;
-    v18 = SdkRoutine_8332c0((__int64)a1),
+    v18 = SdkHr_8332c0((__int64)a1),
     v46 = COERCE_AS(__typeof__(v46),
                     PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
     v50 = COERCE_AS(__typeof__(v50),
@@ -2453,7 +2469,7 @@ __int64 llvm_libcxx_libcxxabi_src_835780(unsigned __int8** a1, __int64 a2,
     *a1 = v20 + 1;
     if (v20 + 1 != v19 && v20[1] == 115) {
       *a1 = v20 + 2;
-      *a1 = SdkRoutine_845fc0(v20 + 2, v19),
+      *a1 = anonymous_itanium_demangle_parse_discriminator(v20 + 2, v19),
       v46 = COERCE_AS(__typeof__(v46),
                       PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
       v50 = COERCE_AS(__typeof__(v50),
@@ -2467,7 +2483,8 @@ __int64 llvm_libcxx_libcxxabi_src_835780(unsigned __int8** a1, __int64 a2,
       return anonymous_itanium_demangle_AbstractManglingParser_make_846080(
           (__int64)a1, v21, (__int64)v22);
     }
-    SdkRoutine_8355a0(v64, a1),
+    anonymous_itanium_demangle_AbstractManglingParser_SaveTemplateParams_ctor(
+        v64, a1),
         v46 = COERCE_AS(__typeof__(v46),
                         PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
         v50 = COERCE_AS(__typeof__(v50),
@@ -2484,7 +2501,7 @@ __int64 llvm_libcxx_libcxxabi_src_835780(unsigned __int8** a1, __int64 a2,
         v17 = 0;
         goto LABEL_112;
       }
-      *a1 = SdkRoutine_845fc0(*a1, a1[1]),
+      *a1 = anonymous_itanium_demangle_parse_discriminator(*a1, a1[1]),
       v46 = COERCE_AS(__typeof__(v46),
                       PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
       v50 = COERCE_AS(__typeof__(v50),
@@ -2492,7 +2509,7 @@ __int64 llvm_libcxx_libcxxabi_src_835780(unsigned __int8** a1, __int64 a2,
     }
     else {
       *a1 = v48;
-      SdkRoutine_833d40(a1, 1),
+      anonymous_itanium_demangle_AbstractManglingParser_parseNumber(a1, 1),
           v46 = COERCE_AS(__typeof__(v46),
                           PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
           v50 = COERCE_AS(__typeof__(v50),
@@ -2523,7 +2540,8 @@ __int64 llvm_libcxx_libcxxabi_src_835780(unsigned __int8** a1, __int64 a2,
     v50 = COERCE_AS(__typeof__(v50),
                     PSEUDO_REGISTER(unsigned long long, "x2", "=r"));
   LABEL_112:
-    SdkRoutine_8365b0((char*)v64),
+    anonymous_itanium_demangle_AbstractManglingParser_SaveTemplateParams_dtor(
+        (char*)v64),
         v46 = COERCE_AS(__typeof__(v46),
                         PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
         v50 = COERCE_AS(__typeof__(v50),
@@ -2616,7 +2634,7 @@ LABEL_47:
         if (v17 != 0) {
           return 0;
         }
-        v36 = SdkRoutine_8382a0((__int64)a1),
+        v36 = SdkHr_8382a0((__int64)a1),
         v46 = COERCE_AS(__typeof__(v46),
                         PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
         v50 = COERCE_AS(__typeof__(v50),
@@ -2651,7 +2669,7 @@ LABEL_47:
         *(_QWORD*)(v27 + 24) = 3;
       }
       else {
-        v39 = SdkRoutine_8387c0(a1),
+        v39 = SdkHr_8387c0(a1),
         v46 = COERCE_AS(__typeof__(v46),
                         PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
         v50 = COERCE_AS(__typeof__(v50),
@@ -2677,7 +2695,7 @@ LABEL_47:
           if (v17 == 0) {
             return v17;
           }
-          v29 = SdkRoutine_837c80(a1, a2 != 0),
+          v29 = SdkHr_837c80(a1, a2 != 0),
           v46 = COERCE_AS(__typeof__(v46),
                           PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
           v50 = COERCE_AS(__typeof__(v50),
@@ -2886,7 +2904,7 @@ __int64 llvm_libcxx_libcxxabi_src_838aa0(unsigned __int8** a1, _BYTE* a2,
   // a3 from entry.
   v61 = a3;
   v60 = a4;
-  if ((SdkRoutine_837160((__int64)a1, &v60) & 1) != 0) {
+  if ((SdkHr_837160((__int64)a1, &v60) & 1) != 0) {
     return 0;
   }
   v9 = *a1;
@@ -2936,7 +2954,7 @@ LABEL_11:
         goto LABEL_34;
       }
       if (v12 == 85) {
-        v13 = (__int64)SdkRoutine_83f360((__int64)a1, (__int64)a2),
+        v13 = (__int64)SdkHr_83f360((__int64)a1, (__int64)a2),
         v40 = COERCE_AS(__typeof__(v40),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
         if (v13 == 0) {
@@ -3306,7 +3324,7 @@ char* llvm_libcxx_libcxxabi_src_83ca00(__int64 a1, __int64 a2, __int64 a3)
     return result;
   }
   v41 = result;
-  result = SdkRoutine_8393e0_alt1((unsigned __int16**)a1),
+  result = llvm_libcxx_libcxxabi_src_8393e0_alt1((unsigned __int16**)a1),
   v33 = COERCE_AS(__typeof__(v33),
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   if (result == nullptr) {

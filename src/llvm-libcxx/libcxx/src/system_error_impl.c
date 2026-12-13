@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_857220(_QWORD, _QWORD);
+__int64 operator_delete_sized_plt(_QWORD, _QWORD);
 __int64 _Unwind_Resume_plt_alt1(_QWORD) __asm__("_Unwind_Resume_plt");
 __int64 __cxa_allocate_exception_plt(_QWORD);
 __int64 __cxa_free_exception_plt(_QWORD);
@@ -45,7 +45,7 @@ void __attribute__((noreturn)) std___1___throw_system_error(unsigned int a1,
                                                             const char* a2);
 void __attribute__((noreturn)) system_error_7e5110(__int64 a1, __int64 a2,
                                                    __int64 a3);
-__int64 SdkRoutine_85e050(unsigned __int64);
+__int64 operator_new_plt(unsigned __int64);
 __int64 std___1___do_message_message(__int64, int);
 extern _UNKNOWN* SdkData_ea9420;
 __attribute__((swiftcall)) void
@@ -64,7 +64,7 @@ __attribute__((swiftcall)) void system_error_7e46c0(PSEUDO_X8 x8_,
     std___1___do_message_message(unused_int0, a1);
     return;
   }
-  result = (char*)SdkRoutine_85e050(0x28u);
+  result = (char*)operator_new_plt(0x28u);
   *a2 = 41;
   a2[1] = 34;
   a2[2] = result;
@@ -85,7 +85,7 @@ __attribute__((swiftcall)) void system_error_7e47a0(PSEUDO_X8 x8_,
     std___1___do_message_message(unused_int0, a1);
     return;
   }
-  result = (char*)SdkRoutine_85e050(0x28u);
+  result = (char*)operator_new_plt(0x28u);
   *a2 = 41;
   a2[1] = 33;
   a2[2] = result;
@@ -122,9 +122,9 @@ system_error_7e4988(__int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5,
   while ((a9 & 1) == 0) {
     _Unwind_Resume_plt(a1);
   LABEL_4:
-    SdkRoutine_857220(a14, a12 & 0xFFFFFFFFFFFFFFFELL);
+    operator_delete_sized_plt(a14, a12 & 0xFFFFFFFFFFFFFFFELL);
   }
-  SdkRoutine_857220(a11, a9 & 0xFFFFFFFFFFFFFFFELL);
+  operator_delete_sized_plt(a11, a9 & 0xFFFFFFFFFFFFFFFELL);
   _Unwind_Resume_plt(a1);
   __udf(0);
 }
@@ -136,7 +136,7 @@ system_error_7e4ac8(__int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5,
                     __int64 a11, __int64 a12)
 {
   if ((a10 & 1) != 0) {
-    SdkRoutine_857220(a12, a10 & 0xFFFFFFFFFFFFFFFELL);
+    operator_delete_sized_plt(a12, a10 & 0xFFFFFFFFFFFFFFFELL);
   }
   _Unwind_Resume_plt(a1);
   __udf(0);
@@ -154,9 +154,9 @@ system_error_7e4c08(__int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5,
   while ((a9 & 1) == 0) {
     _Unwind_Resume_plt(a1);
   LABEL_4:
-    SdkRoutine_857220(a14, a12 & 0xFFFFFFFFFFFFFFFELL);
+    operator_delete_sized_plt(a14, a12 & 0xFFFFFFFFFFFFFFFELL);
   }
-  SdkRoutine_857220(a11, a9 & 0xFFFFFFFFFFFFFFFELL);
+  operator_delete_sized_plt(a11, a9 & 0xFFFFFFFFFFFFFFFELL);
   _Unwind_Resume_plt(a1);
   __udf(0);
 }
@@ -168,7 +168,7 @@ system_error_7e4d08(__int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5,
                     __int64 a11, __int64 a12)
 {
   if ((a10 & 1) != 0) {
-    SdkRoutine_857220(a12, a10 & 0xFFFFFFFFFFFFFFFELL);
+    operator_delete_sized_plt(a12, a10 & 0xFFFFFFFFFFFFFFFELL);
   }
   _Unwind_Resume_plt(a1);
   __udf(0);
@@ -188,10 +188,10 @@ system_error_7e4dfc(__int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5,
   while ((a9 & 1) == 0) {
     _Unwind_Resume_plt(a1);
   LABEL_4:
-    SdkRoutine_857220(*(_QWORD*)(v11 - 8),
-                      *(_QWORD*)(v11 - 24) & 0xFFFFFFFFFFFFFFFELL);
+    operator_delete_sized_plt(*(_QWORD*)(v11 - 8),
+                              *(_QWORD*)(v11 - 24) & 0xFFFFFFFFFFFFFFFELL);
   }
-  SdkRoutine_857220(a11, a9 & 0xFFFFFFFFFFFFFFFELL);
+  operator_delete_sized_plt(a11, a9 & 0xFFFFFFFFFFFFFFFELL);
   _Unwind_Resume_plt(a1);
   __udf(0);
 }
@@ -210,10 +210,10 @@ system_error_7e4f8c(__int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5,
   while ((a9 & 1) == 0) {
     _Unwind_Resume_plt(a1);
   LABEL_4:
-    SdkRoutine_857220(*(_QWORD*)(v11 - 8),
-                      *(_QWORD*)(v11 - 24) & 0xFFFFFFFFFFFFFFFELL);
+    operator_delete_sized_plt(*(_QWORD*)(v11 - 8),
+                              *(_QWORD*)(v11 - 24) & 0xFFFFFFFFFFFFFFFELL);
   }
-  SdkRoutine_857220(a11, a9 & 0xFFFFFFFFFFFFFFFELL);
+  operator_delete_sized_plt(a11, a9 & 0xFFFFFFFFFFFFFFFELL);
   _Unwind_Resume_plt(a1);
   __udf(0);
 }
@@ -225,7 +225,7 @@ void system_error_7e508c(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
   void* v13;
 
   if ((a10 & 1) != 0) {
-    SdkRoutine_857220(a12, a10 & 0xFFFFFFFFFFFFFFFELL);
+    operator_delete_sized_plt(a12, a10 & 0xFFFFFFFFFFFFFFFELL);
   }
   v13 = (void*)_Unwind_Resume_plt_alt1(a1);
   std___1_system_error_Destroy_system_error_7e50b0(v13);

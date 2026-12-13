@@ -4,15 +4,18 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void SdkRoutine_87a2a0(PSEUDO_X8, _QWORD, _QWORD);
-__attribute__((swiftcall)) void SdkRoutine_87a2b0(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void
+    nerd_linear_algebra_op_mul_87a2a0_plt(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void
+    nerd_linear_algebra_op_mul_87a2b0_plt(PSEUDO_X8, _QWORD, _QWORD);
 __attribute__((swiftcall)) void fw_math_MapStateIndices9(PSEUDO_X8, __int64,
                                                          _QWORD*);
 __attribute__((swiftcall)) void math_71a690(PSEUDO_X8, __int64, _QWORD*,
                                             __int64*);
 __attribute__((swiftcall)) void math_71be60(PSEUDO_X8, __int64, _QWORD*,
                                             __int64);
-__int64 SdkRoutine_87a290(__int64);
+__int64
+nerd_linear_algebra_LInverseSymmetricPositiveDefiniteInPlace_plt(__int64);
 __int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 memset_plt(__int64, int, unsigned __int64);
 __attribute__((swiftcall)) void math_716e80(PSEUDO_X8 x8_, __int64 result,
@@ -585,9 +588,10 @@ LABEL_32:
   }
 LABEL_44:
   memcpy_plt((__int64)v83_.v84, (__int64)&v101_.v101, 0x910u);
-  SdkRoutine_87a290((__int64)v83_.v84);
+  nerd_linear_algebra_LInverseSymmetricPositiveDefiniteInPlace_plt(
+      (__int64)v83_.v84);
   memcpy_plt((__int64)&v101_.v101, (__int64)v83_.v84, 0x910u);
-  SdkRoutine_87a2a0((void*)(v86_.v86), v85, &v101_.v101);
+  nerd_linear_algebra_op_mul_87a2a0_plt((void*)(v86_.v86), v85, &v101_.v101);
   v54 = v88_.v90;
   v101_.v105 = v88_.v90;
   memset_plt((__int64)&v101_.v106, 0, 0x360u);
@@ -626,8 +630,8 @@ LABEL_44:
     } while (v54 != 0);
   }
   memcpy_plt((__int64)v83_.v83, (__int64)&v101_.v105, 0x368u);
-  result = X8CALL_X0(
-      void*, SdkRoutine_87a2b0((void*)(&v101_.v105), v86_.v86, v83_.v83));
+  result = X8CALL_X0(void*, nerd_linear_algebra_op_mul_87a2b0_plt(
+                                (void*)(&v101_.v105), v86_.v86, v83_.v83));
   v74 = sqrtf(v86_.v87[0] - *(float*)&v101_.v105);
   v75 = sqrtf(v86_.v87[10] - v101_.v107[5]);
   v76 = sqrtf(v86_.v87[20] - v101_.v107[15]);

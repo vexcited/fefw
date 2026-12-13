@@ -6,7 +6,7 @@ __int64 __cxa_get_globals_fast_plt(void);
 __int64 __cxxabiv1___isOurExceptionClass(_QWORD);
 extern __int64 SdkData_e897f8;
 extern __int64 SdkData_e89800;
-void __attribute__((noreturn)) SdkRoutine_7cd620(_QWORD);
+void __attribute__((noreturn)) SdkHr_7cd620(_QWORD);
 void __attribute__((noreturn)) SdkRoutine_84c1f0(const char*, ...);
 void __attribute__((noreturn))
 std___terminate_alt1(_QWORD) __asm__("std___terminate");
@@ -36,7 +36,7 @@ void __attribute__((noreturn)) std_terminate()
 
 void __attribute__((noreturn)) cxa_handlers_84b2dc(__int64 a1)
 {
-  SdkRoutine_7cd620(a1);
+  SdkHr_7cd620(a1);
 }
 
 void __attribute__((noreturn)) std___unexpected(void (*a1)(void))

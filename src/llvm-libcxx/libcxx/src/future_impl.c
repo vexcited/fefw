@@ -2,11 +2,11 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_7e6a90(_QWORD*, unsigned int);
-__int64 SdkRoutine_857220(_QWORD, _QWORD);
-__int64 SdkRoutine_85e050(unsigned __int64);
-__int64 SdkRoutine_87c810(_QWORD, _QWORD);
-__int64 SdkRoutine_87cd10(_QWORD, double);
+__int64 std_future_error_ctor(_QWORD*, unsigned int);
+__int64 operator_delete_sized_plt(_QWORD, _QWORD);
+__int64 operator_new_plt(unsigned __int64);
+__int64 std_exception_ptr_op_assign_plt(_QWORD, _QWORD);
+__int64 std_future_ctor_plt(_QWORD, double);
 __int64 _Unwind_Resume_plt_alt1(_QWORD) __asm__("_Unwind_Resume_plt");
 __int64 __cxa_allocate_exception_plt(_QWORD);
 __int64 __cxa_guard_acquire_plt(_QWORD);
@@ -32,7 +32,7 @@ extern __int64 SdkData_e893f0;
 extern __int64 SdkData_e893f8;
 extern __int64 SdkData_e89400;
 extern __int64 SdkData_e89408;
-void __attribute__((noreturn)) SdkRoutine_7cd620();
+void __attribute__((noreturn)) SdkHr_7cd620();
 void __attribute__((noreturn)) std_rethrow_exception(_QWORD*);
 void __attribute__((noreturn)) std_terminate_plt(_QWORD);
 void __attribute__((noreturn)) std_nested_exception_rethrow_nested(void* this_);
@@ -67,8 +67,8 @@ __int64 std___1_promise_set_value(__int64* a1);
 __int64 future_7e6dd0(_QWORD* a1);
 __int64
 std___1___future_error_category_Destroy___future_error_category(_QWORD* a1);
-__int64 SdkRoutine_7e6b70(void);
-__int64 SdkRoutine_857220_alt1(__int64, unsigned __int64);
+__int64 std_promise_get_future(void);
+__int64 operator_delete_sized_plt_alt1(__int64, unsigned __int64);
 __int64 std___1___assoc_sub_state_set_value_at_thread_exit_alt1(void);
 void _Unwind_Resume_plt_alt2(__int64);
 void __cxa_free_exception_plt();
@@ -104,7 +104,7 @@ std___1___future_error_category_message(PSEUDO_X8 x8_, __int64 unused_int0,
   if (a1 <= 1) {
     if (a1 != 0) {
       if (a1 == 1) {
-        result = (char*)SdkRoutine_85e050(0x50u);
+        result = (char*)operator_new_plt(0x50u);
         *a2 = 81;
         a2[1] = 72;
         a2[2] = result;
@@ -118,7 +118,7 @@ std___1___future_error_category_message(PSEUDO_X8 x8_, __int64 unused_int0,
       goto LABEL_12;
     }
   LABEL_9:
-    result = (char*)SdkRoutine_85e050(0x60u);
+    result = (char*)operator_new_plt(0x60u);
     *a2 = 97;
     a2[1] = 88;
     a2[2] = result;
@@ -131,7 +131,7 @@ std___1___future_error_category_message(PSEUDO_X8 x8_, __int64 unused_int0,
   }
   switch (a1) {
   case 2:
-    result = (char*)SdkRoutine_85e050(0x30u);
+    result = (char*)operator_new_plt(0x30u);
     *a2 = 49;
     a2[1] = 46;
     a2[2] = result;
@@ -141,7 +141,7 @@ std___1___future_error_category_message(PSEUDO_X8 x8_, __int64 unused_int0,
       return;
     }
   case 3:
-    result = (char*)SdkRoutine_85e050(0x48u);
+    result = (char*)operator_new_plt(0x48u);
     *a2 = 73;
     a2[1] = 65;
     a2[2] = result;
@@ -157,7 +157,7 @@ std___1___future_error_category_message(PSEUDO_X8 x8_, __int64 unused_int0,
     break;
   }
 LABEL_12:
-  result = (char*)SdkRoutine_85e050(0x20u);
+  result = (char*)operator_new_plt(0x20u);
   *a2 = 33;
   a2[1] = 30;
   a2[2] = result;
@@ -175,7 +175,7 @@ void __attribute__((noreturn)) future_7e6194(__int64 a1, __int64 a2, __int64 a3,
                                              __int64 a12)
 {
   if ((a10 & 1) != 0) {
-    SdkRoutine_857220(a12, a10 & 0xFFFFFFFFFFFFFFFELL);
+    operator_delete_sized_plt(a12, a10 & 0xFFFFFFFFFFFFFFFELL);
   }
   _Unwind_Resume_plt(a1);
   __udf(0);
@@ -257,7 +257,7 @@ __int64 std___1___assoc_sub_state_set_exception(__int64 a1, __int64 a2)
        std_exception_ptr_Destroy_exception_ptr_plt(&v6), v4 != 0)) {
     future_7e62a0(2u);
   }
-  SdkRoutine_87c810(a1 + 16, a2);
+  std_exception_ptr_op_assign_plt(a1 + 16, a2);
   *(_DWORD*)(a1 + 40) |= 4u;
   std___1_condition_variable_notify_all_plt(a1 + 32);
   return std___1_mutex_unlock_plt(a1 + 24);
@@ -278,7 +278,7 @@ __int64 std___1___assoc_sub_state_set_exception_at_thread_exit(__int64 a1,
        std_exception_ptr_Destroy_exception_ptr_plt(&v10), v4 != 0)) {
     future_7e62a0(2u);
   }
-  v5 = SdkRoutine_87c810(a1 + 16, a2);
+  v5 = std_exception_ptr_op_assign_plt(a1 + 16, a2);
   v6 = (unsigned int*)std___1___thread_local_data_plt(v5);
   v8 = pthread_getspecific_plt(*v6);
   std___1___thread_struct___make_ready_at_thread_exit_plt(v8, a1);
@@ -386,7 +386,7 @@ __int64 std___1_promise_promise(__int64* a1)
   __int64 result;
   __int64 v3;
 
-  result = SdkRoutine_85e050(0x30u);
+  result = operator_new_plt(0x30u);
   v3 = SdkData_e89408;
   *a1 = result;
   *(_QWORD*)(result + 16) = 0;
@@ -420,7 +420,7 @@ __int64* std___1_promise_Destroy_promise(__int64* result)
       result = (__int64*)std_exception_ptr_Destroy_exception_ptr_plt(&v7);
       v1 = *v3;
       if (v2 == 0 && *(__int64*)(v1 + 8) >= 1) {
-        SdkRoutine_7e6a90(v6, 4u);
+        std_future_error_ctor(v6, 4u);
         v4 = (_QWORD*)__cxa_allocate_exception_plt(32);
         std_logic_error_logic_error_plt_87ca90(v4, v6);
         *v4 = SdkData_e893f0 + 16;
@@ -438,9 +438,9 @@ __int64* std___1_promise_Destroy_promise(__int64* result)
   return result;
 }
 
-void __attribute__((noreturn)) future_7e6a88() { SdkRoutine_7cd620(); }
+void __attribute__((noreturn)) future_7e6a88() { SdkHr_7cd620(); }
 
-void __attribute__((noreturn)) future_7e6a8c() { SdkRoutine_7cd620(); }
+void __attribute__((noreturn)) future_7e6a8c() { SdkHr_7cd620(); }
 
 __int64 std___1_promise_get_future(__int64 a1, __int64 a2, __int64 a3,
                                    __int64 a4, __int64 a5, __int64 a6,
@@ -448,10 +448,10 @@ __int64 std___1_promise_get_future(__int64 a1, __int64 a2, __int64 a3,
                                    __int64 a10, __int64 a11, __int64 a12)
 {
   if ((a10 & 1) != 0) {
-    SdkRoutine_857220_alt1(a12, a10 & 0xFFFFFFFFFFFFFFFELL);
+    operator_delete_sized_plt_alt1(a12, a10 & 0xFFFFFFFFFFFFFFFELL);
   }
   _Unwind_Resume_plt_alt2(a1);
-  return SdkRoutine_7e6b70();
+  return std_promise_get_future();
 }
 
 __int64 std___1_promise_set_value(__int64* a1)
@@ -489,7 +489,7 @@ std___1___future_error_category_Destroy___future_error_category(_QWORD* a1)
   *a1 = SdkData_e89408 + 16;
   std_exception_ptr_Destroy_exception_ptr_plt(a1 + 2);
   std___1___shared_count_Destroy___shared_count_plt(a1);
-  return SdkRoutine_857220(a1, 48);
+  return operator_delete_sized_plt(a1, 48);
 }
 
 #pragma GCC visibility pop

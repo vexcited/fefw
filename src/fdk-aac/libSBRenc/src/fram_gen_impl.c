@@ -20,7 +20,7 @@ extern _UNKNOWN SdkData_c3617c;
 extern _UNKNOWN* SdkData_e62f98;
 extern _UNKNOWN* SdkData_e62ff0;
 extern _UNKNOWN* SdkData_e63048;
-void __attribute__((noreturn)) SdkRoutine_0(_QWORD, _QWORD, _QWORD);
+void __attribute__((noreturn)) SdkHr_0(_QWORD, _QWORD, _QWORD);
 int* nn_codec_FDKsbrEnc_frameInfoGenerator(int* a1, unsigned __int8* a2,
                                            unsigned __int8* a3, int a4,
                                            _DWORD* a5);
@@ -1576,12 +1576,12 @@ LABEL_91:
   }
   v186 = nullptr;
   v81 = nullptr;
-  v187 = *(unsigned int*)SdkRoutine_0;
+  v187 = *(unsigned int*)SdkHr_0;
   v188 = *((unsigned __int8*)a1 + 20);
   result = a1 + 82;
   v189 = a1 + 83;
-  v190 = *(_DWORD*)SdkRoutine_0 - 2;
-  if (*(int*)SdkRoutine_0 >= 2) {
+  v190 = *(_DWORD*)SdkHr_0 - 2;
+  if (*(int*)SdkHr_0 >= 2) {
   LABEL_251:
     v191 = (v187 - 1) & 7;
     if (v190 >= 7) {

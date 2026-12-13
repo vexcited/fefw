@@ -6,7 +6,7 @@ __int64 _Unwind_Resume_plt(_QWORD);
 
 __int64 __cxxabiv1_(__int64 result);
 
-void __attribute__((noreturn)) SdkRoutine_7cd620();
+void __attribute__((noreturn)) SdkHr_7cd620();
 
 void __attribute__((noreturn)) std_terminate_plt(_QWORD);
 

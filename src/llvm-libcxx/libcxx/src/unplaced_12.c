@@ -2,14 +2,15 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64* SdkRoutine_7c8d40(__int64*, __int64*, __int64*);
+__int64* std_partial_sort_impl_7c8d40(__int64*, __int64*, __int64*);
 bool algorithm_7c8a60(__int64*, __int64*);
 bool algorithm_7c9880(unsigned __int64*, unsigned __int64*);
 char* algorithm_7c9ec0(char*, char*);
 unsigned __int128 algorithm_7c9ec0_pair(char*,
                                         char*) __asm__("algorithm_7c9ec0");
-unsigned __int64* SdkRoutine_7c9b60(unsigned __int64*, unsigned __int64*,
-                                    unsigned __int64*);
+unsigned __int64* std_partial_sort_impl_7c9b60(unsigned __int64*,
+                                               unsigned __int64*,
+                                               unsigned __int64*);
 unsigned __int64* algorithm_7c90a0(unsigned __int64*, char*);
 unsigned __int128 algorithm_7c90a0_pair(unsigned __int64*,
                                         char*) __asm__("algorithm_7c90a0");
@@ -371,7 +372,7 @@ LABEL_3:
     }
     if (v9 == 1) {
       if (v8 != a2) {
-        return SdkRoutine_7c9b60(v8, a2, a2);
+        return std_partial_sort_impl_7c9b60(v8, a2, a2);
       }
       return result;
     }
@@ -1056,7 +1057,7 @@ LABEL_3:
     }
     if (v9 == 1) {
       if (v8 != a2) {
-        return SdkRoutine_7c8d40(v8, a2, a2);
+        return std_partial_sort_impl_7c8d40(v8, a2, a2);
       }
       return result;
     }

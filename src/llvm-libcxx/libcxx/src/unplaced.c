@@ -10,17 +10,16 @@ typedef struct {
   bool present;
 } charconv_exponent_result;
 
-__attribute__((swiftcall)) void SdkRoutine_7d2270(PSEUDO_X8,
-                                                  unsigned __int64 result, int,
-                                                  char, unsigned int, __int64,
-                                                  __int64);
-__int64 SdkRoutine_7dbcf0(_QWORD);
-__int64 SdkRoutine_7dbea0(_QWORD);
-__int64 SdkRoutine_857220(_QWORD, _QWORD);
-__int64 SdkRoutine_85e050(unsigned __int64);
-__int64 SdkRoutine_86fc80(_QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_87cba0(_QWORD);
-__int64 SdkRoutine_87cc40(_QWORD);
+__attribute__((swiftcall)) void
+llvm_libcxx_libcxx_src_7d2270(PSEUDO_X8, unsigned __int64 result, int, char,
+                              unsigned int, __int64, __int64);
+__int64 llvm_libcxx_libcxx_src_ryu_7dbcf0(_QWORD);
+__int64 std_runtime_error_runtime_error_7dbea0_7dbea0(_QWORD);
+__int64 operator_delete_sized_plt(_QWORD, _QWORD);
+__int64 operator_new_plt(unsigned __int64);
+__int64 std_string_append_plt(_QWORD, _QWORD, _QWORD);
+__int64 std_string_dtor_plt(_QWORD);
+__int64 std_valarray_dtor_plt(_QWORD);
 __int64 _Unwind_Resume_plt(_QWORD);
 __int64 charconv_7ced40(_QWORD);
 __int64 charconv_7ced70(_QWORD);
@@ -54,9 +53,9 @@ double _Unwind_Resume_plt_alt1(_QWORD) __asm__("_Unwind_Resume_plt");
 extern _UNKNOWN SdkData_e7dcb0;
 extern float SdkData_ce00d8[12];
 extern unsigned __int8 SdkData_ce2c88[24];
-unsigned __int64 SdkRoutine_7d0530(__int64, int);
-unsigned __int128 SdkRoutine_7d0530_pair(__int64,
-                                         int) __asm__("SdkRoutine_7d0530");
+unsigned __int64 llvm_libcxx_libcxx_src_7d0530(__int64, int);
+unsigned __int128
+SdkRoutine_7d0530_pair(__int64, int) __asm__("llvm_libcxx_libcxx_src_7d0530");
 void __attribute__((noreturn)) locale_7d3920();
 void __attribute__((noreturn)) std___throw_bad_alloc(_QWORD);
 void std_exception_Destroy_exception_plt_87c890();
@@ -135,7 +134,7 @@ void __attribute__((noreturn)) llvmlibcxx_libcxx_7e5698(__int64 a1, __int64 a2,
 void __attribute__((noreturn)) llvmlibcxx_libcxx_7e5e9c(__int64 a1);
 extern __int64 SdkData_e89398;
 extern __int64 SdkData_e893a0;
-void SdkRoutine_8584f0(void*, void*);
+void operator_delete_plt(void*, void*);
 _QWORD* std_logic_error_logic_error(_QWORD* result, __int64 a2);
 __int64 unplaced_7dbdb0(__int64 result, void* a2);
 __int64 std_runtime_error_runtime_error(_QWORD* a1, __int64 a2);
@@ -3009,8 +3008,9 @@ LABEL_13:
     v19 = v14;
     v20 = a5;
     result = (_QWORD*)X8CALL_X0(
-        unsigned __int64, SdkRoutine_7d2270((void*)((__int64)&v32_.v32), v19,
-                                            v18, v11 & 1, 2u, a4, v9)),
+        unsigned __int64,
+        llvm_libcxx_libcxx_src_7d2270((void*)((__int64)&v32_.v32), v19, v18,
+                                      v11 & 1, 2u, a4, v9)),
     v27 = COERCE_AS(__typeof__(v27),
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     v21 = v32_.v34;
@@ -4319,11 +4319,11 @@ unsigned __int64* llvmlibcxx_libcxx_7d5dc0(unsigned __int64* a1,
     v14 = a2;
     if (v8 > 0x7FFFFFFFFFFFFFF2LL) {
       v17 = -9;
-      v18 = SdkRoutine_85e050(0xFFFFFFFFFFFFFFF7LL);
+      v18 = operator_new_plt(0xFFFFFFFFFFFFFFF7LL);
       if (v7 == 0) {
       LABEL_49:
         if (v8 != 22) {
-          SdkRoutine_857220(v10, v8 + 1);
+          operator_delete_sized_plt(v10, v8 + 1);
         }
         a1[1] = v7;
         a1[2] = v18;
@@ -4349,7 +4349,7 @@ unsigned __int64* llvmlibcxx_libcxx_7d5dc0(unsigned __int64* a1,
       else {
         v17 = 23;
       }
-      v18 = SdkRoutine_85e050(v17);
+      v18 = operator_new_plt(v17);
       if (v7 == 0) {
         goto LABEL_49;
       }
@@ -4369,7 +4369,7 @@ unsigned __int64* llvmlibcxx_libcxx_7d5dc0(unsigned __int64* a1,
     else {
       v21 = (v9 | 7) + 1;
     }
-    v22 = SdkRoutine_85e050(v21);
+    v22 = operator_new_plt(v21);
     a2 = v20;
     v19 = (char*)v22;
     v27_.v28 = v9;
@@ -4394,9 +4394,9 @@ unsigned __int64* llvmlibcxx_libcxx_7d5dc0(unsigned __int64* a1,
   else {
     v24 = (unsigned __int64)(unsigned __int8)v27_.v27 >> 1;
   }
-  SdkRoutine_86fc80(a1, v23, v24);
+  std_string_append_plt(a1, v23, v24);
   if ((v27_.v27 & 1) != 0) {
-    SdkRoutine_857220(v27_.v29, v27_.v27 & 0xFFFFFFFFFFFFFFFELL);
+    operator_delete_sized_plt(v27_.v29, v27_.v27 & 0xFFFFFFFFFFFFFFFELL);
   }
   return a1;
 }
@@ -4408,7 +4408,7 @@ llvmlibcxx_libcxx_7d6004(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
                          __int64 a9, __int64 a10, __int64 a11, __int64 a12)
 {
   if ((a10 & 1) != 0) {
-    SdkRoutine_857220(a12, a10 & 0xFFFFFFFFFFFFFFFELL);
+    operator_delete_sized_plt(a12, a10 & 0xFFFFFFFFFFFFFFFELL);
   }
   _Unwind_Resume_plt(a1);
   __udf(0);
@@ -4485,14 +4485,14 @@ void* llvmlibcxx_libcxx_7d6030(void* this_, unsigned __int64* a2)
     v10 = v8 + 1;
   LABEL_21:
     v9 = v8;
-    v14 = SdkRoutine_85e050(v7),
+    v14 = operator_new_plt(v7),
     v4 = COERCE_AS(__typeof__(v4),
                    PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     memmove_plt(v14, v6, v9),
         v4 = COERCE_AS(__typeof__(v4),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     if (v10 != 23) {
-      SdkRoutine_857220(v6, v10),
+      operator_delete_sized_plt(v6, v10),
           v4 = COERCE_AS(__typeof__(v4),
                          PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     }
@@ -4586,14 +4586,14 @@ void* llvmlibcxx_libcxx_7d61a0(void* this_, _BYTE* a2)
     v10 = v8 + 1;
   LABEL_20:
     v9 = v8;
-    v14 = SdkRoutine_85e050(v7),
+    v14 = operator_new_plt(v7),
     v4 = COERCE_AS(__typeof__(v4),
                    PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     memmove_plt(v14, v6, v9),
         v4 = COERCE_AS(__typeof__(v4),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     if (v10 != 23) {
-      SdkRoutine_857220(v6, v10),
+      operator_delete_sized_plt(v6, v10),
           v4 = COERCE_AS(__typeof__(v4),
                          PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     }
@@ -4633,7 +4633,7 @@ __int64 llvmlibcxx_libcxx_7dbcdc(__int64 a1)
 
   std_exception_Destroy_exception_plt_87c890();
   v3 = _Unwind_Resume_plt(a1);
-  return SdkRoutine_7dbcf0(v3);
+  return llvm_libcxx_libcxx_src_ryu_7dbcf0(v3);
 }
 
 void __attribute__((noreturn)) llvmlibcxx_libcxx_7dbd60(__int64 a1)
@@ -4668,7 +4668,7 @@ __int64 unplaced_7dbdb0(__int64 result, void* a2)
   if ((int)(atomic_fetch_add((atomic_uint* volatile)(v3 - 8), 0xFFFFFFFF) - 1) <
       0) {
     v4 = result;
-    SdkRoutine_8584f0((void*)(v3 - 24), a2);
+    operator_delete_plt((void*)(v3 - 24), a2);
     return v4;
   }
   return result;
@@ -4690,7 +4690,7 @@ __int64 std_runtime_error_runtime_error(_QWORD* a1, __int64 a2)
     v3 = a2 + 1;
   }
   v4 = strlen_plt(v3);
-  v5 = SdkRoutine_85e050(v4 + 25);
+  v5 = operator_new_plt(v4 + 25);
   v6 = v5 + 24;
   *(_QWORD*)v5 = v4;
   *(_QWORD*)(v5 + 8) = v4;
@@ -4706,7 +4706,7 @@ __int64 llvmlibcxx_libcxx_7dbe8c(__int64 a1)
 
   std_exception_Destroy_exception_plt_87c890();
   v3 = _Unwind_Resume_plt(a1);
-  return SdkRoutine_7dbea0(v3);
+  return std_runtime_error_runtime_error_7dbea0_7dbea0(v3);
 }
 
 __int64 unplaced_7dbe8c(__int64 a1)
@@ -4727,7 +4727,7 @@ __int64 std_runtime_error_runtime_error_7dbea0(_QWORD* a1, __int64 a2)
 
   *a1 = SdkData_e893a0 + 16;
   v4 = strlen_plt(a2);
-  v5 = SdkRoutine_85e050(v4 + 25);
+  v5 = operator_new_plt(v4 + 25);
   v6 = v5 + 24;
   *(_QWORD*)v5 = v4;
   *(_QWORD*)(v5 + 8) = v4;
@@ -4751,7 +4751,7 @@ void __attribute__((noreturn)) llvmlibcxx_libcxx_7e5698(__int64 a1, __int64 a2,
                                                         __int64 a7, __int64 a8,
                                                         __int64 a9)
 {
-  SdkRoutine_87cc40(&a9);
+  std_valarray_dtor_plt(&a9);
   _Unwind_Resume_plt_alt1(a1);
   __udf(0);
 }
@@ -4760,7 +4760,7 @@ void __attribute__((noreturn)) llvmlibcxx_libcxx_7e5e9c(__int64 a1)
 {
   __int64 v1;
 
-  SdkRoutine_857220(v1, 8);
+  operator_delete_sized_plt(v1, 8);
   _Unwind_Resume_plt_alt1(a1);
   __udf(0);
 }

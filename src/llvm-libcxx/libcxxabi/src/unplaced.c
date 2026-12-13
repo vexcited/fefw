@@ -11,9 +11,8 @@ __int64 std_bad_alloc_bad_alloc_plt(void);
 __int64 std_terminate_plt(_QWORD);
 extern __int64 SdkData_e89380;
 extern __int64 SdkData_e89388;
-void __attribute__((noreturn)) SdkRoutine_7cd620(_QWORD);
-void __attribute__((noreturn))
-SdkRoutine_7cd620_alt1() __asm__("SdkRoutine_7cd620");
+void __attribute__((noreturn)) SdkHr_7cd620(_QWORD);
+void __attribute__((noreturn)) SdkHr_7cd620_alt1() __asm__("SdkHr_7cd620");
 void __attribute__((noreturn))
 std_terminate_plt_alt1(_QWORD) __asm__("std_terminate_plt");
 void __attribute__((noreturn)) std_rethrow_exception(_QWORD* a1);
@@ -44,7 +43,7 @@ void __attribute__((noreturn)) std___throw_bad_alloc()
 
 void __attribute__((noreturn)) llvmlibcxx_libcxxabi_84bc78(__int64 a1)
 {
-  SdkRoutine_7cd620(a1);
+  SdkHr_7cd620(a1);
 }
 
 void __attribute__((noreturn))
@@ -64,7 +63,7 @@ llvmlibcxx_libcxxabi_84bc7c(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
   __cxxabiv1_((__int64)&a10);
   v13(v10, v11);
   _Unwind_Resume_plt(a1);
-  SdkRoutine_7cd620_alt1();
+  SdkHr_7cd620_alt1();
 }
 
 #pragma GCC visibility pop

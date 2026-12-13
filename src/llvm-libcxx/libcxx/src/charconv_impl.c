@@ -3,14 +3,14 @@
 #pragma GCC visibility push(hidden)
 
 extern unsigned int SdkData_ce2d58[74];
-void __attribute__((noreturn)) SdkRoutine_7cd620();
+void __attribute__((noreturn)) SdkHr_7cd620();
 void __attribute__((noreturn)) charconv_7ce5dc();
 void __attribute__((noreturn)) charconv_7cead8();
 bool charconv_7ced40(int a1);
 __int64 charconv_7ced70(char a1);
-void __attribute__((noreturn)) charconv_7ce5dc() { SdkRoutine_7cd620(); }
+void __attribute__((noreturn)) charconv_7ce5dc() { SdkHr_7cd620(); }
 
-void __attribute__((noreturn)) charconv_7cead8() { SdkRoutine_7cd620(); }
+void __attribute__((noreturn)) charconv_7cead8() { SdkHr_7cd620(); }
 
 bool charconv_7ced40(int a1)
 {

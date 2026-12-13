@@ -4,15 +4,20 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void SdkRoutine_87a270(PSEUDO_X8, _QWORD, _QWORD);
-__attribute__((swiftcall)) void SdkRoutine_87a2e0(PSEUDO_X8, _QWORD, _QWORD);
-__attribute__((swiftcall)) void SdkRoutine_87a2f0(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void
+    nerd_linear_algebra_op_mul_87a270_plt(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void
+    nerd_linear_algebra_op_mul_87a2e0_plt(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void
+    nerd_linear_algebra_op_mul_87a2f0_plt(PSEUDO_X8, _QWORD, _QWORD);
 __attribute__((swiftcall)) void math_71ec60(PSEUDO_X8, __int64, _QWORD*,
                                             __int64, unsigned __int64);
 __attribute__((swiftcall)) void math_726720(PSEUDO_X8, _QWORD);
-__int64 SdkRoutine_7264c0(_QWORD*, __int64);
-__int64 SdkRoutine_87a260(__int64);
-__int64 SdkRoutine_87a2d0(_QWORD);
+__int64 math_7264c0_7264c0(_QWORD*, __int64);
+__int64 nerd_linear_algebra_LInverseSymmetricPositiveDefiniteInPlace_87a260_plt(
+    __int64);
+__int64 nerd_linear_algebra_LInverseSymmetricPositiveDefiniteInPlace_87a2d0_plt(
+    _QWORD);
 __int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
 __int64 memcpy_plt_alt1(__int64, __int64,
                         unsigned __int64) __asm__("memcpy_plt");
@@ -909,7 +914,8 @@ LABEL_32:
   memset_plt_alt1((__int64)&v204_.v204, 0, 0xE20u);
 LABEL_37:
   memcpy_plt_alt1((__int64)v189, (__int64)&v204_.v204, 0xE20u);
-  SdkRoutine_87a260((__int64)v189);
+  nerd_linear_algebra_LInverseSymmetricPositiveDefiniteInPlace_87a260_plt(
+      (__int64)v189);
   memcpy_plt_alt1((__int64)v190_.v190, (__int64)v189, 0xE20u);
   v21 = v190_.v191;
   v204_.v204 = v190_.v191;
@@ -1153,7 +1159,8 @@ LABEL_105:
   }
 LABEL_114:
   memcpy_plt_alt1((__int64)&v188, (__int64)&v204_.v204, 0x170u);
-  return X8CALL_X0(void*, SdkRoutine_87a270((void*)(&v204_.v204), v196, &v188));
+  return X8CALL_X0(void*, nerd_linear_algebra_op_mul_87a270_plt(
+                              (void*)(&v204_.v204), v196, &v188));
 }
 
 __attribute__((swiftcall)) void math_728730(PSEUDO_X8 x8_, float* a1)

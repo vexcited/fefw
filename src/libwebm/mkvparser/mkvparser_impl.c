@@ -4,8 +4,8 @@
 
 __int64 MatroskaExtractor_4e6640(__int64);
 __int64 SdkRoutine_4c3860(__int64, __int64, _QWORD**);
-__int64 SdkRoutine_4d4780(__int64);
-__int64 SdkRoutine_870e80(_QWORD, _QWORD);
+__int64 nn_movie_detail_4d4780(__int64);
+__int64 mkvparser_SafeArrayAlloc_plt(_QWORD, _QWORD);
 __int64 __cxa_guard_acquire_plt(_QWORD);
 __int64 __cxa_guard_release_plt(_QWORD);
 __int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
@@ -880,7 +880,7 @@ __int64 mkvparser_Segment_DoLoadCluster(void* this_, __int64* a2, __int64* a3)
     if (*((_QWORD*)this_ + 25) == 0) {
       v39 = result - v22;
       v40 = result;
-      v41 = SdkRoutine_4d4780(72);
+      v41 = nn_movie_detail_4d4780(72);
       mkvparser_Cues_Cues_plt(v41, this_, *a2, v40, v22, v39 + v37);
       *((_QWORD*)this_ + 25) = v41;
       v13 = *a2 + v40;
@@ -1344,7 +1344,7 @@ LABEL_31:
     return -3;
   }
   v32 = v30 - v12;
-  v33 = SdkRoutine_4d4780(72);
+  v33 = nn_movie_detail_4d4780(72);
   mkvparser_Cues_Cues_plt(v33, this_, *a3, v28, v12, v32);
   *((_QWORD*)this_ + 25) = v33;
   return 0;
@@ -3962,7 +3962,7 @@ __int64 mkvparser_Track_Info_Copy(__int64 a1, __int64 a2)
   if (*(_QWORD*)(a2 + 88) != 0) {
     return 0xFFFFFFFFLL;
   }
-  v6 = SdkRoutine_870e80(1, *(_QWORD*)(a1 + 88));
+  v6 = mkvparser_SafeArrayAlloc_plt(1, *(_QWORD*)(a1 + 88));
   *(_QWORD*)(a2 + 80) = v6;
   if (v6 == 0) {
     return 0xFFFFFFFFLL;

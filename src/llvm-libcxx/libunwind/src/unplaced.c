@@ -2,21 +2,29 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* SdkRoutine_851910(__int64, __int64*, _QWORD*, __int64);
-_QWORD* SdkRoutine_851fc0(unsigned __int64, __int64, __int64*, _QWORD*);
-__int64 SdkRoutine_850e80(__int64, _QWORD*, __int64, __int64, int, __int64);
-__int64 SdkRoutine_8527c0(__int64, unsigned __int64, __int64*, unsigned int);
-__int64 SdkRoutine_852ab0(__int64, unsigned __int8*, unsigned __int8*, __int64);
+_QWORD* libunwind_DwarfInstructions_getSavedRegister(__int64, __int64*, _QWORD*,
+                                                     __int64);
+_QWORD* libunwind_DwarfInstructions_evaluateExpression(unsigned __int64,
+                                                       __int64, __int64*,
+                                                       _QWORD*);
+__int64 llvm_libcxx_libunwind_src_850e80(__int64, _QWORD*, __int64, __int64,
+                                         int, __int64);
+__int64 libunwind_UnwindCursor_getInfoFromDwarfSection(__int64,
+                                                       unsigned __int64,
+                                                       __int64*, unsigned int);
+__int64 libunwind_EHHeaderParser_decodeEHHdr(__int64, unsigned __int8*,
+                                             unsigned __int8*, __int64);
 __int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 memset_plt(__int64, int, unsigned __int64);
 __int64 nn_os_LockMutex_plt(__int64);
 __int64 nn_os_UnlockMutex_plt(__int64);
 __int64 nn_ro_detail_GetExceptionInfo_plt(__int64, unsigned __int64);
-const char* SdkRoutine_84fcc0(__int64, unsigned int*, _QWORD*, __int64, char);
+const char* libunwind_CFI_Parser_decodeFDE(__int64, unsigned int*, _QWORD*,
+                                           __int64, char);
 extern _UNKNOWN* SdkData_ea94e0;
 extern _UNKNOWN* SdkData_ea94e8;
 extern _UNKNOWN SdkData_ea94c0;
-void __attribute__((noreturn)) SdkRoutine_aeb60(__int64, ...);
+void __attribute__((noreturn)) nn_aeb60(__int64, ...);
 __int64 llvm_libcxx_libunwind_src_8507a0(__int64 a1, char a2);
 __int64 llvm_libcxx_libunwind_src_850980(__int64 a1, __int64 a2,
                                          unsigned int* a3, __int64 a4,
@@ -53,10 +61,13 @@ __int64 llvm_libcxx_libunwind_src_8507a0(__int64 a1, char a2)
   if ((nn_ro_detail_GetExceptionInfo_plt((__int64)v15_.v15, v6) & 1) == 0 ||
       v15_.v16 == 0 ||
       (v14[4] = v15_.v15[0] + v15_.v16, v14[5] = (__int64)v15_.v17,
-       SdkRoutine_852ab0(v5, (unsigned __int8*)(v15_.v15[0] + v15_.v16),
-                         v15_.v17, (__int64)v12),
+       libunwind_EHHeaderParser_decodeEHHdr(
+           v5, (unsigned __int8*)(v15_.v15[0] + v15_.v16), v15_.v17,
+           (__int64)v12),
        v14[2] = v12[0], v12[0] == 0) ||
-      ((result = SdkRoutine_8527c0(a1, v6, v14, 0)) & 1) == 0) {
+      ((result =
+            libunwind_UnwindCursor_getInfoFromDwarfSection(a1, v6, v14, 0)) &
+       1) == 0) {
     nn_os_LockMutex_plt((__int64)&SdkData_ea94c0);
     for (i = SdkData_ea94e0;; i += 4) {
       if (i >= (_QWORD*)SdkData_ea94e8) {
@@ -70,12 +81,12 @@ __int64 llvm_libcxx_libunwind_src_8507a0(__int64 a1, char a2)
     v8 = (unsigned int*)i[3];
     result = nn_os_UnlockMutex_plt((__int64)&SdkData_ea94c0);
     if (v8 != nullptr) {
-      result = (__int64)SdkRoutine_84fcc0(*(_QWORD*)(a1 + 8), v8, v13,
-                                          (__int64)v12, 0);
+      result = (__int64)libunwind_CFI_Parser_decodeFDE(*(_QWORD*)(a1 + 8), v8,
+                                                       v13, (__int64)v12, 0);
       if (result == 0) {
         memset_plt((__int64)v15_.v15, 0, 0x620u);
-        result = SdkRoutine_850e80(*(_QWORD*)(a1 + 8), v13, (__int64)v12, v6, 4,
-                                   (__int64)v15_.v15);
+        result = llvm_libcxx_libunwind_src_850e80(
+            *(_QWORD*)(a1 + 8), v13, (__int64)v12, v6, 4, (__int64)v15_.v15);
         if ((result & 1) != 0) {
           v9 = v13[3];
           v10 = v13[4];
@@ -144,11 +155,13 @@ __int64 llvm_libcxx_libunwind_src_850980(__int64 a1, __int64 a2,
   _QWORD v38[6];
   _QWORD v39[3];
 
-  if (SdkRoutine_84fcc0(a1, a3, v38, (__int64)v35_.v35, 0) != nullptr) {
+  if (libunwind_CFI_Parser_decodeFDE(a1, a3, v38, (__int64)v35_.v35, 0) !=
+      nullptr) {
     return 4294960750LL;
   }
   memset_plt((__int64)v30_.v30, 0, 0x620u);
-  if ((SdkRoutine_850e80(a1, v38, (__int64)v35_.v35, a2, 4, (__int64)v30_.v30) &
+  if ((llvm_libcxx_libunwind_src_850e80(a1, v38, (__int64)v35_.v35, a2, 4,
+                                        (__int64)v30_.v30) &
        1) == 0) {
     return 4294960750LL;
   }
@@ -162,7 +175,7 @@ __int64 llvm_libcxx_libunwind_src_850980(__int64 a1, __int64 a2,
       LABEL_21:
         if (v30_.v30[0] > 0x1Cu) {
         LABEL_71:
-          SdkRoutine_aeb60(
+          nn_aeb60(
               (__int64)"libunwind: %s %s:%d - %s\n", "getRegister",
               "D:/bb/ntd/ryn-flt-lto/llvm-project/libunwind/src\\Registers.hpp",
               2009, "unsupported arm64 register");
@@ -192,7 +205,8 @@ __int64 llvm_libcxx_libunwind_src_850980(__int64 a1, __int64 a2,
     goto LABEL_23;
   }
   if (v30_.v30[0] == 0) {
-    v14 = (char*)SdkRoutine_851fc0(v30_.v31, a1, a5, nullptr);
+    v14 = (char*)libunwind_DwarfInstructions_evaluateExpression(v30_.v31, a1,
+                                                                a5, nullptr);
     goto LABEL_24;
   }
   if (v30_.v30[0] != 29) {
@@ -260,13 +274,14 @@ LABEL_24:
         else {
           if (v20 != 6) {
           LABEL_70:
-            SdkRoutine_aeb60(
-                (__int64)"libunwind: %s %s:%d - %s\n", "getSavedFloatRegister",
-                "D:/bb/ntd/ryn-flt-lto/llvm-project/libunwind/"
-                "src\\DwarfInstructions.hpp",
-                153, "unsupported restore location for float register");
+            nn_aeb60((__int64)"libunwind: %s %s:%d - %s\n",
+                     "getSavedFloatRegister",
+                     "D:/bb/ntd/ryn-flt-lto/llvm-project/libunwind/"
+                     "src\\DwarfInstructions.hpp",
+                     153, "unsupported restore location for float register");
           }
-          v19 = *SdkRoutine_851fc0(v18[1], a1, a5, v14);
+          v19 = *libunwind_DwarfInstructions_evaluateExpression(v18[1], a1, a5,
+                                                                v14);
         }
       }
       else {
@@ -281,16 +296,19 @@ LABEL_24:
       *(_QWORD*)&v24[8 * v16 + 16] = v19;
     }
     else if (v16 == v35_.v36) {
-      v17 = (char*)SdkRoutine_851910(a1, a5, v14, (__int64)v18);
+      v17 = (char*)libunwind_DwarfInstructions_getSavedRegister(a1, a5, v14,
+                                                                (__int64)v18);
     }
     else if (v16 == 34) {
-      v25_.v28 = SdkRoutine_851910(a1, a5, v14, (__int64)v18);
+      v25_.v28 = libunwind_DwarfInstructions_getSavedRegister(a1, a5, v14,
+                                                              (__int64)v18);
     }
     else {
       if (v16 > 0x20) {
         return 4294960754LL;
       }
-      v22 = (char*)SdkRoutine_851910(a1, a5, v14, (__int64)v18);
+      v22 = (char*)libunwind_DwarfInstructions_getSavedRegister(a1, a5, v14,
+                                                                (__int64)v18);
       if ((int)v16 > 30) {
         if ((_DWORD)v16 == 31) {
           v25_.v26 = v22;
@@ -319,7 +337,7 @@ LABEL_24:
   v39[0] = v30_.v33;
   v39[1] = v30_.v34;
   if ((_DWORD)v30_.v33 != 0) {
-    SdkRoutine_851910(a1, v23, v14, (__int64)v39);
+    libunwind_DwarfInstructions_getSavedRegister(a1, v23, v14, (__int64)v39);
   }
   v25_.v27 = v17;
   memcpy_plt((__int64)a5, (__int64)v25_.v25, 0x110u);

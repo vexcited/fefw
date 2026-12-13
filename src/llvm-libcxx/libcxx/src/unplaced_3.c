@@ -2,44 +2,44 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void SdkRoutine_87cb90(PSEUDO_X8, _QWORD);
+__attribute__((swiftcall)) void std_op_add_plt(PSEUDO_X8, _QWORD);
 
 __attribute__((swiftcall)) void llvmlibcxx_libcxx_7d2620(PSEUDO_X8, __int64,
                                                          __int64, int);
 
 __attribute__((swiftcall)) void std___1_ios_base_getloc_plt(PSEUDO_X8, _QWORD);
 
-__int64 SdkRoutine_7e6b70(_QWORD);
+__int64 std_promise_get_future(_QWORD);
 
-__int64 SdkRoutine_7ee190(_QWORD);
+__int64 std_ostream_seekp(_QWORD);
 
-__int64 SdkRoutine_7ee260(_QWORD);
+__int64 std_iostream_basic_iostream(_QWORD);
 
-__int64 SdkRoutine_7f3820(_QWORD);
+__int64 std_wostream_seekp(_QWORD);
 
-__int64 SdkRoutine_7f38f0(_QWORD);
+__int64 std_basic_stringbuf_ctor(_QWORD);
 
-__int64 SdkRoutine_7f3b80(_QWORD);
+__int64 std_basic_stringbuf_op_assign(_QWORD);
 
-__int64 SdkRoutine_801970(_QWORD);
+__int64 std_num_get_stage2_int_loop(_QWORD);
 
-__int64 SdkRoutine_82f0b0();
+__int64 std_call_once_proxy();
 
-__int64 SdkRoutine_857220(_QWORD, _QWORD);
+__int64 operator_delete_sized_plt(_QWORD, _QWORD);
 
-__int64 SdkRoutine_86ee80(_QWORD);
+__int64 std_basic_ios_dtor_86ee80_plt(_QWORD);
 
-__int64 SdkRoutine_87cb10(_QWORD);
+__int64 std_wstring_dtor_87cb10_plt(_QWORD);
 
-__int64 SdkRoutine_87cba0(_QWORD);
+__int64 std_string_dtor_plt(_QWORD);
 
-__int64 SdkRoutine_87cbb0(_QWORD);
+__int64 std_wstring_dtor_87cbb0_plt(_QWORD);
 
-__int64 SdkRoutine_87ce80(_QWORD);
+__int64 std_ostream_sentry_dtor_plt(_QWORD);
 
-__int64 SdkRoutine_87cef0(_QWORD);
+__int64 std_basic_ios_dtor_87cef0_plt(_QWORD);
 
-__int64 SdkRoutine_87cf40(_QWORD);
+__int64 std_wostream_sentry_dtor_plt(_QWORD);
 
 __int64 _Unwind_Resume_plt(_QWORD);
 
@@ -148,7 +148,7 @@ extern void (*SdkData_e89550[103])();
 unsigned __int64 fwrite_plt(__int64, unsigned __int64, unsigned __int64,
                             __int64);
 
-void __attribute__((noreturn)) SdkRoutine_7cd620();
+void __attribute__((noreturn)) SdkHr_7cd620();
 
 void __attribute__((noreturn)) future_7e62a0(unsigned int);
 
@@ -818,7 +818,7 @@ void llvm_libcxx_libcxx_src_7e8090(__int64 a1, __int64 a2)
            ? (v6 = v5 == 1836016750)
            : (v6 = false),
        !v6)) {
-    SdkRoutine_87cb90((void*)(v9_.v9), "random device not supported ");
+    std_op_add_plt((void*)(v9_.v9), "random device not supported ");
     if ((v9_.v9[0] & 1) != 0) {
       v7 = v9_.v10;
     }
@@ -827,7 +827,7 @@ void llvm_libcxx_libcxx_src_7e8090(__int64 a1, __int64 a2)
     }
     v8 = std___1___throw_system_error_plt(2, v7);
     if ((v9_.v9[0] & 1) != 0) {
-      SdkRoutine_857220(v9_.v10, v9_.v9[0] & 0xFFFFFFFFFFFFFFFELL);
+      operator_delete_sized_plt(v9_.v10, v9_.v9[0] & 0xFFFFFFFFFFFFFFFELL);
     }
     _Unwind_Resume_plt(v8);
     __udf(0);
@@ -1063,7 +1063,7 @@ __int64 llvm_libcxx_libcxx_src_801b80(__int64 a1, __int64 a2, _BYTE* a3,
                            memory_order_acquire) != -1) {
     v21 = &v19;
     v20 = &v21;
-    std___1___call_once_plt(SdkData_e89440[0], &v20, SdkRoutine_82f0b0);
+    std___1___call_once_plt(SdkData_e89440[0], &v20, std_call_once_proxy);
   }
   v9 = *(_QWORD*)(v7 + 16);
   v10 = *(int*)((char*)((__int64*)0x4LL) + (_QWORD)v8 + 4) - 1LL;
@@ -1080,7 +1080,7 @@ __int64 llvm_libcxx_libcxx_src_801b80(__int64 a1, __int64 a2, _BYTE* a3,
                            memory_order_acquire) != -1) {
     v21 = &v19;
     v20 = &v21;
-    std___1___call_once_plt(SdkData_e89540[0], &v20, SdkRoutine_82f0b0);
+    std___1___call_once_plt(SdkData_e89540[0], &v20, std_call_once_proxy);
   }
   v14 = *(_QWORD*)(v12 + 16);
   v15 = *(int*)((char*)((__int64*)0x4LL) + (_QWORD)v13 + 4) - 1LL;
@@ -1119,7 +1119,7 @@ __int64 llvm_libcxx_libcxx_src_801f90(__int64 a1, __int64 a2, _BYTE* a3)
                            memory_order_acquire) != -1) {
     v19 = &v17;
     v18 = &v19;
-    std___1___call_once_plt(SdkData_e89440[0], &v18, SdkRoutine_82f0b0);
+    std___1___call_once_plt(SdkData_e89440[0], &v18, std_call_once_proxy);
   }
   v7 = *(_QWORD*)(v5 + 16);
   v8 = *(int*)((char*)((__int64*)0x4LL) + (_QWORD)v6 + 4) - 1LL;
@@ -1136,7 +1136,7 @@ __int64 llvm_libcxx_libcxx_src_801f90(__int64 a1, __int64 a2, _BYTE* a3)
                            memory_order_acquire) != -1) {
     v19 = &v17;
     v18 = &v19;
-    std___1___call_once_plt(SdkData_e89540[0], &v18, SdkRoutine_82f0b0);
+    std___1___call_once_plt(SdkData_e89540[0], &v18, std_call_once_proxy);
   }
   v12 = *(_QWORD*)(v10 + 16);
   v13 = *(int*)((char*)((__int64*)0x4LL) + (_QWORD)v11 + 4) - 1LL;
@@ -1175,7 +1175,7 @@ __int64 llvm_libcxx_libcxx_src_802120(__int64 a1, __int64 a2, _DWORD* a3,
                            memory_order_acquire) != -1) {
     v21 = &v19;
     v20 = &v21;
-    std___1___call_once_plt(SdkData_e89480[0], &v20, SdkRoutine_82f0b0);
+    std___1___call_once_plt(SdkData_e89480[0], &v20, std_call_once_proxy);
   }
   v9 = *(_QWORD*)(v7 + 16);
   v10 = *(int*)((char*)((__int64*)0x4LL) + (_QWORD)v8 + 4) - 1LL;
@@ -1192,7 +1192,7 @@ __int64 llvm_libcxx_libcxx_src_802120(__int64 a1, __int64 a2, _DWORD* a3,
                            memory_order_acquire) != -1) {
     v21 = &v19;
     v20 = &v21;
-    std___1___call_once_plt(SdkData_e89550[0], &v20, SdkRoutine_82f0b0);
+    std___1___call_once_plt(SdkData_e89550[0], &v20, std_call_once_proxy);
   }
   v14 = *(_QWORD*)(v12 + 16);
   v15 = *(int*)((char*)((__int64*)0x4LL) + (_QWORD)v13 + 4) - 1LL;
@@ -1231,7 +1231,7 @@ __int64 llvm_libcxx_libcxx_src_802520(__int64 a1, __int64 a2, _DWORD* a3)
                            memory_order_acquire) != -1) {
     v19 = &v17;
     v18 = &v19;
-    std___1___call_once_plt(SdkData_e89480[0], &v18, SdkRoutine_82f0b0);
+    std___1___call_once_plt(SdkData_e89480[0], &v18, std_call_once_proxy);
   }
   v7 = *(_QWORD*)(v5 + 16);
   v8 = *(int*)((char*)((__int64*)0x4LL) + (_QWORD)v6 + 4) - 1LL;
@@ -1248,7 +1248,7 @@ __int64 llvm_libcxx_libcxx_src_802520(__int64 a1, __int64 a2, _DWORD* a3)
                            memory_order_acquire) != -1) {
     v19 = &v17;
     v18 = &v19;
-    std___1___call_once_plt(SdkData_e89550[0], &v18, SdkRoutine_82f0b0);
+    std___1___call_once_plt(SdkData_e89550[0], &v18, std_call_once_proxy);
   }
   v12 = *(_QWORD*)(v10 + 16);
   v13 = *(int*)((char*)((__int64*)0x4LL) + (_QWORD)v11 + 4) - 1LL;

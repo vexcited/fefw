@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_87cd80(_QWORD, _QWORD);
+__int64 std_locale_op_assign_plt(_QWORD, _QWORD);
 __int64 std___1_locale_Destroy_locale_plt(_QWORD);
 __int64 std___1_locale_locale_plt_86ee50(_QWORD);
 __int64 std___1_locale_locale_plt_87cd70(_QWORD, _QWORD);
@@ -356,8 +356,8 @@ __int64 std___1_strstreambuf_swap(void* this_, void* a2)
   _BYTE v16[8];
 
   std___1_locale_locale_plt_87cd70(v16, (char*)this_ + 8);
-  SdkRoutine_87cd80((char*)this_ + 8, (char*)a2 + 8);
-  SdkRoutine_87cd80((char*)a2 + 8, v16);
+  std_locale_op_assign_plt((char*)this_ + 8, (char*)a2 + 8);
+  std_locale_op_assign_plt((char*)a2 + 8, v16);
   result = std___1_locale_Destroy_locale_plt(v16);
   v5 = *((_QWORD*)this_ + 2);
   *((_QWORD*)this_ + 2) = *((_QWORD*)a2 + 2);

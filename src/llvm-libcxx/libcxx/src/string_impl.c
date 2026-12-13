@@ -2,15 +2,16 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_7e42f0(_QWORD, _QWORD);
-__int64 SdkRoutine_7e4330(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_7e4330_alt1(unsigned __int8*, char*, __int64*,
-                               unsigned int) __asm__("SdkRoutine_7e4330");
-__int64 SdkRoutine_857220(_QWORD, _QWORD);
-__int64 SdkRoutine_85e050(unsigned __int64);
-__int64 SdkRoutine_87cb80(_QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_87cba0(_QWORD);
-__int64 SdkRoutine_87cbb0(_QWORD);
+__int64 std_length_error_ctor(_QWORD, _QWORD);
+__int64 std_anonymous_as_integer_helper(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 std_anonymous_as_integer_helper_alt1(
+    unsigned __int8*, char*, __int64*,
+    unsigned int) __asm__("std_anonymous_as_integer_helper");
+__int64 operator_delete_sized_plt(_QWORD, _QWORD);
+__int64 operator_new_plt(unsigned __int64);
+__int64 std_wstring_resize_plt(_QWORD, _QWORD, _QWORD);
+__int64 std_string_dtor_plt(_QWORD);
+__int64 std_wstring_dtor_plt(_QWORD);
 __int64 _Unwind_Resume_plt(_QWORD);
 __int64 __cxa_allocate_exception_plt(_QWORD);
 __int64 __cxa_free_exception_plt(_QWORD);
@@ -34,7 +35,7 @@ extern _UNKNOWN SdkData_bd12a8;
 extern __int64 SdkData_e893c8;
 extern __int64 SdkData_e893d0;
 void SdkRoutine_7cdb80();
-void __attribute__((noreturn)) SdkRoutine_7cd620();
+void __attribute__((noreturn)) SdkHr_7cd620();
 void __attribute__((noreturn)) ios_instantiations_7d3940(__int64);
 void __attribute__((noreturn)) locale_7d3920();
 void __attribute__((noreturn)) locale_7d5830(__int64);
@@ -201,7 +202,7 @@ _BYTE* std___1_basic_string___init(_BYTE* result, __int64 a2, __int64 a3,
   else {
     v8 = (a4 | 1) + 1;
   }
-  result = (_BYTE*)SdkRoutine_85e050(4 * v8);
+  result = (_BYTE*)operator_new_plt(4 * v8);
   a2 = v7;
   v5[1] = a3;
   v5[2] = (__int64)result;
@@ -278,7 +279,7 @@ char* std___1_basic_string_insert(unsigned __int64* a1, char* a2, char a3)
     else {
       v16 = -9;
     }
-    v17 = SdkRoutine_85e050(v16);
+    v17 = operator_new_plt(v16);
     v18 = v17;
     if (a2 != v10) {
       memmove_plt(v17, v12, v11);
@@ -287,7 +288,7 @@ char* std___1_basic_string_insert(unsigned __int64* a1, char* a2, char a3)
       memmove_plt(v18 + v11 + 1, &v12[v11], v8 - v11);
     }
     if (v8 != 22) {
-      SdkRoutine_857220(v12, v8 + 1);
+      operator_delete_sized_plt(v12, v8 + 1);
     }
     a1[1] = v8 + 1;
     a1[2] = v18;
@@ -361,7 +362,7 @@ unsigned __int64* std___1_basic_string_reserve_7dd760(unsigned __int64* result,
     else {
       v7 = 23;
     }
-    result = (unsigned __int64*)SdkRoutine_85e050(v7);
+    result = (unsigned __int64*)operator_new_plt(v7);
     v8 = v3[2];
     v9 = result;
     if ((v2 & 1) != 0) {
@@ -380,7 +381,7 @@ unsigned __int64* std___1_basic_string_reserve_7dd760(unsigned __int64* result,
       result = (unsigned __int64*)memmove_plt(result, v11, v10 + 1);
     }
     if ((v2 & 1) != 0) {
-      result = (unsigned __int64*)SdkRoutine_857220(v8, v4);
+      result = (unsigned __int64*)operator_delete_sized_plt(v8, v4);
     }
     v3[2] = (unsigned __int64)v9;
     *v3 = v7 | 1;
@@ -501,7 +502,7 @@ __int64 std___1_basic_string_find_last_not_of(unsigned __int8* a1, __int64 a2,
   return -1;
 }
 
-void __attribute__((noreturn)) string_7ddedc() { SdkRoutine_7cd620(); }
+void __attribute__((noreturn)) string_7ddedc() { SdkHr_7cd620(); }
 
 __int64* std___1_basic_string_reserve_7df940(__int64* result,
                                              unsigned __int64 a2)
@@ -538,7 +539,7 @@ __int64* std___1_basic_string_reserve_7df940(__int64* result,
     else {
       v6 = 5;
     }
-    result = (__int64*)SdkRoutine_85e050(4 * v6);
+    result = (__int64*)operator_new_plt(4 * v6);
     v7 = v3[2];
     v8 = result;
     if ((v2 & 1) != 0) {
@@ -557,7 +558,8 @@ __int64* std___1_basic_string_reserve_7df940(__int64* result,
       result = (__int64*)memmove_plt(result, v10, 4 * (v9 + 1));
     }
     if ((v2 & 1) != 0) {
-      result = (__int64*)SdkRoutine_857220(v7, (4 * v2) & 0xFFFFFFFFFFFFFFF8LL);
+      result = (__int64*)operator_delete_sized_plt(
+          v7, (4 * v2) & 0xFFFFFFFFFFFFFFF8LL);
     }
     v3[2] = (__int64)v8;
     *v3 = v6 | 1;
@@ -639,7 +641,7 @@ __int64 std___1_basic_string_find_first_not_of_7dff40(unsigned __int8* a1,
   return v8 >> 2;
 }
 
-void __attribute__((noreturn)) string_7e01ac() { SdkRoutine_7cd620(); }
+void __attribute__((noreturn)) string_7e01ac() { SdkHr_7cd620(); }
 
 void __attribute__((noreturn))
 
@@ -672,10 +674,10 @@ __int64 std___1_stol_7e0c20(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
   __int64 v24;
   __int64 v25;
 
-  SdkRoutine_87cba0(&a12);
-  SdkRoutine_87cba0(&a9);
+  std_string_dtor_plt(&a12);
+  std_string_dtor_plt(&a9);
   v14 = _Unwind_Resume_plt(a1);
-  SdkRoutine_87cba0(&a9);
+  std_string_dtor_plt(&a9);
   v15 = _Unwind_Resume_plt(v14);
   v23 = v12;
   v24 = v16;
@@ -683,7 +685,7 @@ __int64 std___1_stol_7e0c20(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
   v21 = 8;
   strcpy(v22, "stol");
   v19 = std___1_anonymous_as_integer_helper_alt1(&v21, v15, v18, v17);
-  SdkRoutine_87cba0(&v21);
+  std_string_dtor_plt(&v21);
   return v19;
 }
 
@@ -698,7 +700,7 @@ __int64 std___1_stol_7e0c50(char* a1, _QWORD* a2, unsigned int a3)
   v5_.v5 = 8;
   strcpy(v5_.v6, "stol");
   v3 = std___1_anonymous_as_integer_helper(&v5_.v5, a1, a2, a3);
-  SdkRoutine_87cba0(&v5_.v5);
+  std_string_dtor_plt(&v5_.v5);
   return v3;
 }
 
@@ -707,7 +709,7 @@ void __attribute__((noreturn)) string_7e0cb0(__int64 a1, __int64 a2, __int64 a3,
                                              __int64 a7, __int64 a8, __int64 a9,
                                              char a10)
 {
-  SdkRoutine_87cba0(&a10);
+  std_string_dtor_plt(&a10);
   _Unwind_Resume_plt(a1);
   __udf(0);
 }
@@ -717,8 +719,8 @@ void __attribute__((noreturn)) string_7e0e14(__int64 a1, __int64 a2, __int64 a3,
                                              __int64 a7, __int64 a8, __int64 a9,
                                              __int64 a10, __int64 a11, char a12)
 {
-  SdkRoutine_87cba0(&a12);
-  SdkRoutine_87cba0(&a9);
+  std_string_dtor_plt(&a12);
+  std_string_dtor_plt(&a9);
   _Unwind_Resume_plt(a1);
   __udf(0);
 }
@@ -728,8 +730,8 @@ void __attribute__((noreturn)) string_7e0f84(__int64 a1, __int64 a2, __int64 a3,
                                              __int64 a7, __int64 a8, __int64 a9,
                                              __int64 a10, __int64 a11, char a12)
 {
-  SdkRoutine_87cba0(&a12);
-  SdkRoutine_87cba0(&a9);
+  std_string_dtor_plt(&a12);
+  std_string_dtor_plt(&a9);
   _Unwind_Resume_plt(a1);
   __udf(0);
 }
@@ -739,8 +741,8 @@ void __attribute__((noreturn)) string_7e10f8(__int64 a1, __int64 a2, __int64 a3,
                                              __int64 a7, __int64 a8, __int64 a9,
                                              __int64 a10, __int64 a11, char a12)
 {
-  SdkRoutine_87cba0(&a12);
-  SdkRoutine_87cba0(&a9);
+  std_string_dtor_plt(&a12);
+  std_string_dtor_plt(&a9);
   _Unwind_Resume_plt(a1);
   __udf(0);
 }
@@ -750,8 +752,8 @@ void __attribute__((noreturn)) string_7e1244(__int64 a1, __int64 a2, __int64 a3,
                                              __int64 a7, __int64 a8, __int64 a9,
                                              __int64 a10, __int64 a11, char a12)
 {
-  SdkRoutine_87cba0(&a12);
-  SdkRoutine_87cba0(&a9);
+  std_string_dtor_plt(&a12);
+  std_string_dtor_plt(&a9);
   _Unwind_Resume_plt(a1);
   __udf(0);
 }
@@ -761,8 +763,8 @@ void __attribute__((noreturn)) string_7e1394(__int64 a1, __int64 a2, __int64 a3,
                                              __int64 a7, __int64 a8, __int64 a9,
                                              __int64 a10, __int64 a11, char a12)
 {
-  SdkRoutine_87cba0(&a12);
-  SdkRoutine_87cba0(&a9);
+  std_string_dtor_plt(&a12);
+  std_string_dtor_plt(&a9);
   _Unwind_Resume_plt(a1);
   __udf(0);
 }
@@ -774,8 +776,8 @@ void __attribute__((noreturn)) string_7e14f4(__int64 a1, __int64 a2, __int64 a3,
 {
   __int64 v12;
 
-  SdkRoutine_87cba0(v12 - 24);
-  SdkRoutine_87cba0(&a12);
+  std_string_dtor_plt(v12 - 24);
+  std_string_dtor_plt(&a12);
   _Unwind_Resume_plt(a1);
   __udf(0);
 }
@@ -797,18 +799,18 @@ __int64 std___1_stol_7e15c0(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
   __int64 v24;
   __int64 v25;
 
-  SdkRoutine_87cba0(&a12);
-  SdkRoutine_87cba0(&a9);
+  std_string_dtor_plt(&a12);
+  std_string_dtor_plt(&a9);
   v14 = _Unwind_Resume_plt(a1);
-  SdkRoutine_87cba0(&a9);
+  std_string_dtor_plt(&a9);
   v15 = _Unwind_Resume_plt(v14);
   v23 = v12;
   v24 = v16;
   v25 = v14;
   v21 = 8;
   strcpy(v22, "stol");
-  v19 = SdkRoutine_7e4330(&v21, v15, v18, v17);
-  SdkRoutine_87cba0(&v21);
+  v19 = std_anonymous_as_integer_helper(&v21, v15, v18, v17);
+  std_string_dtor_plt(&v21);
   return v19;
 }
 
@@ -820,8 +822,8 @@ __int64 std___1_stol_7e15f0(char* a1, __int64* a2, unsigned int a3)
 
   v5 = 8;
   strcpy(v6, "stol");
-  v3 = SdkRoutine_7e4330_alt1(&v5, a1, a2, a3);
-  SdkRoutine_87cba0(&v5);
+  v3 = std_anonymous_as_integer_helper_alt1(&v5, a1, a2, a3);
+  std_string_dtor_plt(&v5);
   return v3;
 }
 
@@ -830,7 +832,7 @@ void __attribute__((noreturn)) string_7e1650(__int64 a1, __int64 a2, __int64 a3,
                                              __int64 a7, __int64 a8, __int64 a9,
                                              char a10)
 {
-  SdkRoutine_87cba0(&a10);
+  std_string_dtor_plt(&a10);
   _Unwind_Resume_plt(a1);
   __udf(0);
 }
@@ -842,10 +844,10 @@ void __attribute__((noreturn)) string_7e17c0(__int64 a1, __int64 a2, __int64 a3,
 {
   __int64 v13;
 
-  SdkRoutine_87cba0(&a12);
-  SdkRoutine_87cba0(&a9);
+  std_string_dtor_plt(&a12);
+  std_string_dtor_plt(&a9);
   v13 = _Unwind_Resume_plt(a1);
-  SdkRoutine_87cba0(&a9);
+  std_string_dtor_plt(&a9);
   _Unwind_Resume_plt(v13);
   __udf(0);
 }
@@ -857,10 +859,10 @@ void __attribute__((noreturn)) string_7e1950(__int64 a1, __int64 a2, __int64 a3,
 {
   __int64 v13;
 
-  SdkRoutine_87cba0(&a12);
-  SdkRoutine_87cba0(&a9);
+  std_string_dtor_plt(&a12);
+  std_string_dtor_plt(&a9);
   v13 = _Unwind_Resume_plt(a1);
-  SdkRoutine_87cba0(&a9);
+  std_string_dtor_plt(&a9);
   _Unwind_Resume_plt(v13);
   __udf(0);
 }
@@ -872,10 +874,10 @@ void __attribute__((noreturn)) string_7e1ae4(__int64 a1, __int64 a2, __int64 a3,
 {
   __int64 v13;
 
-  SdkRoutine_87cba0(&a12);
-  SdkRoutine_87cba0(&a9);
+  std_string_dtor_plt(&a12);
+  std_string_dtor_plt(&a9);
   v13 = _Unwind_Resume_plt(a1);
-  SdkRoutine_87cba0(&a9);
+  std_string_dtor_plt(&a9);
   _Unwind_Resume_plt(v13);
   __udf(0);
 }
@@ -887,10 +889,10 @@ __int64 std___1_stod_7e1c4c(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
   __int64 v13;
   __int64 v14;
 
-  SdkRoutine_87cba0(&a12);
-  SdkRoutine_87cba0(&a9);
+  std_string_dtor_plt(&a12);
+  std_string_dtor_plt(&a9);
   v13 = _Unwind_Resume_plt(a1);
-  SdkRoutine_87cba0(&a9);
+  std_string_dtor_plt(&a9);
   v14 = _Unwind_Resume_plt(v13);
   return std___1_stod_7e1c80_alt1(v14);
 }
@@ -958,7 +960,7 @@ double std___1_stod_7e1c80(__int64 a1, __int64* a2)
   if (a2 != nullptr) {
     *a2 = (v16 - v4) >> 2;
   }
-  SdkRoutine_87cba0(&v12),
+  std_string_dtor_plt(&v12),
       v8 = COERCE_AS(__typeof__(v8), PSEUDO_REGISTER(double, "d0", "=w"));
   return v10;
 }
@@ -970,10 +972,10 @@ __int64 std___1_stold_7e1dac(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
   __int64 v13;
   __int64 v14;
 
-  SdkRoutine_87cba0(&a12);
-  SdkRoutine_87cba0(&a9);
+  std_string_dtor_plt(&a12);
+  std_string_dtor_plt(&a9);
   v13 = _Unwind_Resume_plt(a1);
-  SdkRoutine_87cba0(&a9);
+  std_string_dtor_plt(&a9);
   v14 = _Unwind_Resume_plt(v13);
   return std___1_stold_7e1de0_alt1(v14);
 }
@@ -1031,7 +1033,7 @@ long double std___1_stold_7e1de0(__int64 a1, __int64* a2)
   if (a2 != nullptr) {
     *a2 = (v13 - v4) >> 2;
   }
-  SdkRoutine_87cba0(v12),
+  std_string_dtor_plt(v12),
       v8 = COERCE_AS(__typeof__(v8), PSEUDO_REGISTER(__n128, "v0", "=w"));
   return v11;
 }
@@ -1044,10 +1046,10 @@ void __attribute__((noreturn)) string_7e1f20(__int64 a1, __int64 a2, __int64 a3,
   __int64 v12;
   __int64 v14;
 
-  SdkRoutine_87cba0(v12 - 24);
-  SdkRoutine_87cba0(&a12);
+  std_string_dtor_plt(v12 - 24);
+  std_string_dtor_plt(&a12);
   v14 = _Unwind_Resume_plt(a1);
-  SdkRoutine_87cba0(&a12);
+  std_string_dtor_plt(&a12);
   _Unwind_Resume_plt(v14);
   __udf(0);
 }
@@ -1088,7 +1090,7 @@ __attribute__((swiftcall)) void std___1_to_wstring_7e30a0(PSEUDO_X8 x8_,
     else {
       v7 = (v4 | 1) + 1;
     }
-    result = (unsigned __int8*)SdkRoutine_85e050(4 * v7);
+    result = (unsigned __int8*)operator_new_plt(4 * v7);
     a2[1] = v4;
     a2[2] = (__int64)result;
     *a2 = v7 | 1;
@@ -1149,11 +1151,11 @@ void __attribute__((noreturn)) string_7e37f4(__int64 a1, __int64 a2, __int64 a3,
   __int64 v11;
   __int64 v12;
 
-  SdkRoutine_87cba0(&a10);
+  std_string_dtor_plt(&a10);
   v11 = _Unwind_Resume_plt(a1);
-  SdkRoutine_87cba0(&a10);
+  std_string_dtor_plt(&a10);
   v12 = _Unwind_Resume_plt(v11);
-  SdkRoutine_87cba0(&a10);
+  std_string_dtor_plt(&a10);
   _Unwind_Resume_plt(v12);
   __udf(0);
 }
@@ -1166,11 +1168,11 @@ void __attribute__((noreturn)) string_7e39d4(__int64 a1, __int64 a2, __int64 a3,
   __int64 v11;
   __int64 v12;
 
-  SdkRoutine_87cba0(&a10);
+  std_string_dtor_plt(&a10);
   v11 = _Unwind_Resume_plt(a1);
-  SdkRoutine_87cba0(&a10);
+  std_string_dtor_plt(&a10);
   v12 = _Unwind_Resume_plt(v11);
-  SdkRoutine_87cba0(&a10);
+  std_string_dtor_plt(&a10);
   _Unwind_Resume_plt(v12);
   __udf(0);
 }
@@ -1183,11 +1185,11 @@ void __attribute__((noreturn)) string_7e3b90(__int64 a1, __int64 a2, __int64 a3,
   __int64 v13;
   __int64 v14;
 
-  SdkRoutine_87cba0(&a12);
+  std_string_dtor_plt(&a12);
   v13 = _Unwind_Resume_plt(a1);
-  SdkRoutine_87cba0(&a12);
+  std_string_dtor_plt(&a12);
   v14 = _Unwind_Resume_plt(v13);
-  SdkRoutine_87cba0(&a12);
+  std_string_dtor_plt(&a12);
   _Unwind_Resume_plt(v14);
   __udf(0);
 }
@@ -1223,11 +1225,11 @@ __int64 std___1_to_wstring_7e3d24(__int64 a1, __int64 a2, __int64 a3,
   __int64 v34;
   __int64 v35;
 
-  SdkRoutine_87cbb0(&a10);
+  std_wstring_dtor_plt(&a10);
   v13 = ((__int64 (*)(__int64))_Unwind_Resume_plt_alt1)(a1);
-  SdkRoutine_87cbb0(&a10);
+  std_wstring_dtor_plt(&a10);
   v14 = ((__int64 (*)(__int64))_Unwind_Resume_plt_alt1)(v13);
-  SdkRoutine_87cbb0(&a10);
+  std_wstring_dtor_plt(&a10);
   v15 = _Unwind_Resume_plt_alt1(v14);
   v32 = v11;
   v33 = v10;
@@ -1235,7 +1237,7 @@ __int64 std___1_to_wstring_7e3d24(__int64 a1, __int64 a2, __int64 a3,
   v35 = v14;
   v17 = v15;
   v19 = v18;
-  v20 = SdkRoutine_85e050(0x58u);
+  v20 = operator_new_plt(0x58u);
   *(_QWORD*)v20 = 0;
   *(_QWORD*)(v20 + 8) = 0;
   *(_QWORD*)(v20 + 16) = 0;
@@ -1250,7 +1252,7 @@ __int64 std___1_to_wstring_7e3d24(__int64 a1, __int64 a2, __int64 a3,
   v29_.v29 = 23;
   v29_.v30 = 20;
   v31 = (__int64*)v20;
-  SdkRoutine_87cb80(&v29_.v29, 21, 0);
+  std_wstring_resize_plt(&v29_.v29, 21, 0);
   v21 = v29_.v29;
   if ((v29_.v29 & 1) != 0) {
     v22 = v29_.v30;
@@ -1266,14 +1268,14 @@ __int64 std___1_to_wstring_7e3d24(__int64 a1, __int64 a2, __int64 a3,
     }
     v22 = (2 * v22) | 1;
   LABEL_11:
-    SdkRoutine_87cb80(&v29_.v29, v22, 0);
+    std_wstring_resize_plt(&v29_.v29, v22, 0);
     v21 = v29_.v29;
   }
   if (v22 < v24) {
     v22 = v24;
     goto LABEL_11;
   }
-  SdkRoutine_87cb80(&v29_.v29, v24, 0);
+  std_wstring_resize_plt(&v29_.v29, v24, 0);
   v25 = v29_.v29;
   v26 = v29_.v30;
   v29_.v29 = 0;
@@ -1283,7 +1285,7 @@ __int64 std___1_to_wstring_7e3d24(__int64 a1, __int64 a2, __int64 a3,
   v27 = v31;
   v31 = nullptr;
   v19[2] = (__int64)v27;
-  return SdkRoutine_87cbb0(&v29_.v29);
+  return std_wstring_dtor_plt(&v29_.v29);
 }
 
 __int64 std___1_to_wstring_7e3ea4(__int64 a1, __int64 a2, __int64 a3,
@@ -1317,20 +1319,20 @@ __int64 std___1_to_wstring_7e3ea4(__int64 a1, __int64 a2, __int64 a3,
   __int64 v34;
   __int64 v35;
 
-  SdkRoutine_87cbb0(&a10);
+  std_wstring_dtor_plt(&a10);
   _Unwind_Resume_plt_alt1(a1);
   v13 = v12;
-  SdkRoutine_87cbb0(&a10);
+  std_wstring_dtor_plt(&a10);
   _Unwind_Resume_plt_alt1(v13);
   v15 = v14;
-  SdkRoutine_87cbb0(&a10);
+  std_wstring_dtor_plt(&a10);
   v16 = _Unwind_Resume_plt_alt1(v15);
   v33 = v10;
   v34 = v17;
   v35 = v15;
   v29 = v16;
   v19 = v18;
-  v20 = SdkRoutine_85e050(0x58u);
+  v20 = operator_new_plt(0x58u);
   *(_QWORD*)v20 = 0;
   *(_QWORD*)(v20 + 8) = 0;
   *(_QWORD*)(v20 + 16) = 0;
@@ -1345,7 +1347,7 @@ __int64 std___1_to_wstring_7e3ea4(__int64 a1, __int64 a2, __int64 a3,
   v30_.v30 = 23;
   v30_.v31 = 20;
   v32 = (__int64*)v20;
-  SdkRoutine_87cb80(&v30_.v30, 21, 0);
+  std_wstring_resize_plt(&v30_.v30, 21, 0);
   v21 = v30_.v30;
   if ((v30_.v30 & 1) != 0) {
     v22 = v30_.v31;
@@ -1361,14 +1363,14 @@ __int64 std___1_to_wstring_7e3ea4(__int64 a1, __int64 a2, __int64 a3,
     }
     v22 = (2 * v22) | 1;
   LABEL_11:
-    SdkRoutine_87cb80(&v30_.v30, v22, 0);
+    std_wstring_resize_plt(&v30_.v30, v22, 0);
     v21 = v30_.v30;
   }
   if (v22 < v24) {
     v22 = v24;
     goto LABEL_11;
   }
-  SdkRoutine_87cb80(&v30_.v30, v24, 0);
+  std_wstring_resize_plt(&v30_.v30, v24, 0);
   v25 = v30_.v30;
   v26 = v30_.v31;
   v30_.v30 = 0;
@@ -1378,7 +1380,7 @@ __int64 std___1_to_wstring_7e3ea4(__int64 a1, __int64 a2, __int64 a3,
   v27 = v32;
   v32 = nullptr;
   v19[2] = (__int64)v27;
-  return SdkRoutine_87cbb0(&v30_.v30);
+  return std_wstring_dtor_plt(&v30_.v30);
 }
 
 void __attribute__((noreturn)) string_7e4000(__int64 a1, __int64 a2, __int64 a3,
@@ -1391,13 +1393,13 @@ void __attribute__((noreturn)) string_7e4000(__int64 a1, __int64 a2, __int64 a3,
   __int64 v15;
   __int64 v16;
 
-  SdkRoutine_87cbb0(&a12);
+  std_wstring_dtor_plt(&a12);
   _Unwind_Resume_plt_alt1(a1);
   v14 = v13;
-  SdkRoutine_87cbb0(&a12);
+  std_wstring_dtor_plt(&a12);
   _Unwind_Resume_plt_alt1(v14);
   v16 = v15;
-  SdkRoutine_87cbb0(&a12);
+  std_wstring_dtor_plt(&a12);
   _Unwind_Resume_plt_alt1(v16);
   __udf(0);
 }
@@ -1482,7 +1484,7 @@ __int64 std___1_anonymous_as_integer_helper(unsigned __int8* a1, char* a2,
       else {
         v29 = (v20 | 7) + 1;
       }
-      v21 = (char*)SdkRoutine_85e050(v29);
+      v21 = (char*)operator_new_plt(v29);
       v34_.v35 = v19 + 14;
       v34_.v36 = v21;
       v34_.v34 = v29 | 1;
@@ -1534,7 +1536,7 @@ __int64 std___1_anonymous_as_integer_helper(unsigned __int8* a1, char* a2,
       else {
         v31 = (v27 | 7) + 1;
       }
-      v28 = (char*)SdkRoutine_85e050(v31);
+      v28 = (char*)operator_new_plt(v31);
       v34_.v35 = v26 + 15;
       v34_.v36 = v28;
       v34_.v34 = v31 | 1;
@@ -1573,10 +1575,10 @@ void __attribute__((noreturn)) string_7e4264(__int64 a1, __int64 a2, __int64 a3,
   __int64 v11;
   __int64 v12;
 
-  SdkRoutine_87cba0(&a10);
+  std_string_dtor_plt(&a10);
   _Unwind_Resume_plt_alt1(a1);
   v12 = v11;
-  SdkRoutine_87cba0(&a10);
+  std_string_dtor_plt(&a10);
   _Unwind_Resume_plt_alt1(v12);
   __udf(0);
 }
@@ -1587,7 +1589,7 @@ void __attribute__((noreturn)) string_7e4290(__int64 a1)
   __int64 v3;
 
   v2 = __cxa_allocate_exception_plt(16);
-  SdkRoutine_7e42f0(v2, a1);
+  std_length_error_ctor(v2, a1);
   v3 = __cxa_throw_plt(v2, SdkData_e893c8, SdkData_e893d0);
   __cxa_free_exception_plt(v2);
   _Unwind_Resume_plt_alt1(v3);

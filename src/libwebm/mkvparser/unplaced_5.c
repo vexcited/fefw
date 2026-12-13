@@ -16,8 +16,8 @@ __int64 nn_os_GetTlsValue_plt(unsigned int);
 extern __int64 SdkData_e88330;
 extern void (*SdkData_e88338[493])();
 int __cxa_guard_acquire_plt(__int64);
-void SdkRoutine_85c8b0(void*);
-void SdkRoutine_85c8b0_alt1(void*, void*);
+void SdkHr_85c8b0(void*);
+void SdkHr_85c8b0_alt1(void*, void*);
 void __cxa_guard_release_plt(__int64);
 void libwebm_mkvparser_55dc80(__int64, __int64);
 void nn_movie_detail_FreeMemory(__int64, _DWORD*);
@@ -317,7 +317,7 @@ __int64 libwebm_mkvparser_5575e0(__int64 result, __int64 a2, __int64 a3,
   } while ((__int64)(v19 + v20) <= v13);
 LABEL_63:
   if (*v15 != nullptr) {
-    SdkRoutine_85c8b0(*v15);
+    SdkHr_85c8b0(*v15);
   }
   v45 = atomic_load_explicit((atomic_uchar* volatile)SdkData_e88330,
                              memory_order_acquire);
@@ -571,7 +571,7 @@ __int64 libwebm_mkvparser_557e40(void* this_, void* a2, void* a3, __int64 a4,
               __asm__ volatile("" ::"r"(v40));
             }
             if (v40 != nullptr) {
-              SdkRoutine_85c8b0_alt1(v40, a2);
+              SdkHr_85c8b0_alt1(v40, a2);
             }
             if ((atomic_load_explicit((atomic_uchar* volatile)SdkData_e88330,
                                       memory_order_acquire) &
@@ -1234,7 +1234,7 @@ __int64 libwebm_mkvparser_557e40(void* this_, void* a2, void* a3, __int64 a4,
       __asm__ volatile("" ::"r"(v53));
     }
     if (v53 != nullptr) {
-      SdkRoutine_85c8b0_alt1(v53, a2);
+      SdkHr_85c8b0_alt1(v53, a2);
     }
     if ((atomic_load_explicit((atomic_uchar* volatile)SdkData_e88330,
                               memory_order_acquire) &
