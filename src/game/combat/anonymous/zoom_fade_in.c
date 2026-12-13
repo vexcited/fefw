@@ -281,16 +281,15 @@ __int64 game_combat_anonymous_ZoomFadeIn_Schedule_closure_Invoke(__int64 a1,
 
 __int64 game_combat_anonymous_ZoomFadeIn_Schedule_closure0_Invoke(__int64 a1)
 {
-  long double v1;
+  float v1;
   __int64 result;
 
-  (*(void (**)(_QWORD))(**(_QWORD**)(a1 + 8) + 152LL))(*(_QWORD*)(a1 + 8));
+  v1 = (*(float (**)(_QWORD))(**(_QWORD**)(a1 + 8) + 152LL))(
+      *(_QWORD*)(a1 + 8));
   result = game_ProcFadeView_instance_;
   if (game_ProcFadeView_instance_ != 0) {
-    v1 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
-        unsigned int, (float)(*(float*)&v1 * 0.6f)));
     return game_809dc0(game_ProcFadeView_instance_, GameData_212c960,
-                       *(float*)&v1);
+                       v1 * 0.6f);
   }
   return result;
 }

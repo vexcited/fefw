@@ -32,7 +32,9 @@ void game_hub_e2a980()
     v0 = GameData_212c6a0[0];
     __asm__ volatile("" ::"r"(v0));
   }
-  LOWORD(v8_.v8) = 0;
+  v8_.v8 = 0;
+  v8_.v9 = 0;
+  v8_.v10 = 0;
   {
     v1 = (__int64*)(*(_QWORD*)GameData_212c6a0[0] + 256LL);
     __asm__ volatile("" ::"r"(v1));
@@ -60,7 +62,9 @@ void game_hub_e2a980()
     v4 = *(_QWORD**)v0;
     __asm__ volatile("" ::"r"(v4));
   }
-  LOWORD(v8_.v8) = 0;
+  v8_.v8 = 0;
+  v8_.v9 = 0;
+  v8_.v10 = 0;
   v5 = v4 + 35;
   if (v4 + 35 != &v8_.v8) {
     if ((*(_BYTE*)v5 & 1) != 0) {

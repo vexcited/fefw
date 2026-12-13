@@ -119,7 +119,7 @@ __int64 std___1___hash_memory(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 __int64 strlen(_QWORD);
-__int64 strtof_alt1(_QWORD, _QWORD) __asm__("strtof");
+float strtof_alt1(__int64, _BYTE**) __asm__("strtof");
 __int64 strtol(_QWORD, _QWORD, _QWORD);
 __int64 ui_LayoutAccessor_FindPane(__int64*, __int64);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
@@ -321,7 +321,7 @@ game_facility_148c760_alt1(__int64* result, __int64 a2,
 __int64 game_facility_148d310(__int64 result, _QWORD* a2, __int64 a3);
 __attribute__((swiftcall)) void game_facility_1498970(PSEUDO_X8 x8_, __int64 a1,
                                                       __int64 a2, __int64 a3);
-__int64 game_facility_1499450(__int64* a1, __int64 a2, long double a3);
+__int64 game_facility_1499450(__int64* a1, __int64 a2);
 
 __int64 game_facility_15e8430(__int64 a1);
 bool game_facility_1663900(__int64 a1);
@@ -6646,7 +6646,7 @@ __attribute__((swiftcall)) void game_facility_1498970(PSEUDO_X8 x8_, __int64 a1,
   }
 }
 
-__int64 game_facility_1499450(__int64* a1, __int64 a2, long double a3)
+__int64 game_facility_1499450(__int64* a1, __int64 a2)
 {
   __int64 v3;
   unsigned __int64 v5;
@@ -6655,6 +6655,7 @@ __int64 game_facility_1499450(__int64* a1, __int64 a2, long double a3)
   __int64 v8;
   __int64 v9;
   _BYTE* v11;
+  float val;
 
   v3 = *a1;
   v5 = *(unsigned __int8*)(*a1 + 24);
@@ -6674,19 +6675,18 @@ __int64 game_facility_1499450(__int64* a1, __int64 a2, long double a3)
   else {
     v9 = v8;
   }
-  strtof_alt1(v9, &v11);
+  val = strtof_alt1(v9, &v11);
   if (*v11 != 0) {
     if (*v11 == 102) {
       if (*((_BYTE*)(_QWORD)v11 + 1) != 0) {
-        a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
-            unsigned int, (float)(0.0)));
+        val = 0.0f;
       }
-      return SceneCharacter_14019b0(a2, COERCE_AS(float, a3));
+      return SceneCharacter_14019b0(a2, val);
     }
   LABEL_12:
-    a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0));
+    val = 0.0f;
   }
-  return SceneCharacter_14019b0(a2, COERCE_AS(float, a3));
+  return SceneCharacter_14019b0(a2, val);
 }
 
 __int64 game_facility_15e8430(__int64 a1)

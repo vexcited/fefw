@@ -12,8 +12,6 @@ __int64 _657220(__int64 a1, char* a2);
 
 __int64 _657220(__int64 a1, char* a2)
 {
-  __int64 v2;
-  __int64 v3;
   int v4;
   unsigned __int64 v5;
   char* v6;
@@ -25,14 +23,12 @@ __int64 _657220(__int64 a1, char* a2)
   char* v14;
   __int64 result;
   char* v16;
-  _QWORD v17[34];
+  _QWORD v17[32];
 
   v4 = atomic_load((unsigned __int8*)(a1 + 81));
   if (v4 != 1) {
     return 514;
   }
-  v17[32] = v2;
-  v17[33] = v3;
   v5 = *(unsigned __int8*)(a1 + 56);
   v6 = (const char*)(a1 + 57);
   v9 = v5 >> 1;
