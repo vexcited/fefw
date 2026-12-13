@@ -74752,7 +74752,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 16f45c0,12,verified,src/game/game_trivial.cpp,_Z16GameStub_16f45c0v
 16f45d0,8,verified,src/game/game_trivial.cpp,_Z16GameStub_16f45d0v
 16f45e0,4,verified,src/game/game_trivial.cpp,_Z16GameStub_16f45e0v
-16f4600,3972,disputed,src/game/menu/anonymous/proc_scount_info.c,game_menu_anonymous_ProcScountInfo_OnInit
+16f4600,4652,verified,src/game/menu/anonymous/proc_scount_info.c,game_menu_anonymous_ProcScountInfo_OnInit
 16f58b0,4,verified,src/game/game_trivial.cpp,_Z16GameStub_16f58b0v
 16f58c0,268,verified,src/game/menu/anonymous/proc_scount_info.c,ProcScountInfo_Unknown92
 16f59d0,8,verified,src/game/game_trivial.cpp,_Z16GameStub_16f59d0v
