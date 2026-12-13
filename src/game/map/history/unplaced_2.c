@@ -215,21 +215,7 @@ game_map_history_1237860(PSEUDO_X8 x8_, unsigned __int8* a1, int a2, char a3)
   __int64 v150;
   unsigned __int8 v151;
   unsigned __int8 v152;
-  struct {
-    __int64 v153;
-    unsigned __int64 v154;
-    __int64 v155;
-  } v153_;
-  unsigned int v156;
-  struct {
-    _QWORD v157[4];
-    _QWORD* v158;
-  } v157_;
-  struct {
-    _QWORD v159[4];
-    _QWORD* v160;
-  } v159_;
-  struct {
+  struct __attribute__((aligned(16))) {
     _QWORD v161[2];
     unsigned __int64 v162;
     unsigned __int64 v163;
@@ -248,6 +234,21 @@ game_map_history_1237860(PSEUDO_X8 x8_, unsigned __int8* a1, int a2, char a3)
     __int64 v176;
     __int64 v177;
   } v161_;
+  struct __attribute__((aligned(16))) {
+    _QWORD v159[4];
+    _QWORD* v160;
+    char pad2_[80];
+  } v159_;
+  struct __attribute__((aligned(16))) {
+    _QWORD v157[4];
+    _QWORD* v158;
+  } v157_;
+  unsigned int v156;
+  struct {
+    __int64 v153;
+    unsigned __int64 v154;
+    __int64 v155;
+  } v153_;
 
   v4 = *a1;
   v5 = a1[1];

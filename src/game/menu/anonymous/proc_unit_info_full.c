@@ -2914,25 +2914,24 @@ __int64 ProcUnitInfoFull_160be20(__int64 a1)
   __int64 v715;
   __int64 v716;
   __int64 (**v717)();
+  struct __attribute__((aligned(16))) {
+    char* v751;
+    __int64* v752;
+    __int64* v753;
+    __int64 (***v754)();
+    __int64** v755;
+    char v756;
+  } v751_;
   struct {
-    __int64 v718;
-    __int64 v719;
-  } v718_;
-  struct {
-    __int64 v720;
-    __int64 v721;
-  } v720_;
-  struct {
-    __int64 v722;
-    __int64 v723;
-  } v722_;
-  struct {
-    __int64 v724;
-    __int64 v725;
-    __int64 v726;
-  } v724_;
+    __int64* v746;
+    char* v747;
+    int v748;
+    char gap460_[4];
+    __int64 v749;
+    __int64 v750;
+  } v746_;
   // One record, Util_157b9a0 fills three vectors from v727.
-  struct {
+  struct __attribute__((aligned(16))) {
     __int64 (**v727)();
     __int64** v728;
     unsigned __int64 v729;
@@ -2955,23 +2954,22 @@ __int64 ProcUnitInfoFull_160be20(__int64 a1)
     __int64* v745;
   } v727_;
   struct {
-    __int64* v746;
-    char* v747;
-    int v748;
-    char gap460_[4];
-    __int64 v749;
-    __int64 v750;
-  } v746_;
+    __int64 v724;
+    __int64 v725;
+    __int64 v726;
+  } v724_;
   struct {
-    char* v751;
-    __int64* v752;
-    __int64* v753;
-    __int64 (***v754)();
-  } v751_;
+    __int64 v722;
+    __int64 v723;
+  } v722_;
   struct {
-    __int64** v755;
-    char v756;
-  } v755_;
+    __int64 v720;
+    __int64 v721;
+  } v720_;
+  struct {
+    __int64 v718;
+    __int64 v719;
+  } v718_;
 
   v1 = a1;
   result = *(_QWORD*)(a1 + 1064);
@@ -5637,8 +5635,8 @@ LABEL_410:
                   v509 = v499[1];
                   v727_.v731 = nullptr;
                   v746_.v748 = 0;
-                  LOBYTE(v755_.v755) = 0;
-                  v755_.v756 = 0;
+                  LOBYTE(v751_.v755) = 0;
+                  v751_.v756 = 0;
                   v727_.v727 = (__int64 (**)(void))&v727_.v732;
                   v727_.v728 = (__int64**)(((_UNKNOWN*)0xFCLL) + 4);
                   v727_.v745 = &v727_.v732;
@@ -5658,8 +5656,8 @@ LABEL_410:
                   v751_.v751 = (const char*)&v727_.v727;
                   v751_.v752 = (_QWORD*)(((_UNKNOWN*)0x0LL) + 1);
                   GameHr_6380e0((__int64)&v746_.v746, (__int64**)&v751_.v751);
-                  if (v755_.v756 == 1) {
-                    std___1_locale_Destroy_locale((__int64)&v755_.v755);
+                  if (v751_.v756 == 1) {
+                    std___1_locale_Destroy_locale((__int64)&v751_.v755);
                   }
                   v510 = v727_.v729;
                   if (v727_.v729 >= 0xFFFFFFFFFFFFFFF7LL) {
@@ -5963,14 +5961,14 @@ LABEL_410:
         v751_.v752 = &v724_.v724;
         v751_.v753 = (__int64*)&v746_.v746;
         v751_.v754 = &v727_.v727;
-        v755_.v755 = (__int64**)&v751_.v751;
+        v751_.v755 = (__int64**)&v751_.v751;
         GameHr_975680(v565, (__int64)&v751_.v751);
-        if (v755_.v755 == (__int64**)&v751_.v751) {
+        if (v751_.v755 == (__int64**)&v751_.v751) {
           v566 = 4;
         LABEL_1023:
-          ((void (*)(void*))(*v755_.v755)[v566])(v755_.v755);
+          ((void (*)(void*))(*v751_.v755)[v566])(v751_.v755);
         }
-        else if (v755_.v755 != nullptr) {
+        else if (v751_.v755 != nullptr) {
           v566 = 5;
           goto LABEL_1023;
         }
