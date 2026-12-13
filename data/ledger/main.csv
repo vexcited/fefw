@@ -28143,7 +28143,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 969e20,728,verified,src/game/unnamed/b008_0.c,GameHr_969e20
 96a120,308,verified,src/game/unnamed/b008_0.c,GameHr_96a120
 96a260,420,verified,src/game/gmap/banquet_manager.cpp,_ZNK4game4gmap14BanquetManager8EachItemERKNSt3__18functionIFvRKNS_8UnitItemEiEEE
-96a420,560,disputed,src/game/gmap/banquet_manager.c,BanquetManager_96a420
+96a420,580,verified,src/game/gmap/banquet_manager.c,BanquetManager_96a420
 96a680,588,verified,src/game/gmap/banquet_manager.c,BanquetManager_fn_96a680
 96a8e0,452,verified,src/game/gmap/banquet_manager.c,game_gmap_BanquetManager_GetFood
 96ac20,452,verified,src/game/gmap/banquet_manager.c,game_gmap_BanquetManager_GetTaste
@@ -38327,7 +38327,7 @@ caea10,196,verified,src/game/script/hub_character_natives_impl.c,HubCharacterNat
 caeae0,572,verified,src/game/hub/unplaced_4.c,game_hub_caeae0
 caed40,588,verified,src/game/hub/character.c,game_hub_Character_SetPopupAmes
 caf150,992,verified,src/game/hub/character.c,Character_caf150
-caf760,508,disputed,src/game/hub/character.c,Character_caf760
+caf760,712,verified,src/game/hub/character.c,Character_caf760
 cafa30,336,verified,src/game/hub/character.c,Character_cafa30
 cafb80,284,verified,src/game/hub/character.c,Character_cafb80
 cafca0,696,verified,src/game/hub/character.c,Character_cafca0
@@ -44645,14 +44645,14 @@ e9a6e0,224,verified,src/game/cmdbtl/manager.c,Manager_e9a6e0
 e9a800,828,verified,src/game/script/cmdbtl_party_natives_impl.c,CmdbtlPartyNatives_e9a800
 e9aba0,828,verified,src/game/script/cmdbtl_party_natives_impl.c,CmdbtlPartyNatives_e9aba0
 e9af40,592,verified,src/game/cmdbtl/manager.c,Manager_e9af40
-e9b1b0,536,disputed,src/game/cmdbtl/manager.c,Manager_e9b1b0
+e9b1b0,548,verified,src/game/cmdbtl/manager.c,Manager_e9b1b0
 e9b550,176,verified,src/game/cmdbtl/manager.c,Manager_e9b550
 e9b830,460,verified,src/game/cmdbtl/manager.c,Manager_e9b830
 e9ba00,688,verified,src/game/script/cmdbtl_party_natives_impl.c,CmdbtlPartyNatives_e9ba00
 e9bcb0,588,verified,src/game/cmdbtl/manager.c,Manager_e9bcb0
 e9bf00,168,verified,src/game/cmdbtl/manager.c,Manager_e9bf00
 e9bfc0,1044,verified,src/game/cmdbtl/manager.c,Manager_e9bfc0
-e9c3f0,144,disputed,src/game/cmdbtl/manager.c,game_cmdbtl_Manager_FindBattleUnit
+e9c3f0,156,verified,src/game/cmdbtl/manager.c,game_cmdbtl_Manager_FindBattleUnit
 e9c500,276,verified,src/game/cmdbtl/manager.c,game_cmdbtl_Manager_IsAnyLoading
 e9c620,348,verified,src/game/script/cmdbtl_party_natives_impl.c,CmdbtlPartyNatives_e9c620
 e9c780,416,verified,src/game/cmdbtl/manager.c,Manager_e9c780
@@ -78037,7 +78037,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 17a0f30,92,verified,src/game/menu/anonymous/proc_delivery_material_menu.c,ProcDeliveryMaterialMenu_Unknown96
 17a0fa0,1168,verified,src/game/menu/anonymous/proc_delivery_material_menu.c,game_menu_anonymous_ProcDeliveryMaterialMenu_CreateDialog
 17a1460,312,verified,src/game/menu/anonymous/proc_delivery_material_menu.c,game_menu_anonymous_ProcDeliveryMaterialMenu_BCall
-17a15a0,512,disputed,src/game/menu/anonymous/proc_delivery_material_menu.c,game_menu_anonymous_ProcDeliveryMaterialMenu_AddItemList
+17a15a0,536,verified,src/game/menu/anonymous/proc_delivery_material_menu.c,game_menu_anonymous_ProcDeliveryMaterialMenu_AddItemList
 17a17c0,236,verified,src/game/menu/anonymous/proc_delivery_material_menu.c,game_menu_anonymous_ProcDeliveryMaterialMenu_SortAndFilter
 17a18c0,208,verified,src/game/menu/proc_delivery_material_menu.cpp,_ZN4game4menu12_GLOBAL__N_124ProcDeliveryMaterialMenu10Unknown137Ev
 17a1990,32,verified,src/game/menu/anonymous/proc_delivery_material_menu.c,ProcDeliveryMaterialMenu_Unknown139

@@ -760,14 +760,14 @@ void game_menu_anonymous_ProcDeliveryMaterialMenu_AddItemList(_QWORD* a1)
   __int64 v16;
   __int64 v17;
   __int64 v18;
-  __int64 v19[3];
+  int v23;
   struct __attribute__((aligned(16))) {
     _QWORD v20[2];
     _QWORD* v21;
     char gap56_[8];
     _QWORD* v22;
   } v20_;
-  int v23;
+  __int64 v19[3];
 
   v23 = 0;
   v2 = fw_memory_g_heap_manager_ptr;

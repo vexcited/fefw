@@ -177,20 +177,20 @@ __int64 BanquetManager_96a420(__int64 a1, __int64 a2)
   __int64 v23;
   __int64 v24;
   __int64 v25;
-  unsigned __int8* v27[3];
-  __int64 v28[3];
-  struct {
-    __int64* v29;
-    __int64 v30;
-    __int64 v31;
-  } v29_;
-  struct {
+  int v35;
+  struct __attribute__((aligned(16))) {
     __int64 (**v32)();
     int* v33;
     char gap96_[16];
     unsigned __int64* v34;
   } v32_;
-  int v35;
+  struct {
+    __int64* v29;
+    __int64 v30;
+    __int64 v31;
+  } v29_;
+  __int64 v28[3];
+  unsigned __int8* v27[3];
 
   v29_.v30 = 0;
   v29_.v31 = 0;
