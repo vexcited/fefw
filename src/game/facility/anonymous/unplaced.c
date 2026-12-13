@@ -52,8 +52,7 @@ __int64 HubCharacterNatives_cee710(__int64, int, __int64, __int64, __int64,
                                    float);
 __int64 HubCharacterNatives_cee990(__int64, int, int, __int64, __int64, __int64,
                                    float);
-__int64 ItemSeq_8af940(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                       long double);
+__int64 ItemSeq_8af940(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 ProcInst_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 ProcObeliskResumeMenu_1726360(_QWORD, _QWORD);
 __int64 RidePool_93cd60(_QWORD*, __int64);
@@ -1358,8 +1357,7 @@ __int64 game_facility_anonymous_1434b30(__int64 result, __n128 a2)
     if ((_DWORD)v3 != 0) {
       game_8aef60(&v12_.v12, &v15);
     }
-    result = ItemSeq_8af940(v4, &v12_.v12, 0, &v11, game_vstring_kEmpty_ptr[0],
-                            0, *(long double*)&a2);
+    result = ItemSeq_8af940(v4, &v12_.v12, 0, &v11, game_vstring_kEmpty_ptr[0], 0);
     if (v12_.v12 != 0) {
       v12_.v13 = v12_.v12;
       v10 = 128;

@@ -11,8 +11,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 __n128 CharacterWeaponAnimator_Destructor_alt1(__int64 a1) __asm__(
     "CharacterWeaponAnimator_Destructor");
 __int64 AnimLayerCtrlModule_ce3880(__int64, __int64, int, float);
-__int64 game_109f1e0(__int64, _BYTE*, long double, long double, long double,
-                     long double, double);
+__int64 game_109f1e0(__int64, _BYTE*);
 extern int GameData_21d87e8;
 extern int GameData_2235720;
 float SkeletalBlendCallback_ce4ca0(__int64, int);
@@ -67,15 +66,14 @@ void CharacterWeaponAnimator_Unknown7(_QWORD* a1, double a2, double a3,
       v26 = *(float32x4_t*)&v11;
       v27 = *(float32x4_t*)&v12;
       if (v13 != 0) {
-        v14 = game_109f1e0(v13, "Loc_R_Weapon", v11, v12, a4, a5, a6);
+        v14 = game_109f1e0(v13, "Loc_R_Weapon");
         a1 = v10;
       }
       else {
         v14 = 0;
       }
       if (*(_QWORD*)(v7 + 432) != 0) {
-        v15 = (float32x4_t*)game_109f1e0(*(_QWORD*)(v7 + 432), "Jnt_Hand", v11,
-                                         v12, a4, a5, a6);
+        v15 = (float32x4_t*)game_109f1e0(*(_QWORD*)(v7 + 432), "Jnt_Hand");
         a1 = v10;
         if (v14 != 0 && v15 != nullptr) {
           LANES128(v16).n128_u64[0] = 0x4120000041200000LL;

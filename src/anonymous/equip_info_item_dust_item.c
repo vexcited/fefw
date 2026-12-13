@@ -11,7 +11,7 @@ __int64 LayoutEx_57b150(_QWORD* a1, __int64 a2, _QWORD* a3, __int64 a4,
                         __int64 a5);
 __int64 LayoutEx_57cf40(_QWORD, _QWORD);
 __int64 LayoutEx_58d200(_QWORD, _QWORD);
-__int64 Layout_13639a0(_QWORD, _QWORD, long double);
+__int64 Layout_13639a0(_QWORD, _QWORD);
 __int64 Layout_1364020(_QWORD, _QWORD, _QWORD);
 __int64 Layout_579280(_QWORD, _QWORD);
 __int64 Pane_58dee0(_QWORD, _QWORD);
@@ -458,7 +458,7 @@ LABEL_24:
       v46 = (_QWORD*)(*v45)[2];
       if (v46 == v28) {
         v47 = *game_g_frame_clock_ptr[0];
-        Layout_13639a0(a1, (*v45)[2], *(long double*)&result);
+        Layout_13639a0(a1, (*v45)[2]);
         v48 = *v45;
         v49 = (__int64*)(*v45)[1];
         v50 = *v49;

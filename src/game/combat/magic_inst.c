@@ -91,7 +91,7 @@ _QWORD* Signal_d30dc0_alt1(__int64, const char*, __int64,
                            int) __asm__("Signal_d30dc0");
 __int64
 CharacterAnimator_107a7e0_alt1(__int64) __asm__("CharacterAnimator_107a7e0");
-__int64 GameHr_10b5e70(__int64 result, int, long double);
+__int64 GameHr_10b5e70(__int64 result, int);
 float game_character_CharacterAim_Start(__int64, _DWORD*, float);
 void game_combat_MagicInst_MagicInst_lambda1_Invoke(__int64 a1, int8x16_t** a2,
                                                     long double a3);
@@ -1805,7 +1805,7 @@ void game_combat_MagicInst_MagicInst_lambda1_Invoke(__int64 a1, int8x16_t** a2,
       }
       if ((LANES128(v3[50]).n128_u8[1] & 0x20) == 0) {
         (void)*(volatile __int64*)(v16 + 8);
-        GameHr_10b5e70(*(_QWORD*)(v17 + 144), 1, a3);
+        GameHr_10b5e70(*(_QWORD*)(v17 + 144), 1);
         v17 = LANES128(v3[11]).n128_u64[1];
       }
       (void)*(volatile __int64*)(LANES128(v3[11]).n128_u64[0] + 8);

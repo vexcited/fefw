@@ -136,8 +136,7 @@ void CharacterRotate_d519c0(int8x16_t*);
 void GameHr_cacc00(__int64);
 void GameHr_cdeee0(__int64, __int64);
 void GameHr_d7fde0(__int64*, __int64);
-void GameHr_6b7aa0(__int64, __int64*, __int64*, unsigned __int64, long double,
-                   long double, long double, long double);
+void GameHr_6b7aa0(__int64, __int64*, __int64*, unsigned __int64);
 void GameHr_d57390(__int64, __int64);
 void GameHr_d80140(unsigned __int64*, __int64);
 void GameHr_d98e20(__int64);
@@ -429,9 +428,7 @@ void game_hub_d5c4a0(__int64* a1, __int64* a2, __int64* a3, long double a4,
         a2[2] = a3[2];
         *a2 = v11;
       LABEL_31:
-        GameHr_6b7aa0((__int64)(a2 + 3), (__int64*)a3[3], (__int64*)a3[4],
-                      0xAAAAAAAAAAAAAAABLL * ((a3[4] - a3[3]) >> 3), a4, a5, a6,
-                      a7);
+        GameHr_6b7aa0((__int64)(a2 + 3), (__int64*)a3[3], (__int64*)a3[4], 0xAAAAAAAAAAAAAAABLL * ((a3[4] - a3[3]) >> 3));
         return;
       }
       v25 = a2;

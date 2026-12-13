@@ -81,8 +81,7 @@ __int64 Cursor_730ff0(_QWORD, _QWORD);
 __int64 GameHr_76bcd0(_QWORD, _QWORD, _QWORD, float);
 __int64 GameHr_7992e0(_QWORD);
 __int64 game_map_BattleSide_EachMaskSkill(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameHr_7aa840(__int64 result, __int64, double, double, double, double,
-                      double, long double);
+__int64 GameHr_7aa840(__int64 result, __int64);
 __int64 GameRoutine_7b8280(__int64 result, unsigned __int8, unsigned int,
                            unsigned int, int);
 __int64 GameRoutine_7c0130(_QWORD, _QWORD);
@@ -1663,7 +1662,7 @@ __int64 ProcMapSeqBattle_7b6ce0(__int64 result, __int64 a2, unsigned __int64 a3,
   v22 = *(unsigned __int16*)(v20 + 656);
   v23 = v21 != 0 && v22 == 0;
   if (v23 && a2 != 0 && *(_BYTE*)(result + 23032) != 0) {
-    return GameHr_7aa840(v21, a2, a4, a5, a6, a7, a8, a9);
+    return GameHr_7aa840(v21, a2);
   }
   return result;
 }

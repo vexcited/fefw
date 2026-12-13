@@ -111,7 +111,7 @@ float game_character_CharacterObservable_CallSignalClothBlendImpl_lambda1_Invoke
 float game_character_CharacterObservable_CallSignalClothBlendImpl_lambda0_Invoke(
     __int64 a1, __int64 a2);
 __int64 CharacterIllusion_11032f0(_QWORD);
-__int64 nn_mem_StandardAllocator_Free_alt1(_QWORD, long double) __asm__(
+__int64 nn_mem_StandardAllocator_Free_alt1(_QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64
 game_character_CharacterObservable_CharacterObservable_lambda25_Invoke_alt1(
@@ -146,10 +146,8 @@ __int64
 game_character_CharacterObservable_CallSignalClothBlendImpl_lambda0_Invoke_10d4050(
     __int64 a1, float* a2);
 _BYTE* ProcInst_657a50(__int64, char);
-_QWORD* PhysicsObject_10fa360(_QWORD* result, float32x4_t*, long double,
-                              long double, long double, long double);
-__int64 GameHr_10f9f00(__int64, __int64, long double, long double, long double,
-                       long double, double);
+_QWORD* PhysicsObject_10fa360(_QWORD* result, float32x4_t*);
+__int64 GameHr_10f9f00(__int64, __int64);
 __int64
 GameRoutine_112180_alt1(__int64,
                         __int64) __asm__("_ZN3snd3fnd10WeakHandleaSERKS1_");
@@ -267,7 +265,7 @@ __int64 CharacterObservable_10cd5c0_alt1(_QWORD*, int, float);
 __int64 std___1___shared_weak_count___release_weak_alt3(__int64);
 double atan2_plt(double, double);
 int __cxa_guard_acquire_alt2(__int64);
-long double asin_plt(double, long double);
+long double asin_plt(double);
 unsigned __int64 strlen_plt(const char*);
 void __attribute__((noreturn)) GameRoutine_60a310_alt2();
 void __cxa_guard_release_alt2(__int64);
@@ -1310,7 +1308,7 @@ void game_character_CharacterObservable_CharacterObservable_lambda0_Invoke(
                       (unsigned __int128)(unsigned long long)COERCE_AS(
                           unsigned long long, (double)(-0x1.0000000000000p+0)));
                 }
-                v43 = asin_plt(COERCE_AS(double, v42), v41);
+                v43 = asin_plt(COERCE_AS(double, v42));
                 v43 = COERCE_LONG_DOUBLE(
                     (unsigned __int128)(unsigned int)COERCE_AS(
                         unsigned int, (float)(*(double*)&v43)));
@@ -2577,8 +2575,7 @@ _QWORD* game_character_CharacterObservable_CharacterObservable_lambda4_Invoke(
   if (v7 != 0) {
     v8 = (_QWORD*)LANES128(v6[2]).n128_u64[1];
     if (*(_QWORD*)(v7 + 8) != -1 && v8 != nullptr) {
-      v10 = GameHr_10f9f00(LANES128(v6[2]).n128_i64[1], v8[54], a2, a3, a4, a5,
-                           a6),
+      v10 = GameHr_10f9f00(LANES128(v6[2]).n128_i64[1], v8[54]),
       v11 = COERCE_AS(__typeof__(v11), PSEUDO_REGISTER(__n128, "v0", "=w")),
       v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(__n128, "v1", "=w")),
       v120 = COERCE_AS(__typeof__(v120), PSEUDO_REGISTER(__n128, "v0", "=w")),
@@ -2794,7 +2791,7 @@ _QWORD* game_character_CharacterObservable_CharacterObservable_lambda4_Invoke(
         *(_QWORD*)&v38 = __PAIR64__(LODWORD(v173), LODWORD(v174));
         *((_QWORD*)&v38 + 1) = LODWORD(v37);
         v190 = v38;
-        PhysicsObject_10fa360(v18, (float32x4_t*)&v190, v37, v38, v173, v174),
+        PhysicsObject_10fa360(v18, (float32x4_t*)&v190),
             v11 =
                 COERCE_AS(__typeof__(v11), PSEUDO_REGISTER(__n128, "v0", "=w")),
             v12 =
@@ -2847,7 +2844,7 @@ _QWORD* game_character_CharacterObservable_CharacterObservable_lambda4_Invoke(
                 COERCE_AS(__typeof__(v97), PSEUDO_REGISTER(double, "d4", "=w"));
       }
       result =
-          (_QWORD*)GameHr_10f9f00((__int64)v8, v8[55], v11, v12, v13, v14, v15),
+          (_QWORD*)GameHr_10f9f00((__int64)v8, v8[55]),
       v11 = COERCE_AS(__typeof__(v11), PSEUDO_REGISTER(__n128, "v0", "=w")),
       v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(__n128, "v1", "=w")),
       v120 = COERCE_AS(__typeof__(v120), PSEUDO_REGISTER(__n128, "v0", "=w")),
@@ -3060,8 +3057,7 @@ _QWORD* game_character_CharacterObservable_CharacterObservable_lambda4_Invoke(
         *(_QWORD*)&v61 = __PAIR64__(LODWORD(v175), LODWORD(v177));
         *((_QWORD*)&v61 + 1) = LODWORD(v60);
         v189 = v61;
-        result = PhysicsObject_10fa360(v41, (float32x4_t*)&v189, v60, v61, v175,
-                                       v177),
+        result = PhysicsObject_10fa360(v41, (float32x4_t*)&v189),
         v11 = COERCE_AS(__typeof__(v11), PSEUDO_REGISTER(__n128, "v0", "=w")),
         v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(__n128, "v1", "=w")),
         v120 = COERCE_AS(__typeof__(v120), PSEUDO_REGISTER(__n128, "v0", "=w")),
@@ -3189,8 +3185,7 @@ _QWORD* game_character_CharacterObservable_CharacterObservable_lambda4_Invoke(
       if (v65 != 0 &&
           ((unsigned int)strcmp(v64[175], "Loc_L_Shield") == 0 ||
            (_DWORD)(result = (_QWORD*)strcmp(v65, "Loc_R_Shield")) == 0)) {
-        result = (_QWORD*)GameHr_10f9f00((__int64)v8, v8[59], v66, v67, v68,
-                                         v69, v70),
+        result = (_QWORD*)GameHr_10f9f00((__int64)v8, v8[59]),
         v11 = COERCE_AS(__typeof__(v11), PSEUDO_REGISTER(__n128, "v0", "=w")),
         v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(__n128, "v1", "=w")),
         v120 = COERCE_AS(__typeof__(v120), PSEUDO_REGISTER(__n128, "v0", "=w")),
@@ -3576,8 +3571,7 @@ _QWORD* game_character_CharacterObservable_CharacterObservable_lambda4_Invoke(
           *(float*)&v89 = *(float*)&v89 + -0x1.0000000000000p-1f;
           *((_QWORD*)&v90 + 1) = LODWORD(v89);
           v188 = v90;
-          result = PhysicsObject_10fa360(v71, (float32x4_t*)&v188, v89, v90,
-                                         v178, v184),
+          result = PhysicsObject_10fa360(v71, (float32x4_t*)&v188),
           v11 = COERCE_AS(__typeof__(v11), PSEUDO_REGISTER(__n128, "v0", "=w")),
           v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(__n128, "v1", "=w")),
           v120 =
@@ -3619,8 +3613,7 @@ _QWORD* game_character_CharacterObservable_CharacterObservable_lambda4_Invoke(
       if (v92 != 0 &&
           ((unsigned int)strcmp(v64[176], "Loc_L_Shield") == 0 ||
            (_DWORD)(result = (_QWORD*)strcmp(v92, "Loc_R_Shield")) == 0)) {
-        result = (_QWORD*)GameHr_10f9f00((__int64)v8, v8[60], v93, v94, v95,
-                                         v96, v97),
+        result = (_QWORD*)GameHr_10f9f00((__int64)v8, v8[60]),
         v11 = COERCE_AS(__typeof__(v11), PSEUDO_REGISTER(__n128, "v0", "=w")),
         v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(__n128, "v1", "=w")),
         v120 = COERCE_AS(__typeof__(v120), PSEUDO_REGISTER(__n128, "v0", "=w")),
@@ -4006,8 +3999,7 @@ _QWORD* game_character_CharacterObservable_CharacterObservable_lambda4_Invoke(
           *(float*)&v116 = *(float*)&v116 + -0x1.0000000000000p-1f;
           *((_QWORD*)&v117 + 1) = LODWORD(v116);
           v188 = v117;
-          result = PhysicsObject_10fa360(v98, (float32x4_t*)&v188, v116, v117,
-                                         v179, v185),
+          result = PhysicsObject_10fa360(v98, (float32x4_t*)&v188),
           v11 = COERCE_AS(__typeof__(v11), PSEUDO_REGISTER(__n128, "v0", "=w")),
           v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(__n128, "v1", "=w")),
           v120 =
@@ -4049,8 +4041,7 @@ _QWORD* game_character_CharacterObservable_CharacterObservable_lambda4_Invoke(
       if (v119 != 0 &&
           ((unsigned int)strcmp(v64[177], "Loc_L_Shield") == 0 ||
            (_DWORD)(result = (_QWORD*)strcmp(v119, "Loc_R_Shield")) == 0)) {
-        result = (_QWORD*)GameHr_10f9f00((__int64)v8, v8[61], v120, v121, v122,
-                                         v123, v124),
+        result = (_QWORD*)GameHr_10f9f00((__int64)v8, v8[61]),
         v11 = COERCE_AS(__typeof__(v11), PSEUDO_REGISTER(__n128, "v0", "=w")),
         v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(__n128, "v1", "=w")),
         v120 = COERCE_AS(__typeof__(v120), PSEUDO_REGISTER(__n128, "v0", "=w")),
@@ -4436,8 +4427,7 @@ _QWORD* game_character_CharacterObservable_CharacterObservable_lambda4_Invoke(
           *(float*)&v143 = *(float*)&v143 + -0x1.0000000000000p-1f;
           *((_QWORD*)&v144 + 1) = LODWORD(v143);
           v188 = v144;
-          result = PhysicsObject_10fa360(v125, (float32x4_t*)&v188, v143, v144,
-                                         v180, v186),
+          result = PhysicsObject_10fa360(v125, (float32x4_t*)&v188),
           v11 = COERCE_AS(__typeof__(v11), PSEUDO_REGISTER(__n128, "v0", "=w")),
           v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(__n128, "v1", "=w")),
           v120 =
@@ -4479,8 +4469,7 @@ _QWORD* game_character_CharacterObservable_CharacterObservable_lambda4_Invoke(
       if (v146 != 0 &&
           ((unsigned int)strcmp(v64[178], "Loc_L_Shield") == 0 ||
            (_DWORD)(result = (_QWORD*)strcmp(v146, "Loc_R_Shield")) == 0)) {
-        result = (_QWORD*)GameHr_10f9f00((__int64)v8, v8[62], v147, v148, v149,
-                                         v150, v151),
+        result = (_QWORD*)GameHr_10f9f00((__int64)v8, v8[62]),
         v11 = COERCE_AS(__typeof__(v11), PSEUDO_REGISTER(__n128, "v0", "=w")),
         v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(__n128, "v1", "=w")),
         v120 = COERCE_AS(__typeof__(v120), PSEUDO_REGISTER(__n128, "v0", "=w")),
@@ -4866,8 +4855,7 @@ _QWORD* game_character_CharacterObservable_CharacterObservable_lambda4_Invoke(
           *(float*)&v170 = *(float*)&v170 + -0x1.0000000000000p-1f;
           *((_QWORD*)&v171 + 1) = LODWORD(v170);
           v188 = v171;
-          return PhysicsObject_10fa360(v152, (float32x4_t*)&v188, v170, v171,
-                                       v181, v187);
+          return PhysicsObject_10fa360(v152, (float32x4_t*)&v188);
         }
       }
     }

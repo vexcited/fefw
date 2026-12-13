@@ -2068,7 +2068,7 @@ __int64 GmapSound_1530d50();
 __int64 GmapSound_1530e20();
 __int64 GmapSound_1530ef0(_QWORD, __int64);
 __int64 GmapSound_1531020(_QWORD);
-__int64 GmapSound_1531110(__int64, __int64, long double);
+__int64 GmapSound_1531110(__int64, __int64);
 __int64 GameRoutine_15363c0();
 __int64 GameHr_1536400();
 __int64 game_gmap_1536480();
@@ -10491,7 +10491,7 @@ __int64 GameHr_1546f80(__int64 result, long double a2)
           v40 = 0;
         }
       LABEL_95:
-        result = GmapSound_1531110(*(_QWORD*)(GameData_21f1648 + 8), v40, a2);
+        result = GmapSound_1531110(*(_QWORD*)(GameData_21f1648 + 8), v40);
         goto LABEL_96;
       }
       v24 = *(_QWORD*)(GameData_21c96e8 + 8);
