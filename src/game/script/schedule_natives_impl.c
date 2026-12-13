@@ -99,8 +99,7 @@ __int64 GameRoutine_12274e0_alt1(__int64 result,
                                  unsigned __int64*) __asm__("GameHr_12274e0");
 __int64 GameRoutine_867df0_alt1() __asm__("GameHr_867df0");
 __int64 ProcInst_657850(__int64, __int64, __int64, char, __int64);
-__int64 ProcProgress_86b660_alt1(__int16*, int,
-                                 long double) __asm__("ProcProgress_86b660");
+__int64 ProcProgress_86b660_alt1(__int16*, int) __asm__("ProcProgress_86b660");
 __int64 UnitItem_6e8800_alt1(__int64 result,
                              unsigned __int64*) __asm__("UnitItem_6e8800");
 __int64 as_string_c_str_alt1(__int64) __asm__("as_string_c_str");
@@ -449,7 +448,7 @@ __int64 ScheduleNatives_86a070(__int64 a1, int a2)
   else {
     v13 = (__int16*)game_gmap_GmapClock_kDefaultTime_ptr;
   }
-  ProcProgress_86b660_alt1(v13, a2, a3);
+  ProcProgress_86b660_alt1(v13, a2);
   return 0;
 }
 

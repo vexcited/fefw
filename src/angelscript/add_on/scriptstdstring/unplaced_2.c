@@ -71,6 +71,19 @@ angelscript_add_on_scriptstdstring_1a7c70(PSEUDO_X8 x8_, unsigned __int8* a1,
   __int64 v24;
   __int64 v25;
   struct {
+    char pre_[8];
+    __int64 v34;
+    __int64 v35;
+    _QWORD v36[7];
+    __int64 v37;
+    __int64 v38;
+    void* v39;
+    __int64 v40;
+    int v41;
+    char gap188_[4];
+    _QWORD v42[19];
+  } v34_;
+  struct {
     __int64 v27;
     unsigned __int64 v28;
     __int64 v29;
@@ -83,18 +96,6 @@ angelscript_add_on_scriptstdstring_1a7c70(PSEUDO_X8 x8_, unsigned __int8* a1,
     __int64 v32[2];
     char* v33;
   } v32_;
-  struct {
-    __int64 v34;
-    __int64 v35;
-    _QWORD v36[7];
-    __int64 v37;
-    __int64 v38;
-    void* v39;
-    __int64 v40;
-    int v41;
-    char gap188_[4];
-    _QWORD v42[20];
-  } v34_;
 
   v34_.v42[6] = 0;
   v6 = GameData_212f3b0;
@@ -251,6 +252,19 @@ angelscript_add_on_scriptstdstring_1a8e30(PSEUDO_X8 x8_, unsigned __int8* a1,
   __int64 v24;
   __int64 v25;
   struct {
+    char pre_[8];
+    __int64 v34;
+    __int64 v35;
+    _QWORD v36[7];
+    __int64 v37;
+    __int64 v38;
+    void* v39;
+    __int64 v40;
+    int v41;
+    char gap188_[4];
+    _QWORD v42[19];
+  } v34_;
+  struct {
     __int64 v27;
     unsigned __int64 v28;
     __int64 v29;
@@ -263,18 +277,6 @@ angelscript_add_on_scriptstdstring_1a8e30(PSEUDO_X8 x8_, unsigned __int8* a1,
     __int64 v32[2];
     char* v33;
   } v32_;
-  struct {
-    __int64 v34;
-    __int64 v35;
-    _QWORD v36[7];
-    __int64 v37;
-    __int64 v38;
-    void* v39;
-    __int64 v40;
-    int v41;
-    char gap188_[4];
-    _QWORD v42[20];
-  } v34_;
 
   v34_.v42[6] = 0;
   v6 = GameData_212f3b0;
@@ -420,10 +422,6 @@ __int64* angelscript_add_on_scriptstdstring_1a9560(char a1, __int64* a2)
   unsigned __int64 v15;
   __int64 v16;
   struct {
-    void* v18[2];
-    void* v19;
-  } v18_;
-  struct {
     __int64 v20;
     __int64 v21;
     _QWORD v22[7];
@@ -435,6 +433,10 @@ __int64* angelscript_add_on_scriptstdstring_1a9560(char a1, __int64* a2)
     char gap132_[4];
     _QWORD v28[19];
   } v20_;
+  struct {
+    void* v18[2];
+    void* v19;
+  } v18_;
 
   v20_.v28[6] = 0;
   v4 = GameData_212f3b0;
@@ -447,8 +449,7 @@ __int64* angelscript_add_on_scriptstdstring_1a9560(char a1, __int64* a2)
     v7 = *(__int64*)((char*)((_UNKNOWN**)0x8LL) + (_QWORD)GameData_212f3b8 + 8);
     __asm__ volatile("" ::"r"(v7));
   }
-  v8 = GameData_212f3b0 + 64;
-  v20_.v28[0] = GameData_212f3b0 + 64;
+  v20_.v28[0] = (*(volatile __int64*)&GameData_212f3b0) + 64;
   v20_.v20 = v6;
   *(__int64*)((char*)&v20_.v20 + *(_QWORD*)(v6 - 24)) = v7;
   {
@@ -458,7 +459,7 @@ __int64* angelscript_add_on_scriptstdstring_1a9560(char a1, __int64* a2)
   std___1_ios_base_init((__int64)v9, (__int64)&v20_.v21);
   *((_QWORD*)v9 + 17) = 0;
   *((_DWORD*)v9 + 36) = -1;
-  v20_.v28[0] = v8;
+  v20_.v28[0] = v4 + 64;
   v10 = GameData_212eaf0;
   v20_.v20 = v4 + 24;
   v20_.v21 = GameData_212eaf0 + 16;

@@ -582,19 +582,19 @@ __int64 game_gmap_anonymous_ProcComebackList_SortAndFilter(__int64 a1)
   __int64 v23;
   __int64 result;
   __int64 v25;
-  struct __attribute__((aligned(16))) {
-    _QWORD v26[4];
-    _QWORD* v27;
-  } v26_;
-  struct __attribute__((aligned(16))) {
-    _QWORD v28[4];
-    _QWORD* v29;
-  } v28_;
   struct {
     __int64 v30;
     __int64 v31;
     __int64 v32;
   } v30_;
+  struct __attribute__((aligned(16))) {
+    _QWORD v28[4];
+    _QWORD* v29;
+  } v28_;
+  struct __attribute__((aligned(16))) {
+    _QWORD v26[4];
+    _QWORD* v27;
+  } v26_;
 
   v1 = *(_DWORD*)(a1 + 660);
   v2 = *(_QWORD*)(a1 + 672);
@@ -613,37 +613,34 @@ __int64 game_gmap_anonymous_ProcComebackList_SortAndFilter(__int64 a1)
           v10 = true;
           goto LABEL_12;
         }
-        v9 = *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(GameData_21ca060 + 64) +
-                                   8LL * *(unsigned __int8*)(*(__int64 (**)(
-                                             __int64))(*(_QWORD*)v11 + 584LL))(
-                                             (__int64)v11)) +
-                        64LL);
+        {
+          unsigned __int8 unit_idx = *(unsigned __int8*)(*(__int64 (**)(
+              __int64))(*(_QWORD*)v11 + 584LL))((__int64)v11);
+          v9 = *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(GameData_21ca060 + 64) +
+                                     8LL * unit_idx) +
+                          64LL);
+        }
         if (v9 != 0) {
           v12 = *(unsigned __int8*)(v9 + 250);
-          if (v12 <= 9) {
-            if (v12 == 7) {
+          switch (v12) {
+            case 7:
               LODWORD(v9) = 1;
-            }
-            else {
-              if (v12 != 8) {
-              LABEL_27:
-                LODWORD(v9) = 0;
-                goto LABEL_11;
-              }
+              break;
+            case 8:
               LODWORD(v9) = 2;
-            }
-          }
-          else if (v12 == 10 | v12 == 31) {
-            LODWORD(v9) = 3;
-          }
-          else {
-            if (v12 != 42) {
-              goto LABEL_27;
-            }
-            LODWORD(v9) = 4;
+              break;
+            case 10:
+            case 31:
+              LODWORD(v9) = 3;
+              break;
+            case 42:
+              LODWORD(v9) = 4;
+              break;
+            default:
+              LODWORD(v9) = 0;
+              break;
           }
         }
-      LABEL_11:
         v10 = (_DWORD)v9 == v6;
       LABEL_12:
         ++v4;

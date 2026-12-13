@@ -511,7 +511,7 @@ __int64 CmdBtlCombatWindow_17c1f00(__int64 result, long double a2)
           }
           else if (v7 == 2) {
             if ((*(_DWORD*)(v2 + 352) & 0x80000000) == 0) {
-              CmdBtlCombatWindow_17c2c40_rt(v2, a2);
+              CmdBtlCombatWindow_17c2c40(v2, *(unsigned int*)(v2 + 352));
               *(_DWORD*)(v2 + 352) = -1;
             }
             a2 = COERCE_LONG_DOUBLE(

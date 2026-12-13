@@ -6498,15 +6498,15 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 1a7380,124,verified,src/angelscript/add_on/scriptstdstring/scriptstdstring.cpp,_ZL15AddStringDoubleRKNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEd
 1a7920,160,verified,src/angelscript/add_on/scriptstdstring/scriptstdstring.cpp,_ZL19AssignFloatToStringfRNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE
 1a7ac0,116,verified,src/angelscript/add_on/scriptstdstring/scriptstdstring.cpp,_ZL22AddAssignFloatToStringfRNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE
-1a7c70,688,disputed,src/angelscript/add_on/scriptstdstring/unplaced_2.c,angelscript_add_on_scriptstdstring_1a7c70
+1a7c70,688,verified,src/angelscript/add_on/scriptstdstring/unplaced_2.c,angelscript_add_on_scriptstdstring_1a7c70
 1a7f40,636,disputed,src/angelscript/add_on/scriptstdstring/unplaced.c,angelscript_add_on_scriptstdstring_1a7f40
 1a83b0,112,verified,src/angelscript/add_on/scriptstdstring/scriptstdstring.cpp,_ZL22AddAssignInt64ToStringlRNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE
 1a8560,120,verified,src/angelscript/add_on/scriptstdstring/scriptstdstring.cpp,_ZL14AddStringInt64RKNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEl
 1a8820,120,verified,src/angelscript/add_on/scriptstdstring/scriptstdstring.cpp,_ZL14AddInt64StringlRKNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE
-1a8e30,644,disputed,src/angelscript/add_on/scriptstdstring/unplaced_2.c,angelscript_add_on_scriptstdstring_1a8e30
+1a8e30,680,verified,src/angelscript/add_on/scriptstdstring/unplaced_2.c,angelscript_add_on_scriptstdstring_1a8e30
 1a90f0,120,verified,src/angelscript/add_on/scriptstdstring/scriptstdstring.cpp,_ZL15AddUInt64StringmRKNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE
 1a93b0,112,verified,src/angelscript/add_on/scriptstdstring/scriptstdstring.cpp,_ZL18AssignBoolToStringbRNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE
-1a9560,432,disputed,src/angelscript/add_on/scriptstdstring/unplaced_2.c,angelscript_add_on_scriptstdstring_1a9560
+1a9560,432,verified,src/angelscript/add_on/scriptstdstring/unplaced_2.c,angelscript_add_on_scriptstdstring_1a9560
 1a9ce0,212,verified,src/angelscript/add_on/scriptstdstring/scriptstdstring.cpp,_ZL15StringSubStringjiRKN2as6stringE
 1a9e10,44,verified,src/angelscript/add_on/scriptstdstring/scriptstdstring.cpp,_ZL15StringFindFirstRKN2as6stringEjS2_
 1a9e40,232,verified,src/angelscript/add_on/scriptstdstring/scriptstdstring.cpp,_ZL17StringFindFirstOfRKNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEjS7_
@@ -24698,7 +24698,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 869ba0,356,verified,src/game/script/schedule_natives_impl.c,ScheduleNatives_869ba0
 869d10,432,verified,src/game/unnamed/e002_0.c,GameHr_869d10
 869ec0,428,verified,src/game/script/schedule_natives_impl.c,ScheduleNatives_869ec0
-86a070,648,disputed,src/game/script/schedule_natives_impl.c,ScheduleNatives_86a070
+86a070,648,verified,src/game/script/schedule_natives_impl.c,ScheduleNatives_86a070
 86a320,1016,verified,src/game/unnamed/f000_1.c,GameHr_86a320
 86a720,4,verified,src/game/singleton/singletons.cpp,_ZN4game9SingletonINS_12GameScheduleELb0EE10InitializeEv
 86a730,4,verified,src/game/singleton/singletons.cpp,_ZN4game9SingletonINS_12GameScheduleELb0EE8FinalizeEv
@@ -74659,7 +74659,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 16f2860,824,verified,src/game/gmap/anonymous/proc_dispatch_menu.c,game_gmap_anonymous_ProcDispatchMenu_OnInit
 16f2ba0,288,verified,src/game/gmap/anonymous/proc_dispatch_menu.c,ProcDispatchMenu_Unknown85
 16f2cc0,172,verified,src/game/gmap/anonymous/proc_dispatch_menu.c,game_gmap_anonymous_ProcDispatchMenu_AddItemList
-16f2d80,684,disputed,src/game/gmap/anonymous/proc_dispatch_menu.c,game_gmap_anonymous_ProcDispatchMenu_SortAndFilter
+16f2d80,688,verified,src/game/gmap/anonymous/proc_dispatch_menu.c,game_gmap_anonymous_ProcDispatchMenu_SortAndFilter
 16f3050,8,verified,src/game/gmap/proc_dispatch_menu.cpp,_ZN4game4gmap12_GLOBAL__N_116ProcDispatchMenu14InputUnknown01Ev
 16f3060,8,verified,src/game/gmap/proc_dispatch_menu.cpp,_ZN4game4gmap12_GLOBAL__N_116ProcDispatchMenu13ImplUnknown01Ev
 16f3070,88,verified,src/game/gmap/proc_dispatch_menu.cpp,_ZN4game4gmap12_GLOBAL__N_116ProcDispatchMenu14InputUnknown12Eib
@@ -74811,7 +74811,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 16f84d0,8,verified,src/game/gmap/proc_comeback_list.cpp,_ZN4game4gmap12_GLOBAL__N_116ProcComebackList10Unknown100Ev
 16f84e0,236,verified,src/game/gmap/anonymous/proc_comeback_list.c,ProcComebackList_Unknown124
 16f85d0,148,verified,src/game/gmap/anonymous/proc_comeback_list.c,ProcComebackList_Unknown128
-16f8680,688,disputed,src/game/gmap/anonymous/proc_comeback_list.c,game_gmap_anonymous_ProcComebackList_SortAndFilter
+16f8680,688,verified,src/game/gmap/anonymous/proc_comeback_list.c,game_gmap_anonymous_ProcComebackList_SortAndFilter
 16f8940,8,verified,src/game/gmap/proc_comeback_list.cpp,_ZN4game4gmap12_GLOBAL__N_116ProcComebackList14InputUnknown01Ev
 16f8950,12,verified,src/game/gmap/proc_comeback_list.cpp,_ZN4game4gmap12_GLOBAL__N_116ProcComebackList13ImplUnknown03Ev
 16f8960,12,verified,src/game/gmap/proc_comeback_list.cpp,_ZN4game4gmap12_GLOBAL__N_116ProcComebackList13ImplUnknown05Ev
@@ -78770,7 +78770,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 17c1b70,228,verified,src/game/cmdbtl/cmd_btl_combat_window.c,CmdBtlCombatWindow_Unknown2
 17c1c60,240,verified,src/game/cmdbtl/cmd_btl_combat_window.c,CmdBtlCombatWindow_17c1c60
 17c1d50,396,verified,src/game/cmdbtl/cmd_btl_combat_window.c,CmdBtlCombatWindow_17c1d50
-17c1f00,628,disputed,src/game/cmdbtl/cmd_btl_combat_window.c,CmdBtlCombatWindow_17c1f00
+17c1f00,628,verified,src/game/cmdbtl/cmd_btl_combat_window.c,CmdBtlCombatWindow_17c1f00
 17c21a0,308,verified,src/game/cmdbtl/cmd_btl_combat_window.c,CmdBtlCombatWindow_Unknown3
 17c2310,148,verified,src/game/cmdbtl/cmd_btl_combat_window.c,CmdBtlCombatWindow_Unknown4
 17c2410,528,verified,src/game/cmdbtl/cmd_btl_combat_window.c,CmdBtlCombatWindow_17c2410
