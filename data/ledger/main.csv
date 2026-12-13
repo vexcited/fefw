@@ -28030,7 +28030,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 9599b0,4,verified,src/game/singleton/singleton_data_file.cpp,_ZN4game9SingletonINS_10TempleFileELb0EE8FinalizeEv
 9599c0,112,verified,src/game/singleton/singleton_data_file.cpp,_ZThn8_N4game10TempleFileD1Ev
 959a30,144,verified,src/game/singleton/singleton_data_file.cpp,_ZThn8_N4game10TempleFileD0Ev
-959ac0,1152,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_10TempleDataES1_E5BuildEv
+959ac0,1564,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_10TempleDataES1_E5BuildEv
 95a2a0,1232,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_10TempleDataES1_E7UnbuildEv
 95a7a0,856,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_10TempleDataES1_E7RebuildEv
 95ab00,4,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_10TempleDataES1_E9OnRebuildEv
