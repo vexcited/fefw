@@ -47745,7 +47745,7 @@ f942b0,124,verified,src/game/unnamed/b014_0.c,GameHr_f942b0
 f94340,440,verified,src/game/hub/character_situation.c,CharacterSituation_Destructor
 f94500,80,verified,src/memory/new_delete.cpp,deleting destructor at 0xf94500
 f94550,448,verified,src/game/hub/character_situation.c,CharacterSituation_f94550
-f94720,2264,verified,src/game/hub/character_situation.c,game_hub_CharacterSituation_Rebuild
+f94720,4764,verified,src/game/hub/character_situation.c,game_hub_CharacterSituation_Rebuild
 f960c0,1748,verified,src/game/hub/unplaced_2.c,game_hub_f960c0
 f96800,512,verified,src/game/hub/unplaced_2.c,game_hub_f96800
 f96b20,752,verified,src/game/hub/character_situation.c,CharacterSituation_f96b20
