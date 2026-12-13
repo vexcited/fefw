@@ -177,7 +177,7 @@ __attribute__((swiftcall)) void TrainingArgs_14261c0(PSEUDO_X8 x8_, __int64 a1,
     v26 = (__int64*)(v13 + 8);
     v27 = 0x7FFFFFFF;
     do {
-      v31 = *v26;
+      v31 = *(volatile __int64*)v26;
       v26 += 2;
       v30 = v31;
       v32 = *(unsigned __int8*)(v11 + 72);

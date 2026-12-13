@@ -25106,11 +25106,6 @@ void game_113d3c0(__int64 a1, int a2)
     __int64 v30;
     __int64 v31;
     unsigned __int64 v32;
-    __int64 v33;
-    __int64 v34;
-    char gap48_[40];
-    __int64 vars0;
-    __int64 vars8;
   } v30_;
 
   if ((*(_BYTE*)(a1 + 72) & 1) == 0) {
@@ -25176,8 +25171,6 @@ void game_113d3c0(__int64 a1, int a2)
     else {
       LayoutAccessor_1562cf0((__int64)&game_talk_g_window_layout,
                              "TypeDefault");
-      v30_.v33 = v30_.vars0;
-      v30_.v34 = v30_.vars8;
       v30_.v32 = 0;
       v9 = (__int64*)GameData_22367d8;
       v10 = GameData_22367e0;
