@@ -9175,7 +9175,7 @@ ff600,3424,verified,src/nvidia/unplaced_21.c,nvidia_ff600
 249180,412,verified,src/nvidia/cuda_zstd_xxhash.c,XXH64_update
 249320,460,verified,src/nvidia/cuda_zstd_xxhash.c,XXH64_digest
 249640,1332,disputed,src/zstd/decompress/huf_decompress_impl.c,HUF_readDTableX2_wksp
-24a9a0,656,verified,src/zstd/decompress/unplaced.c,zstd_decompress_24a9a0
+24a9a0,9964,verified,src/zstd/decompress/unplaced.c,zstd_decompress_24a9a0
 24dc10,144,verified,src/zstd/decompress/unplaced_2.c,zstd_decompress_24dc10
 24dca0,1508,disputed,src/zstd/decompress/huf_decompress.c,HUF_decompress1X1_usingDTable_internal
 24e070,7332,verified,src/zstd/decompress/huf_decompress.c,HUF_decompress4X2_usingDTable_internal
