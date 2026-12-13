@@ -38318,8 +38318,8 @@ cacc00,2600,verified,src/game/unnamed/b010_2.c,GameHr_cacc00
 cad680,888,verified,src/game/hub/unplaced.c,game_hub_cad680
 cada30,360,verified,src/game/script/hub_character_natives_impl.c,HubCharacterNatives_cada30
 cadba0,236,verified,src/game/script/hub_character_natives_impl.c,HubCharacterNatives_cadba0
-cadc90,544,verified,src/game/unnamed/b010_2.c,GameHr_cadc90
-cadeb0,156,verified,src/game/unnamed/b010_3.c,GameHr_cadeb0
+cadc90,544,verified,src/game/script/hub_character_natives_impl.c,HubCharacterNatives_cadc90
+cadeb0,156,verified,src/game/script/hub_character_natives_impl.c,HubCharacterNatives_cadeb0
 cadf50,228,verified,src/game/script/hub_character_natives_impl.c,HubCharacterNatives_cadf50
 cae040,632,verified,src/game/hub/unplaced.c,game_hub_cae040
 cae2c0,1832,verified,src/game/unnamed/b010_2.c,GameHr_cae2c0
@@ -38627,8 +38627,8 @@ cbf170,240,verified,src/game/script/hub_natives.cpp,_ZN4game6script3hub18GetObjL
 cbf270,184,verified,src/game/script/hub_natives.cpp,_ZN4game6script3hub14SetHideNearestEb
 cbf330,296,verified,src/game/script/hub_natives_impl.c,HubNatives_cbf330
 cbf460,484,verified,src/game/script/hub_natives_impl.c,HubNatives_cbf460
-cbf650,592,verified,src/game/unnamed/e003_2.c,GameHr_cbf650
-cbf8a0,464,verified,src/game/unnamed/b010_3.c,GameHr_cbf8a0
+cbf650,592,verified,src/game/script/hub_natives_impl.c,HubNatives_cbf650
+cbf8a0,464,verified,src/game/script/hub_natives_impl.c,HubNatives_cbf8a0
 cbfa70,172,verified,src/game/script/hub_natives_impl.c,HubNatives_cbfa70
 cbfb20,996,verified,src/game/script/hub_natives_impl.c,HubNatives_cbfb20
 cbff80,1420,verified,src/game/unnamed/b010_2.c,GameHr_cbff80
@@ -38673,17 +38673,17 @@ cc3660,448,verified,src/game/script/hub_natives_impl.c,HubNatives_cc3660
 cc3840,772,verified,src/game/script/hub_natives_impl.c,hub_IsNeedFacilityTalk
 cc3b60,596,verified,src/game/script/hub_natives_impl.c,hub_IsFacilityArrival
 cc3de0,592,verified,src/game/script/hub_natives_impl.c,hub_IsAccessibleFacility_cc3de0
-cc4040,616,verified,src/game/unnamed/e003_2.c,GameHr_cc4040
-cc42c0,628,verified,src/game/unnamed/e003_2.c,GameHr_cc42c0
+cc4040,616,verified,src/game/script/hub_natives_impl.c,HubNatives_cc4040
+cc42c0,628,verified,src/game/script/hub_natives_impl.c,HubNatives_cc42c0
 cc4540,656,verified,src/game/script/hub_natives_impl.c,hub_IsOutHourFacilityArg
 cc47f0,212,verified,src/game/script/hub_natives.cpp,_ZN4game6script3hub21IsOpeningHourFacilityERKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEE
 cc48d0,224,verified,src/game/script/hub_natives.cpp,_ZN4game6script3hub26IsSkipFadeInEventEndCameraEv
 cc49b0,184,verified,src/game/script/hub_natives.cpp,_ZN4game6script3hub14ExitPlayerWalkEv
 cc4a70,552,verified,src/game/unnamed/e003_1.c,GameHr_cc4a70
 cc4ce0,684,verified,src/game/script/hub_natives_impl.c,HubNatives_cc4ce0
-cc4ec0,508,verified,src/game/unnamed/b010_2.c,GameHr_cc4ec0
+cc4ec0,508,verified,src/game/script/hub_natives_impl.c,HubNatives_cc4ec0
 cc50c0,108,disputed,src/game/unnamed/e003_1.c,GameHr_cc50c0
-cc51f0,508,verified,src/game/unnamed/e003_2.c,GameHr_cc51f0
+cc51f0,508,verified,src/game/script/hub_natives_impl.c,HubNatives_cc51f0
 cc53f0,252,verified,src/game/script/hub_natives_impl.c,HubNatives_cc53f0
 cc5520,192,verified,src/game/script/hub_natives.cpp,_ZN4game6script3hub21SetContinueEncountBgmEb
 cc55e0,208,verified,src/game/script/hub_natives.cpp,_ZN4game6script3hub18SetDisableSaveMenuEb
@@ -38707,7 +38707,7 @@ cc7620,888,verified,src/game/script/unplaced_8.c,game_script_cc7620
 cc79c0,1060,verified,src/game/unnamed/b010_2.c,GameHr_cc79c0
 cc7df0,852,verified,src/game/script/hub_natives_impl.c,hub_SideStoryBeginBmap
 cc8170,1000,verified,src/game/script/hub_natives_impl.c,hub_SideStoryClear
-cc8560,480,verified,src/game/unnamed/e003_4.c,GameHr_cc8560
+cc8560,480,verified,src/game/script/hub_natives_impl.c,HubNatives_cc8560
 cc8740,524,verified,src/game/script/hub_natives_impl.c,hub_PlaySE_cc8740
 cc8950,436,verified,src/game/script/hub_natives_impl.c,hub_PlaySE_cc8950
 cc8b10,216,verified,src/game/script/hub_natives.cpp,_ZN4game6script3hub23SetEnableGameFadeVolumeEb
@@ -38722,10 +38722,10 @@ cc9d20,708,verified,src/game/script/unplaced_8.c,game_script_cc9d20
 cca000,716,verified,src/game/script/hub_natives_impl.c,hub_TryPopWorldPost
 cca2e0,804,verified,src/game/script/unplaced_8.c,game_script_cca2e0
 cca620,816,verified,src/game/script/hub_natives_impl.c,hub_RunTalkSelectQuestMenuAccept
-cca960,356,verified,src/game/unnamed/e003_1.c,GameHr_cca960
+cca960,356,verified,src/game/script/hub_natives_impl.c,HubNatives_cca960
 ccaad0,284,verified,src/game/script/hub_natives_impl.c,HubNatives_ccaad0
 ccabf0,276,verified,src/game/script/hub_natives_impl.c,hub_UseTransporterCount
-ccad20,704,verified,src/game/unnamed/e003_1.c,GameHr_ccad20
+ccad20,704,verified,src/game/script/hub_natives_impl.c,HubNatives_ccad20
 ccaff0,388,verified,src/game/script/hub_natives_impl.c,HubNatives_ccaff0
 ccb180,400,verified,src/game/script/hub_natives_impl.c,HubNatives_ccb180
 ccb310,308,verified,src/game/script/hub_natives_impl.c,HubNatives_ccb310
@@ -38846,13 +38846,13 @@ cd7430,248,verified,src/game/script/hub_character_natives.cpp,_ZN4game6script3hu
 cd7530,240,verified,src/game/script/hub_character_natives.cpp,_ZN4game6script3hub9character14IsIndifferenceENS_3hub15CharacterHandleE
 cd7620,1028,verified,src/game/unnamed/b010_3.c,GameHr_cd7620
 cd7b70,640,verified,src/game/script/hub_character_natives_impl.c,hub_character_AddTalkSelectItem
-cd7e00,1120,verified,src/game/unnamed/e004_0.c,GameHr_cd7e00
-cd82a0,1360,verified,src/game/unnamed/e004_0.c,GameHr_cd82a0
-cd8860,1284,verified,src/game/unnamed/e004_0.c,GameHr_cd8860
-cd8de0,1524,verified,src/game/unnamed/e004_0.c,GameHr_cd8de0
+cd7e00,1120,verified,src/game/script/hub_character_natives_impl.c,HubCharacterNatives_cd7e00
+cd82a0,1360,verified,src/game/script/hub_character_natives_impl.c,HubCharacterNatives_cd82a0
+cd8860,1284,verified,src/game/script/hub_character_natives_impl.c,HubCharacterNatives_cd8860
+cd8de0,1524,verified,src/game/script/hub_character_natives_impl.c,HubCharacterNatives_cd8de0
 cd9470,456,verified,src/game/script/hub_character_natives_impl.c,hub_character_PreTalkEvent
 cd9640,724,verified,src/game/script/hub_character_natives_impl.c,hub_character_PostTalkEvent
-cd9940,1116,verified,src/game/unnamed/b010_2.c,GameHr_cd9940
+cd9940,1116,verified,src/game/script/hub_character_natives_impl.c,HubCharacterNatives_cd9940
 cd9f90,356,verified,src/game/script/hub_character_natives_impl.c,hub_character_BeginEncounter
 cda100,340,verified,src/game/script/hub_character_natives.cpp,_ZN4game6script3hub9character12AutonomyWaitENS_3hub15CharacterHandleE
 cda260,340,verified,src/game/script/hub_character_natives.cpp,_ZN4game6script3hub9character14AutonomyFollowENS_3hub15CharacterHandleE
@@ -39064,9 +39064,9 @@ cec4a0,372,verified,src/game/unnamed/e004_0.c,GameHr_cec4a0
 cec620,340,verified,src/game/unnamed/b011_0.c,GameHr_cec620
 cec780,756,verified,src/game/script/hub_character_natives_impl.c,HubCharacterNatives_cec780
 ceca80,232,verified,src/game/script/hub_character_natives_impl.c,HubCharacterNatives_ceca80
-cecb70,376,verified,src/game/unnamed/b011_0.c,GameHr_cecb70
+cecb70,376,verified,src/game/script/hub_character_natives_impl.c,HubCharacterNatives_cecb70
 ceccf0,576,verified,src/game/script/hub_character_natives_impl.c,HubCharacterNatives_ceccf0
-cecf30,376,verified,src/game/unnamed/b011_0.c,GameHr_cecf30
+cecf30,376,verified,src/game/script/hub_character_natives_impl.c,HubCharacterNatives_cecf30
 ced0c0,1420,verified,src/game/script/hub_character_natives_impl.c,HubCharacterNatives_ced0c0
 ced660,428,verified,src/game/zview/unplaced.c,game_zview_ced660
 ced840,424,verified,src/game/zview/unplaced_2.c,game_zview_ced840
@@ -39077,7 +39077,7 @@ cee580,392,verified,src/game/zview/unplaced_2.c,game_zview_cee580
 cee710,336,verified,src/game/script/hub_character_natives_impl.c,HubCharacterNatives_cee710
 cee860,292,verified,src/game/script/hub_character_natives_impl.c,HubCharacterNatives_cee860
 cee990,420,verified,src/game/script/hub_character_natives_impl.c,HubCharacterNatives_cee990
-ceeb40,116,verified,src/game/unnamed/b011_0.c,GameHr_ceeb40
+ceeb40,116,verified,src/game/script/hub_character_natives_impl.c,HubCharacterNatives_ceeb40
 ceebc0,244,verified,src/game/script/hub_character_natives_impl.c,HubCharacterNatives_ceebc0
 ceecc0,276,verified,src/game/templates/vector.cpp,_ZNSt3__16vectorIN4game16UnrecoveredValueILj7ELm4ELm4EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_
 ceede0,212,verified,src/game/unnamed/b011_0.c,GameHr_ceede0
@@ -39094,7 +39094,7 @@ cefae0,76,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"st
 cefb30,24,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::zview::Character::Character()::$_0, void (game::zview::Character*)>::__clone(__base*)"
 cefb50,4,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::zview::Character::Character()::$_0, void (game::zview::Character*)>::destroy()"
 cefb60,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::zview::Character::Character()::$_0, void (game::zview::Character*)>::destroy_deallocate()"
-cefb70,444,disputed,src/game/zview/character.c,game_zview_Character_Character_lambda0_Invoke
+cefb70,440,disputed,src/game/zview/character.c,game_zview_Character_Character_lambda0_Invoke
 cefb80,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::zview::Character::Character()::$_0, void (game::zview::Character*)>::target(std::type_info const&)"
 cefba0,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::zview::Character::Character()::$_0, void (game::zview::Character*)>::target_type()"
 cefbb0,320,verified,src/game/unnamed/b011_0.c,GameHr_cefbb0
@@ -40063,7 +40063,7 @@ d25650,4,verified,src/game/game_trivial.cpp,_Z15GameStub_d25650v
 d25660,80,verified,src/memory/new_delete.cpp,deleting destructor at 0xd25660
 d256b0,540,verified,src/game/zview/input.c,Input_Destructor
 d258d0,80,verified,src/memory/new_delete.cpp,deleting destructor at 0xd258d0
-d25920,836,disputed,src/game/unnamed/b011_0.c,GameHr_d25920
+d25920,836,verified,src/game/unnamed/b011_0.c,GameHr_d25920
 d25cc0,1236,verified,src/game/unplaced_10.c,game_d25cc0
 d26240,848,verified,src/game/unplaced_16.c,game_d26240
 d26b60,976,verified,src/game/unplaced_10.c,game_d26b60
