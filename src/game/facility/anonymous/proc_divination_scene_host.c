@@ -214,6 +214,17 @@ extern __int64 GameData_1aba4b2;
 extern __int64 GameData_1ac1d2a;
 void ProcDivinationSceneHost_1967000();
 
+__int64 fw_memory_HeapManager_Allocate_alt2(__int64, __int64, __int64,
+                                            unsigned int);
+__int64 memcpy(__int64, __int64, unsigned __int64);
+void nn_mem_StandardAllocator_Free_alt3(__int64, __int64);
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
+    "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
+void __attribute__((noreturn))
+std_vector_throw_length_error_195daf0_alt1() __asm__(
+    "std_vector_throw_length_error_195daf0");
+void ProcDivinationSceneHost_1964940(_QWORD* a1, __int64 a2);
+
 void game_facility_anonymous_ProcDivinationSceneHost_PrepareScene()
 {
   __int64 v0;
@@ -2004,6 +2015,82 @@ void ProcDivinationSceneHost_DeletingDestructor_1968600(__int64* a1)
     v11 = 56;
   }
   nn_mem_StandardAllocator_Free_alt2(*(_QWORD*)v4 + v11, v3);
+}
+
+void ProcDivinationSceneHost_1964940(_QWORD* a1, __int64 a2)
+{
+  unsigned __int64 v2;
+  _QWORD* v3;
+  __int64 v5;
+  __int64 v6;
+  unsigned __int64 v7;
+  __int64 v8;
+  unsigned __int64 v9;
+  __int64 v10;
+  __int64 v11;
+  unsigned __int64 v12;
+  __int64 v13;
+  __int64 v14;
+  unsigned __int64 v15;
+  __int64 v16;
+  __int64 v17;
+
+  if (a2 != 0) {
+    v3 = (_QWORD*)a1[2];
+    v2 = a1[3];
+    if ((unsigned __int64)v3 >= v2) {
+      v6 = a1[1];
+      v7 = (unsigned __int64)v3 - v6;
+      v8 = ((__int64)v3 - v6) >> 3;
+      v9 = v8 + 1;
+      if ((unsigned __int64)(v8 + 1) >> 61 != 0) {
+        std_vector_throw_length_error_195daf0_alt1();
+      }
+      v10 = v2 - v6;
+      v11 = fw_memory_g_heap_manager_ptr;
+      if (v10 >> 2 > v9) {
+        v9 = v10 >> 2;
+      }
+      if ((unsigned __int64)v10 >= 0x7FFFFFFFFFFFFFF8LL) {
+        v12 = 0x1FFFFFFFFFFFFFFFLL;
+      }
+      else {
+        v12 = v9;
+      }
+      if (v12 != 0) {
+        if (v12 >> 61 != 0) {
+          std_throw_bad_array_new_length_alt1();
+        }
+        v13 = a2;
+        v14 = fw_memory_HeapManager_Allocate_alt2(
+            *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v12, 16, 0);
+        a2 = v13;
+      }
+      else {
+        v14 = 0;
+      }
+      v15 = v14 + 8 * v12;
+      v16 = v14 + v7 - 8 * v8;
+      *(_QWORD*)(v14 + v7) = a2;
+      v5 = v14 + v7 + 8;
+      memcpy(v16, v6, v7);
+      a1[1] = v16;
+      a1[2] = v5;
+      a1[3] = v15;
+      if (v6 != 0) {
+        v17 = 128;
+        if (*(_QWORD*)(*(_QWORD*)v11 + 200LL) == 0) {
+          v17 = 56;
+        }
+        nn_mem_StandardAllocator_Free_alt3(*(_QWORD*)v11 + v17, v6);
+      }
+    }
+    else {
+      *v3 = a2;
+      v5 = (__int64)(v3 + 1);
+    }
+    a1[2] = v5;
+  }
 }
 
 #pragma GCC visibility pop

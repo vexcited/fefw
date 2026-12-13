@@ -22,6 +22,12 @@ __int64 Impl_13262e0_alt1(__int64) __asm__("Impl_13262e0");
 void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 
+extern _UNKNOWN* GameData_1fa8308;
+extern __int64 GameData_21ca018;
+__int64 _ZN4game10HashStringEPKc(_QWORD);
+__int64 _ZN4game4util6FormatEPKcz(const char*, ...);
+__int64 game_gmap_GmapShopGuideTopMenu_1902180(__int64 a1, unsigned __int8 a2);
+
 __int64 game_gmap_GmapShopGuideTopMenu_HasShopGuide(__int64 a1)
 {
   __int64 v2;
@@ -114,6 +120,89 @@ game_gmap_GmapShopGuideTopMenu_HasShopGuide_lambda0_Invoke(__int64 result,
     **(_BYTE**)(result + 8) = 1;
   }
   return result;
+}
+
+__int64 game_gmap_GmapShopGuideTopMenu_1902180(__int64 a1, unsigned __int8 a2)
+{
+  const char* v2;
+  const char* v3;
+  __int64 v4;
+  unsigned __int64 v5;
+  unsigned __int64 v6;
+  unsigned __int64 v8;
+  unsigned __int64 v9;
+  _QWORD* v10;
+  _QWORD* v11;
+  unsigned __int64 v12;
+  unsigned int v13;
+  __int64 v14;
+
+  v2 = (const char*)*(&GameData_1fa8308 + a2);
+  if ((*(_BYTE*)a1 & 1) != 0) {
+    v3 = *(const char**)(a1 + 16);
+  }
+  else {
+    v3 = (const char*)(a1 + 1);
+  }
+  v4 = _ZN4game4util6FormatEPKcz("%s_%s", v3, v2);
+  v5 = _ZN4game10HashStringEPKc(v4);
+  if (v5 != 0) {
+    v6 = *(_QWORD*)(GameData_21ca018 + 96);
+    if (v6 != 0 && *(_QWORD*)(GameData_21ca018 + 112) != 0) {
+      v8 = v6 - 1;
+      if ((v6 & (v6 - 1)) != 0) {
+        v9 = v5;
+        if (v5 >= v6) {
+          v9 = v5 % v6;
+        }
+      }
+      else {
+        v9 = v8 & v5;
+      }
+      v10 = *(_QWORD**)(*(_QWORD*)(GameData_21ca018 + 88) + 8 * v9);
+      if (v10 != nullptr) {
+        v11 = (_QWORD*)*v10;
+        if (v11 != nullptr) {
+          if ((v6 & v8) == 0) {
+            while (1) {
+              v14 = v11[1];
+              if (v14 == v5) {
+                if (v11[2] == v5) {
+                  return v11[3] != 0;
+                }
+              }
+              else if ((v14 & v8) != v9) {
+                return 0;
+              }
+              v11 = (_QWORD*)*v11;
+              v13 = 0;
+              if (v11 == nullptr) {
+                return v13;
+              }
+            }
+          }
+          do {
+            v12 = v11[1];
+            if (v12 == v5) {
+              if (v11[2] == v5) {
+                return v11[3] != 0;
+              }
+            }
+            else {
+              if (v12 >= v6) {
+                v12 %= v6;
+              }
+              if (v12 != v9) {
+                return 0;
+              }
+            }
+            v11 = (_QWORD*)*v11;
+          } while (v11 != nullptr);
+        }
+      }
+    }
+  }
+  return 0;
 }
 
 #pragma GCC visibility pop

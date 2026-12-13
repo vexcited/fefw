@@ -420,6 +420,11 @@ void ProcTheaterSceneAct_13ddc90(__int64 a1);
 extern __int64 (*GameData_2036230[])();
 __int64 ProcTheaterSceneAct_13de4c0(__int64 result);
 
+__int64 GameRoutine_13e3560(_QWORD);
+__int64 __cxa_guard_acquire_plt(_QWORD);
+__int64 __cxa_guard_release_plt(_QWORD);
+__int64 ProcTheaterSceneAct_13da8a0(_QWORD* a1);
+
 __int64 game_facility_anonymous_ProcTheaterSceneAct_StartOpeningCameraWork(
     __int64 result)
 {
@@ -5469,6 +5474,87 @@ __int64 ProcTheaterSceneAct_13de4c0(__int64 result)
     }
   }
   return result;
+}
+
+__int64 ProcTheaterSceneAct_13da8a0(_QWORD* a1)
+{
+  signed int v1;
+  __int64 v2;
+  unsigned int v3;
+  unsigned __int64 v4;
+  __int64 v5;
+  __int64 v6;
+  __int64* v7;
+  __int64* v8;
+  int v9;
+  unsigned __int64 v10;
+  int v11;
+  int v12;
+  unsigned __int64 v14;
+  __int64 v15;
+  signed int v16;
+  unsigned int v17;
+  _QWORD* v18;
+
+  v1 = 0x80000000;
+  v2 = 0;
+  v3 = 0;
+  v4 = 0;
+  do {
+    if ((atomic_load_explicit((atomic_uchar* volatile)&GameData_2241878,
+                              memory_order_acquire) &
+         1) == 0) {
+      v18 = a1;
+      v17 = v3;
+      v14 = v4;
+      v15 = v2;
+      v16 = v1;
+      v11 = __cxa_guard_acquire_plt(&GameData_2241878);
+      v1 = v16;
+      v4 = v14;
+      v2 = v15;
+      v12 = v11;
+      v3 = v17;
+      a1 = v18;
+      if (v12 != 0) {
+        GameData_2241868 = 0;
+        GameData_2241870 = GameRoutine_13e3560(&GameData_2241868);
+        __cxa_guard_release_plt(&GameData_2241878);
+        v1 = v16;
+        v4 = v14;
+        v2 = v15;
+        v3 = v17;
+        a1 = v18;
+      }
+    }
+    v5 = a1[4];
+    v6 = a1[5] - v5;
+    v7 = (__int64*)(v5 + v2);
+    v2 += 12;
+    if (0xAAAAAAAAAAAAAAABLL * (v6 >> 2) <= v4) {
+      v8 = &GameData_2241868;
+    }
+    else {
+      v8 = v7;
+    }
+    v9 = (*((_DWORD*)v8 + 1) + *(_DWORD*)v8) &
+         ~((int)((*((_DWORD*)v8 + 1) + *(_DWORD*)v8)) >> 31);
+    if (v9 >= 100) {
+      v9 = 100;
+    }
+    if (v9 > v1) {
+      v1 = v9;
+      v3 = v4;
+    }
+    ++v4;
+    if (*(_BYTE*)(a1[3] + 72LL) == 3) {
+      v10 = 5;
+    }
+    else {
+      v10 = 3;
+    }
+  } while (v4 < v10);
+  return v3;
 }
 
 #pragma GCC visibility pop

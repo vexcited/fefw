@@ -558,7 +558,7 @@ void nn_mem_StandardAllocator_Free(__int64, __int64);
 __int64 GameHr_1049fa0(__int64* a1, __int64 a2);
 void GameHr_104ed90(__int64 a1);
 unsigned __int64 GameHr_1053760(__int64 a1);
-void GameHr_1067080(_QWORD* a1);
+
 void GameHr_1067360(_QWORD* a1, int a2);
 unsigned __int64 GameHr_10763d0(__int64 a1, unsigned __int64 a2);
 void GameHr_1076a80(unsigned __int8* a1, unsigned __int8* a2, __int64 a3,
@@ -2447,72 +2447,6 @@ LABEL_25:
     goto LABEL_28;
   }
   return result;
-}
-
-void GameHr_1067080(_QWORD* a1)
-{
-  unsigned __int64 v1;
-  __int64 v3;
-  __int64 v4;
-  __int64 v5;
-  __int64 v6;
-  _DWORD* v7;
-  __int64 v8;
-  __int64 v9;
-  __int64 v10;
-  __int64* v11;
-  __int64 v12;
-
-  if (a1[10] != 0) {
-    v1 = a1[9];
-    v3 = fw_memory_g_heap_manager_ptr;
-    do {
-      v4 = *(_QWORD*)(*(_QWORD*)(a1[6] + 8 * (v1 >> 9)) + 8 * (v1 & 0x1FF));
-      if (((*(__int64 (**)(__int64))(*(_QWORD*)v4 + 24LL))(v4) & 1) != 0) {
-        return;
-      }
-      v5 = a1[9] & 0x1FFLL;
-      v6 = *(_QWORD*)(a1[6] + 8LL * (a1[9] >> 9));
-      v7 = *(_DWORD**)(v6 + 8 * v5);
-      if (v7[4] == 2) {
-        (*(void (**)(_DWORD*))(*(_QWORD*)v7 + 56LL))(v7);
-        v8 = a1[9] & 0x1FFLL;
-        v9 = *(_QWORD*)(a1[6] + 8LL * (a1[9] >> 9));
-        v7 = *(_DWORD**)(v9 + 8 * v8);
-        *(_QWORD*)(v9 + 8 * v8) = 0;
-        if (v7 == nullptr) {
-          goto LABEL_11;
-        }
-      }
-      else {
-        *(_QWORD*)(v6 + 8 * v5) = 0;
-      }
-      (*(void (**)(_DWORD*))(*(_QWORD*)v7 + 16LL))(v7);
-    LABEL_11:
-      v10 = a1[10] - 1LL;
-      v1 = a1[9] + 1LL;
-      a1[9] = v1;
-      a1[10] = v10;
-      if (v1 >= 0x400) {
-        v11 = (__int64*)a1[6];
-        if (*v11 != 0) {
-          if (*(_QWORD*)(*(_QWORD*)v3 + 200LL) != 0) {
-            v12 = 128;
-          }
-          else {
-            v12 = 56;
-          }
-          nn_mem_StandardAllocator_Free(*(_QWORD*)v3 + v12, *v11);
-          v11 = (__int64*)a1[6];
-          v1 = a1[9];
-          v10 = a1[10];
-        }
-        v1 -= 512LL;
-        a1[6] = v11 + 1;
-        a1[9] = v1;
-      }
-    } while (v10 != 0);
-  }
 }
 
 _QWORD* GameHr_10671c0(_QWORD* result, long double a2)

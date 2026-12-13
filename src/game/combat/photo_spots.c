@@ -55,6 +55,12 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void game_combat_PhotoSpots_PhotoSpots_lambda0_Invoke(__int64 a1, __int64 a2);
 
+__int64 GameHr_d36440(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64
+    _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+        _QWORD, _QWORD, _QWORD);
+__int64 game_combat_PhotoSpots_d35bc0(__int64 result);
+
 __int64 game_combat_PhotoSpots_PhotoSpots(_QWORD* a1)
 {
   __int64 v2;
@@ -662,6 +668,90 @@ LABEL_57:
   if (*(_BYTE*)(a2 + 64) == 1) {
     GameHr_d35bc0((__int64)v2);
   }
+}
+
+__int64 game_combat_PhotoSpots_d35bc0(__int64 result)
+{
+  unsigned __int8* v1;
+  unsigned __int8* v2;
+  __int64 v3;
+  int v4;
+  unsigned __int64 v5;
+  bool v6;
+  unsigned __int64 v7;
+  unsigned __int8* v8;
+  unsigned __int8* v9;
+  unsigned __int8* v10;
+  int v11;
+  unsigned __int8* v12;
+  int v13;
+  unsigned __int8* v14;
+  int v15;
+  int v16;
+
+  v1 = *(unsigned __int8**)(result + 8);
+  v2 = *(unsigned __int8**)(result + 16);
+  if (v1 != v2) {
+    v3 = result;
+    do {
+      v5 = *v1;
+      v6 = (v5 & 1) == 0;
+      v7 = v5 >> 1;
+      if (v6) {
+        v8 = v1 + 1;
+      }
+      else {
+        v8 = *((unsigned __int8**)v1 + 2);
+      }
+      if (!v6) {
+        v7 = *((_QWORD*)v1 + 1);
+      }
+      if (v7 != 0) {
+        v9 = &v8[v7];
+        v10 = v8 - 1;
+        while (v7 != 0) {
+          v11 = v10[v7--];
+          if (v11 == 47) {
+            if (v7 != -1 && *(v9 - 1) != 47) {
+              result =
+                  _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
+                      v1, "/", 1);
+              if ((*v1 & 1) != 0) {
+                v12 = *((unsigned __int8**)v1 + 2);
+              }
+              else {
+                v12 = v1 + 1;
+              }
+              v15 = *v12;
+              v14 = v12 + 1;
+              v13 = v15;
+              if (v15 != 0) {
+                v4 = 0;
+                do {
+                  v4 = v13 - v4 + 32 * v4;
+                  v16 = *v14++;
+                  v13 = v16;
+                } while (v16 != 0);
+              }
+              else {
+                v4 = 0;
+              }
+              *((_DWORD*)v1 + 6) = v4;
+            }
+            break;
+          }
+        }
+      }
+      v1 += 104;
+    } while (v1 != v2);
+    v1 = *(unsigned __int8**)(v3 + 8);
+    v2 = *(unsigned __int8**)(v3 + 16);
+  }
+  if (v1 != v2) {
+    return GameHr_d36440(
+        v1, v2, (2 * __clz(0x4EC4EC4EC4EC4EC5LL * ((v2 - v1) >> 3))) ^ 0x7E, 1);
+  }
+  return result;
 }
 
 #pragma GCC visibility pop

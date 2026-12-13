@@ -3237,57 +3237,6 @@ __int64 GameHr_1412f00(__int64 a1, const char* a2, __int64 a3)
   return result;
 }
 
-__int64 GameHr_1413100(__int64 a1)
-{
-  __int64 v2;
-  __int64 v3;
-  __int64 v4;
-  __int64 v5;
-  __int64 result;
-
-  v2 = *(_QWORD*)(*(_QWORD*)(a1 + 80) + 40LL);
-  (void)*(volatile __int64*)(*(_QWORD*)(*(_QWORD*)(a1 + 80) + 32LL) + 8);
-  v3 = *(_QWORD*)(v2 + 392);
-  v4 = *(_QWORD*)(v2 + 400);
-  if (v4 != 0) {
-    atomic_fetch_add_explicit((atomic_ullong* volatile)(v4 + 8), 1u,
-                              memory_order_relaxed);
-    v5 = *(_QWORD*)(v3 + 11608);
-    if (atomic_fetch_add((atomic_ullong* volatile)(v4 + 8),
-                         0xFFFFFFFFFFFFFFFFLL) == 0) {
-      (*(void (**)(__int64))(*(_QWORD*)v4 + 16LL))(v4);
-      _ZNSt3__119__shared_weak_count14__release_weakEv_plt(v4);
-    }
-  }
-  else {
-    v5 = *(_QWORD*)(v3 + 11608);
-  }
-  *(_QWORD*)(a1 + 88) = v5;
-  result = SceneCharacterAnimator_1411a00((_QWORD*)a1);
-  if ((int)result <= -1009115454) {
-    if ((_DWORD)result == -1689213573 || (_DWORD)result == -1101902990 ||
-        (_DWORD)result == -1054720718) {
-      goto LABEL_16;
-    }
-  }
-  else {
-    if ((int)result <= -574916403) {
-      if ((_DWORD)result != -1009115453 && (_DWORD)result != -589947500) {
-        return result;
-      }
-    LABEL_16:
-      if ((_DWORD)result != *(_DWORD*)(a1 + 108)) {
-        *(_DWORD*)(a1 + 108) = result;
-      }
-      return result;
-    }
-    if ((_DWORD)result == 1669996436 || (_DWORD)result == -574916402) {
-      goto LABEL_16;
-    }
-  }
-  return result;
-}
-
 void GameHr_1418aa0()
 {
   __int64* v0;

@@ -91,6 +91,9 @@ __attribute__((swiftcall)) void
 game_facility_StableSceneDiff_SetCamera_lambda0_Invoke(PSEUDO_X8 x8_,
                                                        __int64 a1);
 
+__int64 GameHr_92b980_alt1(_QWORD, _QWORD);
+bool StableSceneDiff_1953f60(__int64 a1);
+
 void game_facility_StableSceneDiff_Initialize(unsigned __int64 a1, __int64 a2)
 {
 
@@ -1028,6 +1031,36 @@ LABEL_10:
     nn_mem_StandardAllocator_Free_alt1(
         *(_QWORD*)fw_memory_g_heap_manager_ptr + v8, (__int64)v9_.v10);
   }
+}
+
+bool StableSceneDiff_1953f60(__int64 a1)
+{
+  __int64* v2;
+  __int64 v3;
+  _BYTE* v4;
+  __int64 v5;
+  unsigned __int64 v6;
+  unsigned __int64 v8;
+
+  if (*(_QWORD*)(a1 + 96) == 0) {
+    return false;
+  }
+  v2 = GameData_212c8a0;
+  v3 = GameHr_92b980_alt1(*(_QWORD*)(*(_QWORD*)(*GameData_212c8a0 + 64) +
+                                     8LL * *(unsigned __int8*)(a1 + 24)),
+                          *(unsigned __int8*)(a1 + 25));
+  v4 = *(_BYTE**)(a1 + 96);
+  if ((_BYTE*)v3 == v4 || v4 == nullptr || v4[73] != 20) {
+    return false;
+  }
+  v5 = *(_QWORD*)(*(_QWORD*)(*v2 + 64) + 8LL * *(unsigned __int8*)(a1 + 24));
+  v6 = (unsigned __int8)v4[94];
+  if (v6 <= 2 && *(_BYTE*)(v5 + v6 + 104) == 2) {
+    return true;
+  }
+  v8 = (unsigned __int8)v4[94];
+  return (v8 > 2 || *(_BYTE*)(v5 + v8 + 104) != 0) &&
+         v4[95] == *(_BYTE*)(v5 + 107);
 }
 
 #pragma GCC visibility pop

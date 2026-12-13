@@ -1,5 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "decomp/pseudo_float.h"
+
 #pragma GCC visibility push(hidden)
 
 __int64 EventManager_cbcbe0_rt(_QWORD);
@@ -148,6 +150,9 @@ void game_hub_EventManager_TryRunHitEvent_lambda0_Invoke(__int64 a1,
                                                          __int64* a2);
 void game_hub_EventManager_GetCandidatesAccessEvent_lambda0_Invoke(__int64 a1,
                                                                    __int64* a2);
+
+__int64 _ZNSt3__119__shared_weak_count14__release_weakEv_plt(_QWORD);
+__int64 EventManager_d827e0(__int64 result);
 
 __int64 EventManager_Destructor(_QWORD* a1)
 {
@@ -2870,6 +2875,134 @@ __int64 EventManager_d7ac20(__int64 result)
         }
       }
     }
+  }
+  return result;
+}
+
+__int64 EventManager_d827e0(__int64 result)
+{
+  __int64* v1;
+  __int64* v2;
+  __int64 v3;
+  __int64 v4;
+  __int64 v5;
+  __int64 v6;
+  bool v7;
+  __int64* v8;
+  __int64* v10;
+  __int64 v11;
+  __int64 v12;
+  __int64 v13;
+  __int64 v14;
+  bool v15;
+  __int64 v16;
+  __int64 v17;
+  __int64 v18;
+
+  v1 = *(__int64**)result;
+  v2 = *(__int64**)(result + 8);
+  v3 = result;
+  if (*(__int64**)result != v2) {
+    while (1) {
+      v4 = *v1;
+      v5 = v1[1];
+      if (v5 != 0) {
+        atomic_fetch_add_explicit((atomic_ullong* volatile)(v5 + 8), 1u,
+                                  memory_order_relaxed);
+      }
+      v6 = *(_QWORD*)(v4 + 8);
+      if (v6 != 0) {
+        v7 = *(_QWORD*)(v6 + 8) == -1;
+        if (v5 != 0) {
+          goto LABEL_8;
+        }
+      }
+      else {
+        v7 = true;
+        if (v5 != 0) {
+        LABEL_8:
+          if (atomic_fetch_add((atomic_ullong* volatile)(v5 + 8),
+                               0xFFFFFFFFFFFFFFFFLL) == 0) {
+            (*(void (**)(__int64))(*(_QWORD*)v5 + 16LL))(v5);
+            result = _ZNSt3__119__shared_weak_count14__release_weakEv_plt(v5);
+          }
+        }
+      }
+      if (v7) {
+        break;
+      }
+      v1 += 2;
+      if (v1 == v2) {
+        v1 = v2;
+        goto LABEL_18;
+      }
+    }
+  }
+  v8 = v1 + 2;
+  if (v1 != v2 && v8 != v2) {
+    do {
+      v12 = *v8;
+      v13 = v8[1];
+      if (v13 != 0) {
+        atomic_fetch_add_explicit((atomic_ullong* volatile)(v13 + 8), 1u,
+                                  memory_order_relaxed);
+      }
+      v14 = *(_QWORD*)(v12 + 8);
+      if (v14 != 0) {
+        v15 = *(_QWORD*)(v14 + 8) == -1;
+        if (v13 == 0) {
+          goto LABEL_35;
+        }
+      }
+      else {
+        v15 = true;
+        if (v13 == 0) {
+          goto LABEL_35;
+        }
+      }
+      if (atomic_fetch_add((atomic_ullong* volatile)(v13 + 8),
+                           0xFFFFFFFFFFFFFFFFLL) != 0) {
+      LABEL_35:
+        if (!v15) {
+          goto LABEL_36;
+        }
+        goto LABEL_27;
+      }
+      (*(void (**)(__int64))(*(_QWORD*)v13 + 16LL))(v13);
+      result = _ZNSt3__119__shared_weak_count14__release_weakEv_plt(v13);
+      if (!v15) {
+      LABEL_36:
+        v16 = *v8;
+        v17 = v8[1];
+        *v8 = 0;
+        v8[1] = 0;
+        v18 = v1[1];
+        *v1 = v16;
+        v1[1] = v17;
+        if (v18 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v18 + 8),
+                                         0xFFFFFFFFFFFFFFFFLL) == 0) {
+          (*(void (**)(__int64))(*(_QWORD*)v18 + 16LL))(v18);
+          result = _ZNSt3__119__shared_weak_count14__release_weakEv_plt(v18);
+        }
+        v1 += 2;
+      }
+    LABEL_27:
+      v8 += 2;
+    } while (v8 != v2);
+  }
+LABEL_18:
+  v10 = *(__int64**)(v3 + 8);
+  if (v1 != v10) {
+    do {
+      v11 = *(v10 - 1);
+      if (v11 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v11 + 8),
+                                       0xFFFFFFFFFFFFFFFFLL) == 0) {
+        (*(void (**)(__int64))(*(_QWORD*)v11 + 16LL))(v11);
+        result = _ZNSt3__119__shared_weak_count14__release_weakEv_plt(v11);
+      }
+      v10 -= 2;
+    } while (v10 != v1);
+    *(_QWORD*)(v3 + 8) = v1;
   }
   return result;
 }

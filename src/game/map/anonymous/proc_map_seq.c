@@ -1,5 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "msg/tag_selector.h"
+
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_1225b60(_QWORD, _QWORD);
@@ -104,6 +106,46 @@ void UnitActor_81d540(__int64);
 void ProcMapSeq_Unknown3(__int64 a1);
 __int64 ProcMapSeq_Unknown4();
 __int64 ProcMapSeq_Unknown5();
+
+void AIEntrustImage_1273940();
+void Drawer_9647c0(__int64);
+extern __int64* GameData_212ce88[4];
+extern __int64 GameData_21c6980;
+extern __int64 GameData_21c96a8;
+extern __int64 GameData_21ca0a8;
+extern __int64 GameData_21ca208;
+extern __int64 GameData_21ca260;
+extern __int64 GameData_21ca2e8;
+extern __int64 GameData_21ca2f8;
+extern __int64 GameData_21cd0d0;
+extern __int64 GameData_21cd0d8;
+extern __int64 GameData_21cd0e0;
+extern __int64 GameData_21cd0e8;
+extern __int64 GameData_21cd0f0;
+extern __int64 GameData_21cd0f8;
+extern __int64 GameData_21cd100;
+extern __int64 GameData_21cd108;
+extern __int64 GameData_21cd110;
+extern int GameData_21cd118;
+extern __int64 GameData_21cd120;
+extern __int64 GameData_21cd128;
+extern __int64 GameData_21cd138;
+extern __int64 GameData_21cd148;
+extern char GameData_21cf848;
+extern int GameData_21cfa60;
+extern int GameData_21cfa64;
+extern __int64 GameData_21da4a0;
+extern __int64 GameData_21f8040;
+void GameHr_7bbfc0();
+void GameRoutine_960700_alt1() __asm__("GameHr_960700");
+void Impl_Destructor_12268e0(_QWORD*);
+__int64 MapUtil_7576e0(unsigned __int8*, _DWORD*);
+extern __int64 fw_memory_g_heap_manager_ptr;
+__int64 game_120e140();
+extern __int64 game_GameRestartData_unknown_;
+__int64 game_VariableManager_SetFlag(__int64 result, int);
+void nn_mem_StandardAllocator_Free(__int64, __int64);
+__int64* ProcMapSeq_727360(__int64* result);
 
 __int64 ProcMapSeq_Destructor(__int64 a1)
 {
@@ -825,6 +867,254 @@ __int64 ProcMapSeq_Unknown21(__int64 a1, __int64* a2)
   result = GameData_22400f8;
   if (GameData_22400f8 != 0) {
     return game_map_history_122d3c0(GameData_22400f8, a2);
+  }
+  return result;
+}
+
+__int64* ProcMapSeq_727360(__int64* result)
+{
+  __int64* v3;
+  __int64 v4;
+  __int64 v5;
+  __int64* v7;
+  __int64 v8;
+  __int64 v9;
+  __int64* v10;
+  __int64 v11;
+  int v12;
+  unsigned __int8 v13[4];
+
+  if (*((_BYTE*)result + 232) == 1) {
+    v3 = result;
+    Drawer_9647c0((__int64)&GameData_21da4a0);
+    GameHr_7bbfc0();
+    if (GameData_21cf848 == 1) {
+      v13[0] = 0;
+      v12 = 15;
+      MapUtil_7576e0(v13, &v12);
+      game_120e140();
+      GameData_21cf848 = 0;
+    }
+    v4 = GameData_22400f8;
+    if (GameData_22400f8 != 0) {
+      Impl_Destructor_12268e0((_QWORD*)GameData_22400f8);
+      v5 = 128;
+      if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
+        v5 = 56;
+      }
+      nn_mem_StandardAllocator_Free(*(_QWORD*)fw_memory_g_heap_manager_ptr + v5,
+                                    v4);
+    }
+    GameData_22400f8 = 0;
+    AIEntrustImage_1273940();
+    GameRoutine_960700_alt1();
+    if (GameData_21f8040 != 0) {
+      (*(void (**)(__int64))(*(_QWORD*)GameData_21f8040 + 8LL))(
+          GameData_21f8040);
+      GameData_21f8040 = 0;
+    }
+    (*(void (**)(__int64))(*(_QWORD*)GameData_21cd0f0 + 24LL))(
+        GameData_21cd0f0);
+    if (GameData_21cd0f0 != 0) {
+      (*(void (**)(__int64))(*(_QWORD*)GameData_21cd0f0 + 8LL))(
+          GameData_21cd0f0);
+    }
+    GameData_21cd0f0 = 0;
+    (*(void (**)(__int64))(*(_QWORD*)GameData_21cd0f8 + 24LL))(
+        GameData_21cd0f8);
+    if (GameData_21cd0f8 != 0) {
+      (*(void (**)(__int64))(*(_QWORD*)GameData_21cd0f8 + 8LL))(
+          GameData_21cd0f8);
+    }
+    GameData_21cd0f8 = 0;
+    (*(void (**)(__int64))(*(_QWORD*)GameData_21cd138 + 24LL))(
+        GameData_21cd138);
+    if (GameData_21cd138 != 0) {
+      (*(void (**)(__int64))(*(_QWORD*)GameData_21cd138 + 8LL))(
+          GameData_21cd138);
+    }
+    GameData_21cd138 = 0;
+    if (GameData_21cd110 != 0 && GameData_21cd118-- <= 1) {
+      (*(void (**)(__int64))(*(_QWORD*)GameData_21cd110 + 24LL))(
+          (__int64)GameData_21cd110);
+      if (GameData_21cd110 != 0) {
+        (*(void (**)(__int64))(*(_QWORD*)GameData_21cd110 + 8LL))(
+            GameData_21cd110);
+      }
+      GameData_21cd110 = 0;
+    }
+    (*(void (**)(__int64))(*(_QWORD*)GameData_21cd120 + 24LL))(
+        GameData_21cd120);
+    if (GameData_21cd120 != 0) {
+      (*(void (**)(__int64))(*(_QWORD*)GameData_21cd120 + 8LL))(
+          GameData_21cd120);
+    }
+    GameData_21cd120 = 0;
+    (*(void (**)(__int64))(*(_QWORD*)GameData_21cd0d8 + 24LL))(
+        GameData_21cd0d8);
+    if (GameData_21cd0d8 != 0) {
+      (*(void (**)(__int64))(*(_QWORD*)GameData_21cd0d8 + 8LL))(
+          GameData_21cd0d8);
+    }
+    GameData_21cd0d8 = 0;
+    (*(void (**)(__int64))(*(_QWORD*)GameData_21cd148 + 24LL))(
+        GameData_21cd148);
+    if (GameData_21cd148 != 0) {
+      (*(void (**)(__int64))(*(_QWORD*)GameData_21cd148 + 8LL))(
+          GameData_21cd148);
+    }
+    GameData_21cd148 = 0;
+    (*(void (**)(__int64))(*(_QWORD*)GameData_21cd128 + 24LL))(
+        GameData_21cd128);
+    if (GameData_21cd128 != 0) {
+      (*(void (**)(__int64))(*(_QWORD*)GameData_21cd128 + 8LL))(
+          GameData_21cd128);
+    }
+    GameData_21cd128 = 0;
+    (*(void (**)(__int64))(*(_QWORD*)GameData_21ca260 + 24LL))(
+        GameData_21ca260);
+    if (GameData_21ca260 != 0) {
+      (*(void (**)(__int64))(*(_QWORD*)GameData_21ca260 + 8LL))(
+          GameData_21ca260);
+    }
+    GameData_21ca260 = 0;
+    (*(void (**)(__int64))(*(_QWORD*)GameData_21ca208 + 24LL))(
+        GameData_21ca208);
+    if (GameData_21ca208 != 0) {
+      (*(void (**)(__int64))(*(_QWORD*)GameData_21ca208 + 8LL))(
+          GameData_21ca208);
+    }
+    GameData_21ca208 = 0;
+    (*(void (**)(__int64))(*(_QWORD*)GameData_21cd0e8 + 24LL))(
+        GameData_21cd0e8);
+    if (GameData_21cd0e8 != 0) {
+      (*(void (**)(__int64))(*(_QWORD*)GameData_21cd0e8 + 8LL))(
+          GameData_21cd0e8);
+    }
+    GameData_21cd0e8 = 0;
+    v7 = GameData_212ce88[0];
+    (*(void (**)(__int64))(*(_QWORD*)(*GameData_212ce88[0] + 12872) + 24LL))(
+        *GameData_212ce88[0] + 12872);
+    if (*v7 != 0) {
+      (*(void (**)(__int64))(*(_QWORD*)*v7 + 8LL))(*v7);
+    }
+    *v7 = 0;
+    (*(void (**)(__int64))(*(_QWORD*)GameData_21cd100 + 24LL))(
+        GameData_21cd100);
+    if (GameData_21cd100 != 0) {
+      (*(void (**)(__int64))(*(_QWORD*)GameData_21cd100 + 8LL))(
+          GameData_21cd100);
+    }
+    GameData_21cd100 = 0;
+    (*(void (**)(__int64))(*(_QWORD*)GameData_21cd0d0 + 24LL))(
+        GameData_21cd0d0);
+    if (GameData_21cd0d0 != 0) {
+      (*(void (**)(__int64))(*(_QWORD*)GameData_21cd0d0 + 8LL))(
+          GameData_21cd0d0);
+    }
+    GameData_21cd0d0 = 0;
+    (*(void (**)(__int64))(*(_QWORD*)GameData_21cd0e0 + 24LL))(
+        GameData_21cd0e0);
+    if (GameData_21cd0e0 != 0) {
+      (*(void (**)(__int64))(*(_QWORD*)GameData_21cd0e0 + 8LL))(
+          GameData_21cd0e0);
+    }
+    GameData_21cd0e0 = 0;
+    (*(void (**)(__int64))(*(_QWORD*)GameData_21cd108 + 24LL))(
+        GameData_21cd108);
+    if (GameData_21cd108 != 0) {
+      (*(void (**)(__int64))(*(_QWORD*)GameData_21cd108 + 8LL))(
+          GameData_21cd108);
+    }
+    GameData_21cd108 = 0;
+    (*(void (**)(__int64))(*(_QWORD*)GameData_21cd140 + 24LL))(
+        GameData_21cd140);
+    if (GameData_21cd140 != 0) {
+      (*(void (**)(__int64))(*(_QWORD*)GameData_21cd140 + 8LL))(
+          GameData_21cd140);
+    }
+    GameData_21cd140 = 0;
+    (*(void (**)(__int64))(*(_QWORD*)GameData_21cd130 + 24LL))(
+        GameData_21cd130);
+    if (GameData_21cd130 != 0) {
+      (*(void (**)(__int64))(*(_QWORD*)GameData_21cd130 + 8LL))(
+          GameData_21cd130);
+    }
+    GameData_21cd130 = 0;
+    (*(void (**)(__int64))(*(_QWORD*)GameData_21cd158 + 24LL))(
+        GameData_21cd158);
+    if (GameData_21cd158 != 0) {
+      (*(void (**)(__int64))(*(_QWORD*)GameData_21cd158 + 8LL))(
+          GameData_21cd158);
+    }
+    GameData_21cd158 = 0;
+    (*(void (**)(__int64))(*(_QWORD*)GameData_21ca2e8 + 24LL))(
+        GameData_21ca2e8);
+    if (GameData_21ca2e8 != 0) {
+      (*(void (**)(__int64))(*(_QWORD*)GameData_21ca2e8 + 8LL))(
+          GameData_21ca2e8);
+    }
+    GameData_21ca2e8 = 0;
+    (*(void (**)(__int64))(*(_QWORD*)GameData_21ca300 + 24LL))(
+        GameData_21ca300);
+    if (GameData_21ca300 != 0) {
+      (*(void (**)(__int64))(*(_QWORD*)GameData_21ca300 + 8LL))(
+          GameData_21ca300);
+    }
+    GameData_21ca300 = 0;
+    (*(void (**)(__int64))(*(_QWORD*)GameData_21c96a8 + 24LL))(
+        GameData_21c96a8);
+    if (GameData_21c96a8 != 0) {
+      (*(void (**)(__int64))(*(_QWORD*)GameData_21c96a8 + 8LL))(
+          GameData_21c96a8);
+    }
+    GameData_21c96a8 = 0;
+    (*(void (**)(__int64))(*(_QWORD*)GameData_21ca2f8 + 24LL))(
+        GameData_21ca2f8);
+    result = (__int64*)GameData_21ca2f8;
+    if (GameData_21ca2f8 != 0) {
+      result = (__int64*)(*(__int64 (**)(__int64))(*(_QWORD*)GameData_21ca2f8 +
+                                                   8LL))(GameData_21ca2f8);
+    }
+    GameData_21ca2f8 = 0;
+    GameData_21cfa60 = 1148190720;
+    GameData_21cfa64 = 1141309440;
+    if (game_GameRestartData_unknown_ == 0 ||
+        *(_DWORD*)(game_GameRestartData_unknown_ + 8) != 6) {
+      v8 = *(_QWORD*)(GameData_21ca0a8 + 64);
+      v9 = *(_QWORD*)(GameData_21ca0a8 + 72);
+      if (v8 != v9) {
+        while (1) {
+          v10 = **(__int64***)(*(_QWORD*)v8 + 40LL);
+          if ((int)((*(_QWORD*)(*(_QWORD*)(*(_QWORD*)v8 + 40LL) + 8LL) -
+                     (_QWORD)v10) >>
+                    3) >= 1) {
+            v11 = *v10;
+            if (v11 != 0) {
+              break;
+            }
+          }
+          result = &GameData_21c6980;
+          if (GameData_21c6980 != 0) {
+            goto LABEL_65;
+          }
+        LABEL_66:
+          v8 += 8;
+          if (v8 == v9) {
+            goto LABEL_71;
+          }
+        }
+        result = *(__int64**)(v11 + 24);
+        if (*result == 0) {
+          goto LABEL_66;
+        }
+      LABEL_65:
+        result = (__int64*)game_VariableManager_SetFlag((__int64)result, 0);
+        goto LABEL_66;
+      }
+    }
+  LABEL_71:
+    *((_BYTE*)v3 + 232) = 0;
   }
   return result;
 }

@@ -64,6 +64,12 @@ const char* GameRoutine_18b3e30_alt2(__int64, __int64, __int64,
                                      __int64) __asm__("GameHr_18b3e30");
 __attribute__((swiftcall)) void
 BattleInfoSkillList_18b66c0(PSEUDO_X8 x8_, __int64 a1, __int64 a2, __int64 a3);
+__int64 Element_1884860(__int64, __int64, __int64, __int64);
+extern __int64 (*GameData_2105320[])();
+extern __int64 (*GameData_2105488[])();
+__int64 BattleInfoSkillList_18b3e30(__int64 a1, __int64 a2, __int64 a3,
+                                    __int64 a4);
+
 __attribute__((swiftcall)) void
 
 BattleInfoSkillList_18b66c0(PSEUDO_X8 x8_, __int64 a1, __int64 a2, __int64 a3)
@@ -312,6 +318,29 @@ BattleInfoSkillList_18b66c0(PSEUDO_X8 x8_, __int64 a1, __int64 a2, __int64 a3)
   *(_QWORD*)(v7 + 96) = GameData_21063e8;
   *a4 = v7 + 24;
   a4[1] = v7;
+}
+
+__int64 BattleInfoSkillList_18b3e30(__int64 a1, __int64 a2, __int64 a3,
+                                    __int64 a4)
+{
+  __int64 v6;
+  __int64 result;
+
+  Element_1884860(a1, a2, a3, a4);
+  *(_QWORD*)a1 = GameData_2105320;
+  *(_QWORD*)(a1 + 72) = GameData_2105488;
+  *(_DWORD*)(a1 + 1028) = 100;
+  *(_BYTE*)(a1 + 1032) = 1;
+  v6 = Pane_58fac0(*(_QWORD*)(*(_QWORD*)(a1 + 8) + 24LL), "HelpPriority");
+  if (v6 != 0 || (v6 = GameHr_576740(a2, "HelpPriority")) != 0) {
+    *(_DWORD*)(a1 + 1028) = *(_DWORD*)(v6 + *(unsigned int*)(v6 + 4));
+  }
+  result = Pane_58fac0(*(_QWORD*)(*(_QWORD*)(a1 + 8) + 24LL), "HelpTarget");
+  if (result != 0 || (result = GameHr_576740(a2, "HelpTarget")) != 0) {
+    *(_BYTE*)(a1 + 1032) =
+        *(_DWORD*)(result + *(unsigned int*)(result + 4)) != 0;
+  }
+  return result;
 }
 
 #pragma GCC visibility pop

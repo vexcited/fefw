@@ -1,5 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "msg/tag_selector.h"
+
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_16d99a0(__int64, __int64);
@@ -25,6 +27,16 @@ extern __int64 game_UnitListSet_instance_;
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 _QWORD* game_facility_anonymous_ProcEducateUnitMenu_CreateBind(__int64 a1);
+
+extern __int64 (*GameData_209b280[])();
+extern __int64 (*GameData_209b720[])();
+extern __int64 (*GameData_209b7f0[])();
+extern __int64 GameData_212bf68;
+extern __int64* GameData_212d6a8;
+__int64 _ZNSt3__119__shared_weak_count14__release_weakEv_plt(_QWORD);
+__int64 fw_memory_HeapManager_Allocate_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_menu_16dcd30(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 ProcEducateUnitMenu_16d99a0(__int64 a1, __int64 a2);
 
 _QWORD* game_facility_anonymous_ProcEducateUnitMenu_CreateBind(__int64 a1)
 {
@@ -218,6 +230,60 @@ __int64 ProcEducateUnitMenu_Unknown100(__int64 a1)
   }
   GameHr_16d99a0(a1, v12);
   return 9;
+}
+
+__int64 ProcEducateUnitMenu_16d99a0(__int64 a1, __int64 a2)
+{
+  _QWORD* v4;
+  __int64* v5;
+  __int64 v6;
+  _QWORD* v7;
+  _QWORD* v8;
+  __int64 v9;
+  struct {
+    __int64 v11;
+    __int64 v12;
+  } v11_;
+
+  v4 = (_QWORD*)fw_memory_HeapManager_Allocate_651b90(
+      *(_QWORD*)GameData_212bf68, 1072, 16, 0);
+  v11_.v11 = 0;
+  v11_.v12 = 0;
+  game_menu_16dcd30(v4, "SkillMenu", &v11_.v11, 0);
+  v5 = GameData_212d6a8;
+  v6 = v11_.v12;
+  *v4 = GameData_212d6a8 + 2;
+  v4[22] = v5 + 143;
+  v4[132] = v5 + 169;
+  if (v6 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v6 + 8),
+                                  0xFFFFFFFFFFFFFFFFLL) == 0) {
+    (*(void (**)(__int64))(*(_QWORD*)v6 + 16LL))(v6);
+    _ZNSt3__119__shared_weak_count14__release_weakEv_plt(v6);
+  }
+  v4[133] = a2;
+  *v4 = GameData_209b280;
+  v4[22] = GameData_209b720;
+  v4[132] = GameData_209b7f0;
+  ProcInst_657850(v4, GameData_212c730, "ProcEducateSkillMenu", 1, a1);
+  v8 = (_QWORD*)v4[32];
+  v7 = (_QWORD*)v4[33];
+  v4[42] = 0;
+  while (v8 != v7) {
+    if (*v8 != 0) {
+      (*(void (**)(_QWORD))(*(_QWORD*)*v8 + 8LL))(*v8);
+      v7 = (_QWORD*)v4[33];
+    }
+    ++v8;
+  }
+  v9 = v4[43];
+  if (v9 != 0) {
+    (*(void (**)(__int64))(*(_QWORD*)v9 + 8LL))(v9);
+    v4[43] = 0;
+  }
+  v4[33] = v4[32];
+  v4[30] = v4[29];
+  (*(void (**)(_QWORD*))(*v4 + 1024LL))(v4);
+  return (*(__int64 (**)(_QWORD*))(*v4 + 1032LL))(v4);
 }
 
 #pragma GCC visibility pop

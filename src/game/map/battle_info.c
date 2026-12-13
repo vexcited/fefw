@@ -1,5 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "msg/tag_selector.h"
+
 #pragma GCC visibility push(hidden)
 
 __int64 BattleSide_Destructor(_QWORD);
@@ -176,6 +178,10 @@ void game_map_BattleSide_EachMaskSkill(__int64, _DWORD*, char, __int64);
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void BattleInfo_795920(__int64 a1, _DWORD* a2, __int64 a3, __int64 a4);
+
+extern __int64 GameData_21cd158;
+__int64 _ZN4game8UnitPool3GetERKh(_QWORD);
+__int64 BattleInfo_fn_799880(__int64 a1, __int64 a2);
 
 __int64 BattleInfo_DeletingDestructor(_QWORD* a1)
 {
@@ -2992,6 +2998,129 @@ __int64 game_map_BattleInfo_TryRelianceBind_lambda4_Invoke(__int64 a1,
       *(unsigned __int8*)(**(_QWORD**)(a1 + 32) + 91LL));
   **(_BYTE**)(a1 + 8) |= result & 1;
   return result;
+}
+
+__int64 BattleInfo_fn_799880(__int64 a1, __int64 a2)
+{
+  _BYTE* v2;
+  __int64 v5;
+  __int64 v6;
+  char* v7;
+  __int64 v8;
+  __int64 v9;
+  int v10;
+  int v11;
+  __int64 v12;
+  __int64 v13;
+  __int64 v14;
+  int v16;
+  __int64 v17;
+  char* v18;
+  int v19;
+  int v20;
+  int v21;
+  _BYTE* v22;
+
+  v2 = (_BYTE*)(a2 + 5);
+  if (*(_BYTE*)(a2 + 5) == 0 || _ZN4game8UnitPool3GetERKh(a2 + 5) == 0) {
+    v8 = *(__int16*)(a2 + 6);
+    if (v8 < 0 ||
+        (v9 = *(_QWORD*)(*(_QWORD*)(GameData_21cd158 + 16) + 8LL)) == 0) {
+      *(_DWORD*)(a1 + 72) = *(char*)(a2 + 1);
+      *(_DWORD*)(a1 + 76) = *(char*)(a2 + 2);
+      *(_DWORD*)(a1 + 80) = *(char*)(a2 + 1);
+      *(_DWORD*)(a1 + 84) = *(char*)(a2 + 2);
+    }
+    else {
+      v10 = *(char*)(a2 + 2);
+      v11 = *(char*)(a2 + 1);
+      v12 = v9 + 144LL * (int)v8;
+      *(_QWORD*)(a1 + 32) = v12;
+      *(_DWORD*)(a1 + 72) =
+          (*(__int64 (**)(__int64))(*(_QWORD*)v12 + 56LL))(v12);
+      *(_DWORD*)(a1 + 76) =
+          (*(__int64 (**)(__int64))(*(_QWORD*)v12 + 64LL))(v12);
+      *(_DWORD*)(a1 + 80) = v11;
+      *(_DWORD*)(a1 + 84) = v10;
+    }
+    LODWORD(v13) = 1;
+    v14 = 88;
+    goto LABEL_12;
+  }
+  if (*v2 != 0) {
+    v5 = _ZN4game8UnitPool3GetERKh(v2);
+    if (*v2 != 0) {
+      v6 = _ZN4game8UnitPool3GetERKh(v2);
+      if (v6 != 0) {
+        v7 = (char*)(v6 + 584);
+        goto LABEL_16;
+      }
+    }
+  }
+  else {
+    v5 = 0;
+  }
+  v7 = (char*)(a2 + 1);
+LABEL_16:
+  v16 = *v7;
+  if (*v2 != 0 && (v17 = _ZN4game8UnitPool3GetERKh(v2)) != 0) {
+    v18 = (char*)(v17 + 585);
+    if (v5 == 0) {
+      return a1;
+    }
+  }
+  else {
+    v18 = (char*)(a2 + 2);
+    if (v5 == 0) {
+      return a1;
+    }
+  }
+  v19 = *v18;
+  v20 = *(char*)(a2 + 2);
+  v21 = *(char*)(a2 + 1);
+  v22 = (_BYTE*)(v5 + 847);
+  *(_QWORD*)(a1 + 24) = v5;
+  *(_DWORD*)(a1 + 72) = v16;
+  *(_DWORD*)(a1 + 76) = v19;
+  *(_DWORD*)(a1 + 80) = v21;
+  *(_DWORD*)(a1 + 84) = v20;
+  v14 = 40;
+  *(_DWORD*)(a1 + 88) = *(_DWORD*)(v5 + 592);
+  v13 = 2;
+  while (1) {
+    if (*(_WORD*)(v22 - 19) != 0 && (*(v22 - 16) & 1) != 0 &&
+        *(unsigned __int8*)(*(_QWORD*)(*(_QWORD*)(GameData_21c99b8 + 64) +
+                                       8LL * *(unsigned __int16*)(v22 - 19)) +
+                            72LL) < 8u) {
+      LODWORD(v13) = v13 - 2;
+    LABEL_35:
+      v14 = 40;
+      goto LABEL_12;
+    }
+    if (*(_WORD*)(v22 - 11) != 0 && (*(v22 - 8) & 1) != 0 &&
+        *(unsigned __int8*)(*(_QWORD*)(*(_QWORD*)(GameData_21c99b8 + 64) +
+                                       8LL * *(unsigned __int16*)(v22 - 11)) +
+                            72LL) < 8u) {
+      break;
+    }
+    if (*(_WORD*)(v22 - 3) != 0 && (*v22 & 1) != 0 &&
+        *(unsigned __int8*)(*(_QWORD*)(*(_QWORD*)(GameData_21c99b8 + 64) +
+                                       8LL * *(unsigned __int16*)(v22 - 3)) +
+                            72LL) < 8u) {
+      goto LABEL_35;
+    }
+    v13 += 3;
+    v22 += 24;
+    if (v13 == 32) {
+      LODWORD(v13) = -1;
+      goto LABEL_12;
+    }
+  }
+  LODWORD(v13) = v13 - 1;
+  v14 = 40;
+LABEL_12:
+  *(_DWORD*)(a1 + v14) = v13;
+  return a1;
 }
 
 #pragma GCC visibility pop

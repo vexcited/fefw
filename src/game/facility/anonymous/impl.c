@@ -39,6 +39,11 @@ extern __int64 GameData_21f1728;
 extern __int64 game_GameModeData_instance_;
 __int16* Impl_1499f40(__int16* result, int a2, int a3);
 
+extern __int64 (*GameData_2042f68[])();
+extern __int64 GameData_212bf68;
+__int64 _ZN2nn3mem17StandardAllocator4FreeEPv_plt(_QWORD, _QWORD);
+__int64 Impl_Unknown1(_QWORD* a1);
+
 __int64 Impl_Destructor_14870f0(_QWORD* a1)
 {
   __int64* v2;
@@ -309,6 +314,30 @@ __int64 Impl_DeletingDestructor_149a240(_QWORD* a1)
   }
   return nn_mem_StandardAllocator_Free(
       *(_QWORD*)fw_memory_g_heap_manager_ptr + v2, a1);
+}
+
+__int64 Impl_Unknown1(_QWORD* a1)
+{
+  __int64* v2;
+  __int64 v3;
+
+  *a1 = GameData_2042f68;
+  v2 = GameData_2131288;
+  (*(void (**)(_QWORD))(*(_QWORD*)*GameData_2131288 + 24LL))(*GameData_2131288);
+  if (*v2 != 0) {
+    (*(void (**)(__int64))(*(_QWORD*)*v2 + 8LL))(*v2);
+  }
+  *v2 = 0;
+  if ((_QWORD*)GameData_224ade8 == a1) {
+    GameData_224ade8 = 0;
+    GameData_224ade4 = 0;
+  }
+  v3 = 128;
+  if (*(_QWORD*)(*(_QWORD*)GameData_212bf68 + 200LL) == 0) {
+    v3 = 56;
+  }
+  return _ZN2nn3mem17StandardAllocator4FreeEPv_plt(
+      *(_QWORD*)GameData_212bf68 + v3, a1);
 }
 
 #pragma GCC visibility pop

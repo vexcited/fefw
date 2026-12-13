@@ -1,5 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "msg/tag_selector.h"
+
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_16c1240(__int64);
@@ -37,6 +39,19 @@ __int64 fw_memory_HeapManager_Allocate_alt1(__int64, __int64, __int64,
 __int64 game_menu_1789cf0(__int64, __int64);
 extern __int64 (*game_menu_GameMenuImpl_ImplUnknown00_ptr_2091160[])();
 void __attribute__((noreturn)) std_throw_bad_function_call_alt1();
+__int64 BasicMenuCursor_16de1f0(_QWORD, _QWORD, _QWORD);
+__int64 BasicMenu_16dd8b0(_QWORD, _QWORD, _QWORD);
+extern __int64 (*GameData_20901d0[])();
+extern __int64 (*GameData_20906c0[])();
+extern __int64 (*GameData_2090790[])();
+extern __int64 GameData_212bf68;
+extern __int64* GameData_212d6a8;
+extern __int64* GameData_2132018;
+__int64 _ZNSt3__119__shared_weak_count14__release_weakEv_plt(_QWORD);
+__int64 fw_memory_HeapManager_Allocate_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_menu_16dcd30(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 ProcStableBreedingUnitMenu_16c1240(__int64 a1);
+
 _QWORD*
 
 game_facility_anonymous_ProcStableBreedingUnitMenu_CreateBind(__int64 a1)
@@ -275,6 +290,79 @@ game_facility_anonymous_ProcStableBreedingUnitMenu_CreateBind_closure_Invoke(
   *(_BYTE*)(v4 + 96) = 3;
   *(_QWORD*)v4 = game_facility_anonymous_StableBreedingMenuItem_vtable;
   return BasicMenuCursor_16e0c00(v2, v4);
+}
+
+__int64 ProcStableBreedingUnitMenu_16c1240(__int64 a1)
+{
+  __int64 v2;
+  __int64 v3;
+  __int64* v4;
+  __int64 v5;
+  __int64* v6;
+  __int64 v7;
+  __int64* v8;
+  _QWORD* v9;
+  _QWORD* v10;
+  __int64 v11;
+  struct {
+    __int64 v13;
+    __int64 v14;
+  } v13_;
+
+  v2 = fw_memory_HeapManager_Allocate_651b90(*(_QWORD*)GameData_212bf68, 1088,
+                                             16, 0);
+  v3 = v2;
+  v4 = *(__int64**)(*GameData_212dcd0 + 48);
+  if (*(__int64**)(*GameData_212dcd0 + 56) == v4) {
+    v5 = 0;
+  }
+  else {
+    v5 = *v4;
+  }
+  v13_.v13 = 0;
+  v13_.v14 = 0;
+  game_menu_16dcd30(v2, "DeployPoolMenu", &v13_.v13, 0);
+  v6 = GameData_212d6a8;
+  v7 = v13_.v14;
+  *(_QWORD*)v3 = GameData_212d6a8 + 2;
+  *(_QWORD*)(v3 + 176) = v6 + 143;
+  *(_QWORD*)(v3 + 1056) = v6 + 169;
+  if (v7 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v7 + 8),
+                                  0xFFFFFFFFFFFFFFFFLL) == 0) {
+    (*(void (**)(__int64))(*(_QWORD*)v7 + 16LL))(v7);
+    _ZNSt3__119__shared_weak_count14__release_weakEv_plt(v7);
+  }
+  v8 = GameData_2132018;
+  *(_QWORD*)(v3 + 1064) = v5;
+  *(_QWORD*)v3 = v8 + 2;
+  *(_QWORD*)(v3 + 1056) = v8 + 178;
+  *(_QWORD*)(v3 + 176) = v8 + 152;
+  *(_BYTE*)(v3 + 1078) = 1;
+  BasicMenuCursor_16de1f0(v3, 8, 0);
+  BasicMenu_16dd8b0(v3, 6, 0);
+  *(_QWORD*)v3 = GameData_20901d0;
+  *(_QWORD*)(v3 + 176) = GameData_20906c0;
+  *(_QWORD*)(v3 + 1056) = GameData_2090790;
+  ProcInst_657850(v3, GameData_212c730, "ProcStableBreedingRideMenu", 1, a1);
+  v10 = *(_QWORD**)(v3 + 256);
+  v9 = *(_QWORD**)(v3 + 264);
+  *(_QWORD*)(v3 + 336) = 0;
+  while (v10 != v9) {
+    if (*v10 != 0) {
+      (*(void (**)(_QWORD))(*(_QWORD*)*v10 + 8LL))(*v10);
+      v9 = *(_QWORD**)(v3 + 264);
+    }
+    ++v10;
+  }
+  v11 = *(_QWORD*)(v3 + 344);
+  if (v11 != 0) {
+    (*(void (**)(__int64))(*(_QWORD*)v11 + 8LL))(v11);
+    *(_QWORD*)(v3 + 344) = 0;
+  }
+  *(_QWORD*)(v3 + 264) = *(_QWORD*)(v3 + 256);
+  *(_QWORD*)(v3 + 240) = *(_QWORD*)(v3 + 232);
+  (*(void (**)(__int64))(*(_QWORD*)v3 + 1024LL))(v3);
+  return (*(__int64 (**)(__int64))(*(_QWORD*)v3 + 1032LL))(v3);
 }
 
 #pragma GCC visibility pop

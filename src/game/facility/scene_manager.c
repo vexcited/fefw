@@ -361,6 +361,13 @@ __int64 std___1___shared_weak_count___release_weak_alt1_alt1(_QWORD) __asm__(
 __int64 strlen_plt(_QWORD);
 unsigned __int64 SceneManager_138cae0(_QWORD* a1, __int64 a2);
 
+__int64 SceneCharacter_13ffb80(unsigned __int64);
+__int64
+    _ZNK3wld6search12ModuleFinderINS0_16CharacterBuilderEEclERKS3_PKNS0_4NodeE(
+        _QWORD, _QWORD, _QWORD);
+__int64 _ZNSt3__119__shared_weak_count14__release_weakEv_plt(_QWORD);
+__int64 SceneManager_13ff850(__int64 a1);
+
 void __attribute__((noreturn)) SceneManager_IMapArgs_DeletingDestructor()
 {
   __udf(0x8002u);
@@ -6595,6 +6602,179 @@ unsigned __int64 SceneManager_138cae0(_QWORD* a1, __int64 a2)
           }
         }
       }
+    }
+  }
+  return result;
+}
+
+__int64 SceneManager_13ff850(__int64 a1)
+{
+  __int64 v2;
+  __int64 v3;
+  __int64 result;
+  __int64 v5;
+  __int64 v6;
+  __int64 v7;
+  __int64 v8;
+  int v9;
+  __int64 v10;
+  __int64 v11;
+  __int64 v12;
+  __int64 v13;
+  __int64 v14;
+  __int64 v15;
+  __int64 v16;
+  __int64 v17;
+  __int64 v18;
+  __int64 v19;
+  __int64 v20;
+  __int64 v21;
+  __int64 v22;
+  __int64* v23;
+
+  SceneCharacter_13ffb80(a1);
+  v2 = *(_QWORD*)(a1 + 144);
+  v3 = *(_QWORD*)(a1 + 152);
+  if (v3 != 0) {
+    atomic_fetch_add_explicit((atomic_ullong* volatile)(v3 + 8), 1u,
+                              memory_order_relaxed);
+    result = (*(__int64 (**)(__int64))(*(_QWORD*)v2 + 24LL))(v2);
+    if (atomic_fetch_add((atomic_ullong* volatile)(v3 + 8),
+                         0xFFFFFFFFFFFFFFFFLL) == 0) {
+      (*(void (**)(__int64))(*(_QWORD*)v3 + 16LL))(v3);
+      result = _ZNSt3__119__shared_weak_count14__release_weakEv_plt(v3);
+    }
+    if (*(_QWORD*)(a1 + 8) == 0) {
+      return result;
+    }
+  }
+  else {
+    result = (*(__int64 (**)(__int64))(*(_QWORD*)v2 + 24LL))(v2);
+    if (*(_QWORD*)(a1 + 8) == 0) {
+      return result;
+    }
+  }
+  v5 = *(_QWORD*)(a1 + 144);
+  v6 = *(_QWORD*)(a1 + 152);
+  if (v6 != 0) {
+    atomic_fetch_add_explicit((atomic_ullong* volatile)(v6 + 8), 1u,
+                              memory_order_relaxed);
+    v7 = *(_QWORD*)(v5 + 8);
+    if (v7 != 0 &&
+        (v8 = *(_QWORD*)(v7 + 8), v22 = 0, v23 = &v22,
+         result =
+             _ZNK3wld6search12ModuleFinderINS0_16CharacterBuilderEEclERKS3_PKNS0_4NodeE(
+                 &v23, &v23, v8),
+         v22 != 0)) {
+      v9 = *(_BYTE*)(v22 + 342) & 1;
+    }
+    else {
+      v9 = 0;
+    }
+    if (atomic_fetch_add((atomic_ullong* volatile)(v6 + 8),
+                         0xFFFFFFFFFFFFFFFFLL) != 0) {
+      if (v9 == 0) {
+        return result;
+      }
+    }
+    else {
+      (*(void (**)(__int64))(*(_QWORD*)v6 + 16LL))(v6);
+      result = _ZNSt3__119__shared_weak_count14__release_weakEv_plt(v6);
+      if ((v9 & 1) == 0) {
+        return result;
+      }
+    }
+  }
+  else {
+    v10 = *(_QWORD*)(v5 + 8);
+    if (v10 == 0) {
+      return result;
+    }
+    v11 = *(_QWORD*)(v10 + 8);
+    v22 = 0;
+    v23 = &v22;
+    result =
+        _ZNK3wld6search12ModuleFinderINS0_16CharacterBuilderEEclERKS3_PKNS0_4NodeE(
+            &v23, &v23, v11);
+    if (v22 == 0 || (*(_BYTE*)(v22 + 342) & 1) == 0) {
+      return result;
+    }
+  }
+  if (*(_BYTE*)(a1 + 104) == 1) {
+    v12 = *(_QWORD*)(a1 + 128);
+    v13 = *(_QWORD*)(a1 + 136);
+    if (v13 != 0) {
+      atomic_fetch_add_explicit((atomic_ullong* volatile)(v13 + 8), 1u,
+                                memory_order_relaxed);
+      (*(void (**)(__int64))(*(_QWORD*)v12 + 24LL))(v12);
+      if (atomic_fetch_add((atomic_ullong* volatile)(v13 + 8),
+                           0xFFFFFFFFFFFFFFFFLL) == 0) {
+        (*(void (**)(__int64))(*(_QWORD*)v13 + 16LL))(v13);
+        _ZNSt3__119__shared_weak_count14__release_weakEv_plt(v13);
+      }
+    }
+    else {
+      (*(void (**)(__int64))(*(_QWORD*)v12 + 24LL))(v12);
+    }
+    v14 = *(_QWORD*)(a1 + 112);
+    v15 = *(_QWORD*)(a1 + 120);
+    if (v15 != 0) {
+      atomic_fetch_add_explicit((atomic_ullong* volatile)(v15 + 8), 1u,
+                                memory_order_relaxed);
+      (*(void (**)(__int64))(*(_QWORD*)v14 + 24LL))(v14);
+      if (atomic_fetch_add((atomic_ullong* volatile)(v15 + 8),
+                           0xFFFFFFFFFFFFFFFFLL) == 0) {
+        (*(void (**)(__int64))(*(_QWORD*)v15 + 16LL))(v15);
+        _ZNSt3__119__shared_weak_count14__release_weakEv_plt(v15);
+      }
+    }
+    else {
+      (*(void (**)(__int64))(*(_QWORD*)v14 + 24LL))(v14);
+    }
+    v16 = *(_QWORD*)(a1 + 160);
+    v17 = *(_QWORD*)(a1 + 168);
+    if (v17 != 0) {
+      atomic_fetch_add_explicit((atomic_ullong* volatile)(v17 + 8), 1u,
+                                memory_order_relaxed);
+      (*(void (**)(__int64))(*(_QWORD*)v16 + 24LL))(v16);
+      if (atomic_fetch_add((atomic_ullong* volatile)(v17 + 8),
+                           0xFFFFFFFFFFFFFFFFLL) == 0) {
+        (*(void (**)(__int64))(*(_QWORD*)v17 + 16LL))(v17);
+        _ZNSt3__119__shared_weak_count14__release_weakEv_plt(v17);
+      }
+    }
+    else {
+      (*(void (**)(__int64))(*(_QWORD*)v16 + 24LL))(v16);
+    }
+    v18 = *(_QWORD*)(a1 + 192);
+    v19 = *(_QWORD*)(a1 + 200);
+    if (v19 != 0) {
+      atomic_fetch_add_explicit((atomic_ullong* volatile)(v19 + 8), 1u,
+                                memory_order_relaxed);
+      (*(void (**)(__int64))(*(_QWORD*)v18 + 24LL))(v18);
+      if (atomic_fetch_add((atomic_ullong* volatile)(v19 + 8),
+                           0xFFFFFFFFFFFFFFFFLL) == 0) {
+        (*(void (**)(__int64))(*(_QWORD*)v19 + 16LL))(v19);
+        _ZNSt3__119__shared_weak_count14__release_weakEv_plt(v19);
+      }
+    }
+    else {
+      (*(void (**)(__int64))(*(_QWORD*)v18 + 24LL))(v18);
+    }
+    v20 = *(_QWORD*)(a1 + 176);
+    v21 = *(_QWORD*)(a1 + 184);
+    if (v21 != 0) {
+      atomic_fetch_add_explicit((atomic_ullong* volatile)(v21 + 8), 1u,
+                                memory_order_relaxed);
+      result = (*(__int64 (**)(__int64))(*(_QWORD*)v20 + 24LL))(v20);
+      if (atomic_fetch_add((atomic_ullong* volatile)(v21 + 8),
+                           0xFFFFFFFFFFFFFFFFLL) == 0) {
+        (*(void (**)(__int64))(*(_QWORD*)v21 + 16LL))(v21);
+        return _ZNSt3__119__shared_weak_count14__release_weakEv_plt(v21);
+      }
+    }
+    else {
+      return (*(__int64 (**)(__int64))(*(_QWORD*)v20 + 24LL))(v20);
     }
   }
   return result;

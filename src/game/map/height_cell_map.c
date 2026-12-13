@@ -29,6 +29,9 @@ void nn_mem_StandardAllocator_Free(__int64, __int64);
 _QWORD* HeightCellMap_1003260(__int64 a1, unsigned __int64* a2, __int64 a3,
                               __int64** a4);
 
+extern _UNKNOWN GameData_1b016a8;
+bool HeightCellMap_1002980(__int64 a1, int* a2);
+
 bool HeightCellMap_1002b40(_QWORD* a1, char* a2, float* a3)
 {
   unsigned __int64 v3;
@@ -999,6 +1002,101 @@ void game_map_HeightCellMap_Commit_lambda1_Invoke(__int64 a1, _BYTE* a2)
       a2[83] = 1;
     }
   }
+}
+
+bool HeightCellMap_1002980(__int64 a1, int* a2)
+{
+  __int64 v2;
+  char* v5;
+  char v6;
+  char v7;
+  _QWORD* v8;
+  float* v9;
+  int v10;
+  float* v11;
+  _BOOL8 result;
+  float v13;
+  float v14;
+  _WORD v15[2];
+
+  v2 = *a2;
+  v15[1] = 0;
+  v5 = (char*)&GameData_1b016a8 + 4 * v2;
+  v6 = *v5;
+  LOBYTE(v5) = v5[1];
+  LOBYTE(v2) = v6 + *(_BYTE*)(a1 + 8);
+  v7 = *(_BYTE*)(a1 + 9);
+  v8 = *(_QWORD**)a1;
+  LOBYTE(v15[0]) = v2;
+  *(_WORD*)((char*)v15 + 1) = (unsigned __int8)((_BYTE)v5 + v7);
+  v9 = (float*)game_10027c0(v8, (char*)v15);
+  if (v9 == nullptr) {
+    return true;
+  }
+  v10 = *a2;
+  v11 = v9;
+  result = false;
+  if (*a2 > 3) {
+    if (v10 > 5) {
+      if (v10 == 6) {
+        if (vabds_f32(*(float*)(a1 + 56), v11[17]) >= 0x1.999998p-5f) {
+          return true;
+        }
+        v13 = *(float*)(a1 + 60);
+        goto LABEL_27;
+      }
+      if (v10 != 7) {
+        return result;
+      }
+      v13 = *(float*)(a1 + 60);
+    }
+    else {
+      if (v10 != 4) {
+        if (v10 != 5) {
+          return result;
+        }
+        v13 = *(float*)(a1 + 56);
+        goto LABEL_27;
+      }
+      if (vabds_f32(*(float*)(a1 + 60), v11[14]) >= 0x1.999998p-5f) {
+        return true;
+      }
+      v13 = *(float*)(a1 + 64);
+    }
+    v14 = v11[17];
+    return vabds_f32(v13, v14) >= 0x1.999998p-5f;
+  }
+  if (v10 <= 1) {
+    if (v10 != 0) {
+      if (v10 != 1) {
+        return result;
+      }
+      if (vabds_f32(*(float*)(a1 + 68), v11[14]) >= 0x1.999998p-5f) {
+        return true;
+      }
+      v13 = *(float*)(a1 + 64);
+    }
+    else {
+      v13 = *(float*)(a1 + 68);
+    }
+    v14 = v11[15];
+    return vabds_f32(v13, v14) >= 0x1.999998p-5f;
+  }
+  if (v10 == 2) {
+    v13 = *(float*)(a1 + 64);
+    v14 = v11[14];
+    return vabds_f32(v13, v14) >= 0x1.999998p-5f;
+  }
+  if (v10 != 3) {
+    return result;
+  }
+  if (vabds_f32(*(float*)(a1 + 56), v11[15]) >= 0x1.999998p-5f) {
+    return true;
+  }
+  v13 = *(float*)(a1 + 68);
+LABEL_27:
+  v14 = v11[16];
+  return vabds_f32(v13, v14) >= 0x1.999998p-5f;
 }
 
 #pragma GCC visibility pop

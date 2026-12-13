@@ -1,5 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "msg/tag_selector.h"
+
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_1868780(_QWORD);
@@ -65,6 +67,9 @@ void std_tree_destroy_alt1(__int64, _QWORD*) __asm__(
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void ShopMenuItem_Trade_1867b40(__int64 a1, __int64 a2);
+
+__int64 TransporterConst_89ca00(_QWORD);
+bool ShopMenuItem_Trade_1868780(_QWORD* a1);
 
 __int64 ShopMenuItem_Trade_Unknown82(__int64 a1)
 {
@@ -849,6 +854,56 @@ void ShopMenuItem_Trade_1867b40(__int64 a1, __int64 a2)
       } while (v69 != v70);
     }
   }
+}
+
+bool ShopMenuItem_Trade_1868780(_QWORD* a1)
+{
+  _WORD* v1;
+  int v2;
+  bool v3;
+  int v4;
+  int v5;
+  unsigned int v6;
+  _QWORD* v7;
+  __int64 v8;
+  __int64 v9;
+  __int64 v10;
+
+  v1 = (_WORD*)a1[13];
+  if (v1 != nullptr) {
+    if (v1[414] != 0) {
+      v2 = (v1[418] != 0) + 1;
+    }
+    else {
+      v2 = v1[418] != 0;
+    }
+    if (v1[422] != 0) {
+      ++v2;
+    }
+    v3 = v1[426] == 0;
+    v4 = (unsigned __int16)v1[430];
+    v5 = (unsigned __int16)v1[434];
+    if (!v3) {
+      ++v2;
+    }
+    if (v4 != 0) {
+      ++v2;
+    }
+    v6 = v5 != 0 ? v2 + 1 : v2;
+    if (v6 <= 5) {
+      v7 = a1;
+      v8 = *(unsigned __int16*)(*(__int64 (**)(_QWORD*))(*a1 + 560LL))(a1);
+      a1 = v7;
+      v9 = *(_QWORD*)(*(_QWORD*)(*GameData_212c878[0] + 64) + 8 * v8);
+      if ((((0x10000000000LL << *(_BYTE*)(v9 + 72)) |
+            (1LL << *(_BYTE*)(v9 + 73))) &
+           0xFFBFFFFFFFA39FFFLL) != 0) {
+        return true;
+      }
+    }
+  }
+  v10 = (*(__int64 (**)(_QWORD*))(*a1 + 560LL))(a1);
+  return (TransporterConst_89ca00(v10) & 1) != 0;
 }
 
 #pragma GCC visibility pop

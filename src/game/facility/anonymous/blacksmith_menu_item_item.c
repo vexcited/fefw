@@ -1,5 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "msg/tag_selector.h"
+
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_1875d20(__int64, __int64, int, _QWORD*);
@@ -24,6 +26,23 @@ extern __int64 (*GameData_20f9660[])();
 extern __int64 ui_LayoutAccessor_empty_;
 unsigned __int16* BlacksmithMenuUtil_187cca0(unsigned __int16* result, __int64);
 __int64 game_facility_anonymous_BlacksmithMenuItem_Item_CanRefine(_QWORD* a1);
+
+extern __int64 (*GameData_20f79d0[])();
+extern __int64 (*GameData_20f7ef8[])();
+extern __int64 (*GameData_20f7fc8[])();
+extern __int64 GameData_212bf68;
+extern _UNKNOWN* GameData_212c730;
+extern __int64* GameData_212d6a8;
+extern __int64 GameData_2132038[3];
+__int64 ProcInst_657850(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 _ZNSt3__119__shared_weak_count14__release_weakEv_plt(_QWORD);
+__int64
+    _ZNSt3__16vectorIN4game16UnrecoveredValueILj1ELm4ELm4EEENS_9allocatorIS3_EEE8__appendEmRKS3_(
+        _QWORD, _QWORD, _QWORD);
+__int64 fw_memory_HeapManager_Allocate_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 game_menu_16dcd30(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 BlacksmithMenuItemItem_1875d20(__int64 a1, __int64 a2, int a3,
+                                       _QWORD* a4);
 
 __int64 BlacksmithMenuItem_Item_Unknown25(__int64 a1)
 {
@@ -290,6 +309,99 @@ game_facility_anonymous_BlacksmithMenuItem_Item_CanRefine_closure_Invoke(
     ++**(_DWORD**)(a1 + 16);
   }
   return result;
+}
+
+__int64 BlacksmithMenuItemItem_1875d20(__int64 a1, __int64 a2, int a3,
+                                       _QWORD* a4)
+{
+  __int64 v8;
+  __int64* v9;
+  __int64 v10;
+  __int64 v11;
+  __int64 v12;
+  __int64 v13;
+  bool v14;
+  __int64 v15;
+  unsigned __int64 v16;
+  __int64 v17;
+  _QWORD* v18;
+  _QWORD* v19;
+  __int64 v20;
+  struct {
+    __int64 v22;
+    __int64 v23;
+  } v22_;
+
+  v8 = fw_memory_HeapManager_Allocate_651b90(*(_QWORD*)GameData_212bf68, 1120,
+                                             16, 0);
+  v22_.v22 = 0;
+  v22_.v23 = 0;
+  game_menu_16dcd30(v8, "ShopSelectMenu", &v22_.v22, 0);
+  v9 = GameData_212d6a8;
+  v10 = v22_.v23;
+  *(_QWORD*)v8 = GameData_212d6a8 + 2;
+  *(_QWORD*)(v8 + 176) = v9 + 143;
+  *(_QWORD*)(v8 + 1056) = v9 + 169;
+  if (v10 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v10 + 8),
+                                   0xFFFFFFFFFFFFFFFFLL) == 0) {
+    (*(void (**)(__int64))(*(_QWORD*)v10 + 16LL))(v10);
+    _ZNSt3__119__shared_weak_count14__release_weakEv_plt(v10);
+  }
+  v11 = GameData_2132038[0];
+  *(_QWORD*)(v8 + 1064) = a2;
+  *(_DWORD*)(v8 + 664) = 0;
+  LODWORD(v22_.v22) = 0;
+  *(_QWORD*)v8 = v11 + 16;
+  *(_QWORD*)(v8 + 1056) = v11 + 1464;
+  *(_QWORD*)(v8 + 176) = v11 + 1256;
+  *(_QWORD*)(v8 + 656) = 0xFFFFFFFFLL;
+  *(_QWORD*)(v8 + 792) = *(_QWORD*)(v8 + 784);
+  *(_QWORD*)(v8 + 816) = *(_QWORD*)(v8 + 808);
+  _ZNSt3__16vectorIN4game16UnrecoveredValueILj1ELm4ELm4EEENS_9allocatorIS3_EEE8__appendEmRKS3_(
+      v8 + 784, 1, &v22_.v22);
+  v12 = *(_QWORD*)(v8 + 816);
+  v13 = *(_QWORD*)(v8 + 808);
+  LODWORD(v22_.v22) = 0;
+  v15 = v12 - v13;
+  v14 = v15 == 0;
+  v16 = v15 >> 2;
+  if (v14) {
+    _ZNSt3__16vectorIN4game16UnrecoveredValueILj1ELm4ELm4EEENS_9allocatorIS3_EEE8__appendEmRKS3_(
+        v8 + 808, 1 - v16, &v22_.v22);
+  }
+  else if (v16 >= 2) {
+    *(_QWORD*)(v8 + 816) = v13 + 4;
+  }
+  *(_QWORD*)(v8 + 1072) = 0;
+  *(_DWORD*)(v8 + 1104) = a3;
+  *(_WORD*)(v8 + 1080) = 1;
+  v17 = a4[1];
+  *(_QWORD*)(v8 + 1088) = *a4;
+  *(_QWORD*)(v8 + 1096) = v17;
+  *(_QWORD*)v8 = GameData_20f79d0;
+  *(_QWORD*)(v8 + 1056) = GameData_20f7fc8;
+  *(_QWORD*)(v8 + 176) = GameData_20f7ef8;
+  *(_QWORD*)(v8 + 1108) = 0;
+  ProcInst_657850(v8, GameData_212c730, "ProcItemSelectMenu", 1, a1);
+  v19 = *(_QWORD**)(v8 + 256);
+  v18 = *(_QWORD**)(v8 + 264);
+  *(_QWORD*)(v8 + 336) = 0;
+  while (v19 != v18) {
+    if (*v19 != 0) {
+      (*(void (**)(_QWORD))(*(_QWORD*)*v19 + 8LL))(*v19);
+      v18 = *(_QWORD**)(v8 + 264);
+    }
+    ++v19;
+  }
+  v20 = *(_QWORD*)(v8 + 344);
+  if (v20 != 0) {
+    (*(void (**)(__int64))(*(_QWORD*)v20 + 8LL))(v20);
+    *(_QWORD*)(v8 + 344) = 0;
+  }
+  *(_QWORD*)(v8 + 264) = *(_QWORD*)(v8 + 256);
+  *(_QWORD*)(v8 + 240) = *(_QWORD*)(v8 + 232);
+  (*(void (**)(__int64))(*(_QWORD*)v8 + 1024LL))(v8);
+  return (*(__int64 (**)(__int64))(*(_QWORD*)v8 + 1032LL))(v8);
 }
 
 #pragma GCC visibility pop

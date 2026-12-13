@@ -128,6 +128,12 @@ void game_hub_GlobalMapData_SetupAreaChangeHashPoints(__int64 a1);
 void game_hub_GlobalMapData_SetupAreaChangeHashPoints_lambda0_Invoke(
     __int64 a1, __int64* a2);
 
+extern _UNKNOWN GameData_1aea4a6;
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
+__int64 game_hub_e24840(_QWORD);
+__int64 strcmp_plt(_QWORD, _QWORD);
+__int64 GlobalMapData_e24730(__int64 a1, __int64* a2);
+
 void GlobalMapData_Destructor(_QWORD* a1)
 {
   __int64* v2;
@@ -2128,6 +2134,74 @@ void game_hub_GlobalMapData_SetupAreaChangeHashPoints_lambda0_Invoke(
     (*(void (**)(__int64))(*(_QWORD*)v3 + 16LL))(v3);
     std___1___shared_weak_count___release_weak_alt1(v3);
   }
+}
+
+__int64 GlobalMapData_e24730(__int64 a1, __int64* a2)
+{
+  __int64 v2;
+  _BYTE* v3;
+  __int64 v6;
+  __int64 v7;
+  __int64 v8;
+  __int64 v9;
+  __int64 v10;
+  _BYTE* v11;
+
+  *(_QWORD*)(a1 + 72) = 0;
+  v2 = a1 + 72;
+  *(_QWORD*)(a1 + 96) = 0;
+  v3 = (_BYTE*)(a1 + 96);
+  *(_BYTE*)(a1 + 128) = 0;
+  *(_WORD*)(a1 + 136) = 0;
+  *(_BYTE*)(a1 + 138) = 0;
+  *(_QWORD*)a1 = 0;
+  *(_QWORD*)(a1 + 8) = 0;
+  *(_QWORD*)(a1 + 16) = 0;
+  *(_QWORD*)(a1 + 24) = 0;
+  *(_QWORD*)(a1 + 32) = 0;
+  *(_QWORD*)(a1 + 40) = 0;
+  *(_QWORD*)(a1 + 48) = 0;
+  *(_QWORD*)(a1 + 56) = 0;
+  *(_QWORD*)(a1 + 64) = 0;
+  *(_QWORD*)(a1 + 80) = 0;
+  *(_QWORD*)(a1 + 88) = 0;
+  *(_QWORD*)(a1 + 104) = 0;
+  *(_QWORD*)(a1 + 112) = 0;
+  *(_BYTE*)(a1 + 120) = 0;
+  v6 = *a2;
+  if (v6 != 0) {
+    fw_text_String_Assign_terminated_text(a1, v6);
+  }
+  v7 = a2[2];
+  if (v7 != 0) {
+    v8 = 24;
+    if (*((_BYTE*)a2 + 8) == 1) {
+      v8 = 48;
+    }
+    fw_text_String_Assign_terminated_text(a1 + v8, v7);
+  }
+  v9 = a2[3];
+  if (v9 != 0) {
+    fw_text_String_Assign_terminated_text(v2, v9);
+  }
+  v10 = a2[4];
+  if (v10 != 0) {
+    if ((unsigned int)strcmp_plt(v10, &GameData_1aea4a6) != 0) {
+      fw_text_String_Assign_terminated_text(v3, v10);
+    }
+    else {
+      if ((*v3 & 1) != 0) {
+        v11 = *(_BYTE**)(a1 + 112);
+        *(_QWORD*)(a1 + 104) = 0;
+      }
+      else {
+        v11 = (_BYTE*)(a1 + 97);
+        *(_BYTE*)(a1 + 96) = 0;
+      }
+      *v11 = 0;
+    }
+  }
+  return game_hub_e24840(a1);
 }
 
 #pragma GCC visibility pop
