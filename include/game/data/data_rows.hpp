@@ -806,12 +806,39 @@ struct NumberList {
 template<typename State>
 struct DataState : Data {
   [[gnu::always_inline]] void Unbuild() {
-    delete state;
-    state = nullptr;
+    if (state != nullptr) {
+      delete state;
+      state = nullptr;
+    }
   }
 
   State* state;
 };
+
+struct VirtualState {
+  virtual ~VirtualState();
+};
+
+template<typename U>
+struct VirtualDataArray : DataArray<U> {
+  [[gnu::always_inline]] void Unbuild() {
+    if (this->unknown_18 != nullptr) {
+      delete static_cast<VirtualState*>(this->unknown_18);
+      this->unknown_18 = nullptr;
+    }
+
+    DataArray<U>::Unbuild();
+  }
+};
+
+struct HubBBDisposData : DataState<VirtualState> {};
+struct HubBBDisposArray : VirtualDataArray<HubBBDisposData> {};
+struct HubLocatorData : DataState<VirtualState> {};
+struct HubLocatorDataArray : VirtualDataArray<HubLocatorData> {};
+struct HubObjectData : DataState<VirtualState> {};
+struct HubObjectDataArray : VirtualDataArray<HubObjectData> {};
+struct HubCharacterDisposData : DataState<VirtualState> {};
+struct HubCharacterDisposArray : VirtualDataArray<HubCharacterDisposData> {};
 
 struct ChapterVariableData : DataState<FlagCondition> {
   void Build() {
@@ -2090,6 +2117,8 @@ struct ObjectInfoData : DataState<ObjectInfoDataState> {
 static_assert(sizeof(ObjectInfoData) == 0x98);
 
 struct GmapTutorialDataState {
+  [[gnu::always_inline]] ~GmapTutorialDataState() = default;
+
   FlagCondition conditions;
   std::string guide;
   std::string talk;
@@ -2167,6 +2196,8 @@ std::vector<const JobData*> GetJobsFromClassChangeConditions(
 );
 
 struct SubquestDataState {
+  [[gnu::always_inline]] ~SubquestDataState() = default;
+
   bool unknown_00;
   uint8_t part;
   // Packed as year << 16 | month << 8 | day, by index in g_hero_ids.
@@ -2260,6 +2291,8 @@ struct AchieveInfoData;
 
 // The file build chains the rows of a group in order and names the labels.
 struct AchieveInfoDataState {
+  [[gnu::always_inline]] ~AchieveInfoDataState() = default;
+
   const AchieveInfoData* previous;
   const AchieveInfoData* next;
   HashedString group;
@@ -2295,6 +2328,8 @@ static_assert(sizeof(AchieveInfoData) == 0x68);
 
 // The first row of each table is zero, the others are the tables of the row.
 struct RideDataState {
+  [[gnu::always_inline]] ~RideDataState() = default;
+
   uint8_t unknown_00[6][11];
   uint8_t unknown_42[6][11];
   unsigned char unknown_84[0x4];
@@ -2702,6 +2737,8 @@ struct DisposGroup : DataArray<DisposData> {
 };
 
 struct TempleDataState {
+  [[gnu::always_inline]] ~TempleDataState() = default;
+
   std::vector<FlagCondition> conditions;
   std::string transfer;
   std::string trial_cleared;
@@ -2839,6 +2876,8 @@ struct TutorialGroup : DataArray<TutorialData> {
 };
 
 struct MiracleDataState {
+  [[gnu::always_inline]] ~MiracleDataState() = default;
+
   int32_t unknown_00;
   SkillKey skill_keys[3];
 
@@ -2884,6 +2923,8 @@ struct VectorPair {
 
 // The prefixes join the name of the spot to the name of each spot at 0xb8.
 struct GmapSpotDataState {
+  [[gnu::always_inline]] ~GmapSpotDataState() = default;
+
   FlagCondition condition;
   std::vector<std::string> prefixes;
   std::vector<HashedString> prefix_keys;
@@ -2930,6 +2971,8 @@ struct GmapSpotData : DataState<GmapSpotDataState> {
 static_assert(sizeof(GmapSpotData) == 0x108);
 
 struct HubFacilityOpenDataState {
+  [[gnu::always_inline]] ~HubFacilityOpenDataState() = default;
+
   std::string flag;
   FlagConditionList conditions;
 };
@@ -3001,6 +3044,8 @@ struct BelongData : DataState<FlagConditionList> {
 static_assert(sizeof(BelongData) == 0x58);
 
 struct RelianceTalkDataState {
+  [[gnu::always_inline]] ~RelianceTalkDataState() = default;
+
   PrefixedLabel message;
   PrefixedLabel unknown_28;
   std::string unknown_50;
@@ -3041,6 +3086,8 @@ struct RecallLabelDataEntry {
 };
 
 struct RecallLabelDataState {
+  [[gnu::always_inline]] ~RecallLabelDataState() = default;
+
   int32_t unknown_00 = -1;
   uint64_t unknown_08;
   const Data* owner;
@@ -3287,6 +3334,8 @@ struct CmdBtlPartySettingData : Data {
 static_assert(sizeof(CmdBtlPartySettingData) == 0xa8);
 
 struct TerrainDataState {
+  [[gnu::always_inline]] ~TerrainDataState() = default;
+
   Unit::SkillList skill_lists[5];
   FlagCondition conditions;
 
@@ -3366,6 +3415,8 @@ static_assert(sizeof(DiffData) == 0xb0);
 
 // The skill sets a skill links to, filled once all skills are built.
 struct SkillLink {
+  [[gnu::always_inline]] ~SkillLink() = default;
+
   unsigned char unknown_00[0x20];
   Unit::SkillList unknown_20[8];
   std::vector<Unit::SkillList> required;

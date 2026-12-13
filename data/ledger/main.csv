@@ -18705,7 +18705,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 677670,112,verified,src/game/singleton/singleton_data_file.cpp,_ZThn8_N4game7JobFileD1Ev
 6776e0,144,verified,src/game/singleton/singleton_data_file.cpp,_ZThn8_N4game7JobFileD0Ev
 677780,10348,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_7JobDataES1_E5BuildEv
-67a260,2500,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_7JobDataES1_E7UnbuildEv
+67a260,2528,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_7JobDataES1_E7UnbuildEv
 67ac60,856,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_7JobDataES1_E7RebuildEv
 67afc0,4,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_7JobDataES1_E9OnRebuildEv
 67afd0,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
@@ -18864,7 +18864,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 6901a0,112,verified,src/game/singleton/singleton_data_file.cpp,_ZThn8_N4game11TerrainFileD1Ev
 690210,144,verified,src/game/singleton/singleton_data_file.cpp,_ZThn8_N4game11TerrainFileD0Ev
 6902a0,8856,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_11TerrainDataES1_E5BuildEv
-6926a0,796,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_11TerrainDataES1_E7UnbuildEv
+6926a0,1568,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_11TerrainDataES1_E7UnbuildEv
 692ce0,856,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_11TerrainDataES1_E7RebuildEv
 693040,4,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_11TerrainDataES1_E9OnRebuildEv
 693050,116,verified,src/game/singleton/singleton_data_file.cpp,_ZN4game17SingletonDataFileINS_15TerrainCostFileENS_11TerrainCostES2_ED2Ev
@@ -18989,7 +18989,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 6bc400,116,verified,src/game/singleton/singleton_data_file.cpp,_ZThn8_N4game10DisposFileD1Ev
 6bc480,148,verified,src/game/singleton/singleton_data_file.cpp,_ZThn8_N4game10DisposFileD0Ev
 6bc520,3964,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_11DisposGroupENS_10DisposDataEE5BuildEv
-6bd560,1088,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_11DisposGroupENS_10DisposDataEE7UnbuildEv
+6bd560,1236,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_11DisposGroupENS_10DisposDataEE7UnbuildEv
 6bda60,856,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_11DisposGroupENS_10DisposDataEE7RebuildEv
 6bddc0,4,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_11DisposGroupENS_10DisposDataEE9OnRebuildEv
 6bddd0,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
@@ -19504,7 +19504,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 6ef260,4,verified,src/game/singleton/singleton_data_file.cpp,_ZN4game9SingletonINS_8ItemFileELb0EE8FinalizeEv
 6ef270,112,verified,src/game/item_file.c,ItemFile_Destructor
 6ef2e0,144,verified,src/game/item_file.c,ItemFile_DeletingDestructor_6ef2e0
-6ef380,3376,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_8ItemDataES1_E5BuildEv
+6ef380,3880,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_8ItemDataES1_E5BuildEv
 6f0380,1760,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_8ItemDataES1_E7UnbuildEv
 6f0a80,856,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_8ItemDataES1_E7RebuildEv
 6f0de0,4,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_8ItemDataES1_E9OnRebuildEv
@@ -19622,7 +19622,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 703700,112,verified,src/game/skill_file.c,SkillFile_Destructor
 703770,144,verified,src/game/skill_file.c,SkillFile_DeletingDestructor_703770
 703800,1120,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_9SkillDataES1_E5BuildEv
-703c80,920,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_9SkillDataES1_E7UnbuildEv
+703c80,2136,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_9SkillDataES1_E7UnbuildEv
 704500,856,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_9SkillDataES1_E7RebuildEv
 704860,4,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_9SkillDataES1_E9OnRebuildEv
 704870,116,verified,src/game/singleton/singleton_data_file.cpp,_ZN4game17SingletonDataFileINS_15SkillMotionFileENS_11SkillMotionES2_ED2Ev
@@ -27509,7 +27509,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 92bfd0,112,verified,src/game/singleton/singleton_data_file.cpp,_ZThn8_N4game8RideFileD1Ev
 92c040,144,verified,src/game/singleton/singleton_data_file.cpp,_ZThn8_N4game8RideFileD0Ev
 92c0e0,2384,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_8RideDataES1_E5BuildEv
-92cb60,884,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_8RideDataES1_E7UnbuildEv
+92cb60,1208,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_8RideDataES1_E7UnbuildEv
 92d040,856,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_8RideDataES1_E7RebuildEv
 92d3a0,4,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_8RideDataES1_E9OnRebuildEv
 92d3b0,280,verified,src/game/templates/vector.cpp,_ZNSt3__16vectorIN4game16UnrecoveredValueILj3ELm4ELm4EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_
@@ -28031,7 +28031,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 9599c0,112,verified,src/game/singleton/singleton_data_file.cpp,_ZThn8_N4game10TempleFileD1Ev
 959a30,144,verified,src/game/singleton/singleton_data_file.cpp,_ZThn8_N4game10TempleFileD0Ev
 959ac0,1152,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_10TempleDataES1_E5BuildEv
-95a2a0,924,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_10TempleDataES1_E7UnbuildEv
+95a2a0,1232,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_10TempleDataES1_E7UnbuildEv
 95a7a0,856,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_10TempleDataES1_E7RebuildEv
 95ab00,4,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_10TempleDataES1_E9OnRebuildEv
 95ab20,148,verified,src/game/data/data_file.cpp,_ZNSt3__16vectorIN4game13FlagConditionENS_9allocatorIS2_EEE26__swap_out_circular_bufferERNS_14__split_bufferIS2_RS4_EE
@@ -28246,7 +28246,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 96e090,112,verified,src/game/singleton/singleton_data_file.cpp,_ZThn8_N4game10BelongFileD1Ev
 96e100,144,verified,src/game/singleton/singleton_data_file.cpp,_ZThn8_N4game10BelongFileD0Ev
 96e1a0,1192,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_10BelongDataES1_E5BuildEv
-96e660,924,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_10BelongDataES1_E7UnbuildEv
+96e660,1188,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_10BelongDataES1_E7UnbuildEv
 96eb20,856,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_10BelongDataES1_E7RebuildEv
 96ee80,4,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_10BelongDataES1_E7OnBuildEv
 96ee90,4,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_10BelongDataES1_E9OnUnbuildEv
@@ -28539,7 +28539,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 980cd0,112,verified,src/game/singleton/singleton_data_file.cpp,_ZThn8_N4game12TutorialFileD1Ev
 980d40,144,verified,src/game/singleton/singleton_data_file.cpp,_ZThn8_N4game12TutorialFileD0Ev
 980de0,1400,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_13TutorialGroupENS_12TutorialDataEE5BuildEv
-9813c0,1380,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_13TutorialGroupENS_12TutorialDataEE7UnbuildEv
+9813c0,1384,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_13TutorialGroupENS_12TutorialDataEE7UnbuildEv
 981960,856,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_13TutorialGroupENS_12TutorialDataEE7RebuildEv
 981cc0,4,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_13TutorialGroupENS_12TutorialDataEE9OnRebuildEv
 981cd0,116,verified,src/game/singleton/singleton_data_file.cpp,_ZN4game17SingletonDataFileINS_8TipsFileENS_8TipsDataES2_ED2Ev
@@ -28699,7 +28699,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 991350,112,verified,src/game/singleton/singleton_data_file.cpp,_ZThn8_N4game15AchieveInfoFileD1Ev
 9913c0,144,verified,src/game/singleton/singleton_data_file.cpp,_ZThn8_N4game15AchieveInfoFileD0Ev
 991460,1100,verified,src/game/achieve_info_file.c,AchieveInfoFile_991460
-9918c0,920,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_15AchieveInfoDataES1_E7UnbuildEv
+9918c0,1180,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_15AchieveInfoDataES1_E7UnbuildEv
 991d80,856,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_15AchieveInfoDataES1_E7RebuildEv
 9920e0,4,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_15AchieveInfoDataES1_E9OnRebuildEv
 992100,880,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_15AchieveInfoDataES1_E6UnloadEv
@@ -30005,7 +30005,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 9ed5c0,112,verified,src/game/singleton/singleton_data_file.cpp,_ZThn8_N4game15RecallLabelFileD1Ev
 9ed630,144,verified,src/game/singleton/singleton_data_file.cpp,_ZThn8_N4game15RecallLabelFileD0Ev
 9ed6c0,1348,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_15RecallLabelDataES1_E5BuildEv
-9edcc0,920,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_15RecallLabelDataES1_E7UnbuildEv
+9edcc0,1384,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_15RecallLabelDataES1_E7UnbuildEv
 9ee260,856,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_15RecallLabelDataES1_E7RebuildEv
 9ee5c0,4,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_15RecallLabelDataES1_E9OnRebuildEv
 9ee5d0,148,verified,src/game/singleton/singleton_data_file.cpp,_ZN4game18RecallCategoryFileD0Ev
@@ -32427,7 +32427,7 @@ ae4720,4,verified,src/game/singleton/singleton_data_file.cpp,_ZN4game9SingletonI
 ae4730,112,verified,src/game/singleton/singleton_data_file.cpp,_ZThn8_N4game12GmapSpotFileD1Ev
 ae47a0,144,verified,src/game/singleton/singleton_data_file.cpp,_ZThn8_N4game12GmapSpotFileD0Ev
 ae4840,1148,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_12GmapSpotDataES1_E5BuildEv
-ae4ea0,920,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_12GmapSpotDataES1_E7UnbuildEv
+ae4ea0,1240,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_12GmapSpotDataES1_E7UnbuildEv
 ae53a0,856,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_12GmapSpotDataES1_E7RebuildEv
 ae5700,4,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_12GmapSpotDataES1_E9OnRebuildEv
 ae5710,148,verified,src/game/singleton/singleton_data_file.cpp,_ZN4game17GmapSpotGroupFileD0Ev
@@ -32544,7 +32544,7 @@ aef840,4,verified,src/game/game_trivial.cpp,_Z15GameStub_aef840v
 aef850,112,verified,src/game/singleton/singleton_data_file.cpp,_ZThn8_N4game16GmapTutorialFileD1Ev
 aef8c0,144,verified,src/game/singleton/singleton_data_file.cpp,_ZThn8_N4game16GmapTutorialFileD0Ev
 aef960,2040,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_16GmapTutorialDataES1_E5BuildEv
-af0780,920,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_16GmapTutorialDataES1_E7UnbuildEv
+af0780,1148,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_16GmapTutorialDataES1_E7UnbuildEv
 af0c20,856,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_16GmapTutorialDataES1_E7RebuildEv
 af0f80,4,verified,src/game/game_trivial.cpp,_Z15GameStub_af0f80v
 af0f90,4,verified,src/game/game_trivial.cpp,_Z15GameStub_af0f90v
@@ -38125,19 +38125,19 @@ c9c440,512,verified,src/game/unnamed/b010_2.c,GameHr_c9c440
 c9c650,252,verified,src/game/unnamed/b010_2.c,GameHr_c9c650
 c9c750,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
 c9c770,80,verified,src/memory/new_delete.cpp,deleting destructor at 0xc9c770
-c9c7c0,1124,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_16HubBBDisposArrayENS_15HubBBDisposDataEE7UnbuildEv
+c9c7c0,1164,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_16HubBBDisposArrayENS_15HubBBDisposDataEE7UnbuildEv
 c9cca0,856,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_16HubBBDisposArrayENS_15HubBBDisposDataEE7RebuildEv
 c9d000,4,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_16HubBBDisposArrayENS_15HubBBDisposDataEE7OnBuildEv
 c9d010,4,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_16HubBBDisposArrayENS_15HubBBDisposDataEE9OnUnbuildEv
 c9d020,4,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_16HubBBDisposArrayENS_15HubBBDisposDataEE9OnRebuildEv
 c9d030,80,verified,src/memory/new_delete.cpp,deleting destructor at 0xc9d030
-c9d080,1000,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_19HubLocatorDataArrayENS_14HubLocatorDataEE7UnbuildEv
+c9d080,1164,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_19HubLocatorDataArrayENS_14HubLocatorDataEE7UnbuildEv
 c9d560,856,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_19HubLocatorDataArrayENS_14HubLocatorDataEE7RebuildEv
 c9d8c0,4,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_19HubLocatorDataArrayENS_14HubLocatorDataEE7OnBuildEv
 c9d8d0,4,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_19HubLocatorDataArrayENS_14HubLocatorDataEE9OnUnbuildEv
 c9d8e0,4,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_19HubLocatorDataArrayENS_14HubLocatorDataEE9OnRebuildEv
 c9d8f0,80,verified,src/memory/new_delete.cpp,deleting destructor at 0xc9d8f0
-c9d940,1000,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_18HubObjectDataArrayENS_13HubObjectDataEE7UnbuildEv
+c9d940,1164,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_18HubObjectDataArrayENS_13HubObjectDataEE7UnbuildEv
 c9de20,856,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_18HubObjectDataArrayENS_13HubObjectDataEE7RebuildEv
 c9e180,4,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_18HubObjectDataArrayENS_13HubObjectDataEE7OnBuildEv
 c9e190,4,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_18HubObjectDataArrayENS_13HubObjectDataEE9OnUnbuildEv
@@ -38148,7 +38148,7 @@ c9e610,184,verified,src/game/data_header_runtime_buffer.c,DataHeaderRuntimeBuffe
 c9e6e0,652,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_23HubCharacterDisposArrayENS_22HubCharacterDisposDataEED2Ev
 c9e970,80,verified,src/memory/new_delete.cpp,deleting destructor at 0xc9e970
 c9e9c0,1216,verified,src/hub/resources.cpp,hub::FinalizePlacement
-c9eea0,1012,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_23HubCharacterDisposArrayENS_22HubCharacterDisposDataEE7UnbuildEv
+c9eea0,1164,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_23HubCharacterDisposArrayENS_22HubCharacterDisposDataEE7UnbuildEv
 c9f380,856,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_23HubCharacterDisposArrayENS_22HubCharacterDisposDataEE7RebuildEv
 c9f6e0,4,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_23HubCharacterDisposArrayENS_22HubCharacterDisposDataEE7OnBuildEv
 c9f6f0,4,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_23HubCharacterDisposArrayENS_22HubCharacterDisposDataEE9OnUnbuildEv
@@ -41793,7 +41793,7 @@ dc70c0,4,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_22HubRandomDr
 dc70d0,4,verified,src/game/singleton/singleton_data_file.cpp,_ZN4game9SingletonINS_19HubFacilityOpenFileELb0EE10InitializeEv
 dc70e0,4,verified,src/game/singleton/singleton_data_file.cpp,_ZN4game9SingletonINS_19HubFacilityOpenFileELb0EE8FinalizeEv
 dc7100,2476,verified,src/game/hub_facility_open_file.c,HubFacilityOpenFile_dc7100
-dc7c00,924,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_19HubFacilityOpenDataES1_E7UnbuildEv
+dc7c00,1228,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_19HubFacilityOpenDataES1_E7UnbuildEv
 dc80e0,856,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_19HubFacilityOpenDataES1_E7RebuildEv
 dc8440,4,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_19HubFacilityOpenDataES1_E7OnBuildEv
 dc8450,4,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_19HubFacilityOpenDataES1_E9OnUnbuildEv
@@ -44295,7 +44295,7 @@ e85720,4,verified,src/game/singleton/singleton_data_file.cpp,_ZN4game9SingletonI
 e85730,112,verified,src/game/singleton/singleton_data_file.cpp,_ZThn8_N4game21CmdBtlPartyMemberFileD1Ev
 e857a0,144,verified,src/game/singleton/singleton_data_file.cpp,_ZThn8_N4game21CmdBtlPartyMemberFileD0Ev
 e85840,1500,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_26CmdBtlPartyMemberDataArrayENS_21CmdBtlPartyMemberDataEE5BuildEv
-e860c0,1392,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_26CmdBtlPartyMemberDataArrayENS_21CmdBtlPartyMemberDataEE7UnbuildEv
+e860c0,1396,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_26CmdBtlPartyMemberDataArrayENS_21CmdBtlPartyMemberDataEE7UnbuildEv
 e86680,856,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_26CmdBtlPartyMemberDataArrayENS_21CmdBtlPartyMemberDataEE7RebuildEv
 e869e0,4,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_26CmdBtlPartyMemberDataArrayENS_21CmdBtlPartyMemberDataEE7OnBuildEv
 e869f0,4,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_26CmdBtlPartyMemberDataArrayENS_21CmdBtlPartyMemberDataEE9OnUnbuildEv
@@ -56916,7 +56916,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1245f90,112,verified,src/game/singleton/singleton_data_file.cpp,_ZThn8_N4game12SubquestFileD1Ev
 1246000,144,verified,src/game/singleton/singleton_data_file.cpp,_ZThn8_N4game12SubquestFileD0Ev
 12460a0,6748,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_12SubquestDataES1_E5BuildEv
-1247ea0,920,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_12SubquestDataES1_E7UnbuildEv
+1247ea0,1176,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_12SubquestDataES1_E7UnbuildEv
 1248360,856,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_12SubquestDataES1_E7RebuildEv
 12486c0,4,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_12SubquestDataES1_E9OnRebuildEv
 12486d0,116,verified,src/game/singleton/singleton_data_file.cpp,_ZN4game17SingletonDataFileINS_24SubquestDeliveryKindFileENS_24SubquestDeliveryKindDataES2_ED2Ev
@@ -61408,7 +61408,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 13995d0,112,verified,src/game/singleton/singleton_data_file.cpp,_ZThn8_N4game27FacilitySceneCameraWorkFileD1Ev
 1399640,144,verified,src/game/singleton/singleton_data_file.cpp,_ZThn8_N4game27FacilitySceneCameraWorkFileD0Ev
 13996e0,1036,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_28FacilitySceneCameraWorkArrayENS_27FacilitySceneCameraWorkDataEE5BuildEv
-139a1e0,1236,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_28FacilitySceneCameraWorkArrayENS_27FacilitySceneCameraWorkDataEE7UnbuildEv
+139a1e0,1240,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_28FacilitySceneCameraWorkArrayENS_27FacilitySceneCameraWorkDataEE7UnbuildEv
 139a700,856,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_28FacilitySceneCameraWorkArrayENS_27FacilitySceneCameraWorkDataEE7RebuildEv
 139aa60,4,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_28FacilitySceneCameraWorkArrayENS_27FacilitySceneCameraWorkDataEE7OnBuildEv
 139aa70,4,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_28FacilitySceneCameraWorkArrayENS_27FacilitySceneCameraWorkDataEE9OnUnbuildEv
@@ -63625,7 +63625,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 143f5f0,112,verified,src/game/singleton/singleton_data_file.cpp,_ZThn8_N4game23FacilityOpeningHourFileD1Ev
 143f660,144,verified,src/game/singleton/singleton_data_file.cpp,_ZThn8_N4game23FacilityOpeningHourFileD0Ev
 143f700,1744,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_24FacilityOpeningHourGroupENS_23FacilityOpeningHourDataEE5BuildEv
-143ff00,1172,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_24FacilityOpeningHourGroupENS_23FacilityOpeningHourDataEE7UnbuildEv
+143ff00,1268,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_24FacilityOpeningHourGroupENS_23FacilityOpeningHourDataEE7UnbuildEv
 1440420,856,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_24FacilityOpeningHourGroupENS_23FacilityOpeningHourDataEE7RebuildEv
 1440780,4,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_24FacilityOpeningHourGroupENS_23FacilityOpeningHourDataEE9OnRebuildEv
 1440790,148,verified,src/game/singleton/singleton_data_file.cpp,_ZN4game21FacilitySituationFileD0Ev
@@ -64748,7 +64748,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 148f5e0,112,verified,src/game/singleton/singleton_data_file.cpp,_ZThn8_N4game12JobIntroFileD1Ev
 148f650,144,verified,src/game/singleton/singleton_data_file.cpp,_ZThn8_N4game12JobIntroFileD0Ev
 148f6e0,2208,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_13JobIntroGroupENS_12JobIntroDataEE5BuildEv
-1490000,1064,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_13JobIntroGroupENS_12JobIntroDataEE7UnbuildEv
+1490000,1132,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_13JobIntroGroupENS_12JobIntroDataEE7UnbuildEv
 14904c0,856,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_13JobIntroGroupENS_12JobIntroDataEE7RebuildEv
 1490820,4,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_13JobIntroGroupENS_12JobIntroDataEE7OnBuildEv
 1490830,4,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_13JobIntroGroupENS_12JobIntroDataEE9OnUnbuildEv
