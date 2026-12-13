@@ -42,6 +42,37 @@ __int64 StripeSystem_5ca340(__int64 a1);
 float StripeSystem_5cacd0(float32x4_t* a1, float32x4_t* a2, __int64 a3, int a4,
                           int a5, float a6);
 
+__int64 GameRoutine_5ca740(__int64, __int64);
+__int64 StripeSystem_5ca180(__int64 a1);
+__int64 GameHr_5df120(_QWORD, _QWORD);
+__int64 GameRoutine_5cbec0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+                           _QWORD, _QWORD);
+__int64 GameRoutine_5cc370(_QWORD, _QWORD, _QWORD, _QWORD, __int64, __int64);
+__int64 RectDrawer_5fd5f0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 StripeSystem_5cbd40(__int64 a1, __int64 a2, __int64 a3, unsigned int a4,
+                            __int64 a5, __int64 a6);
+__int64 GameHr_5fcc60(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_5fe120_alt1(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 _Z15GameStub_5de740v(_QWORD);
+__int64 game_5de630(_QWORD, _QWORD, _QWORD);
+__int64 StripeSystem_5cbec0(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
+                            __int64 a5, __int64 a6, __int64* a7, __int128* a8);
+__int64 GameHr_5fd120(_QWORD, _QWORD);
+__int64 GameHr_5fd220(_QWORD, _QWORD);
+__int64 GameHr_5fd2e0(_QWORD, _QWORD);
+__int64 GameRoutine_5cc460(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameRoutine_5cc670(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameRoutine_5d3e00(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameRoutine_5fd420(_QWORD, _QWORD, _QWORD);
+__int64 RectDrawer_5fd3c0(_QWORD, _QWORD);
+__int64 StripeSystem_5cc370(__int64 a1, _QWORD* a2, unsigned int a3, __int64 a4,
+                            __int64 a5, __int64 a6);
+__int64 GameHr_5fe0a0_alt1(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 StripeSystem_5cc460(__int64 a1, __int64 a2, __int64 a3, _DWORD* a4,
+                            __int64 a5);
+__int64 StripeSystem_5cc670(__int64 a1, __int64 a2, __int64 a3,
+                            unsigned int* a4, __int64 a5);
+
 __int64 StripeSystem_5c9d00(__int64* a1)
 {
 
@@ -1418,6 +1449,391 @@ __int64 StripeSystem_5cc7c0(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
   }
   *(_DWORD*)(a3 + 52) = a5;
   *(_BYTE*)(a3 + 10) = 1;
+  return 1;
+}
+
+__int64 StripeSystem_5ca180(__int64 a1)
+{
+  __int64 result;
+  __int64 v3;
+  int v4;
+  int v5;
+
+  if (*(_BYTE*)(*(_QWORD*)(*(_QWORD*)(a1 + 16) + 160LL) + 1874LL) != 0) {
+    return 0;
+  }
+  result =
+      GameRoutine_5ca740(*(_QWORD*)GameData_2136480[0], *(_QWORD*)(a1 + 16));
+  if (result != 0) {
+    *(_DWORD*)(result + 136) = 0;
+    *(_QWORD*)(a1 + 8) = result;
+    v3 = *(_QWORD*)(*(_QWORD*)(a1 + 16) + 1048LL);
+    *(_DWORD*)(result + 116) = *(_DWORD*)(v3 + 44) % *(_DWORD*)(v3 + 40);
+    v4 = *(_DWORD*)(v3 + 44);
+    if (v4 + 1 < *(int*)(v3 + 40)) {
+      v5 = v4 + 1;
+    }
+    else {
+      v5 = 0;
+    }
+    *(_DWORD*)(v3 + 44) = v5;
+    *(_OWORD*)(result + 32) =
+        *(_OWORD*)(*(_QWORD*)(*(_QWORD*)(a1 + 16) + 496LL) +
+                   16LL * *(int*)(a1 + 32));
+    return 1;
+  }
+  return result;
+}
+
+__int64 StripeSystem_5cbd40(__int64 a1, __int64 a2, __int64 a3, unsigned int a4,
+                            __int64 a5, __int64 a6)
+{
+  __int64 v6;
+  __int64 v9;
+  __int64 v10;
+  __int64 v11;
+  __int64 v12;
+  __int64 v13;
+  __int64 result;
+  unsigned int v15;
+  __int64 v16;
+  __int64 i;
+  int v18;
+  __int64 v19;
+  __int64 j;
+  __int64 v21;
+
+  v6 = *(_QWORD*)(a3 + 568);
+  if (a4 == 3) {
+    v9 = 0;
+  }
+  else {
+    v9 = *(_QWORD*)(v6 + 8LL * a4 + 832);
+  }
+  v10 = *(_QWORD*)(a3 + 1048);
+  v11 = *(_QWORD*)(v6 + 824);
+  v12 = *(_QWORD*)(a2 + 56);
+  v13 = *(_QWORD*)(a6 + 48);
+  result = GameRoutine_5cc370(a1, a3, a4, v9, a5, a6);
+  if ((result & 1) != 0) {
+    v15 = *(_DWORD*)(*(_QWORD*)(a3 + 568) + 976LL);
+    v16 = GameHr_5df120(a3 + 1960, *(unsigned int*)(v10 + 56));
+    result = RectDrawer_5fd5f0(a1, v15, v16, 80, *(_QWORD*)(a3 + 2072));
+    for (i = *(_QWORD*)(v10 + 24); i != 0; i = *(_QWORD*)(i + 104)) {
+      if (*(int*)(i + 120) >= 1) {
+        result = GameRoutine_5cbec0(a1, v12, v13, a3, v9, v11, v10, i);
+      }
+    }
+    v18 = *(_DWORD*)(a3 + 560);
+    if (v18 >= 1) {
+      v19 = 24;
+      for (j = 0; j < v18; ++j) {
+        v21 = *(_QWORD*)(*(_QWORD*)(a3 + 176) + v19);
+        if (v21 != 0 && *(_BYTE*)(v21 + 132) == 1 && *(int*)(v21 + 120) >= 1) {
+          result = GameRoutine_5cbec0(a1, v12, v13, a3, v9, v11, v10, v21);
+          v18 = *(_DWORD*)(a3 + 560);
+        }
+        v19 += 32;
+      }
+    }
+  }
+  return result;
+}
+
+__int64 StripeSystem_5cbec0(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
+                            __int64 a5, __int64 a6, __int64* a7, __int128* a8)
+{
+  __int128 v8;
+  __int128 v9;
+  __int128 v10;
+  __int64 v17;
+  __int64 v18;
+  float v19;
+  int v20;
+  int v21;
+  int v22;
+  __int64 v23;
+  __int64 v24;
+  unsigned int v25;
+  __int64 result;
+  __int128 v27;
+  __int128 v28;
+  __int128 v29;
+  float v30;
+  int v31;
+  int v32;
+  int v33;
+  __int64 v34;
+  __int64 v35;
+  unsigned int v36;
+  __int128 v37;
+  __int128 v38;
+  __int128 v39;
+  __int128 v40;
+  __int128 v41;
+  __int128 v42;
+  __int128 v43;
+  __int128 v44;
+  __int64 v45;
+  __int64 v46;
+  __int64 v47;
+  __int64 v48;
+  _QWORD v49[2];
+
+  v9 = *a8;
+  v8 = a8[1];
+  v10 = a8[2];
+  v17 = *a7;
+  v18 = a7[1];
+  v19 = *(float*)(a6 + 16);
+  v21 = *((_DWORD*)a8 + 31);
+  v20 = *((_DWORD*)a8 + 32);
+  v22 = *((_DWORD*)a8 + 28);
+  v49[0] = 0;
+  v49[1] = 0;
+  v45 = v17;
+  v47 = v18;
+  v37 = v8;
+  v39 = v9;
+  v41 = v10;
+  v43 = a8[4];
+  v23 = game_5de630(a3, v49, 96);
+  if (v23 == 0) {
+    result = _Z15GameStub_5c02b0v(0, 0x8000);
+    if (*(_DWORD*)(a6 + 8) != 1) {
+      return result;
+    }
+    goto LABEL_9;
+  }
+  *(_DWORD*)(v23 + 72) = 0;
+  *(_DWORD*)(v23 + 76) = v20;
+  *(_DWORD*)(v23 + 92) = 0;
+  *(_QWORD*)(v23 + 16) = v45;
+  *(_QWORD*)(v23 + 24) = v47;
+  *(_OWORD*)v23 = v41;
+  *(_DWORD*)(v23 + 64) = v21;
+  *(float*)(v23 + 68) = (float)v22 + (float)(v19 * (float)(v22 - 1));
+  *(_OWORD*)(v23 + 32) = v39;
+  *(_OWORD*)(v23 + 48) = v37;
+  *(_QWORD*)(v23 + 80) = v43;
+  *(_DWORD*)(v23 + 88) = DWORD2(v43);
+  v24 = *(unsigned int*)(a5 + 324);
+  v25 = *(_DWORD*)(a5 + 328);
+  if ((_DWORD)v24 != -1) {
+    GameHr_5fe120_alt1(a1, v24, 0, v49, 96);
+  }
+  if (v25 != -1) {
+    GameHr_5fe120_alt1(a1, v25, 4, v49, 96);
+  }
+  _Z15GameStub_5de740v(a3);
+  result =
+      GameHr_5fcc60(a1, 4, *((unsigned int*)a8 + 30),
+                    (unsigned int)(*((_DWORD*)a7 + 8) * *((_DWORD*)a8 + 29)));
+  if (*(_DWORD*)(a6 + 8) == 1) {
+  LABEL_9:
+    v28 = *a8;
+    v27 = a8[1];
+    v29 = a8[2];
+    v30 = *(float*)(a6 + 16);
+    v32 = *((_DWORD*)a8 + 31);
+    v31 = *((_DWORD*)a8 + 32);
+    v33 = *((_DWORD*)a8 + 28);
+    v49[0] = 0;
+    v49[1] = 0;
+    v38 = v27;
+    v46 = *a7;
+    v48 = a7[1];
+    v40 = v28;
+    v42 = v29;
+    v44 = a8[4];
+    v34 = game_5de630(a3, v49, 96);
+    if (v34 != 0) {
+      *(_DWORD*)(v34 + 76) = v31;
+      *(_DWORD*)(v34 + 92) = 0;
+      *(_QWORD*)(v34 + 16) = v46;
+      *(_QWORD*)(v34 + 24) = v48;
+      *(_OWORD*)v34 = v42;
+      *(_DWORD*)(v34 + 72) = 1065353216;
+      *(_DWORD*)(v34 + 64) = v32;
+      *(float*)(v34 + 68) = (float)v33 + (float)(v30 * (float)(v33 - 1));
+      *(_OWORD*)(v34 + 32) = v40;
+      *(_OWORD*)(v34 + 48) = v38;
+      *(_QWORD*)(v34 + 80) = v44;
+      *(_DWORD*)(v34 + 88) = DWORD2(v44);
+      v35 = *(unsigned int*)(a5 + 324);
+      v36 = *(_DWORD*)(a5 + 328);
+      if ((_DWORD)v35 != -1) {
+        GameHr_5fe120_alt1(a1, v35, 0, v49, 96);
+      }
+      if (v36 != -1) {
+        GameHr_5fe120_alt1(a1, v36, 4, v49, 96);
+      }
+      _Z15GameStub_5de740v(a3);
+      return GameHr_5fcc60(
+          a1, 4, *((unsigned int*)a8 + 30),
+          (unsigned int)(*((_DWORD*)a7 + 8) * *((_DWORD*)a8 + 29)));
+    }
+    else {
+      return _Z15GameStub_5c02b0v(0, 0x8000);
+    }
+  }
+  return result;
+}
+
+__int64 StripeSystem_5cc370(__int64 a1, _QWORD* a2, unsigned int a3, __int64 a4,
+                            __int64 a5, __int64 a6)
+{
+  __int64 v12;
+
+  GameRoutine_5fd420(a1, *(_QWORD*)(a4 + 8), 511);
+  v12 = a2[19];
+  GameHr_5fd220(a1, a2[71] + 288LL);
+  GameHr_5fd2e0(a1, a2[71] + 328LL);
+  GameHr_5fd120(a1, a2[71] + 356LL);
+  RectDrawer_5fd3c0(a1, a2[71] + 880LL);
+  GameRoutine_5cc460(v12, a1, a2, a4, a6);
+  GameRoutine_5cc670(v12, a1, a2, a4, a6);
+  return GameRoutine_5d3e00(*(_QWORD*)(a2[15] + 32LL), a1, a2, a3, a5, a6);
+}
+
+__int64 StripeSystem_5cc460(__int64 a1, __int64 a2, __int64 a3, _DWORD* a4,
+                            __int64 a5)
+{
+  __int64 v5;
+  __int64 v11;
+  unsigned int v12;
+  __int64 v13;
+  __int64 v14;
+  __int64 v15;
+  unsigned int v16;
+  __int64 v17;
+  __int64 v18;
+  __int64 v19;
+  unsigned int v20;
+  __int64 v21;
+  __int64 v22;
+  unsigned int v23;
+  __int64 v24;
+  __int64 v25;
+  __int64 v26;
+  unsigned int v27;
+  __int64 v29;
+
+  v5 = *(_QWORD*)(a3 + 568);
+  v29 = *(_QWORD*)(v5 + 72);
+  if (v29 != -1) {
+    v12 = a4[61];
+    v11 = (unsigned int)a4[62];
+    v13 = *(_QWORD*)(v5 + 96);
+    if ((_DWORD)v11 != -1) {
+      GameHr_5fe0a0_alt1(a2, v11, 0, &v29, v13 + 40);
+    }
+    if (v12 != -1) {
+      GameHr_5fe0a0_alt1(a2, v12, 4, &v29, v13 + 40);
+    }
+  }
+  v14 = *(_QWORD*)(a3 + 568);
+  v29 = *(_QWORD*)(v14 + 80);
+  if (v29 != -1) {
+    v16 = a4[63];
+    v15 = (unsigned int)a4[64];
+    v17 = *(_QWORD*)(v14 + 104);
+    if ((_DWORD)v15 != -1) {
+      GameHr_5fe0a0_alt1(a2, v15, 0, &v29, v17 + 40);
+    }
+    if (v16 != -1) {
+      GameHr_5fe0a0_alt1(a2, v16, 4, &v29, v17 + 40);
+    }
+  }
+  v18 = *(_QWORD*)(a3 + 568);
+  v29 = *(_QWORD*)(v18 + 88);
+  if (v29 != -1) {
+    v19 = (unsigned int)a4[66];
+    v20 = a4[65];
+    v21 = *(_QWORD*)(v18 + 112);
+    if ((_DWORD)v19 != -1) {
+      GameHr_5fe0a0_alt1(a2, v19, 0, &v29, v21 + 40);
+    }
+    if (v20 != -1) {
+      GameHr_5fe0a0_alt1(a2, v20, 4, &v29, v21 + 40);
+    }
+  }
+  if (*(_QWORD*)(a5 + 24) != -1) {
+    v22 = (unsigned int)a4[68];
+    v23 = a4[67];
+    if ((_DWORD)v22 != -1) {
+      GameHr_5fe0a0_alt1(a2, v22, 0, a5 + 24, *(_QWORD*)(a1 + 16) + 40LL);
+    }
+    if (v23 != -1) {
+      GameHr_5fe0a0_alt1(a2, v23, 4, a5 + 24, *(_QWORD*)(a1 + 16) + 40LL);
+    }
+  }
+  v25 = *(_QWORD*)(a5 + 32);
+  v24 = a5 + 32;
+  if (v25 != -1) {
+    v26 = (unsigned int)a4[70];
+    v27 = a4[69];
+    if ((_DWORD)v26 != -1) {
+      GameHr_5fe0a0_alt1(a2, v26, 0, v24, *(_QWORD*)(a1 + 16) + 40LL);
+    }
+    if (v27 != -1) {
+      GameHr_5fe0a0_alt1(a2, v27, 4, v24, *(_QWORD*)(a1 + 16) + 40LL);
+    }
+  }
+  return 1;
+}
+
+__int64 StripeSystem_5cc670(__int64 a1, __int64 a2, __int64 a3,
+                            unsigned int* a4, __int64 a5)
+{
+  __int64 v6;
+  __int64 v9;
+  unsigned int v10;
+  _QWORD* v12;
+  __int64 v13;
+  __int64 v14;
+  unsigned int v15;
+  __int64 v16;
+  unsigned int v17;
+  __int64 v18;
+  _QWORD v20[2];
+
+  v6 = *(_QWORD*)(a5 + 40);
+  if (v6 != 0) {
+    v9 = a4[73];
+    v10 = a4[74];
+    if ((_DWORD)v9 != -1) {
+      GameHr_5fe120_alt1(a2, v9, 0, v6, 320);
+    }
+    if (v10 != -1) {
+      GameHr_5fe120_alt1(a2, v10, 4, *(_QWORD*)(a5 + 40), 320);
+    }
+  }
+  v12 = *(_QWORD**)(a3 + 1752);
+  v13 = a4[77];
+  v14 = v12[51];
+  v15 = a4[78];
+  v20[0] = *(_QWORD*)(a3 + 8LL * *(unsigned int*)(a3 + 48) + 1728) - v12[53] +
+           v12[50];
+  v20[1] = v14;
+  if ((_DWORD)v13 != -1) {
+    GameHr_5fe120_alt1(a2, v13, 0, v20, 192);
+  }
+  if (v15 != -1) {
+    GameHr_5fe120_alt1(a2, v15, 4, v20, 192);
+  }
+  v16 = a4[75];
+  v17 = a4[76];
+  v18 = *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(a3 + 568) + 32LL) + 408LL);
+  v20[0] = *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(a3 + 568) + 32LL) + 400LL) +
+           *(_QWORD*)(*(_QWORD*)(a3 + 568) + 40LL);
+  v20[1] = v18;
+  if ((_DWORD)v16 != -1) {
+    GameHr_5fe120_alt1(a2, v16, 0, v20, 1872);
+  }
+  if (v17 != -1) {
+    GameHr_5fe120_alt1(a2, v17, 4, v20, 1872);
+  }
   return 1;
 }
 

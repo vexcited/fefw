@@ -882,51 +882,6 @@ LABEL_41:
   }
 }
 
-__n128 GameHr_a30fe0(__int64 a1, __int64 a2)
-{
-  __n128 result;
-  __int64 v5;
-  __int64 v6;
-  __int64 v7;
-  _BYTE* v8;
-  _BYTE v9[200];
-  _QWORD v10[2];
-  _QWORD v11[2];
-
-  _ZNK3snd3BGM14getFirstHandleEv((void*)(v10), *(_QWORD*)(a1 + 8));
-  if ((_ZNK3snd3fnd10WeakHandle7isValidEv(v10) & 1) != 0) {
-    v5 = _ZNK3snd3fnd10WeakHandle3getEv(v10);
-    v6 = v5 != 0 ? v5 - 5592 : 0LL;
-    if ((_ZNK3snd5Param18isEnvelopeReleasedEv(v6 + 40) & 1) == 0 &&
-        (_ZNK3snd5Param16isEnvelopeFadingEv(v6 + 40) & 1) == 0 &&
-        (_ZNK3snd5Param15isEnvelopeEndedEv(v6 + 40) & 1) == 0) {
-      if (_ZNK3snd4Fade7getTimeEv(a2) == 0.0f) {
-        _ZN3snd4FadeC2EPKc(v9, "FadeTime_BGM_Bmap_In_Next");
-      }
-      else {
-        _ZN3snd4FadeC2ERKS0_(v9, a2);
-      }
-      _ZNK3snd3BGM14getFirstHandleEv((void*)(v11), *(_QWORD*)(a1 + 8));
-      v7 = _ZNK3snd3fnd10WeakHandle3getEv(v11);
-      if (v7 != 0 && (_ZNK3snd5Voice8hasSendsEv(v7 - 5592) & 1) == 0) {
-        (*(void (**)(_QWORD, _BYTE*, _QWORD))(**(_QWORD**)(a1 + 8) + 48LL))(
-            *(_QWORD*)(a1 + 8), v9, 0);
-      }
-      if ((*(_BYTE*)(a1 + 2824) & 1) != 0) {
-        v8 = *(_BYTE**)(a1 + 2840);
-        *(_QWORD*)(a1 + 2832) = 0;
-      }
-      else {
-        v8 = (_BYTE*)(a1 + 2825);
-        *(_BYTE*)(a1 + 2824) = 0;
-      }
-      *v8 = 0;
-      return _ZN3snd4FadeD2Ev(v9);
-    }
-  }
-  return result;
-}
-
 __int64 GameHr_a343a0(__int64 a1)
 {
   __int64 v2;

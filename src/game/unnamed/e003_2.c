@@ -105,7 +105,7 @@ void GameRoutine_913f40_alt1(_QWORD*, __int64*) __asm__("GameHr_913f40");
 void GameRoutine_e1c860_alt1(__int64,
                              unsigned __int8*) __asm__("GameHr_e1c860");
 __int64 GameHr_a2f880(__int64 a1);
-__int64 GameHr_a31100(__int64 a1, __int64 a2);
+
 void GameHr_cc2210(__int64 a1);
 
 void GameHr_cc8bf0(__int64 a1);
@@ -187,75 +187,6 @@ __int64 GameHr_a2f880(__int64 a1)
   result = snd_Fade_Destroy_Fade(v13);
   *(_BYTE*)(a1 + 3016) = 0;
   return result;
-}
-
-__int64 GameHr_a31100(__int64 a1, __int64 a2)
-{
-
-#pragma clang fp contract(off)
-  char v4;
-  unsigned __int64 v5;
-  __int64* v6;
-  __int64 v8;
-  __int64 v9;
-  bool v10;
-  unsigned __int64 v11;
-  __int64 v12;
-  unsigned __int64 v13;
-  char v14;
-  float v15;
-  const char* v16;
-  const char* v17;
-  _QWORD v18[25];
-
-  if (*(_BYTE*)(a1 + 3017) == 1) {
-    snd_Fade_Fade_10cb00((__int64)v18, "FadeTime_BGM_Bmap_In_Next");
-    snd_a2e0c0(a1, (__int64)v18);
-    return snd_Fade_Destroy_Fade(v18);
-  }
-  else {
-    v4 = *(_BYTE*)(a1 + 2824);
-    v5 = *(unsigned __int8*)(a1 + 2896);
-    v6 = (__int64*)(a1 + 2824);
-    if ((v4 & 1) != 0) {
-      v10 = (v5 & 1) == 0;
-      v11 = v5 >> 1;
-      if (v10) {
-        v12 = a1 + 2897;
-      }
-      else {
-        v12 = *(_QWORD*)(a1 + 2912);
-      }
-      if (v10) {
-        v13 = v11;
-      }
-      else {
-        v13 = *(_QWORD*)(a1 + 2904);
-      }
-      SpineModel_64dde0(v6, v12, v13);
-    }
-    else if ((v5 & 1) != 0) {
-      GameRoutine_64df20_alt1(v6, *(_QWORD*)(a1 + 2912), *(_QWORD*)(a1 + 2904));
-    }
-    else {
-      v8 = *(_QWORD*)(a1 + 2904);
-      v9 = *(_QWORD*)(a1 + 2912);
-      *v6 = *(_QWORD*)(a1 + 2896);
-      *(_QWORD*)(a1 + 2832) = v8;
-      *(_QWORD*)(a1 + 2840) = v9;
-    }
-    v14 = *(_BYTE*)(a1 + 2824);
-    v15 = *(float*)(a1 + 2892);
-    v16 = *(const char**)(a1 + 2840);
-    *(_BYTE*)(a1 + 601) = 0;
-    if ((v14 & 1) != 0) {
-      v17 = v16;
-    }
-    else {
-      v17 = (const char*)(a1 + 2825);
-    }
-    return snd_a290c0(a1, v17, a2, (int)v15, 0, 0x0.0p+0f);
-  }
 }
 
 void GameHr_c06d00(__int64 a1, __int64 a2, __int64 a3, int a4)
