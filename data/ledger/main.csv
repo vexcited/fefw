@@ -44885,7 +44885,7 @@ ea3620,252,verified,src/game/unplaced_3.c,game_ea3620
 ea3720,88,verified,src/game/templates/smart_pointer.cpp,_ZNSt3__110shared_ptrIN4game11UnrecoveredILj51EEEED2B8nn210108Ev
 ea3780,284,verified,src/game/cmdbtl/cmd_btl_mind_enumeration.c,CmdBtlMindEnumeration_Destructor
 ea38b0,80,verified,src/memory/new_delete.cpp,deleting destructor at 0xea38b0
-ea3900,600,verified,src/game/cmdbtl/cmd_btl_mind_enumeration.c,CmdBtlMindEnumeration_ea3900
+ea3900,3932,verified,src/game/cmdbtl/cmd_btl_mind_enumeration.c,CmdBtlMindEnumeration_ea3900
 ea4b40,676,verified,src/game/cmdbtl/cmd_btl_mind_enumeration.c,CmdBtlMindEnumeration_ea4b40
 ea4f80,1732,verified,src/game/cmdbtl/cmd_btl_mind_enumeration.c,game_cmdbtl_CmdBtlMindEnumeration_CalcWholeMind_SkillMind
 ea5760,560,verified,src/game/cmdbtl/cmd_btl_mind_enumeration.c,CmdBtlMindEnumeration_ea5760
