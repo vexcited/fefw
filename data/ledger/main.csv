@@ -1303,7 +1303,7 @@ b8aa0,124,verified,src/compression/zstd_long_distance.cpp,fw::compression::Advan
 b8b20,984,verified,src/compression/zstd_long_distance.cpp,fw::compression::MergeLongDistanceSequences
 b9120,120,verified,src/compression/zstd_dictionary_tables.cpp,fw::compression::UpdateBinaryTree
 b91a0,8,verified,src/compression/zstd_optimal.cpp,fw::compression::FindOptimalMatches
-b91c0,3828,verified,src/compression/unplaced.c,compression_b91c0
+b91c0,3952,verified,src/compression/unplaced.c,compression_b91c0
 ba380,8,verified,src/compression/zstd_optimal.cpp,fw::compression::FindUltraMatches
 ba3a0,4524,verified,src/compression/zstd_optimal.cpp,fw::compression::FindUltraMatchesForDictionary
 bb9c0,212,verified,src/compression/zstd_optimal.cpp,fw::compression::FindUltra2Matches
@@ -1355,10 +1355,10 @@ c8c40,2284,verified,src/compression/zstd_huffman_tables.cpp,fw::compression::Bui
 c9760,4360,verified,src/compression/zstd_huffman_tables.cpp,fw::compression::BuildHuffmanDoubleTable
 cb1f0,148,verified,src/compression/zstd_huffman_tables.cpp,fw::compression::ReadAndDecompressHuffman1X
 cb290,1180,verified,src/compression/zstd_huffman_tables.cpp,fw::compression::DecompressHuffman1X
-cb2a0,912,verified,src/compression/unplaced.c,compression_cb2a0
+cb2a0,916,verified,src/compression/unplaced.c,compression_cb2a0
 cb650,16,verified,src/compression/zstd_huffman.cpp,compression::DecompressHuffman4X
-cb660,2540,verified,src/compression/unplaced.c,compression_cb660
-cd800,3788,verified,src/compression/unplaced.c,compression_cd800
+cb660,6228,verified,src/compression/unplaced.c,compression_cb660
+cd800,5176,verified,src/compression/unplaced.c,compression_cd800
 cf1b0,348,verified,src/compression/zstd_huffman_tables.cpp,fw::compression::ReadAndDecompressHuffman4X
 cf310,304,verified,src/compression/zstd_huffman.cpp,compression::InitializeReverseBits
 cf440,372,verified,src/compression/zstd_huffman.cpp,compression::InitializeFastHuffman
