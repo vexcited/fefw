@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_60a020(_QWORD, _QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 __int64 GameHr_887920(_QWORD, _QWORD);
 __int64 GameHr_97ee10(_QWORD, _QWORD);
 __int64 MultiMenuSequence_17871c0(__int64 result, unsigned int, int);
@@ -25,8 +25,8 @@ __int64 MultiMenu_1788900(_QWORD* a1, char a2, char a3);
 __int64 MultiMenu_1788ae0(__int64 a1, char a2);
 __int64 MultiMenu_1788c00(__int64 a1, char a2, char a3);
 __int64 MultiMenu_17890a0(__int64 a1, char a2);
-__int64 GameRoutine_60a020_alt1(__int64,
-                                const char*) __asm__("GameRoutine_60a020");
+__int64 fw_text_String_Assign_terminated_text_alt1(
+    __int64, const char*) __asm__("fw_text_String_Assign_terminated_text");
 __int64 GameRoutine_97ee10_alt1(__int64 result,
                                 unsigned __int8) __asm__("GameHr_97ee10");
 __int64 ProcInst_657850_alt1(__int64, __int64, __int64, char,
@@ -80,7 +80,7 @@ __int64 MultiMenu_1788180(_QWORD* a1)
   if (v2 != 0 &&
       (v3 = (const char*)(*(__int64 (**)(__int64))(*(_QWORD*)v2 + 32LL))(v2)) !=
           nullptr) {
-    GameRoutine_60a020_alt1((__int64)&v16_.v16, v3);
+    fw_text_String_Assign_terminated_text_alt1((__int64)&v16_.v16, v3);
     v4 = (unsigned __int8)v16_.v16;
   }
   else {
@@ -95,7 +95,7 @@ __int64 MultiMenu_1788180(_QWORD* a1)
   if (v6 == 0) {
     v7 = (const char*)(*(__int64 (**)(_QWORD*))(*v1 + 536LL))(v1);
     if (v7 != nullptr) {
-      GameRoutine_60a020_alt1((__int64)&v16_.v16, v7);
+      fw_text_String_Assign_terminated_text_alt1((__int64)&v16_.v16, v7);
     }
   }
   v8 = v16_.v17;

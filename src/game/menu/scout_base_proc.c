@@ -4,7 +4,7 @@
 
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
 __int64 GameHr_16477d0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_60a020(_QWORD, _QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 __int64 GameRoutine_67ed20(_QWORD);
 __int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_f6c320(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
@@ -55,16 +55,15 @@ _QWORD* ScoutBaseProc_f6c060_alt3(__int64, const char**, const char*, __int64,
                                   __int64) __asm__("ScoutBaseProc_f6c060");
 __int64 GameRoutine_16477d0_alt1(__int64, const char*, __int64,
                                  __int64) __asm__("GameHr_16477d0");
-__int64 GameRoutine_60a020_alt1(__int64,
-                                const char*) __asm__("GameRoutine_60a020");
+__int64 fw_text_String_Assign_terminated_text_alt1(
+    __int64, const char*) __asm__("fw_text_String_Assign_terminated_text");
 __int64 HubTalkNatives_e14270_alt1(__int64,
                                    __int64) __asm__("HubTalkNatives_e14270");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 char* GameHr_67ed20(_QWORD*);
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt1(__int64, _BYTE*, char, void*) __asm__("task_a4dbe0");
 void BasicMenuCursor_16e0c00_alt1(_QWORD*,
                                   __int64) __asm__("BasicMenuCursor_16e0c00");
 _QWORD* ScoutBaseProc_f6c060(__int64 a1, _BYTE** a2, const char* a3, __int64 a4,
@@ -212,7 +211,8 @@ _QWORD* ScoutBaseProc_f6c060(__int64 a1, _BYTE** a2, const char* a3, __int64 a4,
     else {
       v12 = *msg_MessageManager_empty_text__ptr;
     }
-    GameRoutine_60a020_alt1(*msg_MessageManager_instance__ptr[0] + 14704, v12);
+    fw_text_String_Assign_terminated_text_alt1(
+        *msg_MessageManager_instance__ptr[0] + 14704, v12);
     v13 = *v11;
     v20_.v23 = -1;
     v20_.v24 = -1;
@@ -233,7 +233,7 @@ _QWORD* ScoutBaseProc_f6c060(__int64 a1, _BYTE** a2, const char* a3, __int64 a4,
     v20_.v35 = 8;
     v20_.v21 = -65529;
     v20_.v22 = -65528;
-    v14 = GameRoutine_a4dbe0_alt1(v13, v6, 0, v20_.v20);
+    v14 = task_a4dbe0_rt_alt1(v13, v6, 0, v20_.v20);
     a1 = v10;
   }
   else {

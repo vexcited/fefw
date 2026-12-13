@@ -2,7 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void LayoutAccessor_1560070_rt(PSEUDO_X8, _QWORD,
+                                                          _QWORD);
 __int64 GameHr_155ca60(_QWORD);
 __int64 GaugeUtil_1750020(_QWORD*, __int64*, __int64, char, signed int,
                           unsigned int);
@@ -18,7 +19,7 @@ extern __int64 (*game_menu_BasicMenuItem_vtable[])();
 extern __int64 (*game_telop_anonymous_TrainingMenuItem_vtable[])();
 extern __int64 GameData_2131cf0[28];
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_6706a0(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 __int64 TrainingMenuItem_Destructor_alt1(__int64 a1) __asm__(
     "TrainingMenuItem_Destructor");
 __int64 TrainingMenuItem_Unknown17_alt1(_QWORD* a1) __asm__(
@@ -35,8 +36,8 @@ __int64 game_telop_anonymous_TrainingMenuItem_OnUpdateContent_closure_Invoke(
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __int64 GameHr_1745960(__int64*, __int64);
-__int64 GameRoutine_1750020_alt1(__int64, __int64*, __int64, char, signed int,
-                                 unsigned int) __asm__("GaugeUtil_1750020");
+__int64 GaugeUtil_1750020_rt_alt1(__int64, __int64*, __int64, char, signed int,
+                                  unsigned int) __asm__("GaugeUtil_1750020");
 __int64 fw_text_String_CopyTerminated_alt1(
     __int64*, __int64,
     unsigned __int64) __asm__("fw_text_String_CopyTerminated");
@@ -46,7 +47,7 @@ __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
 char* game_util_Format_alt1(const char*, ...) __asm__("game_util_Format");
 void __attribute__((noreturn))
-GameRoutine_6706a0_alt1() __asm__("GameRoutine_6706a0");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void collision_6704c0(__int64*, unsigned __int64);
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -59,10 +60,12 @@ __int64 GaugeUtil_1750310(__int64, int);
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 __int64 TrainingMenuItem_Unknown71(_QWORD* a1, char a2);
 __int64 TrainingMenuItem_Unknown72(_DWORD* a1);
-__attribute__((swiftcall)) void
-GameRoutine_15883c0_alt1(PSEUDO_X8, __int64*, _QWORD*) __asm__(
-    "_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control13InfoItemSkillEEE"
-    "NSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE");
+__attribute__((swiftcall)) void std_weak_ptr_ui_LayoutAccessor_GetControl_alt1(
+    PSEUDO_X8, __int64*,
+    _QWORD*) __asm__("_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control1"
+                     "3InfoItemSkillEEE"
+                     "NSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_"
+                     "11char_traitsIcEEEE");
 __int64 GameHr_18b3670(__int64*, unsigned int*, _QWORD*, char);
 __int64 LayoutAccessor_155ca60(__int64);
 __int64 ui_LayoutAccessor_FindPane_alt1(__int64*, const char*) __asm__(
@@ -257,7 +260,8 @@ void TrainingMenuItem_Unknown17(_QWORD* a1)
             if (v38_.v39 != 0) {
               break;
             }
-            GameRoutine_1750020_alt1((__int64)&v40_.v40, v59, v11, v8, v12, v9);
+            GaugeUtil_1750020_rt_alt1((__int64)&v40_.v40, v59, v11, v8, v12,
+                                      v9);
             v14 = v38_.v39;
             if (v38_.v39 != 0) {
               goto LABEL_9;
@@ -340,7 +344,7 @@ void TrainingMenuItem_Unknown17(_QWORD* a1)
             a1[18] = v22;
             if (v29 == v30 << 6) {
               if ((__int64)(v29 + 1) < 0) {
-                GameRoutine_6706a0_alt1();
+                std_vector_throw_length_error_alt1();
               }
               if (v29 > 0x3FFFFFFFFFFFFFFELL) {
                 v33 = 0x7FFFFFFFFFFFFFFFLL;
@@ -400,7 +404,7 @@ void TrainingMenuItem_Unknown17(_QWORD* a1)
           }
           atomic_fetch_add_explicit((atomic_ullong* volatile)(v38_.v39 + 16),
                                     1u, memory_order_relaxed);
-          GameRoutine_1750020_alt1((__int64)&v40_.v40, v59, v11, v8, v12, v9);
+          GaugeUtil_1750020_rt_alt1((__int64)&v40_.v40, v59, v11, v8, v12, v9);
           std___1___shared_weak_count___release_weak_alt1(v13);
           v14 = v38_.v39;
           if (v38_.v39 == 0) {
@@ -655,7 +659,8 @@ __int64 game_telop_anonymous_TrainingMenuItem_OnUpdateContent_closure_Invoke(
         v11 = **(__int64***)(v3 + 24);
         v14[0] = game_util_Format_alt1("L_Skill%02d", v7);
         v14[1] = (const char*)strlen_alt1(v14[0]);
-        GameRoutine_15883c0_alt1((void*)(&v15_.v15), v11, v14);
+        std_weak_ptr_ui_LayoutAccessor_GetControl_alt1((void*)(&v15_.v15), v11,
+                                                       v14);
         result = v15_.v16;
         if (v15_.v16 != 0) {
           v12 = std___1___shared_weak_count_lock_alt1(v15_.v16);

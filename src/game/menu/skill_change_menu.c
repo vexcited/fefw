@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_15debb0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 SkillChangeMenu_15debb0_rt(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 GameData_20506c0;
 extern __int64* GameData_212e008[9];
@@ -41,8 +41,8 @@ __int64 game_menu_SkillChangeMenu_CreateLeftMenu(__int64 a1);
 __int64
 SkillChangeMenu_Unknown48_alt1(__int64* a1,
                                __int64 a2) __asm__("SkillChangeMenu_Unknown48");
-_QWORD* GameRoutine_1787ce0_alt1(_QWORD* result,
-                                 __int64) __asm__("game_menu_1787ce0");
+_QWORD* game_menu_1787ce0_rt_alt1(_QWORD* result,
+                                  __int64) __asm__("game_menu_1787ce0");
 __attribute__((swiftcall)) void
 LayoutAccessor_1560070_alt1(PSEUDO_X8, __int64*,
                             const char*) __asm__("LayoutAccessor_1560070");
@@ -246,7 +246,7 @@ LABEL_44:
   v27 = *(_DWORD*)(v25 + 108);
   v28 = *(unsigned __int8*)(a1 + 376);
   v30 = v27;
-  return GameRoutine_15debb0(v28, v26, &v31, &v30);
+  return SkillChangeMenu_15debb0_rt(v28, v26, &v31, &v30);
 }
 
 __int64 game_menu_SkillChangeMenu_CreateLeftMenu(__int64 a1)
@@ -398,7 +398,7 @@ __int64 SkillChangeMenu_Unknown48(_QWORD* a1, __int64 a2)
   } v12_;
 
   a1[45] = a2;
-  GameRoutine_1787ce0_alt1(a1, a2);
+  game_menu_1787ce0_rt_alt1(a1, a2);
   LayoutAccessor_1560070_alt1((void*)(&v12_.v12), a1 + 25, "L_UnitInfo");
   if (v12_.v13 != 0) {
     v3 = a1[45];

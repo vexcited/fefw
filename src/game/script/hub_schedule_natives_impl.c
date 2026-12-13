@@ -33,7 +33,7 @@ __attribute__((swiftcall)) void hub_schedule_StringToDate(PSEUDO_X8 x8_,
 __attribute__((swiftcall)) void ScheduleManager_d9f100(PSEUDO_X8, _QWORD*,
                                                        __int16*);
 __int64 std___1___shared_weak_count___release_weak(__int64);
-char* GameRoutine_60a060(char*, __int64, unsigned __int64);
+char* fw_text_String_Assign_explicit_length(char*, __int64, unsigned __int64);
 extern __int64 GameData_212dc30[8];
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -236,7 +236,7 @@ LABEL_9:
   }
   v21_.v21[4] = a1[4];
   v21_.v21[5] = v15;
-  GameRoutine_60a060((char*)v21_.v22, v16, v14);
+  fw_text_String_Assign_explicit_length((char*)v21_.v22, v16, v14);
   v21_.v26 = 0;
   ScheduleManager_d9f100((void*)(&v19_.v19), *(_QWORD**)GameData_212dc30[0],
                          v21_.v21);

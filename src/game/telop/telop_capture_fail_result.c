@@ -25,7 +25,7 @@ _ZN2ui14LayoutAccessor10GetControlINS_7control9TextBoxExEEENSt3__18weak_ptrIT_EE
 __attribute__((swiftcall)) void TextBoxEx_188aa00(PSEUDO_X8, __int64, int);
 __int64* game_telop_1760e40(__int64, unsigned int);
 __int64 EmbeddedImage_1889bf0(__int64, __int64);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 std___1___shared_weak_count_lock(__int64);
 extern __int64* GameData_212c8a0;
 extern __int64 msg_MessageManager_instance_;
@@ -78,7 +78,7 @@ __int64 TelopCaptureFailResult_Unknown57(__int64 a1)
     else {
       v8 = *msg_MessageManager_empty_text__ptr;
     }
-    GameRoutine_60a020(v6 + 14704, v8);
+    fw_text_String_Assign_terminated_text(v6 + 14704, v8);
     TextBoxEx_188ab20(v5, "MID_Sys_Result_Msg_Get_Animal_Failed");
     TextBoxEx_188aa00((void*)(&v12_.v12), v5, 0);
     result = v12_.v13;

@@ -38,8 +38,7 @@ unsigned __int128 Manager_bc6460_alt1_pair(_QWORD*, __int64,
 __int64
 ControlCreator_13633c0_alt1(__int64 result) __asm__("ControlCreator_13633c0");
 __int64 GameRoutine_14a1520_alt1(__int64*, char) __asm__("GameHr_14a1520");
-__int64 GameRoutine_155f760_alt1(__int64, __int64,
-                                 const char*) __asm__("ui_155f760");
+__int64 ui_155f760_rt_alt1(__int64, __int64, const char*) __asm__("ui_155f760");
 __int64 game_14a3920(__int64 result);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
@@ -640,8 +639,8 @@ __int64 TelopHonorLvUP_Unknown35(_QWORD* a1)
             }
             v34 = a1[23];
             if (v34 != 0) {
-              v35 = (int32x4_t*)GameRoutine_155f760_alt1(
-                  (__int64)(a1 + 21), v34, "Lct_Eff_TlpLvUp"),
+              v35 = (int32x4_t*)ui_155f760_rt_alt1((__int64)(a1 + 21), v34,
+                                                   "Lct_Eff_TlpLvUp"),
               v11 = COERCE_AS(__typeof__(v11),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
               *(_QWORD*)&v36 = 0;

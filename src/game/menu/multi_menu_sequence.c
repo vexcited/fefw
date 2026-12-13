@@ -29,7 +29,7 @@ void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_874520(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 __int64 MultiMenuSequence_1786fb0(_QWORD* a1, __int64* a2);
 __int64 MultiMenuSequence_17871c0(__int64 result, unsigned int a2, int a3);
 __int64 MultiMenuSequence_1787630(_QWORD* a1);
@@ -75,7 +75,7 @@ void MultiMenuSequence_1786b20_alt1(_QWORD* a1) __asm__(
     "MultiMenuSequence_1786b20");
 __attribute__((swiftcall)) void MultiMenuSequence_1786e90(PSEUDO_X8 x8_,
                                                           __int64 a1);
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64 GameRoutine_1553130_alt1(__int64 result) __asm__("GameHr_1553130");
 __int64 LayoutAccessor_155e830_alt1(__int64 result,
@@ -320,7 +320,7 @@ __int64 MultiMenuSequence_1786fb0(_QWORD* a1, __int64* a2)
       v11 = v7 - *a2;
       v12 = 1 - 0x3333333333333333LL * (v11 >> 3);
       if (v12 > 0x666666666666666LL) {
-        GameRoutine_874520(result);
+        std_vector_throw_length_error(result);
       }
       v13 = fw_memory_g_heap_manager_ptr;
       v14 = 0xCCCCCCCCCCCCCCCDLL * ((__int64)(v8 - v10) >> 3);
@@ -1044,7 +1044,7 @@ game_menu_MultiMenuSequence_RequestChangeParentUnit_lambda0_Invoke_17892c0(
         v10 = v9;
         v15 = v9;
         if (v13_.v14 == nullptr) {
-          GameRoutine_60a310_alt1();
+          std_throw_bad_function_call_alt1();
         }
         if (((*(__int64 (**)(_QWORD*, __int64*))(*v13_.v14 + 48LL))(v13_.v14,
                                                                     &v15) &
@@ -1120,7 +1120,7 @@ game_menu_MultiMenuSequence_RequestChangeParentUnit_lambda1_Invoke_17895e0(
         v10 = v9;
         v15 = v9;
         if (v13_.v14 == nullptr) {
-          GameRoutine_60a310_alt1();
+          std_throw_bad_function_call_alt1();
         }
         if (((*(__int64 (**)(_QWORD*, __int64*))(*v13_.v14 + 48LL))(v13_.v14,
                                                                     &v15) &

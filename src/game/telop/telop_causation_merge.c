@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1384e90(__int64);
+__int64 TelopCausationMerge_1384e90_rt(__int64);
 __int64 GameHr_173fe30(__int64);
 __int64 LayoutAccessor_1563280(_QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -15,7 +15,7 @@ __int64 ControlCreator_13633c0(__int64 result);
 __int64 GameHr_158a7c0(unsigned __int8);
 __int64 GameRoutine_1840740(__int64, unsigned int, __int64, unsigned __int8,
                             char);
-__int64 GameRoutine_60a020(__int64, __int64);
+__int64 fw_text_String_Assign_terminated_text(__int64, __int64);
 __int64 GameRoutine_67ed20(_QWORD*);
 __int64 LayoutAccessor_1562cf0(__int64 result, __int64);
 __int64 Manager_136a920(__int64, __int64, int, unsigned int, _BYTE*);
@@ -48,8 +48,8 @@ LayoutAccessor_1560070_alt1(PSEUDO_X8, __int64*,
                             const char*) __asm__("LayoutAccessor_1560070");
 __int64 GameHr_1562680(__int64 result, const char*, float);
 __int64 GameHr_1840740(__int64, unsigned int, __int64, unsigned __int8, char);
-__int64 GameRoutine_60a020_alt1(__int64,
-                                const char*) __asm__("GameRoutine_60a020");
+__int64 fw_text_String_Assign_terminated_text_alt1(
+    __int64, const char*) __asm__("fw_text_String_Assign_terminated_text");
 __int64
 LayoutAccessor_1562cf0_alt1(__int64 result,
                             const char*) __asm__("LayoutAccessor_1562cf0");
@@ -158,7 +158,8 @@ __int64 TelopCausationMerge_Unknown33(__int64 a1)
     else {
       v13 = *msg_MessageManager_empty_text__ptr;
     }
-    GameRoutine_60a020_alt1(*msg_MessageManager_instance__ptr[0] + 14704, v13);
+    fw_text_String_Assign_terminated_text_alt1(
+        *msg_MessageManager_instance__ptr[0] + 14704, v13);
     v14 = *v12;
     v19_.v25 = -1;
     v19_.v26 = -1;
@@ -406,7 +407,7 @@ __int64 TelopCausationMerge_1385040(_QWORD* a1)
   __int64 v11;
   char v12;
 
-  GameRoutine_1384e90((__int64)a1);
+  TelopCausationMerge_1384e90_rt((__int64)a1);
   if (a1[57] == 0) {
     goto LABEL_18;
   }

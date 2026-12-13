@@ -6,7 +6,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void LayoutAccessor_1560070_rt(PSEUDO_X8, _QWORD,
+                                                          _QWORD);
 __int64 GameHr_14a1390(_QWORD, _QWORD);
 __int64 GameHr_14a1520(_QWORD, _QWORD);
 __int64 GameHr_155ca60(_QWORD);
@@ -16,7 +17,7 @@ __int64
 __int64
     _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrIN2ui14LayoutAccessorEEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENSA_8NameHashENS_8equal_toIvEELb1EEENS_21__unordered_map_equalIS7_SG_SJ_SH_Lb1EEENS5_ISG_EEED2Ev(
         _QWORD);
-__int64 GameRoutine_16337a0();
+__int64 UnitMake_16337a0_rt();
 __int64 spine_1917400(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 ProcInst_657a50(_QWORD, _QWORD);
 __int64
@@ -136,10 +137,10 @@ __int64 GameHr_14a10d0(_QWORD*, __int64, __int64, __int64);
 __int64 GameHr_1562680(__int64 result, const char*, float);
 __int64 GameHr_179c320(__int64, __int64);
 __int64 GameHr_19170a0(__int64 result, const char*);
-__int64 GameRoutine_1631660_alt1(__int64 result, char,
-                                 char) __asm__("game_menu_1631660");
-__int64 GameRoutine_1917400_alt1(__int64 result, const char*, unsigned __int64,
-                                 __int64, char, char) __asm__("spine_1917400");
+__int64 game_menu_1631660_rt_alt1(__int64 result, char,
+                                  char) __asm__("game_menu_1631660");
+__int64 spine_1917400_rt_alt1(__int64 result, const char*, unsigned __int64,
+                              __int64, char, char) __asm__("spine_1917400");
 __int64 LayoutAccessor_1567000_alt1(__int64,
                                     char) __asm__("LayoutAccessor_1567000");
 __int64 UnitMakeCamera_179bd40_alt1(__int64) __asm__("UnitMakeCamera_179bd40");
@@ -496,7 +497,7 @@ __int64 UnitMake_1630480(__int64 a1)
     *(_QWORD*)(v6 + 228) = *(_QWORD*)(a1 + 188);
     *(_QWORD*)(v6 + 196) = *(_QWORD*)(a1 + 156);
     UnitMake_1630d20_alt2(a1, 0);
-    GameRoutine_1631660_alt1(a1, *(_BYTE*)(a1 + 276), 0);
+    game_menu_1631660_rt_alt1(a1, *(_BYTE*)(a1 + 276), 0);
     v7 = 1;
     UnitMake_16325f0(a1, *(_BYTE*)(a1 + 276) == 1, 1);
     UnitMakeCamera_179bd40_alt1(*v2);
@@ -1824,7 +1825,7 @@ __int64 UnitMake_16325f0(__int64 result, char a2, char a3)
       GameData_225d4b0 = 0;
       GameData_225d4b8 = 0;
       GameData_225d460 = 0;
-      GameData_225d468 = (__int64)GameRoutine_16337a0;
+      GameData_225d468 = (__int64)UnitMake_16337a0_rt;
       __cxa_guard_release(&GameData_225d4d8);
     }
     v6 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
@@ -2852,13 +2853,13 @@ void UnitMake_1633490(__int64 a1)
           __PAIR64__(COERCE_UNSIGNED_INT((float)v19 / 0x1.fe00000000000p+7f),
                      COERCE_UNSIGNED_INT((float)v36 / 0x1.fe00000000000p+7f));
       v46 = v34;
-      GameRoutine_1917400_alt1(v20, "_Skin", 5u, (__int64)&v47, 1, 1);
+      spine_1917400_rt_alt1(v20, "_Skin", 5u, (__int64)&v47, 1, 1);
       v27 = "_Lip";
       v28 = &v46;
       v29 = 4;
       v26 = v20;
     LABEL_27:
-      GameRoutine_1917400_alt1(v26, v27, v29, (__int64)v28, 1, 1);
+      spine_1917400_rt_alt1(v26, v27, v29, (__int64)v28, 1, 1);
     LABEL_28:
       TrickEntity_7d1480((__int64)v37_.v37);
       return;
@@ -2913,7 +2914,7 @@ void UnitMake_1633490(__int64 a1)
           *((float*)&v13 + 2) = (float)v10 / 0x1.fe00000000000p+7f;
           *((float*)&v13 + 3) = (float)v11 / 0x1.fe00000000000p+7f;
           v47 = v13;
-          GameRoutine_1917400_alt1(v12, "_Hair", 5u, (__int64)&v47, 1, 1);
+          spine_1917400_rt_alt1(v12, "_Hair", 5u, (__int64)&v47, 1, 1);
         }
         TrickEntity_7d1480((__int64)v37_.v37);
         v5 = a1;

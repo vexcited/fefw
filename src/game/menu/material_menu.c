@@ -33,8 +33,7 @@ __int64 game_menu_MaterialMenu_SortAndFilter_lambda1_Invoke(__int64 a1,
                                                             _QWORD* a3);
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt1(__int64, _BYTE*, char, void*) __asm__("task_a4dbe0");
 void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void MaterialMenu_18706d0(__int64 a1);
 __int64 fw_memory_HeapManager_Allocate_alt1(
@@ -76,8 +75,7 @@ void MaterialMenu_18706d0(__int64 a1)
   else {
     v5 = GameData_20f47b8[v4];
   }
-  v6 = GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0], v5, 0,
-                               &tag_);
+  v6 = task_a4dbe0_rt_alt1(*msg_MessageManager_instance__ptr[0], v5, 0, &tag_);
   if (v6 != nullptr) {
     v7 = (__int64)v6;
     v8 = ui_LayoutAccessor_FindTextBox_alt1((__int64*)(a1 + 952),

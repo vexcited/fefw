@@ -13,7 +13,7 @@ _QWORD* RelianceCheck_Destructor_alt1(_QWORD* result) __asm__(
     "RelianceCheck_Destructor");
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_19a85a0(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64 RelianceCheck_19a7f00_alt1(__int64 result, __int64 a2,
@@ -33,8 +33,8 @@ extern __int64 GameData_212c608[2];
 extern __int64 GameData_21d99c8;
 extern __int64 GameData_21d99d0;
 extern __int64 game_GameModeData_instance_;
-void __attribute__((noreturn))
-GameRoutine_19a85a0_alt1(_QWORD) __asm__("GameRoutine_19a85a0");
+void __attribute__((noreturn)) std_vector_throw_length_error_alt1(
+    _QWORD) __asm__("std_vector_throw_length_error");
 __int64 RelianceCheck_19a8080(__int64 a1);
 __int64 RelianceCheck_19a8340_alt1(__int64 result, __int64 a2, __int64 a3,
                                    __int64 a4, __int64 a5, __int64 a6);
@@ -43,8 +43,8 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 void __attribute__((noreturn))
-GameRoutine_19a85a0_alt2() __asm__("GameRoutine_19a85a0");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+std_vector_throw_length_error_alt2() __asm__("std_vector_throw_length_error");
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -124,7 +124,7 @@ void RelianceCheck_19a7f00(__int64 a1, __int64 a2, int a3)
     v8 = v5 - *(_QWORD*)game_RelianceCheck_unknown_;
     v9 = 1 - 0x5555555555555555LL * (v8 >> 3);
     if (v9 > 0xAAAAAAAAAAAAAAALL) {
-      GameRoutine_19a85a0_alt2();
+      std_vector_throw_length_error_alt2();
     }
     v10 = fw_memory_g_heap_manager_ptr;
     v11 = 0xAAAAAAAAAAAAAAABLL * ((__int64)(v4 - v7) >> 3);
@@ -139,7 +139,7 @@ void RelianceCheck_19a7f00(__int64 a1, __int64 a2, int a3)
     }
     if (v12 != 0) {
       if (v12 > 0xAAAAAAAAAAAAAAALL) {
-        GameRoutine_60a210_alt1();
+        std_throw_bad_array_new_length_alt1();
       }
       v13 = a1;
       v14 = a2;
@@ -310,7 +310,7 @@ __int64 RelianceCheck_19a8080(__int64 a1)
       v22 = v20 >= 0x555555555555555LL ? 0xAAAAAAAAAAAAAAALL : v21;
       if (v22 > 0xAAAAAAAAAAAAAAALL) {
       LABEL_30:
-        GameRoutine_19a85a0_alt2();
+        std_vector_throw_length_error_alt2();
       }
       v23 = 3 * v22;
       result = fw_memory_HeapManager_Allocate_alt1(*v3, 24 * v22, 16, 0);

@@ -112,7 +112,7 @@ __int64 GameRoutine_17b95c0_alt1(__int64 result,
 __int64 GameRoutine_65c660_alt1(_QWORD*,
                                 unsigned __int64*) __asm__("GameHr_65c660");
 __int64 GameRoutine_714b20_alt1(_QWORD*) __asm__("GameHr_714b20");
-__int64 GameRoutine_d8b9c0_alt1(__int64, unsigned __int8*) __asm__(
+__int64 std_tree_iterator_std_tree_find_alt1(__int64, unsigned __int8*) __asm__(
     "_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_"
     "traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj3EEEEENS_19__map_"
     "value_compareIS7_NS_4pairIKS7_SB_EENS_4lessIS7_EELb1EEENS5_ISG_"
@@ -133,7 +133,7 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 game_HashString_alt1(__int64 result) __asm__("game_HashString");
-unsigned __int64 GameRoutine_25eca0_alt1(__int64*, const char*) __asm__(
+unsigned __int64 std_basic_string_ctor_alt1(__int64*, const char*) __asm__(
     "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
     "9allocatorIcEEEC2B8nn190107ILi0EEEPKc");
 void GameSubquestData_125a860_alt1(__int64, __int64*) __asm__(
@@ -728,7 +728,8 @@ void HubUniqueNatives_ec6600()
   v11_.v11 = 30;
   strcpy(v11_.v12, "TimeProgression");
   if (game_hub_ProcHubSeqView_instance_ != 0) {
-    GameRoutine_d8b9c0_alt1(game_hub_ProcHubSeqView_instance_ + 424, &v11_.v11);
+    std_tree_iterator_std_tree_find_alt1(
+        game_hub_ProcHubSeqView_instance_ + 424, &v11_.v11);
     v8 = *(_QWORD*)(*(_QWORD*)(v7 + 416) + 40LL);
     if (v8 != 0) {
       v9 = 0;
@@ -1023,7 +1024,7 @@ LABEL_9:
     LABEL_17:
       v9 = &GameData_1a9f09e;
       {
-        GameRoutine_25eca0_alt1(a1, v9);
+        std_basic_string_ctor_alt1(a1, v9);
         return;
       }
     }
@@ -1044,7 +1045,7 @@ LABEL_9:
   }
   v9 = *(const char**)(*(_QWORD*)v7 + 8LL);
   {
-    GameRoutine_25eca0_alt1(a1, v9);
+    std_basic_string_ctor_alt1(a1, v9);
     return;
   }
 }

@@ -13,7 +13,7 @@ List_Destructor_93b7a0_alt1(_QWORD* result) __asm__("List_Destructor_93b7a0");
 __int64 List_93b820_alt1(__int64 result) __asm__("List_93b820");
 __int64 List_DeletingDestructor_93bae0_alt1(_QWORD* a1) __asm__(
     "List_DeletingDestructor_93bae0");
-void GameRoutine_6e3b50_alt1(__int64, _QWORD*) __asm__(
+void std_tree_destroy_alt1(__int64, _QWORD*) __asm__(
     "_ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_"
     "4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_"
     "nodeIS2_PvEE");
@@ -116,7 +116,7 @@ void List_93b820(__int64* a1)
       else {
         *(_WORD*)(v11 + 8) = 0;
       }
-      GameRoutine_6e3b50_alt1(v11 - 16, *(_QWORD**)(v11 - 8));
+      std_tree_destroy_alt1(v11 - 16, *(_QWORD**)(v11 - 8));
       v15 = *(_BYTE*)(v11 + 8);
       *(_QWORD*)v11 = 0;
       *(_QWORD*)(v11 - 16) = v11 - 8;
@@ -137,7 +137,7 @@ void List_93b820(__int64* a1)
       else {
         v12 = nullptr;
       }
-      GameRoutine_6e3b50_alt1(v11 - 16, v12);
+      std_tree_destroy_alt1(v11 - 16, v12);
       v13 = v11 - 32;
       v11 -= 64;
     } while (v13 != v9);

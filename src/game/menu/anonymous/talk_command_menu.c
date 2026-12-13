@@ -40,9 +40,8 @@ _QWORD* game_menu_BasicMenu_Unknown69_alt1(_QWORD*) __asm__(
     "game_menu_BasicMenu_Unknown69");
 _QWORD* game_menu_BasicMenu_Unknown72_alt1(_QWORD*) __asm__(
     "game_menu_BasicMenu_Unknown72");
-__int64
-GameRoutine_112180_alt1(__int64,
-                        __int64) __asm__("_ZN3snd3fnd10WeakHandleaSERKS1_");
+__int64 snd_fnd_WeakHandle_op_assign_alt1(__int64, __int64) __asm__(
+    "_ZN3snd3fnd10WeakHandleaSERKS1_");
 __int64 game_sound_PlayCursorHorizontalSe_alt1() __asm__(
     "game_sound_PlayCursorHorizontalSe");
 __int64 snd_Fade_Destroy_Fade_alt1(_QWORD*) __asm__("snd_Fade_Destroy_Fade");
@@ -159,7 +158,7 @@ __int64 TalkCommandMenu_Unknown143(__int64 a1)
                         (__int64)"VIB_Cursor_Medium", (__int64)v7, 0, 0x10001u,
                         0, 0x0.0p+0f, 0x1.0000000000000p+0f);
     snd_Fade_Destroy_Fade_alt1(v7);
-    return GameRoutine_112180_alt1((__int64)&v4_.v4, (__int64)v6);
+    return snd_fnd_WeakHandle_op_assign_alt1((__int64)&v4_.v4, (__int64)v6);
   }
   return result;
 }
@@ -215,7 +214,7 @@ __int64 TalkCommandMenu_Unknown18(__int64 a1)
                         (__int64)"VIB_Cursor_Medium", (__int64)v7, 0, 0x10001u,
                         0, 0x0.0p+0f, 0x1.0000000000000p+0f);
     snd_Fade_Destroy_Fade_alt1(v7);
-    return GameRoutine_112180_alt1((__int64)&v4_.v4, (__int64)v6);
+    return snd_fnd_WeakHandle_op_assign_alt1((__int64)&v4_.v4, (__int64)v6);
   }
   return result;
 }

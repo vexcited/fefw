@@ -10,7 +10,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212f768[4];
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_ebdb90(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 __int64 CmdbtlRecordNatives_ebd760_alt2(__int64 result) __asm__(
     "CmdbtlRecordNatives_ebd760");
 __int64 CmdbtlRecordNatives_ebd9a0(__int64* a1, __int64 a2);
@@ -117,7 +117,7 @@ __int64 CmdbtlRecordNatives_ebd9a0(__int64* a1, __int64 a2)
   v2 = a1[1] - *a1;
   v3 = 1 - 0x5555555555555555LL * (v2 >> 4);
   if (v3 > 0x555555555555555LL) {
-    GameRoutine_ebdb90();
+    std_vector_throw_length_error();
   }
   if (0x5555555555555556LL * ((a1[2] - *a1) >> 4) > v3) {
     v3 = 0x5555555555555556LL * ((a1[2] - *a1) >> 4);

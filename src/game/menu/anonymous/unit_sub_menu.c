@@ -34,7 +34,7 @@ __int64 UnitSubMenu_Unknown128(__int64 result);
 __int64 UnitSubMenu_Unknown142(__int64 a1, __int64 a2);
 __int64 game_menu_SubMenu_Unknown96_alt1(_QWORD*) __asm__(
     "game_menu_SubMenu_Unknown96");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64 UnitSubMenu_Unknown96(_QWORD* a1);
 
@@ -53,7 +53,7 @@ __int64 UnitSubMenu_Unknown88(__int64 a1)
       v3 = *(_QWORD*)(a1 + 1232);
       v4[0] = 0;
       if (v3 == 0) {
-        GameRoutine_60a310_alt1();
+        std_throw_bad_function_call_alt1();
       }
       return (*(__int64 (**)(__int64, int*, _BYTE*))(*(_QWORD*)v3 + 48LL))(
           v3, &v5, v4);
@@ -78,7 +78,7 @@ __int64 UnitSubMenu_Unknown96(_QWORD* a1)
       v3 = a1[154];
       v4[0] = 1;
       if (v3 == 0) {
-        GameRoutine_60a310_alt1();
+        std_throw_bad_function_call_alt1();
       }
       return (*(__int64 (**)(__int64, int*, char*))(*(_QWORD*)v3 + 48LL))(
           v3, &v5, v4);

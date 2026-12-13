@@ -38,8 +38,8 @@ unsigned __int128 Manager_bc6460_alt1_pair(_QWORD*, __int64,
                                            char) __asm__("Manager_bc6460");
 __int64
 ControlCreator_13633c0_alt1(__int64 result) __asm__("ControlCreator_13633c0");
-__int64 GameRoutine_174e040_alt1(__int64 result, __int64*, __int64, __int64,
-                                 unsigned int) __asm__("GaugeUtil_174e040");
+__int64 GaugeUtil_174e040_rt_alt1(__int64 result, __int64*, __int64, __int64,
+                                  unsigned int) __asm__("GaugeUtil_174e040");
 __int64 game_14a3920(__int64 result);
 __int64 game_HashString_alt1(__int64 result) __asm__("game_HashString");
 __int64 game_telop_1764a60(__int64*, __int64);
@@ -288,7 +288,7 @@ LABEL_26:
 LABEL_44:
   v20 = *((_DWORD*)v15 + 4);
 LABEL_45:
-  GameRoutine_174e040_alt1((__int64)(a1 + 104), &v45_.v45, v11, v14, v20),
+  GaugeUtil_174e040_rt_alt1((__int64)(a1 + 104), &v45_.v45, v11, v14, v20),
       v29 = COERCE_AS(__typeof__(v29),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   if (v45_.v46 != 0) {

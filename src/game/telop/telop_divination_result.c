@@ -2,28 +2,29 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_188aa00(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void TextBoxEx_188aa00_rt(PSEUDO_X8, _QWORD, _QWORD);
 __attribute__((swiftcall)) void
     _ZN2ui14LayoutAccessor10GetControlINS_7control9TextBoxExEEENSt3__18weak_ptrIT_EERKNS4_17basic_string_viewIcNS4_11char_traitsIcEEEE(
         PSEUDO_X8, _QWORD, _QWORD);
 __int64 game_telop_1760e40(__int64, unsigned int);
 __int64 game_telop_1762890(__int64, unsigned int);
-__int64 GameRoutine_60a020(_QWORD, _QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak();
 __int64 std___1___shared_weak_count_lock(_QWORD);
 extern __int64* msg_MessageManager_instance__ptr[2];
 extern char** msg_MessageManager_empty_text__ptr;
 __int64 TelopDivinationResult_Unknown57(__int64 result);
-__attribute__((swiftcall)) void
-GameRoutine_9b8fe0_alt1(PSEUDO_X8, __int64*, _QWORD*) __asm__(
-    "_ZN2ui14LayoutAccessor10GetControlINS_7control9TextBoxExEEENSt3__18weak_"
-    "ptrIT_EERKNS4_17basic_string_viewIcNS4_11char_traitsIcEEEE");
+__attribute__((swiftcall)) void std_weak_ptr_ui_LayoutAccessor_GetControl_alt1(
+    PSEUDO_X8, __int64*, _QWORD*) __asm__("_ZN2ui14LayoutAccessor10GetControlIN"
+                                          "S_7control9TextBoxExEEENSt3__18weak_"
+                                          "ptrIT_EERKNS4_17basic_string_"
+                                          "viewIcNS4_11char_traitsIcEEEE");
 __attribute__((swiftcall)) void TextBoxEx_188aa00(PSEUDO_X8, __int64, int);
-__int64* GameRoutine_1760e40_alt1(__int64,
-                                  unsigned int) __asm__("game_telop_1760e40");
+__int64* game_telop_1760e40_rt_alt1(__int64,
+                                    unsigned int) __asm__("game_telop_1760e40");
 __int64 EmbeddedImage_1889ae0(__int64, __int64);
-__int64 GameRoutine_60a020_alt1(__int64,
-                                const char*) __asm__("GameRoutine_60a020");
+__int64 fw_text_String_Assign_terminated_text_alt1(
+    __int64, const char*) __asm__("fw_text_String_Assign_terminated_text");
 __int64 TelopResult_1762890(__int64, int);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
@@ -58,10 +59,10 @@ __int64 TelopDivinationResult_Unknown57(__int64 result)
   if (v3 == 0) {
     goto LABEL_24;
   }
-  v4 = GameRoutine_1760e40_alt1(result, 0);
+  v4 = game_telop_1760e40_rt_alt1(result, 0);
   v13[0] = "L_Txt";
   v13[1] = 5;
-  GameRoutine_9b8fe0_alt1((void*)(&v14_.v14), v4, v13);
+  std_weak_ptr_ui_LayoutAccessor_GetControl_alt1((void*)(&v14_.v14), v4, v13);
   result = v14_.v15;
   if (v14_.v15 != 0) {
     v5 = std___1___shared_weak_count_lock_alt1(v14_.v15);
@@ -79,7 +80,7 @@ __int64 TelopDivinationResult_Unknown57(__int64 result)
       else {
         v9 = *msg_MessageManager_empty_text__ptr;
       }
-      GameRoutine_60a020_alt1(v7 + 14704, v9);
+      fw_text_String_Assign_terminated_text_alt1(v7 + 14704, v9);
       TextBoxEx_188ab20(v6, "MID_Sys_Result_Msg_GetReward");
       TextBoxEx_188aa00((void*)(&v14_.v14), v6, 0);
       result = v14_.v15;

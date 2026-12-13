@@ -27,7 +27,7 @@ extern __int64 (*GameData_20fb2e8[])();
 extern __int64 GameData_225e7a0;
 extern __int64 fw_memory_g_heap_manager_ptr;
 unsigned int* game_gmap_SpotMgr_FindSpot(unsigned int* result);
-void __attribute__((noreturn)) GameRoutine_12680d0();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void game_gameui_15d4ba0(__int64, __int64*, char, unsigned __int8, char);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -140,7 +140,7 @@ LABEL_12:
         v14 = ((__int64)v9 - v28_.v28) >> 3;
         v15 = v14 + 1;
         if ((unsigned __int64)(v14 + 1) >> 61 != 0) {
-          GameRoutine_12680d0();
+          std_vector_throw_length_error();
         }
         v16 = v28_.v30 - v28_.v28;
         if ((__int64)(v28_.v30 - v28_.v28) >> 2 > v15) {

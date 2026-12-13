@@ -15,7 +15,7 @@ __n128 game_talk_Facility_TickBefore_lambda0_Invoke_alt1(
     __int64* a2) __asm__("game_talk_Facility_TickBefore_lambda0_Invoke");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
-void GameHr_14127e0(__int64, unsigned __int8*);
+void SceneCharacterAnimator_14127e0(__int64, unsigned __int8*);
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void game_talk_Facility_TickBefore_lambda0_Invoke(__int64 a1, __int64* a2);
@@ -129,7 +129,7 @@ void game_talk_Facility_TickBefore_lambda0_Invoke(__int64 a1, __int64* a2)
       if (v13 != 0) {
         atomic_fetch_add_explicit((atomic_ullong* volatile)(v13 + 8), 1u,
                                   memory_order_relaxed);
-        GameHr_14127e0(v12, v15_.v15);
+        SceneCharacterAnimator_14127e0(v12, v15_.v15);
         if (atomic_fetch_add((atomic_ullong* volatile)(v13 + 8),
                              0xFFFFFFFFFFFFFFFFLL) == 0) {
           (*(void (**)(__int64))(*(_QWORD*)v13 + 16LL))(v13);
@@ -137,7 +137,7 @@ void game_talk_Facility_TickBefore_lambda0_Invoke(__int64 a1, __int64* a2)
         }
       }
       else {
-        GameHr_14127e0(v12, v15_.v15);
+        SceneCharacterAnimator_14127e0(v12, v15_.v15);
       }
       if ((v15_.v15[0] & 1) != 0 && v15_.v16 != 0) {
         v14 = 128;

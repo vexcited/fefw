@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameHr_15e5e00(__int64);
+__int64 BasicInfo_15e5e00(__int64);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 (*GameData_207cad8[])();
 extern __int64 GameData_225d6f8;
@@ -238,7 +238,7 @@ __int64 CompareInfo_DeletingDestructor(__int64 a1)
     GameData_225d6f8 = 0;
     GameData_225d700 = 0;
   }
-  GameHr_15e5e00(a1);
+  BasicInfo_15e5e00(a1);
   v2 = 128;
   if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
     v2 = 56;
@@ -257,7 +257,7 @@ __int64 CompareInfo_Destructor(_QWORD* a1)
     GameData_225d6f8 = 0;
     GameData_225d700 = 0;
   }
-  return GameHr_15e5e00(v1);
+  return BasicInfo_15e5e00(v1);
 }
 
 __int64 CompareInfo_DeletingDestructor_166cbd0(_QWORD* a1)
@@ -271,7 +271,7 @@ __int64 CompareInfo_DeletingDestructor_166cbd0(_QWORD* a1)
     GameData_225d6f8 = 0;
     GameData_225d700 = 0;
   }
-  GameHr_15e5e00((__int64)(a1 - 26));
+  BasicInfo_15e5e00((__int64)(a1 - 26));
   v2 = 128;
   if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
     v2 = 56;

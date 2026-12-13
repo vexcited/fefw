@@ -5,7 +5,7 @@
 __int64 Config_bc7060(_QWORD, _QWORD);
 __int64 GameRoutine_1562680(_QWORD, _QWORD, float);
 __int64 GameHr_173fe30(__int64);
-__int64 GameRoutine_1743280(__int64);
+__int64 TelopBattleExp_1743280_rt(__int64);
 __int64 GameHr_9a58b0(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -122,13 +122,19 @@ void TelopBattleExp_1745000_alt2(_QWORD* a1,
 __n128 TelopBattleExp_17453e0(__int64 a1, __int64 a2);
 _QWORD* GameHr_14a10d0(_QWORD*, __int64, __int64, __int64);
 __attribute__((swiftcall)) void
-GameRoutine_1114920_alt1(PSEUDO_X8, __int64*, __int64*) __asm__(
-    "_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control8BlnPopupEEENSt3__"
-    "18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE");
+std_weak_ptr_ui_LayoutAccessor_GetControl_1114920_alt1(
+    PSEUDO_X8, __int64*,
+    __int64*) __asm__("_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control"
+                      "8BlnPopupEEENSt3__"
+                      "18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_"
+                      "traitsIcEEEE");
 __attribute__((swiftcall)) void
-GameRoutine_1587740_alt1(PSEUDO_X8, __int64*, __int64*) __asm__(
-    "_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control7JobIconEEENSt3__"
-    "18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE");
+std_weak_ptr_ui_LayoutAccessor_GetControl_1587740_alt1(
+    PSEUDO_X8, __int64*,
+    __int64*) __asm__("_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control"
+                      "7JobIconEEENSt3__"
+                      "18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_"
+                      "traitsIcEEEE");
 __attribute__((swiftcall)) void
 LayoutAccessor_1560070_alt1(PSEUDO_X8, __int64*,
                             const char*) __asm__("LayoutAccessor_1560070");
@@ -189,13 +195,19 @@ void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 void snd_Fade_Fade_10c830_alt1(__int64, float) __asm__("snd_Fade_Fade_10c830");
 __int64 TelopBattleExp_1745000(__int64* a1, int a2);
 __attribute__((swiftcall)) void
-GameRoutine_1114920_alt2(PSEUDO_X8, __int64*, _QWORD*) __asm__(
-    "_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control8BlnPopupEEENSt3__"
-    "18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE");
+std_weak_ptr_ui_LayoutAccessor_GetControl_1114920_alt2(
+    PSEUDO_X8, __int64*,
+    _QWORD*) __asm__("_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control8"
+                     "BlnPopupEEENSt3__"
+                     "18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_"
+                     "traitsIcEEEE");
 __attribute__((swiftcall)) void
-GameRoutine_1587740_alt2(PSEUDO_X8, __int64*, _QWORD*) __asm__(
-    "_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control7JobIconEEENSt3__"
-    "18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE");
+std_weak_ptr_ui_LayoutAccessor_GetControl_1587740_alt2(
+    PSEUDO_X8, __int64*,
+    _QWORD*) __asm__("_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control7"
+                     "JobIconEEENSt3__"
+                     "18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_"
+                     "traitsIcEEEE");
 __int64 GameHr_14a10d0_alt1(_QWORD*, __int64, __int64,
                             __int64) __asm__("GameHr_14a10d0");
 __int64 GameRoutine_9b11a0_alt2(_QWORD*, unsigned __int64*,
@@ -900,8 +912,8 @@ LABEL_90:
       }
       v156_.v156 = game_util_Format_alt1("L_MasteryLvUp_%02d", v47);
       v156_.v157 = strlen_alt1(v156_.v156);
-      GameRoutine_1114920_alt2((void*)(&v160_.v160), (__int64*)(a1 + 168),
-                               &v156_.v156);
+      std_weak_ptr_ui_LayoutAccessor_GetControl_1114920_alt2(
+          (void*)(&v160_.v160), (__int64*)(a1 + 168), &v156_.v156);
       if (v160_.v161 != 0) {
         v67 = std___1___shared_weak_count_lock_alt1(v160_.v161);
         v68 = (__int64*)v160_.v160;
@@ -955,8 +967,8 @@ LABEL_94:
       *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(v50 + 400) + 24LL) + 1104LL) != 0) {
     v156_.v156 = "L_ClassIcon";
     v156_.v157 = 11;
-    GameRoutine_1587740_alt2((void*)(&v160_.v160), (__int64*)(a1 + 168),
-                             &v156_.v156);
+    std_weak_ptr_ui_LayoutAccessor_GetControl_1587740_alt2(
+        (void*)(&v160_.v160), (__int64*)(a1 + 168), &v156_.v156);
     if (v160_.v161 == 0) {
       goto LABEL_200;
     }
@@ -1007,8 +1019,8 @@ LABEL_94:
     }
     v156_.v156 = "L_ClassLvUp";
     v156_.v157 = 11;
-    GameRoutine_1114920_alt2((void*)(&v160_.v160), (__int64*)(a1 + 168),
-                             &v156_.v156);
+    std_weak_ptr_ui_LayoutAccessor_GetControl_1114920_alt2(
+        (void*)(&v160_.v160), (__int64*)(a1 + 168), &v156_.v156);
     if (v160_.v161 == 0) {
       goto LABEL_286;
     }
@@ -1170,8 +1182,8 @@ LABEL_190:
   *(_DWORD*)(a1 + 1384) = v94;
   v156_.v156 = "L_AnimalLvUp";
   v156_.v157 = 12;
-  GameRoutine_1114920_alt2((void*)(&v160_.v160), (__int64*)(a1 + 168),
-                           &v156_.v156);
+  std_weak_ptr_ui_LayoutAccessor_GetControl_1114920_alt2(
+      (void*)(&v160_.v160), (__int64*)(a1 + 168), &v156_.v156);
   if (v160_.v161 != 0) {
     v99 = std___1___shared_weak_count_lock_alt1(v160_.v161);
     v100 = (__int64*)v160_.v160;
@@ -2315,7 +2327,7 @@ __int64 TelopBattleExp_Unknown47(__int64 a1)
       }
       *(_WORD*)(a1 + 136) |= 8u;
     }
-    return GameRoutine_1743280(a1);
+    return TelopBattleExp_1743280_rt(a1);
   }
   else {
     v7 = *(unsigned __int8**)(a1 + 16);

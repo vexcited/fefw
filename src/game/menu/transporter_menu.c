@@ -11,7 +11,7 @@ __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_874520(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 __int64 TransporterMenu_Unknown51(__int64 a1, __int64* a2);
 __int64 TransporterMenu_Unknown41(__int64 result);
 __int64 game_menu_TransporterMenu_CreateLeftMenu_lambda0_Invoke(__int64 a1,
@@ -38,8 +38,8 @@ extern __int64 GameData_2059fb0;
 extern __int64 fw_memory_g_heap_manager;
 __int64 game_menu_TransporterMenu_CreateLeftMenu(__int64 a1);
 __int64 game_menu_TransporterMenu_ChangeUnit(__int64 a1, __int64 a2);
-_QWORD* GameRoutine_1787ce0_alt1(_QWORD* result,
-                                 __int64) __asm__("game_menu_1787ce0");
+_QWORD* game_menu_1787ce0_rt_alt1(_QWORD* result,
+                                  __int64) __asm__("game_menu_1787ce0");
 __attribute__((swiftcall)) void
 LayoutAccessor_1560070_alt1(PSEUDO_X8, __int64*,
                             const char*) __asm__("LayoutAccessor_1560070");
@@ -68,7 +68,7 @@ extern __int64 (*GameData_2059ef0[])();
 extern __int64 GameData_212bf68;
 __int64 GameRoutine_15bd080(__int64, __int64, __int64, __int64*, __int64,
                             __int64);
-__int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 fw_memory_HeapManager_Allocate_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 _ZN2ui14LayoutAccessor15FindPartsLayoutEPKc(_QWORD, _QWORD);
 __int64 _ZNSt3__119__shared_weak_count14__release_weakEv_plt(_QWORD);
 __int64 _ZNSt3__119__shared_weak_count4lockEv_plt(_QWORD);
@@ -103,7 +103,7 @@ __int64 TransporterMenu_Unknown51(__int64 a1, __int64* a2)
     v8 = v4 - *a2;
     v9 = 1 - 0x3333333333333333LL * (v8 >> 3);
     if (v9 > 0x666666666666666LL) {
-      GameRoutine_874520(result);
+      std_vector_throw_length_error(result);
     }
     v10 = fw_memory_g_heap_manager_ptr;
     v11 = 0xCCCCCCCCCCCCCCCDLL * ((__int64)(v5 - v7) >> 3);
@@ -381,7 +381,7 @@ __int64 game_menu_TransporterMenu_ChangeUnit(__int64 a1, __int64 a2)
   } v17_;
 
   *(_QWORD*)(a1 + 360) = a2;
-  GameRoutine_1787ce0_alt1((_QWORD*)a1, a2);
+  game_menu_1787ce0_rt_alt1((_QWORD*)a1, a2);
   if (*(_BYTE*)(a1 + 388) == 1) {
     v3 = *(_QWORD*)(a1 + 360);
     v17_.v17[0] = GameData_205acf8;
@@ -479,7 +479,8 @@ __int64 TransporterMenu_15ca240(__int64 a1)
   __int64 v18[2];
   int v19;
 
-  v2 = GameRoutine_651b90(*(_QWORD*)GameData_212bf68, 1088, 16, 0);
+  v2 = fw_memory_HeapManager_Allocate_651b90(*(_QWORD*)GameData_212bf68, 1088,
+                                             16, 0);
   v3 = *(_QWORD*)(a1 + 208);
   if (v3 != 0) {
     v4 = _ZNSt3__119__shared_weak_count4lockEv_plt(v3);

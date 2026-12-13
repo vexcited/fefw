@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_16e0c00(_QWORD, _QWORD);
+__int64 BasicMenuCursor_16e0c00_rt(_QWORD, _QWORD);
 __int64 GameHr_16eb960(_QWORD, _QWORD);
 __int64 game_menu_anonymous_FacilityTempleMenuItem_CheckVisible(int);
 __int64 GameRoutine_820d50(_QWORD);

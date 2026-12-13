@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 AssetTableFile_7e73c0(_QWORD);
-__int64 GameRoutine_60a020(_QWORD, _QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 __int64
     _ZNSt3__16vectorIN4game12HashedStringENS_9allocatorIS2_EEE24__emplace_back_slow_pathIJRKS2_EEEPS2_DpOT_(
         _QWORD, _QWORD);
@@ -36,7 +36,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern int GameData_21f8000;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_693e60(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 void RecallLabelFile_Unknown4();
 
 void RecallLabelFile_Unknown4()
@@ -296,7 +296,7 @@ void RecallLabelFile_Unknown4()
             LODWORD(i) = i + 1;
           }
           v14 = game_util_Format("%s_%d", *(_QWORD*)(v12 + 8), *(_DWORD*)v9);
-          GameRoutine_60a020(v9 + 104, v14);
+          fw_text_String_Assign_terminated_text(v9 + 104, v14);
           v15 =
               (*(_BYTE*)(v9 + 104) & 1) != 0 ? *(_QWORD*)(v9 + 120) : v9 + 105;
           v16 = game_HashString(v15);
@@ -397,7 +397,7 @@ void RecallLabelFile_Unknown4()
                   v45 = (v44 >> 4) + 1;
                   if (v45 >> 60 != 0) {
                   LABEL_290:
-                    GameRoutine_693e60(v36);
+                    std_vector_throw_length_error(v36);
                   }
                   v46 = v37 - (_QWORD)v40;
                   if (v46 >> 3 > v45) {

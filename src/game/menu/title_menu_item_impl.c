@@ -44,8 +44,7 @@ __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
 __int64 ui_LayoutAccessor_SetPaneVisible_alt1(
     __int64 result, __int64, char) __asm__("ui_LayoutAccessor_SetPaneVisible");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt1(__int64, _BYTE*, char, void*) __asm__("task_a4dbe0");
 void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void LayoutAccessor_1562060_alt1(__int64*, __int64,
                                  _BYTE*) __asm__("LayoutAccessor_1562060");
@@ -76,8 +75,8 @@ __int64 TitleMenuItem_169ebd0(_QWORD* a1)
       v7 = (_BYTE*)v6;
       ui_LayoutAccessor_SetPaneVisible_alt1(v3 + 848, (__int64)"T_Annotation",
                                             1);
-      v8 = GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0], v7, 0,
-                                   &tag_);
+      v8 = task_a4dbe0_rt_alt1(*msg_MessageManager_instance__ptr[0], v7, 0,
+                               &tag_);
       if (v8 != nullptr) {
         v9 = (__int64)v8;
         v10 = ui_LayoutAccessor_FindTextBox_alt1((__int64*)(v3 + 848),

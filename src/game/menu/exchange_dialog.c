@@ -14,7 +14,7 @@ void Dialog_1648c60(__int64);
 void _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
     __int64, _QWORD*);
 void Util_1585690(__int64, __int64*, const char*, __int64);
-void __attribute__((noreturn)) GameRoutine_e66f80();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __int64 ExchangeDialog_Unknown135(__int64 a1);
 
@@ -246,7 +246,7 @@ __int64 ExchangeDialog_Unknown135(__int64 a1)
       goto LABEL_43;
     }
   LABEL_70:
-    GameRoutine_e66f80();
+    std_vector_throw_length_error();
   }
 LABEL_43:
   v33 = *(unsigned __int8*)(a1 + 1496);

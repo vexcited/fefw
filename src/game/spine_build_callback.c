@@ -29,7 +29,7 @@ spine_Skeleton_getSlots_alt1(__int64) __asm__("spine_Skeleton_getSlots");
 __int64
 spine_Skeleton_setPosition_alt1(__int64 result, float,
                                 float) __asm__("spine_Skeleton_setPosition");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -328,7 +328,7 @@ void SpineBuildCallback_Unknown2(__int64 a1, int a2, __int64 a3, char a4)
         goto LABEL_144;
       }
     LABEL_172:
-      GameRoutine_60a310_alt1();
+      std_throw_bad_function_call_alt1();
     default:
       break;
     }

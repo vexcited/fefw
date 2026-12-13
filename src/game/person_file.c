@@ -37,7 +37,7 @@ extern __int64 GameData_21c99c8;
 extern __int64 GameData_21c9a70;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_688200(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 unsigned __int64 game_PersonFile_OnBuild_lambda1_Invoke(__int64 a1, char* a2);
 _QWORD*
 _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj0EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE28__node_insert_unique_prepareB8nn210108EmRSA_(
@@ -54,7 +54,7 @@ _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj5EEEEENS_
     __int64* result, unsigned __int64);
 __int64* fw_containers_BalanceAfterInsert(__int64* result, __int64*);
 __int64 GameConst_7f97f0(__int64);
-__int64 GameRoutine_60a020(__int64, __int64);
+__int64 fw_text_String_Assign_terminated_text(__int64, __int64);
 __int64 GameHr_6886c0(__int64 result, __int64*, __int64, char);
 __int64 GameHr_68c910(__int64 result, _QWORD*);
 __int64 Resources_66bfc0(unsigned __int64*);
@@ -85,10 +85,10 @@ extern int GameData_21c9a08;
 extern int GameData_21c9a30;
 unsigned __int64 _ZN4game8DataFileINS_10PersonDataES1_E12AddShortHashEjPS1_(
     unsigned __int64 result, unsigned int, __int64);
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_688200_alt1() __asm__("GameRoutine_688200");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void __attribute__((noreturn)) String_60a1d0();
 __int64 game_PersonFile_OnBuild(_QWORD* a1);
 extern int GameData_21c9a58;
@@ -1226,7 +1226,7 @@ __int64 game_PersonFile_OnBuild(_QWORD* a1)
       v188 = v187 + 1;
       if ((unsigned __int64)(v187 + 1) >> 61 != 0) {
       LABEL_615:
-        GameRoutine_688200_alt1();
+        std_vector_throw_length_error_alt1();
       }
       v189 = GameData_21c9a88 - GameData_21c9a78;
       if ((GameData_21c9a88 - GameData_21c9a78) >> 2 > v188) {
@@ -1244,7 +1244,7 @@ __int64 game_PersonFile_OnBuild(_QWORD* a1)
           goto LABEL_360;
         }
       LABEL_617:
-        GameRoutine_60a210_alt1();
+        std_throw_bad_array_new_length_alt1();
       }
       v191 = 0;
     LABEL_360:
@@ -1650,7 +1650,7 @@ __int64 game_PersonFile_OnBuild(_QWORD* a1)
                 LABEL_293:
                   v136 = *(_QWORD*)(v47 + 24);
                   *(_QWORD*)(v136 + 1784) = v135;
-                  GameRoutine_60a020(
+                  fw_text_String_Assign_terminated_text(
                       v136 + 1008, *(_QWORD*)(*(_QWORD*)(v135 + 24) + 1000LL));
                   if ((*(_BYTE*)(v136 + 1008) & 1) != 0) {
                     v137 = *(_QWORD*)(v136 + 1024);
@@ -1662,7 +1662,7 @@ __int64 game_PersonFile_OnBuild(_QWORD* a1)
                   v139 = *(_QWORD*)(v136 + 1784);
                   *(_QWORD*)(v136 + 992) = v138;
                   *(_QWORD*)(v136 + 1000) = v137;
-                  GameRoutine_60a020(
+                  fw_text_String_Assign_terminated_text(
                       v136 + 1088, *(_QWORD*)(*(_QWORD*)(v139 + 24) + 1080LL));
                   if ((*(_BYTE*)(v136 + 1088) & 1) != 0) {
                     v140 = *(_QWORD*)(v136 + 1104);
@@ -1674,7 +1674,7 @@ __int64 game_PersonFile_OnBuild(_QWORD* a1)
                   v142 = *(_QWORD*)(v136 + 1784);
                   *(_QWORD*)(v136 + 1072) = v141;
                   *(_QWORD*)(v136 + 1080) = v140;
-                  GameRoutine_60a020(
+                  fw_text_String_Assign_terminated_text(
                       v136 + 1128, *(_QWORD*)(*(_QWORD*)(v142 + 24) + 1120LL));
                   if ((*(_BYTE*)(v136 + 1128) & 1) != 0) {
                     v143 = *(_QWORD*)(v136 + 1144);
@@ -1686,7 +1686,7 @@ __int64 game_PersonFile_OnBuild(_QWORD* a1)
                   v145 = *(_QWORD*)(v136 + 1784);
                   *(_QWORD*)(v136 + 1112) = v144;
                   *(_QWORD*)(v136 + 1120) = v143;
-                  GameRoutine_60a020(
+                  fw_text_String_Assign_terminated_text(
                       v136 + 1048, *(_QWORD*)(*(_QWORD*)(v145 + 24) + 1040LL));
                   if ((*(_BYTE*)(v136 + 1048) & 1) != 0) {
                     v146 = *(_QWORD*)(v136 + 1064);
@@ -1698,7 +1698,7 @@ __int64 game_PersonFile_OnBuild(_QWORD* a1)
                   v148 = *(_QWORD*)(v136 + 1784);
                   *(_QWORD*)(v136 + 1032) = v147;
                   *(_QWORD*)(v136 + 1040) = v146;
-                  GameRoutine_60a020(
+                  fw_text_String_Assign_terminated_text(
                       v136 + 1168, *(_QWORD*)(*(_QWORD*)(v148 + 24) + 1160LL));
                   if ((*(_BYTE*)(v136 + 1168) & 1) != 0) {
                     v149 = *(_QWORD*)(v136 + 1184);
@@ -1710,7 +1710,7 @@ __int64 game_PersonFile_OnBuild(_QWORD* a1)
                   v151 = *(_QWORD*)(v136 + 1784);
                   *(_QWORD*)(v136 + 1152) = v150;
                   *(_QWORD*)(v136 + 1160) = v149;
-                  GameRoutine_60a020(
+                  fw_text_String_Assign_terminated_text(
                       v136 + 1208, *(_QWORD*)(*(_QWORD*)(v151 + 24) + 1200LL));
                   if ((*(_BYTE*)(v136 + 1208) & 1) != 0) {
                     v152 = *(_QWORD*)(v136 + 1224);
@@ -1722,7 +1722,7 @@ __int64 game_PersonFile_OnBuild(_QWORD* a1)
                   v154 = *(_QWORD*)(v136 + 1784);
                   *(_QWORD*)(v136 + 1192) = v153;
                   *(_QWORD*)(v136 + 1200) = v152;
-                  GameRoutine_60a020(
+                  fw_text_String_Assign_terminated_text(
                       v136 + 1248, *(_QWORD*)(*(_QWORD*)(v154 + 24) + 1240LL));
                   if ((*(_BYTE*)(v136 + 1248) & 1) != 0) {
                     v155 = *(_QWORD*)(v136 + 1264);
@@ -1734,7 +1734,7 @@ __int64 game_PersonFile_OnBuild(_QWORD* a1)
                   v157 = *(_QWORD*)(v136 + 1784);
                   *(_QWORD*)(v136 + 1232) = v156;
                   *(_QWORD*)(v136 + 1240) = v155;
-                  GameRoutine_60a020(
+                  fw_text_String_Assign_terminated_text(
                       v136 + 1288, *(_QWORD*)(*(_QWORD*)(v157 + 24) + 1280LL));
                   if ((*(_BYTE*)(v136 + 1288) & 1) != 0) {
                     v158 = *(_QWORD*)(v136 + 1304);
@@ -1746,7 +1746,7 @@ __int64 game_PersonFile_OnBuild(_QWORD* a1)
                   v160 = *(_QWORD*)(v136 + 1784);
                   *(_QWORD*)(v136 + 1272) = v159;
                   *(_QWORD*)(v136 + 1280) = v158;
-                  GameRoutine_60a020(
+                  fw_text_String_Assign_terminated_text(
                       v136 + 1328, *(_QWORD*)(*(_QWORD*)(v160 + 24) + 1320LL));
                   if ((*(_BYTE*)(v136 + 1328) & 1) != 0) {
                     v161 = *(_QWORD*)(v136 + 1344);
@@ -1758,7 +1758,7 @@ __int64 game_PersonFile_OnBuild(_QWORD* a1)
                   v163 = *(_QWORD*)(v136 + 1784);
                   *(_QWORD*)(v136 + 1312) = v162;
                   *(_QWORD*)(v136 + 1320) = v161;
-                  GameRoutine_60a020(
+                  fw_text_String_Assign_terminated_text(
                       v136 + 1408, *(_QWORD*)(*(_QWORD*)(v163 + 24) + 1400LL));
                   if ((*(_BYTE*)(v136 + 1408) & 1) != 0) {
                     v164 = *(_QWORD*)(v136 + 1424);
@@ -1770,7 +1770,7 @@ __int64 game_PersonFile_OnBuild(_QWORD* a1)
                   v166 = *(_QWORD*)(v136 + 1784);
                   *(_QWORD*)(v136 + 1392) = v165;
                   *(_QWORD*)(v136 + 1400) = v164;
-                  GameRoutine_60a020(
+                  fw_text_String_Assign_terminated_text(
                       v136 + 1448, *(_QWORD*)(*(_QWORD*)(v166 + 24) + 1440LL));
                   if ((*(_BYTE*)(v136 + 1448) & 1) != 0) {
                     v167 = *(_QWORD*)(v136 + 1464);
@@ -1782,7 +1782,7 @@ __int64 game_PersonFile_OnBuild(_QWORD* a1)
                   v169 = *(_QWORD*)(v136 + 1784);
                   *(_QWORD*)(v136 + 1432) = v168;
                   *(_QWORD*)(v136 + 1440) = v167;
-                  GameRoutine_60a020(
+                  fw_text_String_Assign_terminated_text(
                       v136 + 1488, *(_QWORD*)(*(_QWORD*)(v169 + 24) + 1480LL));
                   if ((*(_BYTE*)(v136 + 1488) & 1) != 0) {
                     v170 = *(_QWORD*)(v136 + 1504);
@@ -1794,7 +1794,7 @@ __int64 game_PersonFile_OnBuild(_QWORD* a1)
                   v172 = *(_QWORD*)(v136 + 1784);
                   *(_QWORD*)(v136 + 1472) = v171;
                   *(_QWORD*)(v136 + 1480) = v170;
-                  GameRoutine_60a020(
+                  fw_text_String_Assign_terminated_text(
                       v136 + 1528, *(_QWORD*)(*(_QWORD*)(v172 + 24) + 1520LL));
                   if ((*(_BYTE*)(v136 + 1528) & 1) != 0) {
                     v173 = *(_QWORD*)(v136 + 1544);
@@ -1806,7 +1806,7 @@ __int64 game_PersonFile_OnBuild(_QWORD* a1)
                   v175 = *(_QWORD*)(v136 + 1784);
                   *(_QWORD*)(v136 + 1512) = v174;
                   *(_QWORD*)(v136 + 1520) = v173;
-                  GameRoutine_60a020(
+                  fw_text_String_Assign_terminated_text(
                       v136 + 1568, *(_QWORD*)(*(_QWORD*)(v175 + 24) + 1560LL));
                   if ((*(_BYTE*)(v136 + 1568) & 1) != 0) {
                     v176 = *(_QWORD*)(v136 + 1584);
@@ -1818,7 +1818,7 @@ __int64 game_PersonFile_OnBuild(_QWORD* a1)
                   v178 = *(_QWORD*)(v136 + 1784);
                   *(_QWORD*)(v136 + 1552) = v177;
                   *(_QWORD*)(v136 + 1560) = v176;
-                  GameRoutine_60a020(
+                  fw_text_String_Assign_terminated_text(
                       v136 + 1608, *(_QWORD*)(*(_QWORD*)(v178 + 24) + 1600LL));
                   if ((*(_BYTE*)(v136 + 1608) & 1) != 0) {
                     v179 = *(_QWORD*)(v136 + 1624);
@@ -1830,7 +1830,7 @@ __int64 game_PersonFile_OnBuild(_QWORD* a1)
                   v181 = *(_QWORD*)(v136 + 1784);
                   *(_QWORD*)(v136 + 1592) = v180;
                   *(_QWORD*)(v136 + 1600) = v179;
-                  GameRoutine_60a020(
+                  fw_text_String_Assign_terminated_text(
                       v136 + 1648, *(_QWORD*)(*(_QWORD*)(v181 + 24) + 1640LL));
                   if ((*(_BYTE*)(v136 + 1648) & 1) != 0) {
                     v182 = *(_QWORD*)(v136 + 1664);
@@ -2497,7 +2497,7 @@ unsigned __int64 game_PersonFile_OnBuild_lambda1_Invoke(__int64 a1, char* a2)
                     v17 = (GameData_21c9a68 - GameData_21c9a60) >> 3;
                     v18 = v17 + 1;
                     if ((unsigned __int64)(v17 + 1) >> 61 != 0) {
-                      GameRoutine_688200();
+                      std_vector_throw_length_error();
                     }
                     v19 = GameData_21c9a70 - GameData_21c9a60;
                     v20 = fw_memory_g_heap_manager_ptr;
@@ -2736,7 +2736,7 @@ LABEL_22:
       }
     }
     if (v22 >> 61 != 0) {
-      GameRoutine_60a210_alt1();
+      std_throw_bad_array_new_length_alt1();
     }
     result = (unsigned int*)fw_memory_HeapManager_Allocate_alt1(*v13, 8 * v22,
                                                                 16, 0);

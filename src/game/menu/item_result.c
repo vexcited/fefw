@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_60a020(_QWORD, _QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 __int64
     _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
         _QWORD, _QWORD);
@@ -11,23 +11,22 @@ __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 GameData_21c99b8;
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_e66f80(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 __int64
 ItemResult_Unknown29_alt1(__int64 result) __asm__("ItemResult_Unknown29");
-__int64 GameRoutine_60a020_alt1(__int64,
-                                const char*) __asm__("GameRoutine_60a020");
-__int64
-GameRoutine_930b90_alt1(__int64,
-                        __int64) __asm__("_ZN4game4Unit9VariablesaSERKS1_");
+__int64 fw_text_String_Assign_terminated_text_alt1(
+    __int64, const char*) __asm__("fw_text_String_Assign_terminated_text");
+__int64 game_Unit_Variables_op_assign_alt1(__int64, __int64) __asm__(
+    "_ZN4game4Unit9VariablesaSERKS1_");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
-void GameRoutine_6e3b50_alt1(__int64, _QWORD*) __asm__(
+void std_tree_destroy_alt1(__int64, _QWORD*) __asm__(
     "_ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_"
     "4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_"
     "nodeIS2_PvEE");
 void __attribute__((noreturn))
-GameRoutine_e66f80_alt1() __asm__("GameRoutine_e66f80");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void ItemResult_Unknown29(__int64 a1);
@@ -83,7 +82,7 @@ void ItemResult_Unknown29(__int64 a1)
   if (v2 != v1) {
     if ((unsigned __int64)(0x6DB6DB6DB6DB6DB7LL * (v3 >> 4)) >=
         0x24924924924924ALL) {
-      GameRoutine_e66f80_alt1();
+      std_vector_throw_length_error_alt1();
     }
     v5 = fw_memory_g_heap_manager_ptr;
     v6 = fw_memory_HeapManager_Allocate_alt1(
@@ -110,7 +109,7 @@ void ItemResult_Unknown29(__int64 a1)
       *(_QWORD*)(v12 + 64) = 0;
       *(_QWORD*)(v12 + 72) = 0;
       *(_QWORD*)(v12 + 80) = 0;
-      GameRoutine_930b90_alt1(v12 + 24, v11 + 24);
+      game_Unit_Variables_op_assign_alt1(v12 + 24, v11 + 24);
       v10 = *(_QWORD*)(v11 + 88);
       v7 += 112;
       *(_DWORD*)(v9 + 48) = *(_DWORD*)(v11 + 96);
@@ -130,7 +129,8 @@ void ItemResult_Unknown29(__int64 a1)
         v13 = (char*)(a1 + 273);
       }
       strcpy(v13, "Layout/Common.arc");
-      GameRoutine_60a020_alt1(a1 + 296, "Common_TlpResultTlp_GetRewardInfo");
+      fw_text_String_Assign_terminated_text_alt1(
+          a1 + 296, "Common_TlpResultTlp_GetRewardInfo");
       *(_BYTE*)(a1 + 896) = 1;
     }
     do {
@@ -147,7 +147,7 @@ void ItemResult_Unknown29(__int64 a1)
       }
       v17 = v6 + v7;
       v18 = (_QWORD**)(v6 + v7 - 64);
-      GameRoutine_6e3b50_alt1(v6 + v7 - 72, *v18);
+      std_tree_destroy_alt1(v6 + v7 - 72, *v18);
       v19 = *(_BYTE*)(v15 - 48);
       *(_QWORD*)(v17 - 56) = 0;
       *(_QWORD*)(v17 - 72) = v18;
@@ -168,7 +168,7 @@ void ItemResult_Unknown29(__int64 a1)
       else {
         v14 = nullptr;
       }
-      GameRoutine_6e3b50_alt1(v6 + v7 - 72, v14);
+      std_tree_destroy_alt1(v6 + v7 - 72, v14);
       v7 -= 112;
     } while (v7 != 0);
     v21 = 128;
@@ -254,8 +254,8 @@ __int64 ItemResult_Unknown33(__int64 a1)
         else {
           v8 = *msg_MessageManager_empty_text__ptr;
         }
-        GameRoutine_60a020_alt1(*msg_MessageManager_instance__ptr[0] + 14704,
-                                v8);
+        fw_text_String_Assign_terminated_text_alt1(
+            *msg_MessageManager_instance__ptr[0] + 14704, v8);
       }
       if ((*(_BYTE*)(a1 + 848) & 1) != 0) {
         v9 = *(const char**)(a1 + 864);

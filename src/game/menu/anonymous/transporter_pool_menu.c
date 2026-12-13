@@ -21,7 +21,8 @@ extern __int64* GameData_212c878[6];
 extern __int64* GameData_212e008[9];
 extern __int64* GameData_21319e8[10];
 extern __int64* game_g_empty_item_ptr;
-__attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void LayoutAccessor_1560070_rt(PSEUDO_X8, _QWORD,
+                                                          _QWORD);
 __int64 TransporterPoolMenu_Unknown88(__int64 a1);
 __int64 TransporterPoolMenu_Unknown139(_QWORD* a1);
 __int64 TransporterPoolMenu_Unknown144(__int64 a1, char a2);
@@ -56,13 +57,13 @@ __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
 __int64
     _ZN4game11ProcManager11EachByClassINS_6cmdbtl17DungeonSortieMenuEEEvRKNSt3__18functionIFvPT_EEE(
         _QWORD);
-__int64 GameRoutine_15b59e0_alt1(__int64) __asm__(
+__int64 void_game_ProcManager_EachByClass_15b59e0_alt1(__int64) __asm__(
     "_ZN4game11ProcManager11EachByClassINS_"
     "6cmdbtl17DungeonSortieMenuEEEvRKNSt3__18functionIFvPT_EEE");
 __int64
     _ZN4game11ProcManager11EachByClassINS_6cmdbtl18QuickBtlSortieMenuEEEvRKNSt3__18functionIFvPT_EEE(
         _QWORD);
-__int64 GameRoutine_15b5f20_alt1(__int64) __asm__(
+__int64 void_game_ProcManager_EachByClass_15b5f20_alt1(__int64) __asm__(
     "_ZN4game11ProcManager11EachByClassINS_"
     "6cmdbtl18QuickBtlSortieMenuEEEvRKNSt3__18functionIFvPT_EEE");
 __int64 fw_memory_HeapManager_Allocate_alt1(
@@ -78,7 +79,7 @@ __int64 game_menu_PageTab_SetupImage(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                                      _QWORD);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
 __int64 ui_LayoutAccessor_SetPaneVisible(_QWORD, _QWORD, _QWORD);
-__n128 GameRoutine_1567590_alt1(__int64, char) __asm__("ui_1567590");
+__n128 ui_1567590_rt_alt1(__int64, char) __asm__("ui_1567590");
 __n128 snd_Fade_Fade_10c830(_QWORD, float);
 __n128 std___1___shared_weak_count___release_weak_alt1(_QWORD) __asm__(
     "std___1___shared_weak_count___release_weak");
@@ -198,7 +199,7 @@ LABEL_6:
   v11_.v12 = v11_.v11;
   v11_.v11[0] = GameData_2131908[0] + 16;
   v11_.v11[1] = &v13;
-  GameRoutine_15b59e0_alt1((__int64)v11_.v11);
+  void_game_ProcManager_EachByClass_15b59e0_alt1((__int64)v11_.v11);
   if (v11_.v12 == v11_.v11) {
     v5 = 32;
   }
@@ -215,7 +216,7 @@ LABEL_16:
     v11_.v12 = v11_.v11;
     v11_.v11[0] = GameData_2131910[0] + 16;
     v11_.v11[1] = &v13;
-    GameRoutine_15b5f20_alt1((__int64)v11_.v11);
+    void_game_ProcManager_EachByClass_15b5f20_alt1((__int64)v11_.v11);
     if (v11_.v12 == v11_.v11) {
       v8 = 32;
     }
@@ -334,7 +335,7 @@ __int64 TransporterPoolMenu_Unknown88(__int64 a1)
             (unsigned __int64)(*(_BYTE*)(v11 + 73) != 16);
     }
     ui_1567590("StatusChange", v10);
-    GameRoutine_1560070((void*)(v18), v1 + 200, "L_ItemDetail");
+    LayoutAccessor_1560070_rt((void*)(v18), v1 + 200, "L_ItemDetail");
     result = v18[1];
     v12 = *(_BYTE*)(v1 + 389) != 0 ? *(_QWORD*)(v1 + 360) : 0LL;
     if (v18[1] != 0) {
@@ -423,7 +424,7 @@ __n128 TransporterPoolMenu_Unknown96(__int64 a1)
                        8LL * (unsigned __int16)*(_QWORD*)(v1 + 380));
       v10 = *(unsigned __int8*)(v11 + 72) >= 8u && *(_BYTE*)(v11 + 73) != 16;
     }
-    GameRoutine_1567590_alt1((__int64)"StatusChange", v10),
+    ui_1567590_rt_alt1((__int64)"StatusChange", v10),
         result =
             COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
     LayoutAccessor_1560070((void*)(v18), (__int64*)(v1 + 200),
@@ -600,7 +601,7 @@ __int64 game_menu_anonymous_TransporterPoolMenu_AddItemList(__int64 a1)
   v50_.v51 = v50_.v50;
   v50_.v50[0] = GameData_2131908[0] + 16;
   v50_.v50[1] = &v52;
-  GameRoutine_15b59e0_alt1((__int64)v50_.v50);
+  void_game_ProcManager_EachByClass_15b59e0_alt1((__int64)v50_.v50);
   if (v50_.v51 == v50_.v50) {
     v7 = 32;
   }
@@ -617,7 +618,7 @@ LABEL_13:
     v50_.v51 = v50_.v50;
     v50_.v50[0] = GameData_2131910[0] + 16;
     v50_.v50[1] = &v52;
-    GameRoutine_15b5f20_alt1((__int64)v50_.v50);
+    void_game_ProcManager_EachByClass_15b5f20_alt1((__int64)v50_.v50);
     result = (__int64)v50_.v51;
     if (v50_.v51 == v50_.v50) {
       v9 = 32;

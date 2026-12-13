@@ -123,7 +123,7 @@ int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 unsigned __int64 GameRoutine_682bc0_alt1(_QWORD*,
                                          __int64) __asm__("GameHr_682bc0");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void __attribute__((noreturn)) String_60a1d0_alt1() __asm__("String_60a1d0");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
@@ -231,7 +231,7 @@ __int64 ScheduleNatives_869ba0(__int64 result, char a2)
           v14 = v10;
           v13 = *(_QWORD*)(v12 + 32);
           if (v13 == 0) {
-            GameRoutine_60a310_alt1();
+            std_throw_bad_function_call_alt1();
           }
           result = (*(__int64 (**)(__int64, unsigned __int64**))(
               *(_QWORD*)v13 + 48LL))(v13, &v14);

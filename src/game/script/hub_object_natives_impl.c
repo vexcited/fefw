@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 Config_bc7520(_QWORD, _QWORD);
-__int64 GameRoutine_60a060(_QWORD);
+__int64 fw_text_String_Assign_explicit_length(_QWORD);
 __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
         _QWORD, _QWORD, _QWORD);
@@ -32,16 +32,19 @@ __int64 HubObjectNatives_dfd9e0(__int64 a1);
 _QWORD*
 HubObjectNatives_dfdb40_alt1(_QWORD* a1,
                              _QWORD* a2) __asm__("HubObjectNatives_dfdb40");
-_QWORD* GameRoutine_64df20_alt1(_QWORD*, __int64, unsigned __int64) __asm__(
-    "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_"
-    "no_aliasILb1EEERS5_PKcm");
+_QWORD* std_basic_string_std_basic_string_assign_no_alias_alt1(
+    _QWORD*, __int64,
+    unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
+                              "9allocatorIcEEE17__assign_"
+                              "no_aliasILb1EEERS5_PKcm");
 __int64* SpineModel_64dde0_alt1(__int64*, __int64,
                                 unsigned __int64) __asm__("SpineModel_64dde0");
 __int64 GameHr_c08540(__int64, __int64, __int64, unsigned int, float);
 __int64 wld_Crc32_alt1(int, unsigned __int8*,
                        unsigned __int64) __asm__("wld_Crc32");
-char* GameRoutine_60a060_alt1(char*, __int64,
-                              unsigned __int64) __asm__("GameRoutine_60a060");
+char* fw_text_String_Assign_explicit_length_alt1(
+    char*, __int64,
+    unsigned __int64) __asm__("fw_text_String_Assign_explicit_length");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -79,7 +82,7 @@ void HubObjectNatives_dfcc60(__int64 a1, __int64 a2, unsigned __int64 a3)
   int v18;
   __int64 v19;
 
-  GameRoutine_60a060_alt1((char*)(a1 + 776), a2, a3);
+  fw_text_String_Assign_explicit_length_alt1((char*)(a1 + 776), a2, a3);
   v6 = *(_QWORD*)(a1 + 800);
   v7 = *(_QWORD*)(v6 + 8);
   v8 = *(_QWORD*)(v6 + 16);
@@ -232,7 +235,7 @@ void HubObjectNatives_dfdb40(__int64* a1, __int64* a2)
       SpineModel_64dde0_alt1(v3, v10, v11);
     }
     else if ((v4 & 1) != 0) {
-      GameRoutine_64df20_alt1(v3, a2[2], a2[1]);
+      std_basic_string_std_basic_string_assign_no_alias_alt1(v3, a2[2], a2[1]);
     }
     else {
       v5 = *a2;
@@ -450,7 +453,8 @@ LABEL_42:
       SpineModel_64dde0_alt2(v32, (__int64)v34, v35);
     }
     else if ((v40_.v40 & 1) != 0) {
-      GameRoutine_64df20_alt1(v32, (__int64)v40_.v42, v40_.v41);
+      std_basic_string_std_basic_string_assign_no_alias_alt1(
+          v32, (__int64)v40_.v42, v40_.v41);
     }
     else {
       v33 = v40_.v41;

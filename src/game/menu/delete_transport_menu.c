@@ -9,10 +9,11 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern char GameData_1a9f09e;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_874520(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 __int64 DeleteTransportMenu_Unknown101(__int64 a1);
 __int64 DeleteTransportMenu_Unknown144(__int64 a1, __int64* a2);
-__int64 GameHr_1700840(__int64 a1, __int64 a2);
+__int64 game_facility_anonymous_ProcTradeItemSelectMenu_MoveToLR_closure_Invoke(
+    __int64 a1, __int64 a2);
 _QWORD* BasicMenuCursor_16e0c00(_QWORD* result, __int64);
 __int64 GameHr_170af90(__int64);
 __int64
@@ -338,7 +339,7 @@ __int64 DeleteTransportMenu_Unknown144(__int64 a1, __int64* a2)
     v8 = v4 - *a2;
     v9 = 1 - 0x3333333333333333LL * (v8 >> 3);
     if (v9 > 0x666666666666666LL) {
-      GameRoutine_874520(result);
+      std_vector_throw_length_error(result);
     }
     v10 = fw_memory_g_heap_manager_ptr;
     v11 = 0xCCCCCCCCCCCCCCCDLL * ((__int64)(v5 - v7) >> 3);

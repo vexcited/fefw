@@ -15,7 +15,7 @@ extern __int64 (*GameData_20fd598[])();
 extern __int64 GameData_212c608[2];
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_2130b40[2];
-void __attribute__((noreturn)) GameRoutine_1267e70(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 _QWORD*
 game_menu_TalkSelectQuestMenu_CreateBindNoChoice_lambda0_Clone(__int64 a1);
 __int64 game_menu_TalkSelectQuestMenu_CreateBindNoChoice_lambda0_CloneInto(
@@ -32,7 +32,7 @@ __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 extern __int64 (*GameData_20fd628[])();
 extern __int64 fw_memory_g_heap_manager;
 void __attribute__((noreturn))
-GameRoutine_1267e70_alt1() __asm__("GameRoutine_1267e70");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __int64 game_menu_TalkSelectQuestMenu_CreateBindNoChoice(__int64 a1, __int64 a2,
                                                          __int64* a3);
@@ -105,7 +105,7 @@ __int64 game_menu_TalkSelectQuestMenu_CreateBindNoChoice(__int64 a1, __int64 a2,
   if (v9 != v8) {
     if ((v12 & 0x8000000000000000LL) != 0) {
     LABEL_19:
-      GameRoutine_1267e70_alt1();
+      std_vector_throw_length_error_alt1();
     }
     v14 = fw_memory_HeapManager_Allocate_alt1(fw_memory_g_heap_manager, v9 - v8,
                                               16, 0);
@@ -154,7 +154,7 @@ game_menu_TalkSelectQuestMenu_CreateBindNoChoice_lambda0_Clone(__int64 a1)
   v7 = v5 - v6;
   if (v5 != v6) {
     if (v7 < 0) {
-      GameRoutine_1267e70(v3);
+      std_vector_throw_length_error(v3);
     }
     v8 = fw_memory_HeapManager_Allocate(*v2, v5 - v6, 16, 0);
     v9 = v8 + v7;
@@ -184,7 +184,7 @@ __int64 game_menu_TalkSelectQuestMenu_CreateBindNoChoice_lambda0_CloneInto(
   v4 = v2 - v3;
   if (v2 != v3) {
     if (v4 < 0) {
-      GameRoutine_1267e70(result);
+      std_vector_throw_length_error(result);
     }
     v6 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                         v2 - v3, 16, 0);

@@ -16,8 +16,9 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 RecallUpdateFile_Unknown4_alt1() __asm__("RecallUpdateFile_Unknown4");
 __int64 RecallUpdateFile_Unknown5_alt1() __asm__("RecallUpdateFile_Unknown5");
 __int64 RecallUpdateFile_Unknown6_alt1() __asm__("RecallUpdateFile_Unknown6");
-__int64* GameRoutine_9ecb80_alt1(__int64* result,
-                                 char) __asm__("RecallUpdateFile_9ecb80");
+__int64*
+RecallUpdateFile_9ecb80_rt_alt1(__int64* result,
+                                char) __asm__("RecallUpdateFile_9ecb80");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void RecallUpdateFile_Unknown4();
@@ -105,13 +106,14 @@ void RecallUpdateFile_Unknown4()
   v10 = *(__int64**)(GameData_21c9fc8 + 72);
   while (v9 != v10) {
     v11 = *v9++;
-    GameRoutine_9ecb80_alt1((__int64*)v11, *(_BYTE*)(v11 + 32));
+    RecallUpdateFile_9ecb80_rt_alt1((__int64*)v11, *(_BYTE*)(v11 + 32));
   }
   v12 = (__int64*)GameData_21c9a78;
   v13 = GameData_21c9a80;
   while (v12 != (__int64*)v13) {
     v14 = *v12++;
-    GameRoutine_9ecb80_alt1((__int64*)(*(_QWORD*)(v14 + 24) + 1072LL), 1);
+    RecallUpdateFile_9ecb80_rt_alt1((__int64*)(*(_QWORD*)(v14 + 24) + 1072LL),
+                                    1);
   }
 }
 

@@ -26,7 +26,7 @@ __int64 game_191bd10(__int64 result, __int64);
 __int64 GameHr_191c250(_QWORD, _QWORD);
 __int64 GameHr_191eea0(_QWORD, _QWORD);
 __int64 GameHr_5fc1f0(_QWORD);
-__int64 GameRoutine_60a020(_QWORD, _QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
         _QWORD, _QWORD, _QWORD);
@@ -574,7 +574,7 @@ void SpineCaptureProcessor_1920da0(__int64 a1)
                   if (v84 <= 6) {
                     v82 = GameData_21109b0[(unsigned __int8)v84];
                   }
-                  GameRoutine_60a020(a1 + 144, v82);
+                  fw_text_String_Assign_terminated_text(a1 + 144, v82);
                   v85 = *(_QWORD*)(a1 + 168);
                   if (v85 != 0) {
                     game_191bd10(v85, *(_QWORD*)(v5 + 120));
@@ -808,7 +808,7 @@ void SpineCaptureProcessor_1920da0(__int64 a1)
             else {
               v69 = &GameData_1a9f09e;
             }
-            GameRoutine_60a020(&v98_.v99, v69);
+            fw_text_String_Assign_terminated_text(&v98_.v99, v69);
             v98_.v105 = *(_DWORD*)(v25 + 152);
             atomic_fetch_add_explicit(v64, 1u, memory_order_relaxed);
             atomic_fetch_add_explicit(v64, 1u, memory_order_relaxed);

@@ -44,7 +44,7 @@ extern __int64 GameData_21c97e8;
 __int64
 SideStoryFile_12ae7e0_alt1(__int64 result) __asm__("SideStoryFile_12ae7e0");
 __int64 Resources_66bfc0(unsigned __int64*);
-void GameRoutine_12b2c20_alt1(__int64, unsigned int, __int64) __asm__(
+void game_DataFile_AddShortHash_alt1(__int64, unsigned int, __int64) __asm__(
     "_ZN4game8DataFileINS_13SideStoryDataES1_E12AddShortHashEjPS1_");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -52,24 +52,28 @@ void SideStoryFile_Unknown4(__int64 a1);
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
-unsigned __int64 GameRoutine_675b20_alt1(unsigned __int64 result) __asm__(
+unsigned __int64 game_DataRefList_Resolve_alt1(unsigned __int64 result) __asm__(
     "_ZN4game11DataRefListINS_8ItemDataEE7ResolveEv");
-unsigned __int64 GameRoutine_67fae0_alt1(unsigned __int64*) __asm__(
+unsigned __int64
+game_DataRef_LookupShared_67fae0_alt1(unsigned __int64*) __asm__(
     "_ZN4game7DataRefINS_10PersonDataEE12LookupSharedEv");
-unsigned __int64 GameRoutine_6b9680_alt1(unsigned __int64*) __asm__(
+unsigned __int64
+game_DataRef_LookupShared_6b9680_alt1(unsigned __int64*) __asm__(
     "_ZN4game7DataRefINS_10LegionDataEE12LookupSharedEv");
-unsigned __int64 GameRoutine_88cc60_alt1(unsigned __int64*) __asm__(
+unsigned __int64
+game_DataRef_LookupShared_88cc60_alt1(unsigned __int64*) __asm__(
     "_ZN4game7DataRefINS_12GmapSpotDataEE12LookupSharedEv");
-unsigned __int64 GameRoutine_88cda0_alt1(unsigned __int64*) __asm__(
+unsigned __int64
+game_DataRef_LookupShared_88cda0_alt1(unsigned __int64*) __asm__(
     "_ZN4game7DataRefINS_15BattleFieldDataEE12LookupSharedEv");
-void GameRoutine_66cf00_alt1(__int64*) __asm__(
+void std_deque_add_back_capacity_66cf00_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIPN4game11UnrecoveredILj100EEENS_9allocatorIS4_EEE19__add_"
     "back_capacityEv");
-void GameRoutine_66d660_alt1(__int64*) __asm__(
+void std_deque_add_back_capacity_66d660_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIPN12_GLOBAL__N_17ElementILj2EEENS_9allocatorIS4_EEE19__"
     "add_back_capacityEv");
 void SideStoryFile_12ae7e0(__int64 a1);
-void GameRoutine_12b2c20_alt2(__int64, unsigned int, __int64);
+void game_DataFile_AddShortHash_alt2(__int64, unsigned int, __int64);
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64);
 void game_12ae300(_QWORD* a1);
 
@@ -158,11 +162,11 @@ void game_12ae300(_QWORD* a1)
     v14 = *v12;
     v15 = **v12;
     if (v15 != 0) {
-      GameRoutine_12b2c20_alt2((__int64)a1, v15, (__int64)*v12);
+      game_DataFile_AddShortHash_alt2((__int64)a1, v15, (__int64)*v12);
     }
     v16 = Resources_66bfc0((unsigned __int64*)v14);
     if (v16 != 0) {
-      GameRoutine_12b2c20_alt2((__int64)a1, v16, (__int64)v14);
+      game_DataFile_AddShortHash_alt2((__int64)a1, v16, (__int64)v14);
     }
     ++v12;
   }
@@ -387,7 +391,7 @@ void SideStoryFile_12ae7e0(__int64 a1)
     }
     v6 = GameData_21c9788 + GameData_21c9780;
     if (v5 == GameData_21c9788 + GameData_21c9780) {
-      GameRoutine_66cf00_alt1(&GameData_21c9760);
+      std_deque_add_back_capacity_66cf00_alt1(&GameData_21c9760);
       v4 = GameData_21c9768;
       v6 = GameData_21c9788 + GameData_21c9780;
     }
@@ -407,7 +411,7 @@ void SideStoryFile_12ae7e0(__int64 a1)
     }
     v11 = GameData_21c97b8 + GameData_21c97b0;
     if (v10 == GameData_21c97b8 + GameData_21c97b0) {
-      GameRoutine_66cf00_alt1(&GameData_21c9790);
+      std_deque_add_back_capacity_66cf00_alt1(&GameData_21c9790);
       v9 = GameData_21c9798;
       v11 = GameData_21c97b8 + GameData_21c97b0;
     }
@@ -431,20 +435,20 @@ void SideStoryFile_12ae7e0(__int64 a1)
           v22 = 0;
         }
         if (v22 == v21) {
-          GameRoutine_66d660_alt1(&GameData_21c97c0);
+          std_deque_add_back_capacity_66d660_alt1(&GameData_21c97c0);
           v14 = GameData_21c97c8;
           v21 = GameData_21c97e8 + GameData_21c97e0;
         }
         *(_QWORD*)(*(_QWORD*)(v14 + 8 * (v21 >> 9)) + 8 * (v21 & 0x1FF)) = v20;
         ++GameData_21c97e8;
-        GameRoutine_67fae0_alt1((unsigned __int64*)(v20 + 32));
-        GameRoutine_88cda0_alt1((unsigned __int64*)(v20 + 48));
-        GameRoutine_67fae0_alt1((unsigned __int64*)(v20 + 152));
-        GameRoutine_67fae0_alt1((unsigned __int64*)(v20 + 176));
-        GameRoutine_88cc60_alt1((unsigned __int64*)(v20 + 192));
-        GameRoutine_67fae0_alt1((unsigned __int64*)(v20 + 208));
-        GameRoutine_675b20_alt1(v20 + 344);
-        GameRoutine_6b9680_alt1((unsigned __int64*)(v20 + 360));
+        game_DataRef_LookupShared_67fae0_alt1((unsigned __int64*)(v20 + 32));
+        game_DataRef_LookupShared_88cda0_alt1((unsigned __int64*)(v20 + 48));
+        game_DataRef_LookupShared_67fae0_alt1((unsigned __int64*)(v20 + 152));
+        game_DataRef_LookupShared_67fae0_alt1((unsigned __int64*)(v20 + 176));
+        game_DataRef_LookupShared_88cc60_alt1((unsigned __int64*)(v20 + 192));
+        game_DataRef_LookupShared_67fae0_alt1((unsigned __int64*)(v20 + 208));
+        game_DataRefList_Resolve_alt1(v20 + 344);
+        game_DataRef_LookupShared_6b9680_alt1((unsigned __int64*)(v20 + 360));
         v23 = *(unsigned __int16**)(v20 + 24);
         if (v23 != nullptr) {
           v24 = *(_BYTE*)(v20 + 228);

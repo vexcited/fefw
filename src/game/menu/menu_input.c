@@ -15,7 +15,7 @@ __int64 MenuInput_19ee540(__int64 a1, int a2, char a3);
 __int64 MenuInput_19ee930(_QWORD* a1, int a2, char a3);
 __int64 MenuInput_19edd80(_QWORD* a1, __int64 a2, char a3, char a4);
 __int64 MenuInput_19ee9a0(_QWORD* a1, int a2, char a3);
-__int64 GameRoutine_19ee0c0(__int64, int, char, char);
+__int64 MenuInput_19ee0c0_rt(__int64, int, char, char);
 __int64 MenuInput_19ee0c0(__int64 a1, int a2, char a3, char a4);
 
 __int64 MenuInput_19edcf0(_QWORD* a1, unsigned int a2, char a3, char a4)
@@ -31,7 +31,7 @@ __int64 MenuInput_19edcf0(_QWORD* a1, unsigned int a2, char a3, char a4)
   v9 = a3 & 1;
   v10 = a4 & 1;
   if (v8 != 0) {
-    return GameRoutine_19ee0c0((__int64)a1, a2, v9, v10);
+    return MenuInput_19ee0c0_rt((__int64)a1, a2, v9, v10);
   }
   else {
     return MenuInput_19edd80(a1, a2, v9, v10);

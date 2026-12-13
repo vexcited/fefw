@@ -6,7 +6,7 @@ struct PseudoSret {
   _QWORD words[3];
 };
 __int64 ControlCreator_13633c0(_QWORD);
-__int64 GameRoutine_15ba6a0(_QWORD, _QWORD, _QWORD);
+__int64 SkillUnitMenu_15ba6a0_rt(_QWORD, _QWORD, _QWORD);
 __int64 game_gameui_15d2c40(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -14,7 +14,8 @@ __int64 std___1___shared_weak_count_lock(_QWORD);
 extern _UNKNOWN* GameData_212c8a8;
 extern __int64 GameData_204fdb0;
 extern __int64* GameData_21319e8[10];
-__attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void LayoutAccessor_1560070_rt(PSEUDO_X8, _QWORD,
+                                                          _QWORD);
 __int64 SkillUnitMenu_Unknown88(__int64 a1);
 __int64 game_unnamed_15b9050(__int64, __int64);
 __int64 SkillUnitMenu_Unknown90(_QWORD* a1);
@@ -29,7 +30,7 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
 __attribute__((swiftcall)) void
 game_gameui_Util_CollectArtsInfoList(PSEUDO_X8, __int64, int, __int64, char);
 __int64* LayoutAccessor_155fbe0(__int64*, __int64);
-__int64 GameHr_932360(unsigned __int8*, __int64*);
+__int64 UnitVariables_932360(unsigned __int8*, __int64*);
 __int64 LayoutAccessor_1562060(_QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_1562cf0(__int64 result, __int64);
 __int64 LayoutAccessor_1562cf0_alt1(_QWORD,
@@ -71,8 +72,8 @@ extern __int64 GameData_2259398;
 extern __int64 GameData_22593a0;
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
-int* GameHr_932460(unsigned __int8*, __int64*);
-void __attribute__((noreturn)) GameRoutine_15baa10();
+int* UnitVariables_932460(unsigned __int8*, __int64*);
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) String_60a1d0(_QWORD);
 void __attribute__((noreturn)) String_60a1d0_alt1() __asm__("String_60a1d0");
@@ -179,7 +180,7 @@ void SkillUnitMenu_Unknown85(__int64 a1)
               v16 = (__int64)(v12 - v14) >> 4;
               v17 = v16 + 1;
               if ((unsigned __int64)(v16 + 1) >> 60 != 0) {
-                GameRoutine_15baa10();
+                std_vector_throw_length_error();
               }
               v18 = v13 - v14;
               if (v18 >> 3 > v17) {
@@ -280,7 +281,8 @@ __int64 SkillUnitMenu_Unknown90(_QWORD* a1)
   }
   v4 = a1[136];
   for (i = a1[137]; v4 != i; v4 += 16) {
-    result = GameRoutine_15ba6a0(a1, *(_QWORD*)v4, *(unsigned int*)(v4 + 8));
+    result =
+        SkillUnitMenu_15ba6a0_rt(a1, *(_QWORD*)v4, *(unsigned int*)(v4 + 8));
   }
   return result;
 }
@@ -399,12 +401,13 @@ __int64 SkillUnitMenu_Unknown128(__int64 a1)
       if (v20 != 0 && *(_BYTE*)(v20 + 1880) != 0) {
         v75_.v75[0] = *(_QWORD*)(v20 + 392);
         v75_.v75[1] = v20;
-        v19 = *(_DWORD*)GameHr_932360((unsigned __int8*)(v20 + 1880), v75_.v75);
+        v19 = *(_DWORD*)UnitVariables_932360((unsigned __int8*)(v20 + 1880),
+                                             v75_.v75);
         v77 = v19;
         if ((v19 & 0xFFF) == 0) {
           v75_.v75[0] = *(_QWORD*)(v20 + 392);
           v75_.v75[1] = v20;
-          v19 = *GameHr_932460((unsigned __int8*)(v20 + 1880), v75_.v75);
+          v19 = *UnitVariables_932460((unsigned __int8*)(v20 + 1880), v75_.v75);
           v77 = v19;
         }
       }

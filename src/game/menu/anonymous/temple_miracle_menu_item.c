@@ -13,9 +13,9 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
 __int64 GameHr_1562680(__int64 result, const char*, float);
 __int64 GameHr_174d580(__int64*, const char*, __int64, float);
 __int64 GameHr_957180(__int64);
-__int64
-GameRoutine_1464830_alt1(__int64 result) __asm__("game_menu_anonymous_1464830");
-__int64 GameHr_157bfb0(__int64*, __int64);
+__int64 game_menu_anonymous_1464830_rt_alt1(__int64 result) __asm__(
+    "game_menu_anonymous_1464830");
+__int64 Util_157bfb0(__int64*, __int64);
 __int64 GameHr_159d0c0(__int64 result, char, char);
 __int64 Manager_136a920(__int64, __int64, int, unsigned int, _BYTE*);
 __int64 Pane_58f8a0(__int64);
@@ -252,8 +252,8 @@ LABEL_6:
     v14 = ui_LayoutAccessor_empty__ptr[0];
   }
 LABEL_14:
-  GameHr_157bfb0(v14, a1[12]);
-  GameRoutine_1464830_alt1((__int64)a1);
+  Util_157bfb0(v14, a1[12]);
+  game_menu_anonymous_1464830_rt_alt1((__int64)a1);
   v15 = a1[7];
   if (v15 == 0) {
     goto LABEL_18;

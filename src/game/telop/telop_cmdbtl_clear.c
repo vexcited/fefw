@@ -4,7 +4,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameRoutine_1015560(_QWORD);
-__int64 GameRoutine_1386f80(_QWORD);
+__int64 TelopReliance_1386f80_rt(_QWORD);
 __int64 GameRoutine_1562680(_QWORD, _QWORD, float);
 __int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
 __int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -21,8 +21,7 @@ __int64 TelopCmdbtlClear_DeletingDestructor_alt1(_QWORD* a1) __asm__(
 __int64 GameHr_1562680(__int64 result, const char*, float);
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt1(__int64, _BYTE*, char, void*) __asm__("task_a4dbe0");
 void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
@@ -40,8 +39,8 @@ __int64 TelopCmdbtlClear_Unknown33(__int64 a1)
   msg_TagSelector tag_;
 
   msg_TagSelector_Construct(&tag_, GameData_212e348 + 2);
-  v2 = GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0],
-                               "MID_Sys_Result_Win", 0, &tag_);
+  v2 = task_a4dbe0_rt_alt1(*msg_MessageManager_instance__ptr[0],
+                           "MID_Sys_Result_Win", 0, &tag_);
   if (v2 != nullptr) {
     v3 = (__int64)v2;
     v4 = ui_LayoutAccessor_FindTextBox_alt1((__int64*)(a1 + 168),

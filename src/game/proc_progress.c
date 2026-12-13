@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int16* GameRoutine_86b660(__int64, int);
+__int16* ProcProgress_86b660_rt(__int64, int);
 __int64
     _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
         _QWORD);
@@ -112,7 +112,7 @@ __int64 ProcProgress_Destructor(__int64 a1)
   v1 = *(float*)(a1 + 172);
   *(_QWORD*)a1 = game_ProcProgress_vtable;
   if (v1 < v2) {
-    GameRoutine_86b660(a1 + 152, *(_DWORD*)(a1 + 164));
+    ProcProgress_86b660_rt(a1 + 152, *(_DWORD*)(a1 + 164));
   }
   v4 = (_QWORD*)game_ProcGameSkipView_instance_;
   if (game_ProcGameSkipView_instance_ != 0) {
@@ -186,7 +186,7 @@ __int64 ProcProgress_DeletingDestructor(__int64 a1)
   v1 = *(float*)(a1 + 172);
   *(_QWORD*)a1 = game_ProcProgress_vtable;
   if (v1 < v2) {
-    GameRoutine_86b660(a1 + 152, *(_DWORD*)(a1 + 164));
+    ProcProgress_86b660_rt(a1 + 152, *(_DWORD*)(a1 + 164));
   }
   v4 = (_QWORD*)game_ProcGameSkipView_instance_;
   v5 = fw_memory_g_heap_manager_ptr;

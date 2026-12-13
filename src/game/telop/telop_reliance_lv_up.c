@@ -64,7 +64,7 @@ __int64 GameReliance_8e17a0(_QWORD*, __int64, __int64);
 __int64 _ZNSt3__110shared_ptrIN4game11UnrecoveredILj57EEEED2B8nn210108Ev(
     __int64 result);
 __int64 GameHr_1735a70(__int64*, __int64, __int64);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 _ZN4game12Unknown8c9b80Ev(__int64);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD*, unsigned __int64*);
@@ -400,7 +400,7 @@ LABEL_19:
   else {
     v22 = *msg_MessageManager_empty_text__ptr;
   }
-  GameRoutine_60a020(v20 + 14704, v22),
+  fw_text_String_Assign_terminated_text(v20 + 14704, v22),
       v10 = COERCE_AS(__typeof__(v10),
                       PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
   v23 = *v19;
@@ -416,7 +416,7 @@ LABEL_19:
   else {
     v25 = *v21;
   }
-  GameRoutine_60a020(v23 + 14728, v25),
+  fw_text_String_Assign_terminated_text(v23 + 14728, v25),
       v10 = COERCE_AS(__typeof__(v10),
                       PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
   v26 = *v19;

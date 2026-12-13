@@ -9,20 +9,19 @@ extern __int64* GameData_212e348;
 extern __int64* msg_MessageManager_instance__ptr[2];
 __int64
 RetirePart3MenuItem_Unknown77_alt1() __asm__("RetirePart3MenuItem_Unknown77");
-__int64 GameRoutine_156e270_alt1() __asm__("game_templates_156e270");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("task_a4dbe0");
+__int64 game_templates_156e270_rt_alt1() __asm__("game_templates_156e270");
+char* task_a4dbe0_rt_alt1(__int64, _BYTE*, char, void*) __asm__("task_a4dbe0");
 char* RetirePart3MenuItem_Unknown77();
 
 char* RetirePart3MenuItem_Unknown77()
 {
   msg_TagSelector tag_;
   msg_TagSelector_Construct(&tag_, GameData_212e348 + 2);
-  if ((GameRoutine_156e270_alt1() & 1) != 0) {
+  if ((game_templates_156e270_rt_alt1() & 1) != 0) {
     return nullptr;
   }
   else {
-    return GameRoutine_a4dbe0_alt1(
+    return task_a4dbe0_rt_alt1(
         *msg_MessageManager_instance__ptr[0],
         "MID_Restart_ReturnObelisk_Part3_Chapter1_Annotation", 0, &tag_);
   }

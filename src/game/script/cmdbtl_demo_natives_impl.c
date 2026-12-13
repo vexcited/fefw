@@ -55,9 +55,10 @@ __int64 CmdbtlDemoNatives_1009770();
 __int64
 CmdbtlPartyNatives_e73d00_alt1(__int64,
                                __int64) __asm__("CmdbtlPartyNatives_e73d00");
-__int64 GameRoutine_17c2620_alt1(__int64, unsigned __int64, int,
-                                 unsigned __int64, int, __int64, int,
-                                 int) __asm__("CmdBtlCombatWindow_17c2620");
+__int64
+CmdBtlCombatWindow_17c2620_rt_alt1(__int64, unsigned __int64, int,
+                                   unsigned __int64, int, __int64, int,
+                                   int) __asm__("CmdBtlCombatWindow_17c2620");
 __int64 Manager_e9cd90(__int64 result);
 __int64 game_GameVariableTable_Find_alt1(_QWORD*, unsigned __int64*) __asm__(
     "game_GameVariableTable_Find");
@@ -65,7 +66,7 @@ __int64 game_HashString_alt1(__int64 result) __asm__("game_HashString");
 void CmdBtlParty_e734e0(__int64);
 void CmdBtlWindow_17c8620_alt1(__int64, __int64*, char,
                                char) __asm__("CmdBtlWindow_17c8620");
-void GameRoutine_17c89c0_alt1(__int64*) __asm__(
+void std_deque_add_back_capacity_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIN12_GLOBAL__N_15ValueILj14ELm4ELm4EEENS_9allocatorIS3_"
     "EEE19__add_back_capacityEv");
 void CmdbtlDemoNatives_10092c0(__int64 a1, __int64 a2);
@@ -378,7 +379,7 @@ void CmdbtlDemoNatives_10092c0(__int64 a1, __int64 a2)
     }
     v13 = *(_QWORD*)(v7 + 80) + *(_QWORD*)(v7 + 72);
     if (v12 == v13) {
-      GameRoutine_17c89c0_alt1((__int64*)(v7 + 40));
+      std_deque_add_back_capacity_alt1((__int64*)(v7 + 40));
       v10 = *(_QWORD*)(v7 + 48);
       v13 = *(_QWORD*)(v7 + 80) + *(_QWORD*)(v7 + 72);
     }
@@ -467,7 +468,7 @@ void CmdbtlDemoNatives_10092c0(__int64 a1, __int64 a2)
               else {
                 v21 = v14[204] + v14[205];
               }
-              GameRoutine_17c2620_alt1(
+              CmdBtlCombatWindow_17c2620_rt_alt1(
                   v20, v15 | (v15 << 32), v16,
                   v18 | (unsigned __int64)(v17 << 32), v19,
                   (unsigned __int64)(unsigned int)v14[203] << 32, v21, -1);

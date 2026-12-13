@@ -16,8 +16,7 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, __int64, char);
 __n128 std___1___shared_weak_count___release_weak();
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt1(__int64, _BYTE*, char, void*) __asm__("task_a4dbe0");
 extern __int64 game_GameModeData_instance_;
 void game_156c5d0(__int64, __int64, char);
 __n128 ProcTempleMiracleMenu_Unknown84_alt1(__int64 a1) __asm__(
@@ -45,7 +44,7 @@ __int64 ui_LayoutAccessor_SetPaneVisible_alt1(
     char) __asm__("ui_LayoutAccessor_SetPaneVisible");
 bool GameHr_90c9e0(__int64);
 char* GameHr_6fbd80(__int64, int);
-char* GameRoutine_60a020(char*, const char*);
+char* fw_text_String_Assign_terminated_text(char*, const char*);
 char* game_util_Format(const char*, ...);
 extern _UNKNOWN* GameData_212da30;
 extern __int64* GameData_212c880[5];
@@ -127,8 +126,8 @@ __int64 ProcTempleMiracleMenu_Unknown84(__int64 a1)
   v21_.v41 = 8;
   v21_.v27 = -65529;
   v21_.v28 = -65528;
-  v3 = GameRoutine_a4dbe0_alt1(v2, "MID_MiracleEquipMenu_EquippedNum", 0,
-                               &v21_.v23);
+  v3 =
+      task_a4dbe0_rt_alt1(v2, "MID_MiracleEquipMenu_EquippedNum", 0, &v21_.v23);
   if (v3 != nullptr) {
     v4 = (__int64)v3;
     v5 = ui_LayoutAccessor_FindTextBox((__int64*)(a1 + 848),
@@ -317,14 +316,14 @@ __int64 ProcTempleMiracleMenu_Unknown88(__int64 a1)
     v67_.v68 = 0xFFFF0001FFFF0000LL;
     v67_.v69 = 0xFFFF0004FFFF0002LL;
     v67_.v70 = 0xFFFF0006FFFF0005LL;
-    v10 = GameRoutine_a4dbe0_alt1(v8, v6, 0, &v67_.v67);
+    v10 = task_a4dbe0_rt_alt1(v8, v6, 0, &v67_.v67);
     if (v10 != nullptr) {
       v11 = v10;
     }
     else {
       v11 = *msg_MessageManager_empty_text__ptr;
     }
-    GameRoutine_60a020((char*)(*v7 + 14704), v11);
+    fw_text_String_Assign_terminated_text((char*)(*v7 + 14704), v11);
     v12 = *v7;
     v67_.v73 = -1;
     v67_.v74 = -1;
@@ -345,7 +344,7 @@ __int64 ProcTempleMiracleMenu_Unknown88(__int64 a1)
     v67_.v68 = 0xFFFF0001FFFF0000LL;
     v67_.v69 = 0xFFFF0004FFFF0002LL;
     v67_.v70 = 0xFFFF0006FFFF0005LL;
-    v13 = GameRoutine_a4dbe0_alt1(v12, "MID_MiracleMenu_Detail", 0, &v67_.v67);
+    v13 = task_a4dbe0_rt_alt1(v12, "MID_MiracleMenu_Detail", 0, &v67_.v67);
     if (v13 != nullptr) {
       v14 = (__int64)v13;
       v15 = ui_LayoutAccessor_FindTextBox(v5, (__int64)"T_Txt");
@@ -423,7 +422,7 @@ __int64 ProcTempleMiracleMenu_Unknown88(__int64 a1)
       v67_.v85 = 8;
       v67_.v71 = -65529;
       v67_.v72 = -65528;
-      v52 = GameRoutine_a4dbe0_alt1(v51, "MID_Sys_Minus", 0, &v67_.v67);
+      v52 = task_a4dbe0_rt_alt1(v51, "MID_Sys_Minus", 0, &v67_.v67);
       if (v52 != nullptr) {
         v53 = (__int64)v52;
         v54 =
@@ -619,7 +618,7 @@ char* ProcTempleMiracleMenu_Unknown143(__int64 a1)
     v3 = *v2;
     v4 = "MID_MiracleEquipMenu_Help";
   }
-  return GameRoutine_a4dbe0_alt1(v3, v4, 0, &tag_);
+  return task_a4dbe0_rt_alt1(v3, v4, 0, &tag_);
 }
 
 char* ProcTempleMiracleMenu_Unknown6(__int64 a1)
@@ -642,7 +641,7 @@ char* ProcTempleMiracleMenu_Unknown6(__int64 a1)
     v3 = *v2;
     v4 = "MID_MiracleEquipMenu_Help";
   }
-  return GameRoutine_a4dbe0_alt1(v3, v4, 0, &tag_);
+  return task_a4dbe0_rt_alt1(v3, v4, 0, &tag_);
 }
 
 #pragma GCC visibility pop

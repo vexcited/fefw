@@ -4,7 +4,8 @@
 
 const char* ReportMenuItem_Yes_Unknown3(__int64 a1);
 bool ReportMenuItem_Yes_Unknown58(__int64 a1);
-__attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void LayoutAccessor_1560070_rt(PSEUDO_X8, _QWORD,
+                                                          _QWORD);
 __int64 Alignment_56b600(void);
 __int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_173eee0(_QWORD, _QWORD, _QWORD);

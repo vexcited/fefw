@@ -9,7 +9,8 @@ __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
 __int64
 InfoDialog_Unknown84_alt1(__int64 result) __asm__("InfoDialog_Unknown84");
-__int64 GameRoutine_1a09ce0_alt1(
+__int64
+plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
     __int64, const char*,
     unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
                               "9allocatorIcEEE6appendEPKcm_plt");
@@ -44,15 +45,18 @@ void InfoDialog_Unknown84(__int64 a1)
     v4 = v1 >> 1;
   }
   if (v4 != 0 || *(_QWORD*)(a1 + 1552) != 0) {
-    GameRoutine_1a09ce0_alt1((__int64)&v10_.v10, "Target", 6u);
+    plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
+        (__int64)&v10_.v10, "Target", 6u);
   }
   if (*(_QWORD*)(a1 + 1624) != *(_QWORD*)(a1 + 1616)) {
-    GameRoutine_1a09ce0_alt1((__int64)&v10_.v10, "Unit", 4u);
+    plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
+        (__int64)&v10_.v10, "Unit", 4u);
   }
   if ((*(_DWORD*)(a1 + 1568) & 0x80000000) == 0 ||
       (*(_DWORD*)(a1 + 1572) & 0x80000000) == 0 ||
       (*(_DWORD*)(a1 + 1576) & 0x80000000) == 0 || *(_WORD*)(a1 + 1580) != 0) {
-    GameRoutine_1a09ce0_alt1((__int64)&v10_.v10, "Resource", 8u);
+    plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
+        (__int64)&v10_.v10, "Resource", 8u);
   }
   v6 = v10_.v10 & 1;
   v7 = (unsigned __int64)(unsigned __int8)v10_.v10 >> 1;

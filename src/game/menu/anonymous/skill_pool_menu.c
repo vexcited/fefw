@@ -47,7 +47,7 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
 __int64 game_15df0e0_alt1(__int64 result, _DWORD*) __asm__("game_15df0e0");
 void BasicMenuCursor_16e0c00_alt1(_QWORD*,
                                   __int64) __asm__("BasicMenuCursor_16e0c00");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -198,7 +198,7 @@ void game_menu_anonymous_SkillPoolMenu_AddItemList(__int64 a1)
                                    8LL * (*(_DWORD*)(v12 + v13) & 0xFFF)) +
                         104LL) == 1) {
             if (v26_.v28 == nullptr) {
-              GameRoutine_60a310_alt1(),
+              std_throw_bad_function_call_alt1(),
                   v3 = COERCE_AS(
                       __typeof__(v3),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));

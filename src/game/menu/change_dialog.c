@@ -14,7 +14,7 @@ void Dialog_1648c60(__int64);
 void _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
     __int64, _QWORD*);
 void Util_1585690(__int64, _QWORD*, const char*, __int64);
-void __attribute__((noreturn)) GameRoutine_e66f80();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void game_gameui_157a1e0(__int64*, __int64, unsigned __int8, char, char, char,
                          char);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -373,7 +373,7 @@ LABEL_65:
       goto LABEL_73;
     }
   LABEL_100:
-    GameRoutine_e66f80();
+    std_vector_throw_length_error();
   }
 LABEL_73:
   v54 = *(unsigned __int8*)(a1 + 1496);

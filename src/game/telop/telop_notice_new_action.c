@@ -13,7 +13,7 @@ _ZN2ui14LayoutAccessor10GetControlINS_7control9TextBoxExEEENSt3__18weak_ptrIT_EE
 __attribute__((swiftcall)) void TextBoxEx_188aa00(PSEUDO_X8, __int64, int);
 __int64* game_telop_1760e40(__int64, unsigned int);
 __int64 EmbeddedImage_1889fc0(__int64, _BYTE*);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 game_17356e0(__int64*, const char*);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 std___1___shared_weak_count_lock(__int64);
@@ -193,7 +193,7 @@ __int64 TelopNoticeNewAction_Unknown57(__int64 a1)
         else {
           v24 = *v19;
         }
-        GameRoutine_60a020(v23 + 14704, v24);
+        fw_text_String_Assign_terminated_text(v23 + 14704, v24);
         v16 = *(_QWORD*)(a1 + 1168);
         ++v17;
       } while (v17 < *(unsigned __int16*)(v16 + 72));

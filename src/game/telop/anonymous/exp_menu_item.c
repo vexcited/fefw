@@ -31,14 +31,17 @@ ExpMenuItem_Unknown72_alt1(__int64 result,
                            long double a2) __asm__("ExpMenuItem_Unknown72");
 bool ExpMenuItem_Unknown73(__int64 a1);
 __int64 ExpMenuItem_1756170(_QWORD, _QWORD);
-__int64 GameRoutine_1756280_alt1(_QWORD) __asm__("ExpMenuItem_1756280");
-__int64 GameRoutine_17565c0_alt1(_QWORD, _QWORD) __asm__("ExpMenuItem_17565c0");
+__int64 ExpMenuItem_1756280_rt_alt1(_QWORD) __asm__("ExpMenuItem_1756280");
+__int64 ExpMenuItem_17565c0_rt_alt1(_QWORD,
+                                    _QWORD) __asm__("ExpMenuItem_17565c0");
 __int64 ExpMenuItem_Unknown75(__int64 a1);
-__attribute__((swiftcall)) void GameRoutine_1114920_alt1(
-    PSEUDO_X8, _QWORD,
-    _QWORD) __asm__("_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control8B"
-                    "lnPopupEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_"
-                    "viewIcNS6_11char_traitsIcEEEE");
+__attribute__((swiftcall)) void
+    std_weak_ptr_ui_LayoutAccessor_GetControl_1114920_alt1(
+        PSEUDO_X8, _QWORD,
+        _QWORD) __asm__("_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7contr"
+                        "ol8B"
+                        "lnPopupEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_"
+                        "viewIcNS6_11char_traitsIcEEEE");
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                _QWORD, _QWORD, _QWORD, _QWORD,
                                                double, float);
@@ -67,8 +70,7 @@ unsigned __int128 Manager_bc6460_alt1_pair(float*, __int64,
                                            char) __asm__("Manager_bc6460");
 __int64 GameHr_14a10d0(_QWORD*, __int64, __int64, __int64);
 __int64 GameHr_1562680(__int64 result, const char*, float);
-__int64 GameRoutine_155f760_alt1(__int64, __int64,
-                                 const char*) __asm__("ui_155f760");
+__int64 ui_155f760_rt_alt1(__int64, __int64, const char*) __asm__("ui_155f760");
 __int64 game_14a3920(__int64 result);
 __int64 snd_Fade_Destroy_Fade_alt1(_QWORD*) __asm__("snd_Fade_Destroy_Fade");
 __attribute__((swiftcall)) void
@@ -81,12 +83,15 @@ __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
 void snd_Fade_Fade_10c830_alt1(__int64, float) __asm__("snd_Fade_Fade_10c830");
 __int64 ExpMenuItem_1756280(__int64 result);
 __attribute__((swiftcall)) void
-GameRoutine_1572840_alt1(PSEUDO_X8, __int64*, const char**) __asm__(
-    "_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control8StatusLVEEENSt3__"
-    "18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE");
+std_weak_ptr_ui_LayoutAccessor_GetControl_1572840_alt1(
+    PSEUDO_X8, __int64*,
+    const char**) __asm__("_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7con"
+                          "trol8StatusLVEEENSt3__"
+                          "18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_"
+                          "11char_traitsIcEEEE");
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
-__int64 GameHr_1756170(__int64, __int64);
+__int64 ExpMenuItem_fn_1756170_hr(__int64, __int64);
 __int64 GaugeUtil_1750020(__int64, __int64*, __int64, char, signed int,
                           unsigned int);
 __int64 StatusLV_18a2ed0(__int64*, unsigned int, unsigned int, int, int, float,
@@ -102,13 +107,19 @@ void GameRoutine_156c910_alt1(__int64 result, const char*, int,
 __int64 ExpMenuItem_Unknown17(__int64 a1);
 __int64 ExpMenuItem_Unknown71(__int64 a1);
 __attribute__((swiftcall)) void
-GameRoutine_1114920_alt2(PSEUDO_X8, __int64*, _QWORD*) __asm__(
-    "_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control8BlnPopupEEENSt3__"
-    "18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE");
+std_weak_ptr_ui_LayoutAccessor_GetControl_1114920_alt2(
+    PSEUDO_X8, __int64*,
+    _QWORD*) __asm__("_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control8"
+                     "BlnPopupEEENSt3__"
+                     "18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_"
+                     "traitsIcEEEE");
 __attribute__((swiftcall)) void
-GameRoutine_1572840_alt2(PSEUDO_X8, __int64*, _QWORD*) __asm__(
-    "_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control8StatusLVEEENSt3__"
-    "18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE");
+std_weak_ptr_ui_LayoutAccessor_GetControl_1572840_alt2(
+    PSEUDO_X8, __int64*,
+    _QWORD*) __asm__("_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control8"
+                     "StatusLVEEENSt3__"
+                     "18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_"
+                     "traitsIcEEEE");
 __int64 GameHr_174dbb0(__int64, int);
 __int64 GameHr_1840740(__int64, unsigned int, __int64, unsigned __int8, char);
 __int64 LayoutAccessor_1562f00(__int64 result, unsigned int*, float);
@@ -396,7 +407,8 @@ __int64 ExpMenuItem_Unknown55(__int64 a1)
         LayoutAccessor_1563030((__int64)v3, (unsigned int*)v10, 0);
         v24[0] = "L_ExpLvUP";
         v24[1] = 9;
-        GameRoutine_1114920_alt2((void*)(&v25_.v25), v3, v24);
+        std_weak_ptr_ui_LayoutAccessor_GetControl_1114920_alt2(
+            (void*)(&v25_.v25), v3, v24);
         if (v25_.v26 != 0) {
           v12 = std___1___shared_weak_count_lock_alt1(v25_.v26);
           v13 = v25_.v25;
@@ -419,7 +431,8 @@ __int64 ExpMenuItem_Unknown55(__int64 a1)
       LABEL_31:
         v24[0] = "L_MasteryLvUP";
         v24[1] = 13;
-        GameRoutine_1114920_alt2((void*)(&v25_.v25), v3, v24);
+        std_weak_ptr_ui_LayoutAccessor_GetControl_1114920_alt2(
+            (void*)(&v25_.v25), v3, v24);
         if (v25_.v26 == 0) {
           goto LABEL_50;
         }
@@ -447,7 +460,8 @@ __int64 ExpMenuItem_Unknown55(__int64 a1)
                                                 *(_DWORD*)(a1 + 116) != 0);
           v24[0] = "L_LvGroup";
           v24[1] = 9;
-          GameRoutine_1572840_alt2((void*)(&v25_.v25), v3, v24);
+          std_weak_ptr_ui_LayoutAccessor_GetControl_1572840_alt2(
+              (void*)(&v25_.v25), v3, v24);
           if (v25_.v26 != 0) {
             v22 = std___1___shared_weak_count_lock_alt1(v25_.v26);
             v23 = v25_.v25;
@@ -483,7 +497,8 @@ __int64 ExpMenuItem_Unknown55(__int64 a1)
                           0x1.0000000000000p+0f);
       v24[0] = "L_ExpLvUP";
       v24[1] = 9;
-      GameRoutine_1114920_alt2((void*)(&v25_.v25), v3, v24);
+      std_weak_ptr_ui_LayoutAccessor_GetControl_1114920_alt2((void*)(&v25_.v25),
+                                                             v3, v24);
       if (v25_.v26 != 0) {
         v14 = std___1___shared_weak_count_lock_alt1(v25_.v26);
         v15 = v25_.v25;
@@ -505,7 +520,8 @@ __int64 ExpMenuItem_Unknown55(__int64 a1)
     LABEL_40:
       v24[0] = "L_MasteryLvUP";
       v24[1] = 13;
-      GameRoutine_1114920_alt2((void*)(&v25_.v25), v3, v24);
+      std_weak_ptr_ui_LayoutAccessor_GetControl_1114920_alt2((void*)(&v25_.v25),
+                                                             v3, v24);
       if (v25_.v26 == 0) {
         goto LABEL_50;
       }
@@ -576,11 +592,11 @@ __int64 ExpMenuItem_Unknown71(__int64 a1)
 
   v2 = *(_QWORD*)(a1 + 56);
   if (v2 == 0) {
-    return GameHr_1756170(a1, 0);
+    return ExpMenuItem_fn_1756170_hr(a1, 0);
   }
   v3 = std___1___shared_weak_count_lock_alt1(v2);
   if (v3 == 0) {
-    return GameHr_1756170(a1, 0);
+    return ExpMenuItem_fn_1756170_hr(a1, 0);
   }
   v4 = *(__int64**)(a1 + 48);
   v5 = v3;
@@ -693,7 +709,8 @@ LABEL_33:
   v26 = *(_DWORD*)(GameData_21d9968 + 4LL * v24);
   v37[0] = "L_LvGroup";
   v37[1] = (_BYTE*)(((_UNKNOWN**)((char*)0x8LL + 1)));
-  GameRoutine_1572840_alt1((void*)(&v38_.v38), v4, v37);
+  std_weak_ptr_ui_LayoutAccessor_GetControl_1572840_alt1((void*)(&v38_.v38), v4,
+                                                         v37);
   if (v38_.v39 == 0) {
     goto LABEL_67;
   }
@@ -749,7 +766,7 @@ LABEL_33:
       (*(void (**)(__int64))(*(_QWORD*)v5 + 16LL))(v5);
       std___1___shared_weak_count___release_weak_alt2(v5);
     }
-    return GameHr_1756170(a1, 0);
+    return ExpMenuItem_fn_1756170_hr(a1, 0);
   }
   if (atomic_fetch_add((atomic_ullong* volatile)(v27 + 8),
                        0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -805,7 +822,7 @@ void ExpMenuItem_Unknown72(__int64 a1, long double a2)
         a1 = v6;
       }
       if (v8 != 0 && *(float*)(a1 + 264) != 0x0.0p+0f) {
-        GameHr_1756170(a1, 1);
+        ExpMenuItem_fn_1756170_hr(a1, 1);
       }
       else {
       LABEL_20:
@@ -872,10 +889,10 @@ __int64 ExpMenuItem_Unknown75(__int64 a1)
   __int64 v3;
 
   if (*(_DWORD*)(a1 + 108) == 0) {
-    GameRoutine_1756280_alt1(a1);
+    ExpMenuItem_1756280_rt_alt1(a1);
   }
   if (*(float*)(a1 + 136) != 0.0) {
-    GameRoutine_17565c0_alt1(a1, 2);
+    ExpMenuItem_17565c0_rt_alt1(a1, 2);
   }
   result = *(_QWORD*)(a1 + 384);
   if (result != 0) {
@@ -1036,7 +1053,7 @@ LABEL_7:
   LABEL_24:
     v23 = v12[2];
     if (v23 != 0) {
-      v24 = (int32x4_t*)GameRoutine_155f760_alt1((__int64)v12, v23, "N_Finish"),
+      v24 = (int32x4_t*)ui_155f760_rt_alt1((__int64)v12, v23, "N_Finish"),
       v9 = COERCE_AS(__typeof__(v9),
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       *(_QWORD*)&v13 = 0;
@@ -1308,7 +1325,8 @@ LABEL_29:
           LABEL_35:
             v33[0] = "L_ExpLvUP";
             v33[1] = 9;
-            GameRoutine_1114920_alt2((void*)(&v34_.v34), v21, v33);
+            std_weak_ptr_ui_LayoutAccessor_GetControl_1114920_alt2(
+                (void*)(&v34_.v34), v21, v33);
             if (v34_.v35 != 0) {
               v22 = std___1___shared_weak_count_lock_alt1(v34_.v35);
               v23 = v34_.v34;
@@ -1427,7 +1445,8 @@ __int64 ExpMenuItem_fn_1756170(__int64 a1, int a2)
 LABEL_7:
   v12[0] = "L_MasteryLvUP";
   v12[1] = 13;
-  GameRoutine_1114920_alt2((void*)(&v13_.v13), v8, v12);
+  std_weak_ptr_ui_LayoutAccessor_GetControl_1114920_alt2((void*)(&v13_.v13), v8,
+                                                         v12);
   result = v13_.v14;
   if (v13_.v14 == 0) {
     return result;

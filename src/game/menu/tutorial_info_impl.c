@@ -2,9 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void LayoutAccessor_1560070_rt(PSEUDO_X8, _QWORD,
+                                                          _QWORD);
 __int64 game_menu_17e5d20(_QWORD, _QWORD);
-__int64 GameRoutine_17e5d20_alt1(_QWORD*, int) __asm__("game_menu_17e5d20");
+__int64 game_menu_17e5d20_rt_alt1(_QWORD*, int) __asm__("game_menu_17e5d20");
 __int64 game_menu_17e6a30(_QWORD, _QWORD);
 __int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 PageTab_16e6880(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -413,7 +414,7 @@ __int64 TutorialInfoImpl_17e5b40(__int64 result, __int64 a2)
     }
     *(_DWORD*)(v4 + 128) = v14;
     *(_QWORD*)(v4 + 132) = 0;
-    GameRoutine_1560070((void*)&v20_.v20, v4 + 24, "L_PageTab");
+    LayoutAccessor_1560070_rt((void*)&v20_.v20, v4 + 24, "L_PageTab");
     if (v20_.v21 != 0) {
       v15 = std___1___shared_weak_count_lock(v20_.v21);
       if (v15 != 0) {
@@ -513,7 +514,7 @@ __int64 TutorialInfoImpl_17e6660(__int64 a1, unsigned __int8 a2, char a3)
   if (v13 < (unsigned __int64)((__int64)(*(_QWORD*)(a1 + 152) - v14) >> 2)) {
     v13 = *(_DWORD*)(v14 + 4LL * v13);
   }
-  v15 = GameRoutine_17e5d20_alt1((_QWORD*)a1, v13);
+  v15 = game_menu_17e5d20_rt_alt1((_QWORD*)a1, v13);
   game_sound_PlayPageSendSe(v15);
   return 1;
 }
@@ -581,7 +582,7 @@ __int64 TutorialInfoImpl_17e67b0(__int64 a1, char a2)
   if (v11 < (unsigned __int64)((*(_QWORD*)(a1 + 152) - v12) >> 2)) {
     v11 = *(_DWORD*)(v12 + 4LL * v11);
   }
-  v13 = GameRoutine_17e5d20_alt1((_QWORD*)a1, v11);
+  v13 = game_menu_17e5d20_rt_alt1((_QWORD*)a1, v11);
   game_sound_PlayPageBackSe(v13);
   return 1;
 }

@@ -14,7 +14,7 @@ unsigned __int64 SubquestFile_Unknown4_alt1(unsigned __int64 result) __asm__(
     "SubquestFile_Unknown4");
 __int64 Resources_66bfc0(unsigned __int64*);
 __int64 game_HashString_alt1(__int64 result) __asm__("game_HashString");
-void GameRoutine_1253900_alt1(__int64, unsigned int, __int64) __asm__(
+void game_DataFile_AddShortHash_alt1(__int64, unsigned int, __int64) __asm__(
     "_ZN4game8DataFileINS_12SubquestDataES1_E12AddShortHashEjPS1_");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -107,11 +107,11 @@ void SubquestFile_Unknown4(_QWORD* a1)
     v14 = *v12;
     v15 = **v12;
     if (v15 != 0) {
-      GameRoutine_1253900_alt1((__int64)(a1 + 1), v15, (__int64)*v12);
+      game_DataFile_AddShortHash_alt1((__int64)(a1 + 1), v15, (__int64)*v12);
     }
     v16 = Resources_66bfc0((unsigned __int64*)v14);
     if (v16 != 0) {
-      GameRoutine_1253900_alt1((__int64)(a1 + 1), v16, (__int64)v14);
+      game_DataFile_AddShortHash_alt1((__int64)(a1 + 1), v16, (__int64)v14);
     }
     ++v12;
   }

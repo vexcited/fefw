@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_60a020(_QWORD, _QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 __int64 GameSubquestData_125bbc0(_QWORD);
 extern __int16 GameData_221b408;
 extern __int64 GameData_21c9718;
@@ -28,7 +28,7 @@ __int64 ProcurementUnitMenuItem_Unknown25(__int64 a1)
     return 1;
   }
   v2 = (*(__int64 (**)(__int64))(*(_QWORD*)a1 + 24LL))(a1);
-  GameRoutine_60a020(&GameData_221b408, v2);
+  fw_text_String_Assign_terminated_text(&GameData_221b408, v2);
   if (game_script_hub_talk_g_select_menu != 0) {
     *(_DWORD*)(game_script_hub_talk_g_select_menu + 152) = 10;
   }
@@ -87,7 +87,7 @@ __int64 ProcurementUnitMenuItem_Unknown70(__int64 a1, __int64 a2)
   bool v10;
   int v11;
 
-  GameRoutine_60a020(a2 + 8, "MID_HubMenu_Procurement_Help");
+  fw_text_String_Assign_terminated_text(a2 + 8, "MID_HubMenu_Procurement_Help");
   v3 = GameData_21c9718;
   result = GameSubquestData_125bbc0(GameData_21c9718);
   v5 = game_GameModeData_instance_;
@@ -98,7 +98,8 @@ __int64 ProcurementUnitMenuItem_Unknown70(__int64 a1, __int64 a2)
   v7 = *(_QWORD*)(v6 + 72);
   v8 = *(_QWORD*)(v6 + 80);
   if (v7 == v8) {
-    return GameRoutine_60a020(a2 + 32, *(_QWORD*)GameData_212f6f0[0]);
+    return fw_text_String_Assign_terminated_text(a2 + 32,
+                                                 *(_QWORD*)GameData_212f6f0[0]);
   }
   while (1) {
     if (*(_BYTE*)(**(_QWORD**)v7 + 112LL) == 6) {
@@ -111,7 +112,8 @@ __int64 ProcurementUnitMenuItem_Unknown70(__int64 a1, __int64 a2)
     }
     v7 += 8;
     if (v7 == v8) {
-      return GameRoutine_60a020(a2 + 32, *(_QWORD*)GameData_212f6f0[0]);
+      return fw_text_String_Assign_terminated_text(
+          a2 + 32, *(_QWORD*)GameData_212f6f0[0]);
     }
   }
   return result;

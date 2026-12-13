@@ -52,7 +52,7 @@ __int64 game_ProcInst_Unregister_alt1(__int64 result) __asm__(
 __int64 game_menu_1798e70(__int64, __int64, __int64, __int64*, char);
 __int64 game_menu_17992d0(__int64, __int64, __int64, __int64*, char);
 __int64 game_menu_1799d90(__int64, __int64, __int64, __int64*, char);
-void GameRoutine_658c00_alt1(__int64*) __asm__(
+void std_deque_dtor_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
     "EEED2B8nn210108Ev");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -639,7 +639,7 @@ void UnitMakeCamera_Destructor(__int64 a1)
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister_alt1(a1);
-  GameRoutine_658c00_alt1((__int64*)(a1 + 88));
+  std_deque_dtor_alt1((__int64*)(a1 + 88));
 }
 
 void UnitMakeCamera_DeletingDestructor(__int64 a1)
@@ -660,7 +660,7 @@ void UnitMakeCamera_DeletingDestructor(__int64 a1)
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister_alt1(a1);
-  GameRoutine_658c00_alt1((__int64*)(a1 + 88));
+  std_deque_dtor_alt1((__int64*)(a1 + 88));
   v3 = 128;
   if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
     v3 = 56;

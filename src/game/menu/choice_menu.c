@@ -26,7 +26,7 @@ extern int game_script_hub_talk_g_choice_menu_result;
 void __attribute__((noreturn)) String_60a1d0(void);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60f930(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 __int64 ChoiceMenu_16e7e00_alt1(_QWORD* a1, __int64 a2, __int64 a3, __int64 a4,
                                 __int64 a5) __asm__("ChoiceMenu_16e7e00");
 __int64 ChoiceMenu_16e8140(__int64 a1, __int64* a2);
@@ -37,10 +37,10 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_60f930_alt1() __asm__("GameRoutine_60f930");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64 ChoiceMenu_16e7e00(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
@@ -353,10 +353,10 @@ __int64 ChoiceMenu_16e7e00(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
         goto LABEL_51;
       }
     LABEL_62:
-      GameRoutine_60a210_alt1();
+      std_throw_bad_array_new_length_alt1();
     }
   LABEL_61:
-    GameRoutine_60f930_alt1();
+    std_vector_throw_length_error_alt1();
   }
 LABEL_14:
   if (a5 != 0) {

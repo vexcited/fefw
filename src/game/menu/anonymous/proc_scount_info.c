@@ -15,7 +15,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_gameui_Footer_instance_;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_874520(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 __int64 ProcScountInfo_Unknown131();
 __int64 ProcScountInfo_Unknown139(__int64 a1, __int64* a2);
 __int64 ProcScountInfo_Unknown140(__int64 a1, __int64 a2, char a3);
@@ -49,7 +49,7 @@ __int64 GameHr_18929e0(_QWORD, _QWORD);
 __int64 MenuItemAnimalName_1892c90(_QWORD);
 __int64 GameHr_1896a00(_QWORD, _QWORD);
 __int64 game_gameui_18ae960(_QWORD, _QWORD);
-__int64 GameRoutine_60a060(_QWORD, _QWORD, _QWORD);
+__int64 fw_text_String_Assign_explicit_length(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_6d36d0(_QWORD);
 bool GameHr_930ee0(_QWORD, _QWORD);
 __int64 GameHr_930fd0(_QWORD, _QWORD);
@@ -574,7 +574,8 @@ LABEL_99:
           *((_WORD*)v53 + 440) = 0;
         }
       }
-      GameRoutine_60a060(v53 + 110, "L_UnitInfo/L_UnitInfoDetail", 27);
+      fw_text_String_Assign_explicit_length(v53 + 110,
+                                            "L_UnitInfo/L_UnitInfoDetail", 27);
       v158_.v160 = 0;
       v158_.v158 = GameData_212d890[0] + 2;
       LODWORD(v158_.v159) = 20;
@@ -1147,7 +1148,8 @@ LABEL_291:
         *((_WORD*)v152_.v152 + 440) = 0;
       }
     }
-    GameRoutine_60a060(v132 + 880, "L_UnitInfo/L_UnitInfoDetail", 27);
+    fw_text_String_Assign_explicit_length(v132 + 880,
+                                          "L_UnitInfo/L_UnitInfoDetail", 27);
     if (atomic_fetch_add((atomic_ullong* volatile)(v133 + 8),
                          0xFFFFFFFFFFFFFFFFLL) == 0) {
       (*(void (**)(__int64))(*(_QWORD*)v133 + 16LL))(v133);
@@ -1279,7 +1281,7 @@ __int64 ProcScountInfo_Unknown139(__int64 a1, __int64* a2)
     v8 = v4 - *a2;
     v9 = 1 - 0x3333333333333333LL * (v8 >> 3);
     if (v9 > 0x666666666666666LL) {
-      GameRoutine_874520(result);
+      std_vector_throw_length_error(result);
     }
     v10 = fw_memory_g_heap_manager_ptr;
     v11 = 0xCCCCCCCCCCCCCCCDLL * ((__int64)(v5 - v7) >> 3);

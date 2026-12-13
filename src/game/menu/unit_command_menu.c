@@ -26,7 +26,7 @@ __int64 game_menu_UnitCommandMenu_MoveToLR_lambda0_Invoke(__int64 a1,
 __int64 game_menu_UnitCommandMenu_SetFirstItemVisibleAndEnable_lambda0_Invoke(
     __int64 a1, _QWORD* a2);
 __int64 game_IsVibrationEnabled_alt1(_BYTE*) __asm__("game_IsVibrationEnabled");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 
 __int64 game_menu_UnitCommandMenu_MoveToLR(__int64 a1, int a2)
@@ -156,7 +156,7 @@ __int64 game_menu_UnitCommandMenu_MoveToLR(__int64 a1, int a2)
     } while (v7 == 0);
     v30 = v7;
     if (v27_.v28 == nullptr) {
-      GameRoutine_60a310_alt1(),
+      std_throw_bad_function_call_alt1(),
           v8 = COERCE_AS(__typeof__(v8),
                          PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     }

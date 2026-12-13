@@ -156,7 +156,7 @@ __int64 UnitNatives_1187e60(__int64 a1, __int64 a2, char a3);
 _QWORD* UnitNatives_1188050(__int64 a1);
 __int64 GameRoutine_747df0_alt1(_QWORD, _QWORD, _QWORD,
                                 _QWORD) __asm__("GameHr_747df0");
-__int64 GameRoutine_748f80_alt1(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+__int64 game_map_748f80_rt_alt1(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                                 _QWORD) __asm__("game_map_748f80");
 __int64 nn_mem_StandardAllocator_Free_alt1(_QWORD, _QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -215,7 +215,7 @@ unsigned __int64 GameRoutine_11e9bc0_alt1(__int64, int,
 unsigned __int64 GameRoutine_682bc0_alt1(_QWORD*,
                                          __int64) __asm__("GameHr_682bc0");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
-void GameRoutine_74cd60_alt1(__int64*) __asm__(
+void std_deque_add_back_capacity_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIPN4game11UnrecoveredILj106EEENS_9allocatorIS4_EEE19__add_"
     "back_capacityEv");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
@@ -2801,7 +2801,7 @@ __int64 unit_GetMoveToPos_117fa70(int a1, int a2, int a3)
         *(_QWORD*)(GameData_21ca2f0 + 10768);
   if (v14 == v15) {
     v16 = v7;
-    GameRoutine_74cd60_alt1((__int64*)(GameData_21ca2f0 + 10736));
+    std_deque_add_back_capacity_alt1((__int64*)(GameData_21ca2f0 + 10736));
     v11 = v9[1343];
     v7 = v16;
     v15 = v9[1347] + v9[1346];
@@ -2985,7 +2985,7 @@ LABEL_23:
         *(_QWORD*)(GameData_21ca2f0 + 10768);
   if (v20 == v21) {
     v22 = v6;
-    GameRoutine_74cd60_alt1((__int64*)(GameData_21ca2f0 + 10736));
+    std_deque_add_back_capacity_alt1((__int64*)(GameData_21ca2f0 + 10736));
     v18 = v16[1343];
     v6 = v22;
     v21 = v16[1347] + v16[1346];

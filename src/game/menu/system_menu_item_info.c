@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_16e0c00(_QWORD, _QWORD);
+__int64 BasicMenuCursor_16e0c00_rt(_QWORD, _QWORD);
 __int64 GameHr_16eb960(_QWORD, _QWORD);
 __int64 game_menu_InfoSubMenuItem_Miracle_InfoSubMenuItem_Miracle(void);
 __int64 GameRoutine_820d50(_QWORD);
@@ -20,8 +20,9 @@ __int64 SystemMenuItem_Info_Unknown25(__int64 a1);
 __int64 SystemMenuItem_Info_1855170(__int64 a1);
 __int64* game_820d50(int);
 __int64 GameRoutine_16eb960_alt1(__int64, _QWORD*) __asm__("GameHr_16eb960");
-__int64 GameRoutine_1855a20_alt1(__int64) __asm__(
-    "game_menu_InfoSubMenuItem_Miracle_InfoSubMenuItem_Miracle");
+__int64 game_menu_InfoSubMenuItem_Miracle_InfoSubMenuItem_Miracle_1855a20_alt1(
+    __int64) __asm__("game_menu_InfoSubMenuItem_Miracle_InfoSubMenuItem_"
+                     "Miracle");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -167,7 +168,7 @@ __int64 SystemMenuItem_Info_Unknown25(__int64 a1)
     *(_QWORD*)(v13 + 8) = 0;
     BasicMenuCursor_16e0c00(v9, v13);
     v14 = fw_memory_HeapManager_Allocate_alt1(*v10, 144, 16, 0);
-    GameRoutine_1855a20_alt1(v14);
+    game_menu_InfoSubMenuItem_Miracle_InfoSubMenuItem_Miracle_1855a20_alt1(v14);
     BasicMenuCursor_16e0c00(v9, v14);
     v15 = fw_memory_HeapManager_Allocate_alt1(*v10, 144, 16, 0);
     *(_QWORD*)(v15 + 16) = 0;

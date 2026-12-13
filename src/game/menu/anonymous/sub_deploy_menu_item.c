@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_159ede0(_BOOL8);
+__int64 SubDeployMenuItem_159ede0_rt(_BOOL8);
 __int64 GameHr_185d480(_QWORD, __int64);
 __int64 GameHr_1860cc0(_QWORD, __int64);
 __int64 SubDeployMenuItem_Unknown25(_QWORD* a1);
@@ -22,7 +22,7 @@ void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD);
 bool SubDeployMenuItem_159ede0(_BOOL8 result);
 __int64 SubDeployMenuItem_185cd60(_QWORD* a1);
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64
 _ZN4game11ProcManager11EachByClassINS_6cmdbtl18QuickBtlSortieMenuEEEvRKNSt3__18functionIFvPT_EEE(
@@ -222,7 +222,7 @@ __int64 SubDeployMenuItem_Unknown58(__int64 a1)
   char v2;
 
   if (*(_QWORD*)(a1 + 144) != 0 &&
-      (GameRoutine_159ede0((*(_QWORD*)(a1 + 144))) & 1) != 0) {
+      (SubDeployMenuItem_159ede0_rt((*(_QWORD*)(a1 + 144))) & 1) != 0) {
     v2 = *(_BYTE*)(a1 + 82);
   }
   else {
@@ -290,7 +290,7 @@ __int64 SubDeployMenuItem_185cd60(_QWORD* a1)
       }
       v14 = v10;
       if (v12_.v13 == nullptr) {
-        GameRoutine_60a310_alt1(),
+        std_throw_bad_function_call_alt1(),
             v3 = COERCE_AS(__typeof__(v3),
                            PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       }

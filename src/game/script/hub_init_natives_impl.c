@@ -32,9 +32,11 @@ extern __int64 as_g_thread_info;
 extern __int64 fw_memory_g_heap_manager_ptr;
 unsigned __int8* game_dbced0(__int64*, unsigned __int8*);
 void hub_init_OverrideInitLocator(unsigned __int8* a1);
-_QWORD* GameRoutine_64df20_alt1(_QWORD*, __int64, unsigned __int64) __asm__(
-    "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_"
-    "no_aliasILb1EEERS5_PKcm");
+_QWORD* std_basic_string_std_basic_string_assign_no_alias_alt1(
+    _QWORD*, __int64,
+    unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
+                              "9allocatorIcEEE17__assign_"
+                              "no_aliasILb1EEERS5_PKcm");
 _QWORD* Manager_66cc20(__int64*, _QWORD*);
 __int64* SpineModel_64dde0_alt1(__int64*, __int64,
                                 unsigned __int64) __asm__("SpineModel_64dde0");
@@ -451,7 +453,8 @@ __int64* HubInitNatives_ff5d00(__int64* result)
       LABEL_32:
         v18 = v1[1];
         v17 = v1[2];
-        return GameRoutine_64df20_alt1(result, v17, v18);
+        return std_basic_string_std_basic_string_assign_no_alias_alt1(result,
+                                                                      v17, v18);
       }
       goto LABEL_34;
     }
@@ -501,7 +504,8 @@ __int64* HubInitNatives_ff5d00(__int64* result)
         }
         v17 = v15;
         v18 = v13;
-        return GameRoutine_64df20_alt1(result, v17, v18);
+        return std_basic_string_std_basic_string_assign_no_alias_alt1(result,
+                                                                      v17, v18);
       }
       v21 = v16;
       v22 = v10;

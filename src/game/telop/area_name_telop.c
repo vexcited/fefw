@@ -16,7 +16,7 @@ __int64 AreaNameTelop_DeletingDestructor(__int64 a1);
 __int64 TelopReliance_1386f80(_QWORD);
 __int64 AreaNameTelop_Destructor_17824b0(__int64 a1);
 __int64 AreaNameTelop_DeletingDestructor_1782540(__int64 a1);
-__int64 GameRoutine_60a020(_QWORD, _QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 __int64 LayoutAccessor_155e830(_QWORD, _QWORD);
 __int64 LayoutAccessor_1562060(_QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_1562680(_QWORD, _QWORD, float);
@@ -28,7 +28,7 @@ __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
 bool AreaNameTelop_1782140(__int64 a1);
 
 extern __int64 GameData_21a60d8;
-__int64 GameRoutine_155e830(_QWORD, _QWORD);
+__int64 LayoutAccessor_155e830_rt(_QWORD, _QWORD);
 __int64 GameRoutine_1562680(_QWORD, _QWORD, float);
 __int64 LayoutAccessor_1563380(_QWORD, _QWORD, _QWORD);
 __int64 AreaNameTelop_DeletingDestructor_1782210(__int64 result,
@@ -47,7 +47,7 @@ bool AreaNameTelop_1782140(__int64 a1)
 
   v1 = GameData_2263c30;
   if (GameData_2263c30 != 0) {
-    GameRoutine_60a020(GameData_2263c30 + 840, a1);
+    fw_text_String_Assign_terminated_text(GameData_2263c30 + 840, a1);
     if ((*(_BYTE*)(v1 + 840) & 1) != 0) {
       v2 = *(_QWORD*)(v1 + 856);
     }
@@ -211,7 +211,7 @@ __int64 AreaNameTelop_DeletingDestructor_1782210(__int64 result, long double a2)
     result = LayoutAccessor_1563380(result + 168, "Out", 0);
     if ((result & 1) != 0) {
       *(_DWORD*)(v3 + 832) = 0;
-      result = GameRoutine_155e830(v3 + 168, 0);
+      result = LayoutAccessor_155e830_rt(v3 + 168, 0);
       if ((*(_BYTE*)(v3 + 840) & 1) != 0) {
         **(_BYTE**)(v3 + 856) = 0;
         *(_QWORD*)(v3 + 848) = 0;

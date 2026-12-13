@@ -25,9 +25,9 @@ __int64 snd_Fade_Destroy_Fade(_QWORD);
 __n128 snd_Fade_Fade_10c830(_QWORD, float);
 __int64 RelianceMenuItem_PlayDecideSe(__int64 result);
 __int64* game_821090_alt1(int) __asm__("game_821090");
-__int64 GameRoutine_15b7b80_alt1(__int64) __asm__("ui_game_15b7b80");
-__int64 GameRoutine_1850ee0_alt1(__int64*, _QWORD*, __int64, char, char,
-                                 char) __asm__("game_menu_1850ee0");
+__int64 ui_game_15b7b80_rt_alt1(__int64) __asm__("ui_game_15b7b80");
+__int64 game_menu_1850ee0_rt_alt1(__int64*, _QWORD*, __int64, char, char,
+                                  char) __asm__("game_menu_1850ee0");
 __int64 GameRoutine_8ca200_alt1(_QWORD*) __asm__("GameHr_8ca200");
 __int64 game_GameVariableTable_Find_alt1(_QWORD*, unsigned __int64*) __asm__(
     "game_GameVariableTable_Find");
@@ -37,7 +37,7 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
-bool GameRoutine_15b7a20_alt1(__int64) __asm__("ui_game_15b7a20");
+bool ui_game_15b7a20_rt_alt1(__int64) __asm__("ui_game_15b7a20");
 bool RelianceMenuItem_18515e0(__int64*);
 
 __int64 RelianceMenuItem_Unknown75(__int64 a1)
@@ -273,7 +273,7 @@ __int64 RelianceMenuItem_Unknown55_1850910(__int64 a1)
     v67_.v67[0] = v1;
     v67_.v67[1] = v3;
     v67_.v69 = 6;
-    *(_QWORD*)v67_.v68 = GameRoutine_15b7a20_alt1(a1),
+    *(_QWORD*)v67_.v68 = ui_game_15b7a20_rt_alt1(a1),
     v21 = COERCE_AS(__typeof__(v21),
                     PSEUDO_REGISTER(unsigned long long, "x8", "=r")),
     v24 = COERCE_AS(__typeof__(v24),
@@ -282,7 +282,7 @@ __int64 RelianceMenuItem_Unknown55_1850910(__int64 a1)
                     PSEUDO_REGISTER(unsigned long long, "x8", "=r")),
     v61 = COERCE_AS(__typeof__(v61),
                     PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
-    *(_DWORD*)&v67_.v68[1] = GameRoutine_15b7b80_alt1(a1) & 1,
+    *(_DWORD*)&v67_.v68[1] = ui_game_15b7b80_rt_alt1(a1) & 1,
     v21 = COERCE_AS(__typeof__(v21),
                     PSEUDO_REGISTER(unsigned long long, "x8", "=r")),
     v24 = COERCE_AS(__typeof__(v24),
@@ -441,8 +441,8 @@ __int64 RelianceMenuItem_Unknown55_1850910(__int64 a1)
             v40 = v30;
             v41 = v31;
             v42 = v32;
-            return GameRoutine_1850ee0_alt1(v40, v38, (__int64)v67_.v67, v41,
-                                            v42, v39);
+            return game_menu_1850ee0_rt_alt1(v40, v38, (__int64)v67_.v67, v41,
+                                             v42, v39);
           }
         }
         else {
@@ -481,7 +481,7 @@ __int64 RelianceMenuItem_Unknown55_1850910(__int64 a1)
   v67_.v67[0] = 0;
   v67_.v67[1] = v11;
   v67_.v69 = 6;
-  *(_QWORD*)v67_.v68 = GameRoutine_15b7a20_alt1(a1),
+  *(_QWORD*)v67_.v68 = ui_game_15b7a20_rt_alt1(a1),
   v21 = COERCE_AS(__typeof__(v21),
                   PSEUDO_REGISTER(unsigned long long, "x8", "=r")),
   v24 = COERCE_AS(__typeof__(v24),
@@ -490,7 +490,7 @@ __int64 RelianceMenuItem_Unknown55_1850910(__int64 a1)
                   PSEUDO_REGISTER(unsigned long long, "x8", "=r")),
   v61 = COERCE_AS(__typeof__(v61),
                   PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
-  *(_DWORD*)&v67_.v68[1] = GameRoutine_15b7b80_alt1(a1) & 1,
+  *(_DWORD*)&v67_.v68[1] = ui_game_15b7b80_rt_alt1(a1) & 1,
   v21 = COERCE_AS(__typeof__(v21),
                   PSEUDO_REGISTER(unsigned long long, "x8", "=r")),
   v24 = COERCE_AS(__typeof__(v24),
@@ -666,7 +666,7 @@ __int64 RelianceMenuItem_Unknown55_1850910(__int64 a1)
   v38 = v12;
   v41 = v53;
   v42 = v54;
-  return GameRoutine_1850ee0_alt1(v40, v38, (__int64)v67_.v67, v41, v42, v39);
+  return game_menu_1850ee0_rt_alt1(v40, v38, (__int64)v67_.v67, v41, v42, v39);
 }
 
 #pragma GCC visibility pop

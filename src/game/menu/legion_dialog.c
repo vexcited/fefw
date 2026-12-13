@@ -30,7 +30,7 @@ void game_156c5d0(__int64, __int64, char);
 void _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
     __int64, _QWORD*);
 void LayoutAccessor_1562060(__int64*, const char*, const char*);
-void __attribute__((noreturn)) GameRoutine_e66f80();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void LegionDialog_Unknown135(__int64 a1);
 
@@ -378,7 +378,7 @@ LABEL_52:
         v61 = v37;
         if ((unsigned __int64)(0x6DB6DB6DB6DB6DB7LL * (v40 >> 4)) >=
             0x24924924924924ALL) {
-          GameRoutine_e66f80();
+          std_vector_throw_length_error();
         }
         v41 = fw_memory_g_heap_manager_ptr;
         v42 = fw_memory_HeapManager_Allocate(

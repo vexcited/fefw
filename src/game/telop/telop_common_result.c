@@ -18,16 +18,15 @@ extern char** msg_MessageManager_empty_text__ptr;
 __int64 TelopCommonResult_Unknown57(__int64 a1);
 __int64 TelopCommonResult_Destructor(__int64 a1);
 __int64 TelopCommonResult_DeletingDestructor(__int64 a1);
-__int64* GameRoutine_1760e40_alt1(__int64,
-                                  unsigned int) __asm__("game_telop_1760e40");
+__int64* game_telop_1760e40_rt_alt1(__int64,
+                                    unsigned int) __asm__("game_telop_1760e40");
 __int64 GameRoutine_17356e0_alt1(__int64*, __int64) __asm__("game_17356e0");
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt1(__int64, _BYTE*, char, void*) __asm__("task_a4dbe0");
 void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
-void GameRoutine_190a0c0_alt1(float*, __int64, float*, _QWORD*,
-                              __int64) __asm__("ui_text_190a0c0");
+void ui_text_190a0c0_rt_alt1(float*, __int64, float*, _QWORD*,
+                             __int64) __asm__("ui_text_190a0c0");
 
 __int64 TelopCommonResult_Unknown57(__int64 a1)
 {
@@ -95,13 +94,13 @@ __int64 TelopCommonResult_Unknown57(__int64 a1)
     v15_.v30 = 8;
     v15_.v16 = -65529;
     v15_.v17 = -65528;
-    v4 = GameRoutine_a4dbe0_alt1(v3, v1, 0, v15_.v15);
+    v4 = task_a4dbe0_rt_alt1(v3, v1, 0, v15_.v15);
     a1 = v2;
   }
   else {
     v4 = *msg_MessageManager_empty_text__ptr;
   }
-  v5 = GameRoutine_1760e40_alt1(a1, 0);
+  v5 = game_telop_1760e40_rt_alt1(a1, 0);
   v6 = v5;
   if (v4 != nullptr) {
     v7 = ui_LayoutAccessor_FindTextBox_alt1(v5, (__int64)"L_Txt/T_Txt");
@@ -115,8 +114,8 @@ __int64 TelopCommonResult_Unknown57(__int64 a1)
     v10 =
         (_QWORD*)ui_LayoutAccessor_FindTextBox_alt1(v6, (__int64)"L_Txt/T_Txt");
     if (v10 != nullptr) {
-      GameRoutine_190a0c0_alt1((float*)v15_.v15, (__int64)v32, &v31, v10,
-                               v10[27]);
+      ui_text_190a0c0_rt_alt1((float*)v15_.v15, (__int64)v32, &v31, v10,
+                              v10[27]);
       v11 = v32[0];
       v12 = v32[1];
     }

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1562cf0(_QWORD, _QWORD);
+__int64 LayoutAccessor_1562cf0_rt(_QWORD, _QWORD);
 __int64 game_telop_TelopResult_Destroy_TelopResult(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak();
@@ -25,7 +25,7 @@ __int64 Alignment_56b600(__int64 result);
 __int64 GameHr_1840740(__int64, unsigned int, __int64, unsigned __int8, char);
 __int64 GaugeUtil_1750020(__int64, __int64*, __int64, char, signed int,
                           unsigned int);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
@@ -148,7 +148,8 @@ __int64 TelopGrowMastery_Unknown57(__int64 a1)
   else {
     v7 = *msg_MessageManager_empty_text__ptr;
   }
-  GameRoutine_60a020(*msg_MessageManager_instance__ptr[0] + 14704, v7);
+  fw_text_String_Assign_terminated_text(
+      *msg_MessageManager_instance__ptr[0] + 14704, v7);
   v8 = *v6;
   v23_.v29 = -1;
   v23_.v30 = -1;

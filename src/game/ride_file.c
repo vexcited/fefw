@@ -39,7 +39,7 @@ extern __int64 GameData_21f41f0;
 __int64 RideFile_92bcc0(unsigned __int8* a1);
 __int64 Resources_66bfc0(unsigned __int64*);
 __int64 Unit_930d50(__int64, __int64);
-void GameRoutine_930580_alt1(__int64, unsigned int, __int64) __asm__(
+void game_DataFile_AddShortHash_alt1(__int64, unsigned int, __int64) __asm__(
     "_ZN4game8DataFileINS_8RideDataES1_E12AddShortHashEjPS1_");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -144,11 +144,11 @@ void RideFile_Unknown4(_QWORD* a1)
     v20 = *v18;
     v21 = **v18;
     if (v21 != 0) {
-      GameRoutine_930580_alt1((__int64)(a1 + 1), v21, (__int64)*v18);
+      game_DataFile_AddShortHash_alt1((__int64)(a1 + 1), v21, (__int64)*v18);
     }
     v22 = Resources_66bfc0((unsigned __int64*)v20);
     if (v22 != 0) {
-      GameRoutine_930580_alt1((__int64)(a1 + 1), v22, (__int64)v20);
+      game_DataFile_AddShortHash_alt1((__int64)(a1 + 1), v22, (__int64)v20);
     }
     ++v18;
   }

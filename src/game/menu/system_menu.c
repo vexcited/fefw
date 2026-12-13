@@ -14,7 +14,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_gameui_MenuAnimator_instance_;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_874500(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 __int64 SystemMenu_1854750(__int64 a1, __int64* a2);
 __int64 SystemMenu_1854910(__int64 a1, __int64* a2);
 
@@ -54,7 +54,7 @@ __int64 SystemMenu_1854750(__int64 a1, __int64* a2)
         v10 = (__int64)v7 - *a2;
         v11 = (v10 >> 3) + 1;
         if (v11 >> 61 != 0) {
-          GameRoutine_874500();
+          std_vector_throw_length_error();
         }
         v12 = v6 - v9;
         v13 = fw_memory_g_heap_manager_ptr;
@@ -141,7 +141,7 @@ __int64 SystemMenu_1854910(__int64 a1, __int64* a2)
         v10 = (__int64)v7 - *a2;
         v11 = (v10 >> 3) + 1;
         if (v11 >> 61 != 0) {
-          GameRoutine_874500();
+          std_vector_throw_length_error();
         }
         v12 = v6 - v9;
         v13 = fw_memory_g_heap_manager_ptr;

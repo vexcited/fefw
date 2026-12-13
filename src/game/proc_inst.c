@@ -66,7 +66,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 ProcInst_657df0(__int64 a1);
 __int64 ProcInst_6588e0(__int64 a1);
 __int64 ProcInst_658a60(__int64 a1);
-__int64 GameRoutine_658d60_alt1(__int64*) __asm__(
+__int64 std_deque_add_back_capacity_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIPN12_GLOBAL__N_17ElementILj0EEENS_9allocatorIS4_EEE19__"
     "add_back_capacityEv");
 __int64 GameHr_7435e0();
@@ -1048,7 +1048,7 @@ LABEL_11:
       }
       v35 = *(_QWORD*)(a1 + 128) + *(_QWORD*)(a1 + 120);
       if (v34 == v35) {
-        result = GameRoutine_658d60_alt1((__int64*)(a1 + 88));
+        result = std_deque_add_back_capacity_alt1((__int64*)(a1 + 88));
         v31 = *(_QWORD*)(a1 + 96);
         v35 = *(_QWORD*)(a1 + 128) + *(_QWORD*)(a1 + 120);
         v12 = *(unsigned __int8**)(a1 + 16);

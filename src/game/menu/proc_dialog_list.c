@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_60a020(_QWORD, _QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 __int64
     _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
         _QWORD);
@@ -261,7 +261,7 @@ __int64 ProcDialogList_Unknown2(__int64 result)
         else {
           v13 = *v9;
         }
-        GameRoutine_60a020(*v8 + 24 * v12 + 14704, v13);
+        fw_text_String_Assign_terminated_text(*v8 + 24 * v12 + 14704, v13);
         v5 = v4[3];
         ++v7;
         v6 += 24;

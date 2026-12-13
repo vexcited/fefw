@@ -29,8 +29,8 @@ __int64
 TelopHonorExp_Destructor_alt1(__int64 a1) __asm__("TelopHonorExp_Destructor");
 _QWORD* ui_LayoutAccessor_Setup_155dda0_alt1(_QWORD*, _QWORD*) __asm__(
     "ui_LayoutAccessor_Setup_155dda0");
-__int64 GameRoutine_174f240_alt1(_QWORD*, __int64*, signed int,
-                                 unsigned int) __asm__("GaugeUtil_174f240");
+__int64 GaugeUtil_174f240_rt_alt1(_QWORD*, __int64*, signed int,
+                                  unsigned int) __asm__("GaugeUtil_174f240");
 __int64 LayoutAccessor_1562cf0(__int64 result, const char*);
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
@@ -41,8 +41,7 @@ __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt1(__int64, _BYTE*, char, void*) __asm__("task_a4dbe0");
 void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void TelopReliance_1386f80(__int64);
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -113,7 +112,7 @@ __int64 TelopHonorExp_Unknown33(__int64 a1)
   v16_.v36 = 8;
   v16_.v22 = -65529;
   v16_.v23 = -65528;
-  v4 = GameRoutine_a4dbe0_alt1(v3, v1, 0, &v16_.v18);
+  v4 = task_a4dbe0_rt_alt1(v3, v1, 0, &v16_.v18);
   if (v4 != nullptr) {
     v5 = (__int64)v4;
     v6 = ui_LayoutAccessor_FindTextBox_alt1((__int64*)(a1 + 168),
@@ -171,13 +170,13 @@ __int64 TelopHonorExp_Unknown33(__int64 a1)
   v15[0] = *(_QWORD*)(a1 + 824);
   v15[1] = v13;
   if (v13 == 0) {
-    return GameRoutine_174f240_alt1((_QWORD*)(a1 + 840), v15,
-                                    *(_DWORD*)(a1 + 984), *(_DWORD*)(a1 + 988));
+    return GaugeUtil_174f240_rt_alt1(
+        (_QWORD*)(a1 + 840), v15, *(_DWORD*)(a1 + 984), *(_DWORD*)(a1 + 988));
   }
   atomic_fetch_add_explicit((atomic_ullong* volatile)(v13 + 16), 1u,
                             memory_order_relaxed);
-  GameRoutine_174f240_alt1((_QWORD*)(a1 + 840), v15, *(_DWORD*)(a1 + 984),
-                           *(_DWORD*)(a1 + 988));
+  GaugeUtil_174f240_rt_alt1((_QWORD*)(a1 + 840), v15, *(_DWORD*)(a1 + 984),
+                            *(_DWORD*)(a1 + 988));
   return std___1___shared_weak_count___release_weak_alt1(v13);
 }
 

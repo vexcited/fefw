@@ -47,7 +47,7 @@ extern __int64 (
     *game_menu_ShowItemList_CreateBindResult_lambda0_Destructor_ptr[])();
 extern __int64 (
     *game_menu_ShowItemList_CreateBindResult_lambda1_Destructor_ptr[])();
-void GameRoutine_6e3b50_alt1(__int64, _QWORD*) __asm__(
+void std_tree_destroy_alt1(__int64, _QWORD*) __asm__(
     "_ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_"
     "4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_"
     "nodeIS2_PvEE");
@@ -88,7 +88,7 @@ void game_menu_ShowItemList_CreateBindResult_lambda0_Destructor(__int64 a1)
     *(_WORD*)(a1 + 120) = 0;
   }
   v2 = (_QWORD*)(a1 + 104);
-  GameRoutine_6e3b50_alt1(a1 + 96, *(_QWORD**)(a1 + 104));
+  std_tree_destroy_alt1(a1 + 96, *(_QWORD**)(a1 + 104));
   v3 = *(_BYTE*)(a1 + 120);
   *v2 = 0;
   *(_QWORD*)(a1 + 112) = 0;
@@ -108,7 +108,7 @@ void game_menu_ShowItemList_CreateBindResult_lambda0_Destructor(__int64 a1)
   else {
     v4 = nullptr;
   }
-  GameRoutine_6e3b50_alt1(a1 + 96, v4);
+  std_tree_destroy_alt1(a1 + 96, v4);
   if ((*(_BYTE*)(a1 + 32) & 1) != 0) {
     v6 = *(_QWORD*)(a1 + 48);
     if (v6 != 0) {
@@ -157,7 +157,7 @@ void game_menu_ShowItemList_CreateBindResult_lambda0_DeletingDestructor(
     *(_WORD*)(a1 + 120) = 0;
   }
   v2 = (_QWORD*)(a1 + 104);
-  GameRoutine_6e3b50_alt1(a1 + 96, *(_QWORD**)(a1 + 104));
+  std_tree_destroy_alt1(a1 + 96, *(_QWORD**)(a1 + 104));
   *v2 = 0;
   *(_QWORD*)(a1 + 112) = 0;
   *(_QWORD*)(a1 + 96) = a1 + 104;
@@ -177,7 +177,7 @@ void game_menu_ShowItemList_CreateBindResult_lambda0_DeletingDestructor(
   else {
     v4 = nullptr;
   }
-  GameRoutine_6e3b50_alt1(a1 + 96, v4);
+  std_tree_destroy_alt1(a1 + 96, v4);
   if ((*(_BYTE*)(a1 + 32) & 1) != 0) {
     v6 = *(_QWORD*)(a1 + 48);
     if (v6 != 0) {
@@ -238,7 +238,7 @@ void game_menu_ShowItemList_CreateBindResult_lambda0_Destroy(__int64 a1)
     *(_WORD*)(a1 + 120) = 0;
   }
   v3 = (_QWORD*)(a1 + 104);
-  GameRoutine_6e3b50_alt1(a1 + 96, *(_QWORD**)(a1 + 104));
+  std_tree_destroy_alt1(a1 + 96, *(_QWORD**)(a1 + 104));
   v4 = *(_BYTE*)(a1 + 120);
   *v3 = 0;
   *(_QWORD*)(a1 + 112) = 0;
@@ -258,7 +258,7 @@ void game_menu_ShowItemList_CreateBindResult_lambda0_Destroy(__int64 a1)
   else {
     v5 = nullptr;
   }
-  GameRoutine_6e3b50_alt1(a1 + 96, v5);
+  std_tree_destroy_alt1(a1 + 96, v5);
   if ((*(_BYTE*)(a1 + 32) & 1) != 0) {
     v7 = *(_QWORD*)(a1 + 48);
     if (v7 != 0) {
@@ -428,7 +428,7 @@ void game_menu_ShowItemList_CreateBindResult_lambda1_Destructor(__int64 a1)
       else {
         *(_WORD*)(v5 - 8) = 0;
       }
-      GameRoutine_6e3b50_alt1(v5 - 32, *(_QWORD**)(v5 - 24));
+      std_tree_destroy_alt1(v5 - 32, *(_QWORD**)(v5 - 24));
       v9 = *(_BYTE*)(v5 - 8);
       *(_QWORD*)(v5 - 24) = 0;
       *(_QWORD*)(v5 - 16) = 0;
@@ -449,7 +449,7 @@ void game_menu_ShowItemList_CreateBindResult_lambda1_Destructor(__int64 a1)
       else {
         v6 = nullptr;
       }
-      GameRoutine_6e3b50_alt1(v5 - 32, v6);
+      std_tree_destroy_alt1(v5 - 32, v6);
       v7 = v5 - 72;
       v5 -= 112;
     } while (v7 != v1);
@@ -529,7 +529,7 @@ void game_menu_ShowItemList_CreateBindResult_lambda1_DeletingDestructor(
       else {
         *(_WORD*)(v5 - 8) = 0;
       }
-      GameRoutine_6e3b50_alt1(v5 - 32, *(_QWORD**)(v5 - 24));
+      std_tree_destroy_alt1(v5 - 32, *(_QWORD**)(v5 - 24));
       v9 = *(_BYTE*)(v5 - 8);
       *(_QWORD*)(v5 - 24) = 0;
       *(_QWORD*)(v5 - 16) = 0;
@@ -550,7 +550,7 @@ void game_menu_ShowItemList_CreateBindResult_lambda1_DeletingDestructor(
       else {
         v6 = nullptr;
       }
-      GameRoutine_6e3b50_alt1(v5 - 32, v6);
+      std_tree_destroy_alt1(v5 - 32, v6);
       v7 = v5 - 72;
       v5 -= 112;
     } while (v7 != v1);
@@ -711,7 +711,7 @@ void game_menu_ShowItemList_CreateBindResult_lambda1_Destroy(__int64 a1)
       else {
         *(_WORD*)(v5 - 8) = 0;
       }
-      GameRoutine_6e3b50_alt1(v5 - 32, *(_QWORD**)(v5 - 24));
+      std_tree_destroy_alt1(v5 - 32, *(_QWORD**)(v5 - 24));
       v9 = *(_BYTE*)(v5 - 8);
       *(_QWORD*)(v5 - 24) = 0;
       *(_QWORD*)(v5 - 16) = 0;
@@ -732,7 +732,7 @@ void game_menu_ShowItemList_CreateBindResult_lambda1_Destroy(__int64 a1)
       else {
         v6 = nullptr;
       }
-      GameRoutine_6e3b50_alt1(v5 - 32, v6);
+      std_tree_destroy_alt1(v5 - 32, v6);
       v7 = v5 - 72;
       v5 -= 112;
     } while (v7 != v1);

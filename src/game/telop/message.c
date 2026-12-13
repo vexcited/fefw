@@ -54,7 +54,7 @@ __int64 game_telop_Message_SetCommon_lambda0_Invoke(__int64 a1, __int64* a2);
 __int64 game_telop_Message_SetCommon_lambda2_Invoke(__int64 a1, __int64* a2);
 __int64 game_telop_Message_SetCommon_lambda3_Invoke(__int64 a1, __int64* a2);
 __int64 EmbeddedImage_1889d00(_QWORD, _QWORD, long double);
-__int64 GameRoutine_60a020(_QWORD, _QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 __int64 TextBoxEx_188ab20(_QWORD, _QWORD, long double);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
@@ -70,11 +70,11 @@ __int64 Message_16f9d60(__int64 a1, __int64* a2, __int64* a3);
 void Message_Unknown33_alt1(__int64 a1);
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
-__attribute__((swiftcall)) void GameRoutine_9b8fe0_alt1(PSEUDO_X8, __int64*,
-                                                        _QWORD*);
+__attribute__((swiftcall)) void
+std_weak_ptr_ui_LayoutAccessor_GetControl_alt1(PSEUDO_X8, __int64*, _QWORD*);
 __attribute__((swiftcall)) void TextBoxEx_188aa00_alt1(PSEUDO_X8, __int64, int);
 __int64 EmbeddedImage_1889d00_alt1(__int64, __int64);
-__int64 GameRoutine_60a020_alt1(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text_alt1(__int64, const char*);
 __int64 TextBoxEx_188ab20_alt1(__int64 result, const char*);
 __int64 game_17356e0(__int64*, __int64);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64);
@@ -856,7 +856,8 @@ __int64 Message_Unknown33(__int64 a1)
 
   f_.v44[0] = "L_Txt";
   f_.v44[1] = 5;
-  GameRoutine_9b8fe0_alt1((void*)(&f_.v45), (__int64*)(a1 + 168), f_.v44);
+  std_weak_ptr_ui_LayoutAccessor_GetControl_alt1((void*)(&f_.v45),
+                                                 (__int64*)(a1 + 168), f_.v44);
   result = f_.v46;
   if (f_.v46 == 0) {
     goto LABEL_44;
@@ -921,7 +922,8 @@ __int64 Message_Unknown33(__int64 a1)
       else {
         v16 = *v12;
       }
-      GameRoutine_60a020_alt1(*v11 + 24LL * v14 + 14704, v16);
+      fw_text_String_Assign_terminated_text_alt1(*v11 + 24LL * v14 + 14704,
+                                                 v16);
       v8 = *(_QWORD*)(a1 + 856);
       ++v10;
       v9 += 24;

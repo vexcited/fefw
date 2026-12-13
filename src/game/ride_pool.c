@@ -22,9 +22,9 @@ __int64
         _QWORD, _QWORD);
 __int64 _ZN4game4Unit9VariablesaSERKS1_(_QWORD, _QWORD);
 __int64 Unit_9331a0(__int64, __int64);
-__int64 GameRoutine_93ce60(_QWORD, _QWORD);
-__int64 GameRoutine_93ce60_alt1(__int64*, __int64,
-                                unsigned int) __asm__("GameRoutine_93ce60");
+__int64 RidePool_93ce60_rt(_QWORD, _QWORD);
+__int64 RidePool_93ce60_rt_alt1(__int64*, __int64,
+                                unsigned int) __asm__("RidePool_93ce60_rt");
 __int64 LegionPool_93a920(_QWORD*, unsigned __int8*);
 __int64 List_93b820(__int64 result);
 __int64 RidePool_93c2e0_alt1(_QWORD, _QWORD) __asm__("RidePool_93c2e0");
@@ -89,16 +89,19 @@ __int64 RidePool_93e660(_QWORD* a1, _BYTE* a2);
 __int64 RidePool_Impl_Destructor(_QWORD* a1);
 __int64 RidePool_Impl_DeletingDestructor_alt1(_QWORD* a1) __asm__(
     "RidePool_Impl_DeletingDestructor");
-_QWORD* GameRoutine_64df20_alt1(_QWORD*, __int64, unsigned __int64) __asm__(
-    "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_"
-    "no_aliasILb1EEERS5_PKcm");
-_QWORD* GameRoutine_6e36c0_alt1(_QWORD* result, _QWORD*, _QWORD*) __asm__(
+_QWORD* std_basic_string_std_basic_string_assign_no_alias_alt1(
+    _QWORD*, __int64,
+    unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
+                              "9allocatorIcEEE17__assign_"
+                              "no_aliasILb1EEERS5_PKcm");
+_QWORD*
+void_std_tree_assign_multi_alt1(_QWORD* result, _QWORD*, _QWORD*) __asm__(
     "_ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_"
     "4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE14__assign_multiINS_21__"
     "tree_const_iteratorIS2_PNS_11__tree_nodeIS2_PvEElEEEEvT_SK_");
 __attribute__((swiftcall)) void
 RidePool_93c6a0(PSEUDO_X8, __int64 result, unsigned __int8*, __int64, char);
-__int64** GameRoutine_93e020_alt1(__int64, unsigned __int64,
+__int64** RidePool_93e020_rt_alt1(__int64, unsigned __int64,
                                   unsigned __int8*) __asm__("RidePool_93e020");
 __int64* SpineModel_64dde0_alt1(__int64*, __int64,
                                 unsigned __int64) __asm__("SpineModel_64dde0");
@@ -122,7 +125,7 @@ _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj5EEEEENS_
 __int64** RidePool_93e020(__int64 a1, unsigned __int64 a2, unsigned __int8* a3);
 __int64 GameHr_876a40(_QWORD*, _QWORD*);
 __int64 game_UnitPool_GetFirst_alt1(int*) __asm__("game_UnitPool_GetFirst");
-void GameRoutine_6e3b50_alt1(__int64, _QWORD*) __asm__(
+void std_tree_destroy_alt1(__int64, _QWORD*) __asm__(
     "_ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_"
     "4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_"
     "nodeIS2_PvEE");
@@ -189,7 +192,7 @@ void RidePool_93bb80(__int64 a1)
       *((_WORD*)v6 - 8) = 0;
     }
     v4 = v5 + v2 - 32;
-    GameRoutine_6e3b50_alt1(v5 + v2 - 40, *(_QWORD**)v4);
+    std_tree_destroy_alt1(v5 + v2 - 40, *(_QWORD**)v4);
     --v1;
     v2 += 64;
     *(_QWORD*)v4 = 0;
@@ -691,7 +694,7 @@ LABEL_38:
     return UnitHeroes_6d2b90(a2, GameData_212c8b0[0]);
   }
   else {
-    return GameRoutine_93ce60(v3, a2);
+    return RidePool_93ce60_rt(v3, a2);
   }
 }
 
@@ -2297,7 +2300,7 @@ __int64 RidePool_93e230(__int64 a1, __int64 a2, unsigned int a3)
     }
     return 0;
   }
-  return GameRoutine_93ce60_alt1((__int64*)a1, a2, a3);
+  return RidePool_93ce60_rt_alt1((__int64*)a1, a2, a3);
 }
 
 unsigned __int64 RidePool_93e320(__int64* a1, __int64 a2, __int64 a3,
@@ -2346,7 +2349,7 @@ unsigned __int64 RidePool_93e320(__int64* a1, __int64 a2, __int64 a3,
   v15 = (__int64)(int)a4 << 6;
   _ZN4game4Unit9VariablesaSERKS1_(a1[15] + v15, a2);
   *(_DWORD*)(a1[15] + v15 + 4) = *a5;
-  GameRoutine_93ce60_alt1(a1, a3, a4);
+  RidePool_93ce60_rt_alt1(a1, a3, a4);
   return RidePool_93d9e0((unsigned __int64)a1);
 }
 
@@ -2381,8 +2384,8 @@ __attribute__((swiftcall)) void RidePool_93e420(PSEUDO_X8 x8_,
     *(_QWORD*)(v6 + 3) = v7;
     if (v6 != a3) {
       v8 = result;
-      GameRoutine_6e36c0_alt1((_QWORD*)(v6 + 16), *(_QWORD**)(a3 + 16),
-                              (_QWORD*)(a3 + 24));
+      void_std_tree_assign_multi_alt1((_QWORD*)(v6 + 16), *(_QWORD**)(a3 + 16),
+                                      (_QWORD*)(a3 + 24));
       v10 = *(_BYTE*)(v6 + 40);
       v9 = (__int64*)(v6 + 40);
       v11 = *(unsigned __int8*)(a3 + 40);
@@ -2404,7 +2407,8 @@ __attribute__((swiftcall)) void RidePool_93e420(PSEUDO_X8 x8_,
         SpineModel_64dde0_alt1(v9, v17, v18);
       }
       else if ((v11 & 1) != 0) {
-        GameRoutine_64df20_alt1(v9, *(_QWORD*)(a3 + 56), *(_QWORD*)(a3 + 48));
+        std_basic_string_std_basic_string_assign_no_alias_alt1(
+            v9, *(_QWORD*)(a3 + 56), *(_QWORD*)(a3 + 48));
       }
       else {
         v12 = *(_QWORD*)(a3 + 40);

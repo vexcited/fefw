@@ -9,21 +9,21 @@ __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 GameData_212c060;
 extern __int64 GameData_21c9f70;
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_12e7ad0(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64 Part2SuppliedItemFile_Unknown4_alt1(__int64 a1) __asm__(
     "Part2SuppliedItemFile_Unknown4");
 __int64 GameHr_12eaba0(__int64 result, _QWORD*, __int64, __int64*, __int64);
-__int64 GameRoutine_1a09d20_alt1(unsigned __int64,
-                                 __int64) __asm__("_ZnwmRKSt9nothrow_t_plt");
+__int64 plt_ZnwmRKSt9nothrow_t_alt1(unsigned __int64,
+                                    __int64) __asm__("_ZnwmRKSt9nothrow_t_plt");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 void __attribute__((noreturn))
-GameRoutine_12e7ad0_alt1() __asm__("GameRoutine_12e7ad0");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -78,7 +78,7 @@ void Part2SuppliedItemFile_Unknown4(__int64 a1)
         v10 = (signed __int64)v8 - *v6;
         v11 = (v10 >> 3) + 1;
         if (v11 >> 61 != 0) {
-          GameRoutine_12e7ad0_alt1();
+          std_vector_throw_length_error_alt1();
         }
         v12 = v7 - v9;
         if (v12 >> 2 > v11) {
@@ -92,7 +92,7 @@ void Part2SuppliedItemFile_Unknown4(__int64 a1)
         }
         if (v13 != 0) {
           if (v13 >> 61 != 0) {
-            GameRoutine_60a210_alt1();
+            std_throw_bad_array_new_length_alt1();
           }
           v14 = fw_memory_HeapManager_Allocate_alt1(
               *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v13, 16, 0);
@@ -135,7 +135,7 @@ void Part2SuppliedItemFile_Unknown4(__int64 a1)
     else {
       v25 = ((__int64)v24 - v23) >> 3;
       while (1) {
-        v26 = (__int64*)GameRoutine_1a09d20_alt1(8 * v25, v19);
+        v26 = (__int64*)plt_ZnwmRKSt9nothrow_t_alt1(8 * v25, v19);
         if (v26 != nullptr) {
           break;
         }

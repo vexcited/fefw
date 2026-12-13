@@ -65,17 +65,17 @@ extern int GameData_21f22d8;
 unsigned __int64 game_8cf920(unsigned __int64 result, unsigned __int8*, char*,
                              _QWORD*);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_688200();
-void __attribute__((noreturn)) GameRoutine_8cfe90();
+void __attribute__((noreturn)) std_vector_throw_length_error_688200();
+void __attribute__((noreturn)) std_vector_throw_length_error_8cfe90();
 void RelianceTalkFile_Unknown4();
 __int64 RelianceTalkFile_8c90e0(float* a1, unsigned __int64 a2);
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void RelianceTalkFile_Unknown5();
-void GameRoutine_66cf00_alt1(__int64*) __asm__(
+void std_deque_add_back_capacity_66cf00_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIPN4game11UnrecoveredILj100EEENS_9allocatorIS4_EEE19__add_"
     "back_capacityEv");
-void GameRoutine_66d660_alt1(__int64*) __asm__(
+void std_deque_add_back_capacity_66d660_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIPN12_GLOBAL__N_17ElementILj2EEENS_9allocatorIS4_EEE19__"
     "add_back_capacityEv");
 void RelianceTalkFile_8cbf60(__int64 a1);
@@ -1249,7 +1249,7 @@ LABEL_346:
           v173 = (__int64)&v168[-GameData_21f2288] >> 3;
           v174 = v173 + 1;
           if ((unsigned __int64)(v173 + 1) >> 61 != 0) {
-            GameRoutine_8cfe90();
+            std_vector_throw_length_error_8cfe90();
           }
           v175 = GameData_21f2298 - GameData_21f2288;
           if ((GameData_21f2298 - GameData_21f2288) >> 2 > v174) {
@@ -1379,7 +1379,7 @@ LABEL_346:
           v201 = v200 + 1;
           if ((unsigned __int64)(v200 + 1) >> 61 != 0) {
           LABEL_424:
-            GameRoutine_688200();
+            std_vector_throw_length_error_688200();
           }
           v202 = GameData_21f22b0 - GameData_21f22a0;
           if ((GameData_21f22b0 - GameData_21f22a0) >> 2 > v201) {
@@ -1941,7 +1941,7 @@ void RelianceTalkFile_8cbf60(__int64 a1)
     }
     v6 = GameData_21c9788 + GameData_21c9780;
     if (v5 == GameData_21c9788 + GameData_21c9780) {
-      GameRoutine_66cf00_alt1(&GameData_21c9760);
+      std_deque_add_back_capacity_66cf00_alt1(&GameData_21c9760);
       v4 = GameData_21c9768;
       v6 = GameData_21c9788 + GameData_21c9780;
     }
@@ -1961,7 +1961,7 @@ void RelianceTalkFile_8cbf60(__int64 a1)
     }
     v11 = GameData_21c97b8 + GameData_21c97b0;
     if (v10 == GameData_21c97b8 + GameData_21c97b0) {
-      GameRoutine_66cf00_alt1(&GameData_21c9790);
+      std_deque_add_back_capacity_66cf00_alt1(&GameData_21c9790);
       v9 = GameData_21c9798;
       v11 = GameData_21c97b8 + GameData_21c97b0;
     }
@@ -1989,7 +1989,7 @@ void RelianceTalkFile_8cbf60(__int64 a1)
           v24 = 0;
         }
         if (v24 == v23) {
-          GameRoutine_66d660_alt1(&GameData_21c97c0);
+          std_deque_add_back_capacity_66d660_alt1(&GameData_21c97c0);
           v15 = GameData_21c97c8;
           v23 = GameData_21c97e8 + GameData_21c97e0;
         }

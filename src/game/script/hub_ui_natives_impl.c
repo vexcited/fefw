@@ -31,7 +31,7 @@ __int64* GameRoutine_d8bae0_alt1(__int64**, unsigned __int8*, __int64,
 __int64 game_telop_1377920(__int64, __int64);
 __int64 GameHr_162aea0(__int64, _QWORD*);
 __int64 GameRoutine_d859a0_alt1(unsigned __int8*) __asm__("GameHr_d859a0");
-__int64 GameRoutine_d8b9c0_alt1(__int64, unsigned __int8*) __asm__(
+__int64 std_tree_iterator_std_tree_find_alt1(__int64, unsigned __int8*) __asm__(
     "_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_"
     "traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj3EEEEENS_19__map_"
     "value_compareIS7_NS_4pairIKS7_SB_EENS_4lessIS7_EELb1EEENS5_ISG_"
@@ -173,8 +173,8 @@ __n128 hub_ui_RunReminderTelop()
         v20_.v20[0] = 26;
         strcpy(&v20_.v20[1], "ReminderTelop");
         if (game_hub_ProcHubSeqView_instance_ != 0) {
-          GameRoutine_d8b9c0_alt1(game_hub_ProcHubSeqView_instance_ + 424,
-                                  v20_.v20),
+          std_tree_iterator_std_tree_find_alt1(
+              game_hub_ProcHubSeqView_instance_ + 424, v20_.v20),
               result = COERCE_AS(__typeof__(result),
                                  PSEUDO_REGISTER(__n128, "v0", "=w"));
           v8 = *(_QWORD*)(*(_QWORD*)(v7 + 416) + 40LL);
@@ -335,8 +335,9 @@ void hub_ui_GainItem(__int64 a1)
       strcpy((char*)v26_.v26 + 1, "GainItem");
       LOBYTE(v26_.v26[0]) = 16;
       if (game_hub_ProcHubSeqView_instance_ != 0) {
-        GameRoutine_d8b9c0_alt1(game_hub_ProcHubSeqView_instance_ + 424,
-                                (unsigned __int8*)v26_.v26);
+        std_tree_iterator_std_tree_find_alt1(game_hub_ProcHubSeqView_instance_ +
+                                                 424,
+                                             (unsigned __int8*)v26_.v26);
         v13 = *(_QWORD*)(*(_QWORD*)(v12 + 416) + 40LL);
         if (v13 != 0) {
           v14 = 0;
@@ -532,8 +533,9 @@ void hub_ui_GainItemCount(__int64 a1, int a2)
       LOBYTE(v33_.v33[0]) = 26;
       strcpy((char*)v33_.v33 + 1, "GainItemCount");
       if (game_hub_ProcHubSeqView_instance_ != 0) {
-        GameRoutine_d8b9c0_alt1(game_hub_ProcHubSeqView_instance_ + 424,
-                                (unsigned __int8*)v33_.v33);
+        std_tree_iterator_std_tree_find_alt1(game_hub_ProcHubSeqView_instance_ +
+                                                 424,
+                                             (unsigned __int8*)v33_.v33);
         v19 = *(_QWORD*)(*(_QWORD*)(v18 + 416) + 40LL);
         if (v19 != 0) {
           v20 = 0;
@@ -900,8 +902,9 @@ __n128 hub_ui_TutorialForceShow(__int64 a1)
       LOBYTE(v22_.v22[0]) = 24;
       strcpy((char*)v22_.v22 + 1, "TutorialInfo");
       if (game_hub_ProcHubSeqView_instance_ != 0) {
-        GameRoutine_d8b9c0_alt1(game_hub_ProcHubSeqView_instance_ + 424,
-                                (unsigned __int8*)v22_.v22),
+        std_tree_iterator_std_tree_find_alt1(game_hub_ProcHubSeqView_instance_ +
+                                                 424,
+                                             (unsigned __int8*)v22_.v22),
             result = COERCE_AS(__typeof__(result),
                                PSEUDO_REGISTER(__n128, "v0", "=w"));
         v10 = *(_QWORD*)(*(_QWORD*)(v9 + 416) + 40LL);

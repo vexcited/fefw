@@ -35,7 +35,7 @@ __int64 strtol(_QWORD, _QWORD, _QWORD);
 __n128 nn_mem_StandardAllocator_Free_alt1(_QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
 extern __int64 GameData_2240078;
-void __attribute__((noreturn)) GameRoutine_11e8ac0();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void Stream_11e83a0(__int64 a1, __int64* a2);
 __attribute__((swiftcall)) void game_1225280(PSEUDO_X8, __int64* result);
@@ -1683,7 +1683,7 @@ void Stream_11e83a0(__int64 a1, __int64* a2)
       v11 = (unsigned __int64)&v6[-v41_.v41];
       v12 = 0xAAAAAAAAAAAAAAABLL * (_QWORD)&v6[-v41_.v41] + 1;
       if (v12 >= 0x5555555555555556LL) {
-        GameRoutine_11e8ac0();
+        std_vector_throw_length_error();
       }
       if (0x5555555555555556LL * (v41_.v43 - v41_.v41) > v12) {
         v12 = 0x5555555555555556LL * (v41_.v43 - v41_.v41);

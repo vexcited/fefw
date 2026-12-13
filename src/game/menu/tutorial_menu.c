@@ -66,7 +66,7 @@ extern __int64 GameData_21ca0a8;
 unsigned __int64 GameRoutine_887920_alt1(_QWORD*,
                                          __int64) __asm__("GameHr_887920");
 void BasicMenuCursor_16e0c00(_QWORD*, __int64);
-void __attribute__((noreturn)) GameRoutine_163df80();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64 TutorialMenu_Unknown128(_QWORD* a1);
@@ -1208,7 +1208,7 @@ __int64 TutorialMenu_Unknown128(_QWORD* a1)
       v70 = v68 + 1;
       if ((__int64)(v68 + 1) < 0) {
       LABEL_220:
-        GameRoutine_163df80();
+        std_vector_throw_length_error();
       }
       v71 = v69 - v67;
       v72 = v2;

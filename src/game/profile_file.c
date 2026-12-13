@@ -14,7 +14,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212c8d8[6];
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_977b40(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 _QWORD*
 ProfileFile_Unknown4_alt1(_QWORD* result) __asm__("ProfileFile_Unknown4");
 __int64 Resources_66bfc0(unsigned __int64*);
@@ -25,12 +25,12 @@ __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
 __int64
 std___1___next_prime_alt1(unsigned __int64) __asm__("std___1___next_prime");
-void GameRoutine_97ac00_alt1(__int64, unsigned int, __int64) __asm__(
+void game_DataFile_AddShortHash_alt1(__int64, unsigned int, __int64) __asm__(
     "_ZN4game8DataFileINS_11ProfileDataES1_E12AddShortHashEjPS1_");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_977b40_alt1() __asm__("GameRoutine_977b40");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void ProfileFile_Unknown4(_QWORD* a1);
@@ -456,7 +456,7 @@ void ProfileFile_Unknown4(_QWORD* a1)
       v50 = v49 + 1;
       if ((unsigned __int64)(v49 + 1) >> 61 != 0) {
       LABEL_199:
-        GameRoutine_977b40_alt1();
+        std_vector_throw_length_error_alt1();
       }
       v51 = v45 - v47;
       if (v51 >> 2 > v50) {
@@ -471,7 +471,7 @@ void ProfileFile_Unknown4(_QWORD* a1)
       if (v52 != 0) {
         if (v52 >> 61 != 0) {
         LABEL_200:
-          GameRoutine_60a210_alt1();
+          std_throw_bad_array_new_length_alt1();
         }
         v53 = fw_memory_HeapManager_Allocate_alt1(
             *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v52, 16, 0);
@@ -662,11 +662,11 @@ LABEL_118:
     v100 = *v98;
     v101 = **v98;
     if (v101 != 0) {
-      GameRoutine_97ac00_alt1((__int64)(a1 + 1), v101, (__int64)*v98);
+      game_DataFile_AddShortHash_alt1((__int64)(a1 + 1), v101, (__int64)*v98);
     }
     v102 = Resources_66bfc0((unsigned __int64*)v100);
     if (v102 != 0) {
-      GameRoutine_97ac00_alt1((__int64)(a1 + 1), v102, (__int64)v100);
+      game_DataFile_AddShortHash_alt1((__int64)(a1 + 1), v102, (__int64)v100);
     }
     ++v98;
   }

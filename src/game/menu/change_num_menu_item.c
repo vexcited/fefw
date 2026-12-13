@@ -35,7 +35,7 @@ __int64 ChangeNumMenuItem_17118b0(_DWORD* a1, char a2);
 __int64 ChangeNumMenuItem_1711bd0(_DWORD* a1, char a2);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
-__int64 GameRoutine_1572370_alt1(__int64, char) __asm__("ui_1572370");
+__int64 ui_1572370_rt_alt1(__int64, char) __asm__("ui_1572370");
 __int64 GameHr_157ced0(__int64, unsigned int, char);
 __int64 LayoutAccessor_15744f0(__int64, char, char);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
@@ -289,7 +289,7 @@ __int64 ChangeNumMenuItem_17110f0(__int64 a1)
         }
         v14 = v13;
         if (v10 != 0) {
-          GameRoutine_1572370_alt1(v10, 0);
+          ui_1572370_rt_alt1(v10, 0);
         }
       }
       else {

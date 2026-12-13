@@ -4,9 +4,9 @@
 
 __int64 GameHr_14a1390(_QWORD, _QWORD);
 __int64 GameHr_14a1520(_QWORD, _QWORD);
-__int64 GameRoutine_155fbe0(_QWORD, _QWORD);
+__int64 LayoutAccessor_155fbe0_rt(_QWORD, _QWORD);
 __int64 GameRoutine_1562680(_QWORD, _QWORD, long double);
-__int64 GameRoutine_173fac0(__int64, char);
+__int64 ProcInOutAnim_173fac0_rt(__int64, char);
 __int64 game_util_Format(const char*, ...);
 __int64 std___1___shared_weak_count___release_weak();
 extern __int64* ui_LayoutAccessor_empty__ptr[3];
@@ -42,7 +42,7 @@ ControlCreator_13633c0_alt1(__int64 result) __asm__("ControlCreator_13633c0");
 __int64 GameHr_1562680(__int64 result, const char*, float);
 __int64 GameRoutine_14a1390_alt1(__int64*, char) __asm__("GameHr_14a1390");
 __int64 GameRoutine_14a1520_alt1(__int64*, char) __asm__("GameHr_14a1520");
-__int64 GameRoutine_1760100_alt1(__int64) __asm__("TelopResult_1760100");
+__int64 TelopResult_1760100_rt_alt1(__int64) __asm__("TelopResult_1760100");
 __int64 ProcInOutAnim_173fac0(__int64, char);
 __int64 std___1___shared_weak_count___release_weak_alt2(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
@@ -464,7 +464,7 @@ __int64 TelopRecruitResult_Unknown36(__int64* a1)
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
   v67 = COERCE_AS(__typeof__(v67),
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-  result = GameRoutine_1760100_alt1((__int64)a1),
+  result = TelopResult_1760100_rt_alt1((__int64)a1),
   v16 = COERCE_AS(__typeof__(v16),
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
   v41 = COERCE_AS(__typeof__(v41),

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1386f80(_QWORD);
+__int64 TelopReliance_1386f80_rt(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 (*GameData_20bc808[])();
 extern __int64 (*GameData_20bc8c8[])();
@@ -24,7 +24,7 @@ _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control7JobIconEEENSt3__18weak_
 __int64* game_9a28e0(int);
 __int64 JobIcon_19a8d80(__int64, __int64, char, unsigned int*, __int64, int,
                         char, char, __int16);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 JobIcon_19a9d50(__int64, __int64, char, unsigned __int8, __int64, int,
                         char, __int64, char, __int16);
 __int64 JobInfo_175e1b0_alt1(__int64*, unsigned int) __asm__("JobInfo_175e1b0");
@@ -405,7 +405,7 @@ LABEL_57:
     else {
       v43 = *v39;
     }
-    GameRoutine_60a020(*v12 + 14704, v43);
+    fw_text_String_Assign_terminated_text(*v12 + 14704, v43);
     v44 = *v12;
     v52_.v58 = -1;
     v52_.v59 = -1;
@@ -632,7 +632,7 @@ __int64 JobInfo_Destructor(__int64 a1)
   if (GameData_2263be8 == a1) {
     GameData_2263be8 = 0;
   }
-  return GameRoutine_1386f80(a1);
+  return TelopReliance_1386f80_rt(a1);
 }
 
 __int64 JobInfo_DeletingDestructor(__int64 a1)
@@ -660,7 +660,7 @@ __int64 JobInfo_DeletingDestructor(__int64 a1)
   if (GameData_2263be8 == a1) {
     GameData_2263be8 = 0;
   }
-  GameRoutine_1386f80(a1);
+  TelopReliance_1386f80_rt(a1);
   v5 = 128;
   if (*(_QWORD*)(*(_QWORD*)v2 + 200LL) == 0) {
     v5 = 56;

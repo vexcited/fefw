@@ -2,7 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void LayoutAccessor_1560070_rt(PSEUDO_X8, _QWORD,
+                                                          _QWORD);
 __int64 ProcTransitionAnim_156af20(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                                    _QWORD);
 __int64 TitleMenuItem_169e7d0(_QWORD*);
@@ -56,7 +57,7 @@ extern int GameData_21c6848;
 extern int GameData_21c6858;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_874500(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 __int64 TitleMenu_1666920(__int64 a1, __int64* a2);
 __int64 TitleMenu_1666ac0(__int64 a1, __int64* a2);
 _QWORD* TitleMenu_16a0000_alt1(__int64 a1,
@@ -115,7 +116,7 @@ __int64 TitleMenu_1666920(__int64 a1, __int64* a2)
           v10 = (__int64)v7 - *a2;
           v11 = (v10 >> 3) + 1;
           if (v11 >> 61 != 0) {
-            GameRoutine_874500();
+            std_vector_throw_length_error();
           }
           v12 = v6 - v9;
           v13 = fw_memory_g_heap_manager_ptr;
@@ -201,7 +202,7 @@ __int64 TitleMenu_1666ac0(__int64 a1, __int64* a2)
           v10 = (__int64)v7 - *a2;
           v11 = (v10 >> 3) + 1;
           if (v11 >> 61 != 0) {
-            GameRoutine_874500();
+            std_vector_throw_length_error();
           }
           v12 = v6 - v9;
           v13 = fw_memory_g_heap_manager_ptr;

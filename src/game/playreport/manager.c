@@ -91,7 +91,7 @@ extern int GameData_21f8130;
 __int64 Manager_130dee0();
 __int64 Manager_130f220(__int64 a1);
 _BYTE* game_playreport_Manager_ReportReliance_alt1(__int64 a1);
-__int64 GameRoutine_130de40(__int64);
+__int64 Manager_130de40_rt(__int64);
 __int64 GameHr_9adea0(__int64);
 __int64 game_UnitPool_GetFirst_alt1(int*) __asm__("game_UnitPool_GetFirst");
 __int64 game_Unit_GetJob(__int64);
@@ -2114,7 +2114,7 @@ __int64 Manager_130fdc0(__int64 a1)
   while (1) {
   LABEL_8:
     v7 = v3;
-    result = GameRoutine_130de40(v4);
+    result = Manager_130de40_rt(v4);
     if ((result & 1) == 0) {
       goto LABEL_107;
     }

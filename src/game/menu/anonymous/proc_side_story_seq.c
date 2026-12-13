@@ -15,7 +15,7 @@ __attribute__((swiftcall)) void task_17d8b50(PSEUDO_X8, int, __int64);
 __attribute__((swiftcall)) void task_17d8c30(PSEUDO_X8, int, __int64);
 __attribute__((swiftcall)) void task_17d8d20(PSEUDO_X8, int, __int64);
 __attribute__((swiftcall)) void game_1603f20(PSEUDO_X8, _QWORD*);
-__int64 GameRoutine_60a020(__int64, __int64);
+__int64 fw_text_String_Assign_terminated_text(__int64, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_ProcInst_Unregister(__int64 result);
 __int64 memmove(_QWORD, _QWORD, _QWORD);
@@ -39,11 +39,11 @@ __attribute__((swiftcall)) void ProcSideStorySeq_Unknown19(PSEUDO_X8 x8_,
                                                            __int64 a1);
 _QWORD* ProcSideStorySeq_Unknown20(__int64 a1, __int64 a2, __int64 a3,
                                    __int64 a4);
-__int64 GameRoutine_60a020_alt1(__int64,
-                                const char*) __asm__("GameRoutine_60a020");
+__int64 fw_text_String_Assign_terminated_text_alt1(
+    __int64, const char*) __asm__("fw_text_String_Assign_terminated_text");
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
-char* GameRoutine_a4dbe0_alt1(__int64, const char*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt1(__int64, const char*, char,
+                          void*) __asm__("task_a4dbe0");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -51,7 +51,7 @@ _QWORD* RouteMenuItem_166e340_alt1(__int64, const char**, const char**,
                                    const char**, const char**, __int64, __int64,
                                    __int64,
                                    __int64) __asm__("RouteMenuItem_166e340");
-void GameRoutine_658c00_alt1(__int64*) __asm__(
+void std_deque_dtor_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
     "EEED2B8nn210108Ev");
 void ProcSideStorySeq_Destructor(__int64 a1);
@@ -128,7 +128,7 @@ LABEL_20:
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister(a1);
-  GameRoutine_658c00_alt1((__int64*)(a1 + 88));
+  std_deque_dtor_alt1((__int64*)(a1 + 88));
 }
 
 __int64 ProcSideStorySeq_Unknown18(__int64 result)
@@ -247,7 +247,7 @@ __attribute__((swiftcall)) void ProcSideStorySeq_Unknown19(PSEUDO_X8 x8_,
     v22_.v42 = 8;
     v22_.v28 = -65529;
     v22_.v29 = -65528;
-    v10 = GameRoutine_a4dbe0_alt1(v9, v5, 0, &v22_.v24);
+    v10 = task_a4dbe0_rt_alt1(v9, v5, 0, &v22_.v24);
   }
   else {
     v10 = *msg_MessageManager_empty_text__ptr;
@@ -258,14 +258,14 @@ __attribute__((swiftcall)) void ProcSideStorySeq_Unknown19(PSEUDO_X8 x8_,
   else {
     v11 = *v8;
   }
-  GameRoutine_60a020_alt1(*v6 + 14704, v11);
+  fw_text_String_Assign_terminated_text_alt1(*v6 + 14704, v11);
   if (v10 != nullptr) {
     v12 = v10;
   }
   else {
     v12 = *v8;
   }
-  GameRoutine_60a020_alt1(*v6 + 14728, v12);
+  fw_text_String_Assign_terminated_text_alt1(*v6 + 14728, v12);
   v13 = *v6;
   v22_.v30 = -1;
   v22_.v31 = -1;
@@ -286,7 +286,7 @@ __attribute__((swiftcall)) void ProcSideStorySeq_Unknown19(PSEUDO_X8 x8_,
   v22_.v42 = 8;
   v22_.v28 = -65529;
   v22_.v29 = -65528;
-  v14 = GameRoutine_a4dbe0_alt1(v13, "MID_NextSelect_SideStory", 0, &v22_.v24);
+  v14 = task_a4dbe0_rt_alt1(v13, "MID_NextSelect_SideStory", 0, &v22_.v24);
   v15 = strlen_alt1(v14);
   if (v15 >= 0xFFFFFFFFFFFFFFF7LL) {
     String_60a1d0();
@@ -435,21 +435,22 @@ _QWORD* ProcSideStorySeq_Unknown20(__int64 a1, __int64 a2, __int64 a3,
   else {
     v17 = *msg_MessageManager_empty_text__ptr;
   }
-  GameRoutine_60a020_alt1(*msg_MessageManager_instance__ptr[0] + 14704, v17);
+  fw_text_String_Assign_terminated_text_alt1(
+      *msg_MessageManager_instance__ptr[0] + 14704, v17);
   if (v13 != nullptr) {
     v18 = v13;
   }
   else {
     v18 = *v16;
   }
-  GameRoutine_60a020_alt1(*v14 + 14728, v18);
+  fw_text_String_Assign_terminated_text_alt1(*v14 + 14728, v18);
   if (v15 != nullptr) {
     v19 = v15;
   }
   else {
     v19 = *v16;
   }
-  GameRoutine_60a020_alt1(*v14 + 14752, v19);
+  fw_text_String_Assign_terminated_text_alt1(*v14 + 14752, v19);
   v20 = *v14;
   v47_.v49 = -1;
   v47_.v50 = -1;
@@ -469,8 +470,8 @@ _QWORD* ProcSideStorySeq_Unknown20(__int64 a1, __int64 a2, __int64 a3,
   v47_.v47[3] = 0xFFFF0006FFFF0005LL;
   v47_.v61 = 8;
   v47_.v48 = (_QWORD*)0xFFFF0008FFFF0007LL;
-  v21 = GameRoutine_a4dbe0_alt1(v20, "MID_NextSelect_SideStory_Confirm", 0,
-                                v47_.v47);
+  v21 =
+      task_a4dbe0_rt_alt1(v20, "MID_NextSelect_SideStory_Confirm", 0, v47_.v47);
   v22 = strlen_alt1(v21);
   if (v22 >= 0xFFFFFFFFFFFFFFF7LL) {
     String_60a1d0();

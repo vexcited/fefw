@@ -36,7 +36,7 @@ extern __int64 game_ProcFadeView_instance_;
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
-void __attribute__((noreturn)) GameRoutine_9c2e00();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 __int64 BasicMenu_16dd280(_QWORD* a1);
 __int64 BasicMenu_16e1f40_alt1(__int64 result, __int64 a2,
                                __int64 a3) __asm__("BasicMenu_16e1f40");
@@ -1890,7 +1890,7 @@ void BasicMenu_16e1f40(_QWORD* a1, __int64 a2, __int64 a3)
                                                           : v27;
       if (v28 >> 61 != 0) {
       LABEL_55:
-        GameRoutine_9c2e00();
+        std_vector_throw_length_error();
       }
       v29 = fw_memory_HeapManager_Allocate(
           *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v28, 16, 0);

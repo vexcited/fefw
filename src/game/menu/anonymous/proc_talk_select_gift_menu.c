@@ -32,7 +32,7 @@ __int64 MapSortieMenu_871860_alt1(__int64, __int64, __int64, __int64,
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void game_menu_BasicMenu_Destroy_BasicMenu_alt1(__int64) __asm__(
     "game_menu_BasicMenu_Destroy_BasicMenu");
@@ -243,7 +243,7 @@ __int64 ProcTalkSelectGiftMenu_Unknown128(_QWORD* a1)
     if (*(_WORD*)(v3 + 2) != 0) {
       if (v22_.v24 == nullptr) {
       LABEL_27:
-        GameRoutine_60a310_alt1(),
+        std_throw_bad_function_call_alt1(),
             v3 = COERCE_AS(__typeof__(v3),
                            PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       }

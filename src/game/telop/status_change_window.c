@@ -9,7 +9,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212c880[5];
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_705570(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 __int64
 game_telop_StatusChangeWindow_InitClassChange_lambda0_Invoke(__int64 result,
                                                              _DWORD* a2);
@@ -43,7 +43,7 @@ game_telop_StatusChangeWindow_InitClassChange_lambda0_Invoke(__int64 result,
     v8 = (__int64)v5 - *v2;
     v9 = (v8 >> 3) + 1;
     if (v9 >> 61 != 0) {
-      GameRoutine_705570();
+      std_vector_throw_length_error();
     }
     v10 = v4 - v7;
     v11 = fw_memory_g_heap_manager_ptr;

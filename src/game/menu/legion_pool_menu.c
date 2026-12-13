@@ -2,7 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void LayoutAccessor_1560070_rt(PSEUDO_X8, _QWORD,
+                                                          _QWORD);
 __int64 game_gameui_18ae960(_QWORD, _QWORD);
 __int64 FloatingHelp_18aee60(_QWORD, _QWORD);
 __int64 GameHr_822320(_QWORD);
@@ -70,7 +71,7 @@ _ZN2ui6Layout10GetControlINS_7control7ElementEEENSt3__18weak_ptrIT_EERKNS4_17bas
 __int64 LayoutAccessor_1562cf0(__int64 result, const char*);
 __int64 game_menu_PageTab_SetupImage(int*, __int64, __int64, unsigned int,
                                      unsigned int, unsigned int);
-char* GameRoutine_60a060(char*, __int64, unsigned __int64);
+char* fw_text_String_Assign_explicit_length(char*, __int64, unsigned __int64);
 extern __int64 (*GameData_20ef2c0[])();
 __int64 game_menu_LegionPoolMenu_OnInit(__int64 a1);
 __int64 GameHr_1595570(__int64*);
@@ -357,8 +358,8 @@ LABEL_6:
         *(_WORD*)(v49_.v49 + 856) = 0;
       }
     }
-    GameRoutine_60a060((char*)(v25 + 856),
-                       (__int64)"L_LegionInfo/L_MenuItem_Name", 0x1Cu);
+    fw_text_String_Assign_explicit_length(
+        (char*)(v25 + 856), (__int64)"L_LegionInfo/L_MenuItem_Name", 0x1Cu);
     if (atomic_fetch_add((atomic_ullong* volatile)(v26 + 8),
                          0xFFFFFFFFFFFFFFFFLL) == 0) {
       (*(void (**)(__int64))(*(_QWORD*)v26 + 16LL))(v26);
@@ -381,8 +382,8 @@ LABEL_6:
         *((_WORD*)v47_.v47 + 428) = 0;
       }
     }
-    GameRoutine_60a060((char*)(v30 + 856),
-                       (__int64)"L_LegionInfo/L_MenuItem_Name", 0x1Cu);
+    fw_text_String_Assign_explicit_length(
+        (char*)(v30 + 856), (__int64)"L_LegionInfo/L_MenuItem_Name", 0x1Cu);
     if (atomic_fetch_add((atomic_ullong* volatile)(v31 + 8),
                          0xFFFFFFFFFFFFFFFFLL) == 0) {
       (*(void (**)(__int64))(*(_QWORD*)v31 + 16LL))(v31);

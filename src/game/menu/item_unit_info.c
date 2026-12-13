@@ -15,7 +15,7 @@ extern __int64 (*game_menu_anonymous_EquipInfoItem_SkillStock_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_6e5a20(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 __int64
 ItemUnitInfo_Unknown137_alt1(_QWORD* a1,
                              __int16 a2) __asm__("ItemUnitInfo_Unknown137");
@@ -30,10 +30,10 @@ unsigned __int64 EquipUnitSelectMenuItem_16d25e0_alt1(
     const char*) __asm__("EquipUnitSelectMenuItem_16d25e0");
 void BasicMenuCursor_16e0c00_alt1(_QWORD*,
                                   __int64) __asm__("BasicMenuCursor_16e0c00");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_6e5a20_alt1() __asm__("GameRoutine_6e5a20");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void ItemUnitInfo_Unknown137(_QWORD* a1, __int16 a2);
@@ -403,7 +403,7 @@ void ItemUnitInfo_Unknown137(_QWORD* a1, __int16 a2)
             v30 = v29 + 1;
             if ((unsigned __int64)(v29 + 1) >> 62 != 0) {
             LABEL_188:
-              GameRoutine_6e5a20_alt1();
+              std_vector_throw_length_error_alt1();
             }
             v20 = v6;
             if ((__int64)(v143 - v155) >> 1 > v30) {
@@ -418,7 +418,7 @@ void ItemUnitInfo_Unknown137(_QWORD* a1, __int16 a2)
             if (v31 != 0) {
               if (v31 >> 62 != 0) {
               LABEL_189:
-                GameRoutine_60a210_alt1();
+                std_throw_bad_array_new_length_alt1();
               }
               v32 = fw_memory_HeapManager_Allocate_alt1(
                   *(_QWORD*)fw_memory_g_heap_manager_ptr, 4 * v31, 16, 0);

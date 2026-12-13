@@ -2,7 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void LayoutAccessor_1560070_rt(PSEUDO_X8, _QWORD,
+                                                          _QWORD);
 _QWORD* BasicMenuCursor_16e0c00(_QWORD* result, __int64);
 __int64 game_120c6c0(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_15de9d0(_QWORD, _QWORD);
@@ -25,7 +26,7 @@ extern __int64* game_g_empty_item_ptr;
 extern char GameData_1a9f09e;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_874520(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 _QWORD* SendUnitItemMenu_Unknown128(_QWORD* result);
 __int64 SendUnitItemMenu_Unknown88(__int64 a1);
 __int64 SendUnitItemMenu_Unknown101(__int64 a1);
@@ -88,7 +89,7 @@ extern __int64 (*GameData_20a3550[])();
 extern __int64 GameData_212bf68;
 extern __int64* GameData_212cea0;
 __int64 GameHr_9d0620(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 fw_memory_HeapManager_Allocate_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 _ZN2nn3mem17StandardAllocator4FreeEPv_plt(_QWORD, _QWORD);
 __int64 __dynamic_cast_plt(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_menu_1a06650(_QWORD, _QWORD, _QWORD);
@@ -674,7 +675,7 @@ _BYTE* SendUnitItemMenu_Unknown142(_BYTE* result, __int64* a2)
       v7 = v3 - *a2;
       v8 = 1 - 0x3333333333333333LL * (v7 >> 3);
       if (v8 > 0x666666666666666LL) {
-        GameRoutine_874520(result);
+        std_vector_throw_length_error(result);
       }
       v9 = fw_memory_g_heap_manager_ptr;
       v10 = 0xCCCCCCCCCCCCCCCDLL * ((__int64)(v4 - v6) >> 3);
@@ -1129,7 +1130,8 @@ __int64 SendUnitItemMenu_16fb3a0(__int64 a1)
   else {
     v10 = 34;
   }
-  v11 = GameRoutine_651b90(*(_QWORD*)GameData_212bf68, 40, 16, 0);
+  v11 = fw_memory_HeapManager_Allocate_651b90(*(_QWORD*)GameData_212bf68, 40,
+                                              16, 0);
   memcpy_plt(v11, v9, v10);
   *(_BYTE*)(v11 + v10) = 0;
   v27 = v11;

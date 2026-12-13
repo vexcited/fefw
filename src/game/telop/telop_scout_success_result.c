@@ -7,7 +7,7 @@ __int64 Manager_136afb0(_QWORD, _QWORD, const char*);
 __int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
 __int64 game_telop_1760e40(__int64, unsigned int);
 __int64 GameHr_1840a20(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_60a020(_QWORD, _QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 __int64 GameHr_67ed20(_QWORD);
 __int64 GameHr_974b60(_QWORD);
 __int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -116,7 +116,7 @@ __int64 TelopScoutSuccessResult_Unknown57(__int64 a1)
     else {
       v6 = (__int64)*msg_MessageManager_empty_text__ptr;
     }
-    GameRoutine_60a020(*v3 + 14704, v6);
+    fw_text_String_Assign_terminated_text(*v3 + 14704, v6);
     if (v4 == 2) {
       v7 = "MID_Sys_Result_Msg_Join_SideStory";
     }

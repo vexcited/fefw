@@ -17,8 +17,8 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212c890[3];
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_688200(void);
-void __attribute__((noreturn)) GameRoutine_902bb0(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_688200(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_902bb0(void);
 void SituationFile_Unknown4();
 __int64 SituationFile_Unknown5_alt1() __asm__("SituationFile_Unknown5");
 __int64 SituationFile_Unknown6_alt1() __asm__("SituationFile_Unknown6");
@@ -29,14 +29,16 @@ __int64 nn_mem_StandardAllocator_Free_alt1(_QWORD, _QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64 std___1___next_prime(_QWORD);
 extern int GameData_21f2538;
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 __int64* SituationFile_905c80(unsigned __int64* a1, __int64** a2);
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 void __attribute__((noreturn))
-GameRoutine_688200_alt1() __asm__("GameRoutine_688200");
+std_vector_throw_length_error_688200_alt1() __asm__(
+    "std_vector_throw_length_error_688200");
 void __attribute__((noreturn))
-GameRoutine_902bb0_alt1() __asm__("GameRoutine_902bb0");
+std_vector_throw_length_error_902bb0_alt1() __asm__(
+    "std_vector_throw_length_error_902bb0");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void SituationFile_Unknown5();
@@ -195,7 +197,7 @@ void SituationFile_Unknown4()
           v28 = ((__int64)v24 - v26) >> 3;
           v29 = v28 + 1;
           if ((unsigned __int64)(v28 + 1) >> 61 != 0) {
-            GameRoutine_902bb0_alt1();
+            std_vector_throw_length_error_902bb0_alt1();
           }
           v30 = v23 - v26;
           if (v30 >> 2 > v29) {
@@ -372,7 +374,7 @@ void SituationFile_Unknown4()
         v56 = (GameData_21f2548 - GameData_21f2540) >> 3;
         v57 = v56 + 1;
         if ((unsigned __int64)(v56 + 1) >> 61 != 0) {
-          GameRoutine_688200_alt1();
+          std_vector_throw_length_error_688200_alt1();
         }
         v58 = GameData_21f2550 - GameData_21f2540;
         if ((GameData_21f2550 - GameData_21f2540) >> 2 > v57) {
@@ -391,7 +393,7 @@ void SituationFile_Unknown4()
             goto LABEL_104;
           }
         LABEL_111:
-          GameRoutine_60a210_alt1();
+          std_throw_bad_array_new_length_alt1();
         }
         v60 = 0;
       LABEL_104:
@@ -760,7 +762,7 @@ LABEL_22:
       }
     }
     if (primeEm >> 61 != 0) {
-      GameRoutine_60a210_alt1();
+      std_throw_bad_array_new_length_alt1();
     }
     v22 = result;
     v23 = fw_memory_HeapManager_Allocate_alt1(*v11, 8 * primeEm, 16, 0);

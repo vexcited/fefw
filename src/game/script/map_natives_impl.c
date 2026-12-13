@@ -20,7 +20,7 @@ extern __int64* GameData_212ce90[3];
 extern __int64* GameData_212cfb0[12];
 extern __int64* GameData_21309c8[5];
 extern __int64* as_g_script_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_1174210(void);
+void __attribute__((noreturn)) std_vector_throw_out_of_range(void);
 __int64 map_Dispos_alt1(__int64 a1, __int16 a2,
                         __int64 a3) __asm__("map_Dispos");
 __int64 map_DisposSingle_alt1(__int64 a1, char a2, char a3, __int16 a4,
@@ -441,7 +441,7 @@ LABEL_26:
     if (a2 >=
         (unsigned __int64)((*(_QWORD*)(*(_QWORD*)(v13 + 40) + 8LL) - v14) >>
                            3)) {
-      GameRoutine_1174210();
+      std_vector_throw_out_of_range();
     }
     v15 = *(_QWORD*)(v14 + 8LL * a2);
     if (v15 != 0) {
@@ -543,7 +543,7 @@ LABEL_26:
   v15 = **(_QWORD**)(v14 + 40);
   if (a2 >=
       (unsigned __int64)((*(_QWORD*)(*(_QWORD*)(v14 + 40) + 8LL) - v15) >> 3)) {
-    GameRoutine_1174210();
+    std_vector_throw_out_of_range();
   }
   v16 = *(_QWORD*)(v15 + 8LL * a2);
   if (v16 == 0) {
@@ -641,7 +641,7 @@ LABEL_26:
   v15 = **(_QWORD**)(v14 + 40);
   if (a2 >=
       (unsigned __int64)((*(_QWORD*)(*(_QWORD*)(v14 + 40) + 8LL) - v15) >> 3)) {
-    GameRoutine_1174210();
+    std_vector_throw_out_of_range();
   }
   v16 = *(_QWORD*)(v15 + 8LL * a2);
   if (v16 == 0) {
