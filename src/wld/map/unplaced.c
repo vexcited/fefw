@@ -1742,6 +1742,7 @@ LABEL_43:
     goto LABEL_70;
   }
   v34 = *(_QWORD*)(a1 + 208);
+  v37 = v33;
   if (v33 == v34) {
     goto LABEL_67;
   }

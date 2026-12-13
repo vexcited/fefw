@@ -4044,7 +4044,7 @@ __int64 MapUtil_75f320(__int64 a1)
           v35 = LANES128(v15).n128_u32[0];
           v36 = v20;
           v37 = GameData_1a83090;
-          math_Vec3_Angle_alt1(&v37, &v36);
+          *(float*)&v14 = math_Vec3_Angle((float32x4_t*)&v37, &v36);
           LANES128(v22).n128_u64[0] = v35;
           LANES128(v22).n128_u64[1] = v34;
           LANES128(v23).n128_u64[0] =

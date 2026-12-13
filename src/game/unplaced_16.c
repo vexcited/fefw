@@ -27178,14 +27178,15 @@ __int64 game_120e900()
   __int64 v53;
   __int64 v54;
   __int64 v55;
-  struct {
+  unsigned int** v60;
+  unsigned int v59;
+  struct __attribute__((aligned(16))) {
     __int64 (**v56)();
     unsigned int* v57;
     char gap32_[16];
     unsigned __int64* v58;
+    char gap40_[8];
   } v56_;
-  unsigned int v59;
-  unsigned int** v60;
 
   v56_.v57 = (unsigned int*)&GameData_1ade186;
   v56_.v56 = (__int64 (**)(void))game_HashString((__int64)&GameData_1ade186);

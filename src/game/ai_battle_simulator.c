@@ -393,18 +393,15 @@ LABEL_7:
     if (*(_BYTE*)(*(_QWORD*)(a1 + 456) + 16LL) != 0) {
       if (*(_BYTE*)(GameData_21ca2f8 + 24) != 0 || v25 != 3) {
       LABEL_16:
-        a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
-            unsigned int, (float)(*v7)));
         v30 = *v11;
         v31 = *(_QWORD*)(a1 + 4464);
         v32 = (int)(float)(*v7 * 0x1.9000000000000p+6f);
-        if (*v7 < 0x1.3333340000000p-2f) {
+        if (!(*v7 >= 0x1.3333340000000p-2f)) {
           v32 = 0;
         }
         *(_DWORD*)(a1 + 15784) = (v32 + *(_DWORD*)(a1 + 15784)) << 11;
         if (v31 != 0) {
-          result = (*(__int64 (**)(__int64, long double))(*(_QWORD*)v31 +
-                                                          152LL))(v31, a2);
+          result = (*(__int64 (**)(__int64))(*(_QWORD*)v31 + 152LL))(v31);
         }
         else {
           result = (unsigned int)*(__int16*)(a1 + 2732);
@@ -420,7 +417,7 @@ LABEL_7:
         else {
           v39 = v37;
         }
-        if (v37 != 0 || v30 <= 0x0.0p+0f) {
+        if (v37 != 0 || !(v30 > 0x0.0p+0f)) {
           v41 = v39;
         }
         else {
@@ -445,7 +442,7 @@ LABEL_7:
           v46 = 1;
         }
         v47 = 16256 - ((int)(float)(v38 * 0x1.9000000000000p+6f) << 7);
-        if (!(v38 >= 0x1.0000000000000p-1f)) {
+        if (v38 < 0x1.0000000000000p-1f) {
           v47 = 16256;
         }
         v48 = v47 + v42 + v46;
@@ -473,8 +470,6 @@ LABEL_7:
       (v35 = *(unsigned __int8*)(a1 + 2002)) == 2) {
     v49 = *v11;
     v50 = *(_QWORD*)(a1 + 4464);
-    a2 = COERCE_LONG_DOUBLE(
-        (unsigned __int128)(unsigned int)COERCE_AS(unsigned int, (float)(*v7)));
     v51 = (int)(float)(*v7 * 0x1.9000000000000p+6f);
     if (!(*v7 >= 0x1.3333340000000p-2f)) {
       v51 = 0;
@@ -486,8 +481,7 @@ LABEL_7:
          << 18) -
         33423360;
     if (v50 != 0) {
-      result = (*(__int64 (**)(__int64, long double))(*(_QWORD*)v50 + 152LL))(
-          v50, a2);
+      result = (*(__int64 (**)(__int64))(*(_QWORD*)v50 + 152LL))(v50);
     }
     else {
       result = (unsigned int)*(__int16*)(a1 + 2732);
@@ -504,7 +498,7 @@ LABEL_7:
     else {
       v56 = v53;
     }
-    if (v53 != 0 || v49 <= 0x0.0p+0f) {
+    if (v53 != 0 || !(v49 > 0x0.0p+0f)) {
       v58 = v56;
     }
     else {
@@ -533,7 +527,7 @@ LABEL_7:
     }
     v65 = 4 * (v63 + *(_DWORD*)(a1 + 15784));
     v66 = v65 | 1;
-    if (v64 >= 0x1.6666660000000p-1f) {
+    if (!(v64 < 0x1.6666660000000p-1f)) {
       v66 = v65;
     }
     v67 = v65 | 2;
@@ -559,7 +553,7 @@ LABEL_7:
     else {
       v70 = v69;
     }
-    v71 = v69 != 0 || v61 <= 0x0.0p+0f;
+    v71 = v69 != 0 || !(v61 > 0x0.0p+0f);
     v72 = 3 * v70;
     if (!v71) {
       v72 = 3;

@@ -662,11 +662,11 @@ __int64 game_zview_CharacterModel_UpdateOutlineBold(__int64 a1)
   float v71;
   float v72;
   float v73;
-  float v74;
   struct __attribute__((aligned(16))) {
     _QWORD v75[4];
     _QWORD* v76;
   } v75_;
+  float v74;
 
   v1 = *(_QWORD*)(a1 + 232);
   if (v1 != 0) {
