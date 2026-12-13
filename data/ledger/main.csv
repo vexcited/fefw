@@ -36661,7 +36661,7 @@ bec940,176,verified,src/game/game_trivial_function_clones.cpp,_Z15GameStub_bec94
 bec9f0,136,verified,src/game/game_trivial_function_clones.cpp,_Z15GameStub_bec9f0mm
 beca80,48,verified,src/game/game_trivial_functions.cpp,_Z15GameStub_beca80m
 becab0,12,verified,src/game/game_trivial_forwarders.cpp,_Z15GameStub_becab0m
-becac0,1780,verified,src/wld/material_anim_module.c,wld_MaterialAnimModule_LoadAnimAsync_lambda0_Invoke
+becac0,7052,verified,src/wld/material_anim_module.c,wld_MaterialAnimModule_LoadAnimAsync_lambda0_Invoke
 beeb20,28,verified,src/game/game_trivial_calls.cpp,_Z15GameStub_beeb20mm
 beeb40,12,verified,src/game/game_trivial.cpp,_Z15GameStub_beeb40v
 beeb60,340,verified,src/game/unnamed/e003_0.c,GameHr_beeb60
