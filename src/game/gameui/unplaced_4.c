@@ -1751,23 +1751,18 @@ __int64 game_gameui_15858a0(__int64* a1, _QWORD* a2)
   __int64 v58;
   __int64 v59;
   __int64 v60;
+  __int64 v85[3];
   struct {
-    __int64* v62;
-    __int64 v63;
-  } v62_;
+    _DWORD v83[3];
+    char v84;
+  } v83_;
   struct __attribute__((aligned(16))) {
-    _QWORD v64[4];
-    _QWORD* v65;
-  } v64_;
-  struct {
-    __int64 v66;
-    __int64 v67;
-  } v66_;
-  struct {
-    __int64* v68;
-    __int64 v69;
-  } v68_;
-  __int64 v70[3];
+    __int64 v80[2];
+    char* v81;
+    char gap280_[8];
+    __int64* v82;
+    char gap40_[8];
+  } v80_;
   struct {
     _QWORD v71[2];
     _QWORD* v72;
@@ -1779,17 +1774,23 @@ __int64 game_gameui_15858a0(__int64* a1, _QWORD* a2)
     __int64 v78;
     int v79;
   } v71_;
-  struct __attribute__((aligned(16))) {
-    __int64 v80[2];
-    char* v81;
-    char gap280_[8];
-    __int64* v82;
-  } v80_;
+  __int64 v70[3];
   struct {
-    _DWORD v83[3];
-    char v84;
-  } v83_;
-  __int64 v85[3];
+    __int64* v68;
+    __int64 v69;
+  } v68_;
+  struct {
+    __int64 v66;
+    __int64 v67;
+  } v66_;
+  struct __attribute__((aligned(16))) {
+    _QWORD v64[4];
+    _QWORD* v65;
+  } v64_;
+  struct {
+    __int64* v62;
+    __int64 v63;
+  } v62_;
 
   v2 = a2;
   v4 = 0;

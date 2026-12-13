@@ -1407,9 +1407,9 @@ int8x16_t* gfx_render_b7ea80(__int64 a1, float32x4_t* a2)
       vqtbl1_s8(v282, COERCE_AS(int8x8_t, 0xF0E0D0C03020100LL));
   v283 = vzip1q_s32(v282, v277);
   v284 = vfmsq_f32(vmulq_f32(v262, v279), v274, v281);
-  v285 = vmulq_f32(v277, v273);
-  v286 = vmulq_f32(v282, v273);
-  v287 = vmulq_f32(v284, v273);
+  v285 = PSEUDO_FMULQ(v277, v273);
+  v286 = PSEUDO_FMULQ(v282, v273);
+  v287 = PSEUDO_FMULQ(v284, v273);
   LANES128(v285).n128_u64[0] =
       LANES64_OF(vadd_f32(vget_high_f32(COERCE_AS(float32x4_t, v285)),
                           vget_low_f32(COERCE_AS(float32x4_t, v285))))

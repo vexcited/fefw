@@ -1311,11 +1311,17 @@ void game_hub_f710c0(__int64 a1)
   __int64 v104;
   unsigned __int64 v105;
   char* v106;
+  _QWORD v130[33];
+  char v129[256];
   struct {
-    __int64 v107;
-    unsigned __int64 v108;
-    char* v109;
-  } v107_;
+    char v126;
+    char v127[15];
+    __int64 v128;
+  } v126_;
+  struct {
+    _QWORD v124[2];
+    char* v125;
+  } v124_;
   struct {
     __int64 v110;
     unsigned __int64 v111;
@@ -1340,16 +1346,10 @@ void game_hub_f710c0(__int64 a1)
     char gap2d8_[288];
   } obj_;
   struct {
-    _QWORD v124[2];
-    char* v125;
-  } v124_;
-  struct {
-    char v126;
-    char v127[15];
-    __int64 v128;
-  } v126_;
-  char v129[256];
-  _QWORD v130[33];
+    __int64 v107;
+    unsigned __int64 v108;
+    char* v109;
+  } v107_;
 
   v1 = *GameData_212f180;
   v2 = *(_QWORD*)(*GameData_212f180 + 64);

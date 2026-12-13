@@ -34277,7 +34277,7 @@ b7e880,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"st
 b7e8a0,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<gfxa::TaskTimeSlip::Impl::Impl(gfx::Manager&)::$_0, void (nn::gfx::SamplerInfo&)>::target_type()"
 b7e8c0,192,verified,src/gfx/render/camera.cpp,_ZN3gfx6render12ShadowCameraD2Ev
 b7e9a0,212,verified,src/gfx/render/camera.cpp,_ZN3gfx6render12ShadowCameraD0Ev
-b7ea80,2164,disputed,src/gfx/render/unplaced_8.c,gfx_render_b7ea80
+b7ea80,4072,verified,src/gfx/render/unplaced_8.c,gfx_render_b7ea80
 b7fa70,12,verified,src/gfx/render/camera.cpp,_ZNK3gfx6render12ShadowCamera13GetViewMatrixEv
 b7fa80,12,verified,src/gfx/render/camera.cpp,_ZNK3gfx6render12ShadowCamera19GetProjectionMatrixEv
 b7fa90,8,verified,src/gfx/render/camera.cpp,_ZNK3gfx6render12ShadowCamera9GetJitterEv
@@ -47421,7 +47421,7 @@ f70d40,124,verified,src/game/proc/plain_procs.cpp,_ZN4game4menu12_GLOBAL__N_125S
 f70dc0,344,verified,src/game/unnamed/b013_2.c,GameHr_f70dc0
 f70f20,172,verified,src/game/hub/map_division.c,MapDivision_Destructor
 f70fd0,216,verified,src/game/hub/map_division.c,MapDivision_DeletingDestructor
-f710c0,2296,disputed,src/game/hub/unplaced_2.c,game_hub_f710c0
+f710c0,2336,verified,src/game/hub/unplaced_2.c,game_hub_f710c0
 f71a70,148,verified,src/game/hub/unplaced_2.c,game_hub_f71a70
 f71cb0,144,verified,src/game/hub/unplaced_15.c,game_hub_f71cb0
 f71d40,640,verified,src/game/unnamed/e005_0.c,GameHr_f71d40
@@ -67532,7 +67532,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 15853b0,216,verified,src/game/unnamed/b020_1.c,GameHr_15853b0
 1585490,512,verified,src/game/unnamed/b020_2.c,GameHr_1585490
 1585690,180,verified,src/game/gameui/util.c,Util_1585690
-15858a0,2056,disputed,src/game/gameui/unplaced_4.c,game_gameui_15858a0
+15858a0,2172,verified,src/game/gameui/unplaced_4.c,game_gameui_15858a0
 1586140,1384,verified,src/game/gameui/util.c,Util_1586140
 15866c0,364,verified,src/game/unnamed/b020_2.c,GameHr_15866c0
 1586840,400,verified,src/game/gameui/unplaced_4.c,game_gameui_1586840

@@ -102,12 +102,18 @@ __int64 op_pvq_search_c(__int64 result, int a2, int a3, __int64 a4, __int64 a5,
             v53 = v48 + v51;
             v51 += 8;
             *(_WORD*)(a5 + 2 * v52) = -14336;
-            *(_WORD*)(a5 + 2LL * (v53 + v46 * *(_DWORD*)(result + 8) + 5)) =
-                -14336;
-            *(_WORD*)(a5 + 2LL * (v53 + v46 * *(_DWORD*)(result + 8) + 6)) =
-                -14336;
-            *(_WORD*)(a5 + 2LL * (v53 + v46 * *(_DWORD*)(result + 8) + 7)) =
-                -14336;
+            *(_WORD*)(a5 + 2LL * (int)((unsigned int)v53 +
+                                       (unsigned int)v46 *
+                                           *(_DWORD*)(result + 8) +
+                                       5u)) = -14336;
+            *(_WORD*)(a5 + 2LL * (int)((unsigned int)v53 +
+                                       (unsigned int)v46 *
+                                           *(_DWORD*)(result + 8) +
+                                       6u)) = -14336;
+            *(_WORD*)(a5 + 2LL * (int)((unsigned int)v53 +
+                                       (unsigned int)v46 *
+                                           *(_DWORD*)(result + 8) +
+                                       7u)) = -14336;
           } while (a3 - (_DWORD)v48 != (_DWORD)v51);
         }
         ++v46;
@@ -290,12 +296,18 @@ __int64 op_pvq_search_c(__int64 result, int a2, int a3, __int64 a4, __int64 a5,
             v45 = v40 + v43;
             v43 += 8;
             *(_WORD*)(a5 + 2 * v44) = -14336;
-            *(_WORD*)(a5 + 2LL * (v45 + v6 * *(_DWORD*)(result + 8) + 5)) =
-                -14336;
-            *(_WORD*)(a5 + 2LL * (v45 + v6 * *(_DWORD*)(result + 8) + 6)) =
-                -14336;
-            *(_WORD*)(a5 + 2LL * (v45 + v6 * *(_DWORD*)(result + 8) + 7)) =
-                -14336;
+            *(_WORD*)(a5 + 2LL * (int)((unsigned int)v45 +
+                                       (unsigned int)v6 *
+                                           *(_DWORD*)(result + 8) +
+                                       5u)) = -14336;
+            *(_WORD*)(a5 + 2LL * (int)((unsigned int)v45 +
+                                       (unsigned int)v6 *
+                                           *(_DWORD*)(result + 8) +
+                                       6u)) = -14336;
+            *(_WORD*)(a5 + 2LL * (int)((unsigned int)v45 +
+                                       (unsigned int)v6 *
+                                           *(_DWORD*)(result + 8) +
+                                       7u)) = -14336;
           } while (a3 - (_DWORD)v40 != (_DWORD)v43);
         }
       }
