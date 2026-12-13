@@ -50,11 +50,11 @@ __int64 ProcItemShopUnitSelectMenu_Unknown153(__int64 a1, __int64 a2,
   __int64 v26;
   __int64 v27;
   __int64 v28;
-  struct {
+  __int64 v32;
+  struct __attribute__((aligned(16))) {
     __int64 v30[4];
     __int64* v31;
   } v30_;
-  __int64 v32;
 
   v32 = 0;
   v30_.v31 = v30_.v30;

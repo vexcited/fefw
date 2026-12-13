@@ -1400,17 +1400,17 @@ bool game_facility_FacilityUnitList_BuildReinforce_lambda0_Invoke(__int64 a1,
   __int64 v2;
   __int64 v3;
   __int64 v4;
-  struct {
-    _QWORD v6[4];
-    _QWORD* v7;
-  } v6_;
-  int v8;
-  struct {
+  int v12;
+  __int16 v11[2];
+  struct __attribute__((aligned(16))) {
     _QWORD v9[4];
     _QWORD* v10;
   } v9_;
-  __int16 v11[2];
-  int v12;
+  int v8;
+  struct __attribute__((aligned(16))) {
+    _QWORD v6[4];
+    _QWORD* v7;
+  } v6_;
 
   v2 = *a2;
   v8 = 0;

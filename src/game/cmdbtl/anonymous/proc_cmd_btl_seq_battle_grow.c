@@ -401,23 +401,23 @@ void ProcCmdBtlSeqBattleGrow_fa5db0(_QWORD* a1)
   __int64 v15;
   __int64 v16;
   __int64 v17;
-  struct {
-    __int64 v18;
-    __int64 v19;
-    unsigned __int64 v20;
-  } v18_;
-  struct {
-    __int64 (**v21)();
-    __int64 v22;
-  } v21_;
-  struct {
+  __int64 v27;
+  struct __attribute__((aligned(16))) {
     __int64 (**v23)();
     __int64* v24;
     __int64 (***v25)();
     char gap72_[8];
     __int64* v26;
   } v23_;
-  __int64 v27;
+  struct {
+    __int64 (**v21)();
+    __int64 v22;
+  } v21_;
+  struct {
+    __int64 v18;
+    __int64 v19;
+    unsigned __int64 v20;
+  } v18_;
 
   if ((*(_BYTE*)(a1[24] + 90LL) & 4) == 0) {
     v18_.v18 = 0;

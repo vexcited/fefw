@@ -4198,21 +4198,21 @@ __int64 as_Manager_executeContext(__int64 a1, const char* a2, __int64 a3,
   __int64 v7;
   __int64 v8;
   __int64 v10;
-  struct {
-    __int64 v11;
-    unsigned int v12;
-    char gapc_[12];
-  } v11_;
+  unsigned int v17;
+  struct __attribute__((aligned(16))) {
+    _QWORD v15[4];
+    _QWORD* v16;
+  } v15_;
   // One record in the original frame.
   struct __attribute__((packed, aligned(8))) {
     __int64 v13[2];
     __int64 v14;
   } v13_;
   struct {
-    _QWORD v15[4];
-    _QWORD* v16;
-  } v15_;
-  unsigned int v17;
+    __int64 v11;
+    unsigned int v12;
+    char gapc_[12];
+  } v11_;
 
   v17 = 0;
   if (a3 == 0) {

@@ -5950,11 +5950,11 @@ bool game_6ecba0(__int64 a1)
   __int64 v18;
   __int64 v19;
   int v20;
+  int v23;
   struct __attribute__((aligned(16))) {
     _QWORD v21[4];
     _QWORD* v22;
   } v21_;
-  int v23;
 
   if (game_GameModeData_instance_ != 0) {
     v2 = *(_DWORD*)(game_GameModeData_instance_ + 72);

@@ -59,11 +59,11 @@ game_facility_BanquetArgs_CalcJoinUnits_lambda0_Invoke_194fcb0(_QWORD* a1,
   __int64 v22;
   __int64 result;
   __int64 v24;
-  struct {
+  __int64 v27;
+  struct __attribute__((aligned(16))) {
     _QWORD v25[4];
     _QWORD* v26;
   } v25_;
-  __int64 v27;
 
   v2 = *a2;
   v4 = (__int64*)a1[1];

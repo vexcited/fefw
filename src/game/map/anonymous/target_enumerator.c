@@ -2138,14 +2138,14 @@ __int64 game_map_anonymous_TargetEnumerator_CanSubTarget(__int64 a1, char* a2)
   __int64 result;
   __int64 v9;
   __int64 v10;
-  struct __attribute__((aligned(16))) {
-    _QWORD v11[4];
-    _QWORD* v12;
-  } v11_;
   struct {
     _BYTE v13[8];
     __int64 v14;
   } v13_;
+  struct __attribute__((aligned(16))) {
+    _QWORD v11[4];
+    _QWORD* v12;
+  } v11_;
 
   v3 = *(_DWORD**)(a1 + 24);
   v4 = *(_BYTE**)(a1 + 8);

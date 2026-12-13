@@ -147,11 +147,11 @@ __int64 SubDeployMenuItem_Unknown6(__int64 a1)
   __int64 v2;
   char v3;
   __int64 v4;
+  __int64 v8;
   struct __attribute__((aligned(16))) {
     _QWORD v6[4];
     _QWORD* v7;
   } v6_;
-  __int64 v8;
 
   v2 = *(_QWORD*)GameData_212dbb8[0];
   if (*(_QWORD*)GameData_212dbb8[0] != 0 && *(_BYTE*)(v2 + 9) == 1 &&

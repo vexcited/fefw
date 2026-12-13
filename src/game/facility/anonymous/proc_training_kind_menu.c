@@ -595,16 +595,16 @@ __int64 game_facility_anonymous_ProcTrainingKindMenu_OnUpdateCursor(__int64 a1,
   bool v8;
   __int64 v9;
   struct {
+    __int64 (**v14)();
+    __int64 v15;
+  } v14_;
+  struct __attribute__((aligned(16))) {
     __int64 (**v10)();
     __int64 (***v11)();
     __int64 v12;
     char gap24_[8];
     __int64 (***v13)();
   } v10_;
-  struct {
-    __int64 (**v14)();
-    __int64 v15;
-  } v14_;
 
   v5 = game_util_Format_alt1("L_UnitInfo%02d", a3);
   LayoutAccessor_1560070((void*)(&v10_.v10), (__int64*)(a1 + 848), v5);

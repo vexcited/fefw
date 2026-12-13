@@ -108,15 +108,15 @@ __int64 CmdBtlSeqActionSkill_1041940(__int64 result, _WORD* a2)
   int v13;
   __int64 v14;
   unsigned int v15;
-  struct {
-    __int64 v16;
-    __int64 v17;
-  } v16_;
+  __int64 v22;
   struct __attribute__((aligned(16))) {
     _QWORD v18[4];
     _QWORD* v19;
   } v18_;
-  __int64 v22;
+  struct {
+    __int64 v16;
+    __int64 v17;
+  } v16_;
 
   if (result == 0) {
     return result;

@@ -3095,13 +3095,13 @@ __int64 game_gmap_ProcGmapPhaseSeq_CycleGrowPart3(__int64 result)
   int v5;
   __int64 v7;
   __int64 v8;
-  struct {
+  int v12;
+  struct __attribute__((aligned(16))) {
     __int64 (**v9)();
     int* v10;
     char gap16_[16];
     unsigned __int64* v11;
   } v9_;
-  int v12;
 
   v1 = game_GameModeData_instance_;
   if (game_GameModeData_instance_ != 0 &&

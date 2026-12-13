@@ -170,20 +170,20 @@ __int64 GameHr_f335e0(__int64 a1)
   __int64 v16;
   __int64 v17;
   __int64 result;
-  struct {
-    __int64 v19;
-    __int64 v20;
-  } v19_;
+  __int64 v25;
+  struct __attribute__((aligned(16))) {
+    _QWORD v23[4];
+    _QWORD* v24;
+  } v23_;
   // The shared pointer, its object then its control block.
   struct __attribute__((packed, aligned(16))) {
     __int64 v21;
     __int64 v22;
   } v21_;
-  struct __attribute__((aligned(16))) {
-    _QWORD v23[4];
-    _QWORD* v24;
-  } v23_;
-  __int64 v25;
+  struct {
+    __int64 v19;
+    __int64 v20;
+  } v19_;
 
   if (*(_QWORD*)(a1 + 152) == 0) {
     v4 = 0;

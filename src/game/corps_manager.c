@@ -170,13 +170,13 @@ __int64 CorpsManager_9725a0(int a1)
   int v2;
   __int64 v3;
   __int64 v4;
-  struct {
+  int v9;
+  struct __attribute__((aligned(16))) {
     __int64 (**v6)();
     int* v7;
     char gap16_[16];
     unsigned __int64* v8;
   } v6_;
-  int v9;
 
   v6_.v7 = (int*)&GameData_1ade186;
   v6_.v6 = (__int64 (**)(void))game_HashString((__int64)&GameData_1ade186);

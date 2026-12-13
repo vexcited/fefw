@@ -5069,19 +5069,19 @@ __int64 fs_Manager_createFileAsync_fs_ElfFile(__int64 a1, __int64 a2)
   __int64 v10;
   int v11;
   __int64 v12;
+  __int64 v20;
   struct {
-    __int64 v14;
-    __int64 v15;
-  } v14_;
+    __int64 v18;
+    __int64 v19;
+  } v18_;
   struct __attribute__((aligned(16))) {
     _QWORD v16[4];
     _QWORD* v17;
   } v16_;
   struct {
-    __int64 v18;
-    __int64 v19;
-  } v18_;
-  __int64 v20;
+    __int64 v14;
+    __int64 v15;
+  } v14_;
 
   v8 = COERCE_AS(__typeof__(v8),
                  (unsigned long long)(a2));

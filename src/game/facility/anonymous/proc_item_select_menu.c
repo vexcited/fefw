@@ -1534,17 +1534,17 @@ __int64 ProcItemSelectMenu_Unknown149_1879660(__int64 a1)
   char v1;
   __int64 v2;
   __int64 v3;
-  struct __attribute__((aligned(16))) {
-    _QWORD v5[4];
-    _QWORD* v6;
-  } v5_;
+  char v11;
+  unsigned __int8 v10;
+  _QWORD v9[2];
   struct __attribute__((aligned(16))) {
     _QWORD v7[4];
     _QWORD* v8;
   } v7_;
-  _QWORD v9[2];
-  unsigned __int8 v10;
-  char v11;
+  struct __attribute__((aligned(16))) {
+    _QWORD v5[4];
+    _QWORD* v6;
+  } v5_;
 
   v1 = *(_BYTE*)(a1 + 1088);
   v10 = 0;
@@ -2364,17 +2364,17 @@ __int64 ProcItemSelectMenu_Unknown149_187b3c0()
 {
   __int64 v0;
   __int64 v1;
-  struct __attribute__((aligned(16))) {
-    _QWORD v3[4];
-    _QWORD* v4;
-  } v3_;
+  char v9;
+  unsigned __int8 v8;
+  _QWORD v7[2];
   struct __attribute__((aligned(16))) {
     _QWORD v5[4];
     _QWORD* v6;
   } v5_;
-  _QWORD v7[2];
-  unsigned __int8 v8;
-  char v9;
+  struct __attribute__((aligned(16))) {
+    _QWORD v3[4];
+    _QWORD* v4;
+  } v3_;
 
   v8 = 0;
   v3_.v3[0] = GameData_20fa388;

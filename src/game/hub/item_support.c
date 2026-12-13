@@ -248,12 +248,12 @@ void game_hub_ItemSupport_TryAutoEquipReloadCheck(__int64 a1, __int64 a2,
   __int64 v19;
   __int64 v20;
   __int64 v21;
-  struct {
+  __int64 v25;
+  char v24;
+  struct __attribute__((aligned(16))) {
     _QWORD v22[4];
     _QWORD* v23;
   } v22_;
-  char v24;
-  __int64 v25;
 
   v25 = a3;
   if (a2 == 0 || a3 == 0) {

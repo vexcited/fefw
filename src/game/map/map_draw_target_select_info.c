@@ -276,22 +276,22 @@ __int64 game_map_MapDrawTargetSelectInfo_TryAddTargetSkill(__int64 a1,
   __int64 v24;
   __int64 v25;
   struct {
-    _QWORD v26[4];
-    _QWORD* v27;
-  } v26_;
+    unsigned __int16 v33;
+    char gap118_[6];
+    char v34;
+  } v33_;
   // The std::function the original keeps at sp+0x30, its __f_ at +0x20.
-  struct {
+  struct __attribute__((aligned(16))) {
     __int64 (**v28)();
     _BYTE v29[24];
     __int64* v30;
     __int64 v31;
     char v32;
   } v29_;
-  struct {
-    unsigned __int16 v33;
-    char gap118_[6];
-    char v34;
-  } v33_;
+  struct __attribute__((aligned(16))) {
+    _QWORD v26[4];
+    _QWORD* v27;
+  } v26_;
 
   v2 = *(_QWORD**)(a1 + 8);
   LOBYTE(v33_.v33) = 0;
