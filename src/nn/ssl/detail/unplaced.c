@@ -2,8 +2,11 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_5cbd20(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_5cbf70(_QWORD, _QWORD);
+__int64 nn_sf_cmif_client_CmifDomainProxyKind_ProcessWithObjects(_QWORD, _QWORD,
+                                                                 _QWORD, _QWORD,
+                                                                 _QWORD,
+                                                                 _QWORD);
+__int64 SdkHr_5cbf70(_QWORD, _QWORD);
 __int64 nn_lmem_AllocateFromExpHeap_plt_859a90(_QWORD, _QWORD);
 __int64 nn_lmem_FreeToExpHeap_plt(_QWORD, _QWORD);
 __int64 nn_os_LockMutex_plt(_QWORD);
@@ -105,7 +108,7 @@ __int64 nn_ssl_detail_5cba40(__int64 a1, __int64* a2, unsigned int a3,
   v14 = 0;
   v12 = v4;
   v13 = &v14;
-  SdkRoutine_5cbf70(&v12, 0);
+  SdkHr_5cbf70(&v12, 0);
   if (v13 == nullptr) {
     v9 = 5642;
     v10 = v14;
@@ -115,7 +118,8 @@ __int64 nn_ssl_detail_5cba40(__int64 a1, __int64* a2, unsigned int a3,
     goto LABEL_3;
   }
   v12 = *a2;
-  v9 = SdkRoutine_5cbd20(a1 + 8, &v12, a3, a4, 0, &v14);
+  v9 = nn_sf_cmif_client_CmifDomainProxyKind_ProcessWithObjects(
+      a1 + 8, &v12, a3, a4, 0, &v14);
   v10 = v14;
   if (v14 != 0) {
   LABEL_3:

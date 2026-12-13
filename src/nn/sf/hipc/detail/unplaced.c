@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_b8cb0(__int64, char);
+__int64 SdkHr_b8cb0(__int64, char);
 unsigned __int128 SdkRoutine_b8cb0_pair(__int64, char,
-                                        __int64) __asm__("SdkRoutine_b8cb0");
+                                        __int64) __asm__("SdkHr_b8cb0");
 __int64 nn_sf_hipc_detail_b8c00(__int64 a1, unsigned int* a2);
 
 __int64 nn_sf_hipc_detail_b8c00(__int64 a1, unsigned int* a2)

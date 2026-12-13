@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_5ac450();
+__int64 SdkHr_5ac450();
 __int64 memset_plt(void* this_, void*, int, unsigned __int64);
 __int64 nn_diag_detail_AbortImpl_plt_856170(_QWORD);
 __int64 nn_diag_detail_AbortImpl_plt_858db0(_QWORD);
@@ -131,7 +131,7 @@ __int64 nn_prepo_detail_ipc_Initialize(void* this_)
   if (SdkData_f6a07c != 0) {
   LABEL_2:
     if (SdkData_f6a080 == nullptr) {
-      SdkData_f6a080 = SdkRoutine_5ac450;
+      SdkData_f6a080 = SdkHr_5ac450;
       SdkData_f6a088 = (__int64)&SdkData_f6a090;
     }
     SdkData_f6a07c = v1 + 1;
@@ -219,7 +219,7 @@ __int64 nn_prepo_detail_ipc_Initialize(void* this_)
 LABEL_22:
   SdkData_f6a07c = 1;
   nn_prepo_detail_ipc_g_SessionHolder = (__int64)v14;
-  SdkData_f6a080 = SdkRoutine_5ac450;
+  SdkData_f6a080 = SdkHr_5ac450;
   SdkData_f6a088 = (__int64)&SdkData_f6a090;
   nn_os_SdkMutexType_Unlock_plt(&SdkData_f6a078);
   v2 = nn_prepo_detail_ipc_g_SessionHolder;

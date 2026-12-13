@@ -2,12 +2,13 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_857220(_QWORD, _QWORD);
-__int64 SdkRoutine_8584e0(_QWORD, _QWORD);
-__int64 SdkRoutine_b83c0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_b8cb0(__int64, char);
+__int64 operator_delete_sized_plt(_QWORD, _QWORD);
+__int64 operator_new_nothrow_plt(_QWORD, _QWORD);
+__int64 nn_sf_hipc_client_Hipc2ProxyKindBase_Process(_QWORD, _QWORD, _QWORD,
+                                                     _QWORD);
+__int64 SdkHr_b8cb0(__int64, char);
 unsigned __int128 SdkRoutine_b8cb0_pair(__int64, char,
-                                        __int64) __asm__("SdkRoutine_b8cb0");
+                                        __int64) __asm__("SdkHr_b8cb0");
 __int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
 __int64 nn_diag_detail_AbortImpl_plt_856170(_QWORD);
 __int64 nn_diag_detail_AbortImpl_plt_858db0(_QWORD);
@@ -58,7 +59,7 @@ __int64 unplaced_17f800(__int64 a1, __int64* a2);
 
 __int64 nn_sf_b8390(__int64 a1, _QWORD* a2)
 {
-  return SdkRoutine_b83c0(a1 + 8, *a2, a2[1], 0);
+  return nn_sf_hipc_client_Hipc2ProxyKindBase_Process(a1 + 8, *a2, a2[1], 0);
 }
 
 __int64 nn_sf_e3940(__int64 a1, unsigned int* a2)
@@ -885,7 +886,7 @@ __int64 nn_sf_180840(__int64 a1, _DWORD* a2, int a3)
   LABEL_18:
     nn_diag_detail_AbortImpl_plt_856170(v10);
   LABEL_19:
-    SdkRoutine_857220(v3, 24);
+    operator_delete_sized_plt(v3, 24);
     goto LABEL_20;
   }
   do {
@@ -1015,7 +1016,7 @@ LABEL_8:
       }
     }
     else {
-      v13 = SdkRoutine_8584e0(24, SdkData_e86c08);
+      v13 = operator_new_nothrow_plt(24, SdkData_e86c08);
       if (v13 == 0) {
         goto LABEL_15;
       }
@@ -1105,7 +1106,7 @@ LABEL_11:
       if (SdkData_eb8558 != 0) {
         break;
       }
-      SdkRoutine_857220(v10, 24);
+      operator_delete_sized_plt(v10, 24);
       v10 = *(__int64***)(v7 + 112);
       if (v10 == v11) {
         goto LABEL_17;

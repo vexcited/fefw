@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_5dca00(_QWORD, _QWORD);
-__int64 SdkRoutine_5dcef0();
+__int64 SdkHr_5dca00(_QWORD, _QWORD);
+__int64 SdkHr_5dcef0();
 __int64 __cxa_guard_acquire_plt(_QWORD);
 __int64 __cxa_guard_release_plt(_QWORD);
 __int64 fw_rtld_RegisterCrtDestructor(__int64, __int64, __int64);
@@ -42,7 +42,7 @@ extern int SdkData_f6ed74;
 __int64 nn_ntc_shim_EnsureNetworkClockAvailability(void* this_);
 __int64 nn_ntc_detail_shim_GetStaticServiceSharedPointer(__int64* a1);
 extern _UNKNOWN* SdkData_e4c300;
-__int64 SdkRoutine_361a40(__int64);
+__int64 SdkStub_361a40(__int64);
 
 __int64 nn_ntc_shim_EnsureNetworkClockAvailability(void* this_)
 {
@@ -57,7 +57,7 @@ __int64 nn_ntc_shim_EnsureNetworkClockAvailability(void* this_)
                             memory_order_acquire) &
        1) == 0 &&
       (unsigned int)__cxa_guard_acquire_plt(&SdkData_f6ecd0) != 0) {
-    fw_rtld_RegisterCrtDestructor((__int64)SdkRoutine_361a40,
+    fw_rtld_RegisterCrtDestructor((__int64)SdkStub_361a40,
                                   (__int64)&SdkData_ea3950,
                                   (__int64)&SdkData_e4c300);
     __cxa_guard_release_plt(&SdkData_f6ecd0);
@@ -90,7 +90,7 @@ __int64 nn_ntc_shim_EnsureNetworkClockAvailability(void* this_)
                               memory_order_acquire) &
          1) == 0 &&
         (unsigned int)__cxa_guard_acquire_plt(&SdkData_f6ecd0) != 0) {
-      fw_rtld_RegisterCrtDestructor((__int64)SdkRoutine_361a40,
+      fw_rtld_RegisterCrtDestructor((__int64)SdkStub_361a40,
                                     (__int64)&SdkData_ea3950,
                                     (__int64)&SdkData_e4c300);
       __cxa_guard_release_plt(&SdkData_f6ecd0);
@@ -113,7 +113,7 @@ __int64 nn_ntc_shim_EnsureNetworkClockAvailability(void* this_)
                               memory_order_acquire) &
          1) == 0 &&
         (unsigned int)__cxa_guard_acquire_plt(&SdkData_f6ecd0) != 0) {
-      fw_rtld_RegisterCrtDestructor((__int64)SdkRoutine_361a40,
+      fw_rtld_RegisterCrtDestructor((__int64)SdkStub_361a40,
                                     (__int64)&SdkData_ea3950,
                                     (__int64)&SdkData_e4c300);
       __cxa_guard_release_plt(&SdkData_f6ecd0);
@@ -135,7 +135,7 @@ __int64 nn_ntc_shim_EnsureNetworkClockAvailability(void* this_)
                             memory_order_acquire) &
        1) == 0 &&
       (unsigned int)__cxa_guard_acquire_plt(&SdkData_f6ecd0) != 0) {
-    fw_rtld_RegisterCrtDestructor((__int64)SdkRoutine_361a40,
+    fw_rtld_RegisterCrtDestructor((__int64)SdkStub_361a40,
                                   (__int64)&SdkData_ea3950,
                                   (__int64)&SdkData_e4c300);
     __cxa_guard_release_plt(&SdkData_f6ecd0);
@@ -184,7 +184,7 @@ __int64 nn_ntc_detail_shim_GetStaticServiceSharedPointer(__int64* a1)
   nn_os_SdkMutexType_Lock_plt(&SdkData_f6ed70);
   if (SdkData_f6ed74 != 0) {
     if (SdkData_f6ed78 == 0) {
-      SdkData_f6ed78 = (__int64)SdkRoutine_5dcef0;
+      SdkData_f6ed78 = (__int64)SdkHr_5dcef0;
       SdkData_f6ed80 = (__int64)&SdkData_f6ed90;
     }
     ++SdkData_f6ed74;
@@ -205,11 +205,11 @@ __int64 nn_ntc_detail_shim_GetStaticServiceSharedPointer(__int64* a1)
     goto LABEL_20;
   }
   v10 = 0;
-  v7 = SdkRoutine_5dca00(v9, &v10);
+  v7 = SdkHr_5dca00(v9, &v10);
   if (v7 == 0) {
     SdkData_f6ed74 = 1;
     SdkData_f6ed68 = v10;
-    SdkData_f6ed78 = (__int64)SdkRoutine_5dcef0;
+    SdkData_f6ed78 = (__int64)SdkHr_5dcef0;
     SdkData_f6ed80 = (__int64)&SdkData_f6ed90;
     nn_os_SdkMutexType_Unlock_plt(&SdkData_f6ed70);
     v5 = (void (***)(_QWORD))SdkData_f6ed68;

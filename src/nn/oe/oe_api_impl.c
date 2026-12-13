@@ -49,8 +49,8 @@ void* nn_oe_GetLimitedApplicationLicenseUpgradableEvent(void* this_);
 __int64 oe_api_5989b0();
 void __attribute__((noreturn)) oe_api_596eec();
 extern _UNKNOWN* SdkData_e4c300;
-__int64 SdkRoutine_1e1060();
-__int64 SdkRoutine_597fe0();
+__int64 applet_gpu_error_1e1060();
+__int64 oe_api_597fe0_597fe0();
 __int64 oe_api_596ee4() { return nn_applet_SetWirelessPriorityMode_plt(1); }
 
 void __attribute__((noreturn)) oe_api_596eec()
@@ -73,7 +73,7 @@ __int64 nn_oe_GetOperationMode(void* this_)
     v5 = __cxa_guard_acquire_plt(&SdkData_f65770);
     if ((_DWORD)v5 != 0) {
       oe_api_597f10(v5);
-      fw_rtld_RegisterCrtDestructor((__int64)SdkRoutine_597fe0,
+      fw_rtld_RegisterCrtDestructor((__int64)oe_api_597fe0_597fe0,
                                     (__int64)&SdkData_f65778,
                                     (__int64)&SdkData_e4c300);
       __cxa_guard_release_plt(&SdkData_f65770);
@@ -396,10 +396,10 @@ void* nn_oe_GetLimitedApplicationLicenseUpgradableEvent(void* this_)
 
 __int64 oe_api_5989b0()
 {
-  fw_rtld_RegisterCrtDestructor((__int64)SdkRoutine_1e1060,
+  fw_rtld_RegisterCrtDestructor((__int64)applet_gpu_error_1e1060,
                                 (__int64)&SdkData_f657d0,
                                 (__int64)&SdkData_e4c300);
-  return fw_rtld_RegisterCrtDestructor((__int64)SdkRoutine_1e1060,
+  return fw_rtld_RegisterCrtDestructor((__int64)applet_gpu_error_1e1060,
                                        (__int64)&SdkData_f65808,
                                        (__int64)&SdkData_e4c300);
 }

@@ -8,8 +8,13 @@ __int64 SdkRoutine_1a5438(_QWORD, _QWORD, _QWORD);
 __int64 SdkRoutine_1a5588(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 SdkRoutine_1a5590(_QWORD);
 __int64 SdkRoutine_1a55d0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_85dee0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_85def0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 nn_os_detail_AddressSpaceAllocatorBase_AllocateSpace_plt(_QWORD, _QWORD,
+                                                                 _QWORD, _QWORD,
+                                                                 _QWORD);
+__int64 nn_os_detail_AddressSpaceAllocatorBase_CheckGuardSpace_plt(_QWORD,
+                                                                   _QWORD,
+                                                                   _QWORD,
+                                                                   _QWORD);
 __int64 __cxa_guard_acquire_plt(_QWORD);
 __int64 __cxa_guard_release_plt(_QWORD);
 __int64 fw_rtld_RegisterCrtDestructor(__int64, __int64, __int64);
@@ -46,7 +51,7 @@ unsigned __int128 nn_os_170d3c(__int64 a1, unsigned __int64 a2,
                                unsigned __int64 a3, unsigned __int64 a4);
 extern _UNKNOWN* SdkData_e4c300;
 extern _UNKNOWN SdkData_eb5000;
-__int64 SdkRoutine_169820();
+__int64 SdkStub_169820();
 
 __int64 nn_os_166450(_QWORD* a1, unsigned int a2, __int64 a3)
 {
@@ -72,7 +77,7 @@ __int64 nn_os_RegisterSystemWorkerHandler(__int64 a1, __int64 a2)
       (unsigned int)__cxa_guard_acquire_plt(
           &nn_os_detail_g_ThreadLocalAllocator) != 0) {
     SdkRoutine_169700();
-    fw_rtld_RegisterCrtDestructor((__int64)SdkRoutine_169820,
+    fw_rtld_RegisterCrtDestructor((__int64)SdkStub_169820,
                                   (__int64)&SdkData_eb5000,
                                   (__int64)&SdkData_e4c300);
     __cxa_guard_release_plt(&nn_os_detail_g_ThreadLocalAllocator);
@@ -130,11 +135,14 @@ __int64 nn_os_16d870(__int64* a1, unsigned int a2, unsigned __int64 a3,
     v18 = 64;
     v19 = SdkData_e86f70;
     while (1) {
-      v20 = SdkRoutine_85dee0((char*)v10 + 88, a3, 0x200000, 0, v19);
+      v20 = nn_os_detail_AddressSpaceAllocatorBase_AllocateSpace_plt(
+          (char*)v10 + 88, a3, 0x200000, 0, v19);
       if (v20 == 0) {
-        v20 = SdkRoutine_85dee0((char*)v10 + 88, a3, 0x10000, 0, v19);
+        v20 = nn_os_detail_AddressSpaceAllocatorBase_AllocateSpace_plt(
+            (char*)v10 + 88, a3, 0x10000, 0, v19);
         if (v20 == 0) {
-          v20 = SdkRoutine_85dee0((char*)v10 + 88, a3, 4096, 0, v19);
+          v20 = nn_os_detail_AddressSpaceAllocatorBase_AllocateSpace_plt(
+              (char*)v10 + 88, a3, 4096, 0, v19);
           if (v20 == 0) {
             return 259075;
           }
@@ -144,7 +152,9 @@ __int64 nn_os_16d870(__int64* a1, unsigned int a2, unsigned __int64 a3,
       v21 = SdkRoutine_1a5588(v9, v20, a3, a4);
       if (v21 == 0) {
       LABEL_26:
-        if ((SdkRoutine_85def0((char*)v10 + 88, v15, a3, 0x4000) & 1) == 0) {
+        if ((nn_os_detail_AddressSpaceAllocatorBase_CheckGuardSpace_plt(
+                 (char*)v10 + 88, v15, a3, 0x4000) &
+             1) == 0) {
           v28 = SdkRoutine_1a5438(v9, v15, a3);
           if (v28 != 0) {
             nn_diag_detail_AbortImpl_plt_858db0(&v28);
@@ -183,9 +193,11 @@ __int64 nn_os_16d870(__int64* a1, unsigned int a2, unsigned __int64 a3,
     v24 = 64;
     v25 = SdkData_e86f70;
     while (1) {
-      v26 = SdkRoutine_85dee0((char*)v10 + 88, a3, 0x10000, 0, v25);
+      v26 = nn_os_detail_AddressSpaceAllocatorBase_AllocateSpace_plt(
+          (char*)v10 + 88, a3, 0x10000, 0, v25);
       if (v26 == 0) {
-        v26 = SdkRoutine_85dee0((char*)v10 + 88, a3, 4096, 0, v25);
+        v26 = nn_os_detail_AddressSpaceAllocatorBase_AllocateSpace_plt(
+            (char*)v10 + 88, a3, 4096, 0, v25);
         if (v26 == 0) {
           return 259075;
         }
@@ -213,7 +225,8 @@ __int64 nn_os_16d870(__int64* a1, unsigned int a2, unsigned __int64 a3,
   v12 = 64;
   v13 = SdkData_e86f70;
   while (1) {
-    v14 = SdkRoutine_85dee0((char*)v10 + 88, a3, 4096, 0, v13);
+    v14 = nn_os_detail_AddressSpaceAllocatorBase_AllocateSpace_plt(
+        (char*)v10 + 88, a3, 4096, 0, v13);
     if (v14 == 0) {
       return 259075;
     }
@@ -300,14 +313,17 @@ __int64 nn_os_16db80(__int64* a1, unsigned int a2, unsigned __int64 a3,
   do {
     v16 = v13;
     v17 = v14;
-    v18 = SdkRoutine_85dee0((char*)v13 + 88, a3, v9, v11 & (v9 - 1), v14);
+    v18 = nn_os_detail_AddressSpaceAllocatorBase_AllocateSpace_plt(
+        (char*)v13 + 88, a3, v9, v11 & (v9 - 1), v14);
     if (v18 == 0) {
       break;
     }
     v19 = v18;
     v20 = SdkRoutine_1a5588(v10, v18, a3, v23);
     if (v20 == 0) {
-      if ((SdkRoutine_85def0((char*)v16 + 88, v19, a3, 0x4000) & 1) == 0) {
+      if ((nn_os_detail_AddressSpaceAllocatorBase_CheckGuardSpace_plt(
+               (char*)v16 + 88, v19, a3, 0x4000) &
+           1) == 0) {
         v25_.v25 = SdkRoutine_1a5438(v10, v19, a3);
         if (v25_.v25 != 0) {
           nn_diag_detail_AbortImpl_plt_858db0(&v25_.v25);

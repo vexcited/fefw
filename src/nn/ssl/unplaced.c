@@ -10,7 +10,7 @@ __int64 nn_ssl_5caff0();
 extern _UNKNOWN* SdkData_e4c300;
 extern void (*SdkData_e88ec8[123])();
 extern void (*SdkData_e88ed8[121])();
-__int64 SdkRoutine_e03d0();
+__int64 nn_fs_e03d0();
 
 __int64 nn_ssl_SetInterfaceVersion(unsigned int a1)
 {
@@ -30,10 +30,10 @@ __int64 nn_ssl_SetInterfaceVersion(unsigned int a1)
 
 __int64 nn_ssl_5caff0()
 {
-  fw_rtld_RegisterCrtDestructor((__int64)SdkRoutine_e03d0,
+  fw_rtld_RegisterCrtDestructor((__int64)nn_fs_e03d0,
                                 (__int64)SdkData_e88ec8[0],
                                 (__int64)&SdkData_e4c300);
-  return fw_rtld_RegisterCrtDestructor((__int64)SdkRoutine_e03d0,
+  return fw_rtld_RegisterCrtDestructor((__int64)nn_fs_e03d0,
                                        (__int64)SdkData_e88ed8[0],
                                        (__int64)&SdkData_e4c300);
 }

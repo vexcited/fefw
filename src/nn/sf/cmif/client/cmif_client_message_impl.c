@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_b8c00(__int64, unsigned int*);
+__int64 nn_sf_hipc_detail_b8c00(__int64, unsigned int*);
 __int64 nn_sf_cmif_GetInlineContext_plt(_QWORD);
 __int64 nn_sf_hipc_GetMessageBufferOnTls_plt(_QWORD);
 __int64 nn_sf_hipc_SendSyncRequest_plt(_QWORD, _QWORD, _QWORD);
@@ -48,7 +48,7 @@ __int64 cmif_client_message_6f7760(__int64 a1, _BYTE* a2, __int64 a3,
   else {
     v13_.v14 = 0;
     memset(v13_.v13, 0, sizeof(v13_.v13));
-    SdkRoutine_b8c00((__int64)v13_.v13, v8);
+    nn_sf_hipc_detail_b8c00((__int64)v13_.v13, v8);
     if (*(_DWORD*)((v13_.v13[0] + 4LL * BYTE1(v13_.v14) + 15) &
                    0xFFFFFFFFFFFFFFF0LL) == 1329808979) {
       v11 = *(__int64*)((char*)((__int64*)0x4LL) +
@@ -100,7 +100,7 @@ __int64 cmif_client_message_6f7870(__int64 a1, __int64 a2, unsigned int a3)
   else {
     v11_.v12 = 0;
     memset(v11_.v11, 0, sizeof(v11_.v11));
-    SdkRoutine_b8c00((__int64)v11_.v11, v6);
+    nn_sf_hipc_detail_b8c00((__int64)v11_.v11, v6);
     if (*(_DWORD*)((v11_.v11[0] + 4LL * BYTE1(v11_.v12) + 15) &
                    0xFFFFFFFFFFFFFFF0LL) == 1329808979) {
       v9 = *(__int64*)((char*)((__int64*)0x4LL) +
@@ -148,7 +148,7 @@ __int64 cmif_client_message_6f7970(__int64 a1, char a2, __int64 a3,
   else {
     v13_.v14 = 0;
     memset(v13_.v13, 0, sizeof(v13_.v13));
-    SdkRoutine_b8c00((__int64)v13_.v13, v8);
+    nn_sf_hipc_detail_b8c00((__int64)v13_.v13, v8);
     if (*(_DWORD*)((v13_.v13[0] + 4LL * BYTE1(v13_.v14) + 15) &
                    0xFFFFFFFFFFFFFFF0LL) == 1329808979) {
       v11 = *(__int64*)((char*)((__int64*)0x4LL) +
@@ -220,7 +220,7 @@ __int64 cmif_client_message_6f7a80(__int64 a1, __int64 a2, __int64 a3,
     v15_.v16 = 0;
     v15_.v17 = 0;
     v15_.v15 = 0;
-    SdkRoutine_b8c00((__int64)&v15_.v15, v10);
+    nn_sf_hipc_detail_b8c00((__int64)&v15_.v15, v10);
     if (*(_DWORD*)((v15_.v15 + 4LL * BYTE1(v15_.v19) + 15) &
                    0xFFFFFFFFFFFFFFF0LL) == 1329808979) {
       v13 = *(__int64*)((char*)((__int64*)0x4LL) +
@@ -292,7 +292,7 @@ __int64 cmif_client_message_6f7bf0(__int64 a1, __int64 a2, __int64 a3,
     v15_.v16 = 0;
     v15_.v17 = 0;
     v15_.v15 = 0;
-    SdkRoutine_b8c00((__int64)&v15_.v15, v10);
+    nn_sf_hipc_detail_b8c00((__int64)&v15_.v15, v10);
     if (*(_DWORD*)((v15_.v15 + 4LL * BYTE1(v15_.v19) + 15) &
                    0xFFFFFFFFFFFFFFF0LL) == 1329808979) {
       v13 = *(__int64*)((char*)((__int64*)0x4LL) +

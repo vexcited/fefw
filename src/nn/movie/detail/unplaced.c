@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_86d370(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 nandroid_ALookup_ctor_plt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 __cxa_guard_acquire_plt(_QWORD);
 __int64 __cxa_guard_release_plt(_QWORD);
 __int64 fw_rtld_RegisterCrtDestructor();
@@ -167,7 +167,8 @@ __int64 nn_movie_detail_ParseAacProfileFromCsd(void* this_,
         v11_.v30 = 39;
         v11_.v31 = 42;
         v11_.v32 = 42;
-        SdkRoutine_86d370(&SdkData_f448b0, v11_.v11, 11, &SdkData_f44930, 272);
+        nandroid_ALookup_ctor_plt(&SdkData_f448b0, v11_.v11, 11,
+                                  &SdkData_f44930, 272);
         fw_rtld_RegisterCrtDestructor();
         __cxa_guard_release_plt(&SdkData_f448a8);
         v7 = v9;

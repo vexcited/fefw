@@ -14,8 +14,8 @@ __int64 nn_prepo_detail_HandleSaveResult_plt(_QWORD);
 __int64 nn_prepo_detail_ShimLibraryGlobal_GetSession_plt(_QWORD);
 __int64 nn_srepo_detail_ReportGenerator_Initialize_plt(_QWORD, _QWORD, _QWORD);
 __int64 nn_srepo_detail_VerifyEventId_plt(_QWORD, _QWORD);
-bool SdkRoutine_5a9900();
-bool SdkRoutine_5a9c80();
+bool nn_prepo_detail_5a9900();
+bool nn_prepo_detail_5a9c80();
 extern __int64 SdkData_e88e58;
 __int64 nn_prepo_detail_PlayReportImpl_Save_5a9830(void* this_);
 __int64 nn_prepo_detail_PlayReportImpl_Save_5a9a20(__int64 a1, __int64 a2);
@@ -39,7 +39,7 @@ __int64 nn_prepo_detail_PlayReportImpl_Save_5a9830(void* this_)
     __int64 v11;
   } v10_;
 
-  if (!SdkRoutine_5a9900()) {
+  if (!nn_prepo_detail_5a9900()) {
     return 0;
   }
   v10_.v11 = 0;
@@ -76,7 +76,7 @@ __int64 nn_prepo_detail_PlayReportImpl_Save_5a9a20(__int64 a1, __int64 a2)
     __int64 v13;
   } v12_;
 
-  if (!SdkRoutine_5a9900()) {
+  if (!nn_prepo_detail_5a9900()) {
     return 0;
   }
   v12_.v13 = 0;
@@ -125,7 +125,7 @@ nn_prepo_detail_PlayReportImpl_Send_5a9b00(PSEUDO_X8 x8_, void* this_)
   __int64 v20;
   __int64* v21;
 
-  if (!SdkRoutine_5a9c80()) {
+  if (!nn_prepo_detail_5a9c80()) {
     nn_prepo_AsyncContext_AsyncContext_plt_872a20(a2, 3201);
     return;
   }
@@ -212,7 +212,7 @@ nn_prepo_detail_PlayReportImpl_Send_5a9da0(PSEUDO_X8 x8_, __int64 a1,
   __int64 v22;
   __int64* v23;
 
-  if (!SdkRoutine_5a9c80()) {
+  if (!nn_prepo_detail_5a9c80()) {
     nn_prepo_AsyncContext_AsyncContext_plt_872a20(a3, 3201);
     return;
   }

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_1a51a0(__int64, __int64, _DWORD*);
+__int64 SdkHr_1a51a0(__int64, __int64, _DWORD*);
 
 __int64 memset_plt(void* this_, void*, int);
 

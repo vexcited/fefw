@@ -7,10 +7,10 @@ __int64 SdkRoutine_1743a0(_QWORD, _QWORD, _QWORD);
 __int64 SdkRoutine_1743a0_alt1(
     __int64, __int64,
     __int64 (***)(_QWORD, __int64, __int64)) __asm__("SdkRoutine_1743a0");
-__int64 SdkRoutine_177220(_QWORD);
+__int64 unplaced_177220_177220(_QWORD);
 __int64 SdkRoutine_1a5360(_QWORD, _QWORD, _QWORD);
 __int64 SdkRoutine_1a5368(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_85e090(_QWORD, _QWORD, _QWORD);
+__int64 nn_ro_detail_FindModuleHeader_plt(_QWORD, _QWORD, _QWORD);
 __int64 nn_diag_detail_AbortImpl_plt_856170(_QWORD);
 __int64 nn_diag_detail_AbortImpl_plt_858db0(_QWORD);
 __int64 nn_os_AcquireWriteLock_plt(_QWORD);
@@ -60,7 +60,7 @@ __int64 unplaced_177880(_QWORD* a1, __int64* a2, _BYTE* a3, __int64 a4,
 __int64 unplaced_177a00();
 _QWORD* unplaced_176ee0(_QWORD* result, void (*a2)(const char*));
 extern _UNKNOWN* SdkData_e4c300;
-__int64 SdkRoutine_e03d0();
+__int64 nn_fs_e03d0();
 
 __int64 nn_ro_Finalize(void* this_)
 {
@@ -215,7 +215,7 @@ __int64 nn_ro_detail_FindModuleHeader(_QWORD* a1, __int64 a2, int* a3)
       if ((v23_.v26 & 4) == 0) {
         v11 = (_DWORD)v23_.v25 == 3 || (_DWORD)v23_.v25 == 8;
         if ((_DWORD)v23_.v26 == 1 && v11) {
-          v13 = SdkRoutine_177220(a3);
+          v13 = unplaced_177220_177220(a3);
           v14 = (int*)((char*)a3 + (unsigned int)a3[1]);
           goto LABEL_30;
         }
@@ -810,7 +810,7 @@ unsigned int _ZN2nn2ro6detail24GetModuleNamePointerImplEPPKcPmm(
   v4_.v6 = 0;
   v7 = 0;
   v4_.v4 = 0;
-  if ((SdkRoutine_85e090(&v7, &v4_, a3) & 1) == 0) {
+  if ((nn_ro_detail_FindModuleHeader_plt(&v7, &v4_, a3) & 1) == 0) {
     return 6678;
   }
   if (v4_.v6 != 0) {
@@ -928,7 +928,7 @@ unsigned int unplaced_1774c0(_QWORD* a1, __int64 a2)
   v26_.v27 = 0;
   v28 = 0;
   v26_.v26 = 0;
-  if ((SdkRoutine_85e090(&v28, &v26_, a2) & 1) == 0) {
+  if ((nn_ro_detail_FindModuleHeader_plt(&v28, &v26_, a2) & 1) == 0) {
     return 6678;
   }
   if (HIDWORD(v26_.v27) != 0) {
@@ -1210,9 +1210,8 @@ __int64 unplaced_177880(_QWORD* a1, __int64* a2, _BYTE* a3, __int64 a4,
 
 __int64 unplaced_177a00()
 {
-  return fw_rtld_RegisterCrtDestructor((__int64)SdkRoutine_e03d0,
-                                       (__int64)&SdkData_eb8098,
-                                       (__int64)&SdkData_e4c300);
+  return fw_rtld_RegisterCrtDestructor(
+      (__int64)nn_fs_e03d0, (__int64)&SdkData_eb8098, (__int64)&SdkData_e4c300);
 }
 
 char* nn_ro_ProtectRelro(char* this_, char* a2, unsigned __int64 a3, _QWORD* a4,
@@ -1437,7 +1436,7 @@ __int64 nn_ro_detail_GetExceptionInfo(__int64* a1, unsigned __int64 a2)
   v23_.v23 = 0;
   v23_.v24 = 0;
   a1[1] = v12 - v7 + 1;
-  v15 = SdkRoutine_85e090(v17_.v17, &v23_.v23, v13);
+  v15 = nn_ro_detail_FindModuleHeader_plt(v17_.v17, &v23_.v23, v13);
   if ((v15 & 1) == 0) {
     nn_diag_detail_AbortImpl_plt_856170(v15);
   }

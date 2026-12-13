@@ -2,11 +2,11 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_592cb0(__int64);
-__int64 SdkRoutine_592e50(__int64);
-__int64 SdkRoutine_593ae0(_QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_593ae0_alt1(_WORD*, __int64,
-                               __int64) __asm__("SdkRoutine_593ae0");
+__int64 unplaced_592cb0_592cb0(__int64);
+__int64 unplaced_592e50_592e50(__int64);
+__int64 unplaced_593ae0_593ae0(_QWORD, _QWORD, _QWORD);
+__int64 unplaced_593ae0_593ae0_alt1(_WORD*, __int64,
+                                    __int64) __asm__("unplaced_593ae0_593ae0");
 __int64 __cxa_guard_acquire_plt(_QWORD);
 __int64 __cxa_guard_release_plt(_QWORD);
 __int64 fw_rtld_RegisterCrtDestructor(__int64, __int64, __int64);
@@ -40,8 +40,8 @@ __int64 nn_os_AttachReadableHandleToSystemEvent_plt(_QWORD, _QWORD, _QWORD,
 extern char SdkData_f65328;
 __int64 unplaced_592e50(__int64 a1);
 __int64 unplaced_593ae0(_WORD* a1, __int64 a2, __int64 a3);
-__int64 SdkRoutine_592fc0(__int64*, _QWORD**);
-__int64 SdkRoutine_593a00();
+__int64 SdkHr_592fc0(__int64*, _QWORD**);
+__int64 SdkHr_593a00();
 __int64 memset_plt(void* this_, void*, int, unsigned __int64);
 __int64 nn_os_SdkMutexType_Lock_plt(_QWORD);
 __int64 nn_os_SdkMutexType_Unlock_plt(_QWORD);
@@ -53,7 +53,7 @@ extern int SdkData_f6557c;
 __int64 unplaced_592cb0(__int64 a1, __int64 a2, __int64 a3,
                         unsigned __int64 a4);
 extern _UNKNOWN* SdkData_e4c300;
-__int64 SdkRoutine_4573b0();
+__int64 nn_friends_anonymous_FriendInvitationNotificationEvent_dtor();
 __attribute__((swiftcall)) void
 
 nn_notification_GetNotificationServicesCommon(PSEUDO_X8 x8_)
@@ -67,7 +67,7 @@ nn_notification_GetNotificationServicesCommon(PSEUDO_X8 x8_)
        1) == 0) {
     v3 = __cxa_guard_acquire_plt(&SdkData_f652f0);
     if ((_DWORD)v3 != 0) {
-      SdkRoutine_592cb0(v3);
+      unplaced_592cb0_592cb0(v3);
       __cxa_guard_release_plt(&SdkData_f652f0);
     }
   }
@@ -94,13 +94,13 @@ __int64 unplaced_592cb0(__int64 a1, __int64 a2, __int64 a3, unsigned __int64 a4)
   if (SdkData_f6557c != 0) {
     if (SdkData_f65580 == 0) {
       SdkData_f65588 = (__int64)&SdkData_f65330;
-      SdkData_f65580 = (__int64)SdkRoutine_593a00;
+      SdkData_f65580 = (__int64)SdkHr_593a00;
     }
     ++SdkData_f6557c;
   }
   else {
     v8 = nullptr;
-    v4 = SdkRoutine_592fc0(v7, &v8);
+    v4 = SdkHr_592fc0(v7, &v8);
     if (v4 != 0) {
       v6 = v4;
       if (v8 != nullptr) {
@@ -113,7 +113,7 @@ __int64 unplaced_592cb0(__int64 a1, __int64 a2, __int64 a3, unsigned __int64 a4)
     SdkData_f65588 = (__int64)&SdkData_f65330;
     SdkData_f6557c = 1;
     SdkData_f65570 = (__int64)v8;
-    SdkData_f65580 = (__int64)SdkRoutine_593a00;
+    SdkData_f65580 = (__int64)SdkHr_593a00;
   }
   nn_os_SdkMutexType_Unlock_plt(&SdkData_f65578);
   result = (*(__int64 (**)(__int64, _QWORD))(*(_QWORD*)SdkData_f65570 + 72LL))(
@@ -136,10 +136,10 @@ void* nn_notification_GetNotificationSystemEvent()
   }
   v1 = __cxa_guard_acquire_plt(&SdkData_f652f8);
   if ((_DWORD)v1 != 0) {
-    SdkRoutine_592e50(v1);
-    fw_rtld_RegisterCrtDestructor((__int64)SdkRoutine_4573b0,
-                                  (__int64)&SdkData_f65300,
-                                  (__int64)&SdkData_e4c300);
+    unplaced_592e50_592e50(v1);
+    fw_rtld_RegisterCrtDestructor(
+        (__int64)nn_friends_anonymous_FriendInvitationNotificationEvent_dtor,
+        (__int64)&SdkData_f65300, (__int64)&SdkData_e4c300);
     __cxa_guard_release_plt(&SdkData_f652f8);
   }
   return &SdkData_f65300;
@@ -219,7 +219,7 @@ __int64 nn_notification_RegisterAlarmSetting_593ab0(__int64 a1, __int64 a2,
 
   v5[0] = a3;
   v5[1] = a4;
-  return SdkRoutine_593ae0(a1, a2, v5) & 1;
+  return unplaced_593ae0_593ae0(a1, a2, v5) & 1;
 }
 
 __int64 unplaced_593ae0(_WORD* a1, __int64 a2, __int64 a3)
@@ -274,7 +274,7 @@ __int64 nn_notification_RegisterAlarmSetting_593bd0(_WORD* a1, __int64 a2)
 
   v3[0] = 0;
   v3[1] = 0;
-  return SdkRoutine_593ae0_alt1(a1, a2, (__int64)v3) & 1;
+  return unplaced_593ae0_593ae0_alt1(a1, a2, (__int64)v3) & 1;
 }
 
 #pragma GCC visibility pop

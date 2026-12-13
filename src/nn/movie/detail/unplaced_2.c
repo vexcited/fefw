@@ -6,7 +6,8 @@ __attribute__((swiftcall)) void nandroid_ABuffer_meta_plt(PSEUDO_X8, _QWORD);
 
 __int64 SdkRoutine_4c3860(__int64, __int64, _QWORD**);
 
-__int64 SdkRoutine_86d6a0(_QWORD, _QWORD);
+__int64 nn_movie_detail_SystemEventManager_ReleaseSystemEvent_plt(_QWORD,
+                                                                  _QWORD);
 
 __int64 __cxa_guard_acquire_plt(_QWORD);
 

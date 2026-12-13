@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_1ca428(__int64 result, int, int, __int64, int*);
+__int64 SdkHr_1ca428(__int64 result, int, int, __int64, int*);
 __int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 memset_plt(__int64, int, unsigned __int64);
 __int64 nn_os_CloseNativeHandle_plt(unsigned int);
@@ -813,7 +813,7 @@ __int64 nn_sf_cmif_client_1ca644(__int64 a1, _BYTE* a2, __int64 a3, char a4)
                                    0xFFFFFFFFFFFFFFF0LL];
         v28 = 0;
         v23 = 1;
-        SdkRoutine_1ca428((__int64)v24_.v24, 1, 0, (__int64)&v28, &v23);
+        SdkHr_1ca428((__int64)v24_.v24, 1, 0, (__int64)&v28, &v23);
         v18 = v28;
         v19 = BYTE4(v28);
         LODWORD(v28) = 0;
@@ -1039,7 +1039,7 @@ __int64 nn_sf_cmif_client_1cc764(__int64 a1, __int64 a2, _QWORD* a3)
                                   0xFFFFFFFFFFFFFFF0LL];
         v21 = 0;
         v20 = 1;
-        SdkRoutine_1ca428((__int64)v22_.v22, 1, 0, (__int64)&v21, &v20);
+        SdkHr_1ca428((__int64)v22_.v22, 1, 0, (__int64)&v21, &v20);
         v15 = v21;
         v16 = BYTE4(v21);
         LODWORD(v21) = 0;
@@ -1347,7 +1347,7 @@ __int64 nn_sf_cmif_client_1d835c(__int64 a1, __int64 a2, __int64 a3,
       else {
         v21 = 0;
         v20 = 1;
-        SdkRoutine_1ca428((__int64)v22_.v22, 1, 0, (__int64)&v21, &v20);
+        SdkHr_1ca428((__int64)v22_.v22, 1, 0, (__int64)&v21, &v20);
         v15 = v21;
         v16 = BYTE4(v21);
         LODWORD(v21) = 0;

@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_85f0a0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 nn_socket_resolver_serializer_DNSSerializer_ToBuffer_plt(_QWORD, _QWORD,
+                                                                 _QWORD,
+                                                                 _QWORD);
 __int64 memmove_plt(_QWORD, _QWORD, _QWORD);
 __int64 nn_socket_resolver_serializer_DNSSerializer_CheckToBufferArguments_plt(
     _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
@@ -46,7 +48,8 @@ __int64 nn_socket_resolver_serializer_DNSSerializer_ToBuffer_char(__int64 a1,
           a1, a2, a3, 4, 164) == -1) {
     return -1;
   }
-  v10 = SdkRoutine_85f0a0(a1, a2, v5, &v19);
+  v10 = nn_socket_resolver_serializer_DNSSerializer_ToBuffer_plt(a1, a2, v5,
+                                                                 &v19);
   v11 = v10;
   if (v10 != -1) {
     v12 = (_BYTE*)(a2 + v10);

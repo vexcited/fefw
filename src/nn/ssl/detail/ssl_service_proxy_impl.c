@@ -2,9 +2,13 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_5cbd20(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_5cc220(_QWORD, _QWORD);
-__int64 SdkRoutine_e3b70(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 nn_sf_cmif_client_CmifDomainProxyKind_ProcessWithObjects_5cbd20(
+    _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 SdkHr_5cc220(_QWORD, _QWORD);
+__int64 nn_sf_cmif_client_CmifDomainProxyKind_ProcessWithObjects_e3b70(_QWORD,
+                                                                       _QWORD,
+                                                                       _QWORD,
+                                                                       _QWORD);
 __int64 cmif_client_buffer_message_5ce3a0(_QWORD, _QWORD);
 __int64 ssl_service_proxy_5cbc00(__int64 a1, __int64* a2, unsigned int a3,
                                  __int64 a4);
@@ -36,7 +40,8 @@ __int64 ssl_service_proxy_5cbc00(__int64 a1, __int64* a2, unsigned int a3,
     goto LABEL_3;
   }
   v12_.v12 = *a2;
-  v9 = SdkRoutine_5cbd20(a1 + 8, &v12_.v12, a3, a4, 100, &v14);
+  v9 = nn_sf_cmif_client_CmifDomainProxyKind_ProcessWithObjects_5cbd20(
+      a1 + 8, &v12_.v12, a3, a4, 100, &v14);
   v10 = v14;
   if (v14 != 0) {
   LABEL_3:
@@ -58,7 +63,7 @@ __int64 ssl_service_proxy_5cc050(__int64 a1, __int64* a2)
   v10 = 0;
   v8 = v2;
   v9 = &v10;
-  SdkRoutine_5cc220(&v8, 0);
+  SdkHr_5cc220(&v8, 0);
   if (v9 == nullptr) {
     v5 = 5642;
     v6 = v10;
@@ -68,7 +73,8 @@ __int64 ssl_service_proxy_5cc050(__int64 a1, __int64* a2)
     goto LABEL_3;
   }
   v8 = *a2;
-  v5 = SdkRoutine_e3b70(a1 + 8, &v8, 2, &v10);
+  v5 = nn_sf_cmif_client_CmifDomainProxyKind_ProcessWithObjects_e3b70(
+      a1 + 8, &v8, 2, &v10);
   v6 = v10;
   if (v10 != 0) {
   LABEL_3:

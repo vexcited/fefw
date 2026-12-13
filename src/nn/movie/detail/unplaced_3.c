@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_4d3f20(__int64*, __int64);
+__int64 SdkHr_4d3f20(__int64*, __int64);
 __int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 nandroid_AMessage_findBuffer_plt(__int64, const char*, __int64);
 __int64 nandroid_AString_AString_plt_86d9f0(__int64);
@@ -390,7 +390,7 @@ __int64 nn_movie_detail_4d6ac0(void* this_, __int64 a2, unsigned __int64 a3,
               v29 = v84_.v85;
               v15 = SdkData_e88350[0];
               if (v84_.v85 >= v84_.v86) {
-                v30 = SdkRoutine_4d3f20(&v84_.v84, (__int64)&v71_.v71);
+                v30 = SdkHr_4d3f20(&v84_.v84, (__int64)&v71_.v71);
               }
               else {
                 nandroid_AString_AString_plt_86dba0(v84_.v85,

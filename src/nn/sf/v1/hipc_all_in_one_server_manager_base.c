@@ -2,7 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_85e410(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 nn_sf_hipc_server_v1_HipcServerSessionManagerBase_ProcessRequest_plt(
+    _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_diag_detail_AbortImpl_plt_856170(_QWORD);
 __int64 nn_diag_detail_AbortImpl_plt_858db0(_QWORD);
 __int64 nn_os_ClearEvent_plt(_QWORD);
@@ -504,7 +505,8 @@ nn_sf_hipc_server_v1_detail_HipcAllInOneServerManagerBase_ReceiveAsSession_17cdf
           nn_sf_hipc_server_v1_HipcServerSessionBase_Receive_plt(v20, v22, 256);
       if ((_DWORD)result == 0) {
         v24[0] = 0;
-        return SdkRoutine_85e410(v21, v24, v20, v22, 256, 0);
+        return nn_sf_hipc_server_v1_HipcServerSessionManagerBase_ProcessRequest_plt(
+            v21, v24, v20, v22, 256, 0);
       }
     }
   }
@@ -549,7 +551,8 @@ nn_sf_hipc_server_v1_detail_HipcAllInOneServerManagerBase_ProcessAsSession_17cef
   result = nn_sf_hipc_server_v1_HipcServerSessionBase_Receive_plt(a2, v4, 256);
   if ((_DWORD)result == 0) {
     v7[0] = 0;
-    return SdkRoutine_85e410(a1, v7, a2, v4, 256, 0);
+    return nn_sf_hipc_server_v1_HipcServerSessionManagerBase_ProcessRequest_plt(
+        a1, v7, a2, v4, 256, 0);
   }
   return result;
 }
@@ -591,7 +594,8 @@ nn_sf_hipc_server_v1_detail_HipcAllInOneServerManagerBase_ProcessAsSession_17cfb
     result = nn_sf_hipc_server_v1_HipcServerSessionBase_Receive_plt(a2, a3, a4);
     if ((_DWORD)result == 0) {
       v37[0] = 0;
-      return SdkRoutine_85e410(a1, v37, a2, a3, a4, 0);
+      return nn_sf_hipc_server_v1_HipcServerSessionManagerBase_ProcessRequest_plt(
+          a1, v37, a2, a3, a4, 0);
     }
     return result;
   }
@@ -610,7 +614,9 @@ nn_sf_hipc_server_v1_detail_HipcAllInOneServerManagerBase_ProcessAsSession_17cfb
       return v17;
     }
     v34[0] = 0;
-    result = SdkRoutine_85e410(v14, v34, v13, v16, 256, 0);
+    result =
+        nn_sf_hipc_server_v1_HipcServerSessionManagerBase_ProcessRequest_plt(
+            v14, v34, v13, v16, 256, 0);
     v17 = 0;
     if ((_DWORD)result == 0) {
       return v17;
@@ -650,7 +656,8 @@ nn_sf_hipc_server_v1_detail_HipcAllInOneServerManagerBase_ProcessAsSession_17cfb
       nn_sf_hipc_server_v1_HipcServerSessionBase_Receive_plt(v22, v25, 256);
   if ((_DWORD)result == 0) {
     v28[0] = 0;
-    v26 = SdkRoutine_85e410(v23, v28, v22, v25, 256, 0);
+    v26 = nn_sf_hipc_server_v1_HipcServerSessionManagerBase_ProcessRequest_plt(
+        v23, v28, v22, v25, 256, 0);
     result = 0;
     if (v26 != 0) {
       if (((v26 >> 9) & 0x1FFF) - 801 < 9 && (v26 & 0x1FF) == 10) {
@@ -690,7 +697,8 @@ nn_sf_hipc_server_v1_detail_HipcAllInOneServerManagerBase_ProcessInvokeRequest(
     return v6;
   }
   v10[0] = 0;
-  result = SdkRoutine_85e410(a1, v10, a2, v5, 256, 0);
+  result = nn_sf_hipc_server_v1_HipcServerSessionManagerBase_ProcessRequest_plt(
+      a1, v10, a2, v5, 256, 0);
   v6 = 0;
   if ((_DWORD)result == 0) {
     return v6;
@@ -732,7 +740,8 @@ nn_sf_hipc_server_v1_detail_HipcAllInOneServerManagerBase_ProcessInvokeRequestWi
   result = nn_sf_hipc_server_v1_HipcServerSessionBase_Receive_plt(a2, v5, 256);
   if ((_DWORD)result == 0) {
     v9[0] = 0;
-    v7 = SdkRoutine_85e410(a1, v9, a2, v5, 256, 0);
+    v7 = nn_sf_hipc_server_v1_HipcServerSessionManagerBase_ProcessRequest_plt(
+        a1, v9, a2, v5, 256, 0);
     result = 0;
     if (v7 != 0) {
       if (((v7 >> 9) & 0x1FFF) - 801 < 9 && (v7 & 0x1FF) == 10) {
@@ -774,7 +783,8 @@ __int64 nn_sf_hipc_server_v1_detail_HipcAllInOneServerManagerBase_ProcessAuto(
   result = nn_sf_hipc_server_v1_HipcServerSessionBase_Receive_plt(a2, v5, 256);
   if ((_DWORD)result == 0) {
     v8[0] = 0;
-    return SdkRoutine_85e410(a1, v8, a2, v5, 256, 0);
+    return nn_sf_hipc_server_v1_HipcServerSessionManagerBase_ProcessRequest_plt(
+        a1, v8, a2, v5, 256, 0);
   }
   return result;
 }

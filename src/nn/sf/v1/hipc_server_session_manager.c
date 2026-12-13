@@ -2,8 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_85e320(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                          _QWORD);
+__int64
+    nn_sf_hipc_server_v1_HipcServerSessionManager_Process2InvokeMethodImpl_plt(
+        _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_diag_detail_AbortImpl_plt_856170(_QWORD);
 __int64 nn_os_CloseNativeHandle_plt(_QWORD);
 __int64 nn_sf_cmif_SetInlineContext_plt(_QWORD);
@@ -224,7 +225,9 @@ LABEL_10:
       (**v20)(v20);
     }
     v22[1] = *(_QWORD*)(a2 + 120);
-    v18 = SdkRoutine_85e320(a1, v22, a2, a3, a4, a5, a6);
+    v18 =
+        nn_sf_hipc_server_v1_HipcServerSessionManager_Process2InvokeMethodImpl_plt(
+            a1, v22, a2, a3, a4, a5, a6);
     if (v22[0] != 0) {
       (*(void (**)(_QWORD))(*(_QWORD*)v22[0] + 8LL))(v22[0]);
     }

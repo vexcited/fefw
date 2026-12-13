@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_5a3040();
+__int64 SdkHr_5a3040();
 __int64 __cxa_guard_acquire_plt(_QWORD);
 __int64 __cxa_guard_release_plt(_QWORD);
 __int64 nn_diag_detail_AbortImpl_plt_858db0(_QWORD);
@@ -35,7 +35,7 @@ __attribute__((swiftcall)) void nn_pl_5a2f50(PSEUDO_X8 x8_, void* this_)
        1) == 0) {
     this_ = (void*)__cxa_guard_acquire_plt(&SdkData_f65e60);
     if ((_DWORD)this_ != 0) {
-      SdkRoutine_5a3040();
+      SdkHr_5a3040();
       this_ = (void*)__cxa_guard_release_plt(&SdkData_f65e60);
     }
   }

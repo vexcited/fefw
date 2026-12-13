@@ -2,7 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_86d6a0(__int64, __int64);
+__int64 nn_movie_detail_SystemEventManager_ReleaseSystemEvent_plt(__int64,
+                                                                  __int64);
 __int64 nn_movie_detail_MediaExtractorImpl_DoSelectTrack_plt(__int64, __int64);
 __int64 nn_movie_detail_MediaExtractorImpl_DoSetMediaBuffer_plt(__int64,
                                                                 __int64);
@@ -544,7 +545,8 @@ __int64 nn_movie_detail_4c8320(void* this_, void* a2)
       }
       v55 = *((_QWORD**)this_ + 165);
       for (i = (_QWORD*)v55[1]; i != v55; v55 = *((_QWORD**)this_ + 165)) {
-        SdkRoutine_86d6a0((__int64)this_ + 2264, (__int64)(i + 2));
+        nn_movie_detail_SystemEventManager_ReleaseSystemEvent_plt(
+            (__int64)this_ + 2264, (__int64)(i + 2));
         i = (_QWORD*)i[1];
       }
       if (v55[2] != 0) {
@@ -587,7 +589,8 @@ __int64 nn_movie_detail_4c8320(void* this_, void* a2)
         break;
       }
       if (*(_DWORD*)(v29 + 64) == v26) {
-        v27 = SdkRoutine_86d6a0((__int64)this_ + 2264, v29 + 16);
+        v27 = nn_movie_detail_SystemEventManager_ReleaseSystemEvent_plt(
+            (__int64)this_ + 2264, v29 + 16);
         if (v27 == 0 | (v27 & 0x3FFFFF) == 262400) {
           v31 = *(_QWORD**)(v29 + 8);
           v32 = *((_QWORD*)this_ + 165);

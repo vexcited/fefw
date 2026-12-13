@@ -4,7 +4,7 @@
 
 _QWORD* unplaced_176ee0(_QWORD* result, void (*)(const char*));
 __int64 SdkRoutine_1a5500(_QWORD);
-__int64 SdkRoutine_85e090(__int64, __int64, unsigned __int64);
+__int64 nn_ro_detail_FindModuleHeader_plt(__int64, __int64, unsigned __int64);
 __int64 memset_plt(__int64, int, unsigned __int64);
 __int64 nn_diag_detail_AbortImpl_plt_858db0(__int64);
 __int64 nn_os_AcquireWriteLock_plt(__int64);
@@ -139,8 +139,9 @@ __int64 nn_ro_174660(__int64* a1, _DWORD* a2, __int64 a3, __int64 a4, char a5,
     v71_.v71[0] = 0;
     v71_.v71[1] = 0;
     v70 = 0;
-    if ((SdkRoutine_85e090((__int64)&v70, (__int64)v71_.v71, v71_.v72) & 1) ==
-        0) {
+    if ((nn_ro_detail_FindModuleHeader_plt((__int64)&v70, (__int64)v71_.v71,
+                                           v71_.v72) &
+         1) == 0) {
       nn_diag_detail_AbortImpl_plt_856170(),
           v24 = COERCE_AS(__typeof__(v24),
                           PSEUDO_REGISTER(unsigned long long, "x0", "=r"));

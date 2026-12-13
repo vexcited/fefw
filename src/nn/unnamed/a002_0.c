@@ -5,15 +5,17 @@
 struct PseudoSret {
   _QWORD words[3];
 };
-__int64 SdkRoutine_810f00(int, int, int, int, int, void*);
-__int64 SdkRoutine_812100(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_830290(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_86ee60(_QWORD);
-struct PseudoSret SdkRoutine_87cd90(_QWORD);
-__int64 SdkRoutine_87d080(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                          _QWORD);
-__int64 SdkRoutine_87d0a0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                          _QWORD);
+__int64 std_pad_and_output(int, int, int, int, int, void*);
+__int64 locale_812100(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 locale_830290(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 std_locale_dtor_plt(_QWORD);
+struct PseudoSret std_ios_base_getloc_plt(_QWORD);
+__int64 std_num_put_widen_and_group_int_87d080_plt(_QWORD, _QWORD, _QWORD,
+                                                   _QWORD, _QWORD, _QWORD,
+                                                   _QWORD);
+__int64 std_num_put_widen_and_group_int_87d0a0_plt(_QWORD, _QWORD, _QWORD,
+                                                   _QWORD, _QWORD, _QWORD,
+                                                   _QWORD);
 struct PseudoThunk SdkRoutine_802920(long long a1, long long a2, long long a3,
                                      long long a4, long long a5, long long a6,
                                      long long a7, long long a8, double f1,

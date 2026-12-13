@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_1692f0(__int64, __int64);
+__int64 SdkStub_1692f0(__int64, __int64);
 __int64 SdkRoutine_1a5550(void);
 __int64 nn_diag_detail_AbortImpl_plt_856170(_QWORD);
 __int64 nn_os_169290(__int64 result);
@@ -22,7 +22,7 @@ void __attribute__((noreturn)) nn_os_169240(__int64 a1)
   *(_BYTE*)(a1 + 32) = 4;
   *(_BYTE*)(v3 + 32) = 2;
   *(_QWORD*)(*(_QWORD*)(__builtin_arm_rsr64("tpidrro_el0") + 504) + 112LL) = v3;
-  v4 = SdkRoutine_1692f0(a1, v3);
+  v4 = SdkStub_1692f0(a1, v3);
   nn_diag_detail_AbortImpl_plt_856170(v4);
 }
 

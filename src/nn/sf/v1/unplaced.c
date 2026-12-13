@@ -4,8 +4,11 @@
 
 __attribute__((swiftcall)) void hipc_server_session_base_17b580(PSEUDO_X8,
                                                                 __int64 result);
-__int64 SdkRoutine_85e360(_QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_85e410(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64
+    nn_sf_hipc_server_v1_HipcServerSessionManagerWithDomain_HipcManagerImpl_CloneCurrentObjectImpl_plt(
+        _QWORD, _QWORD, _QWORD);
+__int64 nn_sf_hipc_server_v1_HipcServerSessionManagerBase_ProcessRequest_plt(
+    _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memset_plt(void* this_, void*, int, unsigned __int64);
 __int64 memset_plt_alt1(void* this_, void*, int) __asm__("memset_plt");
 __int64 nn_diag_detail_AbortImpl_plt_856170(_QWORD);
@@ -834,7 +837,8 @@ __int64 nn_sf_v1_17e4c0(__int64 a1, unsigned int* a2)
 
 __int64 nn_sf_v1_17e5d0(__int64 a1, __int64 a2)
 {
-  return SdkRoutine_85e360(a1 + 8, a2, *(_QWORD*)(a1 + 8));
+  return nn_sf_hipc_server_v1_HipcServerSessionManagerWithDomain_HipcManagerImpl_CloneCurrentObjectImpl_plt(
+      a1 + 8, a2, *(_QWORD*)(a1 + 8));
 }
 
 __int64 nn_sf_v1_17e5e0(__int64 a1, _WORD* a2)
@@ -855,7 +859,8 @@ __int64 nn_sf_v1_17e600(__int64 a1, __int64 a2, unsigned int a3)
   v5 = (*(__int64 (**)(_QWORD, _QWORD))(**(_QWORD**)(a1 + 8) + 40LL))(
       *(_QWORD*)(a1 + 8), a3);
   if (v5 != 0) {
-    return SdkRoutine_85e360(v3, a2, v5);
+    return nn_sf_hipc_server_v1_HipcServerSessionManagerWithDomain_HipcManagerImpl_CloneCurrentObjectImpl_plt(
+        v3, a2, v5);
   }
   else {
     return 522;
@@ -989,7 +994,9 @@ __int64 nn_sf_v1_17e660(__int64* a1, __int64 (***a2)(_QWORD, __int64*))
           v33 = 0;
           v29[0] = 0;
           v18[10] = v23;
-          v24 = SdkRoutine_85e410(a1[2], v29, v18, v4, 256, 1);
+          v24 =
+              nn_sf_hipc_server_v1_HipcServerSessionManagerBase_ProcessRequest_plt(
+                  a1[2], v29, v18, v4, 256, 1);
           if ((_DWORD)v24 != 0) {
             v15 = v24;
             if ((v24 & 0x1FF) == 0xA &&

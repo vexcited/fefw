@@ -2,8 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* SdkRoutine_5cc220(_QWORD* result, int);
-__int64 SdkRoutine_e3b70(_QWORD, _QWORD, _QWORD, _QWORD);
+_QWORD* SdkHr_5cc220(_QWORD* result, int);
+__int64 nn_sf_cmif_client_CmifDomainProxyKind_ProcessWithObjects(_QWORD, _QWORD,
+                                                                 _QWORD,
+                                                                 _QWORD);
 __int64 nn_lmem_AllocateFromExpHeap_plt_859a90(_QWORD, _QWORD);
 __int64 nn_os_LockMutex_plt(_QWORD);
 __int64 nn_os_UnlockMutex_plt(_QWORD);
@@ -61,7 +63,7 @@ __int64 cmif_client_buffer_message_5ce460(__int64 a1, __int64* a2)
   v10 = 0;
   v8 = v2;
   v9 = &v10;
-  SdkRoutine_5cc220(&v8, 0);
+  SdkHr_5cc220(&v8, 0);
   if (v9 == nullptr) {
     v5 = 5642;
     v6 = v10;
@@ -71,7 +73,8 @@ __int64 cmif_client_buffer_message_5ce460(__int64 a1, __int64* a2)
     goto LABEL_3;
   }
   v8 = *a2;
-  v5 = SdkRoutine_e3b70(a1 + 8, &v8, 100, &v10);
+  v5 = nn_sf_cmif_client_CmifDomainProxyKind_ProcessWithObjects(a1 + 8, &v8,
+                                                                100, &v10);
   v6 = v10;
   if (v10 != 0) {
   LABEL_3:

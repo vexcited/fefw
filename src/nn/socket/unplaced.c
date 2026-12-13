@@ -22,7 +22,7 @@ __int64 nn_socket_1822d0();
 __int64 nn_socket_186ad0(__int64 a1);
 __int64 nn_socket_186b30(__int64 a1);
 extern _UNKNOWN* SdkData_e4c300;
-__int64 SdkRoutine_181840();
+__int64 SdkStub_181840();
 
 __int64 nn_socket_1822d0()
 {
@@ -41,7 +41,7 @@ __int64 nn_socket_1822d0()
   v0 = nn_os_InitializeMutex_plt(&SdkData_eb8680, 1, 0);
   v1 = nn_os_GetSystemTick_plt(v0);
   SdkData_eb8670 = nn_os_ConvertToTimeSpan_plt(v1);
-  return fw_rtld_RegisterCrtDestructor((__int64)SdkRoutine_181840,
+  return fw_rtld_RegisterCrtDestructor((__int64)SdkStub_181840,
                                        (__int64)&SdkData_eb8658,
                                        (__int64)&SdkData_e4c300);
 }

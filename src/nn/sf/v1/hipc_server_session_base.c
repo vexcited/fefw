@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_b8cb0(__int64, char);
+__int64 SdkHr_b8cb0(__int64, char);
 unsigned __int128 SdkRoutine_b8cb0_pair(__int64, char,
-                                        __int64) __asm__("SdkRoutine_b8cb0");
+                                        __int64) __asm__("SdkHr_b8cb0");
 __int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
 __int64 nn_detail_UnexpectedDefaultImpl_plt_857150(_QWORD);
 __int64 nn_diag_detail_AbortImpl_plt_856170(_QWORD);

@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_5959a0(_QWORD, _QWORD);
-__int64 SdkRoutine_5964b0();
+__int64 SdkHr_5959a0(_QWORD, _QWORD);
+__int64 SdkHr_5964b0();
 __int64 nn_os_SdkMutexType_Lock_plt(_QWORD);
 __int64 nn_os_SdkMutexType_Unlock_plt(_QWORD);
 extern _UNKNOWN SdkData_f655a8;
@@ -39,7 +39,7 @@ __int64 nn_nsd_detail_GetServiceObjectByHipc(__int64* a1, int a2)
   nn_os_SdkMutexType_Lock_plt(&SdkData_f655a8);
   if (SdkData_f655ac != 0) {
     if (SdkData_f655b0 == 0) {
-      SdkData_f655b0 = (__int64)SdkRoutine_5964b0;
+      SdkData_f655b0 = (__int64)SdkHr_5964b0;
       SdkData_f655b8 = (__int64)&SdkData_f655c0;
     }
     ++SdkData_f655ac;
@@ -51,11 +51,11 @@ __int64 nn_nsd_detail_GetServiceObjectByHipc(__int64* a1, int a2)
     goto LABEL_9;
   }
   v9 = 0;
-  v6 = SdkRoutine_5959a0(v8, &v9);
+  v6 = SdkHr_5959a0(v8, &v9);
   if (v6 == 0) {
     SdkData_f655ac = 1;
     SdkData_f655a0 = v9;
-    SdkData_f655b0 = (__int64)SdkRoutine_5964b0;
+    SdkData_f655b0 = (__int64)SdkHr_5964b0;
     SdkData_f655b8 = (__int64)&SdkData_f655c0;
     nn_os_SdkMutexType_Unlock_plt(&SdkData_f655a8);
     v4 = (void (***)(_QWORD))SdkData_f655a0;

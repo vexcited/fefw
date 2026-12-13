@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_8641a0(__int64, int, int);
-__int64 SdkRoutine_8641b0(__int64, __int16, int);
+__int64 nn_audio_util_VecFill_8641a0_plt(__int64, int, int);
+__int64 nn_audio_util_VecFill_8641b0_plt(__int64, __int16, int);
 __int64 nn_audio_util_MemSet_plt(__int64, int, unsigned __int64);
 __int64 nn_sf_cmif_client_2b3f00(__int64 result, _QWORD* a2, __int64 a3, int a4,
                                  char a5, __int64 a6);
@@ -49,10 +49,10 @@ __int64 nn_sf_cmif_client_2b3f00(__int64 result, _QWORD* a2, __int64 a3, int a4,
     }
     v9 = (int)v7 * (__int64)a4;
     if (a6 == 4) {
-      return SdkRoutine_8641a0(v8, 0, v9);
+      return nn_audio_util_VecFill_8641a0_plt(v8, 0, v9);
     }
     if (a6 == 2) {
-      return SdkRoutine_8641b0(v8, 0, v9);
+      return nn_audio_util_VecFill_8641b0_plt(v8, 0, v9);
     }
     return nn_audio_util_MemSet_plt(v8, 0, a6 * v9);
   }
@@ -137,7 +137,7 @@ LABEL_16:
           v27 = *v26++;
           __asm__ volatile("" ::"r"(v27));
         }
-        result = SdkRoutine_8641b0(v27, 0, a4);
+        result = nn_audio_util_VecFill_8641b0_plt(v27, 0, a4);
         --v10;
       } while (v10 != 0);
     }
@@ -150,7 +150,7 @@ LABEL_16:
           v25 = *v24++;
           __asm__ volatile("" ::"r"(v25));
         }
-        result = SdkRoutine_8641a0(v25, 0, a4);
+        result = nn_audio_util_VecFill_8641a0_plt(v25, 0, a4);
         --v10;
       } while (v10 != 0);
     }

@@ -2,7 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_86d6a0(_QWORD, _QWORD);
+__int64 nn_movie_detail_SystemEventManager_ReleaseSystemEvent_plt(_QWORD,
+                                                                  _QWORD);
 
 __int64 nn_movie_detail_FreeMemory(__int64 result, _QWORD*);
 

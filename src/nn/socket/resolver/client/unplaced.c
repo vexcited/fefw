@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_1a51a0(__int64, __int64, _DWORD*);
+__int64 SdkHr_1a51a0(__int64, __int64, _DWORD*);
 __int64 memset_plt(void* this_, void*, int);
 __int64 nn_os_GetSystemTick_plt(_QWORD);
 __int64 nn_socket_resolver_CreateRandomId(void* this_, int* a2);
@@ -56,7 +56,7 @@ __int64 nn_socket_resolver_CreateRandomId(void* this_, int* a2)
   } while (v6 != 0);
   v19[310] = 0;
   v20 = 0x7FFFFFFF00000004LL;
-  *(_DWORD*)this_ = SdkRoutine_1a51a0((__int64)&v20, (__int64)v18, &v20);
+  *(_DWORD*)this_ = SdkHr_1a51a0((__int64)&v20, (__int64)v18, &v20);
   return 0;
 }
 

@@ -6,8 +6,8 @@ __attribute__((swiftcall)) void nvidia_5f9020(PSEUDO_X8, int*);
 __attribute__((swiftcall)) void nvidia_5f90c0(PSEUDO_X8, __int64**);
 __int64 NvOsAtomicCompareExchange32_plt(_QWORD, _QWORD, _QWORD);
 __int64 NvOsGetConfigU32_plt(_QWORD, _QWORD);
-__int64 SdkRoutine_5f9580(unsigned __int8**, int, __int64, __int64,
-                          unsigned __int64, __int64);
+__int64 SdkHr_5f9580(unsigned __int8**, int, __int64, __int64, unsigned __int64,
+                     __int64);
 __int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
 __int64 memset_plt(void* this_, void*, int);
 __int64 nn_diag_detail_AbortImpl_plt_856170(_QWORD);
@@ -596,8 +596,8 @@ __int64 nn_sf_cmif_client_5fa020(__int64 a1, int a2, int a3, __int64 a4,
   v30_.v35 = a10;
   v28_.v28 = 0x2200000021LL;
   v28_.v29 = 33;
-  v23 = SdkRoutine_5f9580(&v36_.v36, 3, (__int64)&v30_.v30, (__int64)&v28_.v28,
-                          v21, 40);
+  v23 = SdkHr_5f9580(&v36_.v36, 3, (__int64)&v30_.v30, (__int64)&v28_.v28, v21,
+                     40);
   if ((_DWORD)v23 != 0 ||
       (v24 = ((unsigned __int64)&v36_.v37[v36_.v36[23] + 3] + 3) &
              0xFFFFFFFFFFFFFFF0LL,
@@ -704,8 +704,8 @@ __int64 nn_sf_cmif_client_5fa220(__int64 a1, int a2, int a3, __int64 a4,
   v30_.v35 = a10;
   v28_.v28 = 0x2200000021LL;
   v28_.v29 = 34;
-  v23 = SdkRoutine_5f9580(&v36_.v36, 3, (__int64)&v30_.v30, (__int64)&v28_.v28,
-                          v21, 40);
+  v23 = SdkHr_5f9580(&v36_.v36, 3, (__int64)&v30_.v30, (__int64)&v28_.v28, v21,
+                     40);
   if ((_DWORD)v23 != 0 ||
       (v24 = ((unsigned __int64)&v36_.v37[v36_.v36[23] + 3] + 3) &
              0xFFFFFFFFFFFFFFF0LL,

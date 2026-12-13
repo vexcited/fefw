@@ -78,7 +78,7 @@ nn_settings_detail_CreateFirmwareDebugSettingsServerProxyForIpc(__int64 a1);
 __int64 nn_settings_detail_CreateSettingsServerProxyForIpc(__int64 a1);
 __int64 nn_settings_detail_CreateSystemSettingsServerProxyForIpc(__int64* a1);
 extern _UNKNOWN* SdkData_e4c300;
-__int64 SdkRoutine_e03d0();
+__int64 nn_fs_e03d0();
 
 __int64 nn_settings_detail_GetDefaultAccountUserSettings(__int64* a1)
 {
@@ -379,7 +379,7 @@ __int64 nn_settings_detail_CreateSystemSettingsServerProxyForIpc(__int64* a1)
                             memory_order_acquire) &
        1) == 0 &&
       (unsigned int)__cxa_guard_acquire_plt(&SdkData_f6b868) != 0) {
-    fw_rtld_RegisterCrtDestructor((__int64)SdkRoutine_e03d0,
+    fw_rtld_RegisterCrtDestructor((__int64)nn_fs_e03d0,
                                   (__int64)&SdkData_f6b860,
                                   (__int64)&SdkData_e4c300);
     __cxa_guard_release_plt(&SdkData_f6b868);

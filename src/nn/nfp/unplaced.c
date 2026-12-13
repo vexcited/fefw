@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_e3b70(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 nn_sf_cmif_client_CmifDomainProxyKind_ProcessWithObjects(_QWORD, _QWORD,
+                                                                 _QWORD,
+                                                                 _QWORD);
 __int64 fw_rtld_RegisterCrtDestructor(__int64, __int64, __int64);
 __int64 nn_lmem_CreateExpHeap_plt(_QWORD, _QWORD, _QWORD);
 __int64 nn_lmem_FreeToExpHeap_plt(_QWORD, _QWORD);
@@ -85,8 +87,8 @@ __int64 nn_nfp_585760();
 extern _UNKNOWN* SdkData_e4c300;
 extern __int64 SdkData_f60210;
 extern __int64 SdkData_f64390;
-__int64 SdkRoutine_e03d0();
-__int64 SdkRoutine_f39c0();
+__int64 nn_fs_e03d0();
+__int64 SdkHr_f39c0();
 
 __int64 nn_nfp_583bd0(__int64 a1)
 {
@@ -123,7 +125,8 @@ __int64 nn_nfp_583c40(__int64 a1, __int64* a2)
     goto LABEL_3;
   }
   v7 = *a2;
-  v4 = SdkRoutine_e3b70(a1 + 8, &v7, 0, &v9);
+  v4 = nn_sf_cmif_client_CmifDomainProxyKind_ProcessWithObjects(a1 + 8, &v7, 0,
+                                                                &v9);
   v5 = v9;
   if (v9 != 0) {
   LABEL_3:
@@ -169,7 +172,8 @@ __int64 nn_nfp_585040(__int64 a1, __int64* a2)
     goto LABEL_3;
   }
   v7_.v7 = *a2;
-  v4 = SdkRoutine_e3b70(a1 + 8, &v7_.v7, 0, &v7_.v9);
+  v4 = nn_sf_cmif_client_CmifDomainProxyKind_ProcessWithObjects(a1 + 8, &v7_.v7,
+                                                                0, &v7_.v9);
   v5 = v7_.v9;
   if (v7_.v9 != 0) {
   LABEL_3:
@@ -221,14 +225,12 @@ __int64 nn_nfp_585180()
   SdkData_f60340 = 0;
   SdkData_f60350 = 0;
   SdkData_f60250 = 16;
-  fw_rtld_RegisterCrtDestructor((__int64)SdkRoutine_f39c0,
-                                (__int64)&SdkData_f60218,
+  fw_rtld_RegisterCrtDestructor((__int64)SdkHr_f39c0, (__int64)&SdkData_f60218,
                                 (__int64)&SdkData_e4c300);
   SdkData_f5c1e0 = nn_lmem_CreateExpHeap_plt(&SdkData_f5c210, 0x4000, 0);
   nn_os_InitializeMutex_plt(&SdkData_f5c1e8, 0, 0);
-  return fw_rtld_RegisterCrtDestructor((__int64)SdkRoutine_e03d0,
-                                       (__int64)&SdkData_f60210,
-                                       (__int64)&SdkData_e4c300);
+  return fw_rtld_RegisterCrtDestructor(
+      (__int64)nn_fs_e03d0, (__int64)&SdkData_f60210, (__int64)&SdkData_e4c300);
 }
 
 __int64 nn_nfp_5855b0(__int64 a1)
@@ -266,7 +268,8 @@ __int64 nn_nfp_585620(__int64 a1, __int64* a2)
     goto LABEL_3;
   }
   v7 = *a2;
-  v4 = SdkRoutine_e3b70(a1 + 8, &v7, 0, &v9);
+  v4 = nn_sf_cmif_client_CmifDomainProxyKind_ProcessWithObjects(a1 + 8, &v7, 0,
+                                                                &v9);
   v5 = v9;
   if (v9 != 0) {
   LABEL_3:
@@ -318,14 +321,12 @@ __int64 nn_nfp_585760()
   SdkData_f644c0 = 0;
   SdkData_f644d0 = 0;
   SdkData_f643d0 = 16;
-  fw_rtld_RegisterCrtDestructor((__int64)SdkRoutine_f39c0,
-                                (__int64)&SdkData_f64398,
+  fw_rtld_RegisterCrtDestructor((__int64)SdkHr_f39c0, (__int64)&SdkData_f64398,
                                 (__int64)&SdkData_e4c300);
   SdkData_f60360 = nn_lmem_CreateExpHeap_plt(&SdkData_f60390, 0x4000, 0);
   nn_os_InitializeMutex_plt(&SdkData_f60368, 0, 0);
-  return fw_rtld_RegisterCrtDestructor((__int64)SdkRoutine_e03d0,
-                                       (__int64)&SdkData_f64390,
-                                       (__int64)&SdkData_e4c300);
+  return fw_rtld_RegisterCrtDestructor(
+      (__int64)nn_fs_e03d0, (__int64)&SdkData_f64390, (__int64)&SdkData_e4c300);
 }
 
 #pragma GCC visibility pop

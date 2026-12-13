@@ -2,10 +2,15 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_85e320(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                          _QWORD);
-__int64 SdkRoutine_85e350(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_85e360(_QWORD, _QWORD, _QWORD);
+__int64
+    nn_sf_hipc_server_v1_HipcServerSessionManager_Process2InvokeMethodImpl_plt(
+        _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64
+    nn_sf_hipc_server_v1_HipcServerSessionManagerWithDomain_HipcManagerImpl_ctor_plt(
+        _QWORD, _QWORD, _QWORD, _QWORD);
+__int64
+    nn_sf_hipc_server_v1_HipcServerSessionManagerWithDomain_HipcManagerImpl_CloneCurrentObjectImpl_plt(
+        _QWORD, _QWORD, _QWORD);
 __int64 nn_diag_detail_AbortImpl_plt_858db0(_QWORD);
 __int64 nn_os_CloseNativeHandle_plt(_QWORD);
 __int64 nn_sf_cmif_server_CmifServerDomainManager_CmifServerDomainManager_plt(
@@ -58,11 +63,14 @@ nn_sf_hipc_server_v1_HipcServerSessionManagerWithDomain_Process2ManagerInvoke(
 
   v16[1] = 0;
   v16[0] = 0;
-  SdkRoutine_85e350(v16, a1, a2, 0);
+  nn_sf_hipc_server_v1_HipcServerSessionManagerWithDomain_HipcManagerImpl_ctor_plt(
+      v16, a1, a2, 0);
   v15 = SdkData_e87010 + 16;
   v14[0] = &v15;
   v14[1] = (_QWORD*)SdkData_e87018;
-  result = SdkRoutine_85e320(a1, v14, a2, a3, a4, a5, a6);
+  result =
+      nn_sf_hipc_server_v1_HipcServerSessionManager_Process2InvokeMethodImpl_plt(
+          a1, v14, a2, a3, a4, a5, a6);
   if (v14[0] != nullptr) {
     v13 = result;
     (*(__attribute__((swiftcall)) void (**)(PSEUDO_X8, _QWORD*))(
@@ -282,7 +290,8 @@ nn_sf_hipc_server_v1_HipcServerSessionManagerWithDomain_HipcManagerImpl_CloneCur
 
   v5 = (*(__int64 (**)(_QWORD, _QWORD))(*(_QWORD*)*a1 + 40LL))(*a1, a3);
   if (v5 != 0) {
-    return SdkRoutine_85e360(a1, a2, v5);
+    return nn_sf_hipc_server_v1_HipcServerSessionManagerWithDomain_HipcManagerImpl_CloneCurrentObjectImpl_plt(
+        a1, a2, v5);
   }
   else {
     return 522;

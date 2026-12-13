@@ -2,8 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_85e340(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, __int64);
-__int64 SdkRoutine_85e460(_QWORD, _QWORD);
+__int64 nn_sf_hipc_server_v1_HipcServerSessionManager_DoProcessMessage2_plt(
+    _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, __int64);
+__int64 nn_sf_hipc_server_v1_HipcServerSessionManagerBase_CloseSessionBase_plt(
+    _QWORD, _QWORD);
 __int64 nn_detail_UnexpectedDefaultImpl_plt_857150(_QWORD);
 __int64 nn_diag_detail_AbortImpl_plt_856170(_QWORD);
 __int64 nn_os_FinalizeMultiWaitHolder_plt(_QWORD);
@@ -54,7 +56,9 @@ __int64 nn_sf_hipc_server_v1_HipcServerSessionManagerBase_ProcessRequest(
   }
   else if (*a4 != 2) {
     v13 = a1;
-    result = SdkRoutine_85e340(a1, a3, a4, a5, a4, a5);
+    result =
+        nn_sf_hipc_server_v1_HipcServerSessionManager_DoProcessMessage2_plt(
+            a1, a3, a4, a5, a4, a5);
     if ((_DWORD)result == 0) {
       if ((a6 & 1) != 0) {
         *a2 = 1;
@@ -68,7 +72,8 @@ __int64 nn_sf_hipc_server_v1_HipcServerSessionManagerBase_ProcessRequest(
         if ((unsigned int)nn_sf_hipc_Reply_plt(*(unsigned int*)(a3 + 72), a4) !=
             0) {
         LABEL_18:
-          SdkRoutine_85e460(v13, a3);
+          nn_sf_hipc_server_v1_HipcServerSessionManagerBase_CloseSessionBase_plt(
+              v13, a3);
           return 0;
         }
         *(_DWORD*)(a3 + 64) = 1;

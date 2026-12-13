@@ -26,7 +26,7 @@ __int64 nn_pctl_UpdateCameraPermission(__int64 a1, unsigned int a2,
                                        unsigned int a3);
 void* nn_pctl_GetCameraPermissionChangedEvent(void* this_);
 extern _UNKNOWN* SdkData_e4c300;
-__int64 SdkRoutine_4573b0();
+__int64 nn_friends_anonymous_FriendInvitationNotificationEvent_dtor();
 
 __int64 nn_pctl_UpdateCameraPermission(__int64 a1, unsigned int a2,
                                        unsigned int a3)
@@ -82,9 +82,9 @@ void* nn_pctl_GetCameraPermissionChangedEvent(void* this_)
     SdkData_f65dc0 = 0;
     SdkData_f65dc8 = 0;
     SdkData_f65dcc = 0;
-    fw_rtld_RegisterCrtDestructor((__int64)SdkRoutine_4573b0,
-                                  (__int64)&SdkData_f65d98,
-                                  (__int64)&SdkData_e4c300);
+    fw_rtld_RegisterCrtDestructor(
+        (__int64)nn_friends_anonymous_FriendInvitationNotificationEvent_dtor,
+        (__int64)&SdkData_f65d98, (__int64)&SdkData_e4c300);
     __cxa_guard_release_plt(&SdkData_f65d90);
   }
   v1 = nn_os_SdkMutexType_Lock_plt(&SdkData_f65dc8);

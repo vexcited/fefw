@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_5a85f0(__int64, __int64, __int64);
+__int64 SdkHr_5a85f0(__int64, __int64, __int64);
 __int64 __cxa_guard_acquire_plt(_QWORD);
 __int64 __cxa_guard_release_plt(_QWORD);
 __int64 fw_rtld_RegisterCrtDestructor(__int64, __int64, __int64);
@@ -16,7 +16,7 @@ __int64 prepo_api_5a8490(_QWORD* a1);
 void* nn_prepo_GetOverSaveFrequencyLimitEvent(void* this_);
 void* nn_prepo_GetOverSendFrequencyLimitEvent();
 extern _UNKNOWN* SdkData_e4c300;
-__int64 SdkRoutine_4573b0();
+__int64 nn_friends_anonymous_FriendInvitationNotificationEvent_dtor();
 
 __int64 prepo_api_5a8490(_QWORD* a1)
 {
@@ -58,10 +58,10 @@ void* nn_prepo_GetOverSaveFrequencyLimitEvent(void* this_)
     return &SdkData_f66710;
   }
   if ((unsigned int)__cxa_guard_acquire_plt(&SdkData_f66700) != 0) {
-    SdkRoutine_5a85f0((__int64)&SdkData_f66710, 0, 0);
-    fw_rtld_RegisterCrtDestructor((__int64)SdkRoutine_4573b0,
-                                  (__int64)&SdkData_f66710,
-                                  (__int64)&SdkData_e4c300);
+    SdkHr_5a85f0((__int64)&SdkData_f66710, 0, 0);
+    fw_rtld_RegisterCrtDestructor(
+        (__int64)nn_friends_anonymous_FriendInvitationNotificationEvent_dtor,
+        (__int64)&SdkData_f66710, (__int64)&SdkData_e4c300);
     __cxa_guard_release_plt(&SdkData_f66700);
   }
   return &SdkData_f66710;
@@ -75,10 +75,10 @@ void* nn_prepo_GetOverSendFrequencyLimitEvent()
     return &SdkData_f66740;
   }
   if ((unsigned int)__cxa_guard_acquire_plt(&SdkData_f66708) != 0) {
-    SdkRoutine_5a85f0((__int64)&SdkData_f66740, 0, 0);
-    fw_rtld_RegisterCrtDestructor((__int64)SdkRoutine_4573b0,
-                                  (__int64)&SdkData_f66740,
-                                  (__int64)&SdkData_e4c300);
+    SdkHr_5a85f0((__int64)&SdkData_f66740, 0, 0);
+    fw_rtld_RegisterCrtDestructor(
+        (__int64)nn_friends_anonymous_FriendInvitationNotificationEvent_dtor,
+        (__int64)&SdkData_f66740, (__int64)&SdkData_e4c300);
     __cxa_guard_release_plt(&SdkData_f66708);
   }
   return &SdkData_f66740;

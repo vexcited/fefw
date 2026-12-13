@@ -18,7 +18,7 @@ extern _UNKNOWN SdkData_f6ece0;
 extern __int64 SdkData_f6ecd8;
 __int64 nn_ntc_shim_CancelEnsuringNetworkClockAvailability(void* this_);
 extern _UNKNOWN* SdkData_e4c300;
-__int64 SdkRoutine_361a40(__int64);
+__int64 SdkStub_361a40(__int64);
 
 __int64 nn_ntc_shim_CancelEnsuringNetworkClockAvailability(void* this_)
 {
@@ -28,7 +28,7 @@ __int64 nn_ntc_shim_CancelEnsuringNetworkClockAvailability(void* this_)
                             memory_order_acquire) &
        1) == 0 &&
       (unsigned int)__cxa_guard_acquire_plt(&SdkData_f6ecd0) != 0) {
-    fw_rtld_RegisterCrtDestructor((__int64)SdkRoutine_361a40,
+    fw_rtld_RegisterCrtDestructor((__int64)SdkStub_361a40,
                                   (__int64)&SdkData_ea3950,
                                   (__int64)&SdkData_e4c300);
     __cxa_guard_release_plt(&SdkData_f6ecd0);

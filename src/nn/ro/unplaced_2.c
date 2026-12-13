@@ -4,7 +4,7 @@
 
 __int64 SdkRoutine_1a5360(_QWORD, _QWORD, _QWORD);
 __int64 SdkRoutine_1a5368(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_85e090(_QWORD, _QWORD, _QWORD);
+__int64 nn_ro_detail_FindModuleHeader_plt(_QWORD, _QWORD, _QWORD);
 __int64 nn_diag_detail_AbortImpl_plt_856170(_QWORD);
 __int64 nn_diag_detail_AbortImpl_plt_858db0(_QWORD);
 __int64 nn_ro_detail_LookupGlobalManual_plt(_QWORD, _QWORD);
@@ -146,7 +146,7 @@ LABEL_5:
   v38_.v38[1] = 0;
   v38_.v39 = 0;
   v38_.v38[0] = 0;
-  v6 = SdkRoutine_85e090(&v38_.v39, v38_.v38, v5),
+  v6 = nn_ro_detail_FindModuleHeader_plt(&v38_.v39, v38_.v38, v5),
   v9 = COERCE_AS(__typeof__(v9),
                  PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
   if ((v6 & 1) == 0) {

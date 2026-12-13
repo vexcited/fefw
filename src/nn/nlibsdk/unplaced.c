@@ -4,7 +4,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_14d4b0();
+__int64 SdkStub_14d4b0();
 
 __int64 __errno_location_plt(_QWORD);
 
@@ -60,7 +60,7 @@ extern __int64 SdkData_eb7eb0;
 
 extern char SdkData_eb4d08;
 
-int8x16_t SdkRoutine_151fd0(__int64, uint8x16_t, int8x16_t, int8x16_t,
+int8x16_t nn_nlibsdk_151fd0(__int64, uint8x16_t, int8x16_t, int8x16_t,
                             int8x16_t, int8x16_t, int8x16_t);
 
 __int64 nnmem_nlib_double_from_chars(double* a1, unsigned __int8** a2,
@@ -90,7 +90,7 @@ void __attribute__((noreturn)) nn_nlibsdk_173a00();
 
 __int64 nn_nlibsdk_173a20();
 extern _UNKNOWN* SdkData_e4c300;
-__int64 SdkRoutine_173710();
+__int64 SdkHr_173710();
 
 __int64 nnmem_nlib_double_from_chars(double* a1, unsigned __int8** a2,
                                      unsigned __int8* a3, unsigned __int8* a4)
@@ -517,7 +517,7 @@ __int64 nn_nlibsdk_146ed0()
 
 __int64 nn_nlibsdk_146f40() { return at_quick_exit_plt(nn_nlibsdk_146ed0); }
 
-__int64 nn_nlibsdk_14d4a0() { return at_quick_exit_plt(SdkRoutine_14d4b0); }
+__int64 nn_nlibsdk_14d4a0() { return at_quick_exit_plt(SdkStub_14d4b0); }
 
 __int64 nnmem_nlib_memcplen(__int64* a1, _QWORD* a2, _QWORD* a3, int8x16_t* a4,
                             unsigned __int64 a5)
@@ -700,7 +700,7 @@ __int64 nnmem_nlib_memcplen(__int64* a1, _QWORD* a2, _QWORD* a3, int8x16_t* a4,
       nn_nlibsdk_152150(&v74_.v74, v18, v19, v22);
     }
     else {
-      SdkRoutine_151fd0((__int64)&v74_.v74, v10, v15, v18, v20, v16, v19);
+      nn_nlibsdk_151fd0((__int64)&v74_.v74, v10, v15, v18, v20, v16, v19);
     }
     v26 = 0;
     v25 = 0;
@@ -796,7 +796,7 @@ LABEL_18:
         v74_.v76 = v18;
         v74_.v77 = v19;
         v74_.v78 = v16;
-        SdkRoutine_151fd0((__int64)&v74_.v74, v37, v39, v42, v44, v40, v43);
+        nn_nlibsdk_151fd0((__int64)&v74_.v74, v37, v39, v42, v44, v40, v43);
       }
       v27 = v31 + 16;
       goto LABEL_67;
@@ -935,7 +935,7 @@ LABEL_36:
                         vextq_s8(COERCE_AS(int8x16_t, 0), v53, 0xDu)),
                v72);
   if (vminvq_u32(vceqq_s8(v52, v54)) != -1) {
-    SdkRoutine_151fd0((__int64)&v74_.v74, *(uint8x16_t*)((char*)v73 + 1),
+    nn_nlibsdk_151fd0((__int64)&v74_.v74, *(uint8x16_t*)((char*)v73 + 1),
                       v73[0], v52, v54, v16, v53);
     goto LABEL_67;
   }
@@ -1197,7 +1197,7 @@ __int64 nnmem_nlib_sanitize_utf8(_QWORD* a1, unsigned __int64* a2,
             v77 = v18;
             v74 = v15;
             v49 = a5;
-            *(int8x16_t*)&v47 = SdkRoutine_151fd0((__int64)&v81_.v81, v26, v27,
+            *(int8x16_t*)&v47 = nn_nlibsdk_151fd0((__int64)&v81_.v81, v26, v27,
                                                   v31, v33, v29, v32);
             a5 = v49;
             v48 = LANES128(v81_.v81).n128_u32[0];
@@ -1282,7 +1282,7 @@ __int64 nnmem_nlib_sanitize_utf8(_QWORD* a1, unsigned __int64* a2,
           v81_.v82);
       if (vminvq_u32(vceqq_s8(v43, v45)) != -1) {
         v74 = v15;
-        *(int8x16_t*)&v47 = SdkRoutine_151fd0((__int64)&v81_.v81,
+        *(int8x16_t*)&v47 = nn_nlibsdk_151fd0((__int64)&v81_.v81,
                                               *(uint8x16_t*)((char*)v80 + 1),
                                               v80[0], v43, v45, v41, v44);
         a5 = v72;
@@ -1563,7 +1563,7 @@ void __attribute__((noreturn)) nn_nlibsdk_173a00()
 
 __int64 nn_nlibsdk_173a20()
 {
-  return fw_rtld_RegisterCrtDestructor((__int64)SdkRoutine_173710,
+  return fw_rtld_RegisterCrtDestructor((__int64)SdkHr_173710,
                                        (__int64)&SdkData_eb7ea8,
                                        (__int64)&SdkData_e4c300);
 }

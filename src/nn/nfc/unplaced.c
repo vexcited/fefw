@@ -2,7 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_e3b70(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 nn_sf_cmif_client_CmifDomainProxyKind_ProcessWithObjects(_QWORD, _QWORD,
+                                                                 _QWORD,
+                                                                 _QWORD);
 __int64 fw_rtld_RegisterCrtDestructor(__int64, __int64, __int64);
 __int64 nn_lmem_CreateExpHeap_plt(_QWORD, _QWORD, _QWORD);
 __int64 nn_lmem_FreeToExpHeap_plt(_QWORD, _QWORD);
@@ -47,8 +49,8 @@ __int64 nn_nfc_57f850(__int64 a1, __int64* a2);
 __int64 nn_nfc_57f990();
 extern _UNKNOWN* SdkData_e4c300;
 extern __int64 SdkData_f57f00;
-__int64 SdkRoutine_e03d0();
-__int64 SdkRoutine_f39c0();
+__int64 nn_fs_e03d0();
+__int64 SdkHr_f39c0();
 
 __int64 nn_nfc_57f7e0(__int64 a1)
 {
@@ -85,7 +87,8 @@ __int64 nn_nfc_57f850(__int64 a1, __int64* a2)
     goto LABEL_3;
   }
   v7 = *a2;
-  v4 = SdkRoutine_e3b70(a1 + 8, &v7, 0, &v9);
+  v4 = nn_sf_cmif_client_CmifDomainProxyKind_ProcessWithObjects(a1 + 8, &v7, 0,
+                                                                &v9);
   v5 = v9;
   if (v9 != 0) {
   LABEL_3:
@@ -137,14 +140,12 @@ __int64 nn_nfc_57f990()
   SdkData_f58030 = 0;
   SdkData_f58040 = 0;
   SdkData_f57f40 = 16;
-  fw_rtld_RegisterCrtDestructor((__int64)SdkRoutine_f39c0,
-                                (__int64)&SdkData_f57f08,
+  fw_rtld_RegisterCrtDestructor((__int64)SdkHr_f39c0, (__int64)&SdkData_f57f08,
                                 (__int64)&SdkData_e4c300);
   SdkData_f53ed0 = nn_lmem_CreateExpHeap_plt(&SdkData_f53f00, 0x4000, 0);
   nn_os_InitializeMutex_plt(&SdkData_f53ed8, 0, 0);
-  return fw_rtld_RegisterCrtDestructor((__int64)SdkRoutine_e03d0,
-                                       (__int64)&SdkData_f57f00,
-                                       (__int64)&SdkData_e4c300);
+  return fw_rtld_RegisterCrtDestructor(
+      (__int64)nn_fs_e03d0, (__int64)&SdkData_f57f00, (__int64)&SdkData_e4c300);
 }
 
 #pragma GCC visibility pop

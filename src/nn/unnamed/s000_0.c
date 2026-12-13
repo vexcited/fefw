@@ -262,137 +262,148 @@ extern char SdkData_eaf9fa;
 
 extern _UNALIGNED_INT64 SdkData_eaf9fc;
 
-__int64 SdkRoutine_2d0();
+__int64 fw_rtld_RegisterCrtDestructor();
 
-__int64 SdkRoutine_856170(_QWORD);
+__int64 nn_diag_detail_AbortImpl_856170_plt(_QWORD);
 
-__int64 SdkRoutine_857150(_QWORD);
+__int64 nn_detail_UnexpectedDefaultImpl_plt(_QWORD);
 
-__int64 SdkRoutine_857220(_QWORD, _QWORD);
+__int64 operator_delete_sized_plt(_QWORD, _QWORD);
 
-__int64 SdkRoutine_8584b0(_QWORD);
+__int64 cxa_guard_acquire_plt(_QWORD);
 
-__int64 SdkRoutine_8584c0(_QWORD);
+__int64 cxa_guard_release_plt(_QWORD);
 
-__int64 SdkRoutine_858b40(_QWORD);
+__int64 nn_os_FinalizeEvent_plt(_QWORD);
 
-__int64 SdkRoutine_858b60(_QWORD);
+__int64 nn_os_SdkMutexType_Lock_plt(_QWORD);
 
-__int64 SdkRoutine_858b80(_QWORD);
+__int64 nn_os_SdkMutexType_Unlock_plt(_QWORD);
 
-__int64 SdkRoutine_858c20(_QWORD);
+__int64 std_shared_weak_count_release_weak_plt(_QWORD);
 
-__int64 SdkRoutine_858d40(_QWORD);
+__int64 nn_os_LockMutex_plt(_QWORD);
 
-__int64 SdkRoutine_858d50(_QWORD);
+__int64 nn_os_UnlockMutex_plt(_QWORD);
 
-__int64 SdkRoutine_858db0(_QWORD);
+__int64 nn_diag_detail_AbortImpl_858db0_plt(_QWORD);
 
-__int64 SdkRoutine_859330(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                          _QWORD, _QWORD);
+__int64 nn_diag_detail_VAbortImpl_plt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+                                      _QWORD, _QWORD, _QWORD);
 
-__int64 SdkRoutine_8599f0(_QWORD);
+__int64 nnosAllocateMemoryForThreadLocal_plt(_QWORD);
 
-__int64 SdkRoutine_859a00(_QWORD, _QWORD);
+__int64 nnosFreeMemoryForThreadLocal_plt(_QWORD, _QWORD);
 
-__int64 SdkRoutine_859a60(_QWORD);
+__int64 nn_sf_hipc_InitializeHipcServiceResolution_plt(_QWORD);
 
-__int64 SdkRoutine_859a70(_QWORD, _QWORD);
+__int64 nn_sf_hipc_ConnectToHipcService_plt(_QWORD, _QWORD);
 
-__int64 SdkRoutine_859a80(_QWORD);
+__int64 nn_sf_hipc_FinalizeHipcServiceResolution_plt(_QWORD);
 
-__int64 SdkRoutine_859ab0(_QWORD);
+__int64 nn_sf_impl_detail_ServiceObjectImplBase2_ReleaseImpl_plt(_QWORD);
 
-__int64 SdkRoutine_859ac0(_QWORD);
+__int64 nn_sf_hipc_GetMessageBufferOnTls_plt(_QWORD);
 
-__int64 SdkRoutine_859ad0(_QWORD, _QWORD, _QWORD);
+__int64 nn_sf_hipc_SendSyncRequest_plt(_QWORD, _QWORD, _QWORD);
 
-__int64 SdkRoutine_859ae0(_QWORD);
+__int64 nn_sf_hipc_CloseClientSessionHandle_plt(_QWORD);
 
-__int64 SdkRoutine_859af0(_QWORD, _QWORD);
+__int64 nn_lmem_FreeToExpHeap_plt(_QWORD, _QWORD);
 
-__int64 SdkRoutine_859f90(_QWORD, _QWORD);
+__int64 nn_diag_detail_Backtrace_Initialize_plt(_QWORD, _QWORD);
 
-__int64 SdkRoutine_85a0b0(_QWORD, _QWORD);
+__int64 nn_fs_detail_Deallocate_plt(_QWORD, _QWORD);
 
-__int64 SdkRoutine_85a1a0(_QWORD);
+__int64 nn_fs_detail_Allocate_plt(_QWORD);
 
-__int64 SdkRoutine_85a800(_QWORD);
+__int64 nn_fs_detail_CheckMountName_plt(_QWORD);
 
-__int64 SdkRoutine_85a8a0(_QWORD, _QWORD);
+__int64 nn_fs_fsa_Register_plt(_QWORD, _QWORD);
 
-__int64 SdkRoutine_85aef0(_QWORD, _QWORD, _QWORD);
+__int64 nn_mem_StandardAllocator_ctor_plt(_QWORD, _QWORD, _QWORD);
 
-__int64 SdkRoutine_85af00(void);
+__int64 std_tree_emplace_unique_impl_plt(void);
 
-__int64 SdkRoutine_85b0c0(void);
+__int64 nn_fs_detail_InitializeFileSystemLibrary_plt(void);
 
-__int64 SdkRoutine_85b0d0(_QWORD, _QWORD, _QWORD);
+__int64 nn_sf_hipc_client_HipcClientSessionManager_ConvertToDomainImpl_plt(
+    _QWORD, _QWORD, _QWORD);
 
-__int64 SdkRoutine_85b0e0(_QWORD);
+__int64 nn_os_SdkConditionVariableType_Broadcast_plt(_QWORD);
 
-__int64 SdkRoutine_85b110(_QWORD);
+__int64 nn_fs_GetPriorityRawOnCurrentThreadForInternalUse_plt(_QWORD);
 
-__int64 SdkRoutine_85b130(_QWORD, _QWORD);
+__int64 nn_os_SdkConditionVariableType_Wait_plt(_QWORD, _QWORD);
 
-__int64 SdkRoutine_85b140(_QWORD);
+__int64 nn_os_SdkConditionVariableType_Initialize_plt(_QWORD);
 
 unsigned __int64 SdkRoutine_b5bd0(__int64);
 
-unsigned __int128 SdkRoutine_b7b80(_QWORD, _QWORD);
+unsigned __int128 nnmusl_b7b80(_QWORD, _QWORD);
 
-_QWORD* SdkRoutine_bbbf0(_QWORD* result);
+_QWORD* nn_diag_bbbf0(_QWORD* result);
 
-__int64 SdkRoutine_ce840(_QWORD*);
+__int64 fs_save_exclusive_file_system_ce840(_QWORD*);
 
-__int64 SdkRoutine_cea20(_QWORD*);
+__int64 SdkHr_cea20_cea20(_QWORD*);
 
-__int64 SdkRoutine_da290(_QWORD, _QWORD);
+__int64 nn_fs_da290(_QWORD, _QWORD);
 
-__int64 SdkRoutine_da500(_QWORD);
+__int64 nn_fs_da500(_QWORD);
 
-__int64 SdkRoutine_dbe80(_QWORD, _QWORD, _QWORD);
+__int64 nn_fs_dbe80(_QWORD, _QWORD, _QWORD);
 
-__int64 SdkRoutine_e3b70(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 nn_sf_cmif_client_CmifDomainProxyKind_ProcessWithObjects_e3b70(_QWORD,
+                                                                       _QWORD,
+                                                                       _QWORD,
+                                                                       _QWORD);
 
-__int64 SdkRoutine_e4870(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                         _QWORD);
+__int64 nn_sf_cmif_client_CmifDomainProxyKind_ProcessWithObjects_e4870(
+    _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 
-__int64 SdkRoutine_e5770(_QWORD);
+__int64 SdkHr_e5770_e5770(_QWORD);
 
-__int64 SdkRoutine_e6620(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 nn_sf_cmif_client_CmifDomainProxyKind_ProcessWithObjects_e6620(
+    _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 
-__int64 SdkRoutine_e9060(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 nn_sf_cmif_client_CmifDomainProxyKind_ProcessWithObjects_e9060(
+    _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 
-__int64 SdkRoutine_eab40(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                         _QWORD, _QWORD);
+__int64 nn_sf_cmif_client_CmifDomainProxyKind_ProcessWithObjects_eab40(
+    _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 
-__int64 SdkRoutine_eadc0(_QWORD);
+__int64 SdkHr_eadc0_eadc0(_QWORD);
 
-__int64 SdkRoutine_ebae0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 nn_sf_cmif_client_CmifDomainProxyKind_Process_ebae0(_QWORD, _QWORD,
+                                                            _QWORD, _QWORD,
+                                                            _QWORD, _QWORD);
 
-__int64 SdkRoutine_ebe10(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 nn_sf_cmif_client_CmifDomainProxyKind_Process_ebe10(_QWORD, _QWORD,
+                                                            _QWORD, _QWORD,
+                                                            _QWORD);
 
-__int64 SdkRoutine_ef5c0(_QWORD);
+__int64 SdkHr_ef5c0_ef5c0(_QWORD);
 
-__int64 SdkRoutine_efaf0(_QWORD);
+__int64 SdkHr_efaf0_efaf0(_QWORD);
 
-__int64 SdkRoutine_efd40(_QWORD);
+__int64 SdkHr_efd40_efd40(_QWORD);
 
-__int64 SdkRoutine_f0930(_QWORD);
+__int64 SdkHr_f0930(_QWORD);
 
-__int64 SdkRoutine_f34f0(_QWORD, _QWORD);
+__int64 SdkHr_f34f0_f34f0(_QWORD, _QWORD);
 
-__int64 SdkRoutine_f3600(_QWORD, _QWORD);
+__int64 SdkHr_f3600(_QWORD, _QWORD);
 
-__int64 SdkRoutine_f3860(_QWORD);
+__int64 SdkHr_f3860_f3860(_QWORD);
 
-__int64 SdkRoutine_f3b00(__int64, int);
+__int64 nn_sf_hipc_client_ResizeSessions(__int64, int);
 
-__int64 SdkRoutine_f40b0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                         _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _DWORD);
+__int64 nn_sf_cmif_client_CmifDomainProxyKind_Process_f40b0(
+    _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+    _QWORD, _QWORD, _QWORD, _DWORD);
 
-__int64 SdkRoutine_f42c0(void);
+__int64 SdkHr_f42c0_f42c0(void);
 
 __int64 SdkHr_ae070(__int64 a1)
 {
@@ -402,8 +413,8 @@ __int64 SdkHr_ae070(__int64 a1)
 
 __int64 SdkHr_ae0a0(__int64 a1)
 {
-  SdkRoutine_858b40(a1 + 16);
-  return SdkRoutine_857220(a1, 56);
+  nn_os_FinalizeEvent_plt(a1 + 16);
+  return operator_delete_sized_plt(a1, 56);
 }
 
 void __attribute__((noreturn)) SdkHr_aebd0(__int64 a1, __int64 a2)
@@ -416,8 +427,8 @@ void __attribute__((noreturn)) SdkHr_aebd0(__int64 a1, __int64 a2)
   int v8;
 
   v8 = 0;
-  v2 = SdkRoutine_859330(&SdkData_bbbd5c, "abort", &SdkData_bbbd5c, 0, &v8, 0,
-                         a1, a2);
+  v2 = nn_diag_detail_VAbortImpl_plt(&SdkData_bbbd5c, "abort", &SdkData_bbbd5c,
+                                     0, &v8, 0, a1, a2);
   v5 = v4[1];
   v7[0] = *v4;
   v7[1] = v5;
@@ -435,7 +446,7 @@ __int64 SdkHr_b6ac0(__int64 a1, _QWORD* a2)
   __int64 v7;
   __int64 v8;
 
-  SdkRoutine_858b60(&SdkData_eadc5c);
+  nn_os_SdkMutexType_Lock_plt(&SdkData_eadc5c);
   v4 = SdkData_eadc3c;
   v5 = (__int64*)(SdkData_eadc68 + 8 * a1 + 8);
   if (SdkData_eadc3c <= (int)a1) {
@@ -453,7 +464,7 @@ __int64 SdkHr_b6ac0(__int64 a1, _QWORD* a2)
   v7 = 0;
 LABEL_8:
   *a2 = v7;
-  return SdkRoutine_858b80(&SdkData_eadc5c);
+  return nn_os_SdkMutexType_Unlock_plt(&SdkData_eadc5c);
 }
 
 __int64 SdkHr_b7120(__int64 a1)
@@ -461,14 +472,14 @@ __int64 SdkHr_b7120(__int64 a1)
   _QWORD* i;
   _QWORD* v3;
 
-  SdkRoutine_858b60(&SdkData_eadc64);
+  nn_os_SdkMutexType_Lock_plt(&SdkData_eadc64);
   for (i = *(_QWORD**)(a1 + 304); i != nullptr; i = *(_QWORD**)(a1 + 304)) {
     *(_QWORD*)(a1 + 304) = *i;
     v3 = (_QWORD*)i[5];
-    SdkRoutine_859a00(i[2], i[3]);
+    nnosFreeMemoryForThreadLocal_plt(i[2], i[3]);
     *(_QWORD*)(*v3 + 8LL * *(_QWORD*)(a1 + 48)) = 0;
   }
-  return SdkRoutine_858b80(&SdkData_eadc64);
+  return nn_os_SdkMutexType_Unlock_plt(&SdkData_eadc64);
 }
 
 _QWORD* SdkHr_b7760(_QWORD* result, unsigned __int64 a2, unsigned __int64 a3,
@@ -557,11 +568,11 @@ _QWORD* SdkHr_b7760(_QWORD* result, unsigned __int64 a2, unsigned __int64 a3,
               }
               else {
                 v26 = v41 + *(unsigned int*)(v11 + 24LL * (unsigned int)v20);
-                v47 = SdkRoutine_b7b80(v14, v26);
+                v47 = nnmusl_b7b80(v14, v26);
                 v27 = (__int64)v47;
                 v28 = (_QWORD*)(v47 >> 64);
                 if (v27 == 0 || v28 == nullptr) {
-                  v30 = SdkRoutine_8599f0(88);
+                  v30 = nnosAllocateMemoryForThreadLocal_plt(88);
                   *(_QWORD*)v30 = 0;
                   *(_QWORD*)(v30 + 8) = 0;
                   *(_QWORD*)(v30 + 48) = 0;
@@ -581,7 +592,7 @@ _QWORD* SdkHr_b7760(_QWORD* result, unsigned __int64 a2, unsigned __int64 a3,
                   }
                   *(_BYTE*)(v30 + 28) = 0;
                   *(_QWORD*)(v30 + 72) = 0;
-                  SdkRoutine_858b60(&SdkData_eadc60);
+                  nn_os_SdkMutexType_Lock_plt(&SdkData_eadc60);
                   *v31 = v46[39];
                   v31[1] = 0;
                   v32 = v46[39];
@@ -589,7 +600,8 @@ _QWORD* SdkHr_b7760(_QWORD* result, unsigned __int64 a2, unsigned __int64 a3,
                     *(_QWORD*)(v32 + 8) = v31;
                   }
                   v46[39] = v31;
-                  result = (_QWORD*)SdkRoutine_858b80(&SdkData_eadc60);
+                  result =
+                      (_QWORD*)nn_os_SdkMutexType_Unlock_plt(&SdkData_eadc60);
                   LODWORD(v7) = v45;
                   v14 = v46;
                   v10 = v44;
@@ -603,7 +615,7 @@ _QWORD* SdkHr_b7760(_QWORD* result, unsigned __int64 a2, unsigned __int64 a3,
                 }
                 else {
                   v40 = v27;
-                  v33 = SdkRoutine_8599f0(88);
+                  v33 = nnosAllocateMemoryForThreadLocal_plt(88);
                   *(_QWORD*)v33 = 0;
                   *(_QWORD*)(v33 + 8) = 0;
                   *(_QWORD*)(v33 + 48) = 0;
@@ -623,7 +635,7 @@ _QWORD* SdkHr_b7760(_QWORD* result, unsigned __int64 a2, unsigned __int64 a3,
                   }
                   *(_BYTE*)(v33 + 28) = 1;
                   *(_QWORD*)(v33 + 72) = v25[6];
-                  v34 = (_QWORD*)SdkRoutine_8599f0(32);
+                  v34 = (_QWORD*)nnosAllocateMemoryForThreadLocal_plt(32);
                   *v34 = 0;
                   v34[1] = 0;
                   v34[2] = 0;
@@ -632,7 +644,7 @@ _QWORD* SdkHr_b7760(_QWORD* result, unsigned __int64 a2, unsigned __int64 a3,
                   v34[2] = v46[6];
                   v34[3] = v24;
                   v24[10] = v34;
-                  SdkRoutine_858b60(&SdkData_eadc60);
+                  nn_os_SdkMutexType_Lock_plt(&SdkData_eadc60);
                   *v24 = v46[39];
                   v24[1] = 0;
                   v36 = v46[39];
@@ -647,7 +659,7 @@ _QWORD* SdkHr_b7760(_QWORD* result, unsigned __int64 a2, unsigned __int64 a3,
                     *(_QWORD*)(v37 + 8) = v35;
                   }
                   v25[40] = v35;
-                  SdkRoutine_858b80(&SdkData_eadc60);
+                  nn_os_SdkMutexType_Unlock_plt(&SdkData_eadc60);
                   v27 = v40;
                 }
                 v23 = *(_QWORD*)(v27 + 8);
@@ -693,7 +705,7 @@ _QWORD* SdkHr_b7760(_QWORD* result, unsigned __int64 a2, unsigned __int64 a3,
               goto LABEL_47;
             }
             if (v25[6] > (unsigned __int64)SdkData_eadc88) {
-              result = (_QWORD*)SdkRoutine_8599f0(24);
+              result = (_QWORD*)nnosAllocateMemoryForThreadLocal_plt(24);
               v14 = v46;
               v13 = v42;
               v11 = v43;
@@ -746,18 +758,18 @@ __int64 SdkHr_b82e0(__int64 a1)
   __int64 v3;
   _QWORD* v4;
 
-  result = SdkRoutine_859ab0(a1 + 24);
+  result = nn_sf_impl_detail_ServiceObjectImplBase2_ReleaseImpl_plt(a1 + 24);
   if ((result & 1) != 0) {
     if (*(_BYTE*)(a1 + 8) == 1) {
       v3 = *(unsigned int*)(a1 + 12);
-      v4 = (_QWORD*)SdkRoutine_859ac0(result);
+      v4 = (_QWORD*)nn_sf_hipc_GetMessageBufferOnTls_plt(result);
       *v4 = 2;
-      SdkRoutine_859ad0(v3, v4, 256);
-      SdkRoutine_859ae0(v3);
+      nn_sf_hipc_SendSyncRequest_plt(v3, v4, 256);
+      nn_sf_hipc_CloseClientSessionHandle_plt(v3);
     }
-    SdkRoutine_858d40(&SdkData_eadd68);
-    SdkRoutine_859af0(SdkData_eadd60, a1);
-    return SdkRoutine_858d50(&SdkData_eadd68);
+    nn_os_LockMutex_plt(&SdkData_eadd68);
+    nn_lmem_FreeToExpHeap_plt(SdkData_eadd60, a1);
+    return nn_os_UnlockMutex_plt(&SdkData_eadd68);
   }
   return result;
 }
@@ -855,8 +867,8 @@ unsigned __int128 SdkHr_b8cb0(__int64 a1, char a2, unsigned __int16 a3)
 
 __int64 SdkHr_bd950(_QWORD* a1, __int64 a2)
 {
-  SdkRoutine_bbbf0(a1);
-  return SdkRoutine_859f90(a1, a2);
+  nn_diag_bbbf0(a1);
+  return nn_diag_detail_Backtrace_Initialize_plt(a1, a2);
 }
 
 bool SdkHr_bd9c0(_DWORD* a1) { return *a1 == 0; }
@@ -866,8 +878,8 @@ __int64 SdkHr_ce9c0(__int64 a1)
   __int64 v1;
 
   v1 = a1 - 8;
-  SdkRoutine_ce840((_QWORD*)(a1 - 8));
-  return SdkRoutine_85a0b0(v1, 64);
+  fs_save_exclusive_file_system_ce840((_QWORD*)(a1 - 8));
+  return nn_fs_detail_Deallocate_plt(v1, 64);
 }
 
 __int64 SdkHr_cea20(_QWORD* a1)
@@ -886,14 +898,14 @@ __int64 SdkHr_cea20(_QWORD* a1)
   *a1 = SdkData_e86d20 + 16;
   a1[1] = v3;
   v4 = a1 + 1;
-  SdkRoutine_858b60(v2);
+  nn_os_SdkMutexType_Lock_plt(v2);
   v5 = a1[4];
   if (v5 != 0) {
     v6 = *(_QWORD**)(v5 + 24);
     if (v6 != nullptr) {
       if (v6 == v4) {
         *(_QWORD*)(v5 + 24) = a1[2];
-        SdkRoutine_858b80(v2);
+        nn_os_SdkMutexType_Unlock_plt(v2);
         v8 = a1[7];
         if (v8 == 0) {
           goto LABEL_10;
@@ -913,7 +925,7 @@ __int64 SdkHr_cea20(_QWORD* a1)
       }
     }
   }
-  SdkRoutine_858b80(v2);
+  nn_os_SdkMutexType_Unlock_plt(v2);
   v8 = a1[7];
   if (v8 == 0) {
     goto LABEL_10;
@@ -922,7 +934,7 @@ LABEL_8:
   if (atomic_fetch_add((atomic_ullong* volatile)(v8 + 8),
                        0xFFFFFFFFFFFFFFFFLL) == 0) {
     (*(void (**)(__int64))(*(_QWORD*)v8 + 16LL))(v8);
-    SdkRoutine_858c20(v8);
+    std_shared_weak_count_release_weak_plt(v8);
   }
 LABEL_10:
   result = a1[5];
@@ -938,8 +950,8 @@ __int64 SdkHr_ceb70(__int64 a1)
   __int64 v1;
 
   v1 = a1 - 8;
-  SdkRoutine_cea20((_QWORD*)(a1 - 8));
-  return SdkRoutine_85a0b0(v1, 64);
+  SdkHr_cea20_cea20((_QWORD*)(a1 - 8));
+  return nn_fs_detail_Deallocate_plt(v1, 64);
 }
 
 __int64 SdkHr_da070(__int64** a1)
@@ -965,7 +977,7 @@ __int64 SdkHr_da070(__int64** a1)
   _QWORD* v20;
   _QWORD v21[2];
 
-  result = SdkRoutine_85a800(**a1);
+  result = nn_fs_detail_CheckMountName_plt(**a1);
   if ((_DWORD)result == 0) {
     if (*a1[1] == 0) {
       return 3104258;
@@ -973,18 +985,18 @@ __int64 SdkHr_da070(__int64** a1)
     v19[1] = 0;
     v20 = nullptr;
     v19[0] = 0;
-    result = SdkRoutine_da290(&v20, v19);
+    result = nn_fs_da290(&v20, v19);
     if ((_DWORD)result != 0) {
       goto LABEL_14;
     }
-    v3 = (_QWORD*)SdkRoutine_85a1a0(80);
+    v3 = (_QWORD*)nn_fs_detail_Allocate_plt(80);
     if (v3 != nullptr) {
       v4 = v3;
       v5 = *a1[1];
       v6 = *a1[2];
       *v3 = SdkData_e4de40;
-      SdkRoutine_85aef0(v3 + 1, v5, v6);
-      v7 = SdkRoutine_85a1a0(160);
+      nn_mem_StandardAllocator_ctor_plt(v3 + 1, v5, v6);
+      v7 = nn_fs_detail_Allocate_plt(160);
       if (v7 != 0) {
         v8 = v20;
         v20 = nullptr;
@@ -1012,15 +1024,15 @@ __int64 SdkHr_da070(__int64** a1)
         *(_QWORD*)(v7 + 144) = 0;
         v21[0] = 0;
         v21[1] = 0x10000000000LL;
-        SdkRoutine_85af00();
-        LODWORD(v21[0]) = SdkRoutine_dbe80(v11, "/", &SdkData_bbbd5c);
+        std_tree_emplace_unique_impl_plt();
+        LODWORD(v21[0]) = nn_fs_dbe80(v11, "/", &SdkData_bbbd5c);
         if (LODWORD(v21[0]) != 0) {
-          SdkRoutine_858db0(v21);
+          nn_diag_detail_AbortImpl_858db0_plt(v21);
           __udf(0);
         }
         *(_DWORD*)(v9 + 152) = 0;
         *(_BYTE*)(v9 + 156) = 0;
-        v12 = SdkRoutine_da500(v9);
+        v12 = nn_fs_da500(v9);
         if (v12 != 0) {
           v18 = v12;
           (*(void (**)(__int64))(*(_QWORD*)v9 + 8LL))(v9);
@@ -1037,7 +1049,7 @@ __int64 SdkHr_da070(__int64** a1)
         }
         v13 = **a1;
         v21[0] = v9;
-        result = SdkRoutine_85a8a0(v13, v21);
+        result = nn_fs_fsa_Register_plt(v13, v21);
         v14 = (_QWORD*)v21[0];
         v21[0] = 0;
         if (v14 != nullptr) {
@@ -1089,7 +1101,7 @@ __int64 SdkHr_e04f0()
   unsigned int v18;
   int v19;
 
-  v0 = SdkRoutine_85b0c0();
+  v0 = nn_fs_detail_InitializeFileSystemLibrary_plt();
   v1 = SdkData_eaf448;
   SdkData_eaf450 = 0;
   if (SdkData_eaf448 == 0) {
@@ -1101,27 +1113,28 @@ __int64 SdkHr_e04f0()
     }
     while (1) {
       v3 = SdkData_eaf444;
-      SdkRoutine_859a60(v0);
+      nn_sf_hipc_InitializeHipcServiceResolution_plt(v0);
       v18 = 0;
-      v4 = SdkRoutine_859a70(&v18, "fsp-srv");
+      v4 = nn_sf_hipc_ConnectToHipcService_plt(&v18, "fsp-srv");
       if (v4 == 0) {
         v5 = v18;
         v19 = 0;
-        v4 = SdkRoutine_85b0d0(&SdkData_eaf8b0, &v19, v18);
+        v4 = nn_sf_hipc_client_HipcClientSessionManager_ConvertToDomainImpl_plt(
+            &SdkData_eaf8b0, &v19, v18);
         if (v4 == 0) {
           break;
         }
       }
       v17 = v4;
-      ((void (*)(void))SdkRoutine_859a80)();
+      ((void (*)(void))nn_sf_hipc_FinalizeHipcServiceResolution_plt)();
       v19 = v17;
-      SdkRoutine_858db0(&v19);
+      nn_diag_detail_AbortImpl_858db0_plt(&v19);
     LABEL_32:
-      v0 = SdkRoutine_8584b0(&SdkData_eaf490);
+      v0 = cxa_guard_acquire_plt(&SdkData_eaf490);
       if ((_DWORD)v0 != 0) {
-        SdkRoutine_f42c0();
-        SdkRoutine_2d0();
-        v0 = SdkRoutine_8584c0(&SdkData_eaf490);
+        SdkHr_f42c0_f42c0();
+        fw_rtld_RegisterCrtDestructor();
+        v0 = cxa_guard_release_plt(&SdkData_eaf490);
       }
     }
     v6 = v19;
@@ -1135,7 +1148,7 @@ __int64 SdkHr_e04f0()
       v7 = &SdkData_eaf5a0;
     }
     else {
-      v7 = (_QWORD*)SdkRoutine_85a1a0(48);
+      v7 = (_QWORD*)nn_fs_detail_Allocate_plt(48);
       if (v7 == nullptr) {
         goto LABEL_15;
       }
@@ -1154,9 +1167,9 @@ __int64 SdkHr_e04f0()
       (*(__attribute__((swiftcall)) void (**)(PSEUDO_X8, _QWORD*))(*v8 + 8LL))(
           (void*)v8, v8);
     }
-    v9 = SdkRoutine_f34f0(&SdkData_eaf8c0, v5);
+    v9 = SdkHr_f34f0_f34f0(&SdkData_eaf8c0, v5);
     ++HIDWORD(SdkData_eaf8e8);
-    v10 = SdkRoutine_859a80(v9);
+    v10 = nn_sf_hipc_FinalizeHipcServiceResolution_plt(v9);
     if (v3 == 0 || v3 == 2) {
       if (v3 == 2) {
         v14 = 2;
@@ -1164,18 +1177,18 @@ __int64 SdkHr_e04f0()
       else {
         v14 = 1;
       }
-      v15 = SdkRoutine_858b60(&SdkData_eaf8f0);
+      v15 = nn_os_SdkMutexType_Lock_plt(&SdkData_eaf8f0);
       if (v14 > (int)SdkData_eaf8e8) {
       LABEL_35:
-        SdkRoutine_856170(v15);
+        nn_diag_detail_AbortImpl_856170_plt(v15);
         goto LABEL_36;
       }
-      v16 = SdkRoutine_f3600(&SdkData_eaf8b0, (unsigned int)v14);
-      SdkRoutine_858b80(&SdkData_eaf8f0);
+      v16 = SdkHr_f3600(&SdkData_eaf8b0, (unsigned int)v14);
+      nn_os_SdkMutexType_Unlock_plt(&SdkData_eaf8f0);
       v19 = v16;
       if (v16 != 0) {
       LABEL_36:
-        v10 = SdkRoutine_858db0(&v19);
+        v10 = nn_diag_detail_AbortImpl_858db0_plt(&v19);
         goto LABEL_37;
       }
       v13 = 0;
@@ -1183,19 +1196,19 @@ __int64 SdkHr_e04f0()
     else {
       if (v3 != 1) {
       LABEL_37:
-        v11 = SdkRoutine_857150(v10);
+        v11 = nn_detail_UnexpectedDefaultImpl_plt(v10);
         goto LABEL_38;
       }
-      v11 = SdkRoutine_858b60(&SdkData_eaf8f0);
+      v11 = nn_os_SdkMutexType_Lock_plt(&SdkData_eaf8f0);
       if ((int)SdkData_eaf8e8 <= 4) {
       LABEL_38:
-        SdkRoutine_856170(v11);
+        nn_diag_detail_AbortImpl_856170_plt(v11);
       LABEL_39:
-        SdkRoutine_858db0(&v19);
+        nn_diag_detail_AbortImpl_858db0_plt(&v19);
         __udf(0);
       }
-      v12 = SdkRoutine_f3600(&SdkData_eaf8b0, 5);
-      SdkRoutine_858b80(&SdkData_eaf8f0);
+      v12 = SdkHr_f3600(&SdkData_eaf8b0, 5);
+      nn_os_SdkMutexType_Unlock_plt(&SdkData_eaf8f0);
       v19 = v12;
       if (v12 != 0) {
         goto LABEL_39;
@@ -1210,7 +1223,7 @@ __int64 SdkHr_e04f0()
     if ((_DWORD)result == 0) {
       return result;
     }
-    v15 = SdkRoutine_858db0(&v19);
+    v15 = nn_diag_detail_AbortImpl_858db0_plt(&v19);
     goto LABEL_35;
   }
   (**(void (***)(__int64))SdkData_eaf448)(SdkData_eaf448);
@@ -1240,7 +1253,7 @@ __int64 SdkHr_e0880()
   unsigned int v13;
   int v14;
 
-  v0 = SdkRoutine_85b0c0();
+  v0 = nn_fs_detail_InitializeFileSystemLibrary_plt();
   SdkData_eaf460 = 0;
   SdkData_eaf442 = 1;
   if ((atomic_load_explicit((atomic_uchar* volatile)&SdkData_eaf480,
@@ -1249,27 +1262,28 @@ __int64 SdkHr_e0880()
     goto LABEL_21;
   }
   while (1) {
-    SdkRoutine_859a60(v0);
+    nn_sf_hipc_InitializeHipcServiceResolution_plt(v0);
     v13 = 0;
-    v1 = SdkRoutine_859a70(&v13, "fsp-ldr");
+    v1 = nn_sf_hipc_ConnectToHipcService_plt(&v13, "fsp-ldr");
     if ((_DWORD)v1 == 0) {
       v2 = v13;
       v14 = 0;
-      v1 = SdkRoutine_85b0d0(&SdkData_eaf620, &v14, v13);
+      v1 = nn_sf_hipc_client_HipcClientSessionManager_ConvertToDomainImpl_plt(
+          &SdkData_eaf620, &v14, v13);
       if ((_DWORD)v1 == 0) {
         break;
       }
     }
     v12 = v1;
-    SdkRoutine_859a80(v1);
+    nn_sf_hipc_FinalizeHipcServiceResolution_plt(v1);
     v14 = v12;
-    SdkRoutine_858db0(&v14);
+    nn_diag_detail_AbortImpl_858db0_plt(&v14);
   LABEL_21:
-    v0 = SdkRoutine_8584b0(&SdkData_eaf480);
+    v0 = cxa_guard_acquire_plt(&SdkData_eaf480);
     if ((_DWORD)v0 != 0) {
-      SdkRoutine_f3860(&SdkData_eaf620);
-      SdkRoutine_2d0();
-      v0 = SdkRoutine_8584c0(&SdkData_eaf480);
+      SdkHr_f3860_f3860(&SdkData_eaf620);
+      fw_rtld_RegisterCrtDestructor();
+      v0 = cxa_guard_release_plt(&SdkData_eaf480);
     }
   }
   v3 = v14;
@@ -1283,7 +1297,7 @@ __int64 SdkHr_e0880()
     v4 = &SdkData_eaf5a0;
   }
   else {
-    v4 = (_QWORD*)SdkRoutine_85a1a0(48);
+    v4 = (_QWORD*)nn_fs_detail_Allocate_plt(48);
     if (v4 == nullptr) {
       goto LABEL_12;
     }
@@ -1302,7 +1316,7 @@ LABEL_12:
     (*(__attribute__((swiftcall)) void (**)(PSEUDO_X8, _QWORD*))(*v5 + 8LL))(
         (void*)v5, v5);
   }
-  SdkRoutine_858b60(&SdkData_eaf638);
+  nn_os_SdkMutexType_Lock_plt(&SdkData_eaf638);
   v6 = SdkData_eaf640;
   v7 = SdkData_eaf648;
   SdkData_eaf648 = *(_QWORD*)(SdkData_eaf648 + 8);
@@ -1310,28 +1324,28 @@ LABEL_12:
   SdkData_eaf640 = v7;
   *(_DWORD*)v7 = v2;
   if (v6 == 0) {
-    SdkRoutine_85b0e0(&SdkData_eaf63c);
+    nn_os_SdkConditionVariableType_Broadcast_plt(&SdkData_eaf63c);
   }
-  v8 = SdkRoutine_858b80(&SdkData_eaf638);
+  v8 = nn_os_SdkMutexType_Unlock_plt(&SdkData_eaf638);
   ++SdkData_eaf65c;
-  SdkRoutine_859a80(v8);
+  nn_sf_hipc_FinalizeHipcServiceResolution_plt(v8);
   if ((atomic_load_explicit((atomic_uchar* volatile)&SdkData_eaf480,
                             memory_order_acquire) &
        1) == 0 &&
-      (unsigned int)SdkRoutine_8584b0(&SdkData_eaf480) != 0) {
-    SdkRoutine_f3860(&SdkData_eaf620);
-    SdkRoutine_2d0();
-    SdkRoutine_8584c0(&SdkData_eaf480);
+      (unsigned int)cxa_guard_acquire_plt(&SdkData_eaf480) != 0) {
+    SdkHr_f3860_f3860(&SdkData_eaf620);
+    fw_rtld_RegisterCrtDestructor();
+    cxa_guard_release_plt(&SdkData_eaf480);
   }
-  v9 = SdkRoutine_858b60(&SdkData_eaf660);
+  v9 = nn_os_SdkMutexType_Lock_plt(&SdkData_eaf660);
   if (SdkData_eaf658 <= 0) {
-    SdkRoutine_856170(v9);
+    nn_diag_detail_AbortImpl_856170_plt(v9);
   LABEL_26:
-    SdkRoutine_858db0(&v14);
+    nn_diag_detail_AbortImpl_858db0_plt(&v14);
     __udf(0);
   }
-  v10 = SdkRoutine_f3b00((__int64)&SdkData_eaf620, 1);
-  result = SdkRoutine_858b80(&SdkData_eaf660);
+  v10 = nn_sf_hipc_client_ResizeSessions((__int64)&SdkData_eaf620, 1);
+  result = nn_os_SdkMutexType_Unlock_plt(&SdkData_eaf660);
   v14 = v10;
   if (v10 != 0) {
     goto LABEL_26;
@@ -1358,7 +1372,7 @@ __int64 SdkHr_e0b90()
   unsigned int v13;
   int v14;
 
-  v0 = SdkRoutine_85b0c0();
+  v0 = nn_fs_detail_InitializeFileSystemLibrary_plt();
   SdkData_eaf470 = 0;
   SdkData_eaf443 = 1;
   if ((atomic_load_explicit((atomic_uchar* volatile)&SdkData_eaf488,
@@ -1367,27 +1381,28 @@ __int64 SdkHr_e0b90()
     goto LABEL_21;
   }
   while (1) {
-    SdkRoutine_859a60(v0);
+    nn_sf_hipc_InitializeHipcServiceResolution_plt(v0);
     v13 = 0;
-    v1 = SdkRoutine_859a70(&v13, "fsp-pr");
+    v1 = nn_sf_hipc_ConnectToHipcService_plt(&v13, "fsp-pr");
     if ((_DWORD)v1 == 0) {
       v2 = v13;
       v14 = 0;
-      v1 = SdkRoutine_85b0d0(&SdkData_eaf768, &v14, v13);
+      v1 = nn_sf_hipc_client_HipcClientSessionManager_ConvertToDomainImpl_plt(
+          &SdkData_eaf768, &v14, v13);
       if ((_DWORD)v1 == 0) {
         break;
       }
     }
     v12 = v1;
-    SdkRoutine_859a80(v1);
+    nn_sf_hipc_FinalizeHipcServiceResolution_plt(v1);
     v14 = v12;
-    SdkRoutine_858db0(&v14);
+    nn_diag_detail_AbortImpl_858db0_plt(&v14);
   LABEL_21:
-    v0 = SdkRoutine_8584b0(&SdkData_eaf488);
+    v0 = cxa_guard_acquire_plt(&SdkData_eaf488);
     if ((_DWORD)v0 != 0) {
-      SdkRoutine_f3860(&SdkData_eaf768);
-      SdkRoutine_2d0();
-      v0 = SdkRoutine_8584c0(&SdkData_eaf488);
+      SdkHr_f3860_f3860(&SdkData_eaf768);
+      fw_rtld_RegisterCrtDestructor();
+      v0 = cxa_guard_release_plt(&SdkData_eaf488);
     }
   }
   v3 = v14;
@@ -1401,7 +1416,7 @@ __int64 SdkHr_e0b90()
     v4 = &SdkData_eaf5a0;
   }
   else {
-    v4 = (_QWORD*)SdkRoutine_85a1a0(48);
+    v4 = (_QWORD*)nn_fs_detail_Allocate_plt(48);
     if (v4 == nullptr) {
       goto LABEL_12;
     }
@@ -1420,7 +1435,7 @@ LABEL_12:
     (*(__attribute__((swiftcall)) void (**)(PSEUDO_X8, _QWORD*))(*v5 + 8LL))(
         (void*)v5, v5);
   }
-  SdkRoutine_858b60(&SdkData_eaf780);
+  nn_os_SdkMutexType_Lock_plt(&SdkData_eaf780);
   v6 = SdkData_eaf788;
   v7 = SdkData_eaf790;
   SdkData_eaf790 = *(_QWORD*)(SdkData_eaf790 + 8);
@@ -1428,28 +1443,28 @@ LABEL_12:
   SdkData_eaf788 = v7;
   *(_DWORD*)v7 = v2;
   if (v6 == 0) {
-    SdkRoutine_85b0e0(&SdkData_eaf784);
+    nn_os_SdkConditionVariableType_Broadcast_plt(&SdkData_eaf784);
   }
-  v8 = SdkRoutine_858b80(&SdkData_eaf780);
+  v8 = nn_os_SdkMutexType_Unlock_plt(&SdkData_eaf780);
   ++SdkData_eaf7a4;
-  SdkRoutine_859a80(v8);
+  nn_sf_hipc_FinalizeHipcServiceResolution_plt(v8);
   if ((atomic_load_explicit((atomic_uchar* volatile)&SdkData_eaf488,
                             memory_order_acquire) &
        1) == 0 &&
-      (unsigned int)SdkRoutine_8584b0(&SdkData_eaf488) != 0) {
-    SdkRoutine_f3860(&SdkData_eaf768);
-    SdkRoutine_2d0();
-    SdkRoutine_8584c0(&SdkData_eaf488);
+      (unsigned int)cxa_guard_acquire_plt(&SdkData_eaf488) != 0) {
+    SdkHr_f3860_f3860(&SdkData_eaf768);
+    fw_rtld_RegisterCrtDestructor();
+    cxa_guard_release_plt(&SdkData_eaf488);
   }
-  v9 = SdkRoutine_858b60(&SdkData_eaf7a8);
+  v9 = nn_os_SdkMutexType_Lock_plt(&SdkData_eaf7a8);
   if (SdkData_eaf7a0 <= 0) {
-    SdkRoutine_856170(v9);
+    nn_diag_detail_AbortImpl_856170_plt(v9);
   LABEL_26:
-    SdkRoutine_858db0(&v14);
+    nn_diag_detail_AbortImpl_858db0_plt(&v14);
     __udf(0);
   }
-  v10 = SdkRoutine_f3b00((__int64)&SdkData_eaf768, 1);
-  result = SdkRoutine_858b80(&SdkData_eaf7a8);
+  v10 = nn_sf_hipc_client_ResizeSessions((__int64)&SdkData_eaf768, 1);
+  result = nn_os_SdkMutexType_Unlock_plt(&SdkData_eaf7a8);
   v14 = v10;
   if (v10 != 0) {
     goto LABEL_26;
@@ -1474,7 +1489,7 @@ _QWORD* SdkHr_e3d60(_QWORD* result)
         }
         else {
           v2 = result;
-          v1 = (_QWORD*)SdkRoutine_85a1a0(48);
+          v1 = (_QWORD*)nn_fs_detail_Allocate_plt(48);
           result = v2;
           if (v1 == nullptr) {
             v2[1] = 0;
@@ -1510,7 +1525,7 @@ __int64 SdkHr_e3fa0(__int64 a1, __int64* a2, __int64 a3, unsigned int a4)
   v13 = 0;
   v11 = 0;
   v12 = &v13;
-  SdkRoutine_e5770(&v11);
+  SdkHr_e5770_e5770(&v11);
   if (v12 == nullptr) {
     v8 = 5642;
     v9 = v13;
@@ -1520,7 +1535,8 @@ __int64 SdkHr_e3fa0(__int64 a1, __int64* a2, __int64 a3, unsigned int a4)
     goto LABEL_3;
   }
   v11 = *a2;
-  v8 = SdkRoutine_e4870(a1 + 8, &v11, a3, 769, a4, 9, &v13);
+  v8 = nn_sf_cmif_client_CmifDomainProxyKind_ProcessWithObjects_e4870(
+      a1 + 8, &v11, a3, 769, a4, 9, &v13);
   v9 = v13;
   if (v13 != 0) {
   LABEL_3:
@@ -1545,7 +1561,7 @@ _QWORD* SdkHr_e4ad0(_QWORD* result)
         }
         else {
           v2 = result;
-          v1 = (_QWORD*)SdkRoutine_85a1a0(48);
+          v1 = (_QWORD*)nn_fs_detail_Allocate_plt(48);
           result = v2;
           if (v1 == nullptr) {
             v2[1] = 0;
@@ -1586,7 +1602,7 @@ _QWORD* SdkHr_e5770(_QWORD* result)
         }
         else {
           v2 = result;
-          v1 = (_QWORD*)SdkRoutine_85a1a0(48);
+          v1 = (_QWORD*)nn_fs_detail_Allocate_plt(48);
           result = v2;
           if (v1 == nullptr) {
             v2[1] = 0;
@@ -1627,7 +1643,7 @@ _QWORD* SdkHr_e6ca0(_QWORD* result)
         }
         else {
           v2 = result;
-          v1 = (_QWORD*)SdkRoutine_85a1a0(48);
+          v1 = (_QWORD*)nn_fs_detail_Allocate_plt(48);
           result = v2;
           if (v1 == nullptr) {
             v2[1] = 0;
@@ -1668,7 +1684,7 @@ _QWORD* SdkHr_e8f90(_QWORD* result)
         }
         else {
           v2 = result;
-          v1 = (_QWORD*)SdkRoutine_85a1a0(48);
+          v1 = (_QWORD*)nn_fs_detail_Allocate_plt(48);
           result = v2;
           if (v1 == nullptr) {
             v2[1] = 0;
@@ -1709,7 +1725,7 @@ _QWORD* SdkHr_ea420(_QWORD* result)
         }
         else {
           v2 = result;
-          v1 = (_QWORD*)SdkRoutine_85a1a0(48);
+          v1 = (_QWORD*)nn_fs_detail_Allocate_plt(48);
           result = v2;
           if (v1 == nullptr) {
             v2[1] = 0;
@@ -1748,7 +1764,7 @@ __int64 SdkHr_ea5e0(__int64 a1, __int64* a2, __int64 a3, __int64* a4,
   v19 = 0;
   v17 = 0;
   v18 = &v19;
-  SdkRoutine_eadc0(&v17);
+  SdkHr_eadc0_eadc0(&v17);
   if (v18 == nullptr) {
     v14 = 5642;
     v15 = v19;
@@ -1760,7 +1776,8 @@ __int64 SdkHr_ea5e0(__int64 a1, __int64* a2, __int64 a3, __int64* a4,
   v12 = *a4;
   v13 = a4[1];
   v17 = *a2;
-  v14 = SdkRoutine_eab40(a1 + 8, &v17, a3, v12, v13, a5, a6, 64, &v19);
+  v14 = nn_sf_cmif_client_CmifDomainProxyKind_ProcessWithObjects_eab40(
+      a1 + 8, &v17, a3, v12, v13, a5, a6, 64, &v19);
   v15 = v19;
   if (v19 != 0) {
   LABEL_3:
@@ -1785,7 +1802,7 @@ _QWORD* SdkHr_ea870(_QWORD* result)
         }
         else {
           v2 = result;
-          v1 = (_QWORD*)SdkRoutine_85a1a0(48);
+          v1 = (_QWORD*)nn_fs_detail_Allocate_plt(48);
           result = v2;
           if (v1 == nullptr) {
             v2[1] = 0;
@@ -1826,7 +1843,7 @@ _QWORD* SdkHr_eadc0(_QWORD* result)
         }
         else {
           v2 = result;
-          v1 = (_QWORD*)SdkRoutine_85a1a0(48);
+          v1 = (_QWORD*)nn_fs_detail_Allocate_plt(48);
           result = v2;
           if (v1 == nullptr) {
             v2[1] = 0;
@@ -1867,7 +1884,7 @@ _QWORD* SdkHr_eaea0(_QWORD* result)
         }
         else {
           v2 = result;
-          v1 = (_QWORD*)SdkRoutine_85a1a0(48);
+          v1 = (_QWORD*)nn_fs_detail_Allocate_plt(48);
           result = v2;
           if (v1 == nullptr) {
             v2[1] = 0;
@@ -1908,7 +1925,7 @@ _QWORD* SdkHr_eb490(_QWORD* result)
         }
         else {
           v2 = result;
-          v1 = (_QWORD*)SdkRoutine_85a1a0(48);
+          v1 = (_QWORD*)nn_fs_detail_Allocate_plt(48);
           result = v2;
           if (v1 == nullptr) {
             v2[1] = 0;
@@ -1935,7 +1952,8 @@ _QWORD* SdkHr_eb490(_QWORD* result)
 
 __int64 SdkHr_eb720(__int64 a1, _QWORD* a2, __int64 a3)
 {
-  return SdkRoutine_ebe10(a1 + 8, *a2, a2[1], a3, 74);
+  return nn_sf_cmif_client_CmifDomainProxyKind_Process_ebe10(a1 + 8, *a2, a2[1],
+                                                             a3, 74);
 }
 
 _QWORD* SdkHr_eb790(_QWORD* result)
@@ -1954,7 +1972,7 @@ _QWORD* SdkHr_eb790(_QWORD* result)
         }
         else {
           v2 = result;
-          v1 = (_QWORD*)SdkRoutine_85a1a0(48);
+          v1 = (_QWORD*)nn_fs_detail_Allocate_plt(48);
           result = v2;
           if (v1 == nullptr) {
             v2[1] = 0;
@@ -1995,7 +2013,7 @@ _QWORD* SdkHr_eb9e0(_QWORD* result)
         }
         else {
           v2 = result;
-          v1 = (_QWORD*)SdkRoutine_85a1a0(48);
+          v1 = (_QWORD*)nn_fs_detail_Allocate_plt(48);
           result = v2;
           if (v1 == nullptr) {
             v2[1] = 0;
@@ -2022,7 +2040,8 @@ _QWORD* SdkHr_eb9e0(_QWORD* result)
 
 __int64 SdkHr_ebab0(__int64 a1, __int64 a2, _QWORD* a3, __int64 a4)
 {
-  return SdkRoutine_ebae0(a1 + 8, a2, *a3, a3[1], a4, 0);
+  return nn_sf_cmif_client_CmifDomainProxyKind_Process_ebae0(a1 + 8, a2, *a3,
+                                                             a3[1], a4, 0);
 }
 
 _QWORD* SdkHr_ec9f0(_QWORD* result)
@@ -2041,7 +2060,7 @@ _QWORD* SdkHr_ec9f0(_QWORD* result)
         }
         else {
           v2 = result;
-          v1 = (_QWORD*)SdkRoutine_85a1a0(48);
+          v1 = (_QWORD*)nn_fs_detail_Allocate_plt(48);
           result = v2;
           if (v1 == nullptr) {
             v2[1] = 0;
@@ -2082,7 +2101,7 @@ _QWORD* SdkHr_ecd30(_QWORD* result)
         }
         else {
           v2 = result;
-          v1 = (_QWORD*)SdkRoutine_85a1a0(48);
+          v1 = (_QWORD*)nn_fs_detail_Allocate_plt(48);
           result = v2;
           if (v1 == nullptr) {
             v2[1] = 0;
@@ -2123,7 +2142,7 @@ _QWORD* SdkHr_ed440(_QWORD* result)
         }
         else {
           v2 = result;
-          v1 = (_QWORD*)SdkRoutine_85a1a0(48);
+          v1 = (_QWORD*)nn_fs_detail_Allocate_plt(48);
           result = v2;
           if (v1 == nullptr) {
             v2[1] = 0;
@@ -2164,7 +2183,7 @@ _QWORD* SdkHr_ed700(_QWORD* result)
         }
         else {
           v2 = result;
-          v1 = (_QWORD*)SdkRoutine_85a1a0(48);
+          v1 = (_QWORD*)nn_fs_detail_Allocate_plt(48);
           result = v2;
           if (v1 == nullptr) {
             v2[1] = 0;
@@ -2205,7 +2224,7 @@ _QWORD* SdkHr_ee820(_QWORD* result)
         }
         else {
           v2 = result;
-          v1 = (_QWORD*)SdkRoutine_85a1a0(48);
+          v1 = (_QWORD*)nn_fs_detail_Allocate_plt(48);
           result = v2;
           if (v1 == nullptr) {
             v2[1] = 0;
@@ -2246,7 +2265,7 @@ _QWORD* SdkHr_ee920(_QWORD* result)
         }
         else {
           v2 = result;
-          v1 = (_QWORD*)SdkRoutine_85a1a0(48);
+          v1 = (_QWORD*)nn_fs_detail_Allocate_plt(48);
           result = v2;
           if (v1 == nullptr) {
             v2[1] = 0;
@@ -2287,7 +2306,7 @@ _QWORD* SdkHr_ef260(_QWORD* result)
         }
         else {
           v2 = result;
-          v1 = (_QWORD*)SdkRoutine_85a1a0(48);
+          v1 = (_QWORD*)nn_fs_detail_Allocate_plt(48);
           result = v2;
           if (v1 == nullptr) {
             v2[1] = 0;
@@ -2323,7 +2342,7 @@ __int64 SdkHr_ef3b0(__int64 a1, __int64* a2, unsigned __int8 a3)
   v11 = 0;
   v9 = 0;
   v10 = &v11;
-  SdkRoutine_ef5c0(&v9);
+  SdkHr_ef5c0_ef5c0(&v9);
   if (v10 == nullptr) {
     v6 = 5642;
     v7 = v11;
@@ -2333,7 +2352,8 @@ __int64 SdkHr_ef3b0(__int64 a1, __int64* a2, unsigned __int8 a3)
     goto LABEL_3;
   }
   v9 = *a2;
-  v6 = SdkRoutine_e9060(a1 + 8, &v9, a3, 800, &v11);
+  v6 = nn_sf_cmif_client_CmifDomainProxyKind_ProcessWithObjects_e9060(
+      a1 + 8, &v9, a3, 800, &v11);
   v7 = v11;
   if (v11 != 0) {
   LABEL_3:
@@ -2358,7 +2378,7 @@ _QWORD* SdkHr_ef5c0(_QWORD* result)
         }
         else {
           v2 = result;
-          v1 = (_QWORD*)SdkRoutine_85a1a0(48);
+          v1 = (_QWORD*)nn_fs_detail_Allocate_plt(48);
           result = v2;
           if (v1 == nullptr) {
             v2[1] = 0;
@@ -2394,7 +2414,7 @@ __int64 SdkHr_ef6b0(__int64 a1, __int64* a2)
   v9 = 0;
   v7 = 0;
   v8 = &v9;
-  SdkRoutine_efaf0(&v7);
+  SdkHr_efaf0_efaf0(&v7);
   if (v8 == nullptr) {
     v4 = 5642;
     v5 = v9;
@@ -2404,7 +2424,8 @@ __int64 SdkHr_ef6b0(__int64 a1, __int64* a2)
     goto LABEL_3;
   }
   v7 = *a2;
-  v4 = SdkRoutine_e3b70(a1 + 8, &v7, 2, &v9);
+  v4 = nn_sf_cmif_client_CmifDomainProxyKind_ProcessWithObjects_e3b70(
+      a1 + 8, &v7, 2, &v9);
   v5 = v9;
   if (v9 != 0) {
   LABEL_3:
@@ -2424,7 +2445,7 @@ __int64 SdkHr_ef740(__int64 a1, __int64* a2)
   v9 = 0;
   v7 = 0;
   v8 = &v9;
-  SdkRoutine_efaf0(&v7);
+  SdkHr_efaf0_efaf0(&v7);
   if (v8 == nullptr) {
     v4 = 5642;
     v5 = v9;
@@ -2434,7 +2455,8 @@ __int64 SdkHr_ef740(__int64 a1, __int64* a2)
     goto LABEL_3;
   }
   v7 = *a2;
-  v4 = SdkRoutine_e3b70(a1 + 8, &v7, 3, &v9);
+  v4 = nn_sf_cmif_client_CmifDomainProxyKind_ProcessWithObjects_e3b70(
+      a1 + 8, &v7, 3, &v9);
   v5 = v9;
   if (v9 != 0) {
   LABEL_3:
@@ -2454,7 +2476,7 @@ __int64 SdkHr_ef7d0(__int64 a1, __int64* a2)
   v9 = 0;
   v7 = 0;
   v8 = &v9;
-  SdkRoutine_efd40(&v7);
+  SdkHr_efd40_efd40(&v7);
   if (v8 == nullptr) {
     v4 = 5642;
     v5 = v9;
@@ -2464,7 +2486,8 @@ __int64 SdkHr_ef7d0(__int64 a1, __int64* a2)
     goto LABEL_3;
   }
   v7 = *a2;
-  v4 = SdkRoutine_e3b70(a1 + 8, &v7, 10, &v9);
+  v4 = nn_sf_cmif_client_CmifDomainProxyKind_ProcessWithObjects_e3b70(
+      a1 + 8, &v7, 10, &v9);
   v5 = v9;
   if (v9 != 0) {
   LABEL_3:
@@ -2484,7 +2507,7 @@ __int64 SdkHr_ef860(__int64 a1, __int64* a2, __int64 a3)
   v11 = 0;
   v9 = 0;
   v10 = &v11;
-  SdkRoutine_f0930(&v9);
+  SdkHr_f0930(&v9);
   if (v10 == nullptr) {
     v6 = 5642;
     v7 = v11;
@@ -2494,7 +2517,8 @@ __int64 SdkHr_ef860(__int64 a1, __int64* a2, __int64 a3)
     goto LABEL_3;
   }
   v9 = *a2;
-  v6 = SdkRoutine_e6620(a1 + 8, &v9, a3, 20, &v11);
+  v6 = nn_sf_cmif_client_CmifDomainProxyKind_ProcessWithObjects_e6620(
+      a1 + 8, &v9, a3, 20, &v11);
   v7 = v11;
   if (v11 != 0) {
   LABEL_3:
@@ -2519,7 +2543,7 @@ _QWORD* SdkHr_efaf0(_QWORD* result)
         }
         else {
           v2 = result;
-          v1 = (_QWORD*)SdkRoutine_85a1a0(48);
+          v1 = (_QWORD*)nn_fs_detail_Allocate_plt(48);
           result = v2;
           if (v1 == nullptr) {
             v2[1] = 0;
@@ -2560,7 +2584,7 @@ _QWORD* SdkHr_efd40(_QWORD* result)
         }
         else {
           v2 = result;
-          v1 = (_QWORD*)SdkRoutine_85a1a0(48);
+          v1 = (_QWORD*)nn_fs_detail_Allocate_plt(48);
           result = v2;
           if (v1 == nullptr) {
             v2[1] = 0;
@@ -2601,7 +2625,7 @@ _QWORD* SdkHr_f2b70(_QWORD* result)
         }
         else {
           v2 = result;
-          v1 = (_QWORD*)SdkRoutine_85a1a0(48);
+          v1 = (_QWORD*)nn_fs_detail_Allocate_plt(48);
           result = v2;
           if (v1 == nullptr) {
             v2[1] = 0;
@@ -2642,7 +2666,7 @@ _QWORD* SdkHr_f2f80(_QWORD* result)
         }
         else {
           v2 = result;
-          v1 = (_QWORD*)SdkRoutine_85a1a0(48);
+          v1 = (_QWORD*)nn_fs_detail_Allocate_plt(48);
           result = v2;
           if (v1 == nullptr) {
             v2[1] = 0;
@@ -2683,7 +2707,7 @@ _QWORD* SdkHr_f3410(_QWORD* result)
         }
         else {
           v2 = result;
-          v1 = (_QWORD*)SdkRoutine_85a1a0(48);
+          v1 = (_QWORD*)nn_fs_detail_Allocate_plt(48);
           result = v2;
           if (v1 == nullptr) {
             v2[1] = 0;
@@ -2718,7 +2742,7 @@ __int64 SdkHr_f34f0(_QWORD* a1, int a2)
   int v10;
   __int64 v12;
 
-  v4 = SdkRoutine_858b60(a1 + 1);
+  v4 = nn_os_SdkMutexType_Lock_plt(a1 + 1);
   v6 = a1[2];
   v5 = a1[3];
   a1[3] = *(_QWORD*)(v5 + 8);
@@ -2727,17 +2751,18 @@ __int64 SdkHr_f34f0(_QWORD* a1, int a2)
   *(_DWORD*)v5 = a2;
   v7 = a1[4];
   if (*(_BYTE*)v7 == 1) {
-    if ((unsigned int)SdkRoutine_85b110(v4) != 0) {
+    if ((unsigned int)nn_fs_GetPriorityRawOnCurrentThreadForInternalUse_plt(
+            v4) != 0) {
       v8 = *(_DWORD*)(v7 + 8);
       if ((*(_BYTE*)(v7 + 2) & 1) != 0) {
         *(_BYTE*)(v7 + 2) = 0;
         *(_DWORD*)(v7 + 8) = v8 - 1;
         if (v8 != 4 && v6 != 0) {
-          return SdkRoutine_858b80(a1 + 1);
+          return nn_os_SdkMutexType_Unlock_plt(a1 + 1);
         }
       LABEL_23:
-        SdkRoutine_85b0e0((char*)a1 + 12);
-        return SdkRoutine_858b80(a1 + 1);
+        nn_os_SdkConditionVariableType_Broadcast_plt((char*)a1 + 12);
+        return nn_os_SdkMutexType_Unlock_plt(a1 + 1);
       }
       v12 = 8;
     }
@@ -2748,7 +2773,7 @@ __int64 SdkHr_f34f0(_QWORD* a1, int a2)
         *(_BYTE*)(v7 + 1) = 0;
         *(_DWORD*)(v7 + 4) = v10;
         if (v10 != 0 && v6 != 0) {
-          return SdkRoutine_858b80(a1 + 1);
+          return nn_os_SdkMutexType_Unlock_plt(a1 + 1);
         }
         goto LABEL_23;
       }
@@ -2759,7 +2784,7 @@ __int64 SdkHr_f34f0(_QWORD* a1, int a2)
   if (v6 == 0) {
     goto LABEL_23;
   }
-  return SdkRoutine_858b80(a1 + 1);
+  return nn_os_SdkMutexType_Unlock_plt(a1 + 1);
 }
 
 __int64 SdkHr_f3740(_QWORD* a1)
@@ -2774,13 +2799,13 @@ __int64 SdkHr_f3740(_QWORD* a1)
   int v9;
   unsigned int v10;
 
-  for (i = SdkRoutine_858b60(a1 + 1);;
-       i = SdkRoutine_85b130((char*)a1 + 12, a1 + 1)) {
+  for (i = nn_os_SdkMutexType_Lock_plt(a1 + 1);;
+       i = nn_os_SdkConditionVariableType_Wait_plt((char*)a1 + 12, a1 + 1)) {
     v3 = a1[4];
     if (*(_BYTE*)v3 != 1) {
       goto LABEL_8;
     }
-    i = SdkRoutine_85b110(i);
+    i = nn_fs_GetPriorityRawOnCurrentThreadForInternalUse_plt(i);
     if ((_DWORD)i != 0) {
       v4 = *(_DWORD*)(v3 + 8);
       if (v4 >= 4) {
@@ -2808,7 +2833,8 @@ __int64 SdkHr_f3740(_QWORD* a1)
   LABEL_9:
     v6 = a1[4];
     if (*(_BYTE*)v6 == 1) {
-      if ((unsigned int)SdkRoutine_85b110(i) != 0) {
+      if ((unsigned int)nn_fs_GetPriorityRawOnCurrentThreadForInternalUse_plt(
+              i) != 0) {
         v7 = *(_DWORD*)(v6 + 8);
         if (*(_BYTE*)(v6 + 2) == 1) {
           *(_BYTE*)(v6 + 2) = 0;
@@ -2829,7 +2855,7 @@ __int64 SdkHr_f3740(_QWORD* a1)
   *((_QWORD*)v5 + 1) = a1[3];
   a1[3] = v5;
   v10 = *v5;
-  SdkRoutine_858b80(a1 + 1);
+  nn_os_SdkMutexType_Unlock_plt(a1 + 1);
   return v10;
 }
 
@@ -2843,7 +2869,7 @@ __int64 SdkHr_f3860(__int64 a1)
   *(_DWORD*)(a1 + 24) = 0;
   *(_QWORD*)a1 = v2 + 16;
   *(_QWORD*)(a1 + 16) = a1 + 72;
-  result = SdkRoutine_85b140(a1 + 28);
+  result = nn_os_SdkConditionVariableType_Initialize_plt(a1 + 28);
   v4 = *(_QWORD*)(a1 + 16);
   *(_QWORD*)(a1 + 32) = 0;
   *(_QWORD*)(a1 + 40) = v4;
@@ -2891,17 +2917,17 @@ __int64 SdkHr_f39c0(_QWORD* a1)
 
   *a1 = SdkData_e86d80 + 16;
   v2 = a1 + 8;
-  SdkRoutine_858b60(a1 + 8);
-  SdkRoutine_f3b00((__int64)a1, 0);
-  return SdkRoutine_858b80(v2);
+  nn_os_SdkMutexType_Lock_plt(a1 + 8);
+  nn_sf_hipc_client_ResizeSessions((__int64)a1, 0);
+  return nn_os_SdkMutexType_Unlock_plt(v2);
 }
 
 __int64 SdkHr_f4050(__int64 a1, __int64 a2, __int64 a3, unsigned __int8 a4,
                     _QWORD* a5, __int64 a6, _QWORD* a7, __int64 a8,
                     unsigned __int8 a9)
 {
-  return SdkRoutine_f40b0(a1 + 8, a2, a3, a4, *a5, a5[1], a6, a8, *a7, a7[1],
-                          a8, a9, 0);
+  return nn_sf_cmif_client_CmifDomainProxyKind_Process_f40b0(
+      a1 + 8, a2, a3, a4, *a5, a5[1], a6, a8, *a7, a7[1], a8, a9, 0);
 }
 
 __int64 SdkHr_f42c0()
@@ -2911,7 +2937,7 @@ __int64 SdkHr_f42c0()
   SdkData_eaf8b0 = (__int64)SdkData_e507b8;
   SdkData_eaf8c8 = 0;
   SdkData_eaf8c0 = (__int64)&SdkData_eaf8f8;
-  result = SdkRoutine_85b140(&SdkData_eaf8cc);
+  result = nn_os_SdkConditionVariableType_Initialize_plt(&SdkData_eaf8cc);
   SdkData_eaf8d0 = 0;
   SdkData_eaf8d8 = SdkData_eaf8c0;
   SdkData_eaf8e0 = (__int64)&SdkData_eaf9f8;
@@ -2955,6 +2981,6 @@ __int64 SdkHr_f42c0()
   return result;
 }
 
-__int64 SdkHr_f44a0() { return SdkRoutine_2d0(); }
+__int64 SdkHr_f44a0() { return fw_rtld_RegisterCrtDestructor(); }
 
 #pragma GCC visibility pop

@@ -2,11 +2,15 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 SdkRoutine_1a3030(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_1a31a0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 SdkRoutine_1a34e0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                          _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                          _DWORD);
+__int64 nn_sf_hipc_client_Hipc2ProxyKindBase_Process_1a3030(_QWORD, _QWORD,
+                                                            _QWORD, _QWORD,
+                                                            _QWORD);
+__int64 nn_sf_hipc_client_Hipc2ProxyKindBase_Process_1a31a0(_QWORD, _QWORD,
+                                                            _QWORD, _QWORD,
+                                                            _QWORD);
+__int64 nn_sf_hipc_client_Hipc2ProxyKindBase_Process_1a34e0(
+    _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+    _QWORD, _QWORD, _QWORD, _DWORD);
 __int64 nn_lmem_FreeToExpHeap_plt(_QWORD, _QWORD);
 __int64 nn_os_LockMutex_plt(_QWORD);
 __int64 nn_os_UnlockMutex_plt(_QWORD);
@@ -54,12 +58,14 @@ __int64 nn_socket_resolver_1a2b00(__int64 a1)
 
 __int64 nn_socket_resolver_1a2b90(__int64 a1, _QWORD* a2, unsigned int a3)
 {
-  return SdkRoutine_1a3030(a1 + 8, *a2, a2[1], a3, 0);
+  return nn_sf_hipc_client_Hipc2ProxyKindBase_Process_1a3030(a1 + 8, *a2, a2[1],
+                                                             a3, 0);
 }
 
 __int64 nn_socket_resolver_1a2bb0(__int64 a1, unsigned int a2, _QWORD* a3)
 {
-  return SdkRoutine_1a31a0(a1 + 8, a2, *a3, a3[1], 1);
+  return nn_sf_hipc_client_Hipc2ProxyKindBase_Process_1a31a0(a1 + 8, a2, *a3,
+                                                             a3[1], 1);
 }
 
 __int64 nn_socket_resolver_1a2bd0(__int64 a1, unsigned int a2, __int64 a3,
@@ -75,8 +81,8 @@ __int64 nn_socket_resolver_1a2c30(__int64 a1, unsigned int a2, __int64 a3,
                                   __int64 a7, __int64 a8, _QWORD* a9,
                                   __int64 a10)
 {
-  return SdkRoutine_1a34e0(a1 + 8, a2, a3, *a4, a4[1], a5, a6, a7, a8, *a9,
-                           a9[1], a10, 3);
+  return nn_sf_hipc_client_Hipc2ProxyKindBase_Process_1a34e0(
+      a1 + 8, a2, a3, *a4, a4[1], a5, a6, a7, a8, *a9, a9[1], a10, 3);
 }
 
 #pragma GCC visibility pop
