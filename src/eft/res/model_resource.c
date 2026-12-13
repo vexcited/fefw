@@ -2,10 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_ada070(PSEUDO_X8, _QWORD, _QWORD,
-                                                   _QWORD);
+__attribute__((swiftcall)) void g3d_ada070_rt(PSEUDO_X8, _QWORD, _QWORD,
+                                              _QWORD);
 __int64 GameHr_ad6bb0(void);
-__int64 GameHr_ad7390(_QWORD);
+__int64 ResFile_ad7390_hr(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 snprintf(_QWORD, _QWORD, const char*, ...);
 __int64 strlen(_QWORD);
@@ -26,7 +26,7 @@ ModelResource_bce590_alt1(_QWORD** result) __asm__("ModelResource_bce590");
 __attribute__((swiftcall)) void g3d_ada070(PSEUDO_X8, __int64, __int64,
                                            __int64);
 __int64 GameRoutine_ad6bb0_alt1(_QWORD*) __asm__("GameHr_ad6bb0");
-bool GameRoutine_ad7390_alt1(_QWORD*) __asm__("GameHr_ad7390");
+bool ResFile_ad7390_rt_alt1(_QWORD*) __asm__("ResFile_ad7390_hr");
 int snprintf_alt1(__int64, unsigned __int64, const char*,
                   ...) __asm__("snprintf");
 unsigned __int64 fs_6360e0(__int64, __int64, unsigned __int64, char, int);
@@ -181,7 +181,7 @@ LABEL_20:
     return 0;
   }
   v17 = a1;
-  if (!GameRoutine_ad7390_alt1(*(_QWORD**)(a1 + 184))) {
+  if (!ResFile_ad7390_rt_alt1(*(_QWORD**)(a1 + 184))) {
     return 0;
   }
   if (*(_QWORD*)((*v16)[1] + 592LL) == 0) {
@@ -294,7 +294,7 @@ __int64 ModelResource_Unknown3(__int64 a1)
     *(_BYTE*)(a1 + 8) = 1;
     return 1;
   }
-  if (*(_BYTE*)(v15 + 165) == 1 && GameRoutine_ad7390_alt1((_QWORD*)v15)) {
+  if (*(_BYTE*)(v15 + 165) == 1 && ResFile_ad7390_rt_alt1((_QWORD*)v15)) {
     v16 = *(_QWORD**)(a1 + 184);
     if (v16 != nullptr && *(_QWORD*)(v16[1] + 592LL) == 0) {
       GameRoutine_ad6bb0_alt1(v16);

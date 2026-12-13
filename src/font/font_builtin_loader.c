@@ -14,8 +14,8 @@ __int64 nn_pl_GetBuiltInFontData(_QWORD, _QWORD, _QWORD);
 __int64 strlen(_QWORD);
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_60a1d0(_QWORD, _QWORD, _QWORD,
-                                                  _QWORD, _QWORD);
+void __attribute__((noreturn)) String_60a1d0_rt(_QWORD, _QWORD, _QWORD, _QWORD,
+                                                _QWORD);
 __int64 FontBuiltinLoader_Destructor_alt1(__int64 result) __asm__(
     "FontBuiltinLoader_Destructor");
 __int64 FontBuiltinLoader_DeletingDestructor_alt1(__int64 a1) __asm__(
@@ -25,7 +25,8 @@ FontBuiltinLoader_Unknown2_alt1(__int64 result, __int64 a2,
                                 int a3) __asm__("FontBuiltinLoader_Unknown2");
 __int64 FontBuiltinLoader_Unknown3(__int64 result);
 __int64 FontBuiltinLoader_Unknown4(__int64 a1);
-__int64 GameRoutine_1a09ce0_alt1(
+__int64
+plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
     __int64, const char*,
     unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
                               "9allocatorIcEEE6appendEPKcm_plt");
@@ -120,7 +121,8 @@ __int64 FontBuiltinLoader_Unknown2(__int64 result, const char* a2, int a3)
     *(_WORD*)(result + 40) = 0;
   }
   v7 = strlen_alt1(a2);
-  GameRoutine_1a09ce0_alt1(v4, a2, v7);
+  plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
+      v4, a2, v7);
   if ((*(_BYTE*)(v5 + 40) & 1) != 0) {
     v8 = *(const char**)(v5 + 56);
   }

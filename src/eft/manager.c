@@ -10,7 +10,7 @@ __int64* GameHr_bc8980(_QWORD*, _QWORD*);
 __int64 Config_bc5b80(__int64 result, __int64*, unsigned int);
 __int64 llvm_libcxx_21_libcxx_include___functional_18e4e00(__int64, __int64*);
 __int64 GameHr_5d2fc0(__int64, int, __int64);
-__int64 GameRoutine_60a060(_QWORD, _QWORD, _QWORD);
+__int64 fw_text_String_Assign_explicit_length(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_9a58b0(_QWORD*);
 __int64 GameHr_bc7fc0(_QWORD);
 __int64
@@ -63,13 +63,14 @@ __int64 nn_os_LockMutex_alt1(__int64) __asm__("nn_os_LockMutex");
 __int64 nn_os_UnlockMutex_alt1(__int64) __asm__("nn_os_UnlockMutex");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
-char* GameRoutine_60a060_alt1(char*, __int64,
-                              unsigned __int64) __asm__("GameRoutine_60a060");
+char* fw_text_String_Assign_explicit_length_alt1(
+    char*, __int64,
+    unsigned __int64) __asm__("fw_text_String_Assign_explicit_length");
 int strcmp_alt1(const char*, const char*) __asm__("strcmp");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void Config_bc5b80_alt1(__int64, __int64*,
                         unsigned int) __asm__("Config_bc5b80");
-void GameRoutine_bc81b0_alt1(__int64*, unsigned __int64) __asm__(
+void std_vector_append_alt1(__int64*, unsigned __int64) __asm__(
     "_ZNSt3__16vectorIN4game16UnrecoveredValueILj1ELm8ELm8EEENS_9allocatorIS3_"
     "EEE8__appendEm");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
@@ -307,9 +308,10 @@ char* Manager_bc57c0(__int64* a1, __int64 a2, unsigned __int64 a3)
     }
   }
   else {
-    GameRoutine_bc81b0_alt1((__int64*)(v15 - 24), 63 - v18);
+    std_vector_append_alt1((__int64*)(v15 - 24), 63 - v18);
   }
-  return GameRoutine_60a060_alt1((char*)(a1[37] - 72), a2, a3);
+  return fw_text_String_Assign_explicit_length_alt1((char*)(a1[37] - 72), a2,
+                                                    a3);
 }
 
 unsigned __int128 Manager_bc6460(float* a1, __int64 a2, char a3)

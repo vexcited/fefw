@@ -53,7 +53,7 @@ __attribute__((swiftcall)) void ProcStaffRollSeq_19c1860(PSEUDO_X8 x8_,
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
-char* GameRoutine_60a020(char*, const char*);
+char* fw_text_String_Assign_terminated_text(char*, const char*);
 extern __int64 (*GameData_2121098[])();
 extern __int64 (*game_anonymous_ProcStaffRollSeq_MiddleDrawObj_vtable[])();
 extern __int64 (*game_anonymous_ProcStaffRollSeq_StaffDrawObj_vtable[])();
@@ -77,19 +77,19 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
 __int64
 ui_LayoutAccessor_FindPane_alt1(__int64*,
                                 __int64) __asm__("ui_LayoutAccessor_FindPane");
-void GameRoutine_1563f90_alt1(__int64, __int64) __asm__(
+void std_tree_destroy_alt1(__int64, __int64) __asm__(
     "_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_"
     "traitsIcEENS_9allocatorIcEEEENS_10shared_"
     "ptrIN2ui14LayoutAccessor9AnimationEEEEENS_19__map_value_compareIS7_NS_"
     "4pairIKS7_SC_EENS_4lessIS7_EELb1EEENS5_ISH_EEE7destroyEPNS_11__tree_"
     "nodeISD_PvEE");
-void GameRoutine_1564060_alt1(__int64*) __asm__(
+void std_hash_table_dtor_alt1(__int64*) __asm__(
     "_ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_"
     "11char_traitsIcEENS_9allocatorIcEEEENS_10shared_"
     "ptrIN2ui14LayoutAccessorEEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_"
     "SB_EENSA_8NameHashENS_8equal_toIvEELb1EEENS_21__unordered_map_equalIS7_SG_"
     "SJ_SH_Lb1EEENS5_ISG_EEED2Ev");
-void GameRoutine_658c00_alt1(__int64*) __asm__(
+void std_deque_dtor_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
     "EEED2B8nn210108Ev");
 void __attribute__((noreturn)) String_60a1d0_alt1() __asm__("String_60a1d0");
@@ -102,8 +102,8 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
 __int64 GameHr_1562680(__int64 result, const char*, float);
 __int64 GameHr_19c29e0(const char*);
 __int64 GameHr_5fc1f0(__int64);
-__int64 GameRoutine_60a020_alt1(__int64,
-                                const char*) __asm__("GameRoutine_60a020");
+__int64 fw_text_String_Assign_terminated_text_alt1(
+    __int64, const char*) __asm__("fw_text_String_Assign_terminated_text");
 __int64 Pane_58f8a0(__int64);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(__int64, __int64, unsigned __int64);
@@ -129,7 +129,7 @@ extern __int64 game_g_game_setting_ptr;
 float ui_LayoutAccessor_SetPaneTranslate(__int64*, const char*, __int64);
 void game_156c5d0(__int64, __int64, char);
 void GameHr_19bf2f0(__int64*);
-void __attribute__((noreturn)) GameRoutine_19c29b0();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void snd_Fade_Fade_10c910(__int64, int);
 void ProcStaffRollSeq_Unknown2(__int64 a1);
@@ -220,8 +220,8 @@ void ProcStaffRollSeq_Destructor(__int64 a1)
     (*(void (**)(__int64))(*(_QWORD*)v9 + 16LL))(v9);
     std___1___shared_weak_count___release_weak_alt1(v9);
   }
-  GameRoutine_1564060_alt1((__int64*)(a1 + 328));
-  GameRoutine_1563f90_alt1(a1 + 304, *(_QWORD*)(a1 + 312));
+  std_hash_table_dtor_alt1((__int64*)(a1 + 328));
+  std_tree_destroy_alt1(a1 + 304, *(_QWORD*)(a1 + 312));
   v10 = *(_QWORD*)(a1 + 288);
   if (v10 != 0) {
     std___1___shared_weak_count___release_weak_alt1(v10);
@@ -295,7 +295,7 @@ void ProcStaffRollSeq_Destructor(__int64 a1)
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister_alt1(a1);
-  GameRoutine_658c00_alt1((__int64*)(a1 + 88));
+  std_deque_dtor_alt1((__int64*)(a1 + 88));
 }
 
 void ProcStaffRollSeq_Unknown2(__int64 a1)
@@ -735,14 +735,14 @@ void ProcStaffRollSeq_Unknown2(__int64 a1)
         else {
           v45 = &GameData_1a9f09e;
         }
-        GameRoutine_60a020_alt1(v29 + 40, v45);
+        fw_text_String_Assign_terminated_text_alt1(v29 + 40, v45);
         if (v38 != nullptr) {
           v46 = v38;
         }
         else {
           v46 = &GameData_1a9f09e;
         }
-        GameRoutine_60a020_alt1(v29 + 64, v46);
+        fw_text_String_Assign_terminated_text_alt1(v29 + 64, v46);
         (*(void (**)(__int64))(*(_QWORD*)(v29 + 24) + 40LL))(v41);
         v47 = (atomic_ullong*)(v29 + 8);
         atomic_fetch_add_explicit((atomic_ullong* volatile)(v29 + 8), 1u,
@@ -831,7 +831,7 @@ void ProcStaffRollSeq_Unknown2(__int64 a1)
       else {
         v73 = &GameData_1a9f09e;
       }
-      GameRoutine_60a020_alt1(v29 + 40, v73);
+      fw_text_String_Assign_terminated_text_alt1(v29 + 40, v73);
       (*(void (**)(__int64))(*(_QWORD*)(v29 + 24) + 40LL))(v69);
       v47 = (atomic_ullong*)(v29 + 8);
       atomic_fetch_add_explicit((atomic_ullong* volatile)(v29 + 8), 1u,
@@ -1099,7 +1099,7 @@ void ProcStaffRollSeq_Unknown2(__int64 a1)
           v142 = ((__int64)v137 - v136) >> 4;
           v143 = v142 + 1;
           if ((unsigned __int64)(v142 + 1) >> 60 != 0) {
-            GameRoutine_19c29b0();
+            std_vector_throw_length_error();
           }
           if ((__int64)(v138 - v136) >> 3 > v143) {
             v143 = (__int64)(v138 - v136) >> 3;
@@ -1952,7 +1952,7 @@ __int64 ProcStaffRollSeq_19c14a0(__int64* a1, __int64 a2, const char* a3,
   else {
     v13 = &GameData_1a9f09e;
   }
-  GameRoutine_60a020((char*)(v9 + 40), v13);
+  fw_text_String_Assign_terminated_text((char*)(v9 + 40), v13);
   result = (*(__int64 (**)(__int64))(*(_QWORD*)(v9 + 24) + 40LL))(v10);
   *a1 = v10;
   a1[1] = v9;
@@ -2033,7 +2033,7 @@ __int64 ProcStaffRollSeq_19c16a0(__int64 a1, __int64 a2, const char* a3,
   *(_QWORD*)(v11 + 8) = v14;
   *(_QWORD*)(v11 + 16) = v25[2];
   v18 = !v15;
-  GameRoutine_60a020(v10, v16);
+  fw_text_String_Assign_terminated_text(v10, v16);
   if (a4 != nullptr) {
     v19 = a4;
   }
@@ -2046,7 +2046,7 @@ __int64 ProcStaffRollSeq_19c16a0(__int64 a1, __int64 a2, const char* a3,
   else {
     v20 = v18;
   }
-  GameRoutine_60a020((char*)(a1 + 40), v19);
+  fw_text_String_Assign_terminated_text((char*)(a1 + 40), v19);
   if (a5 != nullptr) {
     v21 = a5;
   }
@@ -2059,7 +2059,7 @@ __int64 ProcStaffRollSeq_19c16a0(__int64 a1, __int64 a2, const char* a3,
   else {
     v22 = v20;
   }
-  GameRoutine_60a020((char*)(a1 + 64), v21);
+  fw_text_String_Assign_terminated_text((char*)(a1 + 64), v21);
   v23 = *(_QWORD*)a1;
   *(_DWORD*)(a1 + 144) = v22;
   *(_BYTE*)(a1 + 148) = 0;

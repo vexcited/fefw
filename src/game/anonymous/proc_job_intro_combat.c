@@ -46,9 +46,9 @@ extern __int64 GameData_21fa470;
 extern __int64 GameData_21fa478;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_GameModeData_instance_;
-void __attribute__((noreturn)) GameRoutine_a0d980(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_out_of_range(_QWORD);
 void __attribute__((noreturn))
-GameRoutine_a0d980_alt1() __asm__("GameRoutine_a0d980");
+std_vector_throw_out_of_range_alt1() __asm__("std_vector_throw_out_of_range");
 void __attribute__((noreturn)) String_60a1d0(_QWORD);
 __int64 ProcJobIntroCombat_a0ccc0(__int64 a1);
 __int64 ProcJobIntroCombat_a0d700(__int64 a1);
@@ -230,7 +230,7 @@ __int64 ProcJobIntroCombat_a0ccc0(__int64 a1)
   v13 = *(__int64**)(v10 + 40);
   v12 = *v13;
   if (v11 >= (v13[1] - *v13) >> 3) {
-    GameRoutine_a0d980(result);
+    std_vector_throw_out_of_range(result);
   }
   v14 = *(_QWORD*)(v12 + 8 * v11);
   if (v14 == 0) {
@@ -619,7 +619,7 @@ __int64 ProcJobIntroCombat_a0d700(__int64 a1)
   v2 = **(_QWORD**)(*(_QWORD*)(a1 + 192) + 40LL);
   if (v1 >= (*(_QWORD*)(*(_QWORD*)(*(_QWORD*)(a1 + 192) + 40LL) + 8LL) - v2) >>
       3) {
-    GameRoutine_a0d980_alt1();
+    std_vector_throw_out_of_range_alt1();
   }
   return game_telop_175ceb0(a1, *(_QWORD*)(*(_QWORD*)(v2 + 8 * v1) + 56LL),
                             *(_QWORD*)(*(_QWORD*)(v2 + 8 * v1) + 40LL));

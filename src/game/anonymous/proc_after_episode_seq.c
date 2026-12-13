@@ -29,7 +29,7 @@ __int64 game_anonymous_ProcAfterEpisodeSeq_Face_SetGrayScale_closure_Invoke(
     __int64 a1, __int64 a2, __int64 a3);
 __int64 GameHr_19bb850(_QWORD);
 __int64 GameHr_19bbae0(_QWORD);
-__int64 GameRoutine_60a020(_QWORD, _QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 __int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_1562680(_QWORD, _QWORD, float);
 __int64 game_809ba0(__int64, float);
@@ -95,7 +95,8 @@ __int64 game_anonymous_ProcAfterEpisodeSeq_Face_SetGrayScale(__int64 result,
                                                              unsigned int a2,
                                                              __int64* a3);
 void ProcAfterEpisodeSeq_Destructor(__int64 a1);
-__int64 GameRoutine_1a09ce0_alt1(
+__int64
+plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
     __int64, const char*,
     unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
                               "9allocatorIcEEE6appendEPKcm_plt");
@@ -295,7 +296,7 @@ unsigned __int64 ProcAfterEpisodeSeq_19bac40(unsigned __int64 result)
     return result;
   }
   v3 = GameHr_19bb850(v1);
-  GameRoutine_60a020(v1 + 24, v3);
+  fw_text_String_Assign_terminated_text(v1 + 24, v3);
   v4 = GameHr_19bbae0(v1);
   v5 = v4;
   if (v4 != 0) {
@@ -336,7 +337,7 @@ unsigned __int64 ProcAfterEpisodeSeq_19bac40(unsigned __int64 result)
   else {
     v8 = (__int64)*msg_MessageManager_empty_text__ptr;
   }
-  GameRoutine_60a020(v1 + 48, v8);
+  fw_text_String_Assign_terminated_text(v1 + 48, v8);
   if (*(_QWORD*)v1 != 0) {
     v9 = *(_QWORD*)(*(_QWORD*)v1 + 32LL);
   }
@@ -1353,7 +1354,8 @@ LABEL_12:
   else {
     v12 = (const char*)&GameData_1abfafc;
   }
-  GameRoutine_1a09ce0_alt1((__int64)v16_.v16, v12, 2u);
+  plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
+      (__int64)v16_.v16, v12, 2u);
   if ((v16_.v16[0] & 1) != 0) {
     v13 = v16_.v17;
   }

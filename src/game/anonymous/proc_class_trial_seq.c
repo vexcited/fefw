@@ -21,7 +21,7 @@ __int64 game_telop_1380220(_QWORD, _QWORD);
 __int64 GameHr_146bcc0(void);
 __int64 GameHr_8679c0(_QWORD);
 __int64 GameHr_8b8620();
-__int64 GameRoutine_8b8d40(_QWORD, _QWORD, _QWORD);
+__int64 ProcClassTrialSeq_8b8d40_rt(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_8b9540();
 __int64 game_anonymous_8b9560();
 __int64 _Z15GameStub_8b96d0v();
@@ -112,7 +112,7 @@ extern int GameData_21f2008;
 extern int GameData_21f2018;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_705570(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 __int64 game_anonymous_ProcClassTrialSeq_ConfirmChange(__int64 a1);
 __int64 ProcClassTrialSeq_8b7db0(__int64 a1);
 __int64 ProcClassTrialSeq_8b7e00(__int64 a1, __int64 a2, __int64 a3);
@@ -149,13 +149,13 @@ __int64 ProcClassTrialSeq_8b8d40(__int64 a1, __int64 a2, __int64 a3);
 __int64 game_ProcInst_Unregister_alt1(__int64 result) __asm__(
     "game_ProcInst_Unregister");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
-void GameRoutine_658c00_alt1(__int64*) __asm__(
+void std_deque_dtor_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
     "EEED2B8nn210108Ev");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_705570_alt1() __asm__("GameRoutine_705570");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void ProcClassTrialSeq_Destructor(__int64 a1);
@@ -329,7 +329,7 @@ __int64 ProcClassTrialSeq_8b7fa0(__int64 a1, __int64 a2, __int64 a3)
 
   v6 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                       232, 16, 0);
-  result = GameRoutine_8b8d40(v6, a2, a3);
+  result = ProcClassTrialSeq_8b8d40_rt(v6, a2, a3);
   if (a1 != 0) {
     v8 = *(_QWORD*)(a1 + 40);
     if (v8 != 0) {
@@ -767,7 +767,7 @@ void ProcClassTrialSeq_Destructor(__int64 a1)
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister_alt1(a1);
-  GameRoutine_658c00_alt1((__int64*)(a1 + 88));
+  std_deque_dtor_alt1((__int64*)(a1 + 88));
 }
 
 void ProcClassTrialSeq_DeletingDestructor(__int64 a1)
@@ -840,7 +840,7 @@ void ProcClassTrialSeq_DeletingDestructor(__int64 a1)
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister_alt1(a1);
-  GameRoutine_658c00_alt1((__int64*)(a1 + 88));
+  std_deque_dtor_alt1((__int64*)(a1 + 88));
   v19 = 128;
   if (*(_QWORD*)(*(_QWORD*)v3 + 200LL) == 0) {
     v19 = 56;
@@ -876,7 +876,7 @@ void game_anonymous_ProcClassTrialSeq_ProcClassTrialSeq_closure_Invoke(
     v8 = (signed __int64)v5 - *v2;
     v9 = (v8 >> 3) + 1;
     if (v9 >> 61 != 0) {
-      GameRoutine_705570_alt1();
+      std_vector_throw_length_error_alt1();
     }
     v10 = v4 - v7;
     v11 = fw_memory_g_heap_manager_ptr;
@@ -891,7 +891,7 @@ void game_anonymous_ProcClassTrialSeq_ProcClassTrialSeq_closure_Invoke(
     }
     if (v12 != 0) {
       if (v12 >> 61 != 0) {
-        GameRoutine_60a210_alt1();
+        std_throw_bad_array_new_length_alt1();
       }
       v13 = fw_memory_HeapManager_Allocate_alt1(
           *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v12, 16, 0);

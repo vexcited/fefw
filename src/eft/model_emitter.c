@@ -3,8 +3,8 @@
 #pragma GCC visibility push(hidden)
 
 __attribute__((swiftcall)) void memory_a6e580(PSEUDO_X8, _QWORD, _QWORD);
-__int64 GameHr_5e5f00(_QWORD);
-__int64 GameHr_ad7390(_QWORD);
+__int64 CameraAnimObj_5e5f00(_QWORD);
+__int64 ResFile_ad7390_hr(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcmp(_QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
@@ -13,7 +13,7 @@ __int64 std___1___shared_weak_count___release_weak();
 __int64 std___1___shared_weak_count_lock(_QWORD);
 __int64 strlen(_QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_14a69f0(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64
@@ -27,8 +27,7 @@ _QWORD* Material_addbe0(_QWORD* result, __int64, __int64, char);
 unsigned __int8 game_bcfba0(float32x4_t*);
 __int64 ModelEmitter_Unknown3(float32x4_t* a1);
 __attribute__((swiftcall)) void
-GameRoutine_a6e580_alt1(PSEUDO_X8, _QWORD*,
-                        const char*) __asm__("memory_a6e580");
+memory_a6e580_rt_alt1(PSEUDO_X8, _QWORD*, const char*) __asm__("memory_a6e580");
 __int64 ModelEmitter_14a5a10_alt1(_QWORD*,
                                   __int64) __asm__("ModelEmitter_14a5a10");
 __int64 ModelEmitter_14a5be0(__int64*);
@@ -43,13 +42,13 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
-bool GameRoutine_ad7390_alt1(_QWORD*) __asm__("GameHr_ad7390");
+bool ResFile_ad7390_rt_alt1(_QWORD*) __asm__("ResFile_ad7390_hr");
 int memcmp_alt1(__int64, __int64, unsigned __int64) __asm__("memcmp");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void GameHr_a6ca80(__int64, __int64, __int64, _QWORD*);
 void __attribute__((noreturn))
-GameRoutine_14a69f0_alt1() __asm__("GameRoutine_14a69f0");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -275,7 +274,7 @@ void ModelEmitter_Unknown2(__int64 a1, __int64* a2)
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   v8[50] = 0;
   *((_DWORD*)v8 + 103) = 1065353216;
-  GameRoutine_ad7390_alt1((_QWORD*)v9),
+  ResFile_ad7390_rt_alt1((_QWORD*)v9),
       v33 = COERCE_AS(__typeof__(v33),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   v12 = ResFile_5e5f00(*(_QWORD*)(*(_QWORD*)(v9 + 8) + 592LL)),
@@ -332,7 +331,7 @@ void ModelEmitter_Unknown2(__int64 a1, __int64* a2)
   }
   v84_.v91[0] = v19;
   if (*(_BYTE*)(v9 + 165) == 1) {
-    v29 = GameRoutine_ad7390_alt1((_QWORD*)v9),
+    v29 = ResFile_ad7390_rt_alt1((_QWORD*)v9),
     v33 = COERCE_AS(__typeof__(v33),
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     v30 = v9 + 32;
@@ -430,7 +429,7 @@ void ModelEmitter_Unknown2(__int64 a1, __int64* a2)
   if (*((_BYTE*)v8 + 136) != 0) {
     v49 = 0;
     do {
-      if (*(_BYTE*)(v9 + 165) == 1 && GameRoutine_ad7390_alt1((_QWORD*)v9)) {
+      if (*(_BYTE*)(v9 + 165) == 1 && ResFile_ad7390_rt_alt1((_QWORD*)v9)) {
         v50 = (_QWORD*)ResFile_5e5f00(*(_QWORD*)(*(_QWORD*)(v9 + 8) + 592LL)),
         v33 = COERCE_AS(__typeof__(v33),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
@@ -438,8 +437,7 @@ void ModelEmitter_Unknown2(__int64 a1, __int64* a2)
       else {
         v50 = nullptr;
       }
-      GameRoutine_a6e580_alt1((void*)(v84_.v84), v50,
-                              (const char*)v8[v49 + 13]),
+      memory_a6e580_rt_alt1((void*)(v84_.v84), v50, (const char*)v8[v49 + 13]),
           v33 = COERCE_AS(__typeof__(v33),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       if (v84_.v86 != 0 || v84_.v87 != 0 || v84_.v88 != 0 || v84_.v89 != 0 ||
@@ -460,7 +458,7 @@ void ModelEmitter_Unknown2(__int64 a1, __int64* a2)
           v63 = ((__int64)v59 - v61) >> 3;
           v64 = v63 + 1;
           if ((unsigned __int64)(v63 + 1) >> 61 != 0) {
-            GameRoutine_14a69f0_alt1(),
+            std_vector_throw_length_error_alt1(),
                 v33 =
                     COERCE_AS(__typeof__(v33),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
@@ -478,7 +476,7 @@ void ModelEmitter_Unknown2(__int64 a1, __int64* a2)
           }
           if (v67 != 0) {
             if (v67 >> 61 != 0) {
-              GameRoutine_60a210_alt1(),
+              std_throw_bad_array_new_length_alt1(),
                   v33 = COERCE_AS(
                       __typeof__(v33),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));

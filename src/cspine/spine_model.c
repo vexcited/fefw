@@ -69,11 +69,12 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
 _QWORD* cspine_SpineModel_Draw_lambda0_Destructor(_QWORD* a1);
 void cspine_SpineModel_Draw_lambda0_DeletingDestructor(_QWORD* a1);
 _QWORD* cspine_SpineModel_Draw_lambda0_Destroy(_QWORD* a1);
-_QWORD* GameRoutine_4e940_alt1(_QWORD* result) __asm__("_Z14GameStub_4e940m");
+_QWORD* GameStub_4e940_alt1(_QWORD* result) __asm__("_Z14GameStub_4e940m");
 __int64* cspine_SpineModel_AsyncArgument_Assign_alt1(
     __int64* result, __int64) __asm__("cspine_SpineModel_AsyncArgument_Assign");
 __int64 GameRoutine_19e10_alt1() __asm__("GameHr_19e10");
-__int64 GameRoutine_4e7c0_alt1(__int64) __asm__("_ZN5spine11SpineObjectnwEm");
+__int64 spine_SpineObject_operator_new_alt1(__int64) __asm__(
+    "_ZN5spine11SpineObjectnwEm");
 __int64 GameRoutine_6040f0_alt1(__int64) __asm__("GameHr_6040f0");
 __int64 GameRoutine_634d80_alt1(__int64, __int64) __asm__("GameHr_634d80");
 __int64 fw_memory_HeapManager_Allocate_alt1(
@@ -946,8 +947,8 @@ bool SpineModel_1912e70(__int64 a1, __int64 a2)
     }
   }
   if (*(_QWORD*)(a1 + 152) == 0) {
-    v9 = (_QWORD*)GameRoutine_4e7c0_alt1(16);
-    GameRoutine_4e940_alt1(v9);
+    v9 = (_QWORD*)spine_SpineObject_operator_new_alt1(16);
+    GameStub_4e940_alt1(v9);
     *v9 = &cspine_TextureLoader_vtable_alt1;
     v9[1] = a1;
     v10 = *(_QWORD*)(a1 + 152);

@@ -20,7 +20,7 @@ extern char GameData_1a9f09e;
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
-void __attribute__((noreturn)) GameRoutine_637c90();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __int64 fs_detail_TempBuffer_CreateBuffer(__int64* a1, unsigned __int64* a2,
                                           char* a3, unsigned __int64 a4,
@@ -186,7 +186,7 @@ __int64 fs_detail_TempBuffer_CreateBuffer(__int64* a1, unsigned __int64* a2,
   v28 = (__int64)v25 - *a1;
   v29 = 1 - 0x3333333333333333LL * (v28 >> 4);
   if (v29 > 0x333333333333333LL) {
-    GameRoutine_637c90();
+    std_vector_throw_length_error();
   }
   v46_.v49 = a1 + 2;
   v30 = 0xCCCCCCCCCCCCCCCDLL * ((__int64)(v24 - v27) >> 4);

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_89cb30(PSEUDO_X8);
+__attribute__((swiftcall)) void TransporterConst_89cb30_rt(PSEUDO_X8);
 __int64 GameHr_1262240(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_12623a0(_QWORD, _QWORD, _QWORD);
 __int64 game_6c51e0(_QWORD);

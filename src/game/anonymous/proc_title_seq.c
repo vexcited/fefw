@@ -71,7 +71,7 @@ game_VariableManager_SetFlag_alt1(__int64 result,
                                   int) __asm__("game_VariableManager_SetFlag");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
-void GameRoutine_16a7080_alt1() __asm__("game_menu_16a7080");
+void game_menu_16a7080_rt_alt1() __asm__("game_menu_16a7080");
 __int64 ProcTitleSeq_9ab8f0(__int64 a1);
 __int64 GameHr_91b5c0();
 bool GameHr_878cc0(unsigned __int8, unsigned __int8, int, int);
@@ -86,8 +86,7 @@ extern __int64* GameData_212e348;
 __int64 GameHr_1562680(__int64 result, const char*, float);
 void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 __int64 GameRoutine_1843a40_alt1(__int64) __asm__("game_1843a40");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt1(__int64, _BYTE*, char, void*) __asm__("task_a4dbe0");
 __int64 LayoutAccessor_155e830(__int64 result, char);
 __int64 LayoutAccessor_15636c0(__int64 result, __int64, char, float);
 float LayoutAccessor_15638b0(__int64*, const char*, char);
@@ -142,7 +141,7 @@ __int64 ProcTitleSeq_9ab8f0(__int64 a1)
     v10_.v10 = game_HashString_alt2((__int64)&GameData_1ade20c);
     game_VariableManager_SetFlag_alt1((__int64)&v10_.v10, 1);
   }
-  GameRoutine_16a7080_alt1();
+  game_menu_16a7080_rt_alt1();
   GameHr_1366ac0((void*)(&v10_), (_QWORD) "Layout/Title.arc", (_QWORD) "Title");
   v3 = v10_.v10;
   v4 = v10_.v11;
@@ -613,7 +612,7 @@ __int64 ProcTitleSeq_9aba50(__int64 result)
       v14_.v29 = 8;
       v14_.v15 = -65529;
       v14_.v16 = -65528;
-      v8 = GameRoutine_a4dbe0_alt1(v7, "MID_Title_Version", 0, v14_.v14);
+      v8 = task_a4dbe0_rt_alt1(v7, "MID_Title_Version", 0, v14_.v14);
       if (v8 != nullptr) {
         v9 = (__int64)v8;
         v10 = ui_LayoutAccessor_FindTextBox((__int64*)(v1 + 224),

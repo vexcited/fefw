@@ -21,7 +21,7 @@ __int64 File_Unknown4_alt1(__int64 a1) __asm__("File_Unknown4");
 bool File_Unknown5(__int64 a1);
 __int64 File_Unknown6(__int64 a1);
 __int64 File_Unknown7(__int64 a1);
-_DWORD* GameRoutine_6544c0_alt1(__int64, __int64) __asm__("as_6544c0");
+_DWORD* as_6544c0_rt_alt1(__int64, __int64) __asm__("as_6544c0");
 __int64 fs_Manager_createFileAsync_fs_File(__int64, __int64);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
@@ -95,7 +95,7 @@ _DWORD* File_Unknown4(__int64 a1)
   v4_.v4[1] = strlen_alt1((const char*)(a1 + 8));
   v4_.v4[2] = GameData_212c3c8_alt1;
   v4_.v5 = 1;
-  result = GameRoutine_6544c0_alt1(v2, (__int64)v4_.v4);
+  result = as_6544c0_rt_alt1(v2, (__int64)v4_.v4);
   *(_QWORD*)(a1 + 136) = result;
   return result;
 }

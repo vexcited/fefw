@@ -12,7 +12,7 @@ __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_7f1670(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 _QWORD* ConditionMap_7f2ec0(__int64* a1, __int64 a2);
 __int64 game_anonymous_ConditionMap_Add_closure_Invoke_7f30c0(__int64 a1,
                                                               _QWORD* a2);
@@ -25,7 +25,7 @@ extern __int64 GameData_21d9d18;
 __int64 ConditionMap_7ec520_alt1(__int64 result,
                                  __int64 a2) __asm__("ConditionMap_7ec520");
 __int64* AssetTableFile_7ea4e0(__int64* result);
-__int64* GameRoutine_7d6200_alt1(__int64* result, _DWORD*) __asm__(
+__int64* std_vector_push_back_alt1(__int64* result, _DWORD*) __asm__(
     "_ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm4ELm4EEENS_9allocatorIS3_"
     "EEE9push_backB8nn210108ERKS3_");
 __int64 __cxa_guard_acquire(_QWORD);
@@ -123,7 +123,7 @@ extern __int64 game_cmdbtl_ProcCmdBtlSeqView_instance_;
 extern char GameData_2216858;
 void AssetTableFile_7f2a20(__int64, unsigned __int64*);
 void ConditionMap_7ec520_alt2(unsigned __int16*) __asm__("ConditionMap_7ec520");
-void GameRoutine_7d6200_alt2(__int64*, _DWORD*) __asm__(
+void std_vector_push_back_alt2(__int64*, _DWORD*) __asm__(
     "_ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm4ELm4EEENS_9allocatorIS3_"
     "EEE9push_backB8nn210108ERKS3_");
 void game_anonymous_ConditionMap_Add_7ebae0(__int64 a1);
@@ -189,7 +189,7 @@ __int64 ConditionMap_7ea0c0(__int64 result)
         v2 = GameData_21d9bd8 & 0xFFF;
         *(_QWORD*)(GameData_21d9d00 + 8 * v2) =
             ConditionMap_7f2ec0(&GameData_21d9ce8, GameData_21d9bd8);
-        GameRoutine_7d6200_alt1(&GameData_21d9d18, &v26);
+        std_vector_push_back_alt1(&GameData_21d9d18, &v26);
       }
     }
   LABEL_14:
@@ -223,7 +223,7 @@ __int64 ConditionMap_7ea0c0(__int64 result)
         v26 = v7 & 0xFFF;
         *(_QWORD*)(GameData_21d9d00 + 8 * (v7 & 0xFFF)) =
             ConditionMap_7f2ec0(&GameData_21d9ce8, v7);
-        GameRoutine_7d6200_alt1(&GameData_21d9d18, &v26);
+        std_vector_push_back_alt1(&GameData_21d9d18, &v26);
       }
     }
   LABEL_25:
@@ -256,7 +256,7 @@ __int64 ConditionMap_7ea0c0(__int64 result)
         v26 = v12 & 0xFFF;
         *(_QWORD*)(GameData_21d9d00 + 8 * (v12 & 0xFFF)) =
             ConditionMap_7f2ec0(&GameData_21d9ce8, v12);
-        GameRoutine_7d6200_alt1(&GameData_21d9d18, &v26);
+        std_vector_push_back_alt1(&GameData_21d9d18, &v26);
       }
     }
   LABEL_36:
@@ -289,7 +289,7 @@ __int64 ConditionMap_7ea0c0(__int64 result)
         v26 = v17 & 0xFFF;
         *(_QWORD*)(GameData_21d9d00 + 8 * (v17 & 0xFFF)) =
             ConditionMap_7f2ec0(&GameData_21d9ce8, v17);
-        GameRoutine_7d6200_alt1(&GameData_21d9d18, &v26);
+        std_vector_push_back_alt1(&GameData_21d9d18, &v26);
       }
     }
   LABEL_47:
@@ -323,7 +323,7 @@ __int64 ConditionMap_7ea0c0(__int64 result)
         v26 = result & 0xFFF;
         *(_QWORD*)(GameData_21d9d00 + 8 * (result & 0xFFF)) =
             ConditionMap_7f2ec0(&GameData_21d9ce8, result);
-        return (__int64)GameRoutine_7d6200_alt1(&GameData_21d9d18, &v26);
+        return (__int64)std_vector_push_back_alt1(&GameData_21d9d18, &v26);
       }
     }
   }
@@ -396,7 +396,7 @@ __int64 ConditionMap_7ea800(__int64 result)
       v30 = *(_DWORD*)result & 0xFFF;
       *(_QWORD*)(GameData_21d9d00 + 8 * (v2 & 0xFFF)) =
           ConditionMap_7f2ec0(&GameData_21d9ce8, v2);
-      GameRoutine_7d6200_alt1(&GameData_21d9d18, &v30);
+      std_vector_push_back_alt1(&GameData_21d9d18, &v30);
     }
   }
 LABEL_14:
@@ -429,7 +429,7 @@ LABEL_14:
       v30 = result & 0xFFF;
       *(_QWORD*)(GameData_21d9d00 + 8 * (result & 0xFFF)) =
           ConditionMap_7f2ec0(&GameData_21d9ce8, result);
-      result = (__int64)GameRoutine_7d6200_alt1(&GameData_21d9d18, &v30);
+      result = (__int64)std_vector_push_back_alt1(&GameData_21d9d18, &v30);
     }
   }
 LABEL_25:
@@ -510,7 +510,7 @@ LABEL_25:
       v30 = v12 & 0xFFF;
       *(_QWORD*)(GameData_21d9d00 + 8 * (v12 & 0xFFF)) =
           ConditionMap_7f2ec0(&GameData_21d9ce8, v12);
-      result = (__int64)GameRoutine_7d6200_alt1(&GameData_21d9d18, &v30);
+      result = (__int64)std_vector_push_back_alt1(&GameData_21d9d18, &v30);
     }
   }
 LABEL_37:
@@ -609,7 +609,7 @@ LABEL_37:
     v30 = v18 & 0xFFF;
     *(_QWORD*)(GameData_21d9d00 + 8 * v19) =
         ConditionMap_7f2ec0(&GameData_21d9ce8, v18);
-    return (__int64)GameRoutine_7d6200_alt1(&GameData_21d9d18, &v30);
+    return (__int64)std_vector_push_back_alt1(&GameData_21d9d18, &v30);
   default:
     return result;
   }
@@ -695,7 +695,7 @@ void game_anonymous_ConditionMap_Add_7ebae0(__int64 a1)
       LODWORD(v37_.v37[0]) = v2 & 0xFFF;
       *(_QWORD*)(GameData_21d9d00 + 8 * (v2 & 0xFFF)) =
           ConditionMap_7f2ec0(&GameData_21d9ce8, v2);
-      GameRoutine_7d6200_alt2(&GameData_21d9d18, v37_.v37);
+      std_vector_push_back_alt2(&GameData_21d9d18, v37_.v37);
     }
   }
 LABEL_16:
@@ -771,7 +771,7 @@ LABEL_32:
       v11 = GameData_21d9ca8 & 0xFFF;
       *(_QWORD*)(GameData_21d9d00 + 8 * v11) =
           ConditionMap_7f2ec0(&GameData_21d9ce8, GameData_21d9ca8);
-      GameRoutine_7d6200_alt2(&GameData_21d9d18, v37_.v37);
+      std_vector_push_back_alt2(&GameData_21d9d18, v37_.v37);
     }
   }
 LABEL_45:
@@ -807,7 +807,7 @@ LABEL_45:
           LODWORD(v37_.v37[0]) = v17 & 0xFFF;
           *(_QWORD*)(GameData_21d9d00 + 8 * (v17 & 0xFFF)) =
               ConditionMap_7f2ec0(&GameData_21d9ce8, v17);
-          GameRoutine_7d6200_alt2(&GameData_21d9d18, v37_.v37);
+          std_vector_push_back_alt2(&GameData_21d9d18, v37_.v37);
         }
       }
     LABEL_58:
@@ -846,7 +846,7 @@ LABEL_45:
           LODWORD(v37_.v37[0]) = v22 & 0xFFF;
           *(_QWORD*)(GameData_21d9d00 + 8 * (v22 & 0xFFF)) =
               ConditionMap_7f2ec0(&GameData_21d9ce8, v22);
-          GameRoutine_7d6200_alt2(&GameData_21d9d18, v37_.v37);
+          std_vector_push_back_alt2(&GameData_21d9d18, v37_.v37);
         }
       }
     LABEL_69:
@@ -887,7 +887,7 @@ LABEL_45:
         LODWORD(v37_.v37[0]) = v28 & 0xFFF;
         *(_QWORD*)(GameData_21d9d00 + 8 * (v28 & 0xFFF)) =
             ConditionMap_7f2ec0(&GameData_21d9ce8, v28);
-        GameRoutine_7d6200_alt2(&GameData_21d9d18, v37_.v37);
+        std_vector_push_back_alt2(&GameData_21d9d18, v37_.v37);
       }
     }
   }
@@ -983,7 +983,7 @@ __int64 ConditionMap_7ec000(__int64 result)
         v39 = *(_DWORD*)result & 0xFFF;
         *(_QWORD*)(GameData_21d9d00 + 8 * (v1 & 0xFFF)) =
             ConditionMap_7f2ec0(&GameData_21d9ce8, v1);
-        GameRoutine_7d6200_alt1(&GameData_21d9d18, &v39);
+        std_vector_push_back_alt1(&GameData_21d9d18, &v39);
       }
     }
   LABEL_13:
@@ -1017,7 +1017,7 @@ __int64 ConditionMap_7ec000(__int64 result)
         v39 = result & 0xFFF;
         *(_QWORD*)(GameData_21d9d00 + 8 * (result & 0xFFF)) =
             ConditionMap_7f2ec0(&GameData_21d9ce8, result);
-        result = (__int64)GameRoutine_7d6200_alt1(&GameData_21d9d18, &v39);
+        result = (__int64)std_vector_push_back_alt1(&GameData_21d9d18, &v39);
       }
     }
   LABEL_24:
@@ -1287,7 +1287,7 @@ __int64 ConditionMap_7ec000(__int64 result)
       v39 = v12 & 0xFFF;
       *(_QWORD*)(GameData_21d9d00 + 8 * v13) =
           ConditionMap_7f2ec0(&GameData_21d9ce8, v12);
-      result = (__int64)GameRoutine_7d6200_alt1(&GameData_21d9d18, &v39);
+      result = (__int64)std_vector_push_back_alt1(&GameData_21d9d18, &v39);
       goto LABEL_113;
     }
   }
@@ -1340,7 +1340,7 @@ __int64 ConditionMap_7ec520(__int64 result)
           v8 = result & 0xFFF;
           *(_QWORD*)(GameData_21d9d00 + 8 * (result & 0xFFF)) =
               ConditionMap_7f2ec0(&GameData_21d9ce8, result);
-          result = (__int64)GameRoutine_7d6200_alt1(&GameData_21d9d18, &v8);
+          result = (__int64)std_vector_push_back_alt1(&GameData_21d9d18, &v8);
         }
       }
     LABEL_4:
@@ -1390,7 +1390,7 @@ _QWORD* ConditionMap_7f2ec0(__int64* a1, __int64 a2)
     goto LABEL_5;
   }
   if (v5 >> 60 != 0) {
-    GameRoutine_7f1670();
+    std_vector_throw_length_error();
   }
   v9 = (unsigned __int64)v7 - v3;
   v10 = ((__int64)v7 - v3) >> 3;

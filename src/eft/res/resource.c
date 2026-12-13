@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameHr_17d4db0(_QWORD, _QWORD);
+__int64 Registration_17d4db0_hr(_QWORD, _QWORD);
 __int64 GameHr_631500(_QWORD, _QWORD);
 __int64 GameHr_634d80(_QWORD, _QWORD);
 __int64 fs_635a60(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
@@ -28,15 +28,16 @@ _QWORD* Resource_Destructor_bcdae0(_QWORD* result);
 __int64 Resource_DeletingDestructor_alt1(_QWORD* a1) __asm__(
     "Resource_DeletingDestructor");
 __int64 Resource_Unknown2(__int64 a1);
-__int64 GameRoutine_17d4db0_alt1(__int64, __int64) __asm__("GameHr_17d4db0");
+__int64
+Registration_17d4db0_rt_alt1(__int64,
+                             __int64) __asm__("Registration_17d4db0_hr");
 __int64 GameRoutine_631500_alt1(__int64 result,
                                 _QWORD*) __asm__("GameHr_631500");
 __int64 GameRoutine_634d80_alt1(__int64, __int64) __asm__("GameHr_634d80");
-__int64 GameRoutine_635a60_alt1(__int64, __int64*, char, char, __int64,
-                                __int64) __asm__("fs_635a60");
-unsigned __int128 GameRoutine_635a60_alt1_pair(__int64, __int64*, char, char,
-                                               __int64,
-                                               __int64) __asm__("fs_635a60");
+__int64 fs_635a60_rt_alt1(__int64, __int64*, char, char, __int64,
+                          __int64) __asm__("fs_635a60");
+unsigned __int128 fs_635a60_rt_alt1_pair(__int64, __int64*, char, char, __int64,
+                                         __int64) __asm__("fs_635a60");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -172,8 +173,8 @@ __int64 Resource_Unknown2(__int64 a1)
     v34_.v36 = v7;
     v34_.v37 = &v39_.v39;
     v9 = ({
-      unsigned __int128 r_ = GameRoutine_635a60_alt1_pair(v7, v29_.v29, 0, 0, 0,
-                                                          (__int64)&v34_.v34);
+      unsigned __int128 r_ =
+          fs_635a60_rt_alt1_pair(v7, v29_.v29, 0, 0, 0, (__int64)&v34_.v34);
       v8 = COERCE_AS(__typeof__(v8), (unsigned long long)(r_ >> 64));
       (__int64)(unsigned long long)r_;
     });
@@ -199,7 +200,7 @@ __int64 Resource_Unknown2(__int64 a1)
                      PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       *(_QWORD*)v13 = v9;
       *(_DWORD*)(v13 + 8) = v12;
-      GameRoutine_17d4db0_alt1(v7 + 3536, v13),
+      Registration_17d4db0_rt_alt1(v7 + 3536, v13),
           v8 = COERCE_AS(__typeof__(v8),
                          PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     }

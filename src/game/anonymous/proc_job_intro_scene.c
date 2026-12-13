@@ -36,7 +36,8 @@ __int64 ProcJobIntroScene_Unknown18_alt1(__int64 a1) __asm__(
 __int64 ProcJobIntroScene_Unknown2_alt1(__int64 a1) __asm__(
     "ProcJobIntroScene_Unknown2");
 _BYTE* ProcInst_657a50(__int64, char);
-__int16* GameRoutine_1958ed0_alt1(__int16* result,
+__int16*
+FacilitySceneBase_1958ed0_rt_alt1(__int16* result,
                                   __int64) __asm__("FacilitySceneBase_1958ed0");
 __int64 game_809dc0(__int64, _QWORD*, float);
 __int64 game_facility_SceneManager_CreateMap(__int64, __int64);
@@ -59,7 +60,7 @@ __int64
 game_facility_ReleaseGroups_alt1() __asm__("game_facility_ReleaseGroups");
 void FacilitySceneBase_1958ed0(__int64, __int64);
 void GameHr_6c3050(__int64);
-void GameRoutine_658c00_alt1(__int64*) __asm__(
+void std_deque_dtor_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
     "EEED2B8nn210108Ev");
 void ProcJobIntroScene_Destructor(__int64 a1);
@@ -131,7 +132,7 @@ void ProcJobIntroScene_Destructor(__int64 a1)
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister_alt1(a1);
-  GameRoutine_658c00_alt1((__int64*)(a1 + 88));
+  std_deque_dtor_alt1((__int64*)(a1 + 88));
 }
 
 __int64 ProcJobIntroScene_a0eec0()
@@ -163,7 +164,7 @@ _BYTE* ProcJobIntroScene_a0ef30(__int64 a1)
   __n128 v8;
 
   v3 = COERCE_AS(__typeof__(v3), PSEUDO_REGISTER(__n128, "v0", "=w"));
-  result = GameRoutine_1958ed0_alt1((__int16*)(a1 + 152), a1),
+  result = FacilitySceneBase_1958ed0_rt_alt1((__int16*)(a1 + 152), a1),
   v3 = COERCE_AS(__typeof__(v3), PSEUDO_REGISTER(__n128, "v0", "=w"));
   if (*(_BYTE*)(a1 + 164) == 1 && (*(_DWORD*)(a1 + 160) & 0x80000000) != 0) {
     v4 = game_ProcFadeView_instance_;

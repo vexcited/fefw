@@ -33,10 +33,10 @@ void Deploy_747800(_QWORD*);
 void GameHr_749500(__int64, __int64, int*);
 void GameRoutine_74b3c0_alt1(_QWORD*, __int64,
                              _DWORD*) __asm__("GameHr_74b3c0");
-void GameRoutine_74c480_alt1(__int64*) __asm__(
+void std_deque_dtor_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIPN4game11UnrecoveredILj6EEENS_9allocatorIS4_"
     "EEED2B8nn210108Ev");
-void GameRoutine_74cd60_alt1(__int64*) __asm__(
+void std_deque_add_back_capacity_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIPN4game11UnrecoveredILj106EEENS_9allocatorIS4_EEE19__add_"
     "back_capacityEv");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -72,7 +72,7 @@ void AIDeploy_Destructor(_QWORD* a1)
   __int64 v19;
   __int64 v20;
 
-  GameRoutine_74c480_alt1(a1 + 2616);
+  std_deque_dtor_alt1(a1 + 2616);
   v2 = a1[2611];
   v3 = (__int64*)fw_memory_g_heap_manager_ptr;
   if (v2 != 0) {
@@ -193,7 +193,7 @@ void AIDeploy_1274c80(_QWORD* a1, __int64 a2, int a3, unsigned int* a4)
   }
   v12 = a1[1347] + a1[1346];
   if (v11 == v12) {
-    GameRoutine_74cd60_alt1(a1 + 1342);
+    std_deque_add_back_capacity_alt1(a1 + 1342);
     v9 = a1[1343];
     v12 = a1[1347] + a1[1346];
   }
@@ -273,7 +273,7 @@ void AIDeploy_1274e10(_QWORD* a1, __int64 a2, unsigned int a3, unsigned int a4,
   }
   v16 = a1[1347] + a1[1346];
   if (v15 == v16) {
-    GameRoutine_74cd60_alt1(a1 + 1342);
+    std_deque_add_back_capacity_alt1(a1 + 1342);
     v13 = a1[1343];
     v16 = a1[1347] + a1[1346];
   }
@@ -358,7 +358,7 @@ void AIDeploy_1274f90(_QWORD* a1, __int64 a2, int a3, unsigned int* a4)
   }
   v13 = a1[1347] + a1[1346];
   if (v12 == v13) {
-    GameRoutine_74cd60_alt1(a1 + 1342);
+    std_deque_add_back_capacity_alt1(a1 + 1342);
     v10 = a1[1343];
     v13 = a1[1347] + a1[1346];
   }
@@ -449,7 +449,7 @@ void AIDeploy_1275160(_QWORD* a1, __int64 a2, unsigned int a3, unsigned int a4,
   }
   v16 = a1[1347] + a1[1346];
   if (v15 == v16) {
-    GameRoutine_74cd60_alt1(a1 + 1342);
+    std_deque_add_back_capacity_alt1(a1 + 1342);
     v13 = a1[1343];
     v16 = a1[1347] + a1[1346];
   }

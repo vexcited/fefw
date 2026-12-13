@@ -12,7 +12,7 @@ extern __int64 (*cphysx_ContactCallback_vtable[])();
 extern __int64 (*cphysx_RigidActor_vtable)();
 extern __int64 (*cphysx_RigidDynamic_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_14a03b0(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64 RigidDynamic_Destructor(_QWORD* a1);
@@ -139,7 +139,7 @@ __int64 RigidDynamic_Unknown3(_QWORD* a1, __int64 a2, float a3)
     v12 = ((__int64)v8 - v10) >> 3;
     v13 = v12 + 1;
     if ((unsigned __int64)(v12 + 1) >> 61 != 0) {
-      GameRoutine_14a03b0(result);
+      std_vector_throw_length_error(result);
     }
     v14 = v7 - v10;
     v15 = fw_memory_g_heap_manager_ptr;
@@ -294,7 +294,7 @@ __int64 RigidDynamic_14a0140(__int64* a1, __int64 a2, float a3, __int64 a4,
     v21 = ((__int64)v17 - v19) >> 3;
     v22 = v21 + 1;
     if ((unsigned __int64)(v21 + 1) >> 61 != 0) {
-      GameRoutine_14a03b0(result);
+      std_vector_throw_length_error(result);
     }
     v23 = v16 - v19;
     v24 = fw_memory_g_heap_manager_ptr;

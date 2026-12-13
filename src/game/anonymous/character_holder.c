@@ -29,7 +29,7 @@ extern _UNKNOWN game_g_random_mutex;
 extern __int64* game_map_MapRandom_instance__ptr[3];
 extern __int64 fw_memory_g_heap_manager;
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_64aa00();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64);
 bool game_anonymous_97dc00(__int64 a1, char* a2, char* a3, unsigned int a4);
 
@@ -235,7 +235,7 @@ bool game_anonymous_97dc00(__int64 a1, char* a2, char* a3, unsigned int a4)
   v25 = 1 - 0x5555555555555555LL * (((__int64)v10 - v12) >> 3);
   if (v25 > 0xAAAAAAAAAAAAAAALL) {
   LABEL_94:
-    GameRoutine_64aa00();
+    std_vector_throw_length_error();
   }
   if (0x5555555555555556LL * (((__int64)v13 - v12) >> 3) > v25) {
     v25 = 0x5555555555555556LL * (((__int64)v13 - v12) >> 3);

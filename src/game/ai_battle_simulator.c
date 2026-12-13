@@ -2,10 +2,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameHr_11fbb20(_QWORD);
-__int64 GameRoutine_11fbe50(_QWORD, _QWORD);
-__int64 GameRoutine_11fc090(_QWORD, _QWORD);
-__int64 GameRoutine_11fc220(_QWORD);
+__int64 AIBattleSimulator_11fbb20_hr(_QWORD);
+__int64 AIBattleSimulator_11fbe50_rt(_QWORD, _QWORD);
+__int64 AiBattleSimulator_11fc090_rt(_QWORD, _QWORD);
+__int64 AIBattleSimulator_11fc220_rt(_QWORD);
 __int64 game_128df90(_QWORD, _QWORD);
 __int64 AiInterferenceSimulator_128e230(_QWORD, _QWORD);
 __int64 AIBattleSimulator_Destructor(__int64 a1, __int64 a2);
@@ -36,12 +36,12 @@ __int64 AIBattleSimulator_Destructor(__int64 a1, __int64 a2)
 {
   game_128df90(a1, a2);
   AiInterferenceSimulator_128e230(a1, a2);
-  GameHr_11fbb20(a1);
-  GameRoutine_11fbe50(a1, 0);
-  GameRoutine_11fbe50(a1, 1);
-  GameRoutine_11fc090(a1, 0);
-  GameRoutine_11fc090(a1, 1);
-  return GameRoutine_11fc220(a1);
+  AIBattleSimulator_11fbb20_hr(a1);
+  AIBattleSimulator_11fbe50_rt(a1, 0);
+  AIBattleSimulator_11fbe50_rt(a1, 1);
+  AiBattleSimulator_11fc090_rt(a1, 0);
+  AiBattleSimulator_11fc090_rt(a1, 1);
+  return AIBattleSimulator_11fc220_rt(a1);
 }
 
 void AIBattleSimulator_11fbe50(__int64 a1, int a2)

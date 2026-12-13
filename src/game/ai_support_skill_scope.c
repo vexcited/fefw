@@ -19,7 +19,7 @@ extern __int64 GameData_21d9188;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212c880[5];
 extern __int64* GameData_212ce98[2];
-void __attribute__((noreturn)) GameRoutine_1200020(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 _BYTE* AISupportSkillScope_11fef70(_BYTE* result);
@@ -53,7 +53,7 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
 void AISupportSkillScope_11ff880_alt1(__int64*, int, int) __asm__(
     "AISupportSkillScope_11ff880");
 void __attribute__((noreturn))
-GameRoutine_1200020_alt1() __asm__("GameRoutine_1200020");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 
@@ -635,7 +635,7 @@ bool AISupportSkillScope_11ff4a0(_DWORD* a1, int* a2)
           goto LABEL_39;
         }
       LABEL_70:
-        GameRoutine_1200020_alt1();
+        std_vector_throw_length_error_alt1();
       }
     }
   LABEL_39:
@@ -773,7 +773,7 @@ __int64* AISupportSkillScope_11ff880(__int64* result, int a2, int a3)
     v8 = (__int64)v4 - *result;
     v9 = (v8 >> 3) + 1;
     if (v9 >> 61 != 0) {
-      GameRoutine_1200020();
+      std_vector_throw_length_error();
     }
     v10 = v3 - v7;
     v11 = fw_memory_g_heap_manager_ptr;

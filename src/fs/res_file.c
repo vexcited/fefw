@@ -2,11 +2,11 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameHr_5e5f00(_QWORD);
-__int64 GameHr_5e5f40(_QWORD);
-__int64 GameHr_5e5fe0(_QWORD, _QWORD);
-__int64 GameHr_5e6140(_QWORD, _QWORD);
-__int64 GameHr_5e61e0(_QWORD);
+__int64 CameraAnimObj_5e5f00(_QWORD);
+__int64 CameraAnimObj_5e5f40(_QWORD);
+__int64 CameraAnimObj_5e5fe0(_QWORD, _QWORD);
+__int64 CameraAnimObj_5e6140(_QWORD, _QWORD);
+__int64 CameraAnimObj_5e61e0(_QWORD);
 __int64 GameHr_5fc1f0(__int64);
 __int64 game_630ca0(void);
 __int64 fs_6315e0(_QWORD);
@@ -73,14 +73,14 @@ __int64 ResFile_Destructor(__int64 a1)
     v2 = *(_DWORD*)(a1 + 656);
     nn_os_ReleaseReadLock(a1 + 696);
     if ((v2 & 0x20) != 0) {
-      v3 = GameHr_5e5f00(*(_QWORD*)(a1 + 592));
+      v3 = CameraAnimObj_5e5f00(*(_QWORD*)(a1 + 592));
       game_a617e0(v3);
-      v4 = GameHr_5e5f00(*(_QWORD*)(a1 + 592));
-      GameHr_5e5f40(v4);
-      v5 = GameHr_5e5f00(*(_QWORD*)(a1 + 592));
-      GameHr_5e6140(v5, game_g_frame_clock + 568);
-      v6 = GameHr_5e5f00(*(_QWORD*)(a1 + 592));
-      GameHr_5e61e0(v6);
+      v4 = CameraAnimObj_5e5f00(*(_QWORD*)(a1 + 592));
+      CameraAnimObj_5e5f40(v4);
+      v5 = CameraAnimObj_5e5f00(*(_QWORD*)(a1 + 592));
+      CameraAnimObj_5e6140(v5, game_g_frame_clock + 568);
+      v6 = CameraAnimObj_5e5f00(*(_QWORD*)(a1 + 592));
+      CameraAnimObj_5e61e0(v6);
       nn_os_AcquireWriteLock(a1 + 696);
       *(_DWORD*)(a1 + 656) &= ~0x20u;
       nn_os_ReleaseWriteLock(a1 + 696);

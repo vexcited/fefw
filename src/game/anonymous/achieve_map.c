@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_60a020(_QWORD, _QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 __int64 GameHr_682fb0(_QWORD);
 __int64 GameHr_70cdd0(_QWORD);
 __int64 GameHr_9b11a0(_QWORD*, unsigned __int64*, unsigned int);
@@ -95,8 +95,8 @@ unsigned __int64 GameHr_9aef80(unsigned __int64 result);
 unsigned __int64 GameHr_9af520(unsigned __int64 result);
 unsigned __int64 AchieveMap_9aec80(unsigned __int64 result, int* a2, int* a3);
 unsigned __int64 AchieveMap_9af240(unsigned __int64 result, int* a2, int* a3);
-__int64 GameRoutine_60a020_alt1(__int64,
-                                const char*) __asm__("GameRoutine_60a020");
+__int64 fw_text_String_Assign_terminated_text_alt1(
+    __int64, const char*) __asm__("fw_text_String_Assign_terminated_text");
 char* game_util_Format_alt1(const char*, ...) __asm__("game_util_Format");
 void GameHr_9b2000(_QWORD*, __int64*, __int64);
 
@@ -864,7 +864,7 @@ game_anonymous_AchieveMap_Build_closure_Invoke_9b2f20(__int64 result,
         GameData_1a857f2,
         *(&GameData_1f92dd0 + **(unsigned __int8**)(result + 16)),
         *(&GameData_1f92d50 + *a2));
-    GameRoutine_60a020_alt1(v4 + 16, v7);
+    fw_text_String_Assign_terminated_text_alt1(v4 + 16, v7);
     if ((*(_BYTE*)(v4 + 16) & 1) != 0) {
       v8 = *(_QWORD*)(v4 + 32);
     }

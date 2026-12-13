@@ -3,10 +3,11 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
-__int64 GameRoutine_136a920(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__attribute__((swiftcall)) void LayoutAccessor_1560070_rt(PSEUDO_X8, _QWORD,
+                                                          _QWORD);
+__int64 Manager_136a920_rt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
-__int64 GameHr_157bfb0(_QWORD, _QWORD);
+__int64 Util_157bfb0_hr(_QWORD, _QWORD);
 __int64 game_gameui_1584020(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_174d580(_QWORD, _QWORD, _QWORD, long double);
 __int64 anonymous_185c1a0(_QWORD);
@@ -60,8 +61,7 @@ __int64 game_GameVariableTable_Find_alt1(_QWORD*, unsigned __int64*) __asm__(
     "game_GameVariableTable_Find");
 bool GameRoutine_90c9e0_alt1(__int64) __asm__("GameHr_90c9e0");
 bool game_90cb60(__int64);
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt1(__int64, _BYTE*, char, void*) __asm__("task_a4dbe0");
 extern __int64 (*GameData_20ed8a0[])();
 extern __int64 (*GameData_20ed920[])();
 extern __int64 GameData_21cd108;
@@ -70,9 +70,9 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __int64 GameHr_174d580(__int64, char*, __int64, float);
 __int64 GameHr_957180(__int64);
-__int64 GameRoutine_157bfb0_alt1(__int64*, __int64) __asm__("GameHr_157bfb0");
-__int64 GameRoutine_1584020_alt1(__int64, __int64,
-                                 char) __asm__("game_gameui_1584020");
+__int64 Util_157bfb0_rt_alt1(__int64*, __int64) __asm__("Util_157bfb0_hr");
+__int64 game_gameui_1584020_rt_alt1(__int64, __int64,
+                                    char) __asm__("game_gameui_1584020");
 __int64 Manager_136a920(__int64, __int64, int, unsigned int, _BYTE*);
 __int64 game_HashString_alt1(__int64 result) __asm__("game_HashString");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
@@ -86,10 +86,10 @@ __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, const char*) __asm__(
 __int64 ui_LayoutAccessor_SetPaneVisible_alt1(
     __int64 result, const char*,
     char) __asm__("ui_LayoutAccessor_SetPaneVisible");
-char* GameRoutine_a4dbe0_alt2(__int64, const char*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt2(__int64, const char*, char,
+                          void*) __asm__("task_a4dbe0");
 const char*
-GameRoutine_185c1a0_alt1(const char* result) __asm__("anonymous_185c1a0");
+anonymous_185c1a0_rt_alt1(const char* result) __asm__("anonymous_185c1a0");
 void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 unsigned __int64 MiracleMenuItem_Equip_DrawText(__int64 a1);
 
@@ -243,7 +243,7 @@ __int64 anonymous_MiracleMenuItem_Equip_ACall(__int64 a1)
     v24_.v24[2] = 0xFFFF0004FFFF0002LL;
     v24_.v24[3] = 0xFFFF0006FFFF0005LL;
     v24_.v38 = 8;
-    v15 = GameRoutine_a4dbe0_alt1(v14, v13, 0, &tag_);
+    v15 = task_a4dbe0_rt_alt1(v14, v13, 0, &tag_);
     v24_.v25 = v24_.v24;
     v24_.v24[0] = GameData_20ed8a0;
     v24_.v24[1] = a1;
@@ -458,7 +458,7 @@ LABEL_6:
   v85_.v103 = 8;
   v85_.v89 = -65529;
   v85_.v90 = -65528;
-  v7 = GameRoutine_a4dbe0_alt2(v6, v5, 0, &v85_.v85);
+  v7 = task_a4dbe0_rt_alt2(v6, v5, 0, &v85_.v85);
   if (v7 != nullptr) {
     v8 = (__int64)v7;
     v9 = ui_LayoutAccessor_FindTextBox_alt1(v4, "T_Txt");
@@ -492,8 +492,8 @@ LABEL_6:
     v14 = ui_LayoutAccessor_empty__ptr[0];
   }
 LABEL_14:
-  GameRoutine_157bfb0_alt1(v14, *(_QWORD*)(a1 + 96));
-  GameRoutine_185c1a0_alt1((const char*)a1);
+  Util_157bfb0_rt_alt1(v14, *(_QWORD*)(a1 + 96));
+  anonymous_185c1a0_rt_alt1((const char*)a1);
   v15 = *(_QWORD*)(a1 + 56);
   if (v15 == 0) {
     goto LABEL_18;
@@ -539,7 +539,7 @@ LABEL_19:
     }
     v23 = *(char*)(v25 + 28) < 0 && v24;
   }
-  GameRoutine_1584020_alt1((__int64)&v83_.v83, v20, v23);
+  game_gameui_1584020_rt_alt1((__int64)&v83_.v83, v20, v23);
   if (v83_.v84 != 0) {
     std___1___shared_weak_count___release_weak_alt1(v83_.v84);
   }

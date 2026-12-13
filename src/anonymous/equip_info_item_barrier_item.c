@@ -16,7 +16,7 @@ extern __int64* GameData_212c878[6];
 extern __int64* game_map_MapRandom_instance__ptr[3];
 __n128 EquipInfoItem_BarrierItem_Unknown70_alt1(__int64 a1, _QWORD* a2) __asm__(
     "EquipInfoItem_BarrierItem_Unknown70");
-__int64 GameRoutine_18a73c0_alt1(__int64, unsigned __int16*) __asm__(
+__int64 game_gameui_control_18a73c0_rt_alt1(__int64, unsigned __int16*) __asm__(
     "game_gameui_control_18a73c0");
 __int64 nn_os_LockMutex_alt1(__int64) __asm__("nn_os_LockMutex");
 __int64 nn_os_UnlockMutex_alt1(__int64) __asm__("nn_os_UnlockMutex");
@@ -249,7 +249,8 @@ __int64 EquipInfoItem_BarrierItem_Unknown70(__int64 a1, __int64* a2)
                 1;
           }
         }
-        result = GameRoutine_18a73c0_alt1(result, (unsigned __int16*)&v14);
+        result = game_gameui_control_18a73c0_rt_alt1(result,
+                                                     (unsigned __int16*)&v14);
       }
       if (atomic_fetch_add((atomic_ullong* volatile)(v5 + 8),
                            0xFFFFFFFFFFFFFFFFLL) == 0) {

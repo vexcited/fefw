@@ -47,7 +47,8 @@ extern __int64 GameData_21c97e8;
 extern char GameData_1a9f09e;
 __int64
 AchieveInfoFile_991460_alt1(__int64 result) __asm__("AchieveInfoFile_991460");
-__int64 GameHr_994a80(__int64 result, __int64, unsigned __int64, __int64*);
+__int64 AchieveInfoFile_994a80_hr(__int64 result, __int64, unsigned __int64,
+                                  __int64*);
 char* AchieveInfoFile_994cc0(char* result, char*, char*, __int64, __int64,
                              __int64, __int64);
 char* AchieveInfoFile_994860(char* result, char* a2, unsigned __int64 a3,
@@ -58,10 +59,10 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 game_HashString_alt1(__int64 result) __asm__("game_HashString");
-void GameRoutine_66cf00_alt1(__int64*) __asm__(
+void std_deque_add_back_capacity_66cf00_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIPN4game11UnrecoveredILj100EEENS_9allocatorIS4_EEE19__add_"
     "back_capacityEv");
-void GameRoutine_66d660_alt1(__int64*) __asm__(
+void std_deque_add_back_capacity_66d660_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIPN12_GLOBAL__N_17ElementILj2EEENS_9allocatorIS4_EEE19__"
     "add_back_capacityEv");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -436,7 +437,7 @@ void AchieveInfoFile_991460(__int64 a1)
     }
     v6 = GameData_21c9788 + GameData_21c9780;
     if (v5 == GameData_21c9788 + GameData_21c9780) {
-      GameRoutine_66cf00_alt1(&GameData_21c9760);
+      std_deque_add_back_capacity_66cf00_alt1(&GameData_21c9760);
       v4 = GameData_21c9768;
       v6 = GameData_21c9788 + GameData_21c9780;
     }
@@ -456,7 +457,7 @@ void AchieveInfoFile_991460(__int64 a1)
     }
     v11 = GameData_21c97b8 + GameData_21c97b0;
     if (v10 == GameData_21c97b8 + GameData_21c97b0) {
-      GameRoutine_66cf00_alt1(&GameData_21c9790);
+      std_deque_add_back_capacity_66cf00_alt1(&GameData_21c9790);
       v9 = GameData_21c9798;
       v11 = GameData_21c97b8 + GameData_21c97b0;
     }
@@ -479,7 +480,7 @@ void AchieveInfoFile_991460(__int64 a1)
           v22 = 0;
         }
         if (v22 == v21) {
-          GameRoutine_66d660_alt1(&GameData_21c97c0);
+          std_deque_add_back_capacity_66d660_alt1(&GameData_21c97c0);
           v14 = GameData_21c97c8;
           v21 = GameData_21c97e8 + GameData_21c97e0;
         }
@@ -665,10 +666,11 @@ char* AchieveInfoFile_994860(char* result, char* a2, unsigned __int64 a3,
       if ((__int64)a3 <= a5) {
         v20 = result;
         v22 = a4;
-        GameHr_994a80((__int64)result, (__int64)&result[8 * v14], a3 >> 1, a4);
+        AchieveInfoFile_994a80_hr((__int64)result, (__int64)&result[8 * v14],
+                                  a3 >> 1, a4);
         v23 = &v22[v14];
-        result =
-            (char*)GameHr_994a80((__int64)&v20[8 * v14], (__int64)a2, v16, v23);
+        result = (char*)AchieveInfoFile_994a80_hr((__int64)&v20[8 * v14],
+                                                  (__int64)a2, v16, v23);
         v24 = &v22[a3];
         v25 = v23;
         while (v25 != v24) {

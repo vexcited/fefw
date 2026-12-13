@@ -7,7 +7,7 @@ struct PseudoSret {
 };
 __int64 CalculateAllocatedSizeHeap_5c7360(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_5d2320(_QWORD, _QWORD, _QWORD);
-__int64 GameHr_ad7390(_QWORD);
+__int64 ResFile_ad7390_hr(_QWORD);
 __int64
     _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm24ELm8EEENS_9allocatorIS3_EEE8__appendEm(
         _QWORD, _QWORD);
@@ -39,7 +39,7 @@ extern __int64 eft_g_effectSystem;
 extern char GameData_1af96e6;
 extern char GameData_1af96e7;
 extern char GameData_1af96e8;
-__attribute__((swiftcall)) void GameRoutine_bccce0(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void Manager_bccce0_rt(PSEUDO_X8, _QWORD, _QWORD);
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD);
 __int64 Manager_bcc860(__int64 result);
@@ -63,7 +63,7 @@ int snprintf_alt1(__int64, unsigned __int64, const char*,
                   ...) __asm__("snprintf");
 int strcmp_alt1(const char*, const char*) __asm__("strcmp");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
-void GameRoutine_bcd900_alt1(__int64*, unsigned __int64) __asm__(
+void std_vector_append_alt1(__int64*, unsigned __int64) __asm__(
     "_ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm24ELm8EEENS_9allocatorIS3_"
     "EEE8__appendEm");
 void __attribute__((noreturn)) String_60a1d0_alt1() __asm__("String_60a1d0");
@@ -74,7 +74,7 @@ __attribute__((swiftcall)) void Manager_bccf60(PSEUDO_X8 x8_, _QWORD* a1,
                                                int a2, const char* a3,
                                                const char* a4);
 __int64 ResFile_5e5f00_alt1(__int64) __asm__("ResFile_5e5f00");
-bool GameRoutine_ad7390_alt1(_QWORD*) __asm__("GameHr_ad7390");
+bool ResFile_ad7390_rt_alt1(_QWORD*) __asm__("ResFile_ad7390_hr");
 int memcmp_alt1(__int64, __int64, unsigned __int64) __asm__("memcmp");
 __int64 Manager_bcd5c0(__int64 a1, const char* a2);
 
@@ -132,7 +132,7 @@ void eft_res_Manager_Manager(__int64 a1, __int64 a2)
   v16_.v17 = v16_.v16;
   *(_QWORD*)(v6 + 64) = v6 + 32;
   if ((_DWORD)v3 != 0) {
-    GameRoutine_bcd900_alt1((__int64*)(v6 + 8), v3),
+    std_vector_append_alt1((__int64*)(v6 + 8), v3),
         v5 = COERCE_AS(__typeof__(v5),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     v7 = v16_.v17;
@@ -292,7 +292,7 @@ __int64 Manager_bcc860(__int64 result)
     }
     i = 0xFFFFFFFFLL;
   LABEL_21:
-    GameRoutine_bccce0((void*)(v38_.v38), result, i);
+    Manager_bccce0_rt((void*)(v38_.v38), result, i);
     result = GameHr_18e5d80(v38_.v38);
     if ((v38_.v39 & 1) != 0 && v38_.v40 != 0) {
       v11 = 128;
@@ -958,7 +958,7 @@ __int64 Manager_bcd5c0(__int64 a1, const char* a2)
   }
   while (1) {
     v5 = *(_QWORD**)(v2 + 168);
-    GameRoutine_ad7390_alt1(v5);
+    ResFile_ad7390_rt_alt1(v5);
     v6 = ResFile_5e5f00_alt1(*(_QWORD*)(v5[1] + 592LL));
     v7 = *(_QWORD*)(v6 + 48);
     if (v7 != 0) {

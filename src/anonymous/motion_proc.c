@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_118a440(_QWORD);
+__int64 MotionProc_118a440_rt(_QWORD);
 __int64
     _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
         _QWORD);
@@ -29,7 +29,7 @@ __int64 UnitActor_819f40(__int64);
 __int64 UnitActor_81a540(__int64, unsigned int, __int64);
 __int64 game_ProcInst_Unregister_alt1(__int64 result) __asm__(
     "game_ProcInst_Unregister");
-void GameRoutine_658c00_alt1(__int64*) __asm__(
+void std_deque_dtor_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
     "EEED2B8nn210108Ev");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -75,7 +75,7 @@ void MotionProc_Destructor(__int64 a1)
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister_alt1(a1);
-  GameRoutine_658c00_alt1((__int64*)(a1 + 88));
+  std_deque_dtor_alt1((__int64*)(a1 + 88));
 }
 
 void MotionProc_DeletingDestructor(__int64 a1)
@@ -105,7 +105,7 @@ void MotionProc_DeletingDestructor(__int64 a1)
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister_alt1(a1);
-  GameRoutine_658c00_alt1((__int64*)(a1 + 88));
+  std_deque_dtor_alt1((__int64*)(a1 + 88));
   v4 = 128;
   if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
     v4 = 56;
@@ -131,7 +131,7 @@ __int64 MotionProc_Unknown2(__int64 result)
                ? (v3 = 2)
                : (v3 = 3),
            (v3 & v2) == 0) ||
-      ((result = GameRoutine_118a440(*(_QWORD*)(result + 152))) & 1) == 0) {
+      ((result = MotionProc_118a440_rt(*(_QWORD*)(result + 152))) & 1) == 0) {
     v4 = *(unsigned __int8**)(v1 + 16);
     if (v4 != nullptr) {
       v5 = *v4;

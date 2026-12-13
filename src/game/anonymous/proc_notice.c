@@ -43,7 +43,7 @@ __int64 GameHr_162aea0(__int64, _QWORD*);
 __int64
 game_ProcList_Call_9bcfa0_alt1(__int64,
                                __int64) __asm__("game_ProcList_Call_9bcfa0");
-void GameRoutine_9caac0_alt1(__int64*, _QWORD*) __asm__(
+void std_vector_push_back_alt1(__int64*, _QWORD*) __asm__(
     "_ZNSt3__16vectorIN4game16UnrecoveredValueILj3ELm16ELm8EEENS_9allocatorIS3_"
     "EEE9push_backB8nn210108ERKS3_");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -52,7 +52,7 @@ void game_anonymous_ProcNotice_TryMastery(__int64 a1);
 void ProcNotice_9d6140(__int64 a1);
 __int64 game_ProcInst_Unregister_alt1(__int64 result) __asm__(
     "game_ProcInst_Unregister");
-void GameRoutine_658c00_alt1(__int64*) __asm__(
+void std_deque_dtor_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
     "EEED2B8nn210108Ev");
 void ProcNotice_Destructor(__int64 a1);
@@ -118,7 +118,7 @@ void game_anonymous_ProcNotice_TryMastery(__int64 a1)
     v23_.v23[0] = *(_QWORD*)(*(_QWORD*)(v5 + 128) + v8);
     LOBYTE(v23_.v23[1]) = *(_BYTE*)(*(_QWORD*)(v5 + 144) + v10);
     HIDWORD(v23_.v23[1]) = *(unsigned __int8*)(*(_QWORD*)(v5 + 160) + v10);
-    GameRoutine_9caac0_alt1((__int64*)&v25_.v25, v23_.v23);
+    std_vector_push_back_alt1((__int64*)&v25_.v25, v23_.v23);
     ++v10;
     v8 += 16;
   } while (v10 < *(unsigned __int16*)(v5 + 136));
@@ -445,7 +445,7 @@ void ProcNotice_Destructor(__int64 a1)
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister_alt1(a1);
-  GameRoutine_658c00_alt1((__int64*)(a1 + 88));
+  std_deque_dtor_alt1((__int64*)(a1 + 88));
 }
 
 void ProcNotice_DeletingDestructor(__int64 a1)
@@ -486,7 +486,7 @@ void ProcNotice_DeletingDestructor(__int64 a1)
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister_alt1(a1);
-  GameRoutine_658c00_alt1((__int64*)(a1 + 88));
+  std_deque_dtor_alt1((__int64*)(a1 + 88));
   v9 = 128;
   if (*(_QWORD*)(*(_QWORD*)v3 + 200LL) == 0) {
     v9 = 56;

@@ -3,8 +3,8 @@
 #pragma GCC visibility push(hidden)
 
 __int64 Model_a61a80(__int64, _QWORD*);
-__int64 GameRoutine_a64140(__int64 result, long double);
-__int64 GameHr_ad7390(_QWORD);
+__int64 Model_a64140_rt(__int64 result, long double);
+__int64 ResFile_ad7390(_QWORD);
 __int64 GameHr_bf1790(_QWORD);
 __int64 ResFile_5e5f00(_QWORD);
 __int64 Scene_a70a20(_QWORD, _QWORD);
@@ -306,7 +306,7 @@ unsigned __int64 VATModelEmitter_Unknown2(__int64 a1, __int64* a2)
   *(_QWORD*)(v6 + 56) = 0;
   *(_QWORD*)(v6 + 44) = 0x3F8000003F800000LL;
   *(_DWORD*)(v6 + 52) = 0x10000;
-  GameHr_ad7390(v12);
+  ResFile_ad7390(v12);
   v15 = ResFile_5e5f00(*(_QWORD*)(*(_QWORD*)(v12 + 8) + 592LL));
   v16 = *(_QWORD*)(v15 + 48);
   if (v16 == 0) {
@@ -356,7 +356,7 @@ unsigned __int64 VATModelEmitter_Unknown2(__int64 a1, __int64* a2)
 LABEL_19:
   v53[0] = v27;
   if (*(_BYTE*)(v12 + 165) == 1) {
-    v28 = GameHr_ad7390(v12);
+    v28 = ResFile_ad7390(v12);
     v29 = v12 + 32;
     if ((v28 & 1) == 0) {
       v29 = 0;
@@ -395,7 +395,7 @@ LABEL_19:
     *(_QWORD*)(v9 + 24) = 0;
   }
   v35 = *(_QWORD*)v9;
-  result = GameRoutine_a64140(*(_QWORD*)v9, v32);
+  result = Model_a64140_rt(*(_QWORD*)v9, v32);
   if (v10 != 0) {
     v37 = *(_QWORD*)(v35 + 168);
     *(_QWORD*)(v9 + 56) = v37;

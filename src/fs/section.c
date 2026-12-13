@@ -18,7 +18,7 @@ extern _UNKNOWN* std___1_piecewise_construct_ptr;
 extern __int64 fw_memory_g_heap_manager;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_6e5a20(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 __attribute__((swiftcall)) void Section_18d9aa0(PSEUDO_X8 x8_, __int64 result);
 __int64 Section_18dabe0_alt1(__int64 result,
                              __int64* a2) __asm__("Section_18dabe0");
@@ -28,14 +28,14 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
 __int64 game_templates_a93ea0(float*, unsigned __int8*, __int64, __int64**);
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
-void GameRoutine_18d72c0_alt1(__int64*) __asm__(
+void std_unordered_map_dtor_alt1(__int64*) __asm__(
     "_ZNSt3__113unordered_mapINS_12basic_stringIcNS_11char_traitsIcEENS_"
     "9allocatorIcEEEEPN4game11UnrecoveredILj3EEENS_4hashIS6_EENS_8equal_toIS6_"
     "EENS4_INS_4pairIKS6_SA_EEEEED2B8nn210108Ev");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_6e5a20_alt1() __asm__("GameRoutine_6e5a20");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void Section_18dabe0(__int64 a1, __int64 a2);
@@ -151,7 +151,7 @@ __attribute__((swiftcall)) void Section_18d9aa0(PSEUDO_X8 x8_, __int64 a1)
       v18 = ((__int64)v10 - v7) >> 2;
       v19 = v18 + 1;
       if ((unsigned __int64)(v18 + 1) >> 62 != 0) {
-        GameRoutine_6e5a20_alt1();
+        std_vector_throw_length_error_alt1();
       }
       if ((__int64)(v5 - v7) >> 1 > v19) {
         v19 = (__int64)(v5 - v7) >> 1;
@@ -164,7 +164,7 @@ __attribute__((swiftcall)) void Section_18d9aa0(PSEUDO_X8 x8_, __int64 a1)
       }
       if (v20 != 0) {
         if (v20 >> 62 != 0) {
-          GameRoutine_60a210_alt1();
+          std_throw_bad_array_new_length_alt1();
         }
         v21 = fw_memory_HeapManager_Allocate_alt1(
             *(_QWORD*)fw_memory_g_heap_manager_ptr, 4 * v20, 16, 0);
@@ -320,7 +320,7 @@ void Section_18dabe0(__int64 a1, __int64 a2)
     v73_.v74 = 0;
     v80_.v84 = 1065353216;
     v73_.v75 = 1065353216;
-    GameRoutine_18d72c0_alt1(&v80_.v80);
+    std_unordered_map_dtor_alt1(&v80_.v80);
     if (*(_QWORD*)(v2 + 24) == 0) {
       goto LABEL_93;
     }

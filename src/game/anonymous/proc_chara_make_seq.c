@@ -8,7 +8,7 @@ extern __int64* GameData_212c010[3];
 extern float* GameData_212c188;
 extern float* GameData_212c190;
 extern _DWORD* GameData_212d168;
-__int64 GameRoutine_7c51c0(void);
+__int64 game_GameView_Update_7c51c0(void);
 __int64 ProcRegistry_65a2e0(_QWORD*, _QWORD*);
 void GameHr_a84f30(__int64, __int64, unsigned __int64, __int64,
                    unsigned __int64, int, __int64, int);
@@ -105,14 +105,14 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
 __int64 wld_Crc32_alt1(int, unsigned __int8*,
                        unsigned __int64) __asm__("wld_Crc32");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
-void GameRoutine_107e140_alt1(__int64, _QWORD*,
-                              __int64) __asm__("CharacterBuilder_107e140");
+void CharacterBuilder_107e140_rt_alt1(__int64, _QWORD*, __int64) __asm__(
+    "CharacterBuilder_107e140");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 void game_character_CharacterAppearance_Setup(unsigned __int64, __int64);
 __int64 GameHr_a867a0(__int64 result);
 __int64 game_ProcInst_Unregister_alt1(__int64 result) __asm__(
     "game_ProcInst_Unregister");
-void GameRoutine_658c00_alt1(__int64*) __asm__(
+void std_deque_dtor_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
     "EEED2B8nn210108Ev");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -296,7 +296,7 @@ __int64 ProcCharaMakeSeq_97be50(_QWORD* a1)
   ++GameData_21d92dc;
   GameData_21d925c[v24] = v25;
   *v23 = 5;
-  return GameRoutine_7c51c0();
+  return game_GameView_Update_7c51c0();
 }
 
 __int64 game_anonymous_ProcCharaMakeSeq_CreateCharacter(__int64 a1)
@@ -902,7 +902,7 @@ __int64 ProcCharaMakeSeq_97cd20(__int64 result, __int64 a2)
           v30_.v31 = (__int64)v18;
           game_character_CharacterAppearance_Setup(v17, v13);
           v28_.v29 = nullptr;
-          GameRoutine_107e140_alt1(v7, &v30_.v30, (__int64)v28_.v28);
+          CharacterBuilder_107e140_rt_alt1(v7, &v30_.v30, (__int64)v28_.v28);
           result = (__int64)v28_.v29;
           if (v28_.v29 == v28_.v28) {
             v19 = 32;
@@ -1070,7 +1070,7 @@ void ProcCharaMakeSeq_Destructor(__int64 a1)
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister_alt1(a1);
-  GameRoutine_658c00_alt1((__int64*)(a1 + 88));
+  std_deque_dtor_alt1((__int64*)(a1 + 88));
 }
 
 __int64 ProcCharaMakeSeq_Unknown4()

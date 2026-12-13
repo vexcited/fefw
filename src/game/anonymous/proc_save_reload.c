@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_60a020(_QWORD, _QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 __int64
     _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
         _QWORD);
@@ -19,7 +19,7 @@ __int64 ProcSaveReload_DeletingDestructor_alt1(__int64 a1) __asm__(
 __int64 ProcSaveReload_Unknown18(__int64 result);
 __int64 game_ProcInst_Unregister_alt1(__int64 result) __asm__(
     "game_ProcInst_Unregister");
-void GameRoutine_658c00_alt1(__int64*) __asm__(
+void std_deque_dtor_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
     "EEED2B8nn210108Ev");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -96,7 +96,7 @@ void ProcSaveReload_DeletingDestructor(__int64 a1)
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister_alt1(a1);
-  GameRoutine_658c00_alt1((__int64*)(a1 + 88));
+  std_deque_dtor_alt1((__int64*)(a1 + 88));
   v13 = 128;
   if (*(_QWORD*)(*(_QWORD*)v2 + 200LL) == 0) {
     v13 = 56;
@@ -150,7 +150,7 @@ __int64 ProcSaveReload_Unknown18(__int64 result)
   if (v2 != nullptr && *v2 != 0) {
     v6 = v2;
   }
-  return GameRoutine_60a020(GameData_21eea58 + 8, v6);
+  return fw_text_String_Assign_terminated_text(GameData_21eea58 + 8, v6);
 }
 
 #pragma GCC visibility pop

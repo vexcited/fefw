@@ -8,7 +8,7 @@ __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*base_time_Manager_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_17db4b0(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 _QWORD* Manager_Destructor_17dab60(_QWORD* result);
@@ -163,7 +163,7 @@ _QWORD* Manager_17dad60(_QWORD* result, __int64 a2)
     v8 = ((__int64)v3 - v6) >> 3;
     v9 = v8 + 1;
     if ((unsigned __int64)(v8 + 1) >> 61 != 0) {
-      GameRoutine_17db4b0();
+      std_vector_throw_length_error();
     }
     v10 = v2 - v6;
     v11 = fw_memory_g_heap_manager_ptr;

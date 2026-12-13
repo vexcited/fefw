@@ -24,7 +24,7 @@ extern __int64 GameData_212c7b0[11];
 extern __int64 GameData_225d6f8;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_GameModeData_instance_;
-void __attribute__((noreturn)) GameRoutine_8f2260(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_8f2260(void);
 __int64 game_anonymous_ConvergeImpl_TryRunConverge_closure_Destructor_alt1(
     _QWORD* a1) __asm__("game_anonymous_ConvergeImpl_TryRunConverge_closure_"
                         "Destructor");
@@ -140,9 +140,10 @@ extern __int64 (
     *game_anonymous_ConvergeImpl_TryRunConverge_closure_Destructor_ptr[])();
 void GameConverge_8f23a0_alt1(__int64*) __asm__("GameConverge_8f23a0");
 void GameHr_1050140(__int64**, __int64*);
-void __attribute__((noreturn)) GameRoutine_64aa00();
+void __attribute__((noreturn)) std_vector_throw_length_error_64aa00();
 void __attribute__((noreturn))
-GameRoutine_8f2260_alt1() __asm__("GameRoutine_8f2260");
+std_vector_throw_length_error_8f2260_alt1() __asm__(
+    "std_vector_throw_length_error_8f2260");
 bool ConvergeImpl_104f0e0(__int64 a1, __int64 a2);
 __int64* GameConverge_8f24c0_alt1(__int64*,
                                   __int64*) __asm__("GameConverge_8f24c0");
@@ -807,7 +808,7 @@ LABEL_112:
         else {
           if (0xAAAAAAAAAAAAAAABLL * (v98 >> 4) > 0x555555555555555LL) {
           LABEL_222:
-            GameRoutine_8f2260_alt1();
+            std_vector_throw_length_error_8f2260_alt1();
           }
           v99 = fw_memory_HeapManager_Allocate_alt1(*v54, v96 - v95, 16, 0);
           v100 = (char*)(v99 + v98);
@@ -917,7 +918,7 @@ LABEL_112:
             if (v86 != v85) {
               if (0xAAAAAAAAAAAAAAABLL * (v87 >> 3) > 0xAAAAAAAAAAAAAAALL) {
               LABEL_221:
-                GameRoutine_64aa00();
+                std_vector_throw_length_error_64aa00();
               }
               v88 = (__int64*)fw_memory_HeapManager_Allocate_alt1(
                   *v54, (char*)v86 - (char*)v85, 16, 0);
@@ -1633,7 +1634,7 @@ _QWORD* game_anonymous_ConvergeImpl_TryRunConverge_closure_Clone(_QWORD* a1)
   v3[5] = 0;
   if (v5 != v4) {
     if (0xAAAAAAAAAAAAAAABLL * (v9 >> 4) >= 0x555555555555556LL) {
-      GameRoutine_8f2260_alt1();
+      std_vector_throw_length_error_8f2260_alt1();
     }
     v10 = (__int64*)fw_memory_HeapManager_Allocate_alt1(
         *v2, (char*)v5 - (char*)v4, 16, 0);
@@ -1674,7 +1675,7 @@ game_anonymous_ConvergeImpl_TryRunConverge_closure_CloneInto(__int64* result,
   v6 = (char*)v5 - (char*)v4;
   if (v5 != v4) {
     if (0xAAAAAAAAAAAAAAABLL * (v6 >> 4) >= 0x555555555555556LL) {
-      GameRoutine_8f2260_alt1();
+      std_vector_throw_length_error_8f2260_alt1();
     }
     v8 = (__int64*)fw_memory_HeapManager_Allocate_alt1(
         *(_QWORD*)fw_memory_g_heap_manager_ptr, (char*)v5 - (char*)v4, 16, 0);
@@ -1795,7 +1796,7 @@ _QWORD* game_anonymous_ConvergeImpl_TryRunConverge_closure0_Clone(_QWORD* a1)
   v3[5] = 0;
   if (v5 != v4) {
     if (0xAAAAAAAAAAAAAAABLL * (v9 >> 4) >= 0x555555555555556LL) {
-      GameRoutine_8f2260();
+      std_vector_throw_length_error_8f2260();
     }
     v10 = fw_memory_HeapManager_Allocate(*v2, v5 - v4, 16, 0);
     v8[3] = v10;
@@ -1838,7 +1839,7 @@ game_anonymous_ConvergeImpl_TryRunConverge_closure0_CloneInto(_QWORD* result,
   v8 = v7 - v6;
   if (v7 != v6) {
     if (0xAAAAAAAAAAAAAAABLL * (v8 >> 4) >= 0x555555555555556LL) {
-      GameRoutine_8f2260();
+      std_vector_throw_length_error_8f2260();
     }
     v9 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                         v7 - v6, 16, 0);
@@ -2167,7 +2168,7 @@ void game_anonymous_ConvergeImpl_TryRunConverge_closure0_Invoke(__int64 a1,
   if (v38 != (__int64*)v37) {
     if (0xAAAAAAAAAAAAAAABLL * (v42 >> 4) > 0x555555555555555LL) {
     LABEL_167:
-      GameRoutine_8f2260_alt1();
+      std_vector_throw_length_error_8f2260_alt1();
     }
     v44 = fw_memory_HeapManager_Allocate_alt1(*v9, (__int64)v38 - v37, 16, 0);
     v45 = v44 + v42;
@@ -2562,7 +2563,7 @@ game_anonymous_ConvergeImpl_RunAutoGrowthDialog_closure_Clone(_QWORD* a1)
   v3[5] = 0;
   if (v5 != v4) {
     if (0xAAAAAAAAAAAAAAABLL * (v9 >> 4) >= 0x555555555555556LL) {
-      GameRoutine_8f2260();
+      std_vector_throw_length_error_8f2260();
     }
     v10 = fw_memory_HeapManager_Allocate(*v2, v5 - v4, 16, 0);
     v8[3] = v10;
@@ -2600,7 +2601,7 @@ __int64* game_anonymous_ConvergeImpl_RunAutoGrowthDialog_closure_CloneInto(
   v6 = (char*)v5 - (char*)v4;
   if (v5 != v4) {
     if (0xAAAAAAAAAAAAAAABLL * (v6 >> 4) >= 0x555555555555556LL) {
-      GameRoutine_8f2260_alt1();
+      std_vector_throw_length_error_8f2260_alt1();
     }
     v8 = (__int64*)fw_memory_HeapManager_Allocate_alt1(
         *(_QWORD*)fw_memory_g_heap_manager_ptr, (char*)v5 - (char*)v4, 16, 0);
@@ -2751,7 +2752,7 @@ game_anonymous_ConvergeImpl_RunAutoGrowthDialog_closure0_Clone(_QWORD* a1)
   v3[5] = 0;
   if (v5 != v4) {
     if (0xAAAAAAAAAAAAAAABLL * (v9 >> 4) >= 0x555555555555556LL) {
-      GameRoutine_8f2260();
+      std_vector_throw_length_error_8f2260();
     }
     v10 = fw_memory_HeapManager_Allocate(*v2, v5 - v4, 16, 0);
     v8[3] = v10;
@@ -2789,7 +2790,7 @@ _QWORD* game_anonymous_ConvergeImpl_RunAutoGrowthDialog_closure0_CloneInto(
   v6 = v5 - v4;
   if (v5 != v4) {
     if (0xAAAAAAAAAAAAAAABLL * (v6 >> 4) >= 0x555555555555556LL) {
-      GameRoutine_8f2260();
+      std_vector_throw_length_error_8f2260();
     }
     v8 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                         v5 - v4, 16, 0);
@@ -2923,7 +2924,7 @@ _QWORD* game_anonymous_ConvergeImpl_TryRunConverge_closure1_Clone(_QWORD* a1)
   v3[5] = 0;
   if (v5 != v4) {
     if (0xAAAAAAAAAAAAAAABLL * (v9 >> 4) >= 0x555555555555556LL) {
-      GameRoutine_8f2260();
+      std_vector_throw_length_error_8f2260();
     }
     v10 = fw_memory_HeapManager_Allocate(*v2, v5 - v4, 16, 0);
     v8[3] = v10;
@@ -2963,7 +2964,7 @@ game_anonymous_ConvergeImpl_TryRunConverge_closure1_CloneInto(_QWORD* result,
   v6 = v5 - v4;
   if (v5 != v4) {
     if (0xAAAAAAAAAAAAAAABLL * (v6 >> 4) >= 0x555555555555556LL) {
-      GameRoutine_8f2260();
+      std_vector_throw_length_error_8f2260();
     }
     v8 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                         v5 - v4, 16, 0);

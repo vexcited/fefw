@@ -35,7 +35,7 @@ extern __int64 GameData_21308b0[2];
 __int64 AIEntrustImage_1273940_alt1() __asm__("AIEntrustImage_1273940");
 __int64 AIDeploy_Destructor_alt1(_QWORD*) __asm__("AIDeploy_Destructor");
 void AIHistory_Destructor_alt1(_QWORD*) __asm__("AIHistory_Destructor");
-void GameHr_1273d20();
+void AIEntrustImage_1273d20_hr();
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void AIEntrustImage_1273940();
@@ -175,7 +175,7 @@ void AIEntrustImage_1273940()
     (*(void (**)(_QWORD))(*(_QWORD*)*v19 + 8LL))(*v19);
   }
   *v19 = 0;
-  GameHr_1273d20();
+  AIEntrustImage_1273d20_hr();
   v20 = GameData_2130b70[0];
   v21 = *GameData_2130b70[0];
   v22 = GameData_2130c70;

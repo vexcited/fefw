@@ -26,7 +26,7 @@ void gfx_shader_Material_Destroy_Material_alt1(__int64) __asm__(
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void Material_DeletingDestructor(_QWORD* a1);
-__int64* GameRoutine_adf6e0_alt1(_QWORD*, __int64*) __asm__(
+__int64* std_hash_iterator_std_hash_table_find_alt1(_QWORD*, __int64*) __asm__(
     "_ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_"
     "11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj4EEEEENS_22__"
     "unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS8_21UnrecoveredStringHashENS_"
@@ -350,7 +350,8 @@ __int64 Material_SetFloat2(__int64 a1, char* a2, unsigned __int64 a3, double a4)
   v36_.v36 = a2;
   v36_.v37[0] = a3;
   if (v4 != nullptr && v4[19] != v4[18] &&
-      (v9 = GameRoutine_adf6e0_alt1(v4 + 21, (__int64*)&v36_.v36)) != nullptr &&
+      (v9 = std_hash_iterator_std_hash_table_find_alt1(
+           v4 + 21, (__int64*)&v36_.v36)) != nullptr &&
       *((_DWORD*)v9 + 10) == 1) {
     v10 = 1;
     *(double*)(*(_QWORD*)(a1 + 24) + 4LL * *((int*)v9 + 11)) = a4;
@@ -505,7 +506,8 @@ __int64 Material_SetFloat3(__int64 a1, char* a2, unsigned __int64 a3,
   v39_.v39 = a2;
   v39_.v40[0] = a3;
   if (v4 != nullptr && v4[19] != v4[18] &&
-      (v8 = GameRoutine_adf6e0_alt1(v4 + 21, (__int64*)&v39_.v39)) != nullptr &&
+      (v8 = std_hash_iterator_std_hash_table_find_alt1(
+           v4 + 21, (__int64*)&v39_.v39)) != nullptr &&
       *((_DWORD*)v8 + 10) == 2) {
     v9 = *(_QWORD*)(a1 + 24) + 4LL * *((int*)v8 + 11);
     *(_QWORD*)v9 = *(_QWORD*)&a4;
@@ -665,7 +667,8 @@ __int64 Material_SetVector3(__int64 a1, char* a2, unsigned __int64 a3,
   v39_.v39 = a2;
   v39_.v40[0] = a3;
   if (v4 != nullptr && v4[19] != v4[18] &&
-      (v8 = GameRoutine_adf6e0_alt1(v4 + 21, (__int64*)&v39_.v39)) != nullptr &&
+      (v8 = std_hash_iterator_std_hash_table_find_alt1(
+           v4 + 21, (__int64*)&v39_.v39)) != nullptr &&
       (v8[5] & 0xFFFFFFFE) == 2) {
     v9 = *(_QWORD*)(a1 + 24) + 4LL * *((int*)v8 + 11);
     *(_QWORD*)v9 = *(_QWORD*)&a4;

@@ -19,7 +19,7 @@ __int64 GameHr_6fcb20(_QWORD, _QWORD);
 __int64
     _ZNSt3__16vectorIN4game16UnrecoveredValueILj0ELm4ELm4EEENS_9allocatorIS3_EEE18__assign_with_sizeB8nn210108IPS3_S8_EEvT_T0_l(
         _QWORD);
-__int64 GameHr_932360(_QWORD, _QWORD);
+__int64 UnitVariables_932360(_QWORD, _QWORD);
 __int64 UnitSkillList_84d980(_QWORD, _QWORD);
 __int64 Unit_6cc580(_QWORD, _QWORD, _QWORD);
 __int64 Unit_6cc9e0(_QWORD, _QWORD, _QWORD);
@@ -31,8 +31,8 @@ extern __int64 GameData_21c99b0;
 extern __int64* GameData_212c880[5];
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_6881c0(void);
-void __attribute__((noreturn)) GameRoutine_6e3e20(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error_6881c0(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_6e3e20(_QWORD);
 __int64 ProcGrowSeq_7faa40(__int64 result);
 __int64 game_anonymous_ProcGrowSeq_UpdateLearn_alt1(_QWORD* a1) __asm__(
     "game_anonymous_ProcGrowSeq_UpdateLearn");
@@ -56,7 +56,7 @@ void game_Unit_LevelUp(__int64, char);
 __int64 game_anonymous_ProcGrowSeq_LevelUp_alt1(__int64 result) __asm__(
     "game_anonymous_ProcGrowSeq_LevelUp");
 __int64* ProcGrowSeq_7fa8f0(__int64* result);
-__int64* GameRoutine_7fb7c0_alt1(
+__int64* void_std_vector_assign_with_size_alt1(
     __int64* result, __int64, __int64,
     unsigned __int64) __asm__("_ZNSt3__"
                               "16vectorIN4game16UnrecoveredValueILj0ELm4ELm4EEE"
@@ -75,12 +75,14 @@ __int64
 game_Unit_Unknown6c4610_alt1(__int64) __asm__("game_Unit_Unknown6c4610");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 bool GameRoutine_6fcb20_alt1(__int64, _QWORD*) __asm__("GameHr_6fcb20");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_6881c0_alt1() __asm__("GameRoutine_6881c0");
+std_vector_throw_length_error_6881c0_alt1() __asm__(
+    "std_vector_throw_length_error_6881c0");
 void __attribute__((noreturn))
-GameRoutine_6e3e20_alt1() __asm__("GameRoutine_6e3e20");
+std_vector_throw_length_error_6e3e20_alt1() __asm__(
+    "std_vector_throw_length_error_6e3e20");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void game_anonymous_ProcGrowSeq_UpdateLearn(__int64* a1);
@@ -401,7 +403,8 @@ void game_anonymous_ProcGrowSeq_UpdateLearn(__int64* a1)
   v55_.v57 = 0;
   v55_.v58 = 0;
   if (&v55_.v55 != v2) {
-    GameRoutine_7fb7c0_alt1(&v55_.v55, *v2, v2[1], (v2[1] - *v2) >> 2);
+    void_std_vector_assign_with_size_alt1(&v55_.v55, *v2, v2[1],
+                                          (v2[1] - *v2) >> 2);
   }
   v4 = *((_DWORD*)v3 + 6);
   v55_.v60 = 0;
@@ -434,7 +437,7 @@ void game_anonymous_ProcGrowSeq_UpdateLearn(__int64* a1)
   if (v11 != v12) {
     if ((v13 & 0x8000000000000000LL) != 0) {
     LABEL_45:
-      GameRoutine_6e3e20_alt1();
+      std_vector_throw_length_error_6e3e20_alt1();
     }
     v14 = fw_memory_HeapManager_Allocate_alt1(*v7, v11 - v12, 16, 0);
     v15 = v14 + v13;
@@ -582,7 +585,7 @@ __int64 ProcGrowSeq_7fafb0(__int64 result)
       v2 = result;
       v4[0] = *(_QWORD*)(v1 + 392);
       v4[1] = v1;
-      result = GameHr_932360(v1 + 1880, v4);
+      result = UnitVariables_932360(v1 + 1880, v4);
       v3 = *(_DWORD*)result;
       if ((*(_DWORD*)result & 0xFFF) != 0) {
         result = v2;
@@ -662,7 +665,7 @@ __int64 game_anonymous_ProcGrowSeq_UpdateLearn_closure_Invoke(__int64 result,
       v10 = ((__int64)v6 - v8) >> 3;
       v11 = v10 + 1;
       if ((unsigned __int64)(v10 + 1) >> 61 != 0) {
-        GameRoutine_6881c0_alt1();
+        std_vector_throw_length_error_6881c0_alt1();
       }
       v12 = v5 - v8;
       v13 = fw_memory_g_heap_manager_ptr;
@@ -677,7 +680,7 @@ __int64 game_anonymous_ProcGrowSeq_UpdateLearn_closure_Invoke(__int64 result,
       }
       if (v14 != 0) {
         if (v14 >> 61 != 0) {
-          GameRoutine_60a210_alt1();
+          std_throw_bad_array_new_length_alt1();
         }
         v15 = result;
         v16 = fw_memory_HeapManager_Allocate_alt1(

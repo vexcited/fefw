@@ -32,7 +32,7 @@ game_anonymous_DepositoryData_Commit_closure_Invoke_8f3160(__int64 a1,
                                                            unsigned __int8* a2);
 bool LegionPool_9374e0_alt1(_QWORD*, __int64) __asm__("LegionPool_9374e0");
 bool RidePool_93cc20_alt1(_QWORD*, __int64) __asm__("RidePool_93cc20");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 
 __int64 game_anonymous_DepositoryData_Commit(_BYTE* a1, _QWORD* a2)
@@ -76,7 +76,7 @@ __int64 game_anonymous_DepositoryData_Commit(_BYTE* a1, _QWORD* a2)
   do {
     if (*(_WORD*)(*(_QWORD*)(v2 + 8) + v7 + 2) != 0) {
       if (v19_.v21 == nullptr) {
-        GameRoutine_60a310_alt1();
+        std_throw_bad_function_call_alt1();
       }
       (*(void (**)(_QWORD*, __int64))(*v19_.v21 + 48LL))(
           v19_.v21, *(_QWORD*)(v2 + 8) + v7);

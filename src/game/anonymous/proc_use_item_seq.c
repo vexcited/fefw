@@ -78,8 +78,8 @@ __int64 GameHr_17673a0(__int64, __int64, __int64);
 __int64 GameHr_177af50(__int64, __int64, unsigned int, unsigned int);
 __int64 GameHr_eb5e20(__int64 result, __int64**);
 __int64 GameHr_eb62f0(int);
-__int64 GameRoutine_177a2e0_alt1(__int64, __int64, char, int, int,
-                                 int) __asm__("game_telop_177a2e0");
+__int64 game_telop_177a2e0_rt_alt1(__int64, __int64, char, int, int,
+                                   int) __asm__("game_telop_177a2e0");
 __int64 GameRoutine_7fbaa0_alt1(__int64 result, unsigned __int8*,
                                 int) __asm__("GameHr_7fbaa0");
 __int64 UnitItem_6e91b0_alt1(__int64, __int64) __asm__("UnitItem_6e91b0");
@@ -540,8 +540,8 @@ __int64 game_anonymous_ProcUseItemSeq_Use(__int64 result)
       LOWORD(v51) = 255;
     }
     *(_WORD*)(v50 + 468) = v51;
-    result =
-        GameRoutine_177a2e0_alt1(v3, *(_QWORD*)(v3 + 264), v10, v45, v47, v49);
+    result = game_telop_177a2e0_rt_alt1(v3, *(_QWORD*)(v3 + 264), v10, v45, v47,
+                                        v49);
     goto LABEL_86;
   }
   v19 = *(_QWORD**)(v6 + 24);

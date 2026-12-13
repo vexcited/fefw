@@ -35,9 +35,9 @@ void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_60e910(void);
-void __attribute__((noreturn)) GameRoutine_60f930(_QWORD);
-void __attribute__((noreturn)) GameRoutine_898f60(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error_60e910(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_60f930(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error_898f60(_QWORD);
 __int64 Registration_88dda0(__int64 a1);
 
 __int64 Registration_88dda0(__int64 a1)
@@ -447,7 +447,7 @@ __int64 Registration_88dda0(__int64 a1)
                     v40 = ((__int64)v36 - v38) >> 3;
                     v41 = v40 + 1;
                     if ((unsigned __int64)(v40 + 1) >> 61 != 0) {
-                      GameRoutine_60e910();
+                      std_vector_throw_length_error_60e910();
                     }
                     v42 = v35 - v38;
                     if (v42 >> 2 > v41) {
@@ -631,7 +631,7 @@ __int64 Registration_88dda0(__int64 a1)
                           v81 = ((__int64)v76 - v78) >> 3;
                           v82 = v81 + 1;
                           if ((unsigned __int64)(v81 + 1) >> 61 != 0) {
-                            GameRoutine_898f60(v23);
+                            std_vector_throw_length_error_898f60(v23);
                           }
                           v83 = v75 - v78;
                           if (v83 >> 2 > v82) {
@@ -765,7 +765,7 @@ __int64 Registration_88dda0(__int64 a1)
                             _ZSt28__throw_bad_array_new_lengthB8nn210108v(v23);
                           }
                         LABEL_295:
-                          GameRoutine_60f930(v23);
+                          std_vector_throw_length_error_60f930(v23);
                         }
                         if ((v67 & v68) == 0) {
                           while (1) {

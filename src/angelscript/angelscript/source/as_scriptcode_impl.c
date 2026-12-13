@@ -13,7 +13,7 @@ __int64 asCScriptCode_SetCode_alt1(__int64 a1, char* a2, __int64 a3, char a4);
 __int64 memcpy_plt(__int64, __int64, unsigned __int64);
 extern void (*GameData_219a968_alt1)(__int64);
 unsigned __int64 strlen_plt(const char*);
-unsigned int* GameRoutine_25f940_alt1(unsigned int*, const char*);
+unsigned int* asCString_op_assign_alt1(unsigned int*, const char*);
 __int64 asCScriptCode_SetCode_1f66a0(__int64 a1, char* a2, char* a3,
                                      unsigned __int64 a4, char a5);
 __int64 asCScriptCode_SetCode_1f66a0_alt1(__int64, char*, const char*,
@@ -42,7 +42,7 @@ __int64 asCScriptCode_SetCode_1f66a0(__int64 a1, char* a2, char* a3,
   if (a2 == nullptr) {
     a2 = &GameData_1a9f09e;
   }
-  GameRoutine_25f940_alt1((unsigned int*)a1, a2);
+  asCString_op_assign_alt1((unsigned int*)a1, a2);
   if ((*(_BYTE*)(a1 + 40) & 1) == 0 && *(_QWORD*)(a1 + 24) != 0) {
     GameData_219a968_alt1(*(_QWORD*)(a1 + 24));
   }

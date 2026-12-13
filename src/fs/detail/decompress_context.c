@@ -2,12 +2,12 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_17d59a0(_QWORD*);
+_QWORD* fs_detail_DecompressContext_decompressMulti(_QWORD*);
 __int64 game_templates_17d57c0(__int64, __int64**);
 __int64 fw_compression_GetFrameContentSize(_QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
-__int64* GameRoutine_17d5f20(__int64* result, __int64);
+__int64* fs_detail_DecompressContext_decompress(__int64* result, __int64);
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
@@ -22,7 +22,7 @@ __int64 ResetStream(_QWORD);
 extern __int64 (*GameData_20d9a50[])();
 extern __int64 (*GameData_20d9ad0[])();
 extern __int64 (*GameData_20d9b60[])();
-void __attribute__((noreturn)) GameRoutine_60a310_alt1(_QWORD) __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1(_QWORD) __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 _QWORD* fs_detail_DecompressContext__decompressMulti(_QWORD* a1);
 __int64* fs_detail_DecompressContext__decompress(__int64* result, char a2);
@@ -122,7 +122,7 @@ _QWORD* fs_detail_DecompressContext__decompressMulti(_QWORD* a1)
     v56_.v56[0] = v8;
     if (v9 == 0) {
     LABEL_50:
-      GameRoutine_60a310_alt1(v9);
+      std_throw_bad_function_call_alt1(v9);
     }
     (*(void (**)(__int64, _QWORD*))(*(_QWORD*)v9 + 48LL))(v9, v56_.v56);
   }
@@ -595,7 +595,7 @@ LABEL_37:
       goto LABEL_44;
     }
   LABEL_57:
-    GameRoutine_60a310_alt1(v11);
+    std_throw_bad_function_call_alt1(v11);
   }
 LABEL_44:
   *(_QWORD*)(v2[14] + 576) = v2[12];
@@ -724,10 +724,10 @@ __int64* DecompressContext_17d62a0(__int64 a1, __int64** a2)
   v24_.v30 = v9;
   v24_.v31 = 0;
   if (0xCCCCCCCCCCCCCCCDLL * ((v24_.v25 - v24_.v24) >> 4) < 2) {
-    GameRoutine_17d5f20((__int64*)&v24_.v24, 0);
+    fs_detail_DecompressContext_decompress((__int64*)&v24_.v24, 0);
   }
   else {
-    GameRoutine_17d59a0(&v24_.v24);
+    fs_detail_DecompressContext_decompressMulti(&v24_.v24);
   }
   v11 = v24_.v33;
   v24_.v33 = 0;

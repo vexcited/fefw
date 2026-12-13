@@ -10,7 +10,7 @@ extern __int64 (*cspine_SpineCapturerBase_vtable)();
 extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 SpineCapturerBase_Destructor_alt1(__int64 a1) __asm__(
     "SpineCapturerBase_Destructor");
-void GameRoutine_190de60_alt1(__int64*) __asm__(
+void std_deque_dtor_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIN4game16UnrecoveredValueILj3ELm4ELm4EEENS_9allocatorIS3_"
     "EEED2B8nn210108Ev");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -61,7 +61,7 @@ void SpineCapturerBase_Destructor(__int64 a1)
     } while (v2 != 0);
   }
   *(_QWORD*)(a1 + 32) = 0;
-  GameRoutine_190de60_alt1((__int64*)(a1 + 40));
+  std_deque_dtor_alt1((__int64*)(a1 + 40));
 }
 
 void __attribute__((noreturn)) SpineCapturerBase_DeletingDestructor()

@@ -5,7 +5,7 @@
 __int64
     _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
         _QWORD);
-__int64 GameRoutine_9b8890(_QWORD*);
+__int64 game_anonymous_ProcLoadingSeq_UpdateByCurrentTips_9b8890(_QWORD*);
 __int64 game_ProcInst_Unregister(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 (*GameData_1fb3bd8[])();
@@ -19,7 +19,7 @@ ProcLoadingSeq_Destructor_alt1(__int64 a1) __asm__("ProcLoadingSeq_Destructor");
 __int64 ProcLoadingSeq_DeletingDestructor_alt1(__int64 a1) __asm__(
     "ProcLoadingSeq_DeletingDestructor");
 _QWORD* ProcLoadingSeq_Unknown2(_QWORD* a1);
-__int64 GameRoutine_136a920(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 Manager_136a920_rt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 ui_Manager_instance_;
 __int64
 game_anonymous_ProcLoadingSeq_UpdateByCurrentTips_closure_Invoke(__int64 a1,
@@ -43,7 +43,7 @@ __int64* GameHr_112cc60(__int64* result, unsigned __int8*, unsigned __int8*);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64 EmbeddedImage_1889d00(__int64, __int64);
 __int64 GameHr_2b0(__int64, __int64, __int64);
-__int64 GameRoutine_60a020(__int64, __int64);
+__int64 fw_text_String_Assign_terminated_text(__int64, __int64);
 __int64 Manager_136a920(__int64, __int64, int, unsigned int, _BYTE*);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
@@ -183,8 +183,8 @@ __attribute__((swiftcall)) void game_1366bd0(PSEUDO_X8, __int64, __int64,
                                              __int64);
 __int64 GameRoutine_112cc60_alt1(__int64 result, unsigned __int8*,
                                  unsigned __int8*) __asm__("GameHr_112cc60");
-__int64 GameRoutine_60a020_alt1(__int64,
-                                const char*) __asm__("GameRoutine_60a020");
+__int64 fw_text_String_Assign_terminated_text_alt1(
+    __int64, const char*) __asm__("fw_text_String_Assign_terminated_text");
 __int64 game_1841930(__int64, __int64);
 __int64 game_ProcInst_Unregister_alt1(__int64 result) __asm__(
     "game_ProcInst_Unregister");
@@ -194,7 +194,7 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
-void GameRoutine_658c00_alt1(__int64*) __asm__(
+void std_deque_dtor_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
     "EEED2B8nn210108Ev");
 void TextBoxEx_188ab20_alt1(__int64, __int64) __asm__("TextBoxEx_188ab20");
@@ -595,12 +595,12 @@ void game_anonymous_ProcLoadingSeq_UpdateByCurrentTips(_QWORD* a1)
   if (a1[23] == 0) {
     *(_BYTE*)(a1[32] + 88LL) &= ~1u;
     v13 = (const char**)msg_MessageManager_empty_text__ptr;
-    GameRoutine_60a020_alt1((__int64)(a1 + 25),
-                            *msg_MessageManager_empty_text__ptr);
+    fw_text_String_Assign_terminated_text_alt1(
+        (__int64)(a1 + 25), *msg_MessageManager_empty_text__ptr);
     v14 = *v13;
     v15 = (__int64)(a1 + 28);
   LABEL_69:
-    GameRoutine_60a020_alt1(v15, v14);
+    fw_text_String_Assign_terminated_text_alt1(v15, v14);
     goto LABEL_70;
   }
   v2 = *(_QWORD*)(a1[24] + 16LL);
@@ -985,7 +985,7 @@ game_anonymous_ProcLoadingSeq_UpdateByCurrentTips_closure_Invoke(__int64 a1,
   else {
     v3 = a1 + 9;
   }
-  return GameRoutine_136a920(ui_Manager_instance_ + 1264, v2, 0, 7, v3);
+  return Manager_136a920_rt(ui_Manager_instance_ + 1264, v2, 0, 7, v3);
 }
 
 void ProcLoadingSeq_Destructor(__int64 a1)
@@ -1051,7 +1051,7 @@ void ProcLoadingSeq_Destructor(__int64 a1)
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister_alt1(a1);
-  GameRoutine_658c00_alt1((__int64*)(a1 + 88));
+  std_deque_dtor_alt1((__int64*)(a1 + 88));
 }
 
 void ProcLoadingSeq_DeletingDestructor(__int64 a1)
@@ -1117,7 +1117,7 @@ void ProcLoadingSeq_DeletingDestructor(__int64 a1)
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister_alt1(a1);
-  GameRoutine_658c00_alt1((__int64*)(a1 + 88));
+  std_deque_dtor_alt1((__int64*)(a1 + 88));
   v11 = 128;
   if (*(_QWORD*)(*(_QWORD*)v2 + 200LL) == 0) {
     v11 = 56;
@@ -1136,7 +1136,8 @@ _QWORD* ProcLoadingSeq_Unknown2(_QWORD* a1)
     if (v1 == a1 + 21) {
       a1[24] = a1[22];
     }
-    return (_QWORD*)GameRoutine_9b8890(a1);
+    return (_QWORD*)game_anonymous_ProcLoadingSeq_UpdateByCurrentTips_9b8890(
+        a1);
   }
   return a1;
 }

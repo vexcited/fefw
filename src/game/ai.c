@@ -62,7 +62,7 @@ __int64 IDeploy_748f80_alt1(__int64, __int64, unsigned int, unsigned int, int,
 __int64 IRoute_750a00_alt1(__int64, int, int) __asm__("IRoute_750a00");
 __int64 Mind_743fc0_alt1(__int64, char*) __asm__("Mind_743fc0");
 __int64 game_HasSkill_alt1(_QWORD*, unsigned int*) __asm__("game_HasSkill");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 
 __int64 GameRoutine_11f2730(_QWORD, _QWORD, _QWORD);
@@ -719,7 +719,7 @@ LABEL_19:
     v121 = v25;
     if (v117_.v119 == nullptr) {
     LABEL_170:
-      GameRoutine_60a310_alt1();
+      std_throw_bad_function_call_alt1();
     }
     (*(void (**)(_QWORD*, int*, int*))(*v117_.v119 + 48LL))(v117_.v119, &v121,
                                                             &v120);

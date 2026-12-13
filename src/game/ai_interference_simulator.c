@@ -9,7 +9,7 @@ __int64 AiBattleSimulator_11fc090(_QWORD, _QWORD);
 __int64 AiInterferenceSimulator_128e230(__int64, __int64);
 __int64 BattleInfo_790800(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 BattleInfo_790970(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameHr_11fbb20(_QWORD);
+__int64 AIBattleSimulator_11fbb20(_QWORD);
 __int64 AIBattleSimulator_11fbe50(_QWORD, _QWORD);
 __int64 AIBattleSimulator_11fc220(_QWORD);
 __int64 AIThink_11fd9e0(_QWORD, __int64);
@@ -589,7 +589,7 @@ __int64 AiInterferenceSimulator_129b480(__int64 a1, __int64 a2, int a3, int a4)
                                         8LL * (*v16[2] & 0xFFF));
     game_128df90(a1 + 48, (_QWORD*)(a1 + 16592));
     AiInterferenceSimulator_128e230(a1 + 48, a1 + 16592);
-    GameHr_11fbb20(a1 + 48);
+    AIBattleSimulator_11fbb20(a1 + 48);
     AIBattleSimulator_11fbe50(a1 + 48, 0);
     AIBattleSimulator_11fbe50(a1 + 48, 1);
     AiBattleSimulator_11fc090(a1 + 48, 0);
