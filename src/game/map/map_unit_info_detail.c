@@ -1229,25 +1229,13 @@ void MapUnitInfoDetail_182cf20(_QWORD* a1, unsigned int a2)
   int v164;
   __int64 v165;
   struct {
-    __int64 v166;
-    __int64 v167;
-  } v166_;
-  const char* v168[2];
-  struct __attribute__((aligned(16))) {
-    __int64 (**v169)();
-    _QWORD* v170;
-    __int64 (***v171)();
-    char gap104_[8];
-    __int64 (***v172)();
-  } v169_;
+    __int64 v187;
+    __int64 v188;
+  } v187_;
   struct {
-    __int64 v173;
-    __int64* v174;
-    __int64* v175;
-    __int64 v176;
-    unsigned __int64 v177;
-    __int64 v178;
-  } v173_;
+    __int64 v185;
+    __int64 v186;
+  } v185_;
   struct __attribute__((aligned(16))) {
     __int64 (**v179)();
     __int64* v180;
@@ -1257,13 +1245,25 @@ void MapUnitInfoDetail_182cf20(_QWORD* a1, unsigned int a2)
     __int64 v184;
   } v179_;
   struct {
-    __int64 v185;
-    __int64 v186;
-  } v185_;
+    __int64 v173;
+    __int64* v174;
+    __int64* v175;
+    __int64 v176;
+    unsigned __int64 v177;
+    __int64 v178;
+  } v173_;
+  struct __attribute__((aligned(16))) {
+    __int64 (**v169)();
+    _QWORD* v170;
+    __int64 (***v171)();
+    char gap104_[8];
+    __int64 (***v172)();
+  } v169_;
+  const char* v168[2];
   struct {
-    __int64 v187;
-    __int64 v188;
-  } v187_;
+    __int64 v166;
+    __int64 v167;
+  } v166_;
 
   v2 = a2;
   v3 = (_QWORD*)a1[133];

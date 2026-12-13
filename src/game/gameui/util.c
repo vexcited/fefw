@@ -14300,37 +14300,6 @@ __int64 game_gameui_Util_SetStatusForClassChange(__int64 result, _QWORD* a2,
   unsigned __int64 v76;
   int v77;
   __int64 v78;
-  _QWORD v79[2];
-  struct {
-    __int64 v80;
-    __int64 v81;
-  } v80_;
-  __int64 v82;
-  _QWORD v83[4];
-  _QWORD v84[4];
-  struct {
-    char* v85;
-    unsigned __int64 v86;
-  } v85_;
-  _QWORD v87[3];
-  _QWORD v88[3];
-  _WORD v89[11];
-  struct {
-    __int64 v90;
-    __int64 v91;
-  } v90_;
-  struct {
-    __int64 v92;
-    __int64 v93;
-  } v92_;
-  char v94;
-  struct {
-    __int64* v95;
-    __int64 v96;
-  } v95_;
-  __int64 v97;
-  _QWORD* v98;
-  _QWORD* v99;
   struct __attribute__((aligned(16))) {
     __int64 (**v100)();
     __int64** v101;
@@ -14350,7 +14319,40 @@ __int64 game_gameui_Util_SetStatusForClassChange(__int64 result, _QWORD* a2,
     __int64 v115;
     __int64 v116;
     __int64 v117;
+    char pad_unit_[2080];
   } v100_;
+  _QWORD* v99;
+  _QWORD* v98;
+  __int64 v97;
+  struct {
+    __int64* v95;
+    __int64 v96;
+  } v95_;
+  char v94;
+  struct {
+    __int64 v92;
+    __int64 v93;
+  } v92_;
+  struct {
+    __int64 v90;
+    __int64 v91;
+  } v90_;
+  _WORD v89[11];
+  _QWORD v88[3];
+  _QWORD v87[3];
+  struct {
+    char* v85;
+    unsigned __int64 v86;
+    char pad85_[16];
+  } v85_;
+  _QWORD v84[4];
+  _QWORD v83[4];
+  __int64 v82;
+  struct {
+    __int64 v80;
+    __int64 v81;
+  } v80_;
+  _QWORD v79[2];
 
   v98 = (_QWORD*)a3;
   v99 = a2;

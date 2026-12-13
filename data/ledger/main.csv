@@ -67543,7 +67543,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1587220,760,verified,src/ui/layout_accessor.c,LayoutAccessor_1587220
 1587520,524,verified,src/ui/layout_accessor.c,LayoutAccessor_1587520
 1587740,312,verified,src/ui/game/control_lookup.cpp,_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control7JobIconEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE
-1587880,2668,disputed,src/game/gameui/util.c,game_gameui_Util_SetStatusForClassChange
+1587880,2800,verified,src/game/gameui/util.c,game_gameui_Util_SetStatusForClassChange
 15883c0,312,verified,src/ui/game/control_lookup.cpp,_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control13InfoItemSkillEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE
 1588500,492,verified,src/game/gameui/util.c,game_gameui_Util_SetGrowthRateInfo
 1588700,2944,verified,src/game/gameui/util.c,Util_1588700
@@ -76966,7 +76966,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1759d60,8,verified,src/game/telop/list_result_menu_base.cpp,_ZThn176_N4game5telop18TrainingListResult14InputUnknown01Ev
 1759d80,372,verified,src/game/telop/anonymous/training_menu_item.c,TrainingMenuItem_Destructor
 1759f00,80,verified,src/memory/new_delete.cpp,deleting destructor at 0x1759f00
-1759f60,628,disputed,src/game/telop/anonymous/training_menu_item.c,TrainingMenuItem_Unknown17
+1759f60,820,verified,src/game/telop/anonymous/training_menu_item.c,TrainingMenuItem_Unknown17
 175a380,1632,verified,src/game/telop/anonymous/unplaced.c,game_telop_anonymous_175a380
 175aae0,596,verified,src/game/telop/anonymous/training_menu_item.c,TrainingMenuItem_Unknown71
 175ad40,128,verified,src/game/telop/anonymous/training_menu_item.c,TrainingMenuItem_Unknown72
@@ -81100,7 +81100,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 182c180,16,verified,src/game/map/map_unit_info_detail.cpp,_ZN4game3map17MapUnitInfoDetail9Unknown51Ev
 182c190,84,verified,src/game/map/map_unit_info_detail.cpp,_ZN4game3map17MapUnitInfoDetail9Unknown57ERNSt3__16vectorIlNS2_9allocatorIlEEEE
 182c200,2784,verified,src/game/map/map_unit_info_detail.c,MapUnitInfoDetail_Unknown85
-182cf20,3532,disputed,src/game/map/map_unit_info_detail.c,MapUnitInfoDetail_182cf20
+182cf20,3700,verified,src/game/map/map_unit_info_detail.c,MapUnitInfoDetail_182cf20
 182e420,336,verified,src/game/map/map_unit_info_detail.c,MapUnitInfoDetail_Unknown92
 182e580,1276,verified,src/game/map/map_unit_info_detail.c,MapUnitInfoDetail_182e580
 182ebe0,860,verified,src/game/map/map_unit_info_detail.c,MapUnitInfoDetail_182ebe0
@@ -81339,7 +81339,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1844780,180,verified,src/game/menu/anonymous/proc_quest_menu.c,ProcQuestMenu_Unknown85
 1844840,1368,verified,src/game/menu/anonymous/proc_quest_menu.c,ProcQuestMenu_Unknown88
 1844da0,184,verified,src/game/menu/anonymous/proc_quest_menu.c,ProcQuestMenu_Unknown102
-1844e60,1684,disputed,src/game/menu/anonymous/proc_quest_menu.c,ProcQuestMenu_Unknown128
+1844e60,1740,verified,src/game/menu/anonymous/proc_quest_menu.c,ProcQuestMenu_Unknown128
 1845560,196,verified,src/game/menu/anonymous/proc_quest_menu.c,game_menu_anonymous_ProcQuestMenu_SortAndFilter
 1845630,416,verified,src/game/menu/anonymous/proc_quest_menu.c,ProcQuestMenu_Unknown139
 18457e0,8,verified,src/game/game_trivial.cpp,_Z16GameStub_18457e0v
