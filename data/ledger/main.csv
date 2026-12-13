@@ -218,7 +218,7 @@ ff20,632,verified,src/spine-cpp/src/spine/AnimationState.cpp,_ZN5spine14Animatio
 12800,104,verified,src/spine-cpp/src/spine/AnimationStateData.cpp,_ZN5spine7HashMapINS_18AnimationStateData13AnimationPairEfED2Ev
 12880,112,verified,src/spine-cpp/src/spine/AnimationStateData.cpp,_ZN5spine7HashMapINS_18AnimationStateData13AnimationPairEfED0Ev
 12900,172,verified,src/spine-cpp/src/spine/AnimationStateData.cpp,_ZN5spine7HashMapINS_18AnimationStateData13AnimationPairEfE4findERKS2_
-12a00,2052,verified,src/spine-cpp/src/spine/Atlas.cpp,_ZN5spine5Atlas4loadEPKciS2_b
+12a00,5384,verified,src/spine-cpp/src/spine/Atlas.cpp,_ZN5spine5Atlas4loadEPKciS2_b
 15050,64,verified,src/spine-cpp/src/spine/Atlas.cpp,_ZN5spine5AtlasC2EPKciS2_PNS_13TextureLoaderEb
 150a0,456,verified,src/spine-cpp/src/spine/Atlas.cpp,_ZN5spine5AtlasD2Ev
 15330,96,verified,src/spine-cpp/src/spine/Atlas.cpp,_ZN5spine6VectorIPNS_11AtlasRegionEED2Ev
@@ -236,7 +236,7 @@ ff20,632,verified,src/spine-cpp/src/spine/AnimationState.cpp,_ZN5spine14Animatio
 16520,104,verified,src/spine-cpp/src/spine/AnimationState.cpp,_ZN5spine6VectorIfED0Ev
 16590,104,verified,src/spine-cpp/src/spine/Atlas.cpp,_ZN5spine6VectorIPNS_9AtlasPageEED0Ev
 16600,12,verified,src/spine-cpp/src/spine/AttachmentTimeline.cpp,_ZNK5spine18AttachmentTimeline7getRTTIEv
-16620,308,verified,src/spine-cpp/src/spine/AttachmentTimeline.cpp,_ZN5spine18AttachmentTimelineC2Emi
+16620,348,verified,src/spine-cpp/src/spine/AttachmentTimeline.cpp,_ZN5spine18AttachmentTimelineC2Emi
 16780,100,verified,src/spine-cpp/src/spine/AttachmentTimeline.cpp,_ZN5spine18AttachmentTimelineD2Ev
 16850,44,verified,src/spine-cpp/src/spine/AttachmentTimeline.cpp,_ZN5spine18AttachmentTimelineD0Ev
 16880,76,verified,src/spine-cpp/src/spine/AttachmentTimeline.cpp,_ZN5spine18AttachmentTimeline5applyERNS_8SkeletonEffPNS_6VectorIPNS_5EventEEEfNS_8MixBlendENS_12MixDirectionE
@@ -523,7 +523,7 @@ ff20,632,verified,src/spine-cpp/src/spine/AnimationState.cpp,_ZN5spine14Animatio
 23dc0,756,verified,src/spine-cpp/src/spine/SkeletonBinary.cpp,_ZN5spine14SkeletonBinary16readSkeletonDataEPKhi
 27b50,396,verified,src/spine-cpp/src/spine/SkeletonBinary.cpp,_ZN5spine14SkeletonBinary8setErrorEPKcS2_
 27d00,1004,verified,src/spine-cpp/src/spine/SkeletonBinary.cpp,_ZN5spine14SkeletonBinary8readSkinEPNS0_9DataInputEbPNS_12SkeletonDataEb
-28a40,13192,verified,src/spine-cpp/src/spine/SkeletonBinary.cpp,_ZN5spine14SkeletonBinary13readAnimationERKNS_6StringEPNS0_9DataInputEPNS_12SkeletonDataE
+28a40,18444,verified,src/spine-cpp/src/spine/SkeletonBinary.cpp,_ZN5spine14SkeletonBinary13readAnimationERKNS_6StringEPNS0_9DataInputEPNS_12SkeletonDataE
 2fea0,3900,verified,src/spine-cpp/src/spine/SkeletonBinary.cpp,_ZN5spine14SkeletonBinary14readAttachmentEPNS0_9DataInputEPNS_4SkinEiRKNS_6StringEPNS_12SkeletonDataEb
 32820,520,verified,src/spine-cpp/src/spine/SkeletonBinary.cpp,_ZN5spine14SkeletonBinary12readSequenceEPNS0_9DataInputE
 32a40,1452,verified,src/spine-cpp/src/spine/SkeletonBinary.cpp,_ZN5spine14SkeletonBinary12readVerticesEPNS0_9DataInputERNS_6VectorIfEERNS3_IiEEi
@@ -765,7 +765,7 @@ ff20,632,verified,src/spine-cpp/src/spine/AnimationState.cpp,_ZN5spine14Animatio
 4c9a0,40,verified,src/spine-cpp/src/spine/Skin.cpp,_ZN5spine4Skin13AttachmentMapC2Ev
 4c9e0,728,verified,src/spine-cpp/src/spine/Skin.cpp,_ZN5spine4Skin13AttachmentMap3putEmRKNS_6StringEPNS_10AttachmentE
 4cd00,260,verified,src/spine-cpp/src/spine/Skin.cpp,_ZN5spine6VectorINS_4Skin13AttachmentMap5EntryEED2Ev
-4ce10,560,verified,src/spine-cpp/src/spine/Skin.cpp,_ZN5spine6VectorINS_4Skin13AttachmentMap5EntryEE3addERKS3_
+4ce10,584,verified,src/spine-cpp/src/spine/Skin.cpp,_ZN5spine6VectorINS_4Skin13AttachmentMap5EntryEE3addERKS3_
 4d060,236,verified,src/spine-cpp/src/spine/Skin.cpp,_ZN5spine4Skin13AttachmentMap3getEmRKNS_6StringE
 4d280,816,verified,src/spine-cpp/src/spine/unplaced_5.c,spine_cpp_src_spine_4d280
 4d5e0,96,verified,src/spine-cpp/src/spine/Skin.cpp,_ZN5spine6VectorIPNS_14ConstraintDataEED2Ev
@@ -7947,14 +7947,14 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 268940,548,verified,src/recastnavigation/Detour/Source/DetourNavMeshQuery.cpp,_ZNK14dtNavMeshQuery13queryPolygonsEPKfS1_PK13dtQueryFilterP11dtPolyQuery
 268ba0,1552,verified,src/recastnavigation/Detour/Source/DetourNavMeshQuery.cpp,_ZNK14dtNavMeshQuery19queryPolygonsInTileEPK10dtMeshTilePKfS4_PK13dtQueryFilterP11dtPolyQuery
 269240,676,verified,src/recastnavigation/Detour/Source/DetourNavMeshQuery.cpp,_ZNK14dtNavMeshQuery8findPathEjjPKfS1_PK13dtQueryFilterPjPii
-269960,484,verified,src/recastnavigation/Detour/Source/DetourNavMeshQuery.cpp,_ZNK14dtNavMeshQuery13getPathToNodeEP6dtNodePjPii
+269960,508,verified,src/recastnavigation/Detour/Source/DetourNavMeshQuery.cpp,_ZNK14dtNavMeshQuery13getPathToNodeEP6dtNodePjPii
 269bd0,408,verified,src/recastnavigation/Detour/Source/DetourNavMeshQuery.cpp,_ZNK14dtNavMeshQuery12appendVertexEPKfhjPfPhPjPii
 269d90,184,verified,src/recastnavigation/Detour/Source/DetourNavMeshQuery.cpp,_Z8dtVequalPKfS0_
 269e60,724,verified,src/recastnavigation/Detour/Source/DetourNavMeshQuery.cpp,_ZNK14dtNavMeshQuery13appendPortalsEiiPKfPKjPfPhPjPiii
 26a150,1520,verified,src/recastnavigation/Detour/Source/DetourNavMeshQuery.cpp,_ZNK14dtNavMeshQuery16findStraightPathEPKfS1_PKjiPfPhPjPiii
 26a8f0,268,verified,src/recastnavigation/Detour/Source/DetourNavMeshQuery.cpp,_ZNK14dtNavMeshQuery15getPortalPointsEjjPfS0_RhS1_
 26aa20,232,verified,src/recastnavigation/Detour/Source/DetourNavMeshQuery.cpp,_ZN22dtFindNearestPolyQuery7processEPK10dtMeshTilePP6dtPolyPji
-26ab40,468,verified,src/recastnavigation/Detour/Source/DetourNode.cpp,_ZN10dtNodePoolC2Eii
+26ab40,472,verified,src/recastnavigation/Detour/Source/DetourNode.cpp,_ZN10dtNodePoolC2Eii
 26adc0,56,verified,src/recastnavigation/Detour/Source/DetourNode.cpp,_ZN10dtNodePoolD2Ev
 26ae00,56,verified,src/recastnavigation/Detour/Source/DetourNode.cpp,_ZN10dtNodePool5clearEv
 26ae40,240,verified,src/recastnavigation/Detour/Source/DetourNode.cpp,_ZN10dtNodePool7getNodeEjh
@@ -7974,7 +7974,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 26baa0,60,verified,src/recastnavigation/DetourTileCache/Source/DetourTileCache.cpp,_ZN11dtTileCache14removeObstacleEj
 26bae0,1064,verified,src/game/unnamed/e000_0.c,GameHr_26bae0
 26bfa0,924,verified,src/recastnavigation/DetourTileCache/Source/DetourTileCache.cpp,_ZN11dtTileCache6updateEfP9dtNavMeshPb
-26c3e0,880,verified,src/recastnavigation/DetourTileCache/Source/DetourTileCache.cpp,_ZN11dtTileCache16buildNavMeshTileEjP9dtNavMesh
+26c3e0,1152,verified,src/recastnavigation/DetourTileCache/Source/DetourTileCache.cpp,_ZN11dtTileCache16buildNavMeshTileEjP9dtNavMesh
 26c8c0,4392,verified,src/recastnavigation/Detour/Source/DetourNavMeshBuilder.cpp,_Z19dtCreateNavMeshDataP21dtNavMeshCreateParamsPPhPi
 26db20,1572,verified,src/recastnavigation/Detour/Source/DetourNavMeshBuilder.cpp,_ZL12createBVTreeP21dtNavMeshCreateParamsP8dtBVNodei
 26e160,840,verified,src/recastnavigation/Detour/Source/DetourNavMeshBuilder.cpp,_ZL9subdivideP6BVItemiiiRiP8dtBVNode
@@ -7987,9 +7987,9 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 26e680,220,verified,src/recastnavigation/DetourTileCache/Source/DetourTileCacheBuilder.cpp,_Z25dtFreeTileCacheContourSetP16dtTileCacheAllocP21dtTileCacheContourSet
 26e780,116,verified,src/recastnavigation/DetourTileCache/Source/DetourTileCacheBuilder.cpp,_Z24dtAllocTileCachePolyMeshP16dtTileCacheAlloc
 26e820,204,verified,src/recastnavigation/DetourTileCache/Source/DetourTileCacheBuilder.cpp,_Z23dtFreeTileCachePolyMeshP16dtTileCacheAllocP19dtTileCachePolyMesh
-26e920,3568,verified,src/recastnavigation/DetourTileCache/Source/DetourTileCacheBuilder.cpp,_Z23dtBuildTileCacheRegionsP16dtTileCacheAllocR16dtTileCacheLayeri
-26fae0,2096,verified,src/recastnavigation/DetourTileCache/Source/DetourTileCacheBuilder.cpp,_Z24dtBuildTileCacheContoursP16dtTileCacheAllocR16dtTileCacheLayerifR21dtTileCacheContourSet
-270bc0,1240,verified,src/recastnavigation/DetourTileCache/Source/DetourTileCacheBuilder.cpp,_Z24dtBuildTileCachePolyMeshP16dtTileCacheAllocR21dtTileCacheContourSetR19dtTileCachePolyMesh
+26e920,4288,verified,src/recastnavigation/DetourTileCache/Source/DetourTileCacheBuilder.cpp,_Z23dtBuildTileCacheRegionsP16dtTileCacheAllocR16dtTileCacheLayeri
+26fae0,3564,verified,src/recastnavigation/DetourTileCache/Source/DetourTileCacheBuilder.cpp,_Z24dtBuildTileCacheContoursP16dtTileCacheAllocR16dtTileCacheLayerifR21dtTileCacheContourSet
+270bc0,3504,verified,src/recastnavigation/DetourTileCache/Source/DetourTileCacheBuilder.cpp,_Z24dtBuildTileCachePolyMeshP16dtTileCacheAllocR21dtTileCacheContourSetR19dtTileCachePolyMesh
 273060,1444,verified,src/recastnavigation/DetourTileCache/Source/DetourTileCacheBuilder.cpp,_ZL11triangulateiPKhPtS1_
 273660,1484,verified,src/recastnavigation/DetourTileCache/Source/DetourTileCacheBuilder.cpp,_ZL17getPolyMergeValuePtS_PKtRiS2_
 273cf0,756,verified,src/recastnavigation/DetourTileCache/Source/DetourTileCacheBuilder.cpp,_ZL10mergePolysPtS_ii
@@ -7998,7 +7998,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 275220,684,verified,src/recastnavigation/DetourTileCache/Source/DetourTileCacheBuilder.cpp,_Z13dtMarkBoxAreaR16dtTileCacheLayerPKfffS2_S2_h
 275500,884,verified,src/recastnavigation/DetourTileCache/Source/DetourTileCacheBuilder.cpp,_Z13dtMarkBoxAreaR16dtTileCacheLayerPKfffS2_S2_S2_h
 2758a0,108,verified,src/recastnavigation/DetourTileCache/Source/DetourTileCacheBuilder.cpp,_Z20dtFreeTileCacheLayerP16dtTileCacheAllocP16dtTileCacheLayer
-275930,240,verified,src/recastnavigation/DetourTileCache/Source/DetourTileCacheBuilder.cpp,_Z26dtDecompressTileCacheLayerP16dtTileCacheAllocP21dtTileCacheCompressorPhiPP16dtTileCacheLayer
+275930,488,verified,src/recastnavigation/DetourTileCache/Source/DetourTileCacheBuilder.cpp,_Z26dtDecompressTileCacheLayerP16dtTileCacheAllocP21dtTileCacheCompressorPhiPP16dtTileCacheLayer
 275b60,1060,verified,src/recastnavigation/DetourTileCache/Source/DetourTileCacheBuilder.cpp,_ZL8diagonaliiiPKhPKt
 275f90,112,verified,src/game/unnamed/b001_1.c,GameHr_275f90
 276000,160,verified,src/nn/atk/fs_sound_archive.c,FsSoundArchive_Destructor
