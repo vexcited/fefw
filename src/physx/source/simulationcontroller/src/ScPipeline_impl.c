@@ -1,5 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "decomp/pseudo_float.h"
+
 #pragma GCC visibility push(hidden)
 
 __int64 physx_Cm_FlushPool_allocateNotThreadSafe(__int64, int, unsigned int);
@@ -14,6 +16,9 @@ extern __int64 (*GameData_1f88278_alt1[])() __asm__("GameData_1f88278");
 extern __int64 (*GameData_1f882d8_alt1[])() __asm__("GameData_1f882d8");
 float physx_source_simulationcontroller_src_312a20(__int64);
 void physx_Sc_Scene_beforeSolver(__int64 a1, _QWORD* a2);
+
+__int64 _Z15PxGetFoundationv(_QWORD);
+__int64 physx_Sc_Scene_3e3d20(__int64 a1, __int64 a2);
 
 void physx_Sc_Scene_beforeSolver(__int64 a1, _QWORD* a2)
 {
@@ -308,6 +313,20 @@ LABEL_5:
       }
     }
   }
+}
+
+__int64 physx_Sc_Scene_3e3d20(__int64 a1, __int64 a2)
+{
+  unsigned int v3;
+  __int64 v4;
+
+  v3 = a1;
+  v4 = _Z15PxGetFoundationv(a1);
+  return (*(__int64 (**)(__int64, __int64, const char*, _QWORD, __int64))(
+      *(_QWORD*)v4 + 88LL))(v4, 32,
+                            "/Inside/Lib/PhysX/O/physx/source/"
+                            "simulationcontroller/src/ScPipeline.cpp",
+                            v3, a2);
 }
 
 #pragma GCC visibility pop

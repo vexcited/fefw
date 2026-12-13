@@ -1,5 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "decomp/pseudo_float.h"
+
 #pragma GCC visibility push(hidden)
 
 __int64
@@ -159,6 +161,17 @@ extern __int64 (
 extern __int64* GameData_21359e0;
 extern char GameData_1a9f09e;
 __int64 physx_Sc_Scene_Scene(__int64 a1, __int64 a2, __int64 a3);
+
+__int64 _Z15PxGetFoundationv(_QWORD);
+__int64
+_ZN5physx2Sc10NPhaseCore21unregisterInteractionEPNS0_21ElementSimInteractionE(
+    _QWORD, __int64);
+__int64 physx_Sc_Scene_3898a0(__int64 a1, __int64 a2);
+__int64 GameHr_311010(_QWORD* a1);
+__int64 physx_Sc_Scene_38b3e0(__int64 result, __int64 a2);
+__int64 physx_Sc_Scene_38ef90(__int64 result);
+__int64 _ZN5physx2Sc8RigidSimD2Ev(__int64);
+__int64 physx_Sc_Scene_3940c0(__int64 a1);
 
 __int64 physx_Sc_Scene_Scene(__int64 a1, __int64 a2, __int64 a3)
 {
@@ -1709,6 +1722,102 @@ LABEL_115:
   *(_QWORD*)(a1 + 992) = *(_QWORD*)(a2 + 104);
   *(_QWORD*)(a1 + 1000) = *(_QWORD*)(a2 + 112);
   return result;
+}
+
+__int64 physx_Sc_Scene_3898a0(__int64 a1, __int64 a2)
+{
+  unsigned int v2;
+  __int64 v3;
+  __int64 v4;
+  __int64 v5;
+  __int64 v6;
+  unsigned int v7;
+  __int64 v8;
+  unsigned int v9;
+  unsigned int v10;
+  __int64 v11;
+  __int64 v12;
+  __int64 v14;
+
+  v2 = *(_DWORD*)(a2 + 16);
+  if (v2 == -1) {
+    v14 = _Z15PxGetFoundationv(a1);
+    return (*(__int64 (**)(__int64, __int64, const char*, __int64,
+                           const char*))(*(_QWORD*)v14 + 88LL))(
+        v14, 32,
+        "/Inside/Lib/PhysX/O/physx/source/simulationcontroller/src/ScScene.cpp",
+        1382,
+        "Unexpectedly unregistered an interaction that does not have a valid "
+        "interaction ID.");
+  }
+  else {
+    v3 = *(unsigned __int8*)(a2 + 28);
+    v4 = a1 + 16 * v3;
+    v6 = *(_QWORD*)(v4 + 104);
+    v5 = v4 + 104;
+    v7 = *(_DWORD*)(v5 + 8) - 1;
+    v8 = *(_QWORD*)(v6 + 8LL * v7);
+    *(_DWORD*)(v5 + 8) = v7;
+    *(_QWORD*)(v6 + 8LL * v2) = v8;
+    *(_DWORD*)(a2 + 16) = -1;
+    if (v2 < v7) {
+      *(_DWORD*)(*(_QWORD*)(*(_QWORD*)v5 + 8LL * v2) + 16LL) = v2;
+    }
+    v9 = *(_DWORD*)(a1 + 152 + 4 * v3);
+    if (v2 < v9) {
+      v10 = v9 - 1;
+      *(_DWORD*)(a1 + 152 + 4 * v3) = v10;
+      if (v10 < *(_DWORD*)(v5 + 8)) {
+        v11 = *(_QWORD*)(*(_QWORD*)v5 + 8LL * v10);
+        v12 = *(_QWORD*)(*(_QWORD*)v5 + 8LL * v2);
+        *(_QWORD*)(*(_QWORD*)v5 + 8LL * v2) = v11;
+        *(_DWORD*)(v12 + 16) = v10;
+        *(_DWORD*)(v11 + 16) = v2;
+        *(_QWORD*)(*(_QWORD*)v5 + 8LL * v10) = v12;
+      }
+    }
+    return _ZN5physx2Sc10NPhaseCore21unregisterInteractionEPNS0_21ElementSimInteractionE(
+        *(_QWORD*)(a1 + 968), a2);
+  }
+}
+
+__int64 physx_Sc_Scene_38b3e0(__int64 result, __int64 a2)
+{
+  _QWORD* v2;
+  __int64 v3;
+  __int64 v4;
+
+  v2 = *(_QWORD**)(a2 + 352);
+  if (v2 != nullptr) {
+    v3 = result;
+    result = GameHr_311010(*(_QWORD**)(a2 + 352));
+    --*(_DWORD*)(v3 + 1404);
+    v4 = *(_QWORD*)(v3 + 1416);
+    *(_QWORD*)(v3 + 1416) = v2;
+    *v2 = v4;
+  }
+  return result;
+}
+
+__int64 physx_Sc_Scene_38ef90(__int64 result)
+{
+  int v1;
+
+  *(_QWORD*)result = GameData_1f852e0;
+  v1 = *(_DWORD*)(result + 36);
+  if ((v1 & 0x80000000) == 0 && (v1 & 0x7FFFFFFF) != 0 &&
+      *(_QWORD*)(result + 24) != 0) {
+    return (*(__int64 (**)(_QWORD))(**(_QWORD**)(result + 8) + 24LL))(
+        *(_QWORD*)(result + 8));
+  }
+  return result;
+}
+
+__int64 physx_Sc_Scene_3940c0(__int64 a1)
+{
+  *(_QWORD*)a1 = GameData_1f863c0;
+  **(_QWORD**)(a1 + 80) = 0;
+  return _ZN5physx2Sc8RigidSimD2Ev(a1);
 }
 
 #pragma GCC visibility pop

@@ -413,8 +413,6 @@ void nn_detail_UnexpectedDefaultImpl();
 
 __int64 GameHr_2b67e0(__int64 a1, __int64 a2, __int64 a3, __int64 a4);
 
-__int64 GameHr_2b7580(__int64 a1);
-
 float GameHr_51b260(__int64 a1, float* a2);
 
 __int64 GameHr_54f300(__int64 a1, __int64 a2, unsigned int a3, _QWORD* a4);
@@ -758,140 +756,6 @@ LABEL_25:
     GameHr_28b290((__int64)v55, (_QWORD*)a1);
   }
   return v53 & 1;
-}
-
-__int64 GameHr_2b74c0(__int64 a1, __int64 a2)
-{
-  __int64 v4;
-  __int64 v5;
-  __int64 v6;
-  __int64 v7;
-
-  _ZN2nn2os9LockMutexEPNS0_9MutexTypeE_plt(a1 + 216);
-  v4 = *(_QWORD*)(a1 + 104);
-  *(_BYTE*)(a1 + 250) = 0;
-  if (v4 != 0) {
-    (*(void (**)(__int64, __int64))(*(_QWORD*)v4 + 24LL))(v4, 0xFFFFFFFFLL);
-  }
-  *(_QWORD*)(a1 + 104) = a2;
-  (*(void (**)(__int64, __int64))(*(_QWORD*)a2 + 24LL))(a2, 1);
-  v5 = _ZN2nn2os11UnlockMutexEPNS0_9MutexTypeE_plt(a1 + 216);
-  v6 = GameHr_2a1860(v5);
-  v7 = GameHr_2a0820(v6, 32, 8, 1);
-  *(_QWORD*)(v7 + 24) = a1;
-  *(_DWORD*)(v7 + 8) = 77;
-  GameHr_2a0e80(v6, v7);
-  return (*(__int64 (**)(__int64, __int64))(*(_QWORD*)a1 + 24LL))(a1, 1);
-}
-
-__int64 GameHr_2b7580(__int64 a1)
-{
-  char* v2;
-  int v3;
-  __int64 result;
-  int v5;
-  int v7;
-  int v8;
-  unsigned int v9;
-  int v10;
-  unsigned int i;
-
-  v2 = (char*)SoundVoiceNX_14e360();
-  nn_os_LockMutex(a1 + 216);
-  v3 = (***(__int64 (****)(_QWORD))(a1 + 104))(*(_QWORD*)(a1 + 104));
-  if (v3 == 1) {
-    nn_audio_SetSubMixDestination_1a0cca0(v2 + 24, a1 + 88,
-                                          *(_QWORD*)(a1 + 104) + 72LL);
-  }
-  else {
-    if (v3 != 0) {
-      nn_detail_UnexpectedDefaultImpl();
-    }
-    nn_audio_SetSubMixDestination_1a0cc90(v2 + 24, a1 + 88,
-                                          *(_QWORD*)(a1 + 104) + 88LL);
-  }
-  *(_BYTE*)(a1 + 250) = 1;
-  result = nn_os_UnlockMutex(a1 + 216);
-  if (*(int*)(a1 + 172) >= 1) {
-    v5 = 0;
-    do {
-      result = (*(__int64 (**)(_QWORD))(**(_QWORD**)(a1 + 104) + 16LL))(
-          *(_QWORD*)(a1 + 104));
-      if ((int)result >= 1 && (signed __int32)*(_DWORD*)(a1 + 168) >= 1) {
-        v7 = result;
-        v8 = 0;
-        do {
-          v9 = 0;
-          do {
-            result = (*(__int64 (**)(_QWORD, _QWORD))(
-                **(_QWORD**)(a1 + 104) + 48LL))(*(_QWORD*)(a1 + 104), v9);
-            if ((int)result >= 1) {
-              v10 = result;
-              for (i = 0; i != v10; ++i) {
-                result = BaseNx_2b72e0(a1, v5, v8, v9, i);
-              }
-            }
-            ++v9;
-          } while (v9 != v7);
-          ++v8;
-        } while (v8 < (signed __int32)*(_DWORD*)(a1 + 168));
-      }
-      ++v5;
-    } while (v5 < (signed __int32)*(_DWORD*)(a1 + 172));
-  }
-  return result;
-}
-
-__int64 GameHr_2b7720(__int64 result, int a2, unsigned int a3, float a4)
-{
-  __int64 v7;
-  int v8;
-  __int64 v9;
-  int v10;
-  float v11;
-  __int64 v12;
-  __int64 v13;
-  __int64 v14;
-
-  if (*(int*)(result + 168) >= 1) {
-    v7 = result;
-    v8 = 0;
-    do {
-      result = (*(__int64 (**)(_QWORD, _QWORD))(**(_QWORD**)(v7 + 104) + 48LL))(
-          *(_QWORD*)(v7 + 104), a3);
-      if ((int)result >= 1) {
-        v9 = 0;
-        v10 = result;
-        do {
-          _ZN2nn2os9LockMutexEPNS0_9MutexTypeE_plt(v7 + 184);
-          if (v8 == (_DWORD)v9) {
-            v11 = a4;
-          }
-          else {
-            v11 = 0.0;
-          }
-          *(float*)(*(_QWORD*)(*(_QWORD*)(v7 + 160) +
-                               8LL * (v8 + *(_DWORD*)(v7 + 168) * a2)) +
-                    4 * (v9 + *(int*)(v7 + 176) * (__int64)(int)a3)) = v11;
-          v12 = _ZN2nn2os11UnlockMutexEPNS0_9MutexTypeE_plt(v7 + 184);
-          v13 = GameHr_2a1860(v12);
-          v14 = GameHr_2a0820(v13, 48, 8, 1);
-          *(_DWORD*)(v14 + 8) = 78;
-          *(_QWORD*)(v14 + 24) = v7;
-          *(_DWORD*)(v14 + 32) = a2;
-          *(_DWORD*)(v14 + 36) = v8;
-          *(_DWORD*)(v14 + 40) = a3;
-          *(_DWORD*)(v14 + 44) = v9;
-          GameHr_2a0e80(v13, v14);
-          result =
-              (*(__int64 (**)(__int64, __int64))(*(_QWORD*)v7 + 24LL))(v7, 1);
-          ++v9;
-        } while (v10 != (_DWORD)v9);
-      }
-      ++v8;
-    } while (v8 < *(int*)(v7 + 168));
-  }
-  return result;
 }
 
 __int64 GameHr_37ef80(__int64 a1, int a2, int a3, unsigned int* a4, __int64 a5)
@@ -3139,20 +3003,6 @@ __int64 GameHr_53f400(__int64 a1)
   return result;
 }
 
-__int64 GameHr_543b70(__int64 a1, __int64 a2)
-{
-  unsigned int v3;
-  __int64 v4;
-
-  v3 = a1;
-  v4 = _Z15PxGetFoundationv(a1);
-  return (*(__int64 (**)(__int64, __int64, const char*, _QWORD, __int64))(
-      *(_QWORD*)v4 + 88LL))(v4, 32,
-                            "/Inside/Lib/PhysX/O/physx/source/geomutils/src/"
-                            "cooking/GuCookingConvexMeshBuilder.cpp",
-                            v3, a2);
-}
-
 __int64 GameHr_544470(__int64 a1, __int64 a2)
 {
   unsigned int v3;
@@ -3176,76 +3026,6 @@ __int64 GameHr_548f90(__int64 a1, __int64 a2)
   v4 = _Z15PxGetFoundationv(a1);
   return (*(__int64 (**)(__int64, __int64, const char*, _QWORD, __int64))(
       *(_QWORD*)v4 + 88LL))(v4, 2,
-                            "/Inside/Lib/PhysX/O/physx/source/geomutils/src/"
-                            "cooking/GuCookingTriangleMesh.cpp",
-                            v3, a2);
-}
-
-__int64 GameHr_54b940(__int64 a1, __int64 a2)
-{
-  char* v3;
-  __int64 result;
-
-  v3 = (char*)GameData_2135e70;
-  *(_BYTE*)(a1 + 44) = 0;
-  *(_DWORD*)(a1 + 48) = 0;
-  *(_QWORD*)(a1 + 56) = 0;
-  *(_QWORD*)(a1 + 64) = 0;
-  *(_QWORD*)(a1 + 72) = 0;
-  *(_QWORD*)(a1 + 80) = 0;
-  *(_QWORD*)(a1 + 104) = 0;
-  *(_QWORD*)(a1 + 112) = 0x7E7FFFFF00000000LL;
-  *(_QWORD*)(a1 + 16) = a2;
-  *(_QWORD*)(a1 + 24) = a1 + 32;
-  *(_QWORD*)(a1 + 88) = 0;
-  *(_QWORD*)(a1 + 96) = 0;
-  *(_QWORD*)(a1 + 152) = 0;
-  *(_QWORD*)(a1 + 160) = 0;
-  *(_QWORD*)(a1 + 168) = 0;
-  *(_QWORD*)(a1 + 176) = 0;
-  *(_QWORD*)(a1 + 184) = 0;
-  *(_QWORD*)(a1 + 192) = 0;
-  *(_QWORD*)(a1 + 200) = 0;
-  *(_QWORD*)(a1 + 208) = 0;
-  *(_QWORD*)(a1 + 216) = 0;
-  *(_QWORD*)(a1 + 224) = 0;
-  *(_DWORD*)(a1 + 232) = 0;
-  *(_QWORD*)(a1 + 240) = 0;
-  *(_QWORD*)(a1 + 248) = 0;
-  *(_QWORD*)(a1 + 256) = 0;
-  *(_QWORD*)(a1 + 264) = 0;
-  *(_BYTE*)(a1 + 272) = 1;
-  *(_QWORD*)(a1 + 280) = 0;
-  *(_QWORD*)(a1 + 288) = 0;
-  *(_QWORD*)(a1 + 296) = 0;
-  *(_QWORD*)(a1 + 304) = 0;
-  *(_QWORD*)(a1 + 312) = 0;
-  *(_QWORD*)(a1 + 320) = 0;
-  *(_QWORD*)(a1 + 328) = 0;
-  *(_QWORD*)(a1 + 336) = 0;
-  *(_QWORD*)(a1 + 344) = 0;
-  *(_QWORD*)a1 = v3 + 16;
-  *(_QWORD*)(a1 + 8) = 0;
-  *(_QWORD*)(a1 + 120) = 0x7E7FFFFF7E7FFFFFLL;
-  *(_QWORD*)(a1 + 128) = 0xFE7FFFFFFE7FFFFFLL;
-  *(_QWORD*)(a1 + 136) = 4269801471LL;
-  *(_QWORD*)(a1 + 144) = 0;
-  *(_QWORD*)(a1 + 32) = GameData_1f884c8;
-  GameHr_48d9f0(a1 + 352);
-  result = _ZN5physx2Gu7BV4TreeC2Ev(a1 + 416);
-  *(_DWORD*)(a1 + 40) = 1;
-  return result;
-}
-
-__int64 GameHr_54be30(__int64 a1, __int64 a2)
-{
-  unsigned int v3;
-  __int64 v4;
-
-  v3 = a1;
-  v4 = _Z15PxGetFoundationv(a1);
-  return (*(__int64 (**)(__int64, __int64, const char*, _QWORD, __int64))(
-      *(_QWORD*)v4 + 88LL))(v4, 32,
                             "/Inside/Lib/PhysX/O/physx/source/geomutils/src/"
                             "cooking/GuCookingTriangleMesh.cpp",
                             v3, a2);

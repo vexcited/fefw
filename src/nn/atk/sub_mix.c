@@ -1,5 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "decomp/pseudo_float.h"
+
 #pragma GCC visibility push(hidden)
 
 __int64 FinalMix_Unknown13(_QWORD*, _QWORD*, unsigned int, __int64, __int64);
@@ -32,6 +34,26 @@ __int64 nn_audio_SetSubMixVolume(_QWORD, float, long double);
 __n128 BaseNx_2b72e0(__int64, int, int, unsigned int, unsigned int);
 __n128 nn_os_UnlockMutex_alt1(_QWORD) __asm__("nn_os_UnlockMutex");
 void SubMix_2b6e40(__int64 a1, int a2);
+
+__int64 GameRoutine_2b72e0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 SubMix_2b71e0(__int64 a1, unsigned int a2);
+__int64 GameHr_2a0820(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GameHr_2a0e80(_QWORD, _QWORD);
+__int64 GameHr_2a1860(_QWORD);
+__int64 _ZN2nn2os11UnlockMutexEPNS0_9MutexTypeE_plt(_QWORD);
+__int64 _ZN2nn2os9LockMutexEPNS0_9MutexTypeE_plt(_QWORD);
+__int64 SubMix_2b74c0(__int64 a1, __int64 a2);
+__int64 BaseNx_2b72e0_alt1(__int64, int, int, unsigned int, unsigned int);
+void* SoundVoiceNX_14e360();
+__int64 nn_audio_SetSubMixDestination_1a0cc90(_QWORD, _QWORD, _QWORD);
+__int64 nn_audio_SetSubMixDestination_1a0cca0(_QWORD, _QWORD, _QWORD);
+void nn_detail_UnexpectedDefaultImpl();
+__int64 nn_os_LockMutex_alt1(__int64);
+__int64 nn_os_UnlockMutex_alt2(__int64);
+__int64 SubMix_2b7580(__int64 a1);
+__int64 SubMix_2b7720(__int64 result, int a2, unsigned int a3, float a4);
+__int64 SubMix_2b7850(__int64 a1, int a2, int a3, float a4);
+__int64 SubMix_2b78f0(__int64 a1, int a2, char a3);
 
 __int64 SubMix_2af700(__int64 result, __int64 a2)
 {
@@ -707,6 +729,214 @@ void SubMix_Unknown12(_QWORD* a1)
   *a1 = GameData_2134b60 + 2;
   nn_os_FinalizeMutex(a1 + 1);
   _ZdlPvm(a1, 0x100u);
+}
+
+__int64 SubMix_2b71e0(__int64 a1, unsigned int a2)
+{
+  __int64 result;
+  int v5;
+  unsigned int v6;
+  unsigned int v7;
+  int v8;
+  unsigned int i;
+
+  result = (*(__int64 (**)(_QWORD))(**(_QWORD**)(a1 + 104) + 16LL))(
+      *(_QWORD*)(a1 + 104));
+  if (*(int*)(a1 + 168) >= 1) {
+    v5 = result;
+    if ((int)result >= 1) {
+      v6 = 0;
+      do {
+        v7 = 0;
+        do {
+          result = (*(__int64 (**)(_QWORD, _QWORD))(
+              **(_QWORD**)(a1 + 104) + 48LL))(*(_QWORD*)(a1 + 104), v7);
+          if ((int)result >= 1) {
+            v8 = result;
+            for (i = 0; i != v8; ++i) {
+              result = GameRoutine_2b72e0(a1, a2, v6, v7, i);
+            }
+          }
+          ++v7;
+        } while (v7 != v5);
+        ++v6;
+      } while ((signed int)v6 < *(int*)(a1 + 168));
+    }
+  }
+  return result;
+}
+
+__int64 SubMix_2b74c0(__int64 a1, __int64 a2)
+{
+  __int64 v4;
+  __int64 v5;
+  __int64 v6;
+  __int64 v7;
+
+  _ZN2nn2os9LockMutexEPNS0_9MutexTypeE_plt(a1 + 216);
+  v4 = *(_QWORD*)(a1 + 104);
+  *(_BYTE*)(a1 + 250) = 0;
+  if (v4 != 0) {
+    (*(void (**)(__int64, __int64))(*(_QWORD*)v4 + 24LL))(v4, 0xFFFFFFFFLL);
+  }
+  *(_QWORD*)(a1 + 104) = a2;
+  (*(void (**)(__int64, __int64))(*(_QWORD*)a2 + 24LL))(a2, 1);
+  v5 = _ZN2nn2os11UnlockMutexEPNS0_9MutexTypeE_plt(a1 + 216);
+  v6 = GameHr_2a1860(v5);
+  v7 = GameHr_2a0820(v6, 32, 8, 1);
+  *(_QWORD*)(v7 + 24) = a1;
+  *(_DWORD*)(v7 + 8) = 77;
+  GameHr_2a0e80(v6, v7);
+  return (*(__int64 (**)(__int64, __int64))(*(_QWORD*)a1 + 24LL))(a1, 1);
+}
+
+__int64 SubMix_2b7580(__int64 a1)
+{
+  char* v2;
+  int v3;
+  __int64 result;
+  int v5;
+  int v7;
+  int v8;
+  unsigned int v9;
+  int v10;
+  unsigned int i;
+
+  v2 = (char*)SoundVoiceNX_14e360();
+  nn_os_LockMutex_alt1(a1 + 216);
+  v3 = (***(__int64 (****)(_QWORD))(a1 + 104))(*(_QWORD*)(a1 + 104));
+  if (v3 == 1) {
+    nn_audio_SetSubMixDestination_1a0cca0(v2 + 24, a1 + 88,
+                                          *(_QWORD*)(a1 + 104) + 72LL);
+  }
+  else {
+    if (v3 != 0) {
+      nn_detail_UnexpectedDefaultImpl();
+    }
+    nn_audio_SetSubMixDestination_1a0cc90(v2 + 24, a1 + 88,
+                                          *(_QWORD*)(a1 + 104) + 88LL);
+  }
+  *(_BYTE*)(a1 + 250) = 1;
+  result = nn_os_UnlockMutex_alt2(a1 + 216);
+  if (*(int*)(a1 + 172) >= 1) {
+    v5 = 0;
+    do {
+      result = (*(__int64 (**)(_QWORD))(**(_QWORD**)(a1 + 104) + 16LL))(
+          *(_QWORD*)(a1 + 104));
+      if ((int)result >= 1 && (signed __int32)*(_DWORD*)(a1 + 168) >= 1) {
+        v7 = result;
+        v8 = 0;
+        do {
+          v9 = 0;
+          do {
+            result = (*(__int64 (**)(_QWORD, _QWORD))(
+                **(_QWORD**)(a1 + 104) + 48LL))(*(_QWORD*)(a1 + 104), v9);
+            if ((int)result >= 1) {
+              v10 = result;
+              for (i = 0; i != v10; ++i) {
+                result = BaseNx_2b72e0_alt1(a1, v5, v8, v9, i);
+              }
+            }
+            ++v9;
+          } while (v9 != v7);
+          ++v8;
+        } while (v8 < (signed __int32)*(_DWORD*)(a1 + 168));
+      }
+      ++v5;
+    } while (v5 < (signed __int32)*(_DWORD*)(a1 + 172));
+  }
+  return result;
+}
+
+__int64 SubMix_2b7720(__int64 result, int a2, unsigned int a3, float a4)
+{
+  __int64 v7;
+  int v8;
+  __int64 v9;
+  int v10;
+  float v11;
+  __int64 v12;
+  __int64 v13;
+  __int64 v14;
+
+  if (*(int*)(result + 168) >= 1) {
+    v7 = result;
+    v8 = 0;
+    do {
+      result = (*(__int64 (**)(_QWORD, _QWORD))(**(_QWORD**)(v7 + 104) + 48LL))(
+          *(_QWORD*)(v7 + 104), a3);
+      if ((int)result >= 1) {
+        v9 = 0;
+        v10 = result;
+        do {
+          _ZN2nn2os9LockMutexEPNS0_9MutexTypeE_plt(v7 + 184);
+          if (v8 == (_DWORD)v9) {
+            v11 = a4;
+          }
+          else {
+            v11 = 0.0;
+          }
+          *(float*)(*(_QWORD*)(*(_QWORD*)(v7 + 160) +
+                               8LL * (v8 + *(_DWORD*)(v7 + 168) * a2)) +
+                    4 * (v9 + *(int*)(v7 + 176) * (__int64)(int)a3)) = v11;
+          v12 = _ZN2nn2os11UnlockMutexEPNS0_9MutexTypeE_plt(v7 + 184);
+          v13 = GameHr_2a1860(v12);
+          v14 = GameHr_2a0820(v13, 48, 8, 1);
+          *(_DWORD*)(v14 + 8) = 78;
+          *(_QWORD*)(v14 + 24) = v7;
+          *(_DWORD*)(v14 + 32) = a2;
+          *(_DWORD*)(v14 + 36) = v8;
+          *(_DWORD*)(v14 + 40) = a3;
+          *(_DWORD*)(v14 + 44) = v9;
+          GameHr_2a0e80(v13, v14);
+          result =
+              (*(__int64 (**)(__int64, __int64))(*(_QWORD*)v7 + 24LL))(v7, 1);
+          ++v9;
+        } while (v10 != (_DWORD)v9);
+      }
+      ++v8;
+    } while (v8 < *(int*)(v7 + 168));
+  }
+  return result;
+}
+
+__int64 SubMix_2b7850(__int64 a1, int a2, int a3, float a4)
+{
+  __int64 v8;
+  int v9;
+  int v10;
+  float v11;
+
+  _ZN2nn2os9LockMutexEPNS0_9MutexTypeE_plt(a1 + 184);
+  v8 = *(_QWORD*)(a1 + 112) + 20LL * a2;
+  *(_BYTE*)(v8 + 18) = 1;
+  v9 = *(_DWORD*)(v8 + 8);
+  v10 = *(_DWORD*)(v8 + 12);
+  if (v10 >= v9) {
+    v11 = *(float*)(v8 + 4);
+  }
+  else {
+    v11 =
+        *(float*)v8 +
+        (float)((float)((float)(*(float*)(v8 + 4) - *(float*)v8) * (float)v10) /
+                (float)v9);
+  }
+  *(_DWORD*)(v8 + 8) = a3;
+  *(_DWORD*)(v8 + 12) = 0;
+  *(float*)v8 = v11;
+  *(float*)(v8 + 4) = a4;
+  return _ZN2nn2os11UnlockMutexEPNS0_9MutexTypeE_plt(a1 + 184);
+}
+
+__int64 SubMix_2b78f0(__int64 a1, int a2, char a3)
+{
+  __int64 v6;
+
+  _ZN2nn2os9LockMutexEPNS0_9MutexTypeE_plt(a1 + 184);
+  v6 = *(_QWORD*)(a1 + 112) + 20LL * a2;
+  *(_BYTE*)(v6 + 16) = a3;
+  *(_BYTE*)(v6 + 18) = 1;
+  return _ZN2nn2os11UnlockMutexEPNS0_9MutexTypeE_plt(a1 + 184);
 }
 
 #pragma GCC visibility pop

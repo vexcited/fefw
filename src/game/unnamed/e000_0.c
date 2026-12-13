@@ -3023,65 +3023,6 @@ float GameHr_2a3780(float a1)
   return GameData_1b0fb14[v1] + (float)(GameData_1b0fb00[v1] * a1);
 }
 
-float GameHr_3328d0(__int64 a1, unsigned int a2, unsigned int a3, char a4,
-                    float a5, float a6, float a7, float a8)
-{
-  __int64 v8;
-  __int64 v15;
-  __int64 v18;
-  __int64 v19;
-  __int64 v20;
-  __int64 v21;
-  long double v22;
-  long double v23;
-
-  v8 = 1296;
-  if ((a2 & 1) != 0) {
-    v8 = 1272;
-    v15 = 1276;
-  }
-  else {
-    v15 = 1300;
-  }
-  *(_DWORD*)(a1 + v8) = 0;
-  v18 = 1280;
-  *(_DWORD*)(a1 + v15) = 0;
-  if ((a2 & 1) == 0) {
-    v18 = 1304;
-  }
-  *(_DWORD*)(a1 + v18) = 0;
-  if ((a2 & 1) != 0) {
-    v19 = 1284;
-  }
-  else {
-    v19 = 1308;
-  }
-  *(_DWORD*)(a1 + v19) = 0;
-  v20 = 1288;
-  if ((a2 & 1) == 0) {
-    v20 = 1312;
-  }
-  *(_DWORD*)(a1 + v20) = 0;
-  v21 = 1316;
-  if ((a2 & 1) != 0) {
-    v21 = 1292;
-  }
-  *(_DWORD*)(a1 + v21) = 0;
-  _ZN5physx2Dy24FeatherstoneArticulation37solveInternalSpatialTendonConstraintsEb(
-      a1, a3);
-  _ZN5physx2Dy24FeatherstoneArticulation35solveInternalFixedTendonConstraintsEb(
-      a1, 0);
-  *(__n128*)&v22 =
-      _ZN5physx2Dy24FeatherstoneArticulation34solveInternalMimicJointConstraintsEffbbf(
-          a1, a2, a3, a5, a6, a8);
-  v22 = COERCE_LONG_DOUBLE(
-      (unsigned __int128)(unsigned int)COERCE_AS(unsigned int, (float)(a5)));
-  v23 = COERCE_LONG_DOUBLE(
-      (unsigned __int128)(unsigned int)COERCE_AS(unsigned int, (float)(a6)));
-  return physx_Dy_FeatherstoneArticulation_solveInternalJointConstraints(
-      a1, a2, a3, a4, v22, v23, a7, a8);
-}
-
 __int64 GameHr_3abec0(__int64 a1, __int64 a2, _QWORD* a3, float a4)
 {
   return GameHr_3abee0(*(_QWORD*)(a1 + 8), a1 + 32, a1 + 360, a2, a3,

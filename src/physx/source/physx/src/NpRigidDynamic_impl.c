@@ -1,5 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "decomp/pseudo_float.h"
+
 #pragma GCC visibility push(hidden)
 
 __attribute__((swiftcall)) void physx_NpScene_getFlags(PSEUDO_X8, _QWORD);
@@ -22,6 +24,9 @@ __int64 physx_Sc_BodyCore_setWakeCounter_alt1(__int64 result, char, float);
 __int64 physx_source_physx_src_2d1870_alt1(__int64, __int64);
 bool physx_Sc_BodyCore_isSleeping_alt1(__int64);
 __int64 physx_NpRigidDynamic_addForce(__int64 a1, float* a2, int a3, int a4);
+
+__int64 _Z15PxGetFoundationv(_QWORD);
+__int64 physx_NpRigidDynamic_2d0970(__int64 a1, __int64 a2);
 
 __int64 physx_NpRigidDynamic_addForce(__int64 a1, float* a2, int a3, int a4)
 {
@@ -103,6 +108,19 @@ __int64 physx_source_physx_src_2d1870(unsigned int a1, __int64 a2)
       *(_QWORD*)v4 + 88LL))(
       v4, 4, "/Inside/Lib/PhysX/O/physx/source/physx/src/NpRigidDynamic.cpp",
       a1, a2);
+}
+
+__int64 physx_NpRigidDynamic_2d0970(__int64 a1, __int64 a2)
+{
+  unsigned int v3;
+  __int64 v4;
+
+  v3 = a1;
+  v4 = _Z15PxGetFoundationv(a1);
+  return (*(__int64 (**)(__int64, __int64, const char*, _QWORD, __int64))(
+      *(_QWORD*)v4 + 88LL))(
+      v4, 8, "/Inside/Lib/PhysX/O/physx/source/physx/src/NpRigidDynamic.cpp",
+      v3, a2);
 }
 
 #pragma GCC visibility pop

@@ -1,5 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "decomp/pseudo_float.h"
+
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_2d8750(_QWORD, _QWORD);
@@ -69,6 +71,24 @@ __int64 physx_source_physx_src_2d8df0(unsigned int a1, __int64 a2);
 void __attribute__((noreturn)) physx_source_physx_src_2d61a0();
 __int64 physx_source_physx_src_2dd300(__int64 a1, __int64 a2, __int64 a3,
                                       __int64 a4, unsigned int a5);
+
+__int64 _Z15PxGetFoundationv(_QWORD);
+__int64 physx_NpScene_2d8750(__int64 a1, __int64 a2);
+__int64 physx_NpScene_2dca70(__int64 a1, __int64 a2);
+__int64 _ZN5physx22NpRigidStaticGetShapesERNS_13NpRigidStaticERPKPNS_7NpShapeE(
+    _QWORD, _QWORD);
+__int64
+    _ZN5physx2Sc5Scene9addStaticERNS0_10StaticCoreEPKPNS_7NpShapeEjmPNS_9PxBounds3E(
+        _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 physx_NpScene_2df7e0(__int64 a1, __int64 a2, char a3, __int64 a4);
+__int64
+    _ZN5physx23NpRigidDynamicGetShapesERNS_14NpRigidDynamicERPKPNS_7NpShapeEPb(
+        _QWORD, _QWORD, _QWORD);
+__int64
+    _ZN5physx2Sc5Scene7addBodyERNS0_8BodyCoreEPKPNS_7NpShapeEjmPNS_9PxBounds3Eb(
+        _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 physx_NpScene_2dfa60(__int64 a1, __int64 a2, char a3, __int64 a4,
+                             __int64 a5);
 
 void __attribute__((noreturn)) physx_source_physx_src_2d61a0()
 {
@@ -867,6 +887,405 @@ __int64 physx_NpScene_applyParticleBufferData(__int64 a1)
     GameHr_2f32c0(v5, a1);
     *(_QWORD*)(a1 + 6048) = v5;
     return v5;
+  }
+  return result;
+}
+
+__int64 physx_NpScene_2d8750(__int64 a1, __int64 a2)
+{
+  unsigned int v3;
+  __int64 v4;
+
+  v3 = a1;
+  v4 = _Z15PxGetFoundationv(a1);
+  return (*(__int64 (**)(__int64, __int64, const char*, _QWORD, __int64))(
+      *(_QWORD*)v4 + 88LL))(
+      v4, 8, "/Inside/Lib/PhysX/O/physx/source/physx/src/NpScene.cpp", v3, a2);
+}
+
+__int64 physx_NpScene_2dca70(__int64 a1, __int64 a2)
+{
+  unsigned int v3;
+  __int64 v4;
+
+  v3 = a1;
+  v4 = _Z15PxGetFoundationv(a1);
+  return (*(__int64 (**)(__int64, __int64, const char*, _QWORD, __int64))(
+      *(_QWORD*)v4 + 88LL))(
+      v4, 2, "/Inside/Lib/PhysX/O/physx/source/physx/src/NpScene.cpp", v3, a2);
+}
+
+__int64 physx_NpScene_2df7e0(__int64 a1, __int64 a2, char a3, __int64 a4)
+{
+  __int64 result;
+  __int64 v6;
+  __int64 v7;
+  __int64 v8;
+  __int64 v9;
+  unsigned int v12;
+  __int64 v13;
+  __int64 v14;
+  __int64 v15;
+  __int64 v16;
+  _QWORD* v17;
+  __int64 v18;
+  __int64 v19;
+  __int64 v20;
+  __int64 v21;
+  __int64 v22;
+  _QWORD* v23;
+  __int64 v24;
+  __int64 v25;
+  __int64 v26;
+  __int64 v27;
+  __int64 v28;
+  __int64 v29;
+  __int64 v30;
+  __int64 v31;
+
+  *(_QWORD*)(a2 + 24) = a1;
+  if ((a3 & 1) == 0) {
+    v31 = 0;
+    v12 =
+        _ZN5physx22NpRigidStaticGetShapesERNS_13NpRigidStaticERPKPNS_7NpShapeE(
+            a2, &v31);
+    result =
+        _ZN5physx2Sc5Scene9addStaticERNS0_10StaticCoreEPKPNS_7NpShapeEjmPNS_9PxBounds3E(
+            a1 + 1120, a2 + 80, v31, v12, 48, a4);
+    if (v12 == 0) {
+      return result;
+    }
+    v13 = *(_QWORD*)(a2 + 24);
+    v14 = v31;
+    v15 = v12 & 3;
+    if (v12 < 4) {
+      v16 = 0;
+      if ((v12 & 3) == 0) {
+        return result;
+      }
+      goto LABEL_38;
+    }
+    v23 = (_QWORD*)(v31 + 16);
+    v24 = 0;
+    while (1) {
+      v25 = *(v23 - 2);
+      if ((*(_BYTE*)(v25 + 97) & 2) != 0) {
+        *(_QWORD*)(v25 + 24) = v13;
+        v26 = *(v23 - 1);
+        if ((*(_BYTE*)(v26 + 97) & 2) == 0) {
+        LABEL_25:
+          v27 = *v23;
+          if ((*(_BYTE*)(*v23 + 97LL) & 2) == 0) {
+            goto LABEL_26;
+          }
+          goto LABEL_30;
+        }
+      }
+      else {
+        v26 = *(v23 - 1);
+        if ((*(_BYTE*)(v26 + 97) & 2) == 0) {
+          goto LABEL_25;
+        }
+      }
+      *(_QWORD*)(v26 + 24) = v13;
+      v27 = *v23;
+      if ((*(_BYTE*)(*v23 + 97LL) & 2) == 0) {
+      LABEL_26:
+        v28 = v23[1];
+        if ((*(_BYTE*)(v28 + 97) & 2) != 0) {
+          goto LABEL_31;
+        }
+        goto LABEL_22;
+      }
+    LABEL_30:
+      *(_QWORD*)(v27 + 24) = v13;
+      v28 = v23[1];
+      if ((*(_BYTE*)(v28 + 97) & 2) != 0) {
+      LABEL_31:
+        *(_QWORD*)(v28 + 24) = v13;
+      }
+    LABEL_22:
+      v24 -= 4;
+      v23 += 4;
+      if (-(__int64)(v12 & 0xFFFFFFFC) == v24) {
+        v16 = -v24;
+        if ((v12 & 3) == 0) {
+          return result;
+        }
+      LABEL_38:
+        v30 = v14 + 8 * v16;
+        do {
+          if ((*(_BYTE*)(*(_QWORD*)v30 + 97LL) & 2) != 0) {
+            *(_QWORD*)(*(_QWORD*)v30 + 24LL) = v13;
+          }
+          v30 += 8;
+          --v15;
+        } while (v15 != 0);
+        return result;
+      }
+    }
+  }
+  v31 = 0;
+  result =
+      _ZN5physx22NpRigidStaticGetShapesERNS_13NpRigidStaticERPKPNS_7NpShapeE(
+          a2, &v31);
+  if ((_DWORD)result == 0) {
+    return result;
+  }
+  v6 = *(_QWORD*)(a2 + 24);
+  v7 = v31;
+  v8 = result & 3;
+  if ((unsigned int)result >= 4) {
+    v17 = (_QWORD*)(v31 + 16);
+    v18 = 0;
+    while (1) {
+      v19 = *(v17 - 2);
+      if ((*(_BYTE*)(v19 + 97) & 2) != 0) {
+        *(_QWORD*)(v19 + 24) = v6;
+        v20 = *(v17 - 1);
+        if ((*(_BYTE*)(v20 + 97) & 2) == 0) {
+        LABEL_14:
+          v21 = *v17;
+          if ((*(_BYTE*)(*v17 + 97LL) & 2) == 0) {
+            goto LABEL_15;
+          }
+          goto LABEL_19;
+        }
+      }
+      else {
+        v20 = *(v17 - 1);
+        if ((*(_BYTE*)(v20 + 97) & 2) == 0) {
+          goto LABEL_14;
+        }
+      }
+      *(_QWORD*)(v20 + 24) = v6;
+      v21 = *v17;
+      if ((*(_BYTE*)(*v17 + 97LL) & 2) == 0) {
+      LABEL_15:
+        v22 = v17[1];
+        if ((*(_BYTE*)(v22 + 97) & 2) != 0) {
+          goto LABEL_20;
+        }
+        goto LABEL_11;
+      }
+    LABEL_19:
+      *(_QWORD*)(v21 + 24) = v6;
+      v22 = v17[1];
+      if ((*(_BYTE*)(v22 + 97) & 2) != 0) {
+      LABEL_20:
+        *(_QWORD*)(v22 + 24) = v6;
+      }
+    LABEL_11:
+      v18 -= 4;
+      v17 += 4;
+      if (-(__int64)((unsigned int)result & 0xFFFFFFFC) == v18) {
+        v9 = -v18;
+        if ((result & 3) != 0) {
+          goto LABEL_33;
+        }
+        return result;
+      }
+    }
+  }
+  v9 = 0;
+  if ((result & 3) != 0) {
+  LABEL_33:
+    v29 = v7 + 8 * v9;
+    do {
+      if ((*(_BYTE*)(*(_QWORD*)v29 + 97LL) & 2) != 0) {
+        *(_QWORD*)(*(_QWORD*)v29 + 24LL) = v6;
+      }
+      v29 += 8;
+      --v8;
+    } while (v8 != 0);
+  }
+  return result;
+}
+
+__int64 physx_NpScene_2dfa60(__int64 a1, __int64 a2, char a3, __int64 a4,
+                             __int64 a5)
+{
+  __int64 result;
+  __int64 v7;
+  __int64 v8;
+  __int64 v9;
+  __int64 v10;
+  unsigned int v14;
+  __int64 v15;
+  __int64 v16;
+  __int64 v17;
+  __int64 v18;
+  _QWORD* v19;
+  __int64 v20;
+  __int64 v21;
+  __int64 v22;
+  __int64 v23;
+  __int64 v24;
+  _QWORD* v25;
+  __int64 v26;
+  __int64 v27;
+  __int64 v28;
+  __int64 v29;
+  __int64 v30;
+  __int64 v31;
+  __int64 v32;
+  __int64 v33;
+
+  *(_QWORD*)(a2 + 24) = a1;
+  if ((a3 & 1) == 0) {
+    v33 = 0;
+    v14 =
+        _ZN5physx23NpRigidDynamicGetShapesERNS_14NpRigidDynamicERPKPNS_7NpShapeEPb(
+            a2, &v33, 0);
+    result =
+        _ZN5physx2Sc5Scene7addBodyERNS0_8BodyCoreEPKPNS_7NpShapeEjmPNS_9PxBounds3Eb(
+            a1 + 1120, a2 + 80, v33, v14, 48, a4, a5 != 0);
+    if (v14 == 0) {
+      return result;
+    }
+    v15 = *(_QWORD*)(a2 + 24);
+    v16 = v33;
+    v17 = v14 & 3;
+    if (v14 < 4) {
+      v18 = 0;
+      if ((v14 & 3) == 0) {
+        return result;
+      }
+      goto LABEL_38;
+    }
+    v25 = (_QWORD*)(v33 + 16);
+    v26 = 0;
+    while (1) {
+      v27 = *(v25 - 2);
+      if ((*(_BYTE*)(v27 + 97) & 2) != 0) {
+        *(_QWORD*)(v27 + 24) = v15;
+        v28 = *(v25 - 1);
+        if ((*(_BYTE*)(v28 + 97) & 2) == 0) {
+        LABEL_25:
+          v29 = *v25;
+          if ((*(_BYTE*)(*v25 + 97LL) & 2) == 0) {
+            goto LABEL_26;
+          }
+          goto LABEL_30;
+        }
+      }
+      else {
+        v28 = *(v25 - 1);
+        if ((*(_BYTE*)(v28 + 97) & 2) == 0) {
+          goto LABEL_25;
+        }
+      }
+      *(_QWORD*)(v28 + 24) = v15;
+      v29 = *v25;
+      if ((*(_BYTE*)(*v25 + 97LL) & 2) == 0) {
+      LABEL_26:
+        v30 = v25[1];
+        if ((*(_BYTE*)(v30 + 97) & 2) != 0) {
+          goto LABEL_31;
+        }
+        goto LABEL_22;
+      }
+    LABEL_30:
+      *(_QWORD*)(v29 + 24) = v15;
+      v30 = v25[1];
+      if ((*(_BYTE*)(v30 + 97) & 2) != 0) {
+      LABEL_31:
+        *(_QWORD*)(v30 + 24) = v15;
+      }
+    LABEL_22:
+      v26 -= 4;
+      v25 += 4;
+      if (-(__int64)(v14 & 0xFFFFFFFC) == v26) {
+        v18 = -v26;
+        if ((v14 & 3) == 0) {
+          return result;
+        }
+      LABEL_38:
+        v32 = v16 + 8 * v18;
+        do {
+          if ((*(_BYTE*)(*(_QWORD*)v32 + 97LL) & 2) != 0) {
+            *(_QWORD*)(*(_QWORD*)v32 + 24LL) = v15;
+          }
+          v32 += 8;
+          --v17;
+        } while (v17 != 0);
+        return result;
+      }
+    }
+  }
+  v33 = 0;
+  result =
+      _ZN5physx23NpRigidDynamicGetShapesERNS_14NpRigidDynamicERPKPNS_7NpShapeEPb(
+          a2, &v33, 0);
+  if ((_DWORD)result == 0) {
+    return result;
+  }
+  v7 = *(_QWORD*)(a2 + 24);
+  v8 = v33;
+  v9 = result & 3;
+  if ((unsigned int)result >= 4) {
+    v19 = (_QWORD*)(v33 + 16);
+    v20 = 0;
+    while (1) {
+      v21 = *(v19 - 2);
+      if ((*(_BYTE*)(v21 + 97) & 2) != 0) {
+        *(_QWORD*)(v21 + 24) = v7;
+        v22 = *(v19 - 1);
+        if ((*(_BYTE*)(v22 + 97) & 2) == 0) {
+        LABEL_14:
+          v23 = *v19;
+          if ((*(_BYTE*)(*v19 + 97LL) & 2) == 0) {
+            goto LABEL_15;
+          }
+          goto LABEL_19;
+        }
+      }
+      else {
+        v22 = *(v19 - 1);
+        if ((*(_BYTE*)(v22 + 97) & 2) == 0) {
+          goto LABEL_14;
+        }
+      }
+      *(_QWORD*)(v22 + 24) = v7;
+      v23 = *v19;
+      if ((*(_BYTE*)(*v19 + 97LL) & 2) == 0) {
+      LABEL_15:
+        v24 = v19[1];
+        if ((*(_BYTE*)(v24 + 97) & 2) != 0) {
+          goto LABEL_20;
+        }
+        goto LABEL_11;
+      }
+    LABEL_19:
+      *(_QWORD*)(v23 + 24) = v7;
+      v24 = v19[1];
+      if ((*(_BYTE*)(v24 + 97) & 2) != 0) {
+      LABEL_20:
+        *(_QWORD*)(v24 + 24) = v7;
+      }
+    LABEL_11:
+      v20 -= 4;
+      v19 += 4;
+      if (-(__int64)((unsigned int)result & 0xFFFFFFFC) == v20) {
+        v10 = -v20;
+        if ((result & 3) != 0) {
+          goto LABEL_33;
+        }
+        return result;
+      }
+    }
+  }
+  v10 = 0;
+  if ((result & 3) != 0) {
+  LABEL_33:
+    v31 = v8 + 8 * v10;
+    do {
+      if ((*(_BYTE*)(*(_QWORD*)v31 + 97LL) & 2) != 0) {
+        *(_QWORD*)(*(_QWORD*)v31 + 24LL) = v7;
+      }
+      v31 += 8;
+      --v9;
+    } while (v9 != 0);
   }
   return result;
 }

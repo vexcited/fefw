@@ -1,9 +1,14 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "decomp/pseudo_float.h"
+
 #pragma GCC visibility push(hidden)
 
 __int64 PxGetFoundation();
 __int64 physx_NpAggregate_setEnvironmentID(__int64 a1, int a2);
+
+__int64 _Z15PxGetFoundationv(_QWORD);
+__int64 physx_NpAggregate_2ce320(__int64 a1, __int64 a2);
 
 __int64 physx_NpAggregate_setEnvironmentID(__int64 a1, int a2)
 {
@@ -34,6 +39,19 @@ __int64 physx_NpAggregate_setEnvironmentID(__int64 a1, int a2)
         "PxAggregate::setEnvironmentID: environment ID must be smaller than "
         "1<<24.");
   }
+}
+
+__int64 physx_NpAggregate_2ce320(__int64 a1, __int64 a2)
+{
+  unsigned int v3;
+  __int64 v4;
+
+  v3 = a1;
+  v4 = _Z15PxGetFoundationv(a1);
+  return (*(__int64 (**)(__int64, __int64, const char*, _QWORD, __int64))(
+      *(_QWORD*)v4 + 88LL))(
+      v4, 2, "/Inside/Lib/PhysX/O/physx/source/physx/src/NpAggregate.cpp", v3,
+      a2);
 }
 
 #pragma GCC visibility pop

@@ -31,6 +31,26 @@ float physx_Dy_solveStaticConstraint(__int64, float*, float*, float*, _DWORD*,
 float physx_Dy_FeatherstoneArticulation_solveInternalJointConstraints(
     __int64 a1, char a2, char a3, char a4, float a5, float a6, long double a7,
     double a8);
+extern char GameData_1a9f09e;
+__int64 _Z23PxGetBroadcastAllocatorPb(_QWORD);
+_DWORD* physx_Dy_FeatherstoneArticulation_320e80(__int64 a1);
+float physx_Dy_FeatherstoneArticulation_327c40(__int64 a1, float result);
+__n128
+_ZN5physx2Dy24FeatherstoneArticulation34solveInternalMimicJointConstraintsEffbbf(
+    _QWORD, _QWORD, _QWORD, float, float, float);
+__n128
+    _ZN5physx2Dy24FeatherstoneArticulation35solveInternalFixedTendonConstraintsEb(
+        _QWORD, _QWORD);
+__int64
+_ZN5physx2Dy24FeatherstoneArticulation37solveInternalSpatialTendonConstraintsEb(
+    __int64, __int64);
+float physx_Dy_FeatherstoneArticulation_solveInternalJointConstraints_alt1(
+    __int64, char, char, char, long double, long double, float, float);
+float physx_Dy_FeatherstoneArticulation_3328d0(__int64 a1, unsigned int a2,
+                                               unsigned int a3, char a4,
+                                               float a5, float a6, float a7,
+                                               float a8);
+
 __attribute__((swiftcall)) void
 
 physx_Dy_FeatherstoneArticulation_pxcFsGetVelocity(PSEUDO_X8 x8_, __int64 a1,
@@ -1279,6 +1299,424 @@ float physx_Dy_FeatherstoneArticulation_solveInternalJointConstraints(
   result = v73 + *(float*)(a1 + 184);
   *(float*)(a1 + 184) = result;
   return result;
+}
+
+_DWORD* physx_Dy_FeatherstoneArticulation_320e80(__int64 a1)
+{
+  __int64 v1;
+  __int64 v2;
+  __int64 v4;
+  __int64 v5;
+  unsigned int v6;
+  __int64 i;
+  int v8;
+  __int64 v9;
+  __int64 v10;
+  __int64 v11;
+  _DWORD* result;
+  __int64 v13;
+  __int64 v14;
+  unsigned int* v15;
+  int v16;
+  _DWORD* v17;
+  __int64 v18;
+  int v19;
+  __int64 v20;
+  int v21;
+  unsigned int v22;
+  __int64 v23;
+  __int64 v24;
+  int v25;
+  __int64 v26;
+  __int64 v27;
+  int v28;
+  unsigned int v29;
+  __int64 v30;
+  __int64 v31;
+  int v32;
+  unsigned int v33;
+  __int64 v34;
+  __int64 v35;
+  __int64 v36;
+  unsigned int* v37;
+  int v38;
+  _DWORD* v39;
+  __int64 v40;
+  int v41;
+  unsigned int* v42;
+  int v43;
+  _DWORD* v44;
+  __int64 v45;
+  int v46;
+
+  v1 = *(_QWORD*)(a1 + 928);
+  v2 = *(unsigned int*)(a1 + 936);
+  *(_WORD*)(v1 + 8) = 0;
+  *(_DWORD*)v1 = 0;
+  if ((unsigned int)v2 < 2) {
+    v6 = 1;
+    goto LABEL_13;
+  }
+  v4 = (v2 - 1) & 3;
+  if ((unsigned __int64)(v2 - 2) >= 3) {
+    v5 = 1;
+    v6 = 1;
+    v20 = 0;
+    while (1) {
+      v23 = v1 + 40 * v5;
+      v24 = *(unsigned int*)(v23 + 32);
+      if ((_DWORD)v24 != 0) {
+        v25 = 1;
+        do {
+          ++v25;
+          LODWORD(v24) = *(_DWORD*)(v1 + 40 * v24 + 32);
+        } while ((_DWORD)v24 != 0);
+        v26 = v1 + 40 * v5;
+        *(_DWORD*)v23 = v6;
+        *(_WORD*)(v23 + 8) = v25;
+        v27 = *(unsigned int*)(v26 + 72);
+        if ((_DWORD)v27 == 0) {
+        LABEL_39:
+          v28 = 1;
+          v29 = v25 + v6;
+          *(_WORD*)(v26 + 48) = 1;
+          *(_DWORD*)(v26 + 40) = v25 + v6;
+          v30 = v1 + 40 * v5;
+          v31 = *(unsigned int*)(v30 + 112);
+          if ((_DWORD)v31 == 0) {
+            goto LABEL_40;
+          }
+          goto LABEL_34;
+        }
+      }
+      else {
+        v25 = 1;
+        v26 = v1 + 40 * v5;
+        *(_DWORD*)v23 = v6;
+        *(_WORD*)(v23 + 8) = 1;
+        v27 = *(unsigned int*)(v26 + 72);
+        if ((_DWORD)v27 == 0) {
+          goto LABEL_39;
+        }
+      }
+      v28 = 1;
+      do {
+        ++v28;
+        LODWORD(v27) = *(_DWORD*)(v1 + 40 * v27 + 32);
+      } while ((_DWORD)v27 != 0);
+      v29 = v25 + v6;
+      *(_WORD*)(v26 + 48) = v28;
+      *(_DWORD*)(v26 + 40) = v25 + v6;
+      v30 = v1 + 40 * v5;
+      v31 = *(unsigned int*)(v30 + 112);
+      if ((_DWORD)v31 == 0) {
+      LABEL_40:
+        v32 = 1;
+        v33 = v28 + v29;
+        v34 = v1 + 40 * v5;
+        *(_WORD*)(v30 + 88) = 1;
+        *(_DWORD*)(v30 + 80) = v33;
+        v35 = *(unsigned int*)(v34 + 152);
+        if ((_DWORD)v35 != 0) {
+          goto LABEL_41;
+        }
+        goto LABEL_25;
+      }
+    LABEL_34:
+      v32 = 1;
+      do {
+        ++v32;
+        LODWORD(v31) = *(_DWORD*)(v1 + 40 * v31 + 32);
+      } while ((_DWORD)v31 != 0);
+      v33 = v28 + v29;
+      v34 = v1 + 40 * v5;
+      *(_WORD*)(v30 + 88) = v32;
+      *(_DWORD*)(v30 + 80) = v33;
+      v35 = *(unsigned int*)(v34 + 152);
+      if ((_DWORD)v35 != 0) {
+      LABEL_41:
+        v21 = 1;
+        do {
+          ++v21;
+          LODWORD(v35) = *(_DWORD*)(v1 + 40 * v35 + 32);
+        } while ((_DWORD)v35 != 0);
+        goto LABEL_26;
+      }
+    LABEL_25:
+      v21 = 1;
+    LABEL_26:
+      v22 = v32 + v33;
+      v5 += 4;
+      v20 += 4;
+      *(_WORD*)(v34 + 128) = v21;
+      v6 = v21 + v22;
+      *(_DWORD*)(v34 + 120) = v22;
+      if (v20 == ((v2 - 1) & 0xFFFFFFFFFFFFFFFCLL)) {
+        goto LABEL_4;
+      }
+    }
+  }
+  v5 = 1;
+  v6 = 1;
+LABEL_4:
+  if (v4 != 0) {
+    for (i = 0; i != v4; ++i) {
+      v9 = v1 + 40 * v5;
+      v10 = *(unsigned int*)(v9 + 32);
+      if ((_DWORD)v10 != 0) {
+        v8 = 1;
+        do {
+          ++v8;
+          LODWORD(v10) = *(_DWORD*)(v1 + 40 * v10 + 32);
+        } while ((_DWORD)v10 != 0);
+      }
+      else {
+        v8 = 1;
+      }
+      *(_DWORD*)v9 = v6;
+      v6 += v8;
+      ++v5;
+      *(_WORD*)(v9 + 8) = v8;
+    }
+  }
+LABEL_13:
+  if (*(_DWORD*)(a1 + 952) >= v6) {
+    result = *(_DWORD**)(a1 + 944);
+    *result = 0;
+    if ((unsigned int)v2 < 2) {
+      return result;
+    }
+  }
+  else {
+    v11 = _Z23PxGetBroadcastAllocatorPb(0);
+    result = (_DWORD*)(*(__int64 (**)(__int64, __int64, char*, const char*,
+                                      __int64))(*(_QWORD*)v11 + 16LL))(
+        v11, 4LL * v6, &GameData_1a9f09e,
+        "/Inside/Lib/PhysX/O/physx/source/lowleveldynamics/src/"
+        "DyFeatherstoneArticulation.cpp",
+        366);
+    *(_QWORD*)(a1 + 944) = result;
+    *(_DWORD*)(a1 + 952) = v6;
+    *result = 0;
+    if ((unsigned int)v2 < 2) {
+      return result;
+    }
+  }
+  v13 = v2 - 1;
+  if ((_DWORD)v2 == 2) {
+    v14 = 1;
+  }
+  else {
+    v14 = 1;
+    v36 = 0;
+    do {
+      v37 = (unsigned int*)(v1 + 40 * v14);
+      v38 = *((unsigned __int16*)v37 + 4);
+      v39 = &result[*v37];
+      v39[v38 - 1] = v14;
+      v40 = v37[8];
+      if ((_DWORD)v40 != 0) {
+        v41 = v38 - 2;
+        do {
+          v39[v41--] = v40;
+          v40 = *(unsigned int*)(v1 + 40 * v40 + 32);
+        } while ((_DWORD)v40 != 0);
+      }
+      v42 = (unsigned int*)(v1 + 40 * (v14 + 1));
+      v43 = *((unsigned __int16*)v42 + 4);
+      v44 = &result[*v42];
+      v44[v43 - 1] = v14 + 1;
+      v45 = v42[8];
+      if ((_DWORD)v45 != 0) {
+        v46 = v43 - 2;
+        do {
+          v44[v46--] = v45;
+          v45 = *(unsigned int*)(v1 + 40 * v45 + 32);
+        } while ((_DWORD)v45 != 0);
+      }
+      v14 += 2;
+      v36 += 2;
+    } while (v36 != (v13 & 0xFFFFFFFFFFFFFFFELL));
+  }
+  if ((v13 & 1) != 0) {
+    v15 = (unsigned int*)(v1 + 40 * v14);
+    v16 = *((unsigned __int16*)v15 + 4);
+    v17 = &result[*v15];
+    v17[v16 - 1] = v14;
+    v18 = v15[8];
+    if ((_DWORD)v18 != 0) {
+      v19 = v16 - 2;
+      do {
+        v17[v19--] = v18;
+        v18 = *(unsigned int*)(v1 + 40 * v18 + 32);
+      } while ((_DWORD)v18 != 0);
+    }
+  }
+  return result;
+}
+
+float physx_Dy_FeatherstoneArticulation_327c40(__int64 a1, float result)
+{
+  int v2;
+  __int64 v3;
+  __int64 v4;
+  __int64 v5;
+  __int64 v6;
+  float v7;
+  float v8;
+  float v9;
+  float v10;
+  float v11;
+  float v12;
+  float v13;
+  float v14;
+  float v15;
+  float v16;
+  float v17;
+  float v18;
+  __int64 v19;
+  float v20;
+  float v21;
+  float v22;
+  float v23;
+  float v24;
+  float v25;
+  float v26;
+  float v27;
+  float v28;
+  float v29;
+  float v30;
+
+  v2 = *(_DWORD*)(a1 + 936);
+  if (v2 != 0) {
+    v3 = *(_QWORD*)(a1 + 336);
+    if (v2 == 1) {
+      v4 = 0;
+    LABEL_7:
+      v19 = v3 + 32 * v4;
+      v20 = *(float*)v19;
+      v21 = *(float*)(v19 + 4);
+      v22 = *(float*)(v19 + 8);
+      v23 = *(float*)(v19 + 16);
+      v24 = *(float*)(v19 + 20);
+      v25 = *(float*)(v19 + 24);
+      *(_DWORD*)(v19 + 12) = 0;
+      *(_DWORD*)(v19 + 28) = 0;
+      v26 = v20 * result;
+      v27 = v21 * result;
+      v28 = v22 * result;
+      v29 = v23 * result;
+      v30 = v24 * result;
+      result = v25 * result;
+      *(float*)v19 = v26;
+      *(float*)(v19 + 4) = v27;
+      *(float*)(v19 + 8) = v28;
+      *(float*)(v19 + 16) = v29;
+      *(float*)(v19 + 20) = v30;
+      *(float*)(v19 + 24) = result;
+      return result;
+    }
+    v5 = v3 + 32;
+    v6 = 0;
+    do {
+      v6 -= 2;
+      v7 = *(float*)(v5 - 32) * result;
+      v8 = *(float*)(v5 - 28) * result;
+      v9 = *(float*)(v5 - 24) * result;
+      v10 = *(float*)(v5 - 16) * result;
+      v11 = *(float*)(v5 - 12) * result;
+      v12 = *(float*)(v5 - 8) * result;
+      *(_DWORD*)(v5 - 20) = 0;
+      *(_DWORD*)(v5 - 4) = 0;
+      *(_DWORD*)(v5 + 12) = 0;
+      *(_DWORD*)(v5 + 28) = 0;
+      *(float*)(v5 - 32) = v7;
+      *(float*)(v5 - 28) = v8;
+      v13 = *(float*)v5;
+      v14 = *(float*)(v5 + 4);
+      *(float*)(v5 - 24) = v9;
+      v15 = *(float*)(v5 + 8);
+      *(float*)(v5 - 16) = v10;
+      *(float*)(v5 - 12) = v11;
+      *(float*)(v5 - 8) = v12;
+      v16 = *(float*)(v5 + 24);
+      v17 = *(float*)(v5 + 16) * result;
+      v18 = *(float*)(v5 + 20) * result;
+      *(float*)v5 = v13 * result;
+      *(float*)(v5 + 4) = v14 * result;
+      *(float*)(v5 + 8) = v15 * result;
+      *(float*)(v5 + 16) = v17;
+      *(float*)(v5 + 20) = v18;
+      *(float*)(v5 + 24) = v16 * result;
+      v5 += 64;
+    } while (-(__int64)(v2 & 0xFFFFFFFE) != v6);
+    v4 = -v6;
+    if ((v2 & 1) != 0) {
+      goto LABEL_7;
+    }
+  }
+  return result;
+}
+
+float physx_Dy_FeatherstoneArticulation_3328d0(__int64 a1, unsigned int a2,
+                                               unsigned int a3, char a4,
+                                               float a5, float a6, float a7,
+                                               float a8)
+{
+  __int64 v8;
+  __int64 v15;
+  __int64 v18;
+  __int64 v19;
+  __int64 v20;
+  __int64 v21;
+  long double v22;
+  long double v23;
+
+  v8 = 1296;
+  if ((a2 & 1) != 0) {
+    v8 = 1272;
+    v15 = 1276;
+  }
+  else {
+    v15 = 1300;
+  }
+  *(_DWORD*)(a1 + v8) = 0;
+  v18 = 1280;
+  *(_DWORD*)(a1 + v15) = 0;
+  if ((a2 & 1) == 0) {
+    v18 = 1304;
+  }
+  *(_DWORD*)(a1 + v18) = 0;
+  if ((a2 & 1) != 0) {
+    v19 = 1284;
+  }
+  else {
+    v19 = 1308;
+  }
+  *(_DWORD*)(a1 + v19) = 0;
+  v20 = 1288;
+  if ((a2 & 1) == 0) {
+    v20 = 1312;
+  }
+  *(_DWORD*)(a1 + v20) = 0;
+  v21 = 1316;
+  if ((a2 & 1) != 0) {
+    v21 = 1292;
+  }
+  *(_DWORD*)(a1 + v21) = 0;
+  _ZN5physx2Dy24FeatherstoneArticulation37solveInternalSpatialTendonConstraintsEb(
+      a1, a3);
+  _ZN5physx2Dy24FeatherstoneArticulation35solveInternalFixedTendonConstraintsEb(
+      a1, 0);
+  *(__n128*)&v22 =
+      _ZN5physx2Dy24FeatherstoneArticulation34solveInternalMimicJointConstraintsEffbbf(
+          a1, a2, a3, a5, a6, a8);
+  v22 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)COERCE_AS(unsigned int, (float)(a5)));
+  v23 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)COERCE_AS(unsigned int, (float)(a6)));
+  return physx_Dy_FeatherstoneArticulation_solveInternalJointConstraints_alt1(
+      a1, a2, a3, a4, v22, v23, a7, a8);
 }
 
 #pragma GCC visibility pop

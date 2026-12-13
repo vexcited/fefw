@@ -12,6 +12,9 @@ float physx_Gu_computeBoundsAroundVertices(__int64, int, __int64);
 __int64 physx_ConvexMeshBuilder_build(__int64 a1, __int64 a2, unsigned int a3,
                                       char a4, __int64 a5);
 
+__int64 _Z15PxGetFoundationv(_QWORD);
+__int64 physx_ConvexMeshBuilder_543b70(__int64 a1, __int64 a2);
+
 __int64 physx_ConvexMeshBuilder_build(__int64 a1, __int64 a2, unsigned int a3,
                                       char a4, __int64 a5)
 {
@@ -147,6 +150,20 @@ __int64 physx_ConvexMeshBuilder_build(__int64 a1, __int64 a2, unsigned int a3,
     }
   }
   return 1;
+}
+
+__int64 physx_ConvexMeshBuilder_543b70(__int64 a1, __int64 a2)
+{
+  unsigned int v3;
+  __int64 v4;
+
+  v3 = a1;
+  v4 = _Z15PxGetFoundationv(a1);
+  return (*(__int64 (**)(__int64, __int64, const char*, _QWORD, __int64))(
+      *(_QWORD*)v4 + 88LL))(v4, 32,
+                            "/Inside/Lib/PhysX/O/physx/source/geomutils/src/"
+                            "cooking/GuCookingConvexMeshBuilder.cpp",
+                            v3, a2);
 }
 
 #pragma GCC visibility pop

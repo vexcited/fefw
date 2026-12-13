@@ -1505,26 +1505,6 @@ void GameHr_2b9e60(_QWORD* a1)
   GameRoutine_651250(a1, 0x78u);
 }
 
-void GameHr_3bd110(_QWORD* a1)
-{
-  char* v1;
-
-  v1 = (char*)GameData_2135680;
-  a1[2] = 0;
-  *a1 = v1 + 16;
-  GameRoutine_651250(a1, 0x50u);
-}
-
-void GameHr_3bdc20(_QWORD* a1)
-{
-  char* v1;
-
-  v1 = (char*)GameData_2135680;
-  a1[2] = 0;
-  *a1 = v1 + 16;
-  GameRoutine_651250(a1, 0x50u);
-}
-
 bool GameHr_55be90(__int64 a1)
 {
   int v1;
