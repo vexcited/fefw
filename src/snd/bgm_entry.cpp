@@ -24,7 +24,8 @@ void eachParam(BGM::Entry& entry, F function) {
 
 // The early returns keep each flag a bit test like the original.
 bool isHeld(const BGM::Entry& entry) {
-  if (entry.paused || entry.systemPaused || entry.muted || entry.systemMuted) {
+  if (entry.paused || entry.systemPaused || entry.muted
+    || entry.systemMuted == true) {
     return true;
   }
   return false;
@@ -140,12 +141,15 @@ void BGM::startActorVolumeAll(const Fade& fade, float target) {
     return;
   }
   if (entries_.back().stopping == true) {
-    if (entries_.size() == 1 || !isHeld(entries_.end()[-2])) {
-      return;
+    if (entries_.size() != 1) {
+      Entry& previous = entries_.end()[-2];
+      if (previous.paused || previous.systemPaused || previous.muted
+        || previous.systemMuted == true) {
+        eachParam(previous, [&](Param* param) {
+          param->startActorVolume(fade, target);
+        });
+      }
     }
-    eachParam(entries_.end()[-2], [&](Param* param) {
-      param->startActorVolume(fade, target);
-    });
     return;
   }
   eachParam(entries_.back(), [&](Param* param) {
@@ -183,16 +187,17 @@ float BGM::getFirstPlayPosition() const {
     const Track& track = entries_.back().tracks[0];
     Voice* voice = getVoice(track);
     if (voice != nullptr && voice->isActive()) {
-      if (voice->isSequence() != true) {
-        return voice->getPlayPosition(0);
-      }
-      if (SeqVoice* sequence = track.voice.cast<SeqVoice>()) {
-        fnd::WeakHandle child = sequence->getHandle(0);
-        if (Voice* first = child.get<Voice>()) {
-          return first->getPlayPosition(0);
+      if (voice->isSequence() == true) {
+        if (SeqVoice* sequence = track.voice.cast<SeqVoice>()) {
+          fnd::WeakHandle child = sequence->getHandle(0);
+          if (Voice* first = child.get<Voice>()) {
+            return first->getPlayPosition(0);
+          }
+          return voice->getPlayPosition(0);
         }
-        return voice->getPlayPosition(0);
+        return -1.0f;
       }
+      return voice->getPlayPosition(0);
     }
   }
   return -1.0f;

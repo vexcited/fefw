@@ -65,21 +65,23 @@ void WavePlayer::seekCache() {
   int block = seekBlock_;
   int samples;
   if (block == lastBlock + 1) {
-    if (loop_ != true) {
+    if (loop_ == true) {
+      block = loopBlocks_;
+      samples = blockSamples_;
+      positionFraction_ = 0.0f;
+      seekBlock_ = block;
+      position_ = samples * block;
+      if (format_ == 2) {
+        for (int i = 0; i < channelCount_; i++) {
+          channels_[i].context = loopStates_[i].loopContext;
+        }
+      }
+      loopCount_++;
+    }
+    else {
       endBlocks();
       return;
     }
-    block = loopBlocks_;
-    samples = blockSamples_;
-    positionFraction_ = 0.0f;
-    seekBlock_ = block;
-    position_ = samples * block;
-    if (format_ == 2) {
-      for (int i = 0; i < channelCount_; i++) {
-        channels_[i].context = loopStates_[i].loopContext;
-      }
-    }
-    loopCount_++;
   }
   else {
     samples = blockSamples_;
@@ -123,18 +125,20 @@ void WavePlayer::seekStream() {
     lastBlock_ = lastBlock;
   }
   if (seekBlock_ == lastBlock + 1) {
-    if (loop_ != true) {
+    if (loop_ == true) {
+      int loopStart = loopStart_;
+      WaveReader* reader = reader_;
+      seekBlock_ = loopBlocks_;
+      positionFraction_ = 0.0f;
+      position_ = loopStart + loopStartOffset_;
+      seekOffset_ += loopStart;
+      reader->seekBlock(loopBlocks_);
+      loopCount_++;
+    }
+    else {
       endBlocks();
       return;
     }
-    int loopStart = loopStart_;
-    WaveReader* reader = reader_;
-    seekBlock_ = loopBlocks_;
-    positionFraction_ = 0.0f;
-    position_ = loopStart + loopStartOffset_;
-    seekOffset_ += loopStart;
-    reader->seekBlock(loopBlocks_);
-    loopCount_++;
   }
   blockLength_ = blockSamples_;
   if (seekBlock_ >= lastBlock_) {

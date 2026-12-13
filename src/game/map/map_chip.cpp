@@ -14,10 +14,29 @@
 
 namespace game::map {
 
+const uint32_t& GetWhiteColor();
+
 namespace {
 
-constexpr uint32_t kWhite = 0xffffffff;
 constexpr int kDoneColor = 58;
+constexpr int kSkillLock = 17;
+constexpr int kSkillDownLock = 81;
+
+[[gnu::always_inline]] inline bool IsUnitHeld(const Unit* unit) {
+  if (unit->HasState(0x1)) {
+    return true;
+  }
+  const Unit::SkillList& skills = unit->GetSkillList(7);
+  const SkillKey lock = {g_shared_system_skills[kSkillLock].index};
+  if (HasSkill(skills, lock)) {
+    return true;
+  }
+  if (unit->GetHp() != 0 || unit->GetHpStock() != 0) {
+    return false;
+  }
+  const SkillKey down_lock = {g_shared_system_skills[kSkillDownLock].index};
+  return HasSkill(skills, down_lock);
+}
 
 void ApplyIcon(nn::ui2d::Pane* pane, const char* name) {
   if (pane != nullptr) {
@@ -285,8 +304,8 @@ void UnitChip::Update(const std::weak_ptr<ui::LayoutAccessor>& layout) {
       part->SetTranslate({x, y, 0.0f});
       if (nn::ui2d::Pane* pane = part->FindPane("MapChip_Unit")) {
         if (auto* picture = dynamic_cast<nn::ui2d::Picture*>(pane)) {
-          picture->SetColor(unit_->IsHeld() ? GameData_22593b0[kDoneColor]
-                                             : kWhite);
+          picture->SetColor(IsUnitHeld(unit_) ? GameData_22593b0[kDoneColor]
+                                              : GetWhiteColor());
         }
       }
     }

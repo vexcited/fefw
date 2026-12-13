@@ -1412,7 +1412,7 @@ d85b0,320,verified,src/snd/bgm.cpp,_ZN3snd3BGM12playNewTrackEiPKcRKNS_4FadeEiff
 d86f0,460,verified,src/snd/bgm.cpp,_ZN3snd3BGM12appendTracksERKNS0_7RequestERKNS_4FadeEff
 d88c0,968,verified,src/snd/bgm_entry.cpp,_ZN3snd3BGM8playListERKNS0_7RequestEiRKNS_4FadeEff
 d8c90,392,verified,src/snd/bgm.cpp,_ZN3snd3BGM9swapTrackEiPKcRKNS_4FadeEiff
-d8e20,268,disputed,src/snd/bgm_entry.cpp,_ZNK3snd3BGM20getFirstPlayPositionEv
+d8e20,268,verified,src/snd/bgm_entry.cpp,_ZNK3snd3BGM20getFirstPlayPositionEv
 d8f30,312,verified,src/snd/bgm.cpp,_ZN3snd3BGM14playTrackVoiceEiPKciRKNS_4FadeEff
 d9070,412,verified,src/snd/bgm.cpp,_ZN3snd3BGM4stopERKNS_4FadeEb
 d9210,300,verified,src/snd/bgm.cpp,_ZN3snd3BGM5pauseERKNS_4FadeE
@@ -1425,7 +1425,7 @@ d9850,112,verified,src/snd/bgm_entry.cpp,_ZNK3snd3BGM13isFirstActiveEv
 d98c0,40,verified,src/snd/bgm_entry.cpp,_ZNK3snd3BGM14getFirstHandleEv
 d98f0,600,verified,src/snd/bgm.cpp,_ZN3snd3BGM14startVolumeAllERKNS_4FadeEf
 d9b50,600,verified,src/snd/bgm.cpp,_ZN3snd3BGM20startPlayerVolumeAllERKNS_4FadeEf
-d9db0,600,disputed,src/snd/bgm_entry.cpp,_ZN3snd3BGM19startActorVolumeAllERKNS_4FadeEf
+d9db0,600,verified,src/snd/bgm_entry.cpp,_ZN3snd3BGM19startActorVolumeAllERKNS_4FadeEf
 da010,148,verified,src/snd/bgm.cpp,_ZNK3snd3BGM14getFirstVolumeEv
 da0b0,148,verified,src/snd/bgm.cpp,_ZNK3snd3BGM20getFirstPlayerVolumeEv
 da170,320,verified,src/snd/bgm.cpp,_ZN3snd3BGM13startPitchAllERKNS_4FadeEf
@@ -6088,7 +6088,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 187d20,1572,verified,src/snd/wave_player.c,WavePlayer_187d20
 188360,764,verified,src/snd/wave_player.c,WavePlayer_Unknown201
 188660,28,verified,src/snd/wave_player.c,WavePlayer_188660
-188680,372,disputed,src/snd/wave_player.cpp,_ZN3snd10WavePlayer10seekStreamEv
+188680,372,verified,src/snd/wave_player.cpp,_ZN3snd10WavePlayer10seekStreamEv
 188800,96,verified,src/snd/wave_player.cpp,_ZNK3snd10WavePlayer11getRegistryEv
 188860,156,verified,src/game/unnamed/b001_0.c,GameHr_188860
 188900,108,verified,src/snd/wave_reader.c,WaveReader_Destructor
@@ -53265,7 +53265,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1127c90,140,verified,src/game/map/map_chip.cpp,_ZN4game3map13QuicksandChipD0Ev
 1127d20,312,verified,src/game/map/map_chip.cpp,_ZN4game3map8UnitChip5SetupERKNSt3__18weak_ptrIN2ui14LayoutAccessorEEEi
 1127e60,732,verified,src/game/map/map_chip.cpp,_ZN4game3map8UnitChip5PlaceERKNSt3__18weak_ptrIN2ui14LayoutAccessorEEERifff
-1128140,716,disputed,src/game/map/map_chip.cpp,_ZN4game3map8UnitChip6UpdateERKNSt3__18weak_ptrIN2ui14LayoutAccessorEEE
+1128140,896,verified,src/game/map/map_chip.cpp,_ZN4game3map8UnitChip6UpdateERKNSt3__18weak_ptrIN2ui14LayoutAccessorEEE
 11284c0,236,verified,src/game/map/map_chip.cpp,_ZN4game3map10PlayerChip7SetIconEPN2nn4ui2d4PaneE
 11285b0,816,verified,src/game/map/enemy_chip.c,EnemyChip_SetIcon
 11288e0,332,verified,src/game/map/map_chip.cpp,_ZN4game3map15EnemyLeaderChip5SetupERKNSt3__18weak_ptrIN2ui14LayoutAccessorEEEi
