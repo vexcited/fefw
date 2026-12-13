@@ -20,6 +20,20 @@ namespace game {
 
 uint64_t HashString(const char* text);
 
+inline uint64_t HashString(const char* text, int length) {
+  if (text == nullptr) {
+    return 0;
+  }
+
+  uint64_t hash = 0xcbf29ce484222325ull;
+
+  for (int i = 0; i < length; ++i) {
+    hash = hash * 0x100000001b3ull ^ static_cast<uint8_t>(text[i]);
+  }
+
+  return hash == 0 ? ~uint64_t(0) : hash;
+}
+
 struct HashedString {
   HashedString() : hash(0), text("") {}
 

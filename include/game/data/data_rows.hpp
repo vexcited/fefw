@@ -2190,7 +2190,8 @@ struct SubquestData : DataState<SubquestDataState> {
   // Each distinct row of the list with the number of times it appears, in
   // the order of first appearance.
   template<typename T>
-  static std::vector<std::pair<const T*, int32_t>> CountReferences(
+  [[gnu::always_inline]] static std::vector<std::pair<const T*, int32_t>>
+  CountReferences(
     const DataRefList<T>& list
   ) {
     std::vector<std::pair<const T*, int32_t>> counts;
@@ -2558,7 +2559,10 @@ constexpr int kFacilityKindMax = 32;
 uint8_t GetShopKind(const char* name);
 
 struct FacilityOpeningHourGroupState {
-  int32_t facility_kind = kFacilityKindMax;
+  FacilityOpeningHourGroupState()
+    : facility_kind(kFacilityKindMax), shop_kind(0) {}
+
+  int32_t facility_kind;
   uint8_t shop_kind;
 };
 
@@ -2954,11 +2958,17 @@ struct HubFacilityOpenData : DataState<HubFacilityOpenDataState> {
 
       for (size_t i = 0; i < unknown_28.count; ++i) {
         const char* name = unknown_28.names[i];
-        joined += std::string(name != nullptr ? name : "");
-        joined += ",";
+        const std::string part(name != nullptr ? name : "");
+        const char* part_data = part.data();
+        const size_t part_size = part.size();
+        [[clang::noinline]] joined.append(part_data, part_size);
+        [[clang::noinline]] joined.append(",", 1);
       }
 
-      flag += "_" + std::to_string(HashString(joined.c_str()));
+      const uint64_t hash = HashString(
+        joined.c_str(), static_cast<int>(joined.size())
+      );
+      flag += "_" + std::to_string(hash);
     }
 
     state->flag = flag;

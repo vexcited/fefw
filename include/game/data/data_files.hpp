@@ -813,7 +813,8 @@ inline void VariationData::Build() {
       const int size = static_cast<int>(copy.size());
 
       for (int k = 0; k < size; ++k) {
-        std::swap(copy[k], copy[random.Get(size)]);
+        const int picked = static_cast<int>(random.Next() & 0x7fffffff) % size;
+        std::swap(copy[k], copy[picked]);
       }
 
       for (const char* name : copy) {
@@ -995,7 +996,9 @@ inline void ObjectInfoData::Build() {
       continue;
     }
 
-    state->group_by_20.emplace(item->unknown_20, item);
+    state->group_by_20.emplace(
+      Local<int>{item->unknown_20}, Local<const ObjectInfoData*>{item}
+    );
     state->group.push_back(item);
     state->unknown_40 |= item->unknown_60 != 0;
     state->unknown_41 |= item->unknown_70 != 0;
