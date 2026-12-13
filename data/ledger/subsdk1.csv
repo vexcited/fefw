@@ -1667,7 +1667,7 @@ fcc0,1900,verified,src/nvidia/unnamed/c000_0.c,CudaDriverHr_fcc0
 65a20,20,verified,src/nvidia/cuda_driver_requests_impl.c,cuda_driver_requests_65a20
 65a40,76,verified,src/nvidia/cuda_driver_requests.cpp,_Z23CudaDriverRoutine_65a40m
 65aa0,540,verified,src/nvidia/cuda_driver_requests_impl.c,cuda_driver_requests_65aa0
-65cc0,1504,verified,src/nvidia/cuda_driver_requests_impl.c,cuda_driver_requests_65cc0
+65cc0,3300,verified,src/nvidia/cuda_driver_requests_impl.c,cuda_driver_requests_65cc0
 66b30,36,verified,src/nvidia/cuda_driver_requests.cpp,_Z23CudaDriverRoutine_66b30m
 66b60,28,verified,src/nvidia/cuda_driver_requests_impl.c,cuda_driver_requests_66b60
 66b80,36,verified,src/nvidia/cuda_driver_requests.cpp,_Z23CudaDriverRoutine_66b80m
