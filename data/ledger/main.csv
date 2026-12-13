@@ -59862,7 +59862,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 132d500,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::gmap::Spot::CanPopTroop(bool) const::$_0, bool (game::gmap::Troop*)>::target(std::type_info const&)"
 132d520,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::gmap::Spot::CanPopTroop(bool) const::$_0, bool (game::gmap::Troop*)>::target_type()"
 132d530,268,verified,src/game/gmap/spot_mgr.c,SpotMgr_Unknown2
-132d640,3064,verified,src/game/gmap/spot.c,Spot_132d640
+132d640,9036,verified,src/game/gmap/spot.c,Spot_132d640
 132fc50,72,verified,src/game/gmap/spot_mgr.c,SpotMgr_Unknown3
 132fca0,720,verified,src/game/gmap/spot_mgr.c,SpotMgr_132fca0
 132ffa0,240,verified,src/game/gmap/spot_mgr.c,SpotMgr_132ffa0
