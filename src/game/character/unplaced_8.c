@@ -3562,6 +3562,7 @@ _QWORD* game_character_10ba960(_QWORD* result)
   __int64 v105;
   __int64 v106;
   __int64 v107;
+  _QWORD* v115;
   char v108[15];
   struct __attribute__((aligned(16))) {
     __int64 (**v109)();
@@ -3570,12 +3571,6 @@ _QWORD* game_character_10ba960(_QWORD* result)
     char gap56_[8];
     __int64 (***v112)();
     char gap72_[8];
-    __int64 v113;
-    __int64 v114;
-    char gap96_[40];
-    _QWORD* v115;
-    __int64 vars0;
-    __int64 vars8;
   } v109_;
 
   v1 = *(_DWORD*)(result[9] + 120LL);
@@ -3592,15 +3587,15 @@ _QWORD* game_character_10ba960(_QWORD* result)
                                   memory_order_acquire);
   v6 = GameData_212fe98;
   if ((explicit & 1) == 0) {
-    v109_.v115 = result;
+    v115 = result;
     v15 = __cxa_guard_acquire((__int64)GameData_212fea0);
     v6 = GameData_212fe98;
-    result = v109_.v115;
+    result = v115;
     if (v15 != 0) {
       *GameData_212fe98 = wld_Crc32(0, "CharacterDie", 0xCu);
       __cxa_guard_release((__int64)GameData_212fea0);
       v6 = GameData_212fe98;
-      result = v109_.v115;
+      result = v115;
     }
   }
   v7 = *v6;
@@ -3636,8 +3631,6 @@ _QWORD* game_character_10ba960(_QWORD* result)
     }
     *(_DWORD*)(result[11] + 340LL) = -1082130432;
     GameHr_11075d0((__int64)result);
-    v109_.v113 = v109_.vars0;
-    v109_.v114 = v109_.vars8;
     nn_os_LockMutex((__int64)GameData_212df28);
     v16 = (__int64*)fw_memory_g_heap_manager_ptr;
     v17 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,

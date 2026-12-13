@@ -1014,7 +1014,7 @@ game_combat_CombatCharacterObserver_CombatCharacterObserver_lambda0_Invoke(
   }
 LABEL_29:
   if (v3 != 0) {
-    v19 = *(float*)(v3 + 32);
+    v19 = *(const volatile float*)(v3 + 32);
     v20 = *v4;
     if (*v4 == 0) {
       goto LABEL_96;

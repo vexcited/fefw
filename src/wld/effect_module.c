@@ -13,7 +13,13 @@ __int64 EffectModule_Unknown5(__int64 result);
 _QWORD* EffectModule_bd3360(_QWORD* result, __int64* a2);
 __int64 EffectModule_bd37c0(__int64 result);
 __int64 wld_Crc32(int, unsigned __int8*, unsigned __int64);
-__int64 wld_bd2320(_QWORD, _QWORD, long double, long double);
+typedef struct {
+  float32x4_t c0;
+  float32x4_t c1;
+  float32x4_t c2;
+  float32x4_t c3;
+} EffectMat44;
+EffectMat44 wld_bd2320(_QWORD, _QWORD);
 _QWORD* wld_bd34c0(__int64, _QWORD*);
 unsigned int __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
@@ -21,9 +27,9 @@ extern _UNKNOWN* GameData_212df10;
 extern _UNKNOWN* GameData_212ea18;
 extern int* GameData_212df08;
 extern int* GameData_212ea10;
-long double GameHr_14a1a30(_QWORD, long double, long double);
-long double game_14a3920(__int64);
-void EffectModule_Unknown7(__int64 a1, long double a2, long double a3);
+long double GameHr_14a1a30(_QWORD);
+void game_14a3920(__int64);
+void EffectModule_Unknown7(__int64 a1);
 __int64 GameHr_14a1390(__int64*, char);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
@@ -464,7 +470,7 @@ LABEL_91:
   return result;
 }
 
-void EffectModule_Unknown7(__int64 a1, long double a2, long double a3)
+void EffectModule_Unknown7(__int64 a1)
 {
   __int64 v3;
   _BOOL4 v5;
@@ -537,10 +543,7 @@ void EffectModule_Unknown7(__int64 a1, long double a2, long double a3)
   int v72;
   int v73;
   char v74;
-  __int128 v75;
-  __int128 v76;
-  __int128 v77;
-  __int128 v78;
+  EffectMat44 v75_;
   __int64* v79;
   __int64 v80;
   unsigned int v81;
@@ -558,6 +561,8 @@ void EffectModule_Unknown7(__int64 a1, long double a2, long double a3)
   __int64 v93;
   __int64 v94;
   __int64 v95;
+  long double a2;
+  long double a3;
   __int64 v96;
   __int64 v97;
   __int64 v98;
@@ -985,7 +990,7 @@ LABEL_23:
       v73 = v18;
       v74 = v72 == 0 || v19;
       if ((v74 & 1) == 0) {
-        wld_bd2320(a1, v20, a2, a3);
+        v75_ = wld_bd2320(a1, v20);
         v79 = *(__int64**)(v20 + 8);
         v80 = *v79;
         if (*v79 != 0 && *(_DWORD*)(v80 + 16) == *((_DWORD*)v79 + 2)) {
@@ -995,21 +1000,21 @@ LABEL_23:
               if ((int)v81 > (int)i) {
                 v83 = *(_QWORD*)(v80 + 40 + 8LL * (int)i);
                 if (v83 != 0) {
-                  *(_OWORD*)(v83 + 64) = v75;
-                  *(_OWORD*)(v83 + 80) = v76;
+                  *(float32x4_t*)(v83 + 64) = v75_.c0;
+                  *(float32x4_t*)(v83 + 80) = v75_.c1;
                   *(_WORD*)(v83 + 128) = 257;
-                  *(_OWORD*)(v83 + 96) = v77;
-                  *(_OWORD*)(v83 + 112) = v78;
+                  *(float32x4_t*)(v83 + 96) = v75_.c2;
+                  *(float32x4_t*)(v83 + 112) = v75_.c3;
                   v81 = *(_DWORD*)(v80 + 36);
                 }
               }
             }
           }
         }
-        a2 = game_14a3920((__int64)v79);
+        game_14a3920((__int64)v79);
       }
-      v108 = GameHr_14a1a30(v20 + 8, a2, a3);
-      v85 = vsubq_f32(COERCE_FLOAT32X4_T(GameHr_14a1a30(v20 + 8, v108, v84)),
+      v108 = GameHr_14a1a30(v20 + 8);
+      v85 = vsubq_f32(COERCE_FLOAT32X4_T(GameHr_14a1a30(v20 + 8)),
                       *(float32x4_t*)&v108);
       a2 = COERCE_LONG_DOUBLE(vmulq_f32(v85, v85));
       a3 = COERCE_LONG_DOUBLE(vextq_s8(*(int8x16_t*)&a2, *(int8x16_t*)&a2, 8u));
