@@ -43029,7 +43029,7 @@ e37c20,80,verified,src/memory/new_delete.cpp,deleting destructor at 0xe37c20
 e37c80,616,verified,src/game/unnamed/b012_1.c,GameHr_e37c80
 e37f80,636,verified,src/game/unnamed/b012_1.c,GameHr_e37f80
 e38280,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
-e382a0,3024,verified,src/game/combat/unplaced_4.c,game_combat_e382a0
+e382a0,7168,verified,src/game/combat/unplaced_4.c,game_combat_e382a0
 e39fe0,280,verified,src/game/unnamed/b012_2.c,GameHr_e39fe0
 e3a100,2464,verified,src/game/combat/legion_state_battle_fighter.c,LegionStateBattleFighter_e3a100
 e3ae20,652,verified,src/game/combat/legion_state_battle_fighter.c,LegionStateBattleFighter_e3ae20
