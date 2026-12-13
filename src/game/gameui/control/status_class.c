@@ -111,6 +111,15 @@ void StatusClass_DeletingDestructor_189e350(__int64 a1);
 void StatusClass_Destructor(__int64 a1);
 void StatusClass_DeletingDestructor_189e4f0(__int64 a1);
 
+_QWORD* Element_1886290_alt2(__int64, const char**);
+__int64 StatusClass_189da80_alt2(__int64, __int64*, __int64, __int64, _QWORD*,
+                                 int, char);
+__int64 std___1___shared_weak_count___release_weak_alt2(__int64);
+__int64 std___1___shared_weak_count_lock_alt2(__int64);
+__int64 ui_LayoutAccessor_IsPaneVisible_alt2(__int64*, __int64);
+__int64 StatusClass_189d910(__int64 result, _QWORD* a2, int a3, int a4, int a5,
+                            char a6);
+
 _QWORD* StatusClass_189ce00(__int64* a1)
 {
   _QWORD* v2;
@@ -1317,6 +1326,92 @@ void StatusClass_DeletingDestructor_189e4f0(__int64 a1)
     v9 = 56;
   }
   nn_mem_StandardAllocator_Free_alt1(*(_QWORD*)v6 + v9, v2);
+}
+
+__int64 StatusClass_189d910(__int64 result, _QWORD* a2, int a3, int a4, int a5,
+                            char a6)
+{
+
+#pragma clang fp contract(off)
+  __int64 v11;
+  __int64 v12;
+  __int64 v13;
+  float v14;
+  float v15;
+  __int64 v16;
+  __int64 v17;
+  struct {
+    __int64* v18;
+    __int64 v19;
+  } v18_;
+  const char* v20[2];
+
+  v12 = COERCE_AS(__typeof__(v12),
+                  PSEUDO_REGISTER(unsigned long long, "x2", "=r"));
+  if (*(_QWORD*)(result + 1080) != 0) {
+    v11 = result;
+    v20[0] = "Gauge";
+    v20[1] = (_BYTE*)((_UNKNOWN*)0x5LL);
+    result = (__int64)Element_1886290_alt2(result, v20),
+    v12 = COERCE_AS(__typeof__(v12),
+                    PSEUDO_REGISTER(unsigned long long, "x2", "=r"));
+    if (result != 0 && (*(_BYTE*)(*(_QWORD*)(v11 + 1080) + 88LL) & 1) != 0) {
+      v13 = result;
+      StatusClass_189da80_alt2(v11, (__int64*)(v11 + 88), v12, result + 176, a2,
+                               a5, a6 & 1),
+          v12 = COERCE_AS(__typeof__(v12),
+                          PSEUDO_REGISTER(unsigned long long, "x2", "=r"));
+      result =
+          ui_LayoutAccessor_IsPaneVisible_alt2((__int64*)(v11 + 88), v13 + 176),
+      v12 = COERCE_AS(__typeof__(v12),
+                      PSEUDO_REGISTER(unsigned long long, "x2", "=r"));
+      if ((result & 1) != 0) {
+        LayoutAccessor_1560070((void*)(&v18_.v18), (__int64*)(v11 + 88),
+                               (const char*)(v13 + 176)),
+            v12 = COERCE_AS(__typeof__(v12),
+                            PSEUDO_REGISTER(unsigned long long, "x2", "=r"));
+        v14 = 0x1.0000000000000p+0f;
+        v15 = 0x1.0000000000000p+0f;
+        if (a5 >= 1 && a5 >= a4) {
+          v15 = (float)a4 / (float)(unsigned int)a5;
+        }
+        if (a5 >= 1 && a5 >= a3) {
+          v14 = (float)a3 / (float)(unsigned int)a5;
+        }
+        result = v18_.v19;
+        if (v18_.v19 != 0) {
+          v16 = std___1___shared_weak_count_lock_alt2(v18_.v19),
+          v12 = COERCE_AS(__typeof__(v12),
+                          PSEUDO_REGISTER(unsigned long long, "x2", "=r"));
+          if (v16 != 0) {
+            v17 = v16;
+            if (v18_.v18 != nullptr) {
+              GameRoutine_174d800_alt1(v18_.v18, v15, v14),
+                  v12 = COERCE_AS(
+                      __typeof__(v12),
+                      PSEUDO_REGISTER(unsigned long long, "x2", "=r"));
+            }
+            if (atomic_fetch_add((atomic_ullong* volatile)(v17 + 8),
+                                 0xFFFFFFFFFFFFFFFFLL) == 0) {
+              (*(void (**)(__int64))(*(_QWORD*)v17 + 16LL))(v17),
+                  v12 = COERCE_AS(
+                      __typeof__(v12),
+                      PSEUDO_REGISTER(unsigned long long, "x2", "=r"));
+              std___1___shared_weak_count___release_weak_alt2(v17),
+                  v12 = COERCE_AS(
+                      __typeof__(v12),
+                      PSEUDO_REGISTER(unsigned long long, "x2", "=r"));
+            }
+          }
+          result = v18_.v19;
+          if (v18_.v19 != 0) {
+            return std___1___shared_weak_count___release_weak_alt2(v18_.v19);
+          }
+        }
+      }
+    }
+  }
+  return result;
 }
 
 #pragma GCC visibility pop

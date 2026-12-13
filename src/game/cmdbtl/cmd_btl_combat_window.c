@@ -206,6 +206,23 @@ extern __int64* eft_g_effectSystem_ptr[3];
 extern char GameData_1a9f09e;
 __int64 CmdBtlCombatWindow_17c2c40(__int64 a1, unsigned int a2);
 
+extern __int64* GameData_212d250[3];
+_QWORD* GameHr_17c4d00(_QWORD* result, _QWORD*, __int64, unsigned __int64);
+void __attribute__((noreturn))
+GameRoutine_6e3e20_alt1() __asm__("GameRoutine_6e3e20");
+void __attribute__((noreturn))
+GameRoutine_740050_alt1() __asm__("GameRoutine_740050");
+void __attribute__((noreturn))
+GameRoutine_7a3bd0_alt1() __asm__("GameRoutine_7a3bd0");
+__int64* GameRoutine_7fb7c0_alt1(
+    __int64* result, __int64, __int64,
+    unsigned __int64) __asm__("_ZNSt3__"
+                              "16vectorIN4game16UnrecoveredValueILj0ELm4ELm4EEE"
+                              "NS_9allocatorIS3_EEE18__assign_with_"
+                              "sizeB8nn210108IPS3_S8_EEvT_T0_l");
+__int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
+__int64 CmdBtlCombatWindow_fn_17c3f40(__int64 a1, __int64 a2);
+
 __int64 CmdBtlCombatWindow_DeletingDestructor(_QWORD* a1)
 {
   __int64 v2;
@@ -2488,6 +2505,346 @@ __int64 CmdBtlCombatWindow_DeletingDestructor_17c4c70(__int64 a1)
   v1 = *(_QWORD*)(a1 - 248);
   *(_BYTE*)(a1 + 48) = 0;
   return (*(__int64 (**)(void*))(v1 + 24))((void*)(a1 - 248));
+}
+
+__int64 CmdBtlCombatWindow_fn_17c3f40(__int64 a1, __int64 a2)
+{
+  __int64 v4;
+  __int64 v5;
+  __int64 v6;
+  int v7;
+  __int64 v8;
+  __int64 v9;
+  __int64 v10;
+  __int64 v11;
+  __int64 v12;
+  __int64 v13;
+  __int64 v14;
+  __int64 v15;
+  __int64 v16;
+  _QWORD* v17;
+  unsigned __int64 v18;
+  __int64 v19;
+  __int64 v20;
+  char* v21;
+  __int64 v22;
+  unsigned __int64 v23;
+  char* v24;
+  unsigned __int64 v25;
+  __int64 result;
+  int v27;
+  __int64 v28;
+  __int64 v29;
+  __int64* v30;
+  unsigned __int64 v31;
+  __int64 v32;
+  unsigned __int64 v33;
+  __int64 v34;
+  __int64 v35;
+  unsigned __int64 v36;
+  __int64 v37;
+  unsigned __int64 v38;
+  __int64 v39;
+  __int64 v40;
+  int v41;
+  __int64 v42;
+  __int64 v43;
+  unsigned __int64 v44;
+  __int64 v45;
+  unsigned __int64 v46;
+  __int64 v47;
+  __int64 v48;
+  unsigned __int64 v49;
+  __int64 v50;
+  unsigned __int64 v51;
+  __int64 v52;
+  __int64 v53;
+  int v54;
+  __int64 v55;
+  __int64 v56;
+  unsigned __int64 v57;
+  __int64 v58;
+  unsigned __int64 v59;
+  __int64 v60;
+  __int64 v61;
+  unsigned __int64 v62;
+  __int64 v63;
+  unsigned __int64 v64;
+  __int64 v65;
+  __int64 v66;
+  __int64 v67;
+  __int64 v68;
+  unsigned __int64 v69;
+  __int64 v70;
+  unsigned __int64 v71;
+  __int64* v72;
+  __int64* v73;
+  __int64 v74;
+  __int64 v75;
+  __int64 v76;
+
+  *(_QWORD*)a1 = GameData_212d250[0] + 2;
+  *(_QWORD*)(a1 + 8) = *(_QWORD*)(a2 + 8);
+  v4 = *(_QWORD*)(a2 + 16);
+  v5 = *(_QWORD*)(a2 + 24);
+  v6 = *(_QWORD*)(a2 + 32);
+  v7 = *(_DWORD*)(a2 + 40);
+  *(_QWORD*)(a1 + 44) = 0;
+  *(_DWORD*)(a1 + 40) = v7;
+  *(_QWORD*)(a1 + 24) = v5;
+  *(_QWORD*)(a1 + 32) = v6;
+  *(_QWORD*)(a1 + 16) = v4;
+  *(_QWORD*)(a1 + 44) = *(_QWORD*)(a2 + 44);
+  v8 = *(_QWORD*)(a2 + 104);
+  v9 = *(_QWORD*)(a2 + 112);
+  v10 = *(_QWORD*)(a2 + 117);
+  v11 = *(_QWORD*)(a2 + 72);
+  v12 = *(_QWORD*)(a2 + 80);
+  v14 = *(_QWORD*)(a2 + 88);
+  v13 = *(_QWORD*)(a2 + 96);
+  v16 = *(_QWORD*)(a2 + 56);
+  v15 = *(_QWORD*)(a2 + 64);
+  *(_QWORD*)(a1 + 128) = 0;
+  v17 = (_QWORD*)(a1 + 128);
+  v17[1] = 0;
+  v17[2] = 0;
+  v17[3] = 0;
+  v17[4] = 0;
+  v17[5] = 0;
+  *(v17 - 7) = v11;
+  *(v17 - 6) = v12;
+  *(v17 - 9) = v16;
+  *(v17 - 8) = v15;
+  *(_QWORD*)((char*)v17 - 11) = v10;
+  *(v17 - 3) = v8;
+  *(v17 - 2) = v9;
+  *(v17 - 5) = v14;
+  *(v17 - 4) = v13;
+  v18 = *(_QWORD*)(a2 + 160);
+  v19 = *(_QWORD*)(a2 + 136);
+  v20 = *(_QWORD*)(a2 + 144);
+  v21 = (char*)(v19 + 8 * (v18 >> 4));
+  if (v20 == v19) {
+    v22 = 0;
+  }
+  else {
+    v22 = *(_QWORD*)v21 + 244 * (v18 & 0xF);
+    v23 = *(_QWORD*)(a2 + 168) + v18;
+    v24 = (char*)(v19 + 8 * (v23 >> 4));
+    if (v22 != *(_QWORD*)v24 + 244 * (v23 & 0xF)) {
+      v25 = 0x4FBCDA3AC10C9715LL * ((__int64)(244 * (v23 & 0xF)) >> 2) +
+            2 * (v24 - v21) -
+            0x4FBCDA3AC10C9715LL * ((__int64)(244 * (v18 & 0xF)) >> 2);
+      goto LABEL_6;
+    }
+  }
+  v25 = 0;
+LABEL_6:
+  GameHr_17c4d00(v17, v21, v22, v25);
+  result = memcpy(a1 + 176, a2 + 176, 0xF4u);
+  *(_QWORD*)(a1 + 424) = 0;
+  *(_QWORD*)(a1 + 432) = 0;
+  *(_QWORD*)(a1 + 440) = 0;
+  *(_DWORD*)(a1 + 448) = 0;
+  if (a1 != a2) {
+    result = (__int64)GameRoutine_7fb7c0_alt1(
+        (__int64*)(a1 + 424), *(_QWORD*)(a2 + 424), *(_QWORD*)(a2 + 432),
+        (__int64)(*(_QWORD*)(a2 + 432) - *(_QWORD*)(a2 + 424)) >> 2);
+  }
+  v27 = *(_DWORD*)(a2 + 448);
+  *(_QWORD*)(a1 + 456) = 0;
+  *(_QWORD*)(a1 + 464) = 0;
+  *(_QWORD*)(a1 + 472) = 0;
+  *(_DWORD*)(a1 + 448) = v27;
+  v29 = *(_QWORD*)(a2 + 456);
+  v28 = *(_QWORD*)(a2 + 464);
+  v30 = (__int64*)fw_memory_g_heap_manager_ptr;
+  v31 = v28 - v29;
+  if (v28 != v29) {
+    if ((v31 & 0x8000000000000000LL) != 0) {
+      goto LABEL_39;
+    }
+    v32 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
+                                         v28 - v29, 16, 0);
+    v33 = v32 + v31;
+    *(_QWORD*)(a1 + 456) = v32;
+    *(_QWORD*)(a1 + 464) = v32;
+    *(_QWORD*)(a1 + 472) = v32 + v31;
+    result = memcpy(v32, v29, v31);
+    *(_QWORD*)(a1 + 464) = v33;
+  }
+  *(_QWORD*)(a1 + 488) = 0;
+  *(_QWORD*)(a1 + 496) = 0;
+  *(_QWORD*)(a1 + 480) = 0;
+  v35 = *(_QWORD*)(a2 + 480);
+  v34 = *(_QWORD*)(a2 + 488);
+  v36 = v34 - v35;
+  if (v34 != v35) {
+    if ((v36 & 0x8000000000000000LL) != 0) {
+      goto LABEL_39;
+    }
+    v37 = fw_memory_HeapManager_Allocate(*v30, v34 - v35, 16, 0);
+    v38 = v37 + v36;
+    *(_QWORD*)(a1 + 480) = v37;
+    *(_QWORD*)(a1 + 488) = v37;
+    *(_QWORD*)(a1 + 496) = v37 + v36;
+    result = memcpy(v37, v35, v36);
+    *(_QWORD*)(a1 + 488) = v38;
+  }
+  v39 = *(_QWORD*)(a2 + 504);
+  v40 = *(_QWORD*)(a2 + 512);
+  *(_QWORD*)(a1 + 520) = 0;
+  *(_QWORD*)(a1 + 528) = 0;
+  *(_QWORD*)(a1 + 536) = 0;
+  *(_DWORD*)(a1 + 544) = 0;
+  *(_QWORD*)(a1 + 504) = v39;
+  *(_QWORD*)(a1 + 512) = v40;
+  if (a1 != a2) {
+    result = (__int64)GameRoutine_7fb7c0_alt1(
+        (__int64*)(a1 + 520), *(_QWORD*)(a2 + 520), *(_QWORD*)(a2 + 528),
+        (__int64)(*(_QWORD*)(a2 + 528) - *(_QWORD*)(a2 + 520)) >> 2);
+  }
+  v41 = *(_DWORD*)(a2 + 544);
+  *(_QWORD*)(a1 + 552) = 0;
+  *(_QWORD*)(a1 + 560) = 0;
+  *(_QWORD*)(a1 + 568) = 0;
+  *(_DWORD*)(a1 + 544) = v41;
+  v42 = *(_QWORD*)(a2 + 552);
+  v43 = *(_QWORD*)(a2 + 560);
+  v44 = v43 - v42;
+  if (v43 != v42) {
+    if ((v44 & 0x8000000000000000LL) != 0) {
+      goto LABEL_39;
+    }
+    v45 = fw_memory_HeapManager_Allocate(*v30, v43 - v42, 16, 0);
+    v46 = v45 + v44;
+    *(_QWORD*)(a1 + 552) = v45;
+    *(_QWORD*)(a1 + 560) = v45;
+    *(_QWORD*)(a1 + 568) = v45 + v44;
+    result = memcpy(v45, v42, v44);
+    *(_QWORD*)(a1 + 560) = v46;
+  }
+  *(_QWORD*)(a1 + 592) = 0;
+  *(_QWORD*)(a1 + 584) = 0;
+  *(_QWORD*)(a1 + 576) = 0;
+  v47 = *(_QWORD*)(a2 + 576);
+  v48 = *(_QWORD*)(a2 + 584);
+  v49 = v48 - v47;
+  if (v48 != v47) {
+    if ((v49 & 0x8000000000000000LL) != 0) {
+      goto LABEL_39;
+    }
+    v50 = fw_memory_HeapManager_Allocate(*v30, v48 - v47, 16, 0);
+    v51 = v50 + v49;
+    *(_QWORD*)(a1 + 576) = v50;
+    *(_QWORD*)(a1 + 584) = v50;
+    *(_QWORD*)(a1 + 592) = v50 + v49;
+    result = memcpy(v50, v47, v49);
+    *(_QWORD*)(a1 + 584) = v51;
+  }
+  v52 = *(_QWORD*)(a2 + 600);
+  v53 = *(_QWORD*)(a2 + 608);
+  *(_QWORD*)(a1 + 616) = 0;
+  *(_QWORD*)(a1 + 624) = 0;
+  *(_QWORD*)(a1 + 632) = 0;
+  *(_DWORD*)(a1 + 640) = 0;
+  *(_QWORD*)(a1 + 608) = v53;
+  *(_QWORD*)(a1 + 600) = v52;
+  if (a1 != a2) {
+    result = (__int64)GameRoutine_7fb7c0_alt1(
+        (__int64*)(a1 + 616), *(_QWORD*)(a2 + 616), *(_QWORD*)(a2 + 624),
+        (__int64)(*(_QWORD*)(a2 + 624) - *(_QWORD*)(a2 + 616)) >> 2);
+  }
+  v54 = *(_DWORD*)(a2 + 640);
+  *(_QWORD*)(a1 + 648) = 0;
+  *(_QWORD*)(a1 + 656) = 0;
+  *(_QWORD*)(a1 + 664) = 0;
+  *(_DWORD*)(a1 + 640) = v54;
+  v55 = *(_QWORD*)(a2 + 648);
+  v56 = *(_QWORD*)(a2 + 656);
+  v57 = v56 - v55;
+  if (v56 != v55) {
+    if ((v57 & 0x8000000000000000LL) != 0) {
+      goto LABEL_39;
+    }
+    v58 = fw_memory_HeapManager_Allocate(*v30, v56 - v55, 16, 0);
+    v59 = v58 + v57;
+    *(_QWORD*)(a1 + 648) = v58;
+    *(_QWORD*)(a1 + 656) = v58;
+    *(_QWORD*)(a1 + 664) = v58 + v57;
+    result = memcpy(v58, v55, v57);
+    *(_QWORD*)(a1 + 656) = v59;
+  }
+  *(_QWORD*)(a1 + 688) = 0;
+  *(_QWORD*)(a1 + 680) = 0;
+  *(_QWORD*)(a1 + 672) = 0;
+  v60 = *(_QWORD*)(a2 + 672);
+  v61 = *(_QWORD*)(a2 + 680);
+  v62 = v61 - v60;
+  if (v61 != v60) {
+    if ((v62 & 0x8000000000000000LL) != 0) {
+    LABEL_39:
+      GameRoutine_6e3e20_alt1();
+    }
+    v63 = fw_memory_HeapManager_Allocate(*v30, v61 - v60, 16, 0);
+    v64 = v63 + v62;
+    *(_QWORD*)(a1 + 672) = v63;
+    *(_QWORD*)(a1 + 680) = v63;
+    *(_QWORD*)(a1 + 688) = v63 + v62;
+    result = memcpy(v63, v60, v62);
+    *(_QWORD*)(a1 + 680) = v64;
+  }
+  v65 = *(_QWORD*)(a2 + 696);
+  v66 = *(_QWORD*)(a2 + 704);
+  *(_QWORD*)(a1 + 712) = 0;
+  *(_QWORD*)(a1 + 720) = 0;
+  *(_QWORD*)(a1 + 728) = 0;
+  *(_QWORD*)(a1 + 704) = v66;
+  *(_QWORD*)(a1 + 696) = v65;
+  v67 = *(_QWORD*)(a2 + 712);
+  v68 = *(_QWORD*)(a2 + 720);
+  v69 = v68 - v67;
+  if (v68 != v67) {
+    if ((v69 & 0x8000000000000000LL) != 0) {
+      GameRoutine_740050_alt1();
+    }
+    v70 = fw_memory_HeapManager_Allocate(*v30, v68 - v67, 16, 0);
+    v71 = v70 + v69;
+    *(_QWORD*)(a1 + 712) = v70;
+    *(_QWORD*)(a1 + 720) = v70;
+    *(_QWORD*)(a1 + 728) = v70 + v69;
+    result = memcpy(v70, v67, v69);
+    *(_QWORD*)(a1 + 720) = v71;
+  }
+  *(_QWORD*)(a1 + 752) = 0;
+  *(_QWORD*)(a1 + 744) = 0;
+  *(_QWORD*)(a1 + 736) = 0;
+  v72 = *(__int64**)(a2 + 736);
+  v73 = *(__int64**)(a2 + 744);
+  v74 = (char*)v73 - (char*)v72;
+  if (v73 != v72) {
+    if (v74 < 0) {
+      GameRoutine_7a3bd0_alt1();
+    }
+    result =
+        fw_memory_HeapManager_Allocate(*v30, (char*)v73 - (char*)v72, 16, 0);
+    *(_QWORD*)(a1 + 736) = result;
+    *(_QWORD*)(a1 + 744) = result;
+    *(_QWORD*)(a1 + 752) = result + v74;
+    do {
+      v75 = *v72;
+      v76 = v72[2];
+      *(_QWORD*)(result + 8) = v72[1];
+      *(_QWORD*)(result + 16) = v76;
+      *(_QWORD*)result = v75;
+      LODWORD(v75) = *((_DWORD*)v72 + 6);
+      v72 += 4;
+      *(_DWORD*)(result + 24) = v75;
+      result += 32;
+    } while (v72 != v73);
+    *(_QWORD*)(a1 + 744) = result;
+  }
+  return result;
 }
 
 #pragma GCC visibility pop

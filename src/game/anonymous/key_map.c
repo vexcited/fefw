@@ -1,5 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "msg/tag_selector.h"
+
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_15591a0(_QWORD);
@@ -100,6 +102,14 @@ GameRoutine_1559c60_alt1() __asm__("GameRoutine_1559c60");
 void KeyMap_1559360(_QWORD* a1, int a2, int a3);
 void KeyMap_1559e20(_QWORD* a1, unsigned int a2, int a3, int a4);
 void KeyMap_155b220(_QWORD* a1, unsigned int a2, int a3);
+
+__int64 GameHr_15591a0_alt1(_QWORD*);
+_QWORD* KeyMap_1559360_alt4(_QWORD* result, int, int);
+_QWORD* KeyMap_1559e20_alt4(_QWORD* result, unsigned int, int, int);
+__int64 KeyMap_155b060_alt3(_QWORD);
+__int64 KeyMap_155b220_alt4(_QWORD, _QWORD, _QWORD);
+__int64 KeyMap_155b5a0_alt2(_QWORD);
+_QWORD* KeyMap_155aec0(_QWORD* a1, __int64 a2);
 
 void KeyMap_1557b10(__int64 a1, int a2)
 {
@@ -3824,6 +3834,41 @@ _QWORD* KeyMap_155c3c0(_QWORD* result)
     }
   }
   return result;
+}
+
+_QWORD* KeyMap_155aec0(_QWORD* a1, __int64 a2)
+{
+  __int64 v4;
+
+  GameHr_15591a0_alt1(a1);
+  a1[5] = 0x400000004LL;
+  a1[6] = 0x400000004LL;
+  v4 = *(_QWORD*)(a2 + 32);
+  if (v4 != 0) {
+    (*(void (**)(__int64))(*(_QWORD*)v4 + 48LL))(v4);
+  }
+  KeyMap_1559e20_alt4(a1, 0, 0, 2);
+  KeyMap_1559e20_alt4(a1, 1u, 1, 2);
+  KeyMap_1559360_alt4(a1, 2, 2);
+  KeyMap_1559360_alt4(a1, 2, 0);
+  KeyMap_1559360_alt4(a1, 2, 1);
+  KeyMap_1559360_alt4(a1, 2, 3);
+  KeyMap_155b220_alt4(a1, 15, 1);
+  KeyMap_155b220_alt4(a1, 16, 2);
+  KeyMap_155b220_alt4(a1, 17, 3);
+  KeyMap_155b220_alt4(a1, 18, 4);
+  a1[5] = 0x300000004LL;
+  KeyMap_1559360_alt4(a1, 19, 23);
+  KeyMap_1559360_alt4(a1, 20, 24);
+  KeyMap_1559360_alt4(a1, 7, 15);
+  KeyMap_1559360_alt4(a1, 6, 16);
+  KeyMap_1559360_alt4(a1, 12, 25);
+  KeyMap_1559360_alt4(a1, 13, 26);
+  KeyMap_1559360_alt4(a1, 12, 17);
+  KeyMap_1559360_alt4(a1, 13, 18);
+  KeyMap_155b060_alt3(a1);
+  KeyMap_155b5a0_alt2(a1);
+  return KeyMap_1559360_alt4(a1, 5, 5);
 }
 
 #pragma GCC visibility pop

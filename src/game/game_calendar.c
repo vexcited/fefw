@@ -147,6 +147,9 @@ void GameCalendar_Unknown8(__int64 a1, __int64 a2);
 void GameCalendar_Unknown9(__int64 a1, __int64 a2, int a3);
 void GameCalendar_12e0da0(__int64 a1);
 
+__int64 GameCalendar_12da840_alt1(__int64*);
+__int64 GameCalendar_12daf00(__int64 a1);
+
 __int64 GameCalendar_12da840(__int64* a1)
 {
   __int64 v1;
@@ -3462,6 +3465,30 @@ LABEL_89:
     goto LABEL_94;
   }
   return result;
+}
+
+__int64 GameCalendar_12daf00(__int64 a1)
+{
+  __int64* v1;
+  unsigned __int64 v3;
+  unsigned int v4;
+  char v5;
+
+  if (*(_BYTE*)(a1 + 3) != 0) {
+    v1 = (__int64*)(a1 + 352);
+    v3 = 0;
+    v4 = 0;
+    do {
+      v5 = GameCalendar_12da840_alt1(v1);
+      ++v3;
+      ++v1;
+      v4 += v5 & 1;
+    } while (v3 < *(unsigned __int8*)(a1 + 3));
+  }
+  else {
+    return 0;
+  }
+  return v4;
 }
 
 #pragma GCC visibility pop

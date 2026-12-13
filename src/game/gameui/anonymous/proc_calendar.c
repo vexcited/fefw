@@ -288,6 +288,10 @@ unsigned __int64 GameHr_1562680_alt2(unsigned __int64 result, char*,
 void LayoutAccessor_1562060_alt2(__int64*, const char*,
                                  const char*) __asm__("LayoutAccessor_1562060");
 
+__int64 game_gameui_171a220_alt1(__int64);
+__int64 game_gameui_171ab70_alt1(__int64);
+__int64 ProcCalendar_171bc80(__int64 a1);
+
 __int64 ProcCalendar_Unknown3(__int64 result)
 {
   __int64 v1;
@@ -3108,6 +3112,49 @@ __n128 ProcCalendar_171bd40(__int64 a1)
     }
   }
   return GameRoutine_1567760_alt1((__int64)"Reminder", v14 ^ 3u, v18);
+}
+
+__int64 ProcCalendar_171bc80(__int64 a1)
+{
+  __int64 v2;
+  __int64 v3;
+  __int64 v4;
+  __int64 result;
+  int v6;
+  unsigned int v7;
+  unsigned __int8* v8;
+  unsigned int v9;
+  bool v10;
+  int v11;
+
+  v2 = a1 + 12LL * *(int*)(a1 + 224);
+  v3 = *(_QWORD*)(v2 + 162);
+  v4 = *(_QWORD*)(a1 + 152) + 1070LL;
+  *(_DWORD*)(v4 + 8) = *(_DWORD*)(v2 + 170);
+  *(_QWORD*)v4 = v3;
+  game_gameui_171ab70_alt1(*(_QWORD*)(a1 + 152));
+  result = game_gameui_171a220_alt1(*(_QWORD*)(a1 + 152));
+  v6 = *(_DWORD*)(a1 + 224);
+  if (*(_BYTE*)(a1 + 160) != 0) {
+    v7 = v6 + 1;
+  }
+  else {
+    v7 = v6 - 1;
+  }
+  *(_DWORD*)(a1 + 224) = v7;
+  if (v7 >= 5) {
+    v8 = *(unsigned __int8**)(a1 + 16);
+    if (v8 != nullptr) {
+      v9 = *v8;
+      v10 = v9 > 0x10;
+      v11 = (1 << v9) & 0x1CE00;
+      if (!v10 && v11 != 0) {
+        *(_WORD*)(a1 + 136) |= 0x80u;
+      }
+    }
+    *(_WORD*)(a1 + 136) |= 8u;
+  }
+  return result;
 }
 
 #pragma GCC visibility pop

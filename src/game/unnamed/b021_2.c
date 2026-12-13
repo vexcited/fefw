@@ -340,7 +340,7 @@ __int64 GameHr_1651990(__int64 a1);
 void GameHr_1651c40(__int64 a1, __int64 a2);
 __int64 GameHr_16520a0(__int64 a1, char a2);
 void GameHr_165af40(__int64 a1, unsigned __int8 a2);
-void GameHr_165bbf0(__int64 a1);
+
 __int64 GameHr_165f140(__int64 a1, __int64* a2);
 __int64* GameHr_165f3c0(__int64* result);
 void GameHr_1669360(__int64 a1);
@@ -5612,63 +5612,6 @@ void GameHr_165b0a0(__int64 a1, __int64* a2)
       }
     }
     _ZNSt3__119__shared_weak_count14__release_weakEv_plt(v2);
-  }
-}
-
-void GameHr_165bbf0(__int64 a1)
-{
-
-#pragma clang fp contract(off)
-  __int64 v2;
-  __int64 v3;
-  __int64* v4;
-  __int64 v5;
-  __int64 v6;
-  __int64 v7;
-  const char* v8;
-  struct {
-    __int64 v9[4];
-    __int64 v10;
-    __int64 v11;
-    __int64 v12;
-  } v9_;
-
-  v2 = *(_QWORD*)(a1 + 8);
-  if (v2 != 0) {
-    v3 = std___1___shared_weak_count_lock(v2);
-    if (v3 != 0) {
-      v4 = *(__int64**)a1;
-      v5 = v3;
-      if (v4 != nullptr) {
-        v9_.v11 = 0;
-        v9_.v12 = 0;
-        v9_.v9[3] = 0;
-        v9_.v10 = 0;
-        v9_.v9[2] = 0;
-        v6 = ui_LayoutAccessor_FindPane(v4, (__int64)&GameData_1ac6c8b);
-        if (v6 != 0) {
-          v7 = __dynamic_cast(v6, GameData_212d670[0], GameData_212fc70[0], 0);
-        }
-        else {
-          v7 = 0;
-        }
-        v9_.v9[0] = v7;
-        v9_.v9[1] = ui_LayoutAccessor_FindPane(v4, (__int64)"A_Txt");
-        BYTE1(v9_.v12) = 1;
-        if (v7 != 0) {
-          v8 = Pane_58fac0(v7, "Margin_Width");
-          if (v8 != nullptr) {
-            *(float*)&v9_.v10 = (float)*(int*)&v8[*((unsigned int*)v8 + 1)];
-          }
-        }
-        GameRoutine_156c240_alt1(v9_.v9);
-      }
-      if (atomic_fetch_add((atomic_ullong* volatile)(v5 + 8),
-                           0xFFFFFFFFFFFFFFFFLL) == 0) {
-        (*(void (**)(__int64))(*(_QWORD*)v5 + 16LL))(v5);
-        std___1___shared_weak_count___release_weak(v5);
-      }
-    }
   }
 }
 

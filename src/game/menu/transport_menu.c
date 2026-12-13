@@ -43,6 +43,11 @@ extern __int64 (*GameData_20aa1a8[])();
 void BasicMenu_16e1f40(_QWORD*, __int64, __int64);
 __int64 game_menu_TransportMenu_SortAndFilter(__int64 a1);
 
+extern __int64 (*GameData_20aa228[])();
+__int64 game_menu_PageTab_SetupImage(int*, __int64, __int64, int, int, int);
+__int64 std___1___shared_weak_count___release_weak_alt2(__int64);
+__int64 TransportMenu_170b410(__int64* a1);
+
 __int64 game_menu_TransportMenu_SortAndFilter(__int64 a1)
 {
   int v3;
@@ -240,6 +245,46 @@ bool game_menu_TransportMenu_SortAndFilter_lambda1_Invoke(__int64 a1,
   v10_.v10[0] = v6;
   v10_.v10[1] = v8;
   return GameRoutine_19ef8e0_alt1(v12_.v12, v10_.v10);
+}
+
+__int64 TransportMenu_170b410(__int64* a1)
+{
+  __int64 v2;
+  int v3;
+  __int64 v4;
+  __int64 result;
+  struct {
+    _QWORD v6[4];
+    _QWORD* v7;
+  } v6_;
+  struct {
+    __int64 v8;
+    __int64 v9;
+  } v8_;
+
+  LayoutAccessor_1560070((void*)(&v8_.v8), a1 + 119, "L_PageTab");
+  v6_.v6[0] = GameData_20aa228;
+  v2 = *a1;
+  v6_.v7 = v6_.v6;
+  v3 = (*(__int64 (**)(__int64*))(v2 + 192))(a1);
+  game_menu_PageTab_SetupImage((int*)a1 + 164, (__int64)&v8_.v8,
+                               (__int64)v6_.v6, v3, 14, 15);
+  if (v6_.v7 == v6_.v6) {
+    v4 = 32;
+  }
+  else {
+    if (v6_.v7 == nullptr) {
+      goto LABEL_6;
+    }
+    v4 = 40;
+  }
+  (*(void (**)(__int64))(*v6_.v7 + v4))((__int64)v6_.v7);
+LABEL_6:
+  result = v8_.v9;
+  if (v8_.v9 != 0) {
+    return std___1___shared_weak_count___release_weak_alt2(v8_.v9);
+  }
+  return result;
 }
 
 #pragma GCC visibility pop

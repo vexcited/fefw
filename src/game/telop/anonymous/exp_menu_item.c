@@ -129,6 +129,11 @@ void ExpMenuItem_Destructor(__int64 a1);
 void ExpMenuItem_17565c0(__int64 a1, int a2);
 void ExpMenuItem_Unknown72(__int64 a1, long double a2);
 
+__int64 GaugeUtil_1750310(__int64, int);
+__int64 std___1___shared_weak_count___release_weak_alt3(__int64);
+__int64 std___1___shared_weak_count_lock_alt2(__int64);
+__int64 ExpMenuItem_fn_1756170(__int64 a1, int a2);
+
 void ExpMenuItem_Destructor(__int64 a1)
 {
   __int64 v2;
@@ -1371,6 +1376,80 @@ LABEL_29:
     v21 = ui_LayoutAccessor_empty__ptr[0];
     goto LABEL_35;
   }
+}
+
+__int64 ExpMenuItem_fn_1756170(__int64 a1, int a2)
+{
+  __int64 result;
+  __int64 v4;
+  __int64 v5;
+  __int64 v6;
+  atomic_ullong* v7;
+  __int64* v8;
+  __int64 v9;
+  __int64* v10;
+  __int64* v11;
+  _QWORD v12[2];
+  struct {
+    __int64* v13;
+    __int64 v14;
+  } v13_;
+
+  result = GaugeUtil_1750310(a1 + 248, a2);
+  if (*(_BYTE*)(a1 + 278) != 1) {
+    return result;
+  }
+  v4 = *(_QWORD*)(a1 + 56);
+  if (v4 == 0) {
+    goto LABEL_6;
+  }
+  v5 = std___1___shared_weak_count_lock_alt2(v4);
+  if (v5 == 0) {
+    goto LABEL_6;
+  }
+  v6 = v5;
+  v7 = (atomic_ullong*)(v5 + 8);
+  v8 = *(__int64**)(a1 + 48);
+  if (atomic_fetch_add(v7, 0xFFFFFFFFFFFFFFFFLL) == 0) {
+    v11 = v8;
+    (*(void (**)(__int64))(*(_QWORD*)v6 + 16LL))(v6);
+    std___1___shared_weak_count___release_weak_alt3(v6);
+    v8 = v11;
+    if (v11 != nullptr) {
+      goto LABEL_7;
+    }
+    goto LABEL_6;
+  }
+  if (v8 == nullptr) {
+  LABEL_6:
+    v8 = &ui_LayoutAccessor_empty_;
+  }
+LABEL_7:
+  v12[0] = "L_MasteryLvUP";
+  v12[1] = 13;
+  GameRoutine_1114920_alt2((void*)(&v13_.v13), v8, v12);
+  result = v13_.v14;
+  if (v13_.v14 == 0) {
+    return result;
+  }
+  v9 = std___1___shared_weak_count_lock_alt2(v13_.v14);
+  v10 = v13_.v13;
+  result = v13_.v14;
+  if (v13_.v14 != 0) {
+    result = std___1___shared_weak_count___release_weak_alt3(v13_.v14);
+  }
+  if (v9 != 0 && v10 != nullptr) {
+    result = BlnPopup_19f25b0_alt1(v10);
+  }
+  else if (v9 == 0) {
+    return result;
+  }
+  if (atomic_fetch_add((atomic_ullong* volatile)(v9 + 8),
+                       0xFFFFFFFFFFFFFFFFLL) == 0) {
+    (*(void (**)(__int64))(*(_QWORD*)v9 + 16LL))(v9);
+    return std___1___shared_weak_count___release_weak_alt3(v9);
+  }
+  return result;
 }
 
 #pragma GCC visibility pop

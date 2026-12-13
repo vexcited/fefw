@@ -1,5 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "msg/tag_selector.h"
+
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_14877f0(_QWORD, _QWORD);
@@ -41,6 +43,18 @@ __int64 ui_LayoutAccessor_SetPriority_alt1(__int64 result, int) __asm__(
     "ui_LayoutAccessor_SetPriority");
 void GameRoutine_8679c0_alt1() __asm__("GameHr_8679c0");
 void BasicInfo_15e5b50(__int64 a1, __int64* a2, __int64 a3);
+
+extern __int64 (*GameData_1f8f7e8[])();
+extern __int64 (*GameData_205c5f0)();
+extern __int64 GameData_212bf68;
+extern __int64 GameData_21ee240;
+__int64 _ZN2nn3mem17StandardAllocator4FreeEPv_plt(_QWORD, _QWORD);
+__int64 _ZN4game8ProcInst10UnregisterEv(_QWORD);
+__int64 _ZNSt3__119__shared_weak_count14__release_weakEv_plt(_QWORD);
+__int64
+    _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+        _QWORD);
+__int64 BasicInfo_15e5e00(__int64 a1);
 
 void BasicInfo_15e5b50(__int64 a1, __int64* a2, __int64 a3)
 {
@@ -374,6 +388,85 @@ LABEL_16:
   }
   *((_WORD*)a1 + 68) |= 8u;
   return result;
+}
+
+__int64 BasicInfo_15e5e00(__int64 a1)
+{
+  _QWORD* v2;
+  __int64 v3;
+  __int64 v4;
+  __int64 v5;
+  __int64 v6;
+  bool v7;
+  unsigned __int64 v8;
+  unsigned __int64 v9;
+  __int64 v10;
+  __int64 v11;
+  __int64 v12;
+  __int64 v13;
+  __int64 v14;
+  __int64 v15;
+  __int64 v16;
+  __int64 v17;
+  __int64 v18;
+
+  *(_QWORD*)a1 = &GameData_205c5f0;
+  v2 = (_QWORD*)GameData_21ee240;
+  if (GameData_21ee240 != 0) {
+    v4 = *(_QWORD*)(GameData_21ee240 + 208);
+    v3 = *(_QWORD*)(GameData_21ee240 + 216);
+    v6 = *(_QWORD*)(GameData_21ee240 + 184);
+    v5 = *(_QWORD*)(GameData_21ee240 + 192);
+    v7 = v5 == v6;
+    v8 = v3 - 1 + v4;
+    v9 = v8 >> 7;
+    v10 = v8 & 0x7F;
+    v11 = 16 * (v5 - v6) - 1;
+    v12 = *(_QWORD*)(v6 + 8 * v9);
+    if (v7) {
+      v11 = 0;
+    }
+    v13 = v12 + 32 * v10;
+    *(_DWORD*)(GameData_21ee240 + 156) =
+        *(_DWORD*)v13 & 0xFFFFFFFD |
+        (2 * ((*(_DWORD*)(GameData_21ee240 + 156) & 2) != 0));
+    v2[21] = *(_QWORD*)(v13 + 24);
+    v14 = *(_QWORD*)(v13 + 16);
+    v2[27] = v3 - 1;
+    v2[20] = v14;
+    if ((unsigned __int64)(v11 - (v3 + v4) - 255) <= 0xFFFFFFFFFFFFFEFFLL) {
+      v15 = *(_QWORD*)(v5 - 8);
+      if (v15 != 0) {
+        v16 = 128;
+        if (*(_QWORD*)(*(_QWORD*)GameData_212bf68 + 200LL) == 0) {
+          v16 = 56;
+        }
+        _ZN2nn3mem17StandardAllocator4FreeEPv_plt(
+            *(_QWORD*)GameData_212bf68 + v16, v15);
+        v5 = v2[24];
+      }
+      v2[24] = v5 - 8;
+    }
+  }
+  v17 = *(_QWORD*)(a1 + 176);
+  if (v17 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v17 + 8),
+                                   0xFFFFFFFFFFFFFFFFLL) == 0) {
+    (*(void (**)(__int64))(*(_QWORD*)v17 + 16LL))(v17);
+    _ZNSt3__119__shared_weak_count14__release_weakEv_plt(v17);
+  }
+  v18 = *(_QWORD*)(a1 + 160);
+  if (v18 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v18 + 8),
+                                   0xFFFFFFFFFFFFFFFFLL) == 0) {
+    (*(void (**)(__int64))(*(_QWORD*)v18 + 16LL))(v18);
+    _ZNSt3__119__shared_weak_count14__release_weakEv_plt(v18);
+  }
+  *(_QWORD*)a1 = GameData_1f8f7e8;
+  if ((*(_WORD*)(a1 + 136) & 0x100) != 0) {
+    *(_WORD*)(a1 + 136) &= ~0x100u;
+  }
+  _ZN4game8ProcInst10UnregisterEv(a1);
+  return _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
+      a1 + 88);
 }
 
 #pragma GCC visibility pop

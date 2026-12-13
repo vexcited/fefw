@@ -1,5 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "msg/tag_selector.h"
+
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_1212820(_QWORD);
@@ -58,6 +60,18 @@ __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
 bool UnitItem_6e8bc0(unsigned __int16*, __int64);
 void BasicMenuCursor_16e0c00(_QWORD*, __int64);
 __int64 ItemMenuItem_Unknown70(__int64 a1, _QWORD* a2);
+
+extern __int64 (*GameData_2054658[])();
+extern __int64 (*GameData_2054ae0[])();
+extern __int64 (*GameData_2054bb0[])();
+extern __int64 GameData_212bf68;
+extern _UNKNOWN* GameData_212c730;
+extern __int64* GameData_212d6a8;
+__int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 ProcInst_657850(__int64, __int64, __int64, char, __int64);
+__int64 _ZNSt3__119__shared_weak_count14__release_weakEv_plt(_QWORD);
+__int64 game_menu_16dcd30(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 ItemMenuItem_15c1ea0(__int64 a1);
 
 bool ItemMenuItem_15c1e60(__int64 a1)
 {
@@ -860,6 +874,60 @@ game_map_anonymous_ItemMenuItem_CreateSubMenu_closure0_Invoke(__int64 a1)
     }
   }
   return 4;
+}
+
+__int64 ItemMenuItem_15c1ea0(__int64 a1)
+{
+  __int64 v1;
+  __int64 v2;
+  __int64 v4;
+  __int64* v5;
+  __int64 v6;
+  __int64 v7;
+  __int64 v8;
+  struct {
+    __int64 v10;
+    __int64 v11;
+    __int64 v12;
+    __int64 v13;
+  } v10_;
+
+  if (*(_BYTE*)(a1 + 96) != 1) {
+    return 1;
+  }
+  v10_.v12 = v1;
+  v10_.v13 = v2;
+  v4 = GameRoutine_651b90(*(_QWORD*)GameData_212bf68, 1136, 16, 0);
+  v10_.v10 = 0;
+  v10_.v11 = 0;
+  game_menu_16dcd30(v4, "SubMenu", &v10_.v10, 0);
+  v5 = GameData_212d6a8;
+  v6 = v10_.v11;
+  *(_QWORD*)v4 = GameData_212d6a8 + 2;
+  *(_QWORD*)(v4 + 176) = v5 + 143;
+  *(_QWORD*)(v4 + 1056) = v5 + 169;
+  if (v6 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v6 + 8),
+                                  0xFFFFFFFFFFFFFFFFLL) == 0) {
+    (*(void (**)(__int64))(*(_QWORD*)v6 + 16LL))(v6);
+    _ZNSt3__119__shared_weak_count14__release_weakEv_plt(v6);
+  }
+  *(_QWORD*)(v4 + 1064) = a1;
+  *(_DWORD*)(v4 + 1072) = 0;
+  *(_QWORD*)(v4 + 1120) = 0;
+  *(_QWORD*)(v4 + 1076) = 0;
+  *(_QWORD*)v4 = GameData_2054658;
+  *(_QWORD*)(v4 + 1056) = GameData_2054bb0;
+  v7 = *(_QWORD*)(a1 + 8);
+  *(_QWORD*)(v4 + 176) = GameData_2054ae0;
+  if (*(_QWORD*)(v7 + 152) != 0) {
+    v8 = *(_QWORD*)(v7 + 152);
+  }
+  else {
+    v8 = v7;
+  }
+  ProcInst_657850(v4, GameData_212c730, "ItemSubMenu", 1, v8);
+  (*(void (**)(__int64, __int64))(*(_QWORD*)a1 + 560LL))(a1, v4);
+  return 10;
 }
 
 #pragma GCC visibility pop

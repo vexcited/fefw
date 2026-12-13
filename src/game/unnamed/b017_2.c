@@ -10201,30 +10201,6 @@ bool GameHr_12da700(__int64 a1, __int64 a2)
   return result;
 }
 
-__int64 GameHr_12daf00(__int64 a1)
-{
-  __int64* v1;
-  unsigned __int64 v3;
-  unsigned int v4;
-  char v5;
-
-  if (*(_BYTE*)(a1 + 3) != 0) {
-    v1 = (__int64*)(a1 + 352);
-    v3 = 0;
-    v4 = 0;
-    do {
-      v5 = GameCalendar_12da840(v1);
-      ++v3;
-      ++v1;
-      v4 += v5 & 1;
-    } while (v3 < *(unsigned __int8*)(a1 + 3));
-  }
-  else {
-    return 0;
-  }
-  return v4;
-}
-
 __int64 GameHr_12dd100(__int64 result, char a2)
 {
   __int64 v2;

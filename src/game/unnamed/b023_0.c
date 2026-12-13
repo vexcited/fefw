@@ -345,8 +345,6 @@ __int64 GameHr_171b5c0(__int64 a1, char a2);
 
 __int64 GameHr_172a860(__int64 a1, int a2);
 
-__int64 GameHr_172bc00(__int64 a1);
-
 __int64 GameHr_172f610(__int64 a1);
 
 void GameHr_1737960(__int64 a1);
@@ -774,49 +772,6 @@ __int64 GameHr_171b990(__int64 result)
   GameData_2262bd8 = *(_QWORD*)(result + 232);
   GameData_2262be0 = *(_DWORD*)(result + 240);
   GameData_2262be8 = *(_QWORD*)(result + 248);
-  return result;
-}
-
-__int64 GameHr_171bc80(__int64 a1)
-{
-  __int64 v2;
-  __int64 v3;
-  __int64 v4;
-  __int64 result;
-  int v6;
-  unsigned int v7;
-  unsigned __int8* v8;
-  unsigned int v9;
-  bool v10;
-  int v11;
-
-  v2 = a1 + 12LL * *(int*)(a1 + 224);
-  v3 = *(_QWORD*)(v2 + 162);
-  v4 = *(_QWORD*)(a1 + 152) + 1070LL;
-  *(_DWORD*)(v4 + 8) = *(_DWORD*)(v2 + 170);
-  *(_QWORD*)v4 = v3;
-  game_gameui_171ab70(*(_QWORD*)(a1 + 152));
-  result = game_gameui_171a220(*(_QWORD*)(a1 + 152));
-  v6 = *(_DWORD*)(a1 + 224);
-  if (*(_BYTE*)(a1 + 160) != 0) {
-    v7 = v6 + 1;
-  }
-  else {
-    v7 = v6 - 1;
-  }
-  *(_DWORD*)(a1 + 224) = v7;
-  if (v7 >= 5) {
-    v8 = *(unsigned __int8**)(a1 + 16);
-    if (v8 != nullptr) {
-      v9 = *v8;
-      v10 = v9 > 0x10;
-      v11 = (1 << v9) & 0x1CE00;
-      if (!v10 && v11 != 0) {
-        *(_WORD*)(a1 + 136) |= 0x80u;
-      }
-    }
-    *(_WORD*)(a1 + 136) |= 8u;
-  }
   return result;
 }
 
@@ -1923,32 +1878,6 @@ __int64 GameHr_172b920(_QWORD* a1)
     v6 = 56;
   }
   return _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v3 + v6, a1);
-}
-
-__int64 GameHr_172bc00(__int64 a1)
-{
-  __int64 v2;
-  int v3;
-  _QWORD v5[6];
-  struct {
-    __int64 v6;
-    __int64 v7;
-  } v6_;
-
-  LayoutAccessor_1560070((void*)(&v6_.v6), (__int64*)(a1 + 952), "L_Tab");
-  v2 = *(_QWORD*)(a1 + 1056);
-  v5[4] = 0;
-  if (v2 != 0) {
-    v3 = (*(__int64 (**)(__int64))(*(_QWORD*)v2 + 192LL))(v2);
-  }
-  else {
-    v3 = 2;
-  }
-  game_menu_PageTab_SetupLabel(a1 + 656, &v6_.v6, (__int64)v5, v3, 14, 15);
-  if (v6_.v7 != 0) {
-    std___1___shared_weak_count___release_weak(v6_.v7);
-  }
-  return ui_LayoutAccessor_SetPaneVisible(a1 + 952, (__int64)"L_IconTab", 0);
 }
 
 __int64 GameHr_172f610(__int64 a1)

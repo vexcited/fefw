@@ -1,5 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "msg/tag_selector.h"
+
 #pragma GCC visibility push(hidden)
 
 __int64 MultiMenuSequence_17871c0(_QWORD, _QWORD, _QWORD);
@@ -60,6 +62,20 @@ __int64 ui_LayoutAccessor_FindPartsLayout_alt1(__int64*, __int64);
 extern __int64 (*game_menu_MenuInput_InputUnknown00_ptr_2058420[])();
 extern __int64 (*game_menu_MenuInput_InputUnknown00_ptr_205bca0[])();
 extern __int64 (*game_menu_anonymous_UnitItemMenu_vtable_2057ef0[])();
+
+extern __int64 (*GameData_20599d0[])();
+extern __int64 (*GameData_2059ef0[])();
+extern __int64 GameData_212bf68;
+__int64 GameRoutine_15bd080(__int64, __int64, __int64, __int64*, __int64,
+                            __int64);
+__int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 _ZN2ui14LayoutAccessor15FindPartsLayoutEPKc(_QWORD, _QWORD);
+__int64 _ZNSt3__119__shared_weak_count14__release_weakEv_plt(_QWORD);
+__int64 _ZNSt3__119__shared_weak_count4lockEv_plt(_QWORD);
+__int64
+    _ZNSt3__16vectorIN4game16UnrecoveredValueILj1ELm4ELm4EEENS_9allocatorIS3_EEE8__appendEmRKS3_(
+        _QWORD, _QWORD, _QWORD);
+__int64 TransporterMenu_15ca240(__int64 a1);
 
 __int64 TransporterMenu_Unknown51(__int64 a1, __int64* a2)
 {
@@ -441,6 +457,114 @@ __int64 game_menu_TransporterMenu_ChangeUnit_lambda0_Invoke(__int64 a1,
 {
   return (*(__int64 (**)(_QWORD, _QWORD))(**(_QWORD**)(a1 + 8) + 376LL))(
       *(_QWORD*)(a1 + 8), *a2);
+}
+
+__int64 TransporterMenu_15ca240(__int64 a1)
+{
+  __int64 v2;
+  __int64 v3;
+  __int64 v4;
+  __int64 v5;
+  __int64 v6;
+  __int64 v7;
+  char v8;
+  int v9;
+  __int64 v10;
+  __int64 v11;
+  __int64 v12;
+  unsigned __int64 v13;
+  _QWORD* v14;
+  _QWORD* v15;
+  __int64 v16;
+  __int64 v18[2];
+  int v19;
+
+  v2 = GameRoutine_651b90(*(_QWORD*)GameData_212bf68, 1088, 16, 0);
+  v3 = *(_QWORD*)(a1 + 208);
+  if (v3 != 0) {
+    v4 = _ZNSt3__119__shared_weak_count4lockEv_plt(v3);
+    if (v4 != 0) {
+      v5 = *(_QWORD*)(a1 + 200);
+    }
+    else {
+      v5 = 0;
+    }
+  }
+  else {
+    v5 = 0;
+    v4 = 0;
+  }
+  v6 = _ZN2ui14LayoutAccessor15FindPartsLayoutEPKc(a1 + 200, "L_EquipPool");
+  v7 = *(_QWORD*)(a1 + 360);
+  v8 = *(_BYTE*)(a1 + 388);
+  v9 = *(_DWORD*)(a1 + 376);
+  v18[0] = v5;
+  v18[1] = v4;
+  if (v4 != 0) {
+    atomic_fetch_add_explicit((atomic_ullong* volatile)(v4 + 8), 1u,
+                              memory_order_relaxed);
+    GameRoutine_15bd080(v2, a1, (__int64)"EquipPoolMenu_Transporter", v18, v6,
+                        v7);
+    if (atomic_fetch_add((atomic_ullong* volatile)(v4 + 8),
+                         0xFFFFFFFFFFFFFFFFLL) == 0) {
+      (*(void (**)(__int64))(*(_QWORD*)v4 + 16LL))(v4);
+      _ZNSt3__119__shared_weak_count14__release_weakEv_plt(v4);
+    }
+  }
+  else {
+    GameRoutine_15bd080(v2, a1, (__int64)"EquipPoolMenu_Transporter", v18, v6,
+                        v7);
+  }
+  *(_BYTE*)(v2 + 1080) = v8;
+  *(_DWORD*)(v2 + 1084) = v9;
+  *(_DWORD*)(v2 + 664) = 0;
+  v19 = 0;
+  *(_QWORD*)v2 = GameData_20599d0;
+  *(_QWORD*)(v2 + 176) = GameData_2059ef0;
+  *(_QWORD*)(v2 + 656) = 7;
+  *(_QWORD*)(v2 + 792) = *(_QWORD*)(v2 + 784);
+  *(_QWORD*)(v2 + 816) = *(_QWORD*)(v2 + 808);
+  _ZNSt3__16vectorIN4game16UnrecoveredValueILj1ELm4ELm4EEENS_9allocatorIS3_EEE8__appendEmRKS3_(
+      v2 + 784, 8, &v19);
+  v10 = *(_QWORD*)(v2 + 816);
+  v11 = *(_QWORD*)(v2 + 808);
+  v19 = 0;
+  v12 = v10 - v11;
+  v13 = (v10 - v11) >> 2;
+  if (v13 > 7) {
+    if (v12 != 32) {
+      *(_QWORD*)(v2 + 816) = v11 + 32;
+    }
+  }
+  else {
+    _ZNSt3__16vectorIN4game16UnrecoveredValueILj1ELm4ELm4EEENS_9allocatorIS3_EEE8__appendEmRKS3_(
+        v2 + 808, 8 - v13, &v19);
+  }
+  v15 = *(_QWORD**)(v2 + 256);
+  v14 = *(_QWORD**)(v2 + 264);
+  *(_QWORD*)(v2 + 336) = 0;
+  while (v15 != v14) {
+    if (*v15 != 0) {
+      (*(void (**)(_QWORD))(*(_QWORD*)*v15 + 8LL))(*v15);
+      v14 = *(_QWORD**)(v2 + 264);
+    }
+    ++v15;
+  }
+  v16 = *(_QWORD*)(v2 + 344);
+  if (v16 != 0) {
+    (*(void (**)(__int64))(*(_QWORD*)v16 + 8LL))(v16);
+    *(_QWORD*)(v2 + 344) = 0;
+  }
+  *(_QWORD*)(v2 + 264) = *(_QWORD*)(v2 + 256);
+  *(_QWORD*)(v2 + 240) = *(_QWORD*)(v2 + 232);
+  (*(void (**)(__int64))(*(_QWORD*)v2 + 1024LL))(v2);
+  (*(void (**)(__int64))(*(_QWORD*)v2 + 1032LL))(v2);
+  if (v4 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v4 + 8),
+                                  0xFFFFFFFFFFFFFFFFLL) == 0) {
+    (*(void (**)(__int64))(*(_QWORD*)v4 + 16LL))(v4);
+    _ZNSt3__119__shared_weak_count14__release_weakEv_plt(v4);
+  }
+  return v2;
 }
 
 #pragma GCC visibility pop

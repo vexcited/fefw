@@ -1,5 +1,8 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "msg/tag_selector.h"
+#include "decomp/pseudo_float.h"
+
 #pragma GCC visibility push(hidden)
 
 _QWORD* GameRoutine_1657240(_QWORD* result);
@@ -80,6 +83,13 @@ void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void GmapSpotInfoSetterForGmap_165b440(__int64*** a1, unsigned int a2, char a3);
+
+void GameRoutine_156c240_alt1(__int64*) __asm__("game_156c240");
+const char* Pane_58fac0_alt1(__int64, const char*);
+__int64 std___1___shared_weak_count___release_weak_alt2(__int64);
+__int64 std___1___shared_weak_count_lock_alt2(__int64);
+__int64 ui_LayoutAccessor_FindPane_alt2(__int64*, __int64);
+void GmapSpotInfoSetterForGmap_165bbf0(__int64 a1);
 
 _QWORD* GmapSpotInfoSetterForGmap_1657240(_QWORD* result)
 {
@@ -741,6 +751,63 @@ __int64 GmapSpotInfoSetterForGmap_DeletingDestructor(_QWORD* a1)
     v7 = 56;
   }
   return nn_mem_StandardAllocator_Free(*(_QWORD*)v4 + v7, a1);
+}
+
+void GmapSpotInfoSetterForGmap_165bbf0(__int64 a1)
+{
+
+#pragma clang fp contract(off)
+  __int64 v2;
+  __int64 v3;
+  __int64* v4;
+  __int64 v5;
+  __int64 v6;
+  __int64 v7;
+  const char* v8;
+  struct {
+    __int64 v9[4];
+    __int64 v10;
+    __int64 v11;
+    __int64 v12;
+  } v9_;
+
+  v2 = *(_QWORD*)(a1 + 8);
+  if (v2 != 0) {
+    v3 = std___1___shared_weak_count_lock_alt2(v2);
+    if (v3 != 0) {
+      v4 = *(__int64**)a1;
+      v5 = v3;
+      if (v4 != nullptr) {
+        v9_.v11 = 0;
+        v9_.v12 = 0;
+        v9_.v9[3] = 0;
+        v9_.v10 = 0;
+        v9_.v9[2] = 0;
+        v6 = ui_LayoutAccessor_FindPane_alt2(v4, (__int64)&GameData_1ac6c8b);
+        if (v6 != 0) {
+          v7 = __dynamic_cast(v6, GameData_212d670[0], GameData_212fc70[0], 0);
+        }
+        else {
+          v7 = 0;
+        }
+        v9_.v9[0] = v7;
+        v9_.v9[1] = ui_LayoutAccessor_FindPane_alt2(v4, (__int64)"A_Txt");
+        BYTE1(v9_.v12) = 1;
+        if (v7 != 0) {
+          v8 = Pane_58fac0_alt1(v7, "Margin_Width");
+          if (v8 != nullptr) {
+            *(float*)&v9_.v10 = (float)*(int*)&v8[*((unsigned int*)v8 + 1)];
+          }
+        }
+        GameRoutine_156c240_alt1(v9_.v9);
+      }
+      if (atomic_fetch_add((atomic_ullong* volatile)(v5 + 8),
+                           0xFFFFFFFFFFFFFFFFLL) == 0) {
+        (*(void (**)(__int64))(*(_QWORD*)v5 + 16LL))(v5);
+        std___1___shared_weak_count___release_weak_alt2(v5);
+      }
+    }
+  }
 }
 
 #pragma GCC visibility pop

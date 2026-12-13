@@ -246,7 +246,6 @@ __int64 _ZN4game4menu9BasicMenu9Unknown96Ev(_QWORD);
 
 __int64 game_170d120();
 
-
 __int64 GameRoutine_170d4d0();
 
 __int64 _ZNSt3__119__shared_weak_count14__release_weakEv_plt(_QWORD);
@@ -343,8 +342,6 @@ __int64 GameHr_16eb610(_QWORD* a1, unsigned int a2, const char* a3, __int64 a4,
                        __int64 a5, unsigned int a6, int a7);
 
 void GameHr_170ab90(_QWORD* a1);
-
-__int64 GameHr_170b410(__int64* a1);
 
 _QWORD* GameHr_170d2b0(_QWORD* result);
 
@@ -907,46 +904,6 @@ __int64 GameHr_170b1f0(_QWORD* a1, __int64 a2)
   _ZN4game4menu7PageTab3AddEi(a1 + 82, 6);
   _ZN4game4menu7PageTab3AddEi(a1 + 82, 7);
   return BasicMenu_16dd8b0((__int64)a1, (a1[85] - a1[84]) >> 2, 0);
-}
-
-__int64 GameHr_170b410(__int64* a1)
-{
-  __int64 v2;
-  int v3;
-  __int64 v4;
-  __int64 result;
-  struct {
-    _QWORD v6[4];
-    _QWORD* v7;
-  } v6_;
-  struct {
-    __int64 v8;
-    __int64 v9;
-  } v8_;
-
-  LayoutAccessor_1560070((void*)(&v8_.v8), a1 + 119, "L_PageTab");
-  v6_.v6[0] = GameData_20aa228;
-  v2 = *a1;
-  v6_.v7 = v6_.v6;
-  v3 = (*(__int64 (**)(__int64*))(v2 + 192))(a1);
-  game_menu_PageTab_SetupImage((int*)a1 + 164, (__int64)&v8_.v8,
-                               (__int64)v6_.v6, v3, 14, 15);
-  if (v6_.v7 == v6_.v6) {
-    v4 = 32;
-  }
-  else {
-    if (v6_.v7 == nullptr) {
-      goto LABEL_6;
-    }
-    v4 = 40;
-  }
-  (*(void (**)(__int64))(*v6_.v7 + v4))((__int64)v6_.v7);
-LABEL_6:
-  result = v8_.v9;
-  if (v8_.v9 != 0) {
-    return std___1___shared_weak_count___release_weak(v8_.v9);
-  }
-  return result;
 }
 
 __int64 GameHr_170bd10(__int64 result)

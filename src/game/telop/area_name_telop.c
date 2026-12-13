@@ -27,6 +27,13 @@ __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                float, float);
 bool AreaNameTelop_1782140(__int64 a1);
 
+extern __int64 GameData_21a60d8;
+__int64 GameRoutine_155e830(_QWORD, _QWORD);
+__int64 GameRoutine_1562680(_QWORD, _QWORD, float);
+__int64 LayoutAccessor_1563380(_QWORD, _QWORD, _QWORD);
+__int64 AreaNameTelop_DeletingDestructor_1782210(__int64 result,
+                                                 long double a2);
+
 bool AreaNameTelop_1782140(__int64 a1)
 {
   __int64 v1;
@@ -188,6 +195,58 @@ __int64 AreaNameTelop_DeletingDestructor_1782540(__int64 a1)
     v6 = 56;
   }
   return nn_mem_StandardAllocator_Free(*(_QWORD*)v2 + v6, v1);
+}
+
+__int64 AreaNameTelop_DeletingDestructor_1782210(__int64 result, long double a2)
+{
+  int v2;
+  __int64 v3;
+  float v4;
+  float v5;
+
+  v2 = *(_DWORD*)(result + 832);
+  v3 = result;
+  switch (v2) {
+  case 3:
+    result = LayoutAccessor_1563380(result + 168, "Out", 0);
+    if ((result & 1) != 0) {
+      *(_DWORD*)(v3 + 832) = 0;
+      result = GameRoutine_155e830(v3 + 168, 0);
+      if ((*(_BYTE*)(v3 + 840) & 1) != 0) {
+        **(_BYTE**)(v3 + 856) = 0;
+        *(_QWORD*)(v3 + 848) = 0;
+      }
+      else {
+        *(_WORD*)(v3 + 840) = 0;
+      }
+    }
+    break;
+  case 2:
+    v4 = 60.0 / (float)*(int*)(GameData_21a60d8 + 476);
+    if (v4 <= 0.0) {
+      v4 = 1.0;
+    }
+    v5 = *(float*)(result + 864) - v4;
+    *(float*)(result + 864) = v5;
+    if (v5 <= 0.0) {
+      *(_DWORD*)(result + 864) = 0;
+      a2 = COERCE_LONG_DOUBLE(
+          (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT((float)(1.0))));
+      *(_DWORD*)(result + 832) = 3;
+      return GameRoutine_1562680(result + 168, "Out", COERCE_AS(float, a2));
+    }
+    break;
+  case 1:
+    result = LayoutAccessor_1563380(result + 168, "In", 0);
+    if ((result & 1) != 0) {
+      *(_DWORD*)(v3 + 832) = 2;
+      *(_DWORD*)(v3 + 864) = 1114636288;
+    }
+    break;
+  default:
+    break;
+  }
+  return result;
 }
 
 #pragma GCC visibility pop

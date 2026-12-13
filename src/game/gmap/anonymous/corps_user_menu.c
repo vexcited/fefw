@@ -124,6 +124,11 @@ _QWORD* MapSortieMenu_871860_alt1(__int64, __int64, __int64, __int64,
                                   __int64) __asm__("MapSortieMenu_871860");
 _QWORD* MapSortieMenu_871860_alt2(__int64, __int64, __int64, __int64, __int64);
 
+__int64 game_menu_PageTab_SetupLabel(__int64, __int64*, __int64, int, int, int);
+__int64 std___1___shared_weak_count___release_weak_alt2(__int64);
+__int64 ui_LayoutAccessor_SetPaneVisible_alt2(__int64 result, __int64, char);
+__int64 CorpsUserMenu_172bc00(__int64 a1);
+
 __int64 CorpsUserMenu_Unknown161(__int64 a1)
 {
   return *(unsigned int*)(__dynamic_cast(*(_QWORD*)(a1 + 1056),
@@ -1053,6 +1058,33 @@ LABEL_4:
     v7 = 0x10000;
   }
   return v6 < (int)(v7 + v3[28]);
+}
+
+__int64 CorpsUserMenu_172bc00(__int64 a1)
+{
+  __int64 v2;
+  int v3;
+  _QWORD v5[6];
+  struct {
+    __int64 v6;
+    __int64 v7;
+  } v6_;
+
+  LayoutAccessor_1560070((void*)(&v6_.v6), (__int64*)(a1 + 952), "L_Tab");
+  v2 = *(_QWORD*)(a1 + 1056);
+  v5[4] = 0;
+  if (v2 != 0) {
+    v3 = (*(__int64 (**)(__int64))(*(_QWORD*)v2 + 192LL))(v2);
+  }
+  else {
+    v3 = 2;
+  }
+  game_menu_PageTab_SetupLabel(a1 + 656, &v6_.v6, (__int64)v5, v3, 14, 15);
+  if (v6_.v7 != 0) {
+    std___1___shared_weak_count___release_weak_alt2(v6_.v7);
+  }
+  return ui_LayoutAccessor_SetPaneVisible_alt2(a1 + 952, (__int64)"L_IconTab",
+                                               0);
 }
 
 #pragma GCC visibility pop

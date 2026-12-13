@@ -118,6 +118,8 @@ float Cursor_734120_alt1(_QWORD, _QWORD, float, float, long double,
                          float) __asm__("Cursor_734120");
 unsigned __int8 Camera_1315b10(__int64 a1, long double a2);
 
+__int64 Camera_13176d0(__int64 a1);
+
 float Camera_Unknown2_1314240(__int64 a1)
 {
 
@@ -3082,6 +3084,86 @@ __int64 Camera_1317820(__int64 a1)
     snd_Fade_Destroy_Fade(v16);
     return GameRoutine_112180_alt1(a1 + 896, v15);
   }
+}
+
+__int64 Camera_13176d0(__int64 a1)
+{
+  long double a2;
+  long double a4;
+  __int64* v4;
+  float v6;
+  float v7;
+  int v8;
+  float v9;
+  float v10;
+  __int64 result;
+  __int64 v12;
+  __int64* v13;
+  int v14;
+
+  v4 = (__int64*)(a1 + 656);
+  if (*(float*)(a1 + 668) == *(float*)(a1 + 664)) {
+    a2 = 0;
+    *(float*)&a2 = (*(float (**)(__int64))(*v4 + 16))(a1 + 656);
+  }
+  else {
+    a2 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)(*(_DWORD*)(a1 + 688)));
+  }
+  v6 = 1.0;
+  v7 = 0.0;
+  v8 = *(_DWORD*)(a1 + 960);
+  a4 = COERCE_LONG_DOUBLE(
+      (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT((float)(0.75))));
+  if (*(float*)&a2 <= 1.0) {
+    v6 = *(float*)&a2;
+  }
+  if (*(float*)&a2 >= 0.0) {
+    a2 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)COERCE_AS(unsigned int, (float)(v6)));
+  }
+  else {
+    a2 = COERCE_LONG_DOUBLE(
+        (unsigned __int128)(unsigned int)COERCE_AS(unsigned int, (float)(0.0)));
+  }
+  v9 = 0.15f;
+  v14 = LODWORD(a2);
+  if (v8 != 2) {
+    v9 = 0.75;
+  }
+  if (v8 == 3) {
+    v10 = 0.0;
+  }
+  else {
+    v10 = v9;
+  }
+  if (*(_BYTE*)(a1 + 680) == 1) {
+    result = (*(__int64 (**)(__int64*, long double, float, long double))(
+        *v4 + 24))(v4, a2, *(float*)&a2, a4);
+  }
+  else {
+    if (v10 >= *(float*)(a1 + 664)) {
+      result = (*(__int64 (**)(__int64*, int*, __int64))(
+          *(_QWORD*)(a1 + 656) + 8LL))(v4, &v14, a1 + 688);
+      if ((result & 1) == 0) {
+        return result;
+      }
+      (*(void (**)(__int64*))(*v4 + 16))(v4);
+      v12 = *v4;
+      v13 = v4;
+    }
+    else {
+      (*(void (**)(__int64*))(*v4 + 16))(v4);
+      v12 = *v4;
+      v13 = v4;
+    }
+    result = (*(__int64 (**)(__int64*))(v12 + 24))(v13);
+    v7 = v10;
+  }
+  *(float*)(a1 + 664) = v7;
+  *(_DWORD*)(a1 + 668) = 0;
+  *(_WORD*)(a1 + 680) = 256;
+  return result;
 }
 
 #pragma GCC visibility pop
