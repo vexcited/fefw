@@ -12,11 +12,11 @@ extern __int64 GameData_212d018[6];
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_GameModeData_instance_;
 void PrimitiveDrawStack_f51430(__int64, __int64);
-void game_map_f596e0(__int64 a1);
+void game_map_MapDrawOutlineBmap_Unknown4(__int64 a1);
 __int64 game_8224a0_alt1(_QWORD);
 __int64 game_GameVariableTable_Find_alt1(_QWORD, _QWORD);
 
-void game_map_f596e0(__int64 a1)
+void game_map_MapDrawOutlineBmap_Unknown4(__int64 a1)
 {
 
 #pragma clang fp contract(fast)

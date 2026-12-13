@@ -27,9 +27,9 @@ void* game_97b2f0(__int64);
 void game_156c5d0(__int64, __int64, char);
 void __attribute__((noreturn)) std_vector_throw_length_error();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
-__int64 game_telop_anonymous_175a380(__int64 a1);
+__int64 game_telop_anonymous_TrainingMenuItem_Unknown55(__int64 a1);
 
-__int64 game_telop_anonymous_175a380(__int64 a1)
+__int64 game_telop_anonymous_TrainingMenuItem_Unknown55(__int64 a1)
 {
   __int64 result;
   __int64* v3;

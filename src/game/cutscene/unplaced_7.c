@@ -17,9 +17,9 @@ extern _UNKNOWN* GameData_212c540;
 float task_618640(int, float result, float, float, float);
 long double asin(long double, long double);
 long double atan2(double, double);
-void game_cutscene_1808f40(__int64 a1, float a2);
+void game_cutscene_ParticleActor_Unknown5(__int64 a1, float a2);
 
-void game_cutscene_1808f40(__int64 a1, float a2)
+void game_cutscene_ParticleActor_Unknown5(__int64 a1, float a2)
 {
   _DWORD* v2;
   float32x2_t** v3;

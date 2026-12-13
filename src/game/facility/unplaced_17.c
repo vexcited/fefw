@@ -13,9 +13,11 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_script_hub_g_frame_counter;
 float Cursor_734120(int, int, float, float, float, float);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
-void game_facility_1454640(__int64 a1, __int64 a2);
+void game_facility_SceneCameraWorkUpdater_StateTickSpline_Unknown2(__int64 a1,
+                                                                   __int64 a2);
 
-void game_facility_1454640(__int64 a1, __int64 a2)
+void game_facility_SceneCameraWorkUpdater_StateTickSpline_Unknown2(__int64 a1,
+                                                                   __int64 a2)
 {
   float v2;
   float v3;

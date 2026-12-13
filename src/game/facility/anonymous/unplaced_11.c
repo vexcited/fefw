@@ -104,7 +104,8 @@ void game_facility_anonymous_1930f40(__int64, __int64*, char, __int64, char*,
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void snd_Fade_Fade_10c830(__int64, float);
 
-__int64 game_facility_anonymous_19293e0(__int64 a1);
+__int64
+game_facility_anonymous_ProcTheaterCastingUnitMenu_Unknown158(__int64 a1);
 
 _QWORD* GameHr_1661600(__int64, char, int, __int64*);
 __attribute__((swiftcall)) void game_941ce0(PSEUDO_X8, __int64);
@@ -129,11 +130,11 @@ extern char GameData_2262bfc;
 void BasicMenuCursor_16e0c00(_QWORD*, __int64);
 void Impl_717b40();
 void game_menu_BasicMenu_Destroy_BasicMenu(__int64);
-__int64 game_facility_anonymous_1722440(_QWORD* a1);
+__int64 game_facility_anonymous_ProcUnitSelectMenu_Unknown100(_QWORD* a1);
 void game_facility_anonymous_197ce40(__int64 a1);
-void game_facility_anonymous_19e2fa0(__int64 a1);
+void game_facility_anonymous_EventMemoryMenu_Unknown0(__int64 a1);
 
-__int64 game_facility_anonymous_1722440(_QWORD* a1)
+__int64 game_facility_anonymous_ProcUnitSelectMenu_Unknown100(_QWORD* a1)
 {
   // The result handle the callee writes through x8.
   __int64 x8_handle_[2];
@@ -301,7 +302,8 @@ __int64 game_facility_anonymous_1722440(_QWORD* a1)
   return 9;
 }
 
-__int64 game_facility_anonymous_19293e0(__int64 a1)
+__int64
+game_facility_anonymous_ProcTheaterCastingUnitMenu_Unknown158(__int64 a1)
 {
   __int64* v2;
   __int64* v3;
@@ -591,7 +593,7 @@ void game_facility_anonymous_197ce40(__int64 a1)
   nn_mem_StandardAllocator_Free(*v2 + v10, v5);
 }
 
-void game_facility_anonymous_19e2fa0(__int64 a1)
+void game_facility_anonymous_EventMemoryMenu_Unknown0(__int64 a1)
 {
   __int64 v2;
   __int64 v3;

@@ -14,9 +14,9 @@ extern __int64 GameData_21f84a0;
 extern __int64 GameData_21f84b8;
 extern __int64 game_GameModeData_instance_;
 extern __int64 ui_LayoutAccessor_empty_;
-__int64* game_facility_anonymous_192f500(__int64 a1);
+__int64* game_facility_anonymous_ObeliskCausationMenuItem_Unknown27(__int64 a1);
 
-__int64* game_facility_anonymous_192f500(__int64 a1)
+__int64* game_facility_anonymous_ObeliskCausationMenuItem_Unknown27(__int64 a1)
 {
   unsigned __int8 v1;
   unsigned __int64* v3;

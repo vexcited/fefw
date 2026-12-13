@@ -25,9 +25,9 @@ extern __int64 game_script_hub_g_frame_counter;
 float Cursor_734120(_QWORD, _QWORD, float, float, float, float);
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
-float game_facility_1415ec0(__int64 a1);
+float game_facility_SceneCharacterLookAt_Unknown4(__int64 a1);
 
-float game_facility_1415ec0(__int64 a1)
+float game_facility_SceneCharacterLookAt_Unknown4(__int64 a1)
 {
   float result;
   int8x16_t v3;

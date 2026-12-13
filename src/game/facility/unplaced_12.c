@@ -91,18 +91,20 @@ void __attribute__((noreturn)) std_vector_throw_length_error();
 void __attribute__((noreturn)) String_60a1d0();
 void game_menu_BasicMenu_Destroy_BasicMenu(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
-void game_facility_a0f9b0(__int64 a1);
-void game_facility_a0fa70(__int64 a1);
+void game_anonymous_ProcJobIntro_Unknown0(__int64 a1);
+void game_anonymous_ProcJobIntro_Unknown1(__int64 a1);
 
 __int64 game_facility_1700e60(__int64 a1, __int64 a2, char a3, __int64 a4);
-void game_facility_17018c0(_QWORD* a1);
-__int64 game_facility_17078c0(__int64 a1, __int64 a2);
+void game_facility_anonymous_ProcMaterialItemSelectMenu_Unknown1(_QWORD* a1);
+__int64
+game_facility_anonymous_ProcItemSellUnitSelectMenu_Unknown153(__int64 a1,
+                                                              __int64 a2);
 
-void game_facility_19e97b0(_QWORD* a1);
-void game_facility_19e9950(_QWORD* a1);
+void game_facility_anonymous_RelianceMemoryChildMenu_Unknown0(_QWORD* a1);
+void game_facility_anonymous_RelianceMemoryChildMenu_Unknown1(_QWORD* a1);
 __int64 BasicMenu_16dcd30(__int64, __int64, _QWORD*, __int64);
 
-void game_facility_a0f9b0(__int64 a1)
+void game_anonymous_ProcJobIntro_Unknown0(__int64 a1)
 {
   __int64 v2;
   int v3;
@@ -130,7 +132,7 @@ void game_facility_a0f9b0(__int64 a1)
       (__int64*)(a1 + 88));
 }
 
-void game_facility_a0fa70(__int64 a1)
+void game_anonymous_ProcJobIntro_Unknown1(__int64 a1)
 {
   __int64 v2;
   int v3;
@@ -742,7 +744,7 @@ LABEL_128:
   return v9;
 }
 
-void game_facility_17018c0(_QWORD* a1)
+void game_facility_anonymous_ProcMaterialItemSelectMenu_Unknown1(_QWORD* a1)
 {
   _QWORD* v2;
   _QWORD* v3;
@@ -800,7 +802,9 @@ LABEL_6:
   nn_mem_StandardAllocator_Free(*(_QWORD*)v6 + v11, (__int64)a1);
 }
 
-__int64 game_facility_17078c0(__int64 a1, __int64 a2)
+__int64
+game_facility_anonymous_ProcItemSellUnitSelectMenu_Unknown153(__int64 a1,
+                                                              __int64 a2)
 {
   __int64 v4;
   __int64 v5;
@@ -971,7 +975,7 @@ LABEL_44:
   return v7;
 }
 
-void game_facility_19e97b0(_QWORD* a1)
+void game_facility_anonymous_RelianceMemoryChildMenu_Unknown0(_QWORD* a1)
 {
   __int64 v2;
   _QWORD* v3;
@@ -1062,7 +1066,7 @@ LABEL_8:
   game_menu_BasicMenu_Destroy_BasicMenu((__int64)a1);
 }
 
-void game_facility_19e9950(_QWORD* a1)
+void game_facility_anonymous_RelianceMemoryChildMenu_Unknown1(_QWORD* a1)
 {
   __int64 v2;
   _QWORD* v3;

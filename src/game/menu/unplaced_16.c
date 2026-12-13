@@ -15,9 +15,9 @@ extern char* GameData_207f400[35];
 extern char** msg_MessageManager_empty_text__ptr;
 extern char GameData_1a9f09e;
 void game_156c5d0(__int64, __int64, char);
-void game_menu_1674860(__int64 a1);
+void game_menu_anonymous_SupInfoMenuItem_Unknown70(__int64 a1);
 
-void game_menu_1674860(__int64 a1)
+void game_menu_anonymous_SupInfoMenuItem_Unknown70(__int64 a1)
 {
   __int64 v2;
   __int64 v3;

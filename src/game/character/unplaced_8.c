@@ -170,8 +170,8 @@ void LocatorModule_a7c2c0(_QWORD*, __int64);
 void game_character_CharacterFacialController_Startup(__int64);
 void game_character_WeaponHoldModule_Start(_QWORD*, __int64, _BYTE*);
 
-void game_character_10e2d30(float32x4_t* a1);
-void game_character_10fbc10(float32x4_t* a1);
+void game_character_CharacterIK_Unknown7(float32x4_t* a1);
+void game_character_IKSlopeQuadrupedal_Unknown3(float32x4_t* a1);
 
 float32x4_t game_character_fc6740(_QWORD* a1, int a2, int8x16_t* a3)
 {
@@ -593,7 +593,7 @@ float32x4_t game_character_fc6740(_QWORD* a1, int a2, int8x16_t* a3)
   return result;
 }
 
-void game_character_10e2d30(float32x4_t* a1)
+void game_character_CharacterIK_Unknown7(float32x4_t* a1)
 {
   float32x4_t* v1;
   unsigned __int32 v2;
@@ -734,7 +734,7 @@ void game_character_10e2d30(float32x4_t* a1)
   }
 }
 
-void game_character_10fbc10(float32x4_t* a1)
+void game_character_IKSlopeQuadrupedal_Unknown3(float32x4_t* a1)
 {
   unsigned __int64 v1;
   __int64 v3;

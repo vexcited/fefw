@@ -3,10 +3,10 @@
 #pragma GCC visibility push(hidden)
 
 extern char GameData_2167620;
-__int64 game_character_bd9c40(__int64 result);
-__int64 game_character_bd9e00(__int64 result);
+__int64 game_character_CharacterMaterialBody_Unknown5(__int64 result);
+__int64 game_character_CharacterMaterialHead_Unknown5(__int64 result);
 
-__int64 game_character_bd9c40(__int64 result)
+__int64 game_character_CharacterMaterialBody_Unknown5(__int64 result)
 {
 
 #pragma clang fp contract(off)
@@ -53,7 +53,7 @@ __int64 game_character_bd9c40(__int64 result)
   return result;
 }
 
-__int64 game_character_bd9e00(__int64 result)
+__int64 game_character_CharacterMaterialHead_Unknown5(__int64 result)
 {
 
 #pragma clang fp contract(off)

@@ -14,9 +14,9 @@ void BattleUtil_7a96a0(float);
 void GameHr_da5c00(__int64*);
 void __attribute__((noreturn)) GameHr_8123d0();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
-void game_hub_anonymous_da7150(__int64 a1);
+void game_hub_anonymous_ProcHubSeqEncounterBegin_Unknown3(__int64 a1);
 
-void game_hub_anonymous_da7150(__int64 a1)
+void game_hub_anonymous_ProcHubSeqEncounterBegin_Unknown3(__int64 a1)
 {
 
 #pragma clang fp contract(off)

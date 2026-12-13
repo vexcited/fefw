@@ -62,9 +62,9 @@ void game_112d480(__int64, char, __int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void std___1_locale_Destroy_locale(__int64);
 void game_anonymous_87d740(__int64 a1);
-__int64 game_anonymous_17b3f50();
-__int64 game_anonymous_17b40c0();
-__int64 game_anonymous_17b4900();
+__int64 game_menu_anonymous_AutoSkillMenuItem_Unknown73();
+__int64 game_menu_anonymous_AutoArtsMenuItem_Unknown73();
+__int64 game_menu_anonymous_AutoDeployMenuItem_Unknown73();
 void game_anonymous_19b8620(__int64 a1);
 __int64 game_anonymous_19b8a70(__int64 a1);
 void game_anonymous_19b8ca0(__int64 a1);
@@ -116,7 +116,7 @@ void game_anonymous_87d740(__int64 a1)
   }
 }
 
-__int64 game_anonymous_17b3f50()
+__int64 game_menu_anonymous_AutoSkillMenuItem_Unknown73()
 {
   __int64 v0;
   struct {
@@ -139,7 +139,7 @@ __int64 game_anonymous_17b3f50()
   return 13;
 }
 
-__int64 game_anonymous_17b40c0()
+__int64 game_menu_anonymous_AutoArtsMenuItem_Unknown73()
 {
   __int64 v0;
   struct {
@@ -162,7 +162,7 @@ __int64 game_anonymous_17b40c0()
   return 13;
 }
 
-__int64 game_anonymous_17b4900()
+__int64 game_menu_anonymous_AutoDeployMenuItem_Unknown73()
 {
   __int64 v2;
   struct {

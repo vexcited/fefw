@@ -194,9 +194,9 @@ void BasicMenuCursor_16e0c00(_QWORD*, __int64);
 
 void GmapSpotInfoSetterForGmap_1657240(__int64*);
 
-__int64 game_gmap_167dcf0(_QWORD* a1);
+__int64 game_gmap_GmapSpotList_Unknown0(_QWORD* a1);
 
-void game_gmap_167de10(_QWORD* a1);
+void game_gmap_GmapSpotList_Unknown1(_QWORD* a1);
 
 __int64 game_gmap_16c3940(__int64 a1);
 
@@ -531,7 +531,7 @@ void game_gmap_14b59c0(_QWORD* a1, float32x4_t*** a2)
   }
 }
 
-__int64 game_gmap_167dcf0(_QWORD* a1)
+__int64 game_gmap_GmapSpotList_Unknown0(_QWORD* a1)
 {
   __int64 v2;
   __int64 v3;
@@ -582,7 +582,7 @@ __int64 game_gmap_167dcf0(_QWORD* a1)
   return game_menu_BasicMenu_Destroy_BasicMenu((__int64)a1);
 }
 
-void game_gmap_167de10(_QWORD* a1)
+void game_gmap_GmapSpotList_Unknown1(_QWORD* a1)
 {
   __int64 v2;
   __int64 v3;

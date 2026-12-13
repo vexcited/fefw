@@ -8,9 +8,9 @@ _ZNK3wld6search12ModuleFinderINS0_16CharacterBuilderEEclERKS3_PKNS0_4NodeE(
 __attribute__((swiftcall)) void game_13f9460(PSEUDO_X8, float32x4_t*);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 extern __int64 GameData_21f4000;
-float game_facility_1418380(__int64);
+float game_facility_SceneCharacterMovement_Unknown4(__int64);
 
-float game_facility_1418380(__int64 a1)
+float game_facility_SceneCharacterMovement_Unknown4(__int64 a1)
 {
   __int64 v0;
   float result;

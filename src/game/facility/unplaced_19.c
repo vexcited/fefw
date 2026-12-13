@@ -20,10 +20,10 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 void _ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE(
     __int64, _QWORD*);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
-__int64 game_facility_16d8030(__int64 a1);
-__int64 game_facility_16da080(__int64 a1);
+__int64 game_facility_anonymous_ReinforceSkillMenuItem_Unknown25(__int64 a1);
+__int64 game_facility_anonymous_EducateSkillMenuItem_Unknown25(__int64 a1);
 
-__int64 game_facility_16d8030(__int64 a1)
+__int64 game_facility_anonymous_ReinforceSkillMenuItem_Unknown25(__int64 a1)
 {
   __int64 v2;
   __int64 v3;
@@ -317,7 +317,7 @@ LABEL_16:
   return 12;
 }
 
-__int64 game_facility_16da080(__int64 a1)
+__int64 game_facility_anonymous_EducateSkillMenuItem_Unknown25(__int64 a1)
 {
   __int64 v2;
   __int64 v3;

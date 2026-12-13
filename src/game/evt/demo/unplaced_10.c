@@ -13,9 +13,9 @@ extern _UNKNOWN* GameData_212c960;
 extern __int64* as_g_script_manager_ptr;
 extern __int64 game_ProcFadeView_instance_;
 extern __int64 game_sound_g_game_sound;
-__int64 game_evt_demo_11500e0(__int64 a1, __n128 a2);
+__int64 game_evt_demo_Seq_Unknown12(__int64 a1, __n128 a2);
 
-__int64 game_evt_demo_11500e0(__int64 a1, __n128 a2)
+__int64 game_evt_demo_Seq_Unknown12(__int64 a1, __n128 a2)
 {
 
 #pragma clang fp contract(off)

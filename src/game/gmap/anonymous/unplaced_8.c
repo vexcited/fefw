@@ -4,9 +4,9 @@
 
 __int64 MultiMenu_1788690(_QWORD*, char);
 __int64 game_gmap_anonymous_CorpsPoolMenu_MoveTab(__int64, int, char);
-__int64 game_gmap_anonymous_172ff80(_DWORD* a1, char a2);
+__int64 game_gmap_anonymous_CorpsPoolMenu_Unknown145(_DWORD* a1, char a2);
 
-__int64 game_gmap_anonymous_172ff80(_DWORD* a1, char a2)
+__int64 game_gmap_anonymous_CorpsPoolMenu_Unknown145(_DWORD* a1, char a2)
 {
   _QWORD* v3;
   int v4;

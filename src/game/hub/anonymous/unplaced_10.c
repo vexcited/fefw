@@ -24,9 +24,9 @@ extern __int64 game_GameModeData_instance_;
 extern __int64 game_gmap_GmapClock_instance_;
 void BasicMenu_16e1f40(_QWORD*, __int64, __int64);
 
-_QWORD* game_hub_anonymous_1697e30(__int64 a1);
+_QWORD* game_hub_anonymous_ProcFastTravelMenu_Unknown129(__int64 a1);
 
-_QWORD* game_hub_anonymous_1697e30(__int64 a1)
+_QWORD* game_hub_anonymous_ProcFastTravelMenu_Unknown129(__int64 a1)
 {
   int v1;
   __int64 v2;

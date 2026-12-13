@@ -36,7 +36,7 @@ void BattleInfoWindow_183fa50();
 void game_gameui_18ae960(_QWORD*, char);
 void snd_Fade_Fade_10c830(__int64, float);
 
-__int64 game_map_anonymous_7cdfe0(__int64 result, float a2);
+__int64 game_map_anonymous_TrickEntity_Unknown89(__int64 result, float a2);
 __int64* LayoutAccessor_155fbe0(__int64*, const char*);
 __int64 game_menu_BasicMenu_Destroy_BasicMenu(__int64);
 __int64 ui_LayoutAccessor_SetAlpha(__int64 result, char);
@@ -50,10 +50,10 @@ extern __int64 GameData_21ed0a0;
 extern __int64 fw_memory_g_heap_manager_ptr;
 void game_menu_BasicMenu_Destroy_BasicMenu_alt1(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
-__int64 game_map_anonymous_15c2b60(_QWORD* a1);
-void game_map_anonymous_15c2c20(_QWORD* a1);
+__int64 game_map_anonymous_ItemSubMenu_Unknown0(_QWORD* a1);
+void game_map_anonymous_ItemSubMenu_Unknown1(_QWORD* a1);
 
-__int64 game_map_anonymous_7cdfe0(__int64 result, float a2)
+__int64 game_map_anonymous_TrickEntity_Unknown89(__int64 result, float a2)
 {
   double a3;
   __int64 v3;
@@ -157,7 +157,7 @@ __int64 game_map_anonymous_7cdfe0(__int64 result, float a2)
   return result;
 }
 
-__int64 game_map_anonymous_15c2b60(_QWORD* a1)
+__int64 game_map_anonymous_ItemSubMenu_Unknown0(_QWORD* a1)
 {
   __int64* v2;
   _QWORD* v3;
@@ -186,7 +186,7 @@ __int64 game_map_anonymous_15c2b60(_QWORD* a1)
   return game_menu_BasicMenu_Destroy_BasicMenu((__int64)a1);
 }
 
-void game_map_anonymous_15c2c20(_QWORD* a1)
+void game_map_anonymous_ItemSubMenu_Unknown1(_QWORD* a1)
 {
   __int64* v2;
   _QWORD* v3;

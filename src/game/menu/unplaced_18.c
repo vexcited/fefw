@@ -62,14 +62,14 @@ void GameHr_1647b80(__int64, const char**);
 void __attribute__((noreturn)) String_60a1d0();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 
-__int64 game_menu_16a15d0(__int64 a1);
+__int64 game_menu_anonymous_ContinueNewGameMenuItem_Unknown25(__int64 a1);
 
 __int64 game_menu_173cc80(__int64 (*a1)());
 __int64 game_menu_178c760(_QWORD* a1);
-void game_menu_17a6290();
-__int64 game_menu_184c900(__int64 a1);
+void game_menu_anonymous_ProcMouseGuide_Unknown95();
+__int64 game_menu_RelianceSelectMenu_Unknown100(__int64 a1);
 
-__int64 game_menu_16a15d0(__int64 a1)
+__int64 game_menu_anonymous_ContinueNewGameMenuItem_Unknown25(__int64 a1)
 {
   __int64 v2;
   __int64 v3;
@@ -365,7 +365,7 @@ LABEL_17:
   return 9;
 }
 
-void game_menu_17a6290()
+void game_menu_anonymous_ProcMouseGuide_Unknown95()
 {
   __int64 v0;
   struct {
@@ -390,7 +390,7 @@ void game_menu_17a6290()
   }
 }
 
-__int64 game_menu_184c900(__int64 a1)
+__int64 game_menu_RelianceSelectMenu_Unknown100(__int64 a1)
 {
   // The result handle the callee writes through x8.
   __int64 x8_handle_[2];

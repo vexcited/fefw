@@ -82,8 +82,8 @@ void __attribute__((noreturn)) String_60a1d0();
 void game_156c5d0(__int64, __int64, char);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 _QWORD* game_hub_anonymous_169a430(__int64 a1, char* a2);
-void game_hub_anonymous_169b9e0(__int64 a1, __int64* a2);
-void game_hub_anonymous_169d700(_QWORD* a1, __int64* a2);
+void game_hub_anonymous_FacilityMenuItem_Unknown70(__int64 a1, __int64* a2);
+void game_hub_anonymous_UnitMenuItem_Unknown70(_QWORD* a1, __int64* a2);
 
 _QWORD* game_hub_anonymous_169a430(__int64 a1, char* a2)
 {
@@ -241,7 +241,7 @@ _QWORD* game_hub_anonymous_169a430(__int64 a1, char* a2)
   return result;
 }
 
-void game_hub_anonymous_169b9e0(__int64 a1, __int64* a2)
+void game_hub_anonymous_FacilityMenuItem_Unknown70(__int64 a1, __int64* a2)
 {
   __int64* v4;
   __int64 v5;
@@ -923,7 +923,7 @@ LABEL_65:
   }
 }
 
-void game_hub_anonymous_169d700(_QWORD* a1, __int64* a2)
+void game_hub_anonymous_UnitMenuItem_Unknown70(_QWORD* a1, __int64* a2)
 {
   char* v4;
   unsigned int* v5;

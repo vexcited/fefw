@@ -109,20 +109,20 @@ void GameHr_1957ca0(int, __int64);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void game_cmdbtl_CmdBtlUnitSelectMenu_SetupCmdBtlForce(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
-__int64 game_facility_15f67f0(_QWORD* a1);
+__int64 game_facility_anonymous_WatchingMenuItem_Unknown25(_QWORD* a1);
 
-__int64 game_facility_1668700(__int64 a1);
-__int64 game_facility_16acca0(__int64 a1);
-__int64 game_facility_16bca00(__int64 a1);
-__int64 game_facility_16bd230(__int64 a1);
-__int64 game_facility_16c16b0(__int64 a1);
+__int64 game_facility_anonymous_DownDifficultyItem_Unknown25(__int64 a1);
+__int64 game_facility_anonymous_ProcTempleTrialUnitMenu_Unknown112(__int64 a1);
+__int64 game_facility_anonymous_ClassTrialMenuItem_Unknown25(__int64 a1);
+__int64 game_facility_anonymous_ClassChangeMenuItem_Unknown25(__int64 a1);
+__int64 game_facility_anonymous_BreedingRideMenuItem_Unknown25(__int64 a1);
 __int64 game_facility_16d8990(__int64 a1, char** a2);
-__int64 game_facility_18235f0(__int64 a1);
+__int64 game_facility_ClassJobRecycleMenu_Unknown96(__int64 a1);
 _QWORD* game_facility_1874140(_QWORD* a1);
 
-__int64 game_facility_1969c90(_QWORD* a1);
+__int64 game_facility_anonymous_DivinationHostMenuItem_Unknown25(_QWORD* a1);
 
-__int64 game_facility_15f67f0(_QWORD* a1)
+__int64 game_facility_anonymous_WatchingMenuItem_Unknown25(_QWORD* a1)
 {
   __int64 v2;
   __int64 v3;
@@ -220,7 +220,7 @@ LABEL_23:
   return 12;
 }
 
-__int64 game_facility_1668700(__int64 a1)
+__int64 game_facility_anonymous_DownDifficultyItem_Unknown25(__int64 a1)
 {
   unsigned int v1;
   __int64 v2;
@@ -538,7 +538,7 @@ __int64 game_facility_1668700(__int64 a1)
   return 12;
 }
 
-__int64 game_facility_16acca0(__int64 a1)
+__int64 game_facility_anonymous_ProcTempleTrialUnitMenu_Unknown112(__int64 a1)
 {
   __int64 v3;
   __int64 v4;
@@ -636,7 +636,7 @@ LABEL_24:
   return 12;
 }
 
-__int64 game_facility_16bca00(__int64 a1)
+__int64 game_facility_anonymous_ClassTrialMenuItem_Unknown25(__int64 a1)
 {
   __int64 v2;
   __int64 v4;
@@ -748,7 +748,7 @@ LABEL_28:
   return 9;
 }
 
-__int64 game_facility_16bd230(__int64 a1)
+__int64 game_facility_anonymous_ClassChangeMenuItem_Unknown25(__int64 a1)
 {
   __int64 v2;
   __int64 v4;
@@ -860,7 +860,7 @@ LABEL_28:
   return 9;
 }
 
-__int64 game_facility_16c16b0(__int64 a1)
+__int64 game_facility_anonymous_BreedingRideMenuItem_Unknown25(__int64 a1)
 {
   _QWORD* v2;
   __int64 v3;
@@ -1053,7 +1053,7 @@ __int64 game_facility_16d8990(__int64 a1, char** a2)
   return v4;
 }
 
-__int64 game_facility_18235f0(__int64 a1)
+__int64 game_facility_ClassJobRecycleMenu_Unknown96(__int64 a1)
 {
   __int64 v2;
   __int64 v3;
@@ -1311,7 +1311,7 @@ LABEL_18:
       (__int64)v12_.v13);
 }
 
-__int64 game_facility_1969c90(_QWORD* a1)
+__int64 game_facility_anonymous_DivinationHostMenuItem_Unknown25(_QWORD* a1)
 {
   __int64 v2;
   __int64 v3;

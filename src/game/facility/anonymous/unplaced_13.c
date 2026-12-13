@@ -25,9 +25,9 @@ extern char* msg_MessageManager_empty_text_;
 void BasicMenu_16e1f40(_QWORD*, __int64, __int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 
-_QWORD* game_facility_anonymous_1882b70(__int64 a1);
+_QWORD* game_facility_anonymous_ProcLegionShopMenu_Unknown129(__int64 a1);
 
-_QWORD* game_facility_anonymous_1882b70(__int64 a1)
+_QWORD* game_facility_anonymous_ProcLegionShopMenu_Unknown129(__int64 a1)
 {
   int v1;
   __int64 v2;

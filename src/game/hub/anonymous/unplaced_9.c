@@ -49,9 +49,9 @@ void LayoutAccessor_1562060(__int64*, __int64, const char*);
 void ProcFastTravelMenu_18f4120(__int64*, __int64, __int64, unsigned __int64);
 void __attribute__((noreturn)) String_60a1d0();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
-void game_hub_anonymous_16995e0(_QWORD* a1, __int64 a2);
+void game_hub_anonymous_AreaMenuItem_Unknown70(_QWORD* a1, __int64 a2);
 
-void game_hub_anonymous_16995e0(_QWORD* a1, __int64 a2)
+void game_hub_anonymous_AreaMenuItem_Unknown70(_QWORD* a1, __int64 a2)
 {
   __int64* v2;
   char* v4;

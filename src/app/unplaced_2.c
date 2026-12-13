@@ -17,9 +17,9 @@ extern __int64 fw_memory_g_heap_manager;
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
-__int64 app_17e0e20(__int64 a1, __int64 a2, __int64 a3);
+__int64 app_GfxFileSystem_Unknown9(__int64 a1, __int64 a2, __int64 a3);
 
-__int64 app_17e0e20(__int64 a1, __int64 a2, __int64 a3)
+__int64 app_GfxFileSystem_Unknown9(__int64 a1, __int64 a2, __int64 a3)
 {
   __int64 v3;
   __int64* v4;

@@ -21,9 +21,9 @@ void __attribute__((noreturn)) std_vector_throw_length_error_10e0710();
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) std_vector_throw_length_error_a78a90();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
-void game_combat_10def80(_QWORD* a1);
+void game_combat_ActionPredamage_Unknown5(_QWORD* a1);
 
-void game_combat_10def80(_QWORD* a1)
+void game_combat_ActionPredamage_Unknown5(_QWORD* a1)
 {
   __int64 v1;
   __int64* v3;

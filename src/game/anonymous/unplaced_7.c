@@ -14,9 +14,9 @@ extern __int64 (*GameData_2024948[])();
 extern __int64* GameData_212c878[6];
 extern __int64 GameData_21ca310;
 extern __int64 game_TransporterConst_List_instance__ptr[6];
-__int64 game_anonymous_17b4360(__int64 a1);
+__int64 game_menu_anonymous_AutoDepositMenuItem_Unknown73(__int64 a1);
 
-__int64 game_anonymous_17b4360(__int64 a1)
+__int64 game_menu_anonymous_AutoDepositMenuItem_Unknown73(__int64 a1)
 {
   __int64 v2;
   __int64 v3;

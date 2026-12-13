@@ -13,7 +13,7 @@ extern __int64 GameData_21d8778;
 extern __int64 GameData_21ec7b0;
 extern __int64 game_script_hub_g_frame_counter;
 float CharacterAnimator_1079580(__int64, int, float, float, float);
-float game_combat_110ac10(__int64 a1, float result);
+float game_combat_ActionCoGuard_Unknown6(__int64 a1, float result);
 __attribute__((swiftcall)) void collision_670c60(PSEUDO_X8, float32x4_t* result,
                                                  float32x4_t*, __int64);
 __int64
@@ -391,7 +391,7 @@ void game_combat_e3f8b0(_QWORD* a1)
   }
 }
 
-float game_combat_110ac10(__int64 a1, float result)
+float game_combat_ActionCoGuard_Unknown6(__int64 a1, float result)
 {
   unsigned int v3;
   __int64 v4;

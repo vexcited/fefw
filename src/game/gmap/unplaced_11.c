@@ -228,9 +228,9 @@ __int64 game_gmap_14da280();
 
 _QWORD* game_gmap_167b0c0(__int64 a1, __int64 a2, char a3);
 
-void game_gmap_1902530(_QWORD* a1);
+void game_gmap_anonymous_ProcGmapShopGuideMenu_Unknown0(_QWORD* a1);
 
-void game_gmap_1902610(_QWORD* a1);
+void game_gmap_anonymous_ProcGmapShopGuideMenu_Unknown1(_QWORD* a1);
 
 __int64 game_gmap_14da280()
 {
@@ -753,7 +753,7 @@ _QWORD* game_gmap_167b0c0(__int64 a1, __int64 a2, char a3)
   return result;
 }
 
-void game_gmap_1902530(_QWORD* a1)
+void game_gmap_anonymous_ProcGmapShopGuideMenu_Unknown0(_QWORD* a1)
 {
   __int64 v1;
   __int64* v3;
@@ -809,7 +809,7 @@ LABEL_12:
   game_menu_BasicMenu_Destroy_BasicMenu((__int64)a1);
 }
 
-void game_gmap_1902610(_QWORD* a1)
+void game_gmap_anonymous_ProcGmapShopGuideMenu_Unknown1(_QWORD* a1)
 {
   __int64 v1;
   __int64 v3;

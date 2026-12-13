@@ -31,9 +31,9 @@ float powf_plt(float, float);
 float Unit_6c7fa0(__int64, __int64);
 void PrimitiveDrawStack_f51430(__int64, __int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
-__int64 game_map_f1da00(float32x4_t* a1);
+__int64 game_map_MapDrawCursor_Unknown4(float32x4_t* a1);
 
-__int64 game_map_f1da00(float32x4_t* a1)
+__int64 game_map_MapDrawCursor_Unknown4(float32x4_t* a1)
 {
   __int64 v2;
   float v3;

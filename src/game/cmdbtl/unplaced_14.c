@@ -6,9 +6,9 @@ __int64 CmdbtlUnitSelectMenu_1637be0(__int64);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64* GameData_212e030[4];
 extern __int64 GameData_206e4c0;
-bool game_cmdbtl_1638cb0(__int64 a1);
+bool game_cmdbtl_anonymous_UnitMenuItem_Unknown89(__int64 a1);
 
-bool game_cmdbtl_1638cb0(__int64 a1)
+bool game_cmdbtl_anonymous_UnitMenuItem_Unknown89(__int64 a1)
 {
   __int64 v1;
   __int64 v2;

@@ -38,9 +38,9 @@ void __attribute__((noreturn)) String_60a1d0();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void ui_text_190a0c0(float*, __int64, float*, _QWORD*, __int64);
 
-__int64 game_telop_1380b90(__int64 a1);
+__int64 game_telop_TelopCausationUpdate_Unknown33(__int64 a1);
 
-__int64 game_telop_1380b90(__int64 a1)
+__int64 game_telop_TelopCausationUpdate_Unknown33(__int64 a1)
 {
 
 #pragma clang fp contract(off)

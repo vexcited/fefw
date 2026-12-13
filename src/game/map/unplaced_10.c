@@ -223,7 +223,7 @@ __int64* game_map_744a40(__int64* result);
 __int64 game_map_79f000(__int64 a1, _DWORD* a2);
 __int64 game_map_7a9bf0(__int64 a1, char a2, char a3);
 
-__n128 game_map_f11260(__int64 a1);
+__n128 game_map_DangerCursorMeshData_Unknown5(__int64 a1);
 void game_map_f515e0(__int64 a1);
 
 bool game_map_1829460(__int64 a1, __int64 a2);
@@ -337,8 +337,8 @@ void game_map_MapDrawConst_AddCellPlaneMask(__int64, float32x4_t*, int, int,
 void game_map_f54ba0(__int64* a1, unsigned __int64 a2);
 void game_map_11408e0(__int64 a1, int a2, __int64* a3);
 __attribute__((swiftcall)) void game_map_1140e80(PSEUDO_X8 x8_, _DWORD* a1);
-__int64* game_map_15c0d00(_QWORD* a1);
-__int64 game_map_1782a30(__int64 a1);
+__int64* game_map_MapUnitCommandItemMenu_Unknown128(_QWORD* a1);
+__int64 game_map_anonymous_SortieUnitSelectMenu_Unknown109(__int64 a1);
 __int64 game_map_19f5240(__int64 a1);
 __int64 LayoutAccessor_1562680(__int64 result, const char*, float);
 __int64 ui_LayoutAccessor_FindAlignment_alt2(__int64*, const char*);
@@ -1445,7 +1445,7 @@ LABEL_47:
   return v3;
 }
 
-__n128 game_map_f11260(__int64 a1)
+__n128 game_map_DangerCursorMeshData_Unknown5(__int64 a1)
 {
   __int64 v2;
   __int64 v3;
@@ -3574,7 +3574,7 @@ __attribute__((swiftcall)) void game_map_1140e80(PSEUDO_X8 x8_, _DWORD* a1)
   }
 }
 
-__int64* game_map_15c0d00(_QWORD* a1)
+__int64* game_map_MapUnitCommandItemMenu_Unknown128(_QWORD* a1)
 {
   __int64* result;
   __int64 v3;
@@ -3778,7 +3778,7 @@ __int64* game_map_15c0d00(_QWORD* a1)
       (__int64)v35_.v36);
 }
 
-__int64 game_map_1782a30(__int64 a1)
+__int64 game_map_anonymous_SortieUnitSelectMenu_Unknown109(__int64 a1)
 {
   __int64 v2;
   __int64 v3;

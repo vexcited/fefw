@@ -43,11 +43,11 @@ extern char** msg_MessageManager_empty_text__ptr;
 extern __int64* msg_MessageManager_instance__ptr[2];
 void BasicMenu_16e1f40(_QWORD*, __int64, __int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
-__int64 game_gmap_131d2a0(__int64 a1);
+__int64 game_gmap_anonymous_EnterMenuItem_Unknown25(__int64 a1);
 
 __int64 (***game_gmap_167d790(_QWORD* a1))();
 
-__int64 game_gmap_131d2a0(__int64 a1)
+__int64 game_gmap_anonymous_EnterMenuItem_Unknown25(__int64 a1)
 {
   unsigned int v2;
   __int64 result;

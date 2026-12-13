@@ -74,7 +74,7 @@ void __attribute__((noreturn)) String_60a1d0();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __int64 game_cmdbtl_eaa1a0(__int64 a1, __int64* a2);
 
-__int64 game_cmdbtl_edc800(_DWORD* a1);
+__int64 game_cmdbtl_MindBtlInfo_Unknown6(_DWORD* a1);
 
 __int64 game_cmdbtl_eaa1a0(__int64 a1, __int64* a2)
 {
@@ -435,7 +435,7 @@ LABEL_66:
   return result;
 }
 
-__int64 game_cmdbtl_edc800(_DWORD* a1)
+__int64 game_cmdbtl_MindBtlInfo_Unknown6(_DWORD* a1)
 {
 
 #pragma clang fp contract(off)

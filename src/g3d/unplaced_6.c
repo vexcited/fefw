@@ -18,9 +18,10 @@ int memcmp(__int64, __int64, unsigned __int64);
 unsigned __int64 strlen(const char*);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 
-__int64 g3d_b3ebc0(__int64 a1, char* a2, unsigned __int64 a3, int a4);
+__int64 g3d_Material_Unknown9(__int64 a1, char* a2, unsigned __int64 a3,
+                              int a4);
 
-__int64 g3d_b3ebc0(__int64 a1, char* a2, unsigned __int64 a3, int a4)
+__int64 g3d_Material_Unknown9(__int64 a1, char* a2, unsigned __int64 a3, int a4)
 {
 
 #pragma clang fp contract(off)

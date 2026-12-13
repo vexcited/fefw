@@ -86,11 +86,11 @@ void __attribute__((noreturn)) String_60a1d0();
 void __cxa_guard_release(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void snd_Fade_Fade_10c830_alt1(__int64, float) __asm__("snd_Fade_Fade_10c830");
-__int64 game_menu_15bc070(__int64 a1);
+__int64 game_menu_anonymous_SkillPoolMenu_Unknown84(__int64 a1);
 __int64 game_menu_16325f0(__int64 result, char a2, char a3);
 unsigned __int8 game_menu_179b0a0_alt1(__int64 result);
 
-__int64 game_menu_187eb30(__int64 a1);
+__int64 game_menu_anonymous_BaseQuestMenu_Unknown85(__int64 a1);
 _QWORD*
 _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
     _QWORD* result, _QWORD*);
@@ -290,38 +290,38 @@ void UnitUtil_15df460(__int64);
 void game_menu_1a06650(__int64, __int64, int);
 void game_menu_BasicMenu_Destroy_BasicMenu(__int64);
 void snd_Fade_Fade_10c830_alt2(__int64, float);
-__int64 game_menu_15bac00(__int64 a1);
-void game_menu_1608980(_QWORD* a1);
+__int64 game_menu_anonymous_EquipMenuItem_SkillEquip_Unknown25(__int64 a1);
+void game_menu_anonymous_ProcUnitInfoFull_Unknown0(_QWORD* a1);
 __int64 game_menu_1649f60(__int64 a1, const char** a2);
 
 _QWORD* game_menu_166a500(__int64 a1, char* a2, int a3, __int64 a4);
 void game_menu_169f990(__int64 a1, __int64 a2, __int64 a3, __int64 a4);
-__int64 game_menu_16a0c30(_QWORD* a1);
-void game_menu_16a0cf0(_QWORD* a1);
-__int64 game_menu_16a1bc0(__int64 a1);
+__int64 game_menu_anonymous_ProcTitleTopMenu_Unknown0(_QWORD* a1);
+void game_menu_anonymous_ProcTitleTopMenu_Unknown1(_QWORD* a1);
+__int64 game_menu_anonymous_ExtraMenuItem_Unknown25(__int64 a1);
 __int64 game_menu_16dcd30(__int64 a1, __int64 a2, _QWORD* a3, __int64 a4);
 void game_menu_16df380(__int64 a1);
 
-void game_menu_16ec940(_QWORD* a1);
+void game_menu_SortSubMenu_Unknown1(_QWORD* a1);
 __int64 game_menu_16f75a0(__int64 a1, char** a2);
-void game_menu_173d400();
+void game_menu_anonymous_RetirePart3MenuItem_Unknown76();
 __int64 game_menu_178bfa0(__int64 a1, __int64 a2, __int64* a3);
-void game_menu_178ef80(_QWORD* a1);
-void game_menu_178f070(_QWORD* a1);
-void game_menu_178f180(_QWORD* a1);
-void game_menu_178f340(_QWORD* a1);
-void game_menu_178f500(_QWORD* a1);
-void game_menu_178f6e0(_QWORD* a1);
-void game_menu_17b56f0(_QWORD* a1);
-void game_menu_17b57e0(_QWORD* a1);
+void game_menu_CmdBtlInfoUnitTroopSequence_Unknown0(_QWORD* a1);
+void game_menu_CmdBtlInfoUnitTroopSequence_Unknown1(_QWORD* a1);
+void game_menu_UnitTroopListMenu_Unknown1(_QWORD* a1);
+void game_menu_InfoUnitTroopMenu_Unknown1(_QWORD* a1);
+void game_menu_CmdBtlInfoUnitTroopMenu_Unknown0(_QWORD* a1);
+void game_menu_CmdBtlInfoUnitTroopMenu_Unknown1(_QWORD* a1);
+void game_menu_CmdBtlInventoryUnitTroopSequence_Unknown0(_QWORD* a1);
+void game_menu_CmdBtlInventoryUnitTroopSequence_Unknown1(_QWORD* a1);
 
 __int64 game_menu_184e6b0(__int64 a1, unsigned int a2);
-__int64 game_menu_185ec60(__int64 (**a1)());
-void game_menu_1880bb0(__int64 a1);
+__int64 anonymous_EquipMenuItem_LegionPool_Unknown25(__int64 (**a1)());
+void game_menu_anonymous_ProcTalkQuestInfo_Unknown0(__int64 a1);
 __int64 BasicMenu_16dcd30(__int64, __int64, _QWORD*, __int64);
 __int64 game_menu_179b0a0(__int64 result);
 
-__int64 game_menu_15bac00(__int64 a1)
+__int64 game_menu_anonymous_EquipMenuItem_SkillEquip_Unknown25(__int64 a1)
 {
   __int64 v2;
   __int64 v3;
@@ -465,7 +465,7 @@ __int64 game_menu_15bac00(__int64 a1)
   return result;
 }
 
-__int64 game_menu_15bc070(__int64 a1)
+__int64 game_menu_anonymous_SkillPoolMenu_Unknown84(__int64 a1)
 {
   __int64 result;
   int v3;
@@ -508,7 +508,7 @@ __int64 game_menu_15bc070(__int64 a1)
   return result;
 }
 
-void game_menu_1608980(_QWORD* a1)
+void game_menu_anonymous_ProcUnitInfoFull_Unknown0(_QWORD* a1)
 {
   __int64 v2;
   __int64 v3;
@@ -1779,7 +1779,7 @@ void game_menu_169f990(__int64 a1, __int64 a2, __int64 a3, __int64 a4)
   BasicMenuCursor_16e0c00_alt1(v8, v22);
 }
 
-__int64 game_menu_16a0c30(_QWORD* a1)
+__int64 game_menu_anonymous_ProcTitleTopMenu_Unknown0(_QWORD* a1)
 {
   _QWORD* v2;
   _QWORD* v3;
@@ -1819,7 +1819,7 @@ LABEL_6:
   return game_menu_BasicMenu_Destroy_BasicMenu_alt1((__int64)a1);
 }
 
-void game_menu_16a0cf0(_QWORD* a1)
+void game_menu_anonymous_ProcTitleTopMenu_Unknown1(_QWORD* a1)
 {
   _QWORD* v2;
   _QWORD* v3;
@@ -1868,7 +1868,7 @@ LABEL_11:
                                 (__int64)a1);
 }
 
-__int64 game_menu_16a1bc0(__int64 a1)
+__int64 game_menu_anonymous_ExtraMenuItem_Unknown25(__int64 a1)
 {
   __int64* v2;
   __int64 v3;
@@ -2186,7 +2186,7 @@ void game_menu_16df380(__int64 a1)
   return;
 }
 
-void game_menu_16ec940(_QWORD* a1)
+void game_menu_SortSubMenu_Unknown1(_QWORD* a1)
 {
   _QWORD* v2;
   _QWORD* v3;
@@ -2279,7 +2279,7 @@ __int64 game_menu_16f75a0(__int64 a1, char** a2)
   return v4;
 }
 
-void game_menu_173d400()
+void game_menu_anonymous_RetirePart3MenuItem_Unknown76()
 {
   __int64 v0;
   __int64 v1;
@@ -2465,7 +2465,7 @@ LABEL_25:
   return (*(__int64 (**)(__int64))(*v16_.v17 + v13))((__int64)v16_.v17);
 }
 
-void game_menu_178ef80(_QWORD* a1)
+void game_menu_CmdBtlInfoUnitTroopSequence_Unknown0(_QWORD* a1)
 {
   __int64 v1;
   __int64* v3;
@@ -2522,7 +2522,7 @@ LABEL_12:
   GameHr_17869d0((__int64)a1);
 }
 
-void game_menu_178f070(_QWORD* a1)
+void game_menu_CmdBtlInfoUnitTroopSequence_Unknown1(_QWORD* a1)
 {
   __int64 v1;
   __int64 v3;
@@ -2585,7 +2585,7 @@ LABEL_12:
   nn_mem_StandardAllocator_Free(*(_QWORD*)v3 + v12, (__int64)a1);
 }
 
-void game_menu_178f180(_QWORD* a1)
+void game_menu_UnitTroopListMenu_Unknown1(_QWORD* a1)
 {
   _QWORD* v1;
   _QWORD* v3;
@@ -2687,7 +2687,7 @@ LABEL_31:
                                 (__int64)a1);
 }
 
-void game_menu_178f340(_QWORD* a1)
+void game_menu_InfoUnitTroopMenu_Unknown1(_QWORD* a1)
 {
   _QWORD* v1;
   _QWORD* v3;
@@ -2789,7 +2789,7 @@ LABEL_31:
                                 (__int64)a1);
 }
 
-void game_menu_178f500(_QWORD* a1)
+void game_menu_CmdBtlInfoUnitTroopMenu_Unknown0(_QWORD* a1)
 {
   __int64 v1;
   __int64 v3;
@@ -2896,7 +2896,7 @@ LABEL_30:
   game_menu_BasicMenu_Destroy_BasicMenu((__int64)a1);
 }
 
-void game_menu_178f6e0(_QWORD* a1)
+void game_menu_CmdBtlInfoUnitTroopMenu_Unknown1(_QWORD* a1)
 {
   __int64 v1;
   __int64 v3;
@@ -3252,7 +3252,7 @@ LABEL_83:
   return result;
 }
 
-void game_menu_17b56f0(_QWORD* a1)
+void game_menu_CmdBtlInventoryUnitTroopSequence_Unknown0(_QWORD* a1)
 {
   __int64 v1;
   __int64* v3;
@@ -3309,7 +3309,7 @@ LABEL_12:
   GameHr_17869d0((__int64)a1);
 }
 
-void game_menu_17b57e0(_QWORD* a1)
+void game_menu_CmdBtlInventoryUnitTroopSequence_Unknown1(_QWORD* a1)
 {
   __int64 v1;
   __int64 v3;
@@ -3454,7 +3454,7 @@ __int64 game_menu_184e6b0(__int64 a1, unsigned int a2)
   return (*(__int64 (**)(__int64))(*v9_.v10 + v8))((__int64)v9_.v10);
 }
 
-__int64 game_menu_185ec60(__int64 (**a1)())
+__int64 anonymous_EquipMenuItem_LegionPool_Unknown25(__int64 (**a1)())
 {
   // The result handle the callee writes through x8.
   __int64 x8_handle_[2];
@@ -3744,7 +3744,7 @@ __int64 game_menu_185ec60(__int64 (**a1)())
   return 0;
 }
 
-__int64 game_menu_187eb30(__int64 a1)
+__int64 game_menu_anonymous_BaseQuestMenu_Unknown85(__int64 a1)
 {
   // The result handle the callee writes through x8.
   __int64 x8_handle_[2];
@@ -3791,7 +3791,7 @@ __int64 game_menu_187eb30(__int64 a1)
   return result;
 }
 
-void game_menu_1880bb0(__int64 a1)
+void game_menu_anonymous_ProcTalkQuestInfo_Unknown0(__int64 a1)
 {
   _QWORD* v2;
   _QWORD* v3;

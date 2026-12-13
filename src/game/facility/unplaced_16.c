@@ -30,9 +30,9 @@ extern __int64 GameData_20e1d88;
 extern __int64 GameData_21c9988;
 void* game_97b2f0(__int64);
 void game_16ad210(__int64, __int64, char, const char*);
-__int64 game_facility_18238c0(__int64 a1);
+__int64 game_facility_ClassJobRecycleMenu_Unknown100(__int64 a1);
 
-__int64 game_facility_18238c0(__int64 a1)
+__int64 game_facility_ClassJobRecycleMenu_Unknown100(__int64 a1)
 {
   __int64 v2;
   __int64 v3;

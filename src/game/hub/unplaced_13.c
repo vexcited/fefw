@@ -68,7 +68,7 @@ __attribute__((swiftcall)) void game_hub_cbbcc0(PSEUDO_X8 x8_, __int64 a1,
                                                 int a2, _QWORD* a3);
 
 __attribute__((swiftcall)) void game_hub_da1b80(PSEUDO_X8 x8_, const char* a1);
-void game_hub_e16dc0(float32x4_t* a1);
+void game_hub_CharacterControllerAutonomy_StateFollow_Unknown4(float32x4_t* a1);
 __int64* DungeonRouteReport_f604e0(__int64* result);
 __int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 GameHr_f5ffc0(__int64);
@@ -576,7 +576,7 @@ LABEL_156:
   }
 }
 
-void game_hub_e16dc0(float32x4_t* a1)
+void game_hub_CharacterControllerAutonomy_StateFollow_Unknown4(float32x4_t* a1)
 {
   _QWORD* v1;
   __int64 v3;

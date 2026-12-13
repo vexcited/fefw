@@ -42,9 +42,9 @@ void TelopBattleExp_1743280(__int64);
 void __attribute__((noreturn)) std_vector_throw_length_error();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void nn_vfx_bc6f60(__int64, __int64);
-void game_telop_1742640(__int64 a1);
+void game_telop_TelopBattleExp_Unknown33(__int64 a1);
 
-void game_telop_1742640(__int64 a1)
+void game_telop_TelopBattleExp_Unknown33(__int64 a1)
 {
 
 #pragma clang fp contract(off)

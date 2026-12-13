@@ -42,7 +42,7 @@ void GameHr_717660();
 void Impl_717b40();
 void __attribute__((noreturn)) String_60a1d0();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
-__int64 game_menu_166d2e0(unsigned __int64 a1);
+__int64 game_menu_anonymous_RouteMenuItem_Unknown25(unsigned __int64 a1);
 __int64* game_820d50(int);
 __int64 BasicMenu_16dea40(__int64 result, char, unsigned __int8,
                           unsigned __int8);
@@ -91,10 +91,10 @@ void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 void __attribute__((noreturn)) std_vector_throw_length_error();
 void snd_Fade_Fade_10c830(__int64, float);
-__int64 game_menu_15cf5a0(__int64 a1);
+__int64 game_menu_anonymous_EquipMenuItem_Transporter_Unknown25(__int64 a1);
 __int64 game_menu_178e950(__int64 a1, __int64 a2);
 
-__int64 game_menu_15cf5a0(__int64 a1)
+__int64 game_menu_anonymous_EquipMenuItem_Transporter_Unknown25(__int64 a1)
 {
   // The result handle the callee writes through x8.
   __int64 x8_handle_[2];
@@ -957,7 +957,7 @@ LABEL_107:
   return 13;
 }
 
-__int64 game_menu_166d2e0(unsigned __int64 a1)
+__int64 game_menu_anonymous_RouteMenuItem_Unknown25(unsigned __int64 a1)
 {
   __int64 v1;
   __int64 v3;

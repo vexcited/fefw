@@ -62,8 +62,8 @@ void __cxa_guard_release(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void game_character_bd8920(__int64 a1, __int64 a2, unsigned __int64 a3);
 
-void game_character_d3c540(__int64 a1);
-void game_character_10bda00(__int64 a1);
+void game_character_CharacterTrailModule_Unknown6(__int64 a1);
+void game_character_FallingBody_Unknown4(__int64 a1);
 
 void game_character_bd8920(__int64 a1, __int64 a2, unsigned __int64 a3)
 {
@@ -375,7 +375,7 @@ void game_character_bd8920(__int64 a1, __int64 a2, unsigned __int64 a3)
   }
 }
 
-void game_character_d3c540(__int64 a1)
+void game_character_CharacterTrailModule_Unknown6(__int64 a1)
 {
   float* v2;
   float v3;
@@ -1387,7 +1387,7 @@ LABEL_90:
   }
 }
 
-void game_character_10bda00(__int64 a1)
+void game_character_FallingBody_Unknown4(__int64 a1)
 {
   __int64 v2;
   __int64 v3;

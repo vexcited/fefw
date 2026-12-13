@@ -62,13 +62,13 @@ extern __int64 game_g_game_setting_ptr;
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
-__int64 game_menu_anonymous_1463660(__int64 a1);
+__int64 game_menu_anonymous_ProcTempleMiracleMenu_Unknown100(__int64 a1);
 bool game_menu_anonymous_1614020(__int64* a1, __int64* a2, __int64* a3);
 __int64 game_menu_anonymous_173b260(__int64 (*a1)());
 __int64 game_menu_anonymous_173c130(__int64 (*a1)());
 __int64 game_menu_anonymous_17ab880(__int64 a1);
 
-__int64 game_menu_anonymous_1463660(__int64 a1)
+__int64 game_menu_anonymous_ProcTempleMiracleMenu_Unknown100(__int64 a1)
 {
   // The result handle the callee writes through x8.
   __int64 x8_handle_[2];

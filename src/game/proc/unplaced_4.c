@@ -4,9 +4,9 @@
 
 extern __int64 GameData_21f5250[];
 extern __int64 eft_g_effectSystem;
-__int64 game_proc_9a61a0(__int64 result);
+__int64 game_anonymous_ProcLoadWait_Unknown2(__int64 result);
 
-__int64 game_proc_9a61a0(__int64 result)
+__int64 game_anonymous_ProcLoadWait_Unknown2(__int64 result)
 {
   int v1;
   __int64 v2;

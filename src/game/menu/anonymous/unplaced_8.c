@@ -15,7 +15,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 void game_menu_anonymous_ProcDeliveryTransportMenu_AddItemList(_QWORD*,
                                                                __int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
-void game_menu_anonymous_171f920(_QWORD* a1);
+void game_menu_anonymous_ProcDeliveryTransportMenu_Unknown128(_QWORD* a1);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
@@ -90,13 +90,13 @@ void game_gameui_1595d90(__int64*, int, char, char);
 void game_gameui_1595d90_alt1(char*, int, char, char);
 void game_menu_BasicMenu_Destroy_BasicMenu_alt1(__int64);
 
-__int64 game_menu_anonymous_16a4080(_QWORD* a1);
-void game_menu_anonymous_16a4190(_QWORD* a1);
-void game_menu_anonymous_17b3aa0(_QWORD* a1);
+__int64 game_gmap_anonymous_ProcGmapFacilitySubMenu_Unknown0(_QWORD* a1);
+void game_gmap_anonymous_ProcGmapFacilitySubMenu_Unknown1(_QWORD* a1);
+void game_menu_anonymous_AllAutoMenu_Unknown0(_QWORD* a1);
 
 __int64 game_menu_anonymous_1847dc0(_QWORD* a1);
 
-__int64 game_menu_anonymous_16a4080(_QWORD* a1)
+__int64 game_gmap_anonymous_ProcGmapFacilitySubMenu_Unknown0(_QWORD* a1)
 {
   __int64* v2;
   __int64 v3;
@@ -145,7 +145,7 @@ LABEL_12:
   return game_menu_BasicMenu_Destroy_BasicMenu((__int64)a1);
 }
 
-void game_menu_anonymous_16a4190(_QWORD* a1)
+void game_gmap_anonymous_ProcGmapFacilitySubMenu_Unknown1(_QWORD* a1)
 {
   __int64* v2;
   __int64 v3;
@@ -203,7 +203,7 @@ LABEL_17:
                                 (__int64)a1);
 }
 
-void game_menu_anonymous_171f920(_QWORD* a1)
+void game_menu_anonymous_ProcDeliveryTransportMenu_Unknown128(_QWORD* a1)
 {
   __int64 v2;
   __int64 v4;
@@ -328,7 +328,7 @@ void game_menu_anonymous_171f920(_QWORD* a1)
   }
 }
 
-void game_menu_anonymous_17b3aa0(_QWORD* a1)
+void game_menu_anonymous_AllAutoMenu_Unknown0(_QWORD* a1)
 {
   _QWORD* v2;
   _QWORD* v3;
