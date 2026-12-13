@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 game_989ea0(_QWORD, _QWORD, __int64);
-__int64 GameRoutine_a7d640(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 MapObjectModule_a7d640_rt(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_dbc1e0(_QWORD, _QWORD);
 __int64 HubObjectNatives_dfcc60(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_e1be10(_QWORD, _QWORD);
@@ -73,7 +73,7 @@ __int64 ObjectControllerDone_Unknown6(__int64 a1)
     Object_dfcd80(*(_QWORD*)(a1 + 8), "Done", 4);
     result = game_hub_dfc1e0(*(_QWORD*)(a1 + 8));
     if (result != 0) {
-      result = GameRoutine_a7d640(result, &GameData_1a8a12f, 3, 0);
+      result = MapObjectModule_a7d640_rt(result, &GameData_1a8a12f, 3, 0);
     }
     *(_BYTE*)(a1 + 17) = 1;
     return result;
@@ -84,7 +84,7 @@ LABEL_16:
   Object_dfcd80(*(_QWORD*)(a1 + 8), "Idle", 4);
   result = game_hub_dfc1e0(*(_QWORD*)(a1 + 8));
   if (result != 0) {
-    result = GameRoutine_a7d640(result, &GameData_1a8a12f, 3, 1);
+    result = MapObjectModule_a7d640_rt(result, &GameData_1a8a12f, 3, 1);
   }
   *(_BYTE*)(a1 + 17) = 0;
   return result;
@@ -180,7 +180,7 @@ __int64 ObjectControllerDone_ec04c0(__int64 a1)
         Object_dfcd80(*(_QWORD*)(a1 + 8), "Idle", 4);
         result = game_hub_dfc1e0(*(_QWORD*)(a1 + 8));
         if (result != 0) {
-          result = GameRoutine_a7d640(result, &GameData_1a8a12f, 3, 1);
+          result = MapObjectModule_a7d640_rt(result, &GameData_1a8a12f, 3, 1);
         }
         *(_BYTE*)(a1 + 17) = 0;
       }

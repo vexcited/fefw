@@ -38,10 +38,10 @@ extern __int64 GameData_21ca000;
 extern __int64 game_GameModeData_instance_;
 extern __int64 game_gmap_GmapClock_instance_;
 extern __int64 game_gmap_GmapClock_kDefaultTime_ptr;
-void __attribute__((noreturn)) GameRoutine_151cd70(void);
+void __attribute__((noreturn)) std_vector_throw_out_of_range(void);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_6e5c60(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 unsigned __int64 SpotAttachmentDungeon_Unknown17_alt1(
     __int64 a1, int a2) __asm__("SpotAttachmentDungeon_Unknown17");
 __int64 SpotMgr_132ffa0_alt1(unsigned int*) __asm__("SpotMgr_132ffa0");
@@ -60,11 +60,11 @@ __int64 nn_os_LockMutex_alt1(__int64) __asm__("nn_os_LockMutex");
 __int64 nn_os_UnlockMutex_alt1(__int64) __asm__("nn_os_UnlockMutex");
 __int64 strchr_alt1(const char*, int) __asm__("strchr");
 void __attribute__((noreturn))
-GameRoutine_151cd70_alt1() __asm__("GameRoutine_151cd70");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+std_vector_throw_out_of_range_alt1() __asm__("std_vector_throw_out_of_range");
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_6e5c60_alt1() __asm__("GameRoutine_6e5c60");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void SpotAttachmentDungeon_Unknown17(__int64 a1, int a2);
 
 __int64 SpotAttachmentDungeon_151b000()
@@ -351,7 +351,7 @@ void SpotAttachmentDungeon_Unknown17(__int64 a1, int a2)
         v41 = ((unsigned __int64)v38 >> 3) & 0x7FFFFFFF;
         while (1) {
           if (v40 == 0) {
-            GameRoutine_151cd70_alt1();
+            std_vector_throw_out_of_range_alt1();
           }
           v43 = *v36++;
           v42 = v43;
@@ -380,7 +380,7 @@ void SpotAttachmentDungeon_Unknown17(__int64 a1, int a2)
             v50 = ((__int64)v46 - v47) >> 3;
             v51 = v50 + 1;
             if ((unsigned __int64)(v50 + 1) >> 61 != 0) {
-              GameRoutine_6e5c60_alt1();
+              std_vector_throw_length_error_alt1();
             }
             v52 = v45 - v47;
             if (v52 >> 2 > v51) {
@@ -394,7 +394,7 @@ void SpotAttachmentDungeon_Unknown17(__int64 a1, int a2)
             }
             if (v53 != 0) {
               if (v53 >> 61 != 0) {
-                GameRoutine_60a210_alt1();
+                std_throw_bad_array_new_length_alt1();
               }
               v54 = fw_memory_HeapManager_Allocate_alt1(
                   *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v53, 16, 0);

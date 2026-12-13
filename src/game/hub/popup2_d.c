@@ -5,8 +5,8 @@
 #pragma GCC visibility push(hidden)
 
 __int64 PopupController_d7c8b0(_QWORD);
-__int64 GameRoutine_f7fa20(__int64);
-__int64 GameRoutine_f7fa70(_QWORD);
+__int64 Popup2D_f7fa20_rt(__int64);
+__int64 Popup2D_f7fa70_rt(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 GameData_220b6e0;
 extern __int64 fw_memory_g_heap_manager_ptr;
@@ -44,8 +44,10 @@ void UIBase_da1870(float*);
 void Popup2D_Unknown2_alt1(__int64 a1) __asm__("Popup2D_Unknown2");
 __int64 GameRoutine_1634510_alt1(__int64 result) __asm__("GameHr_1634510");
 __int64 GameRoutine_1634960_alt1(__int64 result) __asm__("GameHr_1634960");
-__int64 GameRoutine_1634f50_alt1(__int64 result) __asm__("GameHr_1634f50");
-__int64 GameRoutine_1635160_alt1(__int64 result) __asm__("GameHr_1635160");
+__int64
+ProcHubUI_1634f50_rt_alt1(__int64 result) __asm__("ProcHubUI_1634f50_hr");
+__int64
+ProcHubUI_1635160_rt_alt1(__int64 result) __asm__("ProcHubUI_1635160_hr");
 __int64 PopupController_d7c9e0_alt1(_QWORD*) __asm__("PopupController_d7c9e0");
 __int64 ProcHubUI_16340d0(__int64 result);
 __int64 std___1___shared_weak_count___release_weak_alt2(__int64) __asm__(
@@ -61,8 +63,8 @@ void Popup2D_DeletingDestructor(_QWORD* a1);
 __n128 std___1___shared_weak_count___release_weak_alt3(_QWORD);
 void GameHr_1634510(__int64);
 void GameHr_1634960(__int64);
-void GameHr_1634f50(__int64);
-void GameHr_1635160(__int64);
+void ProcHubUI_1634f50_hr(__int64);
+void ProcHubUI_1635160_hr(__int64);
 void ProcHubUI_16340d0_alt1(__int64);
 void Popup2D_Unknown2(__int64 a1);
 
@@ -636,14 +638,14 @@ LABEL_66:
       HIBYTE(v94) = 0;
       goto LABEL_82;
     case 5:
-      GameHr_1634f50((__int64)&v77_.v77),
+      ProcHubUI_1634f50_hr((__int64)&v77_.v77),
           v47 = COERCE_AS(__typeof__(v47),
                           PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
           v54 = COERCE_AS(__typeof__(v54),
                           PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
       break;
     case 6:
-      GameHr_1635160((__int64)&v77_.v77),
+      ProcHubUI_1635160_hr((__int64)&v77_.v77),
           v47 = COERCE_AS(__typeof__(v47),
                           PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
           v54 = COERCE_AS(__typeof__(v54),
@@ -844,7 +846,7 @@ LABEL_32:
   }
   if ((v3 & 0xAC0) != 0) {
     if (v5 <= 2) {
-      if (GameRoutine_f7fa20(a1) != 0) {
+      if (Popup2D_f7fa20_rt(a1) != 0) {
         return 1;
       }
       else {
@@ -855,7 +857,7 @@ LABEL_32:
   else if (v5 <= 1 && (v3 & 8) != 0) {
     return 4;
   }
-  if ((GameRoutine_f7fa70(a1) & 1) != 0) {
+  if ((Popup2D_f7fa70_rt(a1) & 1) != 0) {
     return 5;
   }
   else {

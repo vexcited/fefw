@@ -28,8 +28,7 @@ __attribute__((swiftcall)) void game_eb68e0(PSEUDO_X8, int);
 __int64 GameRoutine_16247c0_alt1(__int64 result, int,
                                  char) __asm__("GameHr_16247c0");
 __int64 Unit_6c8300_alt1(_QWORD*, char) __asm__("Unit_6c8300");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt1(__int64, _BYTE*, char, void*) __asm__("task_a4dbe0");
 void GameRoutine_16249f0_alt1(__int64, __int64, unsigned int, unsigned int,
                               unsigned int, unsigned int,
                               unsigned int) __asm__("GameHr_16249f0");
@@ -37,8 +36,8 @@ void UIBase_da1870_alt1(float*) __asm__("UIBase_da1870");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void UIDungeonGauge_Unknown2(float* a1);
-char* GameRoutine_a4dbe0_alt2(__int64, const char*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt2(__int64, const char*, char,
+                          void*) __asm__("task_a4dbe0");
 
 _QWORD* UIDungeonGauge_Destructor(_QWORD* result)
 {
@@ -315,7 +314,7 @@ LABEL_11:
       v12_.v37 = 8;
       v12_.v23 = -65529;
       v12_.v24 = -65528;
-      v10 = GameRoutine_a4dbe0_alt2(v9, v8, 0, &v12_.v19);
+      v10 = task_a4dbe0_rt_alt2(v9, v8, 0, &v12_.v19);
     }
     else {
       v10 = &GameData_1a9f09e;

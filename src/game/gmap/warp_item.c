@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_14d5420(__int64);
-__int64 GameRoutine_60a020(_QWORD, _QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 __int64 GameHr_ae4100(_QWORD, _QWORD, _QWORD);
 __int64 Impl_13261c0(_QWORD);
 __int64 Impl_132a360(_QWORD);
@@ -240,7 +240,7 @@ LABEL_10:
   v18 = (__int64*)GameData_21316c8;
   v19 = *(_QWORD*)GameData_21316c8;
   if (v17 != 0 && v19 != 0) {
-    GameRoutine_60a020(v19 + 240, v17);
+    fw_text_String_Assign_terminated_text(v19 + 240, v17);
     v19 = *v18;
   }
   if (v19 != 0) {

@@ -41,7 +41,7 @@ extern __int64* GameData_212cfb8[11];
 void Cursor_730b20(__int64, int, int);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_742ad0(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 void game_map_anonymous_ProcDispos_Calculate(__int64 a1);
 bool ProcDispos_741e40(__int64 a1);
 __int64 ProcDispos_741ee0(__int64 result);
@@ -993,7 +993,7 @@ __int64 game_map_anonymous_ProcDispos_Calculate_closure_Invoke(__int64 a1,
     v16 = v6 - (_QWORD)v15;
     v17 = 1 - 0x1084210842108421LL * ((__int64)(v6 - (_QWORD)v15) >> 3);
     if (v17 > 0x108421084210842LL) {
-      GameRoutine_742ad0();
+      std_vector_throw_length_error();
     }
     v18 = 0xEF7BDEF7BDEF7BDFLL * ((__int64)(v5 - (_QWORD)v15) >> 3);
     if (2 * v18 > v17) {

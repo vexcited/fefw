@@ -19,7 +19,7 @@ void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_888610(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 _QWORD* game_gmap_ProcGmapShow_DisposAfterShow_alt1(_QWORD* result) __asm__(
     "game_gmap_ProcGmapShow_DisposAfterShow");
 void ProcGmapShow_1536b50();
@@ -30,7 +30,7 @@ __int64 game_gmap_1347b30(__int64, __int64, __int64);
 unsigned int* game_gmap_SpotMgr_FindSpot_alt1(unsigned int* result) __asm__(
     "game_gmap_SpotMgr_FindSpot");
 void TroopMgr_13485a0_alt1(__int64) __asm__("TroopMgr_13485a0");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -100,7 +100,7 @@ void game_gmap_ProcGmapShow_DisposAfterShow(__int64 a1)
     if (**v8 == v5) {
       v27 = *v8;
       if (v22_.v23 == nullptr) {
-        GameRoutine_60a310_alt1(),
+        std_throw_bad_function_call_alt1(),
             v4 = COERCE_AS(__typeof__(v4),
                            PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       }
@@ -206,7 +206,7 @@ __int64 game_gmap_ProcGmapShow_DisposAfterShow_closure_Invoke(__int64 result,
       v9 = (__int64)v6 - *v4;
       v10 = (v9 >> 3) + 1;
       if (v10 >> 61 != 0) {
-        GameRoutine_888610(result);
+        std_vector_throw_length_error(result);
       }
       v11 = v5 - v8;
       v12 = fw_memory_g_heap_manager_ptr;

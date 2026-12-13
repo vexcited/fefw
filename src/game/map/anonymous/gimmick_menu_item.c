@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_60a020(_QWORD, _QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 __int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64* GameData_212e348;
 extern __int64* msg_MessageManager_instance__ptr[2];
@@ -70,7 +70,8 @@ _QWORD* GimmickMenuItem_Unknown70(_BYTE* a1, __int64 a2)
         v12_.v16 = -65528;
         result = (_QWORD*)task_a4dbe0(v9, v5, 0, v12_.v12);
         if (result != nullptr) {
-          result = (_QWORD*)GameRoutine_60a020(a2 + 8, result);
+          result =
+              (_QWORD*)fw_text_String_Assign_terminated_text(a2 + 8, result);
           *(_BYTE*)(a2 + 76) = 1;
         }
       }
@@ -98,7 +99,8 @@ _QWORD* GimmickMenuItem_Unknown70(_BYTE* a1, __int64 a2)
         v12_.v16 = -65528;
         result = (_QWORD*)task_a4dbe0(v11, v10, 0, v12_.v12);
         if (result != nullptr && (a1[96] & 1) == 0) {
-          result = (_QWORD*)GameRoutine_60a020(a2 + 8, result);
+          result =
+              (_QWORD*)fw_text_String_Assign_terminated_text(a2 + 8, result);
           *(_BYTE*)(a2 + 76) = 1;
         }
       }

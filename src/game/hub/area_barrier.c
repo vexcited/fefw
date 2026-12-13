@@ -13,7 +13,7 @@ extern __int64* GameData_212fb18[3];
 extern int GameData_222b910;
 __n128 AreaBarrier_DeletingDestructor_alt1(_QWORD* a1) __asm__(
     "AreaBarrier_DeletingDestructor");
-__int64 GameRoutine_fbb080(__int64, _QWORD*, float*);
+__int64 AreaBarrier_fbb080_rt(__int64, _QWORD*, float*);
 __int64 game_fbb5a0(__int64, __int128*, float);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 extern __int64 GameData_21ec7c0;
@@ -127,7 +127,7 @@ LABEL_12:
 LABEL_18:
   *(float*)(a1 + 40) = v5;
   v10 = (__typeof__(v10)){0};
-  if ((GameRoutine_fbb080(a1, &v10, &v9) & 1) != 0) {
+  if ((AreaBarrier_fbb080_rt(a1, &v10, &v9) & 1) != 0) {
     v7 = *(_QWORD*)(GameData_21ec7c0 + 72);
     v6 = *(_QWORD*)(GameData_21ec7c0 + 80);
     if (v6 != 0) {

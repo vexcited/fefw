@@ -56,7 +56,7 @@ __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
 bool GameRoutine_d8fca0_alt1(__int64) __asm__("GameHr_d8fca0");
 int memcmp_alt1(__int64, __int64, unsigned __int64) __asm__("memcmp");
 void GameRoutine_102e7c0_alt1(__int64) __asm__("GameHr_102e7c0");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -1066,7 +1066,7 @@ LABEL_110:
         }
       }
     LABEL_131:
-      GameRoutine_60a310_alt1();
+      std_throw_bad_function_call_alt1();
     }
   LABEL_116:
     v73 = v69[10];
@@ -1538,7 +1538,7 @@ LABEL_109:
         }
       }
     LABEL_130:
-      GameRoutine_60a310_alt1();
+      std_throw_bad_function_call_alt1();
     }
   LABEL_115:
     v67 = v63[10];

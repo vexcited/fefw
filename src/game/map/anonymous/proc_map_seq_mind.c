@@ -80,7 +80,7 @@ void GameRoutine_122e9c0_alt1(_QWORD*) __asm__("GameHr_122e9c0");
 void GameRoutine_122f000_alt1(_QWORD*) __asm__("GameHr_122f000");
 void Image_72a260_alt1(__int64) __asm__("Image_72a260");
 void Image_72b080_alt1(__int64) __asm__("Image_72b080");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64 ProcMapSeqMind_760d00();
 
@@ -167,7 +167,7 @@ __int64 ProcMapSeqMind_760d00()
                                    8LL * (*(_DWORD*)(v10 + v11) & 0xFFF)) +
                         115LL) == 21) {
             if (v25_.v26 == nullptr) {
-              GameRoutine_60a310_alt1();
+              std_throw_bad_function_call_alt1();
             }
             (*(void (**)(_QWORD*, __int64))(*v25_.v26 + 48LL))(v25_.v26,
                                                                v10 + v11);

@@ -21,7 +21,7 @@ __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_6e5c60(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 __attribute__((swiftcall)) void HonorFile_9c7620(PSEUDO_X8 x8_,
                                                  unsigned __int16* result);
 
@@ -131,7 +131,7 @@ __attribute__((swiftcall)) void HonorFile_9c7620(PSEUDO_X8 x8_,
         v13 = v12 + 1;
         if ((unsigned __int64)(v12 + 1) >> 61 != 0) {
           *a2 = v7;
-          GameRoutine_6e5c60();
+          std_vector_throw_length_error();
         }
         v14 = v10 - v7;
         if (v14 >> 2 > v13) {

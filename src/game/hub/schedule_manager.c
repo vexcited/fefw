@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_d9fe20_alt1(_QWORD*) __asm__(
-    "game_hub_ScheduleManager_SetDateChangeEvent");
+__int64 game_hub_ScheduleManager_SetDateChangeEvent_d9fe20_alt1(
+    _QWORD*) __asm__("game_hub_ScheduleManager_SetDateChangeEvent");
 __int64 GameHr_f482e0(__int64);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 __int64 game_HashString(_QWORD);
@@ -70,11 +70,11 @@ void ScheduleManager_da0c00_alt1(char*, char*, char*,
                                  __int64) __asm__("ScheduleManager_da0c00");
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
-void __attribute__((noreturn)) GameRoutine_da01f0(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 void __attribute__((noreturn))
-GameRoutine_da01f0_alt1() __asm__("GameRoutine_da01f0");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void ScheduleManager_Destructor(_QWORD* a1);
 __int64 ScheduleManager_d9eb80(__int64 result);
 __int16* ScheduleManager_d9edf0();
@@ -102,8 +102,8 @@ __int64
 __int64 std___1___shared_weak_count_lock(_QWORD);
 extern __int64 (*GameData_1fdefc0[])();
 __int64 game_hub_ScheduleManager_SetDateChangeEvent(_QWORD* a1);
-__int64 GameRoutine_1a09d20_alt1(unsigned __int64,
-                                 __int64) __asm__("_ZnwmRKSt9nothrow_t_plt");
+__int64 plt_ZnwmRKSt9nothrow_t_alt1(unsigned __int64,
+                                    __int64) __asm__("_ZnwmRKSt9nothrow_t_plt");
 __int64 ScheduleManager_da03e0_alt4(
     __int64 result, _QWORD*, __int64 (**)(__int64*, __int64), unsigned __int64,
     __int64*, signed __int64) __asm__("ScheduleManager_da03e0");
@@ -617,7 +617,7 @@ LABEL_8:
     v18 = ((__int64)v13 - v16) >> 4;
     v19 = v18 + 1;
     if ((unsigned __int64)(v18 + 1) >> 60 != 0) {
-      GameRoutine_da01f0_alt1();
+      std_vector_throw_length_error_alt1();
     }
     v20 = v14 - v16;
     if (v20 >> 3 > v19) {
@@ -630,7 +630,7 @@ LABEL_8:
       v21 = v19;
     }
     if (v21 >> 60 != 0) {
-      GameRoutine_60a210_alt1();
+      std_throw_bad_array_new_length_alt1();
     }
     v22 = fw_memory_HeapManager_Allocate_alt1(*v6, 16 * v21, 16, 0);
     v23 = (__int64*)(v22 + v17);
@@ -706,7 +706,7 @@ LABEL_8:
     v37 = ((__int64)v15 - v36) >> 4;
     v38 = GameData_212c060;
     while (1) {
-      v39 = (__int64*)GameRoutine_1a09d20_alt1(16 * v37, v38);
+      v39 = (__int64*)plt_ZnwmRKSt9nothrow_t_alt1(16 * v37, v38);
       if (v39 != nullptr) {
         break;
       }
@@ -876,7 +876,7 @@ __int64 ScheduleManager_d9f4e0(__int64 a1)
           v18 = ((__int64)v12 - v58) >> 4;
           v19 = v18 + 1;
           if ((unsigned __int64)(v18 + 1) >> 60 != 0) {
-            GameRoutine_da01f0_alt1();
+            std_vector_throw_length_error_alt1();
           }
           if ((__int64)(v13 - v58) >> 3 > v19) {
             v19 = (__int64)(v13 - v58) >> 3;
@@ -888,7 +888,7 @@ __int64 ScheduleManager_d9f4e0(__int64 a1)
             v20 = v19;
           }
           if (v20 >> 60 != 0) {
-            GameRoutine_60a210_alt1();
+            std_throw_bad_array_new_length_alt1();
           }
           v21 = fw_memory_HeapManager_Allocate_alt1(
               *(_QWORD*)fw_memory_g_heap_manager_ptr, 16 * v20, 16, 0);
@@ -941,7 +941,7 @@ __int64 ScheduleManager_d9f4e0(__int64 a1)
     v27 = ((__int64)v12 - v58) >> 4;
     v28 = GameData_212c060;
     while (1) {
-      v29 = (__int64*)GameRoutine_1a09d20_alt1(16 * v27, v28);
+      v29 = (__int64*)plt_ZnwmRKSt9nothrow_t_alt1(16 * v27, v28);
       if (v29 != nullptr) {
         break;
       }
@@ -2297,7 +2297,7 @@ __int64 game_hub_ScheduleManager_SetDateChangeEvent_lambda0_Invoke(__int64 a1)
   }
   *(_DWORD*)(v2 + 232) = v3;
   GameHr_f482e0(v2);
-  return GameRoutine_d9fe20_alt1(v1);
+  return game_hub_ScheduleManager_SetDateChangeEvent_d9fe20_alt1(v1);
 }
 
 #pragma GCC visibility pop

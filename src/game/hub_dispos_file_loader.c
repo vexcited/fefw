@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_ca7f00(_QWORD);
+__int64 HubDisposFileLoader_ca7f00_rt(_QWORD);
 __int64 hub_ResetDisposition(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 (*GameData_1fd3ca8[])();
@@ -56,7 +56,7 @@ __int64 HubDisposFileLoader_Destructor(_QWORD* a1)
       v1 = v6;
     } while (v6 != v2);
   }
-  result = GameRoutine_ca7f00(a1[2]);
+  result = HubDisposFileLoader_ca7f00_rt(a1[2]);
   a1[2] = 0;
   a1[3] = 0;
   *a1 = GameData_1fd3ca8;

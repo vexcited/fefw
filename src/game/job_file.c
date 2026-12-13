@@ -11,10 +11,11 @@ __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 GameData_21c99c0;
 extern __int64 fw_memory_g_heap_manager_ptr;
-__attribute__((swiftcall)) void GameRoutine_677000(PSEUDO_X8, _QWORD);
+__attribute__((swiftcall)) void
+    game_JobFile_GetFromClassChangeCondition_677000(PSEUDO_X8, _QWORD);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_67afd0(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_67afd0(void);
 __int64* JobFile_676c00_alt1(__int64* result,
                              __int64 a2) __asm__("JobFile_676c00");
 __int64 JobFile_676ef0(__int64* a1);
@@ -61,15 +62,16 @@ extern int GameData_21c9940;
 unsigned __int64
 _ZN4game8DataFileINS_7JobDataES1_E12AddShortHashEjPS1_(unsigned __int64 result,
                                                        unsigned int, __int64);
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD);
-void __attribute__((noreturn)) GameRoutine_667c50();
+void __attribute__((noreturn)) std_vector_throw_length_error_667c50();
 void __attribute__((noreturn))
-GameRoutine_67afd0_alt1() __asm__("GameRoutine_67afd0");
-void __attribute__((noreturn))
-GameRoutine_67afd0_alt2(_QWORD) __asm__("GameRoutine_67afd0");
+std_vector_throw_length_error_67afd0_alt1() __asm__(
+    "std_vector_throw_length_error_67afd0");
+void __attribute__((noreturn)) std_vector_throw_length_error_67afd0_alt2(
+    _QWORD) __asm__("std_vector_throw_length_error_67afd0");
 __int64 JobFile_6763c0(__int64 a1, unsigned __int8* a2, __int64 a3);
 unsigned __int64 JobFile_Unknown4(_QWORD* a1);
 void JobFile_Unknown5();
@@ -394,7 +396,7 @@ unsigned __int64 JobFile_Unknown4(_QWORD* a1)
         v49 = v48 + 1;
         if ((unsigned __int64)(v48 + 1) >> 61 != 0) {
         LABEL_135:
-          GameRoutine_67afd0_alt1();
+          std_vector_throw_length_error_67afd0_alt1();
         }
         v50 = GameData_21c9890 - GameData_21c9880;
         if ((GameData_21c9890 - GameData_21c9880) >> 2 > v49) {
@@ -409,7 +411,7 @@ unsigned __int64 JobFile_Unknown4(_QWORD* a1)
         if (v51 != 0) {
           if (v51 >> 61 != 0) {
           LABEL_136:
-            GameRoutine_60a210_alt1();
+            std_throw_bad_array_new_length_alt1();
           }
           v52 = fw_memory_HeapManager_Allocate_alt1(
               *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v51, 16, 0);
@@ -622,7 +624,7 @@ void JobFile_676c00(__int64* a1, __int64 a2)
       v12 = ((__int64)v3 - v2) >> 3;
       v13 = v12 + 1;
       if ((unsigned __int64)(v12 + 1) >> 61 != 0) {
-        GameRoutine_67afd0_alt1();
+        std_vector_throw_length_error_67afd0_alt1();
       }
       v14 = v9 - v2;
       v15 = fw_memory_g_heap_manager_ptr;
@@ -637,7 +639,7 @@ void JobFile_676c00(__int64* a1, __int64 a2)
       }
       if (v16 != 0) {
         if (v16 >> 61 != 0) {
-          GameRoutine_60a210_alt1();
+          std_throw_bad_array_new_length_alt1();
         }
         v17 = a2;
         v18 = fw_memory_HeapManager_Allocate_alt1(
@@ -746,7 +748,7 @@ __int64 JobFile_676ef0(__int64* a1)
   v13[0] = v4;
   v13[1] = v4 + 1;
   v13[2] = v4 + 1;
-  GameRoutine_677000((void*)(v12), v13);
+  game_JobFile_GetFromClassChangeCondition_677000((void*)(v12), v13);
   v6 = v12[0];
   v7 = v12[1];
   if (v12[1] == v12[0]) {
@@ -821,7 +823,8 @@ game_JobFile_GetFromClassChangeCondition(PSEUDO_X8 x8_, __int64** result)
     goto LABEL_37;
   }
   if (v4 < 0) {
-    ((void(__attribute__((noreturn))*)(void))GameRoutine_67afd0_alt2)();
+    ((void(__attribute__((noreturn))*)(
+        void))std_vector_throw_length_error_67afd0_alt2)();
   }
   v21 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                        v4, 16, 0);
@@ -885,7 +888,7 @@ game_JobFile_GetFromClassChangeCondition(PSEUDO_X8 x8_, __int64** result)
           if ((unsigned __int64)(v14 + 1) >> 61 != 0) {
             a2[2] = v24;
             *a2 = v21;
-            GameRoutine_67afd0_alt2(result);
+            std_vector_throw_length_error_67afd0_alt2(result);
           }
           if ((__int64)(v24 - v21) >> 2 > v15) {
             v15 = (__int64)(v24 - v21) >> 2;
@@ -999,7 +1002,7 @@ __attribute__((swiftcall)) void JobFile_6772e0(PSEUDO_X8 x8_,
       v11 = (v6 - (char*)v4) >> 3;
       v12 = v11 + 1;
       if ((unsigned __int64)(v11 + 1) >> 61 != 0) {
-        GameRoutine_667c50();
+        std_vector_throw_length_error_667c50();
       }
       if ((__int64)(v5 - (_QWORD)v4) >> 2 > v12) {
         v12 = (__int64)(v5 - (_QWORD)v4) >> 2;
@@ -1012,7 +1015,7 @@ __attribute__((swiftcall)) void JobFile_6772e0(PSEUDO_X8 x8_,
       }
       if (v13 != 0) {
         if (v13 >> 61 != 0) {
-          GameRoutine_60a210_alt1();
+          std_throw_bad_array_new_length_alt1();
         }
         v14 = fw_memory_HeapManager_Allocate_alt1(*v8, 8 * v13, 16, 0);
       }

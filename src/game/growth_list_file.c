@@ -20,7 +20,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
-void __attribute__((noreturn)) GameRoutine_67afd0();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 __int64 game_GrowthListFile_GetJob(__int64* a1, __int64 a2, char a3);
 __attribute__((swiftcall)) void
 game_GrowthListFile_GetJobChanges(PSEUDO_X8 x8_, __int64* a1, unsigned int a2,
@@ -197,7 +197,7 @@ game_GrowthListFile_GetJobChanges(PSEUDO_X8 x8_, __int64* a1, unsigned int a2,
     }
     if ((a2 & 0x80000000) != 0) {
     LABEL_46:
-      GameRoutine_67afd0();
+      std_vector_throw_length_error();
     }
   }
   else {

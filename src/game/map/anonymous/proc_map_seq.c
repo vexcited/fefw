@@ -9,7 +9,7 @@ __int64 game_map_history_122d3c0(_QWORD, _QWORD);
 __int64 GameSubquestData_1257620(_QWORD, _QWORD);
 __int64 GameHr_1272ce0(_QWORD, _QWORD);
 __int64 GameHr_1272e40(_QWORD, _QWORD);
-__int64 GameHr_12b3d60(_QWORD);
+__int64 GameSideStoryData_fn_12b3d60(_QWORD);
 __int64 GameHr_629ac0(_QWORD, _QWORD);
 __int64
     _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
@@ -142,7 +142,7 @@ __int64 ProcMapSeq_Destructor(__int64 a1)
   v4 = *(__int64**)(*(_QWORD*)GameData_212c7b8[0] + 24LL);
   while (v3 != v4) {
     v5 = *v3++;
-    GameHr_12b3d60(v5);
+    GameSideStoryData_fn_12b3d60(v5);
   }
   v6 = game_GameModeData_instance_;
   if (game_GameModeData_instance_ != 0) {

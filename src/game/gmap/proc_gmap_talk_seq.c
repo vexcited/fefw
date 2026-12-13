@@ -55,8 +55,8 @@ __int64 game_gmap_ProcGmapTalkSeq_OpenSpots();
 __n128 ProcGmapTalkSeq_Destructor_alt1(__int64 a1) __asm__(
     "ProcGmapTalkSeq_Destructor");
 void ProcGmapTalkSeq_14d1c70(__int64 a1, __int64 a2, __int64 a3);
-__int64 GameRoutine_1317f10_alt1(float32x4_t*,
-                                 float32x4_t*) __asm__("game_gmap_1317f10");
+__int64 game_gmap_1317f10_rt_alt1(float32x4_t*,
+                                  float32x4_t*) __asm__("game_gmap_1317f10");
 __int64
 game_gmap_ProcGmapTalkSeq_SetCursorAtOpenSpot_closure_Invoke(__int64 a1,
                                                              float32x4_t** a2);
@@ -65,7 +65,7 @@ const char*
 game_HashString32_alt1(const char* result) __asm__("game_HashString32");
 unsigned __int64 GameRoutine_1130770_alt1(__int64, const char*,
                                           __int64*) __asm__("GameHr_1130770");
-void GameRoutine_658c00_alt1(__int64*) __asm__(
+void std_deque_dtor_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
     "EEED2B8nn210108Ev");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -319,8 +319,8 @@ __int64 ProcGmapTalkSeq_14d1360()
           return result;
         }
       }
-      return GameRoutine_1317f10_alt1(*(float32x4_t**)(*GameData_212d708 + 16),
-                                      v4 + 3);
+      return game_gmap_1317f10_rt_alt1(*(float32x4_t**)(*GameData_212d708 + 16),
+                                       v4 + 3);
     }
   }
   else if (v2 != v3) {
@@ -334,8 +334,8 @@ __int64 ProcGmapTalkSeq_14d1360()
         return result;
       }
     }
-    return GameRoutine_1317f10_alt1(*(float32x4_t**)(*GameData_212d708 + 16),
-                                    v4 + 3);
+    return game_gmap_1317f10_rt_alt1(*(float32x4_t**)(*GameData_212d708 + 16),
+                                     v4 + 3);
   }
   return result;
 }
@@ -495,8 +495,8 @@ game_gmap_ProcGmapTalkSeq_SetCursorAtOpenSpot_closure_Invoke(__int64 a1,
   result = COERCE_AS(__typeof__(result),
                      PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
   if (*a2 != nullptr) {
-    return GameRoutine_1317f10_alt1(*(float32x4_t**)(*GameData_212d708 + 16),
-                                    *a2 + 2);
+    return game_gmap_1317f10_rt_alt1(*(float32x4_t**)(*GameData_212d708 + 16),
+                                     *a2 + 2);
   }
   return result;
 }
@@ -539,7 +539,7 @@ LABEL_11:
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister(a1);
-  GameRoutine_658c00_alt1((__int64*)(a1 + 88));
+  std_deque_dtor_alt1((__int64*)(a1 + 88));
 }
 
 void ProcGmapTalkSeq_14d1c70(__int64 a1, __int64 a2, __int64 a3)

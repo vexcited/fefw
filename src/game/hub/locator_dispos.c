@@ -14,7 +14,7 @@ _QWORD* LocatorDispos_Destructor_alt1(_QWORD* result) __asm__(
 __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
         _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_db5550(__int64, __int64);
+__int64 LocatorDispos_db5550_rt(__int64, __int64);
 __int64 GameHr_db7770(_QWORD);
 __int64 game_hub_df7380(_QWORD, _QWORD, _QWORD);
 __int64 HubNatives_ccba40(_QWORD, _QWORD);
@@ -30,8 +30,8 @@ extern char GameData_1a9f09e;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) GameHr_65c760(void);
-void __attribute__((noreturn)) GameRoutine_db6220(void);
-void __attribute__((noreturn)) GameRoutine_db68c0(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error_db6220(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_db68c0(_QWORD);
 void __attribute__((noreturn)) String_60a1d0(_QWORD);
 __int64 LocatorDispos_db3460(__int64 result);
 _QWORD* LocatorDispos_db5ce0_alt2(__int64* a1,
@@ -54,10 +54,12 @@ __int64 game_hub_LocatorDispos_BuildInitTransformLocator_lambda1_Invoke_alt1(
     __int64 a1, __int64* a2,
     __int64* a3) __asm__("game_hub_LocatorDispos_BuildInitTransformLocator_"
                          "lambda1_Invoke");
-_QWORD* GameRoutine_64df20_alt1(_QWORD*, __int64, unsigned __int64) __asm__(
-    "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_"
-    "no_aliasILb1EEERS5_PKcm");
-_QWORD* GameRoutine_db5b60_alt1(__int64*, _QWORD*) __asm__(
+_QWORD* std_basic_string_std_basic_string_assign_no_alias_alt1(
+    _QWORD*, __int64,
+    unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
+                              "9allocatorIcEEE17__assign_"
+                              "no_aliasILb1EEERS5_PKcm");
+_QWORD* std_shared_ptr_std_vector_emplace_back_alt1(__int64*, _QWORD*) __asm__(
     "_ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj9EEEEENS_"
     "9allocatorIS5_EEE12emplace_backIJRKS5_EEERS5_DpOT_");
 _QWORD* Manager_66cc20_alt1(__int64*, _QWORD*) __asm__("Manager_66cc20");
@@ -90,7 +92,7 @@ __int64* LocatorDispos_db5ce0_alt1(__int64*,
 __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
         _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_60a020(__int64, __int64);
+__int64 fw_text_String_Assign_terminated_text(__int64, __int64);
 __int64 GameHr_d90ae0(__int64 result, __int64*);
 __int64
     _ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj9EEEEENS_9allocatorIS5_EEE12emplace_backIJRKS5_EEERS5_DpOT_(
@@ -123,7 +125,7 @@ __int64 std___1___shared_weak_count_lock(_QWORD);
 __n128 std___1___shared_weak_count___release_weak_alt1(_QWORD) __asm__(
     "std___1___shared_weak_count___release_weak");
 bool GameRoutine_db7770_alt1(_BYTE*) __asm__("GameHr_db7770");
-char* GameRoutine_60a060(char*, __int64, unsigned __int64);
+char* fw_text_String_Assign_explicit_length(char*, __int64, unsigned __int64);
 extern __int64 (*GameData_1fdf670[])();
 extern __int64 (*GameData_1fdf700[])();
 extern __int64 (*GameData_1fdf750[])();
@@ -142,12 +144,12 @@ unsigned __int8* Character_cb01a0(unsigned __int8* result, unsigned __int8*,
                                   __int64, __int64, __int64);
 void LocatorDispos_db3c00_alt1(unsigned __int8*, __int64, __int64, __int64,
                                __int64) __asm__("LocatorDispos_db3c00");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
-void __attribute__((noreturn)) GameRoutine_64aa00();
-void __attribute__((noreturn)) GameRoutine_db5cb0();
+void __attribute__((noreturn)) std_vector_throw_length_error_64aa00();
+void __attribute__((noreturn)) std_vector_throw_length_error_db5cb0();
 void __attribute__((noreturn)) String_60a1d0_alt1() __asm__("String_60a1d0");
 void __attribute__((noreturn)) String_60a230(void);
 void game_hub_e08150(__int64, __int64, _QWORD*);
@@ -214,7 +216,8 @@ __int64 std___1___shared_weak_count___release_weak_alt2(__int64) __asm__(
 void __attribute__((noreturn))
 GameRoutine_65c760_alt1() __asm__("GameHr_65c760");
 void __attribute__((noreturn))
-GameRoutine_db68c0_alt1() __asm__("GameRoutine_db68c0");
+std_vector_throw_length_error_db68c0_alt1() __asm__(
+    "std_vector_throw_length_error_db68c0");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void game_hub_LocatorDispos_Rebuild_lambda0_Invoke(__int64 a1, __int64 a2,
@@ -222,7 +225,8 @@ void game_hub_LocatorDispos_Rebuild_lambda0_Invoke(__int64 a1, __int64 a2,
 __int64 Character_cb01a0_alt1(__int64 result, unsigned __int8*, signed __int64,
                               const char*,
                               unsigned __int64) __asm__("Character_cb01a0");
-__int64 GameRoutine_1a09ce0_alt1(
+__int64
+plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
     __int64, const char*,
     unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
                               "9allocatorIcEEE6appendEPKcm_plt");
@@ -234,7 +238,7 @@ void __attribute__((noreturn)) String_60a230_alt1() __asm__("String_60a230");
 __int64 LocatorDispos_db22e0(char* a1);
 __int64 LocatorDispos_db26f0(__int64* a1);
 __attribute__((swiftcall)) void LocatorDispos_db2800(PSEUDO_X8 x8_, _QWORD* a1);
-_QWORD* GameRoutine_df7380_alt1(__int64, __int64,
+_QWORD* game_hub_df7380_rt_alt1(__int64, __int64,
                                 _QWORD*) __asm__("game_hub_df7380");
 _QWORD* GameRoutine_e07e20_alt1(unsigned __int8*) __asm__("GameHr_e07e20");
 _QWORD* GameRoutine_e08050_alt1(_QWORD*, __int64) __asm__("GameHr_e08050");
@@ -260,7 +264,8 @@ void LocatorDispos_db3c00_alt2(__int64, __int64, __int64, __int64,
 void Locator_df7860_alt1(_QWORD*, unsigned __int8*,
                          __int64) __asm__("Locator_df7860");
 void __attribute__((noreturn))
-GameRoutine_db6220_alt1() __asm__("GameRoutine_db6220");
+std_vector_throw_length_error_db6220_alt1() __asm__(
+    "std_vector_throw_length_error_db6220");
 void game_hub_e08150_alt1(__int64, __int64,
                           const char**) __asm__("game_hub_e08150");
 void LocatorDispos_Destructor(_QWORD* a1);
@@ -289,10 +294,12 @@ __int64* GameHr_cb27c0(__int64*, unsigned __int8*);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 void GameHr_cb2900(__int64, __int64*);
 __int64 LocatorDispos_db5550(__int64 a1, __int64 a2);
-_QWORD* GameRoutine_64df20_alt2(_QWORD*, __int64, unsigned __int64);
+_QWORD*
+std_basic_string_std_basic_string_assign_no_alias_alt2(_QWORD*, __int64,
+                                                       unsigned __int64);
 __int64 memmove_plt(__int64, __int64, unsigned __int64);
 __int64 memcpy_plt(__int64, __int64, unsigned __int64);
-__int64 GameRoutine_60a020_alt1(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text_alt1(__int64, const char*);
 __int64 LocatorDispos_db7380_alt3(__int64, __int64, unsigned __int64);
 __int64 fw_memory_HeapManager_Allocate_alt2(__int64, __int64, __int64,
                                             unsigned int);
@@ -301,12 +308,12 @@ unsigned __int64 strlen_plt(const char*);
 void GameRoutine_6b7aa0_alt2(__int64, __int64*, __int64*, unsigned __int64);
 void HubNatives_ccbf80_alt3(__int64);
 void Locator_df7860_alt2(_QWORD*, unsigned __int8*, __int64*);
-void __attribute__((noreturn)) GameRoutine_60a210_alt2();
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt2();
 void __attribute__((noreturn)) String_60a1d0_alt2();
 void nn_mem_StandardAllocator_Free_alt3(__int64, __int64);
 __attribute__((swiftcall)) void LocatorDispos_db4610(PSEUDO_X8 x8_, _QWORD* a1,
                                                      __int128* a2, char* a3);
-char* GameRoutine_60a020_alt2(char*, const char*);
+char* fw_text_String_Assign_terminated_text_alt2(char*, const char*);
 void Locator_df7860_alt3(_QWORD*, unsigned __int8*, __int64);
 
 __int64 GameConverge_8f0c60(_QWORD, _QWORD);
@@ -793,7 +800,9 @@ LocatorDispos_db2180(PSEUDO_X8 x8_, unsigned __int8* a1, unsigned __int8* a2)
   else {
     v17 = *((_QWORD*)a2 + 1);
   }
-  v18 = (__int64*)GameRoutine_1a09ce0_alt1((__int64)&v23_.v23, v16, v17);
+  v18 = (__int64*)
+      plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
+          (__int64)&v23_.v23, v16, v17);
   v19 = *v18;
   v20 = v18[1];
   *v18 = 0;
@@ -1896,7 +1905,7 @@ LABEL_19:
             v44 = ((__int64)v37 - v41) >> 4;
             v45 = v44 + 1;
             if ((unsigned __int64)(v44 + 1) >> 60 != 0) {
-              GameRoutine_db5cb0();
+              std_vector_throw_length_error_db5cb0();
             }
             v46 = v38 - v41;
             if (v46 >> 3 > v45) {
@@ -1909,7 +1918,7 @@ LABEL_19:
               v47 = v45;
             }
             if (v47 >> 60 != 0) {
-              GameRoutine_60a210_alt1();
+              std_throw_bad_array_new_length_alt1();
             }
             v48 = fw_memory_HeapManager_Allocate_alt1(*v42, 16 * v47, 16, 0);
             v49 = (_QWORD*)(v48 + v43);
@@ -2863,8 +2872,8 @@ __attribute__((swiftcall)) void LocatorDispos_db4610(PSEUDO_X8 x8_, _QWORD* a1,
   f_.v54_.v56 = v8;
   if (f_.v52_.v52 != (_QWORD*)((char*)a2 + 24)) {
     if ((*(_BYTE*)v9 & 1) != 0) {
-      GameRoutine_64df20_alt2(f_.v52_.v52, *((_QWORD*)a2 + 5),
-                              *((_QWORD*)a2 + 4));
+      std_basic_string_std_basic_string_assign_no_alias_alt2(
+          f_.v52_.v52, *((_QWORD*)a2 + 5), *((_QWORD*)a2 + 4));
     }
     else {
       v10 = *v9;
@@ -2896,7 +2905,8 @@ __attribute__((swiftcall)) void LocatorDispos_db4610(PSEUDO_X8 x8_, _QWORD* a1,
   }
   sprintf_plt((__int64)f_.v93_.v93, "%s::%s", "PushGroup", v15);
   sprintf_plt((__int64)f_.v95_.v95, "%s=%s", v14, (const char*)f_.v93_.v93);
-  GameRoutine_60a020_alt2((char*)f_.v46_.v46, (const char*)f_.v95_.v95);
+  fw_text_String_Assign_terminated_text_alt2((char*)f_.v46_.v46,
+                                             (const char*)f_.v95_.v95);
   v16 = *v13;
   v17 = strlen_plt(a3);
   if (v17 >= 0xFFFFFFFFFFFFFFF7LL) {
@@ -2967,7 +2977,7 @@ LABEL_22:
     v33 = (char*)v29 - v32;
     v34 = (((__int64)v29 - v32) >> 4) + 1;
     if (v34 >> 60 != 0) {
-      GameRoutine_db5cb0();
+      std_vector_throw_length_error_db5cb0();
     }
     v35 = v30 - v32;
     if (v35 >> 3 > v34) {
@@ -2980,7 +2990,7 @@ LABEL_22:
       v36 = v34;
     }
     if (v36 >> 60 != 0) {
-      GameRoutine_60a210_alt2();
+      std_throw_bad_array_new_length_alt2();
     }
     v37 = fw_memory_HeapManager_Allocate_alt2(*v19, 16 * v36, 16, 0);
     v38 = &v33[v37];
@@ -3086,7 +3096,7 @@ __attribute__((swiftcall)) void LocatorDispos_db4a70(PSEUDO_X8 x8_, _QWORD* a1,
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v12 + 8), 1u,
                               memory_order_relaxed);
   }
-  GameRoutine_db5b60_alt1((__int64*)(v11 + 664), &v15_.v15),
+  std_shared_ptr_std_vector_emplace_back_alt1((__int64*)(v11 + 664), &v15_.v15),
       result =
           COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
   v14 = v15_.v16;
@@ -3422,7 +3432,7 @@ __attribute__((swiftcall)) void game_hub_LocatorDispos_CreateExternalDataImpl(
   }
   if (0xAAAAAAAAAAAAAAABLL * (v46 >> 3) > 0xAAAAAAAAAAAAAAALL) {
   LABEL_109:
-    GameRoutine_64aa00(),
+    std_vector_throw_length_error_64aa00(),
         v31 = COERCE_AS(__typeof__(v31),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   }
@@ -3541,8 +3551,9 @@ LABEL_79:
       v61 = (__int64*)(*(_QWORD*)v58 + 616LL);
       if (&v76_.v76 != v61) {
         if ((*(_BYTE*)v61 & 1) != 0) {
-          GameRoutine_64df20_alt1(&v76_.v76, *(_QWORD*)(*(_QWORD*)v58 + 632LL),
-                                  *(_QWORD*)(*(_QWORD*)v58 + 624LL)),
+          std_basic_string_std_basic_string_assign_no_alias_alt1(
+              &v76_.v76, *(_QWORD*)(*(_QWORD*)v58 + 632LL),
+              *(_QWORD*)(*(_QWORD*)v58 + 624LL)),
               v31 = COERCE_AS(__typeof__(v31),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
         }
@@ -3555,7 +3566,7 @@ LABEL_79:
           v76_.v78 = (char*)v64;
         }
       }
-      GameRoutine_db5550((__int64)v79_.v79, *(_QWORD*)v58 + 24LL),
+      LocatorDispos_db5550_rt((__int64)v79_.v79, *(_QWORD*)v58 + 24LL),
           v31 = COERCE_AS(__typeof__(v31),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       if ((unsigned __int64)v60 >= a7[2]) {
@@ -3760,7 +3771,7 @@ LocatorDispos_db5260(PSEUDO_X8 x8_, __int64 a1, const char* a2,
     v25 = v19 - (char*)v45_.v45;
     v26 = 1 - 0x5555555555555555LL * ((v19 - (char*)v45_.v45) >> 3);
     if (v26 > 0xAAAAAAAAAAAAAAALL) {
-      GameRoutine_64aa00();
+      std_vector_throw_length_error_64aa00();
     }
     v40 = a3;
     v27 = 0xAAAAAAAAAAAAAAABLL * ((__int64)(v20 - (_QWORD)v45_.v45) >> 3);
@@ -3775,7 +3786,7 @@ LocatorDispos_db5260(PSEUDO_X8 x8_, __int64 a1, const char* a2,
     }
     if (v28 != 0) {
       if (v28 > 0xAAAAAAAAAAAAAAALL) {
-        GameRoutine_60a210_alt1();
+        std_throw_bad_array_new_length_alt1();
       }
       v29 = a5;
       v30 = a6;
@@ -3947,8 +3958,8 @@ __int64 LocatorDispos_db5550(__int64 a1, __int64 a2)
       SpineModel_64dde0((__int64*)(a1 + 88), v11, v12);
     }
     else if ((v4 & 1) != 0) {
-      GameRoutine_64df20_alt1((_QWORD*)(a1 + 88), *(_QWORD*)(a2 + 104),
-                              *(_QWORD*)(a2 + 96));
+      std_basic_string_std_basic_string_assign_no_alias_alt1(
+          (_QWORD*)(a1 + 88), *(_QWORD*)(a2 + 104), *(_QWORD*)(a2 + 96));
     }
     else {
       {
@@ -4007,7 +4018,8 @@ __int64 LocatorDispos_db5550(__int64 a1, __int64 a2)
       SpineModel_64dde0(v15, v22, v23);
     }
     else if ((v17 & 1) != 0) {
-      GameRoutine_64df20_alt1(v15, *(_QWORD*)(a2 + 176), *(_QWORD*)(a2 + 168));
+      std_basic_string_std_basic_string_assign_no_alias_alt1(
+          v15, *(_QWORD*)(a2 + 176), *(_QWORD*)(a2 + 168));
     }
     else {
       {
@@ -4051,7 +4063,8 @@ __int64 LocatorDispos_db5550(__int64 a1, __int64 a2)
       SpineModel_64dde0(v24, v30, v31);
     }
     else if ((v25 & 1) != 0) {
-      GameRoutine_64df20_alt1(v24, *(_QWORD*)(a2 + 224), *(_QWORD*)(a2 + 216));
+      std_basic_string_std_basic_string_assign_no_alias_alt1(
+          v24, *(_QWORD*)(a2 + 224), *(_QWORD*)(a2 + 216));
     }
     else {
       {
@@ -4094,8 +4107,8 @@ __int64 LocatorDispos_db5550(__int64 a1, __int64 a2)
       SpineModel_64dde0((__int64*)(a1 + 256), v37, v38);
     }
     else if ((v32 & 1) != 0) {
-      GameRoutine_64df20_alt1((_QWORD*)(a1 + 256), *(_QWORD*)(a2 + 272),
-                              *(_QWORD*)(a2 + 264));
+      std_basic_string_std_basic_string_assign_no_alias_alt1(
+          (_QWORD*)(a1 + 256), *(_QWORD*)(a2 + 272), *(_QWORD*)(a2 + 264));
     }
     else {
       {
@@ -4138,8 +4151,8 @@ __int64 LocatorDispos_db5550(__int64 a1, __int64 a2)
       SpineModel_64dde0((__int64*)(a1 + 304), v44, v45);
     }
     else if ((v39 & 1) != 0) {
-      GameRoutine_64df20_alt1((_QWORD*)(a1 + 304), *(_QWORD*)(a2 + 320),
-                              *(_QWORD*)(a2 + 312));
+      std_basic_string_std_basic_string_assign_no_alias_alt1(
+          (_QWORD*)(a1 + 304), *(_QWORD*)(a2 + 320), *(_QWORD*)(a2 + 312));
     }
     else {
       {
@@ -4182,8 +4195,8 @@ __int64 LocatorDispos_db5550(__int64 a1, __int64 a2)
       SpineModel_64dde0((__int64*)(a1 + 352), v51, v52);
     }
     else if ((v46 & 1) != 0) {
-      GameRoutine_64df20_alt1((_QWORD*)(a1 + 352), *(_QWORD*)(a2 + 368),
-                              *(_QWORD*)(a2 + 360));
+      std_basic_string_std_basic_string_assign_no_alias_alt1(
+          (_QWORD*)(a1 + 352), *(_QWORD*)(a2 + 368), *(_QWORD*)(a2 + 360));
     }
     else {
       {
@@ -4431,7 +4444,7 @@ __int64* LocatorDispos_db5ce0(__int64* a1, __int64* a2)
   v2 = a1[1] - *a1;
   v3 = 0x4FCACE213F2B3885LL * (v2 >> 3) + 1;
   if (v3 > 0x6A63BD81A98EF6LL) {
-    GameRoutine_db6220_alt1();
+    std_vector_throw_length_error_db6220_alt1();
   }
   v6 = fw_memory_g_heap_manager_ptr;
   if (0x9F959C427E56710ALL * ((a1[2] - *a1) >> 3) > v3) {
@@ -4446,7 +4459,7 @@ __int64* LocatorDispos_db5ce0(__int64* a1, __int64* a2)
   }
   if (v7 != 0) {
     if (v7 > 0x6A63BD81A98EF6LL) {
-      GameRoutine_60a210_alt1();
+      std_throw_bad_array_new_length_alt1();
     }
     v8 = fw_memory_HeapManager_Allocate_alt1(
         *(_QWORD*)fw_memory_g_heap_manager_ptr, 616 * v7, 16, 0);
@@ -4876,7 +4889,7 @@ LABEL_22:
   v29 = (char*)v23 - v28;
   v30 = 1 - 0x3333333333333333LL * (((__int64)v23 - v28) >> 3);
   if (v30 > 0x666666666666666LL) {
-    GameRoutine_db68c0_alt1();
+    std_vector_throw_length_error_db68c0_alt1();
   }
   v31 = 0xCCCCCCCCCCCCCCCDLL * ((__int64)(v24 - v28) >> 3);
   if (2 * v31 > v30) {
@@ -4899,7 +4912,7 @@ LABEL_22:
       goto LABEL_34;
     }
   LABEL_50:
-    GameRoutine_60a210_alt1();
+    std_throw_bad_array_new_length_alt1();
   }
   v33 = 0;
   v35 = (unsigned __int64)v29;
@@ -5000,7 +5013,7 @@ __int64 LocatorDispos_db6990(__int64 a1, __int64 a2, const char** a3)
   memmove_alt1((__int64)v8, (__int64)v3, v7);
 LABEL_10:
   v8[v7] = 0;
-  GameRoutine_df7380_alt1(a1, a2, v12_.v12);
+  game_hub_df7380_rt_alt1(a1, a2, v12_.v12);
   if ((v12_.v12[0] & 1) != 0 && v12_.v13 != nullptr) {
     v10 = 128;
     if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
@@ -5166,8 +5179,8 @@ void game_hub_LocatorDispos_CreateExternalDataImpl_lambda1_Invoke(__int64 a1,
     rec_.v14_.v14 = 0;
     if (&rec_.v14_.v14 != (__int64*)a2) {
       if ((*(_BYTE*)a2 & 1) != 0) {
-        GameRoutine_64df20_alt1(&rec_.v14_.v14, *(_QWORD*)(a2 + 16),
-                                *(_QWORD*)(a2 + 8));
+        std_basic_string_std_basic_string_assign_no_alias_alt1(
+            &rec_.v14_.v14, *(_QWORD*)(a2 + 16), *(_QWORD*)(a2 + 8));
       }
       else {
         v7 = *(_QWORD*)(a2 + 8);
@@ -5176,7 +5189,7 @@ void game_hub_LocatorDispos_CreateExternalDataImpl_lambda1_Invoke(__int64 a1,
         rec_.v14_.v16 = *(_QWORD*)(a2 + 16);
       }
     }
-    GameRoutine_db5550((__int64)rec_.v17_.v17, (__int64)v4);
+    LocatorDispos_db5550_rt((__int64)rec_.v17_.v17, (__int64)v4);
     v8 = *(_QWORD*)(a1 + 8);
     v9 = *(__int64**)(v8 + 8);
     if ((unsigned __int64)v9 >= *(_QWORD*)(v8 + 16)) {
@@ -5359,8 +5372,8 @@ void game_hub_LocatorDispos_BuildInitTransformLocator_lambda1_Invoke(__int64 a1,
     rec_.v14_.v14 = 0;
     if (&rec_.v14_.v14 != (__int64*)a2) {
       if ((*(_BYTE*)a2 & 1) != 0) {
-        GameRoutine_64df20_alt1(&rec_.v14_.v14, *(_QWORD*)(a2 + 16),
-                                *(_QWORD*)(a2 + 8));
+        std_basic_string_std_basic_string_assign_no_alias_alt1(
+            &rec_.v14_.v14, *(_QWORD*)(a2 + 16), *(_QWORD*)(a2 + 8));
       }
       else {
         v7 = *(_QWORD*)(a2 + 8);
@@ -5369,7 +5382,7 @@ void game_hub_LocatorDispos_BuildInitTransformLocator_lambda1_Invoke(__int64 a1,
         rec_.v14_.v16 = *(_QWORD*)(a2 + 16);
       }
     }
-    GameRoutine_db5550((__int64)rec_.v17_.v17, (__int64)v4);
+    LocatorDispos_db5550_rt((__int64)rec_.v17_.v17, (__int64)v4);
     v8 = *(_QWORD*)(a1 + 8);
     v9 = *(__int64**)(v8 + 8);
     if ((unsigned __int64)v9 >= *(_QWORD*)(v8 + 16)) {
@@ -5462,7 +5475,7 @@ _QWORD* LocatorDispos_db7380(__int64 a1, __int64 a2, unsigned __int64 a3)
   } v45_;
   char v51;
 
-  GameRoutine_60a060((char*)(a1 + 352), a2, a3);
+  fw_text_String_Assign_explicit_length((char*)(a1 + 352), a2, a3);
   v4 = (_QWORD*)GameData_212dbb8[0];
   if (*(_QWORD*)GameData_212dbb8[0] != 0) {
     v5 = *(_QWORD*)GameData_212dbb8[0] + 248LL;

@@ -21,7 +21,7 @@ extern __int64 (*game_gmap_TroopUnit_vtable[])();
 __int64 game_gmap_TroopUnitList_CreateReinforce_lambda0_Invoke(__int64 a1,
                                                                __int64* a2);
 __int64 GameHr_6c6da0(__int64);
-__int64 GameHr_995da0(_QWORD*, __int64, int);
+__int64 TroopUnitList_995da0_hr(_QWORD*, __int64, int);
 __int64 Impl_13261c0(__int64);
 __int64 Troop_133e6e0(__int64);
 __int64 Unit_6ca760(__int64, _WORD*);
@@ -304,7 +304,8 @@ __int64 game_gmap_TroopUnitList_CreateReinforce(__int64 result, __int64 a2,
   v12 = *(_QWORD*)(v4 + 568);
   *(_DWORD*)(v4 + 80) = v7;
   if (1884841763 * (unsigned int)((unsigned __int64)(v11 - v12) >> 4) == 0) {
-    result = GameHr_995da0((_QWORD*)(v4 + 560), *(_QWORD*)(v4 + 96), v7);
+    result =
+        TroopUnitList_995da0_hr((_QWORD*)(v4 + 560), *(_QWORD*)(v4 + 96), v7);
     v14 = *(_QWORD*)(v4 + 96);
     v15 = *(unsigned int*)(v4 + 80);
     v16 = *(__int64 (****)(_QWORD))(v4 + 616);

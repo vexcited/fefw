@@ -40,7 +40,7 @@ QuestSupport_1030ce0(PSEUDO_X8 x8_, __int64 unused_int0, __int64 a1,
                      double unused_float0, double a3);
 __attribute__((swiftcall)) void
 LocatorDispos_db1f30_alt1(PSEUDO_X8, __int64*) __asm__("LocatorDispos_db1f30");
-__int64 GameRoutine_1030ad0_alt1(__int64 result) __asm__(
+__int64 std_shared_ptr_dtor_alt1(__int64 result) __asm__(
     "_ZNSt3__110shared_ptrIN4game11UnrecoveredILj53EEEED2B8nn210108Ev");
 __int64 std___1___shared_weak_count___release_weak_alt2(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
@@ -526,7 +526,7 @@ QuestSupport_1030400(PSEUDO_X8 x8_, __int64 unused_int0, __int64* a1)
                                   memory_order_relaxed);
                             }
                             v81 = *(unsigned __int8*)(v79 + 272);
-                            GameRoutine_1030ad0_alt1((__int64)&v85_.v85);
+                            std_shared_ptr_dtor_alt1((__int64)&v85_.v85);
                             if (v81 == 1) {
                               *(_QWORD*)&v83 = *(_QWORD*)(*v75 + 184);
                               LODWORD(v82) = *(_DWORD*)(*v75 + 192);

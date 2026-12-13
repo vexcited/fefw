@@ -79,7 +79,7 @@ __int64 ui_LayoutAccessor_IsPaneVisible_alt1(__int64*, const char*);
 __int64 ui_LayoutAccessor_SetPaneVisible_alt1(__int64 result, const char*,
                                               char);
 __int64 ui_LayoutAccessor_SetScale_alt1(__int64 result, _QWORD*);
-char* GameRoutine_a4dbe0_alt1(__int64, const char*, char);
+char* task_a4dbe0_rt_alt1(__int64, const char*, char);
 int memcmp_plt(__int64, __int64, unsigned __int64);
 void GameRoutine_156c5d0_alt1(__int64, __int64, char);
 void Manager_a51e10_alt1(__int64, unsigned int, unsigned int, int);
@@ -98,7 +98,7 @@ __int64 ProcHubUI_1634f50(__int64 result);
 __int64 GameHr_1562680(__int64 result, const char*, float);
 __int64 LayoutAccessor_1563280(__int64*, __int64, char);
 __int64 ProcHubUI_1635160(__int64 result);
-__int64 GameRoutine_155e830(_QWORD, _QWORD);
+__int64 LayoutAccessor_155e830_rt(_QWORD, _QWORD);
 __int64* LayoutAccessor_155fbe0_alt2(__int64*, const char*);
 __int64 _ZN2ui14LayoutAccessor11SetPriorityEi(_QWORD, _QWORD);
 __int64
@@ -273,7 +273,7 @@ __int64 ProcHubUI_16340d0(__int64 result)
                 v27_.v42 = 8;
                 v27_.v28 = -65529;
                 v27_.v29 = -65528;
-                v17 = GameRoutine_a4dbe0_alt1(v16, "MID_Sys_Distance", 0);
+                v17 = task_a4dbe0_rt_alt1(v16, "MID_Sys_Distance", 0);
                 if (v17 != nullptr) {
                   v18 = (__int64)v17;
                   v19 = ui_LayoutAccessor_FindTextBox_alt1(v4,
@@ -1121,10 +1121,10 @@ __int64 ProcHubUI_1635490(__int64 result)
       _ZN2ui14LayoutAccessor5SetupERKNSt3__110shared_ptrINS_6LayoutEEE(
           result + 168, v9);
     }
-    GameRoutine_155e830(v2 + 168, 1);
+    LayoutAccessor_155e830_rt(v2 + 168, 1);
     _ZN2ui14LayoutAccessor11SetPriorityEi(v2 + 168, 4294967294LL);
     v3 = LayoutAccessor_155fbe0_alt2(v2 + 168, "L_AccessPoint");
-    result = GameRoutine_155e830(v3, 0);
+    result = LayoutAccessor_155e830_rt(v3, 0);
     v4 = *(unsigned __int8**)(v2 + 16);
     if (v4 != nullptr) {
       v5 = *v4;

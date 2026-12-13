@@ -46,14 +46,14 @@ extern __int64 (*GameData_211e978[])();
 extern __int64 (*GameData_211e9f8[])();
 extern __int64* GameData_212c780;
 struct PseudoSret Pane_58dfa0(void);
-void __attribute__((noreturn)) GameRoutine_60a310_alt1(_QWORD) __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1(_QWORD) __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void game_gmap_GmapSpotNameManager_Update_alt1(__int64 a1, _BYTE* a2) __asm__(
     "game_gmap_GmapSpotNameManager_Update");
 __int64 LayoutAccessor_1567000_alt1(__int64,
                                     char) __asm__("LayoutAccessor_1567000");
-void GameRoutine_17bd0e0_alt1(__int64) __asm__("game_gmap_17bd0e0");
-void __attribute__((noreturn)) GameRoutine_60a310_alt2() __asm__(
+void game_gmap_17bd0e0_rt_alt1(__int64) __asm__("game_gmap_17bd0e0");
+void __attribute__((noreturn)) std_throw_bad_function_call_alt2() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void game_gmap_GmapSpotNameManager_ShowOnlyDagsionHp(__int64 a1, char a2);
 __int64 GmapSpotNameManager_17be200_alt1(__int64 result) __asm__(
@@ -125,7 +125,7 @@ void game_gmap_GmapSpotNameManager_ShowOnlyDagsionHp(__int64 a1, char a2)
     v4 = v13_.v14;
     v5 -= 120;
     if (v13_.v14 == nullptr) {
-      GameRoutine_60a310_alt2(),
+      std_throw_bad_function_call_alt2(),
           v7 = COERCE_AS(__typeof__(v7),
                          PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     }
@@ -178,7 +178,7 @@ LABEL_10:
                          PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     }
     if ((v11 & 0x20000) != 0) {
-      GameRoutine_17bd0e0_alt1(a1),
+      game_gmap_17bd0e0_rt_alt1(a1),
           v7 = COERCE_AS(__typeof__(v7),
                          PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     }
@@ -517,7 +517,7 @@ void game_gmap_GmapSpotNameManager_Update(__int64 a1, int* a2)
     v27 -= 120;
     if (v112_.v113 == nullptr) {
     LABEL_63:
-      GameRoutine_60a310_alt2(),
+      std_throw_bad_function_call_alt2(),
           v29 = COERCE_AS(__typeof__(v29), PSEUDO_REGISTER(float, "s0", "=w"));
     }
   }

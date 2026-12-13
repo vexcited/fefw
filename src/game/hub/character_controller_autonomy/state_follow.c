@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_cb22c0(_QWORD, _QWORD);
+__int64 StateFollow_cb22c0_rt(_QWORD, _QWORD);
 __int64 game_zview_d0e440(_QWORD, char);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
@@ -253,7 +253,7 @@ __int64 StateFollow_Unknown5(__int64 a1)
   v15_.v16 = 0;
 
 LABEL_14:
-  GameRoutine_cb22c0(v4, &v15_.v15);
+  StateFollow_cb22c0_rt(v4, &v15_.v15);
   if (v15_.v16 != 0) {
     std___1___shared_weak_count___release_weak(v15_.v16);
   }

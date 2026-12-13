@@ -13,7 +13,7 @@ extern __int64 (*GameData_1fe17e8[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_df5ca0(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error_df5ca0(_QWORD);
 __int64 CharacterBehaviorStack_Destructor_alt1(_QWORD* a1) __asm__(
     "CharacterBehaviorStack_Destructor");
 char* CharacterBehaviorStack_df5660_alt1(
@@ -39,11 +39,11 @@ float atan2f(float, float);
 float32x4_t* CharacterBehaviorStack_df6260_alt1(
     float32x4_t* result, __int64*) __asm__("CharacterBehaviorStack_df6260");
 void CharacterRotate_d519c0(int8x16_t*);
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
-void __attribute__((noreturn)) GameRoutine_cdcc10();
-void __attribute__((noreturn))
-GameRoutine_cdcc10_alt1(_QWORD) __asm__("GameRoutine_cdcc10");
+void __attribute__((noreturn)) std_vector_throw_length_error_cdcc10();
+void __attribute__((noreturn)) std_vector_throw_length_error_cdcc10_alt1(
+    _QWORD) __asm__("std_vector_throw_length_error_cdcc10");
 bool CharacterBehaviorStack_StackMove_Unknown4(__int64 a1);
 __attribute__((swiftcall)) void
 CharacterBehaviorStack_StackMove_Unknown6(PSEUDO_X8 x8_, __int64 result);
@@ -62,7 +62,8 @@ __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 __int64 std___1___shared_weak_count___release_weak_alt2(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 void __attribute__((noreturn))
-GameRoutine_df5ca0_alt1() __asm__("GameRoutine_df5ca0");
+std_vector_throw_length_error_df5ca0_alt1() __asm__(
+    "std_vector_throw_length_error_df5ca0");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 char* CharacterBehaviorStack_df5660(__int64* a1, char* a2, _QWORD* a3);
@@ -81,8 +82,8 @@ __int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 fw_memory_HeapManager_Allocate_alt2(__int64, __int64, __int64,
                                             unsigned int);
 __int64 std___1___shared_weak_count___release_weak_alt3(__int64);
-void __attribute__((noreturn)) GameRoutine_60a210_alt2();
-void __attribute__((noreturn)) GameRoutine_df5ca0_alt2();
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt2();
+void __attribute__((noreturn)) std_vector_throw_length_error_df5ca0_alt2();
 void nn_mem_StandardAllocator_Free_alt3(__int64, __int64);
 
 void CharacterBehaviorStack_Destructor(_QWORD* a1)
@@ -169,7 +170,7 @@ char* CharacterBehaviorStack_df5660(__int64* a1, char* a2, _QWORD* a3)
     v10 = (char*)*a1;
     v11 = ((__int64)&v3[-*a1] >> 4) + 1;
     if (v11 >> 60 != 0) {
-      GameRoutine_df5ca0_alt1();
+      std_vector_throw_length_error_df5ca0_alt1();
     }
     v12 = v4 - (_QWORD)v10;
     v13 = (__int64*)fw_memory_g_heap_manager_ptr;
@@ -181,7 +182,7 @@ char* CharacterBehaviorStack_df5660(__int64* a1, char* a2, _QWORD* a3)
     }
     if (v11 != 0) {
       if (v11 >> 60 != 0) {
-        GameRoutine_60a210_alt1();
+        std_throw_bad_array_new_length_alt1();
       }
       v14 = 16 * v11;
       v15 = fw_memory_HeapManager_Allocate_alt1(
@@ -421,7 +422,7 @@ void CharacterBehaviorStack_df5940(_QWORD* a1, char** a2, char a3, double a4)
     v30 = ((__int64)v25 - v28) >> 4;
     v31 = v30 + 1;
     if ((unsigned __int64)(v30 + 1) >> 60 != 0) {
-      GameRoutine_df5ca0_alt2();
+      std_vector_throw_length_error_df5ca0_alt2();
     }
     v32 = v26 - v28;
     if (v32 >> 3 > v31) {
@@ -434,7 +435,7 @@ void CharacterBehaviorStack_df5940(_QWORD* a1, char** a2, char a3, double a4)
       v33 = v31;
     }
     if (v33 >> 60 != 0) {
-      GameRoutine_60a210_alt2();
+      std_throw_bad_array_new_length_alt2();
     }
     v34 = fw_memory_HeapManager_Allocate_alt2(*v16, 16 * v33, 16, 0);
     v35 = (__int64*)(v34 + v29);
@@ -716,7 +717,7 @@ void CharacterBehaviorStack_df6260(__int64* result, __int64* a2)
   if (v3 != v2) {
     if (v4 < 0) {
     LABEL_30:
-      GameRoutine_cdcc10();
+      std_vector_throw_length_error_cdcc10();
     }
     v7 = (__int64*)fw_memory_g_heap_manager_ptr;
     v8 = fw_memory_HeapManager_Allocate_alt1(
@@ -787,7 +788,7 @@ void CharacterBehaviorStack_df6260(__int64* result, __int64* a2)
                 v28 = v26;
               }
               if (v28 >> 60 != 0) {
-                GameRoutine_60a210_alt1();
+                std_throw_bad_array_new_length_alt1();
               }
               v29 = fw_memory_HeapManager_Allocate_alt1(*v7, 16 * v28, 16, 0);
               v30 = (float32x4_t*)(v29 + v24);
@@ -1020,7 +1021,7 @@ void CharacterBehaviorStack_StackMoveLoop_Destructor(__int64 a1)
   }
   else {
     if (v6 < 0) {
-      GameRoutine_cdcc10();
+      std_vector_throw_length_error_cdcc10();
     }
     v7 = v6 & 0x7FFFFFFFFFFFFFF0LL;
     v8 = fw_memory_HeapManager_Allocate_alt1(

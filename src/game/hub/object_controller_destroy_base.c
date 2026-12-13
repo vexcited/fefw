@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_e1b4d0(PSEUDO_X8);
+__attribute__((swiftcall)) void game_hub_e1b4d0_rt(PSEUDO_X8);
 __attribute__((swiftcall)) void Object_dfd7e0(PSEUDO_X8, __int64, __int64);
 __attribute__((swiftcall)) void game_hub_e1c160(PSEUDO_X8, __int64, char*,
                                                 __int64*);

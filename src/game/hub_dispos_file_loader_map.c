@@ -12,11 +12,11 @@ __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 (*game_HubDisposFileLoaderMap_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 HubDisposFileLoaderMap_Destructor(_QWORD* a1);
-void GameRoutine_c8d600_alt1(_QWORD*) __asm__(
+void game_DataFile_dtor_c8d600_alt1(_QWORD*) __asm__(
     "_ZN4game8DataFileINS_18HubObjectDataArrayENS_13HubObjectDataEED2Ev");
-void GameRoutine_c8d8a0_alt1(_QWORD*) __asm__(
+void game_DataFile_dtor_c8d8a0_alt1(_QWORD*) __asm__(
     "_ZN4game8DataFileINS_19HubLocatorDataArrayENS_14HubLocatorDataEED2Ev");
-void GameRoutine_c8db40_alt1(_QWORD*) __asm__(
+void game_DataFile_dtor_c8db40_alt1(_QWORD*) __asm__(
     "_ZN4game8DataFileINS_16HubBBDisposArrayENS_15HubBBDisposDataEED2Ev");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -48,9 +48,9 @@ __int64 HubDisposFileLoaderMap_Destructor(_QWORD* a1)
     nn_mem_StandardAllocator_Free_alt1(
         *(_QWORD*)fw_memory_g_heap_manager_ptr + v3, v1);
   }
-  GameRoutine_c8d600_alt1(a1 + 76);
-  GameRoutine_c8d8a0_alt1(a1 + 44);
-  GameRoutine_c8db40_alt1(a1 + 12);
+  game_DataFile_dtor_c8d600_alt1(a1 + 76);
+  game_DataFile_dtor_c8d8a0_alt1(a1 + 44);
+  game_DataFile_dtor_c8db40_alt1(a1 + 12);
   v4 = a1[11];
   a1[11] = 0;
   if (v4 != 0) {

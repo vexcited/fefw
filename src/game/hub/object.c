@@ -63,7 +63,7 @@ __n128 nn_os_LockMutex(_QWORD);
 __n128 nn_os_UnlockMutex(_QWORD);
 __n128 std___1___shared_weak_count___release_weak_alt1(_QWORD) __asm__(
     "std___1___shared_weak_count___release_weak");
-char* GameRoutine_60a060(char*, __int64, unsigned __int64);
+char* fw_text_String_Assign_explicit_length(char*, __int64, unsigned __int64);
 extern _QWORD as_g_context_slots[16384];
 extern _UNKNOWN* GameData_212c2a0;
 extern _UNKNOWN* GameData_212d308;
@@ -85,7 +85,7 @@ extern int* GameData_212df08;
 extern int* GameData_212ea88;
 extern int* GameData_212ec68;
 long double wld_a7f140(__int64, __int64, __int64);
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void game_hub_dfc300(__int64, int, float, __int64, __int64, __int64, __int64);
 __int64 game_hub_Object_EnableAccess_alt1(__int64 (**a1)(), __int64 a2,
@@ -105,8 +105,8 @@ game_hub_dfbc80_alt1(PSEUDO_X8, __int64, __int64, __int64,
                      unsigned int) __asm__("game_hub_dfbc80");
 extern _UNKNOWN as_g_context_slots_alt1 __asm__("as_g_context_slots");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
-long double GameRoutine_a7f140_alt1(__int64, __int64,
-                                    const char*) __asm__("wld_a7f140");
+long double wld_a7f140_rt_alt1(__int64, __int64,
+                               const char*) __asm__("wld_a7f140");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -1141,7 +1141,7 @@ void Object_dfcd80(__int64 a1, __int64 a2, unsigned __int64 a3)
 
   v4 = a3;
   v5 = (unsigned __int8*)a2;
-  GameRoutine_60a060((char*)(a1 + 776), a2, a3);
+  fw_text_String_Assign_explicit_length((char*)(a1 + 776), a2, a3);
   v6 = *(_QWORD*)(a1 + 800);
   v7 = *(_QWORD*)(v6 + 8);
   v8 = *(_QWORD*)(v6 + 16);
@@ -1876,7 +1876,7 @@ __attribute__((swiftcall)) void Object_dfd7e0(PSEUDO_X8 x8_, __int64 a1,
         if (v10 != v12) {
           v15 = *(_QWORD*)(v12 + 8);
           if (v15 != 0) {
-            GameRoutine_a7f140_alt1(v15, (__int64)a3, a2),
+            wld_a7f140_rt_alt1(v15, (__int64)a3, a2),
                 result = COERCE_AS(__typeof__(result),
                                    PSEUDO_REGISTER(__n128, "v0", "=w"));
             return;
@@ -2076,7 +2076,7 @@ __int64 game_hub_Object_EnableAccess_lambda0_Invoke(__int64 a1)
   }
   v11 = *(_QWORD*)(a1 + 48);
   if (v11 == 0) {
-    GameRoutine_60a310_alt1();
+    std_throw_bad_function_call_alt1();
   }
   return (*(__int64 (**)(__int64))(*(_QWORD*)v11 + 48LL))(v11);
 }

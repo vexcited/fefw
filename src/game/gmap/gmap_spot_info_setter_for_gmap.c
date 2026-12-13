@@ -5,7 +5,7 @@
 
 #pragma GCC visibility push(hidden)
 
-_QWORD* GameRoutine_1657240(_QWORD* result);
+_QWORD* GmapSpotInfoSetterForGmap_1657240_rt(_QWORD* result);
 __int64 Pane_58fac0(_QWORD, _QWORD);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -40,7 +40,7 @@ extern __int64* GameData_212c998[148];
 extern __int64* GameData_212d678[2];
 extern __int64* GameData_212e348;
 extern __int64* msg_MessageManager_instance__ptr[2];
-void __attribute__((noreturn)) GameRoutine_165dd60(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64 GmapSpotInfoSetterForGmap_165b440_alt1(
@@ -69,16 +69,16 @@ __int64 ui_LayoutAccessor_FindPane_alt1(__int64*, const char*) __asm__(
     "ui_LayoutAccessor_FindPane");
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, const char*) __asm__(
     "ui_LayoutAccessor_FindTextBox");
-char* GameRoutine_a4dbe0_alt1(__int64, const char*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt1(__int64, const char*, char,
+                          void*) __asm__("task_a4dbe0");
 char* game_util_Format_alt1(const char*, ...) __asm__("game_util_Format");
 unsigned __int64 GameHr_1562680(unsigned __int64 result, char*, float);
 void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void GameRoutine_165dad0_alt1(_QWORD*, __int64*,
                               __int64) __asm__("GameHr_165dad0");
 void __attribute__((noreturn))
-GameRoutine_165dd60_alt1() __asm__("GameRoutine_165dd60");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -332,7 +332,7 @@ void GmapSpotInfoSetterForGmap_165b440(__int64*** a1, unsigned int a2, char a3)
   v85_.v100 = 8;
   v85_.v86 = -65529;
   v85_.v87 = -65528;
-  v20 = GameRoutine_a4dbe0_alt1(v18, v17, 0, v85_.v85);
+  v20 = task_a4dbe0_rt_alt1(v18, v17, 0, v85_.v85);
   if (v20 != nullptr) {
     v21 = ui_LayoutAccessor_FindTextBox_alt1(v9, "T_Txt");
     if (v21 != 0) {
@@ -477,7 +477,7 @@ LABEL_62:
     v55 = (char*)v49 - (char*)v54;
     v56 = 1 - 0x71C71C71C71C71C7LL * (v55 >> 3);
     if (v56 > 0x38E38E38E38E38ELL) {
-      GameRoutine_165dd60_alt1();
+      std_vector_throw_length_error_alt1();
     }
     v57 = fw_memory_g_heap_manager_ptr;
     v58 = 0x8E38E38E38E38E39LL * (v48 - v54);
@@ -493,7 +493,7 @@ LABEL_62:
     }
     if (v60 != 0) {
       if (v60 > 0x38E38E38E38E38ELL) {
-        GameRoutine_60a210_alt1();
+        std_throw_bad_array_new_length_alt1();
       }
       v61 = fw_memory_HeapManager_Allocate_alt1(
           *(_QWORD*)fw_memory_g_heap_manager_ptr, 72 * v60, 16, 0);
@@ -731,7 +731,7 @@ __int64 GmapSpotInfoSetterForGmap_DeletingDestructor(_QWORD* a1)
   v3 = a1 + 5;
   v4 = fw_memory_g_heap_manager_ptr;
   if (a1[5] != 0) {
-    GameRoutine_1657240(a1 + 5);
+    GmapSpotInfoSetterForGmap_1657240_rt(a1 + 5);
     if (*v3 != 0) {
       v5 = 128;
       if (*(_QWORD*)(*(_QWORD*)v4 + 200LL) == 0) {

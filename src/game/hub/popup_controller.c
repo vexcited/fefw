@@ -4,7 +4,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_d7e7a0(_QWORD);
+__int64 PopupController_d7e7a0_rt(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*game_hub_PopupController_vtable[])();
@@ -29,7 +29,7 @@ extern __int64 GameData_21f3d10;
 extern __int64 game_GameModeData_instance_;
 extern __int64 game_ProcGameSkipView_instance_;
 extern __int64 game_hub_ProcHubSeqView_instance_;
-void __attribute__((noreturn)) GameRoutine_64aa00(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error_64aa00(_QWORD);
 __int64
 PopupController_d7bf00_alt1(__int64 result) __asm__("PopupController_d7bf00");
 bool PopupController_d7c8b0(__int64 a1, __int64 a2);
@@ -93,7 +93,7 @@ _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_ali
     _QWORD*, __int64, unsigned __int64);
 __attribute__((swiftcall)) void game_db1400(PSEUDO_X8, __int64, __int64);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
-__int64 GameHr_d9cfa0(__int64, __int64, __int64, __int64, unsigned int);
+__int64 Manager_d9cfa0(__int64, __int64, __int64, __int64, unsigned int);
 __int64 Registration_a4da40(__int64, __int64);
 __int64 fw_text_String_CopyTerminated_alt1(
     __int64*, __int64,
@@ -108,7 +108,7 @@ extern __int64 GameData_212dbb8[9];
 extern __int64 GameData_22127a8;
 int __cxa_guard_acquire(__int64);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_919020();
+void __attribute__((noreturn)) std_vector_throw_length_error_919020();
 void __cxa_guard_release(__int64);
 __int64 PopupController_d7c300(float32x4_t* a1);
 void PopupController_d7e220(__int64 a1);
@@ -148,7 +148,7 @@ __int64 PopupController_Destructor(__int64 a1)
     }
     do {
       v3 -= 80;
-      GameRoutine_d7e7a0(v3);
+      PopupController_d7e7a0_rt(v3);
     } while (v3 != v1);
     v4 = *(_QWORD*)(a1 + 280);
     *(_QWORD*)(a1 + 288) = v1;
@@ -3119,7 +3119,7 @@ _QWORD* PopupController_d7e0e0(_QWORD* result, __int64* a2)
   v10 = v9 - v8;
   if (v9 != v8) {
     if (0xAAAAAAAAAAAAAAABLL * (v10 >> 3) >= 0xAAAAAAAAAAAAAABLL) {
-      GameRoutine_64aa00(result);
+      std_vector_throw_length_error_64aa00(result);
     }
     result = (_QWORD*)fw_memory_HeapManager_Allocate(
         *(_QWORD*)fw_memory_g_heap_manager_ptr, v9 - v8, 16, 0);
@@ -3318,7 +3318,7 @@ void PopupController_d7e220(__int64 a1)
           v29 = (__int64)(v25 - v23) >> 5;
           v30 = v29 + 1;
           if ((unsigned __int64)(v29 + 1) >> 59 != 0) {
-            GameRoutine_919020();
+            std_vector_throw_length_error_919020();
           }
           if ((__int64)(v24 - v23) >> 4 > v30) {
             v30 = (__int64)(v24 - v23) >> 4;
@@ -3436,7 +3436,7 @@ void PopupController_d7e220(__int64 a1)
       v48 = (__int64)(v9 + 33);
     }
     v8 = v61;
-    v49 = GameHr_d9cfa0(v46, v48, v47, (__int64)&v69_.v69, 0);
+    v49 = Manager_d9cfa0(v46, v48, v47, (__int64)&v69_.v69, 0);
     if (v23 != 0) {
       if (v23 == v25) {
         v69_.v70 = v23;

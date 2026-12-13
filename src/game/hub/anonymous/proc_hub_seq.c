@@ -401,8 +401,8 @@ __int64 game_hub_anonymous_ProcHubSeq_CreateBindZView_closure0_Invoke();
 __int64* game_hub_e1ba40_alt1(__int64* result) __asm__("game_hub_e1ba40");
 __int64 EventManager_cbaf20_alt1(float32x4_t*) __asm__("EventManager_cbaf20");
 __int64 GameHr_cded70(__int64);
-__int64 GameRoutine_cb7320_alt1(_QWORD*) __asm__("game_hub_cb7320");
-__int64 GameRoutine_efa580_alt1(__int64) __asm__("game_hub_efa580");
+__int64 game_hub_cb7320_rt_alt1(_QWORD*) __asm__("game_hub_cb7320");
+__int64 game_hub_efa580_rt_alt1(__int64) __asm__("game_hub_efa580");
 __int64 nn_os_ClearLightEvent_alt1(__int64) __asm__("nn_os_ClearLightEvent");
 __int64 nn_os_SignalLightEvent_alt1(__int64) __asm__("nn_os_SignalLightEvent");
 __int64 nn_os_WaitLightEvent_alt1(__int64) __asm__("nn_os_WaitLightEvent");
@@ -3003,7 +3003,7 @@ void ProcHubSeq_Unknown3(__int64 a1)
         GameHr_d96be0(*(_QWORD*)GameData_212ef90[0]);
       }
       v19 = GameData_212d458[0];
-      GameRoutine_cb7320_alt1(*(_QWORD**)GameData_212d458[0]);
+      game_hub_cb7320_rt_alt1(*(_QWORD**)GameData_212d458[0]);
       v20 = *v5;
       if (v20 != 0 && *(_BYTE*)(v20 + 52) == 1) {
         Manager_d2ec20();
@@ -3094,7 +3094,7 @@ void ProcHubSeq_Unknown3(__int64 a1)
         PlayStartPos_fa25b0(*(_QWORD*)GameData_212ebf0[0]);
       }
       if (*(_QWORD*)GameData_212dbf0[0] != 0) {
-        GameRoutine_efa580_alt1(*(_QWORD*)GameData_212dbf0[0]);
+        game_hub_efa580_rt_alt1(*(_QWORD*)GameData_212dbf0[0]);
       }
       v35 = *(__int64**)GameData_212dc48[0];
       if (*(_QWORD*)GameData_212dc48[0] != 0) {

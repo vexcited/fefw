@@ -22,8 +22,8 @@ __int64*
 _ZNSt3__16vectorIN4game16UnrecoveredValueILj7ELm4ELm4EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
     __int64* result, _DWORD*);
 __int64 GameHr_cb2080(__int64 result, _QWORD*);
-__int64 GameHr_cecb70(__int64);
-__int64 GameHr_cecf30(__int64);
+__int64 HubCharacterNatives_cecb70(__int64);
+__int64 HubCharacterNatives_cecf30(__int64);
 __int64 GameRoutine_e18130_alt1(__int64 result) __asm__("GameHr_e18130");
 __int64 HubCharacterNatives_cea6b0(__int64 result);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -42,7 +42,7 @@ extern __int64 (*game_hub_CharacterControllerBase_vtable)();
 extern __int64 (*game_hub_StateMachine_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_e17ef0();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 __n128 game_hub_CharacterControllerAutonomy_CharacterControllerAutonomy_alt1(
     __int64 a1, __int64 a2) __asm__("game_hub_CharacterControllerAutonomy_"
                                     "CharacterControllerAutonomy");
@@ -56,7 +56,7 @@ __int64 std___1___shared_weak_count___release_weak_alt2(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
-void GameRoutine_ceecc0_alt1(__int64*, _DWORD*) __asm__(
+void std_vector_push_back_alt1(__int64*, _DWORD*) __asm__(
     "_ZNSt3__16vectorIN4game16UnrecoveredValueILj7ELm4ELm4EEENS_9allocatorIS3_"
     "EEE9push_backB8nn210108ERKS3_");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -166,7 +166,7 @@ game_hub_CharacterControllerAutonomy_CharacterControllerAutonomy(__int64 a1,
   *(_WORD*)(a1 + 128) = 0;
   *(_QWORD*)(a1 + 32) = game_hub_StateMachine_vtable;
   v4 = a1 + 32;
-  GameHr_cecb70(*(_QWORD*)(a2 + 24));
+  HubCharacterNatives_cecb70(*(_QWORD*)(a2 + 24));
   v5 = (__int64*)fw_memory_g_heap_manager_ptr;
   v6 = (_QWORD*)fw_memory_HeapManager_Allocate(
       *(_QWORD*)fw_memory_g_heap_manager_ptr, 16, 16, 0);
@@ -358,7 +358,7 @@ game_hub_CharacterControllerAutonomy_CharacterControllerAutonomy(__int64 a1,
   v54 = (v53 >> 3) + 1;
   if (v54 >> 61 != 0) {
   LABEL_91:
-    GameRoutine_e17ef0();
+    std_vector_throw_length_error();
   }
   v55 = v50 - v52;
   if (v55 >> 2 > v54) {
@@ -402,7 +402,7 @@ LABEL_65:
   *(_QWORD*)(a1 + 64) = v51;
   v63 = *(_QWORD*)(v62 + 24);
   LODWORD(v76_.v76[0]) = 1;
-  GameRoutine_ceecc0_alt1((__int64*)(v63 + 344), v76_.v76);
+  std_vector_push_back_alt1((__int64*)(v63 + 344), v76_.v76);
   HubCharacterNatives_cea6b0(v63);
   HubCharacterNatives_ceca80(*(_QWORD**)(*(_QWORD*)(a1 + 8) + 24LL), 8, 1);
   HubCharacterNatives_ceca80(*(_QWORD**)(*(_QWORD*)(a1 + 8) + 24LL), 0x40000,
@@ -520,7 +520,7 @@ __int64 CharacterControllerAutonomy_Destructor(__int64 a1)
     *(_QWORD*)(v6 + 352) = v7 - 4;
   }
   HubCharacterNatives_cea6b0(v6);
-  GameHr_cecf30(*(_QWORD*)(*(_QWORD*)(a1 + 8) + 24LL));
+  HubCharacterNatives_cecf30(*(_QWORD*)(*(_QWORD*)(a1 + 8) + 24LL));
   HubCharacterNatives_ceca80(*(_QWORD**)(*(_QWORD*)(a1 + 8) + 24LL), 0x40000,
                              0);
   HubCharacterNatives_ceca80(*(_QWORD**)(*(_QWORD*)(a1 + 8) + 24LL), 8, 0);

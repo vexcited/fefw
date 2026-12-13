@@ -11,8 +11,8 @@ __int64 GameHr_13261c0(_QWORD);
 __int64 game_gmap_1329000(_QWORD, _QWORD);
 __int64 GameHr_1329200(_QWORD, _QWORD);
 __int64 GameHr_14a1520(_QWORD, _QWORD);
-__int64 GameRoutine_14de000(_QWORD);
-__int64 GameRoutine_14de4e0(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 SpotAttachmentRecruit_14de000_rt(_QWORD);
+__int64 SpotAttachmentRecruit_14de4e0_rt(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_65f240(_QWORD, _QWORD);
 __int64 game_HashString(_QWORD);
 __int64 game_gmap_SpotAttachmentRecruit_GetData(_QWORD);
@@ -30,10 +30,10 @@ __int64 SpotAttachmentRecruit_Unknown36(__int64 a1, __int64 a2);
 __int64 GameHr_715440(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_14ffd60(void);
+void __attribute__((noreturn)) std_vector_throw_out_of_range(void);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_6f93f0(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 __int64 SpotAttachmentRecruit_14de000(__int64 a1);
 __int64 SpotAttachmentRecruit_14de4e0(__int64 result, __int64* a2,
                                       unsigned int a3, int a4);
@@ -234,7 +234,7 @@ __int64 SpotAttachmentRecruit_14de4e0(__int64 result, __int64* a2,
               v16 = v15 + 1;
               if ((unsigned __int64)(v15 + 1) >> 61 != 0) {
               LABEL_129:
-                GameRoutine_6f93f0();
+                std_vector_throw_length_error();
               }
               if ((__int64)(v7 - v5) >> 2 > v16) {
                 v16 = (__int64)(v7 - v5) >> 2;
@@ -498,7 +498,7 @@ __int64 SpotAttachmentRecruit_14de4e0(__int64 result, __int64* a2,
         }
       }
     LABEL_131:
-      GameRoutine_14ffd60();
+      std_vector_throw_out_of_range();
     }
     v8 = 0;
     v6 = nullptr;
@@ -1363,9 +1363,9 @@ unsigned __int64 SpotAttachmentRecruit_15189e0(__int64 a1, __int64 a2,
                     }
                     else {
                       v24 = game_gmap_SpotAttachmentRecruit_GetData(result);
-                      v23 = (unsigned int)GameRoutine_14de000(v24);
+                      v23 = (unsigned int)SpotAttachmentRecruit_14de000_rt(v24);
                     }
-                    return GameRoutine_14de4e0(v22, a1, v23, a3);
+                    return SpotAttachmentRecruit_14de4e0_rt(v22, a1, v23, a3);
                   }
                   return result;
                 }

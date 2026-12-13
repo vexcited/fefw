@@ -20,7 +20,7 @@ _ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj10EEEEENS_9allocatorIS5_E
 __attribute__((swiftcall)) void game_hub_e009e0(PSEUDO_X8, _QWORD*,
                                                 unsigned __int64*);
 __int64* game_fcf860(__int64**, __int64*);
-__int64 GameRoutine_60a020(__int64, __int64);
+__int64 fw_text_String_Assign_terminated_text(__int64, __int64);
 __int64 GameHr_dbde80(__int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 fw_text_String_CopyTerminated(__int64*, __int64, unsigned __int64);
@@ -44,10 +44,10 @@ extern __int64 fw_memory_g_heap_manager;
 extern __int64 game_GameModeData_instance_;
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameHr_65c760();
-void __attribute__((noreturn)) GameRoutine_fcf840();
-void __attribute__((noreturn)) GameRoutine_fcfbb0();
-void __attribute__((noreturn)) GameRoutine_fcfbd0();
-void __attribute__((noreturn)) GameRoutine_fcfc90();
+void __attribute__((noreturn)) std_vector_throw_length_error_fcf840();
+void __attribute__((noreturn)) std_vector_throw_length_error_fcfbb0();
+void __attribute__((noreturn)) std_vector_throw_length_error_fcfbd0();
+void __attribute__((noreturn)) std_vector_throw_out_of_range();
 void __attribute__((noreturn)) String_60a1d0();
 unsigned __int64 DropItemCalculatorHub_fcd580(_QWORD* a1);
 void DropItemCalculatorHub_fce960(_QWORD* a1);
@@ -664,7 +664,7 @@ LABEL_60:
       v42 = 0;
       while (1) {
         if (v42 >= v41 >> 3) {
-          GameRoutine_fcfc90();
+          std_vector_throw_out_of_range();
         }
         v43 = *(_QWORD*)(v39 + 8 * v42);
         v223 = v42;
@@ -890,7 +890,7 @@ LABEL_60:
               f_.v238 = (char*)v86;
             }
           }
-          GameRoutine_60a020((__int64)&f_.v239, v227);
+          fw_text_String_Assign_terminated_text((__int64)&f_.v239, v227);
           if (*(_BYTE*)(v72 + 88) != 0) {
             v87 = 0;
             do {
@@ -1521,7 +1521,7 @@ LABEL_60:
             if (f_.v243 != f_.v242) {
               if (0xAAAAAAAAAAAAAAABLL * (v213 >> 3) > 0xAAAAAAAAAAAAAAALL) {
               LABEL_400:
-                GameRoutine_fcf840();
+                std_vector_throw_length_error_fcf840();
               }
               v214 = fw_memory_HeapManager_Allocate(
                   *(_QWORD*)fw_memory_g_heap_manager_ptr,
@@ -1693,7 +1693,7 @@ void DropItemCalculatorHub_fce960(_QWORD* a1)
             v17 = (signed __int64)v5 - v7;
             v18 = (v17 >> 3) + 1;
             if (v18 >> 61 != 0) {
-              GameRoutine_fcfbb0();
+              std_vector_throw_length_error_fcfbb0();
             }
             v19 = v7;
             if ((__int64)(v6 - v7) >> 2 > v18) {
@@ -1760,7 +1760,7 @@ void DropItemCalculatorHub_fce960(_QWORD* a1)
             v34 = ((__int64)v29 - v32) >> 4;
             v35 = v34 + 1;
             if ((unsigned __int64)(v34 + 1) >> 60 != 0) {
-              GameRoutine_fcfbd0();
+              std_vector_throw_length_error_fcfbd0();
             }
             v36 = v30 - v32;
             if (v36 >> 3 > v35) {

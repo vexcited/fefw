@@ -4,8 +4,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameHr_1212820(_QWORD);
-__int64 GameRoutine_6e8bc0(_QWORD, _QWORD);
+__int64 UnitUtil_1212820_hr(_QWORD);
+__int64 UnitItem_6e8bc0_rt(_QWORD, _QWORD);
 __int64 Pane_58f8a0(_QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
@@ -67,7 +67,7 @@ extern __int64 (*GameData_2054bb0[])();
 extern __int64 GameData_212bf68;
 extern _UNKNOWN* GameData_212c730;
 extern __int64* GameData_212d6a8;
-__int64 GameRoutine_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 fw_memory_HeapManager_Allocate_651b90(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 ProcInst_657850(__int64, __int64, __int64, char, __int64);
 __int64 _ZNSt3__119__shared_weak_count14__release_weakEv_plt(_QWORD);
 __int64 game_menu_16dcd30(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -230,7 +230,7 @@ __int64 ItemMenuItem_IsActive(__int64 a1)
   else {
     v5 = (__int64*)(v2 + 8 * v1 + 828);
   }
-  if ((GameRoutine_6e8bc0(v5, v2) & 1) != 0) {
+  if ((UnitItem_6e8bc0_rt(v5, v2) & 1) != 0) {
     return 1;
   }
   v7 = *(int*)(a1 + 40);
@@ -763,7 +763,7 @@ LABEL_14:
              : (v17 = true),
          v17) &&
         ((1LL << v15) & 0x20FF) != 0;
-  GameRoutine_6e8bc0(v13 + 828, v12);
+  UnitItem_6e8bc0_rt(v13 + 828, v12);
   v19 = *(_QWORD*)(a1 + 88);
   v20 = (unsigned __int16*)(v19 + 8LL * *(int*)(a1 + 40) + 828);
   v21 = *(_QWORD*)(*(_QWORD*)(*v3 + 64) + 8LL * *v20);
@@ -823,7 +823,7 @@ LABEL_36:
           ((unsigned int)*(unsigned __int8*)(v32 + 72) - 5 < 2 ||
            ((v33 = *(_DWORD*)(v32 + 336)) & 1) != 0 ||
            (v33 & 2) != 0 &&
-               (v38 = *v31, (unsigned int)GameHr_1212820(&v38) == 1))) {
+               (v38 = *v31, (unsigned int)UnitUtil_1212820_hr(&v38) == 1))) {
     v34 = false;
   }
   else {
@@ -897,7 +897,8 @@ __int64 ItemMenuItem_15c1ea0(__int64 a1)
   }
   v10_.v12 = v1;
   v10_.v13 = v2;
-  v4 = GameRoutine_651b90(*(_QWORD*)GameData_212bf68, 1136, 16, 0);
+  v4 = fw_memory_HeapManager_Allocate_651b90(*(_QWORD*)GameData_212bf68, 1136,
+                                             16, 0);
   v10_.v10 = 0;
   v10_.v11 = 0;
   game_menu_16dcd30(v4, "SubMenu", &v10_.v10, 0);

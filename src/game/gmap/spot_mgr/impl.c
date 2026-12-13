@@ -16,7 +16,7 @@ void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(void);
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_8875e0(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 __int64 Impl_Destructor_1337380(_QWORD* a1);
 __int64 Impl_Unknown7_1337600(__int64 result, __int64 a2);
 _QWORD* Impl_Unknown8_13378e0(_QWORD* result, __int64 a2, int a3);
@@ -25,12 +25,12 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void __attribute__((noreturn))
-GameRoutine_8875e0_alt1() __asm__("GameRoutine_8875e0");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64 GameHr_876a40(_QWORD*, _QWORD*);
@@ -721,7 +721,7 @@ LABEL_60:
       }
       if (v78 >> 61 != 0) {
       LABEL_171:
-        GameRoutine_60a210_alt1();
+        std_throw_bad_array_new_length_alt1();
       }
       v79 = fw_memory_HeapManager_Allocate_alt1(
           *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v78, 16, 0);
@@ -916,7 +916,7 @@ LABEL_60:
                 *(_QWORD*)(v121 + 280) != 0) {
               v127 = v121;
               if (v124_.v125 == nullptr) {
-                GameRoutine_60a310_alt1();
+                std_throw_bad_function_call_alt1();
               }
               (*(void (**)(_QWORD*, __int64*))(*v124_.v125 + 48LL))(v124_.v125,
                                                                     &v127);
@@ -942,7 +942,7 @@ LABEL_60:
     }
     break;
   }
-  GameRoutine_8875e0_alt1();
+  std_vector_throw_length_error_alt1();
 }
 
 #pragma GCC visibility pop

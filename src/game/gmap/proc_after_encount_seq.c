@@ -13,7 +13,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 ProcAfterEncountSeq_Destructor(__int64 a1);
 __int64 ProcAfterEncountSeq_DeletingDestructor(__int64 a1);
 __int64 game_gmap_133de90(_QWORD, _QWORD);
-__int64 GameHr_14b4cf0(_QWORD, _QWORD, _QWORD);
+__int64 ProcTroopAction_14b4cf0_hr(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_1521510(__int64, __int64*);
 __int64 game_gmap_1522780(__int64);
 __int64 GameHr_175b880(_QWORD);
@@ -38,8 +38,8 @@ void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_60f930(void);
-void __attribute__((noreturn)) GameRoutine_888610(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error_60f930(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_888610(_QWORD);
 __int64 game_gmap_ProcAfterEncountSeq_TryHeroWarpOut(__int64 a1);
 _QWORD* game_gmap_ProcAfterEncountSeq_SetReturnToSpot_alt1(
     _QWORD* result) __asm__("game_gmap_ProcAfterEncountSeq_SetReturnToSpot");
@@ -53,8 +53,9 @@ bool game_gmap_ProcAfterEncountSeq_TryHeroWarpOut_closure_Invoke(__int64 a1,
 __int64
 game_gmap_ProcAfterEncountSeq_SetReturnToSpot_closure_Invoke(__int64 a1,
                                                              __int64* a2);
-__int64 GameRoutine_14b4cf0_alt1(__int64, int,
-                                 __int64) __asm__("GameHr_14b4cf0");
+__int64
+ProcTroopAction_14b4cf0_rt_alt1(__int64, int,
+                                __int64) __asm__("ProcTroopAction_14b4cf0_hr");
 __int64 GameRoutine_175b880_alt1(__int64) __asm__("GameHr_175b880");
 __int64 GameRoutine_ae0560_alt1() __asm__("GameHr_ae0560");
 __int64 Impl_13261c0_alt1(__int64) __asm__("Impl_13261c0");
@@ -68,14 +69,16 @@ unsigned int* game_gmap_SpotMgr_GetCurrentSpot_alt1() __asm__(
     "game_gmap_SpotMgr_GetCurrentSpot");
 void GameSubquestData_125d1c0_alt1(__int64, __int64,
                                    _QWORD*) __asm__("GameSubquestData_125d1c0");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void __attribute__((noreturn))
-GameRoutine_60f930_alt1() __asm__("GameRoutine_60f930");
+std_vector_throw_length_error_60f930_alt1() __asm__(
+    "std_vector_throw_length_error_60f930");
 void __attribute__((noreturn))
-GameRoutine_888610_alt1() __asm__("GameRoutine_888610");
+std_vector_throw_length_error_888610_alt1() __asm__(
+    "std_vector_throw_length_error_888610");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void game_gmap_ProcAfterEncountSeq_SetReturnToSpot(_QWORD* a1);
@@ -193,7 +196,7 @@ void game_gmap_ProcAfterEncountSeq_SetReturnToSpot(_QWORD* a1)
   v13 = v12 + (v10 >> 3);
   if (v13 >> 61 != 0) {
   LABEL_40:
-    GameRoutine_888610_alt1();
+    std_vector_throw_length_error_888610_alt1();
   }
   if (v11 >> 2 > v13) {
     v13 = v11 >> 2;
@@ -206,7 +209,7 @@ void game_gmap_ProcAfterEncountSeq_SetReturnToSpot(_QWORD* a1)
   }
   if (v14 != 0) {
     if (v14 >> 61 != 0) {
-      GameRoutine_60a210_alt1();
+      std_throw_bad_array_new_length_alt1();
     }
     v15 = fw_memory_HeapManager_Allocate_alt1(*v5, 8 * v14, 16, 0);
   }
@@ -226,7 +229,7 @@ void game_gmap_ProcAfterEncountSeq_SetReturnToSpot(_QWORD* a1)
     nn_mem_StandardAllocator_Free_alt1(*v5 + v16, v8);
   }
 LABEL_22:
-  GameRoutine_14b4cf0_alt1((__int64)a1, 1, (__int64)&v27_.v27);
+  ProcTroopAction_14b4cf0_rt_alt1((__int64)a1, 1, (__int64)&v27_.v27);
   v17 = a1[19];
   v18 = v25_.v25;
   v25_.v25[0] = GameData_204c3f0;
@@ -247,7 +250,7 @@ LABEL_22:
     if (*(_QWORD*)*v20 == v17) {
       v30 = (_QWORD*)*v20;
       if (v25_.v26 == nullptr) {
-        GameRoutine_60a310_alt1();
+        std_throw_bad_function_call_alt1();
       }
       (*(void (**)(_QWORD*, _QWORD**))(*v25_.v26 + 48LL))(v25_.v26, &v30);
     }
@@ -347,7 +350,7 @@ void ProcAfterEncountSeq_1550bc0(__int64 a1)
       v8 = (v3 - v44_.v44) >> 3;
       v9 = v8 + 1;
       if ((unsigned __int64)(v8 + 1) >> 61 != 0) {
-        GameRoutine_60f930_alt1();
+        std_vector_throw_length_error_60f930_alt1();
       }
       v10 = v44_.v46 - (_QWORD)v44_.v44;
       if ((__int64)(v44_.v46 - (_QWORD)v44_.v44) >> 2 > v9) {
@@ -357,7 +360,7 @@ void ProcAfterEncountSeq_1550bc0(__int64 a1)
                                                           : v9;
       if (v11 != 0) {
         if (v11 >> 61 != 0) {
-          GameRoutine_60a210_alt1();
+          std_throw_bad_array_new_length_alt1();
         }
         v12 = fw_memory_HeapManager_Allocate_alt1(
             *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v11, 16, 0);
@@ -613,7 +616,7 @@ void ProcAfterEncountSeq_1550fc0(_QWORD* a1)
                 v14 = v13 + 1;
                 if ((unsigned __int64)(v13 + 1) >> 61 != 0) {
                 LABEL_58:
-                  GameRoutine_888610_alt1();
+                  std_vector_throw_length_error_888610_alt1();
                 }
                 v15 = v37_.v39 - v37_.v37;
                 if ((__int64)(v37_.v39 - v37_.v37) >> 2 > v14) {
@@ -628,7 +631,7 @@ void ProcAfterEncountSeq_1550fc0(_QWORD* a1)
                 if (v16 != 0) {
                   if (v16 >> 61 != 0) {
                   LABEL_59:
-                    GameRoutine_60a210_alt1();
+                    std_throw_bad_array_new_length_alt1();
                   }
                   v17 =
                       fw_memory_HeapManager_Allocate_alt1(*v7, 8 * v16, 16, 0);

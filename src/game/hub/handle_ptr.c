@@ -10,8 +10,8 @@ extern __int64 (*GameData_1fd3e18[21])();
 extern __int64 (*GameData_1fd3e50[14])();
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_64aa00(_QWORD);
-void __attribute__((noreturn)) GameRoutine_919020(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error_64aa00(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error_919020(_QWORD);
 __int64 HandlePtr_Unknown14(__int64 result, _DWORD* a2, _DWORD* a3);
 __int64 HandlePtr_Unknown15(__int64 result, _QWORD* a2, _QWORD* a3);
 __int64 HandlePtr_Unknown16(__int64 result, _DWORD* a2, _DWORD* a3);
@@ -35,7 +35,8 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 extern __int64 (*HandlePtr_Unknown14_ptr[14])();
 void __attribute__((noreturn))
-GameRoutine_919020_alt1() __asm__("GameRoutine_919020");
+std_vector_throw_length_error_919020_alt1() __asm__(
+    "std_vector_throw_length_error_919020");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64* HandlePtr_cb3600(__int64* result, __int64 a2, __int64 a3,
@@ -385,7 +386,7 @@ _QWORD* HandlePtr_cb34a0(__int64 a1, __int64* a2)
   v9 = v8 - v7;
   if (v8 != v7) {
     if (v9 < 0) {
-      GameRoutine_919020(a1);
+      std_vector_throw_length_error_919020(a1);
     }
     v10 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                          v8 - v7, 16, 0);
@@ -514,7 +515,7 @@ __int64* HandlePtr_cb3600(__int64* result, __int64 a2, __int64 a3,
         return result;
       }
     }
-    GameRoutine_919020_alt1();
+    std_vector_throw_length_error_919020_alt1();
   }
   v13 = result[1];
   v14 = v13 - v5;
@@ -857,7 +858,7 @@ _QWORD* HandlePtr_d5bf40(_QWORD* result, __int64 a2, __int64* a3)
   v9 = v8 - v7;
   if (v8 != v7) {
     if (0xAAAAAAAAAAAAAAABLL * (v9 >> 3) >= 0xAAAAAAAAAAAAAABLL) {
-      GameRoutine_64aa00(result);
+      std_vector_throw_length_error_64aa00(result);
     }
     result = (_QWORD*)fw_memory_HeapManager_Allocate(
         *(_QWORD*)fw_memory_g_heap_manager_ptr, v8 - v7, 16, 0);

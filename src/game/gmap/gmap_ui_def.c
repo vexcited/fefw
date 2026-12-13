@@ -48,7 +48,7 @@ extern char GameData_1a9f09e;
 extern char* GameData_2075cb8[16];
 extern char* GameData_2075cf8[8];
 extern char* GameData_2075d18[4];
-void __attribute__((noreturn)) GameRoutine_1654e20(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_1654e20(void);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 bool game_gmap_GmapUIDef_SetQuestIcon(__int64 a1, __int64 a2, char a3);
@@ -65,7 +65,7 @@ __int64 game_gmap_GmapUIDef_SetQuestIcon_lambda9_Invoke(__int64 a1, _QWORD* a2);
 __int64 GameHr_ae2330(_QWORD);
 __int64 game_HashString_alt1(_QWORD, _QWORD) __asm__("game_HashString");
 extern __int64 GameData_21c9e48;
-void __attribute__((noreturn)) GameRoutine_1655af0(void);
+void __attribute__((noreturn)) std_vector_throw_out_of_range(void);
 __int64 GmapUIDef_1654a80(__int64 a1, __int64 a2);
 __int64 GameHr_9db9e0(_QWORD, _QWORD);
 __int64 Impl_13287c0(_QWORD);
@@ -73,7 +73,7 @@ __int64 game_HashString_alt2(_QWORD) __asm__("game_HashString");
 __int64 game_gmap_SpotMgr_FindSpot_alt1(_QWORD) __asm__(
     "game_gmap_SpotMgr_FindSpot");
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_1654c60(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_1654c60(void);
 __attribute__((swiftcall)) void GmapUIDef_1654700(PSEUDO_X8 x8_, __int64 a1);
 extern __int64 GameData_21c96e8;
 extern __int64 GameData_22416c0;
@@ -102,8 +102,9 @@ void GameSideStoryData_12b50c0_alt1(__int64, __int64*) __asm__(
 void GameSubquestData_125a1a0_alt1(__int64, __int64*, unsigned int*,
                                    char) __asm__("GameSubquestData_125a1a0");
 void __attribute__((noreturn))
-GameRoutine_1654e20_alt1() __asm__("GameRoutine_1654e20");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+std_vector_throw_length_error_1654e20_alt1() __asm__(
+    "std_vector_throw_length_error_1654e20");
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void game_gameui_1596b00(__int64);
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -157,9 +158,10 @@ __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 bool GameRoutine_ae2330_alt1(__int64) __asm__("GameHr_ae2330");
 bool Impl_13287c0_alt1(__int64) __asm__("Impl_13287c0");
 void __attribute__((noreturn))
-GameRoutine_1654c60_alt1() __asm__("GameRoutine_1654c60");
+std_vector_throw_length_error_1654c60_alt1() __asm__(
+    "std_vector_throw_length_error_1654c60");
 void __attribute__((noreturn))
-GameRoutine_1655af0_alt1() __asm__("GameRoutine_1655af0");
+std_vector_throw_out_of_range_alt1() __asm__("std_vector_throw_out_of_range");
 
 bool game_gmap_GmapUIDef_SetQuestIcon(__int64 a1, __int64 a2, char a3)
 {
@@ -1331,10 +1333,10 @@ LABEL_270:
               goto LABEL_298;
             }
           LABEL_367:
-            GameRoutine_60a210_alt1();
+            std_throw_bad_array_new_length_alt1();
           }
         LABEL_366:
-          GameRoutine_1654e20_alt1();
+          std_vector_throw_length_error_1654e20_alt1();
         }
       }
     }
@@ -2469,7 +2471,7 @@ __attribute__((swiftcall)) void GmapUIDef_1654700(PSEUDO_X8 x8_, __int64 a1)
               while (1) {
                 if (v18 >= v16 >> 3) {
                   *a2 = v19;
-                  GameRoutine_1655af0_alt1();
+                  std_vector_throw_out_of_range_alt1();
                 }
                 v21 = *(_QWORD*)(v15 + 8 * v18);
                 v22 = game_gmap_SpotMgr_FindSpot_alt2(
@@ -2534,7 +2536,7 @@ __attribute__((swiftcall)) void GmapUIDef_1654700(PSEUDO_X8 x8_, __int64 a1)
                   v29 = v28 + 1;
                   if ((unsigned __int64)(v28 + 1) >> 60 != 0) {
                     *a2 = v19;
-                    GameRoutine_1654c60_alt1();
+                    std_vector_throw_length_error_1654c60_alt1();
                   }
                   v30 = v26 - v19;
                   if (v30 >> 3 > v29) {
@@ -2549,7 +2551,7 @@ __attribute__((swiftcall)) void GmapUIDef_1654700(PSEUDO_X8 x8_, __int64 a1)
                   if (v31 != 0) {
                     if (v31 >> 60 != 0) {
                       *a2 = v19;
-                      GameRoutine_60a210_alt1();
+                      std_throw_bad_array_new_length_alt1();
                     }
                     v32 = fw_memory_HeapManager_Allocate_alt1(
                         *(_QWORD*)fw_memory_g_heap_manager_ptr, 16 * v31, 16,
@@ -2705,7 +2707,7 @@ LABEL_29:
   v19 = 1;
   do {
     if (v17 >= v16 >> 3) {
-      GameRoutine_1655af0();
+      std_vector_throw_out_of_range();
     }
     v20 = *(_QWORD*)(v15 + 8 * v17);
     if (game_GameModeData_instance_ == 0 ||

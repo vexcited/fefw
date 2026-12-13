@@ -11,7 +11,7 @@ extern __int64 (
     *game_hub_anonymous_SystemMenuItem_Inventory_Dungeon_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern char game_facility_g_unknown_2174af0;
-void __attribute__((noreturn)) GameRoutine_688200(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 __int64 DungeonSystemMenu_Destructor_alt1(__int64 a1) __asm__(
     "DungeonSystemMenu_Destructor");
 __int64 DungeonSystemMenu_DeletingDestructor_alt1(__int64 a1) __asm__(
@@ -112,7 +112,7 @@ _QWORD* DungeonSystemMenu_Unknown143(__int64 a1)
   v7 = v6 - v4;
   if (v6 != v4) {
     if (v7 < 0) {
-      GameRoutine_688200(v3);
+      std_vector_throw_length_error(v3);
     }
     v8 = fw_memory_HeapManager_Allocate(*v2, v6 - v4, 16, 0);
     v9 = v8 + v7;
@@ -161,7 +161,7 @@ _QWORD* DungeonSystemMenu_Unknown144(__int64 a1)
   v7 = v6 - v4;
   if (v6 != v4) {
     if (v7 < 0) {
-      GameRoutine_688200(v3);
+      std_vector_throw_length_error(v3);
     }
     v8 = fw_memory_HeapManager_Allocate(*v2, v6 - v4, 16, 0);
     v9 = v8 + v7;

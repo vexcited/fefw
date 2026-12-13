@@ -41,8 +41,8 @@ extern __int64 GameData_220f8b0;
 extern __int64 fw_memory_g_heap_manager;
 extern int GameData_21f4d44;
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_cdcc10();
-void __attribute__((noreturn)) GameRoutine_d5bb10();
+void __attribute__((noreturn)) std_vector_throw_length_error_cdcc10();
+void __attribute__((noreturn)) std_vector_throw_length_error_d5bb10();
 void MapSetup_f88dc0_alt1(_QWORD* a1,
                           unsigned __int8** a2) __asm__("MapSetup_f88dc0");
 void game_hub_MapSetup_Setup_Dng020_A2_KAI_c06_lambda0_Invoke_alt1(
@@ -62,7 +62,7 @@ int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 int memcmp_alt1(__int64, __int64, unsigned __int64) __asm__("memcmp");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void GameHr_f89400(__int64, __int64);
-void GameRoutine_d6c640_alt1(__int64*, _QWORD*) __asm__(
+void std_vector_push_back_alt1(__int64*, _QWORD*) __asm__(
     "_ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj3EEEEENS_"
     "9allocatorIS5_EEE9push_backB8nn210108EOS5_");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
@@ -90,7 +90,7 @@ __int64 game_104bf20(_QWORD*, const char*, __int64, const char*, __int64,
 __int64 game_GameVariableTable_Find(_QWORD*, unsigned __int64*);
 __int64 game_HashString(__int64 result);
 __int64 std___1___shared_weak_count___release_weak_alt3(__int64);
-char* GameRoutine_60a020(char*, const char*);
+char* fw_text_String_Assign_terminated_text(char*, const char*);
 char* GameHr_f88b70(__int64, const char*, unsigned __int64, __int64, __int64);
 extern _UNKNOWN GameData_1af2366;
 extern _UNKNOWN GameData_1afd9c8;
@@ -107,7 +107,7 @@ void GameHr_101b8e0(__int64, unsigned __int8*, __int64);
 void GameHr_104b280(_QWORD*, __int64, unsigned __int64, const char*, __int64,
                     __int64);
 void MapSetup_f88dc0_alt2(_QWORD*, unsigned __int8**);
-void __attribute__((noreturn)) GameRoutine_101bc10();
+void __attribute__((noreturn)) std_vector_throw_length_error_101bc10();
 void nn_mem_StandardAllocator_Free_alt3(__int64, __int64);
 void MapSetup_101a050(_QWORD* a1);
 
@@ -476,7 +476,7 @@ LABEL_14:
                     v53 = ((__int64)v49 - v51) >> 4;
                     v54 = v53 + 1;
                     if ((unsigned __int64)(v53 + 1) >> 60 != 0) {
-                      GameRoutine_d5bb10();
+                      std_vector_throw_length_error_d5bb10();
                     }
                     v55 = v48 - v51;
                     v79 = v45;
@@ -619,7 +619,7 @@ LABEL_14:
               LANES128(v87).n128_u64[1] = v73;
               atomic_fetch_add_explicit((atomic_ullong* volatile)(v73 + 16), 1u,
                                         memory_order_relaxed);
-              GameRoutine_d6c640_alt1(a1 + 8, &v87);
+              std_vector_push_back_alt1(a1 + 8, &v87);
               if (LANES128(v87).n128_u64[1] != 0) {
                 std___1___shared_weak_count___release_weak_alt2(
                     LANES128(v87).n128_i64[1]);
@@ -8181,7 +8181,8 @@ LABEL_2:
     LOWORD(v265_.v265) = 0;
     v269_.v270 = nullptr;
     v265_.v268 = 0x100000000LL;
-    GameRoutine_60a020((char*)&v265_.v265, "SE_EVT_HdsSoldier_Voice_lp"),
+    fw_text_String_Assign_terminated_text((char*)&v265_.v265,
+                                          "SE_EVT_HdsSoldier_Voice_lp"),
         v102 = COERCE_AS(__typeof__(v102),
                          PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
         v104 = COERCE_AS(__typeof__(v104),
@@ -8433,7 +8434,7 @@ LABEL_2:
       v209 = ((__int64)v203 - v207) >> 4;
       v210 = v209 + 1;
       if ((unsigned __int64)(v209 + 1) >> 60 != 0) {
-        GameRoutine_101bc10(),
+        std_vector_throw_length_error_101bc10(),
             v102 = COERCE_AS(__typeof__(v102),
                              PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
             v104 = COERCE_AS(__typeof__(v104),
@@ -9273,7 +9274,7 @@ LABEL_10:
         v20 = (__int64)v13 - *a3;
         v21 = (v20 >> 4) + 1;
         if (v21 >> 60 != 0) {
-          GameRoutine_cdcc10();
+          std_vector_throw_length_error_cdcc10();
         }
         v22 = v18 - v19;
         if (v22 >> 3 > v21) {

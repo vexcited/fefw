@@ -13,8 +13,8 @@ void game_gmap_ProcGmapFort_ResetTimeScale_closure_Invoke(__int64 a1,
                                                           __int64 a2);
 __int64 game_gmap_ProcGmapFort_WaitFade_closure_Invoke(__int64 result,
                                                        __int64 a2);
-__int64 GameRoutine_1317f10_alt1(float32x4_t*,
-                                 float32x4_t*) __asm__("game_gmap_1317f10");
+__int64 game_gmap_1317f10_rt_alt1(float32x4_t*,
+                                  float32x4_t*) __asm__("game_gmap_1317f10");
 __int64 TroopMgr_1347860();
 __int64 game_gmap_SpotMgr_EachSpotAttachment(char, __int64);
 extern __int64 (*GameData_204c648[])();
@@ -42,7 +42,7 @@ _QWORD* game_gmap_ProcGmapFort_TryFocus(__int64 a1)
     v4 = (float32x4_t*)TroopMgr_1347860();
     if (v4 != nullptr) {
       *(_DWORD*)(a1 + 152) = 2;
-      return (_QWORD*)GameRoutine_1317f10_alt1(
+      return (_QWORD*)game_gmap_1317f10_rt_alt1(
           *(float32x4_t**)(GameData_21f1658 + 16), v4 + 2);
     }
     goto LABEL_10;

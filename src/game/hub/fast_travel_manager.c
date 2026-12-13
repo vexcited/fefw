@@ -23,7 +23,7 @@ __attribute__((swiftcall)) void
 LocatorDispos_db2180(PSEUDO_X8, unsigned __int8*, unsigned __int8*);
 __attribute__((swiftcall)) void game_hub_e28d20(PSEUDO_X8, _QWORD, _QWORD);
 __int64 GameHr_dbf7e0(__int64);
-__int64 GameHr_ee23a0(__int64);
+__int64 FastTravelManager_ee23a0_hr(__int64);
 __int64 game_hub_f71cb0(__int64, int);
 __int64 GameHr_f71d40(__int64, __int64, __int64);
 __int64 GlobalMapData_e27700(__int64, __int64, __int64, __int64, __int64,
@@ -75,12 +75,12 @@ void GameHr_ee85a0(char*, char*, __int64, char, __n128);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
-void __attribute__((noreturn)) GameRoutine_dd28c0();
-void __attribute__((noreturn)) GameRoutine_ee3450();
-void __attribute__((noreturn)) GameRoutine_ee3470();
-void __attribute__((noreturn)) GameRoutine_ee3490();
-void __attribute__((noreturn)) GameRoutine_ee38f0();
-void __attribute__((noreturn)) GameRoutine_ee3bb0();
+void __attribute__((noreturn)) std_vector_throw_out_of_range();
+void __attribute__((noreturn)) std_vector_throw_length_error_ee3450();
+void __attribute__((noreturn)) std_vector_throw_length_error_ee3470();
+void __attribute__((noreturn)) std_vector_throw_length_error_ee3490();
+void __attribute__((noreturn)) std_vector_throw_length_error_ee38f0();
+void __attribute__((noreturn)) std_vector_throw_length_error_ee3bb0();
 void __attribute__((noreturn)) String_60a230(void);
 __attribute__((swiftcall)) void
 FastTravelManager_ee05e0(PSEUDO_X8 x8_, __int64 unused_int0, float32x4_t* a1,
@@ -1062,7 +1062,7 @@ LABEL_51:
     v36 = 0;
     while (1) {
       if (v36 >= v35 >> 3) {
-        GameRoutine_dd28c0(),
+        std_vector_throw_out_of_range(),
             v158 = COERCE_AS(__typeof__(v158),
                              PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
             v78 = COERCE_AS(__typeof__(v78),
@@ -1324,7 +1324,7 @@ LABEL_51:
             v111 = (signed __int64)v107 - *v309;
             v112 = (v111 >> 4) + 1;
             if (v112 >> 60 != 0) {
-              GameRoutine_ee3450(),
+              std_vector_throw_length_error_ee3450(),
                   v158 = COERCE_AS(
                       __typeof__(v158),
                       PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
@@ -1427,7 +1427,7 @@ LABEL_51:
             v128 = (__int64)v125 - *v124;
             v129 = (v128 >> 4) + 1;
             if (v129 >> 60 != 0) {
-              GameRoutine_ee3470(),
+              std_vector_throw_length_error_ee3470(),
                   v158 = COERCE_AS(
                       __typeof__(v158),
                       PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
@@ -1839,7 +1839,7 @@ LABEL_220:
           v166 = (char*)v163 - v165;
           v167 = (((__int64)v163 - v165) >> 4) + 1;
           if (v167 >> 60 != 0) {
-            GameRoutine_ee3490(),
+            std_vector_throw_length_error_ee3490(),
                 v158 =
                     COERCE_AS(__typeof__(v158),
                               PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
@@ -2246,7 +2246,7 @@ LABEL_220:
               v228 = (char*)v224 - v227;
               v229 = (((__int64)v224 - v227) >> 4) + 1;
               if (v229 >> 60 != 0) {
-                GameRoutine_ee38f0(),
+                std_vector_throw_length_error_ee38f0(),
                     v158 = COERCE_AS(
                         __typeof__(v158),
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
@@ -2498,7 +2498,7 @@ LABEL_220:
           v264 = (char*)v260 - v263;
           v265 = (((__int64)v260 - v263) >> 4) + 1;
           if (v265 >> 60 != 0) {
-            GameRoutine_ee3bb0(),
+            std_vector_throw_length_error_ee3bb0(),
                 v158 =
                     COERCE_AS(__typeof__(v158),
                               PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
@@ -2773,7 +2773,7 @@ LABEL_407:
     v78 = COERCE_AS(__typeof__(v78),
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     if (v300 != 0 && *(_DWORD*)(v300 + 32) != 0 &&
-        (GameHr_ee23a0((__int64)v310) & 1) != 0) {
+        (FastTravelManager_ee23a0_hr((__int64)v310) & 1) != 0) {
       LANES128(v319_.v319).n128_u64[1] = (unsigned __int64)&GameData_1ac3e7d;
       LANES128(v319_.v319).n128_u64[0] =
           game_HashString_alt1((__int64)&GameData_1ac3e7d),
@@ -3092,7 +3092,7 @@ void game_hub_FastTravelManager_RefreshTravelList_lambda2_Invoke(__int64 a1,
           v50 = (char*)v46 - v49;
           v51 = (((__int64)v46 - v49) >> 4) + 1;
           if (v51 >> 60 != 0) {
-            GameRoutine_ee3bb0();
+            std_vector_throw_length_error_ee3bb0();
           }
           v52 = v47 - v49;
           if (v52 >> 3 > v51) {

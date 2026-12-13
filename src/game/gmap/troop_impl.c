@@ -12,7 +12,7 @@ __int64
 game_CorpsManager_EachUnit_alt1(__int64 result,
                                 __int64) __asm__("game_CorpsManager_EachUnit");
 __int64 game_UnitPool_GetFirst_alt1(int*) __asm__("game_UnitPool_GetFirst");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 
 __int64 Troop_133ed80(__int64 result, __int64 a2)
@@ -88,7 +88,7 @@ __int64 Troop_133ed80(__int64 result, __int64 a2)
         v11 = *(_QWORD*)(a2 + 32);
         if (v11 == 0) {
         LABEL_34:
-          GameRoutine_60a310_alt1();
+          std_throw_bad_function_call_alt1();
         }
         while (1) {
           result = (*(__int64 (**)(__int64, __int64*))(*(_QWORD*)v11 + 48LL))(

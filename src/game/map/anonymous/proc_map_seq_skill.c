@@ -7,7 +7,7 @@ __int64 Unit_6dcf40(__int64, int, char);
 __int64 game_map_76c260(_QWORD, _QWORD);
 __int64 game_map_7aaa60(_QWORD, _QWORD);
 __int64 game_820d50(_QWORD);
-__int64 GameRoutine_91b020(_QWORD, _QWORD);
+__int64 ProcMapSeqSkill_91b020_rt(_QWORD, _QWORD);
 __int64 GameHr_961420(_QWORD, _QWORD, _QWORD);
 __int64 EffectConst_961740(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 EffectConst_9619a0(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -528,7 +528,7 @@ __int64 game_map_anonymous_ProcMapSeqSkill_TryGiveSkill(__int64 a1)
   v9_.v9[1] = a1;
   v2 = *(unsigned int*)(a1 + 160);
   v9_.v10 = v9_.v9;
-  v3 = GameRoutine_91b020(v2, v9_.v9);
+  v3 = ProcMapSeqSkill_91b020_rt(v2, v9_.v9);
   result = (__int64)v9_.v10;
   if (v9_.v10 == v9_.v9) {
     v5 = 32;

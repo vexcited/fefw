@@ -141,7 +141,8 @@ extern __int64 GameData_21f8018;
 extern __int64 game_script_hub_g_frame_counter_ptr[3];
 __int64 Manager_d52bf0(__int64 result);
 __int64 Manager_d55330(__int64 result);
-__int64 GameRoutine_15e2a60_alt1() __asm__("game_gameui_anonymous_15e2a60");
+__int64 game_gameui_anonymous_15e2a60_rt_alt1() __asm__(
+    "game_gameui_anonymous_15e2a60");
 __int64 GameRoutine_d8d1a0_alt2(__int64 result) __asm__("GameHr_d8d1a0");
 __int64 ProcInst_657b10_alt1(__int64) __asm__("ProcInst_657b10");
 __int64 game_HashString_alt1(__int64 result) __asm__("game_HashString");
@@ -154,9 +155,11 @@ void HubScript_Destructor(__int64);
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void Manager_Destructor_d52540(__int64 a1);
-_QWORD* GameRoutine_64df20_alt1(_QWORD*, __int64, unsigned __int64) __asm__(
-    "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_"
-    "no_aliasILb1EEERS5_PKcm");
+_QWORD* std_basic_string_std_basic_string_assign_no_alias_alt1(
+    _QWORD*, __int64,
+    unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
+                              "9allocatorIcEEE17__assign_"
+                              "no_aliasILb1EEERS5_PKcm");
 __int64* SpineModel_64dde0_alt1(__int64*, __int64,
                                 unsigned __int64) __asm__("SpineModel_64dde0");
 __int64 GameHr_17b8bd0(__int64 result);
@@ -182,7 +185,7 @@ __int64 Input_d8cd20(__int64 result);
 __int64 Time_e1e170(__int64);
 extern __int64* GameData_212d458[7];
 extern __int64 GameData_220f848;
-void GameRoutine_d799f0_alt1(__int64) __asm__("game_hub_d799f0");
+void game_hub_d799f0_rt_alt1(__int64) __asm__("game_hub_d799f0");
 void Manager_d54e40(__int64 a1);
 _QWORD*
 _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn210108ERS7_(
@@ -219,7 +222,7 @@ void GameHr_f60660(__int64);
 void GameHubData_db89d0(__int64, __int64*);
 void GameHr_6b7aa0(__int64, __int64*, __int64*, unsigned __int64);
 void HubNatives_ccbf80(__int64);
-void __attribute__((noreturn)) GameRoutine_64aa00();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void Manager_d52cc0(__int64 a1);
 void game_hub_Manager_InitializeArea(__int64 a1);
 
@@ -276,7 +279,7 @@ void Manager_Destructor_d52540(__int64 a1)
       ProcInst_657b10_alt1(game_hub_ProcHubSeqView_instance_);
       *(_BYTE*)(a1 + 771) = 0;
     }
-    GameRoutine_15e2a60_alt1();
+    game_gameui_anonymous_15e2a60_rt_alt1();
   }
   v3 = *(_QWORD*)(a1 + 744);
   v4 = *(_QWORD*)(a1 + 752);
@@ -971,8 +974,8 @@ void game_hub_Manager_InitializeArea(__int64 a1)
         SpineModel_64dde0_alt1(v12, v13, v8);
       }
       else if ((v7 & 1) != 0) {
-        GameRoutine_64df20_alt1((_QWORD*)(a1 + 88), *(_QWORD*)(v3 + 88),
-                                *(_QWORD*)(v3 + 80));
+        std_basic_string_std_basic_string_assign_no_alias_alt1(
+            (_QWORD*)(a1 + 88), *(_QWORD*)(v3 + 88), *(_QWORD*)(v3 + 80));
       }
       else {
         v10 = *v6;
@@ -1257,7 +1260,7 @@ void game_hub_Manager_InitializeArea(__int64 a1)
       goto LABEL_108;
     }
   LABEL_261:
-    GameRoutine_64aa00();
+    std_vector_throw_length_error();
   }
 LABEL_111:
   v74 = v172_.v172;
@@ -1701,7 +1704,7 @@ void Manager_d53d10(__int64 a1, _BYTE* a2, __int64* a3)
       SpineModel_64dde0_alt1(v3, v11, v12);
     }
     else if ((v6 & 1) != 0) {
-      GameRoutine_64df20_alt1(v3, a3[2], a3[1]);
+      std_basic_string_std_basic_string_assign_no_alias_alt1(v3, a3[2], a3[1]);
     }
     else {
       v7 = *a3;
@@ -2569,7 +2572,7 @@ void Manager_d54e40(__int64 a1)
         if (v7 == 0) {
           (**(void (***)(__int64))(v6 + 168))(v6 + 168);
         }
-        GameRoutine_d799f0_alt1(v6);
+        game_hub_d799f0_rt_alt1(v6);
       }
       if ((*(_BYTE*)(v6 + 162) & 1) == 0) {
         *(_BYTE*)(v6 + 162) = 1;
@@ -2578,7 +2581,7 @@ void Manager_d54e40(__int64 a1)
         if (v8 == 0) {
           (**(void (***)(__int64))(v6 + 184))(v6 + 184);
         }
-        GameRoutine_d799f0_alt1(v6);
+        game_hub_d799f0_rt_alt1(v6);
       }
     }
     else {

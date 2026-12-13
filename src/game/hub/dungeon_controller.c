@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_f5f030(__int64, char);
+__int64 DungeonController_f5f030_rt(__int64, char);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64* game_g_frame_clock_ptr[3];
 extern char GameData_2167620;
@@ -48,10 +48,11 @@ extern __int64 GameData_21ec7c0;
 extern __int64 GameData_21f3d10;
 extern __int64 game_g_frame_clock;
 extern __int64 game_script_hub_g_frame_counter_ptr[3];
-void GameRoutine_f5f030_alt1(__int64, char) __asm__("GameRoutine_f5f030");
+void DungeonController_f5f030_rt_alt1(__int64, char) __asm__(
+    "DungeonController_f5f030_rt");
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_da89a0(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 void DungeonController_f5e9c0(__int64 a1);
 __int64 DungeonController_f5ec20();
 bool DungeonController_f5ee40();
@@ -67,12 +68,12 @@ __int64 game_HasSkill_alt1(_QWORD*, unsigned int*) __asm__("game_HasSkill");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 __int64 std___1___shared_weak_count___release_weak_alt2(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
 GameRoutine_8123d0_alt1() __asm__("GameHr_8123d0");
 void __attribute__((noreturn))
-GameRoutine_da89a0_alt1() __asm__("GameRoutine_da89a0");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __attribute__((swiftcall)) void game_hub_e1bfe0(PSEUDO_X8, __int64, __int64,
@@ -103,7 +104,7 @@ __int64 DungeonController_f5e870(__int64 a1)
   __int64 v7;
 
   *(_DWORD*)(a1 + 64) = 0;
-  result = GameRoutine_f5f030(a1, 0);
+  result = DungeonController_f5f030_rt(a1, 0);
   v3 = *(float*)(a1 + 64);
   v4 = *(_QWORD*)(*game_g_frame_clock_ptr[0] + 13224);
   v5 = *(_QWORD*)(v4 + 48);
@@ -166,7 +167,7 @@ void DungeonController_f5e9c0(__int64 a1)
        (*(float*)(*(_QWORD*)GameData_212dc38[0] + 1148LL) >
             0x1.eb85200000000p-3f ||
         *(_BYTE*)(*(_QWORD*)GameData_212dc38[0] + 1144LL) == 1);
-  GameRoutine_f5f030_alt1(a1, v2);
+  DungeonController_f5f030_rt_alt1(a1, v2);
   v3 = *(_QWORD*)(GameData_21ec7c0 + 24);
   for (i = *(_QWORD*)(GameData_21ec7c0 + 32); v3 != i; v3 += 16) {
     v5 = *(_QWORD*)(*(_QWORD*)v3 + 24LL);
@@ -1093,7 +1094,7 @@ __attribute__((swiftcall)) void DungeonController_f5f960(PSEUDO_X8 x8_)
                 v16 = v15 + 1;
                 if ((unsigned __int64)(v15 + 1) >> 61 != 0) {
                   *a1 = v5;
-                  GameRoutine_da89a0_alt1();
+                  std_vector_throw_length_error_alt1();
                 }
                 v17 = v13 - v5;
                 if (v17 >> 2 > v16) {
@@ -1108,7 +1109,7 @@ __attribute__((swiftcall)) void DungeonController_f5f960(PSEUDO_X8 x8_)
                 if (v18 != 0) {
                   if (v18 >> 61 != 0) {
                     *a1 = v5;
-                    GameRoutine_60a210_alt1();
+                    std_throw_bad_array_new_length_alt1();
                   }
                   v19 = fw_memory_HeapManager_Allocate_alt1(
                       *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v18, 16, 0);

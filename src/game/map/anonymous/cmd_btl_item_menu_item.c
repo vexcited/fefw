@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameHr_1212820(_QWORD);
-__int64 GameRoutine_6e8bc0(_QWORD, _QWORD);
+__int64 UnitUtil_1212820_hr(_QWORD);
+__int64 UnitItem_6e8bc0_rt(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 extern __int64 (*GameData_2055be0[])();
@@ -63,7 +63,7 @@ __int64 CmdBtlItemMenuItem_IsActive(__int64 a1)
   if (*(_BYTE*)(v6 + 72) == 14 && (*(_BYTE*)(v6 + 73) & 0xFE) != 2) {
     return 0;
   }
-  if ((GameRoutine_6e8bc0(v5, v2) & 1) != 0) {
+  if ((UnitItem_6e8bc0_rt(v5, v2) & 1) != 0) {
     return 1;
   }
   v8 = *(int*)(a1 + 40);
@@ -575,7 +575,7 @@ LABEL_14:
              : (v17 = true),
          v17) &&
         ((1LL << v15) & 0x20FF) != 0;
-  GameRoutine_6e8bc0(v13 + 828, v12);
+  UnitItem_6e8bc0_rt(v13 + 828, v12);
   v19 = *(_QWORD*)(a1 + 88);
   v20 = (unsigned __int16*)(v19 + 8LL * *(int*)(a1 + 40) + 828);
   v21 = *(_QWORD*)(*(_QWORD*)(*v3 + 64) + 8LL * *v20);
@@ -635,7 +635,7 @@ LABEL_36:
           ((unsigned int)*(unsigned __int8*)(v32 + 72) - 5 < 2 ||
            ((v33 = *(_DWORD*)(v32 + 336)) & 1) != 0 ||
            (v33 & 2) != 0 &&
-               (v38 = *v31, (unsigned int)GameHr_1212820(&v38) == 1))) {
+               (v38 = *v31, (unsigned int)UnitUtil_1212820_hr(&v38) == 1))) {
     v34 = false;
   }
   else {

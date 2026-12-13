@@ -47,9 +47,9 @@ int __cxa_guard_acquire(__int64);
 unsigned int* game_de7fb0(__int64, unsigned int*);
 void game_156c5d0(__int64, __int64, char);
 void game_156c910(__int64, const char*, int, ...);
-void __attribute__((noreturn)) GameRoutine_151cd70();
+void __attribute__((noreturn)) std_vector_throw_out_of_range();
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_6e5c60();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __cxa_guard_release(__int64);
 void game_gmap_1659b80(__int64**);
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -612,7 +612,7 @@ void GmapSpotInfoSetterForDispatch_Unknown3(__int64** a1)
     v87 = (int)(v60 >> 3);
     if (v87 >> 61 != 0) {
     LABEL_185:
-      GameRoutine_6e5c60();
+      std_vector_throw_length_error();
     }
     v88 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                          8 * v87, 16, 0);
@@ -629,7 +629,7 @@ void GmapSpotInfoSetterForDispatch_Unknown3(__int64** a1)
     v91 = (__int64*)fw_memory_g_heap_manager_ptr;
     while (1) {
       if (v89 >= v60 >> 3) {
-        GameRoutine_151cd70();
+        std_vector_throw_out_of_range();
       }
       v93 = *(_QWORD*)(*(_QWORD*)(v59 + 8 * v89) + 40LL);
       if ((unsigned __int64)v90 < v61) {

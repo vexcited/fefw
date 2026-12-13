@@ -6,7 +6,7 @@ __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_9433d0(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_9433d0(void);
 __int64 game_IndependentData_Calculate_lambda0_Invoke_alt1(
     __int64 result,
     unsigned __int8*
@@ -16,7 +16,8 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 void __attribute__((noreturn))
-GameRoutine_9433d0_alt1() __asm__("GameRoutine_9433d0");
+std_vector_throw_length_error_9433d0_alt1() __asm__(
+    "std_vector_throw_length_error_9433d0");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void game_IndependentData_Calculate_lambda0_Invoke(__int64 a1,
@@ -36,7 +37,7 @@ extern __int64 GameData_21d99e8;
 extern __int64 GameData_21d99f8;
 extern __int64 game_GameModeData_instance_;
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_6e5c60();
+void __attribute__((noreturn)) std_vector_throw_length_error_6e5c60();
 __attribute__((swiftcall)) void
 game_IndependentData_Calculate(PSEUDO_X8 x8_, __int64 a1, __int64 a2, int a3,
                                _DWORD* a4);
@@ -449,7 +450,7 @@ game_IndependentData_Calculate(PSEUDO_X8 x8_, __int64 a1, __int64 a2, int a3,
                     *(_QWORD*)(a5 + 32) = v82;
                     *(_BYTE*)(a5 + 20) = v83;
                     *(_DWORD*)(a5 + 24) = v89_.v93;
-                    GameRoutine_6e5c60();
+                    std_vector_throw_length_error_6e5c60();
                   }
                   v74 = v69 - v82;
                   if (v74 >> 2 > v73) {
@@ -560,7 +561,7 @@ void game_IndependentData_Calculate_lambda0_Invoke(__int64 a1,
       v11 = (unsigned __int64)&v8[-*v6];
       v12 = v11 + 1;
       if ((__int64)(v11 + 1) < 0) {
-        GameRoutine_9433d0_alt1();
+        std_vector_throw_length_error_9433d0_alt1();
       }
       v13 = v7 - v10;
       v14 = fw_memory_g_heap_manager_ptr;

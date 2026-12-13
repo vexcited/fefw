@@ -19,7 +19,7 @@ __int64 GameRoutine_1902180_alt1(__int64,
 __int64 GameRoutine_ae0560_alt1() __asm__("GameHr_ae0560");
 __int64 Impl_13261c0_alt1(__int64) __asm__("Impl_13261c0");
 __int64 Impl_13262e0_alt1(__int64) __asm__("Impl_13262e0");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 
 __int64 game_gmap_GmapShopGuideTopMenu_HasShopGuide(__int64 a1)
@@ -76,7 +76,7 @@ LABEL_11:
       if (*(_QWORD*)*v7 == a1) {
         v14 = (_QWORD*)*v7;
         if (v11_.v12 == nullptr) {
-          GameRoutine_60a310_alt1(),
+          std_throw_bad_function_call_alt1(),
               v3 = COERCE_AS(__typeof__(v3),
                              PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
         }

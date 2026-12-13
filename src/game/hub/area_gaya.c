@@ -8,7 +8,7 @@ __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int128 GameData_1a831c0;
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_da89a0();
+void __attribute__((noreturn)) std_vector_throw_length_error_da89a0();
 float32x4_t* AreaGaya_ff8f70(float32x4_t* result, __int64* a2, __int64** a3);
 _QWORD*
 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
@@ -24,8 +24,8 @@ __int64 std___1___shared_weak_count___release_weak(__int64);
 extern __int64 (*GameData_1fffca8[])();
 extern __int64 GameData_220b6d8;
 extern __int64 fw_memory_g_heap_manager;
-void __attribute__((noreturn)) GameRoutine_ff97a0();
-void __attribute__((noreturn)) GameRoutine_ff9800();
+void __attribute__((noreturn)) std_vector_throw_length_error_ff97a0();
+void __attribute__((noreturn)) std_vector_throw_length_error_ff9800();
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void AreaGaya_ff9140(_QWORD* a1, __int128* a2);
@@ -92,7 +92,7 @@ float32x4_t* AreaGaya_ff8f70(float32x4_t* result, __int64* a2, __int64** a3)
             v17 = (signed __int64)v15 - *a2;
             v18 = (v17 >> 3) + 1;
             if (v18 >> 61 != 0) {
-              GameRoutine_da89a0();
+              std_vector_throw_length_error_da89a0();
             }
             v19 = v14 - v16;
             if (v19 >> 2 > v18) {
@@ -402,7 +402,7 @@ LABEL_42:
       v42 = ((__int64)v36 - v40) >> 4;
       v43 = v42 + 1;
       if ((unsigned __int64)(v42 + 1) >> 60 != 0) {
-        GameRoutine_ff97a0();
+        std_vector_throw_length_error_ff97a0();
       }
       v44 = v37 - v40;
       if (v44 >> 3 > v43) {
@@ -476,7 +476,7 @@ LABEL_42:
     v57 = ((__int64)v52 - v55) >> 4;
     v58 = v57 + 1;
     if ((unsigned __int64)(v57 + 1) >> 60 != 0) {
-      GameRoutine_ff9800();
+      std_vector_throw_length_error_ff9800();
     }
     v59 = v53 - v55;
     if (v59 >> 3 > v58) {

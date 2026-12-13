@@ -6,7 +6,7 @@ __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_6f26d0();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 __int64 game_ItemSeqConst_List_Copy_lambda0_Invoke(__int64 result, _QWORD* a2);
 
 __int64 game_ItemSeqConst_List_Copy_lambda0_Invoke(__int64 result, _QWORD* a2)
@@ -37,7 +37,7 @@ __int64 game_ItemSeqConst_List_Copy_lambda0_Invoke(__int64 result, _QWORD* a2)
     v7 = v5 - (char*)*v2;
     v8 = (v7 >> 3) + 1;
     if (v8 >> 61 != 0) {
-      GameRoutine_6f26d0();
+      std_vector_throw_length_error();
     }
     v9 = v4 - (_QWORD)*v2;
     v10 = v9 >> 2;

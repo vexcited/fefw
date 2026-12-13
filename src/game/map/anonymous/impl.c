@@ -21,7 +21,7 @@ __int64*
 _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj11EEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS_4hashIS7_EENS_8equal_toIS7_EELb1EEENS_21__unordered_map_equalIS7_SG_SK_SI_Lb1EEENS5_ISG_EEE4findIS7_EENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_(
     _QWORD*, unsigned __int8*);
 __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
-__int64 GameRoutine_60a020(__int64, __int64);
+__int64 fw_text_String_Assign_terminated_text(__int64, __int64);
 __int64 GameHr_8151a0(__int64*, __int64, unsigned int);
 __int64 ObjectBuildCreate_c21540(__int64, int, __int64, __int64);
 __int64 __cxa_guard_acquire(_QWORD);
@@ -39,7 +39,7 @@ __int64 std___1___shared_weak_count_lock();
 __int64 strlen(_QWORD);
 __int64 strstr(_QWORD, _QWORD);
 __int64 wld_Crc32(int, unsigned __int8*, unsigned __int64);
-char* GameRoutine_60a060(char*, __int64, unsigned __int64);
+char* fw_text_String_Assign_explicit_length(char*, __int64, unsigned __int64);
 extern _UNKNOWN* GameData_212d498;
 extern _UNKNOWN* std___1_piecewise_construct_ptr;
 extern __int64 (*GameData_1f9dc70[])();
@@ -58,8 +58,8 @@ void __attribute__((noreturn)) game_map_anonymous_8184d0();
 void game_map_anonymous_Impl_Entry();
 __int64* game_map_anonymous_Impl_Entry_closure_Invoke(__int64 a1, _DWORD* a2,
                                                       _DWORD* a3);
-__int64 GameRoutine_60a020_alt1(__int64,
-                                const char*) __asm__("GameRoutine_60a020");
+__int64 fw_text_String_Assign_terminated_text_alt1(
+    __int64, const char*) __asm__("fw_text_String_Assign_terminated_text");
 __int64 ObjectBuildCreate_c21540_alt1(
     __int64, int, __int64,
     unsigned __int64) __asm__("ObjectBuildCreate_c21540");
@@ -400,7 +400,8 @@ LABEL_15:
       }
     }
     v160 = v19;
-    GameRoutine_60a020_alt1((__int64)&v152_.v152, (const char*)(v12 + 16));
+    fw_text_String_Assign_terminated_text_alt1((__int64)&v152_.v152,
+                                               (const char*)(v12 + 16));
     if ((v155_.v155 & 1) != 0) {
       *v155_.v157 = 0;
       v155_.v156 = 0;
@@ -490,7 +491,8 @@ LABEL_15:
                 else {
                   v40 = (__int64)(v37 + 1);
                 }
-                GameRoutine_60a060((char*)&v152_.v152, v40, v39);
+                fw_text_String_Assign_explicit_length((char*)&v152_.v152, v40,
+                                                      v39);
                 v41 = v152_.v153;
                 if ((v152_.v152 & 1) == 0) {
                   v41 = (unsigned __int64)(unsigned __int8)v152_.v152 >> 1;

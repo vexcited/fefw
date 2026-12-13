@@ -2,17 +2,17 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_134b820(PSEUDO_X8, _QWORD);
+__attribute__((swiftcall)) void TroopMgr_134b820_rt(PSEUDO_X8, _QWORD);
 __int64 game_120dd60(_QWORD);
-__int64 GameRoutine_134c680(void);
+__int64 TroopMgr_134c680_rt(void);
 __int64 game_proc_14c46a0(_QWORD, _QWORD);
 __int64 GameRoutine_14c6620(_QWORD);
 __int64 GmapSound_1531110(__int64, __int64, long double);
-__int64 GameRoutine_1531270(__int64 result, long double);
+__int64 GmapSound_1531270_rt(__int64 result, long double);
 __int64 GameHr_153a260(__int64, __int64);
 __int64 GameHr_17b8e80(_QWORD, _QWORD);
 __int64 GameHr_17b8f40(_QWORD, _QWORD);
-__int64 GameRoutine_718130(_QWORD, _QWORD);
+__int64 GameVariable_718130_rt(_QWORD, _QWORD);
 __int64 GameRoutine_995200(_QWORD);
 __int64 Impl_13261c0(_QWORD);
 __int64 LayoutAccessor_155e830(_QWORD, _QWORD);
@@ -2190,7 +2190,7 @@ __int64 ProcGmapMove_1549420(long double a1)
   if (v8 != 0) {
     *(_DWORD*)(*(_QWORD*)(v8 + 304) + 12LL) = 1065353216;
   }
-  return GameRoutine_1531270(*(_QWORD*)(GameData_21f1648 + 8), a1);
+  return GmapSound_1531270_rt(*(_QWORD*)(GameData_21f1648 + 8), a1);
 }
 
 void ProcGmapMove_1549620()

@@ -6,7 +6,7 @@ __int64 GameHr_1703290(_QWORD, _QWORD);
 __int64 llvm_libcxx_21_libcxx_include___functional_18659c0(_QWORD, _QWORD);
 extern char GameData_2260e78;
 extern char GameData_226b31c;
-void __attribute__((noreturn)) GameRoutine_8a5530(_QWORD, _QWORD);
+void __attribute__((noreturn)) std_vector_throw_out_of_range(_QWORD, _QWORD);
 __int64 WeaponShopMenuItem_16a4570(__int64 a1, __int64 a2);
 _QWORD* WeaponShopMenuItem_16a45b0(_QWORD* result);
 __int64 WeaponShopMenuItem_16a4600(__int64 a1);
@@ -24,7 +24,7 @@ __int64 WeaponShopMenuItem_16a4570(__int64 a1, __int64 a2)
   v4 = *(__int64**)(v2 + 40);
   v3 = *v4;
   if (v4[1] == *v4) {
-    GameRoutine_8a5530(a1, a2);
+    std_vector_throw_out_of_range(a1, a2);
   }
   return *(_QWORD*)(*(_QWORD*)v3 + 32LL);
 }

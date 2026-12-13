@@ -3,15 +3,15 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_13261c0(_QWORD);
-__int64 GameRoutine_14d3b40();
+__int64 SpotAttachmentAnimal_14d3b40_rt();
 __int64
 _ZN4game21ProcJumpableSingletonINS_4gmap12_GLOBAL__N_113ProcAnimalSeqENS2_5LabelEE9ApplyJumpEv();
 __int64 game_gmap_14d3e20();
-__int64 GameRoutine_14d3e60();
+__int64 SpotAttachmentAnimal_14d3e60_rt();
 __int64 game_gmap_14d3f10();
-__int64 GameRoutine_14d3f50();
-__int64 GameRoutine_14d3ff0();
-__int64 GameRoutine_14d40f0();
+__int64 SpotAttachmentAnimal_14d3f50_rt();
+__int64 SpotAttachmentAnimal_14d3ff0_rt();
+__int64 SpotAttachmentAnimal_14d40f0_rt();
 __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
         _QWORD, _QWORD, _QWORD);
@@ -209,7 +209,7 @@ __int64 SpotAttachmentAnimal_14d2d00(__int64 a1);
 __int64 SpotAttachmentAnimal_Unknown11(__int64 a1, __int64 a2);
 __int64 SpotAttachmentAnimal_Unknown36(__int64 a1, __int64 a2);
 float SpotAttachmentAnimal_Unknown38(__int64 a1);
-__int64 GameHr_14b4cf0(__int64, unsigned int, __int64);
+__int64 ProcTroopAction_14b4cf0_hr(__int64, unsigned int, __int64);
 __int64 GameHr_17b8e80(_QWORD, _QWORD);
 __int64 GameHr_17b8f40(_QWORD, _QWORD);
 __int64 GameHr_17bcf90(_QWORD);
@@ -247,9 +247,11 @@ __int64 game_gmap_SpotAttachmentAnimal_GetData_alt1() __asm__(
     "game_gmap_SpotAttachmentAnimal_GetData");
 extern __int64 (*GameData_202c698[])();
 __int64 SpotAttachmentAnimal_14d28c0();
-__int64 GameRoutine_14b4cf0_alt1(__int64, int,
-                                 __int64) __asm__("GameHr_14b4cf0");
-__int64 GameRoutine_1a09ce0_alt1(
+__int64
+ProcTroopAction_14b4cf0_rt_alt1(__int64, int,
+                                __int64) __asm__("ProcTroopAction_14b4cf0_hr");
+__int64
+plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
     __int64, const char*,
     unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
                               "9allocatorIcEEE6appendEPKcm_plt");
@@ -540,7 +542,9 @@ __int64 SpotAttachmentAnimal_14d2d00(__int64 a1)
   // Keeps clang from dropping the null check from what strlen implies.
   __asm__("" : "+r"(v1));
   v3 = strlen_alt1(v1);
-  v4 = (_QWORD*)GameRoutine_1a09ce0_alt1((__int64)&v21_.v21, v1, v3);
+  v4 = (_QWORD*)
+      plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
+          (__int64)&v21_.v21, v1, v3);
   v6 = v4[1];
   v5 = v4[2];
   v25_.v25[0] = *v4;
@@ -801,7 +805,7 @@ LABEL_15:
        1) == 0 &&
       (unsigned int)__cxa_guard_acquire(&GameData_2252030) != 0) {
     GameData_2251b38 = 0;
-    GameData_2251b40 = (__int64)GameRoutine_14d3b40;
+    GameData_2251b40 = (__int64)SpotAttachmentAnimal_14d3b40_rt;
     GameData_2251c78 = 0;
     GameData_2251c80 = (__int64)SpotAttachmentAnimal_14d3e30;
     GameData_2251dc0 = (__int64)SpotAttachmentAnimal_14d3e30;
@@ -817,12 +821,12 @@ LABEL_15:
     GameData_2251c10 = 2;
     GameData_2251d30 = 2;
     GameData_2251d80 = (__int64)game_gmap_14d3f10;
-    GameData_2251e00 = (__int64)GameRoutine_14d3f50;
+    GameData_2251e00 = (__int64)SpotAttachmentAnimal_14d3f50_rt;
     GameData_2251bb8 = 0;
     GameData_2251bc0 = (__int64)
         _ZN4game21ProcJumpableSingletonINS_4gmap12_GLOBAL__N_113ProcAnimalSeqENS2_5LabelEE9ApplyJumpEv;
     GameData_2251e70 = 2;
-    GameData_2251ec0 = (__int64)GameRoutine_14d3f50;
+    GameData_2251ec0 = (__int64)SpotAttachmentAnimal_14d3f50_rt;
     GameData_2251f70 = 2;
     GameData_2251b18 = 0;
     GameData_2251b20 = 0;
@@ -838,7 +842,7 @@ LABEL_15:
     GameData_2251b70 = 13;
     GameData_2251b88 = 0;
     GameData_2251cb8 = 0;
-    GameData_2251cc0 = (__int64)GameRoutine_14d3e60;
+    GameData_2251cc0 = (__int64)SpotAttachmentAnimal_14d3e60_rt;
     GameData_2251b90 = 0;
     GameData_2251b98 = 0;
     GameData_2251ba0 = 0;
@@ -932,7 +936,7 @@ LABEL_15:
     GameData_2251ee8 = 0;
     GameData_2251ef0 = 13;
     GameData_2251ef8 = 0;
-    GameData_2251f00 = (__int64)GameRoutine_14d3ff0;
+    GameData_2251f00 = (__int64)SpotAttachmentAnimal_14d3ff0_rt;
     GameData_2251f08 = 0;
     GameData_2251f10 = 0;
     GameData_2251f18 = 0;
@@ -955,7 +959,7 @@ LABEL_15:
     GameData_2251fa8 = 0;
     GameData_2251fb0 = 13;
     GameData_2251fb8 = 0;
-    GameData_2251fc0 = (__int64)GameRoutine_14d40f0;
+    GameData_2251fc0 = (__int64)SpotAttachmentAnimal_14d40f0_rt;
     GameData_2251fc8 = 0;
     GameData_2251fd0 = 0;
     GameData_2251fd8 = 0;
@@ -1189,7 +1193,7 @@ __int64 SpotAttachmentAnimal_14d3e60(__int64 a1)
   *v4 = v1;
   v10_.v11 = (__int64)(v4 + 1);
   v10_.v12 = v4 + 1;
-  GameRoutine_14b4cf0_alt1(a1, 1, (__int64)&v10_.v10);
+  ProcTroopAction_14b4cf0_rt_alt1(a1, 1, (__int64)&v10_.v10);
   if (v10_.v10 != nullptr) {
     v7 = *v3;
     v10_.v11 = (__int64)v10_.v10;
@@ -1223,7 +1227,7 @@ void SpotAttachmentAnimal_14d3f50(__int64 a1)
   *v4 = v1;
   v7_.v8 = (__int64)(v4 + 1);
   v7_.v9 = v4 + 1;
-  GameRoutine_14b4cf0_alt1(a1, 2, (__int64)&v7_.v7);
+  ProcTroopAction_14b4cf0_rt_alt1(a1, 2, (__int64)&v7_.v7);
   if (v7_.v7 != nullptr) {
     v5 = *v3;
     v7_.v8 = (__int64)v7_.v7;
@@ -1260,7 +1264,7 @@ void SpotAttachmentAnimal_14d3ff0(__int64 a1)
     *v4 = v2;
     v7_.v8 = (__int64)(v4 + 1);
     v7_.v9 = v4 + 1;
-    GameRoutine_14b4cf0_alt1(a1, 3, (__int64)&v7_.v7);
+    ProcTroopAction_14b4cf0_rt_alt1(a1, 3, (__int64)&v7_.v7);
     if (v7_.v7 != nullptr) {
       v5 = *v3;
       v7_.v8 = (__int64)v7_.v7;

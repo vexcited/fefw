@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_816d70();
-__int64 GameRoutine_816f20();
-__int64 GameRoutine_817060();
+__int64 EntityObject_816d70_rt();
+__int64 EntityObject_816f20_rt();
+__int64 EntityObject_817060_rt();
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -64,7 +64,7 @@ extern int GameData_21ec940;
 __int64 EntityObject_Unknown24(__int64 a1, __int64 a2);
 _QWORD* Height_7c41f0(__int64, int, int);
 __int64 GameHr_74df60(_QWORD, _QWORD);
-__int64 GameHr_f09600(void);
+__int64 MapDrawManager_f09600_hr(void);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 std___1___shared_weak_count_lock(_QWORD);
 extern __int64 (*GameData_1f9a470[])();
@@ -114,9 +114,10 @@ __int64 EntityObject_816d70(__int64 a1);
 __int64* EntityObject_817440(__int64 a1);
 __int64* EntityObject_817560(__int64 a1);
 void EntityObject_ProcState_Unknown2(__int64 a1);
-__int64 GameRoutine_f09600_alt1(__int64) __asm__("GameHr_f09600");
+__int64
+MapDrawManager_f09600_rt_alt1(__int64) __asm__("MapDrawManager_f09600_hr");
 int* GameRoutine_74df60_alt1(int* result, __int64) __asm__("GameHr_74df60");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64 std___1___shared_weak_count___release_weak_alt2(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
@@ -144,7 +145,7 @@ __int64 EntityObject_Unknown24(__int64 a1, __int64 a2)
       GameData_21ec7d8 = 0;
       GameData_21ec800 = 0;
       GameData_21ec7d0 = 13;
-      GameData_21ec7e0 = (__int64)GameRoutine_816d70;
+      GameData_21ec7e0 = (__int64)EntityObject_816d70_rt;
       GameData_21ec7e8 = 0;
       GameData_21ec850 = 13;
       GameData_21ec8d0 = 13;
@@ -158,7 +159,7 @@ __int64 EntityObject_Unknown24(__int64 a1, __int64 a2)
       GameData_21ec840 = 0;
       GameData_21ec848 = 0;
       GameData_21ec858 = 0;
-      GameData_21ec860 = (__int64)GameRoutine_816f20;
+      GameData_21ec860 = (__int64)EntityObject_816f20_rt;
       GameData_21ec868 = 0;
       GameData_21ec870 = 0;
       GameData_21ec878 = 0;
@@ -173,7 +174,7 @@ __int64 EntityObject_Unknown24(__int64 a1, __int64 a2)
       GameData_21ec8c0 = 0;
       GameData_21ec8c8 = 0;
       GameData_21ec8d8 = 0;
-      GameData_21ec8e0 = (__int64)GameRoutine_817060;
+      GameData_21ec8e0 = (__int64)EntityObject_817060_rt;
       GameData_21ec8e8 = 0;
       GameData_21ec8f0 = 0;
       GameData_21ec8f8 = 0;
@@ -452,7 +453,7 @@ LABEL_24:
         v34 = v21;
         v35 = v28;
         if (v30_.v33 == nullptr) {
-          GameRoutine_60a310_alt1();
+          std_throw_bad_function_call_alt1();
         }
         ((void (*)(__int64 (***)(void), int*, int*))(*v30_.v33)[6])(v30_.v33,
                                                                     &v35, &v34);
@@ -518,7 +519,7 @@ LABEL_49:
   if (v29 == 1) {
     result = GameData_21cd120;
     if (GameData_21cd120 != 0) {
-      return GameRoutine_f09600_alt1(GameData_21cd120);
+      return MapDrawManager_f09600_rt_alt1(GameData_21cd120);
     }
   }
   return result;

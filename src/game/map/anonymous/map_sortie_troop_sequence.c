@@ -11,7 +11,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern char GameData_1a9f09e;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_874520(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 __int64 MapSortieTroopSequence_Unknown50(__int64 a1, __int64* a2);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 extern __int64 GameData_2131d50[16];
@@ -176,7 +176,7 @@ __int64 MapSortieTroopSequence_Unknown50(__int64 a1, __int64* a2)
   v21 = 1 - 0x3333333333333333LL * (v20 >> 3);
   if (v21 > 0x666666666666666LL) {
   LABEL_34:
-    GameRoutine_874520(result);
+    std_vector_throw_length_error(result);
   }
   v22 = 0xCCCCCCCCCCCCCCCDLL * ((__int64)(v17 - v19) >> 3);
   if (2 * v22 > v21) {

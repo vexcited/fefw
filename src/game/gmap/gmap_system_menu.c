@@ -24,8 +24,8 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
-void GameRoutine_1592690_alt1(__int64, _BYTE*, _BYTE*,
-                              char*) __asm__("game_gameui_1592690");
+void game_gameui_1592690_rt_alt1(__int64, _BYTE*, _BYTE*,
+                                 char*) __asm__("game_gameui_1592690");
 __int64 GmapSystemMenu_Unknown85(__int64 a1);
 
 __int64 GmapSystemMenu_Unknown85(__int64 a1)
@@ -64,8 +64,8 @@ __int64 GmapSystemMenu_Unknown85(__int64 a1)
       v5 = *(_QWORD*)(game_GameModeData_instance_ + 24);
       if (v5 != 0) {
         LOBYTE(v11_.v11) = *(_BYTE*)(*(_QWORD*)(v5 + 24) + 33LL);
-        GameRoutine_1592690_alt1((__int64)v3, &v11_.v11, (_BYTE*)(v5 + 88),
-                                 (char*)(v5 + 89));
+        game_gameui_1592690_rt_alt1((__int64)v3, &v11_.v11, (_BYTE*)(v5 + 88),
+                                    (char*)(v5 + 89));
       }
     }
     v6 = ui_LayoutAccessor_FindPane(v3, (__int64)"BgStory");

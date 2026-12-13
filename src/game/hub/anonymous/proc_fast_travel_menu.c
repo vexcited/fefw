@@ -4,7 +4,8 @@
 #pragma GCC visibility push(hidden)
 
 extern __int64 (*GameData_210fe18[])();
-__attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void LayoutAccessor_1560070_rt(PSEUDO_X8, _QWORD,
+                                                          _QWORD);
 __int64 GameHr_145c3e0(void);
 __int64 GameHr_149e3e0(_QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_155fbe0(_QWORD, _QWORD);
@@ -66,7 +67,7 @@ extern char* GameData_2083b20[6];
 void __attribute__((noreturn)) String_60a1d0(void);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_874520(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 __int64 ProcFastTravelMenu_Unknown2(__int64 a1);
 __int64 ProcFastTravelMenu_Unknown84_alt1(__int64* a1) __asm__(
     "ProcFastTravelMenu_Unknown84");
@@ -104,8 +105,7 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt1(__int64, _BYTE*, char, void*) __asm__("task_a4dbe0");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void GameRoutine_18eeb40_alt1(__int64) __asm__("game_18eeb40");
@@ -120,8 +120,8 @@ _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj4EEEEE4swapB8nn2101
 _QWORD* GmapSpotList_167b840(__int64, __int64, unsigned int);
 __int64 game_menu_BasicMenu_Unknown16de4d0(__int64);
 __int64 game_menu_PageTab_Move(int*, int, char);
-char* GameRoutine_a4dbe0_alt2(__int64, const char*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt2(__int64, const char*, char,
+                          void*) __asm__("task_a4dbe0");
 extern __int64 (*GameData_2082b88[])();
 __int64 game_hub_anonymous_ProcFastTravelMenu_ZRCall(__int64 a1);
 __int64 ProcFastTravelMenu_Unknown143(__int64 a1, int a2, char a3);
@@ -291,7 +291,7 @@ LABEL_11:
   v41_.v44 = 0xFFFF0006FFFF0005LL;
   v41_.v58 = 8;
   v41_.v45 = (__int64*)0xFFFF0008FFFF0007LL;
-  v16 = GameRoutine_a4dbe0_alt1(v15, v14, 0, &v41_.v41);
+  v16 = task_a4dbe0_rt_alt1(v15, v14, 0, &v41_.v41);
   if (v16 != nullptr) {
     v17 = (__int64)v16;
     v18 = ui_LayoutAccessor_FindTextBox_alt1(a1 + 119, (__int64)"T_Title");
@@ -500,8 +500,7 @@ void ProcFastTravelMenu_Unknown85(__int64 a1)
   else {
     v4 = GameData_2083b20[v1];
   }
-  v5 = GameRoutine_a4dbe0_alt2(*msg_MessageManager_instance__ptr[0], v4, 0,
-                               &tag_);
+  v5 = task_a4dbe0_rt_alt2(*msg_MessageManager_instance__ptr[0], v4, 0, &tag_);
   if (v5 != nullptr) {
     v6 = (__int64)v5;
     v7 = ui_LayoutAccessor_FindTextBox_alt1((__int64*)(a1 + 952),
@@ -1270,7 +1269,7 @@ __int64 ProcFastTravelMenu_Unknown141(__int64 result, __int64* a2)
     v12 = v7 - *a2;
     v13 = 1 - 0x3333333333333333LL * (v12 >> 3);
     if (v13 > 0x666666666666666LL) {
-      GameRoutine_874520(result);
+      std_vector_throw_length_error(result);
     }
     v14 = fw_memory_g_heap_manager_ptr;
     if (0x999999999999999ALL * ((__int64)(v8 - v11) >> 3) > v13) {
@@ -1360,8 +1359,7 @@ __int64 ProcFastTravelMenu_Unknown143(__int64 a1, int a2, char a3)
   else {
     v6 = GameData_2083b20[v4];
   }
-  v8 = GameRoutine_a4dbe0_alt2(*msg_MessageManager_instance__ptr[0], v6, 0,
-                               &tag_);
+  v8 = task_a4dbe0_rt_alt2(*msg_MessageManager_instance__ptr[0], v6, 0, &tag_);
   if (v8 != nullptr) {
     v9 = (__int64)v8;
     v10 = ui_LayoutAccessor_FindTextBox_alt1((__int64*)(a1 + 952),

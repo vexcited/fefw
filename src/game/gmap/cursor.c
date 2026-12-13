@@ -23,8 +23,8 @@ extern __int64* GameData_212fc58[5];
 extern __int64* GameData_2130df0[3];
 extern __int64* GameData_2130e00;
 float Cursor_Unknown2(__int64 a1);
-__int64 GameRoutine_1317f10_alt1(float32x4_t*,
-                                 float32x4_t*) __asm__("game_gmap_1317f10");
+__int64 game_gmap_1317f10_rt_alt1(float32x4_t*,
+                                  float32x4_t*) __asm__("game_gmap_1317f10");
 extern __int64* GameData_212d708;
 extern __int64 GameData_21c96e8;
 extern __int64 GameData_21f1658;
@@ -515,7 +515,7 @@ __int64 Cursor_Unknown7(__int64 a1, __int64 a2, int a3)
       v15 | (v16 << 16) | (*(unsigned __int8*)(v4 + v3 + 11) << 24);
   v18 = v13;
   result =
-      GameRoutine_1317f10_alt1(*(float32x4_t**)(*GameData_212d708 + 16), &v18);
+      game_gmap_1317f10_rt_alt1(*(float32x4_t**)(*GameData_212d708 + 16), &v18);
   if (a3 == 1) {
     ++*(_DWORD*)(a2 + 20);
   }
@@ -570,7 +570,7 @@ __int64 Cursor_Unknown3(__int64 a1, __int64 a2, int a3)
       v15 | (v16 << 16) | (*(unsigned __int8*)(v4 + v3 + 11) << 24);
   v18 = v13;
   result =
-      GameRoutine_1317f10_alt1(*(float32x4_t**)(*GameData_212d708 + 16), &v18);
+      game_gmap_1317f10_rt_alt1(*(float32x4_t**)(*GameData_212d708 + 16), &v18);
   if (a3 == 1) {
     ++*(_DWORD*)(a2 + 20);
   }

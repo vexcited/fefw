@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 ui_1566440(_QWORD, _QWORD);
-__int64 GameHr_182ae70(_QWORD, _QWORD);
+__int64 MapUnitInfo_182ae70(_QWORD, _QWORD);
 __int64
     _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
         _QWORD);
@@ -112,15 +112,15 @@ void ProcMapSeqHuman_738230(__int64 a1);
 _BYTE*
 ProcMapSeqHuman_738de0_alt1(long double a1) __asm__("ProcMapSeqHuman_738de0");
 __int64 Cursor_730b20_alt1(__int64, int, int) __asm__("Cursor_730b20");
-__int64 GameRoutine_1824f40_alt1(__int64 result, int,
-                                 char) __asm__("MapTerrainInfo_1824f40");
+__int64 MapTerrainInfo_1824f40_rt_alt1(__int64 result, int,
+                                       char) __asm__("MapTerrainInfo_1824f40");
 __int64 Mind_744220_alt1(__int64) __asm__("Mind_744220");
 __int64 UnitActor_819f40_alt1(__int64) __asm__("UnitActor_819f40");
 __int64 game_UnitPool_GetFirst_alt1(int*) __asm__("game_UnitPool_GetFirst");
 __int64 memset_alt1(__int64, int, unsigned __int64) __asm__("memset");
 long double UnitActor_81ba20_alt1(__int64) __asm__("UnitActor_81ba20");
 void CharacterBuilder_1084780_alt1(__int64) __asm__("CharacterBuilder_1084780");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 _BYTE* ProcMapSeqHuman_738de0();
 _QWORD* ProcMapSeqHuman_739f00();
@@ -1588,7 +1588,7 @@ _BYTE* ProcMapSeqHuman_738de0()
       v36 = v23[1] + v21;
       v37 = v26;
       if (v33_.v35 == nullptr) {
-        GameRoutine_60a310_alt1();
+        std_throw_bad_function_call_alt1();
       }
       (*(void (**)(__int128*, int*, int*))(*(_QWORD*)v33_.v35 + 48LL))(
           v33_.v35, &v37, &v36);
@@ -1619,7 +1619,7 @@ _BYTE* ProcMapSeqHuman_738de0()
   }
   result = (_BYTE*)Mind_744220_alt1(*v0);
   if (*GameData_212d560[0] == 0 || *(int*)(*GameData_212d560[0] + 16) <= 0) {
-    return (_BYTE*)GameRoutine_1824f40_alt1(
+    return (_BYTE*)MapTerrainInfo_1824f40_rt_alt1(
         *(unsigned int*)(*(_QWORD*)(*v28 + 48) + 8LL),
         *(_DWORD*)(*(_QWORD*)(*v28 + 48) + 12LL), 1);
   }
@@ -1807,7 +1807,7 @@ __int64 ProcMapSeqHuman_Unknown9(__int64 a1)
     ui_1566440(a1 + 208, 0);
     *(_BYTE*)(a1 + 232) = 0;
   }
-  return GameHr_182ae70(*(_QWORD*)GameData_212d0d0[0], 1);
+  return MapUnitInfo_182ae70(*(_QWORD*)GameData_212d0d0[0], 1);
 }
 
 __int64 ProcMapSeqHuman_Unknown12(__int64 result)

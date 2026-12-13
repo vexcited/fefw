@@ -22,8 +22,7 @@ __int64 game_menu_PageTab_Move_alt1(int*, int,
                                     char) __asm__("game_menu_PageTab_Move");
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt1(__int64, _BYTE*, char, void*) __asm__("task_a4dbe0");
 void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 __int64 ProcFastTravelMenu_1698300(__int64 a1, int a2, char a3);
 
@@ -55,8 +54,7 @@ __int64 ProcFastTravelMenu_1698300(__int64 a1, int a2, char a3)
   else {
     v6 = GameData_2083b20[v4];
   }
-  v8 = GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0], v6, 0,
-                               &tag_);
+  v8 = task_a4dbe0_rt_alt1(*msg_MessageManager_instance__ptr[0], v6, 0, &tag_);
   if (v8 != nullptr) {
     v9 = (__int64)v8;
     v10 = ui_LayoutAccessor_FindTextBox_alt1((__int64*)(a1 + 776),

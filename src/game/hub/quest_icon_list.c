@@ -63,7 +63,7 @@ float cosf(float);
 float fmodf(float, float);
 float sinf(float);
 void LayoutAccessor_155e830(__int64*, char);
-void __attribute__((noreturn)) GameRoutine_1038a40();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 __n128 QuestIconList_Unknown3_alt1(_QWORD* a1, __int64 a2,
                                    int* a3) __asm__("QuestIconList_Unknown3");
@@ -72,7 +72,8 @@ void QuestIconList_Unknown4(__int64 a1, __int64 a2, int* a3, float* a4,
 void QuestIconList_1039b40(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
                            __int64 a5, __int64 a6, __int64 a7);
 __int64 GameRoutine_18f4a00_alt1(__int64) __asm__("GameHr_18f4a00");
-__int64 GameRoutine_1a09ce0_alt1(
+__int64
+plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
     __int64, const char*,
     unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
                               "9allocatorIcEEE6appendEPKcm_plt");
@@ -85,8 +86,8 @@ void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
 __int64* GameHr_f7cc80(__int64* result, __int64);
 __int64* GameHr_f7cdc0(__int64* result, __int64*);
 __int64 GameHr_103a200(__int64 result, __int64);
-__int64 GameRoutine_1a09d20_alt1(unsigned __int64,
-                                 __int64) __asm__("_ZnwmRKSt9nothrow_t_plt");
+__int64 plt_ZnwmRKSt9nothrow_t_alt1(unsigned __int64,
+                                    __int64) __asm__("_ZnwmRKSt9nothrow_t_plt");
 __int64 LayoutAccessor_155e830_alt1(__int64 result,
                                     char) __asm__("LayoutAccessor_155e830");
 __int64
@@ -103,7 +104,7 @@ void GameHr_1038a60(__int64, _QWORD*, unsigned __int64, __int64,
 void GameHr_1039020(__int64*, __int64*);
 void GameHr_15964d0(__int64, __int64);
 void QuestIconList_Unknown3(_QWORD* a1, __int64 a2, int* a3);
-__int64 GameRoutine_1a09d20_alt2(unsigned __int64, __int64);
+__int64 plt_ZnwmRKSt9nothrow_t_alt2(unsigned __int64, __int64);
 __int64 fw_memory_HeapManager_Allocate_alt2(__int64, __int64, __int64,
                                             unsigned int);
 void nn_mem_StandardAllocator_Free_alt3(__int64, __int64);
@@ -522,7 +523,7 @@ void QuestIconList_Unknown3(_QWORD* a1, __int64 a2, int* a3)
           v24 = (__int64)v20 - v23;
           v25 = 0x2E8BA2E8BA2E8BA3LL * (v24 >> 3) + 1;
           if (v25 > v14) {
-            GameRoutine_1038a40();
+            std_vector_throw_length_error();
           }
           v26 = 0x2E8BA2E8BA2E8BA3LL * ((__int64)(v19 - v23) >> 3);
           if (2 * v26 > v25) {
@@ -742,7 +743,7 @@ void QuestIconList_Unknown3(_QWORD* a1, __int64 a2, int* a3)
     v61 = 0x2E8BA2E8BA2E8BA3LL * (((__int64)v4 - v60) >> 3);
     v62 = GameData_212c060;
     while (1) {
-      v63 = GameRoutine_1a09d20_alt2(88 * v61, v62);
+      v63 = plt_ZnwmRKSt9nothrow_t_alt2(88 * v61, v62);
       if (v63 != 0) {
         break;
       }
@@ -894,7 +895,9 @@ __int64 QuestIconList_1037620(unsigned __int8* a1, __int64 a2)
       else {
         v23 = *((_QWORD*)a1 + 1);
       }
-      v24 = (_QWORD*)GameRoutine_1a09ce0_alt1((__int64)&v47_.v47, v22, v23);
+      v24 = (_QWORD*)
+          plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
+              (__int64)&v47_.v47, v22, v23);
       v26 = v24[1];
       v25 = v24[2];
       v50_.v50[0] = *v24;

@@ -9,9 +9,9 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 _QWORD* ObjectControllerTreasureChest_Destructor(_QWORD* result);
 __int64 ObjectControllerTreasureChest_DeletingDestructor_alt1(
     _QWORD* a1) __asm__("ObjectControllerTreasureChest_DeletingDestructor");
-__attribute__((swiftcall)) void GameRoutine_d9b810(PSEUDO_X8, _QWORD, _QWORD,
-                                                   _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_13339e0(_QWORD);
+__attribute__((swiftcall)) void Manager_d9b810_rt(PSEUDO_X8, _QWORD, _QWORD,
+                                                  _QWORD, _QWORD, _QWORD);
+__int64 SpotMgr_13339e0_rt(_QWORD);
 __int64 game_989ea0(_QWORD, _QWORD);
 __int64 GameHr_9b11a0(_QWORD, _QWORD, _QWORD);
 __int64 HubCharacterNatives_cba040(_QWORD, _QWORD);

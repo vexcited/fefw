@@ -3,7 +3,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_60a020(_QWORD, _QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 __int64 GameRoutine_6fbd80(void);
 __int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_a51e10(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -14,13 +14,13 @@ extern __int64* GameData_212c880[5];
 extern __int64* GameData_212e348;
 extern __int64* msg_MessageManager_instance__ptr[2];
 __int64 DirectSkillMenuItem_Unknown70(__int64 result, __int64 a2);
-__int64 GameRoutine_60a020_alt1(__int64,
-                                const char*) __asm__("GameRoutine_60a020");
+__int64 fw_text_String_Assign_terminated_text_alt1(
+    __int64, const char*) __asm__("fw_text_String_Assign_terminated_text");
 __int64 game_GameVariableTable_Find_alt1(_QWORD*, unsigned __int64*) __asm__(
     "game_GameVariableTable_Find");
 char* GameHr_6fbd80(__int64, int);
-char* GameRoutine_a4dbe0_alt1(__int64, const char*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt1(__int64, const char*, char,
+                          void*) __asm__("task_a4dbe0");
 void GameHr_a51e10(__int64, unsigned int, unsigned int, int);
 
 __int64 DirectSkillMenuItem_Unknown70(__int64 result, __int64 a2)
@@ -61,7 +61,7 @@ __int64 DirectSkillMenuItem_Unknown70(__int64 result, __int64 a2)
         v7 = *(_QWORD*)(*(_QWORD*)(*v4 + 64) + 8LL * (v6 & 0xFFF));
         v8 = GameHr_6fbd80(v7,
                            *(unsigned __int8*)(v7 + 304) - (HIBYTE(v6) & 0x1F));
-        GameRoutine_60a020_alt1(a2 + 8, v8);
+        fw_text_String_Assign_terminated_text_alt1(a2 + 8, v8);
         v9 = *v4;
         *(_BYTE*)(a2 + 76) = 1;
         v10 = v3[21];
@@ -95,9 +95,9 @@ __int64 DirectSkillMenuItem_Unknown70(__int64 result, __int64 a2)
           v20 = msg_MessageManager_instance__ptr[0];
           GameHr_a51e10(*msg_MessageManager_instance__ptr[0] + 14704, 0, v19,
                         0);
-          v21 = GameRoutine_a4dbe0_alt1(*v20, "MID_BtlMenu_Warning_AfterTurn",
-                                        0, &tag_);
-          result = GameRoutine_60a020_alt1(a2 + 32, v21);
+          v21 = task_a4dbe0_rt_alt1(*v20, "MID_BtlMenu_Warning_AfterTurn", 0,
+                                    &tag_);
+          result = fw_text_String_Assign_terminated_text_alt1(a2 + 32, v21);
           *(_BYTE*)(a2 + 77) = 1;
         }
       }

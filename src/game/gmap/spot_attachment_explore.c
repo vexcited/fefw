@@ -23,7 +23,7 @@ extern __int64* GameData_212c780;
 extern char GameData_1a9f09e;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_6e5c60(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 __int64 SpotAttachmentExplore_Unknown30(__int64 a1);
 __int64 SpotAttachmentExplore_Unknown40_alt1(_QWORD* a1) __asm__(
     "SpotAttachmentExplore_Unknown40");
@@ -75,10 +75,10 @@ __int64 game_gmap_SpotAttachmentFort_GetData_alt1() __asm__(
     "game_gmap_SpotAttachmentFort_GetData");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 int atoi_alt1(const char*) __asm__("atoi");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_6e5c60_alt1() __asm__("GameRoutine_6e5c60");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void SpotAttachmentExplore_Unknown40(_QWORD* a1);
@@ -943,7 +943,7 @@ LABEL_74:
         v70 = v69 + 1;
         if ((unsigned __int64)(v69 + 1) >> 61 != 0) {
         LABEL_138:
-          GameRoutine_6e5c60_alt1();
+          std_vector_throw_length_error_alt1();
         }
         v71 = v61 - v67;
         if (v71 >> 2 > v70) {
@@ -958,7 +958,7 @@ LABEL_74:
         if (v72 != 0) {
           if (v72 >> 61 != 0) {
           LABEL_139:
-            GameRoutine_60a210_alt1();
+            std_throw_bad_array_new_length_alt1();
           }
           v73 = fw_memory_HeapManager_Allocate_alt1(
               *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v72, 16, 0);

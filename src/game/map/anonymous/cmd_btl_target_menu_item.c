@@ -8,7 +8,7 @@ __int64 GameHr_e6cfa0(int a1, unsigned int a2);
 __int64 CmdBtlUnit_e7d890(__int64);
 __int64 CmdbtlPartyNatives_e9a800(_QWORD, _QWORD);
 __int64 MindBtlInfo_edb740(_QWORD);
-__int64 GameHr_f47000(_QWORD);
+__int64 Target_f47000(_QWORD);
 __int64 game_cmdbtl_Target_CalcLink(_QWORD);
 __int64 Target_f47270(_QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
@@ -141,7 +141,7 @@ LABEL_21:
   v11 = *(_QWORD**)(v10 + 88);
   v11[3] = v11[2];
   v11[6] = v11[5];
-  GameHr_f47000(v11);
+  Target_f47000(v11);
   game_cmdbtl_Target_CalcLink(v11);
   Target_f47270(v11);
   v12 = GameData_2203490;

@@ -14,7 +14,7 @@ __attribute__((swiftcall)) void snd_play_ff2d0(PSEUDO_X8, _QWORD, _QWORD,
                                                double, float);
 __int64 GameManager_a2cf60(__int64 result, __int64, _BYTE*, float);
 __int64 _ZN3snd3fnd10WeakHandleaSERKS1_(_QWORD, _QWORD);
-__int64 GameRoutine_60a020(_QWORD, _QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 __int64 GmapSound_1531270_alt1(_QWORD,
                                long double) __asm__("GmapSound_1531270");
 __int64 game_GameVariableTable_Find(_QWORD*, unsigned __int64*);
@@ -64,10 +64,10 @@ void game_gmap_GmapSound_Impl_HadesAtmos_getBgmVolumeTarget(__int64 a1);
 void GmapSound_15317a0(_BYTE* a1);
 __attribute__((swiftcall)) void game_gmap_13408e0(PSEUDO_X8, _QWORD);
 __int64* GameHr_714e40();
-__int64
-GameRoutine_112180_alt1(__int64,
-                        __int64) __asm__("_ZN3snd3fnd10WeakHandleaSERKS1_");
-__int64 GameRoutine_60a020_alt1(__int64, __int64) __asm__("GameRoutine_60a020");
+__int64 snd_fnd_WeakHandle_op_assign_alt1(__int64, __int64) __asm__(
+    "_ZN3snd3fnd10WeakHandleaSERKS1_");
+__int64 fw_text_String_Assign_terminated_text_alt1(__int64, __int64) __asm__(
+    "fw_text_String_Assign_terminated_text");
 __int64
 snd_fnd_WeakHandle_isValid_alt1(__int64*) __asm__("snd_fnd_WeakHandle_isValid");
 __attribute__((swiftcall)) void
@@ -83,8 +83,8 @@ __int64 GmapSound_1530b00(__int64 result, __int64 a2);
 __int64 GmapSound_1530c60(__int64 result);
 __attribute__((swiftcall)) void GameConst_7f8880_alt1(
     PSEUDO_X8, unsigned __int8) __asm__("GameConst_7f8880");
-__int64 GameRoutine_60a020_alt2(__int64,
-                                const char*) __asm__("GameRoutine_60a020");
+__int64 fw_text_String_Assign_terminated_text_alt2(
+    __int64, const char*) __asm__("fw_text_String_Assign_terminated_text");
 __int64 snd_fnd_WeakHandle_get_alt1(__int64) __asm__("snd_fnd_WeakHandle_get");
 __attribute__((swiftcall)) void
 snd_play_ff2d0_alt1(PSEUDO_X8, __int64, __int64, __int64, unsigned int,
@@ -420,7 +420,7 @@ __int64 GmapSound_15309d0(__int64 a1)
     v6_.v6 = 0;
     v6_.v7 = 0x2000;
   }
-  return GameRoutine_112180_alt1(a1, (__int64)&v6_.v6);
+  return snd_fnd_WeakHandle_op_assign_alt1(a1, (__int64)&v6_.v6);
 }
 
 __int64 GmapSound_1530b00(__int64 result, __int64 a2)
@@ -458,7 +458,7 @@ __int64 GmapSound_1530b00(__int64 result, __int64 a2)
       else {
         v4 = &GameData_1a9f09e;
       }
-      GameRoutine_60a020_alt1(v3 + 16, (__int64)v4);
+      fw_text_String_Assign_terminated_text_alt1(v3 + 16, (__int64)v4);
       v5 = *(_BYTE*)(v3 + 16);
       v6 = *(_QWORD*)(v3 + 32);
       game_gmap_13408e0((void*)(v8), a2);
@@ -482,7 +482,7 @@ __int64 GmapSound_1530b00(__int64 result, __int64 a2)
         v9_.v9 = 0;
         v9_.v10 = 0x2000;
       }
-      return GameRoutine_112180_alt1(v3, (__int64)&v9_.v9);
+      return snd_fnd_WeakHandle_op_assign_alt1(v3, (__int64)&v9_.v9);
     }
   }
   return result;
@@ -531,7 +531,7 @@ __int64 GmapSound_1530c60(__int64 result)
       LABEL_15:
         v5_.v5 = 0;
         v5_.v6 = 0x2000;
-        GameRoutine_112180_alt1((__int64)&v5_.v5, v1);
+        snd_fnd_WeakHandle_op_assign_alt1((__int64)&v5_.v5, v1);
         snd_Fade_Fade_10c830_alt1((__int64)v7, 0x0.0p+0f);
         snd_stop_ffc40(&v5_.v5, (__int64)v7);
         return snd_Fade_Destroy_Fade_alt1(v7);
@@ -601,7 +601,8 @@ __int64 GmapSound_1530ef0(__int64 a1, __int64 a2)
     _QWORD v14[25];
   } v12_;
 
-  GameRoutine_60a020_alt2(a1 + 16, "SE_SYS_GMAP_AttentionSign");
+  fw_text_String_Assign_terminated_text_alt2(a1 + 16,
+                                             "SE_SYS_GMAP_AttentionSign");
   if ((snd_fnd_WeakHandle_isValid_alt1((__int64*)a1) & 1) != 0) {
     v4 = snd_fnd_WeakHandle_get_alt1(a1);
     snd_Fade_Fade_10c830_alt1((__int64)v12_.v14, 0x0.0p+0f);
@@ -632,7 +633,7 @@ __int64 GmapSound_1530ef0(__int64 a1, __int64 a2)
     v10_.v10 = 0;
     v10_.v11 = 0x2000;
   }
-  return GameRoutine_112180_alt1(a1, (__int64)&v10_.v10);
+  return snd_fnd_WeakHandle_op_assign_alt1(a1, (__int64)&v10_.v10);
 }
 
 __int64 GmapSound_1531020(__int64 a1)
@@ -725,7 +726,7 @@ __int64 GmapSound_1531110(__int64 a1, __int64 a2)
     v12_.v12 = 0;
     v12_.v13 = 0x2000;
   }
-  return GameRoutine_112180_alt1(a1, (__int64)&v12_.v12);
+  return snd_fnd_WeakHandle_op_assign_alt1(a1, (__int64)&v12_.v12);
 }
 
 __int64 GmapSound_1531270(__int64 result)

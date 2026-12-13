@@ -18,7 +18,7 @@ __int64
 GmapTargetLine_Unknown6_alt1(__int64 result) __asm__("GmapTargetLine_Unknown6");
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_19b0930(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64 game_gmap_GmapTargetLine_Impl_TryAdd_closure_Invoke_alt1(
@@ -35,8 +35,8 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 void __attribute__((noreturn))
-GameRoutine_19b0930_alt1() __asm__("GameRoutine_19b0930");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void GmapTargetLine_Destructor(_QWORD* a1);
 void game_gmap_GmapTargetLine_Impl_TryAdd_closure_Invoke(__int64 a1,
@@ -1892,7 +1892,7 @@ void game_gmap_GmapTargetLine_Impl_TryAdd_closure_Invoke(__int64 a1, _QWORD* a2)
         v36 = (signed __int64)v33 - *v15;
         v37 = (v36 >> 3) + 1;
         if (v37 >> 61 != 0) {
-          GameRoutine_19b0930_alt1();
+          std_vector_throw_length_error_alt1();
         }
         v38 = v32 - v35;
         if (v38 >> 2 > v37) {
@@ -1906,7 +1906,7 @@ void game_gmap_GmapTargetLine_Impl_TryAdd_closure_Invoke(__int64 a1, _QWORD* a2)
         }
         if (v39 != 0) {
           if (v39 >> 61 != 0) {
-            GameRoutine_60a210_alt1();
+            std_throw_bad_array_new_length_alt1();
           }
           v40 = v31;
           v41 = fw_memory_HeapManager_Allocate_alt1(*v30, 8 * v39, 16, 0);

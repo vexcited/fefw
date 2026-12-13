@@ -26,7 +26,7 @@ extern __int64* GameData_212d6a0[2];
 extern __int64* GameData_212d6c0[3];
 extern __int64* GameData_212d6c8[2];
 extern __int64* GameData_212e030[4];
-void __attribute__((noreturn)) GameRoutine_688200(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 __int64 SystemMenuItem_Info_Hub_Unknown25(__int64 a1);
 
 __int64 SystemMenuItem_Info_Hub_Unknown25(__int64 a1)
@@ -402,7 +402,7 @@ __int64 SystemMenuItem_Info_Hub_Unknown25(__int64 a1)
       goto LABEL_23;
     }
   LABEL_33:
-    GameRoutine_688200(v13);
+    std_vector_throw_length_error(v13);
   }
   return result;
 }

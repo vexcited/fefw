@@ -47,7 +47,7 @@ void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_6f93f0(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 __int64 LegionPool_9369a0(__int64 result);
 bool LegionPool_9374e0(_QWORD* a1, __int64 a2);
 __int64 LegionPool_937620(__int64 a1, __int64 a2, unsigned int a3);
@@ -72,12 +72,12 @@ __int64 LegionPool_9377a0_alt1(_QWORD, _QWORD,
                                _QWORD) __asm__("LegionPool_9377a0");
 __int64 LegionPool_93a310(unsigned __int8*, unsigned __int8*, unsigned __int8*,
                           unsigned __int8*, unsigned __int8*);
-bool GameRoutine_93a560(unsigned __int8*, unsigned __int8*);
+bool LegionPool_93a560_rt(unsigned __int8*, unsigned __int8*);
 extern char* GameData_212d818[9];
 extern char GameData_1b5724e;
 extern char GameData_1b5724f;
-unsigned __int8* GameRoutine_939f20(unsigned __int8* result, unsigned __int8*,
-                                    unsigned __int8*);
+unsigned __int8* LegionPool_939f20_rt(unsigned __int8* result, unsigned __int8*,
+                                      unsigned __int8*);
 __attribute__((swiftcall)) void LegionPool_936f60(PSEUDO_X8 x8_, __int64 result,
                                                   unsigned __int8* a2,
                                                   __int64 a3);
@@ -122,13 +122,13 @@ __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 const char*
 game_HashString32_alt1(const char* result) __asm__("game_HashString32");
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
-void GameRoutine_7d6200_alt1(__int64*, _DWORD*) __asm__(
+void std_vector_push_back_alt1(__int64*, _DWORD*) __asm__(
     "_ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm4ELm4EEENS_9allocatorIS3_"
     "EEE9push_backB8nn210108ERKS3_");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_6f93f0_alt1() __asm__("GameRoutine_6f93f0");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 void LegionPool_938ca0(__int64 a1);
 void LegionPool_Impl_DeletingDestructor(_QWORD* a1);
@@ -2019,7 +2019,7 @@ void LegionPool_938ca0(__int64 a1)
       v56 = &v50;
       v50 = v6;
       v7 = game_89d820((float*)v52_.v52, &v50, (__int64)v4, (__int64**)&v56);
-      GameRoutine_7d6200_alt1(v7 + 3, &v51);
+      std_vector_push_back_alt1(v7 + 3, &v51);
       v2 = v51;
     }
     v5 = v2++ < 299;
@@ -2414,7 +2414,7 @@ __int64 LegionPool_9392a0(__int64 result, unsigned __int8* a2, __int64 a3,
           if (v10 > 2) {
             switch (v10) {
             case 3LL:
-              return (__int64)GameRoutine_939f20(
+              return (__int64)LegionPool_939f20_rt(
                   (unsigned __int8*)v9, (unsigned __int8*)(v9 + 8), a2 - 8);
             case 4LL:
               return (__int64)LegionPool_93a150(
@@ -2803,17 +2803,17 @@ __int64 LegionPool_9392a0(__int64 result, unsigned __int8* a2, __int64 a3,
           }
           v11 = v9 + 8 * ((unsigned __int64)v10 >> 1);
           if ((unsigned __int64)v10 < 0x81) {
-            result = (__int64)GameRoutine_939f20(
+            result = (__int64)LegionPool_939f20_rt(
                 &v7[8 * ((unsigned __int64)v10 >> 1)], v7, a2 - 8);
           }
           else {
-            GameRoutine_939f20(v7, &v7[8 * ((unsigned __int64)v10 >> 1)],
-                               a2 - 8);
-            GameRoutine_939f20(v7 + 8, (unsigned __int8*)(v11 - 8), a2 - 16);
-            GameRoutine_939f20(v7 + 16, (unsigned __int8*)(v11 + 8), a2 - 24);
-            result = (__int64)GameRoutine_939f20((unsigned __int8*)(v11 - 8),
-                                                 (unsigned __int8*)v11,
-                                                 (unsigned __int8*)(v11 + 8));
+            LegionPool_939f20_rt(v7, &v7[8 * ((unsigned __int64)v10 >> 1)],
+                                 a2 - 8);
+            LegionPool_939f20_rt(v7 + 8, (unsigned __int8*)(v11 - 8), a2 - 16);
+            LegionPool_939f20_rt(v7 + 16, (unsigned __int8*)(v11 + 8), a2 - 24);
+            result = (__int64)LegionPool_939f20_rt((unsigned __int8*)(v11 - 8),
+                                                   (unsigned __int8*)v11,
+                                                   (unsigned __int8*)(v11 + 8));
             v12 = *v7 != 0 ? *(_QWORD*)v7 : 0LL;
             v13 = *(_BYTE*)(v11 + 2);
             *(_WORD*)v7 = *(_WORD*)v11;
@@ -3031,9 +3031,9 @@ __int64 LegionPool_9392a0(__int64 result, unsigned __int8* a2, __int64 a3,
                                    a4 & 1);
         a4 = 0;
       }
-      v35 = GameRoutine_93a560(v7, (unsigned __int8*)(v9 - 8));
+      v35 = LegionPool_93a560_rt(v7, (unsigned __int8*)(v9 - 8));
       result = ((__int64 (*)(unsigned __int8*, unsigned __int8*))
-                    GameRoutine_93a560)((unsigned __int8*)v9, a2);
+                    LegionPool_93a560_rt)((unsigned __int8*)v9, a2);
       if ((result & 1) != 0) {
         break;
       }
@@ -3186,7 +3186,7 @@ unsigned __int8* LegionPool_93a150(unsigned __int8* a1, unsigned __int8* a2,
   unsigned __int64 v14;
   int v15;
 
-  result = GameRoutine_939f20(a1, a2, a3);
+  result = LegionPool_939f20_rt(a1, a2, a3);
   v9 = GameData_212c998[0];
   if (*(int*)(*(_QWORD*)(*(_QWORD*)(*(_QWORD*)(*GameData_212c998[0] + 64) +
                                        8LL * *a4) +
@@ -3639,7 +3639,7 @@ LABEL_19:
     v13 = ((__int64)v5 - v4) >> 3;
     v14 = v13 + 1;
     if ((unsigned __int64)(v13 + 1) >> 61 != 0) {
-      GameRoutine_6f93f0_alt1();
+      std_vector_throw_length_error_alt1();
     }
     v15 = v10 - v4;
     v16 = fw_memory_g_heap_manager_ptr;
@@ -3654,7 +3654,7 @@ LABEL_19:
     }
     if (v17 != 0) {
       if (v17 >> 61 != 0) {
-        GameRoutine_60a210_alt1();
+        std_throw_bad_array_new_length_alt1();
       }
       v18 = fw_memory_HeapManager_Allocate_alt1(
           *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v17, 16, 0);

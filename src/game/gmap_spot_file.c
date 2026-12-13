@@ -9,7 +9,7 @@ __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
 __int64 GmapSpotFile_Unknown4_alt1(__int64 a1);
 __int64 Resources_66bfc0(unsigned __int64*);
-void GameRoutine_afb1a0_alt1(__int64, unsigned int, __int64);
+void game_DataFile_AddShortHash_alt1(__int64, unsigned int, __int64);
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64);
 void game_ae03a0(_QWORD* a1);
 void GmapSpotFile_Unknown4(__int64 a1);
@@ -99,11 +99,11 @@ void game_ae03a0(_QWORD* a1)
     v14 = *v12;
     v15 = **v12;
     if (v15 != 0) {
-      GameRoutine_afb1a0_alt1((__int64)a1, v15, (__int64)*v12);
+      game_DataFile_AddShortHash_alt1((__int64)a1, v15, (__int64)*v12);
     }
     v16 = Resources_66bfc0((unsigned __int64*)v14);
     if (v16 != 0) {
-      GameRoutine_afb1a0_alt1((__int64)a1, v16, (__int64)v14);
+      game_DataFile_AddShortHash_alt1((__int64)a1, v16, (__int64)v14);
     }
     ++v12;
   }

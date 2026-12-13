@@ -36,7 +36,7 @@ __int64 LayoutAccessor_155e830(__int64 result, char);
 __int64 ui_LayoutAccessor_FindAlignment_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindAlignment");
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
-void GameHr_165bbf0(__int64);
+void GmapSpotInfoSetterForGmap_165bbf0(__int64);
 void ui_text_190a0c0(float*, __int64, float*, _QWORD*, __int64);
 void GmapSpotInfoSetterForList_Unknown10(__int64 a1, char a2);
 
@@ -533,11 +533,11 @@ void GmapSpotInfoSetterForList_Unknown10(__int64 a1, char a2)
         if (v4 != 0) {
           atomic_fetch_add_explicit((atomic_ullong* volatile)(v4 + 16), 1u,
                                     memory_order_relaxed);
-          GameHr_165bbf0((__int64)v17);
+          GmapSpotInfoSetterForGmap_165bbf0((__int64)v17);
           std___1___shared_weak_count___release_weak_alt1(v4);
         }
         else {
-          GameHr_165bbf0((__int64)v17);
+          GmapSpotInfoSetterForGmap_165bbf0((__int64)v17);
         }
         *(_BYTE*)(a1 + 80) = 1;
       }

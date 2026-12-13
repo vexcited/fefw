@@ -25,7 +25,7 @@ __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_888610(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 __int64 game_gmap_SpotAttachmentFort_OnStartPhase_lambda0_Invoke(__int64 result,
                                                                  __int64* a2);
 __int64 game_gmap_SpotAttachmentFort_OnEndPhase_lambda0_Invoke(__int64 a1,
@@ -75,7 +75,7 @@ snd_playAt_ff5f0_alt1(PSEUDO_X8, __int64, __int64, __int64, __int64,
                       float) __asm__("snd_playAt_ff5f0");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void snd_Fade_Fade_10c830_alt1(__int64, float) __asm__("snd_Fade_Fade_10c830");
 void game_gmap_SpotAttachmentFort_OnStartPhase(__int64 a1, double a2,
@@ -316,7 +316,7 @@ void game_gmap_SpotAttachmentFort_OnStartPhase(__int64 a1, double a2,
     if (*(_QWORD*)*v6 == v3) {
       v30_.v30[0] = *v6;
       if (v30_.v34 == nullptr) {
-        GameRoutine_60a310_alt1(),
+        std_throw_bad_function_call_alt1(),
             v22 = COERCE_AS(__typeof__(v22),
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       }
@@ -774,7 +774,7 @@ __int64 game_gmap_SpotAttachmentFort_OnStartPhase_lambda0_Invoke(__int64 result,
       v9 = (__int64)v6 - *v4;
       v10 = (v9 >> 3) + 1;
       if (v10 >> 61 != 0) {
-        GameRoutine_888610();
+        std_vector_throw_length_error();
       }
       v11 = v5 - v8;
       v12 = fw_memory_g_heap_manager_ptr;

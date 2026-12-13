@@ -23,7 +23,7 @@ __n128 nn_mem_StandardAllocator_Free_alt1(_QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
 extern __int64* GameData_212cd08[38];
 extern int GameData_2246c68;
-void __attribute__((noreturn)) GameRoutine_1458df0();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void LessonFile_Unknown4();
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
@@ -328,7 +328,7 @@ LABEL_25:
         v67 = ((__int64)v63 - v65) >> 3;
         v68 = v67 + 1;
         if ((unsigned __int64)(v67 + 1) >> 61 != 0) {
-          GameRoutine_1458df0();
+          std_vector_throw_length_error();
         }
         v69 = v62 - v65;
         v70 = v14;

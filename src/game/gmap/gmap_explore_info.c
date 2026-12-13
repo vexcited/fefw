@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 llvm_libcxx_21_libcxx_include___vector_135c560(_QWORD*, char);
-__int64 GameRoutine_135e360(_QWORD, _QWORD);
+__int64 GmapExploreInfo_135e360_rt(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_GmapExploreData_GetObtainedFirstFlagName(_QWORD);
 __int64 game_GmapExploreData_GetShowRareFlagName(_QWORD);
@@ -15,7 +15,7 @@ __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_6e5c60(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 __int64 GmapExploreInfo_135d220_alt1(_QWORD* a1, __int64* a2,
                                      int a3) __asm__("GmapExploreInfo_135d220");
 __int64 GmapExploreInfo_135d3c0(_QWORD* a1, __int64 a2, int a3);
@@ -50,10 +50,10 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_6e5c60_alt1() __asm__("GameRoutine_6e5c60");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void GmapExploreInfo_135d220(_QWORD* a1, __int64* a2, int a3);
@@ -279,7 +279,7 @@ void GmapExploreInfo_135d220(_QWORD* a1, __int64* a2, int a3)
         else {
           v15 = v12 + 1;
           if ((unsigned __int64)(v12 + 1) >> 61 != 0) {
-            GameRoutine_6e5c60_alt1();
+            std_vector_throw_length_error_alt1();
           }
           v16 = v14 - v10;
           if (v16 >> 2 > v15) {
@@ -293,7 +293,7 @@ void GmapExploreInfo_135d220(_QWORD* a1, __int64* a2, int a3)
           }
           if (v17 != 0) {
             if (v17 >> 61 != 0) {
-              GameRoutine_60a210_alt1();
+              std_throw_bad_array_new_length_alt1();
             }
             v18 = fw_memory_HeapManager_Allocate_alt1(
                 *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v17, 16, 0);
@@ -1291,10 +1291,10 @@ __int64 GmapExploreInfo_135d7a0(__int64 result, __int64* a2, __int64 a3,
       if (v50 < v51) {
         goto LABEL_84;
       }
-      v61 = GameRoutine_135e360(v8, v60);
+      v61 = GmapExploreInfo_135e360_rt(v8, v60);
       v8 = v60 + 1;
       v62 = v61;
-      result = GameRoutine_135e360(v60 + 1, a2);
+      result = GmapExploreInfo_135e360_rt(v60 + 1, a2);
       if ((result & 1) != 0) {
         break;
       }

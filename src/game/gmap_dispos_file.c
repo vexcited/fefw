@@ -23,7 +23,7 @@ __int64 memcpy(_QWORD, _QWORD, _QWORD);
 extern __int64 GameData_21c9e50;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_af2ab0(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 __attribute__((swiftcall)) void GmapDisposFile_ae35a0(PSEUDO_X8 x8_,
                                                       __int64 result);
 __int64 fw_memory_HeapManager_Allocate_alt1(
@@ -33,10 +33,10 @@ __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 __int64 strchr_alt1(const char*, int) __asm__("strchr");
 extern char GameData_1aedbbd_alt1[] __asm__("GameData_1aedbbd");
 int strcmp_alt1(const char*, const char*) __asm__("strcmp");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_af2ab0_alt1() __asm__("GameRoutine_af2ab0");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 
@@ -697,7 +697,7 @@ __attribute__((swiftcall)) void GmapDisposFile_ae35a0(PSEUDO_X8 x8_, __int64 a1)
               v20 = v19 + 1;
               if ((unsigned __int64)(v19 + 1) >> 61 != 0) {
                 *a2 = v7;
-                GameRoutine_af2ab0_alt1();
+                std_vector_throw_length_error_alt1();
               }
               v21 = v17 - v7;
               v22 = a1;
@@ -713,7 +713,7 @@ __attribute__((swiftcall)) void GmapDisposFile_ae35a0(PSEUDO_X8 x8_, __int64 a1)
               if (v23 != 0) {
                 if (v23 >> 61 != 0) {
                   *a2 = v7;
-                  GameRoutine_60a210_alt1();
+                  std_throw_bad_array_new_length_alt1();
                 }
                 v24 = fw_memory_HeapManager_Allocate_alt1(
                     *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v23, 16, 0);

@@ -10,9 +10,9 @@ __int64 GameHr_14a7070(__int64);
 __int64 GameRoutine_14a7290(__int64*);
 __int64 GameHr_14a7c40(__int64 result, __int64);
 __int64 GameHr_14a80a0(__int64 result, __int64);
-__int64 GameRoutine_14aa940(_QWORD* result, __int64 a2);
-__int64 GameRoutine_14aaa70(_QWORD, _QWORD);
-__int64 GameRoutine_15241d0(_QWORD);
+__int64 MiasmaManager_14aa940_rt(_QWORD* result, __int64 a2);
+__int64 MiasmaManager_14aaa70_rt(_QWORD, _QWORD);
+__int64 game_gmap_15241d0_rt(_QWORD);
 __int64 atoi(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_gmap_SpotMgr_FindSpot(_QWORD);
@@ -30,7 +30,7 @@ extern __int64 game_GameModeData_instance_;
 extern __int64* GameData_212c790;
 extern __int64* GameData_212ca58[124];
 extern __int64* GameData_212ca60[123];
-void __attribute__((noreturn)) GameRoutine_14aace0(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_14aace0(void);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn))
@@ -54,15 +54,15 @@ __int64 Impl_13261c0(_QWORD);
 __int64 MiasmaManager_14a6a10(__int64 result);
 __int64 TroopMgr_13460a0(_QWORD);
 extern __int64 (*GameData_2044770[])();
-void __attribute__((noreturn)) GameRoutine_14aacc0(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_14aacc0(void);
 __int64 MiasmaManager_14a9f60();
 _QWORD* MiasmaManager_14aa940(_QWORD* result, __int64 a2);
 __int64 MiasmaManager_14aaa70(__int64* a1, __int64 a2);
 __int64 game_gmap_MiasmaManager_CountRegionMiasma_lambda0_Invoke(__int64 a1,
                                                                  __int64 a2);
 extern __int64 (*GameData_2044668[])();
-void __attribute__((noreturn))
-GameRoutine_14aace0_alt1(_QWORD, _QWORD, _QWORD) __asm__("GameRoutine_14aace0");
+void __attribute__((noreturn)) std_vector_throw_length_error_14aace0_alt1(
+    _QWORD, _QWORD, _QWORD) __asm__("std_vector_throw_length_error_14aace0");
 void game_gmap_MiasmaManager_DisposHellGateBarrier_lambda0_Invoke_alt1(
     __int64 a1, __int64** a2) __asm__("game_gmap_MiasmaManager_"
                                       "DisposHellGateBarrier_lambda0_Invoke");
@@ -90,8 +90,9 @@ extern __int64 GameData_212ca58_alt1[124] __asm__("GameData_212ca58");
 void MiasmaManager_14a7290_alt1(__int64*) __asm__("MiasmaManager_14a7290");
 void MiasmaManager_14a80a0(__int64, __int64);
 void __attribute__((noreturn))
-GameRoutine_14aace0_alt2() __asm__("GameRoutine_14aace0");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+std_vector_throw_length_error_14aace0_alt2() __asm__(
+    "std_vector_throw_length_error_14aace0");
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -103,7 +104,7 @@ __int64 game_gmap_15241d0_alt1(__int64 result) __asm__("game_gmap_15241d0");
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
 float32x4_t** game_gmap_15241d0(float32x4_t** result);
 void MiasmaManager_14a7290_alt2(_QWORD*) __asm__("MiasmaManager_14a7290");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void MiasmaManager_14a9960(__int64 a1);
 bool MiasmaManager_14a9ce0(__int64 a1, __int64* a2);
@@ -475,7 +476,7 @@ __int64 MiasmaManager_14a91c0(__int64 a1)
                       v17 = 1;
                     LABEL_156:
                       *(_BYTE*)(a1 + 72) = v17 | v1;
-                      GameRoutine_14aa940((_QWORD*)a1, v18);
+                      MiasmaManager_14aa940_rt((_QWORD*)a1, v18);
                       return 1;
                     }
                   }
@@ -1069,7 +1070,7 @@ bool MiasmaManager_14a9ce0(__int64 a1, __int64* a2)
         v14 = *v12++;
         v19 = v14;
         if (v16_.v17 == nullptr) {
-          GameRoutine_60a310_alt1(),
+          std_throw_bad_function_call_alt1(),
               v5 = COERCE_AS(__typeof__(v5),
                              PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
               v6 = COERCE_AS(__typeof__(v6),
@@ -1678,7 +1679,7 @@ void MiasmaManager_14aa340(__int64 a1, __int64 a2, int a3)
           v62 = ((__int64)v59 - v60) >> 3;
           v63 = v62 + 1;
           if ((unsigned __int64)(v62 + 1) >> 61 != 0) {
-            GameRoutine_14aace0_alt2();
+            std_vector_throw_length_error_14aace0_alt2();
           }
           v64 = v58 - v60;
           if (v64 >> 2 > v63) {
@@ -1692,7 +1693,7 @@ void MiasmaManager_14aa340(__int64 a1, __int64 a2, int a3)
           }
           if (v65 != 0) {
             if (v65 >> 61 != 0) {
-              GameRoutine_60a210_alt1();
+              std_throw_bad_array_new_length_alt1();
             }
             v66 = fw_memory_HeapManager_Allocate_alt1(
                 *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v65, 16, 0);
@@ -1816,7 +1817,7 @@ __int64 MiasmaManager_14aaa70(__int64* a1, __int64 a2)
     v8 = (__int64)v3 - *a1;
     v9 = (v8 >> 3) + 1;
     if (v9 >> 61 != 0) {
-      GameRoutine_14aacc0();
+      std_vector_throw_length_error_14aacc0();
     }
     v10 = v2 - v7;
     v11 = fw_memory_g_heap_manager_ptr;
@@ -1951,7 +1952,7 @@ void game_gmap_MiasmaManager_DisposHellGateBarrier_lambda0_Invoke(__int64 a1,
     v14 = *v12++;
     v39 = v14;
     if (v36_.v37 == nullptr) {
-      GameRoutine_60a310_alt1(),
+      std_throw_bad_function_call_alt1(),
           v7 = COERCE_AS(__typeof__(v7),
                          PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
           v8 = COERCE_AS(__typeof__(v8),
@@ -2044,7 +2045,7 @@ LABEL_19:
         v27 = ((__int64)v23 - v25) >> 3;
         v28 = v27 + 1;
         if ((unsigned __int64)(v27 + 1) >> 61 != 0) {
-          GameRoutine_14aace0_alt2(),
+          std_vector_throw_length_error_14aace0_alt2(),
               v7 = COERCE_AS(__typeof__(v7),
                              PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
               v8 = COERCE_AS(__typeof__(v8),
@@ -2062,7 +2063,7 @@ LABEL_19:
         }
         if (v30 != 0) {
           if (v30 >> 61 != 0) {
-            GameRoutine_60a210_alt1(),
+            std_throw_bad_array_new_length_alt1(),
                 v7 = COERCE_AS(__typeof__(v7),
                                PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
                 v8 = COERCE_AS(__typeof__(v8),

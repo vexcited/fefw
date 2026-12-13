@@ -4,7 +4,7 @@
 
 __int64 GameHr_1553220(_QWORD);
 __int64 ui_1566440(_QWORD, _QWORD);
-__int64 GameHr_182ae70(_QWORD, _QWORD);
+__int64 MapUnitInfo_182ae70(_QWORD, _QWORD);
 __int64
     _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
         _QWORD);
@@ -718,7 +718,7 @@ __int64 ProcMapSeqSortie_Unknown9(__int64 a1)
     ui_1566440(&GameData_21ee318, 0);
     *(_BYTE*)(a1 + 232) = 0;
   }
-  return GameHr_182ae70(*(_QWORD*)GameData_212d0d0[0], 1);
+  return MapUnitInfo_182ae70(*(_QWORD*)GameData_212d0d0[0], 1);
 }
 
 _QWORD* ProcMapSeqSortie_Unknown12(__int64 a1)

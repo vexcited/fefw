@@ -68,7 +68,7 @@ game_UnitItemList_EachItem_alt1(_WORD* result,
                                 __int64) __asm__("game_UnitItemList_EachItem");
 __int64 game_hub_Character_RebuildAppearance_alt1(__int64) __asm__(
     "game_hub_Character_RebuildAppearance");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 void game_hub_ItemSupport_TryAutoEquipReloadCheck(__int64 a1, __int64 a2,
                                                   __int64 a3);
@@ -268,7 +268,7 @@ void game_hub_ItemSupport_TryAutoEquipReloadCheck(__int64 a1, __int64 a2,
   for (i = 876; i != 1068; i += 8) {
     if (*(_WORD*)(a2 + i) != 0) {
       if (v22_.v23 == nullptr) {
-        GameRoutine_60a310_alt1();
+        std_throw_bad_function_call_alt1();
       }
       (*(void (**)(_QWORD*, __int64))(*v22_.v23 + 48LL))(v22_.v23, a2 + i);
     }

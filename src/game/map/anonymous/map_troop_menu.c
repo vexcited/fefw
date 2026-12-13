@@ -6,7 +6,7 @@
 extern __int64 (*GameData_210fe18[])();
 __int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
 __int64 BasicMenuCursor_16e0c00(_QWORD, _QWORD);
-__int64 GameRoutine_178cd40(_QWORD, _QWORD);
+__int64 MapTroopMenu_178cd40_rt(_QWORD, _QWORD);
 __int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_UnitPool_Count(_QWORD);
@@ -52,8 +52,8 @@ LayoutAccessor_1560070_alt1(PSEUDO_X8, __int64*,
 __int64*
 LayoutAccessor_155fbe0_alt1(__int64*,
                             const char*) __asm__("LayoutAccessor_155fbe0");
-__int64 GameRoutine_1593d90_alt1(__int64*,
-                                 __int64) __asm__("game_gameui_1593d90");
+__int64 game_gameui_1593d90_rt_alt1(__int64*,
+                                    __int64) __asm__("game_gameui_1593d90");
 __int64
 LayoutAccessor_1562cf0_alt1(__int64 result,
                             const char*) __asm__("LayoutAccessor_1562cf0");
@@ -69,10 +69,9 @@ __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
 __int64 ui_LayoutAccessor_SetPaneVisible_alt1(
     __int64 result, __int64, char) __asm__("ui_LayoutAccessor_SetPaneVisible");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt1(__int64, _BYTE*, char, void*) __asm__("task_a4dbe0");
 void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 const char* MapTroopMenu_Unknown84(__int64 a1);
 void MapTroopMenu_Unknown85(__int64 a1);
@@ -244,7 +243,7 @@ const char* MapTroopMenu_Unknown84(__int64 a1)
   v17_.v19 = 1;
   v17_.v20 = 6;
   v17_.v21 = v7;
-  GameRoutine_1593d90_alt1(v4, (__int64)&v17_.v17);
+  game_gameui_1593d90_rt_alt1(v4, (__int64)&v17_.v17);
   LayoutAccessor_1560070_alt1((void*)(&v17_.v17), (__int64*)(a1 + 848),
                               "L_Key");
   result = v17_.v18;
@@ -328,8 +327,7 @@ void MapTroopMenu_Unknown85(__int64 a1)
     v2 = (char*)GameData_1c001ac +
          GameData_1c001ac[(unsigned __int8)(*(_BYTE*)(a1 + 1184) - 1)];
   }
-  v3 = GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0], v2, 0,
-                               &tag_);
+  v3 = task_a4dbe0_rt_alt1(*msg_MessageManager_instance__ptr[0], v2, 0, &tag_);
   if (v3 != nullptr) {
     v4 = (__int64)v3;
     v5 = ui_LayoutAccessor_FindTextBox_alt1((__int64*)(a1 + 848),
@@ -428,7 +426,7 @@ __int64 MapTroopMenu_Unknown107(__int64 a1)
   }
   *(_BYTE*)(a1 + 1184) = v11;
   game_menu_BasicMenu_Unknown16defa0(a1);
-  GameRoutine_178cd40(a1, *(unsigned int*)(a1 + 1068));
+  MapTroopMenu_178cd40_rt(a1, *(unsigned int*)(a1 + 1068));
   game_menu_BasicMenu_Unknown16de4d0(a1);
   return 13;
 }
@@ -510,7 +508,7 @@ __int64 MapTroopMenu_178cd40(__int64 a1, __int64 a2)
       }
       v15 = v9;
       if (v12_.v13 == nullptr) {
-        GameRoutine_60a310_alt1();
+        std_throw_bad_function_call_alt1();
       }
       if (((*(__int64 (**)(_QWORD*, __int64*))(*v12_.v13 + 48LL))(v12_.v13,
                                                                   &v15) &

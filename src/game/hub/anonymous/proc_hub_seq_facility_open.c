@@ -18,10 +18,10 @@ __int64 ProcHubSeqFacilityOpen_DeletingDestructor_alt1(__int64 a1) __asm__(
     "ProcHubSeqFacilityOpen_DeletingDestructor");
 __int64 game_ProcInst_Unregister_alt1(__int64 result) __asm__(
     "game_ProcInst_Unregister");
-void GameRoutine_658c00_alt1(__int64*) __asm__(
+void std_deque_dtor_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_"
     "EEED2B8nn210108Ev");
-void GameRoutine_d799f0_alt1(__int64) __asm__("game_hub_d799f0");
+void game_hub_d799f0_rt_alt1(__int64) __asm__("game_hub_d799f0");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void ProcHubSeqFacilityOpen_Destructor(__int64 a1);
@@ -46,13 +46,13 @@ void ProcHubSeqFacilityOpen_Destructor(__int64 a1)
     if (v3 == 0) {
       (*(void (**)(__int64))(*(_QWORD*)(v2 + 168) + 8LL))(v2 + 168);
     }
-    GameRoutine_d799f0_alt1(v2);
+    game_hub_d799f0_rt_alt1(v2);
     v4 = *(_DWORD*)(v2 + 192) - 1;
     *(_DWORD*)(v2 + 192) = v4;
     if (v4 == 0) {
       (*(void (**)(__int64))(*(_QWORD*)(v2 + 184) + 8LL))(v2 + 184);
     }
-    GameRoutine_d799f0_alt1(v2);
+    game_hub_d799f0_rt_alt1(v2);
   }
   v5 = *(_QWORD*)(a1 + 176);
   if (v5 != 0) {
@@ -80,7 +80,7 @@ void ProcHubSeqFacilityOpen_Destructor(__int64 a1)
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister_alt1(a1);
-  GameRoutine_658c00_alt1((__int64*)(a1 + 88));
+  std_deque_dtor_alt1((__int64*)(a1 + 88));
 }
 
 void ProcHubSeqFacilityOpen_DeletingDestructor(__int64 a1)
@@ -105,13 +105,13 @@ void ProcHubSeqFacilityOpen_DeletingDestructor(__int64 a1)
     if (v3 == 0) {
       (*(void (**)(__int64))(*(_QWORD*)(v2 + 168) + 8LL))(v2 + 168);
     }
-    GameRoutine_d799f0_alt1(v2);
+    game_hub_d799f0_rt_alt1(v2);
     v4 = *(_DWORD*)(v2 + 192) - 1;
     *(_DWORD*)(v2 + 192) = v4;
     if (v4 == 0) {
       (*(void (**)(__int64))(*(_QWORD*)(v2 + 184) + 8LL))(v2 + 184);
     }
-    GameRoutine_d799f0_alt1(v2);
+    game_hub_d799f0_rt_alt1(v2);
   }
   v5 = *(_QWORD*)(a1 + 176);
   v6 = fw_memory_g_heap_manager_ptr;
@@ -139,7 +139,7 @@ void ProcHubSeqFacilityOpen_DeletingDestructor(__int64 a1)
     *(_WORD*)(a1 + 136) &= ~0x100u;
   }
   game_ProcInst_Unregister_alt1(a1);
-  GameRoutine_658c00_alt1((__int64*)(a1 + 88));
+  std_deque_dtor_alt1((__int64*)(a1 + 88));
   v11 = 128;
   if (*(_QWORD*)(*(_QWORD*)v6 + 200LL) == 0) {
     v11 = 56;

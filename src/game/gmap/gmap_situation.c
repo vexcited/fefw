@@ -36,12 +36,12 @@ extern __int64 game_GameModeData_instance_;
 extern __int64 game_gmap_GmapClock_instance_;
 extern __int64* GameData_2130e70;
 extern char GameData_1aeb3a4[];
-void __attribute__((noreturn)) GameRoutine_14c2010(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_14c2010(void);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD);
-void __attribute__((noreturn)) GameRoutine_667c50(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_667c50(void);
 __int64 GmapSituation_14d7f60();
 __int64 GmapSituation_14daf80();
 __int64 GmapSituation_14db030();
@@ -132,10 +132,10 @@ extern __int64 GameData_212d748[2];
 extern __int64 GameData_21316c8;
 extern const char GameData_1a990db[];
 unsigned int* BladeResonance_14b7a80(__int64);
-void __attribute__((noreturn)) GameRoutine_14bec90(void);
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_vector_throw_length_error_14bec90(void);
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
-void __attribute__((noreturn)) GameRoutine_8875e0(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_8875e0(void);
 __int64 game_gmap_GmapSituation_CalcDivideCorps();
 __int64 GmapSituation_14da880();
 __int64 GmapSituation_14db160();
@@ -204,8 +204,8 @@ extern __int64 GameData_212cf80[5];
 extern __int64 GameData_21f4960;
 extern __int64 GameData_21f4968;
 extern __int64 GameData_22416b0;
-void __attribute__((noreturn)) GameRoutine_60a310_alt2(_QWORD, _QWORD) __asm__(
-    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
+void __attribute__((noreturn)) std_throw_bad_function_call_alt2(
+    _QWORD, _QWORD) __asm__("_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64 game_gmap_GmapSituation_CalcExplore();
 __int64 game_gmap_GmapSituation_CalcBanquet(__int64 a1, __int64 a2);
 __int64 GmapSituation_14d7700();
@@ -243,11 +243,13 @@ unsigned int* game_gmap_SpotMgr_GetCurrentSpot_alt1() __asm__(
 void GameRoutine_15446c0_alt1(__int64*,
                               const char***) __asm__("GameHr_15446c0");
 void __attribute__((noreturn))
-GameRoutine_14c2010_alt1() __asm__("GameRoutine_14c2010");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+std_vector_throw_length_error_14c2010_alt1() __asm__(
+    "std_vector_throw_length_error_14c2010");
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_667c50_alt1() __asm__("GameRoutine_667c50");
+std_vector_throw_length_error_667c50_alt1() __asm__(
+    "std_vector_throw_length_error_667c50");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void GmapSituation_14dc210();
@@ -274,9 +276,11 @@ int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 unsigned int* game_gmap_SpotMgr_FindSpot_alt1(unsigned int* result) __asm__(
     "game_gmap_SpotMgr_FindSpot");
 void __attribute__((noreturn))
-GameRoutine_14bec90_alt1() __asm__("GameRoutine_14bec90");
+std_vector_throw_length_error_14bec90_alt1() __asm__(
+    "std_vector_throw_length_error_14bec90");
 void __attribute__((noreturn))
-GameRoutine_8875e0_alt1() __asm__("GameRoutine_8875e0");
+std_vector_throw_length_error_8875e0_alt1() __asm__(
+    "std_vector_throw_length_error_8875e0");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 void GmapSituation_14db740(__int64 a1);
 
@@ -573,7 +577,7 @@ __int64 game_gmap_GmapSituation_CalcBanquet(__int64 a1, __int64 a2)
     a2 = *(_QWORD*)(v3 + 8) + v5;
     if (*(_WORD*)(a2 + 2) != 0) {
       if (v50_.v53 == nullptr) {
-        GameRoutine_60a310_alt1();
+        std_throw_bad_function_call_alt1();
       }
       (*(void (**)(__int64*))(*v50_.v53 + 48))(v50_.v53);
     }
@@ -2560,7 +2564,7 @@ LABEL_61:
     v55 = *(_QWORD*)(v46 + 8) + v53;
     if (*(_WORD*)(v55 + 2) != 0) {
       if (v67_.v68 == nullptr) {
-        GameRoutine_60a310_alt2(0, v55);
+        std_throw_bad_function_call_alt2(0, v55);
       }
       (*(void (**)(_QWORD*, __int64))(*v67_.v68 + 48LL))(v67_.v68,
                                                          (__int64)v55);
@@ -2946,7 +2950,7 @@ LABEL_72:
     v26 = *(_QWORD*)(v47 + 8) + v49;
     if (*(_WORD*)(v26 + 2) != 0) {
       if (v59_.v60 == nullptr) {
-        GameRoutine_60a310_alt2(0, v26);
+        std_throw_bad_function_call_alt2(0, v26);
       }
       (*(void (**)(_QWORD*, __int64))(*v59_.v60 + 48LL))(v59_.v60, v26);
     }
@@ -3139,7 +3143,7 @@ LABEL_17:
     v18 = *(_QWORD*)(v22 + 8) + v24;
     if (*(_WORD*)(v18 + 2) != 0) {
       if (v32_.v33 == nullptr) {
-        GameRoutine_60a310_alt1(),
+        std_throw_bad_function_call_alt1(),
             v18 = COERCE_AS(__typeof__(v18),
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
             v19 = COERCE_AS(__typeof__(v19),
@@ -4199,7 +4203,7 @@ LABEL_72:
         v66 = *(_QWORD*)(v71 + 8) + v73;
         if (*(_WORD*)(v66 + 2) != 0) {
           if (v80_.v83 == nullptr) {
-            GameRoutine_60a310_alt1(),
+            std_throw_bad_function_call_alt1(),
                 v66 =
                     COERCE_AS(__typeof__(v66),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
@@ -4550,7 +4554,7 @@ __int64 GmapSituation_14db4a0()
           v2 == *(unsigned __int8*)(v7 + 64)) {
         v13 = *v5;
         if (v10_.v12 == nullptr) {
-          GameRoutine_60a310_alt1(),
+          std_throw_bad_function_call_alt1(),
               v0 = COERCE_AS(__typeof__(v0),
                              PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
         }
@@ -4846,7 +4850,7 @@ void GmapSituation_14db740(__int64 a1)
                     v32 = v22 - v3;
                     v33 = v32 + 1;
                     if ((unsigned __int64)(v32 + 1) >> 61 != 0) {
-                      GameRoutine_8875e0_alt1();
+                      std_vector_throw_length_error_8875e0_alt1();
                     }
                     v60 = (__int64)v3;
                     v34 = v63 - (_QWORD)v3;
@@ -4910,7 +4914,7 @@ void GmapSituation_14db740(__int64 a1)
                         v45 = v5 - v4;
                         v46 = v45 + 1;
                         if ((unsigned __int64)(v45 + 1) >> 61 != 0) {
-                          GameRoutine_14bec90_alt1();
+                          std_vector_throw_length_error_14bec90_alt1();
                         }
                         v61 = (__int64)v44;
                         v47 = v22;
@@ -4929,7 +4933,7 @@ void GmapSituation_14db740(__int64 a1)
                         if (v51 != 0) {
                           if (v51 >> 61 != 0) {
                           LABEL_97:
-                            GameRoutine_60a210_alt1();
+                            std_throw_bad_array_new_length_alt1();
                           }
                           v52 = fw_memory_HeapManager_Allocate_alt1(
                               *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v51,
@@ -5108,7 +5112,7 @@ __int64 GmapSituation_14dbeb0(__int64 result)
     v7 = ((__int64)v3 - v5) >> 3;
     v8 = v7 + 1;
     if ((unsigned __int64)(v7 + 1) >> 61 != 0) {
-      GameRoutine_14c2010();
+      std_vector_throw_length_error_14c2010();
     }
     v9 = v2 - v5;
     v10 = fw_memory_g_heap_manager_ptr;
@@ -5737,7 +5741,7 @@ _QWORD* GmapSituation_14dc720(_QWORD* result, __int64 a2)
                 v28 = v15 - v90_.v90;
                 v29 = v28 + 1;
                 if ((unsigned __int64)(v28 + 1) >> 61 != 0) {
-                  GameRoutine_667c50_alt1();
+                  std_vector_throw_length_error_667c50_alt1();
                 }
                 v30 = v90_.v92 - (_QWORD)v90_.v90;
                 if ((__int64)(v90_.v92 - (_QWORD)v90_.v90) >> 2 > v29) {
@@ -5955,7 +5959,7 @@ LABEL_40:
     v77 = ((__int64)v74 - v75) >> 3;
     v78 = v77 + 1;
     if ((unsigned __int64)(v77 + 1) >> 61 != 0) {
-      GameRoutine_14c2010_alt1();
+      std_vector_throw_length_error_14c2010_alt1();
     }
     v79 = v73 - v75;
     if (v79 >> 2 > v78) {
@@ -5973,7 +5977,7 @@ LABEL_40:
     }
     if (v80 >> 61 != 0) {
     LABEL_99:
-      GameRoutine_60a210_alt1();
+      std_throw_bad_array_new_length_alt1();
     }
     v81 = fw_memory_HeapManager_Allocate_alt1(*v44, 8 * v80, 16, 0);
   LABEL_93:

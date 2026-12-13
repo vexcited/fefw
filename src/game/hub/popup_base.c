@@ -14,7 +14,7 @@ __int64 PopupBase_DeletingDestructor(_QWORD* a1);
 __int64 PopupBase_Unknown2(__int64 a1);
 __attribute__((swiftcall)) void collision_670c60(PSEUDO_X8, float32x4_t* result,
                                                  float32x4_t*, __int64);
-__int64 GameRoutine_cbe160(__int64 result, _QWORD*);
+__int64 std_function_func_clone(__int64 result, _QWORD*);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 std___1___shared_weak_count_lock(__int64);
 double game_hub_d5b190(__int64, float32x4_t*, char, float);
@@ -182,7 +182,7 @@ __int64 game_hub_d7ad40(__int64* a1)
   v62_.v64 = &v62_.v62;
   v65_.v66 = v65_.v65;
   v16 = GameData_21f3d10;
-  GameRoutine_cbe160((__int64)&v62_.v62, v65_.v65);
+  std_function_func_clone((__int64)&v62_.v62, v65_.v65);
   EventManager_cbc720((__int64)v15, v16 + 88, (__int64)v65_.v65);
   if (v65_.v66 == v65_.v65) {
     v17 = 32;

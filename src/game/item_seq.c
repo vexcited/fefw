@@ -63,7 +63,7 @@ extern int GameData_21f1888;
 extern int GameData_21f1898;
 extern int GameData_21f18c8;
 extern int GameData_21f18d8;
-void __attribute__((noreturn)) GameRoutine_6f26d0(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 void __attribute__((noreturn)) String_60a1d0(_QWORD);
 __int64 game_ItemSeq_GainBind(__int64 a1, __int64** a2, __int64 a3, __int64* a4,
                               __int64* a5);
@@ -382,7 +382,7 @@ __int64 ItemSeq_8af940(__int64 a1, __int64* a2, __int64 a3, char** a4,
   *(_QWORD*)(v15 + 168) = 0;
   if (v20 != v19) {
     if (v21 < 0) {
-      GameRoutine_6f26d0(v18);
+      std_vector_throw_length_error(v18);
     }
     v22 = (_QWORD*)fw_memory_HeapManager_Allocate(*v14, v20 - v19, 16, 0);
     *(_QWORD*)(v15 + 152) = v22;

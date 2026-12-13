@@ -15,8 +15,8 @@ extern __int64* GameData_212eb98[10];
 extern __int64* as_g_script_manager_ptr;
 extern __int64* util_g_handle_slots_ptr[2];
 __int64 Locator_Destructor_alt1(__int64 a1) __asm__("Locator_Destructor");
-__attribute__((swiftcall)) void GameRoutine_d9b810(PSEUDO_X8, _QWORD, _QWORD,
-                                                   _QWORD, _QWORD, _QWORD);
+__attribute__((swiftcall)) void Manager_d9b810_rt(PSEUDO_X8, _QWORD, _QWORD,
+                                                  _QWORD, _QWORD, _QWORD);
 __int64 as_d9af70(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 as_d9bc80(_QWORD, _QWORD, _QWORD);
 __int64 HandlePtr_cb3600(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -55,7 +55,7 @@ HubCharacterNatives_cb3e60_alt1(__int64*,
                                 __int64) __asm__("HubCharacterNatives_cb3e60");
 bool Manager_d9af70(__int64, __int64, __int64, __int64, unsigned int);
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
-void GameRoutine_d9bc80_alt1(__int64, __int64, __int64*) __asm__("as_d9bc80");
+void as_d9bc80_rt_alt1(__int64, __int64, __int64*) __asm__("as_d9bc80");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void Locator_df7860(_QWORD* a1, unsigned __int8* a2, __int64* a3);
@@ -295,7 +295,7 @@ void Locator_df7860(_QWORD* a1, unsigned __int8* a2, __int64* a3)
   else {
     v11 = v10;
   }
-  GameRoutine_d9bc80_alt1(v11, (__int64)&v58_.v58, a3);
+  as_d9bc80_rt_alt1(v11, (__int64)&v58_.v58, a3);
   v12 = *v9;
   v54_.v54 = 0;
   if (v12 != 0) {

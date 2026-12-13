@@ -8,8 +8,8 @@ struct PseudoSret {
   _QWORD words[3];
 };
 
-__attribute__((swiftcall)) void GameRoutine_e1b4d0(PSEUDO_X8);
-__attribute__((swiftcall)) void GameRoutine_e1bfe0(PSEUDO_X8, _QWORD, _QWORD,
+__attribute__((swiftcall)) void game_hub_e1b4d0_rt(PSEUDO_X8);
+__attribute__((swiftcall)) void game_hub_e1bfe0_rt(PSEUDO_X8, _QWORD, _QWORD,
                                                    _QWORD);
 unsigned int __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);

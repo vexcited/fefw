@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameHr_122a7e0(__int64 result, int);
-__int64 GameRoutine_1270b00(_QWORD, _QWORD);
+__int64 Impl_122a7e0(__int64 result, int);
+__int64 HistoryMenu_1270b00_rt(_QWORD, _QWORD);
 __int64 GameHr_1270e80(_QWORD, _QWORD);
 __int64 game_map_anonymous_1271240(_QWORD);
 __int64 GameHr_1271480(_QWORD, _QWORD);
@@ -294,7 +294,7 @@ __int64 HistoryMenu_Unknown2(__int64 a1)
   if (v4 != v9) {
     v12 =
         *(_DWORD*)(a1 + ((__int64)((*(int*)(a1 + 1776) + 5) % 11) << 6) + 1072);
-    v13 = GameRoutine_1270b00(a1, (unsigned int)(v12 + v11));
+    v13 = HistoryMenu_1270b00_rt(a1, (unsigned int)(v12 + v11));
     v14 = *(_QWORD**)(a1 + 232);
     v15 = *(_QWORD**)(a1 + 240);
     v16 = v13;
@@ -345,10 +345,10 @@ __int64 HistoryMenu_Unknown2(__int64 a1)
       v24 = v23 + 8;
       if (v25 >= 1) {
         if (GameData_22400f8 != 0) {
-          GameHr_122a7e0(
-              GameData_22400f8,
-              **(_DWORD**)(a1 + 8LL * *(int*)(*(_QWORD*)(a1 + 336) + 84LL) +
-                           1784));
+          Impl_122a7e0(GameData_22400f8,
+                       **(_DWORD**)(a1 +
+                                    8LL * *(int*)(*(_QWORD*)(a1 + 336) + 84LL) +
+                                    1784));
         }
         GameHr_1271480(a1, v24);
         game_map_anonymous_1271640(a1);
