@@ -40,6 +40,14 @@ void __attribute__((noreturn)) std_vector_throw_length_error_60f930(_QWORD);
 void __attribute__((noreturn)) std_vector_throw_length_error_898f60(_QWORD);
 __int64 Registration_88dda0(__int64 a1);
 
+__int64*
+_ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game13TimelineGroupEEENS_22__unordered_map_hasherImNS_4pairIKmS4_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImS9_SD_SB_Lb1EEENS_9allocatorIS9_EEE11__do_rehashILb1EEEvm(
+    __int64* result, unsigned __int64);
+__int64 fw_memory_HeapManager_Allocate_alt1(__int64, __int64, __int64,
+                                            unsigned int);
+__int64 std___1___next_prime(_QWORD);
+_QWORD* Registration_8999e0(_QWORD* result, unsigned __int64* a2, __int64 a3);
+
 __int64 Registration_88dda0(__int64 a1)
 {
   _QWORD* v1;
@@ -1222,6 +1230,259 @@ LABEL_224:
     v185 = 56;
   }
   return nn_mem_StandardAllocator_Free(*v148 + v185, v201);
+}
+
+_QWORD* Registration_8999e0(_QWORD* result, unsigned __int64* a2, __int64 a3)
+{
+
+#pragma clang fp contract(off)
+  unsigned __int64 v3;
+  unsigned __int64 v4;
+  _QWORD* v6;
+  unsigned __int64 v7;
+  unsigned __int64 v9;
+  unsigned __int64 v10;
+  _QWORD* v11;
+  _QWORD* v12;
+  unsigned __int64 v13;
+  __int64 v14;
+  __int64 v15;
+  unsigned __int64 v16;
+  _QWORD* v17;
+  unsigned __int64 v18;
+  _QWORD* v19;
+  _QWORD* v20;
+  unsigned __int64 v21;
+  __int64 v22;
+  float v23;
+  float v24;
+  float v25;
+  _BOOL8 v26;
+  unsigned __int64 v27;
+  unsigned __int64 v28;
+  unsigned __int64 v29;
+  __int64 v30;
+  __int64 v31;
+  unsigned __int64 v32;
+  unsigned __int64 v33;
+  unsigned __int64 v34;
+  __int64 v35;
+  _QWORD* v36;
+  __int64 v37;
+  unsigned __int64 v38;
+
+  v3 = result[11];
+  v4 = *a2;
+  v6 = result;
+  v7 = *a2;
+  if (v3 != 0 && result[13] != 0) {
+    v9 = v3 - 1;
+    if ((v3 & (v3 - 1)) != 0) {
+      v10 = *a2;
+      if (v4 >= v3) {
+        v10 = v4 % v3;
+      }
+    }
+    else {
+      v10 = v9 & v4;
+    }
+    v11 = *(_QWORD**)(result[10] + 8 * v10);
+    if (v11 != nullptr) {
+      v12 = (_QWORD*)*v11;
+      if (v12 != nullptr) {
+        if ((v3 & v9) == 0) {
+          while (1) {
+            v14 = v12[1];
+            if (v14 == v4) {
+              if (v12[2] == v4) {
+                return result;
+              }
+            }
+            else if ((v14 & v9) != v10) {
+              goto LABEL_24;
+            }
+            v12 = (_QWORD*)*v12;
+            if (v12 == nullptr) {
+              goto LABEL_24;
+            }
+          }
+        }
+        do {
+          v13 = v12[1];
+          if (v13 == v4) {
+            if (v12[2] == v4) {
+              return result;
+            }
+          }
+          else {
+            if (v13 >= v3) {
+              v13 %= v3;
+            }
+            if (v13 != v10) {
+              break;
+            }
+          }
+          v12 = (_QWORD*)*v12;
+        } while (v12 != nullptr);
+      }
+    }
+  }
+LABEL_24:
+  v15 = fw_memory_g_heap_manager_ptr;
+  result = (_QWORD*)fw_memory_HeapManager_Allocate_alt1(
+      *(_QWORD*)fw_memory_g_heap_manager_ptr, 32, 16, 0);
+  v16 = v6[11];
+  v17 = result;
+  result[2] = v7;
+  result[3] = a3;
+  *result = 0;
+  result[1] = v7;
+  if (v16 == 0) {
+    goto LABEL_44;
+  }
+  v18 = v16 - 1;
+  if ((v16 & (v16 - 1)) != 0) {
+    if (v4 >= v16) {
+      v7 = v4 % v16;
+    }
+  }
+  else {
+    v7 = v18 & v4;
+  }
+  v19 = *(_QWORD**)(v6[10] + 8 * v7);
+  if (v19 == nullptr || (v20 = (_QWORD*)*v19) == nullptr) {
+  LABEL_44:
+    v23 = *((float*)v6 + 28);
+    v24 = (float)(unsigned __int64)(v6[13] + 1LL);
+    if (v16 == 0 || (float)(v23 * (float)v16) < v24) {
+      v25 = v24 / v23;
+      v26 = true;
+      if (v16 >= 3) {
+        v26 = (v16 & (v16 - 1)) != 0;
+      }
+      v27 = v26 | (2 * v16);
+      v28 = vcvtps_u64_f32(v25);
+      if (v27 <= v28) {
+        v29 = v28;
+      }
+      else {
+        v29 = v27;
+      }
+      if (v29 == 1) {
+        v29 = 2;
+      }
+      else if ((v29 & (v29 - 1)) != 0) {
+        result = (_QWORD*)std___1___next_prime(v29);
+        v16 = v6[11];
+        v29 = (unsigned __int64)result;
+      }
+      if (v29 > v16) {
+        goto LABEL_56;
+      }
+      if (v29 < v16) {
+        result = (_QWORD*)vcvtps_u64_f32((float)(unsigned __int64)v6[13] /
+                                         *((float*)v6 + 28));
+        if (v16 < 3 || (v16 & (v16 - 1)) != 0) {
+          result = (_QWORD*)std___1___next_prime(result);
+        }
+        else {
+          v30 = 1LL << (-(char)__clz((unsigned __int64)result - 1) & 63);
+          if ((unsigned __int64)result >= 2) {
+            result = (_QWORD*)v30;
+          }
+        }
+        if (v29 <= (unsigned __int64)result) {
+          v29 = (unsigned __int64)result;
+        }
+        if (v29 < v16) {
+        LABEL_56:
+          result =
+              _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game13TimelineGroupEEENS_22__unordered_map_hasherImNS_4pairIKmS4_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImS9_SD_SB_Lb1EEENS_9allocatorIS9_EEE11__do_rehashILb1EEEvm(
+                  v6 + 10, v29);
+        }
+      }
+    }
+    v32 = v6[11];
+    v33 = v17[1];
+    v34 = v32 - 1;
+    if ((v32 & (v32 - 1)) != 0) {
+      if (v33 >= v32) {
+        v33 %= v32;
+      }
+    }
+    else {
+      v33 &= v34;
+    }
+    v35 = v6[10];
+    v36 = *(_QWORD**)(v35 + 8 * v33);
+    if (v36 != nullptr) {
+      *v17 = *v36;
+      *v36 = v17;
+    }
+    else {
+      v37 = v6[12];
+      v6[12] = v17;
+      *v17 = v37;
+      *(_QWORD*)(v35 + 8 * v33) = v6 + 12;
+      if (*v17 != 0) {
+        v38 = *(_QWORD*)(*v17 + 8LL);
+        if ((v32 & v34) != 0) {
+          if (v38 >= v32) {
+            v38 %= v32;
+          }
+        }
+        else {
+          v38 &= v34;
+        }
+        *(_QWORD*)(v6[10] + 8 * v38) = v17;
+      }
+    }
+    ++v6[13];
+    return result;
+  }
+  if ((v16 & v18) == 0) {
+    while (1) {
+      v22 = v20[1];
+      if (v22 == v4) {
+        if (v20[2] == v4) {
+          goto LABEL_63;
+        }
+      }
+      else if ((v22 & v18) != v7) {
+        goto LABEL_44;
+      }
+      v20 = (_QWORD*)*v20;
+      if (v20 == nullptr) {
+        goto LABEL_44;
+      }
+    }
+  }
+  while (1) {
+    v21 = v20[1];
+    if (v21 == v4) {
+      break;
+    }
+    if (v21 >= v16) {
+      v21 %= v16;
+    }
+    if (v21 != v7) {
+      goto LABEL_44;
+    }
+  LABEL_34:
+    v20 = (_QWORD*)*v20;
+    if (v20 == nullptr) {
+      goto LABEL_44;
+    }
+  }
+  if (v20[2] != v4) {
+    goto LABEL_34;
+  }
+LABEL_63:
+  v31 = 128;
+  if (*(_QWORD*)(*(_QWORD*)v15 + 200LL) == 0) {
+    v31 = 56;
+  }
+  return (_QWORD*)nn_mem_StandardAllocator_Free(*(_QWORD*)v15 + v31, result);
 }
 
 #pragma GCC visibility pop

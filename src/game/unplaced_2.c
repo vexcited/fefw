@@ -785,7 +785,7 @@ __attribute__((swiftcall)) void game_8c50a0(PSEUDO_X8 x8_, _DWORD* a1);
 int* game_8c6b20(int* result, int* a2, _QWORD* a3, unsigned __int64 a4, int* a5,
                  __int64 a6);
 unsigned __int64 game_8ecb20(unsigned __int64 result, unsigned int* a2);
-__attribute__((swiftcall)) void game_907570(PSEUDO_X8 x8_, __int64 a1);
+
 __int64 game_90d5a0(__int64 result);
 __attribute__((swiftcall)) void game_90e4c0(PSEUDO_X8 x8_, _DWORD* a1,
                                             __int64 a2, __int64 a3, int a4,
@@ -5356,86 +5356,6 @@ LABEL_54:
 LABEL_91:
   *(_WORD*)(v17 + 20) = v7;
   return result;
-}
-
-__attribute__((swiftcall)) void game_907570(PSEUDO_X8 x8_, __int64 a1)
-{
-  __int64 a2 = (__int64)PSEUDO_X8_VALUE(x8_);
-  __int64 v4;
-  __int64 v5;
-  __int64 v6;
-  int v7;
-  char v8;
-  char v9;
-  int v10;
-  int v11;
-  __int64 v12;
-  int v13;
-  __int64 v14;
-  _QWORD* result;
-  __int64 v16;
-  __int64 v17;
-  int v18;
-  __int64 v19;
-
-  v4 = game_GameModeData_instance_;
-  if (game_gmap_GmapClock_instance_ != 0) {
-    v5 = game_gmap_GmapClock_instance_ + 8;
-  }
-  else {
-    v5 = game_gmap_GmapClock_kDefaultTime_ptr;
-  }
-  v6 = *(_QWORD*)v5;
-  v7 = *(_DWORD*)(v5 + 8);
-  *(_QWORD*)a2 = v6;
-  *(_DWORD*)(a2 + 8) = v7;
-  if (v4 != 0) {
-    v8 = *(_BYTE*)(v4 + 12);
-    v9 = *(_BYTE*)(v4 + 15);
-    v10 = *(_DWORD*)(v4 + 60);
-    LODWORD(v4) = *(_DWORD*)(v4 + 64);
-  }
-  else {
-    v8 = 0;
-    v9 = 0;
-    v10 = 0;
-  }
-  *(_BYTE*)(a2 + 12) = v8;
-  *(_BYTE*)(a2 + 13) = v9;
-  *(_DWORD*)(a2 + 16) = v10;
-  *(_DWORD*)(a2 + 20) = v4;
-  v11 = GameHr_715440();
-  v12 = game_GameModeData_instance_;
-  *(_DWORD*)(a2 + 24) = v11;
-  if (v12 != 0) {
-    LODWORD(v12) = *(_DWORD*)(v12 + 72);
-  }
-  *(_DWORD*)(a2 + 28) = v12;
-  v13 = GameHr_7152e0();
-  v14 = game_GameModeData_instance_;
-  *(_DWORD*)(a2 + 32) = v13;
-  if (v14 != 0) {
-    v14 = *(_QWORD*)(v14 + 96);
-  }
-  v19 = v14;
-  v18 = 241;
-  result = game_UnitPool_Find_6ead60_alt1(&v19, &v18);
-  *(_QWORD*)(a2 + 48) = 0;
-  *(_QWORD*)(a2 + 56) = result;
-  *(_QWORD*)(a2 + 40) = 0;
-  if (a1 != 0) {
-    v16 = *(_QWORD*)(a1 + 24);
-    v18 = 241;
-    v17 = *(_QWORD*)(v16 + 1784);
-    *(_QWORD*)(a2 + 40) = v17;
-    v19 = v17;
-    result = game_UnitPool_Find_6ead60_alt1(&v19, &v18);
-    *(_QWORD*)(a2 + 48) = result;
-  }
-  {
-    result;
-    return;
-  }
 }
 
 __int64 game_90d5a0(__int64 result)

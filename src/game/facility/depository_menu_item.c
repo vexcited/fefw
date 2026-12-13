@@ -164,6 +164,8 @@ __int64 game_menu_DeleteTransportMenu_CreateBind_alt1(_QWORD, _QWORD, _QWORD,
                                                       _QWORD, _QWORD);
 __int64 GameRoutine_9c2e20_alt1(_QWORD, _QWORD, _QWORD, _QWORD);
 
+__int64 DepositoryMenuItem_9c0c20(_DWORD* a1);
+
 __int64 DepositoryMenuItem_Unknown21(__int64 a1)
 {
   __int64 v1;
@@ -2128,6 +2130,73 @@ __int64 game_facility_DepositoryMenuItem_OnDialogYes_lambda1_Invoke(__int64 a1)
   (*(void (**)(__int64))(*(_QWORD*)v12 + 1136LL))(v12);
   (*(void (**)(__int64))(*(_QWORD*)v12 + 1120LL))(v12);
   return 3;
+}
+
+__int64 DepositoryMenuItem_9c0c20(_DWORD* a1)
+{
+  __int64 v2;
+  int v3;
+  __int64 result;
+  unsigned __int16* v5;
+  int v6;
+  __int64 v7;
+  __int64* v8;
+  int v9;
+  struct {
+    _BYTE v10[4];
+    int v11;
+    char gap8_[84];
+  } v10_;
+
+  v2 = *(
+      _QWORD*)(*(_QWORD*)(*GameData_212cd68[0] + 64) +
+               8LL *
+                   *(unsigned __int8*)(*(_QWORD*)(*(_QWORD*)(*GameData_212c878
+                                                                 [0] +
+                                                             64) +
+                                                  8LL * *(unsigned __int16*)(*(
+                                                            __int64 (**)(
+                                                                _DWORD*))(
+                                                            *(_QWORD*)a1 +
+                                                            560LL))(a1)) +
+                                       84LL));
+  if (v2 != 0) {
+    v3 = *(unsigned __int16*)(v2 + 32);
+  }
+  else {
+    v3 = 0;
+  }
+  result = (*(__int64 (**)(_DWORD*))(*(_QWORD*)a1 + 560LL))(a1);
+  if ((int)a1[21] >= 1) {
+    v5 = (unsigned __int16*)result;
+    v6 = 0;
+    v7 = game_GameModeData_instance_;
+    v8 = game_map_history_g_transporter_ptr[0];
+    do {
+      if (v7 != 0) {
+        if (*(int*)(v7 + 80) >= v3) {
+          goto LABEL_11;
+        }
+      }
+      else if (v3 <= 0) {
+      LABEL_11:
+        result = X8CALL_X0(__int64, game_UnitUtil_UniqueMap_Commit_89abc0(
+                                        (void*)((__int64)v10_.v10),
+                                        *(_QWORD*)(*v8 + 16), v5, 1));
+        v7 = game_GameModeData_instance_;
+        if ((v10_.v11 & 0x80000000) == 0 && game_GameModeData_instance_ != 0) {
+          v9 = (*(_DWORD*)(game_GameModeData_instance_ + 80) - v3) &
+               ~((*(_DWORD*)(game_GameModeData_instance_ + 80) - v3) >> 31);
+          if (v9 >= 99999) {
+            v9 = 99999;
+          }
+          *(_DWORD*)(game_GameModeData_instance_ + 80) = v9;
+        }
+      }
+      ++v6;
+    } while (v6 < (int)(a1[21]));
+  }
+  return result;
 }
 
 #pragma GCC visibility pop

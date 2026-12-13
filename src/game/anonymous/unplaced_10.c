@@ -66,7 +66,6 @@ void TelopParts_17ccc20(__int64, char, char);
 void __cxa_guard_release(__int64);
 void nn_os_YieldThread();
 
-__int64 game_anonymous_9ac060(__int64 result);
 __int64 GameHr_174aa80(__int64, __int64, __int64, __int64*, _QWORD*);
 __int64 game_facility_14683e0(__int64);
 extern __int64 game_facility_FacilityView_instance_;
@@ -74,7 +73,6 @@ void GameHr_146b6c0();
 __int64 game_anonymous_8b7c50(__int64 a1);
 __int64 game_anonymous_8b7c60(__int64* a1);
 __int64 game_facility_14686c0(__int64);
-__int64 game_anonymous_8b7df0(__int64 a1);
 
 __int64 game_anonymous_8b7c50(__int64 a1) { return game_facility_14683e0(a1); }
 
@@ -89,26 +87,6 @@ __int64 game_anonymous_8b7c60(__int64* a1)
   }
   return GameHr_174aa80((__int64)a1, a1[21], a1[22], a1 + 23,
                         (__int64*)((char*)a1 + 206));
-}
-
-__int64 game_anonymous_8b7df0(__int64 a1) { return game_facility_14686c0(a1); }
-
-__int64 game_anonymous_9ac060(__int64 result)
-{
-  __int64 v1;
-
-  if (*(_BYTE*)(result + 330) == 1) {
-    if (GameData_2241720 != 0) {
-      v1 = result;
-      TelopParts_17ccc20(GameData_2241720, 1, 1);
-      result = v1;
-    }
-    if (GameData_21c9600 != 0) {
-      *(_DWORD*)(GameData_21c9600 + 152) = 1;
-    }
-    *(_DWORD*)(result + 152) = 6;
-  }
-  return result;
 }
 
 #pragma GCC visibility pop

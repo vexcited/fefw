@@ -1,5 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "decomp/pseudo_float.h"
+
 #pragma GCC visibility push(hidden)
 
 __int64
@@ -103,6 +105,119 @@ extern _UNKNOWN GameData_21f8620_alt1 __asm__("GameData_21f8620");
 extern int GameData_21f9028;
 void RecallCategoryFile_9eb2c0(unsigned __int8 a1, unsigned __int8 a2,
                                __int64 a3);
+
+extern _UNKNOWN GameData_1a8d5bb;
+extern _UNKNOWN GameData_1a8d5d7;
+extern _UNKNOWN GameData_1a90f7c;
+extern _UNKNOWN GameData_1a98ef9;
+extern _UNKNOWN GameData_1a98f0c;
+extern _UNKNOWN GameData_1a9cbdd;
+extern _UNKNOWN GameData_1aa0b8d;
+extern _UNKNOWN GameData_1aa0ba9;
+extern _UNKNOWN GameData_1aa0bc5;
+extern _UNKNOWN GameData_1aa4962;
+extern _UNKNOWN GameData_1aa8657;
+extern _UNKNOWN GameData_1aa8670;
+extern _UNKNOWN GameData_1aa8683;
+extern _UNKNOWN GameData_1ab010c;
+extern _UNKNOWN GameData_1ab3d52;
+extern _UNKNOWN GameData_1ab3d6e;
+extern _UNKNOWN GameData_1abbd90;
+extern _UNKNOWN GameData_1ac32ae;
+extern _UNKNOWN GameData_1ac32c7;
+extern _UNKNOWN GameData_1ac6c6f;
+extern _UNKNOWN GameData_1acadc0;
+extern _UNKNOWN GameData_1acaddc;
+extern _UNKNOWN GameData_1ad2bad;
+extern _UNKNOWN GameData_1ad2bc9;
+extern _UNKNOWN GameData_1ada442;
+extern _UNKNOWN GameData_1ada6c8;
+extern _UNKNOWN GameData_1ada6e7;
+extern _UNKNOWN GameData_1ada706;
+extern _UNKNOWN GameData_1ae5b45;
+extern _UNKNOWN GameData_1ae5b58;
+extern _UNKNOWN GameData_1af15ae;
+extern _UNKNOWN GameData_1af15c7;
+extern _UNKNOWN GameData_1af15e0;
+extern _UNKNOWN GameData_1af4ee0;
+extern _UNKNOWN GameData_1af9188;
+extern _UNKNOWN GameData_1afcfd4;
+extern __int64 GameData_21f9088[];
+extern __int64 GameData_21f9090;
+extern __int64 GameData_21f9098;
+extern __int64 GameData_21f90a0;
+extern __int64 GameData_21f90a8;
+extern __int64 GameData_21f90b0;
+extern __int64 GameData_21f90b8;
+extern __int64 GameData_21f90c0;
+extern __int64 GameData_21f90c8;
+extern __int64 GameData_21f90d0;
+extern __int64 GameData_21f90d8;
+extern __int64 GameData_21f90e0;
+extern __int64 GameData_21f90e8;
+extern __int64 GameData_21f90f0;
+extern __int64 GameData_21f90f8;
+extern __int64 GameData_21f9100;
+extern __int64 GameData_21f9108;
+extern __int64 GameData_21f9110;
+extern __int64 GameData_21f9118;
+extern __int64 GameData_21f9120;
+extern __int64 GameData_21f9128;
+extern __int64 GameData_21f9130;
+extern __int64 GameData_21f9138;
+extern __int64 GameData_21f9140;
+extern __int64 GameData_21f9148;
+extern __int64 GameData_21f9150;
+extern __int64 GameData_21f9158;
+extern __int64 GameData_21f9160;
+extern __int64 GameData_21f9168;
+extern __int64 GameData_21f9170;
+extern __int64 GameData_21f9178;
+extern __int64 GameData_21f9180;
+extern __int64 GameData_21f9188;
+extern __int64 GameData_21f9190;
+extern __int64 GameData_21f9198;
+extern __int64 GameData_21f91a0;
+extern __int64 GameData_21f91a8;
+extern __int64 GameData_21f91b0;
+extern __int64 GameData_21f91b8;
+extern __int64 GameData_21f91c0;
+extern __int64 GameData_21f91c8;
+extern __int64 GameData_21f91d0;
+extern __int64 GameData_21f91d8;
+extern __int64 GameData_21f91e0;
+extern __int64 GameData_21f91e8;
+extern __int64 GameData_21f91f0;
+extern __int64 GameData_21f91f8;
+extern __int64 GameData_21f9200;
+extern __int64 GameData_21f9208;
+extern __int64 GameData_21f9210;
+extern __int64 GameData_21f9218;
+extern __int64 GameData_21f9220;
+extern __int64 GameData_21f9228;
+extern __int64 GameData_21f9230;
+extern __int64 GameData_21f9238;
+extern __int64 GameData_21f9240;
+extern __int64 GameData_21f9248;
+extern __int64 GameData_21f9250;
+extern __int64 GameData_21f9258;
+extern __int64 GameData_21f9260;
+extern __int64 GameData_21f9268;
+extern __int64 GameData_21f9270;
+extern __int64 GameData_21f9278;
+extern __int64 GameData_21f9280;
+extern __int64 GameData_21f9288;
+extern __int64 GameData_21f9290;
+extern __int64 GameData_21f9298;
+extern __int64 GameData_21f92a0;
+extern __int64 GameData_21f92a8;
+extern __int64 GameData_21f92b0;
+extern __int64 GameData_21f92b8;
+extern __int64 GameData_21f92c0;
+extern _UNKNOWN GameData_21f92c8;
+unsigned int __cxa_guard_acquire(_QWORD);
+__int64 __cxa_guard_release(_QWORD);
+__int64* RecallCategoryFile_9e68c0(unsigned __int8 a1);
 
 void RecallCategoryFile_Unknown4()
 {
@@ -3043,6 +3158,97 @@ void RecallCategoryFile_9eeb60(__int64 a1)
       GameData_21c97a0 = v49 - 8;
     }
   }
+}
+
+__int64* RecallCategoryFile_9e68c0(unsigned __int8 a1)
+{
+  int v2;
+  unsigned __int8 v3;
+
+  if ((atomic_load_explicit((atomic_uchar* volatile)&GameData_21f92c8,
+                            memory_order_acquire) &
+       1) != 0) {
+    return &GameData_21f9088[2 * a1];
+  }
+  v2 = __cxa_guard_acquire(&GameData_21f92c8);
+  v3 = a1;
+  if (v2 != 0) {
+    GameData_21f9090 = (__int64)&GameData_1af4ee0;
+    GameData_21f9088[0] = game_HashString((__int64)&GameData_1af4ee0);
+    GameData_21f90a0 = (__int64)&GameData_1ada442;
+    GameData_21f9098 = game_HashString((__int64)&GameData_1ada442);
+    GameData_21f90b0 = (__int64)&GameData_1af9188;
+    GameData_21f90a8 = game_HashString((__int64)&GameData_1af9188);
+    GameData_21f90c0 = (__int64)&GameData_1ada6c8;
+    GameData_21f90b8 = game_HashString((__int64)&GameData_1ada6c8);
+    GameData_21f90d0 = (__int64)&GameData_1aa8657;
+    GameData_21f90c8 = game_HashString((__int64)&GameData_1aa8657);
+    GameData_21f90e0 = (__int64)&GameData_1aa8670;
+    GameData_21f90d8 = game_HashString((__int64)&GameData_1aa8670);
+    GameData_21f90f0 = (__int64)&GameData_1aa8683;
+    GameData_21f90e8 = game_HashString((__int64)&GameData_1aa8683);
+    GameData_21f9100 = (__int64)&GameData_1ad2bad;
+    GameData_21f90f8 = game_HashString((__int64)&GameData_1ad2bad);
+    GameData_21f9110 = (__int64)&GameData_1af15ae;
+    GameData_21f9108 = game_HashString((__int64)&GameData_1af15ae);
+    GameData_21f9120 = (__int64)&GameData_1ac6c6f;
+    GameData_21f9118 = game_HashString((__int64)&GameData_1ac6c6f);
+    GameData_21f9130 = (__int64)&GameData_1a9cbdd;
+    GameData_21f9128 = game_HashString((__int64)&GameData_1a9cbdd);
+    GameData_21f9140 = (__int64)&GameData_1ada6e7;
+    GameData_21f9138 = game_HashString((__int64)&GameData_1ada6e7);
+    GameData_21f9150 = (__int64)&GameData_1af15c7;
+    GameData_21f9148 = game_HashString((__int64)&GameData_1af15c7);
+    GameData_21f9160 = (__int64)&GameData_1aa4962;
+    GameData_21f9158 = game_HashString((__int64)&GameData_1aa4962);
+    GameData_21f9170 = (__int64)&GameData_1acadc0;
+    GameData_21f9168 = game_HashString((__int64)&GameData_1acadc0);
+    GameData_21f9180 = (__int64)&GameData_1ab3d52;
+    GameData_21f9178 = game_HashString((__int64)&GameData_1ab3d52);
+    GameData_21f9190 = (__int64)&GameData_1a8d5bb;
+    GameData_21f9188 = game_HashString((__int64)&GameData_1a8d5bb);
+    GameData_21f91a0 = (__int64)&GameData_1ada706;
+    GameData_21f9198 = game_HashString((__int64)&GameData_1ada706);
+    GameData_21f91b0 = (__int64)&GameData_1ad2bc9;
+    GameData_21f91a8 = game_HashString((__int64)&GameData_1ad2bc9);
+    GameData_21f91c0 = (__int64)&GameData_1ae5b45;
+    GameData_21f91b8 = game_HashString((__int64)&GameData_1ae5b45);
+    GameData_21f91d0 = (__int64)&GameData_1afcfd4;
+    GameData_21f91c8 = game_HashString((__int64)&GameData_1afcfd4);
+    GameData_21f91e0 = (__int64)&GameData_1abbd90;
+    GameData_21f91d8 = game_HashString((__int64)&GameData_1abbd90);
+    GameData_21f91f0 = (__int64)&GameData_1a98ef9;
+    GameData_21f91e8 = game_HashString((__int64)&GameData_1a98ef9);
+    GameData_21f9200 = (__int64)&GameData_1aa0b8d;
+    GameData_21f91f8 = game_HashString((__int64)&GameData_1aa0b8d);
+    GameData_21f9210 = (__int64)&GameData_1ab010c;
+    GameData_21f9208 = game_HashString((__int64)&GameData_1ab010c);
+    GameData_21f9220 = (__int64)&GameData_1ab3d6e;
+    GameData_21f9218 = game_HashString((__int64)&GameData_1ab3d6e);
+    GameData_21f9230 = (__int64)&GameData_1a98f0c;
+    GameData_21f9228 = game_HashString((__int64)&GameData_1a98f0c);
+    GameData_21f9240 = (__int64)&GameData_1ae5b58;
+    GameData_21f9238 = game_HashString((__int64)&GameData_1ae5b58);
+    GameData_21f9250 = (__int64)&GameData_1a8d5d7;
+    GameData_21f9248 = game_HashString((__int64)&GameData_1a8d5d7);
+    GameData_21f9260 = (__int64)&GameData_1ac32ae;
+    GameData_21f9258 = game_HashString((__int64)&GameData_1ac32ae);
+    GameData_21f9270 = (__int64)&GameData_1af15e0;
+    GameData_21f9268 = game_HashString((__int64)&GameData_1af15e0);
+    GameData_21f9280 = (__int64)&GameData_1aa0ba9;
+    GameData_21f9278 = game_HashString((__int64)&GameData_1aa0ba9);
+    GameData_21f9290 = (__int64)&GameData_1a90f7c;
+    GameData_21f9288 = game_HashString((__int64)&GameData_1a90f7c);
+    GameData_21f92a0 = (__int64)&GameData_1acaddc;
+    GameData_21f9298 = game_HashString((__int64)&GameData_1acaddc);
+    GameData_21f92b0 = (__int64)&GameData_1aa0bc5;
+    GameData_21f92a8 = game_HashString((__int64)&GameData_1aa0bc5);
+    GameData_21f92c0 = (__int64)&GameData_1ac32c7;
+    GameData_21f92b8 = game_HashString((__int64)&GameData_1ac32c7);
+    __cxa_guard_release(&GameData_21f92c8);
+    v3 = a1;
+  }
+  return &GameData_21f9088[2 * v3];
 }
 
 #pragma GCC visibility pop

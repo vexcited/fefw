@@ -115,6 +115,9 @@ _ZN3snd4playEPKcS1_RKNS_4FadeEiiiff(PSEUDO_X8, _QWORD, _QWORD, _QWORD, _QWORD,
 __int64 ProcTitleSeq_9abea0(__int64 a1);
 __int64 ProcTitleSeq_9abf20(__int64 a1);
 
+void TelopParts_17ccc20(__int64, char, char);
+__int64 ProcTitleSeq_9ac060(__int64 result);
+
 __int64 ProcTitleSeq_9ab8f0(__int64 a1)
 {
   __int64 v2;
@@ -748,6 +751,24 @@ __int64 ProcTitleSeq_9abf20(__int64 a1)
       }
     }
     *(_WORD*)(a1 + 136) |= 8u;
+  }
+  return result;
+}
+
+__int64 ProcTitleSeq_9ac060(__int64 result)
+{
+  __int64 v1;
+
+  if (*(_BYTE*)(result + 330) == 1) {
+    if (GameData_2241720 != 0) {
+      v1 = result;
+      TelopParts_17ccc20(GameData_2241720, 1, 1);
+      result = v1;
+    }
+    if (GameData_21c9600 != 0) {
+      *(_DWORD*)(GameData_21c9600 + 152) = 1;
+    }
+    *(_DWORD*)(result + 152) = 6;
   }
   return result;
 }

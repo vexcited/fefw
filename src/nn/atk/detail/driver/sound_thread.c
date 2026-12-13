@@ -125,6 +125,10 @@ __int64 SoundThread_2a2020(__int64 a1, int a2);
 __int64 nn_os_TrySendMessageQueue(_QWORD, _QWORD);
 __int64 SoundThread_2a1ed0(__int64 a1);
 
+void* BaseNx_2a1b90();
+__int64 SoundThread_2a1ed0_alt1(__int64);
+__int64 SoundThread_2a19c0();
+
 __int64 SoundThread_289fa0(__int64 a1)
 {
   __int64 result;
@@ -890,6 +894,14 @@ void SoundThread_DeletingDestructor(_QWORD* a1)
   nn_os_FinalizeMessageQueue(a1 + 63);
   _Z15GameStub_2b4940v(a1 + 1);
   _ZdlPvm(a1, 0x5A8u);
+}
+
+__int64 SoundThread_2a19c0()
+{
+  void* v0;
+
+  v0 = BaseNx_2a1b90();
+  return SoundThread_2a1ed0_alt1((__int64)v0);
 }
 
 #pragma GCC visibility pop

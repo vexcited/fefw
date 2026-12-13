@@ -30,84 +30,8 @@ void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_996680();
 void __attribute__((noreturn)) String_60a1d0();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
-char* game_gmap_9964e0(char** a1, __int64 a2);
+
 void game_gmap_1541940(_QWORD** a1, __int64 a2, float32x4_t* a3, __int128* a4);
-
-char* game_gmap_9964e0(char** a1, __int64 a2)
-{
-  __int64 v2;
-  unsigned __int64 v3;
-  unsigned __int64 v5;
-  __int64 v7;
-  __int64 v8;
-  __int64 v9;
-  _QWORD* v10;
-  __int64 v11;
-  char* v12;
-  char* v13;
-  char* v14;
-  _QWORD* v15;
-  __int64 v16;
-  _QWORD* v17;
-  __int64 v18;
-
-  v2 = a1[1] - *a1;
-  v3 = 0x3AEF6CA970586723LL * (v2 >> 4) + 1;
-  if (v3 > 0x1D77B654B82C33LL) {
-    GameRoutine_996680();
-  }
-  if (0x75DED952E0B0CE46LL * ((a1[2] - *a1) >> 4) > v3) {
-    v3 = 0x75DED952E0B0CE46LL * ((a1[2] - *a1) >> 4);
-  }
-  if ((unsigned __int64)(0x3AEF6CA970586723LL * ((a1[2] - *a1) >> 4)) >=
-      0xEBBDB2A5C1619LL) {
-    v5 = 0x1D77B654B82C33LL;
-  }
-  else {
-    v5 = v3;
-  }
-  if (v5 > 0x1D77B654B82C33LL) {
-    _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-  }
-  v7 = fw_memory_g_heap_manager_ptr;
-  v8 = 2224 * v5;
-  v9 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
-                                      2224 * v5, 16, 0);
-  v10 = (_QWORD*)(v9 + v2);
-  v11 = v9 + v8;
-  GameHr_6c3470((__int64)v10, a2);
-  v12 = *a1;
-  v13 = a1[1];
-  v14 = (char*)(v10 + 278);
-  *v10 = game_gmap_TroopUnit_vtable;
-  v15 = (_QWORD*)((char*)v10 + ((char*)v12 - (char*)v13));
-  if (v12 != v13) {
-    v16 = (__int64)v12;
-    v17 = v15;
-    do {
-      GameHr_6c3470((__int64)v17, v16);
-      *v17 = game_gmap_TroopUnit_vtable;
-      v16 += 2224;
-      v17 += 278;
-    } while ((char*)v16 != v13);
-    do {
-      (**(void (***)(char*))v12)(v12);
-      v12 += 2224;
-    } while (v12 != v13);
-    v12 = *a1;
-  }
-  *a1 = (char*)v15;
-  a1[1] = v14;
-  a1[2] = (char*)v11;
-  if (v12 != nullptr) {
-    v18 = 128;
-    if (*(_QWORD*)(*(_QWORD*)v7 + 200LL) == 0) {
-      v18 = 56;
-    }
-    nn_mem_StandardAllocator_Free(*(_QWORD*)v7 + v18, (__int64)v12);
-  }
-  return v14;
-}
 
 void game_gmap_1541940(_QWORD** a1, __int64 a2, float32x4_t* a3, __int128* a4)
 {

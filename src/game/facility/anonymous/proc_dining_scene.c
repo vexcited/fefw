@@ -20,6 +20,13 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void ProcDiningScene_StartFade();
 
+__int16* FacilitySceneBase_1958ed0(__int16* result, __int64);
+extern _UNKNOWN* GameData_212c960;
+_BYTE* ProcInst_657a50(__int64, char);
+__int64 game_809dc0(__int64, _QWORD*, float);
+extern __int64 game_ProcFadeView_instance_;
+_BYTE* ProcDiningScene_92a250(__int64 a1);
+
 void ProcDiningScene_92a210()
 {
   if (GameData_21f3d10 != 0 && *(int*)(GameData_21f3d10 + 152) >= 1) {
@@ -124,6 +131,61 @@ LABEL_26:
     nn_mem_StandardAllocator_Free_alt1(
         *(_QWORD*)fw_memory_g_heap_manager_ptr + v10, *(__int64*)&v12_.v14[7]);
   }
+}
+
+_BYTE* ProcDiningScene_92a250(__int64 a1)
+{
+
+#pragma clang fp contract(off)
+  _BYTE* result;
+  long double v3;
+  __int64 v4;
+  unsigned __int64 v5;
+  unsigned __int64 v6;
+  long double* v7;
+  long double v8;
+
+  v3 = COERCE_AS(__typeof__(v3), PSEUDO_REGISTER(__n128, "v0", "=w"));
+  result = FacilitySceneBase_1958ed0((__int16*)(a1 + 152), a1),
+  v3 = COERCE_AS(__typeof__(v3), PSEUDO_REGISTER(__n128, "v0", "=w"));
+  if (*(_BYTE*)(a1 + 164) == 1 && (*(_DWORD*)(a1 + 160) & 0x80000000) != 0) {
+    v4 = game_ProcFadeView_instance_;
+    if (game_ProcFadeView_instance_ != 0) {
+      v5 = game_ProcFadeView_instance_ +
+           ((unsigned __int64)*(unsigned __int8*)(game_ProcFadeView_instance_ +
+                                                  480)
+            << 6);
+      if (*(float*)(v5 + 172) == *(float*)(v5 + 168) &&
+          (v6 = v5 + 160,
+           *((_QWORD*)&v3 + 1) =
+               LANES128_OF(((__n128 (*)(unsigned __int64)) *
+                            (_QWORD*)(*(_QWORD*)(v5 + 160) + 16LL))(v5 + 160))
+                   .n128_u64[1],
+           *((float*)&v3 + 3) == 0x1.0000000000000p+0f)) {
+        if (*(float*)(v6 + 12) == *(float*)(v6 + 8)) {
+          (*(void (**)(unsigned __int64))(*(_QWORD*)v6 + 16LL))(v6),
+              v3 = COERCE_AS(__typeof__(v3),
+                             PSEUDO_REGISTER(__n128, "v0", "=w"));
+        }
+        else {
+          v3 = *(long double*)(v6 + 48);
+        }
+        v8 = v3;
+        *(_QWORD*)&v3 = 0;
+        v7 = &v8;
+      }
+      else {
+        *(_QWORD*)&v3 = 0;
+        v7 = (long double*)GameData_212c960;
+      }
+      result = (_BYTE*)game_809dc0(v4, v7, *(float*)&v3),
+      v3 = COERCE_AS(__typeof__(v3), PSEUDO_REGISTER(__n128, "v0", "=w"));
+    }
+  }
+  if ((*(_WORD*)(a1 + 136) & 1) == 0) {
+    return ProcInst_657a50(a1, 1);
+  }
+  return result;
 }
 
 #pragma GCC visibility pop

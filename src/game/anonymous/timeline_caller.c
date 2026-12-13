@@ -257,6 +257,10 @@ __int64 nn_oe_GetProgramTotalActiveTime();
 __int64 nn_os_ConvertToTick(_QWORD);
 __int64 TimelineCaller_894490();
 
+void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+    "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
+__int64 TimelineCaller_892b40(__int64 result, __int64* a2, __int64 a3);
+
 __int64 game_anonymous_TimelineCaller_RunImpl(__int64 result, __int64 a2,
                                               char a3)
 {
@@ -2487,6 +2491,95 @@ __int64 TimelineCaller_894490()
   GameData_21d8810 = 0;
   GameData_21d8820 = nn_os_ConvertToTick(0);
   return GameRoutine_9adbe0_alt1();
+}
+
+__int64 TimelineCaller_892b40(__int64 result, __int64* a2, __int64 a3)
+{
+  __int64* i;
+  char v6;
+  char v7;
+  __int64 v8;
+  __int64 v9;
+  __int64 v10;
+  __int64 v11;
+  int v12;
+  char v13;
+  __int64 v14;
+  __int64 v15;
+  __int64 v16;
+  int v17;
+  __int64 v18;
+  __int64 v19;
+
+  if ((__int64*)result != a2) {
+    for (i = (__int64*)result; i != a2; ++i) {
+      v8 = *i;
+      LODWORD(v18) = 241;
+      v19 = v8;
+      result = (__int64)game_UnitPool_Find_6ead60_alt1(&v19, (int*)&v18);
+      if (result != 0) {
+        v9 = *(_QWORD*)(result + 440);
+        if (v9 == 0 || *(_BYTE*)(v9 + 16) != 6) {
+          continue;
+        }
+        v10 = game_GameModeData_instance_;
+        LOBYTE(v18) = 4;
+        if (game_GameModeData_instance_ != 0) {
+          v10 = *(_QWORD*)(game_GameModeData_instance_ + 96);
+        }
+        if (*(_QWORD*)(result + 392) == v10 ||
+            (*(_BYTE*)(result + 418) & 8) != 0) {
+          v13 = 0;
+        }
+        else {
+          v11 = result;
+          LODWORD(v19) = *(_DWORD*)((_BYTE*)((_UNKNOWN*)0x4LL) +
+                                    game_g_shared_system_skills_ptr) &
+                         0xFFF;
+          v12 = game_HasSkill_alt1((_QWORD*)(result + 1744),
+                                   (unsigned int*)&v19) ^
+                1;
+          result = v11;
+          v13 = v12 | ((unsigned __int8)v18 == 9);
+        }
+        v7 = v13 & 1;
+      }
+      else {
+        v14 = *(_QWORD*)(*(_QWORD*)(GameData_21ca310 + 56) + 556216LL);
+        if (v14 == 0) {
+          continue;
+        }
+        v15 = *(_QWORD*)(a3 + 32);
+        v18 = v8;
+        v19 = v14;
+        if (v15 == 0) {
+          GameRoutine_60a310_alt1();
+        }
+        (*(void (**)(__int64, __int64*, __int64*))(*(_QWORD*)v15 + 48LL))(
+            v15, &v19, &v18);
+        v16 = game_GameModeData_instance_;
+        LOBYTE(v18) = 4;
+        if (game_GameModeData_instance_ != 0) {
+          v16 = *(_QWORD*)(game_GameModeData_instance_ + 96);
+        }
+        if (*(_QWORD*)(v14 + 392) == v16 || (*(_BYTE*)(v14 + 418) & 8) != 0) {
+          v6 = 0;
+        }
+        else {
+          LODWORD(v19) = *(_DWORD*)((_BYTE*)((_UNKNOWN*)0x4LL) +
+                                    game_g_shared_system_skills_ptr) &
+                         0xFFF;
+          v17 = game_HasSkill_alt1((_QWORD*)(v14 + 1744), (unsigned int*)&v19) ^
+                1;
+          v6 = v17 | ((unsigned __int8)v18 == 9);
+        }
+        v7 = v6 & 1;
+        result = v14;
+      }
+      result = GameRoutine_6c47b0_alt1(result, &v18, v7, 0);
+    }
+  }
+  return result;
 }
 
 #pragma GCC visibility pop

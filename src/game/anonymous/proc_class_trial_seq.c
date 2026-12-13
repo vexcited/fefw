@@ -163,6 +163,9 @@ void ProcClassTrialSeq_DeletingDestructor(__int64 a1);
 void game_anonymous_ProcClassTrialSeq_ProcClassTrialSeq_closure_Invoke(
     __int64 a1, _DWORD* a2);
 
+__int64 game_facility_14686c0(__int64);
+__int64 ProcClassTrialSeq_8b7df0(__int64 a1);
+
 __int64 game_anonymous_ProcClassTrialSeq_ConfirmChange(__int64 a1)
 {
   __int64 v1;
@@ -920,6 +923,11 @@ void game_anonymous_ProcClassTrialSeq_ProcClassTrialSeq_closure_Invoke(
     v6 = (__int64)(v5 + 1);
   }
   v2[1] = v6;
+}
+
+__int64 ProcClassTrialSeq_8b7df0(__int64 a1)
+{
+  return game_facility_14686c0(a1);
 }
 
 #pragma GCC visibility pop

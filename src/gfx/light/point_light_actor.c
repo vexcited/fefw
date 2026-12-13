@@ -16,6 +16,9 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void PointLightActor_DeletingDestructor(_QWORD* a1);
 
+extern _UNKNOWN* GameData_212c2a0;
+float32x4x4_t PointLightActor_Unknown2(__int64 a1);
+
 long double PointLightActor_Unknown3(_QWORD* a1, __int64 a2)
 {
   __int64 v3;
@@ -68,6 +71,39 @@ void PointLightActor_DeletingDestructor(_QWORD* a1)
   }
   nn_mem_StandardAllocator_Free_alt1(
       *(_QWORD*)fw_memory_g_heap_manager_ptr + v4, (__int64)a1);
+}
+
+float32x4x4_t PointLightActor_Unknown2(__int64 a1)
+{
+  float32x4x4_t result;
+  __int64 v1;
+  float32x4_t* v2;
+  float32x4_t* v3;
+  __int64 v4;
+  __int64 v5;
+
+  v1 = *(_QWORD*)(a1 + 16);
+  v2 = (float32x4_t*)GameData_212c2a0;
+  v3 = v2 + 3;
+  if (v1 != 0) {
+    v4 = std___1___shared_weak_count_lock(v1);
+    if (v4 != 0) {
+      v5 = *(_QWORD*)(a1 + 8);
+      if (atomic_fetch_add((atomic_ullong* volatile)(v4 + 8),
+                           0xFFFFFFFFFFFFFFFFLL) == 0) {
+        (*(void (**)(__int64))(*(_QWORD*)v4 + 16LL))(v4);
+        std___1___shared_weak_count___release_weak(v4);
+      }
+      if (v5 != 0) {
+        v3 = (float32x4_t*)(*(_QWORD*)(a1 + 32) + 16LL);
+      }
+    }
+  }
+  result.val[0] = v2[0];
+  result.val[1] = v2[1];
+  result.val[2] = v2[2];
+  result.val[3] = *v3;
+  return result;
 }
 
 #pragma GCC visibility pop

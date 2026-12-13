@@ -44,7 +44,7 @@ void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 void __cxa_guard_release(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
-__int64 game_zview_cf26c0(__int64 a1, __int64 a2);
+
 void game_zview_d0c0f0(__int64 a1, __int64* a2, __int64 a3);
 float* game_zview_d148e0(float32x4_t* a1, char a2);
 void game_zview_d14a80(float* a1);
@@ -58,59 +58,6 @@ __int64 game_zview_ffe870(_QWORD* a1);
 _QWORD* game_zview_ffe9d0(_QWORD* a1);
 __int64 game_zview_ffec00(__int64 result);
 __int64 game_zview_ffed80(__int64 a1);
-
-__int64 game_zview_cf26c0(__int64 a1, __int64 a2)
-{
-
-#pragma clang fp contract(off)
-  unsigned __int64 v4;
-  __int128 v5;
-  int v6;
-  int v7;
-  int v9;
-
-  if (game_ProcFadeView_instance_ != 0) {
-    v4 = game_ProcFadeView_instance_ +
-         ((unsigned __int64)*(unsigned __int8*)(game_ProcFadeView_instance_ +
-                                                480)
-          << 6);
-    if (*(float*)(v4 + 172) == *(float*)(v4 + 168)) {
-      v5 = COERCE_AS(__typeof__(v5),
-                     (*(__n128(**)(unsigned __int64))(*(_QWORD*)(v4 + 160) +
-                                                      16LL))(v4 + 160));
-    }
-    else {
-      v5 = *(_OWORD*)(v4 + 208);
-    }
-    if (*((float*)&v5 + 3) == 0x1.0000000000000p+0f &&
-        LANES128_OF(((__n128 (*)(unsigned __int64, float)) *
-                     (_QWORD*)(*(_QWORD*)(v4 + 160) + 16LL))(
-                        v4 + 160, *((float*)&v5 + 3)))
-                .n128_f32[3] == 0x1.0000000000000p+0f) {
-      return 1;
-    }
-  }
-  if (game_ProcGameSkipView_instance_ != 0 &&
-      *(_BYTE*)(game_ProcGameSkipView_instance_ + 152) == 3) {
-    v6 = *(_DWORD*)(game_ProcGameSkipView_instance_ + 156);
-    v7 = (v6 & 8) != 0 ? 2 : 3;
-    if ((v7 & v6) == 0) {
-      return 1;
-    }
-  }
-  if ((*(_BYTE*)(a2 + 388) & 0x20) != 0) {
-    return 1;
-  }
-  if (*(_QWORD*)(a1 + 144) == *(_QWORD*)(a1 + 136) &&
-      (signed __int32)*(_DWORD*)(a1 + 188) <= 0) {
-    v9 = *(_DWORD*)(a1 + 184);
-    if (v9 < (signed __int32)*(_DWORD*)(a1 + 196)) {
-      *(_DWORD*)(a1 + 184) = v9 + 1;
-      return 1;
-    }
-  }
-  return 0;
-}
 
 void game_zview_d0c0f0(__int64 a1, __int64* a2, __int64 a3)
 {

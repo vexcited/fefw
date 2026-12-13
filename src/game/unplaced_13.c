@@ -767,7 +767,7 @@ void game_6b98c0(const char* a1, char a2);
 void game_6e5480(__int64* a1);
 __int64* game_6f1f10(__int64* result, __int64* a2, __int64* a3, __int64* a4,
                      __int64* a5);
-__int64 game_739bc0();
+
 __int64 game_740ac0(__int64 result, __int64* a2, unsigned __int64 a3,
                     __int64* a4);
 char* game_740d00(char* result, char* a2, char* a3, __int64 a4, __int64 a5,
@@ -4378,55 +4378,6 @@ LABEL_11:
     }
   }
   return result;
-}
-
-__int64 game_739bc0()
-{
-  __int64* v0;
-  __int64 result;
-  __int64 v2;
-  __int64 v3;
-  bool v4;
-  int v5;
-  int v6;
-
-  v0 = game_8224a0(0x17u);
-  if (game_GameModeData_instance_ == 0) {
-    return 0;
-  }
-  result = game_GameVariableTable_Find(
-      *(_QWORD**)(game_GameModeData_instance_ + 48), (unsigned __int64*)v0);
-  if (result == 0) {
-    return result;
-  }
-  if (*(_DWORD*)(result + 32) == 0) {
-    return 0;
-  }
-  v2 = *(_QWORD*)(*(_QWORD*)(GameData_21ca310 + 56) +
-                  24LL * *(unsigned __int8*)(*GameData_212ce90[0] + 24) +
-                  556000);
-  if (v2 != 0) {
-    v3 = game_g_shared_system_skills_ptr;
-    while (1) {
-      v5 = *(_DWORD*)((_BYTE*)((_UNKNOWN*)0x44LL) + v3) & 0xFFF;
-      if ((game_HasSkill((_QWORD*)(v2 + 1744), (unsigned int*)&v5) & 1) == 0) {
-        v4 = *(_WORD*)(v2 + 492) == 0 && *(_BYTE*)(v2 + 496) == 0;
-        if (!v4 || (v6 = *(_DWORD*)((_BYTE*)((_UNKNOWN*)0x144LL) + v3) & 0xFFF,
-                    (game_HasSkill((_QWORD*)(v2 + 1744), (unsigned int*)&v6) &
-                     1) == 0)) {
-          if ((*(_BYTE*)(v2 + 416) & 1) == 0) {
-            break;
-          }
-        }
-      }
-      v2 = *(_QWORD*)(v2 + 432);
-      if (v2 == 0) {
-        return 1;
-      }
-    }
-    return 0;
-  }
-  return 1;
 }
 
 __int64 game_740ac0(__int64 result, __int64* a2, unsigned __int64 a3,

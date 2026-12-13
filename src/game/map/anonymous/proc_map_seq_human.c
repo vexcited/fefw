@@ -1,5 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "decomp/pseudo_float.h"
+
 #pragma GCC visibility push(hidden)
 
 __int64 ui_1566440(_QWORD, _QWORD);
@@ -134,6 +136,11 @@ __attribute__((swiftcall)) void
 snd_play_ff2d0_alt1(PSEUDO_X8, __int64, __int64, __int64, unsigned int,
                     unsigned int, int, float, float) __asm__("snd_play_ff2d0");
 __int64 ui_1567590(__int64 result, char);
+
+__int64* game_8224a0(unsigned __int8);
+extern __int64 game_GameModeData_instance_;
+__int64 game_GameVariableTable_Find(_QWORD*, unsigned __int64*);
+__int64 ProcMapSeqHuman_739bc0();
 
 __int64 ProcMapSeqHuman_736ac0(__int64 result, double a2, double a3, double a4,
                                long double a5, long double a6, long double a7,
@@ -1847,6 +1854,55 @@ __int64 ProcMapSeqHuman_Unknown12(__int64 result)
     }
   }
   return result;
+}
+
+__int64 ProcMapSeqHuman_739bc0()
+{
+  __int64* v0;
+  __int64 result;
+  __int64 v2;
+  __int64 v3;
+  bool v4;
+  int v5;
+  int v6;
+
+  v0 = game_8224a0(0x17u);
+  if (game_GameModeData_instance_ == 0) {
+    return 0;
+  }
+  result = game_GameVariableTable_Find(
+      *(_QWORD**)(game_GameModeData_instance_ + 48), (unsigned __int64*)v0);
+  if (result == 0) {
+    return result;
+  }
+  if (*(_DWORD*)(result + 32) == 0) {
+    return 0;
+  }
+  v2 = *(_QWORD*)(*(_QWORD*)(GameData_21ca310 + 56) +
+                  24LL * *(unsigned __int8*)(*GameData_212ce90[0] + 24) +
+                  556000);
+  if (v2 != 0) {
+    v3 = game_g_shared_system_skills_ptr;
+    while (1) {
+      v5 = *(_DWORD*)((_BYTE*)((_UNKNOWN*)0x44LL) + v3) & 0xFFF;
+      if ((game_HasSkill((_QWORD*)(v2 + 1744), (unsigned int*)&v5) & 1) == 0) {
+        v4 = *(_WORD*)(v2 + 492) == 0 && *(_BYTE*)(v2 + 496) == 0;
+        if (!v4 || (v6 = *(_DWORD*)((_BYTE*)((_UNKNOWN*)0x144LL) + v3) & 0xFFF,
+                    (game_HasSkill((_QWORD*)(v2 + 1744), (unsigned int*)&v6) &
+                     1) == 0)) {
+          if ((*(_BYTE*)(v2 + 416) & 1) == 0) {
+            break;
+          }
+        }
+      }
+      v2 = *(_QWORD*)(v2 + 432);
+      if (v2 == 0) {
+        return 1;
+      }
+    }
+    return 0;
+  }
+  return 1;
 }
 
 #pragma GCC visibility pop

@@ -6,44 +6,9 @@ extern __int128 GameData_1a83750;
 float cosf(float);
 float sinf(float);
 float tanf(float);
-float32x4_t gfx_light_c53b70(float32x4_t* a1, __int64 a2);
+
 __n128 gfx_light_c53c90(float32x4_t* a1, float32x4_t* a2);
 __n128 gfx_light_c53e50(float32x4_t* a1, float32x4_t* a2);
-
-float32x4_t gfx_light_c53b70(float32x4_t* a1, __int64 a2)
-{
-
-#pragma clang fp contract(off)
-  _QWORD* v2;
-  float32x4_t v3;
-  int8x16_t v4;
-  float v5;
-
-  v3 = COERCE_AS(__typeof__(v3), PSEUDO_REGISTER(__n128, "v0", "=w"));
-  v2 = *(_QWORD**)(a2 + 32);
-  if (v2 != nullptr) {
-    (*(__attribute__((swiftcall)) void (**)(PSEUDO_X8, _QWORD*, float32x4_t*))(
-        *v2 + 48LL))((void*)(v2), v2, a1 + 3),
-        v3 = COERCE_AS(__typeof__(v3), PSEUDO_REGISTER(__n128, "v0", "=w"));
-  }
-  else {
-    v3 = a1[3];
-  }
-  v4 = vmulq_f32(v3, COERCE_AS(float32x4_t, GameData_1a83750));
-  LANES128(v4).n128_u64[0] =
-      LANES64_OF(
-          vadd_f32(COERCE_AS(float32x2_t,
-                             LANES128_OF(vextq_s8(v4, v4, 8u)).n128_u64[0]),
-                   COERCE_AS(float32x2_t, LANES128(v4).n128_u64[0])))
-          .n64_u64[0];
-  v5 = LANES64_OF(vpadd_f32(COERCE_AS(float32x2_t, LANES128(v4).n128_u64[0]),
-                            COERCE_AS(float32x2_t, LANES128(v4).n128_u64[0])))
-           .n64_f32[0];
-  if (v5 < 0x1.0624de0000000p-10f) {
-    v5 = 0x1.0624de0000000p-10f;
-  }
-  return vmulq_n_f32(v3, 0x1.0000000000000p+0f / v5);
-}
 
 __n128 gfx_light_c53c90(float32x4_t* a1, float32x4_t* a2)
 {

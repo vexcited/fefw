@@ -266,13 +266,13 @@ void __attribute__((noreturn)) String_60a1d0(_QWORD);
 void wld_a7fda0(__int64, _DWORD*);
 __int64
 game_facility_9292a0_alt1(__int64 result) __asm__("game_facility_9292a0");
-_BYTE* game_facility_92a250(__int64 a1);
+
 __int64 game_facility_949fe0(__int64 a1);
 __int64 game_facility_94a1d0();
 __int64 game_facility_94abe0(__int64 a1);
 __int64 game_facility_94b560(__int64 a1, __int64 a2);
 __int64 game_facility_94cff0(__int64 a1);
-__int64 game_facility_9c0c20(_DWORD* a1);
+
 void game_facility_1407780_alt1(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
                                 __int64 a5, __int64 a6, __int64 a7, __int64 a8,
                                 float a9) __asm__("game_facility_1407780");
@@ -799,61 +799,6 @@ LABEL_76:
   LABEL_78:
     *(_QWORD*)(a1 + 56) = v35;
   }
-}
-
-_BYTE* game_facility_92a250(__int64 a1)
-{
-
-#pragma clang fp contract(off)
-  _BYTE* result;
-  long double v3;
-  __int64 v4;
-  unsigned __int64 v5;
-  unsigned __int64 v6;
-  long double* v7;
-  long double v8;
-
-  v3 = COERCE_AS(__typeof__(v3), PSEUDO_REGISTER(__n128, "v0", "=w"));
-  result = FacilitySceneBase_1958ed0((__int16*)(a1 + 152), a1),
-  v3 = COERCE_AS(__typeof__(v3), PSEUDO_REGISTER(__n128, "v0", "=w"));
-  if (*(_BYTE*)(a1 + 164) == 1 && (*(_DWORD*)(a1 + 160) & 0x80000000) != 0) {
-    v4 = game_ProcFadeView_instance_;
-    if (game_ProcFadeView_instance_ != 0) {
-      v5 = game_ProcFadeView_instance_ +
-           ((unsigned __int64)*(unsigned __int8*)(game_ProcFadeView_instance_ +
-                                                  480)
-            << 6);
-      if (*(float*)(v5 + 172) == *(float*)(v5 + 168) &&
-          (v6 = v5 + 160,
-           *((_QWORD*)&v3 + 1) =
-               LANES128_OF(((__n128 (*)(unsigned __int64)) *
-                            (_QWORD*)(*(_QWORD*)(v5 + 160) + 16LL))(v5 + 160))
-                   .n128_u64[1],
-           *((float*)&v3 + 3) == 0x1.0000000000000p+0f)) {
-        if (*(float*)(v6 + 12) == *(float*)(v6 + 8)) {
-          (*(void (**)(unsigned __int64))(*(_QWORD*)v6 + 16LL))(v6),
-              v3 = COERCE_AS(__typeof__(v3),
-                             PSEUDO_REGISTER(__n128, "v0", "=w"));
-        }
-        else {
-          v3 = *(long double*)(v6 + 48);
-        }
-        v8 = v3;
-        *(_QWORD*)&v3 = 0;
-        v7 = &v8;
-      }
-      else {
-        *(_QWORD*)&v3 = 0;
-        v7 = (long double*)GameData_212c960;
-      }
-      result = (_BYTE*)game_809dc0(v4, v7, *(float*)&v3),
-      v3 = COERCE_AS(__typeof__(v3), PSEUDO_REGISTER(__n128, "v0", "=w"));
-    }
-  }
-  if ((*(_WORD*)(a1 + 136) & 1) == 0) {
-    return ProcInst_657a50(a1, 1);
-  }
-  return result;
 }
 
 __int64 game_facility_949fe0(__int64 a1)
@@ -1519,73 +1464,6 @@ LABEL_20:
   else {
     return v17 | 2;
   }
-}
-
-__int64 game_facility_9c0c20(_DWORD* a1)
-{
-  __int64 v2;
-  int v3;
-  __int64 result;
-  unsigned __int16* v5;
-  int v6;
-  __int64 v7;
-  __int64* v8;
-  int v9;
-  struct {
-    _BYTE v10[4];
-    int v11;
-    char gap8_[84];
-  } v10_;
-
-  v2 = *(
-      _QWORD*)(*(_QWORD*)(*GameData_212cd68[0] + 64) +
-               8LL *
-                   *(unsigned __int8*)(*(_QWORD*)(*(_QWORD*)(*GameData_212c878
-                                                                 [0] +
-                                                             64) +
-                                                  8LL * *(unsigned __int16*)(*(
-                                                            __int64 (**)(
-                                                                _DWORD*))(
-                                                            *(_QWORD*)a1 +
-                                                            560LL))(a1)) +
-                                       84LL));
-  if (v2 != 0) {
-    v3 = *(unsigned __int16*)(v2 + 32);
-  }
-  else {
-    v3 = 0;
-  }
-  result = (*(__int64 (**)(_DWORD*))(*(_QWORD*)a1 + 560LL))(a1);
-  if ((int)a1[21] >= 1) {
-    v5 = (unsigned __int16*)result;
-    v6 = 0;
-    v7 = game_GameModeData_instance_;
-    v8 = game_map_history_g_transporter_ptr[0];
-    do {
-      if (v7 != 0) {
-        if (*(int*)(v7 + 80) >= v3) {
-          goto LABEL_11;
-        }
-      }
-      else if (v3 <= 0) {
-      LABEL_11:
-        result = X8CALL_X0(__int64, game_UnitUtil_UniqueMap_Commit_89abc0(
-                                        (void*)((__int64)v10_.v10),
-                                        *(_QWORD*)(*v8 + 16), v5, 1));
-        v7 = game_GameModeData_instance_;
-        if ((v10_.v11 & 0x80000000) == 0 && game_GameModeData_instance_ != 0) {
-          v9 = (*(_DWORD*)(game_GameModeData_instance_ + 80) - v3) &
-               ~((*(_DWORD*)(game_GameModeData_instance_ + 80) - v3) >> 31);
-          if (v9 >= 99999) {
-            v9 = 99999;
-          }
-          *(_DWORD*)(game_GameModeData_instance_ + 80) = v9;
-        }
-      }
-      ++v6;
-    } while (v6 < (int)(a1[21]));
-  }
-  return result;
 }
 
 void game_facility_1407780(__int64 a1, __int64 a2, __int64 a3, float a4)

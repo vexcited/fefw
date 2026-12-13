@@ -20,18 +20,10 @@ extern char GameData_21a3598;
 typedef __int64 GameAlign_21a359c __attribute__((aligned(4)));
 extern GameAlign_21a359c GameData_21a359c;
 void* BaseNx_2a1b90();
-__int64 nn_atk_detail_2a19c0();
+
 __int64 nn_atk_detail_2a69c0(__int64 a1, __int64 a2);
 
 char* nn_atk_detail_2b9870(char* result, __int64 a2, int a3);
-
-__int64 nn_atk_detail_2a19c0()
-{
-  void* v0;
-
-  v0 = BaseNx_2a1b90();
-  return SoundThread_2a1ed0((__int64)v0);
-}
 
 __int64 nn_atk_detail_2a69c0(__int64 a1, __int64 a2)
 {
