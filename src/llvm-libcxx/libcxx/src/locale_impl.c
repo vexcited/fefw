@@ -27,6 +27,8 @@ __attribute__((swiftcall)) void std___1_ios_base_getloc_plt_alt2(
     PSEUDO_X8) __asm__("std___1_ios_base_getloc_plt");
 __int64* std_vector_append(__int64* result, unsigned __int64, __int64,
                            unsigned __int64);
+__int64* std_vector_append_2(__int64* result,
+                             unsigned __int64) __asm__("std_vector_append");
 __int64 SdkHr_7f7050(__int64, __int64);
 __int64 SdkHr_7f7170(__int64, __int64);
 __int64 SdkRoutine_802c60(__int64, __int64, __int64, unsigned int,
@@ -14023,7 +14025,7 @@ __int64 std___1_locale___imp_install_from_818500(__int64 a1, __int64 a2,
       }
     }
     else {
-      std_vector_append((__int64*)(a1 + 16), v7 + 1 - v12, a3, a4);
+      std_vector_append_2((__int64*)(a1 + 16), v7 + 1 - v12);
       v10 = *v11;
     }
   }
@@ -17954,48 +17956,46 @@ std___1___time_get_storage___analyze(PSEUDO_X8 x8_, __int64 a1,
   __int64 v316;
   __int64 v317;
   __int64 v318;
+  int v319;
+  __int64 v321;
+  unsigned __int8* v322;
+  char* v323;
+  unsigned __int8* v324;
+  unsigned __int8* v325;
   struct {
-    char gap0_[4];
-    int v319;
-    char gap8_[8];
-    __int64 v321;
-    unsigned __int8* v322;
-    char* v323;
-    unsigned __int8* v324;
-    unsigned __int8* v325;
-    char gap56_[4];
+    char pad0_[4];
     int v326;
     unsigned __int8* v327;
     _BYTE v328[4];
     _BYTE v329[100];
+    _QWORD v330[7];
   } f_;
-  _QWORD v330[8];
 
   v4 = *(_QWORD*)a1;
   f_.v328[1] = a2;
   f_.v328[2] = 0;
-  v330[5] = 0;
-  v330[6] = 0;
-  v330[0] = 0x370000003BLL;
-  v330[1] = 0x1F00000017LL;
-  v330[2] = 0xA10000000BLL;
-  v330[3] = 0x16C00000006LL;
-  v330[4] = 0xFFFFFFFFLL;
+  f_.v330[5] = 0;
+  f_.v330[6] = 0;
+  f_.v330[0] = 0x370000003BLL;
+  f_.v330[1] = 0x1F00000017LL;
+  f_.v330[2] = 0xA10000000BLL;
+  f_.v330[3] = 0x16C00000006LL;
+  f_.v330[4] = 0xFFFFFFFFLL;
   f_.v328[0] = 37;
   result = strftime_l_plt_alt1((__int64)f_.v329, 0x64u, (__int64)f_.v328,
-                               (__int64)v330, v4);
+                               (__int64)f_.v330, v4);
   *a4 = 0;
   a4[1] = 0;
   a4[2] = 0;
-  f_.v321 = result;
+  v321 = result;
   if (result != 0) {
     v9 = f_.v329;
     v10 = &f_.v329[result];
-    f_.v323 = (char*)a4 + 1;
-    f_.v324 = (unsigned __int8*)(a1 + 8);
-    f_.v322 = (unsigned __int8*)(a1 + 920);
-    f_.v325 = (unsigned __int8*)(a1 + 344);
-    f_.v319 = a2;
+    v323 = (char*)a4 + 1;
+    v324 = (unsigned __int8*)(a1 + 8);
+    v322 = (unsigned __int8*)(a1 + 920);
+    v325 = (unsigned __int8*)(a1 + 344);
+    v319 = a2;
     do {
       v13 = (char)*v9;
       if ((v13 & 0x8000000000000000LL) == 0 &&
@@ -18055,7 +18055,7 @@ std___1___time_get_storage___analyze(PSEUDO_X8 x8_, __int64 a1,
         v88 = v9 + 1;
         while (1) {
           if (v88 == v10) {
-            v9 = &f_.v329[f_.v321];
+            v9 = &f_.v329[v321];
             goto LABEL_8;
           }
           v89 = (char)*v88;
@@ -18073,10 +18073,10 @@ std___1___time_get_storage___analyze(PSEUDO_X8 x8_, __int64 a1,
       }
       f_.v327 = v9;
       f_.v326 = 0;
-      result = (__int64)std_scan_keyword_827580(&f_.v327, v10, f_.v324, f_.v325,
+      result = (__int64)std_scan_keyword_827580(&f_.v327, v10, v324, v325,
                                                 (__int64)a3, &f_.v326, 0);
-      v14 = result - (_QWORD)f_.v324;
-      if (result - (__int64)f_.v324 <= 335) {
+      v14 = result - (_QWORD)v324;
+      if (result - (__int64)v324 <= 335) {
         v15 = *(unsigned __int8*)a4;
         if ((v15 & 1) == 0) {
           if ((_DWORD)v15 == 44) {
@@ -18086,7 +18086,7 @@ std___1___time_get_storage___analyze(PSEUDO_X8 x8_, __int64 a1,
             goto LABEL_30;
           }
           *(_BYTE*)a4 = v15 + 2;
-          *(_WORD*)&f_.v323[v15 >> 1] = 37;
+          *(_WORD*)&v323[v15 >> 1] = 37;
           v47 = *(unsigned __int8*)a4;
           if (v14 > 167) {
             goto LABEL_58;
@@ -18247,10 +18247,10 @@ std___1___time_get_storage___analyze(PSEUDO_X8 x8_, __int64 a1,
         goto LABEL_6;
       }
       f_.v327 = v9;
-      result = (__int64)std_scan_keyword_827580(&f_.v327, v10, f_.v325, f_.v322,
+      result = (__int64)std_scan_keyword_827580(&f_.v327, v10, v325, v322,
                                                 (__int64)a3, &f_.v326, 0);
-      v19 = result - (_QWORD)f_.v325;
-      if (result - (__int64)f_.v325 > 575) {
+      v19 = result - (_QWORD)v325;
+      if (result - (__int64)v325 > 575) {
         v31 = *(unsigned __int8*)(a1 + 920);
         if ((v31 & 1) != 0) {
           v32 = *(_QWORD*)(a1 + 928);
@@ -18268,9 +18268,9 @@ std___1___time_get_storage___analyze(PSEUDO_X8 x8_, __int64 a1,
         if (v32 + v34 == 0 ||
             (f_.v327 = v9,
              (result = (__int64)std_scan_keyword_827580(
-                  &f_.v327, v10, f_.v322, (unsigned __int8*)(a1 + 968),
+                  &f_.v327, v10, v322, (unsigned __int8*)(a1 + 968),
                   (__int64)a3, &f_.v326, 0)) -
-                     (__int64)f_.v322 >
+                     (__int64)v322 >
                  47)) {
           f_.v327 = v9;
           v42 = (char)*v9;
@@ -18374,7 +18374,7 @@ std___1___time_get_storage___analyze(PSEUDO_X8 x8_, __int64 a1,
                   goto LABEL_249;
                 }
                 *(_BYTE*)a4 = v43 + 2;
-                *(_WORD*)&f_.v323[v43 >> 1] = 37;
+                *(_WORD*)&v323[v43 >> 1] = 37;
                 v139 = *(unsigned __int8*)a4;
                 if ((v139 & 1) != 0) {
                   goto LABEL_284;
@@ -19860,7 +19860,7 @@ std___1___time_get_storage___analyze(PSEUDO_X8 x8_, __int64 a1,
             goto LABEL_198;
           }
           *(_BYTE*)a4 = v35 + 2;
-          *(_WORD*)&f_.v323[v35 >> 1] = 37;
+          *(_WORD*)&v323[v35 >> 1] = 37;
           v117 = *(unsigned __int8*)a4;
           if ((v117 & 1) != 0) {
             goto LABEL_230;
@@ -19910,7 +19910,7 @@ std___1___time_get_storage___analyze(PSEUDO_X8 x8_, __int64 a1,
       else {
         if ((_DWORD)v20 != 44) {
           *(_BYTE*)a4 = v20 + 2;
-          *(_WORD*)&f_.v323[v20 >> 1] = 37;
+          *(_WORD*)&v323[v20 >> 1] = 37;
           v71 = *(unsigned __int8*)a4;
           if (v19 > 287) {
             goto LABEL_107;
@@ -19987,7 +19987,7 @@ std___1___time_get_storage___analyze(PSEUDO_X8 x8_, __int64 a1,
           *(_BYTE*)a4 = v71 + 2;
         }
         *(_WORD*)(v99 + v73) = 98;
-        if (f_.v319 == 120) {
+        if (v319 == 120) {
           goto LABEL_220;
         }
         goto LABEL_7;
@@ -20044,9 +20044,9 @@ std___1___time_get_storage___analyze(PSEUDO_X8 x8_, __int64 a1,
       a4[1] = v94 + 1;
     LABEL_219:
       *(_WORD*)(v100 + v94) = 66;
-      if (f_.v319 == 120) {
+      if (v319 == 120) {
       LABEL_220:
-        v110 = &f_.v325[8 * (v19 >> 3)];
+        v110 = &v325[8 * (v19 >> 3)];
         if ((*v110 & 1) != 0) {
           v111 = *((char**)v110 + 2);
         }

@@ -71933,7 +71933,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1675360,384,verified,src/game/menu/anonymous/bgm_encount_menu_item.c,BgmEncountMenuItem_DownCall
 16754e0,52,verified,src/game/menu/anonymous/bgm_encount_menu_item.c,BgmEncountMenuItem_IsActive
 1675520,904,verified,src/game/menu/anonymous/bgm_encount_menu_item.c,BgmEncountMenuItem_Unknown70
-16758d0,1020,disputed,src/game/menu/anonymous/unplaced_3.c,game_menu_anonymous_16758d0
+16758d0,1060,verified,src/game/menu/anonymous/unplaced_3.c,game_menu_anonymous_16758d0
 1675d00,228,verified,src/game/unnamed/b021_3.c,GameHr_1675d00
 1675e00,472,verified,src/game/menu/anonymous/bgm_encount_menu_item.c,BgmEncountMenuItem_1675e00
 1675fe0,288,verified,src/game/unnamed/b021_3.c,GameHr_1675fe0
