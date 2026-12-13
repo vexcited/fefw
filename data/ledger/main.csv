@@ -31202,7 +31202,7 @@ a4d510,508,verified,src/task/registration_impl.c,Registration_a4d510
 a4d720,764,verified,src/task/registration_impl.c,Registration_a4d720
 a4da40,220,verified,src/task/registration_impl.c,Registration_a4da40
 a4db40,132,verified,src/task/registration_impl.c,Registration_a4db40
-a4dbe0,1316,disputed,src/task/unplaced_8.c,task_a4dbe0
+a4dbe0,4868,verified,src/task/unplaced_8.c,task_a4dbe0
 a4f6c0,264,verified,src/task/registration_impl.c,Registration_a4f6c0
 a4f800,568,verified,src/task/registration_impl.c,Registration_a4f800
 a4fa80,248,verified,src/task/registration_impl.c,Registration_a4fa80
@@ -34219,7 +34219,7 @@ b7b290,220,verified,src/game/unnamed/b009_2.c,GameHr_b7b290
 b7b380,788,verified,src/game/unnamed/b009_2.c,GameHr_b7b380
 b7b6a0,1324,verified,src/gfxa/task_ssr.c,gfxa_TaskSSR_Impl_Impl
 b7bd00,844,verified,src/gfxa/task_ssr.c,TaskSSR_b7bd00
-b7c060,1260,disputed,src/gfxa/task_ssr.c,TaskSSR_b7c060
+b7c060,1260,verified,src/gfxa/task_ssr.c,TaskSSR_b7c060
 b7c560,2408,verified,src/gfxa/task_ssr.c,gfxa_TaskSSR_Impl_draw
 b7cee0,784,verified,src/gfxa/task_ssr.c,TaskSSR_b7cee0
 b7d1f0,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<gfxa::TaskSSR::Impl::Impl(gfx::Manager&)::$_0, void (nn::gfx::SamplerInfo&)>::deleting destructor"
@@ -37392,7 +37392,7 @@ c51ba0,304,verified,src/wld/unplaced_5.c,wld_c51ba0
 c51cf0,776,verified,src/game/unnamed/b010_1.c,GameHr_c51cf0
 c52000,224,verified,src/game/unnamed/b010_1.c,GameHr_c52000
 c52150,1120,verified,src/wld/unplaced_6.c,wld_c52150
-c525f0,1184,disputed,src/wld/unplaced_6.c,wld_c525f0
+c525f0,1184,verified,src/wld/unplaced_6.c,wld_c525f0
 c52ad0,1140,verified,src/wld/unplaced_6.c,wld_c52ad0
 c52f90,1160,verified,src/wld/unplaced_5.c,wld_c52f90
 c53460,336,verified,src/game/unnamed/b010_1.c,GameHr_c53460

@@ -644,9 +644,8 @@ __int64 TaskSSR_b7c060(int* a1, _QWORD* a2, _QWORD* a3, __int64 a4)
   *(float*)(v16 + 104) = v25;
   *(float*)&v26 =
       0x1.0000000000000p+0f /
-      (float)((float)((float)(0x1.0000000000000p+0f - *(float*)(a4 + 44)) *
-                      0x1.99999a0000000p-3f) +
-              0x1.0000000000000p+0f);
+      __builtin_fmaf(0x1.0000000000000p+0f - *(float*)(a4 + 44),
+                     0x1.99999a0000000p-3f, 0x1.0000000000000p+0f);
   *(_DWORD*)(v16 + 64) = *(_DWORD*)(a4 + 40);
   *(float*)(v16 + 68) = *(float*)&v26;
   v27 = (float)*(unsigned __int8*)(a4 + 49);
@@ -716,9 +715,9 @@ __int64 TaskSSR_b7c060(int* a1, _QWORD* a2, _QWORD* a3, __int64 a4)
   v51 = -7;
   do {
     v52 = 1 << (v51 + 8);
-    v53 = *(_DWORD*)(a4 + 20) / v52;
+    v53 = *(int*)(a4 + 20) / v52;
     v54 = v50[*((int*)v50 + 4)];
-    v55 = *(_DWORD*)(a4 + 16) / v52;
+    v55 = *(int*)(a4 + 16) / v52;
     v56 = (float*)(*(__int64 (**)(__int64))(*(_QWORD*)v54 + 56LL))(v54);
     *v56 = 0x1.0000000000000p+0f / (float)v55;
     v56[1] = 0x1.0000000000000p+0f / (float)v53;

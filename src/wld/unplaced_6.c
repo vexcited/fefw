@@ -2368,16 +2368,12 @@ __attribute__((swiftcall)) void wld_c525f0(PSEUDO_X8 x8_, __int64 a1)
   struct {
     _QWORD v45[2];
     const char* v46;
-  } v45_;
-  struct {
     char v47;
     char v48[15];
     __int64 v49;
-  } v48_;
-  struct {
     _QWORD v50[2];
     char* v51;
-  } v50_;
+  } f_;
 
   v4 = (__int64*)fw_memory_g_heap_manager_ptr;
   v5 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
@@ -2450,56 +2446,56 @@ __attribute__((swiftcall)) void wld_c525f0(PSEUDO_X8 x8_, __int64 a1)
   *(_QWORD*)(v5 + 304) = 1110704128;
   *(_QWORD*)(v5 + 312) = 1065353216;
   *(_DWORD*)(v5 + 40) = 2;
-  v48_.v47 = 10;
+  f_.v47 = 10;
   *(_OWORD*)(v5 + 288) = GameData_1a82c50;
   v9 = *(unsigned int*)(a1 + 56);
-  strcpy(v48_.v48, "light");
+  strcpy(f_.v48, "light");
   *(_DWORD*)(a1 + 56) = v9 + 1;
-  std___1_to_string_1a0a790((void*)(v45_.v45), v9);
-  if ((v45_.v45[0] & 1) != 0) {
-    v10 = v45_.v46;
+  std___1_to_string_1a0a790((void*)(f_.v45), v9);
+  if ((f_.v45[0] & 1) != 0) {
+    v10 = f_.v46;
   }
   else {
-    v10 = (char*)v45_.v45 + 1;
+    v10 = (char*)f_.v45 + 1;
   }
-  if ((v45_.v45[0] & 1) != 0) {
-    v11 = v45_.v45[1];
+  if ((f_.v45[0] & 1) != 0) {
+    v11 = f_.v45[1];
   }
   else {
-    v11 = (unsigned __int64)LOBYTE(v45_.v45[0]) >> 1;
+    v11 = (unsigned __int64)LOBYTE(f_.v45[0]) >> 1;
   }
   v12 = (__int64*)
       _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
-          (__int64)&v48_.v47, v10, v11);
+          (__int64)&f_.v47, v10, v11);
   v13 = *v12;
   v14 = v12[1];
   *v12 = 0;
   v12[1] = 0;
-  v50_.v50[0] = v13;
-  v50_.v50[1] = v14;
+  f_.v50[0] = v13;
+  f_.v50[1] = v14;
   v15 = v12[2];
   v12[2] = 0;
-  v50_.v51 = (char*)v15;
-  if ((v45_.v45[0] & 1) != 0 && v45_.v46 != nullptr) {
+  f_.v51 = (char*)v15;
+  if ((f_.v45[0] & 1) != 0 && f_.v46 != nullptr) {
     v16 = 128;
     if (*(_QWORD*)(*v4 + 200) == 0) {
       v16 = 56;
     }
-    nn_mem_StandardAllocator_Free(*v4 + v16, (__int64)v45_.v46);
+    nn_mem_StandardAllocator_Free(*v4 + v16, (__int64)f_.v46);
   }
-  if ((v48_.v47 & 1) != 0 && v48_.v49 != 0) {
+  if ((f_.v47 & 1) != 0 && f_.v49 != 0) {
     v17 = 128;
     if (*(_QWORD*)(*v4 + 200) == 0) {
       v17 = 56;
     }
-    nn_mem_StandardAllocator_Free(*v4 + v17, v48_.v49);
+    nn_mem_StandardAllocator_Free(*v4 + v17, f_.v49);
   }
   v18 = 0;
-  if ((v50_.v50[0] & 1) != 0) {
-    v19 = v50_.v51;
+  if ((f_.v50[0] & 1) != 0) {
+    v19 = f_.v51;
   }
   else {
-    v19 = (char*)v50_.v50 + 1;
+    v19 = (char*)f_.v50 + 1;
   }
   while (1) {
     v20 = &v19[v18];
@@ -2629,14 +2625,14 @@ LABEL_40:
     (*(void (**)(__int64))(*(_QWORD*)v6 + 16LL))(v6);
     std___1___shared_weak_count___release_weak(v6);
   }
-  v43 = v50_.v50[0];
+  v43 = f_.v50[0];
   a2[4] = v7;
-  if ((v43 & 1) != 0 && v50_.v51 != nullptr) {
+  if ((v43 & 1) != 0 && f_.v51 != nullptr) {
     v44 = 128;
     if (*(_QWORD*)(*v4 + 200) == 0) {
       v44 = 56;
     }
-    nn_mem_StandardAllocator_Free(*v4 + v44, (__int64)v50_.v51);
+    nn_mem_StandardAllocator_Free(*v4 + v44, (__int64)f_.v51);
   }
   if (atomic_fetch_add(v8, 0xFFFFFFFFFFFFFFFFLL) == 0) {
     (*(void (**)(__int64))(*(_QWORD*)v6 + 16LL))(v6);
