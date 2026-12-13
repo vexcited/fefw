@@ -5900,7 +5900,8 @@ LABEL_123:
                                 v728_.v730 = v728_.v728;
                                 *(_QWORD*)(v519 + 8) = 0;
                                 *(_QWORD*)(v519 + 32) = v520 + 2;
-                                strcpy((char*)(v519 + 56), "\"GambitChariotPu");
+                                strcpy((char*)(v519 + 56),
+                                       "\"GambitChariotPush");
                                 v728_.v728[0] = (__int64)GameData_1fe59b8;
                                 _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj25EEEEE4swapB8nn210108ERS7_(
                                     v728_.v728, (_QWORD*)(v519 + 96));
@@ -5998,13 +5999,12 @@ LABEL_123:
                                     *(_BYTE*)(v526 + 120) = 0;
                                     *(_DWORD*)(v526 + 40) = 0;
                                     strcpy((char*)(v526 + 57),
-                                           "GambitChariotPu");
+                                           "GambitChariotPush");
                                     *(_DWORD*)(v526 + 96) = 587395902;
                                     v712_.v712 = v526 + 32;
                                     v712_.v713 = v526;
                                     *(_QWORD*)(v526 + 32) = v530;
                                     *(_BYTE*)(v526 + 56) = 34;
-                                    *(_BYTE*)(v526 + 73) = 104;
                                     atomic_fetch_add_explicit(
                                         (atomic_ullong* volatile)(v526 + 8), 1u,
                                         memory_order_relaxed);
@@ -7252,7 +7252,7 @@ LABEL_123:
                                                                                 strcpy(
                                                                                     (char*)(v602 +
                                                                                             56),
-                                                                                    "\"GambitChariotPu");
+                                                                                    "\"GambitChariotPush");
                                                                                 *(_BYTE*)(v602 +
                                                                                           104) =
                                                                                     0;
@@ -7494,7 +7494,7 @@ LABEL_123:
                                                                                     strcpy(
                                                                                         (char*)(v609 +
                                                                                                 56),
-                                                                                        "\"GambitChariotPu");
+                                                                                        "\"GambitChariotPush");
                                                                                     v728_
                                                                                         .v728
                                                                                             [0] =
