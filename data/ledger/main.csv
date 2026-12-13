@@ -44034,7 +44034,7 @@ e74040,932,verified,src/game/script/unplaced_9.c,game_script_e74040
 e743f0,832,verified,src/game/cmdbtl/unplaced.c,game_cmdbtl_e743f0
 e74760,568,verified,src/game/unnamed/b012_4.c,GameHr_e74760
 e749a0,320,verified,src/game/cmdbtl/unplaced_5.c,game_cmdbtl_e749a0
-e74b60,180,verified,src/game/cmdbtl/unplaced_13.c,game_cmdbtl_e74b60
+e74b60,4968,verified,src/game/cmdbtl/unplaced_13.c,game_cmdbtl_e74b60
 e76320,300,verified,src/game/templates/vector.cpp,_ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj4EEEEENS_9allocatorIS5_EEE9push_backB8nn210108EOS5_
 e76460,292,verified,src/game/cmdbtl/unplaced.c,game_cmdbtl_e76460
 e76590,268,verified,src/game/cmdbtl/unplaced.c,game_cmdbtl_e76590
