@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-_BYTE* wld_a8be20(_BYTE* result);
+_BYTE* wld_Object_Unknown5(_BYTE* result);
 
-_BYTE* wld_a8be20(_BYTE* result)
+_BYTE* wld_Object_Unknown5(_BYTE* result)
 {
   _BYTE* v1;
   int v2;

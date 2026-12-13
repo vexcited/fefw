@@ -16,9 +16,9 @@ int memcmp(__int64, __int64, unsigned __int64);
 unsigned __int64 strlen(const char*);
 void* BaseNx_2a1b90();
 void __attribute__((noreturn)) snd_a36650();
-__int64 snd_target_14c760(__int64 a1);
+__int64 snd_target_SoundHandleNX_Unknown17(__int64 a1);
 
-__int64 snd_target_14c760(__int64 a1)
+__int64 snd_target_SoundHandleNX_Unknown17(__int64 a1)
 {
   void* v2;
   char v3;

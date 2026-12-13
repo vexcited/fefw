@@ -18,9 +18,9 @@ extern __int64 game_g_game_setting;
 extern __int64 game_script_hub_g_frame_counter_ptr[3];
 float powf_plt(float, float);
 float game_zview_d21160(__int64);
-float game_zview_d31780(__int64 a1);
+float game_zview_CameraStateCircleHub_Unknown3(__int64 a1);
 
-float game_zview_d31780(__int64 a1)
+float game_zview_CameraStateCircleHub_Unknown3(__int64 a1)
 {
   float v1;
   __int64 v3;

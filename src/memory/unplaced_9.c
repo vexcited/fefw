@@ -33,9 +33,9 @@ _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 void __attribute__((noreturn)) String_60a1d0();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 
-void memory_1376ce0(__int64 a1);
+void game_telop_TelopStill_Unknown30(__int64 a1);
 
-void memory_1376ce0(__int64 a1)
+void game_telop_TelopStill_Unknown30(__int64 a1)
 {
   __int64 v2;
   __int64 v3;

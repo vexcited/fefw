@@ -41,7 +41,7 @@ void __attribute__((noreturn)) snd_a36650();
 void snd_Fade_Fade_10c830(__int64, float);
 __int64 snd_db740(__int64 result, __int64 a2, __int64 a3);
 __int64 snd_129560(__int64 result);
-bool snd_141a80(__int64 a1, unsigned __int8 a2);
+bool snd_VibVoice_Unknown96(__int64 a1, unsigned __int8 a2);
 
 double snd_Fade_Fade_10c830_alt1(__int64, float);
 
@@ -214,7 +214,7 @@ __int64 snd_129560(__int64 result)
   return result;
 }
 
-bool snd_141a80(__int64 a1, unsigned __int8 a2)
+bool snd_VibVoice_Unknown96(__int64 a1, unsigned __int8 a2)
 {
   _BYTE* v2;
   unsigned __int8 v4;

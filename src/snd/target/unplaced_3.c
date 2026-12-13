@@ -23,11 +23,11 @@ unsigned __int64 strlen_plt(const char*);
 unsigned __int64 GameHr_279360(__int64, const char*);
 void __attribute__((noreturn)) std_vector_throw_length_error();
 void __attribute__((noreturn)) snd_a36650();
-__int64 snd_target_15b660(__int64 result, char* a2, __int64 a3,
-                          unsigned __int64 a4, char* a5);
+__int64 snd_target_BaseNX_Unknown15(__int64 result, char* a2, __int64 a3,
+                                    unsigned __int64 a4, char* a5);
 
-__int64 snd_target_15b660(__int64 result, char* a2, __int64 a3,
-                          unsigned __int64 a4, char* a5)
+__int64 snd_target_BaseNX_Unknown15(__int64 result, char* a2, __int64 a3,
+                                    unsigned __int64 a4, char* a5)
 {
   char* v5;
   __int64 v9;

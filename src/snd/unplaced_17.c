@@ -7,11 +7,11 @@ extern __int64 GameData_21c6978;
 float32x4_t llvm_libcxx_21_libcxx_include___vector_a6c440(float32x4_t*,
                                                           __int128*,
                                                           float32x4_t*);
-__int64 snd_a1caa0(__n128 a1, __n128 a2, __int64 a3, _DWORD* a4, _DWORD* a5,
-                   _DWORD* a6);
+__int64 snd_ProxySnd_Unknown44(__n128 a1, __n128 a2, __int64 a3, _DWORD* a4,
+                               _DWORD* a5, _DWORD* a6);
 
-__int64 snd_a1caa0(__n128 a1, __n128 a2, __int64 a3, _DWORD* a4, _DWORD* a5,
-                   _DWORD* a6)
+__int64 snd_ProxySnd_Unknown44(__n128 a1, __n128 a2, __int64 a3, _DWORD* a4,
+                               _DWORD* a5, _DWORD* a6)
 {
 
 #pragma clang fp contract(off)

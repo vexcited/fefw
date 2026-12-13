@@ -15,7 +15,7 @@ extern char* GameData_2132408;
 int8x16_t* memory_194ae50(int8x16_t* result, unsigned __int64*, float32x2_t*,
                           float);
 int8x16_t* gfx_render_b7ea80(__int64 a1, float32x4_t* a2);
-bool gfx_render_19443a0(float32x4_t* a1, float32x2_t* a2);
+bool gfx_render_ScreenAreaCulling_Unknown4(float32x4_t* a1, float32x2_t* a2);
 
 int8x16_t* gfx_render_b7ea80(__int64 a1, float32x4_t* a2)
 {
@@ -1490,7 +1490,7 @@ int8x16_t* gfx_render_b7ea80(__int64 a1, float32x4_t* a2)
                         (float32x2_t*)&v319_.v319, v221);
 }
 
-bool gfx_render_19443a0(float32x4_t* a1, float32x2_t* a2)
+bool gfx_render_ScreenAreaCulling_Unknown4(float32x4_t* a1, float32x2_t* a2)
 {
   float32x4_t v2;
   float v3;

@@ -59,15 +59,15 @@ void __attribute__((noreturn)) GameHr_8123d0();
 void __cxa_guard_release(__int64);
 void game_1040540(int8x16_t*);
 void game_zview_103e8e0(__int64);
-float game_zview_d21160(__int64 a1);
-void game_zview_d344a0(__int64 a1);
+float game_zview_CameraState_Unknown3(__int64 a1);
+void game_zview_CameraStateSpot_Unknown3(__int64 a1);
 game_zview_vec2 game_zview_d4f350(__int64 a1, __int64 a2);
 __attribute__((swiftcall)) void game_zview_d33ac0(PSEUDO_X8, _QWORD* result,
                                                   unsigned int, _QWORD*,
                                                   _DWORD*, _BYTE*);
 __attribute__((swiftcall)) void game_zview_d33900(PSEUDO_X8 x8_, __int64 a1);
 
-float game_zview_d21160(__int64 a1)
+float game_zview_CameraState_Unknown3(__int64 a1)
 {
   __int128 v2;
   __int128 v3;
@@ -2095,7 +2095,7 @@ LABEL_6:
   }
 }
 
-void game_zview_d344a0(__int64 a1)
+void game_zview_CameraStateSpot_Unknown3(__int64 a1)
 {
   __int64 v1;
   float32x4_t* v2;
@@ -2912,7 +2912,7 @@ LABEL_94:
     *(float*)(a1 + 516) = v141;
     *(float*)(a1 + 520) = v141;
   }
-  v144 = game_zview_d21160(a1);
+  v144 = game_zview_CameraState_Unknown3(a1);
   *(_BYTE*)(a1 + 992) = 1;
   if (v4 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v4 + 8),
                                   0xFFFFFFFFFFFFFFFFLL) == 0) {

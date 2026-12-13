@@ -5,7 +5,7 @@
 #pragma GCC visibility push(hidden)
 
 bool OcclusionCulling_1938520(__int64, int32x2_t*);
-bool gfx_render_1938080(float32x4_t* a1, float32x4_t* a2);
+bool gfx_render_OcclusionCulling_Unknown4(float32x4_t* a1, float32x4_t* a2);
 __int64 GameHr_a73160(__int64 result);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 gfx_render_a717a0(_QWORD* a1, __int64 a2, int a3, _OWORD* a4);
@@ -85,7 +85,7 @@ __int64 gfx_render_a717a0(_QWORD* a1, __int64 a2, int a3, _OWORD* a4)
   return result;
 }
 
-bool gfx_render_1938080(float32x4_t* a1, float32x4_t* a2)
+bool gfx_render_OcclusionCulling_Unknown4(float32x4_t* a1, float32x4_t* a2)
 {
   float32x4_t v4;
   float32x4_t v5;

@@ -53,8 +53,9 @@ void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void game_156c5d0(__int64, __int64, char, __n128);
 void game_d39b90(int8x8_t* result, _QWORD* a2, float a3);
-_QWORD* game_10bce10(__int64 a1, long double a2, long double a3, long double a4,
-                     long double a5, double a6);
+_QWORD* game_character_ChariotCrew_Unknown5(__int64 a1, long double a2,
+                                            long double a3, long double a4,
+                                            long double a5, double a6);
 __int64 game_14a3260(__int64 result, char a2);
 __n128 game_159da00(__int64** a1, unsigned int a2, unsigned int a3,
                     long double a4);
@@ -508,8 +509,9 @@ LABEL_34:
   LANES64(v4[1]).n64_u8[0] = v7;
 }
 
-_QWORD* game_10bce10(__int64 a1, long double a2, long double a3, long double a4,
-                     long double a5, double a6)
+_QWORD* game_character_ChariotCrew_Unknown5(__int64 a1, long double a2,
+                                            long double a3, long double a4,
+                                            long double a5, double a6)
 {
 
 #pragma clang fp contract(off)

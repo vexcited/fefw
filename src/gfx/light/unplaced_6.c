@@ -4,9 +4,9 @@
 
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 std___1___shared_weak_count_lock(__int64);
-float gfx_light_c547f0(__int64, __int64);
+float gfx_light_SpotLightActor_Unknown3(__int64, __int64);
 
-float gfx_light_c547f0(__int64 a1, __int64 a2)
+float gfx_light_SpotLightActor_Unknown3(__int64 a1, __int64 a2)
 {
   __int64 v0;
   __int64 v1;

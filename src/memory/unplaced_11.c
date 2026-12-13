@@ -5,9 +5,11 @@
 __int64 GameHr_58dbb0(__int64 result, _QWORD*);
 float TextBox_59d550(__int64, __int64);
 _FLOAT2 ui_text_190a0c0(float*, __int64, float*, _QWORD*, __int64);
-void memory_1909ee0(__int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5);
+void ui_text_UITextSearcher_Unknown2(__int64 a1, __int64 a2, __int64 a3,
+                                     __int64 a4, __int64 a5);
 
-void memory_1909ee0(__int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5)
+void ui_text_UITextSearcher_Unknown2(__int64 a1, __int64 a2, __int64 a3,
+                                     __int64 a4, __int64 a5)
 {
 
 #pragma clang fp contract(off)

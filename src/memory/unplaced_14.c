@@ -7,9 +7,9 @@ extern _UNKNOWN GameData_21a6130;
 extern __int128 GameData_21a6120;
 int __cxa_guard_acquire(__int64);
 void __cxa_guard_release(__int64);
-float memory_10c7260();
+float game_hub_CharacterControllerEnemy_StateTracking_Unknown2();
 
-float memory_10c7260()
+float game_hub_CharacterControllerEnemy_StateTracking_Unknown2()
 {
 
 #pragma clang fp contract(off)

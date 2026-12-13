@@ -42,9 +42,9 @@ void CharacterController_d449c0(__int64);
 void CharacterController_d48660(__int64, unsigned __int32, int*);
 void __cxa_guard_release(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
-void game_zview_d43ba0(__int64 a1);
+void game_zview_CharacterController_StateAttack_Unknown3(__int64 a1);
 
-void game_zview_d43ba0(__int64 a1)
+void game_zview_CharacterController_StateAttack_Unknown3(__int64 a1)
 {
   unsigned __int64 v2;
   bool v3;

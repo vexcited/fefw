@@ -72,9 +72,9 @@ float snd_Fade_getTime(_QWORD);
 float snd_getDefineValue(_QWORD);
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
-__int64 (***snd_a203a0(__int64 (***result)()))();
+__int64 (***snd_GameManager_Unknown4(__int64 (***result)()))();
 
-__int64 (***snd_a203a0(__int64 (***result)()))()
+__int64 (***snd_GameManager_Unknown4(__int64 (***result)()))()
 {
   __int64 (***v1)();
   __int64 (**v2)();

@@ -8,10 +8,10 @@ __int64 std___1___shared_weak_count_lock(__int64);
 extern _UNKNOWN* GameData_212c2a0;
 extern __int128 GameData_1a82c50;
 extern __int128 GameData_1a82d00;
-float32x4_t gfx_light_c548d0(_QWORD* a1);
-float32x4_t gfx_light_c54f70(_QWORD* a1);
+float32x4_t gfx_light_RectangleLightActor_Unknown2(_QWORD* a1);
+float32x4_t gfx_light_BoxDirectionalLightActor_Unknown2(_QWORD* a1);
 
-float32x4_t gfx_light_c548d0(_QWORD* a1)
+float32x4_t gfx_light_RectangleLightActor_Unknown2(_QWORD* a1)
 {
   __int64 v2;
   __int64 v3;
@@ -129,7 +129,7 @@ float32x4_t gfx_light_c548d0(_QWORD* a1)
   return *(float32x4_t*)GameData_212c2a0;
 }
 
-float32x4_t gfx_light_c54f70(_QWORD* a1)
+float32x4_t gfx_light_BoxDirectionalLightActor_Unknown2(_QWORD* a1)
 {
   __int64 v2;
   __int64 v3;

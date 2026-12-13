@@ -38,7 +38,7 @@ float Pane_592dd0(__int64*, float*);
 unsigned __int64 LayoutEx_593fa0(unsigned __int64 result, __int64,
                                  unsigned int);
 __int64 nn_ui2d_593c30(__int64* a1, __int64 a2, unsigned int a3);
-__int64 nn_ui2d_5953b0(__int64 result, float32x4_t* a2);
+__int64 nn_ui2d_Picture_Unknown31(__int64 result, float32x4_t* a2);
 
 __int64 nn_ui2d_593c30(__int64* a1, __int64 a2, unsigned int a3)
 {
@@ -268,7 +268,7 @@ LABEL_19:
   }
 }
 
-__int64 nn_ui2d_5953b0(__int64 result, float32x4_t* a2)
+__int64 nn_ui2d_Picture_Unknown31(__int64 result, float32x4_t* a2)
 {
   unsigned __int64 v3;
   unsigned __int64 v4;

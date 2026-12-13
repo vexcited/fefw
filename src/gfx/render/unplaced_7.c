@@ -4,9 +4,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 gfx_render_1943ae0(float32x4_t* a1, float32x4_t* a2);
+__int64 gfx_render_ViewVolumeCulling_Unknown3(float32x4_t* a1, float32x4_t* a2);
 
-__int64 gfx_render_1943ae0(float32x4_t* a1, float32x4_t* a2)
+__int64 gfx_render_ViewVolumeCulling_Unknown3(float32x4_t* a1, float32x4_t* a2)
 {
 
 #pragma clang fp contract(off)

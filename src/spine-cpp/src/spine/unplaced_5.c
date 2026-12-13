@@ -14,8 +14,8 @@ extern __int64* GameData_2132b18[11];
 extern __int64* GameData_2132b20[10];
 extern __int64* GameData_2132b30[8];
 extern __int64* GameData_2132b38[7];
-__int64 spine_cpp_src_spine_4d280(__int64 a1);
-__int64 spine_cpp_src_spine_4d280(__int64 a1)
+__int64 spine_Skin_Unknown0(__int64 a1);
+__int64 spine_Skin_Unknown0(__int64 a1)
 {
   unsigned __int64 v2;
   __int64* v3;

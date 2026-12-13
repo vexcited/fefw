@@ -8,9 +8,9 @@ extern __int128 GameData_21a6120;
 extern __int64 GameData_212d310;
 int __cxa_guard_acquire(__int64);
 void __cxa_guard_release(__int64);
-float game_zview_character_controller_d40d50();
+float game_zview_CharacterController_StateMoveTo_Unknown5();
 
-float game_zview_character_controller_d40d50()
+float game_zview_CharacterController_StateMoveTo_Unknown5()
 {
 
 #pragma clang fp contract(off)

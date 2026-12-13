@@ -32,9 +32,10 @@ float Voice_149930(__int64);
 float Voice_1499b0(__int64);
 float snd_Voice_calcVolumeScale(__int64);
 void* BaseNx_2a1b90();
-__int64 snd_target_1601d0(__int64 a1, __int64 a2, __int64 a3, char a4);
+__int64 snd_target_BaseNX_Unknown74(__int64 a1, __int64 a2, __int64 a3,
+                                    char a4);
 
-__int64 snd_target_1601d0(__int64 a1, __int64 a2, __int64 a3, char a4)
+__int64 snd_target_BaseNX_Unknown74(__int64 a1, __int64 a2, __int64 a3, char a4)
 {
   void* v8;
   __int64* v9;

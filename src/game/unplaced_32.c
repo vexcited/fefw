@@ -10,9 +10,9 @@ __int64 game_zview_d17160(float, __int64, __int64, float32x4_t*, float32x4_t*);
 extern __int64* GameData_212ebd0[3];
 extern __int64 fw_memory_g_heap_manager_ptr;
 void nn_mem_StandardAllocator_Free(__int64, __int64);
-__int64 game_fe6ea0(__int64 a1, __int64 a2, char** a3);
+__int64 game_zview_RouteNavMesh_Unknown3(__int64 a1, __int64 a2, char** a3);
 
-__int64 game_fe6ea0(__int64 a1, __int64 a2, char** a3)
+__int64 game_zview_RouteNavMesh_Unknown3(__int64 a1, __int64 a2, char** a3)
 {
 
 #pragma clang fp contract(off)

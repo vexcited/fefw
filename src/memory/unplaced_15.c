@@ -44,7 +44,7 @@ void GameHr_edec80(__int64*, _QWORD*);
 void __cxa_guard_release(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void memory_e20800(__int64 a1, __int64* a2);
-void memory_f433d0(__int64 a1);
+void game_cmdbtl_CmdBtlCameraCutSuccessCapture_Unknown2(__int64 a1);
 
 void memory_e20800(__int64 a1, __int64* a2)
 {
@@ -499,7 +499,7 @@ void memory_e20800(__int64 a1, __int64* a2)
   }
 }
 
-void memory_f433d0(__int64 a1)
+void game_cmdbtl_CmdBtlCameraCutSuccessCapture_Unknown2(__int64 a1)
 {
   __int64 v1;
   __int64 v2;

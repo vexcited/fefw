@@ -43,19 +43,37 @@ void __attribute__((noreturn)) GameHr_d67c(__int64 a1) { GameHr_4c20(a1); }
 
 void __attribute__((noreturn)) GameHr_db0c(__int64 a1) { GameHr_4c20(a1); }
 
-void __attribute__((noreturn)) GameHr_18160() { __udf(0x8002u); }
+void __attribute__((noreturn)) spine_CurveTimeline_Unknown1()
+{
+  __udf(0x8002u);
+}
 
-void __attribute__((noreturn)) GameHr_185c0() { __udf(0x8002u); }
+void __attribute__((noreturn)) spine_CurveTimeline1_Unknown1()
+{
+  __udf(0x8002u);
+}
 
-void __attribute__((noreturn)) GameHr_187d0() { __udf(0x8002u); }
+void __attribute__((noreturn)) spine_CurveTimeline2_Unknown1()
+{
+  __udf(0x8002u);
+}
 
-void __attribute__((noreturn)) GameHr_19e80() { __udf(0x8002u); }
+void __attribute__((noreturn)) spine_SpineExtension_Unknown1()
+{
+  __udf(0x8002u);
+}
 
-void __attribute__((noreturn)) GameHr_34220() { __udf(0x8002u); }
+void __attribute__((noreturn)) spine_AttachmentLoader_Unknown1()
+{
+  __udf(0x8002u);
+}
 
-void __attribute__((noreturn)) GameHr_4e970() { __udf(0x8002u); }
+void __attribute__((noreturn)) spine_TextureLoader_Unknown1()
+{
+  __udf(0x8002u);
+}
 
-void __attribute__((noreturn)) GameHr_53010() { __udf(0x8002u); }
+void __attribute__((noreturn)) spine_Updatable_Unknown1() { __udf(0x8002u); }
 
 __int64 GameHr_5d210(int a1) { return GameData_1b00670[a1]; }
 

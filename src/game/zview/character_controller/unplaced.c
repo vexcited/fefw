@@ -34,11 +34,11 @@ void _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm4ELm4EEENS_9allocatorIS3_EE
     __int64*, _DWORD*);
 void __cxa_guard_release(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
-float game_zview_character_controller_d40ea0(__int64 a1);
+float game_zview_CharacterController_StateMoveTo_Unknown4(__int64 a1);
 typedef __int64 GameAlign_22110ac __attribute__((aligned(4)));
 extern GameAlign_22110ac GameData_22110ac_alt1;
 
-float game_zview_character_controller_d40ea0(__int64 a1)
+float game_zview_CharacterController_StateMoveTo_Unknown4(__int64 a1)
 {
   __int64 v0;
   float result;

@@ -245,7 +245,7 @@ _QWORD* memory_8b4c00();
 
 void memory_1011ca0(unsigned __int64 a1);
 
-void memory_1756fe0(__int64 a1);
+void game_telop_anonymous_IndividualMenuItem_Unknown17(__int64 a1);
 
 void memory_1011ca0(unsigned __int64 a1)
 {
@@ -1382,7 +1382,7 @@ void memory_1011ca0(unsigned __int64 a1)
   }
 }
 
-void memory_1756fe0(__int64 a1)
+void game_telop_anonymous_IndividualMenuItem_Unknown17(__int64 a1)
 {
 
 #pragma clang fp contract(off)

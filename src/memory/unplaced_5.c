@@ -152,14 +152,14 @@ void game_playreport_Manager_ReportReliance(__int64);
 void nn_diag_detail_AbortImpl_1a0a590();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void nn_prepo_PlayReport_Clear(__int64);
-__int64 memory_177800(__int64 a1, __int64 a2, int* a3);
+__int64 nn_atk_FxSpeaker_Unknown5(__int64 a1, __int64 a2, int* a3);
 __int64 memory_5c65e0(__int64 result, __int64 a2);
 __int64 memory_5c6e20(__int64 a1, __int64 a2, __int64* a3);
 _QWORD* memory_8b4c00();
-__int64 memory_c0df60(__int64 result);
-void memory_d3c160(__int64 a1);
+__int64 wld_MapCrowdModule_Unknown5(__int64 result);
+void game_character_CharacterTrailModule_Unknown5(__int64 a1);
 __int64 memory_e59440(__int64 a1, __int64 a2);
-void memory_f43d50(__int64 a1);
+void game_map_MassMeshData_Unknown5(__int64 a1);
 void memory_130dae0(__int64 a1, __int64 a2);
 _BYTE* ProcInst_657a50(__int64, char);
 _QWORD*
@@ -285,19 +285,19 @@ void game_menu_BasicMenu_Destroy_BasicMenu(__int64);
 void llvm_libcxx_21_libcxx_include___vector_b36540(_QWORD*, __int64);
 __int64 memory_a19f00(__int64 result, __int64 a2);
 __int64 memory_a91f40(_QWORD* a1, __int64 a2, __int64 a3);
-__int64 memory_c04c40(__int64 a1);
-void memory_e82ea0(__int64 a1);
+__int64 wld_GrassModule_Unknown7(__int64 a1);
+void game_cmdbtl_CmdBtlCameraCutLookTo_Unknown2(__int64 a1);
 void memory_eaeda0(__int64 a1, int a2, __int64* a3);
 
-void memory_1712bf0(_QWORD* a1);
-void memory_1712cd0(_QWORD* a1);
+void game_menu_anonymous_ProcGuideMenu_Unknown0(_QWORD* a1);
+void game_menu_anonymous_ProcGuideMenu_Unknown1(_QWORD* a1);
 float GameRoutine_5eaef0_alt1(__int64, float32x4_t*, float, float, float,
                               float);
 _QWORD* std_function_value_func_swap_alt2(_QWORD* result, _QWORD*);
 __int64 memcpy_plt(__int64, __int64, unsigned __int64);
 float game_10be1a0_alt1(__int64, __int64);
 
-__int64 memory_177800(__int64 a1, __int64 a2, int* a3)
+__int64 nn_atk_FxSpeaker_Unknown5(__int64 a1, __int64 a2, int* a3)
 {
   int v3;
   int v4;
@@ -2866,7 +2866,7 @@ LABEL_93:
   return (unsigned int)v10;
 }
 
-__int64 memory_c04c40(__int64 a1)
+__int64 wld_GrassModule_Unknown7(__int64 a1)
 {
   __int64 v1;
   int v3;
@@ -3512,7 +3512,7 @@ LABEL_151:
   return result;
 }
 
-__int64 memory_c0df60(__int64 result)
+__int64 wld_MapCrowdModule_Unknown5(__int64 result)
 {
   __int64 v1;
   bool v2;
@@ -3577,7 +3577,7 @@ __int64 memory_c0df60(__int64 result)
   return result;
 }
 
-void memory_d3c160(__int64 a1)
+void game_character_CharacterTrailModule_Unknown5(__int64 a1)
 {
 
 #pragma clang fp contract(off)
@@ -4400,7 +4400,7 @@ LABEL_125:
   return result;
 }
 
-void memory_e82ea0(__int64 a1)
+void game_cmdbtl_CmdBtlCameraCutLookTo_Unknown2(__int64 a1)
 {
   bool v1;
   __int64 v2;
@@ -5493,7 +5493,7 @@ void memory_eaeda0(__int64 a1, int a2, __int64* a3)
   }
 }
 
-void memory_f43d50(__int64 a1)
+void game_map_MassMeshData_Unknown5(__int64 a1)
 {
   __int64 v2;
   float v3;
@@ -6158,7 +6158,7 @@ LABEL_28:
   }
 }
 
-void memory_1712bf0(_QWORD* a1)
+void game_menu_anonymous_ProcGuideMenu_Unknown0(_QWORD* a1)
 {
   __int64 v1;
   __int64* v3;
@@ -6214,7 +6214,7 @@ LABEL_12:
   game_menu_BasicMenu_Destroy_BasicMenu((__int64)a1);
 }
 
-void memory_1712cd0(_QWORD* a1)
+void game_menu_anonymous_ProcGuideMenu_Unknown1(_QWORD* a1)
 {
   __int64 v1;
   __int64 v3;

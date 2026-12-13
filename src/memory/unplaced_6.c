@@ -96,9 +96,9 @@ void __attribute__((noreturn)) GameHr_65c760();
 void __attribute__((noreturn)) String_60a1d0();
 void __cxa_guard_release(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
-__int64 memory_bff180(__int64 result);
-__attribute__((swiftcall)) void memory_d91650(PSEUDO_X8 x8_, __int64 a1,
-                                              float a3);
+__int64 gfx_render_InstanceObject_Unknown2(__int64 result);
+__attribute__((swiftcall)) void
+game_zview_SmoothPath_Unknown2(PSEUDO_X8 x8_, __int64 a1, float a3);
 void memory_e5c540(__int64 a1, unsigned __int8* a2, __int64* a3, float a4,
                    float a5, double a6);
 void memory_1361b40(unsigned __int64 a1, char* a2, char* a3, unsigned int* a4);
@@ -534,7 +534,7 @@ __int64 memory_bc48a0(__int64 a1)
   return memory_bc4ae0(a1);
 }
 
-__int64 memory_bff180(__int64 result)
+__int64 gfx_render_InstanceObject_Unknown2(__int64 result)
 {
   __int64* v1;
   _BYTE* v2;
@@ -918,8 +918,8 @@ __int64 memory_bff180(__int64 result)
   return result;
 }
 
-__attribute__((swiftcall)) void memory_d91650(PSEUDO_X8 x8_, __int64 a1,
-                                              float a3)
+__attribute__((swiftcall)) void
+game_zview_SmoothPath_Unknown2(PSEUDO_X8 x8_, __int64 a1, float a3)
 {
   if (*(_BYTE*)(a1 + 13) == 1) {
     game_zview_d91670(x8_, a1, a3);

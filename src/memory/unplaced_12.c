@@ -39,12 +39,12 @@ void game_character_IKFoot_IKFoot(__int64, _QWORD*, __int64);
 void game_character_IKLeftArm_IKLeftArm(__int64, _QWORD*, __int64);
 void gfxa_b40ac0(__int64, _QWORD*);
 
-void memory_b40670(__int64 a1, _QWORD* a2);
+void gfxa_Probe2UpdateTask_Unknown3(__int64 a1, _QWORD* a2);
 __int64 memory_10e1fe0(__int64 result);
 extern _UNKNOWN* GameData_1f50948;
 extern __int64 (*GameData_212c848[2])();
 
-void memory_b40670(__int64 a1, _QWORD* a2)
+void gfxa_Probe2UpdateTask_Unknown3(__int64 a1, _QWORD* a2)
 {
   __int64 v9;
   int v10;

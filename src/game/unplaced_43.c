@@ -200,7 +200,8 @@ _QWORD* game_129afa0(_QWORD* a1);
 _QWORD* game_129b020(_QWORD* a1);
 __int64 game_1847120(__int64 a1);
 __int64 game_1856b10(__int64 a1);
-__int64 game_199bc30(__int64 a1);
+__int64
+game_facility_anonymous_ObeliskDepositoryLegionMenuItem_Unknown25(__int64 a1);
 _QWORD* Mind_743dc0(_QWORD* result);
 __int64* AIThink_1217f30(__int64* result, __int64*);
 __int64 AIThink_11f65e0(__int64 result, unsigned __int8, __int64);
@@ -7124,7 +7125,8 @@ LABEL_49:
   return 9;
 }
 
-__int64 game_199bc30(__int64 a1)
+__int64
+game_facility_anonymous_ObeliskDepositoryLegionMenuItem_Unknown25(__int64 a1)
 {
   __int64* v2;
   __int64 v3;

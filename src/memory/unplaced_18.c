@@ -47,7 +47,7 @@ unsigned __int64 GameReliance_8e2ee0(unsigned __int64 result, __int64);
 void __cxa_guard_release(__int64);
 
 __int64 memory_d196c0(__int64 result, char a2, float a3);
-__n128 memory_f58370(__int64 a1);
+__n128 game_map_OutlineBmapMeshData_Unknown5(__int64 a1);
 float memory_103f060(int32x4_t* a1);
 
 __int64 game_194bec0(__int64 result, __int64*, __int64, __int64, char);
@@ -298,7 +298,7 @@ LABEL_17:
   return result;
 }
 
-__n128 memory_f58370(__int64 a1)
+__n128 game_map_OutlineBmapMeshData_Unknown5(__int64 a1)
 {
   unsigned __int64* v2;
   __int64 v3;
