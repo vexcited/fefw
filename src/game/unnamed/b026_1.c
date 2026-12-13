@@ -7869,7 +7869,7 @@ __int64 GameHr_1958720(__int64 a1)
   return ProcInst_657850(v2, &GameData_226cc00, "ProcBanquetSeq", 1, a1);
 }
 
-__int64 GameHr_1958a20(__int64 a1)
+__int64 game_facility_anonymous_ProcBanquetSeq_Unknown0(__int64 a1)
 {
   *(_QWORD*)a1 = GameData_2119638;
   *(_QWORD*)(a1 + 152) = &GameData_21196d8;
@@ -7883,7 +7883,7 @@ __int64 GameHr_1958a20(__int64 a1)
       a1 + 88);
 }
 
-__int64 GameHr_1958a90(__int64 a1)
+__int64 game_facility_anonymous_ProcBanquetSeq_Unknown1(__int64 a1)
 {
   __int64 v2;
 

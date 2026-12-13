@@ -3717,7 +3717,7 @@ __int64 GameHr_15ebb10(__int64 result, __int64 a2)
   return result;
 }
 
-__int64 GameHr_15ec220(__int64 a1)
+__int64 game_facility_anonymous_ProcPerchUnitMenu_Unknown158(__int64 a1)
 {
   __int64 v2;
   __int64 v3;
@@ -7404,7 +7404,7 @@ __int64 GameHr_1618f20(__int64 result, __int64* a2, float* a3)
   return result;
 }
 
-__int64 GameHr_1619a30(__int64 a1)
+__int64 game_cmdbtl_CmdBtlCommandMenu_Unknown0(__int64 a1)
 {
   __int64 v2;
 
@@ -7423,7 +7423,7 @@ __int64 GameHr_1619a30(__int64 a1)
   return _ZN4game4menu9BasicMenuD2Ev(a1);
 }
 
-__int64 GameHr_1619ac0(__int64 a1)
+__int64 game_cmdbtl_CmdBtlCommandMenu_Unknown1(__int64 a1)
 {
   __int64 v2;
   __int64 v3;

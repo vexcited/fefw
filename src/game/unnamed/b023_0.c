@@ -344,7 +344,7 @@ void __cxa_guard_release(__int64);
 
 __int64 GameHr_172a860(__int64 a1, int a2);
 
-__int64 GameHr_172f610(__int64 a1);
+__int64 game_gmap_anonymous_CorpsPoolMenu_Unknown84(__int64 a1);
 
 __int64 game_hub_f8a870(__int64 result, __int64*);
 
@@ -1028,7 +1028,7 @@ __int64 GameHr_171cd00(__int64 a1, __int64 a2)
   return (*(__int64 (**)(__int64))(*(_QWORD*)v4 + 1032LL))(v4);
 }
 
-__int64 GameHr_171d310(_QWORD* a1)
+__int64 game_menu_anonymous_ProcDeliveryAnimalMenu_Unknown0(_QWORD* a1)
 {
   __int64 v1;
   _QWORD* v2;
@@ -1195,7 +1195,7 @@ __int64 GameHr_171ef60(__int64 a1, __int64 a2)
   return (*(__int64 (**)(_QWORD*))(*v5 + 1032LL))(v5);
 }
 
-__int64 GameHr_171f1d0(_QWORD* a1)
+__int64 game_menu_anonymous_ProcDeliveryTransportMenu_Unknown0(_QWORD* a1)
 {
   __int64 v1;
   _QWORD* v2;
@@ -1361,7 +1361,7 @@ _QWORD* GameHr_1720d20(_QWORD* result)
   return result;
 }
 
-__int64 GameHr_17210a0(_QWORD* a1)
+__int64 game_facility_anonymous_ProcUnitSelectMenu_Unknown0(_QWORD* a1)
 {
   _QWORD* v2;
   __int64 v3;
@@ -1383,7 +1383,7 @@ __int64 GameHr_17210a0(_QWORD* a1)
   return _ZN4game4menu9BasicMenuD2Ev(v2);
 }
 
-__int64 GameHr_1721120(_QWORD* a1)
+__int64 game_facility_anonymous_ProcUnitSelectMenu_Unknown1(_QWORD* a1)
 {
   __int64 v2;
   __int64 v3;
@@ -1426,7 +1426,7 @@ __int64 GameHr_1728a40(__int64 a1)
   return 4;
 }
 
-__int64 GameHr_1729aa0(_QWORD* a1)
+__int64 game_gmap_GmapCorpsMenu_Unknown36(_QWORD* a1)
 {
   _QWORD* v2;
   __int64 v3;
@@ -1668,7 +1668,7 @@ LABEL_20:
   return MultiMenuSequence_17871c0(a1, 0, v3);
 }
 
-__int64 GameHr_172b8b0(_QWORD* a1)
+__int64 game_gmap_GmapCorpsMenu_Unknown0(_QWORD* a1)
 {
   __int64 v1;
   _QWORD* v2;
@@ -1691,7 +1691,7 @@ __int64 GameHr_172b8b0(_QWORD* a1)
   return GameHr_17869d0(a1);
 }
 
-__int64 GameHr_172b920(_QWORD* a1)
+__int64 game_gmap_GmapCorpsMenu_Unknown1(_QWORD* a1)
 {
   __int64 v1;
   __int64 v3;
@@ -1720,7 +1720,7 @@ __int64 GameHr_172b920(_QWORD* a1)
   return _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v3 + v6, a1);
 }
 
-__int64 GameHr_172f610(__int64 a1)
+__int64 game_gmap_anonymous_CorpsPoolMenu_Unknown84(__int64 a1)
 {
   __int64 v2;
   int v3;

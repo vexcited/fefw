@@ -236,7 +236,7 @@ __int64 GameHr_e69020(__int64 result);
 __int64 GameHr_e6e280(__int64 result);
 void GameHr_e6e480(__int64 a1);
 void GameHr_e6ed50(__int64 a1);
-void GameHr_e795c0(__int64 a1);
+void game_cmdbtl_CmdBtlUnit_Unknown0(__int64 a1);
 __int64 GameHr_e7fc40(__int64 result, char a2);
 void GameHr_e7fde0(__int64 a1, __int64* a2, __int64* a3, int a4, float a5,
                    float a6);
@@ -3183,7 +3183,7 @@ void GameHr_e78c60(__int64 a1, __int64* a2)
   }
 }
 
-void GameHr_e795c0(__int64 a1)
+void game_cmdbtl_CmdBtlUnit_Unknown0(__int64 a1)
 {
   __int64 v2;
   __int64 v3;

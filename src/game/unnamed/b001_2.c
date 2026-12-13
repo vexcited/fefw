@@ -412,7 +412,7 @@ __int64 GameHr_28b290(__int64 a1, _QWORD* a2);
 __int64 GameHr_28b300(__int64 a1, __int64* a2);
 __int64 GameHr_28b3a0(__int64 a1, int a2);
 __int64 GameHr_28b440(__int64 a1, int a2);
-__int64 GameHr_28deb0(__int64 a1);
+__int64 nn_atk_detail_driver_SequenceSoundPlayer_Unknown3(__int64 a1);
 __int64* GameHr_293880(_QWORD* a1, int a2, int a3, __int64 a4, __int64 a5);
 __int64 FinalMix_Unknown8(__int64, int, int);
 __int64 SoundVoiceNx_2ab7a0(__int64 result);
@@ -5038,7 +5038,7 @@ __int64 GameHr_28db40(__int64 a1)
   return result;
 }
 
-__int64 GameHr_28deb0(__int64 a1)
+__int64 nn_atk_detail_driver_SequenceSoundPlayer_Unknown3(__int64 a1)
 {
   void* v2;
   __int64 result;

@@ -183,19 +183,21 @@ void Layout_1364020(_QWORD*, __int64, __int64);
 void Util_1585690(__int64, _QWORD*, __int64, __int64);
 void __cxa_guard_release(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
-__int64 GameHr_16ad440(__int64 a1);
+__int64 game_menu_InfoDialog_Unknown135(__int64 a1);
 __int64 GameHr_16d1100(__int64* a1);
 void GameHr_16ef450(_QWORD* a1);
-__int64 GameHr_16fe4d0(__int64 a1);
-__int64 GameHr_1701ab0(__int64* a1);
-__int64 GameHr_1708330(__int64* a1);
+__int64 game_facility_anonymous_ProcTradeItemSelectMenu_Unknown84(__int64 a1);
+__int64
+game_facility_anonymous_ProcMaterialItemSelectMenu_Unknown84(__int64* a1);
+__int64
+game_facility_anonymous_ProcMaterialSellSelectMenu_Unknown84(__int64* a1);
 __int64* game_facility_1705ea0(__int64* result, __int64*, __int64*, __int64*,
                                __int64*);
 bool game_facility_1706020(__int64*, __int64*);
 unsigned __int64 GameHr_1705460(unsigned __int64 result, __int64* a2,
                                 __int64 a3, char a4);
 
-__int64 GameHr_16ad440(__int64 a1)
+__int64 game_menu_InfoDialog_Unknown135(__int64 a1)
 {
   __int64 v2;
   __int64* v3;
@@ -1387,7 +1389,7 @@ __int64 GameHr_16d1ca0(__int64 a1)
   return result;
 }
 
-__int64 GameHr_16d1ee0(_QWORD* a1)
+__int64 game_menu_EquipInfoItem_Unknown17(_QWORD* a1)
 {
   int v1;
   __int64 v2;
@@ -2560,7 +2562,7 @@ LABEL_14:
   return (*(__int64 (**)(__int64))(*(_QWORD*)v9 + 1032LL))(v9);
 }
 
-__int64 GameHr_16fe4d0(__int64 a1)
+__int64 game_facility_anonymous_ProcTradeItemSelectMenu_Unknown84(__int64 a1)
 {
   __int64 v2;
   int v3;
@@ -2775,7 +2777,8 @@ _QWORD* GameHr_1700aa0(_QWORD* result, __int64* a2)
   return result;
 }
 
-__int64 GameHr_1701ab0(__int64* a1)
+__int64
+game_facility_anonymous_ProcMaterialItemSelectMenu_Unknown84(__int64* a1)
 {
   __int64 v2;
   int v3;
@@ -3894,7 +3897,8 @@ __int64 GameHr_1707f40(__int64 a1)
   return (*(__int64 (**)(__int64))(*(_QWORD*)v2 + 1032LL))(v2);
 }
 
-__int64 GameHr_1708330(__int64* a1)
+__int64
+game_facility_anonymous_ProcMaterialSellSelectMenu_Unknown84(__int64* a1)
 {
   __int64 v2;
   int v3;

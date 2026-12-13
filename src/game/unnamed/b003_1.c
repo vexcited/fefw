@@ -405,7 +405,7 @@ __int64 Window_58bda0(__int64 result, __int64);
 float Pane_58e030(__int64);
 long double DrawInfo_576b40(__int64, __int64);
 void Pane_58e740(__int64, __int64, __int64, char);
-void GameHr_595740(__int64 a1, __int64 a2, __int64 a3, char a4);
+void nn_ui2d_Picture_Unknown26(__int64 a1, __int64 a2, __int64 a3, char a4);
 __int64 GameHr_5a18c0_alt1(__int64 a1, __int64 (*a2)(__int64, _QWORD),
                            __int64 a3, float* a4, _DWORD* a5, __int64 a6,
                            __int64 (*a7)(__int64*, char*, __int64, __int64),
@@ -2679,7 +2679,7 @@ __int64 GameHr_594ee0(__int64 result, __int64 a2)
   return result;
 }
 
-void GameHr_595740(__int64 a1, __int64 a2, __int64 a3, char a4)
+void nn_ui2d_Picture_Unknown26(__int64 a1, __int64 a2, __int64 a3, char a4)
 {
   long double a5;
   int v7;
@@ -9993,7 +9993,7 @@ LABEL_62:
   return result;
 }
 
-__int64 GameHr_5c60a0(_QWORD* a1)
+__int64 nn_vfx_Resource_Unknown0(_QWORD* a1)
 {
   _QWORD* v2;
 

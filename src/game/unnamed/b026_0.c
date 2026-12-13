@@ -174,14 +174,14 @@ __int64* GameRoutine_1939d80_alt1(__int64*, __int64*, __int64*, __int64*,
                                   __int64) __asm__("GameRoutine_1939d80");
 void cspine_SpineModel_AsyncArgument_Destroy_AsyncArgument(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
-__int64 GameHr_1904650(__int64 a1);
+__int64 game_menu_NoticeInfoDialog_Unknown84(__int64 a1);
 __int64 GameHr_1905e40(_QWORD* a1, unsigned __int8* a2);
 void GameHr_1909a50(__int64 a1, __int64* a2, __int64* a3, __int64 a4);
 void GameHr_1909ba0(__int64 a1, __int64* a2, __int64* a3, __int64 a4);
 __int64 GameHr_1916ab0(__int64 a1, const char* a2, __int64 a3, __int64* a4);
 __int64 GameHr_1917600(__int64 result, __int64 a2);
 __int64 GameHr_192d3d0(__int64 a1);
-__int64 GameHr_1931560(__int64 a1);
+__int64 game_facility_anonymous_ProcObeliskDestinyMenu_Unknown84(__int64 a1);
 __int64* GameHr_19390c0(__int64* result, __int64* a2, __int64 a3, __int64 a4,
                         char a5);
 void GameHr_193bea0(int a1);
@@ -353,7 +353,7 @@ __int64 GameHr_19023d0(__int64 a1, __int64 a2)
   return result;
 }
 
-__int64 GameHr_1904650(__int64 a1)
+__int64 game_menu_NoticeInfoDialog_Unknown84(__int64 a1)
 {
   int v2;
   __int64 v3;
@@ -3566,7 +3566,7 @@ __int64 GameHr_192d3d0(__int64 a1)
   return GameHr_15ebb10(v8, v3);
 }
 
-__int64 GameHr_1931560(__int64 a1)
+__int64 game_facility_anonymous_ProcObeliskDestinyMenu_Unknown84(__int64 a1)
 {
   __int64 v2;
   int v3;

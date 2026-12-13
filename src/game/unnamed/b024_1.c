@@ -501,7 +501,7 @@ __int64 GameHr_17afc10(__int64* a1, __int64* a2, __int64* a3, __int64* a4,
   return result;
 }
 
-__int64 GameHr_17b4d00(_QWORD* a1)
+__int64 game_menu_InventoryUnitTroopSequence_Unknown36(_QWORD* a1)
 {
   __int64 v2;
   _QWORD* v3;
@@ -675,7 +675,7 @@ LABEL_45:
   return v8;
 }
 
-__int64 GameHr_17b51e0(__int64 a1)
+__int64 game_menu_CmdBtlInventoryUnitTroopSequence_Unknown36(__int64 a1)
 {
   __int64 v2;
   _QWORD* v3;
@@ -2586,7 +2586,7 @@ __int64 GameHr_17cd840(__int64* a1, __int64 a2)
   return v14;
 }
 
-__int64 GameHr_17cf6a0(__int64 a1)
+__int64 game_talk_ProcTalkLogMenu_Unknown0(__int64 a1)
 {
   __int64 v2;
   __int64 v3;

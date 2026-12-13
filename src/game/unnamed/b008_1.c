@@ -768,7 +768,7 @@ void GameHr_9e5810();
 void GameHr_9e5d20(__int64* a1);
 void GameHr_9e5e00(__int64* a1);
 __int64* GameHr_9e91e0(__int64* result);
-void GameHr_9e9460();
+void game_RecallLabelFile_Unknown5();
 void GameHr_9e96e0();
 __int64 GameHr_a08d50(__int64 a1);
 void GameHr_a0c720(_QWORD* a1);
@@ -6753,7 +6753,7 @@ LABEL_24:
   return result;
 }
 
-void GameHr_9e9460()
+void game_RecallLabelFile_Unknown5()
 {
   _QWORD* v0;
   __int64 v1;

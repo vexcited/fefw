@@ -961,7 +961,7 @@ void __attribute__((noreturn))
 std_vector_throw_length_error_7a3bd0_alt1() __asm__(
     "std_vector_throw_length_error_7a3bd0");
 
-__int64 GameHr_17a8de0(_QWORD* a1)
+__int64 game_menu_anonymous_CalibrationDialog_Unknown0(_QWORD* a1)
 {
   *a1 = GameData_20d0f68;
   a1[22] = GameData_20d13b8;

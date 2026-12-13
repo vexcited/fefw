@@ -876,7 +876,7 @@ void GameHr_13487a0();
 void GameHr_1348ba0();
 __int64 GameHr_137c500(__int64 a1, char a2, int a3, int a4);
 __int64 GameHr_137c970(__int64 a1);
-__int64 GameHr_137fdc0(__int64 a1);
+__int64 game_telop_TelopMiracleLvUp_Unknown33(__int64 a1);
 void GameHr_13dba60(__int64 a1);
 void GameHr_13dbb20(__int64 a1);
 void GameHr_13dbf60();
@@ -7373,7 +7373,7 @@ __int64 GameHr_137f950(__int64 a1, __int64 a2, int a3, int a4)
   return v9;
 }
 
-__int64 GameHr_137fdc0(__int64 a1)
+__int64 game_telop_TelopMiracleLvUp_Unknown33(__int64 a1)
 {
 
 #pragma clang fp contract(on)

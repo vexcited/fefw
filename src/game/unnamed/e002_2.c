@@ -4059,7 +4059,7 @@ LABEL_6:
   return _ZN4game4menu9BasicMenuD2Ev(a1);
 }
 
-__int64 GameHr_a09c70(_QWORD* a1)
+__int64 game_anonymous_DiffMenu_Unknown1(_QWORD* a1)
 {
   _QWORD* v2;
   _QWORD* v3;
@@ -4185,7 +4185,7 @@ LABEL_6:
   return _ZN4game4menu9BasicMenuD2Ev(a1);
 }
 
-__int64 GameHr_a0a890(_QWORD* a1)
+__int64 game_anonymous_ModeMenu_Unknown1(_QWORD* a1)
 {
   _QWORD* v2;
   _QWORD* v3;

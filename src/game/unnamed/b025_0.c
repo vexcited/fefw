@@ -559,7 +559,7 @@ void GameHr_185c7a0(__int64 a1, __int64* a2)
   a2[1] = v6;
 }
 
-__int64 GameHr_185e420(__int64 a1)
+__int64 game_menu_LegionPoolMenu_Unknown128(__int64 a1)
 {
   _QWORD* v2;
   __int64 v3;
@@ -2604,7 +2604,7 @@ __int64 GameHr_187de40(__int64 a1)
   return _ZN4game4menu9BasicMenuD2Ev(a1);
 }
 
-__int64 GameHr_1880f70(__int64 a1)
+__int64 game_menu_anonymous_ProcSideStoryInfo_Unknown0(__int64 a1)
 {
   __int64 v2;
   __int64 v3;

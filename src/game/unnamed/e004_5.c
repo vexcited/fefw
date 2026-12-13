@@ -1104,7 +1104,7 @@ float GameHr_e330c0(__int64 a1, unsigned int a2)
   return v17 < 2 ? 3.0f : 20.0f;
 }
 
-__int64 GameHr_e66fa0(__int64 a1)
+__int64 game_cmdbtl_anonymous_ProcCmdBtlSeq_Unknown0(__int64 a1)
 {
   __int64 v2;
   __int64 v3;

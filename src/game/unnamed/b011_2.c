@@ -1493,7 +1493,7 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
 __int64 GameHr_d5a560(__int64 result, __int64* a2, __int64 a3, __int64 a4,
                       unsigned int a5);
 
-void GameHr_d94a20(__int64 a1, __int64 a2);
+void game_zview_SmoothPath_Unknown6(__int64 a1, __int64 a2);
 
 __int64 GameHr_da6270();
 
@@ -4570,7 +4570,7 @@ __int64 GameHr_d910b0(__int64 result)
   return result;
 }
 
-void GameHr_d94a20(__int64 a1, __int64 a2)
+void game_zview_SmoothPath_Unknown6(__int64 a1, __int64 a2)
 {
   __int16 v2;
   __int64 v3;

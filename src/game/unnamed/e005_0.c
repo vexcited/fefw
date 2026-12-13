@@ -2142,7 +2142,7 @@ __int64 GameHr_ef94c0(__int64* a1, __int64 a2)
   return v14;
 }
 
-float GameHr_f10e40(__int64 a1)
+float game_map_DangerMeshData_Unknown5(__int64 a1)
 {
   _QWORD* v1;
   __int64 v2;
@@ -3088,7 +3088,7 @@ __int64 GameHr_f722c0(__int64 a1, int a2, __int64 a3, unsigned __int8* a4)
   return result;
 }
 
-float GameHr_f9e4b0(__int64 a1)
+float game_map_OutlineGridMeshData_Unknown5(__int64 a1)
 {
   _QWORD* v1;
   __int64 v2;

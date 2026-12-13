@@ -394,7 +394,7 @@ float GameHr_179cae0(__int64 a1);
 
 void GameHr_17a0500(_QWORD* a1);
 
-void GameHr_17a09c0(__int64* a1);
+void game_menu_anonymous_ProcDeliveryMaterialMenu_Unknown84(__int64* a1);
 
 __int64 BasicMenu_16dea40(__int64 result, char, unsigned __int8,
                           unsigned __int8);
@@ -708,7 +708,7 @@ __int64 GameHr_17826a0(__int64 a1, __int64 a2)
   return result;
 }
 
-__int64 GameHr_17832e0(_QWORD* a1)
+__int64 game_map_anonymous_MapSortieTroopSequence_Unknown36(_QWORD* a1)
 {
   __int64 v2;
   __int64 v3;
@@ -911,7 +911,7 @@ __int64 GameHr_1784740(__int64 a1)
   return result;
 }
 
-__int64 GameHr_1784ca0(__int64 a1)
+__int64 game_map_MapTroopSequence_Unknown36(__int64 a1)
 {
   __int64 v2;
   __int64 v3;
@@ -4348,7 +4348,7 @@ LABEL_38:
   ProcDeliveryMaterialMenu_17a1ca0(v28_.v29);
 }
 
-__int64 GameHr_17a0810(_QWORD* a1)
+__int64 game_menu_anonymous_ProcDeliveryMaterialMenu_Unknown0(_QWORD* a1)
 {
   __int64 v1;
   __int64* v3;
@@ -4385,7 +4385,7 @@ __int64 GameHr_17a0810(_QWORD* a1)
   return _ZN4game4menu9BasicMenuD2Ev(a1);
 }
 
-void GameHr_17a09c0(__int64* a1)
+void game_menu_anonymous_ProcDeliveryMaterialMenu_Unknown84(__int64* a1)
 {
   __int64 v2;
   unsigned int v3;
@@ -5100,7 +5100,7 @@ void GameHr_17a4be0(int* a1, _QWORD* a2, __int64 a3)
   }
 }
 
-__int64 GameHr_17a5d10(_QWORD* a1)
+__int64 game_menu_anonymous_ProcMouseGuide_Unknown0(_QWORD* a1)
 {
   _QWORD* v2;
   __int64 v3;
@@ -5187,7 +5187,7 @@ __int64 GameHr_17a5d10(_QWORD* a1)
   return _ZN4game4menu9BasicMenuD2Ev(a1);
 }
 
-__int64 GameHr_17a5ea0(_QWORD* a1)
+__int64 game_menu_anonymous_ProcMouseGuide_Unknown1(_QWORD* a1)
 {
   _QWORD* v2;
   __int64 v3;

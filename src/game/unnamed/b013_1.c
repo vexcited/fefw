@@ -1577,7 +1577,7 @@ _QWORD* GameHr_efb8b0(__int64 a1, __int64 a2, __int64* a3);
 __int64 GameHr_f067f0(__int64 result);
 void GameHr_f2bbf0();
 void GameHr_f2bf20();
-void GameHr_f34ce0(__int64 a1);
+void game_cmdbtl_CmdBtlDispos_Unknown0(__int64 a1);
 __int64 GameHr_f46b80(__int64 a1);
 _QWORD* GameHr_1090da0(__int64);
 __int64 BattleInfo_790460(__int64 result, __int64);
@@ -1628,7 +1628,7 @@ extern __int64 GameData_21ca310;
 void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1();
 void __attribute__((noreturn)) std_vector_throw_length_error_740050();
 void __attribute__((noreturn)) std_vector_throw_length_error_f1fc90();
-__int64 GameHr_f1eca0(_BYTE* a1);
+__int64 game_map_MapDrawCircle_Unknown2(_BYTE* a1);
 __int64 game_809dc0(__int64, _QWORD*, float);
 extern _UNKNOWN* GameData_212c958;
 extern _UNKNOWN* GameData_212c960;
@@ -5753,7 +5753,7 @@ __int64 GameHr_f1eb80(__int64** a1, unsigned __int64* a2, _QWORD** a3)
   return v8;
 }
 
-__int64 GameHr_f1eca0(_BYTE* a1)
+__int64 game_map_MapDrawCircle_Unknown2(_BYTE* a1)
 {
 
 #pragma clang fp contract(on)
@@ -8666,7 +8666,7 @@ __int64 GameHr_f341a0(__int64 result)
   return result;
 }
 
-void GameHr_f34ce0(__int64 a1)
+void game_cmdbtl_CmdBtlDispos_Unknown0(__int64 a1)
 {
   __int64 v2;
   __int64 v3;

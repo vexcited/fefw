@@ -469,7 +469,8 @@ __int64 GameHr_18f4720(__int64* a1, __int64 a2);
 void GameHr_18f89d0(__int64* a1, __int64* a2);
 void GameHr_18f8dc0(__int64* a1, __int64* a2);
 void GameHr_18f9f90(unsigned __int8* a1, __int64* a2);
-void GameHr_18fefc0(__int64 a1, __int64* a2);
+void game_cmdbtl_anonymous_CmdBtlSystemTroopSequence_Unknown50(__int64 a1,
+                                                               __int64* a2);
 extern _UNKNOWN* GameData_1f50948;
 
 void GameHr_189e9c0(__int64 a1)
@@ -5840,7 +5841,7 @@ __int64 GameHr_18f87e0(__int64 a1, char a2, __int64 a3, int* a4)
   return result;
 }
 
-__int64 GameHr_18f8920(_QWORD* a1)
+__int64 game_cmdbtl_CmdBtlSystemMenu_Unknown1(_QWORD* a1)
 {
   __int64 v1;
   __int64 v3;
@@ -6907,7 +6908,7 @@ __int64 GameHr_18fa590(__int64 a1, int* a2)
   return v5;
 }
 
-__int64 GameHr_18faa00(_QWORD* a1)
+__int64 game_cmdbtl_QuickBtlSortieMenu_Unknown1(_QWORD* a1)
 {
   __int64 v1;
   __int64 v3;
@@ -6964,7 +6965,7 @@ __int64 GameHr_18faab0(_QWORD* a1)
   return _ZN4game4menu9BasicMenuD2Ev(a1);
 }
 
-__int64 GameHr_18fab40(_QWORD* a1)
+__int64 game_cmdbtl_DungeonSortieMenu_Unknown1(_QWORD* a1)
 {
   __int64 v1;
   __int64 v3;
@@ -7161,7 +7162,7 @@ __int64 GameHr_18fdde0(__int64 a1, int* a2, char a3, __int64 a4)
   return result;
 }
 
-__int64 GameHr_18feae0(__int64 a1)
+__int64 game_cmdbtl_anonymous_CmdBtlSystemTroopSequence_Unknown36(__int64 a1)
 {
   _QWORD* v2;
   __int64 v3;
@@ -7367,7 +7368,8 @@ LABEL_50:
   return v3;
 }
 
-void GameHr_18fefc0(__int64 a1, __int64* a2)
+void game_cmdbtl_anonymous_CmdBtlSystemTroopSequence_Unknown50(__int64 a1,
+                                                               __int64* a2)
 {
   const char* v4;
   unsigned __int64 v5;

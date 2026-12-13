@@ -707,7 +707,8 @@ unsigned __int64 plt_strlen_alt1(const char*);
 void game_facility_19526e0_rt_alt1(__int64, __int64, float);
 void SceneCameraWorkUpdater_14531a0(__int64, __int64);
 void __attribute__((noreturn)) String_60a1d0();
-void GameHr_14539e0(__int64 a1, _QWORD* a2);
+void game_facility_SceneCameraWorkUpdater_StateBranchEnd_Unknown4(__int64 a1,
+                                                                  _QWORD* a2);
 
 __int64 GameHr_14344a0(__int64 result)
 {
@@ -1018,7 +1019,8 @@ float GameHr_144f360(__int64 a1)
   return result;
 }
 
-void GameHr_14539e0(__int64 a1, _QWORD* a2)
+void game_facility_SceneCameraWorkUpdater_StateBranchEnd_Unknown4(__int64 a1,
+                                                                  _QWORD* a2)
 {
 
 #pragma clang fp contract(on)

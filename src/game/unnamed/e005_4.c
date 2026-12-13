@@ -2225,7 +2225,7 @@ __int64 GameHr_f9cf10(__int64 a1)
   return result;
 }
 
-__n128 GameHr_fa0180(_QWORD* a1)
+__n128 game_hub_DungeonEnemyTrajectory_Unknown0(_QWORD* a1)
 {
   __n128 result;
   __int64 v3;

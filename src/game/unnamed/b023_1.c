@@ -684,7 +684,7 @@ __int64 TelopPerchPerfect_Unknown37(__int64* a1);
 
 __int64 TelopPerchPerfect_Unknown41(__int64* a1);
 
-__int64 GameHr_1739100(__int64 a1)
+__int64 game_menu_anonymous_ProcGameOverMenu_Unknown0(__int64 a1)
 {
   _DWORD* v2;
   __int64 v3;
@@ -4048,7 +4048,7 @@ LABEL_51:
   return game_telop_1767f90(a1, v25, v13);
 }
 
-void GameHr_17684e0(__int64 a1)
+void game_telop_TelopSkillAcquisition_Unknown56(__int64 a1)
 {
   __int64 v1;
   const char* v2;
@@ -4078,7 +4078,7 @@ void GameHr_17684e0(__int64 a1)
   GameHr_1761b30(a1, 0, 1, v7, (__int64)v6, v5, v4);
 }
 
-__int64 GameHr_1770100(__int64 a1)
+__int64 game_telop_TelopThermaeResult_Unknown57(__int64 a1)
 {
   __int64 v1;
   __int64* v2;
@@ -4664,7 +4664,7 @@ LABEL_100:
   return _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v95 + v99, v98);
 }
 
-__int64 GameHr_1773e40(_QWORD* a1)
+__int64 game_telop_TelopDiningResult_Unknown57(_QWORD* a1)
 {
   _QWORD* v1;
   __int64* v2;

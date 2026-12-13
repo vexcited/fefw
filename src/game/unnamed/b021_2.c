@@ -344,7 +344,7 @@ void GameHr_165af40(__int64 a1, unsigned __int8 a2);
 
 __int64 GameHr_165f140(__int64 a1, __int64* a2);
 __int64* GameHr_165f3c0(__int64* result);
-void GameHr_1669360(__int64 a1);
+void game_menu_ExDialog_Unknown84(__int64 a1);
 __int64 GameHr_1637270(__int64*, int*, char);
 __int64 GameRoutine_1636200_alt1(__int64*, int,
                                  _QWORD*) __asm__("game_1636200");
@@ -3236,7 +3236,7 @@ LABEL_16:
   }
 }
 
-__int64 GameHr_16401e0(__int64 a1)
+__int64 game_gmap_GmapBanquetMenu_Unknown35(__int64 a1)
 {
   _QWORD* v2;
   __int64 v3;
@@ -3359,7 +3359,7 @@ LABEL_13:
   return v3;
 }
 
-__int64 GameHr_16404a0(__int64 a1)
+__int64 game_gmap_GmapBanquetMenu_Unknown36(__int64 a1)
 {
   __int64 v2;
   __int64 v3;
@@ -6315,7 +6315,7 @@ LABEL_13:
   return result;
 }
 
-void GameHr_1669360(__int64 a1)
+void game_menu_ExDialog_Unknown84(__int64 a1)
 {
   int v2;
   __int64 v3;

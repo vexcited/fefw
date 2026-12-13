@@ -215,7 +215,7 @@ unsigned __int64 GameRoutine_190020_alt1(__int64*,
 void* SoundVoiceNX_14e360();
 void Voice_143d90(__int64, __int64);
 void spine_MeshAttachment_MeshAttachment(__int64, __int64);
-__int64 GameHr_1ad40(__int64 a1);
+__int64 spine_MeshAttachment_Unknown3(__int64 a1);
 __int64 GameHr_1279a0(__int64* a1, int a2);
 __int64 GameHr_127be0(__int64 result);
 __int64 GameHr_128110(__int64 a1, __int64 a2, __int64 a3, __int64 a4, int* a5,
@@ -417,7 +417,7 @@ LABEL_11:
   }
 }
 
-__int64 GameHr_1ad40(__int64 a1)
+__int64 spine_MeshAttachment_Unknown3(__int64 a1)
 {
 
 #pragma clang fp contract(off)
@@ -2675,7 +2675,7 @@ __int64 GameHr_157010(__int64 a1)
   return SoundVoiceNx_2b4d60((__int64)v8 + 1384, 0x1.0000000000000p+0f);
 }
 
-__int64 GameHr_158920(__int64 a1)
+__int64 snd_target_BaseNX_Unknown0(__int64 a1)
 {
   _BYTE* v2;
   __int64* v3;

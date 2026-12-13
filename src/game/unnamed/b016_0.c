@@ -3011,7 +3011,7 @@ LABEL_80:
   }
 }
 
-__int64 GameHr_111a620(__int64 a1)
+__int64 game_FaceTextureGenerator_Unknown0(__int64 a1)
 {
   _QWORD* v2;
   __int64 v3;
@@ -5322,7 +5322,7 @@ LABEL_22:
   }
 }
 
-__int64 GameHr_112fc00(_QWORD* a1)
+__int64 game_talk_Log_Unknown0(_QWORD* a1)
 {
   __int64 result;
   _QWORD* v3;

@@ -11587,7 +11587,7 @@ __int64 GameHr_15b7e40(__int64 a1)
   }
 }
 
-__int64 GameHr_15b8de0(__int64 a1)
+__int64 game_menu_SkillChangeMenu_Unknown36(__int64 a1)
 {
   __int64 v2;
   char v3;

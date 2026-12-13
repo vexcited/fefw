@@ -2366,7 +2366,7 @@ __int64 GameHr_1676790(__int64* a1)
   return result;
 }
 
-__int64 GameHr_16788a0(_QWORD* a1)
+__int64 game_menu_anonymous_ProcBmapConfigMenu_Unknown0(_QWORD* a1)
 {
   _QWORD* v1;
   __int64 v2;

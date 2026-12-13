@@ -6367,7 +6367,7 @@ __int64 GameHr_11945e0(__int64 a1, const char* a2, __int64* a3)
   return v25 & 1;
 }
 
-__int64 GameHr_1194e80(__int64 a1)
+__int64 game_evt_anonymous_ProcEventSeq_Unknown0(__int64 a1)
 {
   __int64 v2;
   int v3;

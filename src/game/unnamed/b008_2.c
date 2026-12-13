@@ -385,7 +385,7 @@ bool GameHr_a55600(_QWORD* a1);
 void GameHr_a585e0(__int64* a1, __int64 a2);
 __int64 GameHr_a59520(__int64 a1, __int64* a2);
 void GameHr_a59790(__int64 a1);
-void GameHr_a59fc0(__int64 a1);
+void wld_ClothColliderModule_Unknown0(__int64 a1);
 __int64 GameHr_a5a860(_QWORD* a1);
 void GameHr_a5b0a0(__int64 a1);
 void GameHr_a5cc60(_QWORD* a1, unsigned __int8** a2);
@@ -411,7 +411,7 @@ void game_66e000(__int64, __int64, int32x4_t*);
 void game_66ed20(float32x4_t*, __int64, __int64, int*, unsigned __int64);
 void GameHr_a5bc80(__int64 (**a1)());
 
-__int64 GameHr_9d2a60(__int64 a1)
+__int64 game_facility_anonymous_ObeliskUnitMergeMenuItem_Unknown25(__int64 a1)
 {
   __int64 v1;
   __int64 v2;
@@ -4827,7 +4827,7 @@ void GameHr_a59790(__int64 a1)
   }
 }
 
-void GameHr_a59fc0(__int64 a1)
+void wld_ClothColliderModule_Unknown0(__int64 a1)
 {
   __int64 v1;
   __int64 v3;

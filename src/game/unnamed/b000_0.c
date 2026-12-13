@@ -4063,7 +4063,7 @@ __int64 GameHr_101910(__int64 a1, __int64 a2, __int64 a3, unsigned int a4)
   return (*(__int64 (**)(__int64, _QWORD))(*(_QWORD*)a1 + 120LL))(a1, v10);
 }
 
-__int64 GameHr_104040(_QWORD* a1)
+__int64 snd_Archive_Unknown0(_QWORD* a1)
 {
   __int64 result;
   __int64 v3;
@@ -7355,7 +7355,7 @@ __int64 GameHr_10fdd0(__int64 a1, __int64 a2)
   return result;
 }
 
-__int64 GameHr_10fe60(_QWORD* a1)
+__int64 snd_Group_Unknown0(_QWORD* a1)
 {
   __int64 result;
   __int64* v3;

@@ -980,7 +980,7 @@ LABEL_69:
   return (*(__int64 (**)(_QWORD*))(*v3 + 1032LL))(v3);
 }
 
-__int64 GameHr_19e90e0(__int64 a1)
+__int64 game_facility_anonymous_RelianceMemoryMenu_Unknown100(__int64 a1)
 {
   __int64 v2;
   __int64 v3;

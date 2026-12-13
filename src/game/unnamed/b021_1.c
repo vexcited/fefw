@@ -6759,7 +6759,7 @@ LABEL_32:
   return result;
 }
 
-__int64 GameHr_16388c0(_QWORD* a1)
+__int64 game_cmdbtl_CmdBtlUnitSelectMenu_Unknown0(_QWORD* a1)
 {
   __int64 v1;
   _QWORD* v2;
@@ -6783,7 +6783,7 @@ __int64 GameHr_16388c0(_QWORD* a1)
   return _ZN4game4menu19EquipUnitSelectMenuD2Ev(a1);
 }
 
-__int64 GameHr_1638940(_QWORD* a1)
+__int64 game_cmdbtl_CmdBtlUnitSelectMenu_Unknown1(_QWORD* a1)
 {
   __int64 v1;
   __int64 v3;
@@ -7519,7 +7519,7 @@ LABEL_9:
   return result;
 }
 
-__int64 GameHr_1642ae0(_QWORD* a1)
+__int64 game_gmap_GmapBanquetMenu_Unknown0(_QWORD* a1)
 {
   _QWORD* v2;
   __int64 v3;
@@ -7571,7 +7571,7 @@ __int64 GameHr_1642ae0(_QWORD* a1)
   return GameHr_17869d0(a1);
 }
 
-__int64 GameHr_1642be0(_QWORD* a1)
+__int64 game_gmap_GmapBanquetMenu_Unknown1(_QWORD* a1)
 {
   _QWORD* v2;
   __int64 v3;

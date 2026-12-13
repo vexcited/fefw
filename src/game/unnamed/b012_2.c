@@ -592,7 +592,7 @@ _QWORD* GameHr_e92660(__int64 a1, _BYTE** a2, const char* a3, __int64 a4,
   return v15;
 }
 
-__int64 GameHr_e96270(_QWORD* a1, int a2)
+__int64 game_menu_anonymous_GmapTalkCommandMenu_Unknown91(_QWORD* a1, int a2)
 {
   __int64 v3;
   __int64 v4;

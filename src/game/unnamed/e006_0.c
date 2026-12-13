@@ -298,7 +298,7 @@ float GameHr_1035060(float* a1, unsigned __int16* a2, __int64 a3, float* a4);
 __int64 GameHr_1049ba0(__int64 a1, __int64 a2);
 void GameHr_106fae0(__int64 a1);
 void GameHr_1086960(__int64 a1);
-void GameHr_109bd90(_QWORD* a1);
+void game_combat_MagicCatalog_Unknown0(_QWORD* a1);
 __int64 GameHr_10f5420(__int64 a1, __int64 a2);
 void GameHr_111c920(__int64 a1);
 
@@ -1616,7 +1616,7 @@ LABEL_13:
   return snd_Fade_Destroy_Fade(v14_.v14);
 }
 
-void GameHr_109bd90(_QWORD* a1)
+void game_combat_MagicCatalog_Unknown0(_QWORD* a1)
 {
   __int64 v1;
   __int64 v3;
@@ -1810,7 +1810,7 @@ __int64 GameHr_10ba5c0(__int64 result, float* a2)
   return result;
 }
 
-__int64 GameHr_10d6ab0(__int64 a1)
+__int64 game_combat_CombatSequenceImpl_Unknown3(__int64 a1)
 {
   __int64 result;
   __int64 v3;

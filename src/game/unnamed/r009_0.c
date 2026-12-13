@@ -76,7 +76,7 @@ extern __int64 ui_Manager_instance_;
 void GameRoutine_156c5d0_alt1(__int64, __int64, char);
 void __attribute__((noreturn)) std_vector_throw_length_error_alt1();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
-void GameHr_1767a10(__int64 a1);
+void game_telop_TelopItemSkillLearn_Unknown57(__int64 a1);
 
 __int64 GameHr_168c360(__int64 result, _QWORD* a2, unsigned __int64 a3,
                        _QWORD* a4)
@@ -1782,7 +1782,7 @@ __int64 GameHr_1756900(__int64 a1, __int64* a2)
   return result;
 }
 
-void GameHr_1767a10(__int64 a1)
+void game_telop_TelopItemSkillLearn_Unknown57(__int64 a1)
 {
 
 #pragma clang fp contract(on)

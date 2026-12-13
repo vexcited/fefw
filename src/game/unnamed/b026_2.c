@@ -1213,9 +1213,9 @@ void game_playreport_Manager_ReportBmap(__int64, __int64);
 
 unsigned __int128 GameHr_191ece0(__int64 a1, const char* a2);
 
-void GameHr_196c630(__int64 a1);
+void game_facility_anonymous_ProcConversation_Unknown0(__int64 a1);
 
-void GameHr_196c760(__int64 a1);
+void game_facility_anonymous_ProcConversation_Unknown1(__int64 a1);
 
 void GameHr_196c8c0(__int64* a1);
 
@@ -1777,7 +1777,7 @@ __int64 GameHr_1963b60(__int64 a1)
   return ProcInst_657850(v2, &GameData_226d168, "ProcDivinationSeq", 1, a1);
 }
 
-void GameHr_196c630(__int64 a1)
+void game_facility_anonymous_ProcConversation_Unknown0(__int64 a1)
 {
   __int64 v2;
   __int64 v3;
@@ -1824,7 +1824,7 @@ void GameHr_196c630(__int64 a1)
   std_deque_dtor_alt1((__int64*)(a1 + 88));
 }
 
-void GameHr_196c760(__int64 a1)
+void game_facility_anonymous_ProcConversation_Unknown1(__int64 a1)
 {
   __int64 v2;
   __int64 v3;

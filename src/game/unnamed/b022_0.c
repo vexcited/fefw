@@ -2908,7 +2908,7 @@ __int64 GameHr_1696020()
   return v6;
 }
 
-__int64 GameHr_1696860(_QWORD* a1)
+__int64 game_hub_anonymous_ProcFastTravelMenu_Unknown0(_QWORD* a1)
 {
   _QWORD* v1;
   _QWORD* v2;
@@ -2932,7 +2932,7 @@ __int64 GameHr_1696860(_QWORD* a1)
   return _ZN4game4menu9BasicMenuD2Ev(a1);
 }
 
-__int64 GameHr_1696900(_QWORD* a1)
+__int64 game_hub_anonymous_ProcFastTravelMenu_Unknown1(_QWORD* a1)
 {
   _QWORD* v2;
   __int64 v3;

@@ -2765,7 +2765,7 @@ void GameHr_f8cd60(__int64 a1);
 void GameHr_f9b610();
 __int64 GameHr_f9b870(__int64 result);
 void GameHr_fb3050();
-__int64 GameHr_fb8230(__int64 a1);
+__int64 game_graphics_InstanceObjectTransparentModule_Unknown8(__int64 a1);
 __int64 GameHr_fc7360(__int64 result, __int64 a2, __int64 a3,
                       unsigned __int64 a4, char* a5);
 void GameHr_fcabb0(__int64 a1, float32x4_t* a2, int a3, char a4, char a5,
@@ -9026,7 +9026,7 @@ __int64 GameHr_fa5840(__int64 result)
   return result;
 }
 
-__int64 GameHr_fa69e0(_QWORD* a1)
+__int64 game_facility_anonymous_ProcLessonMenu_Unknown1(_QWORD* a1)
 {
   __int64 v1;
   __int64 v3;
@@ -11619,7 +11619,7 @@ _QWORD* GameHr_fb7fe0(__int64 a1, __int64 a2, __int64 a3)
   return result;
 }
 
-__int64 GameHr_fb8230(__int64 a1)
+__int64 game_graphics_InstanceObjectTransparentModule_Unknown8(__int64 a1)
 {
   __int64* v2;
   __int64 result;
@@ -13776,7 +13776,7 @@ void GameHr_fc93c0(__int64 a1)
   nn_mem_StandardAllocator_Free(*(_QWORD*)v3 + v5, (__int64)v4);
 }
 
-__int64 GameHr_fc9ab0(__int64 a1)
+__int64 game_facility_anonymous_ProcShowmanPart1Seq_Unknown1(__int64 a1)
 {
   __int64 v2;
   __int64 v3;
@@ -13809,7 +13809,8 @@ __int64 GameHr_fc9ab0(__int64 a1)
       *(_QWORD*)GameData_212bf68 + v5, (_QWORD)(a1));
 }
 
-__int64 GameHr_fc9d30(__int64 a1)
+__int64
+game_facility_anonymous_ProcShowmanPart1InstructionSeq_Unknown1(__int64 a1)
 {
   __int64 v2;
   __int64 v3;
@@ -14176,7 +14177,7 @@ __int64 GameHr_fca9a0(__int64 a1)
       a1 + 88);
 }
 
-__int64 GameHr_fcaa50(__int64 a1)
+__int64 game_facility_anonymous_ProcShowmanPart3Seq_Unknown1(__int64 a1)
 {
   __int64 v2;
   __int64 v3;

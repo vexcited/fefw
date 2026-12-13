@@ -276,7 +276,7 @@ __int64 memcpy(__int64, __int64, unsigned __int64);
 __int64 GameHr_198580(__int64 result);
 float plt_log10f_alt1(float);
 void nn_diag_detail_AbortImpl_1a0a590();
-void GameHr_1768c0(__int64 a1, __int64 a2, int* a3);
+void nn_atk_FxSimpleLimiter_Unknown5(__int64 a1, __int64 a2, int* a3);
 __int64 plt_memcpy_alt1(__int64, __int64, unsigned __int64);
 __int64 nn_nlib_6b7180(unsigned int**);
 __int64 GameHr_d240(__int64 a1, unsigned int* a2, unsigned __int64 a3,
@@ -2093,7 +2093,7 @@ __int64 GameHr_157200(__int64 a1)
   return result;
 }
 
-void GameHr_1768c0(__int64 a1, __int64 a2, int* a3)
+void nn_atk_FxSimpleLimiter_Unknown5(__int64 a1, __int64 a2, int* a3)
 {
 
 #pragma clang fp contract(on)

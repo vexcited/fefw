@@ -156,8 +156,8 @@ std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void snd_Fade_Fade_10c830(__int64, float);
 __int64 GameHr_13e440(__int64 a1);
 int* GameHr_13e580(__int64* a1, __int64 a2);
-__int64 GameHr_17f0e0(__int64 result, _QWORD* a2, int a3, int a4,
-                      unsigned int a5);
+__int64 snd_WaveMultiStreamPlayer_Unknown146(__int64 result, _QWORD* a2, int a3,
+                                             int a4, unsigned int a5);
 __int64 GameHr_181620(__int64, __int64, __int64, __int64, _DWORD*, __int64,
                       __int64, __int64, __int64);
 __int64 GameRoutine_190200_alt1(__int64, char*) __asm__("GameHr_190200");
@@ -1328,7 +1328,7 @@ __n128 GameHr_14d780(__int64 a1, int a2, int a3)
   return _ZN2nn2os11UnlockMutexEPNS0_9MutexTypeE_plt(v13 + 840);
 }
 
-__int64 GameHr_1561e0(__int64 a1, __int64 a2)
+__int64 snd_target_FxWaveformNX_Unknown24(__int64 a1, __int64 a2)
 {
   __int64 v4;
   __int64 v5;
@@ -1569,8 +1569,8 @@ __n128 GameHr_16ed90(__int64 a1, int a2, unsigned int a3, float a4, float a5)
   return _ZN2nn2os11UnlockMutexEPNS0_9MutexTypeE_plt(a1 + 128);
 }
 
-__int64 GameHr_17f0e0(__int64 result, _QWORD* a2, int a3, int a4,
-                      unsigned int a5)
+__int64 snd_WaveMultiStreamPlayer_Unknown146(__int64 result, _QWORD* a2, int a3,
+                                             int a4, unsigned int a5)
 {
 
 #pragma clang fp contract(off)

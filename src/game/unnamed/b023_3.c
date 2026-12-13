@@ -24,7 +24,7 @@ __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 
 void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 
-_QWORD* GameHr_178e880(__int64 a1)
+_QWORD* game_menu_InfoUnitTroopSequence_Unknown36(__int64 a1)
 {
   _QWORD* v2;
   __int64 v3;
@@ -61,7 +61,7 @@ _QWORD* GameHr_178e880(__int64 a1)
   return v2;
 }
 
-__int64 GameHr_178eae0(__int64 a1)
+__int64 game_menu_CmdBtlInfoUnitTroopSequence_Unknown36(__int64 a1)
 {
   _QWORD* v2;
   __int64 v3;

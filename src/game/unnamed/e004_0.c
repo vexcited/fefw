@@ -2268,7 +2268,7 @@ __int64 GameHr_d6aa20(__int64 a1)
   return result;
 }
 
-__int64 GameHr_d6e060(__int64 a1)
+__int64 game_hub_MapManager_Unknown0(__int64 a1)
 {
   __int64 v3;
   __int64 v4;

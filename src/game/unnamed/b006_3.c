@@ -373,10 +373,10 @@ void MapSortieMenu_872770(__int64);
 void __cxa_guard_release(__int64);
 void game_gameui_159a5c0(__int64, char);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
-__int64 GameHr_86c6a0(__int64 a1);
+__int64 game_map_MapSystemMenu_Unknown85(__int64 a1);
 void GameHr_86e660(_QWORD* a1);
 __int64 GameHr_86eab0(__int64 a1);
-__int64 GameHr_872100(__int64 a1);
+__int64 game_map_MapSortieMenu_Unknown85(__int64 a1);
 __int64 memset(__int64, int, unsigned __int64);
 __int64 GameHr_86f320();
 _QWORD* Image_72b6c0(_QWORD*);
@@ -1004,7 +1004,7 @@ __int16* GameHr_86b4e0(__int64 a1)
   return result;
 }
 
-__int64 GameHr_86c6a0(__int64 a1)
+__int64 game_map_MapSystemMenu_Unknown85(__int64 a1)
 {
 
 #pragma clang fp contract(off)
@@ -2193,7 +2193,7 @@ __int64 GameHr_86fe60(__int64 a1, int a2, int a3, __int64 a4)
   return (unsigned int)v5;
 }
 
-__int64 GameHr_872100(__int64 a1)
+__int64 game_map_MapSortieMenu_Unknown85(__int64 a1)
 {
 
 #pragma clang fp contract(off)

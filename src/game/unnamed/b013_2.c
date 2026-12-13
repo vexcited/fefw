@@ -7300,7 +7300,7 @@ __int64 GameHr_f5e590(__int64 a1)
   return result;
 }
 
-__int64 GameHr_f5e790(_QWORD* a1)
+__int64 game_hub_DungeonController_Unknown0(_QWORD* a1)
 {
   __int64 result;
   __int64 v3;

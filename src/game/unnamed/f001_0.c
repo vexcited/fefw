@@ -266,7 +266,7 @@ __int64 GameHr_10a0720(__int64* a1, float* a2, float* a3, __int64 a4);
 
 void GameHr_10ec820(__int64 a1);
 
-void GameHr_1385df0(__int64 a1);
+void game_telop_TelopCutInMovie_Unknown35(__int64 a1);
 
 __int64 GameHr_1001c70(__int64 a1)
 {
@@ -1581,7 +1581,7 @@ LABEL_26:
   *a2 = v17;
 }
 
-void GameHr_1385df0(__int64 a1)
+void game_telop_TelopCutInMovie_Unknown35(__int64 a1)
 {
 
 #pragma clang fp contract(off)
