@@ -49,7 +49,7 @@ int strcmp(const char*, const char*);
 unsigned __int64 nn_mem_StandardAllocator_GetSizeOf(__int64, __int64);
 unsigned __int64 strlen(const char*);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_a52f40();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __attribute__((noreturn)) String_60a1d0();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void std___1_locale_Destroy_locale(__int64);

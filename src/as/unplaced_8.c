@@ -18,7 +18,7 @@ _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memmove(__int64, __int64, unsigned __int64);
 __int64 std___1___shared_weak_count___release_weak(__int64);
-char* GameRoutine_60a060(char*, __int64, unsigned __int64);
+char* fw_text_String_Assign_explicit_length(char*, __int64, unsigned __int64);
 extern __int64 (*GameData_1fdee00[14])();
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
@@ -181,7 +181,7 @@ __attribute__((swiftcall)) void as_d9bf20(PSEUDO_X8 x8_, __int64 a1, char* a2,
   v94 = a5;
   v106_.v107 = v10 == 33;
   if (v10 != 33) {
-    GameRoutine_60a060((char*)&v100_.v100, (__int64)a2, a3);
+    fw_text_String_Assign_explicit_length((char*)&v100_.v100, (__int64)a2, a3);
     goto LABEL_30;
   }
   v11 = strlen(a2);

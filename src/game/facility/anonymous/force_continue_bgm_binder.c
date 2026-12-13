@@ -19,7 +19,7 @@ __int64 ForceContinueBGMBinder_DeletingDestructor_1488ce0(__int64 result);
 __int64 _ZN3snd3fnd10WeakHandleaSERKS1_(_QWORD, _QWORD);
 __int64
 _ZNSt3__16vectorIPN4game11UnrecoveredILj31EEENS_9allocatorIS4_EEED2B8nn210108Ev();
-__int64 GameHr_1488940(_QWORD, _QWORD);
+__int64 ForceContinueBGMBinder_1488940_hr(_QWORD, _QWORD);
 __int64 GameHr_2b0(_QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
@@ -62,7 +62,7 @@ __attribute__((swiftcall)) void game_80c770_alt1(PSEUDO_X8, __int64 result);
 __int64 ForceContinueBGMBinder_1488300_rt_alt1(__int64, __int64,
                                                unsigned __int8);
 __int64 game_HashString_alt1(__int64 result);
-__int64 GameRoutine_1488940_alt1(__int64*, __int64);
+__int64 ForceContinueBGMBinder_1488940_rt_alt1(__int64*, __int64);
 __int64 GameRoutine_2b0_alt1(__int64, __int64, __int64);
 __int64 snd_fnd_WeakHandle_get_alt1(__int64);
 int __cxa_guard_acquire_alt1(__int64);
@@ -461,7 +461,7 @@ __int64 ForceContinueBGMBinder_1488300(__int64 a1, __int64* a2,
     }
     if (v12 == v11) {
       if (v11 >= v10[2]) {
-        v14 = GameRoutine_1488940_alt1(v10, (__int64)a2);
+        v14 = ForceContinueBGMBinder_1488940_rt_alt1(v10, (__int64)a2);
       }
       else {
         *(_QWORD*)v11 = 0;

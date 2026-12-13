@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 GameHr_8693c0();
 __int64 GameHr_8c9a60(__int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -254,8 +254,8 @@ __int64 game_evt_demo_1148b60(__int64 a1, const char* a2, const char* a3,
   *(_DWORD*)(a1 + 640) = 1065353216;
   *(_DWORD*)(a1 + 680) = 1065353216;
   *(_DWORD*)(a1 + 768) = 1065353216;
-  GameRoutine_60a020(a1 + 184, a2);
-  GameRoutine_60a020(a1 + 160, a3);
+  fw_text_String_Assign_terminated_text(a1 + 184, a2);
+  fw_text_String_Assign_terminated_text(a1 + 160, a3);
   if (*(_QWORD*)(a1 + 584) != 0) {
     v16 = *(_QWORD**)(a1 + 576);
     while (v16 != nullptr) {
@@ -672,8 +672,9 @@ LABEL_123:
   }
   *(_QWORD*)(a1 + 484) = -1;
   v91 = (const char**)msg_MessageManager_empty_text__ptr;
-  GameRoutine_60a020(a1 + 504, *msg_MessageManager_empty_text__ptr);
-  GameRoutine_60a020(a1 + 528, *v91);
+  fw_text_String_Assign_terminated_text(a1 + 504,
+                                        *msg_MessageManager_empty_text__ptr);
+  fw_text_String_Assign_terminated_text(a1 + 528, *v91);
   *(_BYTE*)(a1 + 777) = 0;
   *(_WORD*)(a1 + 552) = 256;
   *(_QWORD*)(a1 + 696) = 3212836864LL;

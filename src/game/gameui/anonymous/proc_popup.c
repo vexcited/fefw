@@ -25,9 +25,9 @@ __int64 std___1___shared_weak_count_lock(_QWORD);
 __int64 ProcPopup_Unknown2_alt1(_QWORD* a1) __asm__("ProcPopup_Unknown2");
 __int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
 __int64 game_gameui_157cff0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameHr_17372e0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_1737960(_QWORD);
-__int64 GameHr_1737ae0(_QWORD, _QWORD, _QWORD, long double);
+__int64 ProcPopup_17372e0_hr(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 ProcPopup_1737960_rt(_QWORD);
+__int64 ProcPopup_1737ae0_hr(_QWORD, _QWORD, _QWORD, long double);
 __int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
 __int64 ProcBindInOut_1737bc0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
@@ -44,9 +44,9 @@ __n128 ProcPopup_17361d0_alt1(int a1, __int64* a2, __int64 a3, unsigned int a4,
                               __int64 a5) __asm__("ProcPopup_17361d0");
 __n128 ProcPopup_1736c50_alt1(int a1, __int64* a2, __int64 a3,
                               int* a4) __asm__("ProcPopup_1736c50");
-__int64 GameHr_1737960(__int64);
-__int64 GameRoutine_1737ae0_alt1(__int64*, int,
-                                 float*) __asm__("GameHr_1737ae0");
+__int64 ProcPopup_1737960_hr(__int64);
+__int64 ProcPopup_1737ae0_rt_alt1(__int64*, int,
+                                  float*) __asm__("ProcPopup_1737ae0_hr");
 __int64
 LayoutAccessor_1562cf0_alt1(__int64 result,
                             const char*) __asm__("LayoutAccessor_1562cf0");
@@ -65,8 +65,8 @@ float ui_LayoutAccessor_SetTranslate_alt1(__int64*, __int64) __asm__(
 void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void game_gameui_157cff0_rt_alt1(__int64*, __int64, int,
                                  char) __asm__("game_gameui_157cff0");
-void GameRoutine_17372e0_alt1(_QWORD*, __int64, int, __int64*,
-                              __int64) __asm__("GameHr_17372e0");
+void ProcPopup_17372e0_rt_alt1(_QWORD*, __int64, int, __int64*,
+                               __int64) __asm__("ProcPopup_17372e0_hr");
 void ProcPopup_1735f10(int a1, __int64* a2, __int64 a3, int a4, float* a5);
 void ProcPopup_17361d0(int a1, __int64* a2, __int64 a3, int a4, float* a5);
 void ProcPopup_1736c50(int a1, __int64* a2, __int64 a3, int* a4);
@@ -193,7 +193,7 @@ void ProcPopup_1735f10(int a1, __int64* a2, __int64 a3, int a4, float* a5)
       v25[1] = v6;
       atomic_fetch_add_explicit((atomic_ullong* volatile)(v6 + 16), 1u,
                                 memory_order_relaxed);
-      GameRoutine_17372e0_alt1(&v26_.v26, v11, 0, v25, a3);
+      ProcPopup_17372e0_rt_alt1(&v26_.v26, v11, 0, v25, a3);
       std___1___shared_weak_count___release_weak_alt2(v6);
       v12 = v26_.v27;
       if (v26_.v27 == 0) {
@@ -207,7 +207,7 @@ void ProcPopup_1735f10(int a1, __int64* a2, __int64 a3, int a4, float* a5)
     else {
       v25[0] = *a2;
       v25[1] = 0;
-      GameRoutine_17372e0_alt1(&v26_.v26, GameData_2262c00, 0, v25, a3);
+      ProcPopup_17372e0_rt_alt1(&v26_.v26, GameData_2262c00, 0, v25, a3);
       v12 = v26_.v27;
       if (v26_.v27 == 0) {
         goto LABEL_23;
@@ -256,13 +256,13 @@ void ProcPopup_1735f10(int a1, __int64* a2, __int64 a3, int a4, float* a5)
       v24[1] = v12;
       atomic_fetch_add_explicit((atomic_ullong* volatile)(v12 + 16), 1u,
                                 memory_order_relaxed);
-      GameHr_1737960((__int64)v24);
+      ProcPopup_1737960_hr((__int64)v24);
       std___1___shared_weak_count___release_weak_alt2(v12);
       v23[0] = (__int64)v14;
       v23[1] = v12;
       atomic_fetch_add_explicit((atomic_ullong* volatile)(v12 + 16), 1u,
                                 memory_order_relaxed);
-      GameRoutine_1737ae0_alt1(v23, a4, a5);
+      ProcPopup_1737ae0_rt_alt1(v23, a4, a5);
       std___1___shared_weak_count___release_weak_alt2(v12);
       if (a1 >= 0) {
         v21 = "Add";
@@ -333,7 +333,7 @@ void ProcPopup_17361d0(int a1, __int64* a2, __int64 a3, int a4, float* a5)
       v20[1] = v6;
       atomic_fetch_add_explicit((atomic_ullong* volatile)(v6 + 16), 1u,
                                 memory_order_relaxed);
-      GameRoutine_17372e0_alt1(&v21_.v21, v11, 0, v20, a3);
+      ProcPopup_17372e0_rt_alt1(&v21_.v21, v11, 0, v20, a3);
       std___1___shared_weak_count___release_weak_alt2(v6);
       v12 = v21_.v22;
       if (v21_.v22 == 0) {
@@ -347,7 +347,7 @@ void ProcPopup_17361d0(int a1, __int64* a2, __int64 a3, int a4, float* a5)
     else {
       v20[0] = *a2;
       v20[1] = 0;
-      GameRoutine_17372e0_alt1(&v21_.v21, GameData_2262c00, 0, v20, a3);
+      ProcPopup_17372e0_rt_alt1(&v21_.v21, GameData_2262c00, 0, v20, a3);
       v12 = v21_.v22;
       if (v21_.v22 == 0) {
         goto LABEL_18;
@@ -365,13 +365,13 @@ void ProcPopup_17361d0(int a1, __int64* a2, __int64 a3, int a4, float* a5)
       v19[1] = v12;
       atomic_fetch_add_explicit((atomic_ullong* volatile)(v12 + 16), 1u,
                                 memory_order_relaxed);
-      GameHr_1737960((__int64)v19);
+      ProcPopup_1737960_hr((__int64)v19);
       std___1___shared_weak_count___release_weak_alt2(v12);
       v18[0] = (__int64)v14;
       v18[1] = v12;
       atomic_fetch_add_explicit((atomic_ullong* volatile)(v12 + 16), 1u,
                                 memory_order_relaxed);
-      GameRoutine_1737ae0_alt1(v18, a4, a5);
+      ProcPopup_1737ae0_rt_alt1(v18, a4, a5);
       std___1___shared_weak_count___release_weak_alt2(v12);
       if (a1 >= 0) {
         v16 = "Add";
@@ -719,11 +719,11 @@ void ProcPopup_ShowOnOff(int a1, char** a2, char a3)
     if (v12 != 0) {
       atomic_fetch_add_explicit((atomic_ullong* volatile)(v12 + 16), 1u,
                                 memory_order_relaxed);
-      GameHr_1737960((__int64)v70);
+      ProcPopup_1737960_hr((__int64)v70);
       std___1___shared_weak_count___release_weak_alt2(v12);
     }
     else {
-      GameHr_1737960((__int64)v70);
+      ProcPopup_1737960_hr((__int64)v70);
     }
     v43 = *v15;
     v76_.v82 = -1;
@@ -948,7 +948,7 @@ void ProcPopup_1736c50(int a1, __int64* a2, __int64 a3, int* a4)
       v19[1] = v5;
       atomic_fetch_add_explicit((atomic_ullong* volatile)(v5 + 16), 1u,
                                 memory_order_relaxed);
-      GameRoutine_17372e0_alt1(&v20_.v20, v9, 2, v19, a3);
+      ProcPopup_17372e0_rt_alt1(&v20_.v20, v9, 2, v19, a3);
       std___1___shared_weak_count___release_weak_alt2(v5);
       v10 = v20_.v21;
       if (v20_.v21 == 0) {
@@ -962,7 +962,7 @@ void ProcPopup_1736c50(int a1, __int64* a2, __int64 a3, int* a4)
     else {
       v19[0] = *a2;
       v19[1] = 0;
-      GameRoutine_17372e0_alt1(&v20_.v20, GameData_2262c00, 2, v19, a3);
+      ProcPopup_17372e0_rt_alt1(&v20_.v20, GameData_2262c00, 2, v19, a3);
       v10 = v20_.v21;
       if (v20_.v21 == 0) {
         goto LABEL_18;

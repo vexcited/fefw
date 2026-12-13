@@ -18,7 +18,7 @@ float std___1_stof(_QWORD, _QWORD);
 __int64 TheaterActFuncCaller_14993d0(__int64* a1, __int64 a2);
 
 void GameHr_1405080(__int64);
-__int64 GameHr_14127e0(__int64, unsigned __int8*);
+__int64 SceneCharacterAnimator_14127e0(__int64, unsigned __int8*);
 extern __int64 fw_memory_g_heap_manager_ptr;
 __attribute__((swiftcall)) void game_facility_140a6e0(PSEUDO_X8,
                                                       unsigned __int8**);
@@ -99,7 +99,7 @@ void TheaterActFuncCaller_14992c0(unsigned __int8** a1, _QWORD* a2)
   v6 = a2[14];
   v7 = a2[15];
   if (v7 == 0) {
-    GameHr_14127e0(v6, v9_.v9);
+    SceneCharacterAnimator_14127e0(v6, v9_.v9);
     if ((v9_.v9[0] & 1) == 0) {
       return;
     }
@@ -107,7 +107,7 @@ void TheaterActFuncCaller_14992c0(unsigned __int8** a1, _QWORD* a2)
   }
   atomic_fetch_add_explicit((atomic_ullong* volatile)(v7 + 8), 1u,
                             memory_order_relaxed);
-  GameHr_14127e0(v6, v9_.v9);
+  SceneCharacterAnimator_14127e0(v6, v9_.v9);
   if (atomic_fetch_add((atomic_ullong* volatile)(v7 + 8),
                        0xFFFFFFFFFFFFFFFFLL) == 0) {
     (*(void (**)(__int64))(*(_QWORD*)v7 + 16LL))(v7);

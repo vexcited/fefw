@@ -59,9 +59,10 @@ __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
 __int64 ui_LayoutAccessor_SetPaneVisible_alt1(
     __int64 result, __int64, char) __asm__("ui_LayoutAccessor_SetPaneVisible");
 extern _UNKNOWN GameData_2104478_alt1 __asm__("GameData_2104478");
-void GameRoutine_18a5bc0_alt1(__int64) __asm__("game_gameui_control_18a5bc0");
-void GameRoutine_190a0c0_alt1(float*, __int64, float*, _QWORD*,
-                              __int64) __asm__("ui_text_190a0c0");
+void game_gameui_control_18a5bc0_rt_alt1(__int64) __asm__(
+    "game_gameui_control_18a5bc0");
+void ui_text_190a0c0_rt_alt1(float*, __int64, float*, _QWORD*,
+                             __int64) __asm__("ui_text_190a0c0");
 void LayoutAccessor_1562060_alt1(__int64*, __int64,
                                  const char*) __asm__("LayoutAccessor_1562060");
 void game_gameui_control_18aa140(__int64 a1, __int64 a2);
@@ -150,8 +151,8 @@ void game_gameui_control_18aa140(__int64 a1, __int64 a2)
       v15 = (_QWORD*)ui_LayoutAccessor_FindTextBox_alt1(
           (__int64*)(a1 + 88), (__int64)"L_InfoTxt/T_Txt");
       if (v15 != nullptr) {
-        GameRoutine_190a0c0_alt1((float*)&v21_.v21, (__int64)v20, &v19, v15,
-                                 v15[27]);
+        ui_text_190a0c0_rt_alt1((float*)&v21_.v21, (__int64)v20, &v19, v15,
+                                v15[27]);
         v16 = v20[0];
         v17 = v20[1];
       }
@@ -169,7 +170,7 @@ void game_gameui_control_18aa140(__int64 a1, __int64 a2)
     LayoutAccessor_1562cf0_alt1(a1 + 88, "StatusDetailOff");
     LayoutAccessor_1562cf0_alt1(a1 + 88, "StatusOff");
     LayoutAccessor_1562cf0_alt1(a1 + 88, "Wdw_TitleOn_Status02");
-    GameRoutine_18a5bc0_alt1(a1);
+    game_gameui_control_18a5bc0_rt_alt1(a1);
   }
 }
 

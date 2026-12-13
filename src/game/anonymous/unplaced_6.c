@@ -9,7 +9,7 @@ __int64* SpineModel_64dde0(__int64*, __int64, unsigned __int64);
 __int64 DeliveryKindExecutor_12634c0(__int64 result, int*, __int64**,
                                      unsigned __int64, int*, signed __int64);
 __int64 GameConverge_8e7ca0(__int64, unsigned __int64*);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 game_anonymous_19b9520(_QWORD*);
 __int64 memmove(__int64, __int64, unsigned __int64);
 __int64 std___1___shared_weak_count___release_weak(__int64);
@@ -297,7 +297,7 @@ __int64 game_anonymous_19bc420(__int64 a1, unsigned __int64 a2, const char* a3)
           ProcAfterEpisodeSeq_19bac40(a2);
           ProcAfterEpisodeSeq_19bac40(a2 + 88);
           v48 = (const char*)game_anonymous_19b9520((_QWORD*)a2);
-          result = GameRoutine_60a020(a2 + 176, v48);
+          result = fw_text_String_Assign_terminated_text(a2 + 176, v48);
         }
       }
       if (v11 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v11 + 8),

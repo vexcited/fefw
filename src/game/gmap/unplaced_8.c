@@ -27,7 +27,7 @@ float Camera_1315570(__int64);
 float32x4_t* gfxa_1994460(float32x4_t* result);
 unsigned __int64 strlen(const char*);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_996680();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __attribute__((noreturn)) String_60a1d0();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 

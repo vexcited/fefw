@@ -13,7 +13,7 @@ bool game_19f0540(_QWORD*, _QWORD*);
 extern __int64 (*game_cmdbtl_MindBtlInfo_vtable[])();
 extern __int64 GameData_212f738;
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_ea6540();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 int* game_cmdbtl_ea86a0(int* result, int* a2, int* a3, int* a4);
 bool game_cmdbtl_ea87c0(int* a1, int* a2);
 bool game_cmdbtl_18fc9c0(__int64* a1, __int64* a2, __int64* a3, __int64*** a4);
@@ -285,7 +285,7 @@ LABEL_33:
   v57_.v64 = v13[17];
   if (v20 != v19) {
     if (0xAAAAAAAAAAAAAAABLL * (v21 >> 3) >= 0xAAAAAAAAAAAAAABLL) {
-      GameRoutine_ea6540();
+      std_vector_throw_length_error();
     }
     v23 = (_QWORD*)fw_memory_HeapManager_Allocate(
         *(_QWORD*)fw_memory_g_heap_manager_ptr, v20 - v19, 16, 0);

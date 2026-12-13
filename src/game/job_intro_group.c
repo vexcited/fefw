@@ -5,7 +5,7 @@
 __int64 GameHr_148f3d0(__int64, unsigned __int16*);
 __int64 game_JobIntroGroup_IsCondition_lambda0_Invoke(__int64 a1, __int64* a2);
 __int64 game_facility_SceneManager_SceneManager(__int64);
-__int64 GameHr_148f060(__int64);
+__int64 game_JobIntroGroup_148f060_hr(__int64);
 __int64 GameHr_6c2b50(__int64);
 __int64 game_a0c630();
 __int64 GameHr_a0c640();
@@ -926,7 +926,7 @@ __int64 game_JobIntroGroup_IsCondition(__int64 a1)
   else {
     v11 = 0;
   }
-  v12 = GameHr_148f060(v11);
+  v12 = game_JobIntroGroup_148f060_hr(v11);
   *(_QWORD*)(v3 + 192) = 0;
   *(_DWORD*)(v3 + 200) = 0;
   *(_BYTE*)(v3 + 204) = 0;

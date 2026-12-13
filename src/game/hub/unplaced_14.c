@@ -16,7 +16,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_gmap_GmapClock_instance_;
 void HubNatives_ccbf80(__int64);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_cdcc10();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __int64 game_hub_ee2760(__int64 a1, _QWORD* a2, __int128* a3);
 
@@ -257,7 +257,7 @@ __int64 game_hub_ee2760(__int64 a1, _QWORD* a2, __int128* a3)
       if (v40 != 0) {
         if (v40 < 0) {
         LABEL_73:
-          GameRoutine_cdcc10();
+          std_vector_throw_length_error();
         }
         v41 = fw_memory_HeapManager_Allocate(
             *(_QWORD*)fw_memory_g_heap_manager_ptr, v40, 16, 0);

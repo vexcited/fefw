@@ -11,7 +11,7 @@ __attribute__((swiftcall)) void math_Quat_FromYawPitchRoll(PSEUDO_X8, float,
                                                            float, float);
 __int64 memcpy_plt(_QWORD, _QWORD, _QWORD);
 __int64 memset_plt(_QWORD, _QWORD, _QWORD);
-__int64 GameHr_eb9120(__int64);
+__int64 CmdbtlPartyNatives_eb9120(__int64);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
@@ -40,9 +40,9 @@ void _ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj4EEEEENS_9allocatorI
 void UnitActor_81d740(__int64);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameHr_8123d0();
-void __attribute__((noreturn)) GameRoutine_a78a90();
-void __attribute__((noreturn)) GameRoutine_e77e10();
-void __attribute__((noreturn)) GameRoutine_e77e30();
+void __attribute__((noreturn)) std_vector_throw_length_error_a78a90();
+void __attribute__((noreturn)) std_vector_throw_length_error_e77e10();
+void __attribute__((noreturn)) std_vector_throw_length_error_e77e30();
 void game_e9f200(__int64);
 void game_cmdbtl_e74b60(__int64 a1, __int64 a2);
 
@@ -388,7 +388,7 @@ void game_cmdbtl_e74b60(__int64 a1, __int64 a2)
         v155 = COERCE_AS(__typeof__(v155), PSEUDO_REGISTER(float, "s0", "=w")),
         v176 = COERCE_AS(__typeof__(v176), PSEUDO_REGISTER(float, "s0", "=w"));
   }
-  v6 = GameHr_eb9120((__int64)GameData_2216780),
+  v6 = CmdbtlPartyNatives_eb9120((__int64)GameData_2216780),
   v114 = COERCE_AS(__typeof__(v114), PSEUDO_REGISTER(float, "s0", "=w")),
   v129 = COERCE_AS(__typeof__(v129), PSEUDO_REGISTER(float, "s0", "=w")),
   v133 = COERCE_AS(__typeof__(v133), PSEUDO_REGISTER(float, "s0", "=w")),
@@ -948,7 +948,7 @@ LABEL_46:
   if ((GameData_2216858 & 1) == 0) {
     goto LABEL_378;
   }
-  v28 = GameHr_eb9120((__int64)GameData_2216780),
+  v28 = CmdbtlPartyNatives_eb9120((__int64)GameData_2216780),
   v114 = COERCE_AS(__typeof__(v114), PSEUDO_REGISTER(float, "s0", "=w")),
   v129 = COERCE_AS(__typeof__(v129), PSEUDO_REGISTER(float, "s0", "=w")),
   v133 = COERCE_AS(__typeof__(v133), PSEUDO_REGISTER(float, "s0", "=w")),
@@ -1042,7 +1042,7 @@ LABEL_46:
     else {
       if (v37 < 0) {
       LABEL_384:
-        GameRoutine_e77e10(),
+        std_vector_throw_length_error_e77e10(),
             v114 =
                 COERCE_AS(__typeof__(v114), PSEUDO_REGISTER(float, "s0", "=w")),
             v129 =
@@ -1284,7 +1284,7 @@ LABEL_76:
               v68 = (v57 - v56) >> 4;
               v69 = v68 + 1;
               if ((unsigned __int64)(v68 + 1) >> 60 != 0) {
-                GameRoutine_e77e30(),
+                std_vector_throw_length_error_e77e30(),
                     v114 = COERCE_AS(__typeof__(v114),
                                      PSEUDO_REGISTER(float, "s0", "=w")),
                     v129 = COERCE_AS(__typeof__(v129),
@@ -1714,7 +1714,7 @@ LABEL_174:
     goto LABEL_188;
   }
   if ((v97 & 0x8000000000000000LL) != 0) {
-    GameRoutine_a78a90(),
+    std_vector_throw_length_error_a78a90(),
         v114 = COERCE_AS(__typeof__(v114), PSEUDO_REGISTER(float, "s0", "=w")),
         v129 = COERCE_AS(__typeof__(v129), PSEUDO_REGISTER(float, "s0", "=w")),
         v133 = COERCE_AS(__typeof__(v133), PSEUDO_REGISTER(float, "s0", "=w")),

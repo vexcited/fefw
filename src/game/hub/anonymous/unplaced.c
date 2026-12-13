@@ -6,7 +6,7 @@ __attribute__((swiftcall)) void game_hub_fb48a0(PSEUDO_X8, _QWORD, _QWORD);
 __int64 DungeonEnemyTrajectory_fa03f0(__int64, char);
 __int64 DungeonEnemyTrajectory_fa0960(__int64, float);
 __int64 GameHr_1130770(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_60a060(_QWORD, _QWORD, _QWORD);
+__int64 fw_text_String_Assign_explicit_length(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_8791a0(__int64);
 __int64 GameHr_d783a0(_QWORD, float);
 __int64 GameRoutine_d783a0_alt1(__int64 result, float) __asm__("GameHr_d783a0");
@@ -82,8 +82,9 @@ __n128 game_hub_anonymous_f8d8a0(__int64 a1);
 void game_hub_anonymous_f8e0a0();
 __int64* snd_a292c0_alt1(__int64, unsigned int, char) __asm__("snd_a292c0");
 __int64 GameHr_d1fb60(__int64, char);
-char* GameRoutine_60a060_alt1(char*, __int64,
-                              unsigned __int64) __asm__("GameRoutine_60a060");
+char* fw_text_String_Assign_explicit_length_alt1(
+    char*, __int64,
+    unsigned __int64) __asm__("fw_text_String_Assign_explicit_length");
 int memcmp_alt1(__int64, __int64, unsigned __int64) __asm__("memcmp");
 void GameHr_cdeee0(__int64 result, __int64);
 void game_hub_d97a00_alt1(__int64, float) __asm__("game_hub_d97a00");
@@ -151,7 +152,7 @@ void game_hub_anonymous_d8b720()
   if (v4 != v6 ||
       ((v5 & 1) != 0 ? (v8 = *(_QWORD*)(v0 + 2744)) : (v8 = v0 + 2729),
        memcmp_alt1(v7, v8, v4) != 0)) {
-    GameRoutine_60a060_alt1((char*)(v0 + 2728), v7, v4);
+    fw_text_String_Assign_explicit_length_alt1((char*)(v0 + 2728), v7, v4);
     snd_a292c0_alt1(v0, 4u, 1);
   }
   v9 = GameData_212dbb8[0];

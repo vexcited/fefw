@@ -5,9 +5,9 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_15591a0(_QWORD);
-__int64 GameHr_1559c80(_QWORD);
+__int64 KeyMap_1559c80_hr(_QWORD);
 __int64 KeyMap_155aec0_hr(_QWORD, _QWORD);
-__int64 GameHr_155bd20(_QWORD);
+__int64 KeyMap_155bd20_hr(_QWORD);
 __int64 KeyMap_1559360_alt1(_QWORD, _QWORD, _QWORD) __asm__("KeyMap_1559360");
 __int64 KeyMap_15596e0_alt1(_QWORD, _QWORD) __asm__("KeyMap_15596e0");
 __int64 KeyMap_15596e0_alt2(__int64 result, int*) __asm__("KeyMap_15596e0");
@@ -74,9 +74,9 @@ _QWORD* KeyMap_155c000(_QWORD* a1);
 _QWORD* KeyMap_155c1e0(_QWORD* result);
 _QWORD* KeyMap_155c3c0(_QWORD* result);
 __int64 GameRoutine_15591a0_alt1(_QWORD*) __asm__("GameHr_15591a0");
-void GameRoutine_1559c80_alt1(_QWORD*) __asm__("GameHr_1559c80");
+void KeyMap_1559c80_rt_alt1(_QWORD*) __asm__("KeyMap_1559c80_hr");
 void KeyMap_155aec0_rt_alt1(_QWORD*, __int64) __asm__("KeyMap_155aec0_hr");
-void GameRoutine_155bd20_alt1(_QWORD*) __asm__("GameHr_155bd20");
+void KeyMap_155bd20_rt_alt1(_QWORD*) __asm__("KeyMap_155bd20_hr");
 void KeyMap_1559360_alt2(_QWORD*, int, int) __asm__("KeyMap_1559360");
 void KeyMap_1559e20_alt2(_QWORD*, unsigned int, int,
                          int) __asm__("KeyMap_1559e20");
@@ -216,10 +216,10 @@ void KeyMap_1557b10(__int64 a1, int a2)
   *(_QWORD*)(a1 + 48) = 0x300000002LL;
   switch (a2) {
   case 0:
-    GameRoutine_1559c80_alt1((_QWORD*)a1);
+    KeyMap_1559c80_rt_alt1((_QWORD*)a1);
     return;
   case 1:
-    GameRoutine_1559c80_alt1((_QWORD*)a1);
+    KeyMap_1559c80_rt_alt1((_QWORD*)a1);
     KeyMap_155a1a0((_QWORD*)a1);
     KeyMap_155a380((_QWORD*)a1);
     KeyMap_155a560((_QWORD*)a1);
@@ -598,11 +598,11 @@ void KeyMap_1557b10(__int64 a1, int a2)
     KeyMap_1559e20_alt2((_QWORD*)a1, 1u, 1, 2);
     return;
   case 13:
-    GameRoutine_155bd20_alt1((_QWORD*)a1);
+    KeyMap_155bd20_rt_alt1((_QWORD*)a1);
     KeyMap_1559360_alt2((_QWORD*)a1, 11, 16);
     return;
   case 14:
-    GameRoutine_155bd20_alt1((_QWORD*)a1);
+    KeyMap_155bd20_rt_alt1((_QWORD*)a1);
     KeyMap_1559e20_alt2((_QWORD*)a1, 3u, 0, 2);
     KeyMap_1559360_alt2((_QWORD*)a1, 11, 17);
     return;
@@ -962,7 +962,7 @@ void KeyMap_1557b10(__int64 a1, int a2)
     KeyMap_1559e20_alt2((_QWORD*)a1, 7u, 1, 3);
     goto LABEL_46;
   case 22:
-    GameRoutine_1559c80_alt1((_QWORD*)a1);
+    KeyMap_1559c80_rt_alt1((_QWORD*)a1);
     KeyMap_155b860((_QWORD*)a1);
   LABEL_46:
     KeyMap_1559360_alt2((_QWORD*)a1, 7, 15);

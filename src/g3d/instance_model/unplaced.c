@@ -23,8 +23,8 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_g_frame_clock;
 void AnimLayerCtrlModule_ce4320(__int64*, unsigned __int64, char);
 void InstanceModel_19859a0(__int64, int, unsigned int);
-void __attribute__((noreturn)) GameRoutine_1988010();
-void __attribute__((noreturn)) GameRoutine_1988030();
+void __attribute__((noreturn)) std_vector_throw_length_error_1988010();
+void __attribute__((noreturn)) std_vector_throw_length_error_1988030();
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
@@ -328,7 +328,7 @@ _QWORD* g3d_instance_model_19850c0(__int64* a1, __int64 a2, unsigned int* a3)
       }
       else {
         if (v19 >> 58 != 0) {
-          GameRoutine_1988010();
+          std_vector_throw_length_error_1988010();
         }
         v26 = v25 - v20;
         v27 = v26 >> 5;
@@ -583,7 +583,7 @@ _QWORD* g3d_instance_model_19850c0(__int64* a1, __int64 a2, unsigned int* a3)
       return result;
     }
     if (v19 > 0x555555555555555LL) {
-      GameRoutine_1988030();
+      std_vector_throw_length_error_1988030();
     }
     v58 = 0xAAAAAAAAAAAAAAABLL * ((v57 - v53) >> 4);
     v59 = 2 * v58;

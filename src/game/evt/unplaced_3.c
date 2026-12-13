@@ -6,10 +6,10 @@ __int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_77fcf0();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void game_evt_11dd290(_QWORD* a1, __int64 a2);
-__int64 GameRoutine_1a0b950_alt1(_QWORD, _QWORD, _QWORD);
+__int64 plt_memcpy_alt1(_QWORD, _QWORD, _QWORD);
 __n128 nn_mem_StandardAllocator_Free_alt1(_QWORD, _QWORD);
 
 void game_evt_11dd290(_QWORD* a1, __int64 a2)
@@ -82,7 +82,7 @@ void game_evt_11dd290(_QWORD* a1, __int64 a2)
       v17 = (__int64)&v8[v14 + -8 * v9];
       *(_QWORD*)&v8[v14] = a2;
       v6 = (__int64)&v8[v14 + 8];
-      GameRoutine_1a0b950_alt1(v17, v7, v16);
+      plt_memcpy_alt1(v17, v7, v16);
       a1[1] = v17;
       a1[2] = v6;
       a1[3] = v15;
@@ -132,7 +132,7 @@ void game_evt_11dd290(_QWORD* a1, __int64 a2)
         v32 = (__int64)&v24[v29 + -8 * v25];
         *(_QWORD*)&v24[v29] = a2;
         v22 = (__int64)&v24[v29 + 8];
-        GameRoutine_1a0b950_alt1(v32, v23, v31);
+        plt_memcpy_alt1(v32, v23, v31);
         v19[4] = v32;
         v19[5] = v22;
         v19[6] = v30;
@@ -155,7 +155,7 @@ void game_evt_11dd290(_QWORD* a1, __int64 a2)
       _ZSt28__throw_bad_array_new_lengthB8nn210108v();
     }
   LABEL_36:
-    GameRoutine_77fcf0();
+    std_vector_throw_length_error();
   }
 }
 

@@ -4,7 +4,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameHr_16d99a0(__int64, __int64);
+__int64 ProcEducateUnitMenu_16d99a0_hr(__int64, __int64);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -228,7 +228,7 @@ __int64 ProcEducateUnitMenu_Unknown100(__int64 a1)
   else {
     v12 = 0;
   }
-  GameHr_16d99a0(a1, v12);
+  ProcEducateUnitMenu_16d99a0_hr(a1, v12);
   return 9;
 }
 

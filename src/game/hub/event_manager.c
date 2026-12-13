@@ -68,7 +68,7 @@ __int64 EventManager_cbc720_alt1(_QWORD, _QWORD,
                                  _QWORD) __asm__("EventManager_cbc720");
 __int64 game_10ca6e0(__int64 result);
 __int64 game_unnamed_d59fd0(__int64);
-__int64 GameHr_d827e0(__int64 result);
+__int64 EventManager_d827e0_hr(__int64 result);
 __int64 memcmp_alt1(_QWORD, _QWORD) __asm__("memcmp");
 __int64 nn_mem_StandardAllocator_Free_alt1(_QWORD, long double) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -329,7 +329,7 @@ __int64 EventManager_cbaf20(__int64 a1)
 LABEL_20:
   v12 = *(_QWORD*)(a1 + 112);
   EventManager_cbb140(*(_QWORD*)GameData_212dc68);
-  GameHr_d827e0(v12);
+  EventManager_d827e0_hr(v12);
   EventManager_d7ac20(*(_QWORD*)(a1 + 96));
   result = game_10ca6e0(*(_QWORD*)(a1 + 128));
   v17 = *(_QWORD**)(a1 + 152);

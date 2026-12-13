@@ -16,7 +16,7 @@ __int64 GameHr_14c6620(__int64);
 __int64 game_gmap_ProcGmapPhaseSeq_TryConfirmTurnEnd_14cb390(_QWORD);
 __int64 GameHr_15255d0(_QWORD);
 __int64 GameHr_1544c00(_QWORD, _QWORD);
-__int64 GameHr_1546680(_QWORD);
+__int64 LayoutAccessor_1546680(_QWORD);
 __int64 GameHr_162aea0(_QWORD, _QWORD);
 __int64 GameHr_16477d0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_1712520(_QWORD, _QWORD, _QWORD);
@@ -2986,7 +2986,7 @@ __int64 ProcGmapPhaseSeq_14ca340(__int64 result)
     if (v4 != 0) {
       v11 = result;
       if ((TroopMgr_1347760() & 1) != 0 || TroopMgr_1347860() == 0) {
-        return GameHr_1546680(v11);
+        return LayoutAccessor_1546680(v11);
       }
       else {
         return LayoutAccessor_1555150(v11, 0);

@@ -71,7 +71,7 @@ __int64 GameHr_92b980(__int64, unsigned __int8);
 __int64 game_HashString(__int64 result);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 std___1___shared_weak_count_lock(__int64);
-bool GameHr_1953f60(__int64);
+bool StableSceneDiff_1953f60_hr(__int64);
 extern _UNKNOWN* GameData_2176150;
 extern _UNKNOWN* std___1_piecewise_construct_ptr;
 extern __int64 (*GameData_2119330[])();
@@ -916,7 +916,7 @@ LABEL_27:
     }
     v19 = *(_QWORD*)(v1 + 96);
   }
-  v20 = GameHr_1953f60(v19);
+  v20 = StableSceneDiff_1953f60_hr(v19);
   v21 = &fw_memory_g_heap_manager;
   if (v20) {
     v22 = fw_memory_HeapManager_Allocate_alt1(fw_memory_g_heap_manager, 40, 16,

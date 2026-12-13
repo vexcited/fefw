@@ -58,7 +58,7 @@ __int64 nn_mem_StandardAllocator_Free_alt1(_QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64 FieldActor_1802e00_alt1(_QWORD* a1,
                                 _QWORD* a2) __asm__("FieldActor_1802e00");
-__int64 GameHr_17fc8e0(float);
+__int64 FieldActor_17fc8e0_hr(float);
 __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
         _QWORD, _QWORD, _QWORD);
@@ -1395,7 +1395,7 @@ LABEL_93:
         }
         if (*(_BYTE*)(v62 + 72) == 1) {
           v67 = v61;
-          GameHr_17fc8e0(*(float*)(v62 + 76));
+          FieldActor_17fc8e0_hr(*(float*)(v62 + 76));
           v61 = v67;
         }
         if (*(_BYTE*)(v62 + 88) == 1) {

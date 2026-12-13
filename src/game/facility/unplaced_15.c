@@ -706,7 +706,7 @@ void GameHr_1464bd0(_QWORD*, __int64, int, int);
 void RelianceCheck_19a7f00(__int64, __int64, int);
 void SceneTalk_1497180(unsigned __int8*, __int64, unsigned __int64, __int64,
                        __int64, unsigned __int64, int);
-void __attribute__((noreturn)) GameRoutine_705570();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __cxa_guard_release(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __int64 game_facility_929c20(__int64 a1);
@@ -964,7 +964,7 @@ void game_facility_1409ea0(__int64 a1)
       goto LABEL_19;
     }
   LABEL_59:
-    GameRoutine_705570(),
+    std_vector_throw_length_error(),
         v40 = COERCE_AS(__typeof__(v40),
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
   }

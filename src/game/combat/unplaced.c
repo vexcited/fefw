@@ -15,7 +15,7 @@ __attribute__((swiftcall)) void CombatLegionManager_e2dfe0(PSEUDO_X8, float);
 __attribute__((swiftcall)) void game_combat_10690a0(PSEUDO_X8, __int64);
 __attribute__((swiftcall)) void game_combat_10691b0(PSEUDO_X8, _QWORD* result,
                                                     __n128);
-__attribute__((swiftcall)) void GameRoutine_10692c0(PSEUDO_X8, int32x2_t*);
+__attribute__((swiftcall)) void game_combat_10692c0_rt(PSEUDO_X8, int32x2_t*);
 __attribute__((swiftcall)) void game_combat_106b310(PSEUDO_X8, float*, float*,
                                                     float result);
 __attribute__((swiftcall)) void GameRoutine_e5dab0(PSEUDO_X8, _QWORD, _QWORD,
@@ -111,7 +111,7 @@ void game_combat_e3f8b0(_QWORD*);
 void game_unnamed_e9f860();
 void Registration_a5aca0(__int64);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_e334b0();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __attribute__((noreturn)) String_60a250(const char*);
 void game_111f610(float32x4_t*);
 __int64 game_combat_d360c0(__int64 a1, unsigned int a2, __int64* a3);
@@ -159,7 +159,7 @@ __attribute__((swiftcall)) void game_combat_10692c0(PSEUDO_X8, __int64 result);
 __int64 GameHr_e40be0(__int64 result, char);
 __int64 GameHr_e40f80(__int64, unsigned int*);
 __int64 GameRoutine_106dcd0_alt1(_QWORD*, char, char) __asm__("GameHr_106dcd0");
-__int64 GameRoutine_106e320_alt1(_QWORD*) __asm__("game_combat_106e320");
+__int64 game_combat_106e320_rt_alt1(_QWORD*) __asm__("game_combat_106e320");
 __int64 game_combat_e43d60_alt2(__int64 result) __asm__("game_combat_e43d60");
 __int64 std___1___shared_weak_count___release_weak_alt2(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
@@ -594,7 +594,7 @@ __int64 game_combat_e326e0(__int64 a1, __int64* a2)
   }
   if (v6 < 0) {
   LABEL_96:
-    GameRoutine_e334b0(),
+    std_vector_throw_length_error(),
         v24 = COERCE_AS(__typeof__(v24),
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
   }
@@ -3953,7 +3953,7 @@ void game_combat_106e570(_QWORD* a1)
     }
   }
 LABEL_6:
-  GameRoutine_106e320_alt1(a1);
+  game_combat_106e320_rt_alt1(a1);
   GameRoutine_106dcd0_alt1(a1, 0, 0);
   v6 = a1[4];
   if (v6 != 0) {

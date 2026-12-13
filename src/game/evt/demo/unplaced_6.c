@@ -25,7 +25,7 @@ __int64 GameHr_1152170();
 __int64
 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
     __int64, const char*, unsigned __int64);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 GameVariable_82e3a0(int);
 __int64 ObjectBuildCreate_c21360(__int64, __int64, unsigned __int64);
 __int64 Seq_114a7d0(__int64, unsigned __int8*);

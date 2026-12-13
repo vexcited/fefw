@@ -4,7 +4,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameHr_1875d20(__int64, __int64, int, _QWORD*);
+__int64 BlacksmithMenuItemItem_1875d20_hr(__int64, __int64, int, _QWORD*);
 __int64 game_facility_BlacksmithMenuUtil_CanRefine(_QWORD);
 extern __int64 game_TransporterConst_List_instance__ptr[6];
 __int64 BlacksmithMenuItem_Item_Unknown25(__int64 a1);
@@ -49,8 +49,8 @@ __int64 BlacksmithMenuItem_Item_Unknown25(__int64 a1)
   if (((*(__int64 (**)(__int64))(*(_QWORD*)a1 + 464LL))(a1) & 1) == 0) {
     return 1;
   }
-  GameHr_1875d20(*(_QWORD*)(a1 + 8), *(_QWORD*)(a1 + 112), *(_DWORD*)(a1 + 40),
-                 (_QWORD*)(a1 + 96));
+  BlacksmithMenuItemItem_1875d20_hr(*(_QWORD*)(a1 + 8), *(_QWORD*)(a1 + 112),
+                                    *(_DWORD*)(a1 + 40), (_QWORD*)(a1 + 96));
   return 9;
 }
 

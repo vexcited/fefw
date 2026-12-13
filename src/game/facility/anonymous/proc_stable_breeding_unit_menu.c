@@ -4,7 +4,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameHr_16c1240(__int64);
+__int64 ProcStableBreedingUnitMenu_16c1240_hr(__int64);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -257,7 +257,7 @@ __int64 ProcStableBreedingUnitMenu_Unknown100(__int64 a1)
     }
     v7[7] = v10;
   }
-  GameHr_16c1240(a1);
+  ProcStableBreedingUnitMenu_16c1240_hr(a1);
   return 9;
 }
 

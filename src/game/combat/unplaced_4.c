@@ -31,7 +31,7 @@ __int64 GameHr_e42180(__int64);
 __int64
 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
     __int64, const char*, unsigned __int64);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 GameHr_ce6740(__int64, __int64);
 __int64 game_combat_e4cdb0(unsigned __int64);
 __int64 memory_e59440(__int64, __int64);
@@ -55,7 +55,7 @@ __int64 nn_os_UnlockMutex(__int64);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 wld_Crc32(int, unsigned __int8*, unsigned __int64);
 bool GameHr_e406e0(__int64, int);
-char* GameRoutine_60a060(char*, __int64, unsigned __int64);
+char* fw_text_String_Assign_explicit_length(char*, __int64, unsigned __int64);
 char* GameHr_e37f80(__int64*, char*, char*);
 char* GameHr_e39fe0(__int64, int*);
 double cos(double);
@@ -166,8 +166,8 @@ void _ZNSt3__16vectorIN4game16UnrecoveredValueILj8ELm4ELm4EEENS_9allocatorIS3_EE
 void StateMachines_e330c0(__int64, unsigned int);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameHr_8123d0();
-void __attribute__((noreturn)) GameRoutine_a78a90();
-void __attribute__((noreturn)) GameRoutine_e3b8c0();
+void __attribute__((noreturn)) std_vector_throw_length_error_a78a90();
+void __attribute__((noreturn)) std_vector_throw_length_error_e3b8c0();
 void __attribute__((noreturn)) String_60a1d0();
 void __cxa_guard_release(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -584,7 +584,7 @@ LABEL_17:
         v23 = ((__int64)v20 - v259_.v259) >> 3;
         v24 = v23 + 1;
         if ((unsigned __int64)(v23 + 1) >> 61 != 0) {
-          GameRoutine_e3b8c0(),
+          std_vector_throw_length_error_e3b8c0(),
               v120 = COERCE_AS(__typeof__(v120),
                                PSEUDO_REGISTER(float, "s0", "=w"));
         }
@@ -2352,7 +2352,7 @@ LABEL_17:
   v96 = v95 + 1;
   if ((unsigned __int64)(v95 + 1) >> 62 != 0) {
   LABEL_128:
-    GameRoutine_a78a90();
+    std_vector_throw_length_error_a78a90();
   }
   v97 = v91 - v93;
   if (v97 >> 1 > v96) {
@@ -2793,7 +2793,7 @@ LABEL_34:
   }
   if ((v36 & 0x8000000000000000LL) != 0) {
   LABEL_128:
-    GameRoutine_a78a90();
+    std_vector_throw_length_error_a78a90();
   }
   v38 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                        v34 - v35, 16, 0);
@@ -4087,7 +4087,8 @@ LABEL_97:
     }
   }
   *(_DWORD*)(v3 + 88) = *(_DWORD*)v12;
-  GameRoutine_60a020(v5, *(const char**)(*(_QWORD*)(v12 + 8) + 32LL));
+  fw_text_String_Assign_terminated_text(
+      v5, *(const char**)(*(_QWORD*)(v12 + 8) + 32LL));
   v57 = v728_.v728[0];
   if (v728_.v728[0] != 0) {
     v58 = v728_.v728[1];
@@ -4141,7 +4142,7 @@ LABEL_97:
         goto LABEL_123;
       }
     }
-    GameRoutine_60a020(v6, *(const char**)(v68 + 8));
+    fw_text_String_Assign_terminated_text(v6, *(const char**)(v68 + 8));
     v64 = v675;
   }
 LABEL_123:
@@ -4213,7 +4214,7 @@ LABEL_123:
   v80 = *(char**)(v3 + 128);
   v81 = (&GameData_1fe5e78)[2 * *(unsigned int*)(v3 + 8)];
   v82 = strlen(v81);
-  GameRoutine_60a060(v80, (__int64)v81, v82);
+  fw_text_String_Assign_explicit_length(v80, (__int64)v81, v82);
   if ((*(_BYTE*)(v3 + 168) & 1) != 0) {
     *(_QWORD*)(v3 + 176) = 12;
     v83 = *(char**)(v3 + 184);
@@ -4816,7 +4817,8 @@ LABEL_123:
     v114[3] = v116 + 2;
     v118 = (__int64)(v114 + 3);
     *((_DWORD*)v114 + 8) = 1108344832;
-    GameRoutine_60a020((__int64)(v114 + 10), "Stratagem_Assault_Start");
+    fw_text_String_Assign_terminated_text((__int64)(v114 + 10),
+                                          "Stratagem_Assault_Start");
     if ((*(_BYTE*)(v115 + 104) & 1) != 0) {
       *(_QWORD*)(v115 + 112) = 11;
       v119 = *(char**)(v115 + 120);
@@ -4929,7 +4931,8 @@ LABEL_123:
             *(_QWORD*)(v199 + 80) = 0;
             *(_QWORD*)(v199 + 8) = 0;
             *(_DWORD*)(v199 + 32) = 1119879168;
-            GameRoutine_60a020(v199 + 80, "Stratagem_Assault_SmokeA");
+            fw_text_String_Assign_terminated_text(v199 + 80,
+                                                  "Stratagem_Assault_SmokeA");
             if ((*(_BYTE*)(v199 + 104) & 1) != 0) {
               *(_QWORD*)(v199 + 112) = 11;
               v200 = *(char**)(v199 + 120);
@@ -7951,7 +7954,7 @@ LABEL_123:
                                                                                                   v629 +
                                                                                               8) =
                                                                                                 1128464384;
-                                                                                            GameRoutine_60a020(
+                                                                                            fw_text_String_Assign_terminated_text(
                                                                                                 (__int64)(v629 +
                                                                                                           10),
                                                                                                 "Stratagem_Chariot_SmokeA");

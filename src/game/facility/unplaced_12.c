@@ -87,7 +87,7 @@ void _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108
     __int64*);
 void GameHr_a853b0(__int64);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_6e5a20();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __attribute__((noreturn)) String_60a1d0();
 void game_menu_BasicMenu_Destroy_BasicMenu(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -1237,7 +1237,7 @@ LABEL_56:
       _ZSt28__throw_bad_array_new_lengthB8nn210108v();
     }
   LABEL_151:
-    GameRoutine_6e5a20();
+    std_vector_throw_length_error();
   }
   *v75 = 5;
   v77 = (__int64)(v75 + 1);

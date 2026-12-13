@@ -224,8 +224,8 @@ __int64 UnitActor_81a540_alt1(__int64, unsigned int,
                               __int64) __asm__("UnitActor_81a540");
 __int64 game_gmap_133f780(__int64 result, _DWORD* a2, char a3);
 _BYTE* ProcInst_657a50_alt1(__int64, char) __asm__("ProcInst_657a50");
-__int64 GameRoutine_13412c0_alt1(float32x4_t*, float32x4_t*,
-                                 float) __asm__("game_gmap_13412c0");
+__int64 game_gmap_13412c0_rt_alt1(float32x4_t*, float32x4_t*,
+                                  float) __asm__("game_gmap_13412c0");
 __int64 GameRoutine_718280_alt1() __asm__("GameHr_718280");
 __int64 GameRoutine_ae0560_alt1() __asm__("GameHr_ae0560");
 __int64 ProcInst_657850_alt1(__int64, __int64, __int64, char,

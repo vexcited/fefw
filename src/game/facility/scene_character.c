@@ -83,7 +83,7 @@ __int64 SceneCharacter_1401e50_alt1(__int64 a1,
 __int64 SceneCharacter_1401f80(__int64 a1, float a2);
 _QWORD* SceneCharacter_14020c0(__int64 a1);
 __int64 SceneCharacter_Unknown2(__int64 result);
-__int64 GameHr_1413100(_QWORD);
+__int64 SceneCharacter_1413100_hr(_QWORD);
 __int64 game_facility_1984d70(_QWORD);
 __int64 GameHr_a0d9a0(_QWORD);
 __int64 LocatorModule_a7c2c0(_QWORD, __int64);
@@ -2786,7 +2786,7 @@ __int64 SceneCharacter_1402240(_QWORD* a1, __int64* a2)
   if (v9 != 0) {
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v9 + 8), 1u,
                               memory_order_relaxed);
-    GameHr_1413100(v8);
+    SceneCharacter_1413100_hr(v8);
     if (atomic_fetch_add((atomic_ullong* volatile)(v9 + 8),
                          0xFFFFFFFFFFFFFFFFLL) == 0) {
       (*(void (**)(__int64))(*(_QWORD*)v9 + 16LL))(v9);
@@ -2794,7 +2794,7 @@ __int64 SceneCharacter_1402240(_QWORD* a1, __int64* a2)
     }
   }
   else {
-    GameHr_1413100(v8);
+    SceneCharacter_1413100_hr(v8);
   }
   v11 = a1[18];
   v10 = a1[19];

@@ -13,7 +13,7 @@ __int64
         _QWORD, _QWORD);
 __int64 GameHr_65f7a0(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_65f9a0(_QWORD, _QWORD, _QWORD);
-__int64 GameHr_d35bc0(__int64 result);
+__int64 game_combat_PhotoSpots_d35bc0_hr(__int64 result);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_HashString32(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -329,7 +329,7 @@ void game_combat_PhotoSpots_PhotoSpots_lambda0_Invoke(__int64 a1, __int64 a2)
     v85 = v2 + 1;
   }
   else {
-    GameHr_d35bc0(*(_QWORD*)(a1 + 8));
+    game_combat_PhotoSpots_d35bc0_hr(*(_QWORD*)(a1 + 8));
     v85 = v2 + 1;
     if (*(_BYTE*)(a2 + 64) != 1) {
       v46 = 0x4EC4EC4EC4EC4EC5LL * ((__int64)(v2[2] - v2[1]) >> 3);
@@ -666,7 +666,7 @@ LABEL_57:
     } while (0x4EC4EC4EC4EC4EC5LL * ((__int64)(v2[2] - v2[1]) >> 3) > v55);
   }
   if (*(_BYTE*)(a2 + 64) == 1) {
-    GameHr_d35bc0((__int64)v2);
+    game_combat_PhotoSpots_d35bc0_hr((__int64)v2);
   }
 }
 

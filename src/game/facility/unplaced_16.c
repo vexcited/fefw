@@ -13,7 +13,7 @@ __int64 MapSortieMenu_871860(__int64, __int64, __int64, __int64, __int64);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_os_LockMutex(__int64);
 __int64 nn_os_UnlockMutex(__int64);
-char* GameRoutine_60a020(char*, const char*);
+char* fw_text_String_Assign_terminated_text(char*, const char*);
 char* GameHr_67ed20(_QWORD*);
 extern _UNKNOWN game_g_random_mutex;
 extern __int64 (*GameData_20e1f48[])();
@@ -280,7 +280,7 @@ LABEL_44:
   strcpy(v28, "MID_Shop_Aquisition");
   v29 = (const char*)(*(__int64 (**)(_QWORD*))(*v5 + 24LL))(v5);
   if (v29 != nullptr) {
-    GameRoutine_60a020((char*)v11 + 1496, v29);
+    fw_text_String_Assign_terminated_text((char*)v11 + 1496, v29);
   }
   f_.v36[2] = v17;
   f_.v41 = v17;

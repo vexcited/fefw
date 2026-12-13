@@ -42,7 +42,7 @@ unsigned __int64 strlen_plt(const char*);
 unsigned __int64 fs_6360e0(__int64, __int64, unsigned __int64, char, int);
 void Manager_d9d980(_QWORD*);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_d9d8b0();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __attribute__((noreturn)) String_60a1d0();
 void __attribute__((noreturn)) String_60a230();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -223,7 +223,7 @@ void game_hub_d99480(_QWORD* a1, char* a2, char a3)
         v36 = v32 - v35;
         v37 = 1 - 0x5555555555555555LL * ((__int64)(v32 - v35) >> 3);
         if (v37 > 0xAAAAAAAAAAAAAAALL) {
-          GameRoutine_d9d8b0();
+          std_vector_throw_length_error();
         }
         v38 = 0xAAAAAAAAAAAAAAABLL * ((__int64)(v33 - v35) >> 3);
         if (2 * v38 > v37) {

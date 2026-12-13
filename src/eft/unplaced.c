@@ -15,12 +15,12 @@ extern __int64 GameData_212e9d0[4];
 extern __int64 GameData_212e9d8[3];
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_bcb7a0();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 __attribute__((swiftcall)) void eft_bc9d40(PSEUDO_X8 x8_, __int64 result,
                                            __int64 a2);
 __attribute__((swiftcall)) void eft_bc9e40(PSEUDO_X8 x8_, __int64 a1);
 __attribute__((swiftcall)) void
-GameRoutine_c52150_alt1(PSEUDO_X8, __int64) __asm__("wld_c52150");
+wld_c52150_rt_alt1(PSEUDO_X8, __int64) __asm__("wld_c52150");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
@@ -165,7 +165,7 @@ __attribute__((swiftcall)) void eft_bc9e40(PSEUDO_X8 x8_, __int64 a1)
   a2[5] = v5 + 16;
   a2[6] = 0;
   v7 = std___1___shared_weak_count_lock_alt1(v6);
-  GameRoutine_c52150_alt1(
+  wld_c52150_rt_alt1(
       (void*)(&v56_.v56),
       *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(a1 + 160) + 288LL) + 872LL));
   v8 = v56_.v57;
@@ -212,7 +212,7 @@ __attribute__((swiftcall)) void eft_bc9e40(PSEUDO_X8 x8_, __int64 a1)
     v25 = (char*)v14 - v24;
     v26 = 0x2E8BA2E8BA2E8BA3LL * (((__int64)v14 - v24) >> 3) + 1;
     if (v26 > 0x2E8BA2E8BA2E8BALL) {
-      GameRoutine_bcb7a0();
+      std_vector_throw_length_error();
     }
     v27 = fw_memory_g_heap_manager_ptr;
     v28 = 0x2E8BA2E8BA2E8BA3LL * ((__int64)(v15 - v24) >> 3);

@@ -94,10 +94,10 @@ __int64 GameRoutine_157c220_alt1(__int64*, int, int, char,
                                  char) __asm__("GameRoutine_157c220");
 __int64 std_shared_ptr_dtor_alt1(__int64 result) __asm__(
     "_ZNSt3__110shared_ptrIN4game11UnrecoveredILj59EEEED2B8nn210108Ev");
-__int64 GameRoutine_174dd80_alt1(__int64 result, __int64*, int,
-                                 int) __asm__("GameHr_174dd80");
-__int64 GameRoutine_174dd80_alt2(__int64 result, __int64, int,
-                                 int) __asm__("GameHr_174dd80");
+__int64 GaugeUtil_174dd80_rt_alt1(__int64 result, __int64*, int,
+                                  int) __asm__("GaugeUtil_174dd80_hr");
+__int64 GaugeUtil_174dd80_rt_alt2(__int64 result, __int64, int,
+                                  int) __asm__("GaugeUtil_174dd80_hr");
 __int64 GameRoutine_1841190_alt1(__int64,
                                  unsigned __int8) __asm__("GameHr_1841190");
 __int64 GameRoutine_1841470_alt1(__int64,
@@ -166,7 +166,7 @@ std_weak_ptr_ui_LayoutAccessor_GetControl_9d5180_alt1(
 __int64* Util_1580bf0_alt1(__int64* result, __int64, unsigned int, char, char,
                            char, char, char) __asm__("Util_1580bf0");
 __int64 Alignment_56b600_alt1(__int64 result) __asm__("Alignment_56b600");
-__int64 GameHr_174dd80(__int64 result, __int64, int, int);
+__int64 GaugeUtil_174dd80_hr(__int64 result, __int64, int, int);
 __int64 GameRoutine_90c6c0_alt1(__int64 result, int) __asm__("GameHr_90c6c0");
 __int64 LayoutAccessor_155e830_alt1(__int64 result,
                                     char) __asm__("LayoutAccessor_155e830");
@@ -746,7 +746,7 @@ __int64 GaugeUtil_174e4e0(__int64 a1, int a2)
           }
           GameRoutine_1841fc0_alt1(v71, v57);
           LayoutAccessor_1560070_alt1((void*)(&v72_.v72), v53, "L_Gauge");
-          GameRoutine_174dd80_alt1(a1, &v72_.v72, v69, v70);
+          GaugeUtil_174dd80_rt_alt1(a1, &v72_.v72, v69, v70);
           if (v72_.v73 != 0) {
             std___1___shared_weak_count___release_weak_alt2(v72_.v73);
           }
@@ -2308,7 +2308,7 @@ LABEL_16:
     GameRoutine_1841470_alt1(v26, v4);
     ui_LayoutAccessor_SetPaneVisible_alt2((__int64)v20, "L_Gauge", v24 & 1);
     LayoutAccessor_1560070_alt1((void*)(&v40_.v40), v20, "L_Gauge");
-    GameHr_174dd80(a1, (__int64)&v40_.v40, v17, v18);
+    GaugeUtil_174dd80_hr(a1, (__int64)&v40_.v40, v17, v18);
     if (v40_.v41 != 0) {
       std___1___shared_weak_count___release_weak_alt2(v40_.v41);
     }
@@ -2673,7 +2673,7 @@ __int64 GaugeUtil_MasteryExpChangeSmall_Unknown7(__int64 a1)
         }
         v26 = *(_DWORD*)(GameData_21d99a8 + 4 * v25);
         LayoutAccessor_1560070_alt1((void*)(&v28_.v28), v4, "L_Gauge");
-        GameHr_174dd80(a1, (__int64)&v28_.v28, v23, v26);
+        GaugeUtil_174dd80_hr(a1, (__int64)&v28_.v28, v23, v26);
         if (v28_.v29 != 0) {
           std___1___shared_weak_count___release_weak_alt2(v28_.v29);
         }
@@ -3338,7 +3338,7 @@ __int64 GaugeUtil_17512a0(__int64 a1, int a2)
           }
         }
         LayoutAccessor_1560070_alt1((void*)(&v110_.v110), v79, "L_Gauge");
-        GameHr_174dd80(a1, (__int64)&v110_.v110, v88, v95);
+        GaugeUtil_174dd80_hr(a1, (__int64)&v110_.v110, v88, v95);
         if (v110_.v111 != 0) {
           std___1___shared_weak_count___release_weak_alt2(v110_.v111);
         }

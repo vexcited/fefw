@@ -27,9 +27,9 @@ __int64 game_combat_JostleManager_JostleManager_lambda1_Invoke(__int64 result);
 __attribute__((swiftcall)) void game_e9fe30(PSEUDO_X8, __int64*, __n128 result);
 __attribute__((swiftcall)) void collision_670c60(PSEUDO_X8, float32x4_t* result,
                                                  float32x4_t*, __int64);
-__int128* GameHr_e9f150(__int64);
+__int128* JostleManager_e9f150_hr(__int64);
 __int64 CharacterBuilder_1083e90(_QWORD*, __int64);
-__int64 GameHr_e9ef40(_QWORD, _QWORD);
+__int64 JostleManager_e9ef40_hr(_QWORD, _QWORD);
 __int64 GameHr_e9fce0(__int64*, __int64, _BYTE*);
 __int64
 JostleManager_ea2250_alt1(__int64 result) __asm__("JostleManager_ea2250");
@@ -1246,12 +1246,12 @@ LABEL_38:
       atomic_fetch_add_explicit((atomic_ullong* volatile)(v27 + 16), 1u,
                                 memory_order_relaxed);
       v50_.v51 = *v10;
-      GameHr_e9ef40(v23 + 3, v50_.v50);
+      JostleManager_e9ef40_hr(v23 + 3, v50_.v50);
       *(__n128*)&v29 = std___1___shared_weak_count___release_weak_alt1(v27);
     }
     else {
       v50_.v51 = *v10;
-      v28 = GameHr_e9ef40(v23 + 3, v50_.v50);
+      v28 = JostleManager_e9ef40_hr(v23 + 3, v50_.v50);
     }
     v30 = *((_DWORD*)v25 + 26);
     *v8 = v24;
@@ -2493,7 +2493,7 @@ void JostleManager_ea2a20(__int64 a1)
           if (v122 > 0x0.0p+0f) {
             v166 = *v19;
             LODWORD(v123) = LANES128(*(v19)).n128_u64[1];
-            v124 = GameHr_e9f150(v64),
+            v124 = JostleManager_e9f150_hr(v64),
             v117 =
                 COERCE_AS(__typeof__(v117), PSEUDO_REGISTER(float, "s0", "=w")),
             v119 =
@@ -2510,7 +2510,7 @@ void JostleManager_ea2a20(__int64 a1)
                 COERCE_AS(__typeof__(v99), PSEUDO_REGISTER(float, "s0", "=w"));
             v161 = COERCE_AS(float32x4_t, *v124);
             v125 = COERCE_FLOAT(*((_QWORD*)v124 + 1));
-            v126 = (float32x4_t*)GameHr_e9f150(v67),
+            v126 = (float32x4_t*)JostleManager_e9f150_hr(v67),
             v117 =
                 COERCE_AS(__typeof__(v117), PSEUDO_REGISTER(float, "s0", "=w")),
             v119 =
@@ -2638,7 +2638,7 @@ void JostleManager_ea2a20(__int64 a1)
           }
           v164 = *v19;
           LODWORD(v73) = LANES128(*(v19)).n128_u64[1];
-          v74 = GameHr_e9f150(v64),
+          v74 = JostleManager_e9f150_hr(v64),
           v117 =
               COERCE_AS(__typeof__(v117), PSEUDO_REGISTER(float, "s0", "=w")),
           v119 =
@@ -2729,7 +2729,7 @@ void JostleManager_ea2a20(__int64 a1)
             }
             v165 = *v19;
             LODWORD(v96) = LANES128(*(v19)).n128_u64[1];
-            v97 = GameHr_e9f150(v67),
+            v97 = JostleManager_e9f150_hr(v67),
             v117 =
                 COERCE_AS(__typeof__(v117), PSEUDO_REGISTER(float, "s0", "=w")),
             v119 =

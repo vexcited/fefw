@@ -125,18 +125,18 @@ void GameRoutine_1728e00();
 
 void TroopMgr_134e920();
 
-void __attribute__((noreturn)) GameRoutine_132ba50();
+void __attribute__((noreturn)) std_vector_throw_length_error_132ba50();
 
-void __attribute__((noreturn)) GameRoutine_13549e0();
+void __attribute__((noreturn)) std_vector_throw_out_of_range();
 
-void __attribute__((noreturn)) GameRoutine_14b6540();
+void __attribute__((noreturn)) std_vector_throw_length_error_14b6540();
 
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 
-void __attribute__((noreturn)) GameRoutine_888610();
+void __attribute__((noreturn)) std_vector_throw_length_error_888610();
 
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 
@@ -476,7 +476,7 @@ void game_gmap_14b59c0(_QWORD* a1, float32x4_t*** a2)
         v19 = a1[20];
         v20 = 1 - 0x5555555555555555LL * (((__int64)v15 - v19) >> 4);
         if (v20 > 0x555555555555555LL) {
-          GameRoutine_14b6540();
+          std_vector_throw_length_error_14b6540();
         }
         v33 = v18;
         v21 = 0xAAAAAAAAAAAAAAABLL * ((__int64)(v14 - v19) >> 4);

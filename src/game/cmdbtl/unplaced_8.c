@@ -18,7 +18,7 @@ extern __int64 fw_memory_g_heap_manager;
 extern char GameData_2234878;
 float CmdBtlUnit_e7d750(_QWORD*);
 int __cxa_guard_acquire(__int64);
-void __attribute__((noreturn)) GameRoutine_ea6540();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __cxa_guard_release(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __int64 game_cmdbtl_ea9100(__int64 result, _QWORD* a2, _QWORD* a3,
@@ -182,7 +182,7 @@ __int64 game_cmdbtl_ea9100(__int64 result, _QWORD* a2, _QWORD* a3,
     v24 = v22 >= 0x555555555555555LL ? 0xAAAAAAAAAAAAAAALL : v23;
     if (v24 > 0xAAAAAAAAAAAAAAALL) {
     LABEL_60:
-      GameRoutine_ea6540();
+      std_vector_throw_length_error();
     }
     v25 = 3 * v24;
     result = fw_memory_HeapManager_Allocate(fw_memory_g_heap_manager, 24 * v24,

@@ -147,7 +147,7 @@ void Manager_d54e40(__int64);
 void Manager_d9d980(_QWORD*);
 void PopupController_d7f820(__int64*, __int64, __int64*, __int64, __int64,
                             __int64, __int64);
-void __attribute__((noreturn)) GameRoutine_64aa00();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __cxa_guard_release(__int64);
 void game_1023ae0(__int64);
 void game_hub_cabb20(float32x4_t*);
@@ -458,7 +458,7 @@ void game_hub_d5c4a0(__int64* a1, __int64* a2, __int64* a3, long double a4,
   }
   else {
     if (0xAAAAAAAAAAAAAAABLL * (v14 >> 3) >= 0xAAAAAAAAAAAAAABLL) {
-      GameRoutine_64aa00();
+      std_vector_throw_length_error();
     }
     v15 = (__int64*)fw_memory_HeapManager_Allocate(
         *(_QWORD*)fw_memory_g_heap_manager_ptr, (char*)v13 - (char*)v12, 16, 0);

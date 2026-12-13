@@ -49,7 +49,7 @@ void BattleSide_Destructor(_QWORD*);
 void FloatingHelp_18ae010(__int64*, _QWORD*);
 void FloatingHelp_18ae160(unsigned int, __int64, _QWORD*, _QWORD*, __int64*);
 void GameHr_6c2b50(__int64);
-void __attribute__((noreturn)) GameRoutine_18883b0();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void game_map_790ba0(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -64,8 +64,8 @@ _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
 
 _QWORD* FloatingHelp_18ae160_alt1(unsigned int, __int64, _QWORD*, _QWORD*,
                                   __int64*);
-__attribute__((swiftcall)) void GameRoutine_15b71b0_alt1(PSEUDO_X8, __int64,
-                                                         __int64);
+__attribute__((swiftcall)) void
+std_weak_ptr_ui_Layout_GetControl_alt1(PSEUDO_X8, __int64, __int64);
 __int64 FloatingHelp_18ade60_alt1(__int64*);
 __int64 memcpy_plt(__int64, __int64, unsigned __int64);
 char* ui_control_1886bc0_alt1(_QWORD*, int);
@@ -742,8 +742,8 @@ LABEL_49:
   }
   v173_.v173 = (__int64 (***)(__int64))v35;
   v173_.v174 = v37;
-  GameRoutine_15b71b0_alt1((void*)((__int64*)&v177_.v177), (*a2)[10],
-                           (__int64)&v173_.v173);
+  std_weak_ptr_ui_Layout_GetControl_alt1((void*)((__int64*)&v177_.v177),
+                                         (*a2)[10], (__int64)&v173_.v173);
   if (v177_.v178 == nullptr) {
     v40 = 0;
   LABEL_60:
@@ -845,7 +845,7 @@ LABEL_72:
                   v132 = v129 + (((char*)v177_.v178 - (char*)v177_.v177) >> 4);
                   if (v132 >> 60 != 0) {
                   LABEL_300:
-                    GameRoutine_18883b0();
+                    std_vector_throw_length_error();
                   }
                   if ((__int64)(v177_.v179 - (_QWORD)v177_.v177) >> 3 > v132) {
                     v132 = (__int64)(v177_.v179 - (_QWORD)v177_.v177) >> 3;
@@ -985,8 +985,8 @@ LABEL_72:
         LODWORD(v107) = 3;
         goto LABEL_249;
       }
-      GameRoutine_15b71b0_alt1((void*)((__int64*)&v167_.v167), *v101,
-                               (__int64)&v173_.v173);
+      std_weak_ptr_ui_Layout_GetControl_alt1((void*)((__int64*)&v167_.v167),
+                                             *v101, (__int64)&v173_.v173);
       v169_.v169 = nullptr;
       if (v167_.v168 == nullptr) {
         goto LABEL_217;

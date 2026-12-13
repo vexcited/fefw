@@ -13,7 +13,7 @@ _ZNSt3__110__function12__value_funcIFvPN4game11UnrecoveredILj27EEEEE4swapB8nn210
     _QWORD* result, _QWORD*);
 __int64 memchr_plt(__int64, int, unsigned __int64);
 __int64 memmove_plt(__int64, __int64, unsigned __int64);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 GameHr_a85860(__int64, __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_HashString(__int64 result);
@@ -355,7 +355,7 @@ LABEL_62:
   v53_.v71 = *(_QWORD*)GameData_212c548;
   v53_.v72 = v41;
   v53_.v73 = 1;
-  GameRoutine_60a020((__int64)v53_.v56, a2);
+  fw_text_String_Assign_terminated_text((__int64)v53_.v56, a2);
   if ((v74_.v74 & 1) != 0) {
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
         &v53_.v53, (__int64)v74_.v76, v74_.v75);

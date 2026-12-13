@@ -6,7 +6,7 @@ __attribute__((swiftcall)) void game_hub_cb8620(PSEUDO_X8, _QWORD, _QWORD);
 __attribute__((swiftcall)) void game_hub_cb8930(PSEUDO_X8, __int64, __int64,
                                                 __int64);
 __int64 CharacterModel_cf5c00(__int64);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 HubCharacterNatives_cabfc0(__int64 result, char);
 __int64 HubCharacterNatives_cb83a0(__int64, __int64*);
 __int64 HubCharacterNatives_cea6b0(__int64 result);
@@ -224,7 +224,8 @@ __attribute__((swiftcall)) void game_hub_cb9480(PSEUDO_X8 x8_, __int64 a1,
         v26 = 0;
       }
       game_hub_cb8620((void*)(v63), v16, a2);
-      GameRoutine_60a020((__int64)&v64_.v64, GameData_1a9180c);
+      fw_text_String_Assign_terminated_text((__int64)&v64_.v64,
+                                            GameData_1a9180c);
       game_hub_cb8930((void*)(&v61_.v61), a1, (__int64)v63, 0x100000000LL);
       v39 = v61_.v62;
       if (v61_.v62 != 0) {

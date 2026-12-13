@@ -4,7 +4,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameHr_10f59e0(_QWORD);
+__int64 CharacterAura_10f59e0_hr(_QWORD);
 __int64 GameHr_14a1390(_QWORD, _QWORD);
 __int64 GameHr_14a16a0(_QWORD, _QWORD, float);
 __int64 __cxa_guard_acquire(_QWORD);
@@ -23,7 +23,7 @@ __int64* Manager_bc6460(_QWORD*, float32x4_t*, char);
 __int64 CharacterBuilder_1083e90(_QWORD*, __int64);
 __int64 GameHr_10f5420(__int64, __int64);
 __int64 GameHr_10f8960(_BYTE*, __int64**);
-__int64 GameHr_10f8d80(__int64 result);
+__int64 CharacterAura_10f8d80_hr(__int64 result);
 __int64 wld_bd16c0(_QWORD*, __int64**);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 wld_Crc32_alt1(int, unsigned __int8*,
@@ -60,7 +60,7 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 bool GameHr_108e940(const char*);
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
-void GameRoutine_10f59e0_alt1(_QWORD*) __asm__("GameHr_10f59e0");
+void CharacterAura_10f59e0_rt_alt1(_QWORD*) __asm__("CharacterAura_10f59e0_hr");
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 void game_character_CharacterAura_ChangeViewMode_lambda0_Invoke(__int64 a1,
                                                                 __int64 a2);
@@ -573,7 +573,7 @@ LABEL_145:
             goto LABEL_164;
           }
         LABEL_166:
-          v96 = GameHr_10f8d80(v90);
+          v96 = CharacterAura_10f8d80_hr(v90);
           result = GameHr_10f5420(v89, v96);
           goto LABEL_167;
         }
@@ -696,8 +696,8 @@ void game_character_CharacterAura_Cleanup_lambda0_Invoke(__int64 a1, __int64 a2)
           }
           *(_QWORD*)(v5 + 120) = v6;
           *(_DWORD*)(v5 + 24) = 0;
-          GameRoutine_10f59e0_alt1((_QWORD*)(v5 + 32));
-          GameRoutine_10f59e0_alt1((_QWORD*)(v5 + 72));
+          CharacterAura_10f59e0_rt_alt1((_QWORD*)(v5 + 32));
+          CharacterAura_10f59e0_rt_alt1((_QWORD*)(v5 + 72));
           v9 = *(_QWORD*)(v5 + 112);
           for (j = *(_QWORD*)(v5 + 120); j != v9; j -= 16) {
             v11 = *(_QWORD*)(j - 8);

@@ -112,9 +112,9 @@ char* CausationFile_DeletingDestructor_9dc130(__int64 a1, unsigned int a2);
 __int64 game_VariableManager_SetFlag(__int64 result, int);
 __int64 CausationFile_DeletingDestructor_9dc300(__int64 a1);
 extern char GameData_1a9f09e;
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
-void __attribute__((noreturn)) GameRoutine_9ddeb0();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -1148,7 +1148,7 @@ void CausationFile_DeletingDestructor_9ddae0(__int64* a1, unsigned __int64 a2)
     v5 = (__int64)v2 - *a1;
     v6 = a2 - 0x3333333333333333LL * (v5 >> 3);
     if (v6 > 0x666666666666666LL) {
-      GameRoutine_9ddeb0();
+      std_vector_throw_length_error();
     }
     v7 = fw_memory_g_heap_manager_ptr;
     v8 = 0xCCCCCCCCCCCCCCCDLL * ((v3 - *a1) >> 3);
@@ -1163,7 +1163,7 @@ void CausationFile_DeletingDestructor_9ddae0(__int64* a1, unsigned __int64 a2)
     }
     if (v9 != 0) {
       if (v9 > 0x666666666666666LL) {
-        GameRoutine_60a210_alt1();
+        std_throw_bad_array_new_length_alt1();
       }
       v10 = a2;
       v11 = fw_memory_HeapManager_Allocate_alt1(

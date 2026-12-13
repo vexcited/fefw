@@ -44,7 +44,7 @@ unsigned __int64 strlen(const char*);
 void game_cutscene_180db80(__int64*, __int64, __int64);
 void GameRoutine_1811e40();
 void nn_vfx_bc6f60(__int64, __int64);
-void __attribute__((noreturn)) GameRoutine_1800840();
+void __attribute__((noreturn)) std_vector_throw_out_of_range();
 void __attribute__((noreturn)) GameHr_8123d0();
 void __cxa_guard_release(__int64);
 void game_cutscene_ActorList_SetupSorted(__int64, __int64, __int64);
@@ -62,7 +62,7 @@ float game_cutscene_181acc0(__int64 result);
 __int64 game_ce5d20(__int64, __int64, __int64, __int64, unsigned __int64, char);
 extern __int64 (*game_17e70c0_ptr)();
 void GameHr_ce5c00(__int64);
-__int64 GameHr_1811e80();
+__int64 game_cutscene_ActorList_1811e80();
 __int64 game_cutscene_17ffec0_alt1(__int64 result, __int64, __int64);
 __int64 game_cutscene_1800020_alt1(__int64 result, __int64, __int64);
 
@@ -165,7 +165,7 @@ float game_cutscene_17fb4a0(__int64* a1, float a2, float a3)
         }
       }
     LABEL_30:
-      GameRoutine_1800840();
+      std_vector_throw_out_of_range();
     }
   }
   result = *((float*)&v25 + 1);

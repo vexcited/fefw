@@ -277,7 +277,7 @@ __int64* fs_645770_alt1(__int64* a1, __int64* a2, __int64* a3, __int64* a4,
 bool Manager_645980(__int64* a1, __int64* a2);
 extern __int64 (*GameData_1fbf968[])();
 extern __int64 (*GameData_1fbfa50[])();
-__int64 GameHr_17d4db0(__int64, __int64);
+__int64 Registration_17d4db0(__int64, __int64);
 __int64 GameHr_632cd0_alt1(__int64, __int64);
 _QWORD* GameHr_633980_alt1(_QWORD* result, __int64*);
 const char* Manager_a4aea0_alt1(__int64);
@@ -304,7 +304,7 @@ int strcmp_plt_alt1(const char*, const char*);
 unsigned __int64 strlen_plt(const char*);
 void Manager_a4c1e0(_QWORD* a1, char* a2, char a3);
 __int64 GameHr_634d80_alt1(__int64, __int64);
-void __attribute__((noreturn)) GameRoutine_a52f40();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 __attribute__((swiftcall)) void
 _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj5EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE6removeENS_21__hash_const_iteratorIPNS_11__hash_nodeIS6_PvEEEE(
     PSEUDO_X8, _QWORD* result, _QWORD*);
@@ -8841,7 +8841,7 @@ void Manager_a4c1e0(_QWORD* a1, char* a2, char a3)
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       *(_QWORD*)v35 = v27;
       *(_DWORD*)(v35 + 8) = v34;
-      GameHr_17d4db0(v22 + 3536, v35),
+      Registration_17d4db0(v22 + 3536, v35),
           v28 = COERCE_AS(__typeof__(v28),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
           v31 = COERCE_AS(__typeof__(v31),
@@ -9340,7 +9340,7 @@ void Manager_fn_a4c820(_QWORD* a1)
     v9 = (signed __int64)v3 - v2;
     v10 = (v9 >> 3) + 1;
     if (v10 >> 61 != 0) {
-      GameRoutine_a52f40();
+      std_vector_throw_length_error();
     }
     if ((__int64)(v4 - v2) >> 2 > v10) {
       v10 = (__int64)(v4 - v2) >> 2;

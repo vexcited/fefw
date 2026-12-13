@@ -24,7 +24,7 @@ __int64 Alignment_56b600(__int64 result);
 __int64 ControlCreator_13633c0(__int64 result);
 __int64 Element_18863e0(__int64, const char**, char);
 __int64 GameHr_1562680(__int64 result, const char*, float);
-__int64 GameHr_157b310(__int64*, unsigned __int16*, __int64);
+__int64 game_gameui_157b310(__int64*, unsigned __int16*, __int64);
 __int64 GameHr_159d8d0(__int64*);
 __int64 GameHr_15d9080(__int64, __int64, _QWORD*);
 __int64 GameHr_1840740(__int64, unsigned int, __int64, unsigned __int8, char);
@@ -39,7 +39,7 @@ __int64 GameHr_1591700(__int64*, __int64, char);
 __int64 GameHr_15a5060(__int64 result, unsigned __int8*, __int64, char);
 __int64 game_1841fc0(__int64, int);
 __int64 game_gameui_control_18b9ca0(__int64, unsigned int);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 GameHr_6c3980(__int64 result, __int64);
 __int64 GameHr_715440();
 __int64 _ZN4game4Unit9VariablesaSERKS1_(__int64, __int64);
@@ -504,8 +504,8 @@ void game_gameui_157a1e0(__int64* a1, __int64 a2, unsigned __int8 a3, char a4,
         if (v94_.v94 != nullptr) {
           *(_QWORD*)v99_.v99 = GameData_204d688;
           v99_.v101 = v99_.v99;
-          GameHr_157b310(v94_.v94, (unsigned __int16*)(a2 + 4),
-                         (__int64)v99_.v99);
+          game_gameui_157b310(v94_.v94, (unsigned __int16*)(a2 + 4),
+                              (__int64)v99_.v99);
           if (v99_.v101 == v99_.v99) {
             v50 = 32;
           }
@@ -1946,8 +1946,8 @@ __int64 game_gameui_15858a0(__int64* a1, _QWORD* a2)
             if (v68_.v68 != nullptr) {
               v80_.v80[0] = (__int64)GameData_204d688;
               v80_.v82 = v80_.v80;
-              GameHr_157b310(v68_.v68, (unsigned __int16*)v70 + 2,
-                             (__int64)v80_.v80);
+              game_gameui_157b310(v68_.v68, (unsigned __int16*)v70 + 2,
+                                  (__int64)v80_.v80);
               if (v80_.v82 == v80_.v80) {
                 v32 = 32;
               }
@@ -3148,7 +3148,8 @@ void game_gameui_1595d90(__int64* a1, int a2, char a3, char a4)
   v8 = (char*)v28_.v28 + 1;
   if (a2 == 2) {
     v9 = &v27;
-    GameRoutine_60a020((__int64)v28_.v28, "MID_QuestMenu_Reportable");
+    fw_text_String_Assign_terminated_text((__int64)v28_.v28,
+                                          "MID_QuestMenu_Reportable");
     v14 = "Accent_Disable";
     if ((a4 & 1) != 0) {
       v14 = "Accent_Default";
@@ -3168,7 +3169,7 @@ void game_gameui_1595d90(__int64* a1, int a2, char a3, char a4)
   if (a2 == 0) {
     v10 = "MID_QuestMenu_Acceptable";
   LABEL_7:
-    GameRoutine_60a020((__int64)v28_.v28, v10);
+    fw_text_String_Assign_terminated_text((__int64)v28_.v28, v10);
     v11 = "Disable";
     if ((a4 & 1) != 0) {
       v11 = "Default";

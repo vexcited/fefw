@@ -6,10 +6,10 @@ __int64 GameHr_13261c0(_QWORD);
 __int64 GameRoutine_133f1d0(_QWORD);
 __int64 GameRoutine_14a1520(__int64*, char);
 __int64 GameRoutine_14a6a10(__int64 result);
-__int64 GameHr_14a7070(__int64);
+__int64 MiasmaManager_fn_14a7070_hr(__int64);
 __int64 GameRoutine_14a7290(__int64*);
-__int64 GameHr_14a7c40(__int64 result, __int64);
-__int64 GameHr_14a80a0(__int64 result, __int64);
+__int64 MiasmaManager_14a7c40_hr(__int64 result, __int64);
+__int64 MiasmaManager_fn_14a80a0_hr(__int64 result, __int64);
 __int64 MiasmaManager_14aa940_rt(_QWORD* result, __int64 a2);
 __int64 MiasmaManager_14aaa70_rt(_QWORD, _QWORD);
 __int64 game_gmap_15241d0_rt(_QWORD);
@@ -1349,7 +1349,7 @@ _DWORD* MiasmaManager_14aa1a0(_DWORD* result, __int64 a2)
   if (*(__int64**)result != v7) {
     do {
       v8 = *v6++;
-      result = (_DWORD*)GameHr_14a7c40(v8, a2);
+      result = (_DWORD*)MiasmaManager_14a7c40_hr(v8, a2);
     } while (v6 != v7);
   }
   v9 = *(int*)(a2 + 20);

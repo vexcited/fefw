@@ -98,8 +98,8 @@ void GameHr_e56ec0(__int64, _QWORD*, __int64, unsigned __int64);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
-void __attribute__((noreturn)) GameRoutine_e58e80();
-void __attribute__((noreturn)) GameRoutine_e58ea0();
+void __attribute__((noreturn)) std_vector_throw_length_error_e58e80();
+void __attribute__((noreturn)) std_vector_throw_length_error_e58ea0();
 void __cxa_guard_release(__int64);
 void game_10f03a0();
 void game_combat_CombatTransparent_Tick();
@@ -275,7 +275,7 @@ void game_combat_e566a0(__int64 a1, __int64 a2, int a3)
           v23 = ((__int64)v18 - v21) >> 3;
           v24 = v23 + 1;
           if ((unsigned __int64)(v23 + 1) >> 61 != 0) {
-            GameRoutine_e58e80();
+            std_vector_throw_length_error_e58e80();
           }
           v25 = v17 - v21;
           if (v25 >> 2 > v24) {
@@ -488,7 +488,7 @@ void game_combat_e566a0(__int64 a1, __int64 a2, int a3)
     v57 = ((__int64)v52 - v50) >> 4;
     v58 = v57 + 1;
     if ((unsigned __int64)(v57 + 1) >> 60 != 0) {
-      GameRoutine_e58ea0();
+      std_vector_throw_length_error_e58ea0();
     }
     if ((__int64)(v51 - v50) >> 3 > v58) {
       v58 = (__int64)(v51 - v50) >> 3;

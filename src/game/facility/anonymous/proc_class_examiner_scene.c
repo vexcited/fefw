@@ -401,7 +401,7 @@ extern _UNKNOWN GameData_1afaa0d;
 extern __int64 (*GameData_20330a8[])();
 extern __int64 (*GameData_2040f68[])();
 extern __int64 (*GameData_2040fe8[])();
-__int64 GameHr_14127e0(__int64, __int64*);
+__int64 SceneCharacterAnimator_14127e0(__int64, __int64*);
 _QWORD* SceneCameraWorkUpdater_14559c0(__int64, unsigned __int64*, __int64,
                                        _QWORD**, __int64*);
 __int64 SceneManager_138c8e0(__int64, __int64);
@@ -4974,7 +4974,7 @@ void ProcClassExaminerScene_146cca0()
   if (v25 != 0) {
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v25 + 8), 1u,
                               memory_order_relaxed);
-    GameHr_14127e0(v24, v36_.v36);
+    SceneCharacterAnimator_14127e0(v24, v36_.v36);
     if (atomic_fetch_add((atomic_ullong* volatile)(v25 + 8),
                          0xFFFFFFFFFFFFFFFFLL) == 0) {
       (*(void (**)(__int64))(*(_QWORD*)v25 + 16LL))(v25);
@@ -4982,7 +4982,7 @@ void ProcClassExaminerScene_146cca0()
     }
   }
   else {
-    GameHr_14127e0(v24, v36_.v36);
+    SceneCharacterAnimator_14127e0(v24, v36_.v36);
   }
   if ((v36_.v36[0] & 1) != 0 && v36_.v36[2] != 0) {
     v26 = 128;

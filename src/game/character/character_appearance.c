@@ -117,7 +117,7 @@ unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void CharacterAppearance_1075a00_alt2(
     __int64, __int64, unsigned __int64) __asm__("CharacterAppearance_1075a00");
 void FaceSetFile_10acb20_alt1(__int64, __int64) __asm__("FaceSetFile_10acb20");
-void GameHr_1070d60(__int64, _QWORD*);
+void CharacterAppearance_1070d60_hr(__int64, _QWORD*);
 void GameHr_7f7720(__int64, __int64);
 void __attribute__((noreturn))
 std_vector_throw_length_error_1075360_alt1() __asm__(
@@ -725,7 +725,7 @@ LABEL_24:
   else {
     v81 = v178;
   }
-  GameHr_1070d60(v79, (_QWORD*)(v81 + 104));
+  CharacterAppearance_1070d60_hr(v79, (_QWORD*)(v81 + 104));
   FaceSetFile_10acb20_alt1(a1 + 1432, *(_QWORD*)(v81 + 128));
   v86 = *(char**)(v81 + 320);
   if (v86 == nullptr) {

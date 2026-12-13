@@ -55,7 +55,7 @@ __int64 ActionAttack_1063100_alt1(_QWORD) __asm__("ActionAttack_1063100");
 __int64 CharacterAnimator_1079580(_QWORD, _QWORD, float, float, float);
 __int64 CharacterAnimator_107a7e0(_QWORD);
 __int64 CharacterAnimator_107a870(_QWORD, float);
-__int64 GameHr_1067080(_QWORD);
+__int64 ActionAttack_1067080_hr(_QWORD);
 __int64 GameHr_10a09d0(_QWORD);
 __int64 GameHr_10dea20(_QWORD);
 __int64 GameHr_1104f00(_QWORD, _QWORD);
@@ -902,7 +902,7 @@ LABEL_168:
       else {
         v115 = nullptr;
       }
-      GameHr_1067080(v115 + 24);
+      ActionAttack_1067080_hr(v115 + 24);
       v116 = v115[25];
       v117 = (_QWORD*)fw_memory_g_heap_manager_ptr;
       v118 = (_QWORD*)fw_memory_HeapManager_Allocate(
@@ -1657,7 +1657,7 @@ __int64 ActionAttack_1061280(__int64 result, unsigned __int8 a2, int a3,
             }
             result = std___1___shared_weak_count___release_weak(result);
             if (v102 != nullptr && v102 != *(_QWORD**)(v8 + 8)) {
-              GameHr_1067080(v102 + 24);
+              ActionAttack_1067080_hr(v102 + 24);
               v92 = v102[25];
               result = fw_memory_HeapManager_Allocate(
                   *(_QWORD*)fw_memory_g_heap_manager_ptr, 40, 16, 0);

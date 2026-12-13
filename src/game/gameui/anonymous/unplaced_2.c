@@ -11,7 +11,7 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        const char*);
 __int64 GameHr_1562680(__int64 result, const char*, float);
 __int64 game_171beb0(__int64, char);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 LayoutAccessor_155ca60(__int64);
 __int64 LayoutAccessor_155e140(__int64*);
 __int64 LayoutAccessor_155e830(__int64 result, char);
@@ -282,7 +282,8 @@ __int64 game_gameui_anonymous_171b290(_DWORD* a1, __int64 a2, const char* a3,
               else {
                 v34 = &GameData_1a9f09e;
               }
-              result = GameRoutine_60a020((__int64)(v32 + 131), v34);
+              result = fw_text_String_Assign_terminated_text(
+                  (__int64)(v32 + 131), v34);
               goto LABEL_40;
             }
             if (v33 != 0) {

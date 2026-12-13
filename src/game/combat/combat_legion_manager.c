@@ -34,7 +34,7 @@ __int64 CombatLegionManager_e2d1a0_rt(__int64, int);
 __int64 CombatLegionManager_e2e6a0_rt(_QWORD);
 __int64 game_combat_e3f5f0_rt(_QWORD);
 __int64 game_combat_e3fad0(_QWORD);
-__int64 GameHr_e404c0(_QWORD);
+__int64 CombatLegionManager_e404c0_hr(_QWORD);
 __int64 GameHr_e42180(_QWORD);
 __int64 GameHr_e4bbd0(_QWORD);
 __int64 LegionGambit_e4bd20(_QWORD);
@@ -2052,7 +2052,8 @@ __int64 CombatLegionManager_e2cfa0(__int64 result, __int64 a2)
       *(_DWORD*)(a2 + 116) = v8;
       *(_DWORD*)(a2 + 120) = (_DWORD)v6;
       v16 = *(__int64**)(a2 + 88);
-      for (i = *(__int64**)(a2 + 96); v16 != i; result = GameHr_e404c0(v18)) {
+      for (i = *(__int64**)(a2 + 96); v16 != i;
+           result = CombatLegionManager_e404c0_hr(v18)) {
         v18 = *v16++;
       }
     }

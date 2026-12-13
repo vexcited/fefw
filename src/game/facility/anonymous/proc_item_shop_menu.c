@@ -8,7 +8,7 @@ __int64 ui_1566440(_QWORD, _QWORD);
 __int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
 __int64 game_facility_186ad20(_QWORD*, _WORD*);
 __int64 ProcItemShopMenu_Unknown141_186d3c0(_QWORD);
-__int64 GameHr_186e140(_QWORD);
+__int64 ProcItemShopMenu_fn_186e140_hr(_QWORD);
 __int64 GameHr_1873720(void);
 __int64 ItemShopSelectMenu_1873eb0(__int64);
 __int64 GameHr_1874560(_QWORD);
@@ -438,7 +438,7 @@ __int64 ProcItemShopMenu_Unknown84(__int64 a1)
 __int64 ProcItemShopMenu_Unknown85(__int64 a1)
 {
   ItemShopSelectMenu_1873eb0(a1);
-  GameHr_186e140(a1);
+  ProcItemShopMenu_fn_186e140_hr(a1);
   return ProcItemShopMenu_Unknown141_186d3c0(a1);
 }
 

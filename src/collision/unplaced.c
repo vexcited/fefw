@@ -22,7 +22,7 @@ extern __int64 (*GameData_212c848[2])();
 extern __int64 (*collision_anonymous_CastFilter_vtable[])();
 extern __int64* GameData_212c838;
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_6706a0();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 __int64* collision_6704c0(__int64* result, unsigned __int64 a2);
 __attribute__((swiftcall)) void collision_6706c0(PSEUDO_X8 x8_,
                                                  __int64 unused_int0,
@@ -100,7 +100,7 @@ __int64* collision_6704c0(__int64* result, unsigned __int64 a2)
 
   if (a2 > result[2] << 6) {
     if ((a2 & 0x8000000000000000LL) != 0) {
-      GameRoutine_6706a0();
+      std_vector_throw_length_error();
     }
     v2 = result;
     v3 = fw_memory_g_heap_manager_ptr;

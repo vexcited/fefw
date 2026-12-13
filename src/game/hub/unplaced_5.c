@@ -88,7 +88,7 @@ __int64
 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
     __int64, const char*, unsigned __int64);
 
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 
 __int64 GameHr_8229c0();
 
@@ -328,17 +328,17 @@ void as_d9bc80(__int64, __int64*, __int64*);
 
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 
-void __attribute__((noreturn)) GameRoutine_64aa00();
+void __attribute__((noreturn)) std_vector_throw_length_error_64aa00();
 
 void __attribute__((noreturn)) GameHr_8123d0();
 
-void __attribute__((noreturn)) GameRoutine_874520();
+void __attribute__((noreturn)) std_vector_throw_length_error_874520();
 
-void __attribute__((noreturn)) GameRoutine_cb48b0();
+void __attribute__((noreturn)) std_vector_throw_length_error_cb48b0();
 
-void __attribute__((noreturn)) GameRoutine_d97190();
+void __attribute__((noreturn)) std_vector_throw_length_error_d97190();
 
-void __attribute__((noreturn)) GameRoutine_e23e20();
+void __attribute__((noreturn)) std_vector_throw_length_error_e23e20();
 
 void __attribute__((noreturn)) String_60a1d0();
 
@@ -1598,7 +1598,7 @@ void game_hub_d799f0(__int64 a1)
       _ZSt28__throw_bad_array_new_lengthB8nn210108v();
     }
   LABEL_109:
-    GameRoutine_874520();
+    std_vector_throw_length_error_874520();
   }
   if ((GameHr_16962f0() & 1) == 0) {
     goto LABEL_87;
@@ -1755,7 +1755,7 @@ __attribute__((swiftcall)) void game_hub_d96ce0(PSEUDO_X8 x8_, _QWORD* a1,
     v19 = ((__int64)v14 - v17) >> 4;
     v20 = v19 + 1;
     if ((unsigned __int64)(v19 + 1) >> 60 != 0) {
-      GameRoutine_d97190();
+      std_vector_throw_length_error_d97190();
     }
     v21 = v15 - v17;
     if (v21 >> 3 > v20) {
@@ -2215,7 +2215,7 @@ void game_hub_e22600(__int64 a1, _QWORD* a2, unsigned __int8* a3)
   else {
     if (!(0xAAAAAAAAAAAAAAABLL * (v23 >> 3) <= 0xAAAAAAAAAAAAAAALL)) {
     LABEL_293:
-      GameRoutine_64aa00(),
+      std_vector_throw_length_error_64aa00(),
           v164 = COERCE_AS(__typeof__(v164),
                            PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
           v166 = COERCE_AS(__typeof__(v166),
@@ -2265,7 +2265,7 @@ void game_hub_e22600(__int64 a1, _QWORD* a2, unsigned __int8* a3)
   }
   else {
     if (!(v30 >= 0)) {
-      GameRoutine_e23e20(),
+      std_vector_throw_length_error_e23e20(),
           v164 = COERCE_AS(__typeof__(v164),
                            PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
           v166 = COERCE_AS(__typeof__(v166),
@@ -2776,7 +2776,8 @@ void game_hub_e22600(__int64 a1, _QWORD* a2, unsigned __int8* a3)
               *(_DWORD*)(v214 + 56) = 1;
               if (v122 >= 0x0.0p+0f) {
                 v124 = v230_.v234;
-                v125 = GameRoutine_60a020((__int64)&v244, GameData_1a9d6f9),
+                v125 = fw_text_String_Assign_terminated_text((__int64)&v244,
+                                                             GameData_1a9d6f9),
                 v164 =
                     COERCE_AS(__typeof__(v164),
                               PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
@@ -3475,7 +3476,7 @@ void game_hub_e22600(__int64 a1, _QWORD* a2, unsigned __int8* a3)
         if (v71 != (__int64*)v186) {
           if ((v187 & 0x8000000000000000LL) != 0) {
           LABEL_294:
-            GameRoutine_cb48b0(),
+            std_vector_throw_length_error_cb48b0(),
                 v164 =
                     COERCE_AS(__typeof__(v164),
                               PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
@@ -3953,7 +3954,8 @@ __int64 game_hub_f8a870(__int64 result, __int64* a2)
     v5 = a2;
     if (v4 == 2) {
       v8 = result;
-      GameRoutine_60a020((__int64)v19, "SE_EVT_Obelisk_Warp_Second");
+      fw_text_String_Assign_terminated_text((__int64)v19,
+                                            "SE_EVT_Obelisk_Warp_Second");
       v6 = LOBYTE(v19[0]);
       v7 = v19[1];
       a2 = v5;

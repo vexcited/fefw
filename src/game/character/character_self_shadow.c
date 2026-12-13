@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameHr_bf8240(_QWORD, _QWORD);
-__int64 GameHr_bf8420(_QWORD, _QWORD, _QWORD);
+__int64 CharacterSelfShadow_bf8240_hr(_QWORD, _QWORD);
+__int64 CharacterSelfShadow_bf8420_hr(_QWORD, _QWORD, _QWORD);
 __int64 __cxa_guard_acquire(_QWORD);
 __int64 __cxa_guard_release(_QWORD);
 __int64 wld_Crc32(_QWORD, _QWORD, _QWORD);
@@ -74,9 +74,11 @@ __int64 CharacterSelfShadow_Destructor(__int64 result)
       v5 -= 16;
     } while (v7 != v4);
     v8 = result;
-    GameHr_bf8420(*(_QWORD*)(result + 40), *(_QWORD*)(result + 24),
-                  *(_QWORD*)(*(_QWORD*)(v5 + 8) + 24LL));
-    return GameHr_bf8240(*(_QWORD*)(v8 + 40), *(_QWORD*)(v8 + 24));
+    CharacterSelfShadow_bf8420_hr(*(_QWORD*)(result + 40),
+                                  *(_QWORD*)(result + 24),
+                                  *(_QWORD*)(*(_QWORD*)(v5 + 8) + 24LL));
+    return CharacterSelfShadow_bf8240_hr(*(_QWORD*)(v8 + 40),
+                                         *(_QWORD*)(v8 + 24));
   }
   return result;
 }

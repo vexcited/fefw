@@ -4,7 +4,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameHr_1878ae0(_QWORD, _QWORD, _QWORD);
+__int64 BlacksmithUnitGridMenuItem_1878ae0_hr(_QWORD, _QWORD, _QWORD);
 __int64 ProcItemSelectMenu_187a420(_QWORD, _QWORD);
 __int64 BlacksmithUnitGridMenuItem_18725f0(unsigned __int8* a1);
 __int64 game_facility_187c870(__int64, char, __int64);
@@ -60,7 +60,7 @@ __int64 BlacksmithUnitGridMenuItem_18725f0(unsigned __int8* a1)
     ProcItemSelectMenu_187a420(v7, v5);
   }
   else {
-    GameHr_1878ae0(v7, v5, v2);
+    BlacksmithUnitGridMenuItem_1878ae0_hr(v7, v5, v2);
   }
   return 9;
 }

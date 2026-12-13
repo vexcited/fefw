@@ -23,7 +23,7 @@ __int64 ControlCreator_13633c0(__int64 result);
 __int64 Element_1885f00(__int64 result, __int64);
 __int64 Element_18863e0(__int64, const char**, char);
 __int64 GameHr_1562680(__int64 result, const char*, float);
-__int64 GameHr_157b310(__int64*, unsigned __int16*, __int64);
+__int64 game_gameui_157b310(__int64*, unsigned __int16*, __int64);
 __int64 GameReliance_8e17a0(_QWORD*, __int64, __int64);
 __int64 game_156c910(__int64 result, const char*, int, ...);
 __int64 GameHr_157b510(__int64*);
@@ -91,7 +91,7 @@ extern int GameData_1c1766c[5];
 int __cxa_guard_acquire(__int64);
 void game_156c5d0(__int64, __int64, char);
 void ui_text_190a0c0(float*, __int64, float*, _QWORD*, __int64);
-void __attribute__((noreturn)) GameRoutine_8d7580();
+void __attribute__((noreturn)) std_vector_throw_out_of_range();
 void __cxa_guard_release(__int64);
 void game_gameui_158dbc0(__int64, _WORD*, __int64, char);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -1794,7 +1794,7 @@ LABEL_27:
         }
         v34 = (unsigned int)(v33 - 1);
         if (v34 >= v32 >> 3) {
-          GameRoutine_8d7580();
+          std_vector_throw_out_of_range();
         }
         v35 = a2;
         v36 = a3;
@@ -2303,7 +2303,7 @@ __int64 game_gameui_control_18b5650(__int64 a1)
     v28 = 0;
     v10_.v10 = (__int64*)GameData_204d688;
     v10_.v14 = &v10_.v10;
-    GameHr_157b310(v8, (unsigned __int16*)&v28, (__int64)&v10_.v10);
+    game_gameui_157b310(v8, (unsigned __int16*)&v28, (__int64)&v10_.v10);
     result = (__int64)v10_.v14;
     if (v10_.v14 == &v10_.v10) {
       v9 = 4;

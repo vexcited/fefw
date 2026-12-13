@@ -56,7 +56,7 @@ int __cxa_guard_acquire(__int64);
 unsigned __int64 strlen(const char*);
 void SkeletalBlendCallback_ce4aa0(__int64, int, float);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_d35840();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __attribute__((noreturn)) String_60a1d0();
 void __cxa_guard_release(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);

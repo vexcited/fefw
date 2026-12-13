@@ -16,8 +16,8 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 int __cxa_guard_acquire(__int64);
 void GameHr_675420(__int64*, __int64);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_674140();
-void __attribute__((noreturn)) GameRoutine_674fd0();
+void __attribute__((noreturn)) std_vector_throw_length_error_674140();
+void __attribute__((noreturn)) std_vector_throw_length_error_674fd0();
 void __cxa_guard_release(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __attribute__((swiftcall)) void collision_671400(PSEUDO_X8 x8_,
@@ -917,7 +917,7 @@ __attribute__((swiftcall)) void collision_671400(PSEUDO_X8 x8_,
       v26 = ((__int64)v23 - v19) >> 3;
       v27 = v26 + 1;
       if ((unsigned __int64)(v26 + 1) >> 61 != 0) {
-        GameRoutine_674140();
+        std_vector_throw_length_error_674140();
       }
       if ((__int64)(v20 - v19) >> 2 > v27) {
         v27 = (__int64)(v20 - v19) >> 2;
@@ -1012,7 +1012,7 @@ __attribute__((swiftcall)) void collision_671400(PSEUDO_X8 x8_,
       v69 = 0xCCCCCCCCCCCCCCCDLL * ((__int64)(v34 - v33) >> 4) + 1;
       if (v69 > 0x333333333333333LL) {
       LABEL_78:
-        GameRoutine_674fd0();
+        std_vector_throw_length_error_674fd0();
       }
       v89 = v44;
       v95 = v43;
@@ -2033,7 +2033,7 @@ __attribute__((swiftcall)) void collision_673460(PSEUDO_X8 x8_, float32x4_t* a1,
         v60 = 1 - 0x3333333333333333LL * ((__int64)(v20 - v19) >> 4);
         if (v60 > 0x333333333333333LL) {
         LABEL_62:
-          GameRoutine_674fd0();
+          std_vector_throw_length_error_674fd0();
         }
         v79 = v55;
         v81 = v26;

@@ -257,7 +257,7 @@ __int64 nn_oe_GetProgramTotalActiveTime();
 __int64 nn_os_ConvertToTick(_QWORD);
 __int64 TimelineCaller_894490();
 
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
 __int64 TimelineCaller_892b40(__int64 result, __int64* a2, __int64 a3);
 
@@ -2553,7 +2553,7 @@ __int64 TimelineCaller_892b40(__int64 result, __int64* a2, __int64 a3)
         v18 = v8;
         v19 = v14;
         if (v15 == 0) {
-          GameRoutine_60a310_alt1();
+          std_throw_bad_function_call_alt1();
         }
         (*(void (**)(__int64, __int64*, __int64*))(*(_QWORD*)v15 + 48LL))(
             v15, &v19, &v18);

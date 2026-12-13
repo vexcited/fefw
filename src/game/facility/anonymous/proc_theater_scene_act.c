@@ -375,7 +375,7 @@ void game_facility_TheaterSceneDiff_Initialize_1423e60_alt1(
     __int64) __asm__("game_facility_TheaterSceneDiff_Initialize_1423e60");
 __int64 ProcTheaterSceneAct_13e0e80(__int64 a1, unsigned int a2, int a3);
 __int64 ProcTheaterSceneAct_13e18a0(__int64* a1, const char** a2, _BYTE* a3);
-__int64 GameHr_13da8a0(_QWORD*);
+__int64 ProcTheaterSceneAct_13da8a0_hr(_QWORD*);
 __int64 Manager_a51640(__int64, __int64, _DWORD*);
 __int64 Registration_a4da40(__int64, __int64);
 extern _UNKNOWN GameData_1aa5e80;
@@ -3289,7 +3289,8 @@ void ProcTheaterSceneAct_13df680(__int64 a1)
   } v23_;
 
   v2 = *(_QWORD*)GameData_212dce8;
-  v3 = SceneManager_138e5e0(v2, GameHr_13da8a0((_QWORD*)(a1 + 184)));
+  v3 = SceneManager_138e5e0(
+      v2, ProcTheaterSceneAct_13da8a0_hr((_QWORD*)(a1 + 184)));
   if (v3 == 0) {
     v6 = 0;
     LOWORD(v21_.v21[0]) = 0;

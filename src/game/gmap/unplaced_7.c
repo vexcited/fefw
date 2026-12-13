@@ -22,7 +22,7 @@ __int64 GameHr_1340b20(__int64*);
 
 __int64 game_gmap_1317f10(float32x4_t*, float32x4_t*);
 
-__int64 GameHr_14b4cf0(__int64, unsigned int, __int64);
+__int64 ProcTroopAction_14b4cf0(__int64, unsigned int, __int64);
 
 __int64 _Z16GameStub_1530790m();
 
@@ -132,7 +132,7 @@ unsigned int* game_gmap_SpotMgr_GetCurrentSpot();
 
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 
-void __attribute__((noreturn)) GameRoutine_8875e0();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 
 void game_gmap_1319f40(__int64);
 
@@ -1085,7 +1085,7 @@ void game_gmap_154b9a0(char* a1)
               goto LABEL_238;
             }
           LABEL_513:
-            GameRoutine_8875e0();
+            std_vector_throw_length_error();
           }
           v97 = *v25;
           v98 = (__int64*)fw_memory_g_heap_manager_ptr;

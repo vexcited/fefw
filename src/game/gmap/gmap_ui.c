@@ -6,7 +6,7 @@ extern __int64* GameData_212d708;
 __int64 game_gmap_GmapUI_Impl_UpdateCorpsInfo_closure_Invoke(__int64 result,
                                                              __int64 a2);
 __int64 game_1366260(_QWORD, _QWORD);
-__int64 GameHr_17bd780(_QWORD);
+__int64 GmapUI_17bd780_hr(_QWORD);
 __int64 game_17be300(void);
 __int64 RenderTask_1369e30(_QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -38,7 +38,7 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 memset_alt1(__int64, int, unsigned __int64) __asm__("memset");
-void GameRoutine_17bd780_alt1(__int64*) __asm__("GameHr_17bd780");
+void GmapUI_17bd780_rt_alt1(__int64*) __asm__("GmapUI_17bd780_hr");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void GmapUI_17bc0a0(_QWORD* a1);
@@ -164,7 +164,7 @@ void GmapUI_17bc0a0(_QWORD* a1)
   v18 = (__int64*)a1[1];
   a1[1] = v17;
   if (v18 != nullptr) {
-    GameRoutine_17bd780_alt1(v18);
+    GmapUI_17bd780_rt_alt1(v18);
     v19 = 128;
     if (*(_QWORD*)(*(_QWORD*)v7 + 200LL) == 0) {
       v19 = 56;
@@ -234,7 +234,7 @@ void GmapUI_Destructor(_QWORD* a1)
   v14 = (__int64*)a1[1];
   a1[1] = 0;
   if (v14 != nullptr) {
-    GameRoutine_17bd780_alt1(v14);
+    GmapUI_17bd780_rt_alt1(v14);
     v15 = 128;
     if (*(_QWORD*)(*(_QWORD*)v3 + 200LL) == 0) {
       v15 = 56;

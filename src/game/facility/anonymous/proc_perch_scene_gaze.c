@@ -124,7 +124,7 @@ extern __int64 game_gameui_Footer_instance_;
 extern __int64 game_gameui_MenuAnimator_instance_;
 extern int GameData_2241730;
 float game_facility_14107c0(__int64, __int64);
-void GameHr_143a500(__int64*);
+void ProcPerchSceneGaze_143a500_hr(__int64*);
 void _ZNSt3__15dequeIPN12_GLOBAL__N_17ElementILj0EEENS_9allocatorIS4_EEE19__add_back_capacityEv(
     __int64*);
 void LayoutAccessor_1567000(__int64, char);
@@ -195,7 +195,8 @@ __int64*
 game_facility_anonymous_ProcPerchSceneGaze_CameraStateBase_AddGazeCameraWorkSe(
     __int64* result);
 __int64 GameHr_14a1520(__int64*, char);
-__int64 GameRoutine_143a500_alt1(__int64 result) __asm__("GameHr_143a500");
+__int64 ProcPerchSceneGaze_143a500_rt_alt1(__int64 result) __asm__(
+    "ProcPerchSceneGaze_143a500_hr");
 __int64 LayoutAccessor_1567000_alt1(__int64,
                                     char) __asm__("LayoutAccessor_1567000");
 __int64
@@ -1283,7 +1284,7 @@ void ProcPerchSceneGaze_CameraStateFront_Unknown6()
   } v1_;
 
   ProcPerchSceneGaze_14393f0_alt2(&v1_.v1);
-  GameRoutine_143a500_alt1((__int64)&v1_.v1);
+  ProcPerchSceneGaze_143a500_rt_alt1((__int64)&v1_.v1);
   v0 = v1_.v2;
   if (v1_.v2 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v1_.v2 + 8),
                                       0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -2522,7 +2523,7 @@ void ProcPerchSceneGaze_CameraStateArm_Unknown6()
   } v1_;
 
   ProcPerchSceneGaze_1439bb0_alt2(&v1_.v1);
-  GameRoutine_143a500_alt1((__int64)&v1_.v1);
+  ProcPerchSceneGaze_143a500_rt_alt1((__int64)&v1_.v1);
   v0 = v1_.v2;
   if (v1_.v2 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v1_.v2 + 8),
                                       0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -2941,7 +2942,7 @@ void ProcPerchSceneGaze_CameraStateShoulder_Unknown6()
   } v1_;
 
   ProcPerchSceneGaze_143c080_alt2(&v1_.v1);
-  GameRoutine_143a500_alt1((__int64)&v1_.v1);
+  ProcPerchSceneGaze_143a500_rt_alt1((__int64)&v1_.v1);
   v0 = v1_.v2;
   if (v1_.v2 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v1_.v2 + 8),
                                       0xFFFFFFFFFFFFFFFFLL) == 0) {

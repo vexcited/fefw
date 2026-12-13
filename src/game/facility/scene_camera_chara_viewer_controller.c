@@ -47,7 +47,7 @@ void game_d26240(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void game_facility_SceneCameraCharaViewerController_CommitBlend(__int64 a1,
                                                                 __int64 a2);
-void __attribute__((noreturn)) GameRoutine_cdcc10();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 __int64 fw_memory_HeapManager_Allocate_alt1(__int64, __int64, __int64,
                                             unsigned int);
 __int64 memcpy_plt(__int64, __int64, unsigned __int64);
@@ -1345,7 +1345,7 @@ SceneCameraCharaViewerController_148da00(PSEUDO_X8 x8_, char* result, char* a2,
                         : v45;
               if (v46 >> 60 != 0) {
               LABEL_56:
-                GameRoutine_cdcc10();
+                std_vector_throw_length_error();
               }
               v47 = fw_memory_HeapManager_Allocate_alt1(
                   *(_QWORD*)fw_memory_g_heap_manager_ptr, 16 * v46, 16, 0);
@@ -1656,7 +1656,7 @@ SceneCameraCharaViewerController_148df80(PSEUDO_X8 x8_, __int64 result,
                   : v39;
         if (v40 >> 60 != 0) {
         LABEL_57:
-          GameRoutine_cdcc10();
+          std_vector_throw_length_error();
         }
         result = fw_memory_HeapManager_Allocate_alt1(*v8, 16 * v40, 16, 0);
         v41 = result;

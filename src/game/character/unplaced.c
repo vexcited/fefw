@@ -117,7 +117,8 @@ bool GameRoutine_109ec70_alt2(const char*,
 int strcmp_alt1(const char*, const char*) __asm__("strcmp");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
-__int64 GameRoutine_1a09ce0_alt1(
+__int64
+plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
     __int64, const char*,
     unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
                               "9allocatorIcEEE6appendEPKcm_plt");
@@ -670,9 +671,11 @@ __attribute__((swiftcall)) void game_character_1077d10(PSEUDO_X8 x8_,
   *((_QWORD*)a2 + 2) = 0;
   *(_QWORD*)a2 = 0;
   v4 = strlen_alt1((const char*)(result + 14));
-  GameRoutine_1a09ce0_alt1((__int64)a2, v3 + 14, v4);
+  plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
+      (__int64)a2, v3 + 14, v4);
   v5 = strlen_alt1(v3 + 18);
-  GameRoutine_1a09ce0_alt1((__int64)a2, v3 + 18, v5);
+  plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
+      (__int64)a2, v3 + 18, v5);
   v6 = v3[12];
   if (v6 != 0) {
     v7 = *a2;
@@ -747,7 +750,9 @@ LABEL_26:
     v21 = "?";
   }
   v22 = strlen_alt1(v21);
-  result = GameRoutine_1a09ce0_alt1((__int64)a2, v21, v22);
+  result =
+      plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
+          (__int64)a2, v21, v22);
   if (v3[15] != 69) {
     v23 = *(unsigned int*)v3;
     if ((unsigned int)v23 <= 0x22) {
@@ -757,8 +762,10 @@ LABEL_26:
       v24 = "?";
     }
     v25 = strlen_alt1(v24);
-    GameRoutine_1a09ce0_alt1((__int64)a2, v24, v25);
-    GameRoutine_1a09ce0_alt1((__int64)a2, "_W", 2u);
+    plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
+        (__int64)a2, v24, v25);
+    plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
+        (__int64)a2, "_W", 2u);
     v26 = *((unsigned int*)v3 + 2);
     if ((unsigned int)v26 <= 8) {
       v27 = (char*)GameData_1ba81f0 + GameData_1ba81f0[v26];
@@ -768,7 +775,8 @@ LABEL_26:
     }
     v28 = strlen_alt1(v27);
     {
-      GameRoutine_1a09ce0_alt1((__int64)a2, v27, v28);
+      plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
+          (__int64)a2, v27, v28);
       return;
     }
   }

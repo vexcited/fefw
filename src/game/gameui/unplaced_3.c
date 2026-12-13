@@ -40,7 +40,7 @@ __int64 GameHr_1562680_alt1(__int64 result, const char*,
                             float) __asm__("GameHr_1562680");
 __int64 GameHr_156d580(__int64);
 __int64 game_gameui_1597cc0(__int64, __int64, int, int);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 GameHr_809fd0(__int64 result, long double, long double);
 __int64 GameHr_975940(__int64);
 __int64 JobIcon_19a9be0(__int64, __int64, __int64);
@@ -308,7 +308,7 @@ void game_gameui_157cff0(__int64* a1, const char* a2, int a3, char a4)
     v25 = -65528;
     v10 = task_a4dbe0(v9, "MID_Sys_Plus", 0, &tag_);
     v11 = game_util_Format("%s%s", v10, v8);
-    GameRoutine_60a020((__int64)v15_.v15, v11);
+    fw_text_String_Assign_terminated_text((__int64)v15_.v15, v11);
   }
   if ((v15_.v15[0] & 1) != 0) {
     v12 = v15_.v16;

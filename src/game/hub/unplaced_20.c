@@ -52,7 +52,7 @@ float powf_plt(float, float);
 float fmodf_plt(float, float);
 unsigned __int64 DungeonRouteReport_f61900(unsigned __int64 result, __int64*,
                                            __int64, char);
-void __attribute__((noreturn)) GameRoutine_f618c0();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void snd_Fade_Fade_10c830(__int64, float);
 void game_hub_f60f80(__int64 a1);
 
@@ -470,7 +470,7 @@ LABEL_28:
     return;
   }
   if ((v65 & 0x8000000000000000LL) != 0) {
-    GameRoutine_f618c0(),
+    std_vector_throw_length_error(),
         v3 = COERCE_AS(__typeof__(v3), PSEUDO_REGISTER(__n128, "v0", "=w"));
   }
   v66 = fw_memory_HeapManager_Allocate(*v38, v63 - v64, 16, 0),

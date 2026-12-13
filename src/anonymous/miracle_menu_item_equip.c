@@ -11,7 +11,7 @@ __int64 Util_157bfb0_hr(_QWORD, _QWORD);
 __int64 game_gameui_1584020(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_174d580(_QWORD, _QWORD, _QWORD, long double);
 __int64 anonymous_185c1a0(_QWORD);
-__int64 GameRoutine_820d50(_QWORD);
+__int64 Signal_Shoot_820d50(_QWORD);
 __int64 GameHr_90c9e0(_QWORD);
 __int64 GameRoutine_90cb60(_QWORD);
 __int64 GameRoutine_957180(_QWORD);
@@ -109,7 +109,7 @@ __int64 MiracleMenuItem_Equip_IsActive(__int64 a1)
   if ((v2 & 1) == 0 && (v3 & 1) != 0) {
     v5 = true;
     v6 = *GameData_212ce90[0];
-    v7 = GameRoutine_820d50(1);
+    v7 = Signal_Shoot_820d50(1);
     if (game_GameModeData_instance_ != 0) {
       v8 = game_GameVariableTable_Find(
           *(_QWORD*)(game_GameModeData_instance_ + 48), v7);

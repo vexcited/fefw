@@ -53,7 +53,7 @@ extern unsigned __int8 GameData_1b59c6a[13];
 float MapBattleHUD_18c5bc0(__int64, char);
 int __cxa_guard_acquire(__int64);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_fa64f0();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __cxa_guard_release(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void game_cmdbtl_f33800(__int64 a1);
@@ -767,7 +767,7 @@ void game_cmdbtl_1005e20(__int64* a1, __int64 a2, unsigned __int8 a3)
                     v63 = (signed __int64)v59 - *a1;
                     v64 = (v63 >> 4) + 1;
                     if (v64 >> 60 != 0) {
-                      GameRoutine_fa64f0();
+                      std_vector_throw_length_error();
                     }
                     v65 = v60 - v62;
                     if (v65 >> 3 > v64) {

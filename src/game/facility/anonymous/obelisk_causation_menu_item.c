@@ -74,8 +74,8 @@ extern _UNKNOWN* GameData_212da30;
 __int64 GameHr_16eb610(_QWORD*, unsigned int, const char*, __int64, __int64,
                        unsigned int, int);
 __int64* GameHr_9db8a0_alt1(unsigned __int8, int);
-char* GameHr_9dc060(__int64);
-char* GameHr_9dc130(__int64, int);
+char* CausationFile_DeletingDestructor_9dc060(__int64);
+char* CausationFile_DeletingDestructor_9dc130(__int64, int);
 void GameHr_a51e10_alt1(__int64, unsigned int, int, int);
 __int64* GameVariable_82e4d0(int);
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
@@ -1592,12 +1592,12 @@ LABEL_59:
           v48 = game_util_Format("%d", *(unsigned __int8*)(v11 + 58));
         }
         else {
-          v48 = GameHr_9dc060(v11);
+          v48 = CausationFile_DeletingDestructor_9dc060(v11);
         }
       }
       else {
         v47 = 0;
-        v48 = GameHr_9dc060(v11);
+        v48 = CausationFile_DeletingDestructor_9dc060(v11);
       }
       v49 = (__int64)v48;
       v50 = *(const char**)(v11 + 40);
@@ -1641,7 +1641,7 @@ LABEL_59:
   }
   v52 = *(_QWORD*)(*(_QWORD*)(v16 + 24) + 8LL);
   if (v52 == 0) {
-    v56 = GameHr_9dc130(v16, 0);
+    v56 = CausationFile_DeletingDestructor_9dc130(v16, 0);
     goto LABEL_82;
   }
   if (*(_QWORD*)(v52 + 40) != 0) {

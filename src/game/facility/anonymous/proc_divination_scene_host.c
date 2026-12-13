@@ -30,7 +30,7 @@ __int64 ProcDivinationSceneHost_DeletingDestructor_alt1(__int64 a1) __asm__(
 __int64 ProcDivinationSceneHost_1968280();
 __int64 ProcDivinationSceneHost_Unknown22_alt1() __asm__(
     "ProcDivinationSceneHost_Unknown22");
-_QWORD* GameHr_1964940(_QWORD* result, __int64);
+_QWORD* ProcDivinationSceneHost_1964940_hr(_QWORD* result, __int64);
 __int64 game_facility_anonymous_196abd0(__int64, char);
 __int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 __int64 GameHr_94b9a0(_QWORD);
@@ -1318,7 +1318,8 @@ _QWORD* ProcDivinationSceneHost_1967920(__int64 a1)
 {
   _QWORD* result;
 
-  result = GameHr_1964940((_QWORD*)(a1 + 184), *(_QWORD*)(a1 + 232));
+  result = ProcDivinationSceneHost_1964940_hr((_QWORD*)(a1 + 184),
+                                              *(_QWORD*)(a1 + 232));
   *(_QWORD*)(a1 + 224) = 0;
   *(_QWORD*)(a1 + 232) = 0;
   *(_DWORD*)(a1 + 244) = 0;

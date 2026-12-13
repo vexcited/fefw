@@ -14,7 +14,7 @@ __int64 GameHr_1952d00(__int64, __int64, __int64);
 __int64 _Z16GameStub_197c650v();
 __int64 GameRoutine_197c6e0();
 __int64 memcpy_plt(__int64, __int64, unsigned __int64);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 GameHr_7fa250(__int64, __int64*, __int64);
 __int64 ProcInst_657850(__int64, __int64, const char*, char, __int64);
 __int64 SceneCharacter_1400a90(_QWORD*, __int64);
@@ -628,7 +628,7 @@ extern int GameData_2271238;
 int __cxa_guard_acquire(__int64);
 unsigned __int64 GameHr_1130770(__int64, const char*, __int64*);
 void GameHr_1418aa0();
-void __attribute__((noreturn)) GameRoutine_6c1f60();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __cxa_guard_release(__int64);
 void game_149edd0(const char*);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -1254,7 +1254,8 @@ void game_facility_anonymous_196ace0(__int64 a1, unsigned __int8 a2)
   v8_.v8[0] = 0;
   if (a2 <= 3u) {
     v3 = (char*)v8_.v8 + 1;
-    GameRoutine_60a020((__int64)v8_.v8, GameData_211b3e8[a2]);
+    fw_text_String_Assign_terminated_text((__int64)v8_.v8,
+                                          GameData_211b3e8[a2]);
     v4 = v8_.v8[0] & 1;
     if ((v8_.v8[0] & 1) != 0) {
       v3 = v8_.v9;
@@ -1518,7 +1519,7 @@ __int64 game_facility_anonymous_196b1e0(__int64 a1, _QWORD* a2)
   v15 = v13 - v14;
   if (v13 != v14) {
     if ((v15 & 0x8000000000000000LL) != 0) {
-      GameRoutine_6c1f60();
+      std_vector_throw_length_error();
     }
     v16 = fw_memory_HeapManager_Allocate(*v4, v13 - v14, 16, 0);
     v17 = v16 + v15;

@@ -16,7 +16,7 @@ __int64 GameHr_629ac0(_QWORD, _QWORD);
 __int64
     _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
         _QWORD);
-__int64 GameHr_727360(_QWORD);
+__int64 ProcMapSeq_727360_hr(_QWORD);
 __int64 game_GameView_Update(void);
 __int64 GameHr_80cb30(_QWORD);
 __int64 GameHr_80f430(void);
@@ -272,7 +272,7 @@ __int64 ProcMapSeq_Destructor(__int64 a1)
 
 LABEL_23:
   GameHr_a85600(*(_QWORD*)GameData_212c638);
-  GameHr_727360(a1);
+  ProcMapSeq_727360_hr(a1);
   if (*(_BYTE*)(a1 + 233) == 1) {
     v17 = GameData_212cfb0[0];
     if (game_GameModeData_instance_ != 0 &&

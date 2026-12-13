@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameHr_1902180(_QWORD, _QWORD);
+__int64 game_gmap_GmapShopGuideTopMenu_1902180_hr(_QWORD, _QWORD);
 __int64 GameHr_ae0560(void);
 __int64 Impl_13261c0(_QWORD);
 __int64 Impl_13262e0(_QWORD);
@@ -14,8 +14,9 @@ __int64 game_gmap_GmapShopGuideTopMenu_HasShopGuide(__int64 a1);
 __int64
 game_gmap_GmapShopGuideTopMenu_HasShopGuide_lambda0_Invoke(__int64 result,
                                                            __int64 a2);
-__int64 GameRoutine_1902180_alt1(__int64,
-                                 unsigned __int8) __asm__("GameHr_1902180");
+__int64 game_gmap_GmapShopGuideTopMenu_1902180_rt_alt1(
+    __int64,
+    unsigned __int8) __asm__("game_gmap_GmapShopGuideTopMenu_1902180_hr");
 __int64 GameRoutine_ae0560_alt1() __asm__("GameHr_ae0560");
 __int64 Impl_13261c0_alt1(__int64) __asm__("Impl_13261c0");
 __int64 Impl_13262e0_alt1(__int64) __asm__("Impl_13262e0");
@@ -62,9 +63,9 @@ __int64 game_gmap_GmapShopGuideTopMenu_HasShopGuide(__int64 a1)
     }
     v4 = *(_QWORD*)(a1 + 120);
     if (v4 != GameRoutine_ae0560_alt1() &&
-        (GameRoutine_1902180_alt1(a1, 2u) & 1) == 0 &&
-        (GameRoutine_1902180_alt1(a1, 4u) & 1) == 0 &&
-        (GameRoutine_1902180_alt1(a1, 1u) & 1) == 0) {
+        (game_gmap_GmapShopGuideTopMenu_1902180_rt_alt1(a1, 2u) & 1) == 0 &&
+        (game_gmap_GmapShopGuideTopMenu_1902180_rt_alt1(a1, 4u) & 1) == 0 &&
+        (game_gmap_GmapShopGuideTopMenu_1902180_rt_alt1(a1, 1u) & 1) == 0) {
       goto LABEL_11;
     }
   }

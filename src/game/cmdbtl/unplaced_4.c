@@ -90,9 +90,9 @@ void MapTransition_823980(__int64, _QWORD*);
 
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 
-void __attribute__((noreturn)) GameRoutine_6c1f60();
+void __attribute__((noreturn)) std_vector_throw_length_error_6c1f60();
 
-void __attribute__((noreturn)) GameRoutine_e66f60();
+void __attribute__((noreturn)) std_vector_throw_length_error_e66f60();
 
 void __cxa_guard_release(__int64);
 
@@ -601,7 +601,7 @@ __attribute__((swiftcall)) void game_cmdbtl_ed78e0(PSEUDO_X8 x8_, _QWORD* a1,
         v28 = (signed __int64)v15 - *a3;
         v29 = (v28 >> 4) + 1;
         if (v29 >> 60 != 0) {
-          GameRoutine_e66f60();
+          std_vector_throw_length_error_e66f60();
         }
         v30 = v24 - v27;
         if (v30 >> 3 > v29) {

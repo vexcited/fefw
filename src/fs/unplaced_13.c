@@ -5,7 +5,7 @@
 _QWORD* GameHr_633980(_QWORD* result, __int64*);
 __attribute__((swiftcall)) void
 _ZN2fw2fs17ReadResourceFilesEPNS0_8ResourceEj(PSEUDO_X8, __int64, unsigned int);
-__int64 GameHr_17d4db0(__int64, __int64);
+__int64 Registration_17d4db0(__int64, __int64);
 __int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 GameHr_631500(__int64 result, _QWORD*);
 __int64 GameHr_631820(__int64);

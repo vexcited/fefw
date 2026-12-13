@@ -17,7 +17,7 @@ __int64 GameHr_1584e30(__int64*, __int64, char);
 __int64 GameHr_15996e0(__int64*, _BYTE*, char);
 __int64 GameHr_1841dc0(__int64 result, unsigned int, unsigned int);
 __int64 GameHr_1842830(__int64, unsigned int, __int64);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 GameHr_715440();
 __int64 _ZN4game4Unit9VariablesaSERKS1_(__int64, __int64);
 __int64 LayoutAccessor_155e830(__int64 result, char);
@@ -726,7 +726,7 @@ LABEL_82:
     else {
       v67 = (char*)GameData_1be04a8 + GameData_1be04a8[v66];
     }
-    GameRoutine_60a020((__int64)v149_.v149, v67),
+    fw_text_String_Assign_terminated_text((__int64)v149_.v149, v67),
         v50 = COERCE_AS(__typeof__(v50),
                         PSEUDO_REGISTER(unsigned long long, "x2", "=r"));
     ui_LayoutAccessor_SetPaneVisible((__int64)v49, (__int64)"T_Txt", 1),
@@ -848,7 +848,7 @@ LABEL_82:
     else {
       v88 = "MID_ScoutInfo_NegotiationConditions_Win";
     }
-    GameRoutine_60a020((__int64)v149_.v149, v88),
+    fw_text_String_Assign_terminated_text((__int64)v149_.v149, v88),
         v50 = COERCE_AS(__typeof__(v50),
                         PSEUDO_REGISTER(unsigned long long, "x2", "=r"));
   LABEL_232:

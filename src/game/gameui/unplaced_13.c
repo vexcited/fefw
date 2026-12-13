@@ -16,7 +16,7 @@ extern __int64* GameData_2132090[4];
 extern __int64 GameData_212d8b0[3];
 extern __int64 GameData_21319a0;
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_18b0de0();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void game_gameui_18ae960(_QWORD*, char);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -225,7 +225,7 @@ _QWORD* game_gameui_18af480(_QWORD* a1, __int64* a2, __int64 a3)
           v24 = (char*)v20 - v23;
           v25 = (((__int64)v20 - v23) >> 6) + 1;
           if (v25 >> 58 != 0) {
-            GameRoutine_18b0de0();
+            std_vector_throw_length_error();
           }
           v26 = v19 - v23;
           v27 = v26 >> 5;

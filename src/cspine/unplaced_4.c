@@ -28,7 +28,7 @@ _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEmc_plt(
 __int64 memmove_plt(__int64, __int64, unsigned __int64);
 __int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 memset_plt(__int64, int, unsigned __int64);
-__int64 GameHr_1efd0(__int64, __int64);
+__int64 spine_Skeleton_1efd0(__int64, __int64);
 __int64 _ZN5spine11SpineObjectnwEm(__int64);
 __int64 GameHr_5de60(_QWORD*, __int64);
 __int64 GameHr_5fc1f0(__int64);
@@ -63,7 +63,7 @@ __int64 spine_SpineObject_Destroy_SpineObject_4e8a0(_QWORD*);
 __int64 spine_VertexAttachment_getWorldVerticesLength(_QWORD);
 __int64 std___1___next_prime(unsigned __int64);
 bool spine_RTTI_isExactly(const char**, const char**);
-char* GameRoutine_60a060(char*, __int64, unsigned __int64);
+char* fw_text_String_Assign_explicit_length(char*, __int64, unsigned __int64);
 extern _BYTE GameData_1b01428[32];
 extern _UNKNOWN* GameData_212ea30;
 extern _UNKNOWN* GameData_21322f8;
@@ -1038,7 +1038,8 @@ void cspine_190e8c0(__int64 a1, __int64 a2)
           else {
             v136 = v105;
           }
-          GameRoutine_60a060((char*)(a1 + 40), (__int64)v104, v136),
+          fw_text_String_Assign_explicit_length((char*)(a1 + 40), (__int64)v104,
+                                                v136),
               v227 = COERCE_AS(__typeof__(v227),
                                PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
               v238 = COERCE_AS(__typeof__(v238),
@@ -1134,7 +1135,8 @@ void cspine_190e8c0(__int64 a1, __int64 a2)
               else {
                 v144 = v142;
               }
-              GameRoutine_60a060(v107, (__int64)&v104[v140], v144),
+              fw_text_String_Assign_explicit_length(v107, (__int64)&v104[v140],
+                                                    v144),
                   v227 = COERCE_AS(
                       __typeof__(v227),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
@@ -1432,7 +1434,7 @@ void cspine_190e8c0(__int64 a1, __int64 a2)
           v125 = 0;
           v126 = 0;
         }
-        GameRoutine_60a060((char*)v475, v125, v126),
+        fw_text_String_Assign_explicit_length((char*)v475, v125, v126),
             v227 = COERCE_AS(__typeof__(v227),
                              PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
             v238 = COERCE_AS(__typeof__(v238),
@@ -3890,7 +3892,7 @@ void cspine_190e8c0(__int64 a1, __int64 a2)
                            PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
           v292 = COERCE_AS(__typeof__(v292),
                            PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-      v295 = GameHr_1efd0(v293, (__int64)&v476_.v476),
+      v295 = spine_Skeleton_1efd0(v293, (__int64)&v476_.v476),
       v227 = COERCE_AS(__typeof__(v227),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v238 = COERCE_AS(__typeof__(v238),

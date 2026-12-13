@@ -26,7 +26,7 @@ __attribute__((swiftcall)) void
 math_Quat_Slerp_alt1(PSEUDO_X8, float32x4_t* result, float32x4_t*,
                      float) __asm__("math_Quat_Slerp");
 
-void __attribute__((noreturn)) GameRoutine_d35840();
+void __attribute__((noreturn)) std_vector_throw_length_error_d35840();
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v_alt1();
 __int64 fw_memory_HeapManager_Allocate_alt1(__int64, __int64, __int64,
@@ -431,7 +431,7 @@ __attribute__((swiftcall)) void CharacterTrailVertex_d35280(PSEUDO_X8 x8_,
         v22 = v9 - *a2;
         v23 = 0xCCCCCCCCCCCCCCCDLL * (v22 >> 4) + 1;
         if (v23 > 0x333333333333333LL) {
-          GameRoutine_d35840();
+          std_vector_throw_length_error_d35840();
         }
         v33 = a4;
         v34 = a3;

@@ -21,15 +21,15 @@ __attribute__((swiftcall)) void TroopMgr_134b820(PSEUDO_X8, __int64);
 __int64*
 _ZNSt3__16vectorIPN4game11UnrecoveredILj3EEENS_9allocatorIS4_EEE18__assign_with_sizeB8nn210108IPS4_S9_EEvT_T0_l(
     __int64* result, __int64, __int64, unsigned __int64);
-__int64 GameHr_154eaa0();
+__int64 ProcBeforeEncountSeq_154eaa0();
 __int64 GameHr_1840740(__int64, unsigned int, __int64, unsigned __int8, char);
 __int64 GameHr_154e870();
 __int64 GameHr_154e8a0();
-__int64 GameHr_154e9c0();
+__int64 ProcBeforeEncountSeq_154e9c0();
 __int64 _Z16GameStub_154ea10m();
-__int64 GameHr_154ea40();
-__int64 GameHr_154eda0();
-__int64 GameHr_154ee80();
+__int64 ProcBeforeEncountSeq_154ea40();
+__int64 ProcBeforeEncountSeq_154eda0();
+__int64 ProcBeforeEncountSeq_154ee80();
 __int64 game_gmap_ProcBeforeEncountSeq_WaitEncountMotionTick();
 __int64 GameHr_18422d0(__int64, __int64, unsigned int);
 __int64 GameHr_ae0560();
@@ -495,14 +495,14 @@ unsigned int* game_gmap_154d9a0(__int64 a1)
     GameData_22576e8 = 0;
     GameData_22576f0 = (__int64)game_gmap_ProcBeforeEncountSeq_HideAnimal;
     GameData_2257728 = 0;
-    GameData_2257730 = (__int64)GameHr_154e9c0;
+    GameData_2257730 = (__int64)ProcBeforeEncountSeq_154e9c0;
     GameData_2257768 = 0;
     GameData_2257770 = (__int64)_Z16GameStub_154ea10m;
-    GameData_22577b0 = (__int64)GameHr_154ea40;
-    GameData_22577f0 = (__int64)GameHr_154eaa0;
-    GameData_2257830 = (__int64)GameHr_154eda0;
+    GameData_22577b0 = (__int64)ProcBeforeEncountSeq_154ea40;
+    GameData_22577f0 = (__int64)ProcBeforeEncountSeq_154eaa0;
+    GameData_2257830 = (__int64)ProcBeforeEncountSeq_154eda0;
     GameData_2257870 = (__int64)game_gmap_TroopMgr_PlayEncountMotion;
-    GameData_22578b0 = (__int64)GameHr_154ee80;
+    GameData_22578b0 = (__int64)ProcBeforeEncountSeq_154ee80;
     GameData_22578e0 = 14;
     GameData_22578f0 =
         (__int64)game_gmap_ProcBeforeEncountSeq_WaitEncountMotionTick;

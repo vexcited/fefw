@@ -30,8 +30,8 @@ game_cutscene_17fd670(PSEUDO_X8, _QWORD*, unsigned int, unsigned int,
                       float32x2_t*, float32x4_t*, char);
 __int64 game_cutscene_17fb660(__int64 result, _OWORD*, float, float);
 __int64 GameHr_17fdec0(_QWORD, _QWORD, float);
-__int64 GameHr_17fe060(_QWORD, _QWORD);
-__int64 GameHr_17fe700(_QWORD, _QWORD);
+__int64 LightActor_17fe060_hr(_QWORD, _QWORD);
+__int64 LightActor_17fe700_hr(_QWORD, _QWORD);
 __int64 game_cutscene_17fe320(__int64, _QWORD*);
 __n128 game_cutscene_17ffe50(__int64*);
 // The pair comes back in q0 and q1.
@@ -43,8 +43,10 @@ float task_618640(int a1, float result, float a3, float a4, float a5);
 float PostEffectActor_17fb700(_QWORD, _QWORD);
 __int64 LightActor_Unknown4(float32x4_t* a1, double a2, float a3);
 __int64 LightActor_Unknown5(__int64 result, float a2);
-__int64 GameRoutine_17fe060_alt1(__int64, _QWORD*) __asm__("GameHr_17fe060");
-__int64 GameRoutine_17fe700_alt1(__int64, _QWORD*) __asm__("GameHr_17fe700");
+__int64 LightActor_17fe060_rt_alt1(__int64,
+                                   _QWORD*) __asm__("LightActor_17fe060_hr");
+__int64 LightActor_17fe700_rt_alt1(__int64,
+                                   _QWORD*) __asm__("LightActor_17fe700_hr");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
@@ -1974,7 +1976,7 @@ LABEL_180:
         std___1___shared_weak_count___release_weak(v150);
       }
       if (v149 != 0) {
-        GameHr_17fe060(&a1[2], &a1[8]);
+        LightActor_17fe060_hr(&a1[2], &a1[8]);
       }
     }
   }
@@ -2004,13 +2006,13 @@ LABEL_180:
         if (v156 == 0) {
           return result;
         }
-        return GameHr_17fe700(&a1[2], &a1[13]);
+        return LightActor_17fe700_hr(&a1[2], &a1[13]);
       }
       v157 = result;
       (*(void (**)(__int64))(*(_QWORD*)result + 16LL))(result);
       result = std___1___shared_weak_count___release_weak(v157);
       if (v156 != 0) {
-        return GameHr_17fe700(&a1[2], &a1[13]);
+        return LightActor_17fe700_hr(&a1[2], &a1[13]);
       }
     }
   }
@@ -2154,7 +2156,7 @@ __int64 LightActor_Unknown5(__int64 result, float a2)
                 std___1___shared_weak_count___release_weak_alt1(v22);
               }
               if (v21 != 0) {
-                GameRoutine_17fe060_alt1(
+                LightActor_17fe060_rt_alt1(
                     (__int64)&v3[2], (float32x4_t*)LANES128(v3[8]).n128_u64);
               }
             }
@@ -2188,7 +2190,7 @@ __int64 LightActor_Unknown5(__int64 result, float a2)
                 result = std___1___shared_weak_count___release_weak_alt1(v28);
               }
               if (v27 != 0) {
-                return GameRoutine_17fe700_alt1(
+                return LightActor_17fe700_rt_alt1(
                     (__int64)&v3[2], (float32x4_t*)LANES128(v3[13]).n128_u64);
               }
             }

@@ -11,7 +11,7 @@ __int64 ControlCreator_13633c0(__int64 result);
 __int64 GameHr_1562680(__int64 result, unsigned int*, float);
 __int64 GameHr_168c360(__int64 result, _QWORD*, unsigned __int64, _QWORD*);
 __int64 ui_1685800(__int64*, unsigned __int8);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 game_1010060(__int64, __int64);
@@ -1315,7 +1315,7 @@ void game_gmap_anonymous_172f060(__int64* a1)
               else {
                 v26 = *msg_MessageManager_empty_text__ptr;
               }
-              GameRoutine_60a020(*v6 + 14704, v26);
+              fw_text_String_Assign_terminated_text(*v6 + 14704, v26);
               v17 = "MID_CorpsMenu_CorpsName";
               goto LABEL_43;
             }

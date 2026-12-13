@@ -4,7 +4,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_906320(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void GameSituation_906320_rt(PSEUDO_X8, _QWORD,
+                                                        _QWORD);
 unsigned __int8 GameHr_13261c0(__int64);
 __int64
     _ZNSt3__16vectorIN4game16UnrecoveredValueILj9ELm8ELm8EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
@@ -12,7 +13,7 @@ __int64
 __int64 game_gmap_1340cb0(__int64 result);
 __int64 GameHr_1341640(__int64 result);
 __int64 GameHr_1353fb0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_13542e0(_QWORD, _QWORD, _QWORD);
+__int64 TroopMgr_13542e0_rt(_QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_995200(_QWORD);
 __int64 GameHr_ae0560(void);
 __int64 GameSubquestData_125b8e0(_QWORD, _QWORD, _QWORD);
@@ -51,12 +52,12 @@ extern __int64* GameData_212c780;
 extern __int64* GameData_212c790;
 extern __int64* GameData_212ca68[122];
 extern __int64* GameData_212d728[2];
-void __attribute__((noreturn)) GameRoutine_13549e0(void);
+void __attribute__((noreturn)) std_vector_throw_out_of_range(void);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_888610(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_888610(void);
 __int64 TroopMgr_Unknown2(__int64 a1);
 __int64 TroopMgr_1345b40();
 __int64 TroopMgr_1345be0();
@@ -90,10 +91,10 @@ extern _UNKNOWN GameData_1ad7cf2;
 extern __int64 (*GameData_202d048[])();
 extern __int64 (*GameData_202db48[])();
 extern __int64 GameData_21c9e80;
-void __attribute__((noreturn))
-GameRoutine_13549e0_alt1(_QWORD) __asm__("GameRoutine_13549e0");
-void __attribute__((noreturn))
-GameRoutine_888610_alt1(_QWORD) __asm__("GameRoutine_888610");
+void __attribute__((noreturn)) std_vector_throw_out_of_range_alt1(
+    _QWORD) __asm__("std_vector_throw_out_of_range");
+void __attribute__((noreturn)) std_vector_throw_length_error_888610_alt1(
+    _QWORD) __asm__("std_vector_throw_length_error_888610");
 __int64 game_gmap_TroopMgr_RequestEscapeSpecial(__int64 result);
 __int64 TroopMgr_1349f40(__int64 result);
 __int64 TroopMgr_134a200(__int64 result, __int64 a2);
@@ -135,7 +136,7 @@ TroopMgr_134b820_alt1(PSEUDO_X8, __int64) __asm__("TroopMgr_134b820");
 __int64 CorpsManager_972290(_QWORD);
 __int64 CorpsManager_972960(__int64);
 __int64 GameRoutine_133cc40_alt2(_QWORD) __asm__("GameHr_133cc40");
-__int64 GameRoutine_1355e40(_QWORD, _QWORD, _QWORD);
+__int64 TroopMgr_1355e40_rt(_QWORD, _QWORD, _QWORD);
 __int64
     _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj49EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm(
         _QWORD, _QWORD);
@@ -222,14 +223,14 @@ unsigned int* game_gmap_SpotMgr_FindSpot_alt1(unsigned int* result) __asm__(
 unsigned int* game_gmap_SpotMgr_GetCurrentSpot_alt1() __asm__(
     "game_gmap_SpotMgr_GetCurrentSpot");
 void __attribute__((noreturn))
-GameRoutine_13549e0_alt2() __asm__("GameRoutine_13549e0");
-void __attribute__((noreturn))
-GameRoutine_13549e0_alt3(_QWORD, _QWORD) __asm__("GameRoutine_13549e0");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+std_vector_throw_out_of_range_alt2() __asm__("std_vector_throw_out_of_range");
+void __attribute__((noreturn)) std_vector_throw_out_of_range_alt3(
+    _QWORD, _QWORD) __asm__("std_vector_throw_out_of_range");
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
-void __attribute__((noreturn)) GameRoutine_8875e0(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error_8875e0(_QWORD);
 __int64 game_gmap_TroopMgr_GetAroundTroop(char a1);
 __n128 game_gmap_TroopMgr_Impl_UpdateCorps(__int64 a1, __int64 a2);
 __int64 game_gmap_TroopMgr_CanCreateCorps();
@@ -280,17 +281,18 @@ __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
 extern __int64 (*GameData_202ca08[])();
 void GameRoutine_133cc40_alt3(__int64) __asm__("GameHr_133cc40");
-void GameRoutine_6e5900_alt1(__int64*, _DWORD*) __asm__(
+void std_vector_push_back_alt1(__int64*, _DWORD*) __asm__(
     "_ZNSt3__16vectorIN4game16UnrecoveredValueILj1ELm4ELm4EEENS_9allocatorIS3_"
     "EEE9push_backB8nn210108ERKS3_");
-void __attribute__((noreturn)) GameRoutine_6e5a20();
+void __attribute__((noreturn)) std_vector_throw_length_error_6e5a20();
 void __attribute__((noreturn))
-GameRoutine_888610_alt2() __asm__("GameRoutine_888610");
+std_vector_throw_length_error_888610_alt2() __asm__(
+    "std_vector_throw_length_error_888610");
 void game_gmap_TroopMgr_Impl_OnDeserialize(__int64 a1, __int64 a2, int a3);
 _QWORD* GameHr_9010a0(_QWORD* result);
 __int64 CorpsManager_972290_alt1(__int64 result) __asm__("CorpsManager_972290");
 __int64 GameHr_1351170(__int64*);
-__int64 GameRoutine_1342210_alt1(__int64) __asm__("Troop_1342210");
+__int64 Troop_1342210_rt_alt1(__int64) __asm__("Troop_1342210");
 __int64 GameRoutine_ae4560_alt1(__int64 result) __asm__("GameHr_ae4560");
 unsigned __int8 Impl_13261c0_alt1(__int64) __asm__("Impl_13261c0");
 __int64
@@ -308,7 +310,7 @@ void TroopMgr_134e920_alt2() __asm__("TroopMgr_134e920");
 __int64 TroopMgr_1349320(__int64* a1);
 void TroopMgr_134fb00();
 __attribute__((swiftcall)) void game_gmap_Spot_GetEnemies(PSEUDO_X8, __int64);
-__int64 GameRoutine_1342210_alt2(_QWORD) __asm__("Troop_1342210");
+__int64 Troop_1342210_rt_alt2(_QWORD) __asm__("Troop_1342210");
 __int64 game_gmap_TroopUnitList_CreateReinforce(__int64 result, __int64,
                                                 __int64);
 __int64 nn_os_LockMutex_alt1(__int64) __asm__("nn_os_LockMutex");
@@ -344,9 +346,9 @@ unsigned int* TroopMgr_134c680_alt4();
 unsigned int* game_gmap_SpotMgr_FindSpot_alt2(unsigned int* result);
 void GameRoutine_133cc40_alt4(__int64);
 void TroopMgr_134e920_alt4();
-void __attribute__((noreturn)) GameRoutine_13549e0_alt4();
-void __attribute__((noreturn)) GameRoutine_60a210_alt2();
-void __attribute__((noreturn)) GameRoutine_888610_alt3();
+void __attribute__((noreturn)) std_vector_throw_out_of_range_alt4();
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt2();
+void __attribute__((noreturn)) std_vector_throw_length_error_888610_alt3();
 void nn_mem_StandardAllocator_Free_alt3(__int64, __int64);
 
 __int64 TroopMgr_Unknown2(__int64 a1)
@@ -792,7 +794,7 @@ __int64 TroopMgr_EachPlayerTroop(__int64 a1)
         v11[0] = *v5;
         if (v8 == 0) {
         LABEL_20:
-          GameRoutine_60a310_alt1();
+          std_throw_bad_function_call_alt1();
         }
         result = (*(__int64 (**)(__int64, unsigned __int64*))(*(_QWORD*)v8 +
                                                               48LL))(v8, v11);
@@ -1150,7 +1152,7 @@ unsigned __int64 TroopMgr_13464c0(unsigned __int64 result, long double a2,
       if ((v7 | v8) == 0) {
         v9 = *v6;
         v131_.v131[0] = &v125;
-        result = GameRoutine_13542e0(&v126_.v126, &v125, v131_.v131);
+        result = TroopMgr_13542e0_rt(&v126_.v126, &v125, v131_.v131);
         *(_QWORD*)(result + 24) = v9;
       }
       ++v4;
@@ -1285,7 +1287,7 @@ unsigned __int64 TroopMgr_13464c0(unsigned __int64 result, long double a2,
                 }
               LABEL_14:
                 v131_.v131[0] = &v125;
-                result = GameRoutine_13542e0(&v126_.v126, &v125, v131_.v131);
+                result = TroopMgr_13542e0_rt(&v126_.v126, &v125, v131_.v131);
                 *(_QWORD*)(result + 24) = v13;
               }
             }
@@ -1327,7 +1329,7 @@ unsigned __int64 TroopMgr_13464c0(unsigned __int64 result, long double a2,
           }
         LABEL_55:
           v131_.v131[0] = &v125;
-          result = GameRoutine_13542e0(&v126_.v126, &v125, v131_.v131);
+          result = TroopMgr_13542e0_rt(&v126_.v126, &v125, v131_.v131);
           v14 = (__int64*)v125;
           *(_QWORD*)(result + 24) = v13;
           v21 = *(_QWORD*)v10;
@@ -1464,7 +1466,7 @@ LABEL_106:
       }
       v35 = *v34;
       v131_.v131[0] = &v125;
-      result = GameRoutine_13542e0(&v126_.v126, &v125, v131_.v131);
+      result = TroopMgr_13542e0_rt(&v126_.v126, &v125, v131_.v131);
       *(_QWORD*)(result + 24) = v35;
     }
   LABEL_110:
@@ -1558,7 +1560,7 @@ LABEL_162:
                 v73 = (v68 - v69) >> 3;
                 v74 = v73 + 1;
                 if ((unsigned __int64)(v73 + 1) >> 61 != 0) {
-                  GameRoutine_888610();
+                  std_vector_throw_length_error_888610();
                 }
                 if ((__int64)(v67 - (_QWORD)v69) >> 2 > v74) {
                   v74 = (__int64)(v67 - (_QWORD)v69) >> 2;
@@ -1787,7 +1789,7 @@ LABEL_162:
         }
         v55 = *v54;
         v131_.v131[0] = &v125;
-        result = GameRoutine_13542e0(&v126_.v126, &v125, v131_.v131);
+        result = TroopMgr_13542e0_rt(&v126_.v126, &v125, v131_.v131);
         *(_QWORD*)(result + 24) = v55;
       }
     LABEL_166:
@@ -1966,7 +1968,7 @@ LABEL_34:
               v23 = (v15 - v14) >> 3;
               v24 = v23 + 1;
               if ((unsigned __int64)(v23 + 1) >> 61 != 0) {
-                GameRoutine_888610();
+                std_vector_throw_length_error_888610();
               }
               if ((__int64)(v16 - (_QWORD)v14) >> 2 > v24) {
                 v24 = (__int64)(v16 - (_QWORD)v14) >> 2;
@@ -2025,7 +2027,7 @@ LABEL_34:
             if ((v34 & 0x8000000000000000LL) == 0) {
               v35 = (unsigned int)v34;
               if ((unsigned int)v34 >= v33) {
-                GameRoutine_13549e0();
+                std_vector_throw_out_of_range();
               }
               if (*(_QWORD*)(v32 + 8LL * (unsigned int)v34) != 0) {
                 GameHr_133cc40(*(_QWORD*)(v32 + 8LL * (unsigned int)v34));
@@ -2540,7 +2542,7 @@ __int64 TroopMgr_1349320(__int64* a1)
           v34 = (__int64)v32 - *a1;
           v35 = (v34 >> 3) + 1;
           if (v35 >> 61 != 0) {
-            GameRoutine_888610_alt2();
+            std_vector_throw_length_error_888610_alt2();
           }
           v36 = v31 - v33;
           if (v36 >> 2 > v35) {
@@ -2554,7 +2556,7 @@ __int64 TroopMgr_1349320(__int64* a1)
           }
           if (v37 != 0) {
             if (v37 >> 61 != 0) {
-              GameRoutine_60a210_alt1();
+              std_throw_bad_array_new_length_alt1();
             }
             v38 = fw_memory_HeapManager_Allocate_alt1(
                 *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v37, 16, 0);
@@ -2718,7 +2720,7 @@ __int64 game_gmap_TroopMgr_RequestEscapeSpecial(__int64 result)
                   v21 = (v4 - v3) >> 3;
                   v22 = v21 + 1;
                   if ((unsigned __int64)(v21 + 1) >> 61 != 0) {
-                    GameRoutine_888610_alt1(result);
+                    std_vector_throw_length_error_888610_alt1(result);
                   }
                   if ((__int64)(v5 - (_QWORD)v3) >> 2 > v22) {
                     v22 = (__int64)(v5 - (_QWORD)v3) >> 2;
@@ -2858,7 +2860,7 @@ __int64 TroopMgr_1349f40(__int64 result)
           v9 = (v5 - v4) >> 3;
           v10 = v9 + 1;
           if ((unsigned __int64)(v9 + 1) >> 61 != 0) {
-            GameRoutine_888610_alt1(result);
+            std_vector_throw_length_error_888610_alt1(result);
           }
           if ((__int64)(v6 - (_QWORD)v4) >> 2 > v10) {
             v10 = (__int64)(v6 - (_QWORD)v4) >> 2;
@@ -2920,7 +2922,7 @@ __int64 TroopMgr_1349f40(__int64 result)
         if ((v22 & 0x8000000000000000LL) == 0) {
           v23 = (unsigned int)v22;
           if ((unsigned int)v22 >= v21) {
-            GameRoutine_13549e0_alt1(result);
+            std_vector_throw_out_of_range_alt1(result);
           }
           if (*(_QWORD*)(v20 + 8LL * (unsigned int)v22) != 0) {
             GameHr_133cc40(*(_QWORD*)(v20 + 8LL * (unsigned int)v22));
@@ -3017,7 +3019,7 @@ __int64 TroopMgr_134a200(__int64 result, __int64 a2)
             v11 = (v7 - v6) >> 3;
             v12 = v11 + 1;
             if ((unsigned __int64)(v11 + 1) >> 61 != 0) {
-              GameRoutine_888610_alt1(result);
+              std_vector_throw_length_error_888610_alt1(result);
             }
             if ((__int64)(v8 - (_QWORD)v6) >> 2 > v12) {
               v12 = (__int64)(v8 - (_QWORD)v6) >> 2;
@@ -3075,7 +3077,7 @@ __int64 TroopMgr_134a200(__int64 result, __int64 a2)
               if ((v22 & 0x8000000000000000LL) == 0) {
                 v23 = (unsigned int)v22;
                 if ((unsigned int)v22 >= v21) {
-                  GameRoutine_13549e0_alt1(result);
+                  std_vector_throw_out_of_range_alt1(result);
                 }
                 if (*(_QWORD*)(v20 + 8LL * (unsigned int)v22) != 0) {
                   GameHr_133cc40(*(_QWORD*)(v20 + 8LL * (unsigned int)v22));
@@ -3173,7 +3175,7 @@ __int64 TroopMgr_134a4a0(__int64 result)
           v9 = (v5 - v4) >> 3;
           v10 = v9 + 1;
           if ((unsigned __int64)(v9 + 1) >> 61 != 0) {
-            GameRoutine_888610_alt1(result);
+            std_vector_throw_length_error_888610_alt1(result);
           }
           if ((__int64)(v6 - (_QWORD)v4) >> 2 > v10) {
             v10 = (__int64)(v6 - (_QWORD)v4) >> 2;
@@ -3231,7 +3233,7 @@ __int64 TroopMgr_134a4a0(__int64 result)
             if ((v20 & 0x8000000000000000LL) == 0) {
               v21 = (unsigned int)v20;
               if ((unsigned int)v20 >= v19) {
-                GameRoutine_13549e0_alt1(result);
+                std_vector_throw_out_of_range_alt1(result);
               }
               if (*(_QWORD*)(v18 + 8LL * (unsigned int)v20) != 0) {
                 GameHr_133cc40(*(_QWORD*)(v18 + 8LL * (unsigned int)v20));
@@ -3338,7 +3340,7 @@ void TroopMgr_134a720()
             v13 = (v4 - v3) >> 3;
             v14 = v13 + 1;
             if ((unsigned __int64)(v13 + 1) >> 61 != 0) {
-              GameRoutine_888610_alt1(v8);
+              std_vector_throw_length_error_888610_alt1(v8);
             }
             if ((__int64)(v5 - (_QWORD)v3) >> 2 > v14) {
               v14 = (__int64)(v5 - (_QWORD)v3) >> 2;
@@ -3395,7 +3397,7 @@ void TroopMgr_134a720()
           if ((v25 & 0x8000000000000000LL) == 0) {
             v26 = (unsigned int)v25;
             if ((unsigned int)v25 >= v24) {
-              GameRoutine_13549e0_alt1(v8);
+              std_vector_throw_out_of_range_alt1(v8);
             }
             if (*(_QWORD*)(v23 + 8LL * (unsigned int)v25) != 0) {
               GameHr_133cc40(*(_QWORD*)(v23 + 8LL * (unsigned int)v25));
@@ -3530,7 +3532,7 @@ __n128 game_gmap_TroopMgr_Impl_UpdateCorps(__int64 a1, __int64 a2)
       if ((*(_DWORD*)(*v3 + 84) & 0x80000000) == 0) {
         v33 = *v3;
         if (v28_.v29 == nullptr) {
-          GameRoutine_60a310_alt1(),
+          std_throw_bad_function_call_alt1(),
               result = COERCE_AS(__typeof__(result),
                                  PSEUDO_REGISTER(__n128, "v0", "=w"));
         }
@@ -3568,7 +3570,7 @@ __n128 game_gmap_TroopMgr_Impl_UpdateCorps(__int64 a1, __int64 a2)
               if ((v13 & 0x8000000000000000LL) == 0) {
                 v14 = (unsigned int)v13;
                 if ((unsigned int)v13 >= v12) {
-                  GameRoutine_13549e0_alt2(),
+                  std_vector_throw_out_of_range_alt2(),
                       result = COERCE_AS(__typeof__(result),
                                          PSEUDO_REGISTER(__n128, "v0", "=w"));
                 }
@@ -3843,7 +3845,7 @@ LABEL_21:
   v18[0] = v15;
   if (v17 == 0) {
   LABEL_28:
-    GameRoutine_60a310_alt1();
+    std_throw_bad_function_call_alt1();
   }
   return (*(__int64 (**)(__int64, unsigned __int64*))(*(_QWORD*)v17 + 48LL))(
       v17, v18);
@@ -4109,7 +4111,7 @@ __attribute__((swiftcall)) void TroopMgr_134bbe0(PSEUDO_X8 x8_, __int64 a1)
         v19 = v18 + 1;
         if ((unsigned __int64)(v18 + 1) >> 61 != 0) {
           *a2 = v7;
-          GameRoutine_888610_alt2();
+          std_vector_throw_length_error_888610_alt2();
         }
         v20 = v16 - v7;
         if (v20 >> 2 > v19) {
@@ -4124,7 +4126,7 @@ __attribute__((swiftcall)) void TroopMgr_134bbe0(PSEUDO_X8 x8_, __int64 a1)
         if (v21 != 0) {
           if (v21 >> 61 != 0) {
             *a2 = v7;
-            GameRoutine_60a210_alt1();
+            std_throw_bad_array_new_length_alt1();
           }
           v22 = fw_memory_HeapManager_Allocate_alt1(
               *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v21, 16, 0);
@@ -4390,7 +4392,7 @@ void TroopMgr_134be40(__int64 a1)
         v3 = &GameData_21c96e8;
         if (v25 < 0) {
         LABEL_148:
-          GameRoutine_8875e0(v1);
+          std_vector_throw_length_error_8875e0(v1);
         }
         v26 = fw_memory_HeapManager_Allocate(
             *(_QWORD*)fw_memory_g_heap_manager_ptr, v14 - v13, 16, 0);
@@ -4771,7 +4773,7 @@ __int64 TroopMgr_134c680(__int64 a1)
                 v20 = (v11 - v10) >> 3;
                 v21 = v20 + 1;
                 if ((unsigned __int64)(v20 + 1) >> 61 != 0) {
-                  GameRoutine_8875e0(v16);
+                  std_vector_throw_length_error_8875e0(v16);
                 }
                 if ((__int64)(v12 - (_QWORD)v10) >> 2 > v21) {
                   v21 = (__int64)(v12 - (_QWORD)v10) >> 2;
@@ -5265,7 +5267,7 @@ __int64 game_gmap_TroopMgr_EachEncountTroop(__int64 (*a1)(), __int64 a2)
       v28 = v6;
       if (v7 == 0) {
       LABEL_41:
-        GameRoutine_60a310_alt1();
+        std_throw_bad_function_call_alt1();
       }
       (*(void (**)(__int64, __int64*))(*(_QWORD*)v7 + 48LL))(v7, &v28);
     } while (v4 != v5);
@@ -5807,7 +5809,7 @@ __int64 TroopMgr_134d2e0(__int64 a1)
       v17 = (v6 - v5) >> 3;
       v18 = v17 + 1;
       if ((unsigned __int64)(v17 + 1) >> 61 != 0) {
-        GameRoutine_8875e0(a1);
+        std_vector_throw_length_error_8875e0(a1);
       }
       if ((__int64)(v7 - (_QWORD)v5) >> 2 > v18) {
         v18 = (__int64)(v7 - (_QWORD)v5) >> 2;
@@ -5923,7 +5925,7 @@ __int64 TroopMgr_134d2e0(__int64 a1)
             if ((v41 & 0x8000000000000000LL) == 0) {
               v42 = (unsigned int)v41;
               if ((unsigned int)v41 >= v40) {
-                GameRoutine_13549e0_alt3(v32, v31);
+                std_vector_throw_out_of_range_alt3(v32, v31);
               }
               if (*(_QWORD*)(v39 + 8LL * (unsigned int)v41) != 0) {
                 GameRoutine_133cc40_alt2(
@@ -5996,7 +5998,7 @@ __int64 TroopMgr_134d2e0(__int64 a1)
     }
     if (v53 < 0) {
     LABEL_298:
-      GameRoutine_888610_alt1(v32);
+      std_vector_throw_length_error_888610_alt1(v32);
     }
     v54 = fw_memory_HeapManager_Allocate(*v8, (char*)v185_.v186 - (char*)v185_.v185, 16, 0);
     v55 = v54 + v53;
@@ -6880,7 +6882,7 @@ __int64 TroopMgr_134e920(__int64 result)
           v9 = (v5 - v4) >> 3;
           v10 = v9 + 1;
           if ((unsigned __int64)(v9 + 1) >> 61 != 0) {
-            GameRoutine_888610_alt1(result);
+            std_vector_throw_length_error_888610_alt1(result);
           }
           if ((__int64)(v6 - (_QWORD)v4) >> 2 > v10) {
             v10 = (__int64)(v6 - (_QWORD)v4) >> 2;
@@ -6942,7 +6944,7 @@ __int64 TroopMgr_134e920(__int64 result)
         if ((v22 & 0x8000000000000000LL) == 0) {
           v23 = (unsigned int)v22;
           if ((unsigned int)v22 >= v21) {
-            GameRoutine_13549e0_alt1(result);
+            std_vector_throw_out_of_range_alt1(result);
           }
           if (*(_QWORD*)(v20 + 8LL * (unsigned int)v22) != 0) {
             GameHr_133cc40(*(_QWORD*)(v20 + 8LL * (unsigned int)v22));
@@ -7040,7 +7042,7 @@ __int64 TroopMgr_134ebe0(__int64 result)
           v9 = (v5 - v4) >> 3;
           v10 = v9 + 1;
           if ((unsigned __int64)(v9 + 1) >> 61 != 0) {
-            GameRoutine_888610_alt1(result);
+            std_vector_throw_length_error_888610_alt1(result);
           }
           if ((__int64)(v6 - (_QWORD)v4) >> 2 > v10) {
             v10 = (__int64)(v6 - (_QWORD)v4) >> 2;
@@ -7102,7 +7104,7 @@ __int64 TroopMgr_134ebe0(__int64 result)
         if ((v22 & 0x8000000000000000LL) == 0) {
           v23 = (unsigned int)v22;
           if ((unsigned int)v22 >= v21) {
-            GameRoutine_13549e0_alt1(result);
+            std_vector_throw_out_of_range_alt1(result);
           }
           if (*(_QWORD*)(v20 + 8LL * (unsigned int)v22) != 0) {
             GameHr_133cc40(*(_QWORD*)(v20 + 8LL * (unsigned int)v22));
@@ -7689,7 +7691,7 @@ bool TroopMgr_134efc0(__int64 a1, __int64 a2)
         v35 = v34 + 1;
         if ((unsigned __int64)(v34 + 1) >> 61 != 0) {
         LABEL_212:
-          GameRoutine_8875e0(v27);
+          std_vector_throw_length_error_8875e0(v27);
         }
         if ((__int64)(v25 - (_QWORD)v135) >> 2 > v35) {
           v35 = (__int64)(v25 - (_QWORD)v135) >> 2;
@@ -8333,7 +8335,7 @@ LABEL_66:
           v45 = v44 + 1;
           if ((unsigned __int64)(v44 + 1) >> 61 != 0) {
           LABEL_183:
-            GameRoutine_888610_alt3();
+            std_vector_throw_length_error_888610_alt3();
           }
           if ((__int64)(v41 - v39) >> 2 > v45) {
             v45 = (__int64)(v41 - v39) >> 2;
@@ -8347,7 +8349,7 @@ LABEL_66:
           if (v46 != 0) {
             if (v46 >> 61 != 0) {
             LABEL_184:
-              GameRoutine_60a210_alt2();
+              std_throw_bad_array_new_length_alt2();
             }
             v47 = fw_memory_HeapManager_Allocate_alt2(
                 *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v46, 16, 0);
@@ -8609,7 +8611,7 @@ LABEL_66:
         }
       }
     LABEL_185:
-      GameRoutine_13549e0_alt4();
+      std_vector_throw_out_of_range_alt4();
     }
   }
 LABEL_173:
@@ -8831,7 +8833,7 @@ void game_gmap_TroopMgr_Impl_OnDeserialize(__int64 a1, __int64 a2, int a3)
           v37 = v36 + 1;
           if ((unsigned __int64)(v36 + 1) >> 61 != 0) {
           LABEL_127:
-            GameRoutine_888610_alt2();
+            std_vector_throw_length_error_888610_alt2();
           }
           v38 = v19 - v34;
           if (v38 >> 2 > v37) {
@@ -8846,7 +8848,7 @@ void game_gmap_TroopMgr_Impl_OnDeserialize(__int64 a1, __int64 a2, int a3)
           if (v39 != 0) {
             if (v39 >> 61 != 0) {
             LABEL_126:
-              GameRoutine_60a210_alt1();
+              std_throw_bad_array_new_length_alt1();
             }
             v40 = fw_memory_HeapManager_Allocate_alt1(*v7, 8 * v39, 16, 0);
           }
@@ -8931,7 +8933,7 @@ LABEL_55:
         else {
           v56 = v52 + 1;
           if ((v52 + 1) >> 62 != 0) {
-            GameRoutine_6e5a20();
+            std_vector_throw_length_error_6e5a20();
           }
           if ((__int64)(v49 - v47) >> 1 > v56) {
             v56 = (__int64)(v49 - v47) >> 1;
@@ -9013,7 +9015,7 @@ LABEL_88:
       if ((*(_DWORD*)(*v74 + 84) & 0x80000000) == 0) {
         v88 = *v74;
         if (v86_.v87 == nullptr) {
-          GameRoutine_60a310_alt1();
+          std_throw_bad_function_call_alt1();
         }
         (*(void (**)(_QWORD*, __int64*))(*v86_.v87 + 48LL))(v86_.v87, &v88);
       }
@@ -9042,7 +9044,7 @@ LABEL_88:
         v73 = *(int*)(a2 + 20);
         *(_DWORD*)(a2 + 20) = v73 + 1;
         LODWORD(v86_.v86[0]) = *(unsigned __int8*)(*(_QWORD*)(a2 + 8) + v73);
-        GameRoutine_6e5900_alt1((__int64*)(a1 + 32), v86_.v86);
+        std_vector_push_back_alt1((__int64*)(a1 + 32), v86_.v86);
         --v72;
       } while (v72 != 0);
     }
@@ -9287,7 +9289,7 @@ LABEL_22:
       }
     }
     if (primeEm >> 61 != 0) {
-      GameRoutine_60a210_alt1();
+      std_throw_bad_array_new_length_alt1();
     }
     v25 = result;
     v26 = fw_memory_HeapManager_Allocate_alt1(*v15, 8 * primeEm, 16, 0);
@@ -9513,7 +9515,7 @@ __int64 TroopMgr_1354a00(__int64 result, __int64 a2)
             v11 = (v7 - v6) >> 3;
             v12 = v11 + 1;
             if ((unsigned __int64)(v11 + 1) >> 61 != 0) {
-              GameRoutine_888610_alt1(result);
+              std_vector_throw_length_error_888610_alt1(result);
             }
             if ((__int64)(v8 - (_QWORD)v6) >> 2 > v12) {
               v12 = (__int64)(v8 - (_QWORD)v6) >> 2;
@@ -9571,7 +9573,7 @@ __int64 TroopMgr_1354a00(__int64 result, __int64 a2)
               if ((v22 & 0x8000000000000000LL) == 0) {
                 v23 = (unsigned int)v22;
                 if ((unsigned int)v22 >= v21) {
-                  GameRoutine_13549e0_alt1(result);
+                  std_vector_throw_out_of_range_alt1(result);
                 }
                 if (*(_QWORD*)(v20 + 8LL * (unsigned int)v22) != 0) {
                   GameHr_133cc40(*(_QWORD*)(v20 + 8LL * (unsigned int)v22));
@@ -9901,7 +9903,7 @@ __int64 TroopMgr_1355080(__int64 result, __int64** a2)
     if (v19 == nullptr || (v20 = (_QWORD*)*v19) == nullptr) {
     LABEL_42:
       v90 = &v84;
-      result = GameRoutine_1355e40(&v85_.v85, &v84, &v90);
+      result = TroopMgr_1355e40_rt(&v85_.v85, &v84, &v90);
       *(_QWORD*)(result + 24) = v9;
       goto LABEL_43;
     }
@@ -9944,10 +9946,10 @@ __int64 TroopMgr_1355080(__int64 result, __int64** a2)
     }
   LABEL_39:
     v90 = &v84;
-    result = GameRoutine_1355e40(&v85_.v85, &v84, &v90);
+    result = TroopMgr_1355e40_rt(&v85_.v85, &v84, &v90);
     if (*(_QWORD*)(*(_QWORD*)(result + 24) + 96LL) != 0 && v9[12] != 0) {
       v90 = &v84;
-      result = GameRoutine_1355e40(&v85_.v85, &v84, &v90);
+      result = TroopMgr_1355e40_rt(&v85_.v85, &v84, &v90);
       if (*(unsigned __int8*)(*(_QWORD*)(*(_QWORD*)(result + 24) + 96LL) +
                               132LL) <
           (unsigned int)*(unsigned __int8*)(v9[12] + 132)) {
@@ -10328,7 +10330,7 @@ game_gmap_TroopMgr_Impl_UpdateVisibleTroops_closure_Invoke(_QWORD* result,
         return result;
       }
     LABEL_47:
-      GameRoutine_888610_alt1(result);
+      std_vector_throw_length_error_888610_alt1(result);
     }
   LABEL_26:
     *v7 = v2;
@@ -10420,7 +10422,7 @@ game_gmap_TroopMgr_Impl_UpdateVisibleTroops_closure0_Invoke(__int64 result,
       v15 = (__int64)v12 - *v10;
       v16 = (v15 >> 3) + 1;
       if (v16 >> 61 != 0) {
-        GameRoutine_888610_alt1(result);
+        std_vector_throw_length_error_888610_alt1(result);
       }
       v17 = v11 - v14;
       v18 = fw_memory_g_heap_manager_ptr;
@@ -10687,7 +10689,7 @@ __int64 game_gmap_TroopMgr_GetAroundTroop_lambda0_Invoke(__int64 result,
       v8 = (__int64)v5 - *v3;
       v9 = (v8 >> 3) + 1;
       if (v9 >> 61 != 0) {
-        GameRoutine_888610_alt1(result);
+        std_vector_throw_length_error_888610_alt1(result);
       }
       v10 = v4 - v7;
       v11 = fw_memory_g_heap_manager_ptr;
@@ -10890,7 +10892,7 @@ __int64 game_gmap_TroopMgr_GetCorpsList_lambda0_Invoke(__int64 result,
       v8 = (__int64)v5 - *v3;
       v9 = (v8 >> 3) + 1;
       if (v9 >> 61 != 0) {
-        GameRoutine_888610_alt1(result);
+        std_vector_throw_length_error_888610_alt1(result);
       }
       v10 = v4 - v7;
       v11 = fw_memory_g_heap_manager_ptr;
@@ -10984,7 +10986,7 @@ __int64 game_gmap_TroopMgr_GetEncountEnemyList_lambda0_Invoke(__int64 result,
       v9 = (__int64)v6 - *v4;
       v10 = (v9 >> 3) + 1;
       if (v10 >> 61 != 0) {
-        GameRoutine_888610_alt1(result);
+        std_vector_throw_length_error_888610_alt1(result);
       }
       v11 = v5 - v8;
       v12 = fw_memory_g_heap_manager_ptr;
@@ -11093,7 +11095,7 @@ __int64 game_gmap_TroopMgr_GetEncountEnemyList_lambda1_Invoke(__int64 result,
           v10 = (__int64)v7 - *v5;
           v11 = (v10 >> 3) + 1;
           if (v11 >> 61 != 0) {
-            GameRoutine_888610_alt1(result);
+            std_vector_throw_length_error_888610_alt1(result);
           }
           v12 = v6 - v9;
           v13 = fw_memory_g_heap_manager_ptr;

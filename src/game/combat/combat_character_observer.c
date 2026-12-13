@@ -18,8 +18,8 @@ void game_combat_CombatCharacterObserver_CombatCharacterObserver_lambda1_Invoke_
 __int64
 CharacterSelfie_10a6ac0_alt1(__int64 result) __asm__("CharacterSelfie_10a6ac0");
 __int64 GameHr_10f15b0();
-__int64 GameRoutine_106c820_alt1(_QWORD*,
-                                 __int64) __asm__("game_combat_106c820");
+__int64 game_combat_106c820_rt_alt1(_QWORD*,
+                                    __int64) __asm__("game_combat_106c820");
 __int64
 game_combat_CombatCharacterObserver_CombatCharacterObserver_lambda1_Invoke(
     __int64 result);
@@ -30,8 +30,8 @@ extern __int64 (*GameData_200e920[])();
 extern __int64 (*GameData_200e9b0[])();
 extern __int64 (*game_combat_CombatCharacterObserver_vtable[])();
 extern int GameData_2235744;
-void __attribute__((noreturn)) GameRoutine_1101ca0();
-void __attribute__((noreturn)) GameRoutine_1102670();
+void __attribute__((noreturn)) std_vector_throw_length_error_1101ca0();
+void __attribute__((noreturn)) std_vector_throw_length_error_1102670();
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -365,7 +365,7 @@ LABEL_47:
   v32 = v14 - v31;
   v33 = 1 - 0x3333333333333333LL * (v32 >> 4);
   if (v33 > 0x333333333333333LL) {
-    GameRoutine_1101ca0();
+    std_vector_throw_length_error_1101ca0();
   }
   v34 = 0xCCCCCCCCCCCCCCCDLL * ((__int64)(v26 - v31) >> 4);
   v35 = 2 * v34;
@@ -661,7 +661,7 @@ LABEL_147:
   v79 = v62 - v78;
   v80 = 1 - 0x3333333333333333LL * ((__int64)(v62 - v78) >> 4);
   if (v80 > 0x333333333333333LL) {
-    GameRoutine_1102670();
+    std_vector_throw_length_error_1102670();
   }
   v81 = fw_memory_g_heap_manager_ptr;
   v82 = 0xCCCCCCCCCCCCCCCDLL * ((__int64)(v73 - v78) >> 4);
@@ -1406,7 +1406,8 @@ game_combat_CombatCharacterObserver_CombatCharacterObserver_lambda1_Invoke(
           v7_.v7[1] = v4;
           v7_.v8 = v7_.v7;
           v7_.v7[2] = 1;
-          GameRoutine_106c820_alt1((_QWORD*)GameData_21ec7b0, (__int64)v7_.v7);
+          game_combat_106c820_rt_alt1((_QWORD*)GameData_21ec7b0,
+                                      (__int64)v7_.v7);
           if (v7_.v8 == v7_.v7) {
             v6 = 32;
             goto LABEL_12;

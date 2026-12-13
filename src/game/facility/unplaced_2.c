@@ -28,7 +28,7 @@ extern __int64 GameData_226d110;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_ProcFadeView_instance_;
 extern __int64 game_UnitListSet_instance_;
-void __attribute__((noreturn)) GameRoutine_1953ad0(long double);
+void __attribute__((noreturn)) std_vector_throw_length_error(long double);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 bool game_facility_18754f0(__int64 a1);
@@ -37,8 +37,9 @@ __attribute__((swiftcall)) void game_facility_1953090(PSEUDO_X8 x8_, _QWORD* a1,
                                                       float a5);
 void game_facility_1958220(__int64 a1);
 __int64 game_facility_195a410(void (***a1)(_QWORD));
-__int64 GameRoutine_19537e0_alt1(__int64,
-                                 __int64*) __asm__("game_facility_19537e0");
+__int64
+game_facility_19537e0_rt_alt1(__int64,
+                              __int64*) __asm__("game_facility_19537e0");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -49,8 +50,8 @@ __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 void __attribute__((noreturn))
-GameRoutine_1953ad0_alt1() __asm__("GameRoutine_1953ad0");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
@@ -168,7 +169,7 @@ __attribute__((swiftcall)) void game_facility_1953090(PSEUDO_X8 x8_, _QWORD* a1,
   v32[1] = v13;
   atomic_fetch_add_explicit((atomic_ullong* volatile)(v13 + 16), 1u,
                             memory_order_relaxed);
-  GameRoutine_19537e0_alt1((__int64)a1, v32);
+  game_facility_19537e0_rt_alt1((__int64)a1, v32);
   std___1___shared_weak_count___release_weak_alt1(v13);
   v17 = (_QWORD*)a1[2];
   v18 = a1[3];
@@ -178,7 +179,7 @@ __attribute__((swiftcall)) void game_facility_1953090(PSEUDO_X8 x8_, _QWORD* a1,
     v22 = ((__int64)v17 - v20) >> 4;
     v23 = v22 + 1;
     if ((unsigned __int64)(v22 + 1) >> 60 != 0) {
-      GameRoutine_1953ad0_alt1();
+      std_vector_throw_length_error_alt1();
     }
     v24 = v18 - v20;
     if (v24 >> 3 > v23) {
@@ -191,7 +192,7 @@ __attribute__((swiftcall)) void game_facility_1953090(PSEUDO_X8 x8_, _QWORD* a1,
       v25 = v23;
     }
     if (v25 >> 60 != 0) {
-      GameRoutine_60a210_alt1();
+      std_throw_bad_array_new_length_alt1();
     }
     v26 = fw_memory_HeapManager_Allocate_alt1(*v10, 16 * v25, 16, 0);
     v27 = (_QWORD*)(v26 + v21);

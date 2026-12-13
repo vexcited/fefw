@@ -4,7 +4,7 @@
 
 __int64 ui_1567590(_QWORD, _QWORD);
 __int64 game_gmap_172a580(_QWORD, _QWORD);
-__int64 GameHr_17317a0(void);
+__int64 GmapCorpsMenu_fn_17317a0_hr(void);
 __int64
     _ZNSt3__16vectorIN4game16UnrecoveredValueILj1ELm4ELm4EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
         _QWORD, _QWORD);

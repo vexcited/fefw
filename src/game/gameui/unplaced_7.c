@@ -13,7 +13,7 @@ __int64 GameHr_156bee0(__int64 result, __int64, __int64, __int64, char, float,
 __int64
 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
     __int64, const char*, unsigned __int64);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 _ZN4game4Unit9VariablesaSERKS1_(__int64, __int64);
 __int64 LayoutAccessor_155e830(__int64 result, char);
 __int64 Manager_18cfba0(__int64, _QWORD*);
@@ -323,7 +323,8 @@ LABEL_39:
       else {
         v43 = *msg_MessageManager_empty_text__ptr;
       }
-      GameRoutine_60a020(*msg_MessageManager_instance__ptr[0] + 14704, v43);
+      fw_text_String_Assign_terminated_text(
+          *msg_MessageManager_instance__ptr[0] + 14704, v43);
       v44 = *v41;
       if (v40 != nullptr) {
         v45 = v44 + 14728;
@@ -333,7 +334,7 @@ LABEL_39:
         v46 = *v42;
         v45 = v44 + 14728;
       }
-      GameRoutine_60a020(v45, v46);
+      fw_text_String_Assign_terminated_text(v45, v46);
       v15 = "MID_Chapter_PartStory";
       goto LABEL_74;
     }
@@ -439,14 +440,14 @@ LABEL_53:
   else {
     v34 = *v27;
   }
-  GameRoutine_60a020(*v25 + 14704, v34);
+  fw_text_String_Assign_terminated_text(*v25 + 14704, v34);
   if (v31 != nullptr) {
     v35 = v31;
   }
   else {
     v35 = *v27;
   }
-  GameRoutine_60a020(*v25 + 14728, v35);
+  fw_text_String_Assign_terminated_text(*v25 + 14728, v35);
   v36 = *v25;
   if (v32 != nullptr) {
     v37 = v36 + 14752;
@@ -456,7 +457,7 @@ LABEL_53:
     v38 = *v27;
     v37 = v36 + 14752;
   }
-  GameRoutine_60a020(v37, v38);
+  fw_text_String_Assign_terminated_text(v37, v38);
   v15 = "MID_Chapter_PartStoryChapter";
 LABEL_74:
   LayoutAccessor_1562060(a1, (__int64)"T_PartStoryChapter", v15);

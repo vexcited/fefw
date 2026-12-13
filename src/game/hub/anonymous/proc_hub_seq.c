@@ -68,10 +68,10 @@ __int64 Manager_d52cc0(__int64);
 __int64 GameHr_d56220(__int64);
 __int64 _ZN4game9SingletonINS_3hub8HubDebugELb0EE10InitializeEv(void);
 __int64 GameHr_d6de80(__int64);
-__int64 GameHr_d791f0(_QWORD*);
+__int64 ProcHubSeq_d791f0_hr(_QWORD*);
 __int64 game_hub_d799f0(__int64);
 __int64 _ZN4game9SingletonINS_3hub9UIManagerELb0EE10InitializeEv(void);
-__int64 GameHr_d8b300(_QWORD);
+__int64 ProcHubSeq_d8b300_hr(_QWORD);
 __int64 _ZN4game9SingletonINS_3hub5InputELb0EE10InitializeEv(void);
 __int64 GameHr_d97ff0(_QWORD);
 __int64 game_hub_d98820(_QWORD, _QWORD);
@@ -421,7 +421,7 @@ __int64 GameHr_d85ce0(__int64);
 void HubNatives_ccbf80_alt1(__int64) __asm__("HubNatives_ccbf80");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
-__int64 GameHr_d796a0(__int64);
+__int64 ProcHubSeq_d796a0_hr(__int64);
 extern __int64 game_script_hub_g_frame_counter_ptr[3];
 void game_hub_fa1b40(float*, float);
 __int64
@@ -2073,7 +2073,7 @@ LABEL_24:
   FastTravelManager_ee0380(GameData_220d618);
   GameHr_e1b220(GameData_21f3d00);
   game_hub_e29f60(GameData_22124d0);
-  GameHr_d791f0((_QWORD*)GameData_220b6e0);
+  ProcHubSeq_d791f0_hr((_QWORD*)GameData_220b6e0);
   ScheduleManager_d9ead0(GameData_21f3ce8);
   if (game_hub_ProgressEventView_instance_ != 0) {
     GameHr_17b8bd0(GameData_2264c50);
@@ -2833,7 +2833,7 @@ game_hub_anonymous_ProcHubSeq_CreateInstances_closure_Invoke(__int64 result)
   }
   result = GameData_220b6e0;
   if (GameData_220b6e0 != 0) {
-    result = GameHr_d796a0(GameData_220b6e0);
+    result = ProcHubSeq_d796a0_hr(GameData_220b6e0);
   }
   if (*(_BYTE*)(v1 + 219) == 1) {
     *(_BYTE*)(v1 + 219) = 0;
@@ -2940,7 +2940,7 @@ __int64 ProcHubSeq_Destructor(__int64 a1)
   v15 = a1 + 448;
   *(_QWORD*)(a1 + 448) = GameData_212d6d0 + 2;
   GameHr_876a40(&GameData_21eea40, &v15);
-  GameHr_d8b300(*(_QWORD*)(a1 + 432));
+  ProcHubSeq_d8b300_hr(*(_QWORD*)(a1 + 432));
   v5 = *(_QWORD*)(a1 + 392);
   if (v5 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v5 + 8),
                                   0xFFFFFFFFFFFFFFFFLL) == 0) {

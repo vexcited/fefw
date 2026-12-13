@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_ad6d20(__int64 result, __int64, unsigned __int64);
+__int64 ResFile_ad6d20_rt(__int64 result, __int64, unsigned __int64);
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memcmp(_QWORD, _QWORD, _QWORD);
 __int64 memmove(_QWORD, _QWORD, _QWORD);
@@ -23,7 +23,7 @@ int memcmp_alt1(__int64, __int64, unsigned __int64) __asm__("memcmp");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
-__int64 GameHr_ad6d20(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 ResFile_ad6d20_hr(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate_alt1(_QWORD, _QWORD, _QWORD, _QWORD);
 __attribute__((swiftcall)) void
 g3d_ada070(__attribute__((swift_indirect_result)) void* x8_, __int64 a1,
@@ -31,7 +31,7 @@ g3d_ada070(__attribute__((swift_indirect_result)) void* x8_, __int64 a1,
 __attribute__((swiftcall)) void
 g3d_ada970(__attribute__((swift_indirect_result)) void* x8_, __int64 a1,
            __int64 a2, __int64 a3);
-__int64 GameRoutine_ad6d20_alt1(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 ResFile_ad6d20_rt_alt1(_QWORD, _QWORD, _QWORD, _QWORD);
 
 __int64 g3d_a6c880(__int64* a1, __int64 a2, unsigned __int64 a3)
 {
@@ -225,7 +225,7 @@ g3d_ada070(__attribute__((swift_indirect_result)) void* x8_, __int64 a1,
       v15[8] = 0;
     }
     v20_.v21 = v16;
-    GameRoutine_ad6d20_alt1(v9, a1, a2, v20_.v20);
+    ResFile_ad6d20_rt_alt1(v9, a1, a2, v20_.v20);
     if (v20_.v21 == v20_.v20) {
       v17 = 32;
     }
@@ -249,7 +249,7 @@ g3d_ada070(__attribute__((swift_indirect_result)) void* x8_, __int64 a1,
     }
   }
   v20_.v21 = nullptr;
-  GameRoutine_ad6d20_alt1(v9, a1, a2, v20_.v20);
+  ResFile_ad6d20_rt_alt1(v9, a1, a2, v20_.v20);
   result = v20_.v21;
   if (v20_.v21 == v20_.v20) {
     goto LABEL_5;
@@ -346,7 +346,7 @@ g3d_ada970(__attribute__((swift_indirect_result)) void* x8_, __int64 a1,
       v15[8] = 0;
     }
     v20_.v21 = v16;
-    GameRoutine_ad6d20_alt1(v9, a1, a2, v20_.v20);
+    ResFile_ad6d20_rt_alt1(v9, a1, a2, v20_.v20);
     if (v20_.v21 == v20_.v20) {
       v17 = 32;
     }
@@ -370,7 +370,7 @@ g3d_ada970(__attribute__((swift_indirect_result)) void* x8_, __int64 a1,
     }
   }
   v20_.v21 = nullptr;
-  GameRoutine_ad6d20_alt1(v9, a1, a2, v20_.v20);
+  ResFile_ad6d20_rt_alt1(v9, a1, a2, v20_.v20);
   result = v20_.v21;
   if (v20_.v21 == v20_.v20) {
     goto LABEL_5;

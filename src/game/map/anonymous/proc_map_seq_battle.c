@@ -20,7 +20,7 @@ __int64 GameHr_6c6da0(_QWORD);
 __int64 game_6c6ec0(_QWORD);
 __int64 BattleInfo_796f20(_QWORD, __int64);
 __int64 BattleInfo_7971a0(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameHr_7badf0(_QWORD, _QWORD, _QWORD);
+__int64 ProcMapSeqBattle_fn_7badf0_hr(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_80e800(_QWORD);
 __int64 game_80ef70(void);
 __int64 game_810fc0(void);
@@ -375,7 +375,7 @@ extern _DWORD GameData_1a82e10[4];
 extern __int16* GameData_212cf08[9];
 extern __int64 GameData_21ec7b0;
 extern __int64 GameData_21ed098;
-__int64 GameHr_10a4c70(__int64 result, unsigned int, unsigned int);
+__int64 MagicInst_10a4c70(__int64 result, unsigned int, unsigned int);
 char* GameHr_6fb960(__int64, __int64);
 __int64 GameHr_7a75b0(__int64);
 _BYTE* GameHr_7aa770(_BYTE* result, __int128*);
@@ -4984,7 +4984,7 @@ void ProcMapSeqBattle_7b0700(__int64 a1)
                  ? (v21 = 2)
                  : (v21 = 3),
              (v21 & v20) != 0)) {
-          GameHr_10a4c70((__int64)&v96_.v96, v19, 0),
+          MagicInst_10a4c70((__int64)&v96_.v96, v19, 0),
               v52 = COERCE_AS(__typeof__(v52),
                               PSEUDO_REGISTER(__n128, "v0", "=w")),
               v7 = COERCE_AS(__typeof__(v7),
@@ -5103,7 +5103,7 @@ void ProcMapSeqBattle_7b0700(__int64 a1)
             v7 = COERCE_AS(__typeof__(v7), PSEUDO_REGISTER(__n128, "v0", "=w")),
             v78 =
                 COERCE_AS(__typeof__(v78), PSEUDO_REGISTER(__n128, "v0", "=w"));
-        GameHr_10a4c70((__int64)&v96_.v96, 0, v79),
+        MagicInst_10a4c70((__int64)&v96_.v96, 0, v79),
             v52 =
                 COERCE_AS(__typeof__(v52), PSEUDO_REGISTER(__n128, "v0", "=w")),
             v7 = COERCE_AS(__typeof__(v7), PSEUDO_REGISTER(__n128, "v0", "=w")),
@@ -5150,7 +5150,7 @@ void ProcMapSeqBattle_7b0700(__int64 a1)
                ? (v43 = 2)
                : (v43 = 3),
            (v43 & v42) != 0)) {
-        GameHr_10a4c70((__int64)&v96_.v96, v39, 0),
+        MagicInst_10a4c70((__int64)&v96_.v96, v39, 0),
             v52 =
                 COERCE_AS(__typeof__(v52), PSEUDO_REGISTER(__n128, "v0", "=w")),
             v7 = COERCE_AS(__typeof__(v7), PSEUDO_REGISTER(__n128, "v0", "=w")),
@@ -5356,7 +5356,7 @@ void ProcMapSeqBattle_7b0700(__int64 a1)
                    ? (v70 = 2)
                    : (v70 = 3),
                (v70 & v69) != 0)) {
-            GameHr_10a4c70((__int64)&v96_.v96, v68, 0),
+            MagicInst_10a4c70((__int64)&v96_.v96, v68, 0),
                 v52 = COERCE_AS(__typeof__(v52),
                                 PSEUDO_REGISTER(__n128, "v0", "=w")),
                 v7 = COERCE_AS(__typeof__(v7),

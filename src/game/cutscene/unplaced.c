@@ -73,11 +73,13 @@ void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
 __int64 GameHr_a84710(__int64);
 __int64 GameHr_a867a0(__int64 result);
 __int64 GameRoutine_17fab10_alt1() __asm__("GameHr_17fab10");
-__int64 GameRoutine_1a09ce0_alt1(
+__int64
+plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
     __int64, const char*,
     unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
                               "9allocatorIcEEE6appendEPKcm_plt");
-__int64 GameRoutine_1a0a680_alt1(
+__int64
+plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_alt1(
     __int64, unsigned __int64, const char*,
     unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
                               "9allocatorIcEEE6insertEmPKcm_plt");
@@ -147,8 +149,9 @@ __attribute__((swiftcall)) void game_cutscene_17ffa60(PSEUDO_X8 x8_, __int64 a1,
   memmove_alt1((__int64)v6, a1, a2);
 LABEL_10:
   v6[a2] = 0;
-  v8 = (_QWORD*)GameRoutine_1a0a680_alt1((__int64)v17_.v17, 0,
-                                         "Contents:/Movie/CutScene/", 0x19u);
+  v8 = (_QWORD*)
+      plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm_alt1(
+          (__int64)v17_.v17, 0, "Contents:/Movie/CutScene/", 0x19u);
   v10 = v8[1];
   v9 = v8[2];
   v19_.v19[0] = *v8;
@@ -157,7 +160,9 @@ LABEL_10:
   v8[1] = 0;
   v8[2] = 0;
   *v8 = 0;
-  v11 = (__int64*)GameRoutine_1a09ce0_alt1((__int64)v19_.v19, "_tl.bin", 7u);
+  v11 = (__int64*)
+      plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
+          (__int64)v19_.v19, "_tl.bin", 7u);
   v12 = *v11;
   v13 = v11[1];
   *v11 = 0;
@@ -322,7 +327,9 @@ __attribute__((swiftcall)) void game_cutscene_1800180(PSEUDO_X8 x8_,
     memmove_alt1((__int64)v13, v7, v6);
   }
   v13[v6] = 0;
-  v14 = (__int64*)GameRoutine_1a09ce0_alt1((__int64)&v19_.v19, ".webm", 5u);
+  v14 = (__int64*)
+      plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
+          (__int64)&v19_.v19, ".webm", 5u);
   v15 = *v14;
   v16 = v14[1];
   *v14 = 0;
@@ -425,7 +432,9 @@ __attribute__((swiftcall)) void game_cutscene_18002e0(PSEUDO_X8 x8_,
     memmove_alt1((__int64)v13, v7, v6);
   }
   v13[v6] = 0;
-  v14 = (__int64*)GameRoutine_1a09ce0_alt1((__int64)&v19_.v19, "F.webm", 6u);
+  v14 = (__int64*)
+      plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
+          (__int64)&v19_.v19, "F.webm", 6u);
   v15 = *v14;
   v16 = v14[1];
   *v14 = 0;

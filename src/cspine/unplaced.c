@@ -7,7 +7,8 @@ struct PseudoSret {
 };
 __int64 game_1917fb0(_QWORD, _QWORD);
 __int64 GameHr_604020(_QWORD);
-__int64 GameRoutine_60a060(_QWORD, _QWORD, _QWORD, long double);
+__int64 fw_text_String_Assign_explicit_length(_QWORD, _QWORD, _QWORD,
+                                              long double);
 __int64 GameHr_ad5000(_QWORD, _QWORD, _QWORD, _QWORD);
 __n128 memset(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
@@ -95,7 +96,7 @@ LABEL_13:
   else {
     v14 = v12;
   }
-  result = GameRoutine_60a060(a1 + 96, a2 + v11, v14, v6);
+  result = fw_text_String_Assign_explicit_length(a1 + 96, a2 + v11, v14, v6);
   *(_BYTE*)(a1 + 120) = 1;
   return result;
 }

@@ -4,8 +4,8 @@
 
 __attribute__((swiftcall)) void
 _ZN2fw2fs17ReadResourceFilesEPNS0_8ResourceEj(PSEUDO_X8, __int64, unsigned int);
-__int64 GameHr_17d4db0(__int64, __int64);
-__int64 GameHr_17d4f20(__int64, _QWORD*);
+__int64 Registration_17d4db0(__int64, __int64);
+__int64 Registration_17d4f20(__int64, _QWORD*);
 __int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 GameHr_632cd0(__int64, __int64);
 __int64 fw_compression_GetFrameContentSize(__int64, __int64);
@@ -98,7 +98,7 @@ __int64 fs_633ae0(__int64 a1)
     __int16 v63;
   } v62_;
 
-  result = GameHr_17d4f20(a1 + 3536, &v61);
+  result = Registration_17d4f20(a1 + 3536, &v61);
   v3 = v61;
   if (v61 != 0) {
     v4 = (__int64*)fw_memory_g_heap_manager_ptr;
@@ -181,7 +181,7 @@ __int64 fs_633ae0(__int64 a1)
         v20[12] = v43;
         v20[13] = v41;
         *v15 = v20;
-        GameHr_17d4db0(a1 + 3640, (__int64)v15);
+        Registration_17d4db0(a1 + 3640, (__int64)v15);
         nn_os_LockMutex(a1 + 3688);
         v44 = *(_QWORD*)(a1 + 3680);
         nn_os_UnlockMutex(a1 + 3688);
@@ -255,7 +255,7 @@ __int64 fs_633ae0(__int64 a1)
       }
       if (((*(__int64 (**)(__int64))(*(_QWORD*)v8 + 32LL))(v8) & 1) == 0) {
         if (*(_QWORD*)(v8 + 776) != *(_QWORD*)(v8 + 768)) {
-          GameHr_17d4db0(a1 + 3944, v8);
+          Registration_17d4db0(a1 + 3944, v8);
           v40 = atomic_load((unsigned __int64*)(a1 + 4248));
           if (v40 == 0) {
             goto LABEL_69;
@@ -270,7 +270,7 @@ __int64 fs_633ae0(__int64 a1)
       }
       if (((*(__int64 (**)(__int64))(*(_QWORD*)v8 + 48LL))(v8) & 1) != 0 &&
           (*(_BYTE*)(a1 + 4745) & 1) == 0) {
-        GameHr_17d4db0(a1 + 3840, v8);
+        Registration_17d4db0(a1 + 3840, v8);
       }
       else {
         nn_os_LockMutex(a1 + 3792);
@@ -370,7 +370,7 @@ __int64 fs_633ae0(__int64 a1)
         nn_mem_StandardAllocator_Free(v5 + v7, v6);
       }
     LABEL_8:
-      result = GameHr_17d4f20(a1 + 3536, &v61);
+      result = Registration_17d4f20(a1 + 3536, &v61);
       v3 = v61;
       if (v61 == 0) {
         return result;

@@ -154,7 +154,7 @@ void nn_mem_StandardAllocator_Free_alt3(__int64, __int64);
 void Spot_132d640(_QWORD* a1);
 
 extern _UNKNOWN* GameData_212c2f0;
-void __attribute__((noreturn)) GameRoutine_132ba50();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 __int64 fw_memory_HeapManager_Allocate_alt3(__int64, __int64, __int64,
                                             unsigned int);
 __int64 memcpy_alt2(__int64, __int64, unsigned __int64);
@@ -5178,7 +5178,7 @@ __int64 Spot_1326c80(float32x4_t* a1, int a2)
       v32 = (__int64)(v7 - v6) >> 4;
       v33 = v32 + 1;
       if ((unsigned __int64)(v32 + 1) >> 60 != 0) {
-        GameRoutine_132ba50();
+        std_vector_throw_length_error();
       }
       if ((__int64)(v8 - v6) >> 3 > v33) {
         v33 = (__int64)(v8 - v6) >> 3;

@@ -18,7 +18,7 @@ __int64 GameHr_6c3980(_QWORD, _QWORD);
 __int64 Unit_6d86a0(_QWORD, _QWORD, int);
 __int64 GameHr_7152e0(_QWORD);
 __int64 ConvergeConst_8e61e0(__int64, __int64);
-__int64 GameHr_8ee960(_QWORD, _QWORD);
+__int64 GameConverge_8ee960_hr(_QWORD, _QWORD);
 __int64 GameHr_8f31e0(_QWORD, _QWORD);
 __int64 GameHr_ae07e0(_QWORD);
 __int64 GameVariable_8272a0(_QWORD, unsigned int);
@@ -145,8 +145,9 @@ __int64 GameRoutine_717fc0_alt1(unsigned __int64*,
                                 int) __asm__("GameHr_717fc0");
 __int64 GameHr_8e56c0(__int64*);
 __int64 GameHr_8e5be0(__int64);
-__int64 GameRoutine_8ee960_alt1(__int64 result,
-                                unsigned int*) __asm__("GameHr_8ee960");
+__int64
+GameConverge_8ee960_rt_alt1(__int64 result,
+                            unsigned int*) __asm__("GameConverge_8ee960_hr");
 __int64 UnitVariables_6e2ce0(__int64, __int64, char);
 __int64 Unit_6cf740(__int64);
 __int64 fw_memory_HeapManager_Allocate_alt1(
@@ -274,7 +275,7 @@ extern __int64 (*game_anonymous_UnitData_vtable[])();
 void GameHr_6c2b50(__int64);
 void __attribute__((noreturn)) std_vector_throw_length_error_8ee670();
 char* GameConverge_8ef5a0(char** a1);
-__int64 GameRoutine_8ee960_alt2(__int64 result, unsigned int*);
+__int64 GameConverge_8ee960_rt_alt2(__int64 result, unsigned int*);
 _QWORD* game_GameConverge_Impl_CommonInfo_Merge(__int64 a1, char a2, int a3);
 
 _QWORD* GameConverge_8f24c0_alt1(_QWORD*, __int64*);
@@ -441,7 +442,7 @@ __int64 GameConverge_8e7dc0(__int64 result)
       v7 = *(_BYTE*)(v5 + 178);
       v16_.v17 = v6;
       v16_.v18 = v7;
-      result = GameRoutine_8ee960_alt1(v1 + 8, &v16_.v16);
+      result = GameConverge_8ee960_rt_alt1(v1 + 8, &v16_.v16);
     }
     ++v3;
   }
@@ -1617,7 +1618,7 @@ LABEL_44:
         v81 = *(_BYTE*)(v79 + 178);
         BYTE4(v97_.v97) = v80;
         BYTE5(v97_.v97) = v81;
-        GameRoutine_8ee960_alt1(v74 + 8, (unsigned int*)&v97_.v97),
+        GameConverge_8ee960_rt_alt1(v74 + 8, (unsigned int*)&v97_.v97),
             v27 = COERCE_AS(__typeof__(v27),
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       }
@@ -2659,7 +2660,7 @@ _QWORD* game_GameConverge_Impl_CommonInfo_Merge(__int64 a1, char a2, int a3)
       v11 = *(_BYTE*)(v9 + 178);
       BYTE4(v23_.v23[0]) = v10;
       BYTE5(v23_.v23[0]) = v11;
-      GameRoutine_8ee960_alt2(a1, (unsigned int*)v23_.v23);
+      GameConverge_8ee960_rt_alt2(a1, (unsigned int*)v23_.v23);
     }
     ++v7;
   }

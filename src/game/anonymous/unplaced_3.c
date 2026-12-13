@@ -31,7 +31,7 @@ __int64 ui_LayoutAccessor_FindTextBox(__int64*, __int64);
 bool GameHr_19bc360(__int64);
 bool ProcAfterEpisodeSeq_19bcbf0(__int64);
 bool game_877f00(const char**, __int64, __int64);
-char* GameRoutine_60a020(char*, const char*);
+char* fw_text_String_Assign_terminated_text(char*, const char*);
 char* task_a4dbe0(__int64, _BYTE*, char, void*);
 char* Registration_a4db40(__int64, _BYTE*);
 char* game_util_Format(const char*, ...);
@@ -1316,7 +1316,8 @@ __int64 game_anonymous_19b9520(__int64 a1)
                       else {
                         v160 = *msg_MessageManager_empty_text__ptr;
                       }
-                      GameRoutine_60a020((char*)(v152 + 14704), v160);
+                      fw_text_String_Assign_terminated_text(
+                          (char*)(v152 + 14704), v160);
                       if (((unsigned __int8)v197_.v197 & 1) != 0 &&
                           v197_.v199 != 0) {
                         v161 = 128;
@@ -1343,7 +1344,8 @@ __int64 game_anonymous_19b9520(__int64 a1)
                       else {
                         v164 = *v158;
                       }
-                      GameRoutine_60a020((char*)(v162 + 14728), v164);
+                      fw_text_String_Assign_terminated_text(
+                          (char*)(v162 + 14728), v164);
                       if (((unsigned __int8)v197_.v197 & 1) != 0 &&
                           v197_.v199 != 0) {
                         v165 = 128;
@@ -1370,7 +1372,8 @@ __int64 game_anonymous_19b9520(__int64 a1)
                       else {
                         v168 = *v158;
                       }
-                      GameRoutine_60a020((char*)(v166 + 14752), v168);
+                      fw_text_String_Assign_terminated_text(
+                          (char*)(v166 + 14752), v168);
                       if (((unsigned __int8)v197_.v197 & 1) != 0 &&
                           v197_.v199 != 0) {
                         v169 = 128;
@@ -1415,7 +1418,8 @@ __int64 game_anonymous_19b9520(__int64 a1)
                       else {
                         v174 = *v158;
                       }
-                      GameRoutine_60a020((char*)(v170 + 14776), v174);
+                      fw_text_String_Assign_terminated_text(
+                          (char*)(v170 + 14776), v174);
                       v175 = *v151;
                       v202_.v202[0] = -1;
                       v202_.v202[1] = -1;

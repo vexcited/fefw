@@ -5,7 +5,7 @@
 __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
         _QWORD, _QWORD, _QWORD);
-__int64 GameHr_a46540(__int64);
+__int64 FontBuiltinLoader_a46540_hr(__int64);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
@@ -159,7 +159,7 @@ __int64 FontBuiltinLoader_Unknown2(__int64 result, const char* a2, int a3)
     memcpy_alt1((__int64)v11, (__int64)v8, v10);
   }
   v11[v10] = 0;
-  v13 = GameHr_a46540((__int64)v16_.v16);
+  v13 = FontBuiltinLoader_a46540_hr((__int64)v16_.v16);
   if ((v16_.v16[0] & 1) != 0 && v16_.v17 != nullptr) {
     v14 = v13;
     v15 = 128;

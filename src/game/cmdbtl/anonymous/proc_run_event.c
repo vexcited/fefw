@@ -28,7 +28,7 @@ extern __int64 GameData_212d210[7];
 extern __int64* GameData_212ea58;
 extern __int64* GameData_212f758;
 __int64 GameHr_eab520(__int64, __int64, __int64*);
-void __attribute__((noreturn)) GameRoutine_c8c1e0();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __attribute__((noreturn)) String_60a1d0();
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 extern __int64 (*decltype_c81af0_ptr_1fedbd0[6])();
@@ -357,7 +357,7 @@ LABEL_14:
   }
   else {
     if (v20 < 0) {
-      GameRoutine_c8c1e0();
+      std_vector_throw_length_error();
     }
     v21 = fw_memory_HeapManager_Allocate(*v9, v18 - v17, 16, 0);
     v22 = 0;

@@ -20,7 +20,7 @@ __int64 nn_os_LockMutex(__int64);
 __int64 nn_os_UnlockMutex(__int64);
 __int64 std___1___shared_weak_count___release_weak(__int64);
 __int64 wld_Crc32(int, unsigned __int8*, unsigned __int64);
-char* GameRoutine_60a060(char*, __int64, unsigned __int64);
+char* fw_text_String_Assign_explicit_length(char*, __int64, unsigned __int64);
 extern _DWORD* GameData_212d168;
 extern _DWORD GameData_21d925c[32];
 extern _UNKNOWN* GameData_212c960;
@@ -45,7 +45,7 @@ void _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm16ELm8EEENS_9allocatorIS3_E
     __int64*, _QWORD*);
 void GameHr_a8c0c0(__int64);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_98f290();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __cxa_guard_release(__int64);
 void game_cutscene_17fcd20(__int64, __int64, __int64, char);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
@@ -268,7 +268,7 @@ __int64 game_cutscene_1819800(__int64 a1, __int64 a2)
         v24 = COERCE_AS(__typeof__(v24),
                         PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
   }
-  GameRoutine_60a060(v2, *(_QWORD*)a2, *(_QWORD*)(a2 + 8)),
+  fw_text_String_Assign_explicit_length(v2, *(_QWORD*)a2, *(_QWORD*)(a2 + 8)),
       v24 = COERCE_AS(__typeof__(v24),
                       PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
   v17 = fw_memory_HeapManager_Allocate(*v5, 40, 16, 0),
@@ -568,7 +568,7 @@ LABEL_68:
   v74 = v73 + 1;
   if ((unsigned __int64)(v73 + 1) >> 61 != 0) {
   LABEL_106:
-    GameRoutine_98f290(),
+    std_vector_throw_length_error(),
         v24 = COERCE_AS(__typeof__(v24),
                         PSEUDO_REGISTER(unsigned long long, "x8", "=r"));
   }

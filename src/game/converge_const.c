@@ -35,7 +35,7 @@ __int64 ConvergeConst_8e68e0_alt1(_QWORD, _QWORD,
                                   _QWORD) __asm__("ConvergeConst_8e68e0");
 __int64 GameHr_6c6da0(_QWORD);
 __int64 TransporterConst_89b900_hr(_QWORD);
-__int64 GameHr_8e7080(_QWORD);
+__int64 ConvergeConst_8e7080_hr(_QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_UnitItemList_Sort(_QWORD, _QWORD, _QWORD);
 __int64 game_Unit_EquipFirstWeapon(_QWORD);
@@ -101,7 +101,9 @@ RidePool_93c6a0(PSEUDO_X8, __int64, unsigned __int8*, __int64, char);
 __attribute__((swiftcall)) void RidePool_93e420(PSEUDO_X8, __int64 result,
                                                 unsigned int, __int64);
 __int64 GameRoutine_6c6da0_alt1(__int64) __asm__("GameHr_6c6da0");
-__int64 GameRoutine_8e7080_alt1(__int64, unsigned int) __asm__("GameHr_8e7080");
+__int64
+ConvergeConst_8e7080_rt_alt1(__int64,
+                             unsigned int) __asm__("ConvergeConst_8e7080_hr");
 __int64 RidePool_93cd60_alt1(_QWORD*, __int64) __asm__("RidePool_93cd60");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
@@ -958,7 +960,7 @@ void game_ConvergeConst_Part3ItemAdjuster_CheckAndAdjustAfterCommit(
         else {
           if ((v17 & 0x80000000) == 0 && (_DWORD)v15 != v17) {
           LABEL_9:
-            GameRoutine_8e7080_alt1(v14 + 16, v17);
+            ConvergeConst_8e7080_rt_alt1(v14 + 16, v17);
             goto LABEL_10;
           }
           v18 = *(_QWORD*)(*(_QWORD*)v12 + 8LL);

@@ -27,7 +27,7 @@ __int64
         _QWORD, _QWORD);
 __int64 GameHr_ceeec0(__int64 result, _DWORD*, __int64, char, float);
 __int64 GameHr_d242c0(__int64*, __int64, float32x4_t*, float32x4_t*, _DWORD*);
-__int64 GameHr_d59dc0(_QWORD);
+__int64 AreaEvent_d59dc0(_QWORD);
 __int64 RouteNavMesh_fe6b60(_QWORD*, __int64);
 __int64 RuntimeBuffer_8924a0(__int64 result, __int64, unsigned __int64,
                              unsigned __int8);
@@ -75,7 +75,7 @@ __int64 GameHr_f5ffc0(__int64);
 extern __int64 (*GameData_1ff64e8[])();
 void _ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj9EEEEENS_9allocatorIS5_EEE9push_backB8nn210108EOS5_(
     __int64*, _QWORD*);
-void __attribute__((noreturn)) GameRoutine_f618e0();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64);
 void game_hub_f60b80(__int64 a1);
 
@@ -119,7 +119,7 @@ __attribute__((swiftcall)) void game_hub_cbbcc0(PSEUDO_X8 x8_, __int64 a1,
       nn_mem_StandardAllocator_Free(
           *(_QWORD*)fw_memory_g_heap_manager_ptr + v14, v18[0]);
     }
-    result = GameHr_d59dc0(v11);
+    result = AreaEvent_d59dc0(v11);
     *(_BYTE*)(v11 + 1272) = 1;
   }
   v15 = (__int64*)(*(_QWORD*)(v7 + 56) + 16 * v10);
@@ -1379,7 +1379,7 @@ void game_hub_f60b80(__int64 a1)
   v4 = (__int64*)fw_memory_g_heap_manager_ptr;
   if (v3 > (unsigned __int64)((*(_QWORD*)(a1 + 48) - v2) >> 4)) {
     if (v3 < 0) {
-      GameRoutine_f618e0();
+      std_vector_throw_length_error();
     }
     v5 = *(_QWORD*)(a1 + 40) - v2;
     v6 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,

@@ -16,7 +16,7 @@ __int64* GameHr_9db8a0(unsigned __int8, int);
 __int64 Alignment_56b600(__int64 result);
 __int64 GameHr_717fc0(unsigned __int64*, int);
 __int64 GameHr_156d580(__int64, __int64);
-__int64 GameHr_932360(unsigned __int8*, __int64*);
+__int64 UnitVariables_932360(unsigned __int8*, __int64*);
 __int64 GameHr_94b9a0();
 __int64 JobIcon_19a9be0(__int64, __int64, __int64);
 __int64 LayoutAccessor_155e830(__int64 result, char);
@@ -44,8 +44,7 @@ __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, __int64, char);
 char* task_a4dbe0(__int64, const char*, char, void*);
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt1(__int64, _BYTE*, char, void*) __asm__("task_a4dbe0");
 char* game_util_Format(const char*, ...);
 extern _UNKNOWN** GameData_2132490[2];
 extern _UNKNOWN GameData_1c20f90;
@@ -748,7 +747,7 @@ LABEL_30:
   if (v29 != 0) {
     v32[0] = *(_QWORD*)(v29 + 392);
   }
-  v30 = (_DWORD*)GameHr_932360((unsigned __int8*)(v28 + 24), v32);
+  v30 = (_DWORD*)UnitVariables_932360((unsigned __int8*)(v28 + 24), v32);
   if (((*(_DWORD*)(v1 + 356) ^ *v30) & 0xFFF) != 0) {
     *(_DWORD*)(v1 + 356) = *v30;
     *(_BYTE*)(v1 + 361) = 1;
@@ -1042,7 +1041,7 @@ LABEL_6:
       v23_.v41 = 8;
       v23_.v27 = -65529;
       v23_.v28 = -65528;
-      v19 = GameRoutine_a4dbe0_alt1(v18, v17, 0, &v23_.v23);
+      v19 = task_a4dbe0_rt_alt1(v18, v17, 0, &v23_.v23);
       if (v19 != nullptr) {
         v20 = (__int64)v19;
         v21 = ui_LayoutAccessor_FindTextBox_alt1(v9, (__int64)"T_Txt");
@@ -1126,8 +1125,8 @@ void game_facility_anonymous_1930f40(__int64 a1, __int64* a2, char a3,
   if (a5 != nullptr) {
     ui_LayoutAccessor_SetPaneVisible((__int64)a2, (__int64)"T_Num01", a3 & 1);
     if ((a6 & 1) != 0) {
-      v22 = GameRoutine_a4dbe0_alt1(*msg_MessageManager_instance__ptr[0],
-                                    "MID_Sys_Percent", 0, &tag_);
+      v22 = task_a4dbe0_rt_alt1(*msg_MessageManager_instance__ptr[0],
+                                "MID_Sys_Percent", 0, &tag_);
       a5 = game_util_Format("%s%s", a5, v22);
     }
     v23 = ui_LayoutAccessor_FindTextBox_alt1(a2, (__int64)"T_Num01");

@@ -7,7 +7,7 @@ __int64 AIOrder_11eeb10(__int64 a1);
 __int64 AIOrder_11eeb40(__int64 a1);
 __int64 AIOrder_11eeb70(__int64 a1);
 __int64 AIDeploy_1274f90(_QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameHr_11ed500(void);
+__int64 AIOrder_11ed500_hr(void);
 __int64 game_11f30c0(__int64, unsigned __int16*, char);
 __int64 game_11f5140(_QWORD);
 __int64 game_HasSkill(_QWORD, _QWORD);
@@ -1402,7 +1402,7 @@ __int64 AIOrder_11edea0(__int64 a1)
   int v74;
   int v75;
 
-  result = GameHr_11ed500();
+  result = AIOrder_11ed500_hr();
   v3 = GameData_212ce90[0];
   v4 = *(_QWORD*)(*(_QWORD*)(GameData_21ca310 + 56) +
                   24LL * *(unsigned __int8*)(*GameData_212ce90[0] + 24) +
@@ -2008,7 +2008,7 @@ __int64 AIOrder_11eddb0(__int64 a1)
 {
   __int64 result;
 
-  GameHr_11ed500();
+  AIOrder_11ed500_hr();
   result = AIOrder_11ec780_alt1(a1);
   *(_BYTE*)(*(_QWORD*)(*(_QWORD*)GameData_212d290 + 16LL) + 2240LL) = 5;
   return result;
@@ -2018,7 +2018,7 @@ __int64 AIOrder_11ede00(__int64 a1)
 {
   __int64 result;
 
-  GameHr_11ed500();
+  AIOrder_11ed500_hr();
   result = AIOrder_11ec780_alt1(a1);
   *(_BYTE*)(*(_QWORD*)(*(_QWORD*)GameData_212d290 + 16LL) + 2240LL) = 6;
   return result;
@@ -2028,7 +2028,7 @@ __int64 AIOrder_11ede50(__int64 a1)
 {
   __int64 result;
 
-  GameHr_11ed500();
+  AIOrder_11ed500_hr();
   result = AIOrder_11ec780_alt1(a1);
   *(_BYTE*)(*(_QWORD*)(*(_QWORD*)GameData_212d290 + 16LL) + 2240LL) = 7;
   return result;

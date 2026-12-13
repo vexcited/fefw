@@ -147,8 +147,8 @@ __int64 GameHr_1840740(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 
 __int64 GameHr_1842580(__int64, unsigned int, __int64);
 
-__int64 GameRoutine_189d120(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
-                            _QWORD);
+__int64 StatusClass_189d120_rt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
+                               _QWORD);
 
 __int64 ui_text_190a0c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 
@@ -554,7 +554,7 @@ void LayoutAccessor_1563030(__int64*, __int64, char);
 
 void LayoutAccessor_15636c0(__int64*, __int64, char, float);
 
-void __attribute__((noreturn)) GameRoutine_15a7080();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 
@@ -674,7 +674,7 @@ _QWORD* game_TransporterConst_List_Impl_EachData_alt1(
 _QWORD* ui_LayoutAccessor_Setup_155dda0_alt2(_QWORD*, _QWORD*) __asm__(
     "ui_LayoutAccessor_Setup_155dda0");
 
-__attribute__((swiftcall)) void GameRoutine_15ab7b0_alt1(
+__attribute__((swiftcall)) void std_weak_ptr_ui_Layout_GetControl_alt1(
     PSEUDO_X8, __int64,
     __int64) __asm__("_ZN2ui6Layout10GetControlIN4game6gameui7control8StatusLVE"
                      "EENSt3__18weak_ptrIT_EEPN2nn4ui2d4PaneE");
@@ -707,9 +707,8 @@ __int64 GameRoutine_90c930_alt1(__int64) __asm__("game_90c930");
 __int64 GameRoutine_90dc20_alt1(__int64,
                                 unsigned __int64*) __asm__("GameHr_90dc20");
 
-__int64
-GameRoutine_930b90_alt1(__int64,
-                        __int64) __asm__("_ZN4game4Unit9VariablesaSERKS1_");
+__int64 game_Unit_Variables_op_assign_alt1(__int64, __int64) __asm__(
+    "_ZN4game4Unit9VariablesaSERKS1_");
 
 __int64 GameRoutine_957180_alt1(__int64) __asm__("GameHr_957180");
 
@@ -787,13 +786,15 @@ void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void GameRoutine_156c910_alt2(__int64, const char*, int,
                               ...) __asm__("game_156c910");
 
-void GameRoutine_157a1e0_alt1(__int64*, unsigned int*, unsigned __int8, char,
-                              char, char, char) __asm__("game_gameui_157a1e0");
+void game_gameui_157a1e0_rt_alt1(__int64*, unsigned int*, unsigned __int8, char,
+                                 char, char,
+                                 char) __asm__("game_gameui_157a1e0");
 
-void GameRoutine_1587220_alt1(__int64, __int64, int, int, int, int, int, char,
-                              char) __asm__("LayoutAccessor_1587220");
+void LayoutAccessor_1587220_rt_alt1(__int64, __int64, int, int, int, int, int,
+                                    char,
+                                    char) __asm__("LayoutAccessor_1587220");
 
-void GameRoutine_6e3b50_alt1(__int64, _QWORD*) __asm__(
+void std_tree_destroy_alt1(__int64, _QWORD*) __asm__(
     "_ZNSt3__16__treeINS_12__value_typeIhtEENS_19__map_value_compareIhNS_"
     "4pairIKhtEENS_4lessIhEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_"
     "nodeIS2_PvEE");
@@ -823,10 +824,12 @@ __int64 game_gameui_15d2a40(__int64* a1, unsigned __int16* a2);
 _QWORD* LayoutAccessor_1560520_alt1(__int64*, const char*, const char*,
                                     char*) __asm__("LayoutAccessor_1560520");
 
-__attribute__((swiftcall)) void
-GameRoutine_fa73c0_alt1(PSEUDO_X8, __int64*, _QWORD*) __asm__(
-    "_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control11StatusClassEEENS"
-    "t3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE");
+__attribute__((swiftcall)) void std_weak_ptr_ui_LayoutAccessor_GetControl_alt1(
+    PSEUDO_X8, __int64*,
+    _QWORD*) __asm__("_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control1"
+                     "1StatusClassEEENS"
+                     "t3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_"
+                     "traitsIcEEEE");
 
 __attribute__((swiftcall)) void game_1366bd0(PSEUDO_X8, __int64, __int64,
                                              __int64);
@@ -847,7 +850,7 @@ __int64 GameHr_174d580(__int64, char*, __int64, float);
 
 __int64 GameHr_6c2b50(__int64);
 
-__int64 GameRoutine_15a71f0_alt1(
+__int64 llvm_libcxx_21_libcxx_include_vector_15a71f0_alt1(
     __int64, __int64*, const char**, int*, __int64,
     int*) __asm__("llvm_libcxx_21_libcxx_include___vector_15a71f0");
 
@@ -1567,7 +1570,7 @@ __int64 game_gameui_1584200(__int64 a1, __int64 a2)
         v21 = *v6;
         v22 = v20;
         if (*v6 != 0) {
-          GameRoutine_15ab7b0_alt1((void*)(&v37_.v37), *v6, v16);
+          std_weak_ptr_ui_Layout_GetControl_alt1((void*)(&v37_.v37), *v6, v16);
         }
         if (atomic_fetch_add((atomic_ullong* volatile)(v22 + 8),
                              0xFFFFFFFFFFFFFFFFLL) == 0) {
@@ -2157,7 +2160,7 @@ __int64 game_gameui_1589ce0(__int64 result, __int64 a2, __int64 a3, char a4,
             std___1___shared_weak_count___release_weak_alt1(v102_.v103);
           }
           if (v30 != 0 && v31 != 0) {
-            GameRoutine_189d120(v31, v21, 0, 1, 0, 0, 1);
+            StatusClass_189d120_rt(v31, v21, 0, 1, 0, 0, 1);
           }
           else if (v30 == 0) {
             goto LABEL_48;
@@ -2203,7 +2206,7 @@ __int64 game_gameui_1589ce0(__int64 result, __int64 a2, __int64 a3, char a4,
             std___1___shared_weak_count___release_weak_alt1(v102_.v103);
           }
           if (v34 != 0 && v35 != 0) {
-            GameRoutine_189d120(v35, v14, 0, 1, 0, 0, 1);
+            StatusClass_189d120_rt(v35, v14, 0, 1, 0, 0, 1);
           }
           else if (v34 == 0) {
             goto LABEL_66;
@@ -2805,7 +2808,8 @@ LABEL_66:
       v78_.v79 = strlen_alt1(v78_.v78),
       v26 = COERCE_AS(__typeof__(v26),
                       PSEUDO_REGISTER(unsigned long long, "x2", "=r"));
-      GameRoutine_fa73c0_alt1((void*)(&v75_.v75), v6, &v78_.v78),
+      std_weak_ptr_ui_LayoutAccessor_GetControl_alt1((void*)(&v75_.v75), v6,
+                                                     &v78_.v78),
           v26 = COERCE_AS(__typeof__(v26),
                           PSEUDO_REGISTER(unsigned long long, "x2", "=r"));
       if (v75_.v76 != nullptr) {
@@ -2853,7 +2857,8 @@ LABEL_66:
     v78_.v79 = strlen_alt1(v78_.v78),
     v26 = COERCE_AS(__typeof__(v26),
                     PSEUDO_REGISTER(unsigned long long, "x2", "=r"));
-    GameRoutine_fa73c0_alt1((void*)(&v75_.v75), v6, &v78_.v78),
+    std_weak_ptr_ui_LayoutAccessor_GetControl_alt1((void*)(&v75_.v75), v6,
+                                                   &v78_.v78),
         v26 = COERCE_AS(__typeof__(v26),
                         PSEUDO_REGISTER(unsigned long long, "x2", "=r"));
     if (v75_.v76 == nullptr) {
@@ -5146,10 +5151,11 @@ LABEL_15:
       v36_.v41 = 0;
       v36_.v42 = 0;
       v36_.v43 = nullptr;
-      GameRoutine_930b90_alt1((__int64)v36_.v37, (__int64)GameData_212c8b0[0]);
+      game_Unit_Variables_op_assign_alt1((__int64)v36_.v37,
+                                         (__int64)GameData_212c8b0[0]);
       v36_.v44 = 0;
       v36_.v45 = -1;
-      GameRoutine_157a1e0_alt1(v21, (unsigned int*)v36_.v36, 1u, 0, 1, 0, 0);
+      game_gameui_157a1e0_rt_alt1(v21, (unsigned int*)v36_.v36, 1u, 0, 1, 0, 0);
       LODWORD(v36_.v37[1]) = 0;
       v36_.v37[0] = 0;
       if ((v36_.v41 & 1) != 0) {
@@ -5159,7 +5165,7 @@ LABEL_15:
       else {
         LOWORD(v36_.v41) = 0;
       }
-      GameRoutine_6e3b50_alt1((__int64)&v36_.v38, v36_.v39);
+      std_tree_destroy_alt1((__int64)&v36_.v38, v36_.v39);
       v36_.v39 = nullptr;
       v36_.v40 = 0;
       v36_.v38 = &v36_.v39;
@@ -5178,7 +5184,7 @@ LABEL_15:
       else {
         v30 = nullptr;
       }
-      GameRoutine_6e3b50_alt1((__int64)&v36_.v38, v30);
+      std_tree_destroy_alt1((__int64)&v36_.v38, v30);
       LayoutAccessor_155e830_alt2((__int64)v21, 1);
       result = LayoutAccessor_1562cf0_alt2((__int64)v21, "NumOff");
       ++v16;
@@ -5762,7 +5768,8 @@ void game_gameui_159aff0(__int64* a1, __int64 a2, __int64 a3, __int64 a4,
       }
       v46 = v28 + v23;
       v47 = v28 + 72 * v27;
-      GameRoutine_15a71f0_alt1(v46, &v57, &v54_.v54, &v52, a3, &v53);
+      llvm_libcxx_21_libcxx_include_vector_15a71f0_alt1(v46, &v57, &v54_.v54,
+                                                        &v52, a3, &v53);
       v48 = a1[1];
       v12 = v46 + 72;
       v49 = v46 + *a1 - v48;
@@ -5781,7 +5788,9 @@ void game_gameui_159aff0(__int64* a1, __int64 a2, __int64 a3, __int64 a4,
       }
     }
     else {
-      v12 = GameRoutine_15a71f0_alt1(v10, &v57, &v54_.v54, &v52, a3, &v53) + 72;
+      v12 = llvm_libcxx_21_libcxx_include_vector_15a71f0_alt1(
+                v10, &v57, &v54_.v54, &v52, a3, &v53) +
+            72;
     }
     a1[1] = v12;
     return;
@@ -5821,7 +5830,7 @@ void game_gameui_159aff0(__int64* a1, __int64 a2, __int64 a3, __int64 a4,
   v14 = 1 - 0x71C71C71C71C71C7LL * (v13 >> 3);
   if (v14 > 0x38E38E38E38E38ELL) {
   LABEL_53:
-    GameRoutine_15a7080();
+    std_vector_throw_length_error();
   }
   v15 = fw_memory_g_heap_manager_ptr;
   v16 = 0x8E38E38E38E38E39LL * ((__int64)(v7 - *a1) >> 3);
@@ -8703,15 +8712,15 @@ void game_gameui_15b0290(__int64 a1, int* a2, _DWORD* a3)
       if (v7 != 0) {
         atomic_fetch_add_explicit((atomic_ullong* volatile)(v7 + 16), 1u,
                                   memory_order_relaxed);
-        GameRoutine_1587220_alt1((__int64)&v19_.v19, **(_QWORD**)(a1 + 40), v3,
-                                 (__int16)v11, v14, (__int16)v12, v16,
-                                 (v18 | **(_BYTE**)(a1 + 56)) & 1, 0);
+        LayoutAccessor_1587220_rt_alt1(
+            (__int64)&v19_.v19, **(_QWORD**)(a1 + 40), v3, (__int16)v11, v14,
+            (__int16)v12, v16, (v18 | **(_BYTE**)(a1 + 56)) & 1, 0);
         std___1___shared_weak_count___release_weak_alt2(v7);
       }
       else {
-        GameRoutine_1587220_alt1((__int64)&v19_.v19, **(_QWORD**)(a1 + 40), v3,
-                                 (__int16)v11, v14, (__int16)v12, v16,
-                                 (v18 | **(_BYTE**)(a1 + 56)) & 1, 0);
+        LayoutAccessor_1587220_rt_alt1(
+            (__int64)&v19_.v19, **(_QWORD**)(a1 + 40), v3, (__int16)v11, v14,
+            (__int16)v12, v16, (v18 | **(_BYTE**)(a1 + 56)) & 1, 0);
       }
       **(_DWORD**)(a1 + 64) += (__int16)v11;
       **(_DWORD**)(a1 + 72) += (__int16)v12;

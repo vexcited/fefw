@@ -13,7 +13,7 @@ __int64* LayoutAccessor_155fbe0(__int64*, const char*);
 __int64 Alignment_56b600(__int64 result);
 __int64 AutoPlay_f83060();
 __int64 ControlCreator_13633c0(__int64 result);
-__int64 GameHr_155d480(__int64 result, const char*, const char*);
+__int64 LayoutAccessor_155d480(__int64 result, const char*, const char*);
 __int64 GameHr_1562680(__int64 result, unsigned int*, float);
 __int64 GameHr_1840740(__int64, unsigned int, __int64, unsigned __int8, char);
 __int64 GameHr_155da20(__int64 result, float);
@@ -61,7 +61,7 @@ void game_156c5d0(__int64, __int64, char);
 void game_gameui_1591240(__int64*, char, char, __int64**);
 void ui_text_190a0c0(float*, __int64, float*, _QWORD*, __int64);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_740050();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void game_menu_PageTab_Update(int*);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void game_cmdbtl_anonymous_1625100();
@@ -792,8 +792,8 @@ void game_cmdbtl_anonymous_1628590(__int64 a1, int a2, int a3, int a4)
 LABEL_24:
   v21 = (__int64*)(a1 + 352);
   if (a3 > a2) {
-    GameHr_155d480(a1 + 352, "GaugeChangeType_Heal", v10);
-    GameHr_155d480(a1 + 352, "GaugeChangeUp", v10);
+    LayoutAccessor_155d480(a1 + 352, "GaugeChangeType_Heal", v10);
+    LayoutAccessor_155d480(a1 + 352, "GaugeChangeUp", v10);
     GameHr_155da20(a1 + 352, 0x0.0p+0f);
     v22 = GameHr_155db10((__int64*)(a1 + 352));
     v23 = (float)a4;
@@ -852,8 +852,8 @@ LABEL_24:
     }
     goto LABEL_53;
   }
-  GameHr_155d480(a1 + 352, "GaugeChangeType_Damage", v10);
-  GameHr_155d480(a1 + 352, "GaugeChangeUp", v10);
+  LayoutAccessor_155d480(a1 + 352, "GaugeChangeType_Damage", v10);
+  LayoutAccessor_155d480(a1 + 352, "GaugeChangeUp", v10);
   GameHr_155da20(a1 + 352, 0x0.0p+0f);
   v30 = GameHr_155db10((__int64*)(a1 + 176));
   v23 = (float)a4;
@@ -1276,7 +1276,7 @@ LABEL_55:
                                                         : v50;
     if (v51 >> 61 != 0) {
     LABEL_90:
-      GameRoutine_740050();
+      std_vector_throw_length_error();
     }
     v52 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                          8 * v51, 16, 0);

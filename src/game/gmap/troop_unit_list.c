@@ -52,7 +52,7 @@ __int64 game_gmap_9964e0_alt1(_QWORD, _QWORD);
 __int64 TroopUnitList_995da0(_QWORD* a1, __int64 a2, unsigned int a3);
 
 __int64 GameHr_6c3470_alt1(__int64, __int64);
-void __attribute__((noreturn)) GameRoutine_996680();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64);
@@ -491,7 +491,7 @@ char* TroopUnitList_9964e0(char** a1, __int64 a2)
   v2 = a1[1] - *a1;
   v3 = 0x3AEF6CA970586723LL * (v2 >> 4) + 1;
   if (v3 > 0x1D77B654B82C33LL) {
-    GameRoutine_996680();
+    std_vector_throw_length_error();
   }
   if (0x75DED952E0B0CE46LL * ((a1[2] - *a1) >> 4) > v3) {
     v3 = 0x75DED952E0B0CE46LL * ((a1[2] - *a1) >> 4);

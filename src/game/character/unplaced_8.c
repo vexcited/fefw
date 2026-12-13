@@ -47,7 +47,7 @@ void _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm16ELm8EEENS_9allocatorIS3_E
     __int64*, _QWORD*);
 void GameHr_a8c0c0(__int64);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_98f290();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __cxa_guard_release(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 float32x4_t game_character_fc6740(_QWORD* a1, int a2, int8x16_t* a3);
@@ -3214,7 +3214,7 @@ LABEL_653:
       _ZSt28__throw_bad_array_new_lengthB8nn210108v();
     }
   LABEL_727:
-    GameRoutine_98f290();
+    std_vector_throw_length_error();
   }
   *v386 = v358;
   v388 = (__int64)(v386 + 1);
@@ -4066,7 +4066,7 @@ _QWORD* game_character_10ba960(_QWORD* result)
       _ZSt28__throw_bad_array_new_lengthB8nn210108v();
     }
   LABEL_139:
-    GameRoutine_98f290();
+    std_vector_throw_length_error();
   }
   return result;
 }

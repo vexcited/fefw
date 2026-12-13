@@ -64,7 +64,7 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 memchr(_QWORD, _QWORD, _QWORD);
-__n128 GameHr_e24730(__int64, __int64);
+__n128 GlobalMapData_e24730_hr(__int64, __int64);
 __n128 GlobalMapData_e24840(unsigned __int8*);
 __n128 GlobalMapData_e26b40(__int64, unsigned __int8*, __int64, char);
 __n128 nn_mem_StandardAllocator_Free_alt2(_QWORD, _QWORD) __asm__(
@@ -120,7 +120,8 @@ extern __int64* GameData_212ca10_alt1[133] __asm__("GameData_212ca10");
 void GameHr_e26b40(__int64, unsigned __int8*, __int64, char);
 void GameHr_e273d0(__int64);
 void GameHr_e298c0(__int64, __int64);
-void GameRoutine_e24730_alt1(__int64, __int64) __asm__("GameHr_e24730");
+void GlobalMapData_e24730_rt_alt1(__int64,
+                                  __int64) __asm__("GlobalMapData_e24730_hr");
 void GlobalMapData_e24840_alt1(unsigned __int8*) __asm__(
     "GlobalMapData_e24840");
 void GlobalMapData_Destructor(_QWORD* a1);
@@ -751,8 +752,8 @@ LABEL_123:
   if (v41 != v42) {
     v43 = fw_memory_g_heap_manager_ptr;
     do {
-      GameRoutine_e24730_alt1((__int64)&v74_.v74, *(_QWORD*)v41 + 32LL);
-      GameRoutine_e24730_alt1((__int64)&v55_.v55, *(_QWORD*)v41 + 72LL);
+      GlobalMapData_e24730_rt_alt1((__int64)&v74_.v74, *(_QWORD*)v41 + 32LL);
+      GlobalMapData_e24730_rt_alt1((__int64)&v55_.v55, *(_QWORD*)v41 + 72LL);
       v44 = *(_BYTE*)(*(_QWORD*)v41 + 112LL) == 1;
       GameHr_e26b40(a1, (unsigned __int8*)&v74_.v74, (__int64)&v55_.v55, v44);
       GameHr_e26b40(a1, (unsigned __int8*)&v55_.v55, (__int64)&v74_.v74, v44);

@@ -8,7 +8,7 @@ __int64 CharacterTrailModule_d3d7a0(_QWORD, _QWORD, _QWORD);
 __int64 CharacterTrailModule_d3d960(__int64, __int64);
 __int64 FileManager_10e120(_QWORD, _QWORD);
 __int64 GameHr_10adb80(_QWORD, _QWORD, long double);
-__int64 GameHr_10b39a0(_QWORD);
+__int64 CharacterFacialController_10b39a0_hr(_QWORD);
 __int64 _Z15GameStub_118ff0m(_QWORD);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
 extern _UNKNOWN GameData_1a8e4ab;
@@ -28,7 +28,7 @@ void CharacterFacialController_10b2950(__int64 a1, __int64 a2, __n128 a3);
 __int64 CharacterFacialController_10b2a20(__int64 result);
 __n128 CharacterFacialController_Destructor(__int64 a1);
 __int64 CharacterFacialController_10b4280(__int64 result, float);
-__int64 GameHr_10b3cb0(_QWORD, _QWORD, float);
+__int64 CharacterFacialController_10b3cb0_hr(_QWORD, _QWORD, float);
 __int64 MaterialAnimModule_be7090(_QWORD*, __int64, unsigned __int64, float);
 __int64 Model_a661a0(__int64, int, __int64, int);
 __int64 __cxa_guard_acquire(_QWORD);
@@ -72,7 +72,7 @@ extern __int64 (*GameData_2008ef0[])();
 int __cxa_guard_acquire_alt1(__int64) __asm__("__cxa_guard_acquire");
 int strncmp(const char*, const char*, unsigned __int64);
 unsigned __int64 strlen(const char*);
-void GameHr_10adda0(__int64, __int64);
+void CharacterFacialController_10adda0_hr(__int64, __int64);
 void MaterialAnimModule_be9e20(_QWORD*);
 void __cxa_guard_release_alt1(__int64) __asm__("__cxa_guard_release");
 void game_character_CharacterFacialController_Startup(__int64 a1);
@@ -111,7 +111,7 @@ extern _UNKNOWN* GameData_212ed90;
 _DWORD* GameHr_10ad920(_DWORD* result, _BYTE*);
 void GameHr_a8c0c0(__int64);
 __int64 GameHr_ce3010(__int64, __int64, __int64, unsigned int, unsigned int);
-void __attribute__((noreturn)) GameRoutine_98f290();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void SkeletalBlendCallback_ce3be0(_QWORD*, const char**, __int64, unsigned int,
                                   int, float);
 void _ZNSt3__16vectorIN4game16UnrecoveredValueILj2ELm16ELm8EEENS_9allocatorIS3_EEE9push_backB8nn210108ERKS3_(
@@ -268,10 +268,10 @@ void game_character_CharacterFacialController_Startup(__int64 a1)
           }
           v20 = v17 + 1736;
           for (i = 10176; i != 0; i -= 424) {
-            GameHr_10adda0(v16, v20 - 288);
-            GameHr_10adda0(v16, v20 - 192);
-            GameHr_10adda0(v16, v20 - 96);
-            GameHr_10adda0(v16, v20);
+            CharacterFacialController_10adda0_hr(v16, v20 - 288);
+            CharacterFacialController_10adda0_hr(v16, v20 - 192);
+            CharacterFacialController_10adda0_hr(v16, v20 - 96);
+            CharacterFacialController_10adda0_hr(v16, v20);
             v20 += 424;
           }
           v22 = *(_QWORD*)(a1 + 32);
@@ -529,7 +529,7 @@ void CharacterFacialController_10b2280(__int64 a1, unsigned int a2, float a3)
         v12 = *(float*)(v11 + 12) > 0.0;
       }
       v13 = a3;
-      if ((GameHr_10b3cb0(a1 + 120, v10, a3) & 1) != 0) {
+      if ((CharacterFacialController_10b3cb0_hr(a1 + 120, v10, a3) & 1) != 0) {
         v14 = *(unsigned __int8*)(v10 + 400);
         v15 = (v14 & 1) != 0 ? *(_QWORD*)(v10 + 408) : v14 >> 1;
         if (v15 != 0) {
@@ -899,7 +899,7 @@ __int64 CharacterFacialController_10b2a20(__int64 result)
 
   if ((*(_BYTE*)(result + 96) & 1) == 0) {
     v1 = result;
-    result = GameHr_10b39a0(result + 120);
+    result = CharacterFacialController_10b39a0_hr(result + 120);
     v2 = *(_QWORD*)(v1 + 32);
     *(_DWORD*)(v1 + 224) = 0;
     *(_QWORD*)(v1 + 208) = 0;
@@ -2291,7 +2291,7 @@ __int64 CharacterFacialController_10b3240(__int64 result, _QWORD* a2)
       _ZSt28__throw_bad_array_new_lengthB8nn210108v();
     }
   LABEL_93:
-    GameRoutine_98f290();
+    std_vector_throw_length_error();
   }
   atomic_fetch_add_explicit((atomic_ullong* volatile)(v4 + 8), 1u,
                             memory_order_relaxed);

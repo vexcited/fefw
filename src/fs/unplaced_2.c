@@ -8,7 +8,7 @@ __int64*
 _ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj0EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm(
     __int64* result, unsigned __int64);
 __int64 _ZNSt3__16localeaSERKS0__plt(_QWORD, _QWORD);
-__int64 GameRoutine_60a020(__int64, __int64);
+__int64 fw_text_String_Assign_terminated_text(__int64, __int64);
 __int64 GameHr_639a90(unsigned int, __int64, unsigned __int64, unsigned __int64,
                       char);
 __int64 GameHr_639dc0(__int64, unsigned __int64, __int64, __int64,
@@ -64,8 +64,8 @@ __int64 GameHr_63b800(__int64, __int64, unsigned __int8*, int, unsigned __int8*,
 __int64 GameHr_63c1a0(unsigned __int8*, __int64, __int64, __int64,
                       unsigned __int64, __int64 (*)(_QWORD));
 __int64
-GameRoutine_1a0a240_alt1(__int64,
-                         __int64) __asm__("_ZNSt3__16localeaSERKS0__plt");
+plt_ZNSt3_16localeaSERKS0_alt1(__int64,
+                               __int64) __asm__("_ZNSt3__16localeaSERKS0__plt");
 __int64 fs_63b1a0_alt1(__int64, unsigned __int64, int) __asm__("fs_63b1a0");
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
 __int64 memset_alt1(__int64, int, unsigned __int64) __asm__("memset");
@@ -248,7 +248,7 @@ __int64 fs_609260(float* a1, __int64 a2, char a3)
     v92_.v94 = (char*)v89_.v91;
   }
   else {
-    GameRoutine_60a020((__int64)&v92_.v92, a2);
+    fw_text_String_Assign_terminated_text((__int64)&v92_.v92, a2);
   }
   if ((v92_.v92 & 1) != 0) {
     v20 = v92_.v94;
@@ -567,7 +567,7 @@ LABEL_64:
   else {
     v77 = (char*)&v92_.v92 + 1;
   }
-  GameRoutine_60a020((__int64)v73, (__int64)v77);
+  fw_text_String_Assign_terminated_text((__int64)v73, (__int64)v77);
   v78 = v27[5];
   v27[5] = v76;
   if (v78 != 0) {
@@ -1490,7 +1490,7 @@ LABEL_8:
       std___1_locale_locale_1a0a220_alt1((__int64)v57_.v57);
       v21 = a2 + 32;
       if (*(_BYTE*)(a2 + 40) == 1) {
-        GameRoutine_1a0a240_alt1(v21, (__int64)v57_.v57);
+        plt_ZNSt3_16localeaSERKS0_alt1(v21, (__int64)v57_.v57);
       }
       else {
         std___1_locale_locale_1a0a230_alt1(v21, (__int64)v57_.v57);

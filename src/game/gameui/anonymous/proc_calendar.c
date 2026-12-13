@@ -11,7 +11,7 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070_rt(PSEUDO_X8, _QWORD,
 __int64 Dir_70d7a0(_QWORD);
 __int64 FloatingHelp_18aee60(_QWORD, _QWORD);
 __int64 GameHr_12dd260(void);
-__int64 GameHr_171b5c0(_QWORD, _QWORD);
+__int64 ProcCalendar_171b5c0_hr(_QWORD, _QWORD);
 __int64 game_gameui_anonymous_171b820(_QWORD, _QWORD);
 __int64 game_gameui_18ae960(_QWORD, _QWORD);
 __int64 GuideBaseMenu_Unknown139(void);
@@ -1487,7 +1487,7 @@ __int64 ProcCalendar_Unknown142(__int64 a1, char a2)
     return v5;
   }
   if ((a2 & 1) != 0) {
-    GameHr_171b5c0(a1, 0);
+    ProcCalendar_171b5c0_hr(a1, 0);
   }
   return v5;
 }
@@ -1540,7 +1540,7 @@ __int64 ProcCalendar_Unknown143(__int64 a1, char a2)
     return v5;
   }
   if ((a2 & 1) != 0) {
-    GameHr_171b5c0(a1, 1);
+    ProcCalendar_171b5c0_hr(a1, 1);
   }
   return v5;
 }

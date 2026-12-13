@@ -9,8 +9,8 @@ __int64
 __int64 _ZNSt3__16localeaSERKS0__plt(_QWORD, _QWORD);
 __int64 GameHr_608f60(__int64, _BYTE*, __int64, char);
 __int64 _Z15GameStub_631ae0mmmm(__int64, __int64, __int64, __int64);
-__int64 GameRoutine_631ae0_alt1(_QWORD, _QWORD, _QWORD,
-                                _QWORD) __asm__("_Z15GameStub_631ae0mmmm");
+__int64 GameStub_631ae0_alt1(_QWORD, _QWORD, _QWORD,
+                             _QWORD) __asm__("_Z15GameStub_631ae0mmmm");
 __int64 GameHr_635680(__int64 result, __int64*, __int64);
 __int64 fs_637ec0(__int64, __int64, __int64);
 __int64 GameHr_639a90(unsigned int, __int64, unsigned __int64, unsigned __int64,
@@ -98,7 +98,7 @@ void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
-void __attribute__((noreturn)) GameRoutine_637ae0(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 void __attribute__((noreturn)) GameHr_638240(const char*);
 _QWORD* fs_6315e0_alt1(_QWORD* a1) __asm__("fs_6315e0");
 __int64 fs_634280(__int64 a1);
@@ -190,10 +190,10 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 unsigned __int64 nn_mem_StandardAllocator_GetSizeOf_alt1(
     __int64, __int64) __asm__("nn_mem_StandardAllocator_GetSizeOf");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_637ae0_alt1() __asm__("GameRoutine_637ae0");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void fs_6315e0(_QWORD* a1);
@@ -872,7 +872,7 @@ __attribute__((swiftcall)) void fs_6354c0(PSEUDO_X8 x8_, __int64 a1)
                 }
                 if (v19 != 0) {
                   if (v19 >> 61 != 0) {
-                    GameRoutine_60a210_alt1();
+                    std_throw_bad_array_new_length_alt1();
                   }
                   v20 =
                       fw_memory_HeapManager_Allocate_alt1(*v6, 8 * v19, 16, 0);
@@ -904,7 +904,7 @@ __attribute__((swiftcall)) void fs_6354c0(PSEUDO_X8 x8_, __int64 a1)
         }
       }
     }
-    GameRoutine_637ae0_alt1();
+    std_vector_throw_length_error_alt1();
   }
 }
 
@@ -3859,8 +3859,8 @@ char* fs_63e7b0(_WORD* a1, __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
   v5 = a3;
   if (__PAIR128__(a4, a3) >=
       __PAIR128__(0x4B3B4CA85A86C47ALL, 0x98A224000000000LL)) {
-    v10 = GameRoutine_631ae0_alt1(a3, a4, 0x98A224000000000LL,
-                                  0x4B3B4CA85A86C47ALL),
+    v10 =
+        GameStub_631ae0_alt1(a3, a4, 0x98A224000000000LL, 0x4B3B4CA85A86C47ALL),
     v13 = COERCE_AS(__typeof__(v13),
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
     v20 = COERCE_AS(__typeof__(v20),
@@ -3871,8 +3871,7 @@ char* fs_63e7b0(_WORD* a1, __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
            __PAIR128__(v13, v10) *
                __PAIR128__(0x4B3B4CA85A86C47ALL, 0x98A224000000000LL)) >>
           64;
-    v14 =
-        GameRoutine_631ae0_alt1(v12, v11, 0x6D7217CAA0000000LL, 0x1431E0FAELL),
+    v14 = GameStub_631ae0_alt1(v12, v11, 0x6D7217CAA0000000LL, 0x1431E0FAELL),
     v13 = COERCE_AS(__typeof__(v13),
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
     v20 = COERCE_AS(__typeof__(v20),
@@ -3893,8 +3892,8 @@ char* fs_63e7b0(_WORD* a1, __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
               __PAIR128__(0x1431E0FAELL, 0x6D7217CAA0000000LL);
     v4 = *((_QWORD*)&v19 + 1);
     v5 = v19;
-    v21 = GameRoutine_631ae0_alt1(v19, *((_QWORD*)&v19 + 1),
-                                  0x8AC7230489E80000LL, 0),
+    v21 = GameStub_631ae0_alt1(v19, *((_QWORD*)&v19 + 1), 0x8AC7230489E80000LL,
+                               0),
     v13 = COERCE_AS(__typeof__(v13),
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
     v20 = COERCE_AS(__typeof__(v20),
@@ -3911,7 +3910,7 @@ char* fs_63e7b0(_WORD* a1, __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
     v9 = a1 + 10;
   }
   else {
-    v7 = GameRoutine_631ae0_alt1(a3, a4, 0x8AC7230489E80000LL, 0),
+    v7 = GameStub_631ae0_alt1(a3, a4, 0x8AC7230489E80000LL, 0),
     v13 = COERCE_AS(__typeof__(v13),
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
     v20 = COERCE_AS(__typeof__(v20),

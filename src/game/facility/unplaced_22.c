@@ -20,7 +20,7 @@ extern __int64 (*GameData_203a200[])();
 extern __int64 (*GameData_203a280[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern char GameData_1a9f09e;
-void __attribute__((noreturn)) GameRoutine_928e50();
+void __attribute__((noreturn)) std_vector_throw_out_of_range();
 void __attribute__((noreturn)) String_60a1d0();
 __n128 game_facility_141cb00(unsigned __int64 a1, __int64 a2);
 
@@ -99,7 +99,7 @@ __n128 game_facility_141cb00(unsigned __int64 a1, __int64 a2)
   v5 = **(_QWORD**)(v4 + 40);
   v6 = *(unsigned __int8*)(*(_QWORD*)(a2 + 40) + 82LL);
   if (v6 >= (*(_QWORD*)(*(_QWORD*)(v4 + 40) + 8LL) - v5) >> 3) {
-    GameRoutine_928e50(),
+    std_vector_throw_out_of_range(),
         result =
             COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
   }
