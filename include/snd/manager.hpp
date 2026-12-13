@@ -52,7 +52,7 @@ public:
   bool isDone(void* request);
   bool isIdle() const;
   void loadGroup(const char* name);
-  void loadGroup(const char* name, bool force);
+  void loadGroupData(const char* name);
   void unloadGroup(const char* name);
   void loadUserGroup(const char* name);
 };

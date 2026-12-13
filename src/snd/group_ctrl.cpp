@@ -169,8 +169,7 @@ void GroupCtrl::loadBoot() {
       hash = field->group;
       if (const data::GroupData* group = data::findGroupData(&hash)) {
         for (int i = 0; i < group->count; i++) {
-          Manager::getInstance()->getLoader()->loadGroup(group->names[i],
-            false);
+          Manager::getInstance()->getLoader()->loadGroupData(group->names[i]);
         }
       }
     }
@@ -208,7 +207,7 @@ void GroupCtrl::loadCommon() {
       if (const data::GroupData* group = data::findGroupData(&hash)) {
         for (int i = 0; i < group->count; i++) {
           if (const char* name = group->names[i]) {
-            Manager::getInstance()->getLoader()->loadGroup(name, false);
+            Manager::getInstance()->getLoader()->loadGroupData(name);
           }
         }
       }

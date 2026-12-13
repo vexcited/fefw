@@ -53,7 +53,7 @@ T TParamInstance<T>::Evaluate(std::optional<T> fallback, float frame) const {
 
   const Key& a = keys_[from];
   const Key& b = keys_[to];
-  return Lerp(a.enabled ? a.value : base, b.enabled ? b.value : base, t);
+  return Lerp(a.value.value_or(base), b.value.value_or(base), t);
 }
 
 template <class T>
@@ -70,18 +70,14 @@ T TParamInstance<T>::EvaluateOver(std::optional<T> fallback,
 
   const Key& a = keys_[from];
   if (from == to) {
-    T value = base.Evaluate(fallback, frame);
-    return a.enabled ? a.value : value;
+    return a.value.value_or(base.Evaluate(fallback, frame));
   }
 
-  if (a.enabled || keys_[to].enabled) {
+  if (a.value.has_value() || keys_[to].value.has_value()) {
     int toFrame = keys_[to].frame;
-    T va = base.Evaluate(fallback, a.frame);
-    va = a.enabled ? a.value : va;
-
-    T vb = base.Evaluate(fallback, toFrame);
-    const Key& b = keys_[to];
-    return Lerp(va, b.enabled ? b.value : vb, t);
+    T va = a.value.value_or(base.Evaluate(fallback, a.frame));
+    T vb = keys_[to].value.value_or(base.Evaluate(fallback, toFrame));
+    return Lerp(va, vb, t);
   }
 
   return base.Evaluate(fallback, frame);
@@ -159,24 +155,21 @@ void TParamInstance<T>::ApplyLayered(BaseParamInstance& dst,
 
   const Key& a = keys[from];
   if (from == to) {
-    T value = over.EvaluateOver(current, under, frame);
-    out.value_ = Lerp(current, a.enabled ? a.value : value, weight);
+    T value = a.value.value_or(over.EvaluateOver(current, under, frame));
+    out.value_ = Lerp(current, value, weight);
     return;
   }
 
-  if (a.enabled || keys[to].enabled) {
+  if (a.value.has_value() || keys[to].value.has_value()) {
     int toFrame = keys[to].frame;
-    T va = over.EvaluateOver(current, under, a.frame);
-    va = a.enabled ? a.value : va;
-
-    T vb = over.EvaluateOver(current, under, toFrame);
-    const Key& b = keys[to];
-    out.value_ = Lerp(current, Lerp(va, b.enabled ? b.value : vb, t), weight);
+    T va = a.value.value_or(over.EvaluateOver(current, under, a.frame));
+    T vb = keys[to].value.value_or(
+      over.EvaluateOver(current, under, toFrame));
+    out.value_ = Lerp(current, Lerp(va, vb, t), weight);
     return;
   }
 
-  T value = over.EvaluateOver(current, under, frame);
-  out.value_ = Lerp(current, value, weight);
+  out.value_ = Lerp(current, over.EvaluateOver(current, under, frame), weight);
 }
 
 float Float::Lerp(float a, float b, float t) const {

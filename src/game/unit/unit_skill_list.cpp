@@ -103,7 +103,7 @@ uint32_t GetSkillInfo(const SkillKey& key, const Unit* unit) {
   }
 
   const uint32_t index = data->index;
-  const uint32_t word = index >> 5;
+  const uint32_t word = (index & 0xfff) >> 5;
   uint32_t flags = word + 1 <= g_marked_skills.size() &&
     (g_marked_skills[word] & 1u << (index & 31)) != 0 ? 0x40000000 : 0;
 

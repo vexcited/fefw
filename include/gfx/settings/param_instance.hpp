@@ -45,8 +45,7 @@ class TParamInstance : public BaseParamInstance {
 public:
   struct Key {
     int frame;
-    T value;
-    bool enabled;
+    std::optional<T> value;
   };
 
   void ApplyMixed(BaseParamInstance& dst, const BaseParamInstance& a,

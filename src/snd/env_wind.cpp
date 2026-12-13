@@ -82,9 +82,11 @@ void Wind::stopGroup(const char* name) {
   for (auto it = groups_.begin(); it != groups_.end(); ++it) {
     if ((*it)->getNameString() == name) {
       Group* group = *it;
-      Fade fade(0.0f);
-      eachVoice(group, [&](Voice* voice) { voice->stop(fade, true, 0.0f); });
-      removeGroup(group);
+      {
+        Fade fade(0.0f);
+        eachVoice(group, [&](Voice* voice) { voice->stop(fade, true, 0.0f); });
+        removeGroup(group);
+      }
       groupPool_.free(*it);
       groups_.erase(it);
       break;

@@ -1579,7 +1579,7 @@ e4880,136,verified,src/snd/env_wind.cpp,_ZN3snd4Wind6updateEv
 e4920,304,verified,src/snd/env_wind.cpp,_ZN3snd4Wind4stopEPKc
 e4a80,280,verified,src/snd/env_wind.cpp,_ZN3snd4Wind9findGroupEPKc
 e4bb0,196,verified,src/snd/env_wind.cpp,_ZN3snd3fnd9FastAllocINS_4Wind5GroupELj0EE6createEv
-e4c80,288,disputed,src/snd/env_wind.cpp,_ZN3snd4Wind9stopGroupEPKc
+e4c80,532,verified,src/snd/env_wind.cpp,_ZN3snd4Wind9stopGroupEPKc
 e4ec0,80,verified,src/snd/env_wind.cpp,_ZN3snd4Wind5resetEv
 e4f40,924,verified,src/snd/unplaced_10.c,snd_e4f40
 e5340,540,verified,src/snd/wind.c,Wind_e5340
@@ -1801,7 +1801,7 @@ eb410,48,verified,src/memory/new_delete.cpp,deleting destructor at 0xeb410
 eb440,56,verified,src/snd/game_ctrl.cpp,_ZN3snd9GroupCtrl6createEv
 eb480,56,verified,src/snd/game_ctrl.cpp,_ZN3snd9GroupCtrl7destroyEv
 eb4c0,4,verified,src/snd/game.cpp,_ZNSt3__110__function6__funcIZN3snd4Game8doneSkipEvE3$_0FvPNS2_4SlotEEE7destroyEv
-eb4e0,364,disputed,src/snd/group_ctrl.cpp,_ZN3snd9GroupCtrl8loadBootEv
+eb4e0,364,verified,src/snd/group_ctrl.cpp,_ZN3snd9GroupCtrl8loadBootEv
 eb660,632,verified,src/snd/group_ctrl.cpp,_ZN3snd9GroupCtrl13loadUserGroupEPKj
 eb900,844,verified,src/snd/group_ctrl.cpp,_ZN3snd9GroupCtrl15loadAddSoundArcEPKj
 ebc60,252,verified,src/snd/group_ctrl.cpp,_ZN3snd9GroupCtrl10unloadBootEv
@@ -24118,7 +24118,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 842cb0,368,verified,src/game/unplaced_21.c,game_842cb0
 842e20,360,verified,src/game/unplaced_21.c,game_842e20
 842fa0,644,verified,src/game/unit_skill.c,game_UnitSkill_GetEquipSortKey
-843230,292,disputed,src/game/unit/unit_skill_list.cpp,_ZN4game12GetSkillInfoERKNS_8SkillKeyEPKNS_4UnitE
+843230,292,verified,src/game/unit/unit_skill_list.cpp,_ZN4game12GetSkillInfoERKNS_8SkillKeyEPKNS_4UnitE
 843360,176,verified,src/game/unit/unit_skill_list.cpp,_ZNK4game8SkillKey8IsUsableEv
 843420,324,verified,src/game/unit/unit_skill_list.cpp,_ZN4game14HasActiveSkillERKNS_8SkillKeyERKNS_4Unit9SkillListE
 843580,480,verified,src/game/unit/unit_skill_list.cpp,_ZN4game14HasActiveSkillERKNS_8SkillKeyERKNS_4Unit9SkillListES6_
@@ -31973,7 +31973,7 @@ a9fe50,192,verified,src/gfx/settings/param_instance.cpp,_ZN3gfx8settings5FloatD0
 a9ff10,216,verified,src/gfx/settings/param_instance.cpp,_ZNK3gfx8settings14TParamInstanceIfE10ApplyMixedERNS0_17BaseParamInstanceERKS3_S6_fff
 a9fff0,132,verified,src/gfx/settings/param_instance.cpp,_ZNK3gfx8settings14TParamInstanceIfE5ApplyERNS0_17BaseParamInstanceERKS3_ff
 aa0080,636,verified,src/gfx/settings/param_instance.cpp,_ZNK3gfx8settings14TParamInstanceIfE12ApplyLayeredERNS0_17BaseParamInstanceERKS3_S6_ff
-aa0340,680,disputed,src/gfx/settings/param_instance.cpp,_ZNK3gfx8settings14TParamInstanceIfE12ApplyLayeredERNS0_17BaseParamInstanceERKS3_S6_S6_ff
+aa0340,2024,verified,src/gfx/settings/param_instance.cpp,_ZNK3gfx8settings14TParamInstanceIfE12ApplyLayeredERNS0_17BaseParamInstanceERKS3_S6_S6_ff
 aa0c20,16,verified,src/gfx/settings/param_instance.cpp,_ZNK3gfx8settings14TParamInstanceIfE7HasKeysEv
 aa0c30,20,verified,src/gfx/settings/param_instance.cpp,_ZN3gfx8settings14TParamInstanceIfE5ResetEv
 aa0c50,20,verified,src/gfx/settings/param_instance.cpp,_ZN3gfx8settings14TParamInstanceIfE5ClearEv
@@ -32037,7 +32037,7 @@ ab7e60,196,verified,src/gfx/settings/param_instance.cpp,_ZN3gfx8settings3IntD0Ev
 ab7f30,212,verified,src/gfx/settings/param_instance.cpp,_ZNK3gfx8settings14TParamInstanceIiE10ApplyMixedERNS0_17BaseParamInstanceERKS3_S6_fff
 ab8010,136,verified,src/gfx/settings/param_instance.cpp,_ZNK3gfx8settings14TParamInstanceIiE5ApplyERNS0_17BaseParamInstanceERKS3_ff
 ab80a0,668,verified,src/gfx/settings/param_instance.cpp,_ZNK3gfx8settings14TParamInstanceIiE12ApplyLayeredERNS0_17BaseParamInstanceERKS3_S6_ff
-ab8340,864,disputed,src/gfx/settings/param_instance.cpp,_ZNK3gfx8settings14TParamInstanceIiE12ApplyLayeredERNS0_17BaseParamInstanceERKS3_S6_S6_ff
+ab8340,2104,verified,src/gfx/settings/param_instance.cpp,_ZNK3gfx8settings14TParamInstanceIiE12ApplyLayeredERNS0_17BaseParamInstanceERKS3_S6_S6_ff
 ab8c40,8,verified,src/gfx/settings/param_instance.cpp,_ZNK3gfx8settings14TParamInstanceIiE8HasValueEv
 ab8c50,16,verified,src/gfx/settings/param_instance.cpp,_ZNK3gfx8settings14TParamInstanceIiE7HasKeysEv
 ab8c60,20,verified,src/gfx/settings/param_instance.cpp,_ZN3gfx8settings14TParamInstanceIiE5ResetEv
@@ -32070,7 +32070,7 @@ abaee0,196,verified,src/gfx/settings/param_instance.cpp,_ZN3gfx8settings6Float3D
 abafb0,244,verified,src/gfx/settings/param_instance.cpp,_ZNK3gfx8settings14TParamInstanceIN2nn4util8Vector3fEE10ApplyMixedERNS0_17BaseParamInstanceERKS6_S9_fff
 abb0b0,160,verified,src/gfx/settings/param_instance.cpp,_ZNK3gfx8settings14TParamInstanceIN2nn4util8Vector3fEE5ApplyERNS0_17BaseParamInstanceERKS6_ff
 abb150,704,verified,src/gfx/settings/float3.c,Float3_abb150
-abb420,860,disputed,src/gfx/settings/param_instance.cpp,_ZNK3gfx8settings14TParamInstanceIN2nn4util8Vector3fEE12ApplyLayeredERNS0_17BaseParamInstanceERKS6_S9_S9_ff
+abb420,2256,verified,src/gfx/settings/param_instance.cpp,_ZNK3gfx8settings14TParamInstanceIN2nn4util8Vector3fEE12ApplyLayeredERNS0_17BaseParamInstanceERKS6_S9_S9_ff
 abbdd0,8,verified,src/gfx/settings/param_instance.cpp,_ZNK3gfx8settings14TParamInstanceIN2nn4util8Vector3fEE8HasValueEv
 abbde0,16,verified,src/gfx/settings/param_instance.cpp,_ZNK3gfx8settings14TParamInstanceIN2nn4util8Vector3fEE7HasKeysEv
 abbdf0,28,verified,src/gfx/settings/param_instance.cpp,_ZN3gfx8settings14TParamInstanceIN2nn4util8Vector3fEE5ResetEv
