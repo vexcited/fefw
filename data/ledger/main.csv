@@ -36007,7 +36007,7 @@ bb5b20,292,verified,src/gfx/flow/task_pass_nodes.cpp,_ZN3gfx4flow8PassNodeIN4gfx
 bb5c50,80,verified,src/memory/new_delete.cpp,deleting destructor at 0xbb5c50
 bb5ca0,68,verified,src/gfx/flow/task_pass_nodes.cpp,_ZN3gfx4flow8PassNodeIN4gfxa19TaskCharaSelfShadow8ResInputENS3_9ResOutputEE5BuildERNS0_15ResourceBuilderE
 bb5cf0,80,verified,src/gfx/flow/task_pass_nodes.cpp,_ZN3gfx4flow8PassNodeIN4gfxa19TaskCharaSelfShadow8ResInputENS3_9ResOutputEE7ExecuteERN3gxc13RenderContextEPv
-bb5d50,3492,verified,src/gfxa/main_render_task.c,gfxa_MainRenderTask_initialize1
+bb5d50,5740,verified,src/gfxa/main_render_task.c,gfxa_MainRenderTask_initialize1
 bb78e0,3344,verified,src/gfxa/main_render_task.c,MainRenderTask_Destructor
 bb8600,80,verified,src/memory/new_delete.cpp,deleting destructor at 0xbb8600
 bb8650,1168,verified,src/gfxa/main_render_task.c,MainRenderTask_bb8650
