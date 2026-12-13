@@ -198,6 +198,11 @@ __int64 spine_190b870(_QWORD, _QWORD, _QWORD);
 __int64 strlen_plt(_QWORD);
 _QWORD* ProcTalkLogMenu_17d3100(_QWORD* result, __int64 a2, char a3);
 
+int memcmp(__int64, __int64, unsigned __int64);
+__int64 spine_AnimationState_setTimeScale(__int64, float);
+__int64 spine_TrackEntry_setTrackTime(_QWORD, float);
+__int64 ProcTalkLogMenu_17d3320(__int64 result, char a2);
+
 __int64 ProcTalkLogMenu_17cfc80(__int64 result, char a2)
 {
   __int64 v3;
@@ -2780,6 +2785,89 @@ _QWORD* ProcTalkLogMenu_17d3100(_QWORD* result, __int64 a2, char a3)
               return (_QWORD*)_ZN5spine10TrackEntry12setTrackTimeEf(
                   (__int64)result, 10.0f);
             }
+          }
+        }
+      }
+    }
+  }
+  return result;
+}
+
+__int64 ProcTalkLogMenu_17d3320(__int64 result, char a2)
+{
+  unsigned __int64 v2;
+  unsigned __int64 v3;
+  __int64 v4;
+  const char* v5;
+  unsigned __int64 v6;
+  unsigned __int64 v7;
+  unsigned __int64 v8;
+  bool v9;
+  __int64 v10;
+  __int64 v11;
+  __int64 v12;
+  __int64 v17;
+  __int64 v18;
+  const char* v13;
+  unsigned __int64 v14;
+  __int64 v15;
+  unsigned __int64 v16;
+
+  v2 = *(unsigned __int8*)(result + 88);
+  v3 = *(_QWORD*)(result + 96);
+  if ((v2 & 1) == 0) {
+    v3 = v2 >> 1;
+  }
+  if (v3 != 0) {
+    v4 = result;
+    if ((a2 & 1) != 0 ||
+        ((v2 & 1) != 0 ? (v5 = *(const char**)(result + 104))
+                       : (v5 = (const char*)(result + 89)),
+         (v6 = strlen(v5), v7 = *(_QWORD*)(v4 + 80), v6 >= v7)
+             ? (v8 = *(_QWORD*)(v4 + 80))
+             : (v8 = v6),
+         (result = memcmp(*(_QWORD*)(v4 + 72), (__int64)v5, v8), v7 == v6)
+             ? (v9 = (_DWORD)result == 0)
+             : (v9 = false),
+         !v9)) {
+      v10 = *(_QWORD*)v4;
+      if (*(_BYTE*)(*(_QWORD*)v4 + 1041LL) == 1) {
+        if (*(_QWORD*)(v10 + 104) == 0 ||
+            (spine_AnimationState_setTimeScale(*(_QWORD*)(v10 + 104),
+                                               0x1.0000000000000p+0f),
+             v10 = *(_QWORD*)v4, *(_BYTE*)(*(_QWORD*)v4 + 1041LL) == 1)) {
+          v11 = *(_QWORD*)(v10 + 104);
+          if (v11 != 0 &&
+              (v17 = spine_AnimationState_getCurrent(v11, 0)) != 0) {
+            spine_TrackEntry_setTimeScale(v17, 0x1.0000000000000p+0f);
+          }
+        }
+      }
+      if (*(_BYTE*)(*(_QWORD*)v4 + 1041LL) == 1) {
+        v12 = *(_QWORD*)(*(_QWORD*)v4 + 104LL);
+        if (v12 != 0 && (v18 = spine_AnimationState_getCurrent(v12, 5u)) != 0) {
+          spine_TrackEntry_setTimeScale(v18, 0x1.0000000000000p+0f);
+        }
+      }
+      spine_190b990(*(_QWORD*)v4, 1);
+      if ((*(_BYTE*)(v4 + 88) & 1) != 0) {
+        v13 = *(const char**)(v4 + 104);
+      }
+      else {
+        v13 = (const char*)(v4 + 89);
+      }
+      v14 = strlen(v13);
+      v15 = *(_QWORD*)v4;
+      *(_QWORD*)(v4 + 72) = v13;
+      *(_QWORD*)(v4 + 80) = v14;
+      v16 = strlen(v13);
+      result = GameHr_1916dd0(v15, 0, v13, 0x1.0000000000000p-1f, v16, 0);
+      if (*(_BYTE*)(*(_QWORD*)v4 + 1041LL) == 1) {
+        result = *(_QWORD*)(*(_QWORD*)v4 + 104LL);
+        if (result != 0) {
+          result = spine_AnimationState_getCurrent(result, 0);
+          if (result != 0) {
+            return spine_TrackEntry_setTrackTime(result, 0x0.0p+0f);
           }
         }
       }

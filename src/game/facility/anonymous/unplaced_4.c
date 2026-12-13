@@ -351,7 +351,6 @@ void nn_mem_StandardAllocator_Free(__int64, __int64);
 __int64 game_facility_anonymous_14368c0(__int64 a1, char a2);
 
 void game_facility_anonymous_15f1810(_QWORD* a1);
-__int64 game_facility_anonymous_16bc520(__int64 a1, const char* a2, int* a3);
 
 __int64 game_facility_anonymous_19e7820();
 extern _UNKNOWN* GameData_1f50948;
@@ -874,74 +873,6 @@ LABEL_12:
   }
   nn_mem_StandardAllocator_Free(*(_QWORD*)fw_memory_g_heap_manager_ptr + v8,
                                 v2);
-}
-
-__int64 game_facility_anonymous_16bc520(__int64 a1, const char* a2, int* a3)
-{
-  unsigned __int64 v6;
-  unsigned __int64 v7;
-  char* v8;
-  __int64 v9;
-  int v10;
-  unsigned __int64 v11;
-  __int64 v12;
-  __int64 v13;
-  struct {
-    __int64 v15;
-    unsigned __int64 v16;
-    char* v17;
-  } v15_;
-
-  v6 = strlen(a2);
-  if (v6 >= 0xFFFFFFFFFFFFFFF7LL) {
-    String_60a1d0();
-  }
-  v7 = v6;
-  if (v6 >= 0x17) {
-    if ((v6 | 7) == 0x17) {
-      v9 = 26;
-    }
-    else {
-      v9 = (v6 | 7) + 1;
-    }
-    v8 = (char*)fw_memory_HeapManager_Allocate(fw_memory_g_heap_manager, v9, 16,
-                                               0);
-    v15_.v16 = v7;
-    v15_.v17 = v8;
-    v15_.v15 = v9 | 1;
-    goto LABEL_9;
-  }
-  LOBYTE(v15_.v15) = 2 * v6;
-  v8 = (char*)&v15_.v15 + 1;
-  if (v6 != 0) {
-  LABEL_9:
-    memcpy((__int64)v8, (__int64)a2, v7);
-  }
-  v8[v7] = 0;
-  v10 = *a3;
-  if ((v15_.v15 & 1) != 0) {
-    v12 = (__int64)v15_.v17;
-    fw_text_String_CopyTerminated((__int64*)a1, (__int64)v15_.v17, v15_.v16);
-    *(_DWORD*)(a1 + 24) = v10;
-    *(_DWORD*)(a1 + 28) = -1;
-    if (v12 != 0) {
-      v13 = 128;
-      if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
-        v13 = 56;
-      }
-      nn_mem_StandardAllocator_Free(
-          *(_QWORD*)fw_memory_g_heap_manager_ptr + v13, v12);
-    }
-  }
-  else {
-    v11 = v15_.v16;
-    *(_QWORD*)a1 = v15_.v15;
-    *(_QWORD*)(a1 + 8) = v11;
-    *(_QWORD*)(a1 + 16) = v15_.v17;
-    *(_DWORD*)(a1 + 24) = v10;
-    *(_DWORD*)(a1 + 28) = -1;
-  }
-  return a1;
 }
 
 __int64 game_facility_anonymous_19e7820()

@@ -1,5 +1,8 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "msg/tag_selector.h"
+#include "decomp/pseudo_float.h"
+
 #pragma GCC visibility push(hidden)
 
 extern __int64 GameData_21c99b8;
@@ -82,6 +85,20 @@ __int64 ui_LayoutAccessor_SetPaneVisible_alt1(
 void Util_1581550_alt1(__int64*, __int64, unsigned __int16*, unsigned __int8,
                        unsigned __int8) __asm__("Util_1581550");
 __int64 EquipMenuItem_Transporter_Unknown55(__int64 a1);
+
+extern __int64 GameData_21cd108;
+extern __int64 GameData_22400f8;
+__int64 GameHr_120ccf0(__int64, __int64, __int64, unsigned int, char);
+__attribute__((swiftcall)) void
+TransporterConst_89bd90(PSEUDO_X8, __int64 result, unsigned int, __int64);
+__int64 game_12c65c0(__int64 result, __int64* a2, __int64* a3,
+                     __int64 (**a4)(__int64, __int64), __int64 a5, __int64 a6,
+                     __int64 a7, __int64 a8);
+__int64 game_120c6c0(__int64, unsigned int, char);
+__int64 game_Unit_Unknown6c4610_alt1(__int64);
+__int64
+game_menu_anonymous_EquipMenuItem_Transporter_ACall_closure0_Invoke_15de540(
+    __int64 a1, __int64 a2, __int64 a3, unsigned int a4);
 
 __int64 EquipMenuItem_Transporter_Unknown55(__int64 a1)
 {
@@ -1073,6 +1090,41 @@ game_menu_anonymous_EquipMenuItem_Transporter_ACall_closure3_Invoke(__int64 a1)
     (*(void (**)(__int64))(*(_QWORD*)v6 + 1080LL))(v6);
   }
   return 5;
+}
+
+__int64
+game_menu_anonymous_EquipMenuItem_Transporter_ACall_closure0_Invoke_15de540(
+    __int64 a1, __int64 a2, __int64 a3, unsigned int a4)
+{
+  signed int v6;
+  struct {
+    _BYTE v7[4];
+    unsigned int v8;
+  } v7_;
+
+  if (a3 != 0) {
+    return GameHr_120ccf0(a1, a2, a3, a4, 1);
+  }
+  TransporterConst_89bd90(
+      (void*)((__int64)v7_.v7),
+      *(_QWORD*)(*(_QWORD*)game_TransporterConst_List_instance__ptr[0] + 8LL),
+      a4, a1);
+  v6 = v7_.v8;
+  if ((v7_.v8 & 0x80000000) == 0) {
+    game_120c6c0(a1, v7_.v8, 1);
+    if (a1 != 0) {
+      game_Unit_Unknown6c4610_alt1(a1);
+      *(_WORD*)(a1 + 20) |= 1u;
+    }
+    if (GameData_21cd108 != 0) {
+      *(_QWORD*)(GameData_21cd108 + 12672) |= 8uLL;
+      if (GameData_22400f8 != 0 && *(_BYTE*)(GameData_22400f8 + 8) == 1 &&
+          (*(_BYTE*)(GameData_22400f8 + 9) & 1) == 0) {
+        *(_DWORD*)(GameData_22400f8 + 12) |= 0x40u;
+      }
+    }
+  }
+  return v6 >= 0;
 }
 
 #pragma GCC visibility pop

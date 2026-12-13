@@ -648,7 +648,7 @@ __int64 game_facility_anonymous_147a4a0(__int64 a1);
 __int64 game_facility_anonymous_1727be0(__int64 a1);
 
 char* game_facility_anonymous_196a690(__int64 a1);
-void game_facility_anonymous_196ace0(__int64 a1, unsigned __int8 a2);
+
 __int64 game_facility_anonymous_196b1e0(__int64 a1, _QWORD* a2);
 __int64 game_facility_anonymous_196c040(__int64 result);
 _DWORD* game_facility_anonymous_196c310(_DWORD* result);
@@ -1230,44 +1230,6 @@ char* game_facility_anonymous_196a690(__int64 a1)
                                   a1);
   }
   return result;
-}
-
-void game_facility_anonymous_196ace0(__int64 a1, unsigned __int8 a2)
-{
-  char* v3;
-  int v4;
-  __int64 v6;
-  __int64 v7;
-  struct {
-    _WORD v8[8];
-    char* v9;
-  } v8_;
-
-  v8_.v8[0] = 0;
-  if (a2 <= 3u) {
-    v3 = (char*)v8_.v8 + 1;
-    fw_text_String_Assign_terminated_text((__int64)v8_.v8,
-                                          GameData_211b3e8[a2]);
-    v4 = v8_.v8[0] & 1;
-    if ((v8_.v8[0] & 1) != 0) {
-      v3 = v8_.v9;
-    }
-    if (*GameData_212d460[0] == 0 & v3 != nullptr) {
-      v6 = fw_memory_HeapManager_Allocate(
-          *(_QWORD*)fw_memory_g_heap_manager_ptr, 1376, 16, 0);
-      GameHr_1130770(v6, v3, nullptr);
-      ProcInst_657850(v6, (__int64)GameData_2130228, "talk::Seq", 1, a1);
-      v4 = v8_.v8[0] & 1;
-    }
-    if (v4 != 0 && v8_.v9 != nullptr) {
-      v7 = 128;
-      if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
-        v7 = 56;
-      }
-      nn_mem_StandardAllocator_Free(*(_QWORD*)fw_memory_g_heap_manager_ptr + v7,
-                                    (__int64)v8_.v9);
-    }
-  }
 }
 
 __int64 game_facility_anonymous_196b1e0(__int64 a1, _QWORD* a2)

@@ -1,5 +1,8 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "msg/tag_selector.h"
+#include "decomp/pseudo_float.h"
+
 #pragma GCC visibility push(hidden)
 
 _QWORD* GameHr_12dd7e0(int);
@@ -149,6 +152,14 @@ void GameCalendar_12e0da0(__int64 a1);
 
 __int64 GameCalendar_12da840_alt1(__int64*);
 __int64 GameCalendar_12daf00(__int64 a1);
+
+__int64 Dir_70d7a0(_QWORD);
+__int64 game_12c65c0(__int64 result, __int64* a2, __int64* a3,
+                     __int64 (**a4)(__int64, __int64), __int64 a5, __int64 a6,
+                     __int64 a7, __int64 a8);
+__int64 (***game_12a62a0(__int64 (***result)(_QWORD, int*)))(_QWORD, int*);
+__attribute__((swiftcall)) void
+GameCalendar_12dd620(PSEUDO_X8 x8_, __int64 result, int a2, int a3, int a4);
 
 __int64 GameCalendar_12da840(__int64* a1)
 {
@@ -3491,6 +3502,77 @@ __int64 GameCalendar_12daf00(__int64 a1)
     return 0;
   }
   return v4;
+}
+
+__attribute__((swiftcall)) void
+GameCalendar_12dd620(PSEUDO_X8 x8_, __int64 result, int a2, int a3, int a4)
+{
+  __int64 a5 = (__int64)PSEUDO_X8_VALUE(x8_);
+  __int64 v5;
+  unsigned __int64 v6;
+  __int16 v7;
+  __int16 v8;
+  __int16 v9;
+  __int16 v10;
+  __int16 v11;
+  __int16 v12;
+  __int16 v13;
+
+  v6 = *(_QWORD*)(result + 16);
+  v5 = *(_QWORD*)(result + 24);
+  if ((int)(-373475417 * ((v5 - v6) >> 4)) < 1) {
+    v13 = a4 + 1;
+    *(_WORD*)a5 = a2;
+    *(_WORD*)(a5 + 2) = a3;
+  }
+  else {
+    if (v6 != v5) {
+      while (a2 != *(unsigned __int16*)(v6 + 4) ||
+             a3 != *(unsigned __int8*)(v6 + 6) ||
+             a4 != *(unsigned __int8*)(v6 + 7)) {
+        v6 += 368LL;
+        if (v6 == v5) {
+          goto LABEL_13;
+        }
+      }
+    }
+    if (v6 != v5 && v6 != 0) {
+      while (1) {
+        v6 += 368LL;
+        if (v6 > v5 - 368) {
+          break;
+        }
+        if ((*(_BYTE*)v6 & 4) != 0) {
+          v7 = *(_WORD*)(v6 + 4);
+          v8 = *(unsigned __int8*)(v6 + 6);
+          *(_DWORD*)(a5 + 6) = 0;
+          *(_WORD*)(a5 + 10) = 0;
+          *(_WORD*)a5 = v7;
+          v9 = *(unsigned __int8*)(v6 + 7);
+          *(_WORD*)(a5 + 2) = v8;
+          *(_WORD*)(a5 + 4) = v9;
+          {
+            result;
+            return;
+          }
+        }
+      }
+    }
+  LABEL_13:
+    v10 = *(_WORD*)(v5 - 364);
+    v11 = *(unsigned __int8*)(v5 - 362);
+    v12 = *(unsigned __int8*)(v5 - 361);
+    *(_WORD*)a5 = v10;
+    *(_WORD*)(a5 + 2) = v11;
+    v13 = v12 + 1;
+  }
+  *(_WORD*)(a5 + 4) = v13;
+  *(_DWORD*)(a5 + 6) = 0;
+  *(_WORD*)(a5 + 10) = 0;
+  {
+    Dir_70d7a0(a5);
+    return;
+  }
 }
 
 #pragma GCC visibility pop

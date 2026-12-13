@@ -97,6 +97,18 @@ void game_facility_anonymous_ProcDivinationSceneVisitor_PrepareScene();
 void game_facility_anonymous_196ace0(__int64, unsigned __int8);
 void game_facility_anonymous_1968f00(__int64 a1);
 
+extern char* GameData_211b3e8[4];
+extern __int64* GameData_212d460[6];
+extern _UNKNOWN* GameData_2130228;
+unsigned __int64 GameHr_1130770(__int64, const char*, __int64*);
+__int64 ProcInst_657850(__int64, __int64, const char*, char, __int64);
+__int64 fw_memory_HeapManager_Allocate_alt2(__int64, __int64, __int64,
+                                            unsigned int);
+__int64 fw_text_String_Assign_terminated_text_alt2(__int64, const char*);
+void nn_mem_StandardAllocator_Free_alt2(__int64, __int64);
+void ProcDivinationSceneVisitor_DeletingDestructor_196ace0(__int64 a1,
+                                                           unsigned __int8 a2);
+
 void game_facility_anonymous_ProcDivinationSceneVisitor_PrepareScene()
 {
   __int64 v0;
@@ -561,6 +573,45 @@ void ProcDivinationSceneVisitor_DeletingDestructor_1969710(__int64* a1)
     v11 = 56;
   }
   nn_mem_StandardAllocator_Free_alt1(*(_QWORD*)v4 + v11, v3);
+}
+
+void ProcDivinationSceneVisitor_DeletingDestructor_196ace0(__int64 a1,
+                                                           unsigned __int8 a2)
+{
+  char* v3;
+  int v4;
+  __int64 v6;
+  __int64 v7;
+  struct {
+    _WORD v8[8];
+    char* v9;
+  } v8_;
+
+  v8_.v8[0] = 0;
+  if (a2 <= 3u) {
+    v3 = (char*)v8_.v8 + 1;
+    fw_text_String_Assign_terminated_text_alt2((__int64)v8_.v8,
+                                               GameData_211b3e8[a2]);
+    v4 = v8_.v8[0] & 1;
+    if ((v8_.v8[0] & 1) != 0) {
+      v3 = v8_.v9;
+    }
+    if (*GameData_212d460[0] == 0 & v3 != nullptr) {
+      v6 = fw_memory_HeapManager_Allocate_alt2(
+          *(_QWORD*)fw_memory_g_heap_manager_ptr, 1376, 16, 0);
+      GameHr_1130770(v6, v3, nullptr);
+      ProcInst_657850(v6, (__int64)GameData_2130228, "talk::Seq", 1, a1);
+      v4 = v8_.v8[0] & 1;
+    }
+    if (v4 != 0 && v8_.v9 != nullptr) {
+      v7 = 128;
+      if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
+        v7 = 56;
+      }
+      nn_mem_StandardAllocator_Free_alt2(
+          *(_QWORD*)fw_memory_g_heap_manager_ptr + v7, (__int64)v8_.v9);
+    }
+  }
 }
 
 #pragma GCC visibility pop
