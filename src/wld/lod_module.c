@@ -71,6 +71,16 @@ __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 void LODModule_a991b0(__int64* a1, unsigned __int64 a2);
 __int64 strlen_plt(_QWORD);
 
+__int64 LODModule_a98560_alt2(__int64 result);
+void LODModule_a991b0_alt3(__int64*, unsigned __int64);
+__int64 memset_alt2(__int64, int, unsigned __int64);
+__int64 std___1___shared_weak_count___release_weak_alt2(__int64);
+__int64 std___1___shared_weak_count_lock_alt2(__int64);
+__int64 LODModule_a988a0(__int64 result, __int64 a2, __int64* a3);
+void GameHr_193ab40_alt1(__int64);
+__int64 GameHr_193ac30_alt1(__int64, __int64);
+__int64 LODModule_a98a50(__int64 result, __int64 a2);
+
 __int64 LODModule_Destructor(__int64 a1)
 {
   __int64 v2;
@@ -1646,6 +1656,196 @@ void LODModule_a991b0(__int64* a1, unsigned __int64 a2)
       nn_mem_StandardAllocator_Free_alt3(*(_QWORD*)v8 + v15, v5);
     }
   }
+}
+
+__int64 LODModule_a988a0(__int64 result, __int64 a2, __int64* a3)
+{
+  int v3;
+  _QWORD* v4;
+  __int64 v6;
+  __int64* v7;
+  __int64 v8;
+  __int64* v9;
+  __int64 v10;
+  int* v11;
+  unsigned __int64 v12;
+  __int64 v13;
+  __int64 v14;
+  __int64 v15;
+  __int64 v16;
+  __int64 v17;
+  unsigned __int64 v18;
+  __int64 v19;
+  __int64 v20;
+  __int64 v21;
+  _BYTE v22[72];
+  struct {
+    __int64 v23;
+    int v24;
+    int v25;
+    __int64 v26;
+    __int64 v27;
+  } v23_;
+  __int64 v28;
+
+  v3 = *(_DWORD*)(result + 208);
+  v28 = a2;
+  if (v3 == 0 && *(_QWORD*)(result + 32) != 0) {
+    v4 = (_QWORD*)result;
+    result = std___1___shared_weak_count_lock_alt2(*(_QWORD*)(result + 32));
+    if (result != 0) {
+      v6 = v4[3];
+      if (v6 != 0) {
+        v7 = a3;
+        if ((unsigned __int64)a3[3] >= 2) {
+          v8 = result;
+          v9 = v7;
+          GameRoutine_a993a0_alt1((__int64)(v4 + 21), &v28, &v28);
+          v10 = v9[3];
+          v11 = *(int**)(v6 + 296);
+          v12 = (unsigned int)v10;
+          v13 = 80;
+          if (*(_QWORD*)(v28 + 32) == 0) {
+            v13 = 72;
+          }
+          v14 = *(_QWORD*)(v28 + v13);
+          v23_.v24 = 2;
+          v23_.v25 = v10;
+          v23_.v23 = v14;
+          v15 = (v9[1] - *v9) >> 2;
+          v23_.v26 = *v9;
+          v23_.v27 = v15;
+          LODModule_a99c80((void*)((__int64)v22), v11, &v23_.v23);
+          GameRoutine_193ac30_alt1((__int64)(v4 + 5), (__int64)v22);
+          GameRoutine_193ab40_alt1((__int64)v22);
+          v16 = v4[17];
+          v17 = v4[18];
+          v18 = 0xAAAAAAAAAAAAAAABLL * (v17 - v16);
+          if (v12 <= v18) {
+            v19 = (__int64)v4;
+            if (v12 < v18) {
+              v17 = v16 + 3 * v12;
+              v4[18] = v17;
+            }
+          }
+          else {
+            LODModule_a991b0_alt3(v4 + 17, v12 - v18);
+            v16 = v4[17];
+            v17 = v4[18];
+            v19 = (__int64)v4;
+          }
+          if (v16 != v17) {
+            memset_alt2(v16, 0, 3 * ((v17 - v16 - 3) / 3uLL) + 3);
+            v19 = (__int64)v4;
+          }
+          v20 = v19;
+          LODModule_a98560_alt2(v19);
+          result = v8;
+          *(_DWORD*)(v20 + 208) = 2;
+        }
+      }
+      if (atomic_fetch_add((atomic_ullong* volatile)(result + 8),
+                           0xFFFFFFFFFFFFFFFFLL) == 0) {
+        v21 = result;
+        (*(void (**)(__int64))(*(_QWORD*)result + 16LL))(result);
+        return std___1___shared_weak_count___release_weak_alt2(v21);
+      }
+    }
+  }
+  return result;
+}
+
+__int64 LODModule_a98a50(__int64 result, __int64 a2)
+{
+  int v2;
+  __int64 v3;
+  __int64 v4;
+  __int64 v5;
+  __int64 v6;
+  int* v7;
+  __int64 v8;
+  __int64 v9;
+  __int64 v10;
+  __int64 v11;
+  __int64 v12;
+  unsigned __int64 v13;
+  __int64 v14;
+  __int64 v15;
+  unsigned __int64 v16;
+  unsigned __int64 v17;
+  _BYTE v18[72];
+  // One record in the original frame.
+  struct __attribute__((packed, aligned(16))) {
+    __int64 v19;
+    int v20;
+    __int64 v21;
+    int v22;
+    __int64 v23;
+  } v19_;
+  __int64 v24;
+
+  v2 = *(_DWORD*)(result + 208);
+  v24 = a2;
+  if (v2 == 0) {
+    v3 = result;
+    result = *(_QWORD*)(result + 32);
+    if (result != 0) {
+      result = std___1___shared_weak_count_lock_alt2(result);
+      if (result != 0) {
+        v4 = *(_QWORD*)(v3 + 24);
+        v5 = result;
+        if (v4 != 0) {
+          GameRoutine_a993a0_alt1(v3 + 168, &v24, &v24);
+          v6 = 80;
+          v7 = *(int**)(v4 + 296);
+          v8 = *(_QWORD*)(v24 + 32);
+          if (v8 == 0) {
+            v8 = *(_QWORD*)(v24 + 24);
+            v6 = 72;
+          }
+          v11 = v8 + 80;
+          v9 = *(_QWORD*)(v8 + 80);
+          v10 = *(_QWORD*)(v11 + 8);
+          v12 = *(_QWORD*)(v24 + v6);
+          v19_.v22 = 0;
+          v19_.v23 = 0;
+          v13 = v10 - v9;
+          v19_.v19 = v12;
+          v19_.v20 = 1;
+          v19_.v21 = (unsigned int)((unsigned __int64)(v10 - v9) >> 5);
+          LODModule_a99c80((void*)((__int64)v18), v7, &v19_.v19);
+          GameHr_193ac30_alt1(v3 + 40, (__int64)v18);
+          GameHr_193ab40_alt1((__int64)v18);
+          v14 = *(_QWORD*)(v3 + 136);
+          v15 = *(_QWORD*)(v3 + 144);
+          v16 = (unsigned int)(v13 >> 5);
+          v17 = 0xAAAAAAAAAAAAAAABLL * (v15 - v14);
+          if (v16 <= v17) {
+            if (v16 < v17) {
+              v15 = v14 + 3 * v16;
+              *(_QWORD*)(v3 + 144) = v15;
+            }
+          }
+          else {
+            LODModule_a991b0_alt3((__int64*)(v3 + 136), v16 - v17);
+            v14 = *(_QWORD*)(v3 + 136);
+            v15 = *(_QWORD*)(v3 + 144);
+          }
+          if (v14 != v15) {
+            memset_alt2(v14, 0, 3 * ((v15 - v14 - 3) / 3uLL) + 3);
+          }
+          result = LODModule_a98560_alt2(v3);
+          *(_DWORD*)(v3 + 208) = 3;
+        }
+        if (atomic_fetch_add((atomic_ullong* volatile)(v5 + 8),
+                             0xFFFFFFFFFFFFFFFFLL) == 0) {
+          (*(void (**)(__int64))(*(_QWORD*)v5 + 16LL))(v5);
+          return std___1___shared_weak_count___release_weak_alt2(v5);
+        }
+      }
+    }
+  }
+  return result;
 }
 
 #pragma GCC visibility pop

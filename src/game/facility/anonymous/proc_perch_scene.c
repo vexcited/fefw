@@ -1,5 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "msg/tag_selector.h"
+
 #pragma GCC visibility push(hidden)
 
 __int64 SceneManager_138a5a0(_QWORD);
@@ -910,6 +912,13 @@ void __cxa_guard_release(__int64);
 void game_facility_PerchSceneDiff_Initialize(__int64*, __int64);
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64);
 __int64 ProcPerchScene_15ecd50(__int64 a1, __int64* a2);
+
+void ProcPerchScene_15f0540_alt1(__int64, unsigned __int8*);
+__int64 fw_memory_HeapManager_Allocate_alt3(__int64, __int64, __int64,
+                                            unsigned int);
+void nn_mem_StandardAllocator_Free_alt3(__int64, __int64);
+void ProcPerchScene_15edf20();
+__int64 ProcPerchScene_15ee060(__int64 result);
 
 __int64 ProcPerchScene_15ecd50(__int64 a1, __int64* a2)
 {
@@ -3755,6 +3764,73 @@ LABEL_12:
   game_ProcInst_Unregister(v2);
   return _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
       (_QWORD*)a1 - 15);
+}
+
+void ProcPerchScene_15edf20()
+{
+  __int64 v0;
+  __int64* v1;
+  __int64 v2;
+  __int64 v3;
+  __int64 v4;
+  __int64 v5;
+  struct {
+    __int64 v6;
+    __int64 v7;
+    __int64 v8;
+  } v6_;
+
+  v0 = *GameData_2131410;
+  v1 = (__int64*)fw_memory_g_heap_manager_ptr;
+  v2 = fw_memory_HeapManager_Allocate_alt3(
+      *(_QWORD*)fw_memory_g_heap_manager_ptr, 40, 16, 0);
+  v6_.v6 = 41;
+  v6_.v7 = 33;
+  v6_.v8 = v2;
+  *(_WORD*)(v2 + 32) = 150;
+  *(_QWORD*)v2 = 0x83E38783E3A283E3LL;
+  *(_QWORD*)(v2 + 8) = 0xE3AA83E3B382E3ABLL;
+  *(_QWORD*)(v2 + 16) = 0xB383E3A783E3B882LL;
+  *(_QWORD*)(v2 + 24) = 0x8CE5B98AE5A184E7LL;
+  ProcPerchScene_15f0540_alt1(v0, (unsigned __int8*)&v6_.v6);
+  if ((v6_.v6 & 1) != 0 && v6_.v8 != 0) {
+    v3 = 128;
+    if (*(_QWORD*)(*v1 + 200) == 0) {
+      v3 = 56;
+    }
+    nn_mem_StandardAllocator_Free_alt3(*v1 + v3, v6_.v8);
+  }
+  v4 = fw_memory_HeapManager_Allocate_alt3(*v1, 40, 16, 0);
+  *(_BYTE*)(v4 + 37) = 0;
+  v6_.v6 = 41;
+  v6_.v7 = 37;
+  v6_.v8 = v4;
+  *(_QWORD*)(v4 + 16) = 0x8D85E98D86E58883LL;
+  *(_QWORD*)(v4 + 24) = 0xE6A88CE65FAEBDE7LL;
+  *(_QWORD*)(v4 + 29) = 0x8299E6B68BE6A88CLL;
+  *(_QWORD*)v4 = 0x83E3A08AE5828FE5LL;
+  *(_QWORD*)(v4 + 8) = 0xE38383E38B83E3A6LL;
+  ProcPerchScene_15f0540_alt1(v0, (unsigned __int8*)&v6_.v6);
+  if ((v6_.v6 & 1) != 0 && v6_.v8 != 0) {
+    v5 = 128;
+    if (*(_QWORD*)(*v1 + 200) == 0) {
+      v5 = 56;
+    }
+    nn_mem_StandardAllocator_Free_alt3(*v1 + v5, v6_.v8);
+  }
+}
+
+__int64 ProcPerchScene_15ee060(__int64 result)
+{
+  float v1;
+
+  v1 = *(float*)(result + 144);
+  *(_WORD*)(result + 136) &= 0xFF97u;
+  if (v1 < 15.0) {
+    v1 = 15.0;
+  }
+  *(float*)(result + 144) = v1;
+  return result;
 }
 
 #pragma GCC visibility pop

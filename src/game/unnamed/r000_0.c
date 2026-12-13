@@ -4309,12 +4309,6 @@ __int64* GameHr_14b0a0(__int64* a1, __int64 a2, unsigned __int64 a3)
   return a1;
 }
 
-void GameHr_1599a0(void* a1)
-{
-  GameHr_158920(a1);
-  _ZdlPvm(a1, 0x3FF40u);
-}
-
 __int64* GameHr_164fe0(__int64* result, unsigned __int64 a2)
 {
   __int64 v2;
@@ -4559,12 +4553,6 @@ LABEL_12:
     (*(void (**)(__int64, __int64))(*(_QWORD*)*v6 + 24LL))(*v6, v12);
   }
   return v14;
-}
-
-void GameHr_177200(void* a1)
-{
-  FxWaveform_Destructor(a1);
-  _ZdlPvm(a1, 0x60090u);
 }
 
 __int64* GameHr_179600(__int64* result, unsigned __int64 a2)

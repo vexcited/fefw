@@ -264,6 +264,9 @@ __int64 Crc32List_11c100(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
                          _DWORD* a5, __int64 a6, __int64 a7, __int64 a8,
                          __int64 a9);
 
+extern __int64 GameData_2198f88;
+__int64 Crc32List_1130d0(__int64 result);
+
 __int64 Crc32List_Destructor(__int64 a1)
 {
   __int64 v2;
@@ -2792,6 +2795,12 @@ void Crc32List_DeletingDestructor(_QWORD* a1)
   }
   nn_os_FinalizeMutex(a1 + 4);
   _ZdlPvm(a1, 0x48u);
+}
+
+__int64 Crc32List_1130d0(__int64 result)
+{
+  GameData_2198f88 = result;
+  return result;
 }
 
 #pragma GCC visibility pop

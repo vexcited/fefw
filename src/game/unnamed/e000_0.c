@@ -2617,53 +2617,6 @@ void GameHr_1768c0(__int64 a1, __int64 a2, int* a3)
   }
 }
 
-__int64 GameHr_188d70(__int64 a1, __int64 a2, int a3, float a4)
-{
-  int v5;
-  int v7;
-  __int64 v8;
-  __int64 v10;
-  __int64 v11;
-  int v12;
-  __int64 v13;
-  __int64 v15;
-  __int64 v17;
-
-  v5 = a3;
-  v7 = *(_DWORD*)(a1 + 76) + a3;
-  v8 = _ZNK3snd3fnd10WeakHandle3getEv(*(_QWORD*)(a1 + 48) + 24LL);
-  if (v8 != 0) {
-    LODWORD(v8) = (*(__int64 (**)(__int64))(*(_QWORD*)v8 + 80LL))(v8);
-  }
-  if (v7 >= (int)v8) {
-    v10 = _ZNK3snd3fnd10WeakHandle3getEv(*(_QWORD*)(a1 + 48) + 24LL);
-    if (v10 != 0) {
-      LODWORD(v10) = (*(__int64 (**)(__int64))(*(_QWORD*)v10 + 80LL))(v10);
-    }
-    v5 = v10 - *(_DWORD*)(a1 + 76);
-  }
-  v11 = _ZNK3snd3fnd10WeakHandle3getEv(*(_QWORD*)(a1 + 48) + 24LL);
-  if (v11 != 0) {
-    v11 = (*(__int64 (**)(__int64))(*(_QWORD*)v11 + 72LL))(v11);
-  }
-  memcpy_plt(a2, v11 + *(int*)(a1 + 76), v5);
-  v12 = (*(_DWORD*)(a1 + 76) + v5) & ~((int)((*(_DWORD*)(a1 + 76) + v5)) >> 31);
-  v13 = *(_QWORD*)(a1 + 48);
-  *(_DWORD*)(a1 + 76) = v12;
-  v15 = _ZNK3snd3fnd10WeakHandle3getEv(v13 + 24);
-  if (v15 != 0) {
-    LODWORD(v15) = (*(__int64 (**)(__int64))(*(_QWORD*)v15 + 80LL))(v15);
-  }
-  if (v12 > (int)v15) {
-    v17 = _ZNK3snd3fnd10WeakHandle3getEv(*(_QWORD*)(a1 + 48) + 24LL);
-    if (v17 != 0) {
-      LODWORD(v17) = (*(__int64 (**)(__int64))(*(_QWORD*)v17 + 80LL))(v17);
-    }
-    *(_DWORD*)(a1 + 76) = v17;
-  }
-  return 1;
-}
-
 __int64 GameHr_198580(__int64 result)
 {
 

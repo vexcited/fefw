@@ -93,7 +93,6 @@ __int64 GameHr_b31d20(__int64*);
 
 __int64 GameHr_b45400(__int64 result, __int64, __int64);
 
-
 int* GameHr_b46570(int* result, int*, int*, int*);
 
 __int64 GameHr_b47890(__int64 result, __int64, __int64, __int64);
@@ -194,8 +193,6 @@ _QWORD* GameRoutine_a993a0_alt1(__int64, __int64*, __int64*) __asm__(
     "llvm_libcxx_21_libcxx_include___vector_a993a0");
 _QWORD* GameRoutine_b873c0_alt1(_QWORD*,
                                 __int64*) __asm__("GameRoutine_b873c0");
-
-__int64 GameHr_a988a0(__int64 result, __int64 a2, __int64* a3);
 
 void GameHr_b7b380(__int64* a1, _QWORD* a2, __int64 a3);
 
@@ -686,103 +683,6 @@ __int64 GameHr_a83fa0(_QWORD* a1, __int64 a2, __int64 a3)
     __cxa_guard_release_plt(&GameData_21fde98);
   }
   return GameHr_a5d040(&GameData_21fdd90);
-}
-
-__int64 GameHr_a988a0(__int64 result, __int64 a2, __int64* a3)
-{
-  int v3;
-  _QWORD* v4;
-  __int64 v6;
-  __int64* v7;
-  __int64 v8;
-  __int64* v9;
-  __int64 v10;
-  int* v11;
-  unsigned __int64 v12;
-  __int64 v13;
-  __int64 v14;
-  __int64 v15;
-  __int64 v16;
-  __int64 v17;
-  unsigned __int64 v18;
-  __int64 v19;
-  __int64 v20;
-  __int64 v21;
-  _BYTE v22[72];
-  struct {
-    __int64 v23;
-    int v24;
-    int v25;
-    __int64 v26;
-    __int64 v27;
-  } v23_;
-  __int64 v28;
-
-  v3 = *(_DWORD*)(result + 208);
-  v28 = a2;
-  if (v3 == 0 && *(_QWORD*)(result + 32) != 0) {
-    v4 = (_QWORD*)result;
-    result = std___1___shared_weak_count_lock(*(_QWORD*)(result + 32));
-    if (result != 0) {
-      v6 = v4[3];
-      if (v6 != 0) {
-        v7 = a3;
-        if ((unsigned __int64)a3[3] >= 2) {
-          v8 = result;
-          v9 = v7;
-          GameRoutine_a993a0_alt1((__int64)(v4 + 21), &v28, &v28);
-          v10 = v9[3];
-          v11 = *(int**)(v6 + 296);
-          v12 = (unsigned int)v10;
-          v13 = 80;
-          if (*(_QWORD*)(v28 + 32) == 0) {
-            v13 = 72;
-          }
-          v14 = *(_QWORD*)(v28 + v13);
-          v23_.v24 = 2;
-          v23_.v25 = v10;
-          v23_.v23 = v14;
-          v15 = (v9[1] - *v9) >> 2;
-          v23_.v26 = *v9;
-          v23_.v27 = v15;
-          LODModule_a99c80((void*)((__int64)v22), v11, &v23_.v23);
-          GameRoutine_193ac30_alt1((__int64)(v4 + 5), (__int64)v22);
-          GameRoutine_193ab40_alt1((__int64)v22);
-          v16 = v4[17];
-          v17 = v4[18];
-          v18 = 0xAAAAAAAAAAAAAAABLL * (v17 - v16);
-          if (v12 <= v18) {
-            v19 = (__int64)v4;
-            if (v12 < v18) {
-              v17 = v16 + 3 * v12;
-              v4[18] = v17;
-            }
-          }
-          else {
-            LODModule_a991b0(v4 + 17, v12 - v18);
-            v16 = v4[17];
-            v17 = v4[18];
-            v19 = (__int64)v4;
-          }
-          if (v16 != v17) {
-            memset(v16, 0, 3 * ((v17 - v16 - 3) / 3uLL) + 3);
-            v19 = (__int64)v4;
-          }
-          v20 = v19;
-          LODModule_a98560(v19);
-          result = v8;
-          *(_DWORD*)(v20 + 208) = 2;
-        }
-      }
-      if (atomic_fetch_add((atomic_ullong* volatile)(result + 8),
-                           0xFFFFFFFFFFFFFFFFLL) == 0) {
-        v21 = result;
-        (*(void (**)(__int64))(*(_QWORD*)result + 16LL))(result);
-        return std___1___shared_weak_count___release_weak(v21);
-      }
-    }
-  }
-  return result;
 }
 
 _QWORD* GameHr_b31f90(_QWORD* result)

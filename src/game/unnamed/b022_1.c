@@ -270,11 +270,9 @@ __int64 LayoutAccessor_155e140(_QWORD);
 
 __int64 GameRoutine_155e830(_QWORD, _QWORD);
 
-
 __attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
 
 __int64 _ZN2ui14LayoutAccessor14SetPaneVisibleEPKcb(_QWORD, _QWORD, _QWORD);
-
 
 __int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
 
@@ -1705,140 +1703,6 @@ void GameHr_1683ec0(__int64 a1, __int64* a2, __int64 a3, __int64 a4,
       }
     }
   }
-}
-
-__int64 GameHr_168b5c0(_QWORD* a1)
-{
-  __int64 v1;
-  __int64 v3;
-  __int64 v4;
-  __int64 v5;
-  __int64 v6;
-  __int64 v7;
-  __int64 v8;
-  __int64 v9;
-  __int64 v10;
-  __int64 v11;
-  __int64 v12;
-
-  v1 = a1[150];
-  v3 = GameData_212bf68;
-  if (v1 != 0) {
-    v4 = *(_QWORD*)GameData_212bf68;
-    a1[151] = v1;
-    v5 = 128;
-    if (*(_QWORD*)(v4 + 200) == 0) {
-      v5 = 56;
-    }
-    _ZN2nn3mem17StandardAllocator4FreeEPv_plt(v4 + v5, v1);
-  }
-  *a1 = GameData_207f780;
-  a1[22] = GameData_207fc40;
-  a1[132] = GameData_207fd10;
-  v6 = a1[145];
-  a1[145] = 0;
-  a1[136] = &GameData_2075ec8;
-  if (v6 != 0) {
-    (*(void (**)(__int64))(*(_QWORD*)v6 + 8LL))(v6);
-  }
-  if (a1[141] != 0) {
-    GmapSpotInfoSetterForGmap_1657240(a1 + 141);
-    v7 = a1[141];
-    if (v7 != 0) {
-      v8 = 128;
-      if (*(_QWORD*)(*(_QWORD*)v3 + 200LL) == 0) {
-        v8 = 56;
-      }
-      _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v3 + v8, v7);
-    }
-  }
-  v9 = a1[138];
-  if (v9 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v9 + 8),
-                                  0xFFFFFFFFFFFFFFFFLL) == 0) {
-    (*(void (**)(__int64))(*(_QWORD*)v9 + 16LL))(v9);
-    _ZNSt3__119__shared_weak_count14__release_weakEv_plt(v9);
-  }
-  v10 = a1[133];
-  if (v10 != 0) {
-    v11 = *(_QWORD*)v3;
-    a1[134] = v10;
-    v12 = 128;
-    if (*(_QWORD*)(v11 + 200) == 0) {
-      v12 = 56;
-    }
-    _ZN2nn3mem17StandardAllocator4FreeEPv_plt(v11 + v12, v10);
-  }
-  return _ZN4game4menu9BasicMenuD2Ev(a1);
-}
-
-__int64 GameHr_168b710(_QWORD* a1)
-{
-  __int64 v1;
-  __int64 v3;
-  __int64 v4;
-  __int64 v5;
-  __int64 v6;
-  __int64 v7;
-  __int64 v8;
-  __int64 v9;
-  __int64 v10;
-  __int64 v11;
-  __int64 v12;
-  __int64 v13;
-
-  v1 = a1[150];
-  v3 = GameData_212bf68;
-  if (v1 != 0) {
-    v4 = *(_QWORD*)GameData_212bf68;
-    a1[151] = v1;
-    v5 = 128;
-    if (*(_QWORD*)(v4 + 200) == 0) {
-      v5 = 56;
-    }
-    _ZN2nn3mem17StandardAllocator4FreeEPv_plt(v4 + v5, v1);
-  }
-  *a1 = GameData_207f780;
-  a1[22] = GameData_207fc40;
-  a1[132] = GameData_207fd10;
-  v6 = a1[145];
-  a1[145] = 0;
-  a1[136] = &GameData_2075ec8;
-  if (v6 != 0) {
-    (*(void (**)(__int64))(*(_QWORD*)v6 + 8LL))(v6);
-  }
-  if (a1[141] != 0) {
-    GmapSpotInfoSetterForGmap_1657240(a1 + 141);
-    v7 = a1[141];
-    if (v7 != 0) {
-      v8 = 128;
-      if (*(_QWORD*)(*(_QWORD*)v3 + 200LL) == 0) {
-        v8 = 56;
-      }
-      _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v3 + v8, v7);
-    }
-  }
-  v9 = a1[138];
-  if (v9 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v9 + 8),
-                                  0xFFFFFFFFFFFFFFFFLL) == 0) {
-    (*(void (**)(__int64))(*(_QWORD*)v9 + 16LL))(v9);
-    _ZNSt3__119__shared_weak_count14__release_weakEv_plt(v9);
-  }
-  v10 = a1[133];
-  if (v10 != 0) {
-    v11 = *(_QWORD*)v3;
-    a1[134] = v10;
-    v12 = 128;
-    if (*(_QWORD*)(v11 + 200) == 0) {
-      v12 = 56;
-    }
-    _ZN2nn3mem17StandardAllocator4FreeEPv_plt(v11 + v12, v10);
-  }
-  _ZN4game4menu9BasicMenuD2Ev(a1);
-  v13 = 128;
-  if (*(_QWORD*)(*(_QWORD*)v3 + 200LL) == 0) {
-    v13 = 56;
-  }
-  return _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v3 + v13, a1);
 }
 
 __int64 GameHr_168d800(_QWORD* a1)

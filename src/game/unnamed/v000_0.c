@@ -72,12 +72,6 @@ __int64 GameHr_1043f0(__int64 result)
 
 __int64 GameHr_10e800() { return GameData_2178e90; }
 
-__int64 GameHr_1130d0(__int64 result)
-{
-  GameData_2198f88 = result;
-  return result;
-}
-
 __attribute__((swiftcall)) void GameHr_11d8b0(PSEUDO_X8 x8_, __int64 a1,
                                               __int64 a2, __int64 a3,
                                               __int64 a4, float* a5, __int64 a6)

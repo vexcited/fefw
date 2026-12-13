@@ -15,6 +15,10 @@ __int64 nn_os_UnlockMutex_alt1(__int64) __asm__("nn_os_UnlockMutex");
 void nn_diag_detail_AbortImpl_1a0a590_alt1() __asm__(
     "nn_diag_detail_AbortImpl_1a0a590");
 
+__int64 FxWaveform_Destructor_alt1(_QWORD*);
+void _ZdlPvm(void*, unsigned __int64);
+void FxWaveform_177200(void* a1);
+
 __int64 FxWaveform_Destructor(_QWORD* a1)
 {
   *a1 = GameData_21347c0[0] + 16;
@@ -83,6 +87,12 @@ __int64 FxWaveform_Unknown5(__int64 a1, __int64 a2, int* a3)
     } while (v9 != v5);
   }
   return nn_os_UnlockMutex_alt1(a1 + 393328);
+}
+
+void FxWaveform_177200(void* a1)
+{
+  FxWaveform_Destructor_alt1(a1);
+  _ZdlPvm(a1, 0x60090u);
 }
 
 #pragma GCC visibility pop

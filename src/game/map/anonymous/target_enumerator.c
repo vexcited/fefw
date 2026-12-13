@@ -1,5 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "msg/tag_selector.h"
+
 #pragma GCC visibility push(hidden)
 
 __int64 game_UnitSkillList_GetRangeAddImpl(_QWORD, _QWORD);
@@ -178,6 +180,11 @@ __int64 game_map_775580(__int64 (**)(), char*, _QWORD*);
 extern __int64 (*GameData_1f98190[])();
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64);
 __int64 TargetEnumerator_77a9c0(__int64 a1, char* a2);
+
+__int64 TargetEnumerator_77f010_alt1(_QWORD, _QWORD);
+__int64 Trick_7d2180(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 _ZN4game8UnitPool3GetERKh(_QWORD);
+__int64 TargetEnumerator_77eea0(__int64 a1, __int64 a2, __int16 a3);
 
 __int64 TargetEnumerator_77a9c0(__int64 a1, char* a2)
 {
@@ -3020,6 +3027,89 @@ game_map_anonymous_TargetEnumerator_SummonTarget_closure_Invoke(__int64 a1,
   result = (*(__int64 (**)(__int64, _BYTE*))(*(_QWORD*)v4 + 48LL))(v4, v6);
   **(_BYTE**)(a1 + 16) = 1;
   return result;
+}
+
+__int64 TargetEnumerator_77eea0(__int64 a1, __int64 a2, __int16 a3)
+{
+  __int64 v3;
+  __int64 v4;
+  __int64 v5;
+  char v8;
+  __int64* v9;
+  __int64* v10;
+  __int64* v11;
+  int v12;
+  __int64 v13;
+  __int64 v14;
+  __int64 v15;
+  __int64 v16;
+  __int64 v17;
+  __int64 v18;
+
+  v3 = *(_QWORD*)(*(_QWORD*)(*GameData_212c880[0] + 64) + 8LL * (a3 & 0xFFF));
+  v4 = *(unsigned __int16*)(v3 + 656);
+  if (*(_WORD*)(v3 + 656) != 0) {
+    v5 = 8;
+    v8 = 0;
+    v9 = GameData_212ce90[0];
+    v10 = GameData_212cfb8[0];
+    v11 = GameData_212ce98[0];
+    while (1) {
+      LOBYTE(v12) = *(_BYTE*)(a1 + 8);
+      if ((_BYTE)v12 != 0) {
+        v13 = *(_QWORD*)(*(_QWORD*)(v3 + 664) + v5);
+        v14 = _ZN4game8UnitPool3GetERKh(a1 + 8);
+        if (v14 == 0) {
+          goto LABEL_3;
+        }
+        v15 = (unsigned int)*(char*)(a2 + 2);
+        if (*v9 != 0 && (*(_BYTE*)(*v9 + 21) & 2) != 0) {
+          v16 = *(_QWORD*)(v14 + 440);
+          if (v16 != 0) {
+            v17 = *(unsigned __int8*)(v16 + 16);
+          }
+          else {
+            v17 = 9;
+          }
+          v18 = *v11;
+          LOBYTE(v12) = 0;
+          if (*(unsigned __int8*)(*v11 + 18) <=
+                  (unsigned int)(unsigned __int8)(*(_BYTE*)(a2 + 1) -
+                                                  *(_BYTE*)(*v11 + 16)) ||
+              *(unsigned __int8*)(v18 + 19) <=
+                  (unsigned int)(unsigned __int8)(*(_BYTE*)(a2 + 2) -
+                                                  *(_BYTE*)(v18 + 17))) {
+            goto LABEL_4;
+          }
+          if (((*(_DWORD*)(*(_QWORD*)(v18 + 160) + (v17 << 7) +
+                           4LL * ((*(char*)(a2 + 1) + 32 * (int)v15) >> 5) +
+                           8) >>
+                *(_BYTE*)(a2 + 1)) &
+               1) == 0) {
+            goto LABEL_3;
+          }
+        }
+        if ((Trick_7d2180(*(_QWORD*)(*v10 + 16), (unsigned int)*(char*)(a2 + 1),
+                          v15, v13) &
+             1) != 0) {
+          v12 = TargetEnumerator_77f010_alt1(a1, a2) ^ 1;
+        }
+        else {
+        LABEL_3:
+          LOBYTE(v12) = 0;
+        }
+      }
+    LABEL_4:
+      --v4;
+      v5 += 16;
+      v8 |= v12;
+      if (v4 == 0) {
+        return v8 & 1;
+      }
+    }
+  }
+  v8 = 0;
+  return v8 & 1;
 }
 
 #pragma GCC visibility pop

@@ -334,6 +334,10 @@ __int64 BaseNX_unloadAddonArchive(__int64 result, const char* a2, __int64 a3);
 __int64 BaseNX_unloadMemoryAddonArchive(__int64 result, const char* a2,
                                         __int64 a3);
 
+__int64 GameHr_158920(__int64);
+void _ZdlPvm(void*, unsigned __int64);
+void BaseNX_1599a0(void* a1);
+
 __int64 BaseNX_1572a0(__int64 a1)
 {
 
@@ -5227,6 +5231,12 @@ __int64 snd_target_BaseNX_closeAdditionalArchiveForCache_lambda0_Invoke(
     }
   }
   return result;
+}
+
+void BaseNX_1599a0(void* a1)
+{
+  GameHr_158920(a1);
+  _ZdlPvm(a1, 0x3FF40u);
 }
 
 #pragma GCC visibility pop

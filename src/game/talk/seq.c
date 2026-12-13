@@ -1,5 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "msg/tag_selector.h"
+
 #pragma GCC visibility push(hidden)
 
 __int64 llvm_libcxx_21_libcxx_include___functional_1139a00(_QWORD);
@@ -383,6 +385,12 @@ typedef __int64 GameAlign_1ac302b __attribute__((aligned(1)));
 extern GameAlign_1ac302b GameData_1ac302b_alt1 __asm__("GameData_1ac302b");
 __int64 memory_a19f00(_QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free_alt4(_QWORD, _QWORD);
+
+__attribute__((swiftcall)) void Manager_a4fd20_alt1(PSEUDO_X8, __int64,
+                                                    const char*, __int64, char);
+extern __int64 msg_MessageManager_instance_;
+void nn_mem_StandardAllocator_Free_alt5(__int64, __int64);
+void Seq_1137660(__int64 a1);
 
 void Seq_Destructor_1130ae0(__int64 a1)
 {
@@ -5554,6 +5562,34 @@ __int64 game_talk_Seq_BindFaceEyeBlinkSync_lambda0_Invoke(__int64 a1)
     }
   }
   return result;
+}
+
+void Seq_1137660(__int64 a1)
+{
+  const char* v2;
+  __int64 v3;
+  struct {
+    __int64 v4[2];
+    __int64 v5;
+  } v4_;
+
+  if ((*(_BYTE*)(a1 + 1144) & 1) != 0) {
+    v2 = *(const char**)(a1 + 1160);
+  }
+  else {
+    v2 = (const char*)(a1 + 1145);
+  }
+  Manager_a4fd20_alt1((void*)(v4_.v4), msg_MessageManager_instance_ + 15176, v2,
+                      (__int64)"Still", 0);
+  game_113dca0(a1 + 216, a1, (unsigned __int8*)v4_.v4);
+  if ((v4_.v4[0] & 1) != 0 && v4_.v5 != 0) {
+    v3 = 128;
+    if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
+      v3 = 56;
+    }
+    nn_mem_StandardAllocator_Free_alt5(
+        *(_QWORD*)fw_memory_g_heap_manager_ptr + v3, v4_.v5);
+  }
 }
 
 #pragma GCC visibility pop
