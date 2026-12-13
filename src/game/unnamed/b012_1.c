@@ -6964,49 +6964,6 @@ __int64 GameHr_e63550(__int64 a1)
   return GameHr_eab520(a1, "CmdBtlOpening", v2);
 }
 
-void GameHr_e637b0() { *(_BYTE*)(*GameData_212f4e0[0] + 8) = 1; }
-
-__int64 GameHr_e63950()
-{
-  __int64 result;
-
-  result = GameHr_ec0ae0(GameData_21f4cc0);
-  if ((result & 1) != 0) {
-    return GameHr_e618a0();
-  }
-  return result;
-}
-
-__int64 GameHr_e63990()
-{
-  __int64 result;
-
-  result = GameRoutine_e6ce50();
-  *(_BYTE*)(GameData_21f4cc0 + 36) = 0;
-  return result;
-}
-
-__int64 GameHr_e63a90(__int64 a1)
-{
-  __int64* v0;
-  __int64 result;
-  __int64 v2[2];
-
-  v0 = GameData_212ea58;
-  result = *GameData_212ea58;
-  if ((*(_BYTE*)(*GameData_212ea58 + 1205) & 8) != 0) {
-    v2[0] = 0;
-    v2[1] = 0;
-    Manager_e9bcb0(result, a1, 0, v2);
-    if (v2[1] != 0) {
-      _ZNSt3__119__shared_weak_count14__release_weakEv_plt(v2[1]);
-    }
-    *(_DWORD*)(*v0 + 1204) &= ~0x800u;
-    return 0;
-  }
-  return result;
-}
-
 __int64 GameHr_e63e80(__int64 a1)
 {
   __int64 result;

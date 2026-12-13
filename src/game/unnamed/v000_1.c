@@ -691,11 +691,6 @@ __int64 GameHr_97be30(__int64 result)
   return result;
 }
 
-__int64 GameHr_9abd80(__int64 a1)
-{
-  return GameHr_1562680(a1 + 224, "In", 1.0);
-}
-
 __int64 GameHr_a0d8e0(__int64 result)
 {
   ++*(_DWORD*)(result + 200);
