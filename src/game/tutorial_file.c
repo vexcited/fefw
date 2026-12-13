@@ -9,7 +9,7 @@ _QWORD* TutorialFile_97ffe0(__int64 a1);
 _QWORD* TutorialFile_980100(__int64 a1);
 __int64 Format_7a7fc0(const char**);
 __int64 GameHr_2b0(__int64, __int64, __int64);
-__int64 GameRoutine_60a020(_QWORD, _QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 __int64 GameHr_6ed1a0(_QWORD);
 __int64 GameHr_6fbd80(_QWORD, _QWORD);
 __int64
@@ -52,7 +52,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern char* msg_MessageManager_empty_text_;
 extern char** msg_MessageManager_empty_text__ptr;
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_9829b0();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __attribute__((noreturn)) String_60a1d0(_QWORD);
 void TutorialFile_Unknown4();
 void TutorialFile_Unknown5();
@@ -146,7 +146,7 @@ void TutorialFile_Unknown4()
       v10 = (signed __int64)v8 - *v6;
       v11 = (v10 >> 3) + 1;
       if (v11 >> 61 != 0) {
-        GameRoutine_9829b0();
+        std_vector_throw_length_error();
       }
       v12 = v7 - v9;
       if (v12 >> 2 > v11) {
@@ -779,7 +779,8 @@ __attribute__((swiftcall)) void TutorialFile_97fb60(PSEUDO_X8 x8_, __int64 a1,
             if (v22 > 7) {
               v25 = 0;
             }
-            GameRoutine_60a020(v24 + 24LL * v25 + 14704, v23);
+            fw_text_String_Assign_terminated_text(v24 + 24LL * v25 + 14704,
+                                                  v23);
           }
           else {
             Manager_a51e10(v24 + 14704, (unsigned int)v22,

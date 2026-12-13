@@ -4,10 +4,10 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_da9a80(_QWORD, _QWORD);
-__int64 GameRoutine_da9c00(_QWORD, _QWORD);
-__int64 GameRoutine_da9d60(_QWORD, _QWORD);
-__int64 GameRoutine_da9ec0(_QWORD, _QWORD);
+__int64 CharacterInputPlayer_da9a80_rt(_QWORD, _QWORD);
+__int64 CharacterInputPlayer_da9c00_rt(_QWORD, _QWORD);
+__int64 CharacterInputPlayer_da9d60_rt(_QWORD, _QWORD);
+__int64 CharacterInputPlayer_da9ec0_rt(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*game_zview_CharacterInputPlayer_vtable[])();
 _QWORD* CharacterInputPlayer_Destructor(_QWORD* result);
@@ -274,11 +274,11 @@ _QWORD* CharacterInputPlayer_Destructor(_QWORD* result)
   v2 = result[1];
   v3 = *(_QWORD*)(v2 + 32);
   if (v3 != 0) {
-    GameRoutine_da9c00(*(_QWORD*)(v2 + 32), result[4]);
-    GameRoutine_da9d60(v3, v1[5]);
-    GameRoutine_da9ec0(v3, v1[6]);
+    CharacterInputPlayer_da9c00_rt(*(_QWORD*)(v2 + 32), result[4]);
+    CharacterInputPlayer_da9d60_rt(v3, v1[5]);
+    CharacterInputPlayer_da9ec0_rt(v3, v1[6]);
     memset(v5, 0, sizeof(v5));
-    result = (_QWORD*)GameRoutine_da9a80(v3, v5);
+    result = (_QWORD*)CharacterInputPlayer_da9a80_rt(v3, v5);
   }
   v4 = v1[3];
   if (v4 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v4 + 8),

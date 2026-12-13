@@ -30,7 +30,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212c8a0;
 extern __int64* game_map_history_g_ride_pool_ptr[3];
 __attribute__((swiftcall)) void Unit_932880(PSEUDO_X8, _QWORD);
-void __attribute__((noreturn)) GameRoutine_9337e0(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 __int64 UnitVariables_6e31a0(__int64 a1, __int64 a2, char a3);
 __int64 UnitVariables_931520(__int64 result, __int64* a2, int a3);
 __int64 UnitVariables_931c00(unsigned __int8* a1, __int64* a2, int a3);
@@ -691,7 +691,7 @@ LABEL_87:
       v54 = &v50[-v49];
       v55 = (__int64)&v50[-v49 + 1];
       if (v55 < 0) {
-        GameRoutine_9337e0();
+        std_vector_throw_length_error();
       }
       if (2 * (v51 - v49) > v55) {
         v55 = 2 * (v51 - v49);

@@ -6,8 +6,9 @@ __int64 GameHr_fe7660(_QWORD);
 __int64 GameHr_fe7900(float);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 strlen(_QWORD);
-__n128 GameRoutine_fe6920_alt1(_QWORD*,
-                               __n128 result) __asm__("RouteNavMesh_fe6920");
+__n128
+RouteNavMesh_fe6920_rt_alt1(_QWORD*,
+                            __n128 result) __asm__("RouteNavMesh_fe6920");
 __n128 nn_mem_StandardAllocator_Free(_QWORD);
 __n128 std___1___shared_weak_count___release_weak(_QWORD);
 extern __int64 (*GameData_1ffe6f8[])();
@@ -47,7 +48,7 @@ extern __int64 game_script_hub_g_frame_counter;
 unsigned __int64 fs_6360e0(__int64, __int64, unsigned __int64, char, int);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_fe74e0(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 __int64 RouteNavMesh_Destructor(__int64 a1);
 __attribute__((swiftcall)) void
 RouteNavMesh_fe7000_alt1(PSEUDO_X8 x8_, _QWORD* a1, __int128* a2, __n128 result,
@@ -59,8 +60,8 @@ __int64 RouteNavMesh_fe7760(__int64* a1);
 void RouteNavMesh_fe7820(_QWORD* a1, __int64 a2);
 __attribute__((swiftcall)) void
 RouteNavMesh_fe7b50(PSEUDO_X8 x8_, _QWORD* result, __int128* a2, __int128* a3);
-__int64*** GameRoutine_fe7fa0_alt1(__int64*** result, __int64**,
-                                   __int64*) __asm__("game_zview_fe7fa0");
+__int64*** game_zview_fe7fa0_rt_alt1(__int64*** result, __int64**,
+                                     __int64*) __asm__("game_zview_fe7fa0");
 __int64 GameHr_268800(__int64*, __int64, __int64, __int64, _DWORD*, __int64);
 __int64 dtNavMeshQuery_findPath_alt1(_QWORD*, unsigned int, unsigned int,
                                      float*, float*, __int64, unsigned int*,
@@ -100,10 +101,10 @@ dtTileCache_addBoxObstacle_alt1(__int64, _DWORD*, _DWORD*, _DWORD*,
 __int64 dtTileCache_addObstacle_alt1(__int64, _DWORD*, _DWORD*, float,
                                      float) __asm__("dtTileCache_addObstacle");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_fe74e0_alt1() __asm__("GameRoutine_fe74e0");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void RouteNavMesh_Unknown5(_QWORD* a1);
 __attribute__((swiftcall)) void RouteNavMesh_fe7000(PSEUDO_X8 x8_, _QWORD* a1,
                                                     __int128* a2, float a4,
@@ -474,7 +475,7 @@ RouteNavMesh_fe7000(PSEUDO_X8 x8_, _QWORD* a1, __int128* a2, float a4, float a5)
       v23 = ((__int64)v18 - v21) >> 4;
       v24 = v23 + 1;
       if ((unsigned __int64)(v23 + 1) >> 60 != 0) {
-        GameRoutine_fe74e0_alt1();
+        std_vector_throw_length_error_alt1();
       }
       v25 = v19 - v21;
       if (v25 >> 3 > v24) {
@@ -487,7 +488,7 @@ RouteNavMesh_fe7000(PSEUDO_X8 x8_, _QWORD* a1, __int128* a2, float a4, float a5)
         v26 = v24;
       }
       if (v26 >> 60 != 0) {
-        GameRoutine_60a210_alt1();
+        std_throw_bad_array_new_length_alt1();
       }
       v27 = fw_memory_HeapManager_Allocate_alt1(*v14, 16 * v26, 16, 0);
       v28 = (__int64*)(v27 + v22);
@@ -608,7 +609,7 @@ __attribute__((swiftcall)) void RouteNavMesh_fe7260(PSEUDO_X8 x8_, _QWORD* a1,
       v24 = ((__int64)v19 - v22) >> 4;
       v25 = v24 + 1;
       if ((unsigned __int64)(v24 + 1) >> 60 != 0) {
-        GameRoutine_fe74e0_alt1();
+        std_vector_throw_length_error_alt1();
       }
       v26 = v20 - v22;
       if (v26 >> 3 > v25) {
@@ -621,7 +622,7 @@ __attribute__((swiftcall)) void RouteNavMesh_fe7260(PSEUDO_X8 x8_, _QWORD* a1,
         v27 = v25;
       }
       if (v27 >> 60 != 0) {
-        GameRoutine_60a210_alt1();
+        std_throw_bad_array_new_length_alt1();
       }
       v28 = fw_memory_HeapManager_Allocate_alt1(*v15, 16 * v27, 16, 0);
       v29 = (__int64*)(v28 + v23);
@@ -904,7 +905,7 @@ RouteNavMesh_fe7b50(PSEUDO_X8 x8_, _QWORD* result, __int128* a2, __int128* a3)
       GameRoutine_fe7ea0_alt1(&v30_.v30, (unsigned int)v39);
       v29[0] = &v36_.v36;
       v29[1] = (__int64*)(int)v39;
-      GameRoutine_fe7fa0_alt1(&v28, v29, &v30_.v30);
+      game_zview_fe7fa0_rt_alt1(&v28, v29, &v30_.v30);
       v22 = v30_.v31;
       *(_QWORD*)a4 = v30_.v30;
       *(_QWORD*)(a4 + 8) = v22;

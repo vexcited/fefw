@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_60a060(_QWORD, _QWORD, _QWORD);
+__int64 fw_text_String_Assign_explicit_length(_QWORD, _QWORD, _QWORD);
 __int64 WaitRelease_cfa2a0(__int64 result);
 __int64 StateActionBase_d477c0(_QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -50,8 +50,9 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
-char* GameRoutine_60a060_alt1(char*, __int64,
-                              unsigned __int64) __asm__("GameRoutine_60a060");
+char* fw_text_String_Assign_explicit_length_alt1(
+    char*, __int64,
+    unsigned __int64) __asm__("fw_text_String_Assign_explicit_length");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 _QWORD* StateAttack_d44c80(__int64 a1);
@@ -247,7 +248,7 @@ _QWORD* StateAttack_d44c80(__int64 a1)
       else {
         v32 = a1 + 161;
       }
-      GameRoutine_60a060_alt1((char*)(v29 + 360), v32, v31);
+      fw_text_String_Assign_explicit_length_alt1((char*)(v29 + 360), v32, v31);
       *(_DWORD*)(v29 + 356) = *(_DWORD*)(v29 + 352);
       v22 = *(_QWORD*)(a1 + 8);
     }
@@ -365,7 +366,7 @@ __int64 StateAttack_d45200(__int64 a1, __int64 a2, __int64 a3, _DWORD* a4,
     *(_QWORD*)(a1 + 96) = *(_QWORD*)a6;
     *(_BYTE*)(a1 + 112) = 1;
   }
-  result = GameRoutine_60a060(a1 + 128, a2, a3);
+  result = fw_text_String_Assign_explicit_length(a1 + 128, a2, a3);
   v10 = *(_QWORD*)(a1 + 8);
   *(_DWORD*)(a1 + 152) = *a4;
   v11 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(a4[1]));
@@ -513,7 +514,7 @@ void StateAttack_d45f20(__int64 a1, __int64** a2)
   else {
     v8 = a1 + 161;
   }
-  GameRoutine_60a060_alt1((char*)(v5 + 360), v8, v7);
+  fw_text_String_Assign_explicit_length_alt1((char*)(v5 + 360), v8, v7);
   v9 = *(_DWORD*)(v5 + 352);
   v23 = 0;
   v24_.v25 = 0;

@@ -8,7 +8,7 @@ __int64 BaseNx_2832c0(unsigned int*, char);
 __int64 BaseNx_2a1b90(_QWORD);
 __int64 _Z15GameStub_27ba20mm(_QWORD, _QWORD);
 __int64 MmlParser_28d400(__int64, unsigned int, unsigned int*);
-__int64 GameHr_290a80(_QWORD);
+__int64 SequenceSoundPlayer_290a80(_QWORD);
 __int64 _Z15GameStub_2912d0m(_QWORD);
 __int64 _Z15GameStub_2912e0m(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_2a4d20(_QWORD);
@@ -137,7 +137,7 @@ __int64 SequenceSoundRuntime_2922e0(_QWORD* a1)
   if ((int)v3 >= 1) {
     v4 = a1[11];
     do {
-      i = GameHr_290a80(v4);
+      i = SequenceSoundPlayer_290a80(v4);
       v4 += 1200;
       LODWORD(v3) = v3 - 1;
     } while ((_DWORD)v3 != 0);

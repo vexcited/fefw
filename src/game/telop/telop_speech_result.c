@@ -6,7 +6,7 @@
 extern __int64* GameData_212e348;
 __int64* game_telop_1760e40(__int64, unsigned int);
 __int64 GameHr_1840740(__int64, unsigned int, __int64, unsigned __int8, char);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 ui_LayoutAccessor_FindPane(__int64*, const char*);
 __int64 ui_LayoutAccessor_FindTextBox(__int64*, const char*);
@@ -56,7 +56,8 @@ __int64 TelopSpeechResult_Unknown57(__int64* a1)
   else {
     v7 = *msg_MessageManager_empty_text__ptr;
   }
-  GameRoutine_60a020(*msg_MessageManager_instance__ptr[0] + 14704, v7);
+  fw_text_String_Assign_terminated_text(
+      *msg_MessageManager_instance__ptr[0] + 14704, v7);
   v8 = task_a4dbe0(*v6, v3, 0, &tag_);
   if (v8 != nullptr) {
     v9 = (__int64)v8;

@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_1942920(_QWORD, _QWORD, _QWORD);
+__int64 BuildWorker_1942920_rt(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 __int64 nn_os_DestroyThread(_QWORD);
 __int64 nn_os_FinalizeLightEvent(_QWORD);
@@ -107,7 +107,7 @@ __int64 BuildWorker_Unknown4(__int64 result)
       if ((v8 & 1) != 0) {
         break;
       }
-      GameRoutine_1942920(v16_.v16, v3, v4);
+      BuildWorker_1942920_rt(v16_.v16, v3, v4);
       memset(v18, 0, sizeof(v18));
       v16_.v17 = 0u;
       *(_QWORD*)&v16_.v16[4] = 0;

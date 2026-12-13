@@ -48,14 +48,16 @@ __int64 std___1___shared_weak_count_lock(_QWORD);
 extern _UNKNOWN* GameData_212c2a0;
 __int64 BillboardModel_Unknown2(__int64 a1);
 _QWORD* GameRoutine_604020_alt1(_QWORD* result) __asm__("GameHr_604020");
-__int64* GameRoutine_a67640_alt1(_QWORD*, __int64*) __asm__(
+__int64*
+std_hash_iterator_std_hash_table_find_a67640_alt1(_QWORD*, __int64*) __asm__(
     "_ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_"
     "11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj0EEEEENS_22__"
     "unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS8_21UnrecoveredStringHashENS_"
     "8equal_toIvEELb1EEENS_21__unordered_map_equalIS7_SG_SJ_SH_Lb1EEENS5_ISG_"
     "EEE4findINS_17basic_string_viewIcS4_EEEENS_15__hash_iteratorIPNS_11__hash_"
     "nodeISC_PvEEEERKT_");
-__int64* GameRoutine_a677e0_alt1(_QWORD*, __int64*) __asm__(
+__int64*
+std_hash_iterator_std_hash_table_find_a677e0_alt1(_QWORD*, __int64*) __asm__(
     "_ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_"
     "11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj1EEEEENS_22__"
     "unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS8_21UnrecoveredStringHashENS_"
@@ -172,11 +174,11 @@ __int64 gfx_render_BillboardModel_BillboardModel(__int64 a1, __int64 a2,
   v32_.v32[0] = a2;
   v32_.v32[1] = a3;
   v17 = *game_g_frame_clock_ptr[0];
-  v18 = GameRoutine_a67640_alt1(*(_QWORD**)(*game_g_frame_clock_ptr[0] + 13416),
-                                v32_.v32);
+  v18 = std_hash_iterator_std_hash_table_find_a67640_alt1(
+      *(_QWORD**)(*game_g_frame_clock_ptr[0] + 13416), v32_.v32);
   if (v18 != nullptr &&
-      (v19 = v18,
-       (v20 = GameRoutine_a677e0_alt1(v18 + 5, &v34_.v34)) != nullptr) &&
+      (v19 = v18, (v20 = std_hash_iterator_std_hash_table_find_a677e0_alt1(
+                       v18 + 5, &v34_.v34)) != nullptr) &&
       (v21 = (__int64)(v20 + 5),
        (v22 = GameRoutine_a67980_alt1(v19 + 10, (const char*)(v20[5] + 32))) !=
            nullptr)) {

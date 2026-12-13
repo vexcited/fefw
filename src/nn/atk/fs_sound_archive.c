@@ -18,7 +18,7 @@ __int64 GameHr_284400(_QWORD);
 __int64 GameHr_285210(_QWORD, _QWORD);
 __int64 GameHr_285280(_QWORD, _QWORD);
 __int64 GameHr_285290(_QWORD, _QWORD);
-__int64 GameRoutine_2b3d00(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 FsSoundArchive_2b3d00_rt(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memset(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_os_FinalizeMutex(_QWORD);
 __int64 nn_os_LockMutex(_QWORD);
@@ -180,7 +180,7 @@ __int64 FsSoundArchive_Unknown7(__int64 a1, __int64 a2, unsigned __int64 a3,
 
   result = 0;
   if (a3 >= 0x20 && (*(_BYTE*)(a1 + 872) & 1) != 0) {
-    GameRoutine_2b3d00(a2, a1 + 744, a4, a5);
+    FsSoundArchive_2b3d00_rt(a2, a1 + 744, a4, a5);
     return a2;
   }
   return result;

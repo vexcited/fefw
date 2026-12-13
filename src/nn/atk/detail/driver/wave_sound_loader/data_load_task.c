@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_27dfe0(_QWORD, _QWORD);
+__int64 DataLoadTask_27dfe0_rt(_QWORD, _QWORD);
 __int64 GameHr_286270(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameHr_288010(_QWORD, _QWORD);
 __int64 nn_atk_detail_288260(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -40,7 +40,7 @@ __int64 DataLoadTask_Unknown2_2ae190(__int64 a1)
                          2, 0) &
            1) == 0) {
         v6 = v4;
-        result = GameRoutine_27dfe0(1001, &v6);
+        result = DataLoadTask_27dfe0_rt(1001, &v6);
         *(_BYTE*)(*(_QWORD*)(a1 + 136) + 40LL) = 2;
         *(_BYTE*)(a1 + 152) = 0;
         return result;
@@ -67,7 +67,7 @@ __int64 DataLoadTask_Unknown2_2ae190(__int64 a1)
     goto LABEL_5;
   }
   v5 = *(_DWORD*)(a1 + 96);
-  result = GameRoutine_27dfe0(1002, &v5);
+  result = DataLoadTask_27dfe0_rt(1002, &v5);
   *(_BYTE*)(*(_QWORD*)(a1 + 136) + 40LL) = 2;
   *(_BYTE*)(a1 + 152) = 0;
   return result;

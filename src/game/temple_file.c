@@ -15,7 +15,7 @@ extern __int64 GameData_21f4368;
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(void);
-void __attribute__((noreturn)) GameRoutine_95acb0(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 void TempleFile_Unknown4();
 void TempleFile_Unknown5();
 void TempleFile_9598d0();
@@ -23,10 +23,10 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_95acb0_alt1() __asm__("GameRoutine_95acb0");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 
@@ -131,7 +131,7 @@ void TempleFile_Unknown4()
         v21 = v20 + 1;
         if ((unsigned __int64)(v20 + 1) >> 61 != 0) {
         LABEL_44:
-          GameRoutine_95acb0_alt1();
+          std_vector_throw_length_error_alt1();
         }
         v22 = GameData_21f4368 - GameData_21f4358;
         if ((GameData_21f4368 - GameData_21f4358) >> 2 > v21) {
@@ -146,7 +146,7 @@ void TempleFile_Unknown4()
         if (v23 != 0) {
           if (v23 >> 61 != 0) {
           LABEL_45:
-            GameRoutine_60a210_alt1();
+            std_throw_bad_array_new_length_alt1();
           }
           v24 = fw_memory_HeapManager_Allocate_alt1(
               *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v23, 16, 0);

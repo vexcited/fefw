@@ -20,16 +20,16 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_GameModeData_instance_;
 extern __int64* GameData_212e348;
 extern __int64* msg_MessageManager_instance__ptr[2];
-void GameRoutine_1763c20(__int64, __int64**);
+void game_telop_1763c20_rt(__int64, __int64**);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_688200(_QWORD);
-void __attribute__((noreturn)) GameRoutine_6c1f60(_QWORD);
-void __attribute__((noreturn)) GameRoutine_740050(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error_688200(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error_6c1f60(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error_740050(_QWORD);
 __int64 TelopTheaterWatchResult_Unknown57_alt1(__int64 a1) __asm__(
     "TelopTheaterWatchResult_Unknown57");
-__int64* GameRoutine_1760e40_alt1(__int64,
-                                  unsigned int) __asm__("game_telop_1760e40");
+__int64* game_telop_1760e40_rt_alt1(__int64,
+                                    unsigned int) __asm__("game_telop_1760e40");
 __int64* GameRoutine_17618b0_alt1(__int64) __asm__("GameHr_17618b0");
 __int64 GameRoutine_1763740_alt1(_QWORD*, __int64**,
                                  char) __asm__("GameHr_1763740");
@@ -43,20 +43,22 @@ __int64 game_telop_1763c20(__int64*, __int64**);
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt1(__int64, _BYTE*, char, void*) __asm__("task_a4dbe0");
 void GameHr_a51e10(__int64, unsigned int, unsigned int, int);
 void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
 void GameRoutine_1763e20_alt1(__int64*, _QWORD*, __int64, __int64,
                               const char*) __asm__("GameHr_1763e20");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_688200_alt1() __asm__("GameRoutine_688200");
+std_vector_throw_length_error_688200_alt1() __asm__(
+    "std_vector_throw_length_error_688200");
 void __attribute__((noreturn))
-GameRoutine_6c1f60_alt1() __asm__("GameRoutine_6c1f60");
+std_vector_throw_length_error_6c1f60_alt1() __asm__(
+    "std_vector_throw_length_error_6c1f60");
 void __attribute__((noreturn))
-GameRoutine_740050_alt1() __asm__("GameRoutine_740050");
+std_vector_throw_length_error_740050_alt1() __asm__(
+    "std_vector_throw_length_error_740050");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void TelopTheaterWatchResult_Unknown57(__int64 a1);
@@ -156,7 +158,7 @@ void TelopTheaterWatchResult_Unknown57(__int64 a1)
 
   v1 = (_QWORD*)a1;
   v64 = *(_QWORD*)(a1 + 1168);
-  v2 = GameRoutine_1760e40_alt1(a1, 0x12u);
+  v2 = game_telop_1760e40_rt_alt1(a1, 0x12u);
   v3 = *(_QWORD*)(v64 + 16) - *(_QWORD*)(v64 + 8);
   v4 = *(_DWORD*)(v64 + 48);
   v68_.v69 = &GameData_1afed0f;
@@ -203,7 +205,7 @@ void TelopTheaterWatchResult_Unknown57(__int64 a1)
   v68_.v86 = 8;
   v68_.v72 = -65529;
   v68_.v73 = -65528;
-  v12 = GameRoutine_a4dbe0_alt1(v11, v10, 0, &v68_.v68);
+  v12 = task_a4dbe0_rt_alt1(v11, v10, 0, &v68_.v68);
   if (v12 != nullptr) {
     v13 = (__int64)v12;
     v14 = ui_LayoutAccessor_FindTextBox_alt1(v2, (__int64)"T_Txt");
@@ -289,7 +291,7 @@ void TelopTheaterWatchResult_Unknown57(__int64 a1)
       v33 = (v18 - (char*)v19) >> 3;
       v34 = v33 + 1;
       if ((unsigned __int64)(v33 + 1) >> 61 != 0) {
-        GameRoutine_688200_alt1();
+        std_vector_throw_length_error_688200_alt1();
       }
       if ((__int64)(v17 - (_QWORD)v19) >> 2 > v34) {
         v34 = (__int64)(v17 - (_QWORD)v19) >> 2;
@@ -303,7 +305,7 @@ void TelopTheaterWatchResult_Unknown57(__int64 a1)
       if (v35 != 0) {
         if (v35 >> 61 != 0) {
         LABEL_73:
-          GameRoutine_60a210_alt1();
+          std_throw_bad_array_new_length_alt1();
         }
         v36 = fw_memory_HeapManager_Allocate_alt1(
             *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v35, 16, 0);
@@ -340,7 +342,7 @@ void TelopTheaterWatchResult_Unknown57(__int64 a1)
   }
   if ((v40 & 0x8000000000000000LL) != 0) {
   LABEL_74:
-    GameRoutine_740050_alt1();
+    std_vector_throw_length_error_740050_alt1();
   }
   v41 = (__int64)v21 - v16;
   v42 = (__int64*)fw_memory_g_heap_manager_ptr;
@@ -403,7 +405,7 @@ LABEL_63:
   }
   else {
     if ((v55 & 0x8000000000000000LL) != 0) {
-      GameRoutine_6c1f60_alt1();
+      std_vector_throw_length_error_6c1f60_alt1();
     }
     v56 = fw_memory_g_heap_manager_ptr;
     v57 = (__int64*)fw_memory_HeapManager_Allocate_alt1(

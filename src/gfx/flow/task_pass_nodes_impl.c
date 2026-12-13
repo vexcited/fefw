@@ -17,7 +17,7 @@ __int64 _Z11GameStub_20v();
 __int64 GameHr_5d38c0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 _Z15GameStub_604050v(_QWORD);
 __int64 GameHr_6040f0(_QWORD, _QWORD);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(
         _QWORD, _QWORD, _QWORD);
@@ -272,9 +272,9 @@ extern int GameData_22030fc;
 __attribute__((swiftcall)) void spine_cpp_src_spine_53c20(PSEUDO_X8, _QWORD);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_b32f30(_QWORD);
-void __attribute__((noreturn)) GameRoutine_b32f50(void);
-void __attribute__((noreturn)) GameRoutine_b32fb0(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error_b32f30(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error_b32f50(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_b32fb0(_QWORD);
 void __attribute__((noreturn)) String_60a1d0(_QWORD, _QWORD, _QWORD);
 __int64 TaskPassNodes_b88c20(__int64 a1, __int64 a2, __int64 a3);
 __int64 TaskPassNodes_b88dd0_alt1(__int64 a1, __int64* a2,
@@ -490,139 +490,215 @@ __int64 TaskPassNodes_bc32f0_alt1(__int64 a1, __int64* a2,
 __int64 TaskPassNodes_bc3670(__int64 a1, _QWORD* a2, __int64 a3);
 __int64 TaskPassNodes_bc3990_alt1(__int64 a1, __int64 a2,
                                   _QWORD* a3) __asm__("TaskPassNodes_bc3990");
-__int64 GameRoutine_b48f90_alt1(__int64, __int64) __asm__(
-    "_ZN3gfx4flow15ResourceBuilder3UseINS0_19UnrecoveredResourceILj1EEEEEPT_"
-    "S6_");
-__int64 GameRoutine_b4a3f0_alt1(__int64, __int64) __asm__(
-    "_ZN3gfx4flow15ResourceBuilder3UseINS0_19UnrecoveredResourceILj2EEEEEPT_"
-    "S6_");
-__int64 GameRoutine_b4a510_alt1(__int64, __int64) __asm__(
-    "_ZN3gfx4flow15ResourceBuilder3UseINS0_19UnrecoveredResourceILj3EEEEEPT_"
-    "S6_");
-__int64 GameRoutine_b509c0_alt1(__int64*, __int64, __int64) __asm__(
-    "_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
-    "19UnrecoveredResourceILj104EEENS0_15UnrecoveredDescILj104EEEEEPT_"
-    "PKcRKT0_");
-__int64 GameRoutine_b50b10_alt1(__int64*, __int64, __int64) __asm__(
-    "_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
-    "19UnrecoveredResourceILj105EEENS0_15UnrecoveredDescILj105EEEEEPT_"
-    "PKcRKT0_");
-__int64 GameRoutine_b50c60_alt1(__int64*, __int64, __int64) __asm__(
-    "_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
-    "19UnrecoveredResourceILj106EEENS0_15UnrecoveredDescILj106EEEEEPT_"
-    "PKcRKT0_");
-__int64 GameRoutine_b53d40_alt1(__int64*, const char*, __int64) __asm__(
-    "_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
-    "19UnrecoveredResourceILj107EEENS0_15UnrecoveredDescILj107EEEEEPT_"
-    "PKcRKT0_");
-__int64 GameRoutine_b54ca0_alt1(__int64*, const char*, __int64) __asm__(
-    "_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
-    "19UnrecoveredResourceILj108EEENS0_15UnrecoveredDescILj108EEEEEPT_"
-    "PKcRKT0_");
+__int64 gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48f90_alt1(
+    __int64, __int64) __asm__("_ZN3gfx4flow15ResourceBuilder3UseINS0_"
+                              "19UnrecoveredResourceILj1EEEEEPT_"
+                              "S6_");
+__int64 gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b4a3f0_alt1(
+    __int64, __int64) __asm__("_ZN3gfx4flow15ResourceBuilder3UseINS0_"
+                              "19UnrecoveredResourceILj2EEEEEPT_"
+                              "S6_");
+__int64 gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b4a510_alt1(
+    __int64, __int64) __asm__("_ZN3gfx4flow15ResourceBuilder3UseINS0_"
+                              "19UnrecoveredResourceILj3EEEEEPT_"
+                              "S6_");
+__int64
+gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b509c0_alt1(
+    __int64*, __int64,
+    __int64) __asm__("_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
+                     "19UnrecoveredResourceILj104EEENS0_"
+                     "15UnrecoveredDescILj104EEEEEPT_"
+                     "PKcRKT0_");
+__int64
+gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b50b10_alt1(
+    __int64*, __int64,
+    __int64) __asm__("_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
+                     "19UnrecoveredResourceILj105EEENS0_"
+                     "15UnrecoveredDescILj105EEEEEPT_"
+                     "PKcRKT0_");
+__int64
+gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b50c60_alt1(
+    __int64*, __int64,
+    __int64) __asm__("_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
+                     "19UnrecoveredResourceILj106EEENS0_"
+                     "15UnrecoveredDescILj106EEEEEPT_"
+                     "PKcRKT0_");
+__int64
+gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b53d40_alt1(
+    __int64*, const char*,
+    __int64) __asm__("_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
+                     "19UnrecoveredResourceILj107EEENS0_"
+                     "15UnrecoveredDescILj107EEEEEPT_"
+                     "PKcRKT0_");
+__int64
+gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b54ca0_alt1(
+    __int64*, const char*,
+    __int64) __asm__("_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
+                     "19UnrecoveredResourceILj108EEENS0_"
+                     "15UnrecoveredDescILj108EEEEEPT_"
+                     "PKcRKT0_");
 __int64 TaskRadialBlur_b71980(__int64, _QWORD*, _QWORD*, _QWORD*,
                               unsigned int*);
 __int64 TaskPassNodes_b8dd70(__int64 a1, __int64** a2, __int64* a3);
 __int64 TaskPassNodes_ba7ea0(__int64 a1, __int64** a2, __int64* a3);
 __int64 TaskPassNodes_bab910(__int64 a1, __int64** a2, __int64* a3);
 __attribute__((swiftcall)) void
-GameRoutine_53c20_alt1(PSEUDO_X8, __int64) __asm__("spine_cpp_src_spine_53c20");
+spine_cpp_src_spine_53c20_rt_alt1(PSEUDO_X8,
+                                  __int64) __asm__("spine_cpp_src_spine_53c20");
 __int64 DecalObject_a91100(__int64*, __int64, __int64, __int64);
 __int64 GameHr_ad6000(__int64, unsigned __int64);
 __int64 GameHr_b52a20(__int64*);
-__int64
-GameRoutine_18dfa20_alt1(_QWORD*,
-                         __int64) __asm__("gfxa_TaskCapsuleAO_Impl_Impl");
-__int64
-GameRoutine_18e35d0_alt1(_QWORD*,
-                         __int64) __asm__("gfxa_TaskContactShadow_Impl_Impl");
+__int64 gfxa_TaskCapsuleAO_Impl_Impl_18dfa20_alt1(_QWORD*, __int64) __asm__(
+    "gfxa_TaskCapsuleAO_Impl_Impl");
+__int64 gfxa_TaskContactShadow_Impl_Impl_18e35d0_alt1(_QWORD*, __int64) __asm__(
+    "gfxa_TaskContactShadow_Impl_Impl");
 __int64 GameRoutine_6040f0_alt1(__int64) __asm__("GameHr_6040f0");
-__int64 GameRoutine_b48e70_alt1(__int64, __int64) __asm__(
-    "_ZN3gfx4flow15ResourceBuilder3UseINS0_19UnrecoveredResourceILj0EEEEEPT_"
-    "S6_");
-__int64 GameRoutine_b494f0_alt1(__int64, const char*, __int64*) __asm__(
-    "_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
-    "19UnrecoveredResourceILj100EEENS0_15UnrecoveredDescILj100EEEEEPT_"
-    "PKcRKT0_");
-__int64 GameRoutine_b4ba10_alt1(__int64, const char*, __int64*) __asm__(
-    "_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
-    "19UnrecoveredResourceILj101EEENS0_15UnrecoveredDescILj101EEEEEPT_"
-    "PKcRKT0_");
-__int64 GameRoutine_b4f100_alt1(__int64, __int64) __asm__(
-    "_ZN3gfx4flow15ResourceBuilder3UseINS0_19UnrecoveredResourceILj4EEEEEPT_"
-    "S6_");
-__int64 GameRoutine_b4f220_alt1(__int64, __int64) __asm__(
-    "_ZN3gfx4flow15ResourceBuilder3UseINS0_19UnrecoveredResourceILj5EEEEEPT_"
-    "S6_");
-__int64 GameRoutine_b4f340_alt1(__int64, const char*, __int64*) __asm__(
-    "_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
-    "19UnrecoveredResourceILj102EEENS0_15UnrecoveredDescILj102EEEEEPT_"
-    "PKcRKT0_");
-__int64 GameRoutine_b4f490_alt1(__int64, const char*, __int64*) __asm__(
-    "_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
-    "19UnrecoveredResourceILj103EEENS0_15UnrecoveredDescILj103EEEEEPT_"
-    "PKcRKT0_");
-__int64 GameRoutine_b509c0_alt2(__int64, const char*, __int64*) __asm__(
-    "_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
-    "19UnrecoveredResourceILj104EEENS0_15UnrecoveredDescILj104EEEEEPT_"
-    "PKcRKT0_");
-__int64 GameRoutine_b50b10_alt2(__int64, const char*, __int64*) __asm__(
-    "_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
-    "19UnrecoveredResourceILj105EEENS0_15UnrecoveredDescILj105EEEEEPT_"
-    "PKcRKT0_");
-__int64 GameRoutine_b50c60_alt2(__int64, const char*, __int64*) __asm__(
-    "_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
-    "19UnrecoveredResourceILj106EEENS0_15UnrecoveredDescILj106EEEEEPT_"
-    "PKcRKT0_");
-__int64 GameRoutine_b53d40_alt2(__int64, const char*, __int64*) __asm__(
-    "_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
-    "19UnrecoveredResourceILj107EEENS0_15UnrecoveredDescILj107EEEEEPT_"
-    "PKcRKT0_");
-__int64 GameRoutine_b54ca0_alt2(__int64, const char*, __int64*) __asm__(
-    "_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
-    "19UnrecoveredResourceILj108EEENS0_15UnrecoveredDescILj108EEEEEPT_"
-    "PKcRKT0_");
-__int64 GameRoutine_b5a5d0_alt1(__int64, const char*, __int64*) __asm__(
-    "_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
-    "19UnrecoveredResourceILj109EEENS0_15UnrecoveredDescILj109EEEEEPT_"
-    "PKcRKT0_");
-__int64 GameRoutine_b5a720_alt1(__int64, const char*, __int64*) __asm__(
-    "_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
-    "19UnrecoveredResourceILj110EEENS0_15UnrecoveredDescILj110EEEEEPT_"
-    "PKcRKT0_");
-__int64 GameRoutine_b5a870_alt1(__int64, const char*, __int64*) __asm__(
-    "_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
-    "19UnrecoveredResourceILj111EEENS0_15UnrecoveredDescILj111EEEEEPT_"
-    "PKcRKT0_");
-__int64 GameRoutine_b5acb0_alt1(__int64, const char*, __int64*) __asm__(
-    "_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
-    "19UnrecoveredResourceILj112EEENS0_15UnrecoveredDescILj112EEEEEPT_"
-    "PKcRKT0_");
-__int64 GameRoutine_b62660_alt1(__int64, const char*, __int64*) __asm__(
-    "_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
-    "19UnrecoveredResourceILj115EEENS0_15UnrecoveredDescILj115EEEEEPT_"
-    "PKcRKT0_");
-__int64 GameRoutine_b67250_alt1(__int64, const char*, __int64*) __asm__(
-    "_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
-    "19UnrecoveredResourceILj120EEENS0_15UnrecoveredDescILj120EEEEEPT_"
-    "PKcRKT0_");
-__int64 GameRoutine_b68480_alt1(__int64, const char*, __int64*) __asm__(
-    "_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
-    "19UnrecoveredResourceILj121EEENS0_15UnrecoveredDescILj121EEEEEPT_"
-    "PKcRKT0_");
-__int64 GameRoutine_b6b000_alt1(__int64, const char*, __int64*) __asm__(
-    "_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
-    "19UnrecoveredResourceILj122EEENS0_15UnrecoveredDescILj122EEEEEPT_"
-    "PKcRKT0_");
-__int64 GameRoutine_b6bbe0_alt1(__int64, __int64) __asm__(
-    "_ZN3gfx4flow15ResourceBuilder3UseINS0_19UnrecoveredResourceILj7EEEEEPT_"
-    "S6_");
-__int64 GameRoutine_b6bd00_alt1(__int64, __int64) __asm__(
-    "_ZN3gfx4flow15ResourceBuilder3UseINS0_19UnrecoveredResourceILj8EEEEEPT_"
-    "S6_");
-__int64 GameRoutine_b79740_alt1(__int64, const char*, __int64*) __asm__(
-    "_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
-    "19UnrecoveredResourceILj123EEENS0_15UnrecoveredDescILj123EEEEEPT_"
-    "PKcRKT0_");
+__int64 gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48e70_alt1(
+    __int64, __int64) __asm__("_ZN3gfx4flow15ResourceBuilder3UseINS0_"
+                              "19UnrecoveredResourceILj0EEEEEPT_"
+                              "S6_");
+__int64
+gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b494f0_alt1(
+    __int64, const char*,
+    __int64*) __asm__("_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
+                      "19UnrecoveredResourceILj100EEENS0_"
+                      "15UnrecoveredDescILj100EEEEEPT_"
+                      "PKcRKT0_");
+__int64
+gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b4ba10_alt1(
+    __int64, const char*,
+    __int64*) __asm__("_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
+                      "19UnrecoveredResourceILj101EEENS0_"
+                      "15UnrecoveredDescILj101EEEEEPT_"
+                      "PKcRKT0_");
+__int64 gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b4f100_alt1(
+    __int64, __int64) __asm__("_ZN3gfx4flow15ResourceBuilder3UseINS0_"
+                              "19UnrecoveredResourceILj4EEEEEPT_"
+                              "S6_");
+__int64 gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b4f220_alt1(
+    __int64, __int64) __asm__("_ZN3gfx4flow15ResourceBuilder3UseINS0_"
+                              "19UnrecoveredResourceILj5EEEEEPT_"
+                              "S6_");
+__int64
+gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b4f340_alt1(
+    __int64, const char*,
+    __int64*) __asm__("_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
+                      "19UnrecoveredResourceILj102EEENS0_"
+                      "15UnrecoveredDescILj102EEEEEPT_"
+                      "PKcRKT0_");
+__int64
+gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b4f490_alt1(
+    __int64, const char*,
+    __int64*) __asm__("_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
+                      "19UnrecoveredResourceILj103EEENS0_"
+                      "15UnrecoveredDescILj103EEEEEPT_"
+                      "PKcRKT0_");
+__int64
+gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b509c0_alt2(
+    __int64, const char*,
+    __int64*) __asm__("_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
+                      "19UnrecoveredResourceILj104EEENS0_"
+                      "15UnrecoveredDescILj104EEEEEPT_"
+                      "PKcRKT0_");
+__int64
+gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b50b10_alt2(
+    __int64, const char*,
+    __int64*) __asm__("_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
+                      "19UnrecoveredResourceILj105EEENS0_"
+                      "15UnrecoveredDescILj105EEEEEPT_"
+                      "PKcRKT0_");
+__int64
+gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b50c60_alt2(
+    __int64, const char*,
+    __int64*) __asm__("_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
+                      "19UnrecoveredResourceILj106EEENS0_"
+                      "15UnrecoveredDescILj106EEEEEPT_"
+                      "PKcRKT0_");
+__int64
+gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b53d40_alt2(
+    __int64, const char*,
+    __int64*) __asm__("_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
+                      "19UnrecoveredResourceILj107EEENS0_"
+                      "15UnrecoveredDescILj107EEEEEPT_"
+                      "PKcRKT0_");
+__int64
+gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b54ca0_alt2(
+    __int64, const char*,
+    __int64*) __asm__("_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
+                      "19UnrecoveredResourceILj108EEENS0_"
+                      "15UnrecoveredDescILj108EEEEEPT_"
+                      "PKcRKT0_");
+__int64
+gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b5a5d0_alt1(
+    __int64, const char*,
+    __int64*) __asm__("_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
+                      "19UnrecoveredResourceILj109EEENS0_"
+                      "15UnrecoveredDescILj109EEEEEPT_"
+                      "PKcRKT0_");
+__int64
+gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b5a720_alt1(
+    __int64, const char*,
+    __int64*) __asm__("_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
+                      "19UnrecoveredResourceILj110EEENS0_"
+                      "15UnrecoveredDescILj110EEEEEPT_"
+                      "PKcRKT0_");
+__int64
+gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b5a870_alt1(
+    __int64, const char*,
+    __int64*) __asm__("_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
+                      "19UnrecoveredResourceILj111EEENS0_"
+                      "15UnrecoveredDescILj111EEEEEPT_"
+                      "PKcRKT0_");
+__int64
+gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b5acb0_alt1(
+    __int64, const char*,
+    __int64*) __asm__("_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
+                      "19UnrecoveredResourceILj112EEENS0_"
+                      "15UnrecoveredDescILj112EEEEEPT_"
+                      "PKcRKT0_");
+__int64
+gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b62660_alt1(
+    __int64, const char*,
+    __int64*) __asm__("_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
+                      "19UnrecoveredResourceILj115EEENS0_"
+                      "15UnrecoveredDescILj115EEEEEPT_"
+                      "PKcRKT0_");
+__int64
+gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b67250_alt1(
+    __int64, const char*,
+    __int64*) __asm__("_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
+                      "19UnrecoveredResourceILj120EEENS0_"
+                      "15UnrecoveredDescILj120EEEEEPT_"
+                      "PKcRKT0_");
+__int64
+gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b68480_alt1(
+    __int64, const char*,
+    __int64*) __asm__("_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
+                      "19UnrecoveredResourceILj121EEENS0_"
+                      "15UnrecoveredDescILj121EEEEEPT_"
+                      "PKcRKT0_");
+__int64
+gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b6b000_alt1(
+    __int64, const char*,
+    __int64*) __asm__("_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
+                      "19UnrecoveredResourceILj122EEENS0_"
+                      "15UnrecoveredDescILj122EEEEEPT_"
+                      "PKcRKT0_");
+__int64 gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b6bbe0_alt1(
+    __int64, __int64) __asm__("_ZN3gfx4flow15ResourceBuilder3UseINS0_"
+                              "19UnrecoveredResourceILj7EEEEEPT_"
+                              "S6_");
+__int64 gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b6bd00_alt1(
+    __int64, __int64) __asm__("_ZN3gfx4flow15ResourceBuilder3UseINS0_"
+                              "19UnrecoveredResourceILj8EEEEEPT_"
+                              "S6_");
+__int64
+gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b79740_alt1(
+    __int64, const char*,
+    __int64*) __asm__("_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
+                      "19UnrecoveredResourceILj123EEENS0_"
+                      "15UnrecoveredDescILj123EEEEEPT_"
+                      "PKcRKT0_");
 __int64 GameRoutine_beecc0_alt1(__int64*, __int64*,
                                 __int64) __asm__("GameHr_beecc0");
 __int64 ResourceBuilder_b564c0_alt1(__int64, __int64, _QWORD*, __int64*,
@@ -715,13 +791,15 @@ float exp2f_alt1(float) __asm__("exp2f");
 unsigned __int64
 ResourceBuilder_b4dd70_alt1(__int64, __int64, __int64, __int64,
                             __int64) __asm__("ResourceBuilder_b4dd70");
-void GameRoutine_b743b0_alt1(__int64*, _QWORD*, int*) __asm__("gfxa_b743b0");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void gfxa_b743b0_rt_alt1(__int64*, _QWORD*, int*) __asm__("gfxa_b743b0");
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_b32f30_alt1() __asm__("GameRoutine_b32f30");
+std_vector_throw_length_error_b32f30_alt1() __asm__(
+    "std_vector_throw_length_error_b32f30");
 void __attribute__((noreturn))
-GameRoutine_b32fb0_alt1() __asm__("GameRoutine_b32fb0");
+std_vector_throw_length_error_b32fb0_alt1() __asm__(
+    "std_vector_throw_length_error_b32fb0");
 void __attribute__((noreturn)) String_60a1d0_alt1() __asm__("String_60a1d0");
 void gfxa_TaskCharaShadow_Impl_Impl(__int64, __int64);
 void gfxa_TaskDeferredLit_Impl_Impl(__int64, __int64);
@@ -773,16 +851,27 @@ __int64 TaskPassNodes_bbdfa0(__int64 a1, __int64** a2, __int64 a3);
 __int64 TaskPassNodes_bbe570(__int64 a1, __int64** a2, __int64 a3);
 unsigned __int64 TaskPassNodes_bc32f0(__int64 a1, __int64* a2, __int64 a3);
 __int64 TaskPassNodes_bc3990(__int64 a1, __int64 a2, __int64* a3);
-__int64 GameRoutine_b66510_alt1(__int64*, const char*, __int64) __asm__(
-    "_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
-    "19UnrecoveredResourceILj119EEENS0_15UnrecoveredDescILj119EEEEEPT_"
-    "PKcRKT0_");
+__int64
+gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b66510_alt1(
+    __int64*, const char*,
+    __int64) __asm__("_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
+                     "19UnrecoveredResourceILj119EEENS0_"
+                     "15UnrecoveredDescILj119EEEEEPT_"
+                     "PKcRKT0_");
 __int64 TaskPassNodes_b9a290(__int64 a1, __int64** a2, __int64* a3);
-__int64 GameRoutine_b48f90_alt2(__int64, __int64);
-__int64 GameRoutine_b68480_alt2(__int64*, const char*, __int64);
+__int64
+gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48f90_alt2(__int64,
+                                                                      __int64);
+__int64
+gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b68480_alt2(
+    __int64*, const char*, __int64);
 __int64 TaskPassNodes_baae90(__int64 a1, __int64** a2, __int64* a3);
-__int64 GameRoutine_b4a3f0_alt2(__int64, __int64);
-__int64 GameRoutine_b4a510_alt2(__int64, __int64);
+__int64
+gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b4a3f0_alt2(__int64,
+                                                                      __int64);
+__int64
+gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b4a510_alt2(__int64,
+                                                                      __int64);
 
 __int64 TaskPassNodes_b88c20(__int64 a1, __int64 a2, __int64 a3)
 {
@@ -1232,7 +1321,7 @@ __int64 TaskPassNodes_b89ce0(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
   v35 = (v34 >> 3) + 1;
   if (v35 >> 61 != 0) {
   LABEL_36:
-    GameRoutine_b32f30_alt1();
+    std_vector_throw_length_error_b32f30_alt1();
   }
   v36 = v30 - v33;
   if (v36 >> 2 > v35) {
@@ -1252,7 +1341,7 @@ __int64 TaskPassNodes_b89ce0(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
       goto LABEL_31;
     }
   LABEL_37:
-    GameRoutine_60a210_alt1();
+    std_throw_bad_array_new_length_alt1();
   }
   v39 = 0;
 LABEL_31:
@@ -1362,7 +1451,7 @@ __int64 TaskPassNodes_b8a560(__int64 a1, __int64 a2, __int64 a3)
     v16 = (signed __int64)v13 - *(_QWORD*)a2;
     v17 = (v16 >> 3) + 1;
     if (v17 >> 61 != 0) {
-      GameRoutine_b32f30_alt1();
+      std_vector_throw_length_error_b32f30_alt1();
     }
     v18 = v12 - v15;
     if (v18 >> 2 > v17) {
@@ -1376,7 +1465,7 @@ __int64 TaskPassNodes_b8a560(__int64 a1, __int64 a2, __int64 a3)
     }
     if (v19 != 0) {
       if (v19 >> 61 != 0) {
-        GameRoutine_60a210_alt1();
+        std_throw_bad_array_new_length_alt1();
       }
       v20 = v9;
       v21 = fw_memory_HeapManager_Allocate_alt1(*v8, 8 * v19, 16, 0);
@@ -1576,14 +1665,22 @@ __int64 TaskPassNodes_b8c000(__int64 a1, __int64** a2, __int64 a3)
   v24 = v10[7];
   v22 = *v10;
   v25 = v10[1];
-  *v9 = GameRoutine_b4a3f0_alt1(a3, v10[63]);
-  v9[1] = GameRoutine_b4a3f0_alt1(a3, v11);
-  v9[2] = GameRoutine_b4a3f0_alt1(a3, v14);
-  v9[3] = GameRoutine_b4a3f0_alt1(a3, v13);
-  v9[4] = GameRoutine_b4a3f0_alt1(a3, v12);
-  v9[5] = GameRoutine_b4f100_alt1(a3, v15);
-  v9[6] = GameRoutine_b4f100_alt1(a3, v16);
-  v9[7] = GameRoutine_b4f220_alt1(a3, v17);
+  *v9 = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b4a3f0_alt1(
+      a3, v10[63]);
+  v9[1] = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b4a3f0_alt1(
+      a3, v11);
+  v9[2] = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b4a3f0_alt1(
+      a3, v14);
+  v9[3] = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b4a3f0_alt1(
+      a3, v13);
+  v9[4] = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b4a3f0_alt1(
+      a3, v12);
+  v9[5] = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b4f100_alt1(
+      a3, v15);
+  v9[6] = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b4f100_alt1(
+      a3, v16);
+  v9[7] = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b4f220_alt1(
+      a3, v17);
   v26_.v31 = 0;
   v26_.v26 = 0xD00000000LL;
   v18 = a2[1];
@@ -1591,13 +1688,24 @@ __int64 TaskPassNodes_b8c000(__int64 a1, __int64** a2, __int64 a3)
   v26_.v30 = 1;
   v26_.v27 = v21;
   v26_.v28 = v20;
-  v18[2] = GameRoutine_b4f340_alt1(a3, "RTCharaNormalDepth", &v26_.v26);
+  v18[2] =
+      gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b4f340_alt1(
+          a3, "RTCharaNormalDepth", &v26_.v26);
   HIDWORD(v26_.v26) = 4;
-  v18[4] = GameRoutine_b4f490_alt1(a3, "CharaSilhouetteMask", &v26_.v26);
-  *v18 = GameRoutine_b48e70_alt1(a3, v22);
-  v18[1] = GameRoutine_b48e70_alt1(a3, v23);
-  v18[3] = GameRoutine_b48e70_alt1(a3, v24);
-  result = GameRoutine_b4a510_alt1(a3, v25);
+  v18[4] =
+      gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b4f490_alt1(
+          a3, "CharaSilhouetteMask", &v26_.v26);
+  *v18 = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48e70_alt1(
+      a3, v22);
+  v18[1] =
+      gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48e70_alt1(
+          a3, v23);
+  v18[3] =
+      gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48e70_alt1(
+          a3, v24);
+  result =
+      gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b4a510_alt1(
+          a3, v25);
   v18[5] = result;
   return result;
 }
@@ -1660,14 +1768,22 @@ __int64 TaskPassNodes_b8c770(__int64 a1, __int64** a2, __int64 a3)
   v22 = *v10;
   v23 = v10[7];
   v25 = v10[4];
-  *v9 = GameRoutine_b4a3f0_alt1(a3, v10[63]);
-  v9[1] = GameRoutine_b4a3f0_alt1(a3, v11);
-  v9[2] = GameRoutine_b4a3f0_alt1(a3, v14);
-  v9[3] = GameRoutine_b4a3f0_alt1(a3, v13);
-  v9[4] = GameRoutine_b4a3f0_alt1(a3, v12);
-  v9[5] = GameRoutine_b4f100_alt1(a3, v15);
-  v9[6] = GameRoutine_b4f100_alt1(a3, v16);
-  v9[7] = GameRoutine_b4f220_alt1(a3, v17);
+  *v9 = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b4a3f0_alt1(
+      a3, v10[63]);
+  v9[1] = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b4a3f0_alt1(
+      a3, v11);
+  v9[2] = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b4a3f0_alt1(
+      a3, v14);
+  v9[3] = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b4a3f0_alt1(
+      a3, v13);
+  v9[4] = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b4a3f0_alt1(
+      a3, v12);
+  v9[5] = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b4f100_alt1(
+      a3, v15);
+  v9[6] = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b4f100_alt1(
+      a3, v16);
+  v9[7] = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b4f220_alt1(
+      a3, v17);
   v26_.v31 = 0;
   v26_.v26 = 0xD00000000LL;
   v18 = a2[1];
@@ -1675,13 +1791,24 @@ __int64 TaskPassNodes_b8c770(__int64 a1, __int64** a2, __int64 a3)
   v26_.v30 = 1;
   v26_.v27 = v21;
   v26_.v28 = v20;
-  v18[1] = GameRoutine_b4f340_alt1(a3, "RTCharaNormalDepth", &v26_.v26);
+  v18[1] =
+      gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b4f340_alt1(
+          a3, "RTCharaNormalDepth", &v26_.v26);
   HIDWORD(v26_.v26) = 4;
-  v18[3] = GameRoutine_b4f490_alt1(a3, "CharaSilhouetteMask", &v26_.v26);
-  *v18 = GameRoutine_b48e70_alt1(a3, v22);
-  v18[2] = GameRoutine_b48e70_alt1(a3, v23);
-  v18[4] = GameRoutine_b4a510_alt1(a3, v24);
-  result = GameRoutine_b4a510_alt1(a3, v25);
+  v18[3] =
+      gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b4f490_alt1(
+          a3, "CharaSilhouetteMask", &v26_.v26);
+  *v18 = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48e70_alt1(
+      a3, v22);
+  v18[2] =
+      gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48e70_alt1(
+          a3, v23);
+  v18[4] =
+      gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b4a510_alt1(
+          a3, v24);
+  result =
+      gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b4a510_alt1(
+          a3, v25);
   v18[5] = result;
   return result;
 }
@@ -1793,8 +1920,10 @@ __int64 TaskPassNodes_b8d210(__int64 a1, __int64** a2, __int64 a3)
   v9 = *a2;
   v10 = **(_QWORD**)(a1 + 16);
   v11 = *(_QWORD*)(v10 + 56);
-  *v9 = GameRoutine_b48f90_alt1(a3, *(_QWORD*)(v10 + 120));
-  v9[1] = GameRoutine_b48f90_alt1(a3, v11);
+  *v9 = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48f90_alt1(
+      a3, *(_QWORD*)(v10 + 120));
+  v9[1] = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48f90_alt1(
+      a3, v11);
   v14_.v19 = 0;
   v14_.v15 = v7;
   v14_.v16 = v8;
@@ -1802,7 +1931,9 @@ __int64 TaskPassNodes_b8d210(__int64 a1, __int64** a2, __int64 a3)
   v14_.v14 = 0x400000000LL;
   v14_.v17 = 0x100000001LL;
   v14_.v18 = 1;
-  result = GameRoutine_b5a5d0_alt1(a3, "CharaMask", &v14_.v14);
+  result =
+      gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b5a5d0_alt1(
+          a3, "CharaMask", &v14_.v14);
   *v12 = result;
   return result;
 }
@@ -1874,12 +2005,18 @@ __int64 TaskPassNodes_b8d780(__int64 a1, __int64** a2, __int64 a3)
   v14 = v10[65];
   v15 = v10[63];
   v16 = v10[66];
-  *v9 = GameRoutine_b48f90_alt1(a3, v10[14]);
-  v9[1] = GameRoutine_b48f90_alt1(a3, v12);
-  v9[2] = GameRoutine_b4a3f0_alt1(a3, v14);
-  v9[4] = GameRoutine_b4a3f0_alt1(a3, v16);
-  v9[3] = GameRoutine_b4a3f0_alt1(a3, v15);
-  v9[5] = GameRoutine_b48f90_alt1(a3, v11);
+  *v9 = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48f90_alt1(
+      a3, v10[14]);
+  v9[1] = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48f90_alt1(
+      a3, v12);
+  v9[2] = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b4a3f0_alt1(
+      a3, v14);
+  v9[4] = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b4a3f0_alt1(
+      a3, v16);
+  v9[3] = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b4a3f0_alt1(
+      a3, v15);
+  v9[5] = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48f90_alt1(
+      a3, v11);
   v9[6] = ResourceBuilder_b5a4b0(a3, v13);
   v20_.v25 = 0;
   v20_.v20 = 0xD00000000LL;
@@ -1888,8 +2025,12 @@ __int64 TaskPassNodes_b8d780(__int64 a1, __int64** a2, __int64 a3)
   v20_.v24 = 1;
   v20_.v21 = v19;
   v20_.v22 = v8;
-  *v17 = GameRoutine_b68480_alt1(a3, "PostOutlineDst", &v20_.v20);
-  result = GameRoutine_b48e70_alt1(a3, v12);
+  *v17 =
+      gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b68480_alt1(
+          a3, "PostOutlineDst", &v20_.v20);
+  result =
+      gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48e70_alt1(
+          a3, v12);
   v17[1] = result;
   return result;
 }
@@ -1946,9 +2087,12 @@ __int64 TaskPassNodes_b8dd70(__int64 a1, __int64** a2, __int64* a3)
   v13 = (*v3)[15];
   v14 = (*v3)[16];
   v15 = HIDWORD(*v10);
-  *v5 = GameRoutine_b48f90_alt1((__int64)a3, **v3);
-  v5[1] = GameRoutine_b48f90_alt1((__int64)a3, v13);
-  v5[2] = GameRoutine_b48f90_alt1((__int64)a3, v14);
+  *v5 = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48f90_alt1(
+      (__int64)a3, **v3);
+  v5[1] = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48f90_alt1(
+      (__int64)a3, v13);
+  v5[2] = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48f90_alt1(
+      (__int64)a3, v14);
   v18_.v23 = 0;
   v18_.v19 = v12;
   v18_.v20 = v15;
@@ -1956,15 +2100,19 @@ __int64 TaskPassNodes_b8dd70(__int64 a1, __int64** a2, __int64* a3)
   v18_.v18 = 0xD00000000LL;
   v18_.v21 = 0x100000001LL;
   v18_.v22 = 1;
-  v16[2] = GameRoutine_b509c0_alt1(a3, (__int64)"DstColor", (__int64)&v18_.v18);
+  v16[2] =
+      gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b509c0_alt1(
+          a3, (__int64)"DstColor", (__int64)&v18_.v18);
   v18_.v19 = (int)v12 / 2;
   v18_.v20 = (int)(v15 + (v12 >> 63)) >> 1;
-  *v16 = GameRoutine_b50b10_alt1(a3, (__int64)"TempHalfDownscale",
-                                 (__int64)&v18_.v18);
+  *v16 =
+      gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b50b10_alt1(
+          a3, (__int64)"TempHalfDownscale", (__int64)&v18_.v18);
   v18_.v19 = (int)v12 / 2;
   v18_.v20 = (int)(v15 + (v12 >> 63)) >> 1;
   result =
-      GameRoutine_b50c60_alt1(a3, (__int64)"TempHalfBlur", (__int64)&v18_.v18);
+      gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b50c60_alt1(
+          a3, (__int64)"TempHalfBlur", (__int64)&v18_.v18);
   v16[1] = result;
   return result;
 }
@@ -2033,12 +2181,18 @@ __int64 TaskPassNodes_b8e350(__int64 a1, __int64** a2, __int64 a3)
   v13 = v10[63];
   v14 = v10[65];
   v15 = v10[66];
-  *v9 = GameRoutine_b48f90_alt1(a3, *v10);
-  v9[1] = GameRoutine_b48f90_alt1(a3, v11);
-  v9[2] = GameRoutine_b48f90_alt1(a3, v12);
-  v9[3] = GameRoutine_b4a3f0_alt1(a3, v13);
-  v9[4] = GameRoutine_b4a3f0_alt1(a3, v14);
-  v9[5] = GameRoutine_b4a3f0_alt1(a3, v15);
+  *v9 = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48f90_alt1(
+      a3, *v10);
+  v9[1] = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48f90_alt1(
+      a3, v11);
+  v9[2] = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48f90_alt1(
+      a3, v12);
+  v9[3] = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b4a3f0_alt1(
+      a3, v13);
+  v9[4] = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b4a3f0_alt1(
+      a3, v14);
+  v9[5] = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b4a3f0_alt1(
+      a3, v15);
   v18_.v23 = 0;
   v18_.v19 = v7;
   v18_.v20 = v8;
@@ -2046,7 +2200,9 @@ __int64 TaskPassNodes_b8e350(__int64 a1, __int64** a2, __int64 a3)
   v18_.v18 = 0x1400000000LL;
   v18_.v21 = 0x100000001LL;
   v18_.v22 = 1;
-  result = GameRoutine_b509c0_alt2(a3, "DstColor", &v18_.v18);
+  result =
+      gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b509c0_alt2(
+          a3, "DstColor", &v18_.v18);
   *v16 = result;
   return result;
 }
@@ -2131,9 +2287,12 @@ __int64 TaskPassNodes_b8e9f0(__int64 a1, __int64** a2, __int64 a3)
   v10 = **(__int64***)(a1 + 16);
   v11 = v10[15];
   v12 = v10[7];
-  *v9 = GameRoutine_b48f90_alt1(a3, *v10);
-  v9[1] = GameRoutine_b48f90_alt1(a3, v11);
-  v9[2] = GameRoutine_b48f90_alt1(a3, v12);
+  *v9 = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48f90_alt1(
+      a3, *v10);
+  v9[1] = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48f90_alt1(
+      a3, v11);
+  v9[2] = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48f90_alt1(
+      a3, v12);
   v15_.v20 = 0;
   v15_.v16 = v7;
   v15_.v17 = v8;
@@ -2141,9 +2300,13 @@ __int64 TaskPassNodes_b8e9f0(__int64 a1, __int64** a2, __int64 a3)
   v15_.v15 = 0x200000000LL;
   v15_.v18 = 0x100000001LL;
   v15_.v19 = 1;
-  *v13 = GameRoutine_b50c60_alt2(a3, "SilhouetteID", &v15_.v15);
+  *v13 =
+      gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b50c60_alt2(
+          a3, "SilhouetteID", &v15_.v15);
   HIDWORD(v15_.v15) = 20;
-  result = GameRoutine_b53d40_alt2(a3, "SilhouetteDst", &v15_.v15);
+  result =
+      gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b53d40_alt2(
+          a3, "SilhouetteDst", &v15_.v15);
   v13[1] = result;
   return result;
 }
@@ -2643,7 +2806,7 @@ __int64 TaskPassNodes_b909a0(__int64 a1, __int64 a2, __int64 a3)
     v13 = (signed __int64)v10 - *(_QWORD*)a2;
     v14 = (v13 >> 3) + 1;
     if (v14 >> 61 != 0) {
-      GameRoutine_b32f30_alt1();
+      std_vector_throw_length_error_b32f30_alt1();
     }
     v15 = v9 - v12;
     if (v15 >> 2 > v14) {
@@ -2657,7 +2820,7 @@ __int64 TaskPassNodes_b909a0(__int64 a1, __int64 a2, __int64 a3)
     }
     if (v16 != 0) {
       if (v16 >> 61 != 0) {
-        GameRoutine_60a210_alt1();
+        std_throw_bad_array_new_length_alt1();
       }
       v17 = v7;
       v18 = fw_memory_HeapManager_Allocate_alt1(*v6, 8 * v16, 16, 0);
@@ -3002,8 +3165,11 @@ __int64 TaskPassNodes_b927e0(__int64 a1, __int64* a2, __int64 a3)
   v28_.v35 = v25;
   ResourceBuilder_b6e0b0(v14, a3, (__int64)v28_.v28);
   v26 = (__int64*)a2[1];
-  *v26 = GameRoutine_b48e70_alt1(a3, v8);
-  result = GameRoutine_b4a510_alt1(a3, v7);
+  *v26 = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48e70_alt1(
+      a3, v8);
+  result =
+      gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b4a510_alt1(a3,
+                                                                            v7);
   v26[1] = result;
   return result;
 }
@@ -3252,10 +3418,13 @@ __int64 TaskPassNodes_b93a50(__int64 a1, __int64** a2, __int64 a3)
   v16_.v22 = v14;
   v16_.v23 = v10;
   if (v12 != 0) {
-    *v8 = GameRoutine_b4a3f0_alt1(a3, v12);
+    *v8 = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b4a3f0_alt1(
+        a3, v12);
   }
   if (v11 != 0) {
-    v8[1] = GameRoutine_b48f90_alt1(a3, v11);
+    v8[1] =
+        gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48f90_alt1(
+            a3, v11);
   }
   return ResourceBuilder_b60c80_alt1(a2[1], a3, v16_.v16);
 }
@@ -3660,7 +3829,7 @@ __int64 TaskPassNodes_b94fe0(__int64 a1, __int64* a2, _QWORD* a3)
     v14 = ((__int64)v4 - v3) >> 3;
     v15 = v14 + 1;
     if ((unsigned __int64)(v14 + 1) >> 61 != 0) {
-      GameRoutine_b32f30(v10);
+      std_vector_throw_length_error_b32f30(v10);
     }
     v16 = v11 - v3;
     if (v16 >> 2 > v15) {
@@ -3799,7 +3968,7 @@ __int64 TaskPassNodes_b954b0(__int64 result, __int64* a2, __int64 a3,
       v16 = (__int64)v13 - *a2;
       v17 = (v16 >> 3) + 1;
       if (v17 >> 61 != 0) {
-        GameRoutine_b32f30(v11);
+        std_vector_throw_length_error_b32f30(v11);
       }
       v18 = v12 - v15;
       if (v18 >> 2 > v17) {
@@ -3910,7 +4079,7 @@ __int64 TaskPassNodes_b978e0(__int64 a1, unsigned __int8* a2, __int64* a3)
     v20 = ((__int64)v16 - v18) >> 3;
     v21 = v20 + 1;
     if ((unsigned __int64)(v20 + 1) >> 61 != 0) {
-      GameRoutine_b32f50();
+      std_vector_throw_length_error_b32f50();
     }
     v22 = v15 - v18;
     v23 = fw_memory_g_heap_manager_ptr;
@@ -4519,9 +4688,12 @@ __int64 TaskPassNodes_b98340(__int64 a1, __int64** a2, __int64 a3)
   v9 = v6[77];
   v10 = v6[79];
   v11 = v6[82];
-  *v4 = GameRoutine_b4a3f0_alt1(a3, v6[63]);
-  v4[1] = GameRoutine_b4f100_alt1(a3, v7);
-  v4[2] = GameRoutine_b4f100_alt1(a3, v8);
+  *v4 = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b4a3f0_alt1(
+      a3, v6[63]);
+  v4[1] = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b4f100_alt1(
+      a3, v7);
+  v4[2] = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b4f100_alt1(
+      a3, v8);
   v17_.v22 = 0;
   v17_.v21 = 1;
   v12 = a2[1];
@@ -4538,10 +4710,17 @@ __int64 TaskPassNodes_b98340(__int64 a1, __int64** a2, __int64 a3)
   v17_.v18 = v14;
   v17_.v19 = v15 >> 5;
   v17_.v20 = 0x100000010LL;
-  v12[3] = GameRoutine_b509c0_alt2(a3, "Lighting", &v17_.v17);
-  *v12 = GameRoutine_b6bbe0_alt1(a3, v9);
-  v12[1] = GameRoutine_b6bd00_alt1(a3, v10);
-  result = GameRoutine_b6bd00_alt1(a3, v11);
+  v12[3] =
+      gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b509c0_alt2(
+          a3, "Lighting", &v17_.v17);
+  *v12 = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b6bbe0_alt1(
+      a3, v9);
+  v12[1] =
+      gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b6bd00_alt1(
+          a3, v10);
+  result =
+      gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b6bd00_alt1(
+          a3, v11);
   v12[2] = result;
   return result;
 }
@@ -4902,8 +5081,10 @@ __int64 TaskPassNodes_b9a290(__int64 a1, __int64** a2, __int64* a3)
   }
   v15 = *v14;
   v16 = HIDWORD(*v14);
-  v4[1] = GameRoutine_b4a3f0_alt1((__int64)a3, v8);
-  v4[2] = GameRoutine_b4a3f0_alt1((__int64)a3, v9);
+  v4[1] = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b4a3f0_alt1(
+      (__int64)a3, v8);
+  v4[2] = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b4a3f0_alt1(
+      (__int64)a3, v9);
   *v4 = ResourceBuilder_b5a4b0((__int64)a3, v10);
   v19_.v24 = 0;
   v19_.v20 = v15;
@@ -4912,7 +5093,9 @@ __int64 TaskPassNodes_b9a290(__int64 a1, __int64** a2, __int64* a3)
   v19_.v22 = 0x100000001LL;
   v19_.v23 = 1;
   v19_.v19 = 0x1500000000LL;
-  result = GameRoutine_b66510_alt1(a3, "TransDepth", (__int64)&v19_.v19);
+  result =
+      gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b66510_alt1(
+          a3, "TransDepth", (__int64)&v19_.v19);
   *v17 = result;
   return result;
 }
@@ -5320,7 +5503,7 @@ __int64 TaskPassNodes_b9b500(_QWORD* a1, __int64 a2, unsigned __int64 a3,
     v19 = ((__int64)v15 - v17) >> 3;
     v20 = v19 + 1;
     if ((unsigned __int64)(v19 + 1) >> 61 != 0) {
-      GameRoutine_b32fb0_alt1();
+      std_vector_throw_length_error_b32fb0_alt1();
     }
     v21 = v14 - v17;
     if (v21 >> 2 > v20) {
@@ -5334,7 +5517,7 @@ __int64 TaskPassNodes_b9b500(_QWORD* a1, __int64 a2, unsigned __int64 a3,
     }
     if (v22 != 0) {
       if (v22 >> 61 != 0) {
-        GameRoutine_60a210_alt1();
+        std_throw_bad_array_new_length_alt1();
       }
       v23 = fw_memory_HeapManager_Allocate_alt1(*v8, 8 * v22, 16, 0);
     }
@@ -6845,7 +7028,7 @@ __int64 TaskPassNodes_b9fd30(__int64 a1, __int64 a2, _QWORD* a3)
     v15 = (signed __int64)v12 - *(_QWORD*)a2;
     v16 = (v15 >> 3) + 1;
     if (v16 >> 61 != 0) {
-      GameRoutine_b32f30_alt1();
+      std_vector_throw_length_error_b32f30_alt1();
     }
     v17 = v11 - v14;
     if (v17 >> 2 > v16) {
@@ -6859,7 +7042,7 @@ __int64 TaskPassNodes_b9fd30(__int64 a1, __int64 a2, _QWORD* a3)
     }
     if (v18 != 0) {
       if (v18 >> 61 != 0) {
-        GameRoutine_60a210_alt1();
+        std_throw_bad_array_new_length_alt1();
       }
       v19 = v9;
       v20 = fw_memory_HeapManager_Allocate_alt1(*v8, 8 * v18, 16, 0);
@@ -7005,7 +7188,7 @@ __int64 TaskPassNodes_b9ff60(__int64 result, __int64 a2, _QWORD* a3, _QWORD* a4)
       v21 = (signed __int64)v18 - *(_QWORD*)a2;
       v22 = (v21 >> 3) + 1;
       if (v22 >> 61 != 0) {
-        GameRoutine_b32f30_alt1();
+        std_vector_throw_length_error_b32f30_alt1();
       }
       v23 = v17 - v20;
       if (v23 >> 2 > v22) {
@@ -7019,7 +7202,7 @@ __int64 TaskPassNodes_b9ff60(__int64 result, __int64 a2, _QWORD* a3, _QWORD* a4)
       }
       if (v24 != 0) {
         if (v24 >> 61 != 0) {
-          GameRoutine_60a210_alt1();
+          std_throw_bad_array_new_length_alt1();
         }
         v25 = v13;
         v26 = fw_memory_HeapManager_Allocate_alt1(*v12, 8 * v24, 16, 0);
@@ -7146,7 +7329,7 @@ __int64 TaskPassNodes_ba01d0(__int64 result, __int64 a2, _QWORD* a3,
         v19 = (signed __int64)v16 - *(_QWORD*)a2;
         v20 = (v19 >> 3) + 1;
         if (v20 >> 61 != 0) {
-          GameRoutine_b32f30_alt1();
+          std_vector_throw_length_error_b32f30_alt1();
         }
         v21 = v15 - v18;
         if (v21 >> 2 > v20) {
@@ -7160,7 +7343,7 @@ __int64 TaskPassNodes_ba01d0(__int64 result, __int64 a2, _QWORD* a3,
         }
         if (v22 != 0) {
           if (v22 >> 61 != 0) {
-            GameRoutine_60a210_alt1();
+            std_throw_bad_array_new_length_alt1();
           }
           v23 = v13;
           v24 = fw_memory_HeapManager_Allocate_alt1(*v12, 8 * v22, 16, 0);
@@ -7473,10 +7656,10 @@ __int64 TaskPassNodes_ba09c0(__int64 result, __int64 a2, _QWORD* a3,
         goto LABEL_40;
       }
     LABEL_47:
-      GameRoutine_60a210_alt1();
+      std_throw_bad_array_new_length_alt1();
     }
   LABEL_46:
-    GameRoutine_b32f30_alt1();
+    std_vector_throw_length_error_b32f30_alt1();
   }
   return result;
 }
@@ -7517,7 +7700,7 @@ _QWORD* TaskPassNodes_ba3910(__int64 a1, __int64 a2)
   v4 = *(_QWORD*)(*(_QWORD*)v2 + 552LL);
   v15_.v20 = *(_QWORD*)(*(_QWORD*)v2 + 360LL);
   v15_.v21 = *(_QWORD*)(v4 + 16);
-  GameRoutine_53c20_alt1((void*)((__int64*)&v14), (__int64)v15_.v15);
+  spine_cpp_src_spine_53c20_rt_alt1((void*)((__int64*)&v14), (__int64)v15_.v15);
   v5 = (__int64)v14;
   result = *(_QWORD**)(v2 + 8);
   v14 = nullptr;
@@ -7616,7 +7799,9 @@ __int64 TaskPassNodes_ba3b30(__int64 a1, __int64* a2, __int64 a3)
   v22_.v22[0] = 0xD00000000LL;
   v22_.v22[1] = 0x1000000010LL;
   v22_.v22[2] = 0x100000001LL;
-  result = GameRoutine_b62660_alt1(a3, "Exposure_SpotLighting", v22_.v22);
+  result =
+      gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b62660_alt1(
+          a3, "Exposure_SpotLighting", v22_.v22);
   *v18 = result;
   return result;
 }
@@ -7899,9 +8084,12 @@ __int64 TaskPassNodes_ba4880(_QWORD** a1, __int64** a2, __int64 a3)
   }
   v16_.v18 = *v10;
   v16_.v19 = *(_BYTE*)(*(_QWORD*)(*a1[3] + 8LL) + 120LL);
-  *v4 = GameRoutine_b48f90_alt1(a3, v11);
-  v4[1] = GameRoutine_b48f90_alt1(a3, v12);
-  v4[2] = GameRoutine_b48f90_alt1(a3, v13);
+  *v4 = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48f90_alt1(
+      a3, v11);
+  v4[1] = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48f90_alt1(
+      a3, v12);
+  v4[2] = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48f90_alt1(
+      a3, v13);
   return ResourceBuilder_b627b0(a2[1], a3, (__int64)v16_.v16);
 }
 
@@ -7977,11 +8165,15 @@ __int64 TaskPassNodes_ba4e10(__int64 a1, __int64** a2, __int64 a3)
   }
   v17 = *v16;
   v18 = HIDWORD(*v16);
-  *v4 = GameRoutine_b48f90_alt1(a3, v9);
-  v4[1] = GameRoutine_b48f90_alt1(a3, v8);
+  *v4 = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48f90_alt1(
+      a3, v9);
+  v4[1] = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48f90_alt1(
+      a3, v8);
   v4[2] = ResourceBuilder_b5a4b0(a3, v10);
-  v4[3] = GameRoutine_b4a3f0_alt1(a3, v11);
-  v4[4] = GameRoutine_b4a3f0_alt1(a3, v12);
+  v4[3] = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b4a3f0_alt1(
+      a3, v11);
+  v4[4] = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b4a3f0_alt1(
+      a3, v12);
   v21_.v26 = 0;
   v21_.v22 = v17;
   v21_.v23 = v18;
@@ -7989,7 +8181,9 @@ __int64 TaskPassNodes_ba4e10(__int64 a1, __int64** a2, __int64 a3)
   v21_.v21 = 0xD00000000LL;
   v21_.v24 = 0x100000001LL;
   v21_.v25 = 1;
-  result = GameRoutine_b509c0_alt2(a3, "FogColor", &v21_.v21);
+  result =
+      gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b509c0_alt2(
+          a3, "FogColor", &v21_.v21);
   *v19 = result;
   return result;
 }
@@ -8255,14 +8449,19 @@ void TaskPassNodes_ba63f0(__int64 a1, __int64** a2, _QWORD* a3)
     v23 = 729;
   }
   v24_.v26 = *(_BYTE*)(v22 + v23);
-  *v5 = GameRoutine_b48f90_alt1((__int64)a3, v14);
+  *v5 = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48f90_alt1(
+      (__int64)a3, v14);
   v5[1] = ResourceBuilder_b5a4b0((__int64)a3, v15);
-  v5[2] = GameRoutine_b4a3f0_alt1((__int64)a3, v16);
-  v5[3] = GameRoutine_b48f90_alt1((__int64)a3, v17);
+  v5[2] = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b4a3f0_alt1(
+      (__int64)a3, v16);
+  v5[3] = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48f90_alt1(
+      (__int64)a3, v17);
   if (v21 == 1) {
-    v5[4] = GameRoutine_b48f90_alt1((__int64)a3, v18);
+    v5[4] =
+        gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48f90_alt1(
+            (__int64)a3, v18);
   }
-  GameRoutine_b743b0_alt1(a2[1], a3, (int*)&v24_.v24);
+  gfxa_b743b0_rt_alt1(a2[1], a3, (int*)&v24_.v24);
 }
 
 void TaskPassNodes_ba6640(__int64 a1, __int64 a2, __int64* a3)
@@ -8631,8 +8830,10 @@ __int64 TaskPassNodes_ba7ea0(__int64 a1, __int64** a2, __int64* a3)
   v13 = (*v3)[1];
   v14 = (*v3)[9];
   v15 = HIDWORD(*v10);
-  *v5 = GameRoutine_b48f90_alt1((__int64)a3, **v3);
-  v5[1] = GameRoutine_b48f90_alt1((__int64)a3, v14);
+  *v5 = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48f90_alt1(
+      (__int64)a3, **v3);
+  v5[1] = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48f90_alt1(
+      (__int64)a3, v14);
   v5[2] = ResourceBuilder_b5a4b0((__int64)a3, v13);
   v18_.v23 = 0;
   v18_.v19 = v12;
@@ -8641,7 +8842,9 @@ __int64 TaskPassNodes_ba7ea0(__int64 a1, __int64** a2, __int64* a3)
   v18_.v18 = 0x1400000000LL;
   v18_.v21 = 0x100000001LL;
   v18_.v22 = 1;
-  result = GameRoutine_b53d40_alt1(a3, "MotionBlurDst", (__int64)&v18_.v18);
+  result =
+      gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b53d40_alt1(
+          a3, "MotionBlurDst", (__int64)&v18_.v18);
   *v16 = result;
   return result;
 }
@@ -8683,8 +8886,10 @@ __int64 TaskPassNodes_ba85a0(__int64 a1, __int64** a2, __int64 a3)
   v12 = *v10;
   v13 = (*v3)[7];
   v14 = HIDWORD(*v10);
-  *v5 = GameRoutine_b48f90_alt1(a3, **v3);
-  v5[1] = GameRoutine_b48f90_alt1(a3, v13);
+  *v5 = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48f90_alt1(
+      a3, **v3);
+  v5[1] = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48f90_alt1(
+      a3, v13);
   v17_.v22 = 0;
   v17_.v18 = v12;
   v17_.v19 = v14;
@@ -8692,7 +8897,9 @@ __int64 TaskPassNodes_ba85a0(__int64 a1, __int64** a2, __int64 a3)
   v17_.v17 = 0x1400000000LL;
   v17_.v20 = 0x100000001LL;
   v17_.v21 = 1;
-  result = GameRoutine_b4ba10_alt1(a3, "TimeSlipDst", &v17_.v17);
+  result =
+      gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b4ba10_alt1(
+          a3, "TimeSlipDst", &v17_.v17);
   *v15 = result;
   return result;
 }
@@ -8908,7 +9115,8 @@ __int64 TaskPassNodes_ba9d50(__int64 a1, __int64** a2, __int64 a3)
   v12 = *v10;
   v13 = HIDWORD(*v10);
   v7 = *a2;
-  *v7 = GameRoutine_b48f90_alt1(a3, ***(_QWORD***)(a1 + 24));
+  *v7 = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48f90_alt1(
+      a3, ***(_QWORD***)(a1 + 24));
   v16_.v21 = 0;
   v16_.v17 = v12;
   v16_.v18 = v13;
@@ -8916,9 +9124,13 @@ __int64 TaskPassNodes_ba9d50(__int64 a1, __int64** a2, __int64 a3)
   v16_.v16 = 0x1400000000LL;
   v16_.v19 = 0x100000001LL;
   v16_.v20 = 1;
-  *v14 = GameRoutine_b67250_alt1(a3, "GaussianBlurTemp", &v16_.v16);
+  *v14 =
+      gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b67250_alt1(
+          a3, "GaussianBlurTemp", &v16_.v16);
   HIDWORD(v16_.v16) = 20;
-  result = GameRoutine_b54ca0_alt2(a3, "GaussianBlurDst", &v16_.v16);
+  result =
+      gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b54ca0_alt2(
+          a3, "GaussianBlurDst", &v16_.v16);
   v14[1] = result;
   return result;
 }
@@ -9174,7 +9386,8 @@ __int64 TaskPassNodes_baae90(__int64 a1, __int64** a2, __int64* a3)
   v11 = *v9;
   v12 = DWORDn(*v9, sizeof(*v9) / 4 - 1);
   v4 = *a2;
-  *v4 = GameRoutine_b48f90_alt2((__int64)a3, ***(_QWORD***)(a1 + 16));
+  *v4 = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48f90_alt2(
+      (__int64)a3, ***(_QWORD***)(a1 + 16));
   v15_.v20 = 0;
   v15_.v16 = v11;
   v15_.v17 = v12;
@@ -9182,7 +9395,9 @@ __int64 TaskPassNodes_baae90(__int64 a1, __int64** a2, __int64* a3)
   v15_.v15 = 0x1400000000LL;
   v15_.v18 = 0x100000001LL;
   v15_.v19 = 1;
-  result = GameRoutine_b68480_alt2(a3, "FxaaGradingDst", (__int64)&v15_.v15);
+  result =
+      gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b68480_alt2(
+          a3, "FxaaGradingDst", (__int64)&v15_.v15);
   *v13 = result;
   return result;
 }
@@ -9237,7 +9452,9 @@ __int64 TaskPassNodes_bab410(__int64 a1, __int64 a2, __int64 a3)
   v5_.v5[0] = 0xD00000000LL;
   v5_.v5[1] = 0x4000001000LL;
   v5_.v5[2] = 0x100000001LL;
-  result = GameRoutine_b50b10_alt2(a3, "RTColorGradingLut", v5_.v5);
+  result =
+      gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b50b10_alt2(
+          a3, "RTColorGradingLut", v5_.v5);
   *v3 = result;
   return result;
 }
@@ -9292,8 +9509,10 @@ __int64 TaskPassNodes_bab910(__int64 a1, __int64** a2, __int64* a3)
   v10 = *v9;
   v11 = HIDWORD(*v9);
   v12 = **(_QWORD**)(a1 + 24);
-  *v4 = GameRoutine_b48f90_alt1((__int64)a3, ***(_QWORD***)(a1 + 16));
-  v4[1] = GameRoutine_b48f90_alt1((__int64)a3, v12);
+  *v4 = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48f90_alt1(
+      (__int64)a3, ***(_QWORD***)(a1 + 16));
+  v4[1] = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48f90_alt1(
+      (__int64)a3, v12);
   v15_.v20 = 0;
   v15_.v16 = v10;
   v15_.v17 = v11;
@@ -9301,7 +9520,9 @@ __int64 TaskPassNodes_bab910(__int64 a1, __int64** a2, __int64* a3)
   v15_.v15 = 0x1400000000LL;
   v15_.v18 = 0x100000001LL;
   v15_.v19 = 1;
-  result = GameRoutine_b54ca0_alt1(a3, "ColorGradingDst", (__int64)&v15_.v15);
+  result =
+      gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b54ca0_alt1(
+          a3, "ColorGradingDst", (__int64)&v15_.v15);
   *v13 = result;
   return result;
 }
@@ -9366,7 +9587,9 @@ __int64 TaskPassNodes_babec0(__int64 a1, __int64** a2, __int64 a3)
   } v13_;
 
   v3 = *(_QWORD*)(a1 + 16);
-  (*a2)[1] = GameRoutine_b48f90_alt1(a3, ***(_QWORD***)(a1 + 8));
+  (*a2)[1] =
+      gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48f90_alt1(
+          a3, ***(_QWORD***)(a1 + 8));
   (*a2)[2] = ResourceBuilder_b5a4b0(a3, *(_QWORD*)(**(_QWORD**)(a1 + 8) + 8LL));
   v7 = (__int64*)(*(_QWORD*)v3 + 13304LL);
   if (*(_BYTE*)(*(_QWORD*)v3 + 16700LL) != 0) {
@@ -9375,14 +9598,17 @@ __int64 TaskPassNodes_babec0(__int64 a1, __int64** a2, __int64 a3)
   v8 = *v7;
   v9 = *(_QWORD*)(a1 + 8);
   v10 = *a2;
-  *v10 = GameRoutine_b4a3f0_alt1(a3, *(_QWORD*)(*(_QWORD*)v9 + 520LL));
+  *v10 = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b4a3f0_alt1(
+      a3, *(_QWORD*)(*(_QWORD*)v9 + 520LL));
   v13_.v15 = 0;
   v13_.v13[1] = v8;
   v11 = a2[1];
   v13_.v13[0] = 0x1400000000LL;
   v13_.v13[2] = 0x100000001LL;
   v13_.v14 = 1;
-  result = GameRoutine_b4ba10_alt1(a3, "PaintingDst", v13_.v13);
+  result =
+      gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b4ba10_alt1(
+          a3, "PaintingDst", v13_.v13);
   *v11 = result;
   return result;
 }
@@ -9430,7 +9656,8 @@ __int64 TaskPassNodes_bac490(__int64 a1, _QWORD* a2, __int64 a3)
   *(_QWORD*)*a2 =
       ResourceBuilder_b5a4b0(a3, *(_QWORD*)(**(_QWORD**)(a1 + 8) + 8LL));
   *(_QWORD*)(*a2 + 8LL) =
-      GameRoutine_b4a3f0_alt1(a3, *(_QWORD*)(**(_QWORD**)(a1 + 8) + 504LL));
+      gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b4a3f0_alt1(
+          a3, *(_QWORD*)(**(_QWORD**)(a1 + 8) + 504LL));
   *(_BYTE*)(*(_QWORD*)v3 + 16700LL) = 0;
   v7 = (__int64*)a2[1];
   v8 = (__int64*)(*(_QWORD*)v3 + 13304LL);
@@ -9443,7 +9670,9 @@ __int64 TaskPassNodes_bac490(__int64 a1, _QWORD* a2, __int64 a3)
   v11_.v13 = 0;
   v11_.v11[2] = 0x100000001LL;
   v11_.v11[1] = v9;
-  result = GameRoutine_b5acb0_alt1(a3, "tmpCoC", v11_.v11);
+  result =
+      gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b5acb0_alt1(
+          a3, "tmpCoC", v11_.v11);
   *v7 = result;
   *(_BYTE*)(*(_QWORD*)v3 + 16700LL) = 1;
   return result;
@@ -9580,9 +9809,11 @@ __int64 TaskPassNodes_bacba0(__int64 a1, __int64** a2, __int64 a3)
   } v10_;
 
   v3 = *(_QWORD*)(a1 + 16);
-  **a2 = GameRoutine_b48f90_alt1(a3, *(_QWORD*)(**(_QWORD**)(a1 + 8) + 456LL));
+  **a2 = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48f90_alt1(
+      a3, *(_QWORD*)(**(_QWORD**)(a1 + 8) + 456LL));
   (*a2)[1] =
-      GameRoutine_b48f90_alt1(a3, *(_QWORD*)(**(_QWORD**)(a1 + 8) + 72LL));
+      gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48f90_alt1(
+          a3, *(_QWORD*)(**(_QWORD**)(a1 + 8) + 72LL));
   (*a2)[2] = ResourceBuilder_b5a4b0(a3, *(_QWORD*)(**(_QWORD**)(a1 + 8) + 8LL));
   *(_BYTE*)(*(_QWORD*)v3 + 16700LL) = 0;
   v7 = (__int64*)(*(_QWORD*)v3 + 13304LL);
@@ -9595,7 +9826,9 @@ __int64 TaskPassNodes_bacba0(__int64 a1, __int64** a2, __int64 a3)
   v10_.v11 = 1;
   v10_.v12 = 0;
   v10_.v10[1] = v8;
-  result = GameRoutine_b5acb0_alt1(a3, "Result", v10_.v10);
+  result =
+      gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b5acb0_alt1(
+          a3, "Result", v10_.v10);
   *a2[1] = result;
   *(_BYTE*)(*(_QWORD*)v3 + 16700LL) = 1;
   return result;
@@ -9640,11 +9873,15 @@ __int64 TaskPassNodes_bad1b0(__int64 a1, __int64** a2, __int64 a3)
     v13 = (unsigned __int64*)(*(_QWORD*)v3 + 13304LL);
   }
   v14 = *v13;
-  *v6 = GameRoutine_b48f90_alt1(a3, *v7);
+  *v6 = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48f90_alt1(
+      a3, *v7);
   v6[2] = ResourceBuilder_b5a4b0(a3, v9);
-  v6[1] = GameRoutine_b48f90_alt1(a3, v8);
+  v6[1] = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48f90_alt1(
+      a3, v8);
   if (v10 != 0) {
-    v6[3] = GameRoutine_b48f90_alt1(a3, v10);
+    v6[3] =
+        gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48f90_alt1(
+            a3, v10);
   }
   v15 = a2[1];
   v17_.v21 = 0;
@@ -9652,21 +9889,29 @@ __int64 TaskPassNodes_bad1b0(__int64 a1, __int64** a2, __int64 a3)
   v17_.v19 = 0x100000001LL;
   v17_.v20 = 1;
   v17_.v18 = v14;
-  v15[3] = GameRoutine_b5a5d0_alt1(a3, "DLSSInput", &v17_.v17);
+  v15[3] =
+      gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b5a5d0_alt1(
+          a3, "DLSSInput", &v17_.v17);
   v17_.v18 = __PAIR64__(v12, v11);
-  *v15 = GameRoutine_b494f0_alt1(a3, "DLSSOutput", &v17_.v17);
+  *v15 =
+      gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b494f0_alt1(
+          a3, "DLSSOutput", &v17_.v17);
   v17_.v19 = 0x100000001LL;
   v17_.v21 = 0;
   v17_.v20 = 1;
   v17_.v18 = v14;
   v17_.v17 = 0x1500000000LL;
-  v15[4] = GameRoutine_b5a720_alt1(a3, "DLSSInputDepth", &v17_.v17);
+  v15[4] =
+      gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b5a720_alt1(
+          a3, "DLSSInputDepth", &v17_.v17);
   v17_.v17 = 0x1500000000LL;
   v17_.v19 = 0x100000001LL;
   v17_.v20 = 1;
   v17_.v21 = 0;
   v17_.v18 = __PAIR64__(v12, v11);
-  result = GameRoutine_b5a870_alt1(a3, "DLSSOutFullResolutionDepth", &v17_.v17);
+  result =
+      gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b5a870_alt1(
+          a3, "DLSSOutFullResolutionDepth", &v17_.v17);
   v15[2] = result;
   *(_BYTE*)(*(_QWORD*)v3 + 16700LL) = 1;
   return result;
@@ -9869,12 +10114,14 @@ LABEL_12:
   v22_.v25 = 1;
   *(_DWORD*)&v22_.v22[8] = v18;
   v22_.v23 = v18;
-  *v20 = GameRoutine_b6b000_alt1(a3, "LensFlareOcclusionBuffer",
-                                 (__int64*)v22_.v22);
+  *v20 =
+      gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b6b000_alt1(
+          a3, "LensFlareOcclusionBuffer", (__int64*)v22_.v22);
   *(_QWORD*)&v22_.v22[4] = 0x100000001LL;
   v22_.v23 = 1;
   result =
-      GameRoutine_b62660_alt1(a3, "LensFlareAverageAlpha", (__int64*)v22_.v22);
+      gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b62660_alt1(
+          a3, "LensFlareAverageAlpha", (__int64*)v22_.v22);
   v20[1] = result;
   return result;
 }
@@ -10086,7 +10333,7 @@ void TaskPassNodes_bae7f0(__int64 a1, __int64 a2, _QWORD* a3, _QWORD* a4,
   }
   v48 = *(_QWORD*)a1;
   v49 = (_QWORD*)fw_memory_HeapManager_Allocate_alt1(*v21, 488, 16, 0);
-  GameRoutine_18dfa20_alt1(v49, v48);
+  gfxa_TaskCapsuleAO_Impl_Impl_18dfa20_alt1(v49, v48);
   v50 = *(_QWORD**)(a1 + 176);
   *(_QWORD*)(a1 + 176) = v49;
   if (v50 != nullptr) {
@@ -10099,7 +10346,7 @@ void TaskPassNodes_bae7f0(__int64 a1, __int64 a2, _QWORD* a3, _QWORD* a4,
   }
   v52 = *(_QWORD*)a1;
   v53 = (_QWORD*)fw_memory_HeapManager_Allocate_alt1(*v21, 464, 16, 0);
-  GameRoutine_18e35d0_alt1(v53, v52);
+  gfxa_TaskContactShadow_Impl_Impl_18e35d0_alt1(v53, v52);
   v54 = *(_QWORD**)(a1 + 200);
   *(_QWORD*)(a1 + 200) = v53;
   if (v54 != nullptr) {
@@ -10390,7 +10637,7 @@ __int64 TaskPassNodes_baf760(__int64 result, __int64 a2, __int64 a3, __int64 a4)
       v20 = (signed __int64)v17 - *(_QWORD*)a2;
       v21 = (v20 >> 3) + 1;
       if (v21 >> 61 != 0) {
-        GameRoutine_b32f30_alt1();
+        std_vector_throw_length_error_b32f30_alt1();
       }
       v22 = v16 - v19;
       if (v22 >> 2 > v21) {
@@ -10404,7 +10651,7 @@ __int64 TaskPassNodes_baf760(__int64 result, __int64 a2, __int64 a3, __int64 a4)
       }
       if (v23 != 0) {
         if (v23 >> 61 != 0) {
-          GameRoutine_60a210_alt1();
+          std_throw_bad_array_new_length_alt1();
         }
         v24 = v13;
         v25 = fw_memory_HeapManager_Allocate_alt1(*v12, 8 * v23, 16, 0);
@@ -10543,7 +10790,7 @@ __int64 TaskPassNodes_baf9c0(__int64 a1, __int64 a2, _QWORD* a3)
     v17 = (signed __int64)v14 - *(_QWORD*)a2;
     v18 = (v17 >> 3) + 1;
     if (v18 >> 61 != 0) {
-      GameRoutine_b32f30_alt1();
+      std_vector_throw_length_error_b32f30_alt1();
     }
     v19 = v13 - v16;
     if (v19 >> 2 > v18) {
@@ -10557,7 +10804,7 @@ __int64 TaskPassNodes_baf9c0(__int64 a1, __int64 a2, _QWORD* a3)
     }
     if (v20 != 0) {
       if (v20 >> 61 != 0) {
-        GameRoutine_60a210_alt1();
+        std_throw_bad_array_new_length_alt1();
       }
       v21 = v10;
       v22 = fw_memory_HeapManager_Allocate_alt1(*v9, 8 * v20, 16, 0);
@@ -10650,7 +10897,7 @@ __int64 TaskPassNodes_bb0230(__int64 a1, __int64* a2, __int64 a3)
     v12 = (__int64)v9 - *a2;
     v13 = (v12 >> 3) + 1;
     if (v13 >> 61 != 0) {
-      GameRoutine_b32f30(v7);
+      std_vector_throw_length_error_b32f30(v7);
     }
     v14 = v8 - v11;
     if (v14 >> 2 > v13) {
@@ -10740,9 +10987,12 @@ __int64 TaskPassNodes_bb0980(__int64 a1, __int64** a2, __int64 a3)
   v12 = v10[6];
   v13 = v10[7];
   v9[1] = ResourceBuilder_b5a4b0(a3, v10[1]);
-  *v9 = GameRoutine_b48f90_alt1(a3, v12);
-  v9[3] = GameRoutine_b4a3f0_alt1(a3, v11);
-  v9[2] = GameRoutine_b48f90_alt1(a3, v13);
+  *v9 = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48f90_alt1(
+      a3, v12);
+  v9[3] = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b4a3f0_alt1(
+      a3, v11);
+  v9[2] = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48f90_alt1(
+      a3, v13);
   v16_.v21 = 0;
   v16_.v17 = v7;
   v16_.v18 = v8;
@@ -10750,20 +11000,30 @@ __int64 TaskPassNodes_bb0980(__int64 a1, __int64** a2, __int64 a3)
   v16_.v19 = 0x100000001LL;
   v16_.v20 = 1;
   v16_.v16 = 0x400000000LL;
-  *v14 = GameRoutine_b50c60_alt2(a3, "OcclusionDst", &v16_.v16);
+  *v14 =
+      gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b50c60_alt2(
+          a3, "OcclusionDst", &v16_.v16);
   v16_.v17 = (v7 + 1) & 0xFFFFFFFE;
   v16_.v18 = (v8 + 1) & 0xFFFFFFFE;
   HIDWORD(v16_.v16) = 11;
-  v14[4] = GameRoutine_b509c0_alt2(a3, "BlurHDst", &v16_.v16);
-  v14[3] = GameRoutine_b509c0_alt2(a3, "BlurVDst", &v16_.v16);
+  v14[4] =
+      gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b509c0_alt2(
+          a3, "BlurHDst", &v16_.v16);
+  v14[3] =
+      gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b509c0_alt2(
+          a3, "BlurVDst", &v16_.v16);
   v16_.v17 = (int)(v7 + 1) >> 1;
   v16_.v18 = (int)(v8 + 1) >> 1;
   v16_.v20 = 1;
   v16_.v16 = 0xE00000001LL;
   LODWORD(v16_.v19) = 4;
-  v14[1] = GameRoutine_b62660_alt1(a3, "CameraSpaceDepthArray", &v16_.v16);
+  v14[1] =
+      gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b62660_alt1(
+          a3, "CameraSpaceDepthArray", &v16_.v16);
   HIDWORD(v16_.v16) = 11;
-  result = GameRoutine_b79740_alt1(a3, "IntermediateOcclusionArray", &v16_.v16);
+  result =
+      gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b79740_alt1(
+          a3, "IntermediateOcclusionArray", &v16_.v16);
   v14[2] = result;
   return result;
 }
@@ -12007,7 +12267,8 @@ __int64 TaskPassNodes_bb51a0(__int64 result, __int64* a2, __int64 a3)
   v21 = 0;
   do {
     *(_QWORD*)(v19 + 8 * v21 + 24) =
-        GameRoutine_b4a3f0_alt2(a3, *(_QWORD*)&v31_.v31[2 * v21 + 6]);
+        gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b4a3f0_alt2(
+            a3, *(_QWORD*)&v31_.v31[2 * v21 + 6]);
     *(_DWORD*)(v19 + 4 * v21) = v31_.v31[v21];
     ++v21;
   } while (v6 != v21);
@@ -12015,7 +12276,9 @@ __int64 TaskPassNodes_bb51a0(__int64 result, __int64* a2, __int64 a3)
   v22 = 0;
   v23 = a2[1];
   do {
-    result = GameRoutine_b4a510_alt2(a3, *(__int64*)((char*)&v33_.v33 + v22));
+    result =
+        gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b4a510_alt2(
+            a3, *(__int64*)((char*)&v33_.v33 + v22));
     *(_QWORD*)(v23 + v22) = result;
     v22 += 8;
   } while (8 * v6 != v22);
@@ -12438,9 +12701,12 @@ __int64 TaskPassNodes_bbdfa0(__int64 a1, __int64** a2, __int64 a3)
     v11 = *v10;
     v13_.v13[0] = 0x1400000000LL;
     v13_.v13[1] = v11;
-    *a2[1] = GameRoutine_b494f0_alt1(a3, "3DFinalDst", v13_.v13);
+    *a2[1] =
+        gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b494f0_alt1(
+            a3, "3DFinalDst", v13_.v13);
   }
-  **a2 = GameRoutine_b48f90_alt1(a3, ***(_QWORD***)(a1 + 24));
+  **a2 = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48f90_alt1(
+      a3, ***(_QWORD***)(a1 + 24));
   result = ResourceBuilder_b5a4b0(a3, *(_QWORD*)(**(_QWORD**)(a1 + 24) + 8LL));
   (*a2)[1] = result;
   return result;
@@ -12476,7 +12742,8 @@ __int64 TaskPassNodes_bbe570(__int64 a1, __int64** a2, __int64 a3)
   v10 = *(_DWORD*)(v9 + 13312);
   v11 = *(_DWORD*)(v9 + 13316);
   v12 = *(_QWORD*)(v9 + 456);
-  *v4 = GameRoutine_b48f90_alt1(a3, v7);
+  *v4 = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48f90_alt1(
+      a3, v7);
   result = ResourceBuilder_b5a4b0(a3, v8);
   v4[1] = result;
   v14 = a2[1];
@@ -12490,7 +12757,9 @@ __int64 TaskPassNodes_bbe570(__int64 a1, __int64** a2, __int64 a3)
     v15_.v15 = 0x1400000000LL;
     v15_.v18 = 0x100000001LL;
     v15_.v19 = 1;
-    result = GameRoutine_b5a5d0_alt1(a3, "NISOutput", &v15_.v15);
+    result =
+        gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b5a5d0_alt1(
+            a3, "NISOutput", &v15_.v15);
     *v14 = result;
   }
   return result;
@@ -12573,7 +12842,8 @@ __int64 TaskPassNodes_bbef70(__int64 result, __int64 a2, __int64 a3)
   }
   if (*(_BYTE*)(result + 84) != 0) {
     if (a2 != 0) {
-      return GameRoutine_60a020(result, *(const char**)(a2 + 8));
+      return fw_text_String_Assign_terminated_text(result,
+                                                   *(const char**)(a2 + 8));
     }
   }
   else {
@@ -12581,7 +12851,8 @@ __int64 TaskPassNodes_bbef70(__int64 result, __int64 a2, __int64 a3)
     game_191eec0(result + 81, a2);
     result = v3;
     if (*(_QWORD*)(v3 + 64) != 0) {
-      return GameRoutine_60a020(v3, *(const char**)(*(_QWORD*)(v3 + 64) + 8));
+      return fw_text_String_Assign_terminated_text(
+          v3, *(const char**)(*(_QWORD*)(v3 + 64) + 8));
     }
   }
   if ((*(_BYTE*)result & 1) != 0) {
@@ -13357,24 +13628,31 @@ __int64 TaskPassNodes_bc3670(__int64 a1, _QWORD* a2, __int64 a3)
   LODWORD(v7) = *(_DWORD*)(v7 + 13316);
   v38_.v39 = v8;
   v38_.v40 = v7;
-  v9 = GameRoutine_b6b000_alt1(a3, "2DOffscreenRenderTexture", &v38_.v38);
+  v9 = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_b6b000_alt1(
+      a3, "2DOffscreenRenderTexture", &v38_.v38);
   v10 = *(_QWORD*)(a1 + 16);
   v11 = v9;
   v12 = *(_QWORD**)v10;
   v13 = *(_QWORD*)(*(_QWORD*)v10 + 16LL);
   if (v13 != 0) {
-    *(_QWORD*)*a2 = GameRoutine_b48f90_alt1(a3, v13);
+    *(_QWORD*)*a2 =
+        gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48f90_alt1(
+            a3, v13);
     v12 = **(_QWORD***)(a1 + 16);
   }
   v14 = v12[3];
   if (v14 != 0) {
-    *(_QWORD*)(*a2 + 8LL) = GameRoutine_b48f90_alt1(a3, v14);
+    *(_QWORD*)(*a2 + 8LL) =
+        gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48f90_alt1(
+            a3, v14);
     v12 = **(_QWORD***)(a1 + 16);
   }
   v15 = v12[5];
   if (v15 != 0) {
     v16 = 1;
-    *(_QWORD*)(a2[1] + 24LL) = GameRoutine_b48e70_alt1(a3, v15);
+    *(_QWORD*)(a2[1] + 24LL) =
+        gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48e70_alt1(
+            a3, v15);
     v17 = v12[6];
     if (v17 == 0) {
       goto LABEL_8;
@@ -13385,27 +13663,33 @@ __int64 TaskPassNodes_bc3670(__int64 a1, _QWORD* a2, __int64 a3)
   v17 = v12[6];
   if (v17 != 0) {
   LABEL_7:
-    v18 = GameRoutine_b48e70_alt1(a3, v17);
+    v18 = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48e70_alt1(
+        a3, v17);
     v19 = a2[1] + 8LL * v16++;
     *(_QWORD*)(v19 + 24) = v18;
   }
 LABEL_8:
   v20 = v12[7];
   if (v20 != 0) {
-    v21 = GameRoutine_b48e70_alt1(a3, v20);
+    v21 = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48e70_alt1(
+        a3, v20);
     v22 = a2[1] + 8LL * v16++;
     *(_QWORD*)(v22 + 24) = v21;
   }
   v23 = v12[8];
   if (v23 != 0) {
-    *(_QWORD*)(a2[1] + 8LL * v16 + 24) = GameRoutine_b48e70_alt1(a3, v23);
+    *(_QWORD*)(a2[1] + 8LL * v16 + 24) =
+        gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48e70_alt1(
+            a3, v23);
   }
   v24 = *(_QWORD*)(a1 + 16);
   v25 = *(_QWORD**)v24;
   v26 = *(_QWORD*)(*(_QWORD*)v24 + 72LL);
   if (v26 != 0) {
     v27 = 1;
-    *(_QWORD*)(a2[1] + 56LL) = GameRoutine_b48e70_alt1(a3, v26);
+    *(_QWORD*)(a2[1] + 56LL) =
+        gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48e70_alt1(
+            a3, v26);
     v28 = v25[10];
     if (v28 == 0) {
       goto LABEL_15;
@@ -13416,27 +13700,35 @@ LABEL_8:
   v28 = v25[10];
   if (v28 != 0) {
   LABEL_14:
-    v29 = GameRoutine_b48e70_alt1(a3, v28);
+    v29 = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48e70_alt1(
+        a3, v28);
     v30 = a2[1] + 8LL * v27++;
     *(_QWORD*)(v30 + 56) = v29;
   }
 LABEL_15:
   v31 = v25[11];
   if (v31 != 0) {
-    v32 = GameRoutine_b48e70_alt1(a3, v31);
+    v32 = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48e70_alt1(
+        a3, v31);
     v33 = a2[1] + 8LL * v27++;
     *(_QWORD*)(v33 + 56) = v32;
   }
   v34 = v25[12];
   if (v34 != 0) {
-    *(_QWORD*)(a2[1] + 8LL * v27 + 56) = GameRoutine_b48e70_alt1(a3, v34);
+    *(_QWORD*)(a2[1] + 8LL * v27 + 56) =
+        gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48e70_alt1(
+            a3, v34);
   }
   v35 = *(_QWORD*)(**(_QWORD**)(a1 + 16) + 32LL);
   if (v35 != 0) {
-    *(_QWORD*)(a2[1] + 16LL) = GameRoutine_b48e70_alt1(a3, v35);
+    *(_QWORD*)(a2[1] + 16LL) =
+        gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48e70_alt1(
+            a3, v35);
   }
   v36 = (__int64*)a2[1];
-  result = GameRoutine_b48e70_alt1(a3, v11);
+  result =
+      gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Use_b48e70_alt1(
+          a3, v11);
   *v36 = result;
   return result;
 }

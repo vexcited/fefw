@@ -7,7 +7,7 @@ __int64 GameHr_571930(_QWORD, _QWORD);
 void GameHr_571cd0(__int64, int, int);
 __int64 GameHr_579180(_QWORD);
 __int64 GameHr_5791a0(__int64);
-float GameRoutine_59f2e0(_QWORD, float, float);
+float nn_ui2d_59f2e0_rt(_QWORD, float, float);
 __int64 LayoutEx_57b5c0(_QWORD);
 __int64 Pane_58fa40(_QWORD);
 __int64 Pane_58fa70(_QWORD);
@@ -1892,7 +1892,7 @@ void AnimTransformBasic_570120(__int64 a1, __int64 a2, __int64 a3)
                 v41 = (unsigned __int8*)(v8 + *(unsigned int*)(v10 + 4 * v38));
                 v42 = *((unsigned int*)v41 + 2);
                 if (v41[2] == 3) {
-                  v40 = GameRoutine_59f2e0(
+                  v40 = nn_ui2d_59f2e0_rt(
                       &v41[v42], v39,
                       *(float*)(*(_QWORD*)(a2 + 24) +
                                 16LL * (*(_DWORD*)(a2 + 16) & 3) + 20LL * *v41 +
@@ -2092,7 +2092,7 @@ void AnimTransformBasic_570120(__int64 a1, __int64 a2, __int64 a3)
         v69 = *(unsigned int*)(v68 + 8);
         if (*(_BYTE*)(v68 + 2) == 3) {
           v70 = GameHr_571930(a2, *(unsigned __int8*)(v68 + 1));
-          v71 = GameRoutine_59f2e0(v68 + v69, v67, (float)v70);
+          v71 = nn_ui2d_59f2e0_rt(v68 + v69, v67, (float)v70);
           v72 = *(unsigned __int8*)(v68 + 1);
           v73 = v72 - 28;
           if (v72 > 0x1C) {

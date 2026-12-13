@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_5fc040(_QWORD, _QWORD);
+__int64 ShaderDeleter_5fc040_rt(_QWORD, _QWORD);
 __int64 ShaderDeleter_Unknown2(__int64 a1);
 __int64 nn_g3d_5fb980(__int64, __int64);
 __int64 nn_os_FinalizeMutex(_QWORD);
@@ -38,7 +38,7 @@ __int64 ShaderDeleter_5fc040(__int64 result, __int64 a2)
 
 __int64 ShaderDeleter_Unknown2(__int64 a1)
 {
-  return GameRoutine_5fc040(*(_QWORD*)(a1 + 24), *(_QWORD*)(a1 + 16));
+  return ShaderDeleter_5fc040_rt(*(_QWORD*)(a1 + 24), *(_QWORD*)(a1 + 16));
 }
 
 #pragma GCC visibility pop

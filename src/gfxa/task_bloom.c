@@ -41,7 +41,8 @@ _QWORD* GameRoutine_604020_alt1(_QWORD* result) __asm__("GameHr_604020");
 _QWORD* GameRoutine_ad5000_alt1(_QWORD*, __int64, unsigned __int64,
                                 int) __asm__("GameHr_ad5000");
 __attribute__((swiftcall)) void
-GameRoutine_53bd0_alt1(PSEUDO_X8, __int64) __asm__("spine_cpp_src_spine_53bd0");
+spine_cpp_src_spine_53bd0_rt_alt1(PSEUDO_X8,
+                                  __int64) __asm__("spine_cpp_src_spine_53bd0");
 __attribute__((swiftcall)) void gfx_shader_Archive_CreateShader_alt1(
     PSEUDO_X8, __int64*, __int64, unsigned __int64, __int64,
     unsigned __int64) __asm__("gfx_shader_Archive_CreateShader");
@@ -343,7 +344,7 @@ __int64 gfxa_TaskBloom_Impl_Impl(__int64* a1, __int64 a2)
       v25 = *(_QWORD*)(*(_QWORD*)(v23 + 552) + 16LL);
       v46_.v47 = 8;
       v46_.v48 = v24;
-      GameRoutine_53bd0_alt1((void*)(v50_.v50), (__int64)&v46_.v46),
+      spine_cpp_src_spine_53bd0_rt_alt1((void*)(v50_.v50), (__int64)&v46_.v46),
           v33 = COERCE_AS(__typeof__(v33),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
           v36 = COERCE_AS(__typeof__(v36),
@@ -368,7 +369,7 @@ __int64 gfxa_TaskBloom_Impl_Impl(__int64* a1, __int64 a2)
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
         }
       }
-      GameRoutine_53bd0_alt1((void*)(v50_.v50), (__int64)&v46_.v46),
+      spine_cpp_src_spine_53bd0_rt_alt1((void*)(v50_.v50), (__int64)&v46_.v46),
           v33 = COERCE_AS(__typeof__(v33),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
           v36 = COERCE_AS(__typeof__(v36),

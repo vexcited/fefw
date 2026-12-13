@@ -20,7 +20,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_GameModeData_instance_;
 extern int GameData_21f8110;
 extern int GameData_21f8130;
-void __attribute__((noreturn)) GameRoutine_e66f80(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 __int64 TelopSidestoryResult_Unknown57(__int64 result);
 __int64 TelopSidestoryResult_Destructor(_QWORD* a1);
 __int64 TelopSidestoryResult_DeletingDestructor(_QWORD* a1);
@@ -77,7 +77,7 @@ __int64 TelopSidestoryResult_Unknown57(__int64 result)
   if (v1 != v2) {
     if ((unsigned __int64)(0x6DB6DB6DB6DB6DB7LL * (v4 >> 4)) >=
         0x24924924924924ALL) {
-      GameRoutine_e66f80(result);
+      std_vector_throw_length_error(result);
     }
     v5 = fw_memory_g_heap_manager_ptr;
     v6 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,

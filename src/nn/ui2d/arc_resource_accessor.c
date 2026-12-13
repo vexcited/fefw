@@ -44,8 +44,8 @@ __int64 ArcResourceAccessor_Unknown3(__int64 a1, __int64 a2, __int64 a3);
 __int64 ArcResourceAccessor_Unknown4(__int64 a1, __int64 a2, __int64 a3);
 __int64 ArcResourceAccessor_Unknown10(__int64 a1, unsigned int a2, __int64 a3);
 __int64 ArcResourceAccessor_Unknown11(__int64 a1, unsigned int a2, __int64 a3);
-__int64 GameRoutine_575670_alt1(__int64, unsigned int*,
-                                unsigned int) __asm__("nn_ui2d_575670");
+__int64 nn_ui2d_575670_rt_alt1(__int64, unsigned int*,
+                               unsigned int) __asm__("nn_ui2d_575670");
 __int64 nn_ui2d_575980(__int64, int*, __int64, int);
 int strncmp_alt1(const char*, const char*, unsigned __int64) __asm__("strncmp");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");

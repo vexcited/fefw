@@ -4,7 +4,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_56ba40(_QWORD, _QWORD);
+__int64 Alignment_56ba40_rt(_QWORD, _QWORD);
 bool Alignment_56c520(float32x4_t* a1, __int64 a2);
 __int64 GameHr_58c830(__int64);
 __int64 GameHr_58c910(__int64, __int64, __int64);
@@ -192,7 +192,7 @@ __int64 Alignment_56b780(__int64 result)
     v32_.v33 = 0;
     v32_.v34 = 0;
     v32_.v32 = 0;
-    result = GameRoutine_56ba40(v8 - 8, &v32_.v32);
+    result = Alignment_56ba40_rt(v8 - 8, &v32_.v32);
     if ((result & 1) == 0) {
       goto LABEL_15;
     }
@@ -979,7 +979,7 @@ __int64 Alignment_56c0c0(__int64 result)
       v25_.v26 = 0;
       v25_.v27 = 0;
       v25_.v25 = 0;
-      result = GameRoutine_56ba40(v16 - 1, (__int64)&v25_.v25);
+      result = Alignment_56ba40_rt(v16 - 1, (__int64)&v25_.v25);
       if ((result & 1) != 0) {
         break;
       }

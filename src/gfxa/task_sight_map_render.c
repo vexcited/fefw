@@ -62,7 +62,8 @@ _QWORD* GameRoutine_604020_alt1(_QWORD* result) __asm__("GameHr_604020");
 _QWORD* GameRoutine_ad5000_alt1(_QWORD*, __int64, unsigned __int64,
                                 int) __asm__("GameHr_ad5000");
 __attribute__((swiftcall)) void
-GameRoutine_53bd0_alt1(PSEUDO_X8, __int64) __asm__("spine_cpp_src_spine_53bd0");
+spine_cpp_src_spine_53bd0_rt_alt1(PSEUDO_X8,
+                                  __int64) __asm__("spine_cpp_src_spine_53bd0");
 __attribute__((swiftcall)) void gfx_shader_Archive_CreateShader_alt1(
     PSEUDO_X8, __int64*, __int64, unsigned __int64, __int64,
     unsigned __int64) __asm__("gfx_shader_Archive_CreateShader");
@@ -436,7 +437,7 @@ LABEL_15:
   else {
     v49 = v44;
   }
-  GameRoutine_53bd0_alt1((void*)(&v65), (__int64)&v66_.v66);
+  spine_cpp_src_spine_53bd0_rt_alt1((void*)(&v65), (__int64)&v66_.v66);
   v50 = v65;
   v65 = 0;
   v51 = *v49;
@@ -449,7 +450,7 @@ LABEL_15:
       (*(void (**)(__int64))(*(_QWORD*)v52 + 8LL))(v52);
     }
   }
-  GameRoutine_53bd0_alt1((void*)(&v65), (__int64)&v66_.v66);
+  spine_cpp_src_spine_53bd0_rt_alt1((void*)(&v65), (__int64)&v66_.v66);
   v53 = v65;
   v54 = v49[1];
   v65 = 0;

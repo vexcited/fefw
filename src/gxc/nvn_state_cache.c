@@ -5,10 +5,10 @@
 __int64 _Znwm(__int64);
 __int64 memcpy(__int64, __int64, unsigned __int64);
 void _ZdlPvm(__int64);
-void __attribute__((noreturn)) GameRoutine_5f320();
-void __attribute__((noreturn)) GameRoutine_5f340();
-void __attribute__((noreturn)) GameRoutine_5f360();
-void __attribute__((noreturn)) GameRoutine_5f380();
+void __attribute__((noreturn)) std_vector_throw_length_error_5f320();
+void __attribute__((noreturn)) std_vector_throw_length_error_5f340();
+void __attribute__((noreturn)) std_vector_throw_length_error_5f360();
+void __attribute__((noreturn)) std_vector_throw_length_error_5f380();
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 unsigned __int64 NvnStateCache_5eb70(_QWORD* a1, _QWORD* a2);
 __int64 NvnStateCache_5ec70(_QWORD* a1, _QWORD* a2);
@@ -38,7 +38,7 @@ unsigned __int64 NvnStateCache_5eb70(_QWORD* a1, _QWORD* a2)
   if ((unsigned __int64)v3 >= v4) {
     v8 = (v6 >> 3) + 1;
     if (v8 >> 61 != 0) {
-      GameRoutine_5f320();
+      std_vector_throw_length_error_5f320();
     }
     v9 = v4 - v2;
     v10 = (__int64)(v4 - v2) >> 2;
@@ -118,7 +118,7 @@ __int64 NvnStateCache_5ec70(_QWORD* a1, _QWORD* a2)
     v14 = 0xCCCCCCCCCCCCCCCDLL * (((__int64)v2 - v3) >> 4);
     v16 = v14 + 1;
     if (v14 + 1 > 0x333333333333333LL) {
-      GameRoutine_5f340();
+      std_vector_throw_length_error_5f340();
     }
     v17 = 0xCCCCCCCCCCCCCCCDLL * ((__int64)(v4 - v3) >> 4);
     if (2 * v17 > v16) {
@@ -215,7 +215,7 @@ unsigned __int64 NvnStateCache_5edf0(_QWORD* a1, _DWORD* a2)
   if ((unsigned __int64)v3 >= v4) {
     v8 = (v6 >> 2) + 1;
     if (v8 >> 62 != 0) {
-      GameRoutine_5f360();
+      std_vector_throw_length_error_5f360();
     }
     v9 = v4 - v2;
     v10 = (__int64)(v4 - v2) >> 1;
@@ -286,7 +286,7 @@ __int64 NvnStateCache_5eef0(_QWORD* a1, _QWORD* a2)
     v9 = 0xAAAAAAAAAAAAAAABLL * (((__int64)v2 - v3) >> 3);
     v11 = v9 + 1;
     if (v9 + 1 > 0xAAAAAAAAAAAAAAALL) {
-      GameRoutine_5f380();
+      std_vector_throw_length_error_5f380();
     }
     v12 = 0xAAAAAAAAAAAAAAABLL * ((__int64)(v4 - v3) >> 3);
     if (2 * v12 > v11) {

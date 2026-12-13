@@ -22,7 +22,7 @@ extern __int64 game_GameModeData_instance_;
 extern __int64* GameData_212cc70[57];
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_9829b0(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_9829b0(void);
 __int64* game_Tutorial_CreateBind(__int64 a1, __int64* a2);
 __int64 Tutorial_f9a740(__int64 a1, __int64 a2);
 __int64 game_Tutorial_CreateBind_lambda0_Invoke(__int64 a1, __int64* a2);
@@ -38,9 +38,9 @@ game_VariableManager_SetFlag_alt1(__int64 result,
 __int64 memmove(_QWORD, _QWORD, _QWORD);
 __int64 strlen(_QWORD);
 extern __int64 GameData_21f4cc8[];
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
-void __attribute__((noreturn)) GameRoutine_64aa00();
+void __attribute__((noreturn)) std_vector_throw_length_error_64aa00();
 void __attribute__((noreturn)) String_60a1d0();
 __int64* Tutorial_f9a8c0_alt1(__int64 a1,
                               unsigned __int8 a2) __asm__("Tutorial_f9a8c0");
@@ -54,7 +54,8 @@ __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 __int64 memmove_alt1(__int64, __int64, unsigned __int64) __asm__("memmove");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void __attribute__((noreturn))
-GameRoutine_9829b0_alt1() __asm__("GameRoutine_9829b0");
+std_vector_throw_length_error_9829b0_alt1() __asm__(
+    "std_vector_throw_length_error_9829b0");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void Tutorial_f9a8c0(__int64 a1, unsigned __int8 a2);
@@ -176,7 +177,7 @@ __int64* game_Tutorial_CreateBind(__int64 a1, __int64* a2)
                         v24 = (__int64)&v7[-v6] >> 3;
                         v25 = v24 + 1;
                         if ((unsigned __int64)(v24 + 1) >> 61 != 0) {
-                          GameRoutine_9829b0_alt1();
+                          std_vector_throw_length_error_9829b0_alt1();
                         }
                         if ((__int64)(v8 - v6) >> 2 > v25) {
                           v25 = (__int64)(v8 - v6) >> 2;
@@ -189,7 +190,7 @@ __int64* game_Tutorial_CreateBind(__int64 a1, __int64* a2)
                         }
                         if (v26 != 0) {
                           if (v26 >> 61 != 0) {
-                            GameRoutine_60a210_alt1();
+                            std_throw_bad_array_new_length_alt1();
                           }
                           v27 = fw_memory_HeapManager_Allocate_alt1(
                               *v22, 8 * v26, 16, 0);
@@ -518,7 +519,7 @@ void Tutorial_f9a8c0(__int64 a1, unsigned __int8 a2)
             v28 = (unsigned __int64)v25 - v51_.v51;
             v29 = 0xAAAAAAAAAAAAAAABLL * (((__int64)v25 - v51_.v51) >> 3) + 1;
             if (v29 > 0xAAAAAAAAAAAAAAALL) {
-              GameRoutine_64aa00();
+              std_vector_throw_length_error_64aa00();
             }
             v30 = 0xAAAAAAAAAAAAAAABLL * ((__int64)(v26 - v51_.v51) >> 3);
             if (2 * v30 > v29) {
@@ -532,7 +533,7 @@ void Tutorial_f9a8c0(__int64 a1, unsigned __int8 a2)
             }
             if (v31 != 0) {
               if (v31 > 0xAAAAAAAAAAAAAAALL) {
-                GameRoutine_60a210_alt1();
+                std_throw_bad_array_new_length_alt1();
               }
               v32 = fw_memory_HeapManager_Allocate_alt1(*v6, 24 * v31, 16, 0);
             }

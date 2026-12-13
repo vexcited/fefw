@@ -12,9 +12,10 @@ float CameraAnimObj_Unknown3(__int64 a1);
 extern _UNKNOWN* GameData_2135448;
 extern _UNKNOWN GameData_1b328fc;
 extern __int64 (**ModelAnimObj_Destructor_ptr_ptr)();
-float GameHr_5e52c0(__int64, __int64, long double);
-float32x4_t GameHr_5e5500(__int64, __int64, long double);
-int8x16_t GameRoutine_5e57f0(int8x16_t*, int, float32x4_t, long double, float);
+float CameraAnimObj_5e52c0_hr(__int64, __int64, long double);
+float32x4_t CameraAnimObj_5e5500_hr(__int64, __int64, long double);
+int8x16_t CameraAnimObj_5e57f0_rt(int8x16_t*, int, float32x4_t, long double,
+                                  float);
 float CameraAnimObj_5e4270(__int64 a1, __int64 a2, float a3);
 float CameraAnimObj_5e4490(__int64 a1, float a2);
 float CameraAnimObj_5e44e0(__int64 a1, float a2);
@@ -174,10 +175,10 @@ long double CameraAnimObj_5e4890(__int64 a1, __int64 a2, float a3)
     v16 = *(float*)a2;
     v15 = *(float*)(a2 + 4);
     v14 = &v18;
-    GameRoutine_5e57f0(&v18, 0, *(float32x4_t*)(v12 + 16 * v13),
-                       *(long double*)(v12 + 16 * v13 + 16),
-                       (float)(a3 - v16) *
-                           (float)(0x1.0000000000000p+0f / (float)(v15 - v16)));
+    CameraAnimObj_5e57f0_rt(&v18, 0, *(float32x4_t*)(v12 + 16 * v13),
+                            *(long double*)(v12 + 16 * v13 + 16),
+                            (float)(a3 - v16) * (float)(0x1.0000000000000p+0f /
+                                                        (float)(v15 - v16)));
   }
   return *(long double*)v14;
 }
@@ -1052,7 +1053,7 @@ void CameraAnimObj_5e9680(__int64 a1, __int64 a2, long double a3)
       vc[0] = 0x7F800000;
       vc[1] = 0;
       vc[2] = 0;
-      *(float32x4_t*)&a3 = GameHr_5e5500(v5, (__int64)vc, a3);
+      *(float32x4_t*)&a3 = CameraAnimObj_5e5500_hr(v5, (__int64)vc, a3);
       v8 = 1;
       *(long double*)(a2 + v9) = a3;
       if ((unsigned int)v3 <= 1) {
@@ -1076,7 +1077,7 @@ void CameraAnimObj_5e9680(__int64 a1, __int64 a2, long double a3)
       vc[0] = 0x7F800000;
       vc[1] = 0;
       vc[2] = 0;
-      *(float*)(a2 + v13) = GameHr_5e52c0(v12, (__int64)vc, a3);
+      *(float*)(a2 + v13) = CameraAnimObj_5e52c0_hr(v12, (__int64)vc, a3);
     } while (v10 != 0);
   }
 }
@@ -1104,7 +1105,7 @@ void CameraAnimObj_5e9780(__int64 a1, __int64 a2, __int64 a3, long double a4)
     if ((*(_WORD*)(v6 + 16) & 0x80) != 0) {
       v10 = *(unsigned int*)(v6 + 20);
       v11 = a3;
-      *(float32x4_t*)&a4 = GameHr_5e5500(v6, a3, a4);
+      *(float32x4_t*)&a4 = CameraAnimObj_5e5500_hr(v6, a3, a4);
       v9 = 1;
       a3 = v11;
       *(long double*)(a2 + v10) = a4;
@@ -1127,7 +1128,7 @@ void CameraAnimObj_5e9780(__int64 a1, __int64 a2, __int64 a3, long double a4)
       v16 = *(unsigned int*)(v15 + 20);
       v14 += 48;
       --v12;
-      *(float*)(a2 + v16) = GameHr_5e52c0(v15, v13, a4);
+      *(float*)(a2 + v16) = CameraAnimObj_5e52c0_hr(v15, v13, a4);
       v13 += 12;
     } while (v12 != 0);
   }

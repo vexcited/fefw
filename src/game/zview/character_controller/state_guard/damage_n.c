@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_d48660(_QWORD, _QWORD, _QWORD);
+__int64 CharacterController_d48660_rt(_QWORD, _QWORD, _QWORD);
 __int64 DamageN_Unknown3_alt1(__int64 a1) __asm__("DamageN_Unknown3");
 __int64 DamageN_Unknown5(__int64 a1);
 void CharacterController_d48660(__int64, unsigned __int32, int*);
@@ -47,7 +47,7 @@ __int64 DamageN_Unknown5(__int64 a1)
   v1 = *(_QWORD*)(a1 + 8);
   memset(v3, 0, sizeof(v3));
   *(_BYTE*)(v1 + 128) = 0;
-  return GameRoutine_d48660(*(_QWORD*)(a1 + 8), 1817091785, v3);
+  return CharacterController_d48660_rt(*(_QWORD*)(a1 + 8), 1817091785, v3);
 }
 
 #pragma GCC visibility pop

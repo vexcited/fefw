@@ -25,7 +25,7 @@ __int64 GameHr_58c720(__int64, __int64, __int64);
 __int64 _Z15GameStub_58c820mmm(_QWORD, _QWORD, _QWORD);
 __int64 _Z15GameStub_58c850v(void);
 __int64 nn_ui2d_59bff0(__int64, __int64, char);
-__int64 GameRoutine_59d960(_QWORD, _QWORD, float);
+__int64 TextBox_59d960_rt(_QWORD, _QWORD, float);
 __int64 GameHr_59f870(_QWORD, _QWORD, _QWORD);
 __int64 Material_5882b0(__int64, __int64);
 __int64 Pane_58dc00(__int64 result, __int64);
@@ -37,7 +37,7 @@ __int64 nn_util_PickOutCharacterFromUtf8String(_QWORD, _QWORD);
 __int64 strlen(_QWORD);
 extern __int64 (*nn_ui2d_TextBox_vtable[])();
 float nn_ui2d_59dbe0(unsigned __int64, float*, __int64);
-float GameRoutine_59de80(unsigned __int64, float*, __int64);
+float TextBox_59de80_rt(unsigned __int64, float*, __int64);
 __int64 TextBox_Unknown37_alt1(_QWORD* a1, __int64 a2, __int64 a3, __int64 a4,
                                __int64 a5) __asm__("TextBox_Unknown37");
 bool TextBox_Unknown48(_QWORD* a1, __int64 a2, __int64 a3, __int64 a4);
@@ -91,7 +91,7 @@ void TextBox_59d960(__int64 a1, __int64 a2, float a3);
 float TextBox_59de80(unsigned __int64 result, float* a2, __int64 a3);
 _QWORD* GameHr_5664a0(_QWORD* result, int*, unsigned __int64, int);
 _QWORD* GameHr_567ea0(_QWORD* result, int*, unsigned __int64, int);
-__int64 GameRoutine_55c5f0_alt1(_QWORD) __asm__("_Z15GameStub_55c5f0v");
+__int64 GameStub_55c5f0_alt1(_QWORD) __asm__("_Z15GameStub_55c5f0v");
 __int64 LayoutPaneFactory_59f870(__int64*, unsigned int, __int64);
 __int64 Pane_58e740(__int64 result, __int64, __int64, char);
 __int64 TextBox_55c5e0(__int64 result);
@@ -110,8 +110,8 @@ float GameHr_566df0(__int64, unsigned __int64, unsigned int, int, _DWORD*,
 float GameHr_568750(__int64, unsigned __int64, unsigned int);
 float GameHr_5687f0(__int64, unsigned __int64, unsigned int, int, _DWORD*,
                     __int64);
-void GameRoutine_59bff0_alt1(__int64*, float32x2_t*,
-                             char) __asm__("nn_ui2d_59bff0");
+void nn_ui2d_59bff0_rt_alt1(__int64*, float32x2_t*,
+                            char) __asm__("nn_ui2d_59bff0");
 __int64 TextBox_Unknown37(_QWORD* a1, __int64 a2, __int64* a3, __int64 a4,
                           __int64 a5);
 __int64 TextBox_59b8f0(__int64 a1, int* a2);
@@ -1176,7 +1176,7 @@ void TextBox_Unknown26(__int64* a1, float32x2_t* a2, __int64 a3, char a4)
               unsigned int,
               (float)(GameHr_566d50((__int64)&v18_.v18, v9, v10))));
         }
-        GameRoutine_55c5f0_alt1(&v18_.v18);
+        GameStub_55c5f0_alt1(&v18_.v18);
         if ((*((_WORD*)a1 + 138) & 0x80) != 0) {
           TextBox_59c560((unsigned __int64)a1, v18_.v29);
         }
@@ -1215,16 +1215,16 @@ void TextBox_Unknown26(__int64* a1, float32x2_t* a2, __int64 a3, char a4)
               unsigned int,
               (float)(GameHr_568750((__int64)&v18_.v18, v13, v14))));
         }
-        GameRoutine_55c5f0_alt1(&v18_.v18);
+        GameStub_55c5f0_alt1(&v18_.v18);
         if ((*((_WORD*)a1 + 138) & 0x80) != 0) {
           TextBox_59c8e0((unsigned __int64)a1, v18_.v29);
         }
         _Z15GameStub_567cd0v(&v18_.v18);
       }
-      GameRoutine_59bff0_alt1(a1, a2, 1);
+      nn_ui2d_59bff0_rt_alt1(a1, a2, 1);
     }
     else {
-      GameRoutine_59bff0_alt1(a1, a2, 0);
+      nn_ui2d_59bff0_rt_alt1(a1, a2, 0);
     }
   }
 }
@@ -1383,7 +1383,7 @@ unsigned __int64 TextBox_59c560(unsigned __int64 result, __int64 a2)
         v9 = v9 + (float)((float)(v8 * v23) * 0.5);
       }
     LABEL_30:
-      result = GameRoutine_59d960(
+      result = TextBox_59d960_rt(
           v4, *(_QWORD*)(*(_QWORD*)(v4 + 336) + 8LL) + 52 * v15, v9);
       v7 = *(unsigned __int16*)(v4 + 276);
       v24 = v8 * v23;
@@ -1445,7 +1445,7 @@ unsigned __int64 TextBox_59c8e0(unsigned __int64 result, __int64 a2)
   if ((_DWORD)v2 != 0) {
     v4 = result;
     v28 = 0.0f;
-    v5 = GameRoutine_59de80(result, &v28, a2);
+    v5 = TextBox_59de80_rt(result, &v28, a2);
     v6 = *(_QWORD*)(v4 + 336);
     v7 = *(unsigned __int16*)(v4 + 276);
     v8 = v5;
@@ -1560,7 +1560,7 @@ unsigned __int64 TextBox_59c8e0(unsigned __int64 result, __int64 a2)
       v14 = v20;
       v9 = v9 + (float)((float)(v8 * v22) * 0.5);
     LABEL_31:
-      result = GameRoutine_59d960(
+      result = TextBox_59d960_rt(
           v4, *(_QWORD*)(*(_QWORD*)(v4 + 336) + 8LL) + 52 * v15, v9);
       v7 = *(unsigned __int16*)(v4 + 276);
       v23 = v8 * v22;

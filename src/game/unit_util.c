@@ -53,7 +53,7 @@ __int64 game_UnitUtil_UniqueMap_Commit_lambda0_Invoke_1216570(__int64 result,
 __int64 game_UnitUtil_UniqueMap_Commit_lambda1_Invoke(__int64 result,
                                                       unsigned __int16* a2);
 __int64 game_UnitUtil_EachFlagUnit_lambda0_Invoke(__int64 result, __int64* a2);
-_QWORD* GameHr_89b900(_QWORD* result);
+_QWORD* TransporterConst_89b900(_QWORD* result);
 _WORD*
 game_UnitItemList_EachItem_alt1(_WORD* result,
                                 __int64) __asm__("game_UnitItemList_EachItem");
@@ -95,9 +95,9 @@ unsigned int* TroopMgr_1346380();
 unsigned int* game_gmap_SpotMgr_FindSpot(unsigned int* result);
 unsigned int* game_gmap_SpotMgr_GetCurrentSpot();
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
-void __attribute__((noreturn)) GameRoutine_89d1c0();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 __attribute__((swiftcall)) void
 game_UnitUtil_UniqueMap_Commit_89abc0(PSEUDO_X8 x8_, __int64 result,
                                       unsigned __int16* a2, __int64 a3);
@@ -266,7 +266,7 @@ game_UnitUtil_UniqueMap_Commit_89abc0(PSEUDO_X8 x8_, __int64 result,
             *((_BYTE*)v15 - 1) = v16 & 0xF8;
             *((_WORD*)v15 - 3) = 1;
             *v15 = v18;
-            result = (__int64)GameHr_89b900((_QWORD*)v12);
+            result = (__int64)TransporterConst_89b900((_QWORD*)v12);
             a3 = (unsigned int)(v17 - 1);
             v5 = GameData_212c878[0];
             if (v17 == 1) {
@@ -338,7 +338,7 @@ game_UnitUtil_UniqueMap_Commit_89abc0(PSEUDO_X8 x8_, __int64 result,
                   v32 = v31 + 1;
                   if ((unsigned __int64)(v31 + 1) >> 61 != 0) {
                   LABEL_133:
-                    GameRoutine_89d1c0();
+                    std_vector_throw_length_error();
                   }
                   if ((__int64)(v27 - (_QWORD)v25) >> 2 > v32) {
                     v32 = (__int64)(v27 - (_QWORD)v25) >> 2;
@@ -472,7 +472,7 @@ game_UnitUtil_UniqueMap_Commit_89abc0(PSEUDO_X8 x8_, __int64 result,
             *(_BYTE*)(v72 + 7) = v73 & 0xF8;
             *(_WORD*)(v72 + 2) = 1;
             *(_DWORD*)(v72 + 8) = v74;
-            result = (__int64)GameHr_89b900((_QWORD*)v12);
+            result = (__int64)TransporterConst_89b900((_QWORD*)v12);
             v13 = v83 - 1;
             v5 = GameData_212c878[0];
             if (v83 == 1) {
@@ -629,7 +629,7 @@ game_UnitUtil_UniqueMap_Commit_89abc0(PSEUDO_X8 x8_, __int64 result,
             v80 = 0;
           }
           *(_WORD*)(v76 + 2) = v80;
-          result = (__int64)GameHr_89b900((_QWORD*)v12);
+          result = (__int64)TransporterConst_89b900((_QWORD*)v12);
         LABEL_132:
           v10 = &GameData_1b5724e;
           goto LABEL_9;
@@ -1536,7 +1536,7 @@ __int64 UnitUtil_1212be0(__int64 a1, __int64 a2, __int64 a3)
       a2 = *(_QWORD*)(v6 + 8) + v8;
       if (*(_WORD*)(a2 + 2) != 0) {
         if (v21_.v23 == nullptr) {
-          GameRoutine_60a310_alt1();
+          std_throw_bad_function_call_alt1();
         }
         (*(void (**)(_QWORD*))(*v21_.v23 + 48LL))(v21_.v23);
       }
@@ -1738,7 +1738,7 @@ __int64 game_UnitUtil_UniqueMap_Commit_1212e40(_QWORD* a1, __int64 a2)
     a2 = *(_QWORD*)(v15 + 8) + v17;
     if (*(_WORD*)(a2 + 2) != 0) {
       if (v29_.v31 == nullptr) {
-        GameRoutine_60a310_alt1();
+        std_throw_bad_function_call_alt1();
       }
       (*(void (**)(_QWORD*))(*v29_.v31 + 48LL))(v29_.v31);
     }
@@ -2048,7 +2048,7 @@ unsigned __int64* game_UnitUtil_EachFlagUnit(unsigned __int64* result,
                   v17 = *(_QWORD*)(a2 + 32);
                   v22_.v22[0] = v13;
                   if (v17 == 0) {
-                    GameRoutine_60a310_alt1();
+                    std_throw_bad_function_call_alt1();
                   }
                   result = (unsigned __int64*)(*(__int64 (**)(
                       __int64, _QWORD*))(*(_QWORD*)v17 + 48LL))(v17, v22_.v22);

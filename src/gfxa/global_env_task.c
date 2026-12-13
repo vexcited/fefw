@@ -41,10 +41,10 @@ extern __int64* GameData_212e590[18];
 extern __int64 GameData_212e520[4];
 extern __int64 GameData_212e528[3];
 extern __int64 GameData_212e530[2];
-void __attribute__((noreturn)) GameRoutine_a9fd80();
-void __attribute__((noreturn)) GameRoutine_aa0e00();
-void __attribute__((noreturn)) GameRoutine_abae00();
-void __attribute__((noreturn)) GameRoutine_abc340();
+void __attribute__((noreturn)) std_vector_throw_length_error_a9fd80();
+void __attribute__((noreturn)) std_vector_throw_length_error_aa0e00();
+void __attribute__((noreturn)) std_vector_throw_length_error_abae00();
+void __attribute__((noreturn)) std_vector_throw_length_error_abc340();
 __int64 GlobalEnvTask_b37340_alt1(__int64 a1, __int64 a2,
                                   _QWORD* a3) __asm__("GlobalEnvTask_b37340");
 __int64 GlobalEnvTask_Unknown3(__int64 result, _QWORD* a2);
@@ -2615,7 +2615,7 @@ __int64 GlobalEnvTask_Unknown3(__int64 result, _QWORD* a2)
               v25 = v23 - v24;
               if (v23 != v24) {
                 if (!(v25 >= 0)) {
-                  GameRoutine_a9fd80(),
+                  std_vector_throw_length_error_a9fd80(),
                       v306 = COERCE_AS(
                           __typeof__(v306),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
@@ -3911,7 +3911,7 @@ __int64 GlobalEnvTask_Unknown3(__int64 result, _QWORD* a2)
                 v161 = v160 - v159;
                 if (v160 != v159) {
                   if (!(v161 >= 0)) {
-                    GameRoutine_abae00(),
+                    std_vector_throw_length_error_abae00(),
                         v306 = COERCE_AS(
                             __typeof__(v306),
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
@@ -5250,7 +5250,7 @@ __int64 GlobalEnvTask_Unknown3(__int64 result, _QWORD* a2)
                   goto LABEL_209;
                 }
               LABEL_237:
-                GameRoutine_aa0e00(),
+                std_vector_throw_length_error_aa0e00(),
                     v306 = COERCE_AS(
                         __typeof__(v306),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
@@ -5318,7 +5318,7 @@ __int64 GlobalEnvTask_Unknown3(__int64 result, _QWORD* a2)
                 goto LABEL_110;
               }
             LABEL_238:
-              GameRoutine_abc340(),
+              std_vector_throw_length_error_abc340(),
                   v306 = COERCE_AS(
                       __typeof__(v306),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),

@@ -14,15 +14,15 @@ extern __int64 (*gfx_settings_BaseParamInstance_vtable)();
 extern __int64 GameData_1fc14b0;
 extern __int64 GameData_212e530[2];
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_abae00(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 __int64 Bool_ab9e30_alt1(_QWORD* a1, __int64 a2, __int64 a3, __int64 a4,
                          float a5, float a6) __asm__("Bool_ab9e30");
 __int64 Bool_aba0c0(__int64* a1, __int64 a2, __int64 a3, _QWORD* a4, _QWORD* a5,
                     float a6, float a7);
-__int64
-GameRoutine_ababe0_alt1(__int64, unsigned __int16, __int64,
-                        float) __asm__("_ZNK3gfx8settings14TParamInstanceIbE12E"
-                                       "valuateOverENSt3__18optionalIbEES2_f");
+__int64 gfx_settings_TParamInstance_EvaluateOver_alt1(
+    __int64, unsigned __int16, __int64,
+    float) __asm__("_ZNK3gfx8settings14TParamInstanceIbE12E"
+                   "valuateOverENSt3__18optionalIbEES2_f");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -31,7 +31,7 @@ __int64 fw_text_String_CopyTerminated_alt1(
     unsigned __int64) __asm__("fw_text_String_CopyTerminated");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 void __attribute__((noreturn))
-GameRoutine_abae00_alt1() __asm__("GameRoutine_abae00");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void Bool_ab9e30(_QWORD* a1, __int64 a2, __int64 a3, __int64 a4, float a5,
@@ -128,7 +128,7 @@ void Bool_ab9e30(_QWORD* a1, __int64 a2, __int64 a3, __int64 a4, float a5,
   v22 = v19 - v20;
   if (v19 != v20) {
     if (v22 < 0) {
-      GameRoutine_abae00_alt1();
+      std_vector_throw_length_error_alt1();
     }
     v23 = fw_memory_HeapManager_Allocate_alt1(
         *(_QWORD*)fw_memory_g_heap_manager_ptr, v19 - v20, 16, 0);
@@ -140,7 +140,8 @@ void Bool_ab9e30(_QWORD* a1, __int64 a2, __int64 a3, __int64 a4, float a5,
     v41 = v24;
   }
   v43 = *(_BYTE*)(a3 + 64);
-  v25 = GameRoutine_ababe0_alt1(a4, v13 | 0x100u, (__int64)&v35, a6);
+  v25 = gfx_settings_TParamInstance_EvaluateOver_alt1(a4, v13 | 0x100u,
+                                                      (__int64)&v35, a6);
   v26 = (*(__int64 (**)(__int64, _QWORD, _QWORD, float))(*(_QWORD*)a4 + 80LL))(
       a4, v13 & 1, v25 & 1, a5);
   v27 = v40;
@@ -507,7 +508,7 @@ LABEL_24:
         goto LABEL_54;
       }
     LABEL_100:
-      GameRoutine_abae00(v14);
+      std_vector_throw_length_error(v14);
     }
   LABEL_54:
     v137_.v144 = *(_BYTE*)(a3 + 64);

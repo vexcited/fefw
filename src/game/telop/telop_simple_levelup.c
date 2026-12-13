@@ -6,7 +6,7 @@ __int64 game_156c5d0(_QWORD, _QWORD, _QWORD);
 __int64 game_17356e0(_QWORD*, __int64);
 __int64 game_telop_1760e40(__int64, unsigned int);
 __int64 ui_text_190a0c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_60a020(_QWORD, _QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 __int64 GameRoutine_67ed20(_QWORD);
 __int64 task_a4dbe0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_a51e10(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -15,20 +15,19 @@ extern __int64* GameData_212e348;
 extern __int64* msg_MessageManager_instance__ptr[2];
 extern char** msg_MessageManager_empty_text__ptr;
 __int64 TelopSimpleLevelup_Unknown57(__int64 a1);
-__int64* GameRoutine_1760e40_alt1(__int64,
-                                  unsigned int) __asm__("game_telop_1760e40");
+__int64* game_telop_1760e40_rt_alt1(__int64,
+                                    unsigned int) __asm__("game_telop_1760e40");
 __int64 GameRoutine_17356e0_alt1(__int64*, __int64) __asm__("game_17356e0");
-__int64 GameRoutine_60a020_alt1(__int64,
-                                const char*) __asm__("GameRoutine_60a020");
+__int64 fw_text_String_Assign_terminated_text_alt1(
+    __int64, const char*) __asm__("fw_text_String_Assign_terminated_text");
 __int64 ui_LayoutAccessor_FindTextBox_alt1(__int64*, __int64) __asm__(
     "ui_LayoutAccessor_FindTextBox");
 char* GameHr_67ed20(_QWORD*);
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt1(__int64, _BYTE*, char, void*) __asm__("task_a4dbe0");
 void GameHr_a51e10(__int64, unsigned int, unsigned int, int);
 void GameRoutine_156c5d0_alt1(__int64, __int64, char) __asm__("game_156c5d0");
-void GameRoutine_190a0c0_alt1(float*, __int64, float*, _QWORD*,
-                              __int64) __asm__("ui_text_190a0c0");
+void ui_text_190a0c0_rt_alt1(float*, __int64, float*, _QWORD*,
+                             __int64) __asm__("ui_text_190a0c0");
 
 __int64 TelopSimpleLevelup_Unknown57(__int64 a1)
 {
@@ -79,7 +78,8 @@ __int64 TelopSimpleLevelup_Unknown57(__int64 a1)
   else {
     v5 = *msg_MessageManager_empty_text__ptr;
   }
-  GameRoutine_60a020_alt1(*msg_MessageManager_instance__ptr[0] + 14704, v5);
+  fw_text_String_Assign_terminated_text_alt1(
+      *msg_MessageManager_instance__ptr[0] + 14704, v5);
   GameHr_a51e10(*v4 + 14704, 1u, v3, 0);
   v6 = *v4;
   v18_.v21 = -1;
@@ -101,8 +101,8 @@ __int64 TelopSimpleLevelup_Unknown57(__int64 a1)
   v18_.v33 = 8;
   v18_.v19 = -65529;
   v18_.v20 = -65528;
-  v7 = GameRoutine_a4dbe0_alt1(v6, "MID_Sys_Result_Msg_LevelUp", 0, v18_.v18);
-  v8 = GameRoutine_1760e40_alt1(a1, 0);
+  v7 = task_a4dbe0_rt_alt1(v6, "MID_Sys_Result_Msg_LevelUp", 0, v18_.v18);
+  v8 = game_telop_1760e40_rt_alt1(a1, 0);
   v9 = v8;
   if (v7 != nullptr) {
     v10 = ui_LayoutAccessor_FindTextBox_alt1(v8, (__int64)"L_Txt/T_Txt");
@@ -116,8 +116,8 @@ __int64 TelopSimpleLevelup_Unknown57(__int64 a1)
     v13 =
         (_QWORD*)ui_LayoutAccessor_FindTextBox_alt1(v9, (__int64)"L_Txt/T_Txt");
     if (v13 != nullptr) {
-      GameRoutine_190a0c0_alt1((float*)v18_.v18, (__int64)v35, &v34, v13,
-                               v13[27]);
+      ui_text_190a0c0_rt_alt1((float*)v18_.v18, (__int64)v35, &v34, v13,
+                              v13[27]);
       v14 = v35[0];
       v15 = v35[1];
     }

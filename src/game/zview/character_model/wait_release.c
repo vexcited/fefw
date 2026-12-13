@@ -4,7 +4,7 @@
 
 __int64 CharacterModel_cf4780(__int64);
 __int64 game_zview_cf26c0(__int64, __int64);
-__int64 GameRoutine_cfa2a0(_QWORD);
+__int64 WaitRelease_cfa2a0_rt(_QWORD);
 extern __int64* GameData_212eba8[8];
 __int64 WaitRelease_Unknown4(__int64 a1);
 __int64 HubCharacterNatives_cf7940(__int64);
@@ -30,7 +30,7 @@ __int64 WaitRelease_Unknown4(__int64 a1)
       *(_BYTE*)(v3 + 52) = 1;
     }
     if ((*(_BYTE*)(v3 + 128) & 1) == 0 && (*(_BYTE*)(v3 + 129) & 1) != 0) {
-      return GameRoutine_cfa2a0(v3 + 32);
+      return WaitRelease_cfa2a0_rt(v3 + 32);
     }
   }
   return result;

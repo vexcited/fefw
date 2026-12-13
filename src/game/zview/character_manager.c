@@ -26,7 +26,7 @@ extern __int64 fw_memory_g_heap_manager;
 void game_zview_ceb260(__int64, char);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_cefa90(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 void CharacterManager_cf02a0(_QWORD* a1);
 
 __int64 CharacterManager_Destructor(_QWORD* a1)
@@ -382,7 +382,7 @@ LABEL_20:
               v21 = ((__int64)v9 - v19) >> 3;
               v22 = v21 + 1;
               if ((unsigned __int64)(v21 + 1) >> 61 != 0) {
-                GameRoutine_cefa90();
+                std_vector_throw_length_error();
               }
               v23 = v18 - v19;
               if (v23 >> 2 > v22) {

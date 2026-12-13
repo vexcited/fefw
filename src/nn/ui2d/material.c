@@ -36,9 +36,8 @@ float Material_588c10(float* a1, float* a2);
 __int64 Material_5892e0_alt1(__int64 result, __int64 a2, __int64 a3, __int64 a4,
                              __int64 a5, __int64 a6) __asm__("Material_5892e0");
 __int64 Material_58a8a0(__int64 result, __int64 a2, __int64 a3, signed int a4);
-_QWORD* GameRoutine_58a150_alt1(_QWORD* result, __int64, float32x4_t*, float*,
-                                __int64,
-                                unsigned int) __asm__("nn_ui2d_58a150");
+_QWORD* nn_ui2d_58a150_rt_alt1(_QWORD* result, __int64, float32x4_t*, float*,
+                               __int64, unsigned int) __asm__("nn_ui2d_58a150");
 __int64 memset_alt1(__int64, int, unsigned __int64) __asm__("memset");
 __int64 Material_5892e0(__int64 result, __int64 a2, float32x4_t* a3, float* a4);
 __int64* nn_ui2d_TextureInfo_GetRuntimeTypeInfoStatic_alt1() __asm__(
@@ -1457,7 +1456,7 @@ __int64 Material_5892e0(__int64 result, __int64 a2, float32x4_t* a3, float* a4)
       }
     }
     else {
-      result = (__int64)GameRoutine_58a150_alt1(
+      result = (__int64)nn_ui2d_58a150_rt_alt1(
           (_QWORD*)v89, a2, a3, a4,
           v100 + ((v102 + (v99 & 0x30)) | (v99 >> 6) & 8) + ((v99 >> 8) & 0xC) +
               ((v99 >> 4) & 0x1C) + v103 + (((int)(v99 << 19) >> 31) & 0xC),
@@ -1504,8 +1503,8 @@ __int64 Material_5892e0(__int64 result, __int64 a2, float32x4_t* a3, float* a4)
       v124 = v119 + ((v121 + (v118 & 0x30)) | (v118 >> 6) & 8) +
              ((v118 >> 8) & 0xC) + ((v118 >> 4) & 0x1C) + v122 +
              (((int)(v118 << 19) >> 31) & 0xC) + 20LL * v106++;
-      result = (__int64)GameRoutine_58a150_alt1((_QWORD*)v89, v88, v87, v86,
-                                                v124, 1u);
+      result = (__int64)nn_ui2d_58a150_rt_alt1((_QWORD*)v89, v88, v87, v86,
+                                               v124, 1u);
     }
     if (v91 != 2) {
       v137 = *(_DWORD*)(v89 + 16);
@@ -1544,7 +1543,7 @@ __int64 Material_5892e0(__int64 result, __int64 a2, float32x4_t* a3, float* a4)
         }
       }
       else {
-        result = (__int64)GameRoutine_58a150_alt1(
+        result = (__int64)nn_ui2d_58a150_rt_alt1(
             (_QWORD*)v89, v88, v87, v86,
             v138 + ((v140 + (v137 & 0x30)) | (v137 >> 6) & 8) +
                 ((v137 >> 8) & 0xC) + ((v137 >> 4) & 0x1C) + v141 +

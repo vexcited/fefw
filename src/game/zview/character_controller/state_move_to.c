@@ -12,7 +12,7 @@ extern _UNALIGNED_INT64 GameData_22110ac;
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_cdcc10(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 __int64 StateMoveTo_Unknown3(__int64 result);
 _QWORD* StateMoveTo_d42860(_QWORD* result, __int64* a2);
 _QWORD* StateMoveTo_Destructor(_QWORD* result);
@@ -76,7 +76,7 @@ _QWORD* StateMoveTo_d42860(_QWORD* result, __int64* a2)
     v8 = (__int64)v3 - *result;
     v9 = (v8 >> 4) + 1;
     if (v9 >> 60 != 0) {
-      GameRoutine_cdcc10();
+      std_vector_throw_length_error();
     }
     v10 = v2 - (_QWORD)v7;
     if (v10 >> 3 > v9) {

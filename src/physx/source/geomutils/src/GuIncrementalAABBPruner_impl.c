@@ -9,7 +9,8 @@ __int64 PxGetBroadcastAllocator(_QWORD);
 __int64 physx_Gu_IncrementalAABBTree_IncrementalAABBTree(__int64);
 __int64 physx_Gu_IncrementalAABBTree_build(_QWORD, _QWORD, _QWORD);
 __int64 physx_Gu_IncrementalAABBPruner_fullRebuildAABBTree(__int64 result);
-__int64 GameRoutine_308180_alt1(__int64 result, unsigned int) __asm__(
+__int64
+physx_PxArray_resizeUninitialized_alt1(__int64 result, unsigned int) __asm__(
     "_ZN5physx7PxArrayIPNS_2Gu23IncrementalAABBTreeNodeENS_"
     "21PxReflectionAllocatorIS3_EEE19resizeUninitializedEj");
 __int64 PxGetBroadcastAllocator_alt1(_BYTE*) __asm__("PxGetBroadcastAllocator");

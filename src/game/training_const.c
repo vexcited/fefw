@@ -7,7 +7,7 @@ __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 (*GameData_1faf2d8[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_9433d0(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 _QWORD* game_TrainingConst_CalcSortiePlanTrainingGrow_lambda0_Clone(_QWORD* a1);
 _QWORD*
 game_TrainingConst_CalcSortiePlanTrainingGrow_lambda0_CloneInto(_QWORD* result,
@@ -27,7 +27,7 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 void __attribute__((noreturn))
-GameRoutine_9433d0_alt1() __asm__("GameRoutine_9433d0");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void game_TrainingConst_CalcSortiePlanTrainingGrow_lambda0_Invoke(
@@ -62,7 +62,7 @@ _QWORD* game_TrainingConst_CalcSortiePlanTrainingGrow_lambda0_Clone(_QWORD* a1)
   v8 = v7 - v5;
   if (v7 != v5) {
     if (v8 < 0) {
-      GameRoutine_9433d0(v3);
+      std_vector_throw_length_error(v3);
     }
     v9 = fw_memory_HeapManager_Allocate(*v2, v7 - v5, 16, 0);
     v10 = v9 + v8;
@@ -100,7 +100,7 @@ game_TrainingConst_CalcSortiePlanTrainingGrow_lambda0_CloneInto(_QWORD* result,
   v7 = v5 - v6;
   if (v5 != v6) {
     if (v7 < 0) {
-      GameRoutine_9433d0(result);
+      std_vector_throw_length_error(result);
     }
     v8 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                         v5 - v6, 16, 0);
@@ -197,7 +197,7 @@ void game_TrainingConst_CalcSortiePlanTrainingGrow_lambda0_Invoke(
         v13 = (unsigned __int64)&v9[-*v7];
         v14 = v13 + 1;
         if ((__int64)(v13 + 1) < 0) {
-          GameRoutine_9433d0_alt1();
+          std_vector_throw_length_error_alt1();
         }
         v15 = v8 - v12;
         v16 = fw_memory_g_heap_manager_ptr;
@@ -297,7 +297,7 @@ LABEL_3:
       v12 = (unsigned __int64)&v9[-*v7];
       v13 = v12 + 1;
       if ((__int64)(v12 + 1) < 0) {
-        GameRoutine_9433d0_alt1();
+        std_vector_throw_length_error_alt1();
       }
       v14 = v8 - v11;
       v15 = fw_memory_g_heap_manager_ptr;

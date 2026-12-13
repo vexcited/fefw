@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_d2cec0(int);
-__int64 GameRoutine_d477c0(__int64 result, _QWORD*);
+__int64 StateActionBase_d477c0_rt(__int64 result, _QWORD*);
 __int64
     _ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj8EEEEENS_9allocatorIS5_EEE12emplace_backIJRKS5_EEERS5_DpOT_(
         _QWORD, _QWORD);
@@ -225,7 +225,7 @@ float StateActionBase_Unknown5(__int64 a1, long double a2)
       atomic_fetch_add_explicit((atomic_ullong* volatile)(v14 + 8), 1u,
                                 memory_order_relaxed);
     }
-    GameRoutine_d477c0(v15 + 8, &v19_.v19);
+    StateActionBase_d477c0_rt(v15 + 8, &v19_.v19);
     v16 = v19_.v20;
     if (v19_.v20 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v19_.v20 + 8),
                                      0xFFFFFFFFFFFFFFFFLL) == 0) {

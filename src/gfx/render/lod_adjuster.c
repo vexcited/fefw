@@ -26,15 +26,15 @@ __int64 nn_mem_StandardAllocator_Free_alt1(_QWORD, long double) __asm__(
 extern _UNKNOWN GameData_1c20018;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_a9bcb0(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_a9bcb0(void);
 char** LODAdjuster_a9b980(char** result, unsigned __int64 a2, long double a3);
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 memcpy(__int64, __int64, unsigned __int64);
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
-void __attribute__((noreturn)) GameRoutine_a9c040();
+void __attribute__((noreturn)) std_vector_throw_length_error_a9c040();
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void LODAdjuster_a9bd00(__int64* a1, unsigned __int64 a2, _QWORD* a3);
@@ -283,7 +283,7 @@ char** LODAdjuster_a9b980(char** result, unsigned __int64 a2, long double a3)
     v6 = v3 - *result;
     v7 = a2 + (v6 >> 5);
     if (v7 >> 59 != 0) {
-      GameRoutine_a9bcb0();
+      std_vector_throw_length_error_a9bcb0();
     }
     v8 = v4 - *result;
     v9 = fw_memory_g_heap_manager_ptr;
@@ -552,7 +552,7 @@ void LODAdjuster_a9bd00(__int64* a1, unsigned __int64 a2, _QWORD* a3)
     v6 = (__int64)v4 - *a1;
     v7 = a2 - 0x5555555555555555LL * (v6 >> 3);
     if (v7 > 0xAAAAAAAAAAAAAAALL) {
-      GameRoutine_a9c040();
+      std_vector_throw_length_error_a9c040();
     }
     v8 = fw_memory_g_heap_manager_ptr;
     v9 = 0xAAAAAAAAAAAAAAABLL * ((v3 - *a1) >> 3);
@@ -567,7 +567,7 @@ void LODAdjuster_a9bd00(__int64* a1, unsigned __int64 a2, _QWORD* a3)
     }
     if (v10 != 0) {
       if (v10 > 0xAAAAAAAAAAAAAAALL) {
-        GameRoutine_60a210_alt1();
+        std_throw_bad_array_new_length_alt1();
       }
       v11 = a2;
       v12 = a3;

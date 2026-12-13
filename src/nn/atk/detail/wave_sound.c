@@ -12,7 +12,7 @@ __int64 GameHr_2a1860(void);
 __int64 GameHr_2a1b90(_QWORD);
 __int64 _Z15GameStub_2a2000m(_QWORD);
 __int64 _Z15GameStub_2a2010m(_QWORD);
-__int64 GameRoutine_2acf30(_QWORD);
+__int64 WaveSound_2acf30_rt(_QWORD);
 __int64 WaveSoundPlayer_2ad6b0(_QWORD, _QWORD);
 extern __int64 (*nn_atk_detail_BasicSound_vtable[])();
 extern __int64 GameData_2135490[4];
@@ -424,7 +424,7 @@ __int64 WaveSound_DeletingDestructor(__int64 a1)
   __int64 result;
 
   *(_QWORD*)a1 = GameData_2135490[0] + 16;
-  result = GameRoutine_2acf30(a1 + 592);
+  result = WaveSound_2acf30_rt(a1 + 592);
   *(_QWORD*)a1 = nn_atk_detail_BasicSound_vtable;
   *(_DWORD*)(a1 + 260) = 3;
   return result;
@@ -433,7 +433,7 @@ __int64 WaveSound_DeletingDestructor(__int64 a1)
 void WaveSound_Unknown2(_QWORD* a1)
 {
   *a1 = GameData_2135490[0] + 16;
-  GameRoutine_2acf30(a1 + 74);
+  WaveSound_2acf30_rt(a1 + 74);
   _ZdlPvm(a1, 0x408u);
 }
 

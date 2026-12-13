@@ -24,7 +24,7 @@ __attribute__((swiftcall)) void game_zview_d33900(PSEUDO_X8, __int64);
 __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
         _QWORD, _QWORD, _QWORD);
-__int64 GameHr_d52000(_QWORD);
+__int64 CharacterRotate_d52000_hr(_QWORD);
 __int64 Model_a661a0(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fmodf(float, float);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -53,7 +53,8 @@ void CharacterRotate_d521c0(__int64 a1);
 __attribute__((swiftcall)) void
 CharacterModel_cf8040_alt1(PSEUDO_X8, __int64,
                            const char*) __asm__("CharacterModel_cf8040");
-__int64 GameRoutine_1a09ce0_alt1(
+__int64
+plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
     __int64, const char*,
     unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
                               "9allocatorIcEEE6appendEPKcm_plt");
@@ -66,7 +67,8 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
-bool GameRoutine_d52000_alt1(__int64) __asm__("GameHr_d52000");
+bool CharacterRotate_d52000_rt_alt1(__int64) __asm__(
+    "CharacterRotate_d52000_hr");
 float atan2f_alt1(float, float) __asm__("atan2f");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void __attribute__((noreturn)) String_60a1d0_alt1() __asm__("String_60a1d0");
@@ -304,7 +306,7 @@ void CharacterRotate_d50de0(__int64 a1)
     }
     v24 = *(unsigned __int8*)(a1 + 316);
     *(float*)(a1 + 32) = v22;
-    if (v24 == 1 && !GameRoutine_d52000_alt1(a1)) {
+    if (v24 == 1 && !CharacterRotate_d52000_rt_alt1(a1)) {
       v26 = false;
       *(_DWORD*)(a1 + 224) = 0;
       *(_BYTE*)(a1 + 228) = 1;
@@ -372,7 +374,8 @@ void CharacterRotate_d50de0(__int64 a1)
         v41 = &v55_.v55[1];
         v26 = fabsf(v40) < 0x1.41b2f80000000p-1f;
         if (*(_BYTE*)(a1 + 320) == 1) {
-          GameRoutine_1a09ce0_alt1((__int64)v55_.v55, "(LookResult)", 0xCu);
+          plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
+              (__int64)v55_.v55, "(LookResult)", 0xCu);
           if ((v55_.v55[0] & 1) != 0) {
             v41 = v55_.v56;
           }
@@ -445,7 +448,8 @@ void CharacterRotate_d50de0(__int64 a1)
   v30 = *(unsigned __int8*)(a1 + 320);
   *(_DWORD*)(a1 + 32) = v28;
   if (v30 == 1) {
-    GameRoutine_1a09ce0_alt1((__int64)v55_.v55, "(LookResult)", 0xCu);
+    plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
+        (__int64)v55_.v55, "(LookResult)", 0xCu);
     if ((v55_.v55[0] & 1) != 0) {
       v29 = v55_.v56;
     }

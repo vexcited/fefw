@@ -40,8 +40,8 @@ __int64 gxc_NvnStateCache_BindPolygonState_alt1(__int64 result, int) __asm__(
     "gxc_NvnStateCache_BindPolygonState");
 __int64
 gxc_NvnStateCache_Reset_alt1(__int64 result) __asm__("gxc_NvnStateCache_Reset");
-float32x4_t GameRoutine_b3bca0_alt1(float*,
-                                    float32x4_t*) __asm__("gfx_render_b3bca0");
+float32x4_t
+gfx_render_b3bca0_rt_alt1(float*, float32x4_t*) __asm__("gfx_render_b3bca0");
 _QWORD* GameHr_604020(_QWORD* result);
 _QWORD* GameHr_ad5000(_QWORD*, __int64, unsigned __int64, int);
 __attribute__((swiftcall)) void
@@ -489,7 +489,7 @@ __int64 TaskCapsuleAO_18dff40(__int64* a1, _QWORD* a2, _QWORD* a3, _QWORD* a4,
       v128_.v129 = vaddq_f32(v21, v31);
       v127 = v24;
       v128_.v128 = vsubq_f32(v20, v31);
-      v32 = GameRoutine_b3bca0_alt1((float*)&v128_.v128, &v130_.v130),
+      v32 = gfx_render_b3bca0_rt_alt1((float*)&v128_.v128, &v130_.v130),
       v104 = COERCE_AS(__typeof__(v104),
                        PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v119 = COERCE_AS(__typeof__(v119),

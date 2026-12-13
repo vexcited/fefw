@@ -27,7 +27,7 @@ extern char** GameData_212e998;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn)) String_60a250(_QWORD);
-void __attribute__((noreturn)) GameRoutine_bc84c0(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 __int64 Config_bc4f00(__int64 a1, unsigned int a2, unsigned int a3);
 __int64 Config_bc5290(__int64 result);
 __int64 Config_bc5620(__int64 a1, __int64 a2);
@@ -61,10 +61,10 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
     "std___1___shared_weak_count_lock");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_bc84c0_alt1() __asm__("GameRoutine_bc84c0");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void Config_bc56a0(__int64 a1, int a2, __int64* a3);
 void Config_bc5b80(__int64 a1, __int64* a2, unsigned int a3);
 
@@ -416,7 +416,7 @@ void Config_bc5b80(__int64 a1, __int64* a2, unsigned int a3)
             if (v6 >> 2 > (unsigned __int64)((a2[2] - *a2) >> 3)) {
               if (v13 >> 61 != 0) {
               LABEL_44:
-                GameRoutine_bc84c0_alt1();
+                std_vector_throw_length_error_alt1();
               }
               v14 = a2[1] - v12;
               v15 = fw_memory_HeapManager_Allocate_alt1(
@@ -471,7 +471,7 @@ void Config_bc5b80(__int64 a1, __int64* a2, unsigned int a3)
                     }
                     if (v31 != 0) {
                       if (v31 >> 61 != 0) {
-                        GameRoutine_60a210_alt1();
+                        std_throw_bad_array_new_length_alt1();
                       }
                       v32 = fw_memory_HeapManager_Allocate_alt1(
                           *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v31, 16,

@@ -41,7 +41,7 @@ struct GameRoutine_652770_xy {
   float y;
 };
 struct GameRoutine_652770_xy
-GameRoutine_652770_alt1(float, float) __asm__("scene_652770");
+scene_652770_rt_alt1(float, float) __asm__("scene_652770");
 float exp2f(float);
 float powf(float, float);
 __int64 gfxa_TaskColorGrading_Impl_Impl(__int64 a1, __int64 a2);
@@ -567,14 +567,14 @@ __int64 TaskColorGrading_b55630(__int64* a1, __int64 a2, _BYTE* a3)
     if (a3[248] != 0) {
       v9 = 244;
     }
-    v34_ = GameRoutine_652770_alt1(v8, *(float*)&a3[v9]);
+    v34_ = scene_652770_rt_alt1(v8, *(float*)&a3[v9]);
     v10 = v34_.x;
     v11 = v34_.y;
     v14 = v34_.y;
     v27 = v34_.y;
     v30 = v34_.y;
     v12 = v11;
-    v34_ = GameRoutine_652770_alt1(0x1.9640000000000p+12f, 0x0.0p+0f);
+    v34_ = scene_652770_rt_alt1(0x1.9640000000000p+12f, 0x0.0p+0f);
     v13 = v34_.x;
     v11 = v34_.y;
     v14 = v34_.y;
@@ -629,14 +629,14 @@ __int64 TaskColorGrading_b55630(__int64* a1, __int64 a2, _BYTE* a3)
   }
   else {
     v23 = 0x0.0p+0f;
-    v34_ = GameRoutine_652770_alt1(0x1.9640000000000p+12f, 0x0.0p+0f);
+    v34_ = scene_652770_rt_alt1(0x1.9640000000000p+12f, 0x0.0p+0f);
     v26 = v34_.x;
     v11 = v34_.y;
     v14 = v34_.y;
     v27 = v34_.y;
     v30 = v34_.y;
     v28 = v27;
-    v34_ = GameRoutine_652770_alt1(0x1.9640000000000p+12f, 0x0.0p+0f);
+    v34_ = scene_652770_rt_alt1(0x1.9640000000000p+12f, 0x0.0p+0f);
     v29 = v34_.x;
     v11 = v34_.y;
     v14 = v34_.y;

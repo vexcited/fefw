@@ -2,7 +2,7 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_5e1980(_QWORD, _QWORD, _QWORD);
+__int64 MaterialAnimObj_5e1980_rt(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_5e7480(_QWORD, _QWORD, _QWORD, _QWORD, float);
 __int64 GameHr_5e76a0(_QWORD, _QWORD, _QWORD, _QWORD, float);
 __int64 GameHr_5e77c0(_QWORD, _QWORD, _QWORD, float);
@@ -677,7 +677,7 @@ float MaterialAnimObj_Unknown3(__int64 a1)
         v17 = 0;
         do {
           v18 = *(_QWORD*)(a1 + 112) + v16;
-          GameRoutine_5e1980(a1, v18, v17);
+          MaterialAnimObj_5e1980_rt(a1, v18, v17);
           v16 += 64;
           v17 +=
               *(unsigned __int16*)(v18 + 50) + *(unsigned __int16*)(v18 + 52);

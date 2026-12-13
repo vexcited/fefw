@@ -8,7 +8,7 @@ __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memset(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_d95570(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_d95570(void);
 __int64 SmoothPath_Unknown3(__int64 a1);
 __int64 SmoothPath_Unknown4(__int64 a1);
 __int64 SmoothPath_d930a0_alt1(__int64 result) __asm__("SmoothPath_d930a0");
@@ -34,9 +34,10 @@ extern __int64 fw_memory_g_heap_manager;
 float** SmoothPath_d93540_alt2(float** result, float**, float**,
                                unsigned int) __asm__("SmoothPath_d93540");
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_d95550();
+void __attribute__((noreturn)) std_vector_throw_length_error_d95550();
 void __attribute__((noreturn))
-GameRoutine_d95570_alt1() __asm__("GameRoutine_d95570");
+std_vector_throw_length_error_d95570_alt1() __asm__(
+    "std_vector_throw_length_error_d95570");
 __int64 SmoothPath_d91350(__int64 a1);
 void SmoothPath_Destructor(_QWORD* a1);
 __int64 SmoothPath_d92360(__int64* a1, int a2);
@@ -76,7 +77,7 @@ unsigned int* game_6b7f00_alt1(unsigned int*, unsigned __int64, unsigned int*,
                                __int64, __int64*) __asm__("game_6b7f00");
 void GameRoutine_6b4ef0_alt1(__int64*, __int64) __asm__("GameHr_6b4ef0");
 void GameRoutine_6b50a0_alt1(__int64*) __asm__("GameHr_6b50a0");
-void GameRoutine_6b71e0_alt1(__int64*) __asm__(
+void std_deque_add_back_capacity_alt1(__int64*) __asm__(
     "_ZNSt3__15dequeIPN4game11UnrecoveredILj101EEENS_9allocatorIS4_EEE19__add_"
     "back_capacityEv");
 void GfxLoader_c48320_alt1(_QWORD*, __int64*) __asm__("GfxLoader_c48320");
@@ -91,7 +92,7 @@ void SmoothPath_d93540_alt3(float** a1, float** a2, float** a3,
 __int64 memset_plt(__int64, int, unsigned __int64);
 __int64 fw_memory_HeapManager_Allocate_alt2(__int64, __int64, __int64,
                                             unsigned int);
-void __attribute__((noreturn)) GameRoutine_d95570_alt2();
+void __attribute__((noreturn)) std_vector_throw_length_error_d95570_alt2();
 void nn_mem_StandardAllocator_Free_alt3(__int64, __int64);
 float SmoothPath_d93540();
 
@@ -358,7 +359,7 @@ __int64 SmoothPath_d92360(__int64* a1, int a2)
       _ZSt28__throw_bad_array_new_lengthB8nn210108v();
     }
   LABEL_72:
-    GameRoutine_d95550();
+    std_vector_throw_length_error_d95550();
   }
   v10 = (char*)a1[7];
   v8 = (__int64*)a1[8];
@@ -774,7 +775,7 @@ void SmoothPath_d92a40(__int64 a1)
   v8 = (int)v4 + 2 * (v6 - 1);
   if ((_DWORD)v4 + 2 * (v6 - 1) != 0) {
     if ((v8 & 0x80000000) != 0) {
-      GameRoutine_d95570_alt1();
+      std_vector_throw_length_error_d95570_alt1();
     }
     v9 = (int)v4 + 2 * v7;
     v10 = 3 * v8;
@@ -1405,7 +1406,7 @@ void SmoothPath_d930a0(__int64 a1)
   }
   v7 = (int)((__int64)v3 >> 4);
   if (v7 >= 0xAAAAAAAAAAAAAABLL) {
-    GameRoutine_d95570_alt1();
+    std_vector_throw_length_error_d95570_alt1();
   }
   v8 = 3 * v7;
   v9 = 24 * v7;
@@ -1712,7 +1713,7 @@ float SmoothPath_d93540()
       v175 = v1;
       v176 = v2;
       if ((v3 & 0x80000000) != 0) {
-        GameRoutine_d95570_alt2(),
+        std_vector_throw_length_error_d95570_alt2(),
             result = COERCE_AS(__typeof__(result),
                                PSEUDO_REGISTER(float, "s0", "=w")),
             v0 = COERCE_AS(__typeof__(v0),
@@ -2549,7 +2550,7 @@ LABEL_42:
       }
       v41 = f_.v140 + f_.v139;
       if (v40 == f_.v140 + f_.v139) {
-        GameRoutine_6b71e0_alt1(&f_.v136),
+        std_deque_add_back_capacity_alt1(&f_.v136),
             v10 = COERCE_AS(__typeof__(v10),
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
             v48 = COERCE_AS(__typeof__(v48),
@@ -2643,7 +2644,7 @@ LABEL_42:
             }
             v68 = f_.v140 + f_.v139;
             if (v67 == f_.v140 + f_.v139) {
-              GameRoutine_6b71e0_alt1(&f_.v136),
+              std_deque_add_back_capacity_alt1(&f_.v136),
                   v10 = COERCE_AS(
                       __typeof__(v10),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
@@ -2887,7 +2888,7 @@ LABEL_101:
         v109 = ((__int64)v104 - v107) >> 4;
         v110 = v109 + 1;
         if ((unsigned __int64)(v109 + 1) >> 60 != 0) {
-          GameRoutine_d95550(),
+          std_vector_throw_length_error_d95550(),
               v10 = COERCE_AS(__typeof__(v10),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
               v48 = COERCE_AS(__typeof__(v48),

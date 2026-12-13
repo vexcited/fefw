@@ -17,11 +17,10 @@ extern __int64* msg_MessageManager_instance__ptr[2];
 struct PseudoSret task_17d7bc0(_QWORD, _QWORD, _QWORD);
 __int64 Format_7a7fc0_alt1(const char** a1) __asm__("Format_7a7fc0");
 __attribute__((swiftcall)) void
-GameRoutine_17d7bc0_alt1(PSEUDO_X8, unsigned __int8*, unsigned __int64,
-                         __int64) __asm__("task_17d7bc0");
+task_17d7bc0_rt_alt1(PSEUDO_X8, unsigned __int8*, unsigned __int64,
+                     __int64) __asm__("task_17d7bc0");
 __int64 memchr_alt1(__int64, int, unsigned __int64) __asm__("memchr");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt1(__int64, _BYTE*, char, void*) __asm__("task_a4dbe0");
 char* game_util_Format_alt1(__int64, ...) __asm__("game_util_Format");
 unsigned __int64 strlen_alt1(const char*) __asm__("strlen");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -103,7 +102,7 @@ char* Format_7a7fc0(char** a1)
     v20_.v38 = 8;
     v20_.v24 = -65529;
     v20_.v25 = -65528;
-    return GameRoutine_a4dbe0_alt1(v4, v3, 0, &v20_.v20);
+    return task_a4dbe0_rt_alt1(v4, v3, 0, &v20_.v20);
   default:
     v8 = nullptr;
     goto LABEL_10;
@@ -129,7 +128,7 @@ char* Format_7a7fc0(char** a1)
   v20_.v24 = -65529;
   v20_.v25 = -65528;
   ++v1;
-  v8 = GameRoutine_a4dbe0_alt1(v7, v6, 0, &v20_.v20);
+  v8 = task_a4dbe0_rt_alt1(v7, v6, 0, &v20_.v20);
 LABEL_10:
   v9 = strlen_alt1(v1);
   if (v9 >= 1) {
@@ -144,9 +143,9 @@ LABEL_10:
       }
       if (*v14 == 46) {
         if (v14 != v10 && v14 - v1 != -1) {
-          GameRoutine_17d7bc0_alt1((void*)((__int64*)&v20_.v20),
-                                   (unsigned __int8*)v1, v11,
-                                   (__int64)&GameData_21759e0);
+          task_17d7bc0_rt_alt1((void*)((__int64*)&v20_.v20),
+                               (unsigned __int8*)v1, v11,
+                               (__int64)&GameData_21759e0);
           v15 = (char)v20_.v20;
           v16 = v20_.v22;
           v17 = ((unsigned __int8)v20_.v20 & 1) != 0

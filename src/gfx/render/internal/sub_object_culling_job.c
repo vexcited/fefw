@@ -12,7 +12,7 @@ void SubObjectCullingJob_Unknown2_alt1(__int64 a1, int a2) __asm__(
 __int64 Scene_a70700_alt1(_QWORD*, unsigned int, __int64*, int,
                           int) __asm__("Scene_a70700");
 __int64 memset_alt1(__int64, int, unsigned __int64) __asm__("memset");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 __int64 SubObjectCullingJob_Unknown2(__int64 a1, int a2);
 
@@ -37,7 +37,7 @@ __int64 SubObjectCullingJob_Unknown2(__int64 a1, int a2)
 
   v2 = *(_QWORD*)(a1 + 40);
   if (v2 >> 62 != 0) {
-    GameRoutine_60a210_alt1();
+    std_throw_bad_array_new_length_alt1();
   }
   result = (*(__int64 (**)(_QWORD, unsigned __int64, __int64))(
       **(_QWORD**)(*(_QWORD*)(a1 + 8) + 2112LL) + 16LL))(

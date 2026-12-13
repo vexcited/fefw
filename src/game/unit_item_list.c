@@ -4,7 +4,7 @@
 
 __int64 GameHr_65f240(_QWORD, _QWORD);
 __int64 GameHr_65f570(_QWORD, _QWORD);
-__int64 GameRoutine_713120(_WORD*, __int64, __int64, char);
+__int64 UnitItemList_713120_rt(_WORD*, __int64, __int64, char);
 __int64 game_HasActiveSkill_843420(_QWORD, __int64);
 __int64 game_UnitItem_Deserialize(_QWORD, _QWORD);
 extern _UNKNOWN GameData_1b47d74;
@@ -787,7 +787,7 @@ __int64 game_UnitItemList_UpdateMagic_lambda0_Invoke(__int64 a1, _DWORD* a2)
   v3 = *(_WORD**)(a1 + 8);
   result = game_HasActiveSkill_843420(a2, *(_QWORD*)(a1 + 16));
   if ((result & 1) != 0) {
-    result = GameRoutine_713120(
+    result = UnitItemList_713120_rt(
         v3,
         *(_QWORD*)(*(_QWORD*)(*(_QWORD*)(*GameData_212c880[0] + 64) +
                               8LL * (*a2 & 0xFFF)) +

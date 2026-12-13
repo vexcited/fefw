@@ -5,12 +5,10 @@
 #pragma GCC visibility push(hidden)
 
 __int64 CameraAnimObj_5e9560(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_5e9680(_QWORD, _QWORD, float);
-__int64 GameRoutine_5e9780(_QWORD, _QWORD, _QWORD, float);
-__int64 GameRoutine_5f33e0(__int64 a1, __int64 a2, __int64 a3, int a4,
-                           float a5);
-__int64 GameRoutine_5f3800(__int64 a1, __int64 a2, __int64 a3, int a4,
-                           float a5);
+__int64 CameraAnimObj_5e9680_rt(_QWORD, _QWORD, float);
+__int64 CameraAnimObj_5e9780_rt(_QWORD, _QWORD, _QWORD, float);
+__int64 nn_g3d_5f33e0_rt(__int64 a1, __int64 a2, __int64 a3, int a4, float a5);
+__int64 nn_g3d_5f3800_rt(__int64 a1, __int64 a2, __int64 a3, int a4, float a5);
 extern __int64 (**GameData_2136538)();
 extern __int64 (*GameData_1f8d9c0[10])();
 float ModelAnimObj_Destructor(__int64* a1, __int64 a2, float a3);
@@ -624,7 +622,7 @@ __int64 ModelAnimObj_Unknown21(__int64 result)
               v48 = *(_QWORD*)v47;
               *(_DWORD*)(v42 + 24) = *(_DWORD*)(v47 + 8);
               *(_QWORD*)(v42 + 16) = v48;
-              GameRoutine_5e9780(result, v42, v3[6] + 12 * v33, v4);
+              CameraAnimObj_5e9780_rt(result, v42, v3[6] + 12 * v33, v4);
               result =
                   ((__int64 (*)(__int64, _QWORD))GameData_1f8d9c0
                        [3 * ((unsigned __int8)*(_DWORD*)(v3[17] + 4LL) >> 6) +
@@ -638,7 +636,7 @@ __int64 ModelAnimObj_Unknown21(__int64 result)
               v54 = *(_QWORD*)v53;
               *(_DWORD*)(v42 + 24) = *(_DWORD*)(v53 + 8);
               *(_QWORD*)(v42 + 16) = v54;
-              GameRoutine_5e9780(result, v42, v3[6] + 12 * v33, v4);
+              CameraAnimObj_5e9780_rt(result, v42, v3[6] + 12 * v33, v4);
               result =
                   ((__int64 (*)(__int64, _QWORD))GameData_1f8d9c0
                        [3 * ((unsigned __int8)*(_DWORD*)(v3[17] + 4LL) >> 6) +
@@ -660,7 +658,7 @@ __int64 ModelAnimObj_Unknown21(__int64 result)
               *(_DWORD*)(v42 + 40) = *((_DWORD*)v51 + 2);
               *(_QWORD*)(v42 + 32) = v52;
             }
-            GameRoutine_5e9780(result, v42, v3[6] + 12 * v33, v4);
+            CameraAnimObj_5e9780_rt(result, v42, v3[6] + 12 * v33, v4);
             result =
                 ((__int64 (*)(__int64, _QWORD))GameData_1f8d9c0
                      [3 * ((unsigned __int8)*(_DWORD*)(v3[17] + 4LL) >> 6)])(
@@ -669,7 +667,7 @@ __int64 ModelAnimObj_Unknown21(__int64 result)
                         0x700000);
           }
           else {
-            result = GameRoutine_5e9780(result, v42, v3[6] + 12 * v33, v4);
+            result = CameraAnimObj_5e9780_rt(result, v42, v3[6] + 12 * v33, v4);
           }
         }
         goto LABEL_34;
@@ -689,7 +687,8 @@ __int64 ModelAnimObj_Unknown21(__int64 result)
       goto LABEL_34;
     }
   LABEL_33:
-    result = GameRoutine_5e9780(result, v1 + 48 * v32, v3[6] + 12 * v33, v4);
+    result =
+        CameraAnimObj_5e9780_rt(result, v1 + 48 * v32, v3[6] + 12 * v33, v4);
     goto LABEL_34;
   }
   if (*(_WORD*)(result + 100) != 0) {
@@ -713,7 +712,7 @@ __int64 ModelAnimObj_Unknown21(__int64 result)
           LABEL_21:
             v24 = v1 + 48 * i;
           LABEL_22:
-            result = GameRoutine_5e9680(result, v24, v4);
+            result = CameraAnimObj_5e9680_rt(result, v24, v4);
           }
         }
         else {
@@ -741,7 +740,7 @@ __int64 ModelAnimObj_Unknown21(__int64 result)
                 v10 = *(_QWORD*)v9;
                 *(_DWORD*)(v18 + 24) = *(_DWORD*)(v9 + 8);
                 *(_QWORD*)(v18 + 16) = v10;
-                GameRoutine_5e9680(result, v18, v4);
+                CameraAnimObj_5e9680_rt(result, v18, v4);
                 result =
                     ((__int64 (*)(__int64, _QWORD))GameData_1f8d9c0
                          [3 * ((unsigned __int8)*(_DWORD*)(v3[17] + 4LL) >> 6) +
@@ -755,7 +754,7 @@ __int64 ModelAnimObj_Unknown21(__int64 result)
                 v30 = *(_QWORD*)v29;
                 *(_DWORD*)(v18 + 24) = *(_DWORD*)(v29 + 8);
                 *(_QWORD*)(v18 + 16) = v30;
-                GameRoutine_5e9680(result, v18, v4);
+                CameraAnimObj_5e9680_rt(result, v18, v4);
                 result =
                     ((__int64 (*)(__int64, _QWORD))GameData_1f8d9c0
                          [3 * ((unsigned __int8)*(_DWORD*)(v3[17] + 4LL) >> 6) +
@@ -778,7 +777,7 @@ __int64 ModelAnimObj_Unknown21(__int64 result)
                 *(_DWORD*)(v18 + 40) = *((_DWORD*)v27 + 2);
                 *(_QWORD*)(v18 + 32) = v28;
               }
-              GameRoutine_5e9680(result, v18, v4);
+              CameraAnimObj_5e9680_rt(result, v18, v4);
               result =
                   ((__int64 (*)(__int64, _QWORD))GameData_1f8d9c0
                        [3 * ((unsigned __int8)*(_DWORD*)(v3[17] + 4LL) >> 6)])(
@@ -816,7 +815,7 @@ _QWORD* ModelAnimObj_Unknown33(_QWORD* result, __int64 a2, float a3)
     do {
       if ((*(_DWORD*)(*(_QWORD*)(a2 + 88) + v9) & 0x80000000) == 0 &&
           (*(_DWORD*)(*(_QWORD*)(a2 + 88) + v9) & 0x7FFF) != 0x7FFF) {
-        result = (_QWORD*)GameRoutine_5f33e0(
+        result = (_QWORD*)nn_g3d_5f33e0_rt(
             (__int64)v8, v4, v3, *(_DWORD*)(*(_QWORD*)(a2 + 88) + v9) & 0x7FFF,
             a3);
       }
@@ -844,7 +843,7 @@ _QWORD* ModelAnimObj_Unknown35(_QWORD* result, __int64 a2, float a3)
     do {
       if ((*(_DWORD*)(*(_QWORD*)(a2 + 88) + v9) & 0x80000000) == 0 &&
           (*(_DWORD*)(*(_QWORD*)(a2 + 88) + v9) & 0x7FFF) != 0x7FFF) {
-        result = (_QWORD*)GameRoutine_5f3800(
+        result = (_QWORD*)nn_g3d_5f3800_rt(
             (__int64)v8, v4, v3, *(_DWORD*)(*(_QWORD*)(a2 + 88) + v9) & 0x7FFF,
             a3);
       }

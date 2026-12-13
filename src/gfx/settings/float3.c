@@ -12,12 +12,14 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 long double
 _ZNK3gfx8settings14TParamInstanceIN2nn4util8Vector3fEE12EvaluateOverENSt3__18optionalIS4_EES5_f(
     _QWORD, _QWORD, _QWORD, float);
-void __attribute__((noreturn)) GameRoutine_abc340(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 void Float3_abb150(_QWORD* a1, __int64 a2, __int64 a3, __int64 a4, float a5,
                    float a6);
-__int64 GameRoutine_abc0c0_alt1(__int64, _QWORD*, __int64, float) __asm__(
-    "_ZNK3gfx8settings14TParamInstanceIN2nn4util8Vector3fEE12EvaluateOverENSt3_"
-    "_18optionalIS4_EES5_f");
+__int64 gfx_settings_TParamInstance_EvaluateOver_alt1(
+    __int64, _QWORD*, __int64,
+    float) __asm__("_ZNK3gfx8settings14TParamInstanceIN2nn4util8Vector3fEE12Eva"
+                   "luateOverENSt3_"
+                   "_18optionalIS4_EES5_f");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
@@ -26,7 +28,7 @@ __int64 fw_text_String_CopyTerminated_alt1(
     unsigned __int64) __asm__("fw_text_String_CopyTerminated");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 void __attribute__((noreturn))
-GameRoutine_abc340_alt1() __asm__("GameRoutine_abc340");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 
@@ -145,7 +147,7 @@ void Float3_abb150(_QWORD* a1, __int64 a2, __int64 a3, __int64 a4, float a5,
   v23 = v20 - v21;
   if (v20 != v21) {
     if (0xAAAAAAAAAAAAAAABLL * (v23 >> 4) >= 0x555555555555556LL) {
-      GameRoutine_abc340_alt1(),
+      std_vector_throw_length_error_alt1(),
           v27 = COERCE_AS(__typeof__(v27), PSEUDO_REGISTER(__n128, "v0", "=w"));
     }
     v24 = fw_memory_HeapManager_Allocate_alt1(
@@ -162,7 +164,8 @@ void Float3_abb150(_QWORD* a1, __int64 a2, __int64 a3, __int64 a4, float a5,
   v26 = *(_QWORD*)(a3 + 120);
   v39_.v49 = *(_QWORD*)(a3 + 112);
   v39_.v50 = v26;
-  GameRoutine_abc0c0_alt1(a4, &v51_.v51, (__int64)&v38, a6),
+  gfx_settings_TParamInstance_EvaluateOver_alt1(a4, &v51_.v51, (__int64)&v38,
+                                                a6),
       v27 = COERCE_AS(__typeof__(v27), PSEUDO_REGISTER(__n128, "v0", "=w"));
   v28 = ((long double (*)(__int64, long double, long double, float)) *
          (_QWORD*)(*(_QWORD*)a4 + 80LL))(a4, v37, v27, a5),

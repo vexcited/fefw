@@ -2,9 +2,9 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameHr_155cda0(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_155e830(_QWORD, _QWORD);
-__int64 GameHr_1749800(__int64);
+__int64 LayoutAccessor_155cda0_hr(_QWORD, _QWORD, _QWORD);
+__int64 LayoutAccessor_155e830_rt(_QWORD, _QWORD);
+__int64 TelopLevelUp_1749800(__int64);
 __int64 TelopLevelUp_1749970(__int64 result, long double);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 __int64 std___1___shared_weak_count___release_weak();
@@ -842,18 +842,18 @@ __int64 TelopStatusChange_Unknown34(__int64 a1)
   __int64 v2;
   int v3;
 
-  result = GameHr_1749800(a1 + 824);
+  result = TelopLevelUp_1749800(a1 + 824);
   v2 = GameData_22736d0;
   if (GameData_22736d0 != 0 && *(_DWORD*)(GameData_22736d0 + 624) != 2) {
     result = LayoutAccessor_155ea30(GameData_22736d0 + 168);
     if ((result & 1) != 0 || *(_DWORD*)(v2 + 624) != 1) {
-      result = GameHr_155cda0(v2 + 272, "Out", 0);
+      result = LayoutAccessor_155cda0_hr(v2 + 272, "Out", 0);
       if (*(_DWORD*)(v2 + 624) == 1) {
         v3 = 2;
       }
       else {
         LayoutAccessor_155d940(v2 + 272);
-        result = GameRoutine_155e830(v2 + 168, 0);
+        result = LayoutAccessor_155e830_rt(v2 + 168, 0);
         v3 = 1;
       }
       *(_DWORD*)(v2 + 624) = v3;
@@ -959,8 +959,8 @@ __int64 TelopStatusChange_Unknown2(__int64 a1)
                 (float)(8.0))));
         goto LABEL_21;
       }
-      GameRoutine_155e830(v4 + 168, 1);
-      GameHr_155cda0(v4 + 272, "In", 0);
+      LayoutAccessor_155e830_rt(v4 + 168, 1);
+      LayoutAccessor_155cda0_hr(v4 + 272, "In", 0);
       if (*(_DWORD*)(v4 + 624) == 1) {
         v5 = 0;
       }
@@ -985,13 +985,13 @@ __int64 TelopStatusChange_Unknown2(__int64 a1)
                 (float)(1.0))));
         goto LABEL_21;
       }
-      GameHr_155cda0(v4 + 272, "Out", 0);
+      LayoutAccessor_155cda0_hr(v4 + 272, "Out", 0);
       if (*(_DWORD*)(v4 + 624) == 1) {
         v5 = 2;
       }
       else {
         LayoutAccessor_155d940(v4 + 272);
-        GameRoutine_155e830(v4 + 168, 0);
+        LayoutAccessor_155e830_rt(v4 + 168, 0);
         v5 = 1;
       }
       a2 = COERCE_LONG_DOUBLE(

@@ -23,7 +23,7 @@ extern int GameData_21fdee0;
 extern int GameData_21fdf10;
 extern int GameData_21fdf14;
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_a7f560();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 __int64 gfxa_TaskCharaSelfShadow_Impl_draw(__int64 a1, __int64 a2, __int64 a3,
                                            _QWORD* a4, __int64 a5);
 _QWORD* GameHr_a71900(_QWORD* result, __int64, __int64**, int*);
@@ -307,7 +307,7 @@ __int64 gfxa_TaskCharaSelfShadow_Impl_draw(__int64 a1, __int64 a2, __int64 a3,
           v31 = v26 - v70_.v70;
           v32 = v31 + 1;
           if ((unsigned __int64)(v31 + 1) >> 61 != 0) {
-            GameRoutine_a7f560(),
+            std_vector_throw_length_error(),
                 v43 =
                     COERCE_AS(__typeof__(v43),
                               PSEUDO_REGISTER(unsigned long long, "x1", "=r")),

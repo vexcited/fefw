@@ -16,8 +16,8 @@ extern _UNKNOWN* GameData_212ed90;
 extern int* GameData_212ed88;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_d1d6c0(void);
-void __attribute__((noreturn)) GameRoutine_d1d6e0(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_d1d6c0(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_d1d6e0(void);
 __int64* CharacterAnim_d1d300(__int64* result, __int64* a2);
 _QWORD* CharacterAnim_d1d480(__int64** a1, _QWORD* a2, _QWORD* a3);
 __int64 game_zview_CharacterAnim_CommitReduceFlag_lambda0_Invoke(__int64 result,
@@ -266,7 +266,7 @@ __int64* CharacterAnim_d1d300(__int64* result, __int64* a2)
     v8 = v3 - *result;
     v9 = 1 - 0x5555555555555555LL * (v8 >> 2);
     if (v9 > 0x1555555555555555LL) {
-      GameRoutine_d1d6e0();
+      std_vector_throw_length_error_d1d6e0();
     }
     v10 = fw_memory_g_heap_manager_ptr;
     v11 = 0xAAAAAAAAAAAAAAABLL * ((__int64)(v2 - v7) >> 2);
@@ -352,7 +352,7 @@ _QWORD* CharacterAnim_d1d480(__int64** a1, _QWORD* a2, _QWORD* a3)
   v5 = (char*)v4 - (char*)*a1;
   v6 = 1 - 0x3333333333333333LL * (v5 >> 4);
   if (v6 > 0x333333333333333LL) {
-    GameRoutine_d1d6c0();
+    std_vector_throw_length_error_d1d6c0();
   }
   v9 = fw_memory_g_heap_manager_ptr;
   if (0x999999999999999ALL * (((char*)a1[2] - (char*)v3) >> 4) > v6) {

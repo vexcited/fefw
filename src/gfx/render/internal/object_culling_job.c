@@ -6,7 +6,7 @@ __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD);
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_194adf0(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 __int64 ObjectCullingJob_Unknown3_alt1(__int64 result) __asm__(
@@ -20,16 +20,16 @@ void ObjectCullingJob_Unknown2(__int64 a1, int a2);
 __int64 Scene_a70560_alt1(_QWORD*, unsigned int,
                           __int64*) __asm__("Scene_a70560");
 __int64 memset_alt1(__int64, int, unsigned __int64) __asm__("memset");
-void GameRoutine_19433b0_alt1(_QWORD*, int) __asm__(
+void llvm_libcxx_21_libcxx_include_vector_19433b0_alt1(_QWORD*, int) __asm__(
     "llvm_libcxx_21_libcxx_include___vector_19433b0");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 void __attribute__((noreturn))
-GameRoutine_194adf0_alt1() __asm__("GameRoutine_194adf0");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void ObjectCullingJob_Unknown3(_QWORD* a1);
@@ -57,7 +57,7 @@ void ObjectCullingJob_Unknown2(__int64 a1, int a2)
 
   v2 = *(_QWORD*)(a1 + 40);
   if (v2 >> 62 != 0) {
-    GameRoutine_60a210_alt1();
+    std_throw_bad_array_new_length_alt1();
   }
   v5 = (*(__int64 (**)(_QWORD, unsigned __int64, __int64))(
       **(_QWORD**)(*(_QWORD*)(a1 + 8) + 2112LL) + 16LL))(
@@ -113,7 +113,7 @@ void ObjectCullingJob_Unknown2(__int64 a1, int a2)
         }
         if (LANES128(v19).n128_f32[0] >= *(float*)&GameData_2167538) {
         LABEL_22:
-          GameRoutine_19433b0_alt1(
+          llvm_libcxx_21_libcxx_include_vector_19433b0_alt1(
               (_QWORD*)(*(_QWORD*)(*(_QWORD*)(a1 + 24) + 16LL) +
                         32LL * (unsigned int)v11),
               v13);
@@ -574,7 +574,7 @@ void ObjectCullingJob_Unknown3(_QWORD* a1)
       v78 = (v77 >> 4) + 1;
       if (v78 >> 60 != 0) {
       LABEL_118:
-        GameRoutine_194adf0_alt1();
+        std_vector_throw_length_error_alt1();
       }
       v79 = v74 - v76;
       if (v79 >> 3 > v78) {
@@ -589,7 +589,7 @@ void ObjectCullingJob_Unknown3(_QWORD* a1)
       if (v80 != 0) {
         if (v80 >> 60 != 0) {
         LABEL_119:
-          GameRoutine_60a210_alt1();
+          std_throw_bad_array_new_length_alt1();
         }
         v81 = fw_memory_HeapManager_Allocate_alt1(
             *(_QWORD*)fw_memory_g_heap_manager_ptr, 16 * v80, 16, 0);

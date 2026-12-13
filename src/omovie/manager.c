@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_18cd4a0(__int64, __int64);
-__int64 GameRoutine_18cf910(__int64, _QWORD*);
+__int64 omovie_18cd4a0_rt(__int64, __int64);
+__int64 Manager_18cf910_rt(__int64, _QWORD*);
 __int64
     _ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj22EEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS_4hashIS7_EENS_8equal_toIS7_EELb1EEENS_21__unordered_map_equalIS7_SG_SK_SI_Lb1EEENS5_ISG_EEE4findIS7_EENS_15__hash_iteratorIPNS_11__hash_nodeISC_PvEEEERKT_(
         _QWORD);
@@ -72,7 +72,8 @@ _QWORD* GameHr_ad5000(_QWORD*, __int64, unsigned __int64, int);
 __attribute__((swiftcall)) void
 gfx_shader_Archive_CreateShader(PSEUDO_X8, __int64*, __int64, unsigned __int64,
                                 __int64, unsigned __int64);
-__int64* GameRoutine_18d04c0_alt1(_QWORD*, unsigned __int8*) __asm__(
+__int64*
+std_hash_iterator_std_hash_table_find_alt1(_QWORD*, unsigned __int8*) __asm__(
     "_ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_"
     "11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj22EEEEENS_22__"
     "unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS_4hashIS7_EENS_8equal_toIS7_"
@@ -324,8 +325,8 @@ void Manager_18cf910(__int64 a1, __int64 a2)
   } v12_;
   __int64* v14;
 
-  if (GameRoutine_18d04c0_alt1((_QWORD*)(a1 + 144), (unsigned __int8*)a2) ==
-      nullptr) {
+  if (std_hash_iterator_std_hash_table_find_alt1(
+          (_QWORD*)(a1 + 144), (unsigned __int8*)a2) == nullptr) {
     if ((*(_BYTE*)a2 & 1) != 0) {
       fw_text_String_CopyTerminated(v12_.v12, *(_QWORD*)(a2 + 16),
                                     *(_QWORD*)(a2 + 8));
@@ -375,12 +376,12 @@ __int64 Manager_18cfa40(__int64 a1, _QWORD* a2)
   __int64 result;
   __int64 v5;
 
-  if (GameRoutine_18d04c0_alt1((_QWORD*)(a1 + 144), (unsigned __int8*)a2) ==
-      0) {
-    GameRoutine_18cf910(a1, a2);
+  if (std_hash_iterator_std_hash_table_find_alt1((_QWORD*)(a1 + 144),
+                                                 (unsigned __int8*)a2) == 0) {
+    Manager_18cf910_rt(a1, a2);
   }
-  result = (__int64)GameRoutine_18d04c0_alt1((_QWORD*)(a1 + 144),
-                                             (unsigned __int8*)a2);
+  result = (__int64)std_hash_iterator_std_hash_table_find_alt1(
+      (_QWORD*)(a1 + 144), (unsigned __int8*)a2);
   if (result != 0) {
     v5 = result;
     if ((MoviePlayer_18d1b90(*(_QWORD*)(result + 40)) & 1) == 0) {
@@ -430,8 +431,8 @@ __int64 Manager_18cfba0(__int64 a1, _QWORD* a2)
   _QWORD* v9;
   __int64 v10;
 
-  result = (__int64)GameRoutine_18d04c0_alt1((_QWORD*)(a1 + 144),
-                                             (unsigned __int8*)a2);
+  result = (__int64)std_hash_iterator_std_hash_table_find_alt1(
+      (_QWORD*)(a1 + 144), (unsigned __int8*)a2);
   if (result != 0) {
     v3 = result;
     MoviePlayer_18d2310(*(_QWORD*)(result + 40));
@@ -453,8 +454,8 @@ __int64 Manager_18cfba0(__int64 a1, _QWORD* a2)
     *(_QWORD*)(v10 + 8) = v9;
     *(_QWORD*)(v4 + 16592) = v9;
     ++*(_QWORD*)(v4 + 16608);
-    result = (__int64)GameRoutine_18d04c0_alt1((_QWORD*)(a1 + 144),
-                                               (unsigned __int8*)a2);
+    result = (__int64)std_hash_iterator_std_hash_table_find_alt1(
+        (_QWORD*)(a1 + 144), (unsigned __int8*)a2);
     if (result != 0) {
       result = omovie_18d0c60(a1 + 144, result);
     }

@@ -21,7 +21,7 @@ __int64 game_telop_1767f90(_QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 extern __int64 (*GameData_20c2420[])();
-void __attribute__((noreturn)) GameRoutine_6881c0(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error_6881c0(_QWORD);
 _QWORD*
 game_telop_TelopSkillLearnIndividually_CreateBind_lambda0_Clone(_QWORD* a1);
 _QWORD* game_telop_TelopSkillLearnIndividually_CreateBind_lambda0_CloneInto(
@@ -66,25 +66,25 @@ extern __int64 GameData_2131678;
 extern __int64 fw_memory_g_heap_manager;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn))
-GameRoutine_6881c0_alt1(void) __asm__("GameRoutine_6881c0");
-void __attribute__((noreturn)) GameRoutine_6e3e20(_QWORD);
-void __attribute__((noreturn)) GameRoutine_705570(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_6881c0_alt1(
+    void) __asm__("std_vector_throw_length_error_6881c0");
+void __attribute__((noreturn)) std_vector_throw_length_error_6e3e20(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error_705570(void);
 __int64 game_telop_TelopSkillLearnIndividually_CreateBind_alt1(
     __int64 a1, __int64 (**a2)(), __int64** a3,
     __int64 a4) __asm__("game_telop_TelopSkillLearnIndividually_CreateBind");
 _BYTE* game_telop_TelopSkillLearnIndividually_CreateBind_lambda0_Invoke_alt1(
     __int64* a1, __int64* a2) __asm__("game_telop_TelopSkillLearnIndividually_"
                                       "CreateBind_lambda0_Invoke");
-__int64* GameRoutine_1760e40_alt1(__int64,
-                                  unsigned int) __asm__("game_telop_1760e40");
-__int64* GameRoutine_1780160_alt1(
+__int64* game_telop_1760e40_rt_alt1(__int64,
+                                    unsigned int) __asm__("game_telop_1760e40");
+__int64* void_std_vector_assign_with_size_1780160_alt1(
     __int64* result, __int64, __int64,
     unsigned __int64) __asm__("_ZNSt3__16vectorIPN4game11UnrecoveredILj14EEENS_"
                               "9allocatorIS4_EEE18__assign_with_"
                               "sizeB8nn210108IPS4_S9_EEvT_T0_l");
-__int64 GameRoutine_17644e0_alt1(__int64*, __int64, __int64,
-                                 __int64) __asm__("game_telop_17644e0");
+__int64 game_telop_17644e0_rt_alt1(__int64*, __int64, __int64,
+                                   __int64) __asm__("game_telop_17644e0");
 __int64 GameRoutine_1841190_alt1(__int64,
                                  unsigned __int8) __asm__("GameHr_1841190");
 __int64 GameRoutine_1841470_alt1(__int64,
@@ -106,20 +106,21 @@ ui_LayoutAccessor_FindPane_alt1(__int64*,
                                 __int64) __asm__("ui_LayoutAccessor_FindPane");
 void GameRoutine_1374b10_alt1(__int64, int) __asm__("GameHr_1374b10");
 void GameRoutine_1378190_alt1(__int64, const char*) __asm__("GameHr_1378190");
-void GameRoutine_1765aa0_alt1(__int64*,
-                              __int64) __asm__("TelopSkillLearn_1765aa0");
+void TelopSkillLearn_1765aa0_rt_alt1(__int64*, __int64) __asm__(
+    "TelopSkillLearn_1765aa0");
 void Se_80e330_alt1(__int64, const char*) __asm__("Se_80e330");
 void TelopSkillLearn_1765940_alt1(_QWORD*,
                                   __int64) __asm__("TelopSkillLearn_1765940");
 void __attribute__((noreturn))
-GameRoutine_6881c0_alt2() __asm__("GameRoutine_6881c0");
+std_vector_throw_length_error_6881c0_alt2() __asm__(
+    "std_vector_throw_length_error_6881c0");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64 TelopSkillLearnIndividually_Unknown62(__int64 result, int* a2,
                                               _BYTE* a3);
 void game_telop_TelopSkillLearnIndividually_CreateBind_lambda0_Invoke(
     __int64* a1, __int64* a2);
-__int64* GameRoutine_7fb7c0_alt1(
+__int64* void_std_vector_assign_with_size_7fb7c0_alt1(
     __int64* result, __int64, __int64,
     unsigned __int64) __asm__("_ZNSt3__"
                               "16vectorIN4game16UnrecoveredValueILj0ELm4ELm4EEE"
@@ -129,12 +130,14 @@ __int64 ProcList_9bd480_alt1(__int64) __asm__("ProcList_9bd480");
 __int64
 game_ProcList_Call_9bcfa0_alt1(__int64,
                                __int64) __asm__("game_ProcList_Call_9bcfa0");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_6e3e20_alt1() __asm__("GameRoutine_6e3e20");
+std_vector_throw_length_error_6e3e20_alt1() __asm__(
+    "std_vector_throw_length_error_6e3e20");
 void __attribute__((noreturn))
-GameRoutine_705570_alt1() __asm__("GameRoutine_705570");
+std_vector_throw_length_error_705570_alt1() __asm__(
+    "std_vector_throw_length_error_705570");
 __int64 game_telop_TelopSkillLearnIndividually_CreateBind(__int64 a1,
                                                           __int64 (**a2)(),
                                                           __int64* a3,
@@ -249,7 +252,7 @@ __int64 game_telop_TelopSkillLearnIndividually_CreateBind(__int64 a1,
             v15 = (__int64)&v11[-v10] >> 3;
             v16 = v15 + 1;
             if ((unsigned __int64)(v15 + 1) >> 61 != 0) {
-              GameRoutine_705570_alt1();
+              std_vector_throw_length_error_705570_alt1();
             }
             if ((__int64)(v12 - v10) >> 2 > v16) {
               v16 = (__int64)(v12 - v10) >> 2;
@@ -262,7 +265,7 @@ __int64 game_telop_TelopSkillLearnIndividually_CreateBind(__int64 a1,
             }
             if (v17 != 0) {
               if (v17 >> 61 != 0) {
-                GameRoutine_60a210_alt1();
+                std_throw_bad_array_new_length_alt1();
               }
               v18 = fw_memory_HeapManager_Allocate_alt1(
                   *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v17, 16, 0);
@@ -306,7 +309,7 @@ __int64 game_telop_TelopSkillLearnIndividually_CreateBind(__int64 a1,
   v64_.v66 = 0;
   v64_.v67 = 0;
   if (&v64_.v64 != (__int64 (***)(void))(v22 + 768)) {
-    GameRoutine_7fb7c0_alt1(
+    void_std_vector_assign_with_size_7fb7c0_alt1(
         (__int64*)&v64_.v64, *(_QWORD*)(v22 + 768), *(_QWORD*)(v22 + 776),
         (__int64)(*(_QWORD*)(v22 + 776) - *(_QWORD*)(v22 + 768)) >> 2);
   }
@@ -366,7 +369,7 @@ __int64 game_telop_TelopSkillLearnIndividually_CreateBind(__int64 a1,
       goto LABEL_44;
     }
   LABEL_85:
-    GameRoutine_6e3e20_alt1();
+    std_vector_throw_length_error_6e3e20_alt1();
   }
   v50 = *(_QWORD*)(v22 + 856);
   v38 = v29;
@@ -475,7 +478,7 @@ LABEL_51:
       goto LABEL_78;
     }
   LABEL_86:
-    GameRoutine_6881c0_alt2();
+    std_vector_throw_length_error_6881c0_alt2();
   }
   if (v11 == (char*)v10) {
     v44 = 0;
@@ -558,7 +561,7 @@ __int64 TelopSkillLearnIndividually_Unknown62(__int64 result, int* a2,
         }
       }
       v11 = (_QWORD*)result;
-      v12 = GameRoutine_1760e40_alt1(result, 0x13u);
+      v12 = game_telop_1760e40_rt_alt1(result, 0x13u);
       LayoutAccessor_1562cf0_alt1((__int64)v12, "MasterySkill");
       v13 = ui_LayoutAccessor_FindPane_alt1(v12, (__int64)"Icon00");
       if (v13 != 0) {
@@ -587,7 +590,7 @@ __int64 TelopSkillLearnIndividually_Unknown62(__int64 result, int* a2,
       v19 = v11[146];
       v20 = *(_QWORD*)(v9 + 48);
       v26[4] = 0;
-      result = GameRoutine_17644e0_alt1(v12, v19, v20, (__int64)v26);
+      result = game_telop_17644e0_rt_alt1(v12, v19, v20, (__int64)v26);
       v21 = v11[147];
       v22 = v11[148];
       v23 = v11;
@@ -759,7 +762,7 @@ game_telop_TelopSkillLearnIndividually_CreateBind_lambda0_Clone(_QWORD* a1)
   v8 = v7 - v5;
   if (v7 != v5) {
     if (v8 < 0) {
-      GameRoutine_6881c0(v3);
+      std_vector_throw_length_error_6881c0(v3);
     }
     v9 = fw_memory_HeapManager_Allocate(*v2, v7 - v5, 16, 0);
     v10 = v9 + v8;
@@ -795,7 +798,7 @@ _QWORD* game_telop_TelopSkillLearnIndividually_CreateBind_lambda0_CloneInto(
   v7 = v5 - v6;
   if (v5 != v6) {
     if (v7 < 0) {
-      GameRoutine_6881c0(result);
+      std_vector_throw_length_error_6881c0(result);
     }
     v8 = fw_memory_HeapManager_Allocate(*(_QWORD*)fw_memory_g_heap_manager_ptr,
                                         v5 - v6, 16, 0);
@@ -1056,13 +1059,14 @@ void game_telop_TelopSkillLearnIndividually_CreateBind_lambda0_Invoke(
   }
   else {
     if ((v16 & 0x8000000000000000LL) != 0) {
-      GameRoutine_6881c0_alt2();
+      std_vector_throw_length_error_6881c0_alt2();
     }
     v17 = fw_memory_HeapManager_Allocate_alt1(*v4, v15 - v14, 16, 0);
     v18 = v17 + v16;
     memcpy_alt1(v17, v14, v16);
   }
-  GameRoutine_1780160_alt1((__int64*)(v5 + 1176), v17, v18, (v18 - v17) >> 3);
+  void_std_vector_assign_with_size_1780160_alt1((__int64*)(v5 + 1176), v17, v18,
+                                                (v18 - v17) >> 3);
   if (v17 != 0) {
     v19 = 128;
     if (*(_QWORD*)(*v4 + 200) == 0) {
@@ -1071,7 +1075,7 @@ void game_telop_TelopSkillLearnIndividually_CreateBind_lambda0_Invoke(
     nn_mem_StandardAllocator_Free_alt2(*v4 + v19, v17);
   }
   TelopSkillLearn_1765940_alt1((_QWORD*)v5, a1[5]);
-  GameRoutine_1765aa0_alt1((__int64*)v5, a1[1]);
+  TelopSkillLearn_1765aa0_rt_alt1((__int64*)v5, a1[1]);
 }
 
 __int64

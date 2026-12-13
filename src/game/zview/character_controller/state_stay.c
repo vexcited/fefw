@@ -19,7 +19,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212ec58[2];
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_cfa280(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 __int64 StateStay_Unknown3(__int64 a1);
 _QWORD* StateStay_Unknown5(_QWORD* result);
 __int64 StateStay_Unknown4(__int64 a1);
@@ -30,10 +30,10 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_cfa280_alt1() __asm__("GameRoutine_cfa280");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 
@@ -248,7 +248,7 @@ __int64 StateStay_Unknown3(__int64 a1)
   v45 = v44 + 1;
   if ((unsigned __int64)(v44 + 1) >> 61 != 0) {
   LABEL_58:
-    GameRoutine_cfa280_alt1();
+    std_vector_throw_length_error_alt1();
   }
   v46 = v39 - v42;
   if (v46 >> 2 > v45) {
@@ -268,7 +268,7 @@ __int64 StateStay_Unknown3(__int64 a1)
       goto LABEL_47;
     }
   LABEL_59:
-    GameRoutine_60a210_alt1();
+    std_throw_bad_array_new_length_alt1();
   }
   v49 = 0;
 LABEL_47:

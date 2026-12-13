@@ -362,7 +362,7 @@ __int64* UnitSkillList_859210(__int64 a1, unsigned int* a2);
 __int64 GameRoutine_6fc510_alt1(__int64) __asm__("GameHr_6fc510");
 __int64 game_Unit_SkillList_CountActive_alt1(__int64, _QWORD*) __asm__(
     "game_Unit_SkillList_CountActive");
-void GameRoutine_66dd60_alt1(__int64*, unsigned __int64, _DWORD*) __asm__(
+void std_vector_append_alt1(__int64*, unsigned __int64, _DWORD*) __asm__(
     "_ZNSt3__16vectorIN4game16UnrecoveredValueILj0ELm4ELm4EEENS_9allocatorIS3_"
     "EEE8__appendEmRKS3_");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
@@ -1624,7 +1624,7 @@ bool UnitSkillList_843ae0(_DWORD* a1, __int64 a2, _WORD* a3)
     if (v9 != v8) {
       v36 = 0;
       v10 = a2;
-      GameRoutine_66dd60_alt1(&v32_.v32, (v9 - v8) >> 2, &v36);
+      std_vector_append_alt1(&v32_.v32, (v9 - v8) >> 2, &v36);
       v8 = *(_QWORD*)(v7 + 200);
       v9 = *(_QWORD*)(v7 + 208);
       a2 = v10;
@@ -1646,7 +1646,7 @@ bool UnitSkillList_843ae0(_DWORD* a1, __int64 a2, _WORD* a3)
     v16 = (v32_.v33 - v32_.v32) >> 2;
     if (v15 > v16) {
       v36 = 0;
-      GameRoutine_66dd60_alt1(&v32_.v32, v15 - v16, &v36);
+      std_vector_append_alt1(&v32_.v32, v15 - v16, &v36);
       v13 = *v12;
       v14 = v12[1];
     }

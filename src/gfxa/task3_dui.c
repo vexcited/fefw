@@ -25,8 +25,8 @@ __int64 gfxa_Task3DUI_Impl_draw_alt1(
 __int64 GameRoutine_a738c0_alt1(__int64, __int64, int) __asm__("GameHr_a738c0");
 __int64 GameRoutine_a73d40_alt1(__int64 result,
                                 __int64) __asm__("GameHr_a73d40");
-__int64 GameRoutine_a73e50_alt1(__int64 result,
-                                __int64) __asm__("gfx_render_a73e50");
+__int64 gfx_render_a73e50_rt_alt1(__int64 result,
+                                  __int64) __asm__("gfx_render_a73e50");
 __int64 gxc_NvnStateCache_BindBlendState_alt1(__int64 result, int) __asm__(
     "gxc_NvnStateCache_BindBlendState");
 __int64 gxc_NvnStateCache_BindDepthStencilState_alt1(
@@ -692,7 +692,7 @@ LABEL_6:
         v54 = COERCE_AS(__typeof__(v54),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   }
-  GameRoutine_a73e50_alt1(*((_QWORD*)a5 + 2), (__int64)a4),
+  gfx_render_a73e50_rt_alt1(*((_QWORD*)a5 + 2), (__int64)a4),
       v11 = COERCE_AS(__typeof__(v11),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v15 = COERCE_AS(__typeof__(v15),

@@ -4,8 +4,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_d56ba0(PSEUDO_X8, _QWORD, _QWORD,
-                                                   _QWORD, float);
+__attribute__((swiftcall)) void game_zview_d56ba0_rt(PSEUDO_X8, _QWORD, _QWORD,
+                                                     _QWORD, float);
 __attribute__((swiftcall)) void game_zview_d57000(PSEUDO_X8, _QWORD, _QWORD,
                                                   _QWORD, _QWORD, _QWORD);
 __int64
@@ -37,7 +37,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212ed48[5];
 void StateGuard_f4fdb0(_QWORD* a1);
 __n128 StateGuard_f4feb0_alt1(_QWORD* a1) __asm__("StateGuard_f4feb0");
-_QWORD* GameRoutine_d47980_alt1(__int64*, _QWORD*) __asm__(
+_QWORD* std_shared_ptr_std_vector_emplace_back_alt1(__int64*, _QWORD*) __asm__(
     "_ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj6EEEEENS_"
     "9allocatorIS5_EEE12emplace_backIJRKS5_EEERS5_DpOT_");
 __attribute__((swiftcall)) void game_zview_d56ba0(PSEUDO_X8, __int64, __int64,
@@ -214,7 +214,7 @@ __int64 StateGuard_f4f8b0(__int64 a1, __int64** a2, char a3)
     v19 = *(_QWORD*)(v18 + 456);
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v14 + 8), 1u,
                               memory_order_relaxed);
-    GameRoutine_d47980_alt1((__int64*)(v19 + 8), &v45_.v45);
+    std_shared_ptr_std_vector_emplace_back_alt1((__int64*)(v19 + 8), &v45_.v45);
     v20 = v45_.v46;
     if (v45_.v46 != 0 &&
         atomic_fetch_add((atomic_ullong* volatile)(v45_.v46 + 8),

@@ -3,9 +3,9 @@
 #pragma GCC visibility push(hidden)
 
 __int64 _Z15GameStub_606010v(_QWORD);
-__int64 GameRoutine_606190(_QWORD, _QWORD);
+__int64 RenderTargetTextureInfo_606190_rt(_QWORD, _QWORD);
 __int64 _Z15GameStub_606680v(_QWORD);
-__int64 GameRoutine_606770(_QWORD, _QWORD);
+__int64 RenderTargetTextureInfo_606770_rt(_QWORD, _QWORD);
 extern _UNKNOWN** GameData_2130ef8;
 extern __int64* GameData_2130f00[5];
 extern __int64* GameData_21361d0[2];
@@ -22,8 +22,8 @@ __int64 RenderTargetTextureInfo_Unknown3(__int64 a1, __int64 a2)
 
   result = (*(__int64 (**)(__int64))(*(_QWORD*)a1 + 48LL))(a1);
   if ((result & 1) != 0) {
-    GameRoutine_606190(a1 + 136, a2);
-    GameRoutine_606770(a1 + 64, a2);
+    RenderTargetTextureInfo_606190_rt(a1 + 136, a2);
+    RenderTargetTextureInfo_606770_rt(a1 + 64, a2);
     result = ((__int64 (*)(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
                            _QWORD))*GameData_2130ef8)(
         *(_QWORD*)(a1 + 24), *(_QWORD*)(a1 + 32), *(_QWORD*)(a1 + 40),

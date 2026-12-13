@@ -16,13 +16,13 @@ extern __int64 GameData_212dc38[7];
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212eba8[8];
 extern __int64* GameData_212edb0[9];
-__attribute__((swiftcall)) void GameRoutine_d31ee0(PSEUDO_X8, _QWORD,
-                                                   unsigned int);
+__attribute__((swiftcall)) void
+CameraStateCircleHub_d31ee0_rt(PSEUDO_X8, _QWORD, unsigned int);
 _QWORD* CameraStateCircleHub_Unknown2(__int64 a1);
 __int64
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
         _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_60a020(_QWORD, _QWORD);
+__int64 fw_text_String_Assign_terminated_text(_QWORD, _QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 __int64 game_HashString(_QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -153,7 +153,7 @@ _QWORD* CameraStateCircleHub_Unknown2(__int64 a1)
   if (previous != v18) {
     *(_DWORD*)(a1 + 992) = v18;
     *(_QWORD*)(a1 + 1100) = 0;
-    GameRoutine_d31ee0((void*)(&v26_.v26), a1, previous);
+    CameraStateCircleHub_d31ee0_rt((void*)(&v26_.v26), a1, previous);
     v19 = v26_.v31;
     *(_QWORD*)(a1 + 1028) = v26_.v30;
     *(_QWORD*)(a1 + 1036) = v19;
@@ -164,8 +164,8 @@ _QWORD* CameraStateCircleHub_Unknown2(__int64 a1)
     v21 = v26_.v29;
     *(_QWORD*)(a1 + 1012) = v26_.v28;
     *(_QWORD*)(a1 + 1020) = v21;
-    result =
-        (GameRoutine_d31ee0((void*)(&v26_.v26), a1, v18), (void*)(&v26_.v26));
+    result = (CameraStateCircleHub_d31ee0_rt((void*)(&v26_.v26), a1, v18),
+              (void*)(&v26_.v26));
     v22 = v26_.v31;
     v23 = v26_.v28;
     *(_QWORD*)(a1 + 1072) = v26_.v29;
@@ -255,7 +255,7 @@ CameraStateCircleHub_d31ee0(PSEUDO_X8 x8_, __int64 a1, unsigned int a2)
   else {
     v11 = v9;
   }
-  GameRoutine_60a020(v40_.v40, v11);
+  fw_text_String_Assign_terminated_text(v40_.v40, v11);
   if (*(_DWORD*)(GameData_21d96b8 + 8) != 2) {
     _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_plt(
         v40_.v40, &GameData_1af5c1d, 14);

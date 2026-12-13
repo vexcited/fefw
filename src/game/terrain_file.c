@@ -27,7 +27,7 @@ void _ZN4game8DataFileINS_11TerrainDataES1_E12AddShortHashEjPS1_(__int64,
                                                                  unsigned int,
                                                                  __int64);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_693e60();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void TerrainFile_Unknown4(_QWORD* a1);
 
@@ -452,7 +452,7 @@ LABEL_99:
             v62 = ((GameData_21c9b50 - GameData_21c9b48) >> 4) + 1;
             if (v62 >> 60 != 0) {
             LABEL_231:
-              GameRoutine_693e60();
+              std_vector_throw_length_error();
             }
             v63 = GameData_21c9b58 - GameData_21c9b48;
             if ((GameData_21c9b58 - GameData_21c9b48) >> 3 > v62) {

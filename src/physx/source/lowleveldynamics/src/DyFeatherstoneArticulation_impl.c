@@ -14,7 +14,7 @@ float physx_Dy_setupComplexLimit_alt1(
     __int64 a1, __int64 a2, unsigned int a3, float* a4, __int64 a5, __int64 a6,
     float a7, float a8, float a9,
     float a10) __asm__("physx_Dy_setupComplexLimit");
-unsigned __int64 GameRoutine_327da0_alt1(
+unsigned __int64 physx_source_lowleveldynamics_src_327da0_rt_alt1(
     unsigned __int64 result, __int64, unsigned int, float*, float32x4_t*,
     unsigned int, float*,
     float*) __asm__("physx_source_lowleveldynamics_src_327da0");
@@ -792,8 +792,8 @@ float physx_Dy_setupComplexLimit(unsigned __int64 a1, __int64 a2,
   *((float*)&v23 + 1) = -v13;
   *((_QWORD*)&v23 + 1) = COERCE_UNSIGNED_INT(-v19);
   *(_OWORD*)&v41[2] = v23;
-  GameRoutine_327da0_alt1(a1, a2, v20, (float*)v42, &v47_.v47, a3, (float*)v41,
-                          v43_.v43);
+  physx_source_lowleveldynamics_src_327da0_rt_alt1(
+      a1, a2, v20, (float*)v42, &v47_.v47, a3, (float*)v41, v43_.v43);
   v24 = v47_.v48;
   v25 = v47_.v49;
   v26 = *a4;

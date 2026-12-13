@@ -11,7 +11,7 @@ __int64 Sound3DEngine_277550(__int64* a1, __int64 a2, __int64 a3,
 __int64 Sound3DEngine_2776b0_alt1(__int64, __int64, __int64, float32x4_t*,
                                   float32x2_t*,
                                   float*) __asm__("Sound3DEngine_2776b0");
-float* GameHr_277830(float* result, float, __int64, float*);
+float* Sound3DEngine_277830_hr(float* result, float, __int64, float*);
 float GameHr_2775e0(float*, _DWORD*, __int64, __int64, __int64, float);
 float atan2f(void);
 float cosf(float);
@@ -169,7 +169,7 @@ LABEL_4:
         if ((v15 & 0x10) != 0) {
         LABEL_43:
           HIDWORD(v27) = 0;
-          GameHr_277830((float*)&v27 + 1, v26, a3, (float*)v19);
+          Sound3DEngine_277830_hr((float*)&v27 + 1, v26, a3, (float*)v19);
           v23 = a2[3];
           v24 = *((float*)&v27 + 1);
           a2[4] = *(float*)(a3 + 76);

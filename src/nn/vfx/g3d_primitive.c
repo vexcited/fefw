@@ -2,8 +2,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__int64 GameRoutine_5e9020(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_5e90c0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 G3DPrimitive_5e9020_rt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 G3DPrimitive_5e90c0_rt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 G3dPrimitive_Unknown2(__int64 a1, int a2);
 __int64 G3dPrimitive_Unknown3(__int64 a1, int a2);
 __int64 G3dPrimitive_Unknown4(__int64 a1, __int64 a2, int a3);
@@ -73,8 +73,8 @@ __int64 G3dPrimitive_Unknown11(__int64 result, __int64 a2, unsigned int a3,
     if (a4 < v6) {
       v6 = a4;
     }
-    return GameRoutine_5e9020(v5 + 56LL * v6, a2, 0,
-                              *(unsigned __int16*)(v5 + 56LL * v6 + 52), a3);
+    return G3DPrimitive_5e9020_rt(
+        v5 + 56LL * v6, a2, 0, *(unsigned __int16*)(v5 + 56LL * v6 + 52), a3);
   }
   return result;
 }
@@ -93,9 +93,9 @@ __int64 G3dPrimitive_Unknown12(__int64 result, __int64 a2, unsigned int a3,
     if (a5 < v7) {
       v7 = a5;
     }
-    return GameRoutine_5e90c0(v6 + 56LL * v7, a2, 0,
-                              *(unsigned __int16*)(v6 + 56LL * v7 + 52), a3,
-                              a4);
+    return G3DPrimitive_5e90c0_rt(v6 + 56LL * v7, a2, 0,
+                                  *(unsigned __int16*)(v6 + 56LL * v7 + 52), a3,
+                                  a4);
   }
   return result;
 }

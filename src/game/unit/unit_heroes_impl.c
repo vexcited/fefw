@@ -25,7 +25,7 @@ extern __int64 game_GameModeData_instance_;
 extern __int64 msg_MessageManager_instance_;
 extern __int64* GameData_212e348;
 extern char GameData_1a9f09e;
-void __attribute__((noreturn)) GameRoutine_1288b50(void);
+void __attribute__((noreturn)) std_vector_throw_out_of_range(void);
 __int64 UnitHeroes_6828a0_alt1(__int64 a1) __asm__("UnitHeroes_6828a0");
 __int64 UnitHeroes_6d2b90(__int64 a1, unsigned __int8* a2);
 bool UnitHeroes_6d2c90(__int64 a1, __int64* a2);
@@ -36,8 +36,7 @@ game_UnitPool_Find_6ead60_alt1(__int64*,
                                _DWORD*) __asm__("game_UnitPool_Find_6ead60");
 __int64 GameRoutine_975940_alt1(__int64) __asm__("GameHr_975940");
 __int64 game_GetHero_alt1(unsigned __int8) __asm__("game_GetHero");
-char* GameRoutine_a4dbe0_alt1(__int64, _BYTE*, char,
-                              void*) __asm__("task_a4dbe0");
+char* task_a4dbe0_rt_alt1(__int64, _BYTE*, char, void*) __asm__("task_a4dbe0");
 void* game_97b2f0(__int64);
 char* UnitHeroes_6828a0(unsigned __int8 a1);
 
@@ -152,7 +151,7 @@ LABEL_12:
   v15_.v31 = 0;
   v15_.v16 = -65529;
   v15_.v17 = -65528;
-  return GameRoutine_a4dbe0_alt1(v10, v12, 0, v15_.v15);
+  return task_a4dbe0_rt_alt1(v10, v12, 0, v15_.v15);
 }
 
 __int64 UnitHeroes_6d2b90(__int64 a1, unsigned __int8* a2)
@@ -764,7 +763,7 @@ LABEL_97:
   v88 = (int)v87 - 1;
   if (v88 >= v86 >> 3) {
   LABEL_94:
-    GameRoutine_1288b50();
+    std_vector_throw_out_of_range();
   }
   v89 = *(_QWORD*)(v85 + 8 * v88);
   v90 = *(_QWORD*)(a1 + 392);

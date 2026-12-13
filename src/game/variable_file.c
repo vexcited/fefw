@@ -34,7 +34,7 @@ extern __int64 GameData_21ed570;
 extern char GameData_1a9f09e;
 extern int GameData_21ed5b0;
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_834b20();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __attribute__((noreturn)) String_60a1d0();
 void VariableFile_Unknown4();
 char* VariableFile_83cd00(char* result, char* a2, unsigned __int64 a3,
@@ -420,7 +420,7 @@ void VariableFile_Unknown4()
         v49 = v48 + 1;
         if ((unsigned __int64)(v48 + 1) >> 61 != 0) {
         LABEL_308:
-          GameRoutine_834b20();
+          std_vector_throw_length_error();
         }
         v50 = GameData_21ed570 - GameData_21ed560;
         v51 = v24;

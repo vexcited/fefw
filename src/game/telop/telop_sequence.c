@@ -4,7 +4,8 @@
 
 #pragma GCC visibility push(hidden)
 
-__attribute__((swiftcall)) void GameRoutine_1560070(PSEUDO_X8, _QWORD, _QWORD);
+__attribute__((swiftcall)) void LayoutAccessor_1560070_rt(PSEUDO_X8, _QWORD,
+                                                          _QWORD);
 __int64 GameHr_173fe30(__int64);
 __int64 LayoutAccessor_155cda0(_QWORD, _QWORD, _QWORD);
 __int64 LayoutAccessor_155d940(_QWORD);
@@ -79,8 +80,8 @@ __int64 ui_LayoutAccessor_SetPriority_alt1(__int64 result, int) __asm__(
 const char*
 TelopSequence_1374e00_alt3(__int64) __asm__("TelopSequence_1374e00");
 float LayoutAccessor_155d940_alt1(__int64*) __asm__("LayoutAccessor_155d940");
-void GameRoutine_1374ee0_alt1(__int64*,
-                              const char*) __asm__("TelopSequence_1374ee0");
+void TelopSequence_1374ee0_rt_alt1(__int64*, const char*) __asm__(
+    "TelopSequence_1374ee0");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64 TelopSequence_1374cc0(__int64 a1, char a2);
@@ -114,7 +115,7 @@ const char* TelopSequence_1375430(__int64* a1);
 extern __int64* GameData_212c010[3];
 extern __int64 GameData_212c470;
 extern __int64 GameData_2265ed8;
-__int64 GameHr_155cda0(_QWORD, _QWORD, _QWORD);
+__int64 LayoutAccessor_155cda0_hr(_QWORD, _QWORD, _QWORD);
 __int64 TelopSequence_1374cc0_alt2(_BYTE*, char);
 __int64 TelopSequence_1375d10(_DWORD* a1);
 
@@ -289,7 +290,7 @@ const char* TelopSequence_1374e00(__int64* a1)
               (__int64)v7_.v8);
         }
         if (v5 != 0 && (a1[100] & 1) == 0) {
-          GameRoutine_1374ee0_alt1(a1, v3);
+          TelopSequence_1374ee0_rt_alt1(a1, v3);
           result = (const char*)LayoutAccessor_155cda0_alt1((__int64)(a1 + 55),
                                                             "In", nullptr);
           *((_BYTE*)a1 + 800) = 1;
@@ -1098,7 +1099,7 @@ __int64 TelopSequence_1375d10(_DWORD* a1)
         *((_BYTE*)a1 + 336) == 1 &&
             ((v9 & 2) != 0 || (*(_BYTE*)(GameData_2265ed8 + 944) & 8) != 0)) {
       LayoutAccessor_155d940(a1 + 110);
-      result = GameHr_155cda0(a1 + 110, "Out", 0);
+      result = LayoutAccessor_155cda0_hr(a1 + 110, "Out", 0);
       goto LABEL_25;
     }
   LABEL_17:

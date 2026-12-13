@@ -35,7 +35,7 @@ extern __int64 GameData_21f1728;
 extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64 game_GameModeData_instance_;
-void __attribute__((noreturn)) GameRoutine_60a1d0(_QWORD);
+void __attribute__((noreturn)) String_60a1d0_rt(_QWORD);
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
 __int64 TimelineFile_Unknown5_alt1() __asm__("TimelineFile_Unknown5");
@@ -80,15 +80,16 @@ extern int GameData_21f1700;
 extern _UNALIGNED_INT32 GameData_21f1752;
 unsigned __int64 game_anonymous_898560(__int64, __int64);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_60a310_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_function_call_alt1() __asm__(
     "_ZNSt3__125__throw_bad_function_callB8nn210108Ev");
-void __attribute__((noreturn)) GameRoutine_892b20();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void __attribute__((noreturn)) String_60a1d0();
 unsigned __int64 TimelineFile_Unknown4();
 __attribute__((swiftcall)) void TimelineFile_890540(PSEUDO_X8 x8_,
                                                     __int64 result);
 __int64 TimelineFile_89a7a0();
-__int64* GameRoutine_898dc0_alt1(_QWORD*, unsigned __int8*) __asm__(
+__int64*
+std_hash_iterator_std_hash_table_find_alt1(_QWORD*, unsigned __int8*) __asm__(
     "_ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_"
     "11char_traitsIcEENS_9allocatorIcEEEEPN4game11UnrecoveredILj3EEEEENS_22__"
     "unordered_map_hasherIS7_NS_4pairIKS7_SB_EENS_4hashIS7_EENS_8equal_toIS7_"
@@ -535,7 +536,7 @@ unsigned __int64 TimelineFile_Unknown4()
             }
           }
         LABEL_237:
-          GameRoutine_60a310_alt1();
+          std_throw_bad_function_call_alt1();
         }
       LABEL_76:
         v53 += 8;
@@ -929,7 +930,7 @@ unsigned __int64 TimelineFile_Unknown4()
               v132 = (GameData_21f1728 - GameData_21f1720) >> 3;
               v133 = v132 + 1;
               if ((unsigned __int64)(v132 + 1) >> 61 != 0) {
-                GameRoutine_892b20();
+                std_vector_throw_length_error();
               }
               v134 = GameData_21f1730 - GameData_21f1720;
               if ((GameData_21f1730 - GameData_21f1720) >> 2 > v133) {
@@ -1170,7 +1171,8 @@ __int64* TimelineFile_890160(const char* a1)
   memcpy_alt1((__int64)v4, (__int64)a1, v3);
 LABEL_10:
   v4[v3] = 0;
-  result = GameRoutine_898dc0_alt1(&GameData_21f16e0, (unsigned __int8*)v9_.v9);
+  result = std_hash_iterator_std_hash_table_find_alt1(&GameData_21f16e0,
+                                                      (unsigned __int8*)v9_.v9);
   if ((v9_.v9[0] & 1) != 0 && v9_.v10 != nullptr) {
     v7 = result;
     v8 = 128;
@@ -1300,7 +1302,7 @@ __attribute__((swiftcall)) void TimelineFile_8903a0(PSEUDO_X8 x8_, __int64 a1)
               v15 = (__int64)&v9[-v8] >> 3;
               v16 = v15 + 1;
               if ((unsigned __int64)(v15 + 1) >> 61 != 0) {
-                GameRoutine_892b20();
+                std_vector_throw_length_error();
               }
               if ((__int64)(v7 - v8) >> 2 > v16) {
                 v16 = (__int64)(v7 - v8) >> 2;
@@ -1435,7 +1437,7 @@ __attribute__((swiftcall)) void TimelineFile_890540(PSEUDO_X8 x8_,
             v24 = v23 + 1;
             if ((unsigned __int64)(v23 + 1) >> 61 != 0) {
               *a2 = v6;
-              GameRoutine_892b20();
+              std_vector_throw_length_error();
             }
             v25 = v21 - v6;
             if (v25 >> 2 > v24) {

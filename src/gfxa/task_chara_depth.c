@@ -34,8 +34,8 @@ extern __int64 (*GameData_1fd2f68[])();
 extern __int64* game_g_frame_clock_ptr[3];
 _QWORD* gfxa_TaskCharaDepth_Impl_Impl(__int64 a1, __int64 a2);
 __int64 GameRoutine_a738c0_alt1(__int64, __int64, int) __asm__("GameHr_a738c0");
-__int64 GameRoutine_a73e50_alt1(__int64 result,
-                                __int64) __asm__("gfx_render_a73e50");
+__int64 gfx_render_a73e50_rt_alt1(__int64 result,
+                                  __int64) __asm__("gfx_render_a73e50");
 __int64 gxc_NvnStateCache_BindBlendState_alt1(__int64 result, int) __asm__(
     "gxc_NvnStateCache_BindBlendState");
 __int64 gxc_NvnStateCache_BindDepthStencilState_alt1(
@@ -220,7 +220,7 @@ __int64 gfxa_TaskCharaDepth_Impl_Execute(__int64 a1, _QWORD* a2, _QWORD* a3,
         v12 = COERCE_AS(__typeof__(v12),
                         PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   }
-  GameRoutine_a73e50_alt1(*((_QWORD*)a5 + 1), (__int64)a4),
+  gfx_render_a73e50_rt_alt1(*((_QWORD*)a5 + 1), (__int64)a4),
       v12 = COERCE_AS(__typeof__(v12),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   return v24;

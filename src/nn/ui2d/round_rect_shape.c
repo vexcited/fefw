@@ -19,7 +19,7 @@ __int64 nn_detail_UnexpectedDefaultImpl(long double, float, long double,
                                         long double, long double);
 __int64 RoundRectShape_5a1f80(_DWORD* a1, _DWORD* a2);
 __int64 RoundRectShape_Unknown2(__int64 a1, __int64 a2, __int64 a3, __int64 a4);
-__int64 GameRoutine_5b2430_alt1(void) __asm__("_Z15GameStub_5b2430m");
+__int64 GameStub_5b2430_alt1(void) __asm__("_Z15GameStub_5b2430m");
 __int64 _Z15GameStub_5b2490m(_QWORD);
 __int64 sinf(float);
 long double cosf(float);
@@ -114,7 +114,7 @@ __int64 RoundRectShape_5a2080(__int64 a1)
   v25 = COERCE_AS(__typeof__(v25), PSEUDO_REGISTER(float, "s0", "=w")),
   v34 = COERCE_AS(__typeof__(v34), PSEUDO_REGISTER(float, "s0", "=w")),
   v42 = COERCE_AS(__typeof__(v42), PSEUDO_REGISTER(float, "s0", "=w"));
-  v2 = GameRoutine_5b2430_alt1(),
+  v2 = GameStub_5b2430_alt1(),
   v17 = COERCE_AS(__typeof__(v17), PSEUDO_REGISTER(float, "s0", "=w")),
   v25 = COERCE_AS(__typeof__(v25), PSEUDO_REGISTER(float, "s0", "=w")),
   v34 = COERCE_AS(__typeof__(v34), PSEUDO_REGISTER(float, "s0", "=w")),

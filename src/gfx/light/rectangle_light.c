@@ -12,7 +12,8 @@ extern __int128 GameData_1b80310;
 extern __int64 (*gfx_light_Instance_vtable[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 float RectangleLight_Unknown2(__int64 a1);
-__int64 GameHr_c76f00(__int64 a1, __int64 a2);
+__int64 gfxa_render_GrassObject_CollectElements_lambda0_Invoke(__int64 a1,
+                                                               __int64 a2);
 _QWORD*
 RectangleLight_c541a0_alt1(_QWORD* result) __asm__("RectangleLight_c541a0");
 extern __int128 GameData_1b80320;

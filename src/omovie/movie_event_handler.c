@@ -25,8 +25,8 @@ __int64 nn_os_InitializeMultiWaitHolder_1a0b240(__int64, __int64);
 __int64 nn_os_LinkMultiWaitHolder(__int64, __int64);
 __int64 nn_os_SetMultiWaitHolderUserData(__int64, unsigned __int64);
 extern __int64 fw_memory_g_heap_manager_ptr;
-void __attribute__((noreturn)) GameRoutine_18cc140();
-void __attribute__((noreturn)) GameRoutine_18cc160();
+void __attribute__((noreturn)) std_vector_throw_length_error_18cc140();
+void __attribute__((noreturn)) std_vector_throw_length_error_18cc160();
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __int64 MovieEventHandler_18cb930(_QWORD* a1, __int64 a2, __int64 a3);
@@ -126,7 +126,7 @@ LABEL_12:
     v16 = ((__int64)v11 - v14) >> 3;
     v17 = v16 + 1;
     if ((unsigned __int64)(v16 + 1) >> 61 != 0) {
-      GameRoutine_18cc140();
+      std_vector_throw_length_error_18cc140();
     }
     v18 = v12 - v14;
     if (v18 >> 2 > v17) {
@@ -191,7 +191,7 @@ LABEL_12:
     v34 = ((__int64)v28 - v32) >> 3;
     v35 = v34 + 1;
     if ((unsigned __int64)(v34 + 1) >> 61 != 0) {
-      GameRoutine_18cc160();
+      std_vector_throw_length_error_18cc160();
     }
     v36 = v29 - v32;
     if (v36 >> 2 > v35) {
@@ -393,7 +393,7 @@ LABEL_12:
     v16 = ((__int64)v11 - v14) >> 3;
     v17 = v16 + 1;
     if ((unsigned __int64)(v16 + 1) >> 61 != 0) {
-      GameRoutine_18cc140();
+      std_vector_throw_length_error_18cc140();
     }
     v18 = v12 - v14;
     if (v18 >> 2 > v17) {
@@ -458,7 +458,7 @@ LABEL_12:
     v34 = ((__int64)v28 - v32) >> 3;
     v35 = v34 + 1;
     if ((unsigned __int64)(v34 + 1) >> 61 != 0) {
-      GameRoutine_18cc160();
+      std_vector_throw_length_error_18cc160();
     }
     v36 = v29 - v32;
     if (v36 >> 2 > v35) {

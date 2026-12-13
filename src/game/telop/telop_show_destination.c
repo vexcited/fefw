@@ -21,7 +21,7 @@ __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, __int64*,
                                                        __int64);
 __int64* LayoutAccessor_155fbe0(__int64*, __int64);
 __int64 ControlCreator_13633c0(__int64 result);
-__int64 GameRoutine_60a020(__int64, __int64);
+__int64 fw_text_String_Assign_terminated_text(__int64, __int64);
 __int64 LayoutAccessor_1562cf0(__int64 result, __int64);
 __int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, __int64, char);
 __n128 std___1___shared_weak_count___release_weak_alt1() __asm__(
@@ -44,8 +44,8 @@ LayoutAccessor_155fbe0_alt1(__int64*,
                             const char*) __asm__("LayoutAccessor_155fbe0");
 __int64 GameHr_1562680(__int64 result, const char*, float);
 __int64 GameHr_167f810(__int64, int, __int64, __int64, int, __int64);
-__int64 GameRoutine_60a020_alt1(__int64,
-                                const char*) __asm__("GameRoutine_60a020");
+__int64 fw_text_String_Assign_terminated_text_alt1(
+    __int64, const char*) __asm__("fw_text_String_Assign_terminated_text");
 __int64
 LayoutAccessor_1562cf0_alt1(__int64 result,
                             const char*) __asm__("LayoutAccessor_1562cf0");
@@ -136,7 +136,7 @@ __int64 TelopShowDestination_Unknown33(__int64 a1)
               else {
                 v14 = *msg_MessageManager_empty_text__ptr;
               }
-              GameRoutine_60a020_alt1(
+              fw_text_String_Assign_terminated_text_alt1(
                   *msg_MessageManager_instance__ptr[0] + 14704, v14);
             }
             if ((*(_BYTE*)(a1 + 824) & 1) != 0) {

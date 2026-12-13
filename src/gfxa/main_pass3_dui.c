@@ -30,7 +30,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern char* GameData_211d798[4];
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_b32f30(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 void __attribute__((noreturn)) String_60a1d0(_QWORD);
 __int64 gfxa_MainPass3DUI_SetupPrimitivePass_alt1(
     __int64 a1, __int64* a2, __int64 a3,
@@ -52,10 +52,10 @@ __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 extern __int64 (*GameData_1fc8318[])();
 extern __int64 (*GameData_1fc83a8[])();
 extern __int64 (*GameData_1fc8438[])();
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_b32f30_alt1() __asm__("GameRoutine_b32f30");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64 gfxa_MainPass3DUI_Setup3DUIPass(__int64 a1, __int64 a2, __int64 a3);
@@ -126,7 +126,7 @@ __int64 gfxa_MainPass3DUI_Setup3DUIPass(__int64 a1, __int64 a2, __int64 a3)
     v12 = (signed __int64)v9 - *(_QWORD*)a2;
     v13 = (v12 >> 3) + 1;
     if (v13 >> 61 != 0) {
-      GameRoutine_b32f30_alt1();
+      std_vector_throw_length_error_alt1();
     }
     v14 = v8 - v11;
     if (v14 >> 2 > v13) {
@@ -140,7 +140,7 @@ __int64 gfxa_MainPass3DUI_Setup3DUIPass(__int64 a1, __int64 a2, __int64 a3)
     }
     if (v15 != 0) {
       if (v15 >> 61 != 0) {
-        GameRoutine_60a210_alt1();
+        std_throw_bad_array_new_length_alt1();
       }
       v16 = v7;
       v17 = fw_memory_HeapManager_Allocate_alt1(*v6, 8 * v15, 16, 0);
@@ -331,7 +331,7 @@ LABEL_30:
     v22 = (signed __int64)v19 - *(_QWORD*)a2;
     v23 = (v22 >> 3) + 1;
     if (v23 >> 61 != 0) {
-      GameRoutine_b32f30_alt1();
+      std_vector_throw_length_error_alt1();
     }
     v24 = v18 - v21;
     if (v24 >> 2 > v23) {
@@ -345,7 +345,7 @@ LABEL_30:
     }
     if (v25 != 0) {
       if (v25 >> 61 != 0) {
-        GameRoutine_60a210_alt1();
+        std_throw_bad_array_new_length_alt1();
       }
       v26 = fw_memory_HeapManager_Allocate_alt1(*v8, 8 * v25, 16, 0);
     }

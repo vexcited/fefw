@@ -24,7 +24,7 @@ extern char* GameData_2167518;
 extern char* GameData_2167520;
 extern char* GameData_2167528;
 extern char* GameData_2167530;
-__int64 GameRoutine_a4dbe0(__int64, const char*, char, void*);
+__int64 task_a4dbe0(__int64, const char*, char, void*);
 
 // Each tag cell holds one string, the loop walks the cells by address.
 __int64 MessageManager_a51280(__int64 a1, char* a2)
@@ -79,7 +79,7 @@ __int64 MessageManager_a51280(__int64 a1, char* a2)
   v12_.v28 = 0;
   v12_.v13 = -65529;
   v12_.v14 = -65528;
-  v2 = GameRoutine_a4dbe0(a1, a2, 1, v12_.v12);
+  v2 = task_a4dbe0(a1, a2, 1, v12_.v12);
   result = 0;
   do {
     v4 = &GameData_2167490;

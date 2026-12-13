@@ -27,7 +27,8 @@ __int64 gfx_render_DecalObject_CollectElements_lambda0_Invoke(__int64 a1,
                                                               _QWORD* a2);
 __int64 DecalObject_Unknown2(__int64 a1);
 __attribute__((swiftcall)) void
-GameRoutine_53bd0_alt1(PSEUDO_X8, __int64) __asm__("spine_cpp_src_spine_53bd0");
+spine_cpp_src_spine_53bd0_rt_alt1(PSEUDO_X8,
+                                  __int64) __asm__("spine_cpp_src_spine_53bd0");
 __int64 GameRoutine_5de60_alt1(_QWORD*, __int64) __asm__("GameHr_5de60");
 _QWORD* GameHr_604020(_QWORD* result);
 __int64 GameHr_5fc230(__int64 result);
@@ -164,7 +165,7 @@ __int64 DecalObject_a91100(__int64* a1, __int64 a2, __int64 a3, __int64 a4)
   v17_.v18 = a4;
   v17_.v19 = a2;
   v17_.v17 = 3;
-  GameRoutine_53bd0_alt1((void*)(&v20), (__int64)&v17_.v17),
+  spine_cpp_src_spine_53bd0_rt_alt1((void*)(&v20), (__int64)&v17_.v17),
       v13 = COERCE_AS(__typeof__(v13),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v15 = COERCE_AS(__typeof__(v15),
@@ -189,7 +190,7 @@ __int64 DecalObject_a91100(__int64* a1, __int64 a2, __int64 a3, __int64 a4)
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     }
   }
-  GameRoutine_53bd0_alt1((void*)(&v20), (__int64)&v17_.v17),
+  spine_cpp_src_spine_53bd0_rt_alt1((void*)(&v20), (__int64)&v17_.v17),
       v13 = COERCE_AS(__typeof__(v13),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
       v15 = COERCE_AS(__typeof__(v15),

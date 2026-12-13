@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 BasicSound_282750(_QWORD, _QWORD);
-__int64 GameRoutine_276ce0(_QWORD, _QWORD, _QWORD);
+__int64 Sound3DActor_276ce0_rt(_QWORD, _QWORD, _QWORD);
 __int64 _Z15GameStub_277230mm(_QWORD, _QWORD);
 __int64 GameHr_278790(_QWORD, _QWORD);
 __int64 GameHr_278ce0(_QWORD, _QWORD, _QWORD);
@@ -53,7 +53,7 @@ __int64 Sound3DActor_Destructor(__int64 a1)
   if ((v3 & 1) == 0) {
     v5 = 0;
     _Z15GameStub_277230mm(&v5, a1);
-    GameRoutine_276ce0(a1, v5, 0);
+    Sound3DActor_276ce0_rt(a1, v5, 0);
     SoundActor_278380(a1);
     *(_QWORD*)(a1 + 216) = 0;
     *(_QWORD*)(a1 + 224) = 0;

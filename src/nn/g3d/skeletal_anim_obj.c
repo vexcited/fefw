@@ -5,7 +5,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 CameraAnimObj_5e9560(_QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_5f1520(__int64, __int64);
+__int64 SkeletalAnimObj_5f1520_rt(__int64, __int64);
 extern _UNKNOWN* GameData_21365e0;
 extern __int64 (**GameData_21365d8)();
 __int64 SkeletalAnimObj_Unknown4(__int64 a1, __int64 a2);
@@ -156,7 +156,7 @@ __int64 SkeletalAnimObj_Unknown4(__int64 a1, __int64 a2)
   v4 = *(_DWORD*)(a1 + 124) & 0xFFFFFFFC;
   *(_QWORD*)(a1 + 136) = v2;
   *(_DWORD*)(a1 + 124) = v4;
-  v5 = GameRoutine_5f1520(a1, v2);
+  v5 = SkeletalAnimObj_5f1520_rt(a1, v2);
   ((void (*)(__int64,
              __int64))GameData_21365d8[2 * (*(_DWORD*)(a1 + 124) & 3)])(a1, v2);
   return v5;
@@ -172,7 +172,7 @@ __int64 SkeletalAnimObj_Unknown5(__int64 a1, __int64 a2)
   v4 = *(_DWORD*)(a1 + 124) & 0xFFFFFFFC;
   *(_QWORD*)(a1 + 136) = v3;
   *(_DWORD*)(a1 + 124) = v4;
-  v5 = GameRoutine_5f1520(a1, v3);
+  v5 = SkeletalAnimObj_5f1520_rt(a1, v3);
   ((void (*)(__int64,
              __int64))GameData_21365d8[2 * (*(_DWORD*)(a1 + 124) & 3)])(a1, v3);
   return v5;
@@ -190,7 +190,7 @@ __int64 SkeletalAnimObj_5f1840(__int64 a1, __int64 a2)
   v2 = *(_QWORD*)a2;
   v3 = *(_QWORD*)(a2 + 8);
   *(_QWORD*)(a1 + 136) = *(_QWORD*)a2;
-  v6 = GameRoutine_5f1520(a1, v2);
+  v6 = SkeletalAnimObj_5f1520_rt(a1, v2);
   v7 = *(_DWORD*)(a1 + 124) & 0xFFFFFFFD | (2 * (*(_BYTE*)(a2 + 17) & 1));
   *(_DWORD*)(a1 + 124) = v7;
   if (v2 == v3 || (*(_BYTE*)(a2 + 16) & 1) == 0) {

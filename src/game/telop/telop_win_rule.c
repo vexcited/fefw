@@ -34,10 +34,10 @@ __n128 game_telop_TelopWinRule_OnBuild_alt1(__int64 a1) __asm__(
     "game_telop_TelopWinRule_OnBuild");
 __int64 game_telop_TelopWinRule_OnBuild_lambda0_Invoke(__int64 result,
                                                        __int64* a2);
-void GameRoutine_137ab20_alt1(__int64, __int64,
-                              int) __asm__("game_telop_137ab20");
-void GameRoutine_190a0c0_alt1(float*, __int64, float*, _QWORD*,
-                              __int64) __asm__("ui_text_190a0c0");
+void game_telop_137ab20_rt_alt1(__int64, __int64,
+                                int) __asm__("game_telop_137ab20");
+void ui_text_190a0c0_rt_alt1(float*, __int64, float*, _QWORD*,
+                             __int64) __asm__("ui_text_190a0c0");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void game_telop_TelopWinRule_OnBuild(__int64 a1);
@@ -120,8 +120,8 @@ void game_telop_TelopWinRule_OnBuild(__int64 a1)
     v8 = (_QWORD*)ui_LayoutAccessor_FindTextBox((__int64*)(a1 + 168),
                                                 (__int64)"T_Win");
     if (v8 != nullptr) {
-      GameRoutine_190a0c0_alt1((float*)v29_.v29, (__int64)&v33_.v33,
-                               (float*)&v32, v8, v8[27]);
+      ui_text_190a0c0_rt_alt1((float*)v29_.v29, (__int64)&v33_.v33,
+                              (float*)&v32, v8, v8[27]);
       v9 = v33_.v33;
       v10 = v33_.v34;
     }
@@ -140,8 +140,8 @@ void game_telop_TelopWinRule_OnBuild(__int64 a1)
     v14 = (_QWORD*)ui_LayoutAccessor_FindTextBox((__int64*)(a1 + 168),
                                                  (__int64)"T_Lose");
     if (v14 != nullptr) {
-      GameRoutine_190a0c0_alt1((float*)v29_.v29, (__int64)&v33_.v33,
-                               (float*)&v32, v14, v14[27]);
+      ui_text_190a0c0_rt_alt1((float*)v29_.v29, (__int64)&v33_.v33,
+                              (float*)&v32, v14, v14[27]);
       v15 = v33_.v33;
       v16 = v33_.v34;
     }
@@ -194,7 +194,7 @@ LABEL_30:
   }
   v26_.v26 = 6;
   v26_.v27 = 7235927;
-  GameRoutine_137ab20_alt1(a1, (__int64)&v26_.v26, v33_.v33);
+  game_telop_137ab20_rt_alt1(a1, (__int64)&v26_.v26, v33_.v33);
   if ((v26_.v26 & 1) != 0 && v26_.v28 != 0) {
     v21 = 128;
     if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
@@ -205,7 +205,7 @@ LABEL_30:
   }
   v24_.v23 = 8;
   strcpy(v24_.v24, "Lose");
-  GameRoutine_137ab20_alt1(a1, (__int64)&v24_.v23, v32);
+  game_telop_137ab20_rt_alt1(a1, (__int64)&v24_.v23, v32);
   if ((v24_.v23 & 1) != 0 && v24_.v25 != 0) {
     v22 = 128;
     if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {

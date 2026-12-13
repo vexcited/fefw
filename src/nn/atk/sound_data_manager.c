@@ -6,7 +6,7 @@ __int64 _Z15GameStub_278670m(_QWORD);
 __int64 _Z15GameStub_278680m(_QWORD);
 __int64 GameHr_278e00(__int64, unsigned int, __int64);
 __int64 _Z15GameStub_286260mm(_QWORD, _QWORD);
-__int64 GameRoutine_287ff0(_QWORD, _QWORD);
+__int64 SoundDataManager_287ff0_rt(_QWORD, _QWORD);
 __int64 GameHr_2888d0(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_288b50(_QWORD, _QWORD);
 __int64 GameHr_288c50(_QWORD, _QWORD, _QWORD);
@@ -170,7 +170,7 @@ __int64 SoundDataManager_Unknown5(_QWORD* a1, unsigned int a2)
   v3 = a1[71];
   if (v3 == 0 || (result = (*(__int64 (**)(__int64, _QWORD))(
                       *(_QWORD*)v3 + 16LL))(v3, a2)) == 0) {
-    result = GameRoutine_287ff0(a1 + 3, a2);
+    result = SoundDataManager_287ff0_rt(a1 + 3, a2);
     if (result == 0) {
       return (*(__int64 (**)(_QWORD*, _QWORD))(*a1 + 32LL))(a1, a2);
     }
@@ -186,7 +186,7 @@ __int64 SoundDataManager_27baa0(__int64 a1, unsigned int a2)
   v3 = *(_QWORD*)(a1 + 544);
   if (v3 == 0 || (result = (*(__int64 (**)(__int64, _QWORD))(
                       *(_QWORD*)v3 + 16LL))(v3, a2)) == 0) {
-    result = GameRoutine_287ff0(a1, a2);
+    result = SoundDataManager_287ff0_rt(a1, a2);
     if (result == 0) {
       return (*(__int64 (**)(__int64, _QWORD))(*(_QWORD*)(a1 - 24) + 32LL))(
           a1 - 24, a2);

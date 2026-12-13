@@ -69,8 +69,7 @@ __int64 Picture_596820(__int64 result, __int64 a2, __int64 a3);
 void Picture_596a90(__int64 a1, __int64 a2, __int64 a3, __int64 a4);
 __int64 DynamicRenderingTexture_576440_alt1(__int64, __int64, __int64) __asm__(
     "DynamicRenderingTexture_576440");
-__int64 GameRoutine_5764b0_alt1(__int64,
-                                __int64) __asm__("_Z15GameStub_5764b0mm");
+__int64 GameStub_5764b0_alt1(__int64, __int64) __asm__("_Z15GameStub_5764b0mm");
 __int64 GameRoutine_577d40_alt1(__int64, unsigned int) __asm__("GameHr_577d40");
 __int64 GameRoutine_5fe120_alt1(__int64, unsigned int, unsigned int, _QWORD*,
                                 __int64) __asm__("GameHr_5fe120");
@@ -81,9 +80,9 @@ __int64 Window_58c720(__int64, __int64, __int64);
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 extern _DWORD GameData_1b13dd4_alt1[3] __asm__("GameData_1b13dd4");
 float Pane_58e030_alt1(__int64) __asm__("Pane_58e030");
-void GameRoutine_596660_alt1(__int64, __int64, char, char, int, float*, int,
-                             char, float, float, float,
-                             float) __asm__("nn_ui2d_596660");
+void nn_ui2d_596660_rt_alt1(__int64, __int64, char, char, int, float*, int,
+                            char, float, float, float,
+                            float) __asm__("nn_ui2d_596660");
 __int64 Picture_596c30(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
                        _DWORD* a5);
 __int16* GameHr_599ec0(__int16* result, __int64);
@@ -892,7 +891,7 @@ void Picture_596a90(__int64 a1, __int64 a2, __int64 a3, __int64 a4)
   v20 = Picture_5962f0(a1, (float*)v19, a3),
   v12 = COERCE_AS(__typeof__(v12), PSEUDO_REGISTER(float, "s1", "=w"));
   *(_DWORD*)(v19 + 124) = 0;
-  GameRoutine_596660_alt1(
+  nn_ui2d_596660_rt_alt1(
       a1, v19, (*(_BYTE*)(a3 + 4) & 0x10) != 0, (*(_BYTE*)(a3 + 4) & 0x20) != 0,
       *(unsigned __int8*)(a3 + 10), (float*)(a3 + 208),
       *(unsigned __int8*)(a3 + 11), 1, v20, *(float*)(a3 + 232),
@@ -948,7 +947,7 @@ __int64 Picture_596c30(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
   v20_.v21 = v16;
   v20_.v20 += (int)a5[4];
   GameRoutine_5fe120_alt1(a3, v15, 4u, &v20_.v20, 288);
-  GameRoutine_5764b0_alt1(a3, a2);
+  GameStub_5764b0_alt1(a3, a2);
   v17 = Pane_58f8a0(a1);
   Window_58c720(v17, a3, a2);
   v18 = Pane_58f8a0(a1);

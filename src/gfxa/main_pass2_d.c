@@ -17,7 +17,7 @@ extern __int64 (*GameData_1fcfb38[])();
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(void);
-void __attribute__((noreturn)) GameRoutine_b32f30(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 __int64 gfxa_MainPass2D_SetupCapturePass_alt1(__int64 a1, __int64* a2) __asm__(
     "gfxa_MainPass2D_SetupCapturePass");
 __int64 gfxa_MainPass2D_SetupPrimivePass_alt1(__int64 a1, __int64* a2) __asm__(
@@ -47,22 +47,25 @@ __int64 gfxa_MainPass2D_SetupEffectPass_lambda0_Invoke(__int64 a1, __int64 a2,
 __int64 gfxa_MainPass2D_SetupFinalPass_lambda0_Invoke_alt1(
     __int64 a1, __int64** a2,
     __int64* a3) __asm__("gfxa_MainPass2D_SetupFinalPass_lambda0_Invoke");
-__int64 GameRoutine_1a09ce0_alt1(
+__int64
+plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
     __int64, const char*,
     unsigned __int64) __asm__("_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_"
                               "9allocatorIcEEE6appendEPKcm_plt");
-__int64 GameRoutine_b53d40_alt1(__int64*, const char*, __int64) __asm__(
-    "_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
-    "19UnrecoveredResourceILj107EEENS0_15UnrecoveredDescILj107EEEEEPT_"
-    "PKcRKT0_");
+__int64 gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_alt1(
+    __int64*, const char*,
+    __int64) __asm__("_ZN3gfx4flow15ResourceBuilder6CreateINS0_"
+                     "19UnrecoveredResourceILj107EEENS0_"
+                     "15UnrecoveredDescILj107EEEEEPT_"
+                     "PKcRKT0_");
 __int64 fw_memory_HeapManager_Allocate_alt1(
     __int64, __int64, __int64,
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_b32f30_alt1() __asm__("GameRoutine_b32f30");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64 gfxa_MainPass2D_SetupCapturePass(__int64 a1, __int64 a2);
@@ -138,7 +141,7 @@ __int64 gfxa_MainPass2D_SetupCapturePass(__int64 a1, __int64 a2)
     v12 = (signed __int64)v9 - *(_QWORD*)a2;
     v13 = (v12 >> 3) + 1;
     if (v13 >> 61 != 0) {
-      GameRoutine_b32f30_alt1();
+      std_vector_throw_length_error_alt1();
     }
     v14 = v8 - v11;
     if (v14 >> 2 > v13) {
@@ -152,7 +155,7 @@ __int64 gfxa_MainPass2D_SetupCapturePass(__int64 a1, __int64 a2)
     }
     if (v15 != 0) {
       if (v15 >> 61 != 0) {
-        GameRoutine_60a210_alt1();
+        std_throw_bad_array_new_length_alt1();
       }
       v16 = fw_memory_HeapManager_Allocate_alt1(*v5, 8 * v15, 16, 0);
     }
@@ -234,7 +237,7 @@ __int64 gfxa_MainPass2D_SetupPrimivePass(__int64 a1, __int64 a2)
     v11 = (signed __int64)v8 - *(_QWORD*)a2;
     v12 = (v11 >> 3) + 1;
     if (v12 >> 61 != 0) {
-      GameRoutine_b32f30_alt1();
+      std_vector_throw_length_error_alt1();
     }
     v13 = v7 - v10;
     if (v13 >> 2 > v12) {
@@ -248,7 +251,7 @@ __int64 gfxa_MainPass2D_SetupPrimivePass(__int64 a1, __int64 a2)
     }
     if (v14 != 0) {
       if (v14 >> 61 != 0) {
-        GameRoutine_60a210_alt1();
+        std_throw_bad_array_new_length_alt1();
       }
       v15 = v6;
       v16 = fw_memory_HeapManager_Allocate_alt1(*v5, 8 * v14, 16, 0);
@@ -553,7 +556,7 @@ __int64 gfxa_MainPass2D_SetupEffectPass(__int64 a1, __int64 a2, __int64 a3)
   v51 = (v50 >> 3) + 1;
   if (v51 >> 61 != 0) {
   LABEL_51:
-    GameRoutine_b32f30_alt1();
+    std_vector_throw_length_error_alt1();
   }
   v52 = v46 - v49;
   if (v52 >> 2 > v51) {
@@ -573,7 +576,7 @@ __int64 gfxa_MainPass2D_SetupEffectPass(__int64 a1, __int64 a2, __int64 a3)
       goto LABEL_46;
     }
   LABEL_52:
-    GameRoutine_60a210_alt1();
+    std_throw_bad_array_new_length_alt1();
   }
   v55 = 0;
 LABEL_46:
@@ -648,7 +651,7 @@ __int64 gfxa_MainPass2D_SetupSpinePass(__int64 a1, __int64 a2)
     v11 = (signed __int64)v8 - *(_QWORD*)a2;
     v12 = (v11 >> 3) + 1;
     if (v12 >> 61 != 0) {
-      GameRoutine_b32f30_alt1();
+      std_vector_throw_length_error_alt1();
     }
     v13 = v7 - v10;
     if (v13 >> 2 > v12) {
@@ -662,7 +665,7 @@ __int64 gfxa_MainPass2D_SetupSpinePass(__int64 a1, __int64 a2)
     }
     if (v14 != 0) {
       if (v14 >> 61 != 0) {
-        GameRoutine_60a210_alt1();
+        std_throw_bad_array_new_length_alt1();
       }
       v15 = v6;
       v16 = fw_memory_HeapManager_Allocate_alt1(*v5, 8 * v14, 16, 0);
@@ -932,7 +935,7 @@ __int64 gfxa_MainPass2D_SetupFinalPass(__int64 a1, __int64 a2, _QWORD* a3)
   v48 = (v47 >> 3) + 1;
   if (v48 >> 61 != 0) {
   LABEL_34:
-    GameRoutine_b32f30_alt1();
+    std_vector_throw_length_error_alt1();
   }
   v49 = v43 - v46;
   if (v49 >> 2 > v48) {
@@ -952,7 +955,7 @@ __int64 gfxa_MainPass2D_SetupFinalPass(__int64 a1, __int64 a2, _QWORD* a3)
       goto LABEL_29;
     }
   LABEL_35:
-    GameRoutine_60a210_alt1();
+    std_throw_bad_array_new_length_alt1();
   }
   v52 = 0;
 LABEL_29:
@@ -1155,7 +1158,8 @@ void gfxa_MainPass2D_SetupFinalPass_lambda0_Invoke(__int64 a1, __int64** a2,
   v96_.v96 = 0x1400000000LL;
   v96_.v99 = 0x100000001LL;
   v96_.v100 = 1;
-  v10 = GameRoutine_b53d40_alt1(a3, "RTTempHiLum2D", (__int64)&v96_.v96);
+  v10 = gfx_flow_UnrecoveredResource_gfx_flow_ResourceBuilder_Create_alt1(
+      a3, "RTTempHiLum2D", (__int64)&v96_.v96);
   v11 = (v6 >> 1) + 7;
   *a2[1] = v10;
   if (v6 >> 1 >= 0) {
@@ -1210,7 +1214,9 @@ void gfxa_MainPass2D_SetupFinalPass_lambda0_Invoke(__int64 a1, __int64** a2,
   else {
     v20 = (unsigned __int64)(unsigned __int8)v88_.v88 >> 1;
   }
-  v21 = (__int64*)GameRoutine_1a09ce0_alt1((__int64)&v91_.v91, v19, v20);
+  v21 = (__int64*)
+      plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
+          (__int64)&v91_.v91, v19, v20);
   v23 = v21[1];
   v22 = v21[2];
   v93_.v93 = *v21;
@@ -1262,7 +1268,9 @@ void gfxa_MainPass2D_SetupFinalPass_lambda0_Invoke(__int64 a1, __int64** a2,
   else {
     v28 = (unsigned __int64)(unsigned __int8)v88_.v88 >> 1;
   }
-  v29 = (__int64*)GameRoutine_1a09ce0_alt1((__int64)&v91_.v91, v27, v28);
+  v29 = (__int64*)
+      plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
+          (__int64)&v91_.v91, v27, v28);
   v31 = v29[1];
   v30 = v29[2];
   v93_.v93 = *v29;
@@ -1314,7 +1322,9 @@ void gfxa_MainPass2D_SetupFinalPass_lambda0_Invoke(__int64 a1, __int64** a2,
   else {
     v36 = (unsigned __int64)(unsigned __int8)v88_.v88 >> 1;
   }
-  v37 = (__int64*)GameRoutine_1a09ce0_alt1((__int64)&v91_.v91, v35, v36);
+  v37 = (__int64*)
+      plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
+          (__int64)&v91_.v91, v35, v36);
   v39 = v37[1];
   v38 = v37[2];
   v93_.v93 = *v37;
@@ -1366,7 +1376,9 @@ void gfxa_MainPass2D_SetupFinalPass_lambda0_Invoke(__int64 a1, __int64** a2,
   else {
     v44 = (unsigned __int64)(unsigned __int8)v88_.v88 >> 1;
   }
-  v45 = (__int64*)GameRoutine_1a09ce0_alt1((__int64)&v91_.v91, v43, v44);
+  v45 = (__int64*)
+      plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
+          (__int64)&v91_.v91, v43, v44);
   v47 = v45[1];
   v46 = v45[2];
   v93_.v93 = *v45;
@@ -1418,7 +1430,9 @@ void gfxa_MainPass2D_SetupFinalPass_lambda0_Invoke(__int64 a1, __int64** a2,
   else {
     v52 = (unsigned __int64)(unsigned __int8)v88_.v88 >> 1;
   }
-  v53 = (__int64*)GameRoutine_1a09ce0_alt1((__int64)&v91_.v91, v51, v52);
+  v53 = (__int64*)
+      plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
+          (__int64)&v91_.v91, v51, v52);
   v55 = v53[1];
   v54 = v53[2];
   v93_.v93 = *v53;
@@ -1471,7 +1485,9 @@ void gfxa_MainPass2D_SetupFinalPass_lambda0_Invoke(__int64 a1, __int64** a2,
   else {
     v60 = (unsigned __int64)(unsigned __int8)v88_.v88 >> 1;
   }
-  v61 = (__int64*)GameRoutine_1a09ce0_alt1((__int64)&v91_.v91, v59, v60);
+  v61 = (__int64*)
+      plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
+          (__int64)&v91_.v91, v59, v60);
   v63 = v61[1];
   v62 = v61[2];
   v93_.v93 = *v61;
@@ -1524,7 +1540,9 @@ void gfxa_MainPass2D_SetupFinalPass_lambda0_Invoke(__int64 a1, __int64** a2,
   else {
     v68 = (unsigned __int64)(unsigned __int8)v88_.v88 >> 1;
   }
-  v69 = (__int64*)GameRoutine_1a09ce0_alt1((__int64)&v91_.v91, v67, v68);
+  v69 = (__int64*)
+      plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
+          (__int64)&v91_.v91, v67, v68);
   v71 = v69[1];
   v70 = v69[2];
   v93_.v93 = *v69;
@@ -1577,7 +1595,9 @@ void gfxa_MainPass2D_SetupFinalPass_lambda0_Invoke(__int64 a1, __int64** a2,
   else {
     v76 = (unsigned __int64)(unsigned __int8)v88_.v88 >> 1;
   }
-  v77 = (__int64*)GameRoutine_1a09ce0_alt1((__int64)&v91_.v91, v75, v76);
+  v77 = (__int64*)
+      plt_ZNSt3_112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm_alt1(
+          (__int64)&v91_.v91, v75, v76);
   v79 = v77[1];
   v78 = v77[2];
   v93_.v93 = *v77;

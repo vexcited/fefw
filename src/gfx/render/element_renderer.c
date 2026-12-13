@@ -16,7 +16,7 @@ void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev(void);
-void __attribute__((noreturn)) GameRoutine_a74650(void);
+void __attribute__((noreturn)) std_vector_throw_length_error(void);
 __int64 ElementRenderer_a74470(__int64 result, __int64 a2, __int64 a3,
                                __int64 a4, __int64 a5, __int64 a6);
 __int64** ElementRenderer_a748a0(__int64** result);
@@ -1118,7 +1118,7 @@ __int64 ElementRenderer_a75e00(char** a1, __int64 a2, __int64 a3,
   v4 = a1[1] - *a1;
   v5 = 1 - 0x3333333333333333LL * (v4 >> 4);
   if (v5 > 0x333333333333333LL) {
-    GameRoutine_a74650();
+    std_vector_throw_length_error();
   }
   v9 = fw_memory_g_heap_manager_ptr;
   if (0x999999999999999ALL * ((a1[2] - *a1) >> 4) > v5) {

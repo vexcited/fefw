@@ -4,7 +4,7 @@
 
 __int64 GameManager_a2f490(_QWORD);
 __int64 TelopSequence_13755a0(__int64*);
-__int64 GameRoutine_155e830(_QWORD, _QWORD);
+__int64 LayoutAccessor_155e830_rt(_QWORD, _QWORD);
 __int64 GameHr_17ccc20(_QWORD, _QWORD, _QWORD);
 __int64 snd_Fade_Destroy_Fade(_QWORD);
 __int64 snd_Fade_Fade_10c910(_QWORD, _QWORD);
@@ -61,7 +61,7 @@ __int64 GameHr_14a10d0(_QWORD*, __int64, __int64, __int64);
 __int64 GameHr_1562680(__int64 result, const char*, float);
 __int64 GameHr_158a7c0(unsigned __int8);
 __int64 GameHr_1840e20(__int64, __int64);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 std___1___shared_weak_count_lock(__int64);
 __int64 ui_LayoutAccessor_FindPane(__int64*, __int64);
@@ -466,7 +466,7 @@ void TelopTitle_Unknown33(__int64 a1)
                                  *(char*)(*(_QWORD*)(a1 + 832) + 88LL)),
       v28 = COERCE_AS(__typeof__(v28),
                       PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
-      GameRoutine_60a020((__int64)v45, v9),
+      fw_text_String_Assign_terminated_text((__int64)v45, v9),
           v28 = COERCE_AS(__typeof__(v28),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     }

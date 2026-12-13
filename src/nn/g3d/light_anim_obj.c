@@ -4,7 +4,7 @@
 
 float LightAnimObj_Unknown3(__int64 a1);
 __int64 GameHr_5e53f0(__int64, __int64, long double);
-float GameHr_5e52c0(__int64, __int64, long double);
+float CameraAnimObj_5e52c0(__int64, __int64, long double);
 void LightAnimObj_5e81c0(__int64 a1, _DWORD* a2, long double a3);
 void LightAnimObj_5e82a0(__int64 a1, _DWORD* a2, __int64 a3, long double a4);
 
@@ -51,7 +51,7 @@ void LightAnimObj_5e81c0(__int64 a1, _DWORD* a2, long double a3)
     vc[0] = 0x7F800000;
     vc[1] = 0;
     vc[2] = 0;
-    *(float*)((char*)a2 + v12) = GameHr_5e52c0(v11, (__int64)vc, a3);
+    *(float*)((char*)a2 + v12) = CameraAnimObj_5e52c0(v11, (__int64)vc, a3);
   } while (v9 != 0);
 }
 
@@ -95,7 +95,7 @@ void LightAnimObj_5e82a0(__int64 a1, _DWORD* a2, __int64 a3, long double a4)
     v15 = *(unsigned int*)(v14 + 20);
     v13 += 48;
     --v11;
-    *(float*)((char*)a2 + v15) = GameHr_5e52c0(v14, v12, a4);
+    *(float*)((char*)a2 + v15) = CameraAnimObj_5e52c0(v14, v12, a4);
     v12 += 12;
   } while (v11 != 0);
 }

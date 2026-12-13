@@ -16,7 +16,7 @@ extern _UNKNOWN** GameData_2132d98[6];
 extern _UNKNOWN** GameData_2132da0[5];
 extern __int64* GameData_2132d90;
 void _ZdlPvm(void*);
-void __attribute__((noreturn)) GameRoutine_9337e0();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 __int64 NvnDescriptorPool_57720(__int64 a1, int* a2);
 
 __int64 NvnDescriptorPool_57720(__int64 a1, int* a2)
@@ -188,7 +188,7 @@ __int64 NvnDescriptorPool_57720(__int64 a1, int* a2)
       goto LABEL_33;
     }
   LABEL_40:
-    GameRoutine_9337e0();
+    std_vector_throw_length_error();
   }
   if (v34 < v30 - (__int64)v31) {
     *(_QWORD*)(a1 + 200) = &v31[v34];

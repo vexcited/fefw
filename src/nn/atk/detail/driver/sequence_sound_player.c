@@ -85,7 +85,7 @@ SequenceSoundPlayer_28e690(PSEUDO_X8 x8_, __int64 result, int a2);
 float SequenceSoundPlayer_290500_alt1(__int64 a1, __int64 a2) __asm__(
     "SequenceSoundPlayer_290500");
 __int64* GameHr_27cab0(__int64);
-__int64 GameHr_28fbe0(_QWORD*);
+__int64 SequenceSoundPlayer_28fbe0_hr(_QWORD*);
 __int64 GameHr_2a2c60(__int64, __int64, unsigned int);
 __int64 SequenceSoundPlayer_290000(__int64, __int64*);
 __int64 SequenceSoundPlayer_290180(__int64 result);
@@ -1438,7 +1438,7 @@ __int64 SequenceSoundPlayer_28fcd0(__int64 result, unsigned int a2)
           else if ((*(_BYTE*)(v4 + 66) & 1) == 0) {
             SequenceSoundPlayer_290500_alt1(v4, a2);
           }
-          return GameHr_28fbe0((_QWORD*)v4);
+          return SequenceSoundPlayer_28fbe0_hr((_QWORD*)v4);
         }
       }
       else {

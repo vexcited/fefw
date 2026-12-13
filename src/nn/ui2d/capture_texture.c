@@ -46,11 +46,12 @@ __int64 GameHr_5fd650(_QWORD, _QWORD);
 __int64 GameHr_5fd940(_QWORD, _QWORD, _QWORD, long double, float, float, float);
 __int64 Pane_58e2e0(_QWORD);
 __int64 Pane_58f580(_QWORD, _QWORD, _QWORD);
-void GameRoutine_5816b0();
+void CaptureTexture_5816b0_rt();
 __int64 CaptureTexture_Unknown7(__int64 a1, __int64 a2, __int64* a3,
                                 __int64 a4);
-__int64 GameRoutine_5816b0_alt1(float32x2_t*, __int64, __int64,
-                                unsigned int) __asm__("GameRoutine_5816b0");
+__int64
+CaptureTexture_5816b0_rt_alt1(float32x2_t*, __int64, __int64,
+                              unsigned int) __asm__("CaptureTexture_5816b0_rt");
 float32x2_t* CaptureTexture_581820(float32x2_t* result, __int64 a2, __int64 a3,
                                    float32x2_t* a4, unsigned __int64 a5);
 __int64 GameRoutine_59e760_alt1(__int64, __int64, __int64, __int64,
@@ -242,7 +243,7 @@ LABEL_5:
   LANES64(result[5]).n64_u32[0] = LANES64(a4[5]).n64_u32[0];
   LANES64(result[12]).n64_u64[0] = LANES64(a4[12]).n64_u64[0];
   if ((v6 & 0x12) != 0) {
-    return (float32x2_t*)GameRoutine_5816b0_alt1(result, a2, a3, 0);
+    return (float32x2_t*)CaptureTexture_5816b0_rt_alt1(result, a2, a3, 0);
   }
   return result;
 }
@@ -422,7 +423,7 @@ __int64 CaptureTexture_Unknown7(__int64 a1, __int64 a2, __int64* a3, __int64 a4)
           (*(void (**)(_QWORD, __int64))(**(_QWORD**)(a1 + 8) + 24LL))(
               *(_QWORD*)(a1 + 8), a2);
         }
-        ((void (*)(__int64, __int64, __int64, _QWORD))GameRoutine_5816b0)(
+        ((void (*)(__int64, __int64, __int64, _QWORD))CaptureTexture_5816b0_rt)(
             a1, a2, v11, 0);
         result = (*(__int64 (**)(__int64))(*(_QWORD*)a1 + 72LL))(a1);
       }
@@ -466,7 +467,7 @@ __int64 CaptureTexture_Unknown7(__int64 a1, __int64 a2, __int64* a3, __int64 a4)
             *(_QWORD*)(a1 + 8), a2);
       }
       v9 = ((long double (*)(__int64, __int64, __int64,
-                             __int64))GameRoutine_5816b0)(a1, a2, v17, 1);
+                             __int64))CaptureTexture_5816b0_rt)(a1, a2, v17, 1);
     }
     (*(void (**)(__int64*, __int64, long double, long double))(*a3 + 32))(
         a3, a4, v9, v10);

@@ -18,7 +18,7 @@ __int64 Alignment_56b600(__int64 result);
 __int64 GameHr_1763740(_QWORD*, __int64**, char);
 __int64 GameHr_1840740(__int64, unsigned int, __int64, unsigned __int8, char);
 __int64 GameHr_67ed20(_QWORD*);
-__int64 GameRoutine_60a020(__int64, const char*);
+__int64 fw_text_String_Assign_terminated_text(__int64, const char*);
 __int64 GaugeUtil_1750020(__int64, __int64*, __int64, char, signed int,
                           unsigned int);
 __int64 __dynamic_cast(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -49,12 +49,12 @@ void* game_97b2f0(__int64);
 void GameHr_1763e20(__int64*, _QWORD*, __int64, __int64, const char*);
 void GameHr_a51e10(__int64, unsigned int, unsigned int, int);
 void game_156c5d0(__int64, __int64, char);
-void __attribute__((noreturn)) GameRoutine_177f890();
+void __attribute__((noreturn)) std_vector_throw_length_error_177f890();
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_688200();
-void __attribute__((noreturn)) GameRoutine_6c1f60();
-void __attribute__((noreturn)) GameRoutine_6e5a20();
-void __attribute__((noreturn)) GameRoutine_740050();
+void __attribute__((noreturn)) std_vector_throw_length_error_688200();
+void __attribute__((noreturn)) std_vector_throw_length_error_6c1f60();
+void __attribute__((noreturn)) std_vector_throw_length_error_6e5a20();
+void __attribute__((noreturn)) std_vector_throw_length_error_740050();
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void TelopTrainingResult_Unknown57(_QWORD* a1);
@@ -482,7 +482,7 @@ void TelopTrainingResult_Unknown57(_QWORD* a1)
             v25 = (__int64)&v19[-v18] >> 2;
             v26 = v25 + 1;
             if ((unsigned __int64)(v25 + 1) >> 62 != 0) {
-              GameRoutine_6e5a20();
+              std_vector_throw_length_error_6e5a20();
             }
             if ((__int64)(v20 - v18) >> 1 > v26) {
               v26 = (__int64)(v20 - v18) >> 1;
@@ -569,7 +569,7 @@ void TelopTrainingResult_Unknown57(_QWORD* a1)
         else {
           v100 = *msg_MessageManager_empty_text__ptr;
         }
-        GameRoutine_60a020(v97 + 14704, v100);
+        fw_text_String_Assign_terminated_text(v97 + 14704, v100);
         v101 = *msg_MessageManager_instance__ptr[0];
         v209 = -1;
         v210 = -1;
@@ -769,7 +769,7 @@ void TelopTrainingResult_Unknown57(_QWORD* a1)
     v47 = v40 - *v33;
     v48 = 0xCCCCCCCCCCCCCCCDLL * (v47 >> 5) + 1;
     if (v48 > 0x199999999999999LL) {
-      GameRoutine_177f890();
+      std_vector_throw_length_error_177f890();
     }
     v49 = 0xCCCCCCCCCCCCCCCDLL * ((__int64)(v39 - *v33) >> 5);
     if (2 * v49 > v48) {
@@ -1098,7 +1098,7 @@ LABEL_138:
       v151 = (__int64)&v133[-v134] >> 3;
       v152 = v151 + 1;
       if ((unsigned __int64)(v151 + 1) >> 61 != 0) {
-        GameRoutine_688200();
+        std_vector_throw_length_error_688200();
       }
       if ((__int64)(v132 - v134) >> 2 > v152) {
         v152 = (__int64)(v132 - v134) >> 2;
@@ -1158,7 +1158,7 @@ LABEL_138:
   v161 = (__int64*)fw_memory_g_heap_manager_ptr;
   if ((v160 & 0x8000000000000000LL) != 0) {
   LABEL_215:
-    GameRoutine_740050();
+    std_vector_throw_length_error_740050();
   }
   v162 = (__int64*)v134;
   v163 = v131;
@@ -1223,7 +1223,7 @@ LABEL_201:
   }
   else {
     if ((v178 & 0x8000000000000000LL) != 0) {
-      GameRoutine_6c1f60();
+      std_vector_throw_length_error_6c1f60();
     }
     v179 = (__int64*)fw_memory_HeapManager_Allocate(*v161, v176 - v177, 16, 0);
     v180 = (char*)v179 + v178;

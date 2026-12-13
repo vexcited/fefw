@@ -36,8 +36,8 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern int GameData_22030f8;
 extern int GameData_22030fc;
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_c5d7c0();
-void __attribute__((noreturn)) GameRoutine_c5d7e0();
+void __attribute__((noreturn)) std_vector_throw_length_error_c5d7c0();
+void __attribute__((noreturn)) std_vector_throw_length_error_c5d7e0();
 __int64 LocalLightBuffers_c5ade0(__int64* a1, __int64 a2);
 __int64 fw_memory_HeapManager_Allocate_alt1(
     _QWORD, _QWORD, _QWORD, _QWORD) __asm__("fw_memory_HeapManager_Allocate");
@@ -63,7 +63,7 @@ float32x4_t RectangleLight_c53f20(__int64, float32x4_t*);
 float32x4_t gfx_light_c53b70(float32x4_t*, __int64);
 long double RectangleLight_c53f00(void);
 long double RectangleLight_c53f10(void);
-void __attribute__((noreturn)) GameRoutine_6e5a20(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_6e5a20(void);
 void __attribute__((noreturn)) String_60a250(_QWORD);
 __int64 gfxa_LocalLightBuffers_updateLightBuffer(__int64 result, __int64 a2,
                                                  __int64 a3, __int64* a4,
@@ -74,7 +74,8 @@ __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
 long double RectangleLight_c53f00_alt1() __asm__("RectangleLight_c53f00");
 long double RectangleLight_c53f10_alt1() __asm__("RectangleLight_c53f10");
 void __attribute__((noreturn))
-GameRoutine_6e5a20_alt1() __asm__("GameRoutine_6e5a20");
+std_vector_throw_length_error_6e5a20_alt1() __asm__(
+    "std_vector_throw_length_error_6e5a20");
 void __attribute__((noreturn))
 String_60a250_alt1(const char*) __asm__("String_60a250");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
@@ -576,7 +577,7 @@ __int64 LocalLightBuffers_c5ade0(__int64* a1, __int64 a2)
       v59 = ((__int64)v56 - v57) >> 3;
       v60 = v59 + 1;
       if ((unsigned __int64)(v59 + 1) >> 61 != 0) {
-        GameRoutine_c5d7c0(),
+        std_vector_throw_length_error_c5d7c0(),
             v44 = COERCE_AS(__typeof__(v44),
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       }
@@ -784,7 +785,7 @@ __int64 LocalLightBuffers_c5ade0(__int64* a1, __int64 a2)
       v90 = ((__int64)v85 - v86) >> 3;
       v91 = v90 + 1;
       if ((unsigned __int64)(v90 + 1) >> 61 != 0) {
-        GameRoutine_c5d7e0(),
+        std_vector_throw_length_error_c5d7e0(),
             v44 = COERCE_AS(__typeof__(v44),
                             PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
       }
@@ -1280,7 +1281,7 @@ __int64 gfxa_LocalLightBuffers_updateLightBuffer(__int64 result, __int64 a2,
     }
     else {
       if ((v23 & 0x8000000000000000LL) != 0) {
-        GameRoutine_6e5a20_alt1(),
+        std_vector_throw_length_error_6e5a20_alt1(),
             v133 = COERCE_AS(__typeof__(v133),
                              PSEUDO_REGISTER(double, "d1", "=w")),
             v14 =

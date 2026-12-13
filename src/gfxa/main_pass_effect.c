@@ -32,7 +32,7 @@ extern __int64* game_g_frame_clock_ptr[3];
 extern __int64 fw_memory_g_heap_manager_ptr;
 float exp2f(float);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_b32f30();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 __int64
 MainPassEffect_b90e00_alt1(__int64 a1,
                            __int64* a2) __asm__("MainPassEffect_b90e00");
@@ -483,7 +483,7 @@ LABEL_21:
   v58 = (v57 >> 3) + 1;
   if (v58 >> 61 != 0) {
   LABEL_72:
-    GameRoutine_b32f30();
+    std_vector_throw_length_error();
   }
   v59 = v53 - v56;
   if (v59 >> 2 > v58) {
@@ -830,7 +830,7 @@ __int64 gfxa_MainPassEffect_Setup3DPass(__int64 a1, __int64 a2, _QWORD* a3)
   v48 = (v47 >> 3) + 1;
   if (v48 >> 61 != 0) {
   LABEL_50:
-    GameRoutine_b32f30();
+    std_vector_throw_length_error();
   }
   v49 = v43 - v46;
   if (v49 >> 2 > v48) {
@@ -965,7 +965,7 @@ __int64 gfxa_MainPassEffect_SetupCursorUIPass(__int64 a1, __int64 a2,
     v13 = (signed __int64)v10 - *(_QWORD*)a2;
     v14 = (v13 >> 3) + 1;
     if (v14 >> 61 != 0) {
-      GameRoutine_b32f30();
+      std_vector_throw_length_error();
     }
     v15 = v9 - v12;
     if (v15 >> 2 > v14) {
@@ -1108,7 +1108,7 @@ __int64 gfxa_MainPassEffect_SetupOffscreenPass(__int64 a1, __int64 a2,
     v15 = (signed __int64)v12 - *(_QWORD*)a2;
     v16 = (v15 >> 3) + 1;
     if (v16 >> 61 != 0) {
-      GameRoutine_b32f30();
+      std_vector_throw_length_error();
     }
     v17 = v11 - v14;
     if (v17 >> 2 > v16) {
@@ -1280,7 +1280,7 @@ LABEL_21:
     v16 = (signed __int64)v13 - *(_QWORD*)a2;
     v17 = (v16 >> 3) + 1;
     if (v17 >> 61 != 0) {
-      GameRoutine_b32f30();
+      std_vector_throw_length_error();
     }
     v18 = v12 - v15;
     if (v18 >> 2 > v17) {

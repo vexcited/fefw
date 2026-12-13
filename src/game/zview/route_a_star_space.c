@@ -41,10 +41,11 @@ extern __int64* GameData_212ebd0[3];
 extern __int64 GameData_21d96b8;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
-void __attribute__((noreturn)) GameRoutine_d73a90(long double);
-void __attribute__((noreturn)) GameRoutine_d73ab0();
+void __attribute__((noreturn))
+std_vector_throw_length_error_d73a90(long double);
+void __attribute__((noreturn)) std_vector_throw_length_error_d73ab0();
 __int64 game_zview_RouteAStarSpace_ConnectNodes(__int64 result);
 float32x4_t* RouteAStarSpace_d72f80(__int64 a1, float32x4_t* a2);
 __int64 RouteAStarSpace_Unknown3(__int64 a1, float32x4_t* a2, _QWORD* a3);
@@ -71,7 +72,8 @@ __int64 nn_os_ClearLightEvent_alt1(__int64) __asm__("nn_os_ClearLightEvent");
 __int64 nn_os_LockMutex_alt1(__int64) __asm__("nn_os_LockMutex");
 __int64 nn_os_UnlockMutex_alt1(__int64) __asm__("nn_os_UnlockMutex");
 void __attribute__((noreturn))
-GameRoutine_d73a90_alt1() __asm__("GameRoutine_d73a90");
+std_vector_throw_length_error_d73a90_alt1() __asm__(
+    "std_vector_throw_length_error_d73a90");
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 __int64 GameHr_d71020(__int64, __int64, int);
@@ -82,7 +84,7 @@ __int64 memset_alt1(__int64, int, unsigned __int64) __asm__("memset");
 void game_zview_RouteAStarSpace_ConnectNodes_lambda0_Invoke(__int64 a1,
                                                             __int64 a2,
                                                             atomic_uint* a3);
-void __attribute__((noreturn)) GameRoutine_cdcc10();
+void __attribute__((noreturn)) std_vector_throw_length_error_cdcc10();
 void RouteAStarSpace_d737a0(char** a1, char* a2, char* a3);
 _QWORD* fw_world_SwapCallables_alt2(_QWORD* result, _QWORD*);
 __attribute__((swiftcall)) void game_zview_d16620_alt2(PSEUDO_X8, _QWORD*,
@@ -100,8 +102,8 @@ __int64 game_zview_d17160_alt2(float, __int64, __int64, float32x4_t*,
 __int64 nn_os_ClearLightEvent_alt2(__int64);
 __int64 nn_os_LockMutex_alt2(__int64);
 __int64 nn_os_UnlockMutex_alt2(__int64);
-void __attribute__((noreturn)) GameRoutine_60a210_alt2();
-void __attribute__((noreturn)) GameRoutine_d73a90_alt2();
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt2();
+void __attribute__((noreturn)) std_vector_throw_length_error_d73a90_alt2();
 void nn_mem_StandardAllocator_Free_alt3(__int64, __int64);
 
 __int64 RouteAStarSpace_Unknown5(_QWORD* a1)
@@ -370,7 +372,7 @@ __int64 game_zview_RouteAStarSpace_ConnectNodes(__int64 result)
           else {
             v23 = v21 + 1;
             if (v21 + 1 > 0x2AAAAAAAAAAAAAALL) {
-              GameRoutine_d73a90_alt2();
+              std_vector_throw_length_error_d73a90_alt2();
             }
             v24 = 0xAAAAAAAAAAAAAAABLL * ((__int64)(v22 - v19) >> 5);
             if (2 * v24 > v23) {
@@ -383,7 +385,7 @@ __int64 game_zview_RouteAStarSpace_ConnectNodes(__int64 result)
               v25 = v23;
             }
             if (v25 > 0x2AAAAAAAAAAAAAALL) {
-              GameRoutine_60a210_alt2();
+              std_throw_bad_array_new_length_alt2();
             }
             v26 = 96 * v25;
             v27 = fw_memory_HeapManager_Allocate_alt2(*v16, 96 * v25, 16, 0);
@@ -762,7 +764,7 @@ float32x4_t* RouteAStarSpace_d72f80(__int64 a1, float32x4_t* a2)
         v20 = v19 + 1;
         if ((unsigned __int64)(v19 + 1) >> 61 != 0) {
         LABEL_91:
-          GameRoutine_d73ab0();
+          std_vector_throw_length_error_d73ab0();
         }
         if ((__int64)(v9 - v7) >> 2 > v20) {
           v20 = (__int64)(v9 - v7) >> 2;
@@ -776,7 +778,7 @@ float32x4_t* RouteAStarSpace_d72f80(__int64 a1, float32x4_t* a2)
         if (v21 != 0) {
           if (v21 >> 61 != 0) {
           LABEL_92:
-            GameRoutine_60a210_alt1();
+            std_throw_bad_array_new_length_alt1();
           }
           v22 = fw_memory_HeapManager_Allocate_alt1(
               *(_QWORD*)fw_memory_g_heap_manager_ptr, 8 * v21, 16, 0);
@@ -1194,7 +1196,7 @@ void RouteAStarSpace_d737a0(char** a1, char* a2, char* a3)
     v17 = *a1;
     v18 = ((v3 - *a1) >> 4) + 1;
     if (v18 >> 60 != 0) {
-      GameRoutine_cdcc10();
+      std_vector_throw_length_error_cdcc10();
     }
     v19 = v4 - (_QWORD)v17;
     v20 = (__int64*)fw_memory_g_heap_manager_ptr;
@@ -1206,7 +1208,7 @@ void RouteAStarSpace_d737a0(char** a1, char* a2, char* a3)
     }
     if (v18 != 0) {
       if (v18 >> 60 != 0) {
-        GameRoutine_60a210_alt1();
+        std_throw_bad_array_new_length_alt1();
       }
       v21 = 16 * v18;
       v22 = fw_memory_HeapManager_Allocate_alt1(

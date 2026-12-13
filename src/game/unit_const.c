@@ -19,7 +19,7 @@ extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212c880[5];
 void __attribute__((noreturn))
 _ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
-void __attribute__((noreturn)) GameRoutine_6e3e20(_QWORD);
+void __attribute__((noreturn)) std_vector_throw_length_error(_QWORD);
 _QWORD* game_UnitConst_BattleEnhance_Commit(_QWORD* result, __int64 a2,
                                             __int64 a3);
 _QWORD* game_UnitConst_BattleInternal_Commit(_QWORD* result, __int64 a2,
@@ -51,7 +51,7 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
     unsigned int) __asm__("fw_memory_HeapManager_Allocate");
 __int64 nn_mem_StandardAllocator_Free_alt1(_QWORD, _QWORD) __asm__(
     "nn_mem_StandardAllocator_Free");
-char** GameRoutine_7fb7c0_alt1(
+char** void_std_vector_assign_with_size_alt1(
     char** result, __int64, __int64,
     unsigned __int64) __asm__("_ZNSt3__"
                               "16vectorIN4game16UnrecoveredValueILj0ELm4ELm4EEE"
@@ -59,9 +59,9 @@ char** GameRoutine_7fb7c0_alt1(
                               "sizeB8nn210108IPS3_S8_EEvT_T0_l");
 extern __int64 (*game_UnitConst_TalentList_Commit_lambda0_Destructor_ptr[])();
 void __attribute__((noreturn))
-GameRoutine_6e3e20_alt1() __asm__("GameRoutine_6e3e20");
+std_vector_throw_length_error_alt1() __asm__("std_vector_throw_length_error");
 __int64 UnitConst_8f7920(__int64 a1, __int64 a2);
-__int64* GameRoutine_7fb7c0_alt2(
+__int64* void_std_vector_assign_with_size_alt2(
     __int64* result, __int64, __int64,
     unsigned __int64) __asm__("_ZNSt3__"
                               "16vectorIN4game16UnrecoveredValueILj0ELm4ELm4EEE"
@@ -139,8 +139,9 @@ __int64 UnitConst_8f7920(__int64 a1, __int64 a2)
   v46_.v48 = 0;
   v46_.v49 = 0;
   if (&v46_.v46 != (char**)a2) {
-    GameRoutine_7fb7c0_alt1(&v46_.v46, *(_QWORD*)a2, *(_QWORD*)(a2 + 8),
-                            (__int64)(*(_QWORD*)(a2 + 8) - *(_QWORD*)a2) >> 2);
+    void_std_vector_assign_with_size_alt1(
+        &v46_.v46, *(_QWORD*)a2, *(_QWORD*)(a2 + 8),
+        (__int64)(*(_QWORD*)(a2 + 8) - *(_QWORD*)a2) >> 2);
   }
   v3 = *(_DWORD*)(a2 + 24);
   v46_.v50 = 0;
@@ -196,8 +197,8 @@ __int64 UnitConst_8f7920(__int64 a1, __int64 a2)
   *(_QWORD*)v17 = game_UnitConst_TalentList_Commit_lambda0_Destructor_ptr;
   *(_QWORD*)(v17 + 8) = a1;
   *(_QWORD*)(v17 + 16) = 0;
-  GameRoutine_7fb7c0_alt1((char**)(v17 + 16), (__int64)v18, v19,
-                          (v19 - (__int64)v18) >> 2);
+  void_std_vector_assign_with_size_alt1((char**)(v17 + 16), (__int64)v18, v19,
+                                        (v19 - (__int64)v18) >> 2);
   v21 = v46_.v49;
   *(_QWORD*)(v20 + 48) = 0;
   *(_QWORD*)(v20 + 56) = 0;
@@ -235,7 +236,7 @@ __int64 UnitConst_8f7920(__int64 a1, __int64 a2)
       goto LABEL_15;
     }
   LABEL_34:
-    GameRoutine_6e3e20_alt1();
+    std_vector_throw_length_error_alt1();
   }
 LABEL_15:
   v31 = v46_.v57;
@@ -710,8 +711,8 @@ __int64 UnitConst_8f8560(__int64 a1, __int64* a2)
   *(_DWORD*)(result + 24) = 0;
   *(_QWORD*)(result - 8) = v4;
   if ((__int64*)result != a2 + 1) {
-    result = (__int64)GameRoutine_7fb7c0_alt2((__int64*)result, a2[1], a2[2],
-                                              (a2[2] - a2[1]) >> 2);
+    result = (__int64)void_std_vector_assign_with_size_alt2(
+        (__int64*)result, a2[1], a2[2], (a2[2] - a2[1]) >> 2);
   }
   v6 = *((_DWORD*)a2 + 8);
   *(_QWORD*)(a1 + 48) = 0;
@@ -753,7 +754,7 @@ __int64 UnitConst_8f8560(__int64 a1, __int64* a2)
       goto LABEL_9;
     }
   LABEL_10:
-    GameRoutine_6e3e20_alt1();
+    std_vector_throw_length_error_alt1();
   }
 LABEL_9:
   v18 = a2[12];

@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 _Z15GameStub_2b3520m(__int64);
-__int64 GameRoutine_2b3860(_QWORD, _QWORD, _QWORD);
+__int64 FileStreamImpl_2b3860_rt(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_2b3f60(_QWORD);
 __int64 GameHr_2b3fb0(_QWORD);
 __int64 nn_atk_detail_fnd_2b47f0(_QWORD, _QWORD, _QWORD);
@@ -69,7 +69,7 @@ __int64 FileStreamImpl_Unknown6(__int64 a1, __int64 a2, unsigned int a3)
     return nn_atk_detail_fnd_2b47f0(a1 + 40, a2, a3);
   }
   else {
-    return GameRoutine_2b3860(a1, a2, a3);
+    return FileStreamImpl_2b3860_rt(a1, a2, a3);
   }
 }
 

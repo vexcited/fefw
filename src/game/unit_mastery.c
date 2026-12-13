@@ -7,7 +7,7 @@ __int64
         _QWORD);
 __int64 _ZN4game6Stream13ReadShortDataINS_7JobDataEEEPKT_v(_QWORD);
 __int64 _ZN4game6Stream8ReadDataINS_7JobDataEEEPKT_v(_QWORD);
-__int64 GameRoutine_7fe910(_QWORD, _QWORD);
+__int64 UnitMastery_7fe910_rt(_QWORD, _QWORD);
 __int64 memset(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
 extern __int64 (*GameData_1f9d090[])();
@@ -25,9 +25,9 @@ __int64 UnitMastery_7fd6e0_alt1(__int64 a1, __int64 a2, int a3, __int64 a4,
                                 __int64 a6) __asm__("UnitMastery_7fd6e0");
 __int64 game_UnitMastery_GetMaxJobRank_lambda0_Invoke(__int64 result,
                                                       __int64 a2, _WORD* a3);
-_QWORD* GameRoutine_7fe910_alt1(_QWORD* result, unsigned __int64, __int64,
-                                __int64, __int64,
-                                __int64) __asm__("GameRoutine_7fe910");
+_QWORD* UnitMastery_7fe910_rt_alt1(_QWORD* result, unsigned __int64, __int64,
+                                   __int64, __int64,
+                                   __int64) __asm__("UnitMastery_7fe910_rt");
 __int64 GameHr_2b0(__int64, __int64, __int64);
 __int64 memset_alt1(_QWORD, _QWORD, _QWORD) __asm__("memset");
 extern _UNALIGNED_INT64 GameData_21da2ea;
@@ -43,13 +43,13 @@ __int64 fw_memory_HeapManager_Allocate(__int64, __int64, __int64, unsigned int);
 __int64 memcpy(__int64, __int64, unsigned __int64);
 __int64 memset_alt2(__int64, int, unsigned __int64) __asm__("memset");
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
-void __attribute__((noreturn)) GameRoutine_7fb7a0();
+void __attribute__((noreturn)) std_vector_throw_length_error();
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void UnitMastery_7fe910(__int64* a1, unsigned __int64 a2);
-__int64 GameRoutine_6e2a20_alt1(__int64) __asm__(
+__int64 game_JobData_const_game_Stream_ReadShortData_alt1(__int64) __asm__(
     "_ZN4game6Stream13ReadShortDataINS_7JobDataEEEPKT_v");
-__int64 GameRoutine_6e2b60_alt1(__int64) __asm__(
+__int64 game_JobData_const_game_Stream_ReadData_alt1(__int64) __asm__(
     "_ZN4game6Stream8ReadDataINS_7JobDataEEEPKT_v");
 __int64 UnitMastery_7fd6e0(__int64 a1, __int64 a2, int a3);
 extern _UNKNOWN * GameData_1f50948;
@@ -2584,7 +2584,7 @@ LABEL_182:
     if (*(_BYTE*)(v313 + v312) != 0) {
       do {
         while (1) {
-          v315 = GameRoutine_6e2b60_alt1(a2);
+          v315 = game_JobData_const_game_Stream_ReadData_alt1(a2);
           if (v315 != 0) {
             break;
           }
@@ -2742,7 +2742,7 @@ LABEL_182:
     if (*(_BYTE*)(v122 + v123) != 0) {
       do {
         while (1) {
-          v168 = GameRoutine_6e2a20_alt1(a2);
+          v168 = game_JobData_const_game_Stream_ReadShortData_alt1(a2);
           if (v168 == 0) {
             break;
           }
@@ -2814,7 +2814,7 @@ void UnitMastery_7fe910(__int64* a1, unsigned __int64 a2)
     v8 = v7 >> 1;
     v9 = (v7 >> 1) + a2;
     if (v9 < 0) {
-      GameRoutine_7fb7a0();
+      std_vector_throw_length_error();
     }
     v10 = v2 - v6;
     v11 = fw_memory_g_heap_manager_ptr;
@@ -2887,8 +2887,8 @@ __int64 UnitMastery_7febc0(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
   if (GameData_21c99c0 != 0) {
     v6 = *(_QWORD*)(GameData_21c99c0 + 72) - *(_QWORD*)(GameData_21c99c0 + 64);
     if ((unsigned int)((unsigned __int64)v6 >> 3) != 0) {
-      GameRoutine_7fe910_alt1(&GameData_21da318, (int)(v6 >> 3), a3, a4, a5,
-                              a6);
+      UnitMastery_7fe910_rt_alt1(&GameData_21da318, (int)(v6 >> 3), a3, a4, a5,
+                                 a6);
       if (GameData_21da318 != GameData_21da320) {
         memset_alt1(GameData_21da318, 0, GameData_21da320 - GameData_21da318);
       }

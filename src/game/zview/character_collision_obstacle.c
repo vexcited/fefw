@@ -10,7 +10,7 @@ __n128 CharacterCollisionObstacle_Destructor_alt1(_QWORD* a1) __asm__(
     "CharacterCollisionObstacle_Destructor");
 __n128 CharacterCollisionObstacle_DeletingDestructor_alt1(_QWORD* a1) __asm__(
     "CharacterCollisionObstacle_DeletingDestructor");
-__int64 GameRoutine_ffed80_alt1(__int64) __asm__("game_zview_ffed80");
+__int64 game_zview_ffed80_rt_alt1(__int64) __asm__("game_zview_ffed80");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 _QWORD* CharacterCollisionObstacle_Destructor(_QWORD* result);
@@ -28,7 +28,7 @@ _QWORD* CharacterCollisionObstacle_Destructor(_QWORD* result)
   v1 = result;
   *result = game_zview_CharacterCollisionObstacle_vtable;
   if (result[2] != 0 &&
-      (result = (_QWORD*)GameRoutine_ffed80_alt1((__int64)result), v2 = v1[3],
+      (result = (_QWORD*)game_zview_ffed80_rt_alt1((__int64)result), v2 = v1[3],
        v1[2] = 0, v1[3] = 0, v2 != 0) &&
       atomic_fetch_add((atomic_ullong* volatile)(v2 + 8),
                        0xFFFFFFFFFFFFFFFFLL) == 0) {

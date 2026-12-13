@@ -8,18 +8,18 @@
 
 extern _UNKNOWN* GameData_2135278;
 extern char* GameData_2135298;
-__int64 GameRoutine_1a0b950(__int64, __int64, unsigned __int64);
-__int64 GameRoutine_1a0ba50(__int64, int, unsigned __int64);
+__int64 plt_memcpy(__int64, __int64, unsigned __int64);
+__int64 plt_memset(__int64, int, unsigned __int64);
 __int64 GameRoutine_278690(__int64);
 __int64 GameRoutine_278a40(__int64, __int64, unsigned int);
 __int64 GameRoutine_278ad0(__int64, unsigned int, __int64);
 __int64 GameRoutine_278f90(__int64, __int64, __int64);
-const char* GameRoutine_279260(__int64, const char*, const char*,
-                               unsigned __int64);
-__int64 GameRoutine_27ba20(__int64);
-__int64 GameRoutine_295440(__int64, __int64);
-__int64 GameRoutine_2959f0(__int64, __int64);
-__int64 GameRoutine_295a80(__int64, __int64, __int64);
+const char* SoundArchivePlayer_279260(__int64, const char*, const char*,
+                                      unsigned __int64);
+__int64 GameStub_27ba20(__int64);
+__int64 StreamSound_295440(__int64, __int64);
+__int64 StreamSound_2959f0(__int64, __int64);
+__int64 StreamSound_295a80(__int64, __int64, __int64);
 
 __int64 StreamSoundRuntime_PrepareImpl(__int64 a1, __int64 a2, __int64 a3,
                                        unsigned int a4, __int64 a5,
@@ -133,7 +133,7 @@ __int64 StreamSoundRuntime_PrepareImpl(__int64 a1, __int64 a2, __int64 a3,
   v59_.v88 = -1;
   v59_.v89 = 0;
   if (v8 != 0) {
-    GameRoutine_1a0b950((__int64)&v59_.v79, v8, 0x90u);
+    plt_memcpy((__int64)&v59_.v79, v8, 0x90u);
   }
   else if ((GameRoutine_278a40(a2, (__int64)&v59_.v79, a4) & 1) == 0) {
     return 3;
@@ -271,7 +271,7 @@ LABEL_30:
   LODWORD(v59_.v70) = HIDWORD(v59_.v79);
   *(_WORD*)((char*)&v59_.v70 + 5) = *(_WORD*)((char*)&v59_.v80 + 1);
   HIBYTE(v59_.v70) = BYTE3(v59_.v80);
-  GameRoutine_295440(a5, (__int64)&v59_.v59);
+  StreamSound_295440(a5, (__int64)&v59_.v59);
   v30 = *(_DWORD*)(a7 + 4);
   if (*(_DWORD*)a7 != 0) {
     v31 = a5;
@@ -285,7 +285,7 @@ LABEL_30:
     v32 = 1;
   }
   v55 = *(_QWORD**)(a7 + 40);
-  GameRoutine_1a0ba50((__int64)&v59_.v59, 0, 0x2D8u);
+  plt_memset((__int64)&v59_.v59, 0, 0x2D8u);
   if (*(_QWORD*)(v28 + 176) != 0) {
     v59_.v75 = *(_QWORD*)(v28 + 176);
     v59_.v76 = GameRoutine_278690(a2);
@@ -393,8 +393,8 @@ LABEL_57:
   if (v57_.v58 == nullptr) {
     return 21;
   }
-  GameRoutine_1a0ba50((__int64)v56, 0, 0x27Fu);
-  GameRoutine_279260(a2, v45, v56, 0x27Fu);
+  plt_memset((__int64)v56, 0, 0x27Fu);
+  SoundArchivePlayer_279260(a2, v45, v56, 0x27Fu);
   v33 = v55;
   for (i = 0; (_DWORD)i != 638; i += 11) {
     v46 = &v56[i];
@@ -476,7 +476,7 @@ LABEL_90:
     if (v51 != 0) {
     LABEL_98:
       if (v51 != 0 && (_QWORD)v59_.v60 == 0) {
-        GameRoutine_295a80(v38, v51, (__int64)&v59_.v59);
+        StreamSound_295a80(v38, v51, (__int64)&v59_.v59);
       }
       goto LABEL_101;
     }
@@ -487,11 +487,11 @@ LABEL_90:
         (v51 = (*(__int64 (**)(__int64, __int64, void*, char*, _QWORD))(
              *(_QWORD*)v54 + 48LL))(v54, v53, GameData_2135278,
                                     GameData_2135298, 0)) == 0) {
-      v51 = GameRoutine_27ba20(v29);
+      v51 = GameStub_27ba20(v29);
     }
     goto LABEL_98;
   }
 LABEL_101:
-  GameRoutine_2959f0(v38, (__int64)&v59_.v59);
+  StreamSound_2959f0(v38, (__int64)&v59_.v59);
   return 0;
 }

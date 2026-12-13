@@ -5,7 +5,7 @@
 struct PseudoSret {
   _QWORD words[3];
 };
-__int64 GameRoutine_d3e100(_QWORD, _QWORD);
+__int64 StateActionRoot_d3e100_rt(_QWORD, _QWORD);
 extern __int64 GameData_21d96b8;
 float StateActionRoot_Unknown3(__int64 a1);
 __int64 StateActionRoot_Unknown5(__int64 a1);
@@ -56,7 +56,7 @@ __int64 StateActionRoot_Unknown5(__int64 a1)
       (*(void (**)(__int64))(*(_QWORD*)(v2 + 32) + 8LL))(v2 + 32);
     }
   }
-  result = GameRoutine_d3e100(a1, 0);
+  result = StateActionRoot_d3e100_rt(a1, 0);
   *(_BYTE*)(*(_QWORD*)(*(_QWORD*)(*(_QWORD*)(a1 + 8) + 8LL) + 632LL) + 24LL) =
       0;
   *(_DWORD*)(*(_QWORD*)(*(_QWORD*)(*(_QWORD*)(a1 + 8) + 8LL) + 632LL) + 20LL) =

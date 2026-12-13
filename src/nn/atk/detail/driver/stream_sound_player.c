@@ -90,7 +90,8 @@ __int64 BaseNx_2a9f20(_QWORD, _QWORD, _QWORD);
 __int64 BaseNx_2aa100(_QWORD);
 __int64 BaseNx_2aa3e0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 BasicSoundPlayer_Unknown3(__int64);
-__int64 GameRoutine_299e80_alt1(__int64) __asm__("nn_atk_detail_driver_299e80");
+__int64 nn_atk_detail_driver_299e80_rt_alt1(__int64) __asm__(
+    "nn_atk_detail_driver_299e80");
 __int64 StreamSoundPlayer_29ba40(__int64);
 __int64 StreamSoundPlayer_29ba90(__int64);
 __int64 StreamSoundPlayer_29bb80(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD,
@@ -3795,7 +3796,7 @@ __int64 StreamSoundPlayer_Unknown9(__int64 result)
 __int64 StreamSoundPlayer_Unknown3_29b740(__int64 result)
 {
   if (*(_DWORD*)(result + 69560) == 0) {
-    return GameRoutine_299e80_alt1(result - 200);
+    return nn_atk_detail_driver_299e80_rt_alt1(result - 200);
   }
   return result;
 }

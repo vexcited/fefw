@@ -3,7 +3,7 @@
 #pragma GCC visibility push(hidden)
 
 __int64 _ZnwmRKSt9nothrow_t_plt(_QWORD, _QWORD);
-__int64 GameRoutine_c761a0(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64 GrassObject_c761a0_rt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 fw_memory_HeapManager_Allocate(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 memcpy(_QWORD, _QWORD, _QWORD);
 __int64 nn_mem_StandardAllocator_Free(_QWORD, _QWORD);
@@ -15,15 +15,17 @@ extern __int64 fw_memory_g_heap_manager;
 extern __int64 fw_memory_g_heap_manager_ptr;
 void __attribute__((noreturn))
 _ZSt28__throw_bad_array_new_lengthB8nn210108v(_QWORD);
-void __attribute__((noreturn)) GameRoutine_ad5790(void);
+void __attribute__((noreturn)) std_vector_throw_length_error_ad5790(void);
 _QWORD*
 GrassObject_Destructor_alt1(_QWORD* result) __asm__("GrassObject_Destructor");
 __int64 GrassObject_Unknown2(__int64 result);
-__int64 GameRoutine_c75d80(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
-__int64 GameRoutine_c761a0_alt1(__int64 result, __int64, _QWORD**,
-                                unsigned __int64, __int64*,
-                                signed __int64) __asm__("GameRoutine_c761a0");
-void __attribute__((noreturn)) GameRoutine_c76170(long double, long double);
+__int64 GrassObject_c75d80_rt(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
+__int64
+GrassObject_c761a0_rt_alt1(__int64 result, __int64, _QWORD**, unsigned __int64,
+                           __int64*,
+                           signed __int64) __asm__("GrassObject_c761a0_rt");
+void __attribute__((noreturn))
+std_vector_throw_length_error_c76170(long double, long double);
 __int64 GrassObject_c75f90_alt1(_QWORD* a1, long double* a2, __int64 a3,
                                 __int64 a4) __asm__("GrassObject_c75f90");
 __int64 GrassObject_c76540(__int64 result, __int64 a2, _QWORD** a3,
@@ -55,22 +57,23 @@ __int64 fw_memory_HeapManager_Allocate_alt1(
 __int64 memcpy_alt1(__int64, __int64, unsigned __int64) __asm__("memcpy");
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
-void __attribute__((noreturn)) GameRoutine_60a210_alt1() __asm__(
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt1() __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
 void __attribute__((noreturn))
-GameRoutine_c76170_alt1() __asm__("GameRoutine_c76170");
+std_vector_throw_length_error_c76170_alt1() __asm__(
+    "std_vector_throw_length_error_c76170");
 void nn_mem_StandardAllocator_Free_alt1(__int64, __int64) __asm__(
     "nn_mem_StandardAllocator_Free");
 void GrassObject_Destructor(__int64 a1);
 __int64 GrassObject_c75f90(_QWORD* a1, __int128* a2, __int64 a3, __int64 a4);
-__int64 GameRoutine_1a09d20_alt1(unsigned __int64, __int64);
+__int64 plt_ZnwmRKSt9nothrow_t_alt1(unsigned __int64, __int64);
 __int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 GrassObject_c761a0_alt1(__int64 result, __int64, _QWORD**, __int64,
                                 __int64*, __int64);
 __int64 fw_memory_HeapManager_Allocate_alt2(__int64, __int64, __int64,
                                             unsigned int);
-void __attribute__((noreturn)) GameRoutine_60a210_alt2();
-void __attribute__((noreturn)) GameRoutine_ad5790_alt1();
+void __attribute__((noreturn)) std_throw_bad_array_new_length_alt2();
+void __attribute__((noreturn)) std_vector_throw_length_error_ad5790_alt1();
 void nn_mem_StandardAllocator_Free_alt2(__int64, __int64);
 
 void GrassObject_Destructor(__int64 a1)
@@ -378,7 +381,7 @@ __int64 GrassObject_Unknown2(__int64 result)
     if (v6 > (signed __int64)(*(_QWORD*)(result + 192) - v3) >> 4) {
       if (v6 >> 60 != 0) {
       LABEL_169:
-        GameRoutine_ad5790_alt1();
+        std_vector_throw_length_error_ad5790_alt1();
       }
       v7 = fw_memory_HeapManager_Allocate_alt2(
           *(_QWORD*)fw_memory_g_heap_manager_ptr, (v4 - v1) >> 2, 16, 0);
@@ -482,7 +485,7 @@ __int64 GrassObject_Unknown2(__int64 result)
               if (v34 != 0) {
                 if (v34 >> 60 != 0) {
                 LABEL_170:
-                  GameRoutine_60a210_alt2();
+                  std_throw_bad_array_new_length_alt2();
                 }
                 v35 = fw_memory_HeapManager_Allocate_alt2(*v5, 16 * v34, 16, 0);
               }
@@ -528,7 +531,7 @@ __int64 GrassObject_Unknown2(__int64 result)
       v42 = (v41 - v40) >> 4;
       v43 = GameData_212c060;
       while (1) {
-        v44 = (__int64*)GameRoutine_1a09d20_alt1(16 * v42, v43);
+        v44 = (__int64*)plt_ZnwmRKSt9nothrow_t_alt1(16 * v42, v43);
         if (v44 != nullptr) {
           break;
         }
@@ -1158,7 +1161,7 @@ __int64 GrassObject_c75f90(_QWORD* a1, __int128* a2, __int64 a3, __int64 a4)
     v12 = (__int64)(v6 - v10) >> 7;
     v13 = v12 + 1;
     if ((unsigned __int64)(v12 + 1) >> 57 != 0) {
-      GameRoutine_c76170_alt1();
+      std_vector_throw_length_error_c76170_alt1();
     }
     v14 = v7 - v10;
     v15 = fw_memory_g_heap_manager_ptr;
@@ -1175,7 +1178,7 @@ __int64 GrassObject_c75f90(_QWORD* a1, __int128* a2, __int64 a3, __int64 a4)
       v26 = *a2;
       v27 = a2[1];
       if (v16 >> 57 != 0) {
-        GameRoutine_60a210_alt1();
+        std_throw_bad_array_new_length_alt1();
       }
       v17 = a3;
       v18 = a4;
@@ -1618,9 +1621,9 @@ __int64 GrassObject_c76540(__int64 result, __int64 a2, _QWORD** a3,
   v32 = (__int64*)result;
   v37 = result + 16 * (a4 >> 1);
   v38 = 16 * (a4 >> 1);
-  GameRoutine_c761a0_alt1(result, v37, a3, v31, a5, v31);
+  GrassObject_c761a0_rt_alt1(result, v37, a3, v31, a5, v31);
   result =
-      GameRoutine_c761a0_alt1(v37, a2, a3, a4 - v31, &a5[2 * v31], a4 - v31);
+      GrassObject_c761a0_rt_alt1(v37, a2, a3, a4 - v31, &a5[2 * v31], a4 - v31);
   if (v38 != 0) {
     v39 = v37;
     v40 = a5;
@@ -2062,15 +2065,17 @@ __int64* GrassObject_c76880(__int64* result, __int64* a2, char* a3, _QWORD** a4,
 __int64 gfxa_render_GrassObject_CollectElements_lambda0_Invoke(__int64 a1,
                                                                __int64 a2)
 {
-  return GameRoutine_c75d80(*(_QWORD*)(a1 + 8), a2, *(unsigned int*)(a1 + 16),
-                            *(unsigned int*)(a1 + 20), 0);
+  return GrassObject_c75d80_rt(*(_QWORD*)(a1 + 8), a2,
+                               *(unsigned int*)(a1 + 16),
+                               *(unsigned int*)(a1 + 20), 0);
 }
 
 __int64 gfxa_render_GrassObject_CollectElements_lambda1_Invoke(__int64 a1,
                                                                __int64 a2)
 {
-  return GameRoutine_c75d80(*(_QWORD*)(a1 + 8), a2, *(unsigned int*)(a1 + 16),
-                            *(unsigned int*)(a1 + 20), 1);
+  return GrassObject_c75d80_rt(*(_QWORD*)(a1 + 8), a2,
+                               *(unsigned int*)(a1 + 16),
+                               *(unsigned int*)(a1 + 20), 1);
 }
 
 #pragma GCC visibility pop
