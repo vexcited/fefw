@@ -96,8 +96,7 @@ __int64 GameHr_c0ea80(void);
 __int64 GameHr_c14e30(_QWORD, _QWORD, _QWORD);
 __int64 GameHr_c156c0(_QWORD, _QWORD);
 __int64 GameRoutine_c156c0_alt1(_QWORD*, int) __asm__("GameHr_c156c0");
-__int64 GameHr_c15840(_QWORD, _QWORD, _QWORD, _QWORD, long double, long double,
-                      long double, long double);
+__int64 GameHr_c15840(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 GameRoutine_c15840_alt1(__int64, _QWORD*, int,
                                 char) __asm__("GameHr_c15840");
 __int64 GameHr_c15960(_QWORD);
@@ -269,8 +268,7 @@ void wld_be68a0(__int64);
 void __attribute__((noreturn)) _ZSt28__throw_bad_array_new_lengthB8nn210108v();
 void __attribute__((noreturn)) GameRoutine_60a210_alt1(_QWORD) __asm__(
     "_ZSt28__throw_bad_array_new_lengthB8nn210108v");
-void __attribute__((noreturn)) GameRoutine_64aa00(long double, long double,
-                                                  long double, long double);
+void __attribute__((noreturn)) GameRoutine_64aa00(void);
 void __attribute__((noreturn)) GameRoutine_66df80(_QWORD);
 void __attribute__((noreturn)) GameRoutine_81e570();
 void __attribute__((noreturn)) GameRoutine_98f290(_QWORD);
@@ -10392,7 +10390,7 @@ __int64 wld_c2caa0(__int64 a1, char a2, char a3)
                       if (v402 != *(__int64**)v400) {
                         if (0xAAAAAAAAAAAAAAABLL * (v403 >> 3) >=
                             0xAAAAAAAAAAAAAABLL) {
-                          GameRoutine_64aa00(v372, v379, v378, v397);
+                          GameRoutine_64aa00();
                         }
                         v404 = (_QWORD*)fw_memory_HeapManager_Allocate_alt1(
                             *(_QWORD*)fw_memory_g_heap_manager_ptr, v403, 16,
@@ -10827,8 +10825,7 @@ __int64 wld_c2caa0(__int64 a1, char a2, char a3)
                         *((_QWORD*)&v483 + 1) = LODWORD(v476);
                         *(long double*)(v474 + 352) = v483;
                       }
-                      GameHr_c15840(v474, v586 + 1, (unsigned int)v466, 0, v476,
-                                    v483, v482, v501);
+                      GameHr_c15840(v474, v586 + 1, (unsigned int)v466, 0);
                       if ((atomic_load_explicit(
                                (atomic_uchar* volatile)&GameData_21f4d48,
                                memory_order_acquire) &

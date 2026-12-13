@@ -121,44 +121,46 @@ __attribute__((swiftcall)) void as_d9bf20(PSEUDO_X8 x8_, __int64 a1, char* a2,
   _QWORD* v93;
   _BYTE* v94;
   struct {
-    __int64 v95;
-    unsigned __int64 v96;
-    char* v97;
-  } v95_;
-  struct {
-    unsigned __int64 v98[2];
-    char* v99;
-  } v98_;
-  struct {
-    unsigned __int64 v100;
-    unsigned __int64 v101;
-    char* v102;
-  } v100_;
-  struct {
-    __int64 v103;
-    __int64 v104;
-    __int64 v105;
-    __int64 v106;
-    bool v107;
-  } v103_;
+    __int64 v111;
+    __int64 v112;
+    __int64 v113;
+  } v111_;
   struct {
     unsigned __int64 v108;
     unsigned __int64 v109;
     char* v110;
   } v108_;
   struct {
-    __int64 v111;
-    __int64 v112;
-    __int64 v113;
-  } v111_;
+    __int64 v106;
+    bool v107;
+  } v106_;
+  struct {
+    __int64 v103;
+    __int64 v104;
+    __int64 v105;
+  } v103_;
+  struct {
+    unsigned __int64 v100;
+    unsigned __int64 v101;
+    char* v102;
+  } v100_;
+  struct {
+    unsigned __int64 v98[2];
+    char* v99;
+  } v98_;
+  struct {
+    __int64 v95;
+    unsigned __int64 v96;
+    char* v97;
+  } v95_;
 
   if (a3 == 0) {
     *a5 = 0;
     a5[64] = 0;
     return;
   }
-  v103_.v106 = 0;
-  v103_.v107 = false;
+  v106_.v106 = 0;
+  v106_.v107 = false;
   v108_.v108 = 0;
   v108_.v109 = 0;
   v108_.v110 = nullptr;
@@ -177,7 +179,7 @@ __attribute__((swiftcall)) void as_d9bf20(PSEUDO_X8 x8_, __int64 a1, char* a2,
   v100_.v100 = 0;
   v93 = (_QWORD*)a1;
   v94 = a5;
-  v103_.v107 = v10 == 33;
+  v106_.v107 = v10 == 33;
   if (v10 != 33) {
     GameRoutine_60a060((char*)&v100_.v100, (__int64)a2, a3);
     goto LABEL_30;
@@ -344,7 +346,7 @@ LABEL_30:
   v34 = (__int64)v98_.v98 + 1;
   if ((v98_.v98[0] & 1) != 0) {
     v34 = (__int64)v98_.v99;
-    LODWORD(v35) = v98_.v98[1];
+    v35 = (unsigned int)v98_.v98[1];
   }
   else {
     v35 = (unsigned __int64)LOBYTE(v98_.v98[0]) >> 1;
@@ -420,7 +422,7 @@ LABEL_30:
   else {
     v40 = v94;
   }
-  v103_.v106 = v34;
+  v106_.v106 = v34;
   if ((v98_.v98[0] & 1) != 0 && v98_.v99 != nullptr) {
     v50 = 128;
     if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
@@ -550,8 +552,8 @@ LABEL_103:
   v57 = v108_.v109;
   v108_.v108 = 0;
   v108_.v109 = 0;
-  *(_QWORD*)v40 = v103_.v106;
-  v58 = v103_.v107;
+  *(_QWORD*)v40 = v106_.v106;
+  v58 = v106_.v107;
   *((_QWORD*)v40 + 2) = v56;
   *((_QWORD*)v40 + 3) = v57;
   v59 = v111_.v111;

@@ -1470,10 +1470,9 @@ LABEL_54:
       v20 = COERCE_AS(__typeof__(v20), PSEUDO_REGISTER(__n128, "v1", "=w")),
       v21 = COERCE_AS(__typeof__(v21), PSEUDO_REGISTER(__n128, "v3", "=w")),
       v22 = COERCE_AS(__typeof__(v22), PSEUDO_REGISTER(__n128, "v2", "=w"));
-      v79 = v110 < 0x0.0p+0f | v110 > 0x1.0000000000000p+0f;
-      if (v79 || v78 < 0x0.0p+0f ||
-          (v75 > 0x0.0p+0f ? (v80 = v78 > 0x1.0000000000000p+0f) : (v80 = true),
-           v80)) {
+      if (!(v110 >= 0x0.0p+0f && v110 <= 0x1.0000000000000p+0f &&
+            v78 >= 0x0.0p+0f && v78 <= 0x1.0000000000000p+0f &&
+            v75 > 0x0.0p+0f)) {
         v81 = *v76;
         v82 = **v76;
         if (v82 == 0 || *(_DWORD*)(v82 + 16) != *((_DWORD*)v81 + 2)) {
