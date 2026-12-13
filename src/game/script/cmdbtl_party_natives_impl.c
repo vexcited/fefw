@@ -464,17 +464,17 @@ __int64 CmdbtlPartyNatives_e738c0(__int64 a1, unsigned int a2)
   unsigned int v30;
   __int64 v31[2];
   __int64 v32[2];
+  __int64 v39;
+  struct __attribute__((aligned(16))) {
+    _QWORD v37[4];
+    _QWORD* v38;
+  } v37_;
+  _QWORD v36[2];
+  __int64 v35[2];
   struct {
     __int64 v33;
     __int64 v34;
   } v33_;
-  __int64 v35[2];
-  _QWORD v36[2];
-  struct {
-    _QWORD v37[4];
-    _QWORD* v38;
-  } v37_;
-  __int64 v39;
 
   v2 = *(__int64**)(a1 + 40);
   v3 = *(__int64**)(a1 + 48);
@@ -1589,19 +1589,19 @@ __int64 cmdbtl_party_SetLeaderId(int a1, int a2)
   __int64 result;
   __int64 v12;
   __int64 v13;
-  struct {
-    __int64 v14;
-    __int64 v15;
-  } v14_;
+  int v20;
+  struct __attribute__((aligned(16))) {
+    _QWORD v18[4];
+    _QWORD* v19;
+  } v18_;
   struct {
     __int64 v16;
     __int64 v17;
   } v16_;
   struct {
-    _QWORD v18[4];
-    _QWORD* v19;
-  } v18_;
-  int v20;
+    __int64 v14;
+    __int64 v15;
+  } v14_;
 
   v4 = *as_g_script_manager_ptr;
   v5 = *(
@@ -1697,15 +1697,15 @@ __int64 cmdbtl_party_SetLockTargetLeader(int a1, int a2)
   __int64 result;
   __int64 v12;
   __int64 v13;
+  int v18;
+  struct __attribute__((aligned(16))) {
+    _QWORD v16[4];
+    _QWORD* v17;
+  } v16_;
   struct {
     __int64 v14;
     __int64 v15;
   } v14_;
-  struct {
-    _QWORD v16[4];
-    _QWORD* v17;
-  } v16_;
-  int v18;
 
   v4 = *as_g_script_manager_ptr;
   v5 = *(
@@ -1941,15 +1941,15 @@ __int64 cmdbtl_party_GetUnitHp(int a1)
   _BOOL4 v15;
   unsigned int v16;
   __int64 v17;
+  int v22;
+  struct __attribute__((aligned(16))) {
+    _QWORD v20[4];
+    _QWORD* v21;
+  } v20_;
   struct {
     _QWORD* v18;
     __int64 v19;
   } v18_;
-  struct {
-    _QWORD v20[4];
-    _QWORD* v21;
-  } v20_;
-  int v22;
 
   v2 = *as_g_script_manager_ptr;
   v3 = *(
@@ -2081,15 +2081,15 @@ bool cmdbtl_party_IsPossession(int a1, __int64 a2)
   unsigned __int64 v23;
   __int64 v24;
   __int64 v26;
+  int v31;
+  struct __attribute__((aligned(16))) {
+    _QWORD v29[4];
+    _QWORD* v30;
+  } v29_;
   struct {
     __int64 v27;
     __int64 v28;
   } v27_;
-  struct {
-    _QWORD v29[4];
-    _QWORD* v30;
-  } v29_;
-  int v31;
 
   v5 = *as_g_script_manager_ptr;
   v6 = *(
@@ -2260,15 +2260,15 @@ __attribute__((swiftcall)) void cmdbtl_party_GetEquipIID(PSEUDO_X8 x8_, int a1)
   __int64 v11;
   __int64 v12;
   __int64 result;
+  int v18;
+  struct __attribute__((aligned(16))) {
+    _QWORD v16[4];
+    _QWORD* v17;
+  } v16_;
   struct {
     __int64 v14;
     __int64 v15;
   } v14_;
-  struct {
-    _QWORD v16[4];
-    _QWORD* v17;
-  } v16_;
-  int v18;
 
   v4 = *as_g_script_manager_ptr;
   v5 = *(
@@ -2390,15 +2390,15 @@ void cmdbtl_party_Equip(int a1, __int64 a2)
   char v26;
   char v27;
   char v28;
+  int v33;
+  struct __attribute__((aligned(16))) {
+    _QWORD v31[4];
+    _QWORD* v32;
+  } v31_;
   struct {
     __int64 v29;
     __int64 v30;
   } v29_;
-  struct {
-    _QWORD v31[4];
-    _QWORD* v32;
-  } v31_;
-  int v33;
 
   v4 = *as_g_script_manager_ptr;
   v5 = *(
@@ -2572,18 +2572,18 @@ __int64 cmdbtl_party_HasSkill(int a1, __int64 a2)
   __int64 v14;
   __int64 v15;
   __int64 v16;
-  struct {
-    __int64 v18;
-    __int64 v19;
-  } v18_;
-  struct {
+  int v24;
+  struct __attribute__((aligned(16))) {
     __int64 (**v20)();
     __int64* v21;
     int* v22;
     char gap40_[8];
     unsigned __int64* v23;
   } v20_;
-  int v24;
+  struct {
+    __int64 v18;
+    __int64 v19;
+  } v18_;
 
   v4 = *as_g_script_manager_ptr;
   v5 = *(
@@ -2686,18 +2686,18 @@ __n128 cmdbtl_party_AddPrivateSkill(int a1, char* a2)
   __int64 v15;
   __int64 v16;
   __int64 v17;
-  struct {
-    __int64 v18;
-    __int64 v19;
-  } v18_;
-  struct {
+  int v24;
+  struct __attribute__((aligned(16))) {
     __int64 (**v20)();
     __int64* v21;
     int* v22;
     char gap40_[8];
     unsigned __int64* v23;
   } v20_;
-  int v24;
+  struct {
+    __int64 v18;
+    __int64 v19;
+  } v18_;
 
   result = COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
   v4 = *as_g_script_manager_ptr;
@@ -2817,18 +2817,18 @@ __int64 cmdbtl_party_RemovePrivateSkill(int a1, char* a2)
   __int64 v15;
   __int64 v16;
   __int64 v17;
-  struct {
-    __int64 v18;
-    __int64 v19;
-  } v18_;
-  struct {
+  int v24;
+  struct __attribute__((aligned(16))) {
     __int64 (**v20)();
     __int64* v21;
     int* v22;
     char gap40_[8];
     unsigned __int64* v23;
   } v20_;
-  int v24;
+  struct {
+    __int64 v18;
+    __int64 v19;
+  } v18_;
 
   v4 = *as_g_script_manager_ptr;
   v5 = *(
@@ -2937,18 +2937,18 @@ void cmdbtl_party_AddPrivateSkillOnce(int a1, __int64 a2)
   _QWORD* v21;
   int v22;
   __int64 v23;
-  struct {
-    __int64 v24;
-    __int64 v25;
-  } v24_;
-  struct {
+  int v30;
+  struct __attribute__((aligned(16))) {
     __int64 v26;
     __int64* v27;
     int* v28;
     char gap40_[8];
     __int64* v29;
   } v26_;
-  int v30;
+  struct {
+    __int64 v24;
+    __int64 v25;
+  } v24_;
 
   v4 = *as_g_script_manager_ptr;
   v5 = *(
@@ -3099,15 +3099,15 @@ void cmdbtl_party_PlayMotion_eb2160(int a1, __int64 a2)
   int v16;
   int v17;
   int v18;
+  int v23;
+  struct __attribute__((aligned(16))) {
+    _QWORD v21[4];
+    _QWORD* v22;
+  } v21_;
   struct {
     __int64 v19;
     __int64 v20;
   } v19_;
-  struct {
-    _QWORD v21[4];
-    _QWORD* v22;
-  } v21_;
-  int v23;
 
   v4 = *as_g_script_manager_ptr;
   v5 = *(
@@ -3235,15 +3235,15 @@ void cmdbtl_party_PlayMotion_eb2360(int a1, __int64 a2, float a3)
   int v18;
   int v19;
   int v20;
+  int v25;
+  struct __attribute__((aligned(16))) {
+    _QWORD v23[4];
+    _QWORD* v24;
+  } v23_;
   struct {
     __int64 v21;
     __int64 v22;
   } v21_;
-  struct {
-    _QWORD v23[4];
-    _QWORD* v24;
-  } v23_;
-  int v25;
 
   v6 = *as_g_script_manager_ptr;
   v7 = *(
@@ -3364,15 +3364,15 @@ __int64 cmdbtl_party_PlayMotionDetail(int a1, __int64 a2, float a3, float a4,
   int v23;
   int v24;
   int v25;
+  int v30;
+  struct __attribute__((aligned(16))) {
+    _QWORD v28[4];
+    _QWORD* v29;
+  } v28_;
   struct {
     __int64 v26;
     __int64 v27;
   } v26_;
-  struct {
-    _QWORD v28[4];
-    _QWORD* v29;
-  } v28_;
-  int v30;
 
   v10 = *as_g_script_manager_ptr;
   v11 = *(
@@ -3496,18 +3496,18 @@ void cmdbtl_party_PlayFacial(int a1, __int64 a2, float a3)
   char* v18;
   __int64 v19;
   __int64 v20;
-  struct {
-    __int64 v21;
-    __int64 v22;
-  } v21_;
-  struct {
+  int v27;
+  struct __attribute__((aligned(16))) {
     __int64 v23;
     __int64* v24;
     int* v25;
     char gap40_[8];
     __int64* v26;
   } v23_;
-  int v27;
+  struct {
+    __int64 v21;
+    __int64 v22;
+  } v21_;
 
   v6 = *as_g_script_manager_ptr;
   v7 = *(
@@ -3635,17 +3635,17 @@ void cmdbtl_party_PlayDefaultFacial(int a1, float a2)
   __int64 v11;
   __int64 v12;
   __int64 v13;
-  struct {
-    __int64 v14;
-    __int64 v15;
-  } v14_;
-  struct {
+  int v19;
+  struct __attribute__((aligned(16))) {
     _QWORD v16[2];
     int* v17;
     char gap40_[8];
     _QWORD* v18;
   } v16_;
-  int v19;
+  struct {
+    __int64 v14;
+    __int64 v15;
+  } v14_;
 
   v4 = *as_g_script_manager_ptr;
   v5 = *(
@@ -3743,15 +3743,15 @@ __int64 cmdbtl_party_SetEnableFacialUpdate(int a1, char a2)
   __int64 v18;
   _BYTE* v19;
   bool v20;
+  int v25;
+  struct __attribute__((aligned(16))) {
+    _QWORD v23[4];
+    _QWORD* v24;
+  } v23_;
   struct {
     __int64 v21;
     __int64 v22;
   } v21_;
-  struct {
-    _QWORD v23[4];
-    _QWORD* v24;
-  } v23_;
-  int v25;
 
   v4 = *as_g_script_manager_ptr;
   v5 = *(
@@ -3875,17 +3875,17 @@ __int64 cmdbtl_party_SetHeadLookToTarget(int a1, int a2)
   __int64 v16;
   __int64 v17;
   __int64 v18;
-  struct {
-    __int64 v19;
-    __int64 v20;
-  } v19_;
-  struct {
+  int v24;
+  struct __attribute__((aligned(16))) {
     _QWORD v21[2];
     int* v22;
     char gap40_[8];
     _QWORD* v23;
   } v21_;
-  int v24;
+  struct {
+    __int64 v19;
+    __int64 v20;
+  } v19_;
 
   v4 = *as_g_script_manager_ptr;
   v5 = *(
@@ -4035,15 +4035,15 @@ __int64 cmdbtl_party_IsIdle(int a1)
   bool v11;
   char v12;
   __int64 v13;
+  int v19;
+  struct __attribute__((aligned(16))) {
+    _QWORD v17[4];
+    _QWORD* v18;
+  } v17_;
   struct {
     __int64 v15;
     __int64 v16;
   } v15_;
-  struct {
-    _QWORD v17[4];
-    _QWORD* v18;
-  } v17_;
-  int v19;
 
   v2 = *as_g_script_manager_ptr;
   v3 = *(
@@ -4248,15 +4248,15 @@ __attribute__((swiftcall)) void cmdbtl_party_GetPosition(PSEUDO_X8 x8_, int a1)
   __int64 v15;
   __int64 v16;
   __int64 v17;
+  int v22;
+  struct __attribute__((aligned(16))) {
+    _QWORD v20[4];
+    _QWORD* v21;
+  } v20_;
   struct {
     __int64 v18;
     __int64 v19;
   } v18_;
-  struct {
-    _QWORD v20[4];
-    _QWORD* v21;
-  } v20_;
-  int v22;
 
   v4 = *as_g_script_manager_ptr;
   v5 = *(
@@ -4374,12 +4374,12 @@ __n128 cmdbtl_party_SetPosition(int a1, _DWORD* a2)
   __int128 v19;
   __int128 v20;
   __int128 v21;
-  struct {
+  __int128 v25;
+  __int128 v24;
+  struct __attribute__((aligned(16))) {
     _QWORD v22[4];
     _QWORD* v23;
   } v22_;
-  __int128 v24;
-  __int128 v25;
 
   result = COERCE_AS(__typeof__(result), PSEUDO_REGISTER(__n128, "v0", "=w"));
   v4 = *as_g_script_manager_ptr;
@@ -4511,15 +4511,15 @@ void cmdbtl_party_SetAngle(int a1, int* a2)
   __int64 v12;
   int v13;
   __int64 v14;
+  int v19;
+  struct __attribute__((aligned(16))) {
+    _QWORD v17[4];
+    _QWORD* v18;
+  } v17_;
   struct {
     __int64 v15;
     __int64 v16;
   } v15_;
-  struct {
-    _QWORD v17[4];
-    _QWORD* v18;
-  } v17_;
-  int v19;
 
   v4 = *as_g_script_manager_ptr;
   v5 = *(
@@ -4616,18 +4616,18 @@ void cmdbtl_party_PlayVoice(int a1, __int64 a2)
   char* v16;
   __int64 v17;
   __int64 v18;
-  struct {
-    __int64 v19;
-    __int64 v20;
-  } v19_;
-  struct {
+  int v25;
+  struct __attribute__((aligned(16))) {
     __int64 v21;
     __int64* v22;
     int* v23;
     char gap40_[8];
     __int64* v24;
   } v21_;
-  int v25;
+  struct {
+    __int64 v19;
+    __int64 v20;
+  } v19_;
 
   v4 = *as_g_script_manager_ptr;
   v5 = *(
@@ -4758,18 +4758,18 @@ void cmdbtl_party_PlayVoiceDirectLabel(int a1, __int64 a2)
   char* v16;
   __int64 v17;
   __int64 v18;
-  struct {
-    __int64 v19;
-    __int64 v20;
-  } v19_;
-  struct {
+  int v25;
+  struct __attribute__((aligned(16))) {
     __int64 v21;
     __int64* v22;
     int* v23;
     char gap40_[8];
     __int64* v24;
   } v21_;
-  int v25;
+  struct {
+    __int64 v19;
+    __int64 v20;
+  } v19_;
 
   v4 = *as_g_script_manager_ptr;
   v5 = *(
