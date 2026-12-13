@@ -283,6 +283,13 @@ __int64 ReportMenuItem_Yes_Unknown25(__int64 a1)
       a1 = v4;
     }
     v1 = *(_BYTE**)(a1 + 88);
+    {
+      __int64 v2_chk = *(const volatile __int64*)v1;
+      if (*(const volatile unsigned __int16*)(v2_chk + 320) != 0) {
+        __int64 v9_chk = *(const volatile __int64*)(v2_chk + 328);
+        (void)*(const volatile __int64*)(v9_chk + 8);
+      }
+    }
     goto LABEL_22;
   }
   v6 = v34_.v34;

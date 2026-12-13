@@ -56063,7 +56063,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 12198a0,1612,verified,src/game/ai_think.c,AIThink_12198a0
 121a1c0,132,verified,src/game/ai_think.c,AIThink_121a1c0
 121a250,212,verified,src/game/ai_think.c,AIThink_121a250
-121a340,1412,disputed,src/game/ai_think.c,AIThink_121a340
+121a340,2036,verified,src/game/ai_think.c,AIThink_121a340
 121ae60,400,verified,src/game/ai_think.c,AIThink_121ae60
 121b000,2076,verified,src/game/unplaced_43.c,game_121b000
 121b950,336,verified,src/game/ai_think.c,AIThink_121b950
@@ -56110,7 +56110,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 12220a0,680,verified,src/game/ai_think.c,AIThink_12220a0
 12224a0,648,verified,src/game/ai_think.c,game_AIThink_EntrustMoveGimmick
 1222760,2604,verified,src/game/ai_think.c,game_AIThink_EntrustMoveEnemy
-1223200,812,disputed,src/game/ai_think.c,game_AIThink_EntrustMoveNearestFriend
+1223200,852,verified,src/game/ai_think.c,game_AIThink_EntrustMoveNearestFriend
 1223580,692,verified,src/game/ai_think.c,AIThink_1223580
 1223860,736,verified,src/game/ai_think.c,AIThink_1223860
 1223bb0,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::AIThink::EntrustSpecial()::$_0, bool (game::Unit const*, game::UnitSkill const&)>::deleting destructor"
@@ -57827,7 +57827,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 128df80,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::AIThink::MagicInterferenceTo(int, game::AIValue const&, game::AIValue const&)::$_0, void (int, int)>::target_type()"
 128df90,668,verified,src/game/unplaced_21.c,game_128df90
 128e230,492,verified,src/game/ai_interference_simulator.c,AiInterferenceSimulator_128e230
-128e520,960,disputed,src/game/unplaced_7.c,game_128e520
+128e520,972,verified,src/game/unplaced_7.c,game_128e520
 128e990,1400,verified,src/game/ai_interference_simulator.c,AiInterferenceSimulator_128e990
 128ef10,168,verified,src/game/unplaced_7.c,game_128ef10
 128efc0,1312,verified,src/game/unnamed/b017_2.c,GameHr_128efc0
@@ -58048,7 +58048,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 12a3010,4,verified,src/memory/new_delete.cpp,complete destructor at 0x12a3010
 12a3020,44,verified,src/memory/new_delete.cpp,deleting destructor at 0x12a3020
 12a3050,16,verified,src/game/ai_think.c,AIThink_SpecialEntrustEnhancementCondition_Unknown7
-12a3060,888,disputed,src/game/ai_think.c,AIThink_12a3060
+12a3060,888,verified,src/game/ai_think.c,AIThink_12a3060
 12a3600,124,verified,src/game/ai_think.c,AIThink_12a3600
 12a3680,628,verified,src/game/ai_think.c,game_AIThink_ArtsPosition
 12a3980,124,verified,src/game/ai_think.c,AIThink_12a3980
@@ -71376,11 +71376,11 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 165be10,12,verified,src/game/game_trivial.cpp,_Z16GameStub_165be10v
 165be20,20,verified,src/game/game_trivial_wrappers.cpp,_Z16GameStub_165be20mj
 165be40,8,verified,src/game/game_trivial.cpp,_Z16GameStub_165be40v
-165be60,980,disputed,src/game/gmap/gmap_spot_info_setter_for_list.c,GmapSpotInfoSetterForList_Unknown6
+165be60,1008,verified,src/game/gmap/gmap_spot_info_setter_for_list.c,GmapSpotInfoSetterForList_Unknown6
 165c2b0,12,verified,src/game/gmap/gmap_spot_info_setter_for_list.c,GmapSpotInfoSetterForList_Unknown7
 165c2c0,28,verified,src/game/gmap/gmap_spot_info_setter_for_list.c,GmapSpotInfoSetterForList_Unknown8
 165c2e0,596,verified,src/game/gmap/gmap_spot_info_setter_for_list.c,GmapSpotInfoSetterForList_Unknown9
-165c540,328,disputed,src/game/gmap/gmap_spot_info_setter_for_list.c,GmapSpotInfoSetterForList_Unknown10
+165c540,408,verified,src/game/gmap/gmap_spot_info_setter_for_list.c,GmapSpotInfoSetterForList_Unknown10
 165c700,2816,verified,src/game/gmap/gmap_spot_info_setter_for_dispatch.c,GmapSpotInfoSetterForDispatch_Unknown3
 165d4a0,252,verified,src/game/gmap/unplaced_2.c,game_gmap_165d4a0
 165d6b0,8,verified,src/game/game_trivial.cpp,_Z16GameStub_165d6b0v
@@ -83116,7 +83116,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 187eeb0,152,verified,src/game/menu/report_menu_item_yes.cpp,_ZN4game4menu12_GLOBAL__N_118ReportMenuItem_YesD0Ev
 187ef50,40,verified,src/game/menu/anonymous/report_menu_item_yes.c,ReportMenuItem_Yes_Unknown3
 187ef80,8,verified,src/game/menu/report_menu_item_yes.cpp,_ZN4game4menu12_GLOBAL__N_117QuestMenuItemBase9Unknown14Ev
-187efa0,1008,disputed,src/game/menu/anonymous/report_menu_item_yes.c,ReportMenuItem_Yes_Unknown25
+187efa0,1008,verified,src/game/menu/anonymous/report_menu_item_yes.c,ReportMenuItem_Yes_Unknown25
 187f3a0,20,verified,src/game/menu/anonymous/report_menu_item_yes.c,ReportMenuItem_Yes_Unknown58
 187f3c0,412,verified,src/game/menu/anonymous/report_menu_item_yes.c,ReportMenuItem_Yes_187f3c0
 187f560,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::menu::(anonymous namespace)::ReportMenuItem_Yes::ACall()::'lambda'(auto), int (game::menu::DialogMenuItem*)>::deleting destructor"
@@ -84490,7 +84490,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 18c99e0,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::map::MapBattleHUD::DamagePopupFactory(math::Vec3 const&, int, game::combat::DamagePopupFlags)::$_12, void (std::__1::shared_ptr<game::gameui::control::BattlePopupDamage>&)>::target(std::type_info const&)"
 18c9a00,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::map::MapBattleHUD::DamagePopupFactory(math::Vec3 const&, int, game::combat::DamagePopupFlags)::$_12, void (std::__1::shared_ptr<game::gameui::control::BattlePopupDamage>&)>::target_type()"
 18c9a10,248,verified,src/game/unplaced_8.c,game_18c9a10
-18c9b10,1020,disputed,src/game/unplaced_19.c,game_18c9b10
+18c9b10,1020,verified,src/game/unplaced_19.c,game_18c9b10
 18c9f10,660,disputed,src/game/unplaced_48.c,game_18c9f10
 18ca1f0,392,verified,src/game/unplaced_14.c,game_18ca1f0
 18ca380,172,verified,src/game/unplaced_8.c,game_18ca380

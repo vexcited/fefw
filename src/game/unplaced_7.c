@@ -779,18 +779,7 @@ __int64 game_128e520(__int64 a1)
   __int64 v42;
   __int64 v43;
   unsigned int v44;
-  struct __attribute__((aligned(16))) {
-    _QWORD v45[4];
-    _QWORD* v46;
-  } v45_;
-  __int64 v47;
-  int v48;
-  struct {
-    _QWORD v49[5];
-    __int64 v50;
-    __int16 v51;
-    char v52;
-  } v49_;
+  int v68;
   struct {
     _QWORD v53[6];
     int v54;
@@ -811,7 +800,18 @@ __int64 game_128e520(__int64 a1)
     _QWORD v66[6];
     _QWORD v67[7];
   } v53_;
-  int v68;
+  struct {
+    _QWORD v49[5];
+    __int64 v50;
+    __int16 v51;
+    char v52;
+  } v49_;
+  int v48;
+  __int64 v47;
+  struct __attribute__((aligned(16))) {
+    _QWORD v45[4];
+    _QWORD* v46;
+  } v45_;
 
   v1 = GameData_212ce90[0];
   if (*(_BYTE*)(*GameData_212ce90[0] +

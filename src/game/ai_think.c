@@ -16019,19 +16019,19 @@ bool AIThink_121a340(_QWORD* a1, __int64 a2)
     float v127;
     char gap4094_[0x14];
   } v117_;
-  _BYTE v128[124];
-  __int64 v129;
-  int v130;
-  // One record in the original frame.
-  struct __attribute__((packed, aligned(16))) {
+  struct __attribute__((packed, aligned(8))) {
+    _BYTE v128[124];
+    __int64 v129;
+    int v130;
     __int64 v131;
     unsigned __int64 v132;
     unsigned __int64 v133;
     unsigned int v134;
     __int64 v135;
-  } v131_;
-  __int64 v136;
-  __int64 v137[4];
+    char gap2c_[4];
+    __int64 v136;
+    __int64 v137[4];
+  } f_;
 
   result = false;
   *(_QWORD*)a2 = 0xFFFFFFFF00000000LL;
@@ -16055,7 +16055,7 @@ bool AIThink_121a340(_QWORD* a1, __int64 a2)
   if (((*(__int64 (**)(__int64))(*(_QWORD*)v9 + 272LL))(v9) & 1) == 0) {
     return false;
   }
-  GameHr_11fe0c0(v128, *a1);
+  GameHr_11fe0c0(f_.v128, *a1);
   v10 = GameData_21306b8[0];
   v117_.v117[0] = GameData_21306b8[0] + 16;
   GameHr_6c2b50_alt2(v117_.v118);
@@ -16146,25 +16146,25 @@ bool AIThink_121a340(_QWORD* a1, __int64 a2)
            (*(_DWORD*)(v29 + 4) & 0xF) * (unsigned int)v26[87] - 1 >=
                *(unsigned __int8*)(v29 + 2)) &&
           (*(_BYTE*)(v29 + 3) & 0x20) == 0) {
-        v136 = 0;
-        v137[0] = v15;
-        v137[1] = __PAIR64__(v24, v19);
-        if (AISupportSkillScope_11ff100_alt2(v137, (int*)&v136)) {
+        f_.v136 = 0;
+        f_.v137[0] = v15;
+        f_.v137[1] = __PAIR64__(v24, v19);
+        if ((AISupportSkillScope_11ff100(f_.v137, &f_.v136) & 1) != 0) {
           v93 = v19;
           if ((v24 & 1) != 0) {
             v30 = 1;
-            v136 = 0x100000002LL;
+            f_.v136 = 0x100000002LL;
           }
           else {
-            v30 = HIDWORD(v136);
+            v30 = HIDWORD(f_.v136);
           }
-          v131_.v135 = -1;
-          v129 = -1;
-          v130 = 100;
-          v131_.v131 = v15;
-          v131_.v132 = -1;
-          v131_.v133 = __PAIR64__(v97, v92);
-          v131_.v134 = v24;
+          f_.v135 = -1;
+          f_.v129 = -1;
+          f_.v130 = 100;
+          f_.v131 = v15;
+          f_.v132 = -1;
+          f_.v133 = __PAIR64__(v97, v92);
+          f_.v134 = v24;
           v31 = (unsigned __int8*)*GameData_212ce98[0];
           if (v30 == 255) {
             v32 = v31[29];
@@ -16182,22 +16182,22 @@ bool AIThink_121a340(_QWORD* a1, __int64 a2)
             do {
               v37 = v95;
               do {
-                v131_.v132 = __PAIR64__(v32, v37);
-                if ((AISupportSkillScope_11ff4a0(&v131_.v131, &v129) & 1) !=
+                f_.v132 = __PAIR64__(v32, v37);
+                if ((AISupportSkillScope_11ff4a0(&f_.v131, &f_.v129) & 1) !=
                     0) {
-                  v38 = v129;
-                  v39 = HIDWORD(v129);
+                  v38 = f_.v129;
+                  v39 = HIDWORD(f_.v129);
                   if (v103 < 0) {
                     v43 = 0;
                   }
                   else {
-                    v40 = v129 - v103;
-                    if ((int)v129 - v103 < 0) {
-                      v40 = v103 - v129;
+                    v40 = f_.v129 - v103;
+                    if ((int)f_.v129 - v103 < 0) {
+                      v40 = v103 - f_.v129;
                     }
-                    v41 = HIDWORD(v129) - v102;
-                    if ((int)(HIDWORD(v129) - v102) < 0) {
-                      v41 = v102 - HIDWORD(v129);
+                    v41 = HIDWORD(f_.v129) - v102;
+                    if ((int)(HIDWORD(f_.v129) - v102) < 0) {
+                      v41 = v102 - HIDWORD(f_.v129);
                     }
                     v42 = v41 + v40;
                     if (v42 >= 0xFF) {
@@ -16205,8 +16205,8 @@ bool AIThink_121a340(_QWORD* a1, __int64 a2)
                     }
                     v43 = (16 * v42) ^ 0xFF0;
                   }
-                  v44 = v130;
-                  v45 = ((unsigned int)game_11f51f0(v15, v129, SHIDWORD(v129)) +
+                  v44 = f_.v130;
+                  v45 = ((unsigned int)game_11f51f0(v15, f_.v129, SHIDWORD(f_.v129)) +
                          v43)
                         << 8;
                   if ((v24 & 2) != 0) {
@@ -16233,13 +16233,13 @@ bool AIThink_121a340(_QWORD* a1, __int64 a2)
             } while (!v28);
           }
           else {
-            if ((unsigned int)(v92 - v30) <= v31[28]) {
+            if ((int)(v92 - v30) <= (int)v31[28]) {
               v49 = v31[28];
             }
             else {
               v49 = v92 - v30;
             }
-            if ((unsigned int)(v97 - v30) <= v31[29]) {
+            if ((int)(v97 - v30) <= (int)v31[29]) {
               v50 = v31[29];
             }
             else {
@@ -16285,23 +16285,23 @@ bool AIThink_121a340(_QWORD* a1, __int64 a2)
                 }
                 v59 = v58 + v57;
                 v60 = v59 != 0 && v59 <= v30;
-                if (v60 && (((unsigned int)v136 >> v59) & 1) != 0) {
-                  v131_.v132 = __PAIR64__(v50, v55);
-                  if ((AISupportSkillScope_11ff4a0(&v131_.v131, &v129) & 1) !=
+                if (v60 && (((unsigned int)f_.v136 >> v59) & 1) != 0) {
+                  f_.v132 = __PAIR64__(v50, v55);
+                  if ((AISupportSkillScope_11ff4a0(&f_.v131, &f_.v129) & 1) !=
                       0) {
-                    v61 = v129;
-                    v62 = HIDWORD(v129);
+                    v61 = f_.v129;
+                    v62 = HIDWORD(f_.v129);
                     if (v103 < 0) {
                       v66 = 0;
                     }
                     else {
-                      v63 = v129 - v103;
-                      if ((int)v129 - v103 < 0) {
-                        v63 = v103 - v129;
+                      v63 = f_.v129 - v103;
+                      if ((int)f_.v129 - v103 < 0) {
+                        v63 = v103 - f_.v129;
                       }
-                      v64 = HIDWORD(v129) - v102;
-                      if ((int)(HIDWORD(v129) - v102) < 0) {
-                        v64 = v102 - HIDWORD(v129);
+                      v64 = HIDWORD(f_.v129) - v102;
+                      if ((int)(HIDWORD(f_.v129) - v102) < 0) {
+                        v64 = v102 - HIDWORD(f_.v129);
                       }
                       v65 = v64 + v63;
                       if (v65 >= 0xFF) {
@@ -16310,8 +16310,8 @@ bool AIThink_121a340(_QWORD* a1, __int64 a2)
                       v66 = (16 * v65) ^ 0xFF0;
                     }
                     v15 = v99;
-                    v67 = v130;
-                    v68 = game_11f51f0(v99, v129, SHIDWORD(v129));
+                    v67 = f_.v130;
+                    v68 = game_11f51f0(v99, f_.v129, SHIDWORD(f_.v129));
                     v56 = v101;
                     v69 = (v68 + v66) << 8;
                     if ((v100 & 2) != 0) {
@@ -16348,7 +16348,7 @@ bool AIThink_121a340(_QWORD* a1, __int64 a2)
           v17 = GameData_212c878[0];
           v19 = v93;
           if ((v106 & 0x80000000) == 0) {
-            game_AISupportSkillScope_Update_alt3(v128, v106, v104);
+            game_AISupportSkillScope_Update_alt3(f_.v128, v106, v104);
             v107_.v116 = -1;
             v107_.v108 = __PAIR64__(v104, v106);
             v107_.v109 = v93;
@@ -16419,7 +16419,7 @@ LABEL_141:
   BattleSide_Destructor_alt3(&v117_.v121, v87, v88);
   game_Unit_Destroy_Unit_alt3(v117_.v119);
   game_Unit_Destroy_Unit_alt3(v117_.v118);
-  AISupportSkillScope_11fef70(v128);
+  AISupportSkillScope_11fef70(f_.v128);
   return v23;
 }
 

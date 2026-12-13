@@ -13,12 +13,11 @@ __int64 Alignment_56b600(__int64 result);
 __int64 ControlCreator_13633c0(__int64 result);
 __int64 GameHr_156bee0(__int64 result, __int64, __int64, __int64, char, float,
                        float);
-__int64 game_gmap_165aa40(__int64 result, int, long double);
-__int64 ui_LayoutAccessor_FindAlignment(__int64*, __int64, long double);
-__int64 ui_LayoutAccessor_FindPane(__int64*, __int64, long double);
-__int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, __int64, char,
-                                         long double);
-void GmapSpotInfoSetterForList_Unknown6(__int64 a1, long double a2);
+__int64 game_gmap_165aa40(__int64 result, int);
+__int64 ui_LayoutAccessor_FindAlignment(__int64*, __int64);
+__int64 ui_LayoutAccessor_FindPane(__int64*, __int64);
+__int64 ui_LayoutAccessor_SetPaneVisible(__int64 result, __int64, char);
+void GmapSpotInfoSetterForList_Unknown6(__int64 a1);
 __int64 std___1___shared_weak_count___release_weak_alt1(__int64) __asm__(
     "std___1___shared_weak_count___release_weak");
 __int64 std___1___shared_weak_count_lock_alt1(__int64) __asm__(
@@ -40,16 +39,15 @@ void GmapSpotInfoSetterForGmap_165bbf0(__int64);
 void ui_text_190a0c0(float*, __int64, float*, _QWORD*, __int64);
 void GmapSpotInfoSetterForList_Unknown10(__int64 a1, char a2);
 
-void GmapSpotInfoSetterForList_Unknown6(__int64 a1, long double a2)
+void GmapSpotInfoSetterForList_Unknown6(__int64 a1)
 {
   __int64* v3;
-  long double v4;
   __int64 v5;
   float v6;
   unsigned __int64 v7;
-  long double v8;
+  float v8;
   int32x4_t* v9;
-  long double v10;
+  float v10;
   __int64 v11;
   __int64 v12;
   float v13;
@@ -81,14 +79,10 @@ void GmapSpotInfoSetterForList_Unknown6(__int64 a1, long double a2)
   unsigned __int64 v39;
   _BYTE v40[4];
 
-  v4 = COERCE_AS(__typeof__(v4), PSEUDO_REGISTER(__n128, "v0", "=w"));
-  ui_LayoutAccessor_SetPaneVisible(*(_QWORD*)(a1 + 8), (__int64)"L_KeyHelp", 0,
-                                   a2),
-      v4 = COERCE_AS(__typeof__(v4), PSEUDO_REGISTER(__n128, "v0", "=w"));
+  ui_LayoutAccessor_SetPaneVisible(*(_QWORD*)(a1 + 8), (__int64)"L_KeyHelp", 0);
   v3 = *(__int64**)(a1 + 8);
   *(_DWORD*)(a1 + 32) = 0;
-  v5 = ui_LayoutAccessor_FindPane(v3, (__int64)"A_Info00", v4),
-  v4 = COERCE_AS(__typeof__(v4), PSEUDO_REGISTER(__n128, "v0", "=w"));
+  v5 = ui_LayoutAccessor_FindPane(v3, (__int64)"A_Info00");
   v6 = 0x0.0p+0f;
   v40[0] = 0;
   v39 = 0xFF7FFFFF7F7FFFFFLL;
@@ -110,29 +104,24 @@ void GmapSpotInfoSetterForList_Unknown6(__int64 a1, long double a2)
                               COERCE_FLOAT(HIDWORD(*(_QWORD*)(v5 + 112))))) +
               (float)(COERCE_FLOAT(HIDWORD(*(_QWORD*)(v5 + 144))) *
                       COERCE_FLOAT(HIDWORD(*(_QWORD*)(v5 + 144))))) /
-            *(float*)(v5 + 76)),
-        v4 = COERCE_AS(__typeof__(v4), PSEUDO_REGISTER(__n128, "v0", "=w"));
+            *(float*)(v5 + 76));
     if (v40[0] == 1) {
       v6 = vabds_f32(*((float*)&v38 + 1), *((float*)&v39 + 1));
     }
   }
-  *(float*)&v8 = (*(float (**)(__int64))(*(_QWORD*)a1 + 56LL))(a1),
-  v4 = COERCE_AS(__typeof__(v4), PSEUDO_REGISTER(__n128, "v0", "=w"));
-  if (v6 > *(float*)&v8) {
+  v8 = (*(float (**)(__int64))(*(_QWORD*)a1 + 56LL))(a1);
+  if (v6 > v8) {
     v9 = (int32x4_t*)ui_LayoutAccessor_FindPane(*(__int64**)(a1 + 8),
-                                                (__int64)"A_Info00", v8),
-    v4 = COERCE_AS(__typeof__(v4), PSEUDO_REGISTER(__n128, "v0", "=w"));
+                                                (__int64)"A_Info00");
     if (v9 != nullptr) {
-      v10 = COERCE_LONG_DOUBLE(vdupq_laneq_s32(v9[7], 3));
-      DWORD1(v10) = HIDWORD(LANES128(v9[8]).n128_u64[1]);
+      v13 = COERCE_FLOAT(HIDWORD(LANES128(v9[8]).n128_u64[1]));
     }
     else {
-      *(_QWORD*)&v10 = 0;
+      v13 = 0x0.0p+0f;
     }
     v11 = *(_QWORD*)(a1 + 40);
     v12 = *(_QWORD*)(a1 + 48);
     if (v11 != v12) {
-      v13 = *((float*)&v10 + 1);
       do {
         v14 = 0;
         do {
@@ -159,9 +148,7 @@ void GmapSpotInfoSetterForList_Unknown6(__int64 a1, long double a2)
                   sqrtf((float)(*((float*)&v21 + 1) +
                                 (float)(v22 * *((float*)&v19 + 1))) +
                         (float)(v23 * *((float*)&v20 + 1))) /
-                      *(float*)(v18 + 76)),
-                  v4 = COERCE_AS(__typeof__(v4),
-                                 PSEUDO_REGISTER(__n128, "v0", "=w"));
+                      *(float*)(v18 + 76));
               v16 = 0x0.0p+0f;
               if (v40[0] == 1) {
                 v16 = vabds_f32(*((float*)&v38 + 1), *((float*)&v39 + 1));
@@ -172,9 +159,8 @@ void GmapSpotInfoSetterForList_Unknown6(__int64 a1, long double a2)
               v16 = 0x0.0p+0f;
             }
             v17 = (float)(v13 - v15) + v16;
-            *(float*)&v10 = (*(float (**)(__int64))(*(_QWORD*)a1 + 56LL))(a1),
-            v4 = COERCE_AS(__typeof__(v4), PSEUDO_REGISTER(__n128, "v0", "=w"));
-            if (v17 > *(float*)&v10) {
+            v10 = (*(float (**)(__int64))(*(_QWORD*)a1 + 56LL))(a1);
+            if (v17 > v10) {
               break;
             }
             v14 = 1;
@@ -215,32 +201,20 @@ void GmapSpotInfoSetterForList_Unknown6(__int64 a1, long double a2)
               do {
                 v30 = *(__int64**)(v27 + v28);
                 v31 = ui_LayoutAccessor_FindAlignment(
-                    v30, *(_QWORD*)(*(_QWORD*)(v25 + 40) + 8 * v29), v10),
-                v4 = COERCE_AS(__typeof__(v4),
-                               PSEUDO_REGISTER(__n128, "v0", "=w"));
+                    v30, *(_QWORD*)(*(_QWORD*)(v25 + 40) + 8 * v29));
                 if (v31 != 0) {
-                  Alignment_56b600(v31),
-                      v4 = COERCE_AS(__typeof__(v4),
-                                     PSEUDO_REGISTER(__n128, "v0", "=w"));
+                  Alignment_56b600(v31);
                   if (v30[1] != 0) {
-                    v32 = std___1___shared_weak_count_lock_alt1(v30[1]),
-                    v4 = COERCE_AS(__typeof__(v4),
-                                   PSEUDO_REGISTER(__n128, "v0", "=w"));
+                    v32 = std___1___shared_weak_count_lock_alt1(v30[1]);
                     if (v32 != 0) {
                       v33 = v32;
                       if (*v30 != 0) {
-                        ControlCreator_13633c0(*v30),
-                            v4 = COERCE_AS(__typeof__(v4),
-                                           PSEUDO_REGISTER(__n128, "v0", "=w"));
+                        ControlCreator_13633c0(*v30);
                       }
                       if (atomic_fetch_add((atomic_ullong* volatile)(v33 + 8),
                                            0xFFFFFFFFFFFFFFFFLL) == 0) {
-                        (*(void (**)(__int64))(*(_QWORD*)v33 + 16LL))(v33),
-                            v4 = COERCE_AS(__typeof__(v4),
-                                           PSEUDO_REGISTER(__n128, "v0", "=w"));
-                        std___1___shared_weak_count___release_weak(v33),
-                            v4 = COERCE_AS(__typeof__(v4),
-                                           PSEUDO_REGISTER(__n128, "v0", "=w"));
+                        (*(void (**)(__int64))(*(_QWORD*)v33 + 16LL))(v33);
+                        std___1___shared_weak_count___release_weak(v33);
                       }
                     }
                   }
@@ -254,30 +228,20 @@ void GmapSpotInfoSetterForList_Unknown6(__int64 a1, long double a2)
           v25 += 72;
         }
         v34 = *(__int64**)(a1 + 8);
-        v35 = ui_LayoutAccessor_FindAlignment(v34, (__int64)"A_Info00", v10),
-        v4 = COERCE_AS(__typeof__(v4), PSEUDO_REGISTER(__n128, "v0", "=w"));
+        v35 = ui_LayoutAccessor_FindAlignment(v34, (__int64)"A_Info00");
         if (v35 != 0) {
-          Alignment_56b600(v35),
-              v4 = COERCE_AS(__typeof__(v4),
-                             PSEUDO_REGISTER(__n128, "v0", "=w"));
+          Alignment_56b600(v35);
           if (v34[1] != 0) {
-            v36 = std___1___shared_weak_count_lock_alt1(v34[1]),
-            v4 = COERCE_AS(__typeof__(v4), PSEUDO_REGISTER(__n128, "v0", "=w"));
+            v36 = std___1___shared_weak_count_lock_alt1(v34[1]);
             if (v36 != 0) {
               v37 = v36;
               if (*v34 != 0) {
-                ControlCreator_13633c0(*v34),
-                    v4 = COERCE_AS(__typeof__(v4),
-                                   PSEUDO_REGISTER(__n128, "v0", "=w"));
+                ControlCreator_13633c0(*v34);
               }
               if (atomic_fetch_add((atomic_ullong* volatile)(v37 + 8),
                                    0xFFFFFFFFFFFFFFFFLL) == 0) {
-                (*(void (**)(__int64))(*(_QWORD*)v37 + 16LL))(v37),
-                    v4 = COERCE_AS(__typeof__(v4),
-                                   PSEUDO_REGISTER(__n128, "v0", "=w"));
-                std___1___shared_weak_count___release_weak(v37),
-                    v4 = COERCE_AS(__typeof__(v4),
-                                   PSEUDO_REGISTER(__n128, "v0", "=w"));
+                (*(void (**)(__int64))(*(_QWORD*)v37 + 16LL))(v37);
+                std___1___shared_weak_count___release_weak(v37);
               }
             }
           }
@@ -287,8 +251,7 @@ void GmapSpotInfoSetterForList_Unknown6(__int64 a1, long double a2)
       } while (v11 != v12);
     }
     if (*(int*)(a1 + 32) >= 1) {
-      game_gmap_165aa40(a1, 0, v10),
-          v4 = COERCE_AS(__typeof__(v4), PSEUDO_REGISTER(__n128, "v0", "=w"));
+      game_gmap_165aa40(a1, 0);
     }
   }
 }
