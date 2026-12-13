@@ -86,7 +86,7 @@ void nn_detail_UnexpectedDefaultImpl();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __int64 game_40();
 __int64 game_55b770(__int64* a1);
-__int64 game_5c52f0(__int64 result);
+
 __int64 game_bc9630(__int64 a1, int a2, _QWORD* a3, __int64 a4, __int64 a5,
                     int a6);
 unsigned __int8 game_bcfba0(float32x4_t* a1);
@@ -168,33 +168,6 @@ __int64 game_55b770(__int64* a1)
   *(_QWORD*)v3 = v6;
   result = _Z15GameStub_55b720m(v6);
   *(_DWORD*)(v3 + 8) = 0;
-  return result;
-}
-
-__int64 game_5c52f0(__int64 result)
-{
-  unsigned int v1;
-  unsigned int v2;
-  unsigned int v3;
-
-  v1 = GameData_21664d4 ^ (GameData_21664d4 << 11);
-  GameData_21664d4 = GameData_21664d8;
-  GameData_21664d8 = GameData_21664dc;
-  GameData_21664dc = GameData_21664e0;
-  GameData_21664e0 ^= (v1 >> 8) ^ ((unsigned int)GameData_21664e0 >> 19) ^ v1;
-  *(_WORD*)result = GameData_21664e0;
-  v2 = GameData_21664d4 ^ (GameData_21664d4 << 11);
-  GameData_21664d4 = GameData_21664d8;
-  GameData_21664d8 = GameData_21664dc;
-  GameData_21664dc = GameData_21664e0;
-  GameData_21664e0 ^= (v2 >> 8) ^ ((unsigned int)GameData_21664e0 >> 19) ^ v2;
-  *(_WORD*)(result + 2) = GameData_21664e0;
-  v3 = GameData_21664d4 ^ (GameData_21664d4 << 11);
-  GameData_21664d4 = GameData_21664d8;
-  GameData_21664d8 = GameData_21664dc;
-  GameData_21664dc = GameData_21664e0;
-  GameData_21664e0 ^= (v3 >> 8) ^ ((unsigned int)GameData_21664e0 >> 19) ^ v3;
-  *(_DWORD*)(result + 4) = GameData_21664e0;
   return result;
 }
 

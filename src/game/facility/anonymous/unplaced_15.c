@@ -646,7 +646,7 @@ __int64 game_facility_anonymous_1466de0(__int64 result);
 __int64 game_facility_anonymous_147a4a0(__int64 a1);
 
 __int64 game_facility_anonymous_1727be0(__int64 a1);
-__int64 game_facility_anonymous_1966da0(__int64 a1);
+
 char* game_facility_anonymous_196a690(__int64 a1);
 void game_facility_anonymous_196ace0(__int64 a1, unsigned __int8 a2);
 __int64 game_facility_anonymous_196b1e0(__int64 a1, _QWORD* a2);
@@ -1191,14 +1191,6 @@ __int64 game_facility_anonymous_1727be0(__int64 a1)
   v2[30] = v2[29];
   (*(void (**)(_QWORD*))(*v2 + 1024LL))(v2);
   return (*(__int64 (**)(_QWORD*))(*v2 + 1032LL))(v2);
-}
-
-__int64 game_facility_anonymous_1966da0(__int64 a1)
-{
-  if (*(_DWORD*)(a1 + 184) == 1) {
-    return (__int64)game_facility_anonymous_196a690(a1);
-  }
-  return a1;
 }
 
 char* game_facility_anonymous_196a690(__int64 a1)

@@ -1,6 +1,8 @@
 #include "decomp/pseudo_helpers.h"
 #include "msg/tag_selector.h"
 
+#include "decomp/pseudo_float.h"
+
 #pragma GCC visibility push(hidden)
 
 __int64 BattleInfoWindowBase_DeletingDestructor(_QWORD*);
@@ -289,6 +291,25 @@ __attribute__((swiftcall)) void std_weak_ptr_ui_LayoutAccessor_GetControl_alt1(
                      "traitsIcEEEE");
 unsigned __int64 strlen_alt2(const char*);
 void BattleInfoWindow_1839f80(__int64 a1, _DWORD* a2, int a3);
+
+__int64 Alignment_56b600_alt2(__int64 result);
+extern char GameData_1a9f09e;
+char* LayoutAccessor_1562060_alt3(char* result, __int64, const char*);
+__int64 Pane_58f8a0_alt2(__int64);
+void game_159da00_alt1(__int64*, unsigned int, unsigned int);
+__int64 std___1___shared_weak_count___release_weak_alt3(__int64);
+__int64 std___1___shared_weak_count_lock_alt3(__int64);
+__int64 ui_LayoutAccessor_FindAlignment(__int64*, const char*);
+__int64 ui_LayoutAccessor_FindTextBox_alt2(__int64*, __int64);
+__int64 BattleInfoWindow_1839560(__int64 a1, char a2, unsigned int a3);
+__int64 StatusItem_188df50(__int64*, unsigned int*, char, char);
+__attribute__((swiftcall)) void
+_ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control10StatusItemEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+    PSEUDO_X8, __int64*, __int64*);
+char* game_util_Format_alt3(const char*, ...);
+void nn_mem_StandardAllocator_Free_alt3(__int64, __int64);
+unsigned __int64 strlen_alt3(const char*);
+void BattleInfoWindow_183a1a0(__int64 a1, __int16 a2, int a3);
 
 __int64 BattleInfoWindow_18330f0(__int64 a1, char a2, _QWORD* a3)
 {
@@ -3284,6 +3305,283 @@ void BattleInfoWindow_1839f80(__int64 a1, _DWORD* a2, int a3)
     **(_BYTE**)(v13 + 32) = 1;
   }
   ++**(_DWORD**)(v13 + 8);
+}
+
+__int64 BattleInfoWindow_1839560(__int64 a1, char a2, unsigned int a3)
+{
+  __int64 result;
+  __int64 v7;
+  __int64* v8;
+  bool v9;
+  __int64 v10;
+  __int64 v11;
+  const char* v12;
+  __int64 v13;
+  _BYTE* v14;
+  __int64 v15;
+  _BYTE* v16;
+  int v17;
+  char* v18;
+  _BOOL4 v19;
+  char v20;
+  char* v21;
+  int v22;
+  __int64 v23;
+  __int64 v24;
+  __int64 v25;
+  int v26;
+  __int64 v27;
+  __int64 v28;
+  struct {
+    __int64* v29;
+    __int64 v30;
+  } v29_;
+
+  LayoutAccessor_1560070((void*)(&v29_.v29), (__int64*)(a1 + 24), "L_KeyA");
+  result = v29_.v30;
+  if (v29_.v30 != 0) {
+    v7 = std___1___shared_weak_count_lock_alt3(v29_.v30);
+    v8 = v29_.v29;
+    result = v29_.v30;
+    if (v29_.v30 != 0) {
+      result = std___1___shared_weak_count___release_weak_alt3(v29_.v30);
+    }
+    v9 = v7 == 0 || v8 == nullptr;
+    if (v9) {
+      if (v7 == 0) {
+        return result;
+      }
+    }
+    else {
+      atomic_fetch_add_explicit((atomic_ullong* volatile)(v7 + 16), 1u,
+                                memory_order_relaxed);
+      v10 = std___1___shared_weak_count_lock_alt3(v7);
+      if (v10 != 0) {
+        v11 = v10;
+        game_159da00_alt1(v8, a3, 0);
+        if (atomic_fetch_add((atomic_ullong* volatile)(v11 + 8),
+                             0xFFFFFFFFFFFFFFFFLL) == 0) {
+          (*(void (**)(__int64))(*(_QWORD*)v11 + 16LL))(v11);
+          std___1___shared_weak_count___release_weak_alt3(v11);
+        }
+      }
+      std___1___shared_weak_count___release_weak_alt3(v7);
+      v12 = "MID_BtlMenu_Secede";
+      switch (a2) {
+      case 2:
+        v12 = "MID_BtlMenu_Talk";
+        break;
+      case 4:
+        v12 = "MID_BtlMenu_Assist";
+        break;
+      case 5:
+        v12 = "MID_Sys_Singular_Arts";
+        break;
+      case 6:
+        v15 = *(_QWORD*)(a1 + 168);
+        if (v15 != 0) {
+          v12 = "MID_Sys_Singular_Special";
+          if (*(_BYTE*)(v15 + 104) == 3 &&
+              ((*(_BYTE*)(v15 + 250) - 33) & 0xFE) == 0) {
+            v12 = "MID_BtlMenu_SpecialGauge";
+          }
+        }
+        else {
+          v12 = "MID_Sys_Singular_Special";
+        }
+        break;
+      case 8:
+        v12 = "MID_BtlMenu_Gambit";
+        break;
+      case 9:
+        v12 = "MID_BtlMenu_Rage";
+        break;
+      case 16:
+        v12 = "MID_BtlMenu_Morph";
+        break;
+      case 18:
+        v16 = *(_BYTE**)(*(_QWORD*)(*(_QWORD*)(a1 + 152) + 72LL) + 80LL);
+        if (v16 != nullptr) {
+          if (*v16 != 0) {
+            v12 =
+                *(const char**)(*(_QWORD*)(*(_QWORD*)(a1 + 152) + 72LL) + 80LL);
+          }
+          else {
+            v12 = nullptr;
+          }
+        }
+        else {
+          v12 = nullptr;
+        }
+        break;
+      case 22:
+        break;
+      case 24:
+        v12 = "MID_BtlMenu_Treasurebox";
+        break;
+      case 26:
+        v13 = (*(__int64 (**)(_QWORD))(
+            **(_QWORD**)(*(_QWORD*)(a1 + 152) + 808LL) + 224LL))(
+            *(_QWORD*)(*(_QWORD*)(a1 + 152) + 808LL));
+        v14 = *(_BYTE**)(v13 + 200);
+        v12 = &GameData_1a9f09e;
+        if (v14 != nullptr && *v14 != 0) {
+          v12 = *(const char**)(v13 + 200);
+        }
+        break;
+      case 27:
+        v12 = "MID_BtlMenu_Cannon";
+        break;
+      case 28:
+        v12 = "MID_BtlMenu_Warp";
+        break;
+      default:
+        v12 = "MID_BtlMenu_Attack";
+        break;
+      }
+      LayoutAccessor_1562060_alt3((char*)v8, (__int64)"T_Key_Txt", v12);
+      v17 = *(unsigned __int8*)(a1 + 192);
+      v18 = (char*)GameData_212da30;
+      v19 = a2 == 5;
+      v20 = v19 & v17;
+      v9 = (v19 & v17) == 0;
+      v21 = (char*)GameData_212da30 + 36;
+      if (!v9) {
+        v21 = (char*)GameData_212da30 + 72;
+      }
+      v22 = *(_DWORD*)v21;
+      v23 = ui_LayoutAccessor_FindTextBox_alt2(v8, (__int64)"T_Key");
+      if (v23 != 0) {
+        v24 = Pane_58f8a0_alt2(v23);
+        if (v24 != 0) {
+          *(_DWORD*)(v24 + 12) = v22;
+        }
+      }
+      v25 = 36;
+      if ((v20 & 1) != 0) {
+        v25 = 72;
+      }
+      v26 = *(_DWORD*)&v18[v25];
+      v27 = ui_LayoutAccessor_FindTextBox_alt2(v8, (__int64)"T_Key_Txt");
+      if (v27 != 0) {
+        v28 = Pane_58f8a0_alt2(v27);
+        if (v28 != 0) {
+          *(_DWORD*)(v28 + 12) = v26;
+        }
+      }
+      result = ui_LayoutAccessor_FindAlignment(v8, "A_Key");
+      if (result != 0) {
+        result = Alignment_56b600_alt2(result);
+      }
+    }
+    if (atomic_fetch_add((atomic_ullong* volatile)(v7 + 8),
+                         0xFFFFFFFFFFFFFFFFLL) == 0) {
+      (*(void (**)(__int64))(*(_QWORD*)v7 + 16LL))(v7);
+      return std___1___shared_weak_count___release_weak_alt3(v7);
+    }
+  }
+  return result;
+}
+
+void BattleInfoWindow_183a1a0(__int64 a1, __int16 a2, int a3)
+{
+  int v4;
+  unsigned int v5;
+  __int64* v6;
+  __int64 v7;
+  int v8;
+  __int64 v9;
+  __int64 v12;
+  __int64* v13;
+  __int64 v14;
+  __int64 v15;
+  struct {
+    __int64* v16;
+    __int64 v17;
+    int v18;
+    int v19;
+    int v20;
+    char gap28_[4];
+    __int64 v21;
+    __int64 v22;
+    __int64 v23;
+    int v24;
+  } v16_;
+  const char* v25[2];
+
+  if (*(_DWORD*)(**(_QWORD**)a1 + 4LL * a3) == 42) {
+    return;
+  }
+  v4 = **(_DWORD**)(a1 + 8);
+  if (v4 > 1) {
+    return;
+  }
+  v5 = a2 & 0xFFF;
+  v6 = GameData_212c880[0];
+  v7 = *(_QWORD*)(*(_QWORD*)(*GameData_212c880[0] + 64) + 8LL * (a2 & 0xFFF)) +
+       2LL * (unsigned __int8)a3;
+  v8 = *(__int16*)(v7 + 384);
+  if (*(_WORD*)(v7 + 384) == 0) {
+    return;
+  }
+  v9 = *(_QWORD*)(a1 + 16);
+  v25[0] = game_util_Format_alt3("L_CommandInfo_Status%02d", v4);
+  v25[1] = (const char*)strlen_alt3(v25[0]);
+  _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control10StatusItemEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
+      (void*)(&v16_.v16), (__int64*)(v9 + 24), (__int64*)v25);
+  if (v16_.v17 == 0) {
+    goto LABEL_18;
+  }
+  v12 = std___1___shared_weak_count_lock_alt3(v16_.v17);
+  v13 = v16_.v16;
+  if (v16_.v17 != 0) {
+    std___1___shared_weak_count___release_weak_alt3(v16_.v17);
+  }
+  if (v12 != 0 && v13 != nullptr) {
+    v14 = a1;
+    if (*(_DWORD*)(**(_QWORD**)a1 + 4LL * a3) != 42) {
+      LODWORD(v16_.v16) = *(_DWORD*)(**(_QWORD**)a1 + 4LL * a3);
+      v16_.v21 = 0;
+      v16_.v22 = 0;
+      v16_.v23 = 0;
+      v16_.v24 = 0;
+      v16_.v18 = v8;
+      v16_.v19 = v8;
+      WORD2(v16_.v16) = 1;
+      LODWORD(v16_.v17) = -1;
+      v16_.v20 = -1;
+      StatusItem_188df50(v13, (unsigned int*)&v16_.v16, 1, 1);
+      if (v16_.v21 != 0) {
+        v16_.v22 = v16_.v21;
+        v15 = 128;
+        if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
+          v15 = 56;
+        }
+        nn_mem_StandardAllocator_Free_alt3(
+            *(_QWORD*)fw_memory_g_heap_manager_ptr + v15, v16_.v21);
+      }
+      v14 = a1;
+    }
+  }
+  else {
+    v14 = a1;
+    if (v12 == 0) {
+      goto LABEL_19;
+    }
+  }
+  if (atomic_fetch_add((atomic_ullong* volatile)(v12 + 8),
+                       0xFFFFFFFFFFFFFFFFLL) == 0) {
+    (*(void (**)(__int64))(*(_QWORD*)v12 + 16LL))(v12);
+    std___1___shared_weak_count___release_weak_alt3(v12);
+  LABEL_18:
+    v14 = a1;
+  }
+LABEL_19:
+  if (v8 < 0 &&
+      *(_BYTE*)(*(_QWORD*)(*(_QWORD*)(*v6 + 64) + 8LL * v5) + 272LL) == 1) {
+    **(_BYTE**)(v14 + 24) = 1;
+  }
+  ++**(_DWORD**)(v14 + 8);
 }
 
 #pragma GCC visibility pop

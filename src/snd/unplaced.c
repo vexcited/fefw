@@ -704,10 +704,6 @@ __int64 snd_a30c60(__int64 a1);
 
 __int64 snd_a30db0(__int64 a1);
 
-__int64 snd_a312c0(__int64 result, _BYTE* a2, __int64 a3);
-
-__int64 snd_a31410(__int64 result, _BYTE* a2, __int64 a3);
-
 __int64 snd_a33060_alt1(__int64 a1, int a2, int a3, unsigned __int8 a4,
                         char* a5, char* a6) __asm__("snd_a33060");
 
@@ -7480,123 +7476,6 @@ __int64 snd_a30db0(__int64 a1)
     result = snd_Fade_Destroy_Fade(v8);
   }
   *(_DWORD*)(a1 + 648) = 0;
-  return result;
-}
-
-__int64 snd_a312c0(__int64 result, _BYTE* a2, __int64 a3)
-{
-
-#pragma clang fp contract(off)
-  // The result handle the callee writes through x8.
-  __int64 x8_handle_[2];
-  __int64 v4;
-  __int64 v6[2];
-  _QWORD v7[25];
-
-  if (a2 != nullptr && *a2 != 0) {
-    v4 = result;
-    if (strstr(a2, "FF_") != 0) {
-      snd_Fade_Fade_10c830((__int64)v7, 0x0.0p+0f);
-      snd_playDirect_ff6f0((void*)x8_handle_, (__int64)"MovieBGM", (__int64)a2,
-                           (__int64)v7, 0, 0x10001u, 0, 0x0.0p+0f,
-                           0x1.0000000000000p+0f);
-    }
-    else {
-      (*(void (**)(_QWORD, _BYTE*, __int64, _QWORD, double, float))(
-          **(_QWORD**)(v4 + 8) + 24LL))(*(_QWORD*)(v4 + 8), a2, a3, 0, 0x0.0p+0,
-                                        0x1.0000000000000p+0f);
-      snd_BGM_getFirstHandle((void*)((__int64)v6), *(_QWORD*)(v4 + 8));
-      snd_Fade_Fade_10c830((__int64)v7, 0x0.0p+0f);
-      snd_startVolume_1006d0(v6, 0, (__int64)v7, 0x1.0000000000000p+0f);
-      snd_Fade_Destroy_Fade(v7);
-      snd_Fade_Fade_10c830((__int64)v7, 0x0.0p+0f);
-      snd_startVolume_1006d0(v6, 1u, (__int64)v7, 0x0.0p+0f);
-      snd_Fade_Destroy_Fade(v7);
-      snd_Fade_Fade_10c830((__int64)v7, 0x0.0p+0f);
-      snd_startVolume_1006d0(v6, 2u, (__int64)v7, 0x0.0p+0f);
-    }
-    return snd_Fade_Destroy_Fade(v7);
-  }
-  return result;
-}
-
-__int64 snd_a31410(__int64 result, _BYTE* a2, __int64 a3)
-{
-
-#pragma clang fp contract(off)
-  _QWORD handle[2];
-  __int64 v4;
-  __int64 v6;
-  char v7;
-  __int64 v8;
-  __int64 v9;
-  _QWORD* v10;
-  bool v11;
-  __int64 v12[2];
-  // The record holds a snd::Fade, which is 0xc8 bytes.
-  struct {
-    _QWORD v13[2];
-    _QWORD* v14;
-    char gap24_[176];
-  } v13_;
-
-  if (a2 != nullptr && *a2 != 0) {
-    v4 = result;
-    if (strstr(a2, "FF_") != 0) {
-      snd_Fade_Fade_10c830((__int64)v13_.v13, 0x0.0p+0f);
-      snd_play_ff2d0_alt1((void*)(handle), (__int64)"MovieBGM", (__int64)a2,
-                          (__int64)v13_.v13, 0, 0x10001u, 0, 0x0.0p+0f,
-                          0x1.0000000000000p+0f);
-      return snd_Fade_Destroy_Fade(v13_.v13);
-    }
-    snd_BGM_getFirstNameString((void*)((__int64)v13_.v13), *(_QWORD*)(v4 + 8));
-    v6 = strlen(a2);
-    v7 = v13_.v13[0];
-    v8 = LOBYTE(v13_.v13[0]) >> 1;
-    if ((v13_.v13[0] & 1) != 0) {
-      v8 = v13_.v13[1];
-    }
-    if (v6 != v8) {
-      goto LABEL_13;
-    }
-    v9 = v6;
-    if (v6 == -1) {
-      snd_a36650();
-    }
-    v10 = (v13_.v13[0] & 1) != 0 ? v13_.v14 : (_QWORD*)((char*)v13_.v13 + 1);
-    if ((unsigned int)memcmp(v10, a2, v9) == 0) {
-      v11 = snd_BGM_checkFinished(*(_QWORD*)(v4 + 8));
-      if ((v13_.v13[0] & 1) != 0) {
-        (*(void (**)(_QWORD, _QWORD*))(**(_QWORD**)snd_g_memory_ptr[0] + 24LL))(
-            *snd_g_memory_ptr[0], v13_.v14);
-      }
-      if (v11) {
-        snd_BGM_releaseFirst(*(_QWORD*)(v4 + 8));
-        goto LABEL_16;
-      }
-    }
-    else {
-    LABEL_13:
-      if ((v7 & 1) != 0) {
-        (*(void (**)(_QWORD, _QWORD*))(**(_QWORD**)snd_g_memory_ptr[0] + 24LL))(
-            *snd_g_memory_ptr[0], v13_.v14);
-      }
-    }
-    (*(void (**)(_QWORD, _BYTE*, __int64, _QWORD, double, float))(
-        **(_QWORD**)(v4 + 8) + 32LL))(*(_QWORD*)(v4 + 8), a2, a3, 0, 0x0.0p+0,
-                                      0x1.0000000000000p+0f);
-  LABEL_16:
-    snd_BGM_getFirstHandle((void*)((__int64)v12), *(_QWORD*)(v4 + 8));
-    snd_Fade_Fade_10c830((__int64)v13_.v13, 0x0.0p+0f);
-    snd_startVolume_1006d0(v12, 0, (__int64)v13_.v13, 0x1.0000000000000p+0f);
-    snd_Fade_Destroy_Fade(v13_.v13);
-    snd_Fade_Fade_10c830((__int64)v13_.v13, 0x0.0p+0f);
-    snd_startVolume_1006d0(v12, 1u, (__int64)v13_.v13, 0x0.0p+0f);
-    snd_Fade_Destroy_Fade(v13_.v13);
-    snd_Fade_Fade_10c830((__int64)v13_.v13, 0x0.0p+0f);
-    snd_startVolume_1006d0(v12, 2u, (__int64)v13_.v13, 0x0.0p+0f);
-    return snd_Fade_Destroy_Fade(v13_.v13);
-  }
   return result;
 }
 

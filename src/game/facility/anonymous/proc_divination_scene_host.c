@@ -225,6 +225,16 @@ std_vector_throw_length_error_195daf0_alt1() __asm__(
     "std_vector_throw_length_error_195daf0");
 void ProcDivinationSceneHost_1964940(_QWORD* a1, __int64 a2);
 
+char* game_facility_anonymous_196a690(__int64 a1);
+__int64 ProcDivinationSceneHost_1966da0(__int64 a1);
+unsigned __int64 GameHr_1130770_alt1(__int64, const char*, __int64*);
+__int64 ProcInst_657850_alt2(__int64, __int64, __int64, char, __int64);
+__int64 fw_memory_HeapManager_Allocate_alt3(__int64, __int64, __int64,
+                                            unsigned int);
+__int64 fw_text_String_Assign_terminated_text_alt3(__int64, const char*);
+void nn_mem_StandardAllocator_Free_alt4(__int64, __int64);
+void ProcDivinationSceneHost_196abd0(__int64 a1, char a2);
+
 void game_facility_anonymous_ProcDivinationSceneHost_PrepareScene()
 {
   __int64 v0;
@@ -2091,6 +2101,59 @@ void ProcDivinationSceneHost_1964940(_QWORD* a1, __int64 a2)
       v5 = (__int64)(v3 + 1);
     }
     a1[2] = v5;
+  }
+}
+
+__int64 ProcDivinationSceneHost_1966da0(__int64 a1)
+{
+  if (*(_DWORD*)(a1 + 184) == 1) {
+    return (__int64)game_facility_anonymous_196a690(a1);
+  }
+  return a1;
+}
+
+void ProcDivinationSceneHost_196abd0(__int64 a1, char a2)
+{
+  const char* v3;
+  int v4;
+  const char* v5;
+  __int64 v7;
+  __int64 v8;
+  struct {
+    _WORD v9[8];
+    const char* v10;
+  } v9_;
+
+  v9_.v9[0] = 0;
+  if ((a2 & 1) != 0) {
+    v3 = "MID_LGV_Divination_Continue_m02";
+  }
+  else {
+    v3 = "MID_LGV_Divination_Continue_m01";
+  }
+  fw_text_String_Assign_terminated_text_alt3((__int64)v9_.v9, v3);
+  v4 = v9_.v9[0] & 1;
+  if ((v9_.v9[0] & 1) != 0) {
+    v5 = v9_.v10;
+  }
+  else {
+    v5 = (char*)v9_.v9 + 1;
+  }
+  if (*GameData_212d460[0] == 0 && v5 != nullptr) {
+    v7 = fw_memory_HeapManager_Allocate_alt3(
+        *(_QWORD*)fw_memory_g_heap_manager_ptr, 1376, 16, 0);
+    GameHr_1130770_alt1(v7, v5, nullptr);
+    ProcInst_657850_alt2(v7, (__int64)GameData_2130228, (__int64)"talk::Seq", 1,
+                         a1);
+    v4 = v9_.v9[0] & 1;
+  }
+  if (v4 != 0 && v9_.v10 != nullptr) {
+    v8 = 128;
+    if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
+      v8 = 56;
+    }
+    nn_mem_StandardAllocator_Free_alt4(
+        *(_QWORD*)fw_memory_g_heap_manager_ptr + v8, (__int64)v9_.v10);
   }
 }
 
