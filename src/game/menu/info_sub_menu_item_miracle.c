@@ -25,11 +25,11 @@ __int64 game_menu_InfoSubMenuItem_Miracle_InfoSubMenuItem_Miracle(__int64 a1)
   char v3;
   int v4;
   __int64 v5;
+  char v8;
   struct __attribute__((aligned(16))) {
     _QWORD v6[4];
     _QWORD* v7;
   } v6_;
-  char v8;
 
   *(_WORD*)(a1 + 16) = 0;
   *(_DWORD*)(a1 + 40) = 0;

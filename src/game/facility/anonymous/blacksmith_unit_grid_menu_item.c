@@ -51,11 +51,11 @@ __int64 game_facility_anonymous_BlacksmithUnitGridMenuItem_IsEnable(__int64 a1)
   __int64 v5;
   __int64 v6;
   char v7;
+  char v11;
   struct __attribute__((aligned(16))) {
     _QWORD v9[4];
     _QWORD* v10;
   } v9_;
-  char v11;
 
   v2 = *(_QWORD*)(a1 + 88);
   v3 = *(_BYTE*)(a1 + 104);

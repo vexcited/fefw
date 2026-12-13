@@ -139,15 +139,15 @@ void game_gmap_anonymous_ProcGmapExploreSeq_Initialize(__int64 a1)
   __int64 v24;
   __int64 v25;
   __int64 v26;
-  struct __attribute__((aligned(16))) {
-    _QWORD v27[4];
-    _QWORD* v28;
-  } v27_;
   struct {
     _QWORD* v29;
     char* v30;
     __int64 v31;
   } v29_;
+  struct __attribute__((aligned(16))) {
+    _QWORD v27[4];
+    _QWORD* v28;
+  } v27_;
 
   v29_.v30 = nullptr;
   v29_.v31 = 0;

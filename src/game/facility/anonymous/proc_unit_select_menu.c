@@ -181,11 +181,6 @@ __int64 ProcUnitSelectMenu_Unknown57(__int64* a1, __int64* a2)
   __int64 v42;
   __int64 v43;
   const char* v44;
-  _QWORD v45[2];
-  struct {
-    __int64 v46;
-    __int64 v47;
-  } v46_;
   struct __attribute__((aligned(16))) {
     __int64* v48;
     _QWORD* v49;
@@ -206,6 +201,11 @@ __int64 ProcUnitSelectMenu_Unknown57(__int64* a1, __int64* a2)
     __int64 v64;
     __int64 v65;
   } v48_;
+  _QWORD v45[2];
+  struct {
+    __int64 v46;
+    __int64 v47;
+  } v46_;
 
   (*(void (**)(__int64*))(a1[132] + 96))(a1 + 132);
   if (a1[133] == 0) {

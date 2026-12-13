@@ -2571,19 +2571,19 @@ __int64 fs_Manager_createFileAsync_fs_File(__int64 a1, __int64 a2)
   __int64 v10;
   int v11;
   __int64 v12;
+  __int64 v20;
   struct {
-    __int64 v14;
-    __int64 v15;
-  } v14_;
+    __int64 v18;
+    __int64 v19;
+  } v18_;
   struct __attribute__((aligned(16))) {
     _QWORD v16[4];
     _QWORD* v17;
   } v16_;
   struct {
-    __int64 v18;
-    __int64 v19;
-  } v18_;
-  __int64 v20;
+    __int64 v14;
+    __int64 v15;
+  } v14_;
 
   v8 = COERCE_AS(__typeof__(v8),
                  (unsigned long long)(a2));
@@ -6663,19 +6663,19 @@ __int64 fs_Manager_createFileAsync_fs_BntxFile(__int64 a1, __int64 a2)
   __int64 v10;
   int v11;
   __int64 v12;
+  __int64 v20;
   struct {
-    __int64 v14;
-    __int64 v15;
-  } v14_;
+    __int64 v18;
+    __int64 v19;
+  } v18_;
   struct __attribute__((aligned(16))) {
     _QWORD v16[4];
     _QWORD* v17;
   } v16_;
   struct {
-    __int64 v18;
-    __int64 v19;
-  } v18_;
-  __int64 v20;
+    __int64 v14;
+    __int64 v15;
+  } v14_;
 
   v8 = COERCE_AS(__typeof__(v8),
                  (unsigned long long)(a2));
@@ -6851,12 +6851,11 @@ __int64 fs_Manager_createFileAsync_fs_ShaderFile(__int64 a1, __int64 a2,
   __int64 v12;
   int v13;
   __int64 v14;
+  __int64 v27;
   struct {
-    __int64 v16[3];
-    __int64 v17;
-    __int64 v18;
-    int v19;
-  } v16_;
+    __int64 (**v25)();
+    __int64 v26;
+  } v25_;
   struct __attribute__((aligned(16))) {
     __int64 (**v20)();
     __int64* v21;
@@ -6865,10 +6864,11 @@ __int64 fs_Manager_createFileAsync_fs_ShaderFile(__int64 a1, __int64 a2,
     __int64 (***v24)();
   } v20_;
   struct {
-    __int64 (**v25)();
-    __int64 v26;
-  } v25_;
-  __int64 v27;
+    __int64 v16[3];
+    __int64 v17;
+    __int64 v18;
+    int v19;
+  } v16_;
 
   v8 = COERCE_AS(__typeof__(v8),
                  PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
@@ -7009,12 +7009,11 @@ __int64 fs_Manager_createFileAsync_fs_ResFile(__int64 a1, __int64 a2,
   __int64 v11;
   int v12;
   __int64 v13;
+  __int64 v26;
   struct {
-    __int64 v15[3];
-    __int64 v16;
-    __int64 v17;
-    int v18;
-  } v15_;
+    __int64 (**v24)();
+    __int64 v25;
+  } v24_;
   struct __attribute__((aligned(16))) {
     __int64 (**v19)();
     __int64* v20;
@@ -7023,10 +7022,11 @@ __int64 fs_Manager_createFileAsync_fs_ResFile(__int64 a1, __int64 a2,
     __int64 (***v23)();
   } v19_;
   struct {
-    __int64 (**v24)();
-    __int64 v25;
-  } v24_;
-  __int64 v26;
+    __int64 v15[3];
+    __int64 v16;
+    __int64 v17;
+    int v18;
+  } v15_;
 
   v7 = COERCE_AS(__typeof__(v7),
                  PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
@@ -7381,19 +7381,19 @@ __int64 fs_Manager_createFileAsync_fs_PropertyFile(__int64 a1, __int64 a2)
   __int64 v10;
   int v11;
   __int64 v12;
+  __int64 v20;
   struct {
-    __int64 v14;
-    __int64 v15;
-  } v14_;
+    __int64 v18;
+    __int64 v19;
+  } v18_;
   struct __attribute__((aligned(16))) {
     _QWORD v16[4];
     _QWORD* v17;
   } v16_;
   struct {
-    __int64 v18;
-    __int64 v19;
-  } v18_;
-  __int64 v20;
+    __int64 v14;
+    __int64 v15;
+  } v14_;
 
   v8 = COERCE_AS(__typeof__(v8),
                  (unsigned long long)(a2));

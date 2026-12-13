@@ -1381,11 +1381,11 @@ __int64 game_facility_17078c0(__int64 a1, __int64 a2)
   __int64 v24;
   __int64 v25;
   __int64 v26;
+  __int64 v30;
   struct __attribute__((aligned(16))) {
     __int64 v28[4];
     __int64* v29;
   } v28_;
-  __int64 v30;
 
   v30 = 0;
   v28_.v29 = v28_.v28;

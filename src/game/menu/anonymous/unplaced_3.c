@@ -3656,15 +3656,15 @@ bool game_menu_anonymous_184ef30(unsigned int a1)
   __int64 v4;
   _BOOL4 v5;
   __int64 v6;
-  struct __attribute__((aligned(16))) {
-    _QWORD v8[4];
-    _QWORD* v9;
-  } v8_;
+  int v12;
   struct __attribute__((aligned(16))) {
     _QWORD v10[4];
     _QWORD* v11;
   } v10_;
-  int v12;
+  struct __attribute__((aligned(16))) {
+    _QWORD v8[4];
+    _QWORD* v9;
+  } v8_;
 
   v12 = 0;
   v10_.v10[0] = GameData_20e8740;
