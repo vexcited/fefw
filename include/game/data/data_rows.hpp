@@ -995,6 +995,14 @@ struct HubAreaTagData : DataState<FlagConditionList> {
     state->Assign(conditions);
   }
 
+  [[gnu::noinline]] void DestroyState() {
+    DataState::Unbuild();
+  }
+
+  [[gnu::always_inline]] void Unbuild() {
+    DestroyState();
+  }
+
   unsigned char unknown_20[0x8];
   NameListArray conditions;
   unsigned char unknown_38[0x10];
