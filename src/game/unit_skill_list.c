@@ -1607,22 +1607,23 @@ bool UnitSkillList_850100(__int64 a1, __int64 a2)
   __int64 v123;
   char v124;
   int v125;
-  int v127;
-  struct {
-    __int64 v128;
-    __int64* v129;
-    __int64 v130;
-  } v128_;
-  struct {
-    _BYTE v131[4];
-    int v132;
-  } v131_;
   struct __attribute__((aligned(16))) {
     __int64 v133[2];
     _BYTE* v134;
     char gap72_[8];
     __int64* v135;
+    char gap40_[8];
   } v133_;
+  struct {
+    _BYTE v131[4];
+    int v132;
+  } v131_;
+  struct {
+    __int64 v128;
+    __int64* v129;
+    __int64 v130;
+  } v128_;
+  int v127;
 
   if (a2 == 0) {
     return (int)((*(_QWORD*)(a1 + 40) - *(_QWORD*)(a1 + 32)) >> 2) > 0;

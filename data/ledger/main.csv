@@ -24368,7 +24368,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 84f680,508,verified,src/game/unit_skill_list.c,game_UnitSkillList_EachDirectSkill
 84f8a0,508,verified,src/game/unit_skill_list.c,game_UnitSkillList_EachIndirectSkill
 84fac0,1188,verified,src/game/unit_skill_list.c,game_UnitSkillList_UpdateLearn
-850100,1568,disputed,src/game/unit_skill_list.c,UnitSkillList_850100
+850100,1648,verified,src/game/unit_skill_list.c,UnitSkillList_850100
 850ce0,844,verified,src/game/unnamed/b006_2.c,GameHr_850ce0
 851060,720,verified,src/game/unnamed/b006_2.c,GameHr_851060
 851360,260,verified,src/game/unnamed/b006_2.c,GameHr_851360
@@ -77210,7 +77210,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1778700,1428,verified,src/game/telop/unplaced_5.c,game_telop_1778700
 1778cb0,336,verified,src/game/telop/telop_recruit_result.c,TelopRecruitResult_Unknown56
 1778e00,896,verified,src/game/telop/telop_recruit_result.c,TelopRecruitResult_Unknown57
-17791c0,1472,disputed,src/game/telop/telop_recruit_result.c,TelopRecruitResult_Unknown36
+17791c0,1536,verified,src/game/telop/telop_recruit_result.c,TelopRecruitResult_Unknown36
 17798c0,596,verified,src/game/telop/telop_recruit_result.c,TelopRecruitResult_Unknown39
 1779b30,184,verified,src/game/telop/telop_recruit_result.c,TelopRecruitResult_Unknown53
 1779bf0,1144,verified,src/game/telop/unplaced_5.c,game_telop_1779bf0
@@ -83419,7 +83419,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1886b50,108,verified,src/ui/control/element_impl.c,Element_1886b50
 1886bc0,844,verified,src/ui/control/unplaced.c,ui_control_1886bc0
 1886f20,1480,verified,src/ui/control/unplaced.c,ui_control_1886f20
-1887780,1432,disputed,src/ui/control/unplaced.c,ui_control_1887780
+1887780,1460,verified,src/ui/control/unplaced.c,ui_control_1887780
 1887de0,748,verified,src/ui/control/element_impl.c,Element_1887de0
 1888120,364,verified,src/ui/control/unplaced_4.c,ui_control_1888120
 18882a0,260,verified,src/ui/control/element_impl.c,Element_18882a0

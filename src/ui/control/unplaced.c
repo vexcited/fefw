@@ -11,7 +11,7 @@ __attribute__((swiftcall)) void
 
 __int64 Element_1887de0(_QWORD, _QWORD, _QWORD);
 
-__int64 GameRoutine_60a060(_QWORD, _QWORD, _QWORD, long double);
+__int64 GameRoutine_60a060(_QWORD, _QWORD, _QWORD);
 
 __int64 Manager_66cc20(_QWORD, _QWORD);
 
@@ -1394,7 +1394,7 @@ LABEL_12:
     }
   LABEL_37:
     v26 = **(_DWORD**)(a2 + 24);
-    v27 = &v17_.v17[3 * v26];
+    v27 = &v17_.v17[3LL * v26];
     v28 = *((unsigned __int8*)v27 + 832);
     if ((v28 & 1) != 0) {
       v29 = v27[105];
@@ -1413,7 +1413,7 @@ LABEL_12:
       }
     }
     else {
-      v33 = &v17_.v17[15 * v26];
+      v33 = &v17_.v17[15LL * v26];
       v34 = *((unsigned __int8*)v33 + 352);
       v35 = (char*)v33 + 353;
       v38 = v33 + 45;
@@ -1434,7 +1434,7 @@ LABEL_12:
         v29 = v36;
       }
     }
-    GameRoutine_60a060(&v79_.v79, v32, v29, v17_.v19);
+    GameRoutine_60a060(&v79_.v79, v32, v29);
     v21 = 0;
     v22 = v4[1];
     if (v22 != 0) {
@@ -1582,7 +1582,7 @@ LABEL_12:
       v53_.v53 = (_QWORD*)*v4;
     }
   LABEL_98:
-    v60 = &v53_.v53[3 * *v45];
+    v60 = &v53_.v53[3LL * *v45];
     v61 = *((unsigned __int8*)v60 + 832);
     if ((v61 & 1) != 0) {
       v62 = v60[105];
@@ -1601,7 +1601,7 @@ LABEL_12:
       }
     }
     else {
-      v66 = &v53_.v53[15 * *v45];
+      v66 = &v53_.v53[15LL * *v45];
       v67 = *((unsigned __int8*)v66 + 352);
       v68 = (char*)v66 + 353;
       v71 = v66 + 45;
@@ -1622,7 +1622,7 @@ LABEL_12:
         v62 = v69;
       }
     }
-    result = GameRoutine_60a060(&v87_.v87, v65, v62, v53_.v54);
+    result = GameRoutine_60a060(&v87_.v87, v65, v62);
     v56 = 0;
     v57 = v4[1];
     if (v57 != 0) {

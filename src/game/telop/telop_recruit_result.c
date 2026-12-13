@@ -438,14 +438,6 @@ __int64 TelopRecruitResult_Unknown36(__int64* a1)
   __int128 v79;
   __int128 v80;
   struct {
-    __int64 v81;
-    __int64 v82;
-  } v81_;
-  struct {
-    _DWORD* v83;
-    __int64 v84;
-  } v83_;
-  struct {
     _QWORD v85[2];
     const char* v86;
     int v87;
@@ -457,6 +449,14 @@ __int64 TelopRecruitResult_Unknown36(__int64* a1)
     __int64 v92;
     __int64 v93;
   } v85_;
+  struct {
+    _DWORD* v83;
+    __int64 v84;
+  } v83_;
+  struct {
+    __int64 v81;
+    __int64 v82;
+  } v81_;
 
   v16 = COERCE_AS(__typeof__(v16),
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
@@ -566,6 +566,7 @@ __int64 TelopRecruitResult_Unknown36(__int64* a1)
                     PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
     v21 = v79;
     if (v20 != nullptr) {
+      v21 = 0;
       *(int32x2_t*)&v21 = vzip2_s32(v20[15], v20[17]);
     }
     v22 = v83_.v83;
@@ -763,6 +764,7 @@ LABEL_36:
   v67 = COERCE_AS(__typeof__(v67),
                   PSEUDO_REGISTER(unsigned long long, "x1", "=r"));
   if (v47 != nullptr) {
+    v48 = 0;
     *(int32x2_t*)&v48 = vzip2_s32(v47[15], v47[17]);
     v80 = v48;
   }
