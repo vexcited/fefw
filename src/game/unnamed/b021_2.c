@@ -2530,38 +2530,6 @@ __int64 GameHr_162f8c0(__int64 a1)
   return result;
 }
 
-__int64 GameHr_162fbe0(__int64 a1)
-{
-  __int64 v2;
-  __int64 result;
-  __int64 v4;
-  // The shared pointer, its object then its control block.
-  struct __attribute__((packed, aligned(16))) {
-    __int64 v5;
-    __int64 v6;
-  } v5_;
-
-  UnitMake_16318c0((__int64*)a1, *(_DWORD*)(a1 + 152));
-  v2 = *(_QWORD*)(a1 + 320);
-  v5_.v5 = 0;
-  v5_.v6 = 0;
-  if (v2 != 0) {
-    v5_.v6 = _ZNSt3__119__shared_weak_count4lockEv_plt(v2);
-    if (v5_.v6 != 0) {
-      v5_.v5 = *(_QWORD*)(a1 + 312);
-    }
-  }
-  result = GameHr_179e240(a1, &v5_.v5,
-                          *(unsigned int*)(a1 + 4LL * *(int*)(a1 + 152) + 156));
-  v4 = v5_.v6;
-  if (v5_.v6 != 0 && atomic_fetch_add((atomic_ullong* volatile)(v5_.v6 + 8),
-                                      0xFFFFFFFFFFFFFFFFLL) == 0) {
-    (*(void (**)(__int64))(*(_QWORD*)v4 + 16LL))(v4);
-    return _ZNSt3__119__shared_weak_count14__release_weakEv_plt(v4);
-  }
-  return result;
-}
-
 __int64 GameHr_162fce0(__int64 a1)
 {
   __int64 v2;

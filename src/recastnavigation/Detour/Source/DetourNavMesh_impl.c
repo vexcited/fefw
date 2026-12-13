@@ -1,5 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "decomp/pseudo_types.h"
+
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_2678e0(float*, __int64, int);
@@ -8,6 +10,12 @@ float recastnavigation_Detour_Source_2663e0(_QWORD*, __int64, __int64, float*,
 float dtClosestHeightPointTriangle(float*, float*, float*, float*, float*);
 __int64 dtNavMesh_getPolyHeight(__int64 a1, _QWORD* a2, __int64 a3, float* a4,
                                 float* a5);
+
+float _Z20dtDistancePtSegSqr2DPKfS0_S0_Rf(_QWORD, _QWORD, _QWORD, _QWORD);
+__int64 dtNavMesh_getPolyHeight_alt1(__int64, _QWORD*, __int64, __int64,
+                                     _DWORD*);
+float dtNavMesh_266820(__int64 a1, unsigned int a2, _DWORD* a3, __int64 a4,
+                       _BYTE* a5);
 
 __int64 dtNavMesh_getPolyHeight(__int64 a1, _QWORD* a2, __int64 a3, float* a4,
                                 float* a5)
@@ -289,6 +297,58 @@ LABEL_27:
 LABEL_28:
   *a5 = v46;
   return v5 & 1;
+}
+
+float dtNavMesh_266820(__int64 a1, unsigned int a2, _DWORD* a3, __int64 a4,
+                       _BYTE* a5)
+{
+  int v5;
+  _QWORD* v9;
+  __int64 v10;
+  __int64 v11;
+  float result;
+  __int64 v13;
+  float* v14;
+  float* v15;
+  float v16;
+  float v17;
+
+  v5 = *(_DWORD*)(a1 + 96);
+  v9 = (_QWORD*)(*(_QWORD*)(a1 + 80) +
+                 104LL * ((a2 >> v5) & ~(-1 << *(_DWORD*)(a1 + 92))));
+  v10 = v9[2];
+  *(_DWORD*)a4 = *a3;
+  v11 = v10 + 32LL * (a2 & ~(-1 << v5));
+  *(_DWORD*)(a4 + 4) = a3[1];
+  *(_DWORD*)(a4 + 8) = a3[2];
+  if ((dtNavMesh_getPolyHeight_alt1(a1, v9, v11, (__int64)a3,
+                                    (_DWORD*)(a4 + 4)) &
+       1) != 0) {
+    if (a5 != nullptr) {
+      *a5 = 1;
+    }
+  }
+  else {
+    if (a5 != nullptr) {
+      *a5 = 0;
+    }
+    if ((*(_BYTE*)(v11 + 31) & 0xC0) == 0x40) {
+      v13 = v9[3];
+      v14 = (float*)(v13 + 12LL * *(unsigned __int16*)(v11 + 4));
+      v15 = (float*)(v13 + 12LL * *(unsigned __int16*)(v11 + 6));
+      _Z20dtDistancePtSegSqr2DPKfS0_S0_Rf(a3, v14, v15, &v17);
+      v16 = v17;
+      *(float*)a4 = *v14 + (float)((float)(*v15 - *v14) * v17);
+      *(float*)(a4 + 4) = v14[1] + (float)((float)(v15[1] - v14[1]) * v16);
+      result = v14[2] + (float)((float)(v15[2] - v14[2]) * v16);
+      *(float*)(a4 + 8) = result;
+    }
+    else {
+      return recastnavigation_Detour_Source_2663e0(v9, v11, (__int64)a3,
+                                                   (float*)a4, 1);
+    }
+  }
+  return result;
 }
 
 #pragma GCC visibility pop
