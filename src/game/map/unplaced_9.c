@@ -10,7 +10,6 @@ extern __int64 GameData_21eea58;
 extern __int64 game_GameModeData_instance_;
 void GameVariable_828620(__int64, unsigned __int8);
 _BYTE* game_map_7279c0(_BYTE* result);
-__int64 game_map_7b1220(__int64 result);
 
 _BYTE* game_map_7279c0(_BYTE* result)
 {
@@ -35,28 +34,6 @@ _BYTE* game_map_7279c0(_BYTE* result)
     }
     *v2 = 0;
     v1[233] = 0;
-  }
-  return result;
-}
-
-__int64 game_map_7b1220(__int64 result)
-{
-  __int64 v1;
-  __int64 v2;
-  __int64 v3;
-
-  if (*(int*)(result + 11432) >= 1) {
-    v1 = result + 3240;
-    v2 = result;
-    v3 = 0;
-    do {
-      BattleSide_79e950(v2 + 192, v1);
-      BattleSide_79e950(v2 + 952, v1);
-      BattleSide_79e950(v2 + 1712, v1);
-      result = BattleSide_79e950(v2 + 2472, v1);
-      ++v3;
-      v1 += 64;
-    } while (v3 < *(int*)(v2 + 11432));
   }
   return result;
 }

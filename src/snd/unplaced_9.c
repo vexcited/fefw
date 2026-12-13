@@ -12,12 +12,12 @@ extern __int16* GameData_2134be0[2];
 extern __int16* GameData_2134be8;
 __int64 snd_1056a0(__int64 a1, __int64 a2, __int64 a3, ...);
 __int64 snd_17cb50();
-__int64 snd_a2af20(__int64 a1, __int64 a2, char* a3, ...);
+
 __int64 GameHr_17ca70();
 __int64 _ZN3snd4Game8finalizeEv(__int64 result);
 __int64 _Z14GameStub_eb3f0m(_QWORD);
 __int64 _Z14GameStub_eb400m(_QWORD);
-__int64 snd_a20360(__int64 a1);
+
 extern _UNKNOWN* GameData_1f50948;
 extern __int64 (*GameData_2134100)(__int64);
 
@@ -73,26 +73,6 @@ __int64 snd_17cb50()
   nn_os_InitializeMutex((__int64)v3, true, 0);
   return GameHr_2b0((__int64)(GameData_2134100), (__int64)v3,
                     (__int64)&GameData_1f50948);
-}
-
-__int64 snd_a20360(__int64 a1)
-{
-  if (*(_QWORD*)(a1 + 40) != 0) {
-    _Z14GameStub_eb3f0m(*(_QWORD*)(a1 + 40));
-    _Z14GameStub_eb400m(*(_QWORD*)(a1 + 40));
-  }
-  _ZN3snd4Game8finalizeEv(a1);
-  return GameHr_17ca70();
-}
-
-__int64 snd_a2af20(__int64 a1, __int64 a2, char* a3, ...)
-{
-  __builtin_va_list va;
-  __builtin_va_list va1;
-
-  __builtin_va_start(va, a3);
-  __builtin_va_start(va1, a3);
-  return vsnprintf(a1, a2, a3, (__int64)&va);
 }
 
 #pragma GCC visibility pop
