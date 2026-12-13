@@ -349,7 +349,7 @@ void __cxa_guard_release(__int64);
 void game_170cea0();
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 __int64 game_facility_anonymous_14368c0(__int64 a1, char a2);
-void game_facility_anonymous_15f15a0(__int64 a1);
+
 void game_facility_anonymous_15f1810(_QWORD* a1);
 __int64 game_facility_anonymous_16bc520(__int64 a1, const char* a2, int* a3);
 __int64 game_facility_anonymous_1935e90(__int64 a1, char a2);
@@ -821,57 +821,6 @@ LABEL_54:
   }
   return ProcInst_657850(v7, (__int64)&GameData_2246350,
                          (__int64)"ProcPerchSceneGaze", 1, a1);
-}
-
-void game_facility_anonymous_15f15a0(__int64 a1)
-{
-  _QWORD* v2;
-  _QWORD* v4;
-  __int64 v5;
-  __int64 v6;
-
-  *(_QWORD*)a1 = ProcPerchScene_15f1480_ptr;
-  *(_QWORD*)(a1 + 208) = ProcPerchScene_15f16f0_ptr;
-  v2 = (_QWORD*)(a1 + 208);
-  FacilitySceneBase_1958ed0(a1 + 208, a1);
-  *v2 = game_facility_FacilitySceneBase_vtable;
-  if (GameData_21f4000 != 0 && GameData_2241730-- <= 1) {
-    (*(void (**)(__int64))(*(_QWORD*)GameData_21f4000 + 24LL))(
-        (__int64)GameData_21f4000);
-    if (GameData_21f4000 != 0) {
-      (*(void (**)(__int64))(*(_QWORD*)GameData_21f4000 + 8LL))(
-          GameData_21f4000);
-    }
-    GameData_21f4000 = 0;
-  }
-  game_facility_ReleaseGroups();
-  v4 = *(_QWORD**)(a1 + 192);
-  *(_QWORD*)a1 = GameData_2060e00;
-  if (v4 == (_QWORD*)(a1 + 160)) {
-    v5 = 32;
-  }
-  else {
-    if (v4 == nullptr) {
-      goto LABEL_12;
-    }
-    v5 = 40;
-  }
-  (*(void (**)(__int64))(*v4 + v5))((__int64)v4);
-LABEL_12:
-  GameData_225ae28 = 0;
-  *(_QWORD*)a1 = game_ProcInst_vtable;
-  if ((*(_WORD*)(a1 + 136) & 0x100) != 0) {
-    *(_WORD*)(a1 + 136) &= ~0x100u;
-  }
-  game_ProcInst_Unregister(a1);
-  _ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev(
-      (__int64*)(a1 + 88));
-  v6 = 128;
-  if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {
-    v6 = 56;
-  }
-  nn_mem_StandardAllocator_Free(*(_QWORD*)fw_memory_g_heap_manager_ptr + v6,
-                                a1);
 }
 
 void game_facility_anonymous_15f1810(_QWORD* a1)

@@ -37,49 +37,9 @@ void nn_mem_StandardAllocator_Free(__int64, __int64);
 void wld_c267a0(__int64, __int64, unsigned __int8*, char, char, __int64,
                 unsigned __int64);
 void wld_map_WindLoader_create(int8x16_t*, __int64, __int64, char*, __int64*);
-float wld_a8c1b0(float32x4_t* a1, float32x4_t* a2);
+
 __int64 wld_c10300(__int64 a1, unsigned __int8* a2, __int64* a3, _QWORD* a4,
                    int a5);
-
-float wld_a8c1b0(float32x4_t* a1, float32x4_t* a2)
-{
-
-#pragma clang fp contract(off)
-  float32x4_t v2;
-  float32x4_t v3;
-  int8x16_t v4;
-
-  {
-    v2 = *a2;
-    __asm__ volatile("" ::"w"(v2));
-  }
-  v3 = vsubq_f32(a1[19], *a2);
-  v4 = vmulq_f32(v3, v3);
-  LANES128(v4).n128_u64[0] =
-      LANES64_OF(
-          vadd_f32(COERCE_AS(float32x2_t,
-                             LANES128_OF(vextq_s8(v4, v4, 8u)).n128_u64[0]),
-                   COERCE_AS(float32x2_t, LANES128(v4).n128_u64[0])))
-          .n64_u64[0];
-  if (__builtin_islessgreater(
-          LANES64_OF(
-              vpadd_f32(COERCE_AS(float32x2_t, LANES128(v4).n128_u64[0]),
-                        COERCE_AS(float32x2_t, LANES128(v4).n128_u64[0])))
-              .n64_f32[0],
-          0x0.0p+0f)) {
-    LANES128(a1[19]).n128_u32[0] = LANES128(v2).n128_u32[0];
-    LANES128(a1[19]).n128_u32[1] = LANES128(*(a2)).n128_u32[1];
-    {
-      v2 = a1[19];
-      __asm__ volatile("" ::"w"(v2));
-    }
-    LANES128(v2).n128_u32[2] = LANES128(*(a2)).n128_u32[2];
-    LANES128(a1[18]).n128_u32[2] |= 1u;
-    LANES128(v2).n128_u64[1] = LANES128(v2).n128_u32[2];
-    a1[19] = v2;
-  }
-  return LANES128(v2).n128_f32[0];
-}
 
 __int64 wld_c10300(__int64 a1, unsigned __int8* a2, __int64* a3, _QWORD* a4,
                    int a5)

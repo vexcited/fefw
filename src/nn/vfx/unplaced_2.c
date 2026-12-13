@@ -15,114 +15,12 @@ extern __int64* eft_g_effectSystem_ptr[3];
 extern char GameData_1af96e6;
 extern char GameData_1af96e7;
 extern char GameData_1af96e8;
-__int64 nn_vfx_5c8fa0(__int64 a1);
+
 bool nn_vfx_5d39a0(__int64 a1, __int64* a2, int* a3, float32x4_t* a4, int a5,
                    int a6, long double a7);
 __int64 nn_vfx_bc7ac0(__int64 a1, __int64 a2);
 __int64 nn_vfx_5d5380(__int64 result, float*, __int64, __int64, char,
                       long double);
-
-__int64 nn_vfx_5c8fa0(__int64 a1)
-{
-  __int64 v2;
-  __int64 v3;
-  __int64 result;
-
-  v2 = *(_QWORD*)(a1 + 8);
-  v3 = a1 + 292;
-  *(_DWORD*)(a1 + 16) = 0;
-  *(_QWORD*)(v3 + 72) = -1;
-  *(_QWORD*)(v3 + 80) = -1;
-  *(_QWORD*)(v3 + 56) = -1;
-  *(_QWORD*)(v3 + 64) = -1;
-  *(_QWORD*)(v3 + 40) = -1;
-  *(_QWORD*)(v3 + 48) = -1;
-  *(_QWORD*)(v3 + 24) = -1;
-  *(_QWORD*)(v3 + 32) = -1;
-  *(_QWORD*)(v3 + 8) = -1;
-  *(_QWORD*)(v3 + 16) = -1;
-  *(_QWORD*)v3 = -1;
-  GameHr_5ded20((_DWORD*)v3, v2, (__int64)"sysViewUniformBlock");
-  GameHr_5ded20((_DWORD*)(a1 + 300), *(_QWORD*)(a1 + 8),
-                (__int64)"sysEmitterStaticUniformBlock");
-  GameHr_5ded20((_DWORD*)(a1 + 308), *(_QWORD*)(a1 + 8),
-                (__int64)"sysEmitterDynamicUniformBlock");
-  GameHr_5ded20((_DWORD*)(a1 + 316), *(_QWORD*)(a1 + 8),
-                (__int64)"sysEmitterFieldUniformBlock");
-  GameHr_5ded20((_DWORD*)(a1 + 324), *(_QWORD*)(a1 + 8),
-                (__int64)"sysEmitterPluginUniformBlock");
-  GameHr_5ded20((_DWORD*)(a1 + 332), *(_QWORD*)(a1 + 8),
-                (__int64)"sysCustomShaderReservedUniformBlockParam");
-  GameHr_5ded20((_DWORD*)(a1 + 340), *(_QWORD*)(a1 + 8),
-                (__int64)"sysCustomShaderUniformBlock0");
-  GameHr_5ded20((_DWORD*)(a1 + 348), *(_QWORD*)(a1 + 8),
-                (__int64)"sysCustomShaderUniformBlock1");
-  GameHr_5ded20((_DWORD*)(a1 + 356), *(_QWORD*)(a1 + 8),
-                (__int64)"sysCustomShaderUniformBlock2");
-  result = GameHr_5ded20((_DWORD*)(a1 + 364), *(_QWORD*)(a1 + 8),
-                         (__int64)"sysCustomShaderUniformBlock3");
-  if (*(_DWORD*)(a1 + 292) != -1) {
-    *(_DWORD*)(a1 + 16) |= 1u;
-  }
-  if (*(_DWORD*)(a1 + 296) != -1) {
-    *(_DWORD*)(a1 + 16) |= 0x8000u;
-  }
-  if (*(_DWORD*)(a1 + 300) != -1) {
-    *(_DWORD*)(a1 + 16) |= 2u;
-  }
-  if (*(_DWORD*)(a1 + 304) != -1) {
-    *(_DWORD*)(a1 + 16) |= 0x10000u;
-  }
-  if (*(_DWORD*)(a1 + 308) != -1) {
-    *(_DWORD*)(a1 + 16) |= 4u;
-  }
-  if (*(_DWORD*)(a1 + 312) != -1) {
-    *(_DWORD*)(a1 + 16) |= 0x20000u;
-  }
-  if (*(_DWORD*)(a1 + 316) != -1) {
-    *(_DWORD*)(a1 + 16) |= 8u;
-  }
-  if (*(_DWORD*)(a1 + 320) != -1) {
-    *(_DWORD*)(a1 + 16) |= 0x40000u;
-  }
-  if (*(_DWORD*)(a1 + 324) != -1) {
-    *(_DWORD*)(a1 + 16) |= 0x10u;
-  }
-  if (*(_DWORD*)(a1 + 328) != -1) {
-    *(_DWORD*)(a1 + 16) |= 0x80000u;
-  }
-  if (*(_DWORD*)(a1 + 332) != -1) {
-    *(_DWORD*)(a1 + 16) |= 0x20u;
-  }
-  if (*(_DWORD*)(a1 + 336) != -1) {
-    *(_DWORD*)(a1 + 16) |= 0x100000u;
-  }
-  if (*(_DWORD*)(a1 + 340) != -1) {
-    *(_DWORD*)(a1 + 16) |= 0x40u;
-  }
-  if (*(_DWORD*)(a1 + 344) != -1) {
-    *(_DWORD*)(a1 + 16) |= 0x200000u;
-  }
-  if (*(_DWORD*)(a1 + 348) != -1) {
-    *(_DWORD*)(a1 + 16) |= 0x80u;
-  }
-  if (*(_DWORD*)(a1 + 352) != -1) {
-    *(_DWORD*)(a1 + 16) |= 0x400000u;
-  }
-  if (*(_DWORD*)(a1 + 356) != -1) {
-    *(_DWORD*)(a1 + 16) |= 0x100u;
-  }
-  if (*(_DWORD*)(a1 + 360) != -1) {
-    *(_DWORD*)(a1 + 16) |= 0x800000u;
-  }
-  if (*(_DWORD*)(a1 + 364) != -1) {
-    *(_DWORD*)(a1 + 16) |= 0x200u;
-  }
-  if (*(_DWORD*)(a1 + 368) != -1) {
-    *(_DWORD*)(a1 + 16) |= 0x1000000u;
-  }
-  return result;
-}
 
 bool nn_vfx_5d39a0(__int64 a1, __int64* a2, int* a3, float32x4_t* a4, int a5,
                    int a6, long double a7)

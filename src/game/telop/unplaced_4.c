@@ -69,7 +69,7 @@ void ui_text_190a0c0(float*, __int64, float*, _QWORD*, __int64);
 __int64 game_telop_1380220(__int64 a1, char a2);
 __int64 game_telop_1762890(__int64 a1, int a2);
 __int64 game_telop_1762ce0(__int64 a1, __int64 a2, int a3, const char* a4);
-void game_telop_17633b0(__int64* a1, const char* a2, __int64 a3);
+
 void game_telop_1768ea0(__int64 a1, __int64* a2);
 __int64 game_telop_1769a80(__int64 a1, __int64** a2, int a3, __int64 a4);
 
@@ -496,50 +496,6 @@ LABEL_13:
     }
   }
   return game_17356e0(v7, (__int64)"A_Contents");
-}
-
-void game_telop_17633b0(__int64* a1, const char* a2, __int64 a3)
-{
-  __int64 v5;
-  __int64 v6;
-  int v7;
-  _QWORD v8[2];
-  struct {
-    __int64 v9;
-    __int64 v10;
-  } v9_;
-
-  v8[0] = a2;
-  v8[1] = strlen(a2);
-  _ZN2ui14LayoutAccessor10GetControlIN4game6gameui7control9InfoTitleEEENSt3__18weak_ptrIT_EERKNS6_17basic_string_viewIcNS6_11char_traitsIcEEEE(
-      (void*)(&v9_.v9), a1, v8);
-  if (v9_.v10 != 0) {
-    v5 = std___1___shared_weak_count_lock(v9_.v10);
-    v6 = v9_.v9;
-    if (v9_.v10 != 0) {
-      std___1___shared_weak_count___release_weak(v9_.v10);
-    }
-    if (v5 != 0 && v6 != 0) {
-      if (a3 != 0) {
-        v7 = *(_WORD*)(a3 + 16) & 0xFFF;
-      }
-      else {
-        v7 = 0;
-      }
-      LODWORD(v8[0]) = v7;
-      LODWORD(v9_.v9) = 0;
-      InfoTitle_18b9480(v6, (unsigned int*)v8, nullptr, &v9_.v9);
-      InfoTitle_18b85c0(v6);
-    }
-    else if (v5 == 0) {
-      return;
-    }
-    if (atomic_fetch_add((atomic_ullong* volatile)(v5 + 8),
-                         0xFFFFFFFFFFFFFFFFLL) == 0) {
-      (*(void (**)(__int64))(*(_QWORD*)v5 + 16LL))(v5);
-      std___1___shared_weak_count___release_weak(v5);
-    }
-  }
 }
 
 void game_telop_1768ea0(__int64 a1, __int64* a2)

@@ -314,6 +314,12 @@ _QWORD* CharacterController_d48b40(_QWORD* a1, __int64 a2, long double a3,
 typedef __int64 GameAlign_22110ac __attribute__((aligned(4)));
 extern GameAlign_22110ac GameData_22110ac_alt7;
 
+extern _UNKNOWN* GameData_1f50948;
+__int64 GameHr_2b0(__int64, __int64, __int64);
+__int64
+_ZNSt3__16vectorIPN4game11UnrecoveredILj22EEENS_9allocatorIS4_EEED2B8nn210108Ev();
+__int64 CharacterController_d43b74();
+
 void CharacterController_StateWarpTo_Unknown3(__int64 a1)
 {
 
@@ -8746,6 +8752,14 @@ void CharacterController_StateRepelled_Unknown4(__int64 a1)
       }
     }
   }
+}
+
+__int64 CharacterController_d43b74()
+{
+  return GameHr_2b0(
+      (__int64)
+          _ZNSt3__16vectorIPN4game11UnrecoveredILj22EEENS_9allocatorIS4_EEED2B8nn210108Ev,
+      (__int64)&GameData_220f8e0, (__int64)&GameData_1f50948);
 }
 
 #pragma GCC visibility pop
