@@ -46686,7 +46686,7 @@ f391a0,140,verified,src/game/graphics/object_transparent.c,ObjectTransparent_f39
 f39230,140,verified,src/game/graphics/object_transparent.c,ObjectTransparent_f39230
 f392c0,884,verified,src/game/graphics/object_transparent.c,ObjectTransparent_f392c0
 f396e0,1160,verified,src/game/graphics/object_transparent.c,ObjectTransparent_f396e0
-f39c40,476,verified,src/game/graphics/object_transparent.c,game_graphics_ObjectTransparent_Run
+f39c40,2344,verified,src/game/graphics/object_transparent.c,game_graphics_ObjectTransparent_Run
 f3a820,1068,verified,src/game/graphics/object_transparent.c,ObjectTransparent_f3a820
 f3ac60,964,verified,src/game/graphics/object_transparent.c,ObjectTransparent_f3ac60
 f3b040,808,verified,src/game/graphics/object_transparent.c,ObjectTransparent_f3b040
@@ -46721,7 +46721,7 @@ f3c010,80,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"st
 f3c060,24,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<base::jobs::Variance<1ul>::Variance<game::graphics::ObjectTransparent::Run(bool)::$_1>(game::graphics::ObjectTransparent::Run(bool)::$_1&&)::'lambda'(int, std::__1::atomic<int>&), void (int, std::__1::atomic<int>&)>::__clone(__base*)"
 f3c080,4,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<base::jobs::Variance<1ul>::Variance<game::graphics::ObjectTransparent::Run(bool)::$_1>(game::graphics::ObjectTransparent::Run(bool)::$_1&&)::'lambda'(int, std::__1::atomic<int>&), void (int, std::__1::atomic<int>&)>::destroy()"
 f3c090,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<base::jobs::Variance<1ul>::Variance<game::graphics::ObjectTransparent::Run(bool)::$_1>(game::graphics::ObjectTransparent::Run(bool)::$_1&&)::'lambda'(int, std::__1::atomic<int>&), void (int, std::__1::atomic<int>&)>::destroy_deallocate()"
-f3c0a0,1204,verified,src/game/graphics/object_transparent.c,game_graphics_ObjectTransparent_Run_lambda1_Invoke
+f3c0a0,1212,verified,src/game/graphics/object_transparent.c,game_graphics_ObjectTransparent_Run_lambda1_Invoke
 f3c910,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<base::jobs::Variance<1ul>::Variance<game::graphics::ObjectTransparent::Run(bool)::$_1>(game::graphics::ObjectTransparent::Run(bool)::$_1&&)::'lambda'(int, std::__1::atomic<int>&), void (int, std::__1::atomic<int>&)>::target(std::type_info const&)"
 f3c930,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<base::jobs::Variance<1ul>::Variance<game::graphics::ObjectTransparent::Run(bool)::$_1>(game::graphics::ObjectTransparent::Run(bool)::$_1&&)::'lambda'(int, std::__1::atomic<int>&), void (int, std::__1::atomic<int>&)>::target_type()"
 f3c940,4,verified,src/memory/new_delete.cpp,complete destructor at 0xf3c940
