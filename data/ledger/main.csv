@@ -37075,7 +37075,7 @@ c1cbe0,264,verified,src/game/unnamed/b010_1.c,GameHr_c1cbe0
 c1cd40,236,verified,src/game/unnamed/b010_0.c,GameHr_c1cd40
 c1ce40,592,verified,src/game/unnamed/b010_0.c,GameHr_c1ce40
 c1d100,720,verified,src/wld/map/layout.c,Layout_c1d100
-c1d3e0,936,verified,src/wld/map/layout.c,Layout_c1d3e0
+c1d3e0,4912,verified,src/wld/map/layout.c,Layout_c1d3e0
 c1e830,476,verified,src/game/unnamed/b010_0.c,GameHr_c1e830
 c1ea10,2380,disputed,src/wld/map/unplaced_6.c,wld_map_c1ea10
 c1f5e0,1456,verified,src/wld/map/unplaced_3.c,wld_map_c1f5e0
