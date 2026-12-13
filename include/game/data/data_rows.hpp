@@ -115,6 +115,9 @@ struct DataFileOf<ItemData> {
 };
 
 template<>
+inline constexpr bool kInlineAssign<ItemData> = false;
+
+template<>
 struct DataFileOf<JobData> {
   using type = JobFile;
 };
@@ -133,6 +136,9 @@ template<>
 struct DataFileOf<PersonData> {
   using type = PersonFile;
 };
+
+template<>
+inline constexpr bool kInlineAssign<PersonData> = false;
 
 template<>
 struct DataFileOf<ExpRatioGroup> {
@@ -223,6 +229,9 @@ template<>
 struct DataFileOf<SkillData> {
   using type = SkillFile;
 };
+
+template<>
+inline constexpr bool kInlineAssign<SkillData> = false;
 
 template<>
 struct DataFileOf<SubquestData> {

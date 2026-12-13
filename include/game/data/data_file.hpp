@@ -160,6 +160,11 @@ struct DataFileOf;
 template<typename T>
 inline constexpr bool kInlineDataRef = false;
 
+// Link time optimization inlined vector assignment unless other callers share
+// the vector type.
+template<typename T>
+inline constexpr bool kInlineAssign = true;
+
 // A row referenced by name, looked up once the target file is loaded.
 template<typename T>
 class DataRef {
@@ -529,7 +534,7 @@ public:
     const std::string path_string(path);
     const std::vector<std::string> files = ExpandDataPaths(path_string);
     Unload();
-    std::unordered_map<uint32_t, size_t> indices;
+    std::unordered_map<int32_t, size_t> indices;
     int file_index = 0;
 
     for (const std::string& file : files) {
@@ -589,7 +594,7 @@ public:
           }
         }
 
-        const uint32_t id = item->id + 1;
+        const int32_t id = item->id + 1;
         indices.emplace(id, items_.size());
         [[clang::always_inline]] items_.push_back(item);
 
@@ -661,9 +666,14 @@ public:
           SortList(*item);
         }
 
-        items_.assign(
-          LocalIterator(unique.cbegin()), LocalIterator(unique.cend())
-        );
+        if constexpr (kInlineAssign<T>) {
+          items_.assign(
+            LocalIterator(unique.cbegin()), LocalIterator(unique.cend())
+          );
+        }
+        else {
+          items_.assign(unique.data(), unique.data() + unique.size());
+        }
       }
       else {
         UpdateIndices(items_);
