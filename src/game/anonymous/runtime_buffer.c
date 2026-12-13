@@ -643,17 +643,18 @@ __int64 (***game_anonymous_RuntimeBuffer_Build(__int64 a1))()
   __int64 v564;
   __int64 v565;
   struct {
+    char pad_[16];
+    __int64 v570;
+    unsigned __int64 v571;
+    char* v572;
+  } v570_;
+  struct {
     __int64 (**v566)();
     __int64 (**v567)();
     char* v568;
     char gap56_[8];
     __int64* v569;
   } v566_;
-  struct {
-    __int64 v570;
-    unsigned __int64 v571;
-    char* v572;
-  } v570_;
 
   v1 = a1;
   _ZN4game7DataRefINS_12GmapSpotDataEE12LookupSharedEv(

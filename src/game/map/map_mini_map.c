@@ -789,108 +789,109 @@ __int64 MapMiniMap_18e9a40(__int64 a1)
     char* v404;
   } v402_;
   struct {
+    __int64 v454;
+    __int64 v455;
+  } v454_;
+  struct {
+    __int64 v452;
+    __int64 v453;
+  } v452_;
+  struct {
+    __int64** v450;
+    __int64 v451;
+  } v450_;
+  struct {
+    __int64 v448;
+    __int64 v449;
+  } v448_;
+  struct {
+    __int64 v446;
+    __int64 v447;
+  } v446_;
+  struct {
+    __int64** v444;
+    __int64 v445;
+  } v444_;
+  struct {
+    __int64 v442;
+    __int64 v443;
+  } v442_;
+  struct {
+    __int64 v440;
+    __int64 v441;
+  } v440_;
+  struct {
+    __int64** v438;
+    __int64 v439;
+  } v438_;
+  struct {
+    __int64 v436;
+    __int64 v437;
+  } v436_;
+  struct {
+    __int64 v434;
+    __int64 v435;
+  } v434_;
+  struct {
+    __int64 v432;
+    __int64 v433;
+  } v432_;
+  struct {
+    __int64 v430;
+    __int64 v431;
+  } v430_;
+  struct {
+    __int64 v428;
+    __int64 v429;
+  } v428_;
+  struct {
+    __int64 v426;
+    __int64 v427;
+  } v426_;
+  struct {
+    __int64 v424;
+    __int64 v425;
+  } v424_;
+  struct {
+    __int64 v422;
+    __int64 v423;
+  } v422_;
+  struct {
+    __int64 v420;
+    __int64 v421;
+  } v420_;
+  __int64 v418[2];
+  struct {
+    __int64 v416;
+    __int64 v417;
+  } v416_;
+  unsigned int v419;
+  struct {
+    __int64 v414;
+    __int64 v415;
+  } v414_;
+  _QWORD v413[2];
+  __int64 v412[2];
+  struct __attribute__((aligned(16))) {
+    __int64 v410[4];
+    __int64* v411;
+    char pad_[216];
+  } v410_;
+  struct {
     __int64* v405;
     __int64 v406;
     unsigned __int64 v407;
     char* v408;
     int v409;
   } v405_;
-  struct __attribute__((aligned(16))) {
-    __int64 v410[4];
-    __int64* v411;
-  } v410_;
-  __int64 v412[2];
-  _QWORD v413[2];
-  struct {
-    __int64 v414;
-    __int64 v415;
-  } v414_;
-  struct {
-    __int64 v416;
-    __int64 v417;
-  } v416_;
-  __int64 v418[2];
-  unsigned int v419;
-  struct {
-    __int64 v420;
-    __int64 v421;
-  } v420_;
-  struct {
-    __int64 v422;
-    __int64 v423;
-  } v422_;
-  struct {
-    __int64 v424;
-    __int64 v425;
-  } v424_;
-  struct {
-    __int64 v426;
-    __int64 v427;
-  } v426_;
-  struct {
-    __int64 v428;
-    __int64 v429;
-  } v428_;
-  struct {
-    __int64 v430;
-    __int64 v431;
-  } v430_;
-  struct {
-    __int64 v432;
-    __int64 v433;
-  } v432_;
-  struct {
-    __int64 v434;
-    __int64 v435;
-  } v434_;
-  struct {
-    __int64 v436;
-    __int64 v437;
-  } v436_;
-  struct {
-    __int64** v438;
-    __int64 v439;
-  } v438_;
-  struct {
-    __int64 v440;
-    __int64 v441;
-  } v440_;
-  struct {
-    __int64 v442;
-    __int64 v443;
-  } v442_;
-  struct {
-    __int64** v444;
-    __int64 v445;
-  } v444_;
-  struct {
-    __int64 v446;
-    __int64 v447;
-  } v446_;
-  struct {
-    __int64 v448;
-    __int64 v449;
-  } v448_;
-  struct {
-    __int64** v450;
-    __int64 v451;
-  } v450_;
-  struct {
-    __int64 v452;
-    __int64 v453;
-  } v452_;
-  struct {
-    __int64 v454;
-    __int64 v455;
-  } v454_;
-  struct {
-    __int64** v456;
-    __int64 v457;
-  } v456_;
   struct {
     __int64 v458;
     __int64 v459;
   } v458_;
+  struct {
+    __int64** v456;
+    __int64 v457;
+  } v456_;
 
   v3 = GameHr_136ac50(ui_Manager_instance_ + 1264, 8,
                       (__int64)"Battle_MiniMap_Base");
