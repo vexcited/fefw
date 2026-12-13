@@ -7792,99 +7792,6 @@ __int64 GameHr_146c740(__int64 result)
   return result;
 }
 
-__int64 GameHr_146c860()
-{
-  __int64 v0;
-  __int64 v1;
-  __int64 result;
-  __int64* v3;
-  __int64* v4;
-  __int64 v5;
-  __int64 v6;
-  __int64 v7;
-  __int64 v8;
-  __int64 v9;
-  char* v10;
-  unsigned __int64 v11;
-  __int64 v12;
-  char* v13;
-  __int64 v14;
-  __int64 v15;
-  struct {
-    __int64 v16;
-    __int64 v17;
-    char* v18;
-  } v16_;
-  _QWORD v19[2];
-
-  v0 = *(_QWORD*)GameData_212dce8;
-  v1 = GameData_212bf68;
-  result = GameRoutine_651b90(*(_QWORD*)GameData_212bf68, 32, 16, 0);
-  v16_.v16 = 33;
-  v16_.v17 = 25;
-  v16_.v18 = (char*)result;
-  *(_WORD*)(result + 24) = 136;
-  *(_QWORD*)result = 0x81E9AEA8E7B585E5LL;
-  *(_QWORD*)(result + 8) = 0xA683E35F9E8AE6B8LL;
-  *(_QWORD*)(result + 16) = 0x83E38383E38B83E3LL;
-  v3 = *(__int64**)(v0 + 160);
-  v4 = *(__int64**)(v0 + 168);
-  if (v3 == v4) {
-    v5 = 0;
-    v13 = v16_.v18;
-    if (v16_.v18 == nullptr) {
-      goto LABEL_16;
-    }
-    goto LABEL_13;
-  }
-  while (1) {
-    v6 = *v3++;
-    v5 = v6;
-    v7 = *(_QWORD*)(v6 + 40);
-    v8 = v6 + 25;
-    v9 = (*(_BYTE*)(v6 + 24) & 1) != 0 ? v7 : v8;
-    v10 = v16_.v18;
-    v11 = (unsigned __int64)(unsigned __int8)v16_.v16 >> 1;
-    if ((v16_.v16 & 1) != 0) {
-      v11 = v16_.v17;
-    }
-    else {
-      v10 = (char*)&v16_.v16 + 1;
-    }
-    v19[0] = v10;
-    v19[1] = v11;
-    v12 = _ZN4game10HashStringEPKc(v9);
-    result = GameHr_7a88a0(v19);
-    if (v12 == result) {
-      break;
-    }
-    if (v3 == v4) {
-      v5 = 0;
-      break;
-    }
-  }
-  if ((v16_.v16 & 1) != 0) {
-    v13 = v16_.v18;
-    if (v16_.v18 != nullptr) {
-    LABEL_13:
-      v14 = 128;
-      if (*(_QWORD*)(*(_QWORD*)v1 + 200LL) == 0) {
-        v14 = 56;
-      }
-      result =
-          _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*(_QWORD*)v1 + v14, v13);
-    }
-  }
-LABEL_16:
-  if (v5 != 0) {
-    v15 = *(_QWORD*)(v5 + 8);
-    if (v15 != 0) {
-      *(_BYTE*)(v15 + 289) = 0;
-    }
-  }
-  return result;
-}
-
 __int64 GameHr_146d250()
 {
   __int64 result;
@@ -7948,14 +7855,6 @@ __int64 GameHr_146d410(__int64 a1)
     return GameHr_8791a0(a1);
   }
   return result;
-}
-
-__int64 GameHr_1470b60()
-{
-  __int64 v0;
-
-  v0 = SceneManager_138a5a0(GameData_21f4000);
-  return GameHr_14869b0(v0);
 }
 
 _QWORD* GameHr_1471e20()

@@ -685,43 +685,6 @@ __int64 GameHr_104e7a0(__int64 a1)
                          a1);
 }
 
-__int64 GameHr_1084ce0(__int64* a1, _BYTE* a2)
-{
-  __int64 result;
-  __int64 v4;
-  __int64 v6;
-
-  if (a2 == nullptr || *a2 == 45) {
-    return 0;
-  }
-  v4 = a1[56];
-  if (v4 != 0 && (unsigned int)strcmp_plt(a2, "Loc_C_Trans") == 0) {
-    result = GameHr_1084b20(v4, (__int64)a2);
-    if (result != 0) {
-      return result;
-    }
-    v6 = a1[51];
-  }
-  else {
-    result = GameHr_1084b20(a1[51], (__int64)a2);
-    if (result != 0) {
-      return result;
-    }
-    v6 = a1[56];
-  }
-  result = GameHr_1084b20(v6, (__int64)a2);
-  if (result == 0) {
-    result = GameHr_1084b20(a1[52], (__int64)a2);
-    if (result == 0) {
-      result = GameHr_1084b20(a1[55], (__int64)a2);
-      if (result == 0) {
-        return GameHr_1084b20(a1[54], (__int64)a2);
-      }
-    }
-  }
-  return result;
-}
-
 __int64 GameHr_10888e0(__int64 result, __int64 a2)
 {
   unsigned __int8 explicit;

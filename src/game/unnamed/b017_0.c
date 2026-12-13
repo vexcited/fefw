@@ -344,7 +344,7 @@ void game_UnitUtil_UniqueMap_Commit(_QWORD*, _WORD*);
 bool GameHr_12078f0(__int64 a1, int a2, int a3, unsigned int a4);
 __int64 GameHr_120cf80(__int64 a1);
 __int64* GameHr_1210c00(__int64* a1, __int64* a2, unsigned __int64* a3);
-__int64 GameHr_1212820(_WORD* a1);
+
 void GameHr_1219100(__int64 a1);
 __int64 GameHr_12258e0(_QWORD* a1, __int64 a2);
 __int64 GameHr_1225d20(_QWORD* a1, __int64* a2);
@@ -1611,78 +1611,6 @@ bool GameHr_1211600(_BOOL8 result, char a2)
            (unsigned __int8)GameHr_8ca600(v13_.v13) > 2u;
   }
   return result;
-}
-
-__int64 GameHr_12120d0(__int64 a1, char a2)
-{
-  if ((UnitUtil_1212140(a1) & 1) != 0 && *(_QWORD*)a1 != 0) {
-    return GameHr_717fc0(*(_QWORD*)(*(_QWORD*)a1 + 24LL) + 1512LL, a2 & 1);
-  }
-  else {
-    return 0;
-  }
-}
-
-__int64 GameHr_12123a0(__int64* a1, __int64* a2)
-{
-  if ((UnitUtil_12122d0(a1) & 1) != 0) {
-    return UnitUtil_12122d0(a2);
-  }
-  else {
-    return 0;
-  }
-}
-
-__int64 GameHr_1212820(_WORD* a1)
-{
-  unsigned int v2;
-  _QWORD* v3;
-  unsigned int v4;
-  __int64 v5;
-  _QWORD* v6;
-  __int64 v7;
-  __int64 v8;
-  __int64 v9;
-  struct {
-    _QWORD v11[2];
-    _QWORD* v12;
-    __int64 v13;
-    int v14;
-  } v11_;
-
-  v11_.v12 = nullptr;
-  v11_.v13 = 0;
-  v11_.v11[0] = 0;
-  v11_.v11[1] = 0;
-  v11_.v14 = 1065353216;
-  game_UnitUtil_UniqueMap_Commit(v11_.v11, a1);
-  v2 = UnitUtil_1212ac0(v11_.v11, a1);
-  v3 = v11_.v12;
-  v4 = v2;
-  v5 = fw_memory_g_heap_manager_ptr;
-  if (v11_.v12 != nullptr) {
-    do {
-      v6 = (_QWORD*)*v3;
-      if (*(_QWORD*)(*(_QWORD*)v5 + 200LL) != 0) {
-        v7 = 128;
-      }
-      else {
-        v7 = 56;
-      }
-      nn_mem_StandardAllocator_Free(*(_QWORD*)v5 + v7, (__int64)v3);
-      v3 = v6;
-    } while (v6 != nullptr);
-  }
-  v8 = v11_.v11[0];
-  v11_.v11[0] = 0;
-  if (v8 != 0) {
-    v9 = 128;
-    if (*(_QWORD*)(*(_QWORD*)v5 + 200LL) == 0) {
-      v9 = 56;
-    }
-    nn_mem_StandardAllocator_Free(*(_QWORD*)v5 + v9, v8);
-  }
-  return v4;
 }
 
 _QWORD* GameHr_12148e0(_QWORD* result, _QWORD* a2, __int64** a3,

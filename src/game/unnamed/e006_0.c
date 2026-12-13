@@ -225,7 +225,7 @@ void __cxa_guard_release(__int64);
 void nn_mem_StandardAllocator_Free(__int64, __int64);
 void snd_Fade_Fade_10c830(__int64, float);
 __int64 GameHr_1041630(__int64 a1, __int64 a2, _WORD* a3);
-__int64 GameHr_1084b20(__int64 result, const char* a2);
+
 __int64 GameHr_1085140(__int64 result, const char* a2);
 __int64 GameHr_10953f0(__int64 a1);
 void GameHr_10f4080(__int64* a1, __int64 a2, const char* a3, char a4);
@@ -1248,112 +1248,6 @@ void GameHr_106fae0(__int64 a1)
   if (v28_.v28 != 0) {
     goto LABEL_32;
   }
-}
-
-__int64 GameHr_1084b20(__int64 result, const char* a2)
-{
-  unsigned __int8 explicit;
-  int* v3;
-  __int64 v4;
-  __int64 v5;
-  int v6;
-  __int64 v7;
-  _QWORD* v8;
-  __int64 v9;
-  __int64 v10;
-  unsigned __int64 v11;
-  __int64 v12;
-  __int64 v13;
-  __int64 v14;
-  int v15;
-  __int64 v16;
-  bool v17;
-  unsigned __int64 v18;
-  unsigned __int16* v19;
-  __int64 v20;
-  __int64 v21;
-  const char* v22;
-  int v23;
-  int v24;
-
-  if (result != 0) {
-    explicit = atomic_load_explicit((atomic_uchar* volatile)GameData_212df10,
-                                    memory_order_acquire);
-    v3 = GameData_212df08;
-    if ((explicit & 1) == 0) {
-      v21 = result;
-      v22 = a2;
-      v23 = __cxa_guard_acquire((__int64)GameData_212df10);
-      a2 = v22;
-      v24 = v23;
-      result = v21;
-      if (v24 != 0) {
-        *v3 = wld_Crc32(0, "ModelModule", 0xBu);
-        __cxa_guard_release((__int64)GameData_212df10);
-        result = v21;
-        a2 = v22;
-      }
-    }
-    v4 = *(_QWORD*)(result + 512);
-    v5 = v4;
-    do {
-      if (v5 == *(_QWORD*)(result + 504)) {
-        return 0;
-      }
-      v6 = *(_DWORD*)(v5 - 16);
-      v5 -= 16;
-      v4 -= 16;
-    } while (v6 != *v3);
-    if (*(_QWORD*)(result + 512) == v4) {
-      return 0;
-    }
-    v7 = *(_QWORD*)(v4 + 8);
-    if (v7 == 0) {
-      return 0;
-    }
-    v8 = *(_QWORD**)(*(_QWORD*)(v7 + 24) + 168LL);
-    if (v8 == nullptr) {
-      return 0;
-    }
-    v9 = *(_QWORD*)(*v8 + 8LL);
-    if (v9 == 0) {
-      return 0;
-    }
-    v10 = (__int64)a2;
-    v11 = strlen(a2);
-    v12 = v9 + 8;
-    v13 = *(unsigned __int16*)(v9 + 12);
-    v14 = v9 + 8 + 16 * v13;
-    v15 = *(_DWORD*)v14;
-    if ((signed __int32)*(_DWORD*)(v9 + 8) < (signed __int32)*(_DWORD*)v14) {
-      do {
-        v18 = (__int64)v15 >> 3;
-        if (v11 > v18) {
-          v16 = (*(unsigned __int8*)(v10 + v11 + ~v18) >> (v15 & 7)) & 1;
-        }
-        else {
-          v16 = 0;
-        }
-        v13 = *(unsigned __int16*)(v9 + 12 + 16 * v13 + 2 * v16);
-        v17 = v15 < (signed __int32)*(_DWORD*)(v12 + 16 * v13);
-        v15 = *(_DWORD*)(v12 + 16 * v13);
-      } while (v17);
-      v14 = v12 + 16 * v13;
-    }
-    v19 = *(unsigned __int16**)(v14 + 8);
-    if (v11 != *v19) {
-      return 0;
-    }
-    if (memcmp((__int64)(v19 + 1), v10, v11) != 0) {
-      return 0;
-    }
-    v20 = v14 - v9 - 24;
-    if ((~v20 & 0xFFFFFFFF0LL) == 0) {
-      return 0;
-    }
-    return v8[4] + ((__int64)(int)(v20 >> 4) << 6);
-  }
-  return result;
 }
 
 __int64 GameHr_1085140(__int64 result, const char* a2)

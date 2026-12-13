@@ -303,8 +303,6 @@ __int64 GameHr_1467630(__int64 a1)
                              *(unsigned int*)(a1 + 208));
 }
 
-__int64 GameHr_1470b90() { return GameHr_14877f0(0, 0x13F000000LL); }
-
 __int64 GameHr_1470e10() { return GameHr_14877f0(0, 0x13F000000LL); }
 
 __int64 GameHr_14ae940(__int64 result)

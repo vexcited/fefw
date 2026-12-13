@@ -1,5 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "msg/tag_selector.h"
+
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_65c660(_QWORD, _QWORD);
@@ -121,6 +123,16 @@ void game_UnitUtil_UniqueMap_Commit(_QWORD* a1, _WORD* a2, __int64 a3);
 extern __int64 (*GameData_2019b58[])();
 extern __int64 (*GameData_2019bd8[])();
 __int64 game_UnitUtil_UniqueMap_Commit_1212e40(_QWORD* a1, __int64 a2);
+__int64 GameHr_717fc0(_QWORD, _QWORD);
+__int64 UnitUtil_1212140_alt1(unsigned __int64);
+__int64 UnitUtil_12120d0(__int64 a1, char a2);
+__int64 UnitUtil_12122d0_alt1(__int64*);
+__int64 UnitUtil_12123a0(__int64* a1, __int64* a2);
+__int64 UnitUtil_1212ac0_alt1(_QWORD*, _WORD*);
+void game_UnitUtil_UniqueMap_Commit_alt1(_QWORD*, _WORD*);
+void nn_mem_StandardAllocator_Free_alt2(__int64, __int64);
+__int64 UnitUtil_1212820(_WORD* a1);
+
 __attribute__((swiftcall)) void
 
 game_UnitUtil_UniqueMap_Commit_89abc0(PSEUDO_X8 x8_, __int64 result,
@@ -2314,6 +2326,78 @@ __int64 game_UnitUtil_EachFlagUnit_lambda0_Invoke(__int64 result, __int64* a2)
   }
   **(_BYTE**)(result + 8) |= v4;
   return result;
+}
+
+__int64 UnitUtil_12120d0(__int64 a1, char a2)
+{
+  if ((UnitUtil_1212140_alt1(a1) & 1) != 0 && *(_QWORD*)a1 != 0) {
+    return GameHr_717fc0(*(_QWORD*)(*(_QWORD*)a1 + 24LL) + 1512LL, a2 & 1);
+  }
+  else {
+    return 0;
+  }
+}
+
+__int64 UnitUtil_12123a0(__int64* a1, __int64* a2)
+{
+  if ((UnitUtil_12122d0_alt1(a1) & 1) != 0) {
+    return UnitUtil_12122d0_alt1(a2);
+  }
+  else {
+    return 0;
+  }
+}
+
+__int64 UnitUtil_1212820(_WORD* a1)
+{
+  unsigned int v2;
+  _QWORD* v3;
+  unsigned int v4;
+  __int64 v5;
+  _QWORD* v6;
+  __int64 v7;
+  __int64 v8;
+  __int64 v9;
+  struct {
+    _QWORD v11[2];
+    _QWORD* v12;
+    __int64 v13;
+    int v14;
+  } v11_;
+
+  v11_.v12 = nullptr;
+  v11_.v13 = 0;
+  v11_.v11[0] = 0;
+  v11_.v11[1] = 0;
+  v11_.v14 = 1065353216;
+  game_UnitUtil_UniqueMap_Commit_alt1(v11_.v11, a1);
+  v2 = UnitUtil_1212ac0_alt1(v11_.v11, a1);
+  v3 = v11_.v12;
+  v4 = v2;
+  v5 = fw_memory_g_heap_manager_ptr;
+  if (v11_.v12 != nullptr) {
+    do {
+      v6 = (_QWORD*)*v3;
+      if (*(_QWORD*)(*(_QWORD*)v5 + 200LL) != 0) {
+        v7 = 128;
+      }
+      else {
+        v7 = 56;
+      }
+      nn_mem_StandardAllocator_Free_alt2(*(_QWORD*)v5 + v7, (__int64)v3);
+      v3 = v6;
+    } while (v6 != nullptr);
+  }
+  v8 = v11_.v11[0];
+  v11_.v11[0] = 0;
+  if (v8 != 0) {
+    v9 = 128;
+    if (*(_QWORD*)(*(_QWORD*)v5 + 200LL) == 0) {
+      v9 = 56;
+    }
+    nn_mem_StandardAllocator_Free_alt2(*(_QWORD*)v5 + v9, v8);
+  }
+  return v4;
 }
 
 #pragma GCC visibility pop
