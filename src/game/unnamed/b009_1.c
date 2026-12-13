@@ -413,45 +413,6 @@ __int64 GameHr_a732c0(__int64 a1)
   return ElementRenderer_a74a20(&v14);
 }
 
-__int64 GameHr_a733a0(_QWORD* a1, int a2, unsigned __int64 a3, __int64 a4,
-                      __int64 a5, __int64 a6)
-{
-  unsigned __int64 v6;
-  __int64 result;
-  _DWORD* v10;
-  _DWORD* v11;
-  unsigned __int64 v12;
-
-  v6 = a2;
-  if (a2 > (unsigned __int64)((__int64)(a1[1] - *a1) >> 5)) {
-    GameHr_a72c00((__int64)a1, a2, a3, a4, a5, a6);
-  }
-  if (0xAAAAAAAAAAAAAAABLL * ((__int64)(a1[15] - a1[14]) >> 3) < v6) {
-    GameHr_a73000(a1 + 14, v6);
-  }
-  v10 = (_DWORD*)a1[17];
-  v11 = (_DWORD*)a1[18];
-  result = (__int64)(a1 + 17);
-  v12 = 0xAAAAAAAAAAAAAAABLL * (v11 - v10);
-  if (a3 <= v12) {
-    if (a3 < v12) {
-      v11 = &v10[3 * a3];
-      a1[18] = v11;
-    }
-  }
-  else {
-    result =
-        _ZNSt3__16vectorIN4game16UnrecoveredValueILj0ELm12ELm4EEENS_9allocatorIS3_EEE8__appendEm(
-            result, a3 - v12);
-    v10 = (_DWORD*)a1[17];
-    v11 = (_DWORD*)a1[18];
-  }
-  for (; v10 != v11; v10 += 3) {
-    *v10 = -1;
-  }
-  return result;
-}
-
 __int64 GameHr_a82380(__int64* a1)
 {
   __int64* v1;

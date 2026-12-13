@@ -461,35 +461,6 @@ LABEL_19:
   return (*(__int64 (**)(__int64))(*v20_.v21 + v17))((__int64)v20_.v21);
 }
 
-__int64 GameHr_a72080(__int64 a1, long double a2)
-{
-  _QWORD* v2;
-  _QWORD* v3;
-  __int64 v4;
-  __int64 v5;
-
-  v2 = (_QWORD*)(a1 + 32);
-  v3 = *(_QWORD**)(a1 + 64);
-  if (v3 == v2) {
-    v4 = 32;
-  }
-  else {
-    if (v3 == nullptr) {
-      goto LABEL_6;
-    }
-    v4 = 40;
-  }
-  (*(void (**)(__int64))(*v3 + v4))((__int64)v3);
-LABEL_6:
-  v5 = 128;
-  if (*(_QWORD*)(*(_QWORD*)GameData_212bf68 + 200LL) == 0) {
-    v5 = 56;
-  }
-  return (
-      (__int64 (*)(__int64, __int64))_ZN2nn3mem17StandardAllocator4FreeEPv_plt)(
-      *(_QWORD*)GameData_212bf68 + v5, (__int64)a1);
-}
-
 _QWORD* GameHr_a853b0(__int64 a1, long double a2)
 {
   __int64 v3;

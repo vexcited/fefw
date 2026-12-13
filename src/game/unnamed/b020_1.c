@@ -1815,35 +1815,6 @@ LABEL_10:
       *(_QWORD*)fw_memory_g_heap_manager_ptr + v7, (__int64)v5);
 }
 
-_QWORD* GameHr_1559c80(_QWORD* a1)
-{
-  GameHr_15591a0(a1);
-  a1[5] = 0x400000004LL;
-  a1[6] = 0x400000004LL;
-  KeyMap_1559e20(a1, 0, 0, 2);
-  KeyMap_1559e20(a1, 1, 1, 2);
-  KeyMap_1559360(a1, 2, 2);
-  KeyMap_1559360(a1, 2, 0);
-  KeyMap_1559360(a1, 2, 1);
-  KeyMap_1559360(a1, 2, 3);
-  KeyMap_1559e20(a1, 7, 1, 3);
-  KeyMap_1559360(a1, 7, 15);
-  KeyMap_1559360(a1, 11, 5);
-  a1[6] = 0x100000000LL;
-  KeyMap_1559360(a1, 23, 19);
-  KeyMap_1559360(a1, 24, 20);
-  KeyMap_1559360(a1, 25, 21);
-  KeyMap_1559360(a1, 26, 22);
-  KeyMap_1559360(a1, 12, 25);
-  KeyMap_1559360(a1, 13, 26);
-  KeyMap_1559360(a1, 12, 17);
-  KeyMap_1559360(a1, 13, 18);
-  KeyMap_1559e20(a1, 10, 0, 2);
-  KeyMap_1559360(a1, 10, 10);
-  KeyMap_1559360(a1, 6, 24);
-  return KeyMap_1559360(a1, 6, 16);
-}
-
 __int64 GameHr_155da20(__int64 result, float a2)
 {
   int v2;

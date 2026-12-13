@@ -1,5 +1,7 @@
 #include "decomp/pseudo_helpers.h"
 
+#include "msg/tag_selector.h"
+
 #pragma GCC visibility push(hidden)
 
 __int64 GameHr_2b0(_QWORD, _QWORD, _QWORD);
@@ -101,6 +103,18 @@ void nn_mem_StandardAllocator_Free_alt2(__int64, __int64) __asm__(
 __int64 Scene_a70a20(_QWORD* a1, __int64 a2);
 void Scene_a70ec0(__int64 a1, unsigned __int64 a2);
 _QWORD* gfx_render_Scene_BuildRenderer(__int64 a1, __int64 (**a2)(), int* a3);
+
+extern __int64 GameData_212bf68;
+__int64 _ZN2nn3mem17StandardAllocator4FreeEPv_plt(_QWORD, long double);
+__int64 Scene_a72080(__int64 a1, long double a2);
+__int64 GameHr_a72c00(__int64 result, unsigned __int64, __int64, __int64,
+                      __int64, __int64);
+_QWORD* GameHr_a73000(_QWORD* result, unsigned __int64);
+__int64
+    _ZNSt3__16vectorIN4game16UnrecoveredValueILj0ELm12ELm4EEENS_9allocatorIS3_EEE8__appendEm(
+        _QWORD, _QWORD);
+__int64 Scene_a733a0(_QWORD* a1, int a2, unsigned __int64 a3, __int64 a4,
+                     __int64 a5, __int64 a6);
 
 __int64 gfx_render_Scene_Update(__int64 result)
 {
@@ -2093,6 +2107,74 @@ _QWORD* gfx_render_Scene_BuildRenderer_lambda0_Invoke(_QWORD* result,
         } while (v14 < (int)v12);
       }
     }
+  }
+  return result;
+}
+
+__int64 Scene_a72080(__int64 a1, long double a2)
+{
+  _QWORD* v2;
+  _QWORD* v3;
+  __int64 v4;
+  __int64 v5;
+
+  v2 = (_QWORD*)(a1 + 32);
+  v3 = *(_QWORD**)(a1 + 64);
+  if (v3 == v2) {
+    v4 = 32;
+  }
+  else {
+    if (v3 == nullptr) {
+      goto LABEL_6;
+    }
+    v4 = 40;
+  }
+  (*(void (**)(__int64))(*v3 + v4))((__int64)v3);
+LABEL_6:
+  v5 = 128;
+  if (*(_QWORD*)(*(_QWORD*)GameData_212bf68 + 200LL) == 0) {
+    v5 = 56;
+  }
+  return (
+      (__int64 (*)(__int64, __int64))_ZN2nn3mem17StandardAllocator4FreeEPv_plt)(
+      *(_QWORD*)GameData_212bf68 + v5, (__int64)a1);
+}
+
+__int64 Scene_a733a0(_QWORD* a1, int a2, unsigned __int64 a3, __int64 a4,
+                     __int64 a5, __int64 a6)
+{
+  unsigned __int64 v6;
+  __int64 result;
+  _DWORD* v10;
+  _DWORD* v11;
+  unsigned __int64 v12;
+
+  v6 = a2;
+  if (a2 > (unsigned __int64)((__int64)(a1[1] - *a1) >> 5)) {
+    GameHr_a72c00((__int64)a1, a2, a3, a4, a5, a6);
+  }
+  if (0xAAAAAAAAAAAAAAABLL * ((__int64)(a1[15] - a1[14]) >> 3) < v6) {
+    GameHr_a73000(a1 + 14, v6);
+  }
+  v10 = (_DWORD*)a1[17];
+  v11 = (_DWORD*)a1[18];
+  result = (__int64)(a1 + 17);
+  v12 = 0xAAAAAAAAAAAAAAABLL * (v11 - v10);
+  if (a3 <= v12) {
+    if (a3 < v12) {
+      v11 = &v10[3 * a3];
+      a1[18] = v11;
+    }
+  }
+  else {
+    result =
+        _ZNSt3__16vectorIN4game16UnrecoveredValueILj0ELm12ELm4EEENS_9allocatorIS3_EEE8__appendEm(
+            result, a3 - v12);
+    v10 = (_DWORD*)a1[17];
+    v11 = (_DWORD*)a1[18];
+  }
+  for (; v10 != v11; v10 += 3) {
+    *v10 = -1;
   }
   return result;
 }

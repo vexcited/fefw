@@ -93,6 +93,11 @@ void cspine_SpineModel_AsyncArgument_Destroy_AsyncArgument_alt1(
 void SpineModel_Destructor(__int64 a1);
 void SpineModel_1912fc0(__int64 a1);
 
+__int64 _ZN5spine11SpineObjectD2Ev(_QWORD);
+__int64 _ZN5spine11SpineObjectdlEPv(_QWORD);
+__int64 SpineModel_1918400(_QWORD* a1);
+__int64 SpineModel_1918470(_QWORD* a1);
+
 __int64* SpineModel_190e620(__int64* result, _QWORD* a2, __int64* a3,
                             _QWORD* a4)
 {
@@ -1768,6 +1773,40 @@ void cspine_SpineModel_buildModel_lambda2_Invoke(__int64 a1, __int64 a2)
   *(_BYTE*)(a2 + 4) = 2;
   *(_WORD*)a2 = 771;
   *(_BYTE*)(a2 + 2) = 3;
+}
+
+__int64 SpineModel_1918400(_QWORD* a1)
+{
+  __int64 v1;
+  __int64 v3;
+
+  v1 = a1[3];
+  *a1 = GameData_2110190;
+  a1[1] = 0;
+  if (v1 != 0) {
+    v3 = GameHr_19e10(a1);
+    (*(void (**)(__int64, __int64, const char*, __int64))(*(_QWORD*)v3 + 40LL))(
+        v3, v1, "/Program/Externals/Spine/include\\spine/Vector.h", 206);
+  }
+  _ZN5spine11SpineObjectD2Ev(a1);
+  return _ZN5spine11SpineObjectdlEPv(a1);
+}
+
+__int64 SpineModel_1918470(_QWORD* a1)
+{
+  __int64 v1;
+  __int64 v3;
+
+  v1 = a1[3];
+  *a1 = GameData_21101c8;
+  a1[1] = 0;
+  if (v1 != 0) {
+    v3 = GameHr_19e10(a1);
+    (*(void (**)(__int64, __int64, const char*, __int64))(*(_QWORD*)v3 + 40LL))(
+        v3, v1, "/Program/Externals/Spine/include\\spine/Vector.h", 206);
+  }
+  _ZN5spine11SpineObjectD2Ev(a1);
+  return _ZN5spine11SpineObjectdlEPv(a1);
 }
 
 #pragma GCC visibility pop

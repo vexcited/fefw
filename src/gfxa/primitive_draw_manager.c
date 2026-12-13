@@ -225,6 +225,15 @@ char* PrimitiveDrawManager_1997540(char* result, char* a2, char* a3, __int64 a4,
                                    __int64 a8);
 __int64 PrimitiveDrawManager_19987a0(__int64 a1);
 
+void __attribute__((noreturn)) String_60a1d0_alt1();
+__int64 fw_memory_HeapManager_Allocate_alt2(__int64, __int64, __int64,
+                                            unsigned int);
+__int64 memcpy_alt2(__int64, __int64, unsigned __int64);
+__int64 memmove_alt2(__int64, __int64, unsigned __int64);
+void nn_mem_StandardAllocator_Free_alt2(__int64, __int64);
+_QWORD* PrimitiveDrawManager_1999040(__int64* a1, __int64* a2, _QWORD* a3);
+void PrimitiveDrawManager_1999320(__int64* a1, unsigned __int64 a2);
+
 __int64 gfxa_PrimitiveDrawManager_Impl_initializeGfxObjects(__int64 a1)
 {
 
@@ -6697,6 +6706,254 @@ __int64 PrimitiveDrawManager_1999ce0(float32x4_t* a1, float32x4_t* a2)
     }
   }
   return v2 & 1;
+}
+
+_QWORD* PrimitiveDrawManager_1999040(__int64* a1, __int64* a2, _QWORD* a3)
+{
+  _QWORD* v3;
+  __int64 v4;
+  __int64 v8;
+  __int64 v9;
+  __int64 v10;
+  unsigned __int64 v11;
+  unsigned __int64 v12;
+  __int64 v13;
+  __int64 v14;
+  __int64 v15;
+  unsigned __int64 v16;
+  __int64* v17;
+  unsigned __int64 v18;
+  __int64 v19;
+  unsigned __int64 v20;
+  __int64 v21;
+  __int64 v22;
+  __int64 v23;
+  _QWORD* v24;
+  unsigned __int64 v25;
+  __int64 v26;
+  __int64* v27;
+  unsigned __int64 v28;
+  __int64 v29;
+  __int64 v30;
+  __int64 v31;
+  __int64 v32;
+  unsigned __int64 v33;
+  char* v34;
+  __int64 v35;
+
+  v4 = *a1;
+  v3 = (_QWORD*)a1[1];
+  if ((_QWORD*)*a1 == v3 && 0xCCCCCCCCCCCCCCCDLL * ((a1[2] - v4) >> 3) <= 6) {
+    v8 = fw_memory_g_heap_manager_ptr;
+    v9 = fw_memory_HeapManager_Allocate_alt2(
+        *(_QWORD*)fw_memory_g_heap_manager_ptr, 280, 16, 0);
+    *a1 = v9;
+    a1[1] = v9;
+    a1[2] = v9 + 280;
+    if (v4 != 0) {
+      v10 = 128;
+      if (*(_QWORD*)(*(_QWORD*)v8 + 200LL) == 0) {
+        v10 = 56;
+      }
+      nn_mem_StandardAllocator_Free_alt2(*(_QWORD*)v8 + v10, v4);
+      v3 = (_QWORD*)a1[1];
+    }
+    else {
+      v3 = (_QWORD*)v9;
+    }
+  }
+  v11 = a1[2];
+  if ((unsigned __int64)v3 < v11) {
+    v12 = a2[1];
+    if (v12 < 0xFFFFFFFFFFFFFFF7LL) {
+      v13 = *a2;
+      if (v12 >= 0x17) {
+        if ((v12 | 7) == 0x17) {
+          v22 = 26;
+        }
+        else {
+          v22 = (v12 | 7) + 1;
+        }
+        v14 = fw_memory_HeapManager_Allocate_alt2(fw_memory_g_heap_manager, v22,
+                                                  16, 0);
+        v3[1] = v12;
+        v3[2] = v14;
+        *v3 = v22 | 1;
+      }
+      else {
+        *(_BYTE*)v3 = 2 * v12;
+        v14 = (__int64)v3 + 1;
+        if (v12 == 0) {
+          goto LABEL_27;
+        }
+      }
+      memmove_alt2(v14, v13, v12);
+    LABEL_27:
+      *(_BYTE*)(v14 + v12) = 0;
+      v23 = a3[1];
+      v3[3] = *a3;
+      v3[4] = v23;
+      v24 = v3 + 5;
+      goto LABEL_42;
+    }
+  LABEL_43:
+    String_60a1d0_alt1();
+  }
+  v15 = (__int64)v3 - *a1;
+  v16 = 1 - 0x3333333333333333LL * (v15 >> 3);
+  if (v16 > 0x666666666666666LL) {
+    std_vector_throw_length_error_1997cf0_alt1();
+  }
+  v17 = (__int64*)fw_memory_g_heap_manager_ptr;
+  v18 = 0xCCCCCCCCCCCCCCCDLL * ((__int64)(v11 - *a1) >> 3);
+  v19 = 2 * v18;
+  if (2 * v18 <= v16) {
+    v19 = 1 - 0x3333333333333333LL * (v15 >> 3);
+  }
+  if (v18 >= 0x333333333333333LL) {
+    v20 = 0x666666666666666LL;
+  }
+  else {
+    v20 = v19;
+  }
+  if (v20 != 0) {
+    if (v20 > 0x666666666666666LL) {
+      std_throw_bad_array_new_length_alt1();
+    }
+    v21 = fw_memory_HeapManager_Allocate_alt2(
+        *(_QWORD*)fw_memory_g_heap_manager_ptr, 40 * v20, 16, 0);
+  }
+  else {
+    v21 = 0;
+  }
+  v25 = a2[1];
+  if (v25 >= 0xFFFFFFFFFFFFFFF7LL) {
+    goto LABEL_43;
+  }
+  v26 = *a2;
+  v27 = (__int64*)(v21 + v15);
+  v28 = v21 + 40 * v20;
+  if (v25 >= 0x17) {
+    if ((v25 | 7) == 0x17) {
+      v30 = 26;
+    }
+    else {
+      v30 = (v25 | 7) + 1;
+    }
+    v29 = fw_memory_HeapManager_Allocate_alt2(*v17, v30, 16, 0);
+    v27[1] = v25;
+    v27[2] = v29;
+    *v27 = v30 | 1;
+    goto LABEL_37;
+  }
+  *(_BYTE*)v27 = 2 * v25;
+  v29 = (__int64)v27 + 1;
+  if (v25 != 0) {
+  LABEL_37:
+    memmove_alt2(v29, v26, v25);
+  }
+  *(_BYTE*)(v29 + v25) = 0;
+  v24 = v27 + 5;
+  v31 = a3[1];
+  v27[3] = *a3;
+  v27[4] = v31;
+  v32 = *a1;
+  v33 = a1[1] - *a1;
+  v34 = (char*)v27 - v33;
+  memcpy_alt2((__int64)v27 - v33, *a1, v33);
+  *a1 = (__int64)v34;
+  a1[1] = (__int64)(v27 + 5);
+  a1[2] = v28;
+  if (v32 != 0) {
+    v35 = 128;
+    if (*(_QWORD*)(*v17 + 200) == 0) {
+      v35 = 56;
+    }
+    nn_mem_StandardAllocator_Free_alt2(*v17 + v35, v32);
+  }
+LABEL_42:
+  a1[1] = (__int64)v24;
+  return v24 - 5;
+}
+
+void PrimitiveDrawManager_1999320(__int64* a1, unsigned __int64 a2)
+{
+  __int64 v2;
+  __int64 v3;
+  __int64 v5;
+  __int64 v6;
+  __int64 v7;
+  __int64 v8;
+  __int64 v9;
+  __int64 v10;
+  __int64 v11;
+  __int64 v12;
+  __int64 v13;
+  __int64 v14;
+  __int64 v15;
+  __int64 v16;
+  __int64 v17;
+  __int64 v18;
+
+  v2 = *a1;
+  if (a2 > 0xCCCCCCCCCCCCCCCDLL * ((a1[2] - *a1) >> 3)) {
+    if (a2 >= 0x666666666666667LL) {
+      std_vector_throw_length_error_1995730_alt1();
+    }
+    v3 = a1[1];
+    v5 = 5 * a2;
+    v6 = fw_memory_g_heap_manager_ptr;
+    v7 = fw_memory_HeapManager_Allocate_alt2(
+        *(_QWORD*)fw_memory_g_heap_manager_ptr, 40 * a2, 16, 0);
+    v8 = v7 + 8 * v5;
+    v9 = v7;
+    v10 = v7 + v3 - v2;
+    if (v3 != v2) {
+      v11 = v2;
+      v12 = v7;
+      do {
+        *(_DWORD*)v12 = *(_DWORD*)v11;
+        v13 = *(_QWORD*)(v11 + 8);
+        v14 = *(_QWORD*)(v11 + 24);
+        *(_QWORD*)(v12 + 16) = *(_QWORD*)(v11 + 16);
+        *(_QWORD*)(v12 + 24) = v14;
+        *(_QWORD*)(v12 + 8) = v13;
+        *(_QWORD*)(v11 + 16) = 0;
+        *(_QWORD*)(v11 + 24) = 0;
+        *(_QWORD*)(v11 + 8) = 0;
+        v15 = *(_QWORD*)(v11 + 32);
+        v11 += 40;
+        *(_QWORD*)(v12 + 32) = v15;
+        v12 += 40;
+      } while (v11 != v3);
+      do {
+        if ((*(_BYTE*)(v2 + 8) & 1) != 0) {
+          v16 = *(_QWORD*)(v2 + 24);
+          if (v16 != 0) {
+            if (*(_QWORD*)(*(_QWORD*)v6 + 200LL) != 0) {
+              v17 = 128;
+            }
+            else {
+              v17 = 56;
+            }
+            nn_mem_StandardAllocator_Free_alt2(*(_QWORD*)v6 + v17, v16);
+          }
+        }
+        v2 += 40;
+      } while (v2 != v3);
+      v2 = *a1;
+    }
+    *a1 = v9;
+    a1[1] = v10;
+    a1[2] = v8;
+    if (v2 != 0) {
+      v18 = 128;
+      if (*(_QWORD*)(*(_QWORD*)v6 + 200LL) == 0) {
+        v18 = 56;
+      }
+      nn_mem_StandardAllocator_Free_alt2(*(_QWORD*)v6 + v18, v2);
+    }
+  }
 }
 
 #pragma GCC visibility pop

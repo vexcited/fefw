@@ -111,6 +111,13 @@ __int64 KeyMap_155b220_alt4(_QWORD, _QWORD, _QWORD);
 __int64 KeyMap_155b5a0_alt2(_QWORD);
 _QWORD* KeyMap_155aec0(_QWORD* a1, __int64 a2);
 
+__int64 GameHr_15591a0_alt2(_QWORD*);
+_QWORD* KeyMap_1559360_alt5(_QWORD* result, int, int);
+__int64 KeyMap_1559e20_alt5(_QWORD, _QWORD, _QWORD, _QWORD);
+_QWORD* KeyMap_1559c80(_QWORD* a1);
+_QWORD* KeyMap_1559e20_alt6(_QWORD* result, unsigned int, int, int);
+_QWORD* KeyMap_155bd20(_QWORD* a1);
+
 void KeyMap_1557b10(__int64 a1, int a2)
 {
   int v4;
@@ -3869,6 +3876,54 @@ _QWORD* KeyMap_155aec0(_QWORD* a1, __int64 a2)
   KeyMap_155b060_alt3(a1);
   KeyMap_155b5a0_alt2(a1);
   return KeyMap_1559360_alt4(a1, 5, 5);
+}
+
+_QWORD* KeyMap_1559c80(_QWORD* a1)
+{
+  GameHr_15591a0_alt2(a1);
+  a1[5] = 0x400000004LL;
+  a1[6] = 0x400000004LL;
+  KeyMap_1559e20_alt5(a1, 0, 0, 2);
+  KeyMap_1559e20_alt5(a1, 1, 1, 2);
+  KeyMap_1559360_alt5(a1, 2, 2);
+  KeyMap_1559360_alt5(a1, 2, 0);
+  KeyMap_1559360_alt5(a1, 2, 1);
+  KeyMap_1559360_alt5(a1, 2, 3);
+  KeyMap_1559e20_alt5(a1, 7, 1, 3);
+  KeyMap_1559360_alt5(a1, 7, 15);
+  KeyMap_1559360_alt5(a1, 11, 5);
+  a1[6] = 0x100000000LL;
+  KeyMap_1559360_alt5(a1, 23, 19);
+  KeyMap_1559360_alt5(a1, 24, 20);
+  KeyMap_1559360_alt5(a1, 25, 21);
+  KeyMap_1559360_alt5(a1, 26, 22);
+  KeyMap_1559360_alt5(a1, 12, 25);
+  KeyMap_1559360_alt5(a1, 13, 26);
+  KeyMap_1559360_alt5(a1, 12, 17);
+  KeyMap_1559360_alt5(a1, 13, 18);
+  KeyMap_1559e20_alt5(a1, 10, 0, 2);
+  KeyMap_1559360_alt5(a1, 10, 10);
+  KeyMap_1559360_alt5(a1, 6, 24);
+  return KeyMap_1559360_alt5(a1, 6, 16);
+}
+
+_QWORD* KeyMap_155bd20(_QWORD* a1)
+{
+  a1[5] = 0x100000000LL;
+  a1[6] = 0x300000002LL;
+  GameHr_15591a0_alt2(a1);
+  KeyMap_1559e20_alt6(a1, 0, 0, 2);
+  KeyMap_1559360_alt5(a1, 10, 10);
+  KeyMap_1559360_alt5(a1, 10, 5);
+  KeyMap_1559360_alt5(a1, 13, 12);
+  KeyMap_1559360_alt5(a1, 2, 2);
+  KeyMap_1559360_alt5(a1, 2, 0);
+  KeyMap_1559360_alt5(a1, 2, 1);
+  KeyMap_1559360_alt5(a1, 2, 3);
+  KeyMap_1559e20_alt6(a1, 7u, 1, 2);
+  KeyMap_1559360_alt5(a1, 7, 15);
+  KeyMap_1559360_alt5(a1, 2, 18);
+  return KeyMap_1559e20_alt6(a1, 0xDu, 0, 3);
 }
 
 #pragma GCC visibility pop

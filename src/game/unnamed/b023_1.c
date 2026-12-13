@@ -664,8 +664,6 @@ __int64 GameHr_174d580(__int64 a1, char* a2, __int64 a3, float a4);
 
 __int64 GameHr_174d670(__int64 result);
 
-__int64 GameHr_174dd80(__int64 result, __int64 a2, int a3, int a4);
-
 __int64 GameHr_175b180(_QWORD* a1, __int64* a2);
 
 __int64 GameHr_175fac0(__int64 a1);
@@ -2024,79 +2022,6 @@ __int64 GameHr_174d670(__int64 result)
       }
       return std___1___shared_weak_count___release_weak(v8);
     }
-  }
-  return result;
-}
-
-__int64 GameHr_174dd80(__int64 result, __int64 a2, int a3, int a4)
-{
-
-#pragma clang fp contract(off)
-  __int64 v4;
-  __int64* v5;
-  float v6;
-  float v7;
-  int v8;
-  int v9;
-  int v10;
-  float v11;
-  float v12;
-  float v13;
-  float v14;
-  __int64 v15;
-  __int64 v16;
-
-  v5 = *(__int64**)a2;
-  v4 = *(_QWORD*)(a2 + 8);
-  if (v4 != 0) {
-    atomic_fetch_add_explicit((atomic_ullong* volatile)(v4 + 16), 1u,
-                              memory_order_relaxed);
-  }
-  v6 = 0x1.0000000000000p+0f;
-  v7 = 0x1.0000000000000p+0f;
-  if (a4 >= 1) {
-    v8 = a4 - a3;
-    if (a4 != a3) {
-      v9 = *(_DWORD*)(result + 12);
-      if (v9 <= a3) {
-        v9 = a3;
-      }
-      v10 = v9 - a3;
-      if (v8 < v10) {
-        v10 = a4 - a3;
-      }
-      v7 = (float)v10 / (float)v8;
-    }
-  }
-  if (a4 >= 1) {
-    v11 = (float)a3;
-    if ((float)a3 != (float)a4) {
-      v12 = *(float*)(result + 32);
-      v13 = (float)a4 - v11;
-      if (v12 < v11) {
-        v12 = (float)a3;
-      }
-      v14 = v12 - v11;
-      if (v13 < v14) {
-        v14 = v13;
-      }
-      v6 = v14 / v13;
-    }
-  }
-  if (v4 != 0) {
-    v15 = std___1___shared_weak_count_lock(v4);
-    if (v15 != 0) {
-      v16 = v15;
-      if (v5 != nullptr) {
-        game_174d800(v5, v7, v6);
-      }
-      if (atomic_fetch_add((atomic_ullong* volatile)(v16 + 8),
-                           0xFFFFFFFFFFFFFFFFLL) == 0) {
-        (*(void (**)(__int64))(*(_QWORD*)v16 + 16LL))(v16);
-        std___1___shared_weak_count___release_weak(v16);
-      }
-    }
-    return std___1___shared_weak_count___release_weak(v4);
   }
   return result;
 }

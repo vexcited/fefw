@@ -1617,25 +1617,6 @@ __int64 GameHr_1555150(__int64 a1, char a2)
   return result;
 }
 
-_QWORD* GameHr_155bd20(_QWORD* a1)
-{
-  a1[5] = 0x100000000LL;
-  a1[6] = 0x300000002LL;
-  GameHr_15591a0(a1);
-  KeyMap_1559e20(a1, 0, 0, 2);
-  KeyMap_1559360(a1, 10, 10);
-  KeyMap_1559360(a1, 10, 5);
-  KeyMap_1559360(a1, 13, 12);
-  KeyMap_1559360(a1, 2, 2);
-  KeyMap_1559360(a1, 2, 0);
-  KeyMap_1559360(a1, 2, 1);
-  KeyMap_1559360(a1, 2, 3);
-  KeyMap_1559e20(a1, 7u, 1, 2);
-  KeyMap_1559360(a1, 7, 15);
-  KeyMap_1559360(a1, 2, 18);
-  return KeyMap_1559e20(a1, 0xDu, 0, 3);
-}
-
 __int64 GameHr_15651c0(__int64 result)
 {
   __int64 v1;

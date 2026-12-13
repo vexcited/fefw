@@ -3603,40 +3603,6 @@ __int64 GameHr_1918390(_QWORD* a1)
   return _ZN5spine11SpineObjectdlEPv(a1);
 }
 
-__int64 GameHr_1918400(_QWORD* a1)
-{
-  __int64 v1;
-  __int64 v3;
-
-  v1 = a1[3];
-  *a1 = GameData_2110190;
-  a1[1] = 0;
-  if (v1 != 0) {
-    v3 = GameHr_19e10(a1);
-    (*(void (**)(__int64, __int64, const char*, __int64))(*(_QWORD*)v3 + 40LL))(
-        v3, v1, "/Program/Externals/Spine/include\\spine/Vector.h", 206);
-  }
-  _ZN5spine11SpineObjectD2Ev(a1);
-  return _ZN5spine11SpineObjectdlEPv(a1);
-}
-
-__int64 GameHr_1918470(_QWORD* a1)
-{
-  __int64 v1;
-  __int64 v3;
-
-  v1 = a1[3];
-  *a1 = GameData_21101c8;
-  a1[1] = 0;
-  if (v1 != 0) {
-    v3 = GameHr_19e10(a1);
-    (*(void (**)(__int64, __int64, const char*, __int64))(*(_QWORD*)v3 + 40LL))(
-        v3, v1, "/Program/Externals/Spine/include\\spine/Vector.h", 206);
-  }
-  _ZN5spine11SpineObjectD2Ev(a1);
-  return _ZN5spine11SpineObjectdlEPv(a1);
-}
-
 __int64 GameHr_191bab0(__int64 result, char a2, __int64* a3)
 {
   __int64 v5;

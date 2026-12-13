@@ -18,8 +18,6 @@ __int64 BasicInfo_15e5fa0(_QWORD*);
 
 __int64 GameHr_809fd0(_QWORD, float);
 
-bool GameHr_174d9f0(__int64 a1) { return *(float*)(a1 + 16) != 0.0; }
-
 char* GameHr_1769a60() { return GameData_21762b8; }
 
 __int64 GameHr_17992c0(__int64 result)
