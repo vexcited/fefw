@@ -87391,8 +87391,8 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 199d2b0,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::facility::(anonymous namespace)::ProcObeliskDepositoryLegionMenu::SortAndFilter()::'lambda'(game::menu::BasicMenuItem*), bool (game::menu::BasicMenuItem*)>::target(std::type_info const&)"
 199d2d0,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::facility::(anonymous namespace)::ProcObeliskDepositoryLegionMenu::SortAndFilter()::'lambda'(game::menu::BasicMenuItem*), bool (game::menu::BasicMenuItem*)>::target_type()"
 199d2e0,444,verified,src/game/unplaced_8.c,game_199d2e0
-199d4c0,1644,verified,src/game/gmap/gmap_spot_name_manager.c,game_gmap_GmapSpotNameManager_Update
-199de80,3324,verified,src/game/gmap/gmap_spot_name_manager.c,GmapSpotNameManager_199de80
+199d4c0,2092,verified,src/game/gmap/gmap_spot_name_manager.c,game_gmap_GmapSpotNameManager_Update
+199de80,4276,verified,src/game/gmap/gmap_spot_name_manager.c,GmapSpotNameManager_199de80
 199f1d0,648,verified,src/game/gmap/gmap_spot_name_manager.c,GmapSpotNameManager_199f1d0
 199f590,640,verified,src/game/gmap/gmap_spot_name_manager.c,GmapSpotNameManager_199f590
 199f810,844,verified,src/game/gmap/gmap_spot_name_manager.c,GmapSpotNameManager_199f810
