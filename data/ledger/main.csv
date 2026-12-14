@@ -5530,8 +5530,8 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 16e210,216,verified,src/game/unnamed/b000_2.c,GameHr_16e210
 16e310,140,verified,src/nn/atk/fx_mseq.c,FxMSEQ_Destructor
 16e3c0,48,verified,src/memory/new_delete.cpp,deleting destructor at 0x16e3c0
-16e400,256,verified,src/nn/atk/fx_mseq.c,FxMSEQ_Unknown5
-16e750,564,verified,src/nn/atk/fx_mseq.c,FxMSEQ_16e750
+16e400,836,verified,src/nn/atk/fx_mseq.c,FxMSEQ_Unknown5
+16e750,872,verified,src/nn/atk/fx_mseq.c,FxMSEQ_16e750
 16eb60,316,verified,src/nn/atk/fx_mseq/bi_quad4.c,BiQuad4_Destructor_16eb60
 16ed40,48,verified,src/memory/new_delete.cpp,deleting destructor at 0x16ed40
 16ed70,20,verified,src/memory/unplaced_19.c,memory_16ed70
@@ -8894,7 +8894,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 299a60,944,verified,src/nn/atk/detail/driver/stream_sound_player.c,StreamSoundPlayer_299a60
 299e30,60,verified,src/nn/atk/detail/driver/stream_sound_player.c,StreamSoundPlayer_299e30
 299e80,600,verified,src/nn/atk/detail/driver/unplaced.c,nn_atk_detail_driver_299e80
-29a0e0,1412,verified,src/nn/atk/detail/driver/stream_sound_player.c,StreamSoundPlayer_29a0e0
+29a0e0,1912,verified,src/nn/atk/detail/driver/stream_sound_player.c,StreamSoundPlayer_29a0e0
 29a8e0,1536,verified,src/nn/atk/detail/driver/stream_sound_player.c,StreamSoundPlayer_29a8e0
 29af00,972,verified,src/nn/atk/detail/driver/stream_sound_player.c,StreamSoundPlayer_29af00
 29b2d0,56,verified,src/nn/atk/detail/driver/stream_sound_player.c,StreamSoundPlayer_Unknown7
@@ -15380,7 +15380,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 55ea50,20,verified,src/nn/font/res_font.c,ResFont_DeletingDestructor
 55ea70,48,verified,src/memory/new_delete.cpp,deleting destructor at 0x55ea70
 55eaa0,84,verified,src/nn/font/res_font.c,ResFont_Unknown3
-55eae0,336,verified,src/nn/font/res_font.c,ResFont_55eae0
+55eae0,864,verified,src/nn/font/res_font.c,ResFont_55eae0
 55ee40,108,verified,src/nn/ui2d/runtime_type_info.cpp,_ZNK2nn4font7ResFont18GetRuntimeTypeInfoEv
 55eeb0,20,verified,src/game/unnamed/v000_0.c,GameHr_55eeb0
 55eed0,108,verified,src/nn/ui2d/runtime_type_info_base.cpp,_ZN2nn4font11ResFontBase24GetRuntimeTypeInfoStaticEv
@@ -18017,7 +18017,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 63e540,216,verified,src/fs/unplaced.c,fs_63e540
 63e620,204,verified,src/fs/unplaced.c,fs_63e620
 63e700,136,verified,src/fs/unplaced.c,fs_63e700
-63e7b0,704,verified,src/fs/unplaced.c,fs_63e7b0
+63e7b0,1172,verified,src/fs/unplaced.c,fs_63e7b0
 63ec50,316,verified,src/fs/unplaced.c,fs_63ec50
 63eda0,316,verified,src/fs/unplaced.c,fs_63eda0
 63eef0,264,verified,src/fs/unplaced.c,fs_63eef0
@@ -19450,7 +19450,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 6e8b20,148,verified,src/game/unit_item.c,UnitItem_6e8b20
 6e8bc0,320,verified,src/game/unit/unit_item_impl.c,UnitItem_6e8bc0
 6e8d00,324,verified,src/game/unit_item.c,UnitItem_6e8d00
-6e8e50,124,verified,src/game/unit_item.c,UnitItem_6e8e50
+6e8e50,524,verified,src/game/unit_item.c,UnitItem_6e8e50
 6e9060,216,verified,src/game/unit/unit_item.cpp,_ZNK4game8UnitItem8IsUsableEv
 6e9140,112,verified,src/game/unit/unit_item_impl.c,UnitItem_6e9140
 6e91b0,808,verified,src/game/unit/unit_item_impl.c,UnitItem_6e91b0
@@ -23406,7 +23406,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 818370,24,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::map::(anonymous namespace)::EntityObject::Immediate()::'lambda'(wld::EffectModule*), void (wld::EffectModule*)>::__clone(__base*)"
 818390,4,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::map::(anonymous namespace)::EntityObject::Immediate()::'lambda'(wld::EffectModule*), void (wld::EffectModule*)>::destroy()"
 8183a0,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::map::(anonymous namespace)::EntityObject::Immediate()::'lambda'(wld::EffectModule*), void (wld::EffectModule*)>::destroy_deallocate()"
-8183c0,256,verified,src/game/map/anonymous/entity_object.c,game_map_anonymous_EntityObject_Immediate_closure_Invoke
+8183c0,752,verified,src/game/map/anonymous/entity_object.c,game_map_anonymous_EntityObject_Immediate_closure_Invoke
 8184a0,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::map::(anonymous namespace)::EntityObject::Immediate()::'lambda'(wld::EffectModule*), void (wld::EffectModule*)>::target(std::type_info const&)"
 8184c0,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::map::(anonymous namespace)::EntityObject::Immediate()::'lambda'(wld::EffectModule*), void (wld::EffectModule*)>::target_type()"
 8184d0,24,verified,src/game/map/anonymous/unplaced.c,game_map_anonymous_8184d0
@@ -27223,7 +27223,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 9175e0,992,verified,src/game/hub/anonymous/proc_hub_seq_enter.c,game_hub_anonymous_ProcHubSeqEnter_RunRecallData
 917b00,420,verified,src/game/hub/anonymous/proc_hub_seq_enter.c,ProcHubSeqEnter_917b00
 917cd0,176,verified,src/game/hub/anonymous/proc_hub_seq_enter.c,ProcHubSeqEnter_917cd0
-917d80,44,verified,src/game/hub/anonymous/proc_hub_seq_enter.c,ProcHubSeqEnter_917d80
+917d80,680,verified,src/game/hub/anonymous/proc_hub_seq_enter.c,ProcHubSeqEnter_917d80
 918050,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::hub::(anonymous namespace)::ProcHubSeqEnter::RunNextTimeline()::'lambda'(), void ()>::deleting destructor"
 918080,76,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::hub::(anonymous namespace)::ProcHubSeqEnter::RunNextTimeline()::'lambda'(), void ()>::__clone()"
 9180d0,24,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::hub::(anonymous namespace)::ProcHubSeqEnter::RunNextTimeline()::'lambda'(), void ()>::__clone(__base*)"
@@ -28101,7 +28101,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 964040,664,verified,src/game/map/effect_const.c,EffectConst_964040
 964320,1064,verified,src/game/map/effect_const.c,EffectConst_964320
 9647c0,736,verified,src/game/map/effect_const/drawer.c,Drawer_9647c0
-964ae0,336,verified,src/game/map/effect_const/drawer.c,Drawer_964ae0
+964ae0,856,verified,src/game/map/effect_const/drawer.c,Drawer_964ae0
 964e60,408,verified,src/game/map/effect_const/drawer.c,Drawer_Destructor
 965020,80,verified,src/memory/new_delete.cpp,deleting destructor at 0x965020
 965080,388,verified,src/game/unnamed/b008_0.c,GameHr_965080
@@ -51425,7 +51425,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 10b3210,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::character::CharacterFacialController::Startup()::$_0, void (game::character::CharacterAnimator::OnAnimChangedParams const&)>::target(std::type_info const&)"
 10b3230,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::character::CharacterFacialController::Startup()::$_0, void (game::character::CharacterAnimator::OnAnimChangedParams const&)>::target_type()"
 10b3240,1744,verified,src/game/character/character_facial_controller.c,CharacterFacialController_10b3240
-10b39a0,80,verified,src/game/character/character_facial_controller.c,CharacterFacialController_10b39a0
+10b39a0,696,verified,src/game/character/character_facial_controller.c,CharacterFacialController_10b39a0
 10b3cb0,196,verified,src/game/character/character_facial_controller.c,CharacterFacialController_10b3cb0
 10b3d80,464,verified,src/game/character/character_facial_controller.c,CharacterFacialController_10b3d80
 10b3f60,800,verified,src/game/character/character_facial_controller.c,CharacterFacialController_10b3f60
@@ -60667,7 +60667,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1360570,124,verified,src/game/game_gmap_data.c,GameGmapData_1360570
 13605f0,4,verified,src/game/game_trivial.cpp,_Z16GameStub_13605f0v
 1360600,4,verified,src/game/game_trivial.cpp,_Z16GameStub_1360600v
-1360620,232,verified,src/game/game_gmap_data.c,GameGmapData_Unknown8
+1360620,668,verified,src/game/game_gmap_data.c,GameGmapData_Unknown8
 13608d0,8,verified,src/game/game_trivial.cpp,_Z16GameStub_13608d0m
 13608e0,644,verified,src/game/game_gmap_data.c,GameGmapData_Unknown9
 1360b70,8,verified,src/game/game_trivial.cpp,_Z16GameStub_1360b70m
@@ -68077,7 +68077,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 15b47c0,24,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::gameui::setItemStatus(ui::LayoutAccessor&, std::__1::vector<game::gameui::Const::StatusType, std::__1::allocator<game::gameui::Const::StatusType>> const&, game::UnitItem const*, game::UnitItem const*)::$_0, game::gameui::Util::StatusData (game::gameui::Const::StatusType)>::__clone(__base*)"
 15b47e0,4,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::gameui::setItemStatus(ui::LayoutAccessor&, std::__1::vector<game::gameui::Const::StatusType, std::__1::allocator<game::gameui::Const::StatusType>> const&, game::UnitItem const*, game::UnitItem const*)::$_0, game::gameui::Util::StatusData (game::gameui::Const::StatusType)>::destroy()"
 15b47f0,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::gameui::setItemStatus(ui::LayoutAccessor&, std::__1::vector<game::gameui::Const::StatusType, std::__1::allocator<game::gameui::Const::StatusType>> const&, game::UnitItem const*, game::UnitItem const*)::$_0, game::gameui::Util::StatusData (game::gameui::Const::StatusType)>::destroy_deallocate()"
-15b4800,1248,verified,src/game/gameui/unplaced.c,game_gameui_15b4800
+15b4800,1652,verified,src/game/gameui/unplaced.c,game_gameui_15b4800
 15b4ec0,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::gameui::setItemStatus(ui::LayoutAccessor&, std::__1::vector<game::gameui::Const::StatusType, std::__1::allocator<game::gameui::Const::StatusType>> const&, game::UnitItem const*, game::UnitItem const*)::$_0, game::gameui::Util::StatusData (game::gameui::Const::StatusType)>::target(std::type_info const&)"
 15b4ee0,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::gameui::setItemStatus(ui::LayoutAccessor&, std::__1::vector<game::gameui::Const::StatusType, std::__1::allocator<game::gameui::Const::StatusType>> const&, game::UnitItem const*, game::UnitItem const*)::$_0, game::gameui::Util::StatusData (game::gameui::Const::StatusType)>::target_type()"
 15b4ef0,4,verified,src/game/game_trivial.cpp,_Z16GameStub_15b4ef0v
