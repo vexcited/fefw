@@ -5780,7 +5780,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 177580,348,verified,src/game/unnamed/b001_0.c,GameHr_177580
 177710,144,verified,src/nn/atk/fx_speaker.c,FxSpeaker_Destructor
 1777d0,48,verified,src/memory/new_delete.cpp,deleting destructor at 0x1777d0
-177800,1632,verified,src/memory/unplaced_5.c,nn_atk_FxSpeaker_Unknown5
+177800,2580,verified,src/memory/unplaced_5.c,nn_atk_FxSpeaker_Unknown5
 178240,660,verified,src/nn/atk/fx_speaker.c,FxSpeaker_178240
 178560,256,verified,src/nn/atk/fx_speaker/bi_quad4.c,BiQuad4_Destructor_178560
 1786e0,48,verified,src/memory/new_delete.cpp,deleting destructor at 0x1786e0
@@ -20342,7 +20342,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 73c460,416,verified,src/game/unnamed/b005_1.c,GameHr_73c460
 73c610,424,verified,src/game/unnamed/e001_1.c,GameHr_73c610
 73c7c0,672,verified,src/game/map/unplaced.c,game_map_73c7c0
-73ca80,1332,verified,src/game/unnamed/e001_1.c,GameHr_73ca80
+73ca80,2260,verified,src/game/unnamed/e001_1.c,GameHr_73ca80
 73d420,992,verified,src/game/unnamed/b005_1.c,GameHr_73d420
 73d860,972,verified,src/game/unnamed/b005_2.c,GameHr_73d860
 73dc80,1504,verified,src/game/unnamed/b005_1.c,GameHr_73dc80
@@ -23143,7 +23143,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 80a900,140,verified,src/game/anonymous/proc_fade.c,ProcFade_Destructor
 80a990,184,verified,src/game/anonymous/proc_fade.c,ProcFade_DeletingDestructor
 80aa50,876,verified,src/game/anonymous/proc_fade.c,ProcFade_Unknown2
-80ac70,3128,verified,src/game/anonymous/proc_fade.c,ProcFade_80ac70
+80ac70,4128,verified,src/game/anonymous/proc_fade.c,ProcFade_80ac70
 80bc90,64,verified,src/game/interpolator_color.c,InterpolatorColor_DeletingDestructor
 80bcd0,220,verified,src/game/interpolator_color.c,InterpolatorColor_Unknown2
 80bdb0,8,verified,src/game/interpolator_color.c,InterpolatorColor_Unknown3
@@ -24386,7 +24386,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 855190,1180,verified,src/game/unplaced.c,game_855190
 855640,2148,verified,src/game/unnamed/b006_2.c,GameHr_855640
 855ec0,2028,verified,src/game/unplaced.c,game_855ec0
-8566e0,2496,verified,src/game/unnamed/e002_0.c,GameHr_8566e0
+8566e0,2976,verified,src/game/unnamed/e002_0.c,GameHr_8566e0
 8573a0,352,verified,src/game/unnamed/b006_2.c,GameHr_8573a0
 857500,804,verified,src/game/unplaced.c,game_857500
 857880,4,verified,src/game/templates/function_pointer.cpp,_ZNSt3__110__function6__baseIFviEED2Ev
@@ -55921,7 +55921,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1212e40,764,verified,src/game/unit_util.c,game_UnitUtil_UniqueMap_Commit_1212e40
 1213180,384,verified,src/game/unit_util.c,UnitUtil_1213180
 1213320,724,verified,src/game/unit_util.c,game_UnitUtil_EachFlagUnit
-1213640,3432,verified,src/game/unplaced_6.c,game_1213640
+1213640,3800,verified,src/game/unplaced_6.c,game_1213640
 1214620,676,verified,src/game/unplaced_23.c,game_1214620
 12148e0,1040,verified,src/game/unnamed/b017_0.c,GameHr_12148e0
 1214d40,1048,verified,src/game/unnamed/b017_0.c,GameHr_1214d40
@@ -67704,7 +67704,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 15a13c0,380,verified,src/game/unnamed/b020_2.c,GameHr_15a13c0
 15a1540,484,verified,src/game/unnamed/b020_2.c,GameHr_15a1540
 15a1740,644,disputed,src/game/unnamed/b020_2.c,GameHr_15a1740
-15a19e0,3044,verified,src/game/gameui/unplaced_15.c,game_gameui_15a19e0
+15a19e0,3444,verified,src/game/gameui/unplaced_15.c,game_gameui_15a19e0
 15a2880,440,verified,src/game/unnamed/b020_1.c,GameHr_15a2880
 15a2a40,1076,verified,src/game/gameui/unplaced_6.c,game_gameui_15a2a40
 15a2ea0,3404,verified,src/game/gameui/unplaced.c,game_gameui_15a2ea0
