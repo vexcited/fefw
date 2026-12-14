@@ -19490,7 +19490,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 6ed560,20,verified,src/game/unnamed/v000_1.c,GameHr_6ed560
 6ed580,268,verified,src/game/unplaced.c,game_6ed580
 6ed690,336,verified,src/game/unplaced.c,game_6ed690
-6ed7e0,324,verified,src/game/data/data_rows.cpp,_ZN4game11DataRefListINS_12CategoryDataEE7ResolveEv
+6ed7e0,360,verified,src/game/data/data_rows.cpp,_ZN4game11DataRefListINS_12CategoryDataEE7ResolveEv
 6ed960,56,verified,src/game/templates/vector.cpp,_ZNSt3__16vectorIPN4game11UnrecoveredILj6EEENS_9allocatorIS4_EEED2B8nn210108Ev
 6ed9a0,3588,verified,src/game/item_file.c,ItemFile_Unknown4
 6eeca0,96,verified,src/game/item_file.c,ItemFile_6eeca0
