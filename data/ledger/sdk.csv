@@ -1141,14 +1141,14 @@ ffe0,36,verified,src/nn/crypto/detail/sha3_impl.cpp,_ZNK2nn6crypto6detail8Sha3Im
 7ed90,344,verified,src/libpng/pngrutil.c,png_inflate_claim
 7ef00,416,verified,src/libpng/pngrutil.c,png_inflate_read
 7f0b0,184,verified,src/libpng/pngrutil.c,png_read_buffer
-7f170,532,verified,src/libpng/pngrutil_impl.c,nndetailImagePng_png_handle_sPLT
+7f170,768,verified,src/libpng/pngrutil_impl.c,nndetailImagePng_png_handle_sPLT
 7f480,328,verified,src/libpng/pngrutil.c,png_handle_tRNS
 7f720,416,verified,src/libpng/pngrutil.c,png_handle_bKGD
 7f9e0,504,verified,src/libpng/pngrutil.c,png_handle_eXIf
 7fc00,340,verified,src/libpng/pngrutil.c,png_handle_hIST
 7fd70,152,verified,src/libpng/pngrutil.c,png_handle_pHYs
 7fea0,356,verified,src/libpng/pngrutil.c,png_handle_oFFs
-80080,404,verified,src/libpng/pngrutil_impl.c,nndetailImagePng_png_handle_pCAL
+80080,912,verified,src/libpng/pngrutil_impl.c,nndetailImagePng_png_handle_pCAL
 80430,540,verified,src/libpng/pngrutil.c,png_handle_sCAL
 806d0,296,verified,src/libpng/pngrutil.c,png_handle_tIME
 80810,464,verified,src/libpng/pngrutil_impl.c,nndetailImagePng_png_handle_tEXt
@@ -4223,7 +4223,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 12b640,96,verified,src/nn/fs/fs_file_data_cache_system.cpp,_ZN2nn2fs6detail19FileDataCacheSystemC2Ev
 12b6a0,52,verified,src/nn/fs/fs_file_data_cache_system.cpp,_ZN2nn2fs6detail19FileDataCacheSystemD2Ev
 12b6e0,264,verified,src/nn/fs/fs_file_data_cache_system.cpp,_ZN2nn2fs6detail19FileDataCacheSystem8FinalizeEv
-12b800,420,verified,src/nn/fs/unplaced_7.c,nn_fs_12b800
+12b800,1048,verified,src/nn/fs/unplaced_7.c,nn_fs_12b800
 12bd30,200,verified,src/nn/fs/fs_file_data_cache_system.cpp,_ZN2nn2fs6detail19FileDataCacheSystem23CalculateAvailableCountEPmS3_m
 12be20,8,verified,src/nn/fs/fs_file_data_cache_system.cpp,_ZN2nn2fs6detail19FileDataCacheSystem35GetMaximumMemorySizeReplacementListEv
 12be30,8,verified,src/nn/fs/fs_file_data_cache_system.cpp,_ZN2nn2fs6detail19FileDataCacheSystem28GetMaximumMemorySizePrefetchEv
@@ -14674,7 +14674,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 454960,212,verified,src/nn/fontll/itype/unplaced_3.c,delete_lfnt
 454a40,16,verified,src/nn/fontll/itype/fs_mem.c,FSS_free
 454a60,512,verified,src/nn/fontll/itype/fs_mem_impl.c,kill_fntset
-454ca0,388,verified,src/nn/fontll/itype/fs_mem_impl.c,get_some_back
+454ca0,628,verified,src/nn/fontll/itype/fs_mem_impl.c,get_some_back
 455100,408,verified,src/nn/fontll/itype/fs_mem_impl.c,fs_mem_455100
 4552c0,116,verified,src/nn/fontll/itype/fs_mem.c,FSS_malloc
 455340,124,verified,src/nn/fontll/itype/fs_mem.c,FSS_calloc
@@ -19471,7 +19471,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 56f590,8,verified,src/nandroid/libstagefright/foundation/ABuffer.cpp,_ZN8nandroid7ABuffer8setRangeEmm
 56f5a0,220,verified,src/nandroid/libstagefright/foundation/ABuffer.cpp,_ZN8nandroid7ABuffer4metaEv
 56f6a0,424,verified,src/nandroid/libstagefright/foundation/AudioPresentationInfo.cpp,_ZN8nandroid27serializeAudioPresentationsERKNSt3__16vectorINS_17AudioPresentationENS0_9allocatorIS2_EEEEPNS0_13basic_ostreamIcNS0_11char_traitsIcEEEE
-56f900,208,verified,src/nandroid/libstagefright/unplaced.c,nandroid_deserializeAudioPresentations
+56f900,2208,verified,src/nandroid/libstagefright/unplaced.c,nandroid_deserializeAudioPresentations
 5702c0,84,verified,src/nandroid/libstagefright/foundation/avc_utils.cpp,_ZN8nandroid7parseUEEPNS_10ABitReaderE
 570320,128,verified,src/nandroid/libstagefright/foundation/avc_utils.cpp,_ZN8nandroid19parseUEWithFallbackEPNS_10ABitReaderEj
 5703c0,112,verified,src/nandroid/libstagefright/foundation/avc_utils.cpp,_ZN8nandroid7parseSEEPNS_10ABitReaderE
@@ -34336,7 +34336,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 833e70,5776,verified,src/llvm-libcxx/libcxxabi/src/unplaced_3.c,llvm_libcxx_libcxxabi_src_833e70
 8355a0,392,verified,src/llvm-libcxx/libcxxabi/src/cxa_demangle.cpp,_ZN12_GLOBAL__N_116itanium_demangle22AbstractManglingParserINS0_14ManglingParserINS_16DefaultAllocatorEEES3_E18SaveTemplateParamsC2EPS5_
 835780,1660,verified,src/llvm-libcxx/libcxxabi/src/unplaced_3.c,llvm_libcxx_libcxxabi_src_835780
-835ee0,140,verified,src/nn/unnamed/s006_2.c,SdkHr_835ee0
+835ee0,384,verified,src/nn/unnamed/s006_2.c,SdkHr_835ee0
 836230,200,verified,src/llvm-libcxx/libcxxabi/src/cxa_demangle.cpp,_ZN12_GLOBAL__N_116itanium_demangle14PODSmallVectorIPNS1_IPNS0_4NodeELm8EEELm4EE9push_backERKS5_
 836300,156,verified,src/llvm-libcxx/libcxxabi/src/cxa_demangle_impl.c,anonymous_itanium_demangle_AbstractManglingParser_make_anonymous_itanium_demangle_EnableIfAttr_anonymous_itanium_demangle_NodeArray
 8363a0,288,verified,src/llvm-libcxx/libcxxabi/src/cxa_demangle_impl.c,anonymous_itanium_demangle_AbstractManglingParser_popTrailingNodeArray
