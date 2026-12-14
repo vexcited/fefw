@@ -572,7 +572,7 @@ f80,260,verified,src/nvidia/dlss/rel/source/features/dlaa/dltss_fast_kernels.c,d
 34b70,264,verified,src/nvidia/dlss/rel/source/unplaced.c,nvidia_dlss_rel_source_34b70
 34c80,316,verified,src/nvidia/dlss/rel/source/features/dlaa/dlaa.c,dlaa_34c80
 34dc0,708,verified,src/nvidia/dlss/rel/source/features/dlaa/dlaa.c,ReadValuesFromDRS
-350a0,1056,disputed,src/nvidia/dlss/rel/source/features/dlaa/dlaa.c,NVSDK_NGX_Result_FAIL_OutOfGPUMemory
+350a0,1056,verified,src/nvidia/dlss/rel/source/features/dlaa/dlaa.c,NVSDK_NGX_Result_FAIL_OutOfGPUMemory
 354e0,664,verified,src/nvidia/dlss/rel/source/features/dlaa/dlaa.c,dlaa_354e0
 35780,2640,verified,src/nvidia/dlss/rel/source/features/dlaa/dlaa.c,dlaa_35780
 361d0,752,verified,src/nvidia/dlss/rel/source/features/dlaa/dlaa.c,dlaa_361d0

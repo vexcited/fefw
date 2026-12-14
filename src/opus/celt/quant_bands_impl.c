@@ -325,11 +325,11 @@ LABEL_25:
   v111_.v141 = v73;
   v74 = 2LL * (int)(v22 * a10);
   v111_.v139 = *v60;
+  v111_.v119 = (char*)__builtin_alloca((v74 + 15) & 0xFFFFFFFFFFFFFFF0LL);
   v75 = (char*)__builtin_alloca((v74 + 15) & 0xFFFFFFFFFFFFFFF0LL);
   v111_.v120 = v75;
   memset_plt(v75, 0, v74);
-  v111_.v119 = v75;
-  memcpy_plt(v75, a6, v74);
+  memcpy_plt(v111_.v119, a6, v74);
   v77 = v111_.v128;
   v78 = 0;
   v111_.v117 = v63;
@@ -376,7 +376,7 @@ LABEL_25:
   v111_.v134 = v93;
   v111_.v135 = a9[6];
   v111_.v118 = v90;
-  v111_.v113 = &v111_.v111[-((v94 + 15) & 0x1FFFFFFF0LL)];
+  v111_.v113 = (char*)__builtin_alloca((v94 + 15) & 0x1FFFFFFF0LL);
   v111_.v115 = v94;
   memcpy_plt(v111_.v113, v90 + v63, v94);
   v95 = v111_.v143;

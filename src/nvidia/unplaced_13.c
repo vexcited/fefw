@@ -194,7 +194,7 @@ __int64 nvidia_12d6e0(__int64 a1, unsigned __int64* a2, __int64 a3);
 __int64 nvidia_135980(__int64 a1);
 __int64 nvidia_138230();
 void nvidia_1b3d20(__int64 a1, _BYTE* a2);
-__int64 nvidia_1c0c40(__int64 a1, __int64 a2, __int64 a3, char a4);
+unsigned int nvidia_1c0c40(__int64 a1, __int64 a2, __int64 a3, char a4);
 __int64 nvidia_1d47c0(__int64 a1, _BYTE* a2);
 void nvidia_1fb7e0(__int64 a1, _QWORD* a2);
 __int64 nvidia_1fbf20(__int64 a1, _BYTE* a2);
@@ -2190,7 +2190,7 @@ __int64 nvidia_138230()
   return result;
 }
 
-__int64 nvidia_1c0c40(__int64 a1, __int64 a2, __int64 a3, char a4)
+unsigned int nvidia_1c0c40(__int64 a1, __int64 a2, __int64 a3, char a4)
 {
   __int64 v4;
   unsigned int v6;

@@ -357,7 +357,7 @@ LABEL_22:
         }
         goto LABEL_83;
       }
-      v64 = *(unsigned __int8**)(a4 - 88);
+      v64 = *(unsigned __int8* volatile*)(a4 - 88);
       if ((v10 & 1) != 0) {
       LABEL_83:
         if (v81 == 0x434C4E47432B2B00LL) {

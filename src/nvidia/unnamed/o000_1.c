@@ -440,10 +440,10 @@ __int64 CudaDriverHr_d8be0(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
   }
 }
 
-__int64 CudaDriverHr_e3160(__int64 result, __int64 a2, __int64 a3, __int64 a4,
-                           __int64 a5, __int64 a6, __int64 a7)
+__attribute__((no_builtin("memset"))) __int64
+CudaDriverHr_e3160(__int64 result, __int64 a2, __int64 a3, __int64 a4,
+                   __int64 a5, __int64 a6, __int64 a7)
 {
-  __int64 v7;
   bool v9;
   __int64 v10;
   __int64 v11;
@@ -499,17 +499,12 @@ __int64 CudaDriverHr_e3160(__int64 result, __int64 a2, __int64 a3, __int64 a4,
   int v61;
   int* v62;
   int v63;
-  int v64;
-  struct {
-    _QWORD v65[16];
-    __int64 v66;
-    __int64 v67;
-  } v65_;
+  int seen[36];
 
-  v65_.v67 = v7;
-  v65_.v66 = 0;
-  v64 = -1;
-  memset(v65_.v65, 0, sizeof(v65_.v65));
+  seen[0] = -1;
+  for (int i = 1; i < 35; ++i) {
+    seen[i] = 0;
+  }
   if ((_DWORD)result == 0) {
     return result;
   }
@@ -660,9 +655,9 @@ __int64 CudaDriverHr_e3160(__int64 result, __int64 a2, __int64 a3, __int64 a4,
                      v14, v10, a6);
         return 1;
       }
-      v16 = v64;
-      v17 = &v64;
-      if (v64 == -1) {
+      v16 = seen[0];
+      v17 = seen;
+      if (seen[0] == -1) {
         goto LABEL_10;
       }
       break;
@@ -680,12 +675,12 @@ __int64 CudaDriverHr_e3160(__int64 result, __int64 a2, __int64 a3, __int64 a4,
     }
     ++v10;
   } while (v10 != v11);
-  v19 = v64;
-  if (v64 == -1) {
+  v19 = seen[0];
+  if (seen[0] == -1) {
     return 0;
   }
-  v20 = v64;
-  v21 = (int*)v65_.v65;
+  v20 = seen[0];
+  v21 = &seen[1];
   do {
     v22 = v20;
     if (v20 == 3) {
@@ -694,8 +689,8 @@ __int64 CudaDriverHr_e3160(__int64 result, __int64 a2, __int64 a3, __int64 a4,
     v23 = *v21++;
     v20 = v23;
   } while (v23 != -1);
-  v24 = v64;
-  v25 = (int*)v65_.v65;
+  v24 = seen[0];
+  v25 = &seen[1];
   do {
     if (v24 == 4) {
       if (v22 == 3) {
@@ -716,8 +711,8 @@ __int64 CudaDriverHr_e3160(__int64 result, __int64 a2, __int64 a3, __int64 a4,
     goto LABEL_91;
   }
 LABEL_70:
-  v27 = v64;
-  v28 = (int*)v65_.v65;
+  v27 = seen[0];
+  v28 = &seen[1];
   do {
     v29 = v27;
     if (v27 == 5) {
@@ -726,8 +721,8 @@ LABEL_70:
     v30 = *v28++;
     v27 = v30;
   } while (v30 != -1);
-  v31 = v64;
-  v32 = (int*)v65_.v65;
+  v31 = seen[0];
+  v32 = &seen[1];
   while (2) {
     if (v31 == 6) {
       if (v29 == 5) {
@@ -752,8 +747,8 @@ LABEL_70:
     return 1;
   }
 LABEL_77:
-  v34 = v64;
-  v35 = (int*)v65_.v65;
+  v34 = seen[0];
+  v35 = &seen[1];
   do {
     v36 = v34;
     if (v34 == 10000) {
@@ -762,8 +757,8 @@ LABEL_77:
     v37 = *v35++;
     v34 = v37;
   } while (v37 != -1);
-  v38 = v64;
-  v39 = (int*)v65_.v65;
+  v38 = seen[0];
+  v39 = &seen[1];
   while (2) {
     if (v38 == 10001) {
       if (v36 == 10000) {
@@ -787,27 +782,27 @@ LABEL_77:
     return 1;
   }
 LABEL_84:
-  v41 = v64;
-  v42 = (int*)v65_.v65;
+  v41 = seen[0];
+  v42 = &seen[1];
   while (v41 != 1) {
     v43 = *v42++;
     v41 = v43;
     if (v43 == -1) {
     LABEL_99:
-      v47 = v64;
-      v48 = (int*)v65_.v65;
+      v47 = seen[0];
+      v48 = &seen[1];
       while (v47 != 17) {
         v49 = *v48++;
         v47 = v49;
         if (v49 == -1) {
-          v50 = v64;
-          v51 = (int*)v65_.v65;
+          v50 = seen[0];
+          v51 = &seen[1];
           while (v50 != 18) {
             v52 = *v51++;
             v50 = v52;
             if (v52 == -1) {
-              v53 = v64;
-              v54 = (int*)v65_.v65;
+              v53 = seen[0];
+              v54 = &seen[1];
               while (v53 != 19) {
                 v55 = *v54++;
                 v53 = v55;
@@ -823,8 +818,8 @@ LABEL_84:
         }
       }
     LABEL_109:
-      v56 = v64;
-      v57 = (int*)v65_.v65;
+      v56 = seen[0];
+      v57 = &seen[1];
       while (v56 != 17) {
         v58 = *v57++;
         v56 = v58;
@@ -839,8 +834,8 @@ LABEL_84:
           return 1;
         }
       }
-      v59 = v64;
-      v60 = (int*)v65_.v65;
+      v59 = seen[0];
+      v60 = &seen[1];
       while (v59 != 18) {
         v61 = *v60++;
         v59 = v61;
@@ -848,7 +843,7 @@ LABEL_84:
           goto LABEL_121;
         }
       }
-      v62 = (int*)v65_.v65;
+      v62 = &seen[1];
       while (v19 != 19) {
         v63 = *v62++;
         v19 = v63;
@@ -859,8 +854,8 @@ LABEL_84:
       return 0;
     }
   }
-  v44 = v64;
-  v45 = (int*)v65_.v65;
+  v44 = seen[0];
+  v45 = &seen[1];
   while (v44 != 9) {
     v46 = *v45++;
     v44 = v46;
@@ -953,12 +948,11 @@ __int64 CudaDriverHr_f6020(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
   return CudaDriverRoutine_fabf0(v10, a7, a7, 0, a8, a9, 0);
 }
 
-long double CudaDriverHr_f8090(int* a1, __int64 a2)
+void CudaDriverHr_f8090(int* a1, __int64 a2)
 {
   int v2;
   __int64* v4;
   __int64 v5;
-  long double result;
   __int64 v7;
   __int64 v8;
   __int64 v9;
@@ -982,7 +976,6 @@ long double CudaDriverHr_f8090(int* a1, __int64 a2)
         *((_QWORD*)a1 + 8) = v9;
         *(_OWORD*)v4 = 0u;
         *((_OWORD*)a1 + 3) = 0u;
-        *(_OWORD*)&result = 0u;
       }
     }
   }
@@ -992,7 +985,6 @@ long double CudaDriverHr_f8090(int* a1, __int64 a2)
       *((_QWORD*)a1 + 3) = v7;
     }
   }
-  return result;
 }
 
 __int64 CudaDriverHr_f97c0(__int64 a1, __int64* a2, __int64* a3, __int64* a4)

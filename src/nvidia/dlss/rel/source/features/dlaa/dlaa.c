@@ -24,7 +24,6 @@ __int64 __cxa_guard_acquire_plt(_QWORD);
 __int64 __cxa_guard_release_plt(_QWORD);
 __int64 abs_plt(_QWORD, float);
 __int64 dlaa_354e0_alt1(_QWORD, _QWORD, _QWORD, _QWORD) __asm__("dlaa_354e0");
-__int64 dlaa_35780_alt1(_QWORD, _QWORD, _QWORD, _QWORD) __asm__("dlaa_35780");
 __int64 dlaa_361d0_alt1(_QWORD) __asm__("dlaa_361d0");
 __int64 dlss_cubin_kernel_map_5dc20(_QWORD, _QWORD, _QWORD);
 __int64 dltss_64650(_QWORD, _QWORD, _QWORD, _QWORD);
@@ -91,8 +90,7 @@ __int64 NVSDK_NGX_Result_FAIL_OutOfGPUMemory(__int64* a1, int a2, int a3,
                                              __int64 a4, __int64 a5,
                                              _QWORD* a6);
 __int64 dlaa_354e0(__int64 a1, _DWORD* a2, __int64 a3, __int64 a4);
-__int64 dlaa_35780(__int64 a1, __int64 a2, unsigned int* a3, __int64 a4,
-                   long double a5);
+__int64 dlaa_35780(__int64 a1, __int64 a2, unsigned int* a3, __int64 a4);
 __int64 dlaa_361d0(__int64 a1);
 __int64 dlaa_36630(__int64 a1, __int64 a2, char a3);
 __int64 dlaa_367a0(__int64* a1, int* a2, int a3, int a4, int a5, int a6);
@@ -487,7 +485,7 @@ LABEL_40:
     goto LABEL_48;
   }
   if ((unsigned int)result >> 20 != 2989) {
-    result = dlaa_35780_alt1(a1, v38 + 24, v38 + 24, a4);
+    result = dlaa_35780((__int64)a1, v38 + 24, (unsigned int*)(v38 + 24), a4);
     if ((result & 0xFFF00000) != 0xBAD00000) {
       v44 = a1[297];
       v45 = nullptr;
@@ -623,11 +621,11 @@ __int64 dlaa_354e0(__int64 a1, _DWORD* a2, __int64 a3, __int64 a4)
   return dltss_64650(a1 + 8, a2 + 10, a3, *(_QWORD*)(a4 + 72));
 }
 
-__int64 dlaa_35780(__int64 a1, __int64 a2, unsigned int* a3, __int64 a4,
-                   long double a5)
+__int64 dlaa_35780(__int64 a1, __int64 a2, unsigned int* a3, __int64 a4)
 {
 
 #pragma clang fp contract(off)
+  long double a5;
   unsigned int v9;
   unsigned int v10;
   double v11;
@@ -3910,7 +3908,7 @@ __int64 dlaa_367a0(__int64* a1, int* a2, int a3, int a4, int a5, int a6)
           if ((result & 0xFFF00000) == 0xBAD00000 ||
               (v17[12] = *a1,
                (_DWORD)(result = dlaa_35780((__int64)a1, (__int64)(v17 + 3),
-                                            (unsigned int*)v17 + 6, 0, v26)) !=
+                                            (unsigned int*)v17 + 6, 0)) !=
                    1)) {
             *((_DWORD*)v17 + 11) = v24;
             *((_DWORD*)v17 + 12) = v25;

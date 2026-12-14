@@ -396,9 +396,9 @@ unsigned __int64 HUF_readDTableX2_wksp(int* a1, char* a2, unsigned __int64 a3,
                       }
                       v97 = (unsigned __int8)(v83 - v87);
                       if ((unsigned int)v88 <= 3 ||
-                          (unsigned __int64)v85 + 2 * v86 < v84 + v81 + v88 &&
+                          (unsigned __int64)v85 + 2LL * v86 < v84 + v81 + v88 &&
                               v84 + v81 <
-                                  (unsigned __int64)&v85[4 * v88] + 2 * v86) {
+                                  (unsigned __int64)&v85[4 * v88] + 2LL * v86) {
                         v98 = 0;
                         v99 = v86;
                       LABEL_73:
@@ -475,7 +475,7 @@ unsigned __int64 HUF_readDTableX2_wksp(int* a1, char* a2, unsigned __int64 a3,
                         v98 = v88 & 0x7FFFFFF0;
                         v189 = (uint8x16_t*)(v84 + v81);
                         v190 = v98;
-                        v191 = (double*)((char*)v273 + 2 * v86);
+                        v191 = (double*)((char*)v273 + 2LL * v86);
                         do {
                           v192 = *v189++;
                           v190 -= 16;
@@ -619,7 +619,7 @@ unsigned __int64 HUF_readDTableX2_wksp(int* a1, char* a2, unsigned __int64 a3,
                       v217 = 16 * v98;
                       v98 = v88 & 0x7FFFFFFC;
                       v99 = v86 + 8 * v98;
-                      v218 = (double*)((char*)v85 + 2 * v86 + v217);
+                      v218 = (double*)((char*)v85 + 2LL * v86 + v217);
                       v219 = v216 - v98;
                       v220 = (unsigned __int32*)(v84 + v216 + v81);
                       do {
@@ -716,11 +716,11 @@ unsigned __int64 HUF_readDTableX2_wksp(int* a1, char* a2, unsigned __int64 a3,
                     v125 = v107 & 0x1FFFFFFFFFFFFFFCLL;
                     v108 = 0;
                     v126 = 4LL * v90;
-                    v127 = (__int64)v85 + 2 * v86;
-                    v128 = (__int64)v85 + 2 * v86 + 2 * (__int64)v90;
-                    v129 = (int8x16_t*)((char*)v280 + 2 * v86);
+                    v127 = (__int64)v85 + 2LL * v86;
+                    v128 = (__int64)v85 + 2LL * v86 + 2 * (__int64)v90;
+                    v129 = (int8x16_t*)((char*)v280 + 2LL * v86);
                     v130 =
-                        (int8x16_t*)((char*)v280 + 2 * v86 + 2 * (__int64)v90);
+                        (int8x16_t*)((char*)v280 + 2LL * v86 + 2 * (__int64)v90);
                     while (2) {
                       if (v90 >= 1) {
                         v294.val[0] = vdupq_n_s64(
@@ -811,9 +811,9 @@ unsigned __int64 HUF_readDTableX2_wksp(int* a1, char* a2, unsigned __int64 a3,
                   }
                   v112 = (unsigned __int8)(v83 - v87);
                   if ((unsigned int)v88 <= 3 ||
-                      ((unsigned __int64)v85 + 2 * v86 < v84 + v81 + v88
+                      ((unsigned __int64)v85 + 2LL * v86 < v84 + v81 + v88
                            ? (v113 = v84 + v81 >=
-                                     (unsigned __int64)&v85[2 * v88] + 2 * v86)
+                                     (unsigned __int64)&v85[2 * v88] + 2LL * v86)
                            : (v113 = true),
                        !v113)) {
                     v114 = 0;
@@ -877,7 +877,7 @@ unsigned __int64 HUF_readDTableX2_wksp(int* a1, char* a2, unsigned __int64 a3,
                     v114 = v88 & 0x7FFFFFF0;
                     v231 = (uint8x16_t*)(v84 + v81);
                     v232 = v114;
-                    v233 = (__int64)v273 + 2 * v86;
+                    v233 = (__int64)v273 + 2LL * v86;
                     do {
                       v234 = *v231++;
                       v232 -= 16;
@@ -968,7 +968,7 @@ unsigned __int64 HUF_readDTableX2_wksp(int* a1, char* a2, unsigned __int64 a3,
                   v114 = v88 & 0x7FFFFFFC;
                   v264 = v263 - v114;
                   v120 = v86 + 4 * v114;
-                  v265 = (int8x16_t*)((char*)&v85[2 * v263] + 2 * v86);
+                  v265 = (int8x16_t*)((char*)&v85[2 * v263] + 2LL * v86);
                   v266 = (unsigned __int32*)(v84 + v263 + v81);
                   do {
                     v267 = *v266++;
@@ -1009,9 +1009,9 @@ unsigned __int64 HUF_readDTableX2_wksp(int* a1, char* a2, unsigned __int64 a3,
                     goto LABEL_52;
                   }
                   if ((unsigned int)v88 <= 7 ||
-                      ((unsigned __int64)v85 + 2 * v86 < v84 + v81 + v88
+                      ((unsigned __int64)v85 + 2LL * v86 < v84 + v81 + v88
                            ? (v110 = v84 + v81 >=
-                                     (unsigned __int64)v85 + 2 * v86 + 2 * v88)
+                                     (unsigned __int64)v85 + 2LL * v86 + 2 * v88)
                            : (v110 = true),
                        !v110)) {
                     v111 = 0;
@@ -1081,7 +1081,7 @@ unsigned __int64 HUF_readDTableX2_wksp(int* a1, char* a2, unsigned __int64 a3,
                     v111 = v88 & 0x7FFFFFE0;
                     v223 = v84 + v81;
                     v224 = v111;
-                    v225 = (char*)v279 + 2 * v86;
+                    v225 = (char*)v279 + 2LL * v86;
                     do {
                       v287.val[1] = *(int8x16_t*)v223;
                       v294.val[1] = *(int8x16_t*)(v223 + 16);
@@ -1110,7 +1110,7 @@ unsigned __int64 HUF_readDTableX2_wksp(int* a1, char* a2, unsigned __int64 a3,
                       LANES64_OF(vdup_n_s8(v89)).n64_u64[0];
                   v227 = v226 - v111;
                   v115 = v111 + v86;
-                  v228 = (char*)v85 + 2 * v226 + 2 * v86;
+                  v228 = (char*)v85 + 2 * v226 + 2LL * v86;
                   v229 = (unsigned __int64*)(v84 + v226 + v81);
                   do {
                     v230 = *v229++;
@@ -1134,8 +1134,8 @@ unsigned __int64 HUF_readDTableX2_wksp(int* a1, char* a2, unsigned __int64 a3,
                   goto LABEL_52;
                 }
                 if ((unsigned int)v88 > 7 &&
-                    ((unsigned __int64)v85 + 2 * v86 >= v84 + v81 + v88 ||
-                     v84 + v81 >= (unsigned __int64)&v85[v88] + 2 * v86)) {
+                    ((unsigned __int64)v85 + 2LL * v86 >= v84 + v81 + v88 ||
+                     v84 + v81 >= (unsigned __int64)&v85[v88] + 2LL * v86)) {
                   if ((unsigned int)v88 < 0x20) {
                     v91 = 0;
                   LABEL_164:
@@ -1144,7 +1144,7 @@ unsigned __int64 HUF_readDTableX2_wksp(int* a1, char* a2, unsigned __int64 a3,
                     v91 = v88 & 0x7FFFFFF8;
                     v185 = v184 - v91;
                     v92 = v86 + 2 * v91;
-                    v186 = (char*)&v85[v184] + 2 * v86;
+                    v186 = (char*)&v85[v184] + 2LL * v86;
                     v187 = (unsigned __int64*)(v84 + v184 + v81);
                     LANES128(v294.val[0]).n128_u64[0] =
                         LANES64_OF(
@@ -1174,7 +1174,7 @@ unsigned __int64 HUF_readDTableX2_wksp(int* a1, char* a2, unsigned __int64 a3,
                   v294.val[0] = vdupq_n_s8(v89);
                   v91 = v88 & 0x7FFFFFE0;
                   v180 = v91;
-                  v181 = (char*)v280 + 2 * v86;
+                  v181 = (char*)v280 + 2LL * v86;
                   v182 = (int8x16_t*)(a4 + 996 + v81);
                   do {
                     v295.val[1] = v182[-1];
@@ -1457,7 +1457,7 @@ unsigned __int64 HUF_readDTableX2_wksp(int* a1, char* a2, unsigned __int64 a3,
       v31 = v13;
       do {
         --v31;
-        *v30 = v30[-v16];
+        *v30 = v30[-(__int64)v16];
         --v30;
       } while (v16 < v31);
     }
