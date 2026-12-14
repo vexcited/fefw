@@ -52,14 +52,13 @@ struct CudaCopy {
   uint8_t reserved1c0[0x34];
   uint8_t isRecorded;
   uint8_t reserved1f5[3];
-  CudaMemcpy3D record;
 };
 
+static_assert(sizeof(CudaCopy) == 0x1f8);
 static_assert(offsetof(CudaCopy, source) == 0x18);
 static_assert(offsetof(CudaCopy, destination) == 0xe0);
 static_assert(offsetof(CudaCopy, engines) == 0x1a8);
 static_assert(offsetof(CudaCopy, isRecorded) == 0x1f4);
-static_assert(offsetof(CudaCopy, record) == 0x1f8);
 
 // Memory type, then the host, device and array addresses with the offsets,
 // pitch and height inside them.
@@ -106,10 +105,10 @@ namespace {
     args.pitch, args.height, copy.engines, token);
 }
 
-[[gnu::always_inline]] inline void Record(CudaCopy& copy, uint64_t width,
-  uint64_t height, uint64_t depth, const CudaCopyEndpointArgs& destination,
+[[gnu::always_inline]] inline void Record(CudaCopy& copy, CudaMemcpy3D& record,
+  uint64_t width, uint64_t height, uint64_t depth,
+  const CudaCopyEndpointArgs& destination,
   const CudaCopyEndpointArgs& source) {
-  CudaMemcpy3D& record = copy.record;
   record = {};
   copy.isRecorded = 1;
   record.srcXInBytes = source.x;
@@ -145,9 +144,10 @@ namespace {
   const CudaCopyEndpointArgs& source, bool isRecorded) {
   uint64_t token = 0;
   CudaCopy copy;
+  CudaMemcpy3D record;
   InitCudaCopy(&copy, stream, kind, isPerThread, flags, &token);
   if (isRecorded) {
-    Record(copy, width, height, depth, destination, source);
+    Record(copy, record, width, height, depth, destination, source);
   }
 
   CUresult status = copy.result;
@@ -164,7 +164,7 @@ namespace {
     copy.result = SetEndpoint(copy, &copy.source, source, token);
   }
 
-  return FinishCudaCopy(&copy, isRecorded ? &copy.record : nullptr);
+  return FinishCudaCopy(&copy, isRecorded ? &record : nullptr);
 }
 
 }

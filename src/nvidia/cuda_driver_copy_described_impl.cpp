@@ -140,9 +140,9 @@ struct CudaCopy {
   uint8_t reserved1c0[0x34];
   uint8_t isRecorded;
   uint8_t reserved1f5[3];
-  CudaMemcpy3D record;
 };
 
+static_assert(sizeof(CudaCopy) == 0x1f8);
 static_assert(offsetof(CudaCopy, isRecorded) == 0x1f4);
 
 struct CudaCopyEndpointArgs {
@@ -299,6 +299,7 @@ template <bool isConverted = false, typename Desc>
   const CudaMemcpy3D* record) {
   U64 token = 0;
   CudaCopy copy;
+  CudaMemcpy3D storage;
   InitCudaCopy(&copy, stream, kind, isPerThread, flags, &token);
   CUresult status = copy.result;
   if (isAsync) {
@@ -307,8 +308,8 @@ template <bool isConverted = false, typename Desc>
 
   if constexpr (isConverted) {
     if (desc != nullptr) {
-      Record(copy.record, *desc);
-      record = &copy.record;
+      Record(storage, *desc);
+      record = &storage;
     }
   }
 
