@@ -16674,7 +16674,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 5b7620,524,verified,src/game/unnamed/b003_1.c,GameHr_5b7620
 5b7840,5780,verified,src/nn/vfx/unplaced_7.c,nn_vfx_5b7840
 5b8f20,1160,verified,src/game/unnamed/b003_1.c,GameHr_5b8f20
-5b93c0,268,verified,src/game/unnamed/b003_1.c,GameHr_5b93c0
+5b93c0,1368,verified,src/game/unnamed/b003_1.c,GameHr_5b93c0
 5b9920,92,verified,src/game/unnamed/b003_1.c,GameHr_5b9920
 5b9980,4,verified,src/game/game_trivial.cpp,_Z15GameStub_5b9980v
 5b99a0,724,verified,src/game/unplaced_9.c,game_5b99a0
@@ -20070,7 +20070,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 7292d0,420,verified,src/game/unnamed/b005_0.c,GameHr_7292d0
 7294a0,624,verified,src/game/map/image.c,Image_Destructor
 729720,80,verified,src/memory/new_delete.cpp,deleting destructor at 0x729720
-729780,852,verified,src/game/map/image.c,Image_729780
+729780,1808,verified,src/game/map/image.c,Image_729780
 729f40,700,verified,src/game/map/image.c,Image_729f40
 72a260,2704,verified,src/game/map/image.c,Image_72a260
 72add0,404,verified,src/game/unnamed/b005_0.c,GameHr_72add0
