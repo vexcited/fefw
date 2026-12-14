@@ -7467,12 +7467,13 @@ LABEL_28:
                      COERCE_AS(int8x16_t, CudaDriverData_1116200));
       v40 = vextq_s8(v96, v96, 8u);
       v39 = vzip1q_s8(v96, v40);
-      LANES128(v39).n128_u16[0] = vaddvq_s16(v39);
+      PSEUDO_LOW_LANE128(v39, n128_u16, vaddvq_s16(v39));
       LANES128(v39).n128_u64[0] =
           LANES64_OF(vcnt_s8(COERCE_AS(int8x8_t, LANES128(v39).n128_u64[0])))
               .n64_u64[0];
-      LANES128(v39).n128_u8[0] =
-          vaddv_s8(COERCE_AS(int8x8_t, LANES128(v39).n128_u64[0]));
+      PSEUDO_LOW_LANE128(
+          v39, n128_u8,
+          vaddv_s8(COERCE_AS(int8x8_t, LANES128(v39).n128_u64[0])));
       v63 = v82 + v91 + v94 + LANES128(v39).n128_u32[0];
     } while (v78 != v77);
     v62 = -v77;
@@ -7512,12 +7513,13 @@ LABEL_28:
           COERCE_AS(int8x16_t, CudaDriverData_1116200));
       v40 = vextq_s8(v99, v99, 8u);
       v39 = vzip1q_s8(v99, v40);
-      LANES128(v39).n128_u16[0] = vaddvq_s16(v39);
+      PSEUDO_LOW_LANE128(v39, n128_u16, vaddvq_s16(v39));
       LANES128(v39).n128_u64[0] =
           LANES64_OF(vcnt_s8(COERCE_AS(int8x8_t, LANES128(v39).n128_u64[0])))
               .n64_u64[0];
-      LANES128(v39).n128_u8[0] =
-          vaddv_s8(COERCE_AS(int8x8_t, LANES128(v39).n128_u64[0]));
+      PSEUDO_LOW_LANE128(
+          v39, n128_u8,
+          vaddv_s8(COERCE_AS(int8x8_t, LANES128(v39).n128_u64[0])));
       v63 += LANES128(v39).n128_u32[0];
     } while (v61 != 0);
   }
