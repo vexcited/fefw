@@ -14493,7 +14493,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 4d7800,4740,verified,src/physx/source/geomutils/src/pcm/GuPCMContactBoxConvex.cpp,_ZN5physx2Gu14gjkPenetrationINS0_14RelativeConvexINS0_4BoxVEEENS0_11LocalConvexINS0_18ConvexHullNoScaleVEEEEENS0_9GjkStatusERKT_RKT0_RK13__Float32x4_tRK13__Float32x2_tbPhSL_PSF_SM_RhRNS0_9GjkOutputE
 4d9000,2320,verified,src/physx/source/geomutils/src/pcm/unplaced_2.c,physx_source_geomutils_src_pcm_4d9000
 4d9a60,536,verified,src/physx/source/geomutils/src/pcm/unplaced.c,physx_source_geomutils_src_pcm_4d9a60
-4d9c80,1124,verified,src/physx/source/geomutils/src/pcm/unplaced_4.c,physx_source_geomutils_src_pcm_4d9c80
+4d9c80,2456,verified,src/physx/source/geomutils/src/pcm/unplaced_4.c,physx_source_geomutils_src_pcm_4d9c80
 4da620,3916,verified,src/physx/source/geomutils/src/pcm/GuPCMContactCapsuleConvex.cpp,_ZN5physx2Gu23pcmContactCapsuleConvexERKNS_10PxGeometryES3_RKNS_17PxTransformPaddedES6_RKNS0_17NarrowPhaseParamsERNS0_5CacheERNS_15PxContactBufferEPNS_14PxRenderOutputE
 4db570,52,verified,src/physx/source/geomutils/src/pcm/GuPCMContactConvexConvex.cpp,_ZN5physx2Gu14gjkPenetrationINS0_14RelativeConvexINS0_18ConvexHullNoScaleVEEENS0_11LocalConvexINS0_11ConvexHullVEEEEENS0_9GjkStatusERKT_RKT0_RK13__Float32x4_tRK13__Float32x2_tbPhSL_RhRNS0_9GjkOutputE
 4db5c0,4120,verified,src/physx/source/geomutils/src/pcm/GuPCMContactCapsuleConvex.cpp,_ZN5physx2Gu14gjkPenetrationINS0_11LocalConvexINS0_8CapsuleVEEENS2_INS0_18ConvexHullNoScaleVEEEEENS0_9GjkStatusERKT_RKT0_RK13__Float32x4_tRK13__Float32x2_tbPhSK_PSE_SL_RhRNS0_9GjkOutputE
@@ -16750,7 +16750,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 5c55e0,52,verified,src/game/unnamed/b003_1.c,GameHr_5c55e0
 5c5620,464,verified,src/game/unnamed/b003_2.c,GameHr_5c5620
 5c57f0,68,verified,src/game/unnamed/b003_1.c,GameHr_5c57f0
-5c5840,1180,verified,src/game/unnamed/b003_1.c,GameHr_5c5840
+5c5840,1632,verified,src/game/unnamed/b003_1.c,GameHr_5c5840
 5c60a0,92,verified,src/game/unnamed/b003_1.c,nn_vfx_Resource_Unknown0
 5c6100,756,verified,src/nn/vfx/resource.c,Resource_5c6100
 5c6410,48,verified,src/memory/new_delete.cpp,deleting destructor at 0x5c6410
@@ -18939,7 +18939,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 6b3830,92,verified,src/game/map_terrain_file.c,MapTerrainFile_Destructor
 6b38a0,652,verified,src/game/map_terrain_file.c,MapTerrainFile_6b38a0
 6b3b50,136,verified,src/game/singleton/singletons.cpp,_ZN4game14MapTerrainFileD0Ev
-6b3be0,3292,verified,src/game/unnamed/e001_1.c,GameHr_6b3be0
+6b3be0,4052,verified,src/game/unnamed/e001_1.c,GameHr_6b3be0
 6b4ef0,288,verified,src/game/unnamed/b004_2.c,GameHr_6b4ef0
 6b50a0,208,verified,src/game/unnamed/b004_2.c,GameHr_6b50a0
 6b5170,60,verified,src/nn/nlib/memory_input_stream.c,MemoryInputStream_Destructor
@@ -18951,7 +18951,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 6b5410,72,verified,src/nn/nlib/memory_input_stream.c,MemoryInputStream_Unknown2
 6b5460,12,verified,src/nn/nlib/memory_input_stream.c,MemoryInputStream_Unknown3
 6b5480,264,verified,src/nn/nlib/memory_input_stream.c,MemoryInputStream_Unknown4
-6b55a0,2616,verified,src/game/unnamed/e001_1.c,GameHr_6b55a0
+6b55a0,2980,verified,src/game/unnamed/e001_1.c,GameHr_6b55a0
 6b63a0,500,verified,src/game/unnamed/e001_1.c,GameHr_6b63a0
 6b6600,500,verified,src/game/unnamed/e001_1.c,GameHr_6b6600
 6b6860,504,verified,src/game/unnamed/e001_1.c,GameHr_6b6860
@@ -39950,7 +39950,7 @@ d161a0,244,verified,src/game/zview/collision.c,Collision_Destructor
 d162c0,280,verified,src/game/singleton/singletons.cpp,_ZN4game5zview9CollisionD0Ev
 d163f0,160,verified,src/game/zview/unplaced.c,game_zview_d163f0
 d16620,860,verified,src/game/zview/unplaced.c,game_zview_d16620
-d16b40,552,verified,src/game/zview/unplaced_2.c,game_zview_d16b40
+d16b40,1424,verified,src/game/zview/unplaced_2.c,game_zview_d16b40
 d17160,716,verified,src/game/zview/unplaced.c,game_zview_d17160
 d17440,4,verified,src/game/singleton/singletons.cpp,_ZN4game9SingletonINS_5zview9CollisionELb0EE10InitializeEv
 d17450,4,verified,src/game/singleton/singletons.cpp,_ZN4game9SingletonINS_5zview9CollisionELb0EE8FinalizeEv
@@ -51201,7 +51201,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 109c580,24,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::combat::MagicCatalog::MagicCatalog()::$_0, void (kaneko::BinProp&)>::__clone(__base*)"
 109c5a0,4,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::combat::MagicCatalog::MagicCatalog()::$_0, void (kaneko::BinProp&)>::destroy()"
 109c5b0,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::combat::MagicCatalog::MagicCatalog()::$_0, void (kaneko::BinProp&)>::destroy_deallocate()"
-109c5c0,1736,verified,src/game/combat/magic_catalog.c,game_combat_MagicCatalog_MagicCatalog_lambda0_Invoke
+109c5c0,2512,verified,src/game/combat/magic_catalog.c,game_combat_MagicCatalog_MagicCatalog_lambda0_Invoke
 109d040,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::combat::MagicCatalog::MagicCatalog()::$_0, void (kaneko::BinProp&)>::target(std::type_info const&)"
 109d060,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::combat::MagicCatalog::MagicCatalog()::$_0, void (kaneko::BinProp&)>::target_type()"
 109d070,124,verified,src/game/unplaced_11.c,game_109d070
@@ -60178,7 +60178,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 13461e0,344,verified,src/game/gmap/troop_mgr.c,TroopMgr_13461e0
 1346380,112,verified,src/game/gmap/troop_mgr.c,TroopMgr_1346380
 13463f0,196,verified,src/game/gmap/troop_mgr.c,TroopMgr_13463f0
-13464c0,2932,verified,src/game/gmap/troop_mgr.c,TroopMgr_13464c0
+13464c0,3064,verified,src/game/gmap/troop_mgr.c,TroopMgr_13464c0
 1347360,924,verified,src/game/gmap/troop_mgr.c,TroopMgr_1347360
 1347760,232,verified,src/game/gmap/troop_mgr.c,TroopMgr_1347760
 1347860,248,verified,src/game/gmap/troop_mgr.c,TroopMgr_1347860
@@ -60216,7 +60216,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 134b820,336,verified,src/game/gmap/troop_mgr.c,TroopMgr_134b820
 134b980,312,verified,src/game/gmap/troop_mgr.c,game_gmap_TroopMgr_GetEncountEnemyList
 134bbe0,524,verified,src/game/gmap/troop_mgr.c,TroopMgr_134bbe0
-134be40,1204,verified,src/game/gmap/troop_mgr.c,TroopMgr_134be40
+134be40,1900,verified,src/game/gmap/troop_mgr.c,TroopMgr_134be40
 134c680,696,verified,src/game/gmap/troop_mgr.c,TroopMgr_134c680
 134ca00,904,verified,src/game/gmap/troop_mgr.c,TroopMgr_134ca00
 134cdc0,672,verified,src/game/gmap/troop_mgr.c,game_gmap_TroopMgr_EachEncountTroop
