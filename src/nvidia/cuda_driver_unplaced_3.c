@@ -123,7 +123,7 @@ __int64 memset_plt(_QWORD, _QWORD, _QWORD);
 __int64 strlen_plt(_QWORD);
 __int64 zstd_decompress_223310(__int64 result, __int64);
 bool CudaDriverRoutine_1a0620(_BOOL8 result);
-unsigned __int8 CudaDriverRoutine_1bbf10(__int64, __int64);
+unsigned int CudaDriverRoutine_1bbf10(__int64, __int64);
 unsigned __int8 CudaDriverRoutine_1d8a80(__int64);
 unsigned __int8 CudaDriverRoutine_1ec4a0(__int64, _QWORD*);
 unsigned __int8 CudaDriverRoutine_98110(_BOOL8 result);
