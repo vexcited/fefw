@@ -6292,7 +6292,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 190d00,280,verified,src/game/unplaced_24.c,game_190d00
 190e30,240,verified,src/nn/atk/fx_pcm_player.c,FxPCMPlayer_Destructor
 190f20,48,verified,src/memory/new_delete.cpp,deleting destructor at 0x190f20
-190f60,596,verified,src/nn/atk/fx_pcm_player.c,FxPCMPlayer_Unknown5
+190f60,1868,verified,src/nn/atk/fx_pcm_player.c,FxPCMPlayer_Unknown5
 191740,432,verified,src/game/unnamed/b001_0.c,GameHr_191740
 191900,800,verified,src/game/unnamed/b001_0.c,GameHr_191900
 191c60,116,verified,src/game/unnamed/b001_0.c,GameHr_191c60
@@ -22766,7 +22766,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 7e55b0,272,verified,src/game/unnamed/b006_0.c,GameHr_7e55b0
 7e56c0,220,verified,src/game/templates/hash_table.cpp,_ZNSt3__113unordered_mapImNS_6vectorIPN4game11UnrecoveredILj2EEENS_9allocatorIS5_EEEENS_4hashImEENS_8equal_toImEENS6_INS_4pairIKmS8_EEEEED2B8nn210108Ev
 7e57c0,284,verified,src/game/data/data_rows.cpp,_ZN4game7DataRefINS_12ExteriorDataEE12LookupSharedEv
-7e5900,1896,verified,src/game/asset_table_file.c,AssetTableFile_Unknown4
+7e5900,2912,verified,src/game/asset_table_file.c,AssetTableFile_Unknown4
 7e6e40,444,verified,src/game/asset_table_file.c,AssetTableFile_7e6e40
 7e7010,4,verified,src/game/game_trivial.cpp,_Z15GameStub_7e7010v
 7e7020,440,verified,src/game/asset_table_file.c,AssetTableFile_Unknown5
@@ -23665,7 +23665,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 829aa0,256,verified,src/game/game_variable.c,GameVariable_829aa0
 829bb0,236,verified,src/game/game_variable.c,game_GameVariable_Deserialize
 829ca0,272,verified,src/game/game_variable.c,GameVariable_829ca0
-829dc0,10556,verified,src/game/game_variable.c,GameVariable_829dc0
+829dc0,11696,verified,src/game/game_variable.c,GameVariable_829dc0
 82ce80,304,verified,src/game/unnamed/b006_1.c,GameHr_82ce80
 82cfe0,636,verified,src/game/unplaced.c,game_82cfe0
 82d270,284,verified,src/game/unnamed/b006_1.c,GameHr_82d270
@@ -48604,7 +48604,7 @@ fc44e0,176,verified,src/game/unnamed/r005_0.c,GameHr_fc44e0
 fc45a0,1756,verified,src/game/unplaced_4.c,game_fc45a0
 fc5000,8,verified,src/game/game_trivial.cpp,_Z15GameStub_fc5000m
 fc5020,332,verified,src/game/unnamed/b014_0.c,GameHr_fc5020
-fc5180,1032,verified,src/game/character/ik_skirt.c,IKSkirt_fc5180
+fc5180,2376,verified,src/game/character/ik_skirt.c,IKSkirt_fc5180
 fc5b60,364,verified,src/game/character/ik_skirt.c,IKSkirt_Unknown4
 fc5ce0,2552,verified,src/game/character/ik_skirt.c,IKSkirt_fc5ce0
 fc6740,1476,verified,src/game/character/unplaced_8.c,game_character_fc6740
@@ -72211,7 +72211,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1687d40,976,verified,src/game/gmap/anonymous/proc_gmap_map.c,ProcGmapMap_1687d40
 1688140,804,verified,src/game/gmap/anonymous/proc_gmap_map.c,ProcGmapMap_Destructor
 16884f0,80,verified,src/memory/new_delete.cpp,deleting destructor at 0x16884f0
-1688540,4116,verified,src/game/gmap/anonymous/proc_gmap_map.c,ProcGmapMap_Unknown3
+1688540,5532,verified,src/game/gmap/anonymous/proc_gmap_map.c,ProcGmapMap_Unknown3
 1689c20,784,verified,src/game/gmap/anonymous/proc_gmap_map.c,ProcGmapMap_1689c20
 168a000,716,verified,src/game/gmap/anonymous/proc_gmap_map.c,ProcGmapMap_168a000
 168a320,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
