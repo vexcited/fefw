@@ -1000,9 +1000,7 @@ inline void ObjectInfoData::Build() {
       continue;
     }
 
-    state->group_by_20.emplace(
-      Local<int>{item->unknown_20}, Local<const ObjectInfoData*>{item}
-    );
+    state->group_by_20.emplace(item->unknown_20, item);
     state->group.push_back(item);
     state->unknown_40 |= item->unknown_60 != 0;
     state->unknown_41 |= item->unknown_70 != 0;
@@ -1515,7 +1513,7 @@ inline void AssetTableData::Build() {
       }
     }
 
-    state->conditions.push_back(std::move(condition));
+    state->conditions.push_back(condition);
   }
 
   const size_t count = state->conditions.size();

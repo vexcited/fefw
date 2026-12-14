@@ -2111,7 +2111,8 @@ struct ObjectInfoData;
 // A keyed row groups itself with the unkeyed rows after it, keeping the first
 // row of each value at 0x20.
 struct ObjectInfoDataState {
-  std::unordered_map<int32_t, const ObjectInfoData*> group_by_20;
+  std::unordered_map<int32_t, const ObjectInfoData*, LocalHash<int32_t>>
+    group_by_20;
   std::vector<const ObjectInfoData*> group;
   // Set when a row of the group has a list at 0x60 or at 0x70.
   bool unknown_40;
@@ -4198,8 +4199,8 @@ class ConditionMap;
 // the build picks for their counts.
 struct AssetTableCondition {
   AssetTableCondition() = default;
-  AssetTableCondition(AssetTableCondition&&) noexcept = default;
-  AssetTableCondition& operator=(AssetTableCondition&&) noexcept = default;
+  [[gnu::noinline]] AssetTableCondition(const AssetTableCondition&) = default;
+  AssetTableCondition& operator=(const AssetTableCondition&) = default;
   [[gnu::noinline]] ~AssetTableCondition() = default;
 
   using Match = bool (AssetTableCondition::*)(const ConditionMap&) const;

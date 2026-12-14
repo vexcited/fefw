@@ -17932,7 +17932,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 632a80,552,verified,src/fs/manager.c,Manager_632a80
 632cc0,8,verified,src/fs/manager.c,Manager_ThreadExecutor_Unknown4
 632cd0,188,verified,src/game/unnamed/b004_1.c,GameHr_632cd0
-632da0,1840,verified,src/fs/resource_files.cpp,_ZN2fw2fs17ReadResourceFilesEPNS0_8ResourceEj
+632da0,2044,verified,src/fs/resource_files.cpp,_ZN2fw2fs17ReadResourceFilesEPNS0_8ResourceEj
 633840,320,verified,src/game/unnamed/e001_1.c,GameHr_633840
 633980,324,verified,src/game/unnamed/e001_1.c,GameHr_633980
 633ae0,1248,verified,src/fs/unplaced_11.c,fs_633ae0
@@ -22807,7 +22807,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 7ee8e0,4,verified,src/game/singleton/singleton_data_file.cpp,_ZN4game9SingletonINS_14AssetTableFileELb0EE8FinalizeEv
 7ee8f0,112,verified,src/game/singleton/singleton_data_file.cpp,_ZThn8_N4game14AssetTableFileD1Ev
 7ee960,144,verified,src/game/singleton/singleton_data_file.cpp,_ZThn8_N4game14AssetTableFileD0Ev
-7eea00,3320,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_14AssetTableDataES1_E5BuildEv
+7eea00,4196,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_14AssetTableDataES1_E5BuildEv
 7f09e0,2172,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_14AssetTableDataES1_E7UnbuildEv
 7f1300,856,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_14AssetTableDataES1_E7RebuildEv
 7f1660,4,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_14AssetTableDataES1_E9OnRebuildEv
@@ -25717,7 +25717,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 8a2f40,4,verified,src/game/singleton/singleton_data_file.cpp,_ZN4game9SingletonINS_8ShopFileELb0EE8FinalizeEv
 8a2f50,112,verified,src/game/singleton/singleton_data_file.cpp,_ZThn8_N4game8ShopFileD1Ev
 8a2fc0,144,verified,src/game/singleton/singleton_data_file.cpp,_ZThn8_N4game8ShopFileD0Ev
-8a3060,2732,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_9ShopGroupENS_8ShopDataEE5BuildEv
+8a3060,2728,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_9ShopGroupENS_8ShopDataEE5BuildEv
 8a4800,1636,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_9ShopGroupENS_8ShopDataEE7UnbuildEv
 8a4ea0,856,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_9ShopGroupENS_8ShopDataEE7RebuildEv
 8a5200,4,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_9ShopGroupENS_8ShopDataEE7OnBuildEv
@@ -28627,7 +28627,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 98a730,4,verified,src/game/singleton/singleton_data_file.cpp,_ZN4game9SingletonINS_14ObjectInfoFileELb0EE8FinalizeEv
 98a740,112,verified,src/game/singleton/singleton_data_file.cpp,_ZThn8_N4game14ObjectInfoFileD1Ev
 98a7b0,144,verified,src/game/singleton/singleton_data_file.cpp,_ZThn8_N4game14ObjectInfoFileD0Ev
-98a840,1152,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_14ObjectInfoDataES1_E5BuildEv
+98a840,2036,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_14ObjectInfoDataES1_E5BuildEv
 98b540,1072,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_14ObjectInfoDataES1_E7UnbuildEv
 98b980,856,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_14ObjectInfoDataES1_E7RebuildEv
 98bce0,4,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_14ObjectInfoDataES1_E7OnBuildEv
@@ -32548,7 +32548,7 @@ aef830,4,verified,src/game/game_trivial.cpp,_Z15GameStub_aef830v
 aef840,4,verified,src/game/game_trivial.cpp,_Z15GameStub_aef840v
 aef850,112,verified,src/game/singleton/singleton_data_file.cpp,_ZThn8_N4game16GmapTutorialFileD1Ev
 aef8c0,144,verified,src/game/singleton/singleton_data_file.cpp,_ZThn8_N4game16GmapTutorialFileD0Ev
-aef960,2040,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_16GmapTutorialDataES1_E5BuildEv
+aef960,2036,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_16GmapTutorialDataES1_E5BuildEv
 af0780,1148,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_16GmapTutorialDataES1_E7UnbuildEv
 af0c20,856,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_16GmapTutorialDataES1_E7RebuildEv
 af0f80,4,verified,src/game/game_trivial.cpp,_Z15GameStub_af0f80v
