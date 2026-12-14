@@ -8714,7 +8714,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 1e6b70,164,verified,src/nn/audio/unplaced.c,nn_audio_ListAudioIns
 1e6c20,236,verified,src/nn/audio/unplaced.c,unplaced_1e6c20
 1e6d10,16,verified,src/nn/sdk_trivial_wrappers.cpp,_Z14SdkStub_1e6d10mm
-1e6d20,404,verified,src/nn/audio/unplaced.c,nn_audio_OpenAudioIn_1e6d20
+1e6d20,684,verified,src/nn/audio/unplaced.c,nn_audio_OpenAudioIn_1e6d20
 1e70b0,304,verified,src/nn/audio/audio_in.cpp,_ZN2nn5audio18OpenDefaultAudioInEPNS0_7AudioInEPNS_2os11SystemEventERKNS0_16AudioInParameterE
 1e71e0,304,verified,src/nn/audio/audio_in.cpp,_ZN2nn5audio11OpenAudioInEPNS0_7AudioInEPNS_2os11SystemEventEPKcRKNS0_16AudioInParameterE
 1e7310,308,verified,src/nn/audio/audio_in.cpp,_ZN2nn5audio12CloseAudioInEPNS0_7AudioInE
@@ -10816,12 +10816,12 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 27b900,104,verified,src/nn/audio/adspshell/adspshell.cpp,_ZN2nn5audio9adspshell6detail21SendStressTestCommandERKNS2_19StressTestParameterE
 27b970,88,verified,src/nn/audio/common/unplaced.c,nn_audio_common_GetExecutionTimeoutMonitor
 27b9d0,92,verified,src/nn/audio/unplaced.c,nn_audio_27b9d0
-27ba40,860,verified,src/nn/audio/unplaced.c,nn_audio_27ba40
-27bf20,712,verified,src/nn/audio/unplaced.c,nn_audio_27bf20
-27c340,664,verified,src/nn/audio/unplaced.c,nn_audio_27c340
+27ba40,1216,verified,src/nn/audio/unplaced.c,nn_audio_27ba40
+27bf20,1044,verified,src/nn/audio/unplaced.c,nn_audio_27bf20
+27c340,1044,verified,src/nn/audio/unplaced.c,nn_audio_27c340
 27c760,84,verified,src/nn/audio/unplaced.c,nn_audio_27c760
 27c7c0,652,verified,src/nn/audio/unplaced.c,nn_audio_27c7c0
-27ca60,636,verified,src/nn/audio/unplaced.c,nn_audio_27ca60
+27ca60,1016,verified,src/nn/audio/unplaced.c,nn_audio_27ca60
 27ce60,96,verified,src/nn/audio/unplaced.c,nn_audio_27ce60
 27ced0,20,verified,src/nn/audio/unplaced.c,nn_audio_27ced0
 27cef0,20,verified,src/nn/audio/unplaced.c,nn_audio_27cef0
@@ -17627,7 +17627,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 4f2560,160,verified,src/nandroid/extractors/mp4/MPEG4Extractor.cpp,_ZNK8nandroid11MPEG4Source12parseNALSizeEPKh
 4f2600,76,verified,src/nandroid/extractors/mp4/MPEG4Extractor.cpp,_ZN8nandroid11MPEG4Source16parseHEVCLayerIdEPKhm
 4f2650,3120,verified,src/nandroid/extractors/mp4/MPEG4Extractor.cpp,_ZN8nandroid11MPEG4Source4readEPPNS_17MediaBufferHelperEPKNS_16MediaTrackHelper11ReadOptionsE
-4f32a0,2068,verified,src/nandroid/extractors/mp4/MPEG4Extractor_impl.c,nandroid_MPEG4Source_fragmentedRead
+4f32a0,2460,verified,src/nandroid/extractors/mp4/MPEG4Extractor_impl.c,nandroid_MPEG4Source_fragmentedRead
 4f3d20,712,verified,src/nandroid/extractors/mp4/MPEG4Extractor_impl.c,nandroid_MPEG4Extractor_Sniff
 4f43e0,12,verified,src/nn/sdk_trivial.cpp,_Z14SdkStub_4f43e0v
 4f43f0,60,verified,src/nn/sdk_trivial_thunks.cpp,_Z14SdkStub_4f43f0m
