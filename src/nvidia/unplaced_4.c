@@ -1880,7 +1880,8 @@ void nvidia_6298d0(_QWORD* a1)
   nn_os_detail_RemoveNativeWaitHolder();
 }
 
-__int64 nvidia_629980(__int64* a1, unsigned __int64 a2)
+__attribute__((no_builtin("memset"))) __int64 nvidia_629980(
+    __int64* a1, unsigned __int64 a2)
 {
   unsigned int v4;
   __int64 v5;

@@ -7126,7 +7126,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 1aef20,16,verified,src/nn/account/account_device_migration.cpp,_ZNK2nn7account27DeviceMigrationUserImporter18SetTransferEventIdEl
 1aef30,144,verified,src/nn/account/account_device_migration.cpp,_ZNK2nn7account27DeviceMigrationUserImporter37PreprocessUserMigrationDataToRegisterEPNS0_12AsyncContextENS_4SpanIKNS0_3UidEEE
 1aefc0,132,verified,src/nn/account/account_device_migration_impl.c,nn_account_DeviceMigrationUserImporter_RegisterAllUsers
-1af060,152,disputed,src/nn/account/unplaced.c,nn_account_MakePreselectionInfo
+1af060,232,verified,src/nn/account/unplaced.c,nn_account_MakePreselectionInfo
 1af160,92,verified,src/nn/account/account_user_handle.cpp,_ZN2nn7account36EnsureNetworkServiceAccountAvailableERKNS0_10UserHandleE
 1af230,100,verified,src/nn/account/account_user_handle.cpp,_ZN2nn7account32IsNetworkServiceAccountAvailableEPbRKNS0_10UserHandleE
 1af2a0,24,verified,src/nn/account/account_user_handle.cpp,_ZN2nn7account26GetNetworkServiceAccountIdEPNS0_23NetworkServiceAccountIdERKNS0_10UserHandleE
@@ -23814,7 +23814,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 5f8fc0,8,verified,src/nvidia/nvos_misc.cpp,NvOsHosIsUsingCoreCallbacks
 5f8fd0,60,verified,src/nn/unnamed/s003_0.c,SdkHr_5f8fd0
 5f9010,12,verified,src/nn/unnamed/u000_0.c,SdkHr_5f9010
-5f9020,156,disputed,src/nvidia/unplaced_25.c,nvidia_5f9020
+5f9020,156,verified,src/nvidia/unplaced_25.c,nvidia_5f9020
 5f90c0,260,verified,src/nvidia/unplaced_25.c,nvidia_5f90c0
 5f91d0,144,verified,src/nn/unnamed/s003_0.c,SdkHr_5f91d0
 5f9260,28,verified,src/nn/unnamed/s003_0.c,SdkHr_5f9260
@@ -24495,7 +24495,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 629800,52,verified,src/nvidia/unplaced_4.c,nvidia_629800
 629840,144,verified,src/nvidia/unplaced_4.c,nvidia_629840
 6298d0,152,verified,src/nvidia/unplaced_4.c,nvidia_6298d0
-629980,148,disputed,src/nvidia/unplaced_4.c,nvidia_629980
+629980,224,verified,src/nvidia/unplaced_4.c,nvidia_629980
 629a80,388,verified,src/nvidia/unplaced_4.c,nvidia_629a80
 629c30,52,verified,src/nvidia/unplaced_4.c,nvidia_629c30
 629c70,24,verified,src/nvidia/unplaced_4.c,nvidia_629c70
@@ -27386,7 +27386,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 6a0890,16,verified,src/nn/unnamed/u000_2.c,SdkHr_6a0890
 6a08a0,24,verified,src/nn/unnamed/s004_1.c,SdkHr_6a08a0
 6a08c0,56,verified,src/nn/unnamed/s004_1.c,SdkHr_6a08c0
-6a0900,152,disputed,src/nn/unplaced_21.c,nn_6a0900
+6a0900,152,verified,src/nn/unplaced_21.c,nn_6a0900
 6a0a00,112,verified,src/nn/unnamed/s004_1.c,SdkHr_6a0a00
 6a0a70,156,verified,src/nn/unplaced_5.c,nn_6a0a70
 6a0b10,16,verified,src/nn/unnamed/u000_2.c,SdkHr_6a0b10

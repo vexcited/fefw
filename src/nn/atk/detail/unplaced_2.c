@@ -21,7 +21,8 @@ __int64 _Z15GameStub_283c20m(__int64);
 __int64 GameHr_2a3600(__int64 result, int);
 __int64 _Z15GameStub_2a8ae0mm(__int64, __int64);
 __int64 nn_atk_detail_2a9ac0(__int64, __int64);
-__int64 nn_audio_GetRequiredBufferSizeForCircularBufferSink();
+__int64 nn_audio_GetRequiredBufferSizeForCircularBufferSink(
+    _QWORD*, int, unsigned int, int);
 __int64 nn_detail_UnexpectedDefaultImpl();
 __int64 rcContext_doStartTimer_283ce0(__int64);
 float GameHr_2a35c0(__int64);
@@ -40,11 +41,14 @@ unsigned __int64 nn_atk_detail_289910(__int64 a1, __int64 a2)
 
   memset(v4, 0, sizeof(v4));
   ((void (*)(__int64, _QWORD*, __int64))nn_atk_detail_2894d0)(a1, v4, a2);
-  return (((nn_audio_GetRequiredBufferSizeForCircularBufferSink() + 4095) &
+  return (((nn_audio_GetRequiredBufferSizeForCircularBufferSink(
+                v4, *(_BYTE*)(a1 + 1700) != 0 ? 2 : 6,
+                *(unsigned int*)(a2 + 12), 2) +
+            4095) &
            0xFFFFFFFFFFFFF000LL) +
           4096) *
-         (*(_DWORD*)(a2 + 24) + *(unsigned __int8*)(a2 + 37) +
-          *(_DWORD*)(a2 + 28));
+         (__int64)(int)(*(_DWORD*)(a2 + 24) + *(unsigned __int8*)(a2 + 37) +
+                        *(_DWORD*)(a2 + 28));
 }
 
 __int64 nn_atk_detail_2a5b40(__int64 result, int a2, int a3)

@@ -198,7 +198,7 @@ __attribute__((swiftcall)) void nvidia_5f9020(PSEUDO_X8 x8_, int* a1)
     *(_DWORD*)(v5 + 24) = 1;
     *(_DWORD*)(v5 + 8) = 1;
     *(_DWORD*)(v5 + 12) = v3;
-    *(_QWORD*)v5 = nn_aoc_detail_AddProxyReference_ptr;
+    *(_QWORD*)v5 = nn_aoc_detail_AddProxyReference_ptr_e71998;
     *(_QWORD*)(v5 + 16) = &SdkData_e71a18;
   }
   *a2 = v5;

@@ -23,7 +23,7 @@ extern _UNKNOWN** SdkData_e89eb0;
 void _Unwind_Resume_plt(__int64);
 void std___1_locale_Destroy_locale_plt(__int64);
 __int64 nn_22f7a0(unsigned int* a1);
-__int64 nn_6a0900(__int64 result, __int64 a2, __int64 a3);
+void nn_6a0900(__int64 result, __int64 a2, __int64 a3);
 void __attribute__((noreturn)) nn_7f7134(__int64 a1);
 
 __int64 nn_22f7a0(unsigned int* a1)
@@ -134,12 +134,12 @@ __int64 nn_69ef10(__int64 a1, __int64 (*a2)())
   return 1;
 }
 
-__int64 nn_6a0900(__int64 result, __int64 a2, __int64 a3)
+void nn_6a0900(__int64 result, __int64 a2, __int64 a3)
 {
   __int64 v3;
-  void(__attribute__((noreturn)) * v4)(_QWORD*, __int64, __int64);
+  void (*v4)(_QWORD*, __int64, __int64);
   __int64 v5;
-  void(__attribute__((noreturn)) * v6)(_QWORD*, __int64, __int64);
+  void (*v6)(_QWORD*, __int64, __int64);
   __int64 v8;
   struct {
     _QWORD v9[2];
@@ -149,31 +149,29 @@ __int64 nn_6a0900(__int64 result, __int64 a2, __int64 a3)
   } v9_;
 
   v3 = *(_QWORD*)(result + 7888);
-  v4 = *(void(__attribute__((noreturn))**)(_QWORD*, __int64, __int64))(
-      (char*)((_UNKNOWN*)0x180LL) + (_QWORD)SdkData_e89eb0);
+  v4 = *(void (**)(_QWORD*, __int64, __int64))((char*)((_UNKNOWN*)0x180LL) +
+                                               (_QWORD)SdkData_e89eb0);
   if (v4 != nullptr) {
-    if (v3 != 0) {
-      v5 = *(_QWORD*)(v3 + 16);
-      v9_.v10 = *(_QWORD*)(result + 7888);
-      v9_.v11 = a2;
-      v9_.v9[0] = 0x2800020005LL;
-      v9_.v9[1] = v5;
-      v4(v9_.v9, a2, a3);
+    if (v3 == 0) {
+      return;
     }
+    v5 = *(_QWORD*)(v3 + 16);
+    v9_.v10 = *(_QWORD*)(result + 7888);
+    v9_.v11 = a2;
+    v9_.v9[0] = 0x2800020005LL;
+    v9_.v9[1] = v5;
+    v4(v9_.v9, a2, a3);
   }
-  else {
-    v6 = *(void(__attribute__((noreturn))**)(_QWORD*, __int64, __int64))(
-        (char*)((_UNKNOWN*)0x188LL) + (_QWORD)SdkData_e89eb0);
-    if (v6 != nullptr & v3 != 0) {
-      v8 = *(_QWORD*)(v3 + 16);
-      v9_.v10 = *(_QWORD*)(result + 7888);
-      LODWORD(v9_.v11) = 0;
-      v9_.v9[0] = 0x2800030005LL;
-      v9_.v9[1] = v8;
-      v6(v9_.v9, a2, a3);
-    }
+  v6 = *(void (**)(_QWORD*, __int64, __int64))((char*)((_UNKNOWN*)0x188LL) +
+                                               (_QWORD)SdkData_e89eb0);
+  if (v6 != nullptr && v3 != 0) {
+    v8 = *(_QWORD*)(v3 + 16);
+    v9_.v10 = *(_QWORD*)(result + 7888);
+    LODWORD(v9_.v11) = 0;
+    v9_.v9[0] = 0x2800030005LL;
+    v9_.v9[1] = v8;
+    v6(v9_.v9, a2, a3);
   }
-  return result;
 }
 
 __attribute__((no_builtin("memset", "memcpy", "memmove"))) float nn_6a4de0()

@@ -8556,7 +8556,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 289600,548,verified,src/nn/atk/detail/unplaced.c,nn_atk_detail_289600
 289830,12,verified,src/game/game_trivial_wrappers.cpp,_Z15GameStub_289830mjj
 289840,196,verified,src/nn/atk/detail/unplaced.c,nn_atk_detail_289840
-289910,144,disputed,src/nn/atk/detail/unplaced_2.c,nn_atk_detail_289910
+289910,144,verified,src/nn/atk/detail/unplaced_2.c,nn_atk_detail_289910
 2899a0,24,verified,src/game/unnamed/b001_2.c,GameHr_2899a0
 2899c0,156,verified,src/game/unnamed/b001_2.c,GameHr_2899c0
 289a60,40,verified,src/game/unnamed/b001_2.c,GameHr_289a60
@@ -29930,7 +29930,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 9e11e0,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::CausationFile::EachFlag(std::__1::function<void (game::IdentKey const&)> const&)::$_1, void (game::CausationConst::Kind)>::target(std::type_info const&)"
 9e1200,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::CausationFile::EachFlag(std::__1::function<void (game::IdentKey const&)> const&)::$_1, void (game::CausationConst::Kind)>::target_type()"
 9e1220,1284,verified,src/game/unplaced_16.c,game_9e1220
-9e1750,160,disputed,src/game/unnamed/b008_1.c,GameHr_9e1750
+9e1750,160,verified,src/game/unnamed/b008_1.c,GameHr_9e1750
 9e1800,268,verified,src/game/unnamed/b008_1.c,GameHr_9e1800
 9e1920,116,verified,src/game/singleton/singleton_data_file.cpp,_ZN4game17SingletonDataFileINS_14EffectInfoFileENS_14EffectInfoDataES2_ED2Ev
 9e19a0,148,verified,src/game/singleton/singleton_data_file.cpp,_ZN4game14EffectInfoFileD0Ev

@@ -1035,14 +1035,12 @@ __attribute__((swiftcall)) void nn_account_MakePreselectionInfo(PSEUDO_X8 x8_,
   _QWORD* v6;
   __int64 v8;
   int v9;
-  __int64 v10;
-  _QWORD v11[15];
+  _QWORD v10[16];
   int v12;
 
   v12 = 0;
-  v10 = 0;
-  memset(v11, 0, sizeof(v11));
-  result = nn_account_ListAllUsers_plt(&v12, &v10, 8);
+  memset(v10, 0, sizeof(v10));
+  result = nn_account_ListAllUsers_plt(&v12, v10, 8);
   v9 = result;
   if ((_DWORD)result != 0) {
     nn_diag_detail_AbortImpl_plt_858db0(&v9);
@@ -1052,7 +1050,7 @@ __attribute__((swiftcall)) void nn_account_MakePreselectionInfo(PSEUDO_X8 x8_,
   LABEL_9:
     nn_diag_detail_AbortImpl_plt_856170(result);
   }
-  v6 = v11;
+  v6 = &v10[1];
   while (*(v6 - 1) != *a1 || *v6 != a1[1]) {
     v6 += 2;
     if (--v5 == 0) {
