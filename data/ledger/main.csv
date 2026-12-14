@@ -18330,7 +18330,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 658be0,4,verified,src/game/proc/proc_singleton.cpp,_ZN4game8ProcInst9Unknown16Ev
 658bf0,8,verified,src/game/proc/proc_singleton.cpp,_ZN4game8ProcInst9Unknown17Ev
 658c00,344,verified,src/game/templates/deque.cpp,_ZNSt3__15dequeIPN4game11UnrecoveredILj0EEENS_9allocatorIS4_EEED2B8nn210108Ev
-658d60,668,verified,src/game/templates/deque_back_capacity_inline.cpp,_ZNSt3__15dequeIPN12_GLOBAL__N_17ElementILj0EEENS_9allocatorIS4_EEE19__add_back_capacityEv
+658d60,724,verified,src/game/templates/deque_back_capacity_inline.cpp,_ZNSt3__15dequeIPN12_GLOBAL__N_17ElementILj0EEENS_9allocatorIS4_EEE19__add_back_capacityEv
 659260,320,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj0EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_
 6593c0,172,verified,src/game/templates/hash_table.cpp,_ZNSt3__113unordered_mapImPN4game11UnrecoveredILj1EEENS_4hashImEENS_8equal_toImEENS_9allocatorINS_4pairIKmS4_EEEEED2B8nn210108Ev
 659480,344,verified,src/game/templates/deque.cpp,_ZNSt3__15dequeIPN4game11UnrecoveredILj1EEENS_9allocatorIS4_EEED2B8nn210108Ev
@@ -18368,7 +18368,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 65b200,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::ProcManager::FindByDesc(game::ProcDesc const*)::$_0, void (game::ProcInst*)>::target(std::type_info const&)"
 65b220,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::ProcManager::FindByDesc(game::ProcDesc const*)::$_0, void (game::ProcInst*)>::target_type()"
 65b230,4,verified,src/memory/new_delete.cpp,complete destructor at 0x65b230
-65b240,668,verified,src/game/templates/deque_back_capacity_inline.cpp,_ZNSt3__15dequeIPN12_GLOBAL__N_17ElementILj1EEENS_9allocatorIS4_EEE19__add_back_capacityEv
+65b240,724,verified,src/game/templates/deque_back_capacity_inline.cpp,_ZNSt3__15dequeIPN12_GLOBAL__N_17ElementILj1EEENS_9allocatorIS4_EEE19__add_back_capacityEv
 65b740,320,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj1EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_
 65b8a0,760,verified,src/game/proc/proc_registry.cpp,_ZNSt3__112__hash_tableINS_17__hash_value_typeIjPN4game8ProcInstEEENS_22__unordered_map_hasherIjNS_4pairIKjS4_EENS_4hashIjEENS_8equal_toIjEELb1EEENS_21__unordered_map_equalIjS9_SD_SB_Lb1EEENS_9allocatorIS9_EEE25__emplace_unique_key_argsIjJRjS4_EEENS7_INS_15__hash_iteratorIPNS_11__hash_nodeIS5_PvEEEEbEERKT_DpOT0_
 65bba0,532,verified,src/game/proc/proc_registry_impl.c,ProcRegistry_65bba0
@@ -18417,13 +18417,13 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 660c20,4,verified,src/game/game_trivial.cpp,_Z15GameStub_660c20v
 660c40,452,verified,src/game/unplaced.c,game_660c40
 660e20,344,verified,src/game/templates/deque.cpp,_ZNSt3__15dequeIN4game16UnrecoveredValueILj0ELm4ELm4EEENS_9allocatorIS3_EEED2B8nn210108Ev
-660f80,480,verified,src/game/templates/deque_back_capacity_value.cpp,_ZNSt3__15dequeIN4game16UnrecoveredValueILj0ELm4ELm4EEENS_9allocatorIS3_EEE19__add_back_capacityEv
+660f80,716,verified,src/game/templates/deque_back_capacity_value.cpp,_ZNSt3__15dequeIN4game16UnrecoveredValueILj0ELm4ELm4EEENS_9allocatorIS3_EEE19__add_back_capacityEv
 6612c0,320,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj2EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_
 661420,320,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj3EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_
 661580,300,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj0EEENS_9allocatorIS5_EEE13emplace_frontIJRS5_EEEvDpOT_
 6616e0,760,verified,src/game/unplaced_9.c,game_6616e0
 6619e0,632,verified,src/game/templates/hash_table.cpp,_ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj2EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm
-661c80,668,verified,src/game/templates/deque_back_capacity_inline.cpp,_ZNSt3__15dequeIN12_GLOBAL__N_15ValueILj6ELm40ELm8EEENS_9allocatorIS3_EEE19__add_back_capacityEv
+661c80,724,verified,src/game/templates/deque_back_capacity_inline.cpp,_ZNSt3__15dequeIN12_GLOBAL__N_15ValueILj6ELm40ELm8EEENS_9allocatorIS3_EEE19__add_back_capacityEv
 662180,320,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj4EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_
 6622e0,328,verified,src/game/unnamed/b004_1.c,GameHr_6622e0
 662440,92,verified,src/game/unnamed/b004_1.c,GameHr_662440
@@ -18614,11 +18614,11 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 66ce40,116,verified,src/fs/manager.c,fs_Manager_createFileSync_game_ArchiveFile_closure_Invoke
 66cec0,28,verified,src/game/game_trivial_misc.cpp,_Z15GameStub_66cec0mm
 66cee0,12,verified,src/game/game_trivial.cpp,_Z15GameStub_66cee0v
-66cf00,480,verified,src/game/templates/deque_back_capacity.cpp,_ZNSt3__15dequeIPN4game11UnrecoveredILj100EEENS_9allocatorIS4_EEE19__add_back_capacityEv
+66cf00,716,verified,src/game/templates/deque_back_capacity.cpp,_ZNSt3__15dequeIPN4game11UnrecoveredILj100EEENS_9allocatorIS4_EEE19__add_back_capacityEv
 66d240,320,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj5EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_
 66d3a0,320,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj6EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_
 66d500,340,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj1EEENS_9allocatorIS5_EEE13emplace_frontIJRS5_EEEvDpOT_
-66d660,668,verified,src/game/templates/deque_back_capacity_inline.cpp,_ZNSt3__15dequeIPN12_GLOBAL__N_17ElementILj2EEENS_9allocatorIS4_EEE19__add_back_capacityEv
+66d660,724,verified,src/game/templates/deque_back_capacity_inline.cpp,_ZNSt3__15dequeIPN12_GLOBAL__N_17ElementILj2EEENS_9allocatorIS4_EEE19__add_back_capacityEv
 66db60,320,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj7EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_
 66dcc0,136,verified,src/game/unnamed/b004_2.c,GameHr_66dcc0
 66dd60,504,verified,src/game/templates/vector.cpp,_ZNSt3__16vectorIN4game16UnrecoveredValueILj0ELm4ELm4EEENS_9allocatorIS3_EEE8__appendEmRKS3_
@@ -18955,7 +18955,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 6b6c80,572,verified,src/game/unnamed/e001_1.c,GameHr_6b6c80
 6b6ee0,640,verified,src/game/unnamed/e001_1.c,GameHr_6b6ee0
 6b7180,88,verified,src/nn/nlib/unplaced.c,nn_nlib_6b7180
-6b71e0,660,verified,src/game/templates/deque_back_capacity.cpp,_ZNSt3__15dequeIPN4game11UnrecoveredILj101EEENS_9allocatorIS4_EEE19__add_back_capacityEv
+6b71e0,716,verified,src/game/templates/deque_back_capacity.cpp,_ZNSt3__15dequeIPN4game11UnrecoveredILj101EEENS_9allocatorIS4_EEE19__add_back_capacityEv
 6b7520,320,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj8EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_
 6b7680,320,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj9EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_
 6b77e0,340,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj2EEENS_9allocatorIS5_EEE13emplace_frontIJRS5_EEEvDpOT_
@@ -19888,7 +19888,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 71e3e0,452,verified,src/game/anonymous/impl.c,Impl_fn_71e3e0
 71e5c0,396,verified,src/game/unnamed/e001_1.c,GameHr_71e5c0
 71e760,372,verified,src/game/unnamed/b005_1.c,GameHr_71e760
-71e8e0,660,verified,src/game/templates/deque_back_capacity_value.cpp,_ZNSt3__15dequeIN4game16UnrecoveredValueILj2ELm1ELm1EEENS_9allocatorIS3_EEE19__add_back_capacityEv
+71e8e0,716,verified,src/game/templates/deque_back_capacity_value.cpp,_ZNSt3__15dequeIN4game16UnrecoveredValueILj2ELm1ELm1EEENS_9allocatorIS3_EEE19__add_back_capacityEv
 71ec20,4,verified,src/game/game_trivial.cpp,_Z15GameStub_71ec20v
 71ec30,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::(anonymous namespace)::Impl::OnDeserialize(game::Stream&, int)::'lambda'(game::Stream&), void (game::Stream&)>::deleting destructor"
 71ec60,76,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::(anonymous namespace)::Impl::OnDeserialize(game::Stream&, int)::'lambda'(game::Stream&), void (game::Stream&)>::__clone()"
@@ -19898,7 +19898,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 71ecf0,12,verified,src/game/game_trivial_wrappers.cpp,_Z15GameStub_71ecf0m
 71ed00,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::(anonymous namespace)::Impl::OnDeserialize(game::Stream&, int)::'lambda'(game::Stream&), void (game::Stream&)>::target(std::type_info const&)"
 71ed20,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::(anonymous namespace)::Impl::OnDeserialize(game::Stream&, int)::'lambda'(game::Stream&), void (game::Stream&)>::target_type()"
-71ed40,660,verified,src/game/templates/deque_back_capacity.cpp,_ZNSt3__15dequeIPN4game11UnrecoveredILj102EEENS_9allocatorIS4_EEE19__add_back_capacityEv
+71ed40,716,verified,src/game/templates/deque_back_capacity.cpp,_ZNSt3__15dequeIPN4game11UnrecoveredILj102EEENS_9allocatorIS4_EEE19__add_back_capacityEv
 71f080,376,verified,src/game/anonymous/impl.c,Impl_71f080
 71f220,392,verified,src/game/anonymous/impl.c,Impl_71f220
 71f3b0,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::(anonymous namespace)::Impl::UpdateRoute()::'lambda'(game::GameRoute), void (game::GameRoute)>::deleting destructor"
@@ -19927,15 +19927,15 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 71f920,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::(anonymous namespace)::Impl::UpdateChapter()::'lambda'(char const*, bool), void (char const*, bool)>::target(std::type_info const&)"
 71f940,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::(anonymous namespace)::Impl::UpdateChapter()::'lambda'(char const*, bool), void (char const*, bool)>::target_type()"
 71f960,412,verified,src/game/unnamed/b005_0.c,GameHr_71f960
-71fb20,480,verified,src/game/templates/deque_back_capacity.cpp,_ZNSt3__15dequeIPN4game11UnrecoveredILj103EEENS_9allocatorIS4_EEE19__add_back_capacityEv
+71fb20,716,verified,src/game/templates/deque_back_capacity.cpp,_ZNSt3__15dequeIPN4game11UnrecoveredILj103EEENS_9allocatorIS4_EEE19__add_back_capacityEv
 71fe60,320,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj14EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_
 71ffc0,320,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj15EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_
 720120,340,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj5EEENS_9allocatorIS5_EEE13emplace_frontIJRS5_EEEvDpOT_
-720280,660,verified,src/game/templates/deque_back_capacity.cpp,_ZNSt3__15dequeIPN4game11UnrecoveredILj104EEENS_9allocatorIS4_EEE19__add_back_capacityEv
+720280,716,verified,src/game/templates/deque_back_capacity.cpp,_ZNSt3__15dequeIPN4game11UnrecoveredILj104EEENS_9allocatorIS4_EEE19__add_back_capacityEv
 7205c0,320,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj16EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_
 720720,320,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj17EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_
 720880,340,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj6EEENS_9allocatorIS5_EEE13emplace_frontIJRS5_EEEvDpOT_
-7209e0,480,verified,src/game/templates/deque_back_capacity.cpp,_ZNSt3__15dequeIPN4game11UnrecoveredILj105EEENS_9allocatorIS4_EEE19__add_back_capacityEv
+7209e0,716,verified,src/game/templates/deque_back_capacity.cpp,_ZNSt3__15dequeIPN4game11UnrecoveredILj105EEENS_9allocatorIS4_EEE19__add_back_capacityEv
 720d20,320,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj18EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_
 720e80,320,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj19EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_
 720fe0,340,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj7EEENS_9allocatorIS5_EEE13emplace_frontIJRS5_EEEvDpOT_
@@ -20154,7 +20154,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 72ec20,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<void game::map::(anonymous namespace)::SupportSkillEnumerator::EachImpl<false, std::__1::function<void (game::UnitSkill const&)>>(game::Unit const*, int, int, std::__1::function<void (game::UnitSkill const&)> const&) const::'lambda0'(game::TerrainData const*), void (game::TerrainData const*)>::target(std::type_info const&)"
 72ec40,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<void game::map::(anonymous namespace)::SupportSkillEnumerator::EachImpl<false, std::__1::function<void (game::UnitSkill const&)>>(game::Unit const*, int, int, std::__1::function<void (game::UnitSkill const&)> const&) const::'lambda0'(game::TerrainData const*), void (game::TerrainData const*)>::target_type()"
 72ec50,4,verified,src/memory/new_delete.cpp,complete destructor at 0x72ec50
-72ec60,668,verified,src/game/templates/deque_back_capacity_inline.cpp,_ZNSt3__15dequeIN12_GLOBAL__N_15ValueILj7ELm24ELm8EEENS_9allocatorIS3_EEE19__add_back_capacityEv
+72ec60,724,verified,src/game/templates/deque_back_capacity_inline.cpp,_ZNSt3__15dequeIN12_GLOBAL__N_15ValueILj7ELm24ELm8EEENS_9allocatorIS3_EEE19__add_back_capacityEv
 72f160,320,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj20EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_
 72f2c0,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::map::Image::UnitMap::UpdateSupportSkill()::$_0, void (game::Unit*, game::UnitSkill const&)>::deleting destructor"
 72f2f0,60,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::map::Image::UnitMap::UpdateSupportSkill()::$_0, void (game::Unit*, game::UnitSkill const&)>::__clone()"
@@ -20555,7 +20555,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 74cc20,248,verified,src/game/map/deploy_args.c,game_map_DeployArgs_SetUnit_lambda0_Invoke
 74cd20,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::map::DeployArgs::SetUnit(game::Unit const*)::$_0, void (game::UnitSkill const&)>::target(std::type_info const&)"
 74cd40,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::map::DeployArgs::SetUnit(game::Unit const*)::$_0, void (game::UnitSkill const&)>::target_type()"
-74cd60,480,verified,src/game/templates/deque_back_capacity.cpp,_ZNSt3__15dequeIPN4game11UnrecoveredILj106EEENS_9allocatorIS4_EEE19__add_back_capacityEv
+74cd60,716,verified,src/game/templates/deque_back_capacity.cpp,_ZNSt3__15dequeIPN4game11UnrecoveredILj106EEENS_9allocatorIS4_EEE19__add_back_capacityEv
 74d0a0,320,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj22EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_
 74d200,320,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj23EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_
 74d360,340,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj8EEENS_9allocatorIS5_EEE13emplace_frontIJRS5_EEEvDpOT_
@@ -21590,7 +21590,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 7a3cc0,124,verified,src/game/map/battle_side.c,game_map_BattleSide_GetHealPower_lambda0_Invoke
 7a3d50,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::map::BattleSide::GetHealPower() const::$_0, bool (game::UnitSkill const&)>::target(std::type_info const&)"
 7a3d70,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::map::BattleSide::GetHealPower() const::$_0, bool (game::UnitSkill const&)>::target_type()"
-7a3d80,660,verified,src/game/templates/deque_back_capacity_value.cpp,_ZNSt3__15dequeIN4game16UnrecoveredValueILj4ELm244ELm4EEENS_9allocatorIS3_EEE19__add_back_capacityEv
+7a3d80,716,verified,src/game/templates/deque_back_capacity_value.cpp,_ZNSt3__15dequeIN4game16UnrecoveredValueILj4ELm244ELm4EEENS_9allocatorIS3_EEE19__add_back_capacityEv
 7a40c0,320,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj24EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_
 7a4220,320,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj25EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_
 7a4380,340,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj9EEENS_9allocatorIS5_EEE13emplace_frontIJRS5_EEEvDpOT_
@@ -21735,7 +21735,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 7abb60,252,verified,src/game/map/battle_util.c,game_map_BattleUtil_EachFactorSkill_lambda1_Invoke
 7abc60,28,verified,src/game/game_trivial_calls.cpp,_Z15GameStub_7abc60mm
 7abc80,12,verified,src/game/game_trivial.cpp,_Z15GameStub_7abc80v
-7abca0,488,verified,src/game/templates/deque_back_capacity_inline.cpp,_ZNSt3__15dequeIN12_GLOBAL__N_15ValueILj8ELm16ELm8EEENS_9allocatorIS3_EEE19__add_back_capacityEv
+7abca0,724,verified,src/game/templates/deque_back_capacity_inline.cpp,_ZNSt3__15dequeIN12_GLOBAL__N_15ValueILj8ELm16ELm8EEENS_9allocatorIS3_EEE19__add_back_capacityEv
 7ac1a0,320,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj26EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_
 7ac300,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::map::BattleUtil::GetHealPower(game::Unit const*, game::Unit const*, game::UnitItem const&)::$_0, bool (game::UnitSkill const&)>::deleting destructor"
 7ac330,60,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::map::BattleUtil::GetHealPower(game::Unit const*, game::Unit const*, game::UnitItem const&)::$_0, bool (game::UnitSkill const&)>::__clone()"
@@ -22031,7 +22031,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 7bb0a0,136,verified,src/game/unnamed/b006_0.c,GameHr_7bb0a0
 7bb130,1064,verified,src/game/unnamed/b006_0.c,GameHr_7bb130
 7bb560,344,verified,src/game/templates/deque.cpp,_ZNSt3__15dequeIN4game16UnrecoveredValueILj1ELm4ELm4EEENS_9allocatorIS3_EEED2B8nn210108Ev
-7bb6c0,660,verified,src/game/templates/deque_back_capacity_value.cpp,_ZNSt3__15dequeIN4game16UnrecoveredValueILj1ELm4ELm4EEENS_9allocatorIS3_EEE19__add_back_capacityEv
+7bb6c0,716,verified,src/game/templates/deque_back_capacity_value.cpp,_ZNSt3__15dequeIN4game16UnrecoveredValueILj1ELm4ELm4EEENS_9allocatorIS3_EEE19__add_back_capacityEv
 7bba00,320,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj27EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_
 7bbb60,320,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj28EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_
 7bbcc0,340,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj10EEENS_9allocatorIS5_EEE13emplace_frontIJRS5_EEEvDpOT_
@@ -23144,7 +23144,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 80bcd0,220,verified,src/game/interpolator_color.c,InterpolatorColor_Unknown2
 80bdb0,8,verified,src/game/interpolator_color.c,InterpolatorColor_Unknown3
 80bdc0,344,verified,src/game/templates/deque.cpp,_ZNSt3__15dequeIN4game16UnrecoveredValueILj0ELm1ELm1EEENS_9allocatorIS3_EEED2B8nn210108Ev
-80bf20,660,verified,src/game/templates/deque_back_capacity_value.cpp,_ZNSt3__15dequeIN4game16UnrecoveredValueILj3ELm1ELm1EEENS_9allocatorIS3_EEE19__add_back_capacityEv
+80bf20,716,verified,src/game/templates/deque_back_capacity_value.cpp,_ZNSt3__15dequeIN4game16UnrecoveredValueILj3ELm1ELm1EEENS_9allocatorIS3_EEE19__add_back_capacityEv
 80c260,320,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj29EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_
 80c3c0,320,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj30EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_
 80c520,340,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj11EEENS_9allocatorIS5_EEE13emplace_frontIJRS5_EEEvDpOT_
@@ -24712,7 +24712,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 86aa40,408,verified,src/game/anonymous/impl.c,Impl_Unknown8_86aa40
 86abe0,344,verified,src/game/templates/deque.cpp,_ZNSt3__15dequeIN4game16UnrecoveredValueILj0ELm12ELm4EEENS_9allocatorIS3_EEED2B8nn210108Ev
 86ad40,256,verified,src/game/unplaced_2.c,game_86ad40
-86ae80,668,verified,src/game/templates/deque_back_capacity_inline.cpp,_ZNSt3__15dequeIN12_GLOBAL__N_15ValueILj9ELm12ELm4EEENS_9allocatorIS3_EEE19__add_back_capacityEv
+86ae80,724,verified,src/game/templates/deque_back_capacity_inline.cpp,_ZNSt3__15dequeIN12_GLOBAL__N_15ValueILj9ELm12ELm4EEENS_9allocatorIS3_EEE19__add_back_capacityEv
 86b380,320,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj33EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_
 86b4e0,380,verified,src/game/unnamed/b006_3.c,GameHr_86b4e0
 86b660,256,verified,src/game/proc_progress.c,ProcProgress_86b660
@@ -28942,7 +28942,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 9ac970,188,verified,src/game/proc/proc_singleton.cpp,_ZN4game21ProcJumpableSingletonINS_12_GLOBAL__N_112ProcTitleSeqENS1_5LabelEED0Ev
 9aca40,344,verified,src/game/templates/deque.cpp,_ZNSt3__15dequeIPN4game11UnrecoveredILj10EEENS_9allocatorIS4_EEED2B8nn210108Ev
 9acba0,200,verified,src/game/unnamed/b008_0.c,GameHr_9acba0
-9acc80,668,verified,src/game/templates/deque_back_capacity_inline.cpp,_ZNSt3__15dequeIPN12_GLOBAL__N_17ElementILj3EEENS_9allocatorIS4_EEE19__add_back_capacityEv
+9acc80,724,verified,src/game/templates/deque_back_capacity_inline.cpp,_ZNSt3__15dequeIPN12_GLOBAL__N_17ElementILj3EEENS_9allocatorIS4_EEE19__add_back_capacityEv
 9ad180,320,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj34EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_
 9ad2e0,224,verified,src/game/templates/unplaced_12.c,game_templates_9ad2e0
 9ad3e0,172,verified,src/game/templates/hash_table.cpp,_ZNSt3__113unordered_mapImPN4game11UnrecoveredILj10EEENS_4hashImEENS_8equal_toImEENS_9allocatorINS_4pairIKmS4_EEEEED2B8nn210108Ev
@@ -29020,7 +29020,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 9b36a0,88,verified,src/game/proc/member_procs.cpp,_ZN4game13ProcSingletonINS_11ProcAchieveEED2Ev
 9b3700,132,verified,src/game/proc/member_procs.cpp,_ZN4game11ProcAchieveD0Ev
 9b37a0,808,verified,src/game/proc_achieve.c,ProcAchieve_Unknown2
-9b3b00,660,verified,src/game/templates/deque_back_capacity.cpp,_ZNSt3__15dequeIPN4game11UnrecoveredILj107EEENS_9allocatorIS4_EEE19__add_back_capacityEv
+9b3b00,716,verified,src/game/templates/deque_back_capacity.cpp,_ZNSt3__15dequeIPN4game11UnrecoveredILj107EEENS_9allocatorIS4_EEE19__add_back_capacityEv
 9b3e40,320,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj35EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_
 9b3fa0,320,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj36EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_
 9b4100,300,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj12EEENS_9allocatorIS5_EEE13emplace_frontIJRS5_EEEvDpOT_
@@ -29086,7 +29086,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 9b9f00,1364,verified,src/game/unnamed/b008_0.c,GameHr_9b9f00
 9ba4a0,808,verified,src/game/map/anonymous/impl.c,Impl_Destructor_9ba4a0
 9ba7f0,80,verified,src/memory/new_delete.cpp,deleting destructor at 0x9ba7f0
-9ba840,668,verified,src/game/templates/deque_back_capacity_inline.cpp,_ZNSt3__15dequeIN12_GLOBAL__N_15ValueILj10ELm1ELm1EEENS_9allocatorIS3_EEE19__add_back_capacityEv
+9ba840,724,verified,src/game/templates/deque_back_capacity_inline.cpp,_ZNSt3__15dequeIN12_GLOBAL__N_15ValueILj10ELm1ELm1EEENS_9allocatorIS3_EEE19__add_back_capacityEv
 9bad40,320,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj37EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_
 9baea0,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
 9baec0,252,verified,src/game/map/anonymous/impl.c,Impl_9baec0
@@ -51088,7 +51088,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1092860,8540,verified,src/game/unnamed/b028_0.c,GameHr_1092860
 1094b50,252,verified,src/game/unnamed/b015_0.c,GameHr_1094b50
 1094c50,264,verified,src/game/combat/combat_asm_builder.c,game_combat_CombatASMBuilder_AddWaitTransition
-1094d60,660,verified,src/game/templates/deque_back_capacity.cpp,_ZNSt3__15dequeIPN4game11UnrecoveredILj108EEENS_9allocatorIS4_EEE19__add_back_capacityEv
+1094d60,716,verified,src/game/templates/deque_back_capacity.cpp,_ZNSt3__15dequeIPN4game11UnrecoveredILj108EEENS_9allocatorIS4_EEE19__add_back_capacityEv
 10950a0,320,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj42EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_
 1095200,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::combat::CombatASMBuilder::AddWaitTransition()::'lambda'(), bool ()>::deleting destructor"
 1095230,60,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::combat::CombatASMBuilder::AddWaitTransition()::'lambda'(), bool ()>::__clone()"
@@ -52331,7 +52331,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 10e91c0,800,verified,src/game/unplaced_5.c,game_10e91c0
 10e94e0,380,verified,src/game/unnamed/b015_1.c,GameHr_10e94e0
 10e9660,1440,verified,src/game/unnamed/e006_4.c,GameHr_10e9660
-10e9c20,668,verified,src/game/templates/deque_back_capacity_inline.cpp,_ZNSt3__15dequeIN12_GLOBAL__N_15ValueILj11ELm48ELm8EEENS_9allocatorIS3_EEE19__add_back_capacityEv
+10e9c20,724,verified,src/game/templates/deque_back_capacity_inline.cpp,_ZNSt3__15dequeIN12_GLOBAL__N_15ValueILj11ELm48ELm8EEENS_9allocatorIS3_EEE19__add_back_capacityEv
 10ea120,320,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj43EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_
 10ea280,28,verified,src/game/game_trivial_misc.cpp,_Z16GameStub_10ea280v
 10ea2a0,448,verified,src/game/unplaced_5.c,game_10ea2a0
@@ -62516,7 +62516,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1403df0,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::facility::SceneCharacter::SetLookAtCharacter(game::facility::SceneCharacter const*, float)::$_0, math::Vec3 ()>::target_type()"
 1403e00,4,verified,src/game/game_trivial.cpp,_Z16GameStub_1403e00v
 1403e20,292,verified,src/game/wld_module_finders.cpp,_ZNK3wld6search12ModuleFinderINS0_25CharacterFacialControllerEEclERKS3_PKNS0_4NodeE
-1403f60,480,verified,src/game/templates/deque_back_capacity_value.cpp,_ZNSt3__15dequeIN4game16UnrecoveredValueILj5ELm16ELm8EEENS_9allocatorIS3_EEE19__add_back_capacityEv
+1403f60,716,verified,src/game/templates/deque_back_capacity_value.cpp,_ZNSt3__15dequeIN4game16UnrecoveredValueILj5ELm16ELm8EEENS_9allocatorIS3_EEE19__add_back_capacityEv
 14042a0,320,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj45EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_
 1404400,320,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj46EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_
 1404560,340,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj17EEENS_9allocatorIS5_EEE13emplace_frontIJRS5_EEEvDpOT_
@@ -63815,7 +63815,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1455110,8,verified,src/game/game_trivial.cpp,_Z16GameStub_1455110v
 1455120,188,verified,src/game/facility/scene_spline.cpp,_ZN4game8facility15SceneSplineBaseIN4math4Vec3EED0Ev
 14551e0,188,verified,src/game/facility/scene_spline.cpp,_ZN4game8facility15SceneSplineBaseIfED0Ev
-14552a0,668,verified,src/game/templates/deque_back_capacity_inline.cpp,_ZNSt3__15dequeIPN12_GLOBAL__N_17ElementILj4EEENS_9allocatorIS4_EEE19__add_back_capacityEv
+14552a0,724,verified,src/game/templates/deque_back_capacity_inline.cpp,_ZNSt3__15dequeIPN12_GLOBAL__N_17ElementILj4EEENS_9allocatorIS4_EEE19__add_back_capacityEv
 14557a0,320,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj48EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_
 1455900,16,verified,src/llvm-libcxx-21/libcxx/include/__memory/shared_ptr.h,"std::__1::__shared_ptr_emplace<game::facility::SceneCameraWorkUpdater::StateBranchEnd, std::__1::allocator<game::facility::SceneCameraWorkUpdater::StateBranchEnd>>::destructor"
 1455910,92,verified,src/llvm-libcxx-21/libcxx/include/__memory/shared_ptr.h,"std::__1::__shared_ptr_emplace<game::facility::SceneCameraWorkUpdater::StateBranchEnd, std::__1::allocator<game::facility::SceneCameraWorkUpdater::StateBranchEnd>>::deleting destructor"
@@ -64728,7 +64728,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 148d9f0,12,verified,src/game/game_trivial.cpp,_Z16GameStub_148d9f0v
 148da00,1280,verified,src/game/facility/scene_camera_chara_viewer_controller.c,SceneCameraCharaViewerController_148da00
 148df80,1168,verified,src/game/facility/scene_camera_chara_viewer_controller.c,SceneCameraCharaViewerController_148df80
-148e480,668,verified,src/game/templates/deque_back_capacity_inline.cpp,_ZNSt3__15dequeIN12_GLOBAL__N_15ValueILj12ELm368ELm8EEENS_9allocatorIS3_EEE19__add_back_capacityEv
+148e480,724,verified,src/game/templates/deque_back_capacity_inline.cpp,_ZNSt3__15dequeIN12_GLOBAL__N_15ValueILj12ELm368ELm8EEENS_9allocatorIS3_EEE19__add_back_capacityEv
 148e980,320,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj49EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_
 148eae0,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::facility::SceneCameraCharaViewerController::CommitBlend(game::facility::SceneCamera*)::$_0, std::__1::shared_ptr<wld::Camera> ()>::deleting destructor"
 148eb10,76,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::facility::SceneCameraCharaViewerController::CommitBlend(game::facility::SceneCamera*)::$_0, std::__1::shared_ptr<wld::Camera> ()>::__clone()"
@@ -67125,7 +67125,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 15547a0,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::(anonymous namespace)::Impl::Impl()::'lambda'(nn::util::BitFlagSet<32, hid::Button>&, nn::util::Vector4f&), void (nn::util::BitFlagSet<32, hid::Button>&, nn::util::Vector4f&)>::target(std::type_info const&)"
 15547c0,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::(anonymous namespace)::Impl::Impl()::'lambda'(nn::util::BitFlagSet<32, hid::Button>&, nn::util::Vector4f&), void (nn::util::BitFlagSet<32, hid::Button>&, nn::util::Vector4f&)>::target_type()"
 15547e0,344,verified,src/game/templates/deque.cpp,_ZNSt3__15dequeIN4game16UnrecoveredValueILj2ELm4ELm4EEENS_9allocatorIS3_EEED2B8nn210108Ev
-1554940,424,verified,src/game/templates/deque_back_capacity_inline.cpp,_ZNSt3__15dequeIN12_GLOBAL__N_15ValueILj13ELm4ELm4EEENS_9allocatorIS3_EEE19__add_back_capacityEv
+1554940,724,verified,src/game/templates/deque_back_capacity_inline.cpp,_ZNSt3__15dequeIN12_GLOBAL__N_15ValueILj13ELm4ELm4EEENS_9allocatorIS3_EEE19__add_back_capacityEv
 1554e40,320,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj50EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_
 1554fa0,4,verified,src/game/game_trivial.cpp,_Z16GameStub_1554fa0v
 1554fb0,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::Mouse::OnChangeMenuSenseConfig()::$_0, void (game::Mouse::Mode)>::deleting destructor"
@@ -78858,7 +78858,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 17c88f0,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
 17c8910,52,verified,src/game/singleton/singletons.cpp,_ZN4game9SingletonINS_6cmdbtl12CmdBtlWindowELb0EED2Ev
 17c8950,88,verified,src/game/singleton/singletons.cpp,_ZN4game9SingletonINS_6cmdbtl12CmdBtlWindowELb0EED0Ev
-17c89c0,488,verified,src/game/templates/deque_back_capacity_inline.cpp,_ZNSt3__15dequeIN12_GLOBAL__N_15ValueILj14ELm4ELm4EEENS_9allocatorIS3_EEE19__add_back_capacityEv
+17c89c0,724,verified,src/game/templates/deque_back_capacity_inline.cpp,_ZNSt3__15dequeIN12_GLOBAL__N_15ValueILj14ELm4ELm4EEENS_9allocatorIS3_EEE19__add_back_capacityEv
 17c8ec0,320,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj53EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_
 17c9020,532,verified,src/game/unnamed/b024_0.c,GameHr_17c9020
 17c9240,504,verified,src/game/telop/simple_telop_impl.c,SimpleTelopImpl_Destructor
@@ -81127,7 +81127,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 182f3f0,108,verified,src/game/map/map_unit_info_detail.cpp,_ZThn176_N4game3map17MapUnitInfoDetail14InputUnknown08Eb
 182f460,8,verified,src/game/map/map_unit_info_detail.cpp,_ZThn1056_N4game3map17MapUnitInfoDetail13ImplUnknown15Ev
 182f470,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
-182f4a0,668,verified,src/game/templates/deque_back_capacity_inline.cpp,_ZNSt3__15dequeIPN12_GLOBAL__N_17ElementILj5EEENS_9allocatorIS4_EEE19__add_back_capacityEv
+182f4a0,724,verified,src/game/templates/deque_back_capacity_inline.cpp,_ZNSt3__15dequeIPN12_GLOBAL__N_17ElementILj5EEENS_9allocatorIS4_EEE19__add_back_capacityEv
 182f9a0,320,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj54EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_
 182fb00,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::map::MapUnitInfoDetail::SetupUnit(bool)::$_0, void (game::UnitSkill const&)>::deleting destructor"
 182fb30,80,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::map::MapUnitInfoDetail::SetupUnit(bool)::$_0, void (game::UnitSkill const&)>::__clone()"
@@ -85458,7 +85458,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 190de30,4,verified,src/game/game_trivial.cpp,_Z16GameStub_190de30v
 190de40,8,verified,src/game/game_trivial.cpp,_Z16GameStub_190de40v
 190de60,344,verified,src/game/templates/deque.cpp,_ZNSt3__15dequeIN4game16UnrecoveredValueILj3ELm4ELm4EEENS_9allocatorIS3_EEED2B8nn210108Ev
-190dfc0,668,verified,src/game/templates/deque_back_capacity_inline.cpp,_ZNSt3__15dequeIN12_GLOBAL__N_15ValueILj15ELm4ELm4EEENS_9allocatorIS3_EEE19__add_back_capacityEv
+190dfc0,724,verified,src/game/templates/deque_back_capacity_inline.cpp,_ZNSt3__15dequeIN12_GLOBAL__N_15ValueILj15ELm4ELm4EEENS_9allocatorIS3_EEE19__add_back_capacityEv
 190e4c0,320,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj56EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_
 190e620,372,verified,src/cspine/spine_model.c,SpineModel_190e620
 190e7b0,196,verified,src/game/unnamed/b026_0.c,GameHr_190e7b0
