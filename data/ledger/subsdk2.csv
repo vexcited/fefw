@@ -892,7 +892,7 @@ fff0,88,verified,src/movie/detail/movie_video_decoder_event_manager.cpp,_ZN5movi
 68dc0,868,verified,src/opus/src/opus_encoder_impl2.c,opus_encoder_68dc0
 69160,184,verified,src/opus/src/opus_encoder.c,frame_size_select
 69260,616,verified,src/opus/src/opus_encoder.c,compute_stereo_width
-694e0,1436,verified,src/opus/src/unplaced_6.c,opus_src_694e0
+694e0,10204,verified,src/opus/src/unplaced_6.c,opus_src_694e0
 6c310,112,verified,src/opus/src/opus_encoder.c,user_bitrate_to_bitrate
 6c380,120,verified,src/opus/src/opus_encoder.c,gen_toc
 6c400,800,disputed,src/opus/src/unplaced_3.c,opus_src_6c400

@@ -504,21 +504,21 @@ __int64 opus_src_694e0(int* a1, __int64 a2, int a3, _BYTE* a4, int a5, int a6,
     __int64 v467;
     __int64 v468;
     __int64 v469;
-    __int64 v470;
-    _BYTE v471[4];
-    int v472;
+  } v465_;
+  struct {
     __int64 v473[2];
     __int64 v474;
     __int64 v475;
     __int64 v476;
     __int64 v477;
     __int64 v478;
-    char gap400_[4];
-    int v479;
-  } v465_;
+  } v473_;
+  __int64 v470;
+  int v472;
+  int v479;
 
   v14 = -1;
-  v465_.v472 = 0;
+  v472 = 0;
   a1[4054] = 0;
   if (a5 >= 1276) {
     v15 = 1276;
@@ -551,16 +551,16 @@ __int64 opus_src_694e0(int* a1, __int64 a2, int a3, _BYTE* a4, int a5, int a6,
     __asm__ volatile("" ::"r"(v24));
   }
   v25 = (__int64)a1 + v20;
-  v465_.v479 = 0;
-  v465_.v473[0] = 0;
-  v465_.v473[1] = 0;
-  v465_.v474 = 0;
-  v465_.v475 = 0;
-  v465_.v476 = 0;
-  v465_.v477 = 0;
-  v465_.v478 = 0;
+  v479 = 0;
+  v473_.v473[0] = 0;
+  v473_.v473[1] = 0;
+  v473_.v474 = 0;
+  v473_.v475 = 0;
+  v473_.v476 = 0;
+  v473_.v477 = 0;
+  v473_.v478 = 0;
   v465_.v469 = 0;
-  v465_.v470 = 0;
+  v470 = 0;
   memset(v465_.v465, 0, sizeof(v465_.v465));
   v465_.v466 = 0;
   v465_.v467 = 0;
@@ -572,7 +572,7 @@ __int64 opus_src_694e0(int* a1, __int64 a2, int a3, _BYTE* a4, int a5, int a6,
     v26 = a6;
   }
   v441_.v461 = v20;
-  opus_custom_encoder_ctl(v25, 10015, &v465_.v470);
+  opus_custom_encoder_ctl(v25, 10015, &v470);
   {
     v27 = a1[11];
     __asm__ volatile("" ::"r"(v27));
@@ -756,7 +756,7 @@ __int64 opus_src_694e0(int* a1, __int64 a2, int a3, _BYTE* a4, int a5, int a6,
   else {
     v59 = v50;
   }
-  opus_70140(a1 + 47, v465_.v470, v32, v31, a3, a9, a10, a11, v28, v26, a12,
+  opus_70140(a1 + 47, v470, v32, v31, a3, a9, a10, a11, v28, v26, a12,
              (__int64)v465_.v465);
   v441_.v459 = v58;
   {
@@ -1734,21 +1734,18 @@ LABEL_206:
       v441_.v455 = 0;
       v441_.v451 = true;
       v441_.v454 = 1;
-      v118 = v465_.v471;
-    LABEL_225:
-      *((_DWORD*)v118 - 64) = 1;
+      v441_.v449 = 1;
       goto LABEL_226;
     }
     if (v103 == 1002) {
       if (v117 != 1002 && !v104) {
-        v118 = (char*)&v465_.v474 + 4;
         v441_.v454 = 0;
         v441_.v449 = 0;
         v441_.v455 = 1;
         *v441_.v460 = v117;
         v441_.v451 = true;
         v103 = v117;
-        goto LABEL_225;
+        goto LABEL_226;
       }
       v441_.v451 = false;
       v441_.v454 = 0;
@@ -2111,8 +2108,10 @@ LABEL_206:
         if (v221 == 1) {
           if (v125 <=
               (int)((unsigned __int64)(655LL *
-                                       (v224 - MovieData_a78d0[v220 - 2201]) *
-                                       (int)v223) >>
+                                       (int)((unsigned int)(v224 -
+                                                            MovieData_a78d0
+                                                                [v220 - 2201]) *
+                                             (unsigned int)v223)) >>
                     16)) {
             v228 = v143;
             v229 = v220 - 2204;
@@ -2131,7 +2130,9 @@ LABEL_206:
               }
               v229 -= 2;
               if (v125 >
-                  (int)((unsigned __int64)(655LL * (v231 - v232) * (int)v223) >>
+                  (int)((unsigned __int64)(655LL *
+                                           (int)((unsigned int)(v231 - v232) *
+                                                 (unsigned int)v223)) >>
                         16)) {
                 goto LABEL_528;
               }
@@ -2151,7 +2152,9 @@ LABEL_206:
             __asm__ volatile("" ::"r"(v233));
           }
           if (v125 <=
-              (int)((unsigned __int64)(655LL * (v233 + v224) * (int)v223) >>
+              (int)((unsigned __int64)(655LL *
+                                       (int)((unsigned int)(v233 + v224) *
+                                             (unsigned int)v223)) >>
                     16)) {
             v234 = v143;
             if (v221 != 0) {
@@ -2189,8 +2192,10 @@ LABEL_206:
                   __asm__ volatile("" ::"r"(v242));
                 }
                 v239 -= 2;
-                v243 =
-                    (unsigned __int64)(655LL * (v242 + v241) * (int)v223) >> 16;
+                v243 = (unsigned __int64)(655LL *
+                                          (int)((unsigned int)(v242 + v241) *
+                                                (unsigned int)v223)) >>
+                       16;
                 v219 = true;
                 if (v125 > (int)v243) {
                   goto LABEL_539;
@@ -2219,8 +2224,11 @@ LABEL_206:
         v227 = MovieData_a78d0[v220 - 2201];
         __asm__ volatile("" ::"r"(v227));
       }
-      v219 = v125 >
-             (int)((unsigned __int64)(655LL * (v226 + v227) * (int)v223) >> 16);
+      v219 =
+          v125 >
+          (int)((unsigned __int64)(655LL * (int)((unsigned int)(v226 + v227) *
+                                                 (unsigned int)v223)) >>
+                16);
     LABEL_539:
       a1[13] = v219;
       opus_custom_encoder_ctl((__int64)a1 + v441_.v461, 4036, v142);
@@ -2322,13 +2330,13 @@ LABEL_206:
       v441_.v446 = a4;
       v441_.v445 = a4 + 1;
       v441_.v455 = v15 - 1;
-      ec_enc_init((__int64)v465_.v473, (__int64)(a4 + 1), v15 - 1);
+      ec_enc_init((__int64)v473_.v473, (__int64)(a4 + 1), v15 - 1);
       {
         v257 = a1[28];
         __asm__ volatile("" ::"r"(v257));
       }
       v441_.v443 = v251 + a3;
-      v258 = 2LL * v257 * (v251 + a3);
+      v258 = 2LL * (int)((unsigned int)v257 * (unsigned int)(v251 + a3));
       v259 = (__int16*)((char*)__builtin_alloca((v258 + 15) &
                                                 0xFFFFFFFFFFFFFFF0LL));
       memset_plt((__int64)v259, 0, v258);
@@ -2337,8 +2345,12 @@ LABEL_206:
         __asm__ volatile("" ::"r"(v260));
       }
       v441_.v447 = a1 + 3570;
-      memcpy_plt((__int64)v259, (__int64)a1 + 2 * (v260 - v251) * v257 + 14280,
-                 2LL * (v257 * v251));
+      memcpy_plt((__int64)v259,
+                 (__int64)a1 +
+                     2LL * (int)((unsigned int)(v260 - v251) *
+                                 (unsigned int)v257) +
+                     14280,
+                 2LL * (int)((unsigned int)v257 * (unsigned int)v251));
       if (a1[3556] == 1002) {
         v261 = (unsigned int)silk_lin2log(0x3Cu) << 8;
       }
@@ -2362,12 +2374,16 @@ LABEL_206:
         __asm__ volatile("" ::"r"(v265));
       }
       if (a1[27] == 2048) {
-        hp_cutoff(v441_.v462, v263, (__int64)&v259[v264 * v251],
-                  (__int64)(a1 + 3552), a3, v264, v265);
+        hp_cutoff(
+            v441_.v462, v263,
+            (__int64)&v259[(int)((unsigned int)v264 * (unsigned int)v251)],
+            (__int64)(a1 + 3552), a3, v264, v265);
       }
       else {
-        opus_encoder_6c8a0(v441_.v462, (__int64)&v259[v264 * v251],
-                           (__int64)(a1 + 3552), a3, v264, v265);
+        opus_encoder_6c8a0(
+            v441_.v462,
+            (__int64)&v259[(int)((unsigned int)v264 * (unsigned int)v251)],
+            (__int64)(a1 + 3552), a3, v264, v265);
       }
       {
         v266 = *v441_.v460;
@@ -2513,13 +2529,14 @@ LABEL_206:
                 __asm__ volatile("" ::"r"(v360));
               }
               LODWORD(v463_.v463[0]) = 0;
-              v361 = 2LL * (v359 - v360 - v346 / 400) * v347;
+              v361 = 2LL * (int)((unsigned int)(v359 - v360 - v346 / 400) *
+                                 (unsigned int)v347);
               {
-                v362 = *(_DWORD*)(v465_.v470 + 4);
+                v362 = *(_DWORD*)(v470 + 4);
                 __asm__ volatile("" ::"r"(v362));
               }
               {
-                v363 = *(__int16**)(v465_.v470 + 64);
+                v363 = *(__int16**)(v470 + 64);
                 __asm__ volatile("" ::"r"(v363));
               }
               LODWORD(v441_.v453) = v357;
@@ -2545,7 +2562,7 @@ LABEL_206:
             }
             if ((unsigned int)opus_silk_528e0(
                     v367, a1 + 2, (__int64)&v441_.v457[v347 * v441_.v458], a3,
-                    (__int64)v465_.v473, &v465_.v479, 0, v272) != 0) {
+                    (__int64)v473_.v473, &v479, 0, v272) != 0) {
               return (unsigned int)-3;
             }
             {
@@ -2583,7 +2600,7 @@ LABEL_206:
                 __asm__ volatile("" ::"r"(v371));
               }
               a1[18] = v371 == 0;
-              if (v465_.v479 != 0) {
+              if (v479 != 0) {
                 if (v371 == 0) {
                   v372 = v370;
                   v373 = compute_redundancy_bytes(v15, a1[40], v75, a1[3548]);
@@ -2604,7 +2621,7 @@ LABEL_206:
               }
             }
             else {
-              v374 = v465_.v479;
+              v374 = v479;
               a1[18] = 0;
               if (v374 != 0) {
                 goto LABEL_710;
@@ -2955,11 +2972,14 @@ LABEL_206:
           __asm__ volatile("" ::"r"(v384));
         }
         if (v383 != v385 && v385 >= 1) {
-          memcpy_plt((__int64)v441_.v453,
-                     (__int64)v441_.v447 +
-                         2 * ((int)v441_.v456 / -400 - v441_.v458 + v384) *
-                             v381,
-                     v382);
+          memcpy_plt(
+              (__int64)v441_.v453,
+              (__int64)v441_.v447 +
+                  2LL *
+                      (int)((unsigned int)((int)v441_.v456 / -400 - v441_.v458 +
+                                           v384) *
+                            (unsigned int)v381),
+              v382);
         }
       }
       v441_.v442 = v15;
@@ -2977,11 +2997,14 @@ LABEL_206:
         v388 = 2LL * (unsigned int)((v384 - v441_.v443) * v381);
         v389 = v441_.v443;
         v390 = (__int64)v441_.v447;
-        memmove_plt((__int64)v441_.v447, (__int64)v441_.v447 + 2 * v381 * a3,
-                    2LL * (unsigned int)v386);
+        memmove_plt(
+            (__int64)v441_.v447,
+            (__int64)v441_.v447 +
+                2LL * (int)((unsigned int)v381 * (unsigned int)a3),
+            2LL * (unsigned int)v386);
         v391 = v390 + v388;
         v268 = v387;
-        v392 = 2LL * (v381 * v389);
+        v392 = 2LL * (int)((unsigned int)v381 * (unsigned int)v389);
         v393 = v441_.v457;
       }
       memcpy_plt(v391, (__int64)v393, v392);
@@ -2991,8 +3014,8 @@ LABEL_206:
       }
       if (v394 != 0x7FFF || v268 != 0x7FFF) {
         opus_encoder_6cc20((__int64)v441_.v457, (__int64)v441_.v457, v394, v268,
-                           *(_DWORD*)(v465_.v470 + 4), a3, v381,
-                           *(__int16**)(v465_.v470 + 64), (int)v441_.v456);
+                           *(_DWORD*)(v470 + 4), a3, v381,
+                           *(__int16**)(v470 + 64), (int)v441_.v456);
       }
       *((_WORD*)a1 + 7102) = v268;
       v395 = v441_.v451;
@@ -3034,8 +3057,8 @@ LABEL_206:
             v400 = 2 * v398;
           }
           opus_encoder_6d020(v441_.v457, v441_.v457, v399, v400,
-                             *(_DWORD*)(v465_.v470 + 4), a3, 2,
-                             *(__int16**)(v465_.v470 + 64), (int)v441_.v456);
+                             *(_DWORD*)(v470 + 4), a3, 2,
+                             *(__int16**)(v470 + 64), (int)v441_.v456);
           v395 = v441_.v451;
           *((_WORD*)a1 + 7098) = v398;
         }
@@ -3045,12 +3068,12 @@ LABEL_206:
         goto LABEL_772;
       }
       v401 = v383 == 1001 ? 5 : -15;
-      if ((int)(v401 + v465_.v475 + __clz((unsigned int)(v465_.v476))) >
+      if ((int)(v401 + v473_.v475 + __clz((unsigned int)(v473_.v476))) >
           8 * v441_.v455) {
         goto LABEL_772;
       }
       if (v383 == 1001) {
-        ec_enc_bit_logp(v465_.v473, v441_.v451, 12);
+        ec_enc_bit_logp(v473_.v473, v441_.v451, 12);
         v395 = v441_.v451;
       }
       if (!v395) {
@@ -3062,8 +3085,8 @@ LABEL_206:
       }
       else {
         v402 = 1;
-        ec_enc_bit_logp(v465_.v473, v441_.v454, 1);
-        v403 = v465_.v475 + __clz((unsigned int)(v465_.v476));
+        ec_enc_bit_logp(v473_.v473, v441_.v454, 1);
+        v403 = v473_.v475 + __clz((unsigned int)(v473_.v476));
         if (*v441_.v460 == 1001) {
           v404 = -14;
         }
@@ -3084,7 +3107,7 @@ LABEL_206:
           v406 = v405;
         }
         if (*v441_.v460 == 1001) {
-          ec_enc_uint(v465_.v473, v406 - 2, 0x100u);
+          ec_enc_uint(v473_.v473, v406 - 2, 0x100u);
         }
         v407 = 0;
       }
@@ -3095,13 +3118,13 @@ LABEL_206:
         v408 = 17;
       }
       if (*v441_.v460 == 1000) {
-        v409 = (int)(v465_.v475 + __clz((unsigned int)(v465_.v476)) - 25) >> 3;
-        ec_enc_done((__int64)v465_.v473);
+        v409 = (int)(v473_.v475 + __clz((unsigned int)(v473_.v476)) - 25) >> 3;
+        ec_enc_done((__int64)v473_.v473);
         v410 = v409;
       }
       else {
         v409 = v441_.v455 - v406;
-        ec_enc_shrink((__int64)v465_.v473, v441_.v455 - v406);
+        ec_enc_shrink((__int64)v473_.v473, v441_.v455 - v406);
         v410 = 0;
       }
       v411 = v441_.v461;
@@ -3127,7 +3150,7 @@ LABEL_206:
             return (unsigned int)-3;
           }
           v441_.v458 = v402;
-          opus_custom_encoder_ctl((__int64)a1 + v411, 4031, &v465_.v472);
+          opus_custom_encoder_ctl((__int64)a1 + v411, 4031, &v472);
           opus_custom_encoder_ctl((__int64)a1 + v411, 4028);
           v412 = 1;
           v441_.v454 = 1;
@@ -3160,7 +3183,7 @@ LABEL_206:
                               (__int64)v463_.v463, 2, 0);
           opus_custom_encoder_ctl((__int64)a1 + v416, 10002, 0);
         }
-        if ((int)(v465_.v475 + __clz((unsigned int)(v465_.v476)) - 32) <=
+        if ((int)(v473_.v475 + __clz((unsigned int)(v473_.v476)) - 32) <=
             8 * v409) {
           v417 = v441_.v461;
           if (v412 != 0 && *v441_.v460 == 1001 && a1[37] != 0) {
@@ -3172,7 +3195,7 @@ LABEL_206:
           opus_custom_encoder_ctl((__int64)a1 + v417, 4006,
                                   (unsigned int)a1[37]);
           v419 = celt_encode_with_ec((__int64)a1 + v418, v441_.v457, a3, 0,
-                                     v409, (__int64)v465_.v473);
+                                     v409, (__int64)v473_.v473);
           if (v419 < 0) {
             return (unsigned int)-3;
           }
@@ -3205,7 +3228,7 @@ LABEL_206:
       opus_custom_encoder_ctl((__int64)a1 + v426, 4006, 0);
       opus_custom_encoder_ctl((__int64)a1 + v426, 4002, 0xFFFFFFFFLL);
       if (a1[3556] == 1001) {
-        ec_enc_shrink((__int64)v465_.v473, v410);
+        ec_enc_shrink((__int64)v473_.v473, v410);
         v409 = v410;
       }
       v427 = v441_.v457;
@@ -3223,14 +3246,14 @@ LABEL_206:
            0x80000000) != 0) {
         return (unsigned int)-3;
       }
-      opus_custom_encoder_ctl((__int64)a1 + v428, 4031, &v465_.v472);
+      opus_custom_encoder_ctl((__int64)a1 + v428, 4031, &v472);
       a4 = v441_.v446;
       v414 = v441_.v462;
       v15 = v441_.v442;
     LABEL_808:
       v430 = gen_toc(a1[3556], a1[36] / a3, v441_.v459, a1[3548]);
-      v431 = v465_.v476;
-      v432 = v465_.v472;
+      v431 = v473_.v476;
+      v432 = v472;
       *a4 = v430;
       a1[4054] = v432 ^ v431;
       if (v441_.v449 != 0) {
@@ -3274,7 +3297,7 @@ LABEL_206:
       else {
         a1[4051] = 0;
       }
-      if ((int)(__clz((unsigned int)(v431)) + v465_.v475 - 32) <=
+      if ((int)(__clz((unsigned int)(v431)) + v473_.v475 - 32) <=
           8 * v441_.v455) {
         v438 = v441_.v458;
         if (*v441_.v460 != 1000) {
@@ -3308,11 +3331,11 @@ LABEL_206:
       return v14;
     }
   }
-  v118 = v465_.v471;
   v441_.v451 = false;
   v441_.v454 = 0;
   v441_.v455 = 0;
-  goto LABEL_225;
+  v441_.v449 = 1;
+  goto LABEL_226;
 }
 
 __int64* opus_src_73f80(__int64* result, __int64 a2, __int64 a3)
