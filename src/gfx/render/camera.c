@@ -193,7 +193,9 @@ int8x16_t Camera_b3bb60(__int64 a1)
   v9 = vmulq_f32(v1, v5);
   v10 = vzip2q_s32(v1, v3);
   v11 = vzip1q_s32(v2, COERCE_AS(int32x4_t, 0));
-  v12 = vsubq_f32(v6, vmulq_f32(v9, v7));
+  volatile float32x4_t v6_v = v6;
+  volatile float32x4_t prod = vmulq_f32(v9, v7);
+  v12 = vsubq_f32(v6_v, prod);
   v13 = vzip2q_s32(v8, v11);
   v14 = vzip1q_s32(v10, vzip2q_s32(v2, COERCE_AS(int32x4_t, 0)));
   LANES128(v12).n128_u64[0] = LANES128_OF(vpaddq_f32(v12, v12)).n128_u64[0];
@@ -235,12 +237,13 @@ int8x16_t Camera_b3bb60(__int64 a1)
   *(int8x8_t*)&LANES128(v21).n128_i8[8] =
       vqtbl1_s8(v20, COERCE_AS(int8x8_t, 0xF0E0D0C03020100LL));
   v23 = vmulq_f32(v22, vnegq_f32(vrecpsq_f32(v22, v18)));
+  volatile float32x4_t t0 = vmlsq_f32(vmulq_f32(v15, v2), v14, v16);
+  volatile float32x4_t acc0 =
+      vmulq_n_f32(vmulq_f32(v23, t0), COERCE_FLOAT(*(_OWORD*)(a1 + 208)));
   return vbicq_s8(
       vmlaq_laneq_f32(
           vmlaq_lane_f32(
-              vmulq_n_f32(
-                  vmulq_f32(v23, vmlsq_f32(vmulq_f32(v15, v2), v14, v16)),
-                  COERCE_FLOAT(*(_OWORD*)(a1 + 208))),
+              acc0,
               vmulq_f32(v23, vmlsq_f32(vmulq_f32(v16, v4), v2, v21)),
               *(float32x2_t*)(a1 + 208), 1),
           vmulq_f32(v23, vmlsq_f32(vmulq_f32(v14, v21), v4, v15)),

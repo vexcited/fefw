@@ -20614,7 +20614,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 752e60,256,verified,src/game/map/map_util.c,MapUtil_752e60
 752f80,240,verified,src/game/map/escape_menu_item_impl.c,EscapeMenuItem_752f80
 753070,496,verified,src/game/script/unit_natives_impl.c,UnitNatives_753070
-753260,184,disputed,src/game/map/map_util.c,MapUtil_753260
+753260,292,verified,src/game/map/map_util.c,MapUtil_753260
 753390,480,verified,src/game/map/map_util.c,MapUtil_753390
 753570,288,verified,src/game/map/map_util.c,MapUtil_753570
 7536a0,636,verified,src/game/map/map_util.c,MapUtil_7536a0
@@ -33272,7 +33272,7 @@ b3ad20,192,verified,src/gfx/render/camera.cpp,_ZN3gfx6render6CameraD2Ev
 b3ae00,212,verified,src/gfx/render/camera.cpp,_ZN3gfx6render6CameraD0Ev
 b3aee0,3032,verified,src/gfx/render/unplaced.c,gfx_render_b3aee0
 b3bac0,148,verified,src/gfx/render/camera.c,Camera_b3bac0
-b3bb60,312,disputed,src/gfx/render/camera.c,Camera_b3bb60
+b3bb60,312,verified,src/gfx/render/camera.c,Camera_b3bb60
 b3bca0,264,verified,src/gfx/render/unplaced_2.c,gfx_render_b3bca0
 b3bdc0,2260,verified,src/game/unnamed/b009_1.c,GameHr_b3bdc0
 b3c6a0,572,verified,src/game/unnamed/b009_1.c,GameHr_b3c6a0
@@ -54105,7 +54105,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1173db0,140,verified,src/game/script/map_natives.cpp,_ZN4game6script3map7history21LogInfoSetBattleSkillEiRKN2as6stringE
 1173e40,156,verified,src/game/script/map_natives.cpp,_ZN4game6script3map7history19ReserveToRecordMindEi
 1173ee0,296,verified,src/game/script/map_history_natives_impl.c,map_history_ReserveToRecordMindAndChangeDead
-1174010,192,disputed,src/game/script/map_history_natives_impl.c,map_history_ReserveMindUnit
+1174010,192,verified,src/game/script/map_history_natives_impl.c,map_history_ReserveMindUnit
 11740d0,124,verified,src/game/script/map_natives.cpp,_ZN4game6script3map7history6BackupEv
 1174150,188,verified,src/game/script/map_natives.cpp,_ZN4game6script3map7history7RestoreEv
 1174210,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_out_of_range()
@@ -55684,7 +55684,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1207260,1184,verified,src/game/ai_think.c,AIThink_1207260
 12077a0,276,verified,src/game/ai_think.c,AIThink_12077a0
 12078f0,424,verified,src/game/unnamed/b017_0.c,GameHr_12078f0
-1207aa0,396,disputed,src/game/unplaced_26.c,game_1207aa0
+1207aa0,396,verified,src/game/unplaced_26.c,game_1207aa0
 1207c40,780,verified,src/game/ai_think.c,AIThink_1207c40
 1207f60,980,verified,src/game/ai_think.c,game_AIThink_ToBreak
 12084e0,1260,verified,src/game/ai_think.c,game_AIThink_ToDestroyImpl
@@ -78720,7 +78720,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 17bc0a0,524,verified,src/game/gmap/gmap_ui.c,GmapUI_17bc0a0
 17bc360,496,verified,src/game/gmap/gmap_ui.c,GmapUI_Destructor
 17bc550,80,verified,src/memory/new_delete.cpp,deleting destructor at 0x17bc550
-17bc5a0,84,disputed,src/memory/unplaced_17.c,memory_17bc5a0
+17bc5a0,2172,verified,src/memory/unplaced_17.c,memory_17bc5a0
 17bce50,156,verified,src/game/unnamed/b024_0.c,GameHr_17bce50
 17bcef0,152,verified,src/game/unnamed/b024_0.c,GameHr_17bcef0
 17bcf90,296,verified,src/game/unnamed/b024_1.c,GameHr_17bcf90
@@ -81142,7 +81142,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 182fdc0,24,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::map::MapUnitInfoDetail::SetupUnit(bool)::$_1, void (game::UnitSkill const&)>::__clone(__base*)"
 182fde0,4,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::map::MapUnitInfoDetail::SetupUnit(bool)::$_1, void (game::UnitSkill const&)>::destroy()"
 182fdf0,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::map::MapUnitInfoDetail::SetupUnit(bool)::$_1, void (game::UnitSkill const&)>::destroy_deallocate()"
-182fe00,336,disputed,src/game/map/map_unit_info_detail.c,game_map_MapUnitInfoDetail_SetupUnit_lambda1_Invoke
+182fe00,336,verified,src/game/map/map_unit_info_detail.c,game_map_MapUnitInfoDetail_SetupUnit_lambda1_Invoke
 182ff50,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::map::MapUnitInfoDetail::SetupUnit(bool)::$_1, void (game::UnitSkill const&)>::target(std::type_info const&)"
 182ff70,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::map::MapUnitInfoDetail::SetupUnit(bool)::$_1, void (game::UnitSkill const&)>::target_type()"
 182ff80,816,verified,src/game/map/map_unit_info_detail.c,MapUnitInfoDetail_182ff80

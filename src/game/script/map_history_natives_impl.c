@@ -101,7 +101,7 @@ __int64 map_history_ReserveMindUnit(__int64 result)
         v3 = *v2;
         v4 = *(_QWORD*)(v1 + 440);
         if (v4 != 0) {
-          v5 = *(unsigned __int8*)(v4 + 16);
+          v5 = *(volatile unsigned __int8*)(v4 + 16);
           if (*(__int16*)(v3 + 490) < 0) {
           LABEL_7:
             if (v5 >= 0xA) {

@@ -3040,7 +3040,7 @@ __int64 game_map_MapUnitInfoDetail_SetupUnit_lambda1_Invoke(__int64 result,
   v3 = *a2 & 0xFFF;
   v4 = *(_QWORD*)(*(_QWORD*)(*GameData_212c880[0] + 64) + 8 * v3);
   if ((*(_WORD*)(v4 + 754) & 0x20) != 0) {
-    v5 = *(_QWORD*)(*(_QWORD*)(result + 8) + 1064LL);
+    v5 = *(volatile __int64*)(*(volatile __int64*)(result + 8) + 1064LL);
     v6 = v5 == 0 || (*a2 & 0xFFF) == 0;
     if (!v6) {
       v7 = result;

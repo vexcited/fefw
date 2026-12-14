@@ -8871,8 +8871,6 @@ __int64 game_1207aa0(__int64 a1, int a2, int a3, unsigned int a4,
   struct {
     __int64 (*v18[4])();
     __int64 (**v19)();
-    char gap40_[36];
-    char v20;
   } v18_;
 
   result = AIThink_1207c40(a1, a2, a3, a4, a5);
@@ -8884,7 +8882,6 @@ __int64 game_1207aa0(__int64 a1, int a2, int a3, unsigned int a4,
     v12 = *(_QWORD*)(a1 + 8);
     if (game_GameModeData_instance_ != 0) {
       v13 = *(unsigned __int8*)(game_GameModeData_instance_ + 13);
-      v18_.v20 = 10;
       v11 = game_Unit_GetParam(v12, (_QWORD) & (unsigned char){10}, 1);
       if (v13 == 1) {
         --v11;
@@ -8894,7 +8891,6 @@ __int64 game_1207aa0(__int64 a1, int a2, int a3, unsigned int a4,
       }
     }
     else {
-      v18_.v20 = 10;
       v11 = game_Unit_GetParam(v12, (_QWORD) & (unsigned char){10}, 1) - 2;
     }
   }

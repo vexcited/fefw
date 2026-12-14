@@ -524,8 +524,9 @@ __int64 MapUtil_753260(__int64 a1, unsigned int a2, int a3, __int64 a4)
     v10 = v14_.v16;
     if (v14_.v15 != v14_.v16) {
       do {
-        LOBYTE(a1) = MapUtil_753390(v8, a2 + *v9, a3 + v9[1], a4);
-        if ((a1 & 1) == 0) {
+        volatile __int64 v_ret = MapUtil_753390(v8, a2 + *v9, a3 + v9[1], a4);
+        LOBYTE(a1) = v_ret;
+        if ((v_ret & 1) == 0) {
           break;
         }
         v9 += 4;

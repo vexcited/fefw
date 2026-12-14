@@ -4,10 +4,10 @@
 
 __attribute__((swiftcall)) void LayoutAccessor_1560070(PSEUDO_X8, _QWORD,
                                                        _QWORD);
-__int64 GameHr_17b92d0(_QWORD, _QWORD, long double);
-__int64 game_unnamed_a07d60(_QWORD, _QWORD, long double);
-__int64 GmapSituation_14db2f0(_QWORD, long double);
-__int64 GmapSpotInfoSetterForGmap_1657240(_QWORD, long double);
+__int64 GameHr_17b92d0(_QWORD, _QWORD);
+__int64 game_unnamed_a07d60(_QWORD, _QWORD);
+__int64 GmapSituation_14db2f0(void);
+__int64 GmapSpotInfoSetterForGmap_1657240(_QWORD);
 __int64 LayoutAccessor_155e830(_QWORD, _QWORD);
 bool LayoutAccessor_155ea30(_QWORD);
 __int64 LayoutAccessor_155fbe0(_QWORD, _QWORD);
@@ -16,17 +16,17 @@ __int64 LayoutAccessor_1562cf0(_QWORD, _QWORD);
 __int64 LayoutAccessor_1562f00(_QWORD, _QWORD, float);
 __int64 LayoutAccessor_1563030(_QWORD, _QWORD, _QWORD);
 __int64 TroopMgr_13460a0(_QWORD);
-__int64 game_19a0e60(_QWORD, long double);
+__int64 game_19a0e60(_QWORD);
 __int64 game_19a14c0(_QWORD);
 __int64 game_GameVariableTable_Find(_QWORD, _QWORD);
 __int64 game_HashString(_QWORD);
 __int64 game_gameui_1590260(_QWORD, _QWORD, _QWORD, _QWORD, _QWORD);
 __int64 game_gmap_GmapSpotNameManager_Update(_QWORD, _QWORD);
-__int64 game_gmap_SpotMgr_GetCurrentSpot(long double);
+__int64 game_gmap_SpotMgr_GetCurrentSpot(void);
 __int64 std___1___shared_weak_count_lock(_QWORD);
-__n128 game_telop_175cd90(__int64*);
-__n128 std___1___shared_weak_count___release_weak(_QWORD);
-__n128 ui_LayoutAccessor_SetPaneVisible(_QWORD, _QWORD, _QWORD);
+void game_telop_175cd90(__int64*);
+void std___1___shared_weak_count___release_weak(_QWORD);
+void ui_LayoutAccessor_SetPaneVisible(_QWORD, _QWORD, _QWORD);
 extern _UNKNOWN GameData_1ade186;
 extern __int64 (*GameData_20d8930[])();
 extern __int64 (*GameData_211ea78[])();
@@ -40,13 +40,14 @@ extern __int64 GameData_2265728;
 extern __int64 game_GameGlobalData_unknown_;
 extern __int64 game_GameModeData_instance_;
 extern __int64 game_hub_ProgressEventView_instance_;
-long double LayoutAccessor_15638b0(_QWORD, _QWORD, _QWORD);
+float LayoutAccessor_15638b0(_QWORD, _QWORD, _QWORD);
 void __attribute__((noreturn))
-_ZNSt3__125__throw_bad_function_callB8nn210108Ev(_QWORD, _QWORD);
+_ZNSt3__125__throw_bad_function_callB8nn210108Ev(void);
 float memory_17bc5a0(float32x4_t* a1);
 
 float memory_17bc5a0(float32x4_t* a1)
 {
+#pragma clang fp contract(off)
   __int64* v2;
   unsigned __int32 v3;
   int16x4_t v4;
@@ -74,29 +75,22 @@ float memory_17bc5a0(float32x4_t* a1)
   unsigned __int32 v27;
   __int64 v28;
   unsigned __int64 v29;
-  long double v30;
   __int64 v31;
   unsigned __int64 v32;
-  long double v33;
   unsigned __int64 v34;
-  long double v35;
+  float v35;
   unsigned __int32 v36;
-  __int64 v37;
-  long double v38;
   float32x4_t* v39;
   __int64 v40;
   __int64 i;
-  __int64 v42;
   __int64 v43;
   int v44;
   __int64 v45;
-  long double v46;
   char v47;
   __int64 v48;
   unsigned __int32 v49;
   unsigned __int32 v50;
   __int64 v51;
-  long double v52;
   unsigned __int64 v53;
   int v54;
   signed __int32 v55;
@@ -113,11 +107,8 @@ float memory_17bc5a0(float32x4_t* a1)
   unsigned __int64 v66;
   __int64 v67;
   unsigned __int32 v68;
-  long double v69;
   unsigned __int32 v70;
-  long double v71;
   unsigned __int32 v72;
-  __n128 v73;
   float v74;
   __int64 v75;
   __int64 v76;
@@ -257,13 +248,13 @@ float memory_17bc5a0(float32x4_t* a1)
           if (atomic_fetch_add((atomic_ullong* volatile)(v66 + 8),
                                0xFFFFFFFFFFFFFFFFLL) == 0) {
             (*(void (**)(unsigned __int64))(*(_QWORD*)v66 + 16LL))(v66);
-            *(__n128*)&v30 = std___1___shared_weak_count___release_weak(v66);
+            std___1___shared_weak_count___release_weak(v66);
           }
           v32 = LANES128(a1[354]).n128_u64[0];
         }
         if (v32 != 0) {
           LANES128(a1[355]).n128_u64[0] = v29;
-          GmapSpotInfoSetterForGmap_1657240(&a1[356], v30);
+          GmapSpotInfoSetterForGmap_1657240(&a1[356]);
           (*(void (**)(__int64*))(LANES128(a1[353]).n128_u64[1] + 24))(
               &LANES128(a1[353]).n128_i64[1]);
         }
@@ -278,38 +269,35 @@ float memory_17bc5a0(float32x4_t* a1)
   else if (LANES128(a1[364]).n128_u8[8] == 1) {
     if ((LayoutAccessor_155ea30(LANES128(a1[1]).n128_u64[0]) & 1) != 0 &&
         (LANES128(a1[366]).n128_u8[0] & 0x10) != 0) {
-      v33 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(1.0));
-      LayoutAccessor_1562680(LANES128(a1[1]).n128_u64[0], "Out",
-                             COERCE_AS(float, v33));
+      LayoutAccessor_1562680(LANES128(a1[1]).n128_u64[0], "Out", 1.0f);
     }
     else {
       v34 = LANES128(a1[1]).n128_u64[0];
-      v33 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(1.0));
-      LayoutAccessor_1562680(v34, "Out", COERCE_AS(float, v33));
+      LayoutAccessor_1562680(v34, "Out", 1.0f);
       v35 = LayoutAccessor_15638b0(v34, "Out", 0);
-      LayoutAccessor_1562f00(v34, "Out", COERCE_AS(float, v35));
+      LayoutAccessor_1562f00(v34, "Out", v35);
       LayoutAccessor_1563030(v34, "Out", 0);
     }
     LANES128(a1[364]).n128_u8[8] = 0;
   }
   v36 = LANES128(a1[366]).n128_u32[0];
-  *(__n128*)&v38 = ui_LayoutAccessor_SetPaneVisible(LANES128(a1[1]).n128_u64[0],
-                                                    "N_Spot", v36 & 1);
+  ui_LayoutAccessor_SetPaneVisible(LANES128(a1[1]).n128_u64[0], "N_Spot",
+                                   v36 & 1);
   if ((v36 & 1) != 0) {
     v39 = &v79_.v79;
     LANES128(v79_.v79).n128_u64[0] = (unsigned __int64)GameData_211ea78;
     v79_.v80 = &v79_.v79;
     v40 = 11880;
     for (i = GameData_2265728 + 24;; i += 120) {
-      (*(void (**)(float32x4_t*, __int64, long double))(
-          LANES128(*(v39)).n128_u64[0] + 48))(v39, i, v38);
+      (*(void (**)(float32x4_t*, __int64))(
+          LANES128(*(v39)).n128_u64[0] + 48))(v39, i);
       if (v40 == 0) {
         break;
       }
       v39 = v79_.v80;
       v40 -= 120;
       if (v79_.v80 == nullptr) {
-        _ZNSt3__125__throw_bad_function_callB8nn210108Ev(0, v42);
+        _ZNSt3__125__throw_bad_function_callB8nn210108Ev();
       }
     }
     if (v79_.v80 == &v79_.v79) {
@@ -318,7 +306,7 @@ float memory_17bc5a0(float32x4_t* a1)
     else {
       if (v79_.v80 == nullptr) {
       LABEL_59:
-        v37 = game_gmap_GmapSpotNameManager_Update(
+        game_gmap_GmapSpotNameManager_Update(
             GameData_2265728, (char*)&LANES128(a1[366]).n128_f64[1] + 4);
         goto LABEL_60;
       }
@@ -330,14 +318,14 @@ float memory_17bc5a0(float32x4_t* a1)
   }
 LABEL_60:
   v44 = LANES128(a1[364]).n128_u8[15];
-  v45 = GmapSituation_14db2f0(v37, v38);
+  v45 = GmapSituation_14db2f0();
   if (v44 != (v45 & 1)) {
-    v47 = GmapSituation_14db2f0(v45, v46);
+    v47 = GmapSituation_14db2f0();
     LANES128(a1[364]).n128_u8[15] = v47 & 1;
     if ((v47 & 1) == 0 && game_hub_ProgressEventView_instance_ != 0) {
       v48 = LayoutAccessor_155fbe0(game_hub_ProgressEventView_instance_ + 168,
                                    "L_Task");
-      *(__n128*)&v46 = ui_LayoutAccessor_SetPaneVisible(v48, "N_DagsionHp", 0);
+      ui_LayoutAccessor_SetPaneVisible(v48, "N_DagsionHp", 0);
     }
   }
   if (LANES128(a1[364]).n128_u8[15] == 1) {
@@ -345,7 +333,7 @@ LABEL_60:
     if (LANES128(a1[365]).n128_u32[0] != v49) {
       LANES128(a1[365]).n128_u32[0] = v49;
       if (game_hub_ProgressEventView_instance_ != 0) {
-        GameHr_17b92d0(game_hub_ProgressEventView_instance_, 1, v46);
+        GameHr_17b92d0(game_hub_ProgressEventView_instance_, 1);
       }
     }
   }
@@ -360,7 +348,7 @@ LABEL_60:
     v51 = std___1___shared_weak_count_lock(LANES128(v79_.v79).n128_u64[1]);
     v53 = LANES128(v79_.v79).n128_u64[0];
     if (LANES128(v79_.v79).n128_u64[1] != 0) {
-      *(__n128*)&v52 = std___1___shared_weak_count___release_weak(
+      std___1___shared_weak_count___release_weak(
           LANES128(v79_.v79).n128_u64[1]);
     }
     if (v51 == 0 || v53 == 0) {
@@ -461,33 +449,33 @@ LABEL_60:
       goto LABEL_116;
     }
   LABEL_110:
-    v67 = game_gmap_SpotMgr_GetCurrentSpot(v52);
+    v67 = game_gmap_SpotMgr_GetCurrentSpot();
     goto LABEL_115;
   }
 LABEL_119:
   v68 = LANES128(a1[366]).n128_u32[0];
-  *(__n128*)&v69 = ui_LayoutAccessor_SetPaneVisible(LANES128(a1[1]).n128_u64[0],
-                                                    "N_Unit", (v68 & 4) != 0);
+  ui_LayoutAccessor_SetPaneVisible(LANES128(a1[1]).n128_u64[0], "N_Unit",
+                                   (v68 & 4) != 0);
   if ((v68 & 4) != 0) {
     if ((LANES128(a1[366]).n128_u16[6] & 0x214) != 0 ||
         LANES128(a1[364]).n128_u8[13] == 1) {
       LANES128(a1[364]).n128_u8[13] = 0;
-      game_19a0e60(&a1[2], v69);
+      game_19a0e60(&a1[2]);
     }
     game_19a14c0(&a1[2]);
   }
   v70 = LANES128(a1[366]).n128_u32[0];
-  *(__n128*)&v71 = ui_LayoutAccessor_SetPaneVisible(
-      LANES128(a1[1]).n128_u64[0], "N_Command", (v70 & 8) != 0);
+  ui_LayoutAccessor_SetPaneVisible(LANES128(a1[1]).n128_u64[0], "N_Command",
+                                   (v70 & 8) != 0);
   if ((v70 & 8) != 0) {
     game_unnamed_a07d60(&LANES128(a1[358]).n128_i8[8],
-                        (char*)&LANES128(a1[366]).n128_f64[1] + 4, v71);
+                        (char*)&LANES128(a1[366]).n128_f64[1] + 4);
   }
   v72 = LANES128(a1[366]).n128_u32[0];
-  v73 = ui_LayoutAccessor_SetPaneVisible(LANES128(a1[1]).n128_u64[0],
-                                         "L_MiniMap", (v72 & 0x40) != 0);
+  ui_LayoutAccessor_SetPaneVisible(LANES128(a1[1]).n128_u64[0], "L_MiniMap",
+                                   (v72 & 0x40) != 0);
   if ((v72 & 0x40) != 0) {
-    v73 = game_telop_175cd90(&LANES128(a1[362]).n128_i64[1]);
+    game_telop_175cd90(&LANES128(a1[362]).n128_i64[1]);
   }
   v74 = *(float*)(*GameData_2130e00 + 8);
   v75 = *(_QWORD*)(*v2 + 16);
@@ -495,10 +483,9 @@ LABEL_119:
   if (*(_BYTE*)(v75 + 964) != 0) {
     v76 = 696;
   }
-  v77 = (*(float (**)(__int64, long double))(*(_QWORD*)(v75 + v76) + 16LL))(
-      v75 + v76, *(long double*)&v73);
+  v77 = (*(float (**)(__int64))(*(_QWORD*)(v75 + v76) + 16LL))(v75 + v76);
   LANES128(a1[366]).n128_u32[1] = LANES128(a1[366]).n128_u32[0];
-  result = v74 + (float)((float)(1.0 - v74) * (float)(v77 * v77));
+  result = v74 + (float)((float)(1.0f - v74) * (float)(v77 * v77));
   LANES128(a1[365]).n128_f32[3] = result;
   return result;
 }
