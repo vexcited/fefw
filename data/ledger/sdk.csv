@@ -13627,7 +13627,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 3f5280,552,verified,src/nn/ec/unplaced.c,nn_ec_EndConsumeRightData_3f5280
 3f54e0,632,verified,src/nn/ec/unplaced.c,nn_ec_EndConsumeRightData_3f54e0
 3f5790,8,verified,src/nn/sdk_trivial_forwarders.cpp,_Z14SdkStub_3f5790m
-3f57a0,4044,verified,src/nn/ec/unplaced.c,nn_ec_3f57a0
+3f57a0,5428,verified,src/nn/ec/unplaced.c,nn_ec_3f57a0
 3f6d60,1044,verified,src/nn/ec/unplaced.c,nn_ec_3f6d60
 3f71a0,464,verified,src/nn/ec/unplaced.c,nn_ec_3f71a0
 3f7370,460,verified,src/nn/ec/unplaced.c,nn_ec_3f7370
@@ -14286,7 +14286,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 4170c0,312,verified,src/nn/fontll/itype/fs_font_impl.c,load_fnt
 417200,12,verified,src/nn/fontll/itype/fs_font.c,FSS_add_font
 417220,340,verified,src/nn/fontll/itype/fs_font_impl.c,FSS_add_font_with_offset
-417380,2784,verified,src/nn/fontll/itype/fs_font_impl.c,fs_font_417380
+417380,3456,verified,src/nn/fontll/itype/fs_font_impl.c,fs_font_417380
 418590,212,verified,src/nn/fontll/itype/fs_font_impl.c,fs_font_418590
 418670,12,verified,src/nn/fontll/itype/fs_font.c,FSS_font_name
 418680,272,verified,src/nn/fontll/itype/unplaced_6.c,nn_fontll_itype_418680
@@ -24337,7 +24337,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 61ec40,572,verified,src/nvidia/unplaced_3.c,nvidia_61ec40
 61ee80,1060,verified,src/nvidia/unplaced_3.c,nvidia_61ee80
 61f2b0,88,verified,src/nvidia/unplaced_3.c,nvidia_61f2b0
-61f3b0,3032,verified,src/nvidia/unplaced_3.c,nvidia_61f3b0
+61f3b0,4012,verified,src/nvidia/unplaced_3.c,nvidia_61f3b0
 620430,636,verified,src/nvidia/unplaced_3.c,nvidia_620430
 6207a0,204,verified,src/nvidia/unplaced_3.c,nvidia_6207a0
 620870,608,verified,src/nvidia/unplaced_3.c,nvidia_620870
@@ -32582,7 +32582,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 7d00e0,476,verified,src/llvm-libcxx/libcxx/src/unplaced.c,llvmlibcxx_libcxx_7d00e0
 7d0300,496,verified,src/llvm-libcxx/libcxx/src/unplaced.c,llvmlibcxx_libcxx_7d0300
 7d0530,264,verified,src/llvm-libcxx/libcxx/src/unplaced_6.c,llvm_libcxx_libcxx_src_7d0530
-7d0680,764,verified,src/llvm-libcxx/libcxx/src/unplaced.c,llvmlibcxx_libcxx_7d0680
+7d0680,2380,verified,src/llvm-libcxx/libcxx/src/unplaced.c,llvmlibcxx_libcxx_7d0680
 7d1080,796,verified,src/llvm-libcxx/libcxx/src/unplaced.c,llvmlibcxx_libcxx_7d1080
 7d1420,1048,verified,src/llvm-libcxx/libcxx/src/unplaced.c,llvmlibcxx_libcxx_7d1420
 7d18c0,628,verified,src/llvm-libcxx/libcxx/src/unplaced.c,llvmlibcxx_libcxx_7d18c0
@@ -34380,7 +34380,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 8392d0,68,verified,src/llvm-libcxx/libcxxabi/src/cxa_demangle.cpp,_ZNK12_GLOBAL__N_116itanium_demangle24ForwardTemplateReference9printLeftERNS0_12OutputBufferE
 839320,76,verified,src/llvm-libcxx/libcxxabi/src/cxa_demangle_impl.c,anonymous_itanium_demangle_ForwardTemplateReference_getSyntaxNode
 839380,76,verified,src/llvm-libcxx/libcxxabi/src/cxa_demangle_impl.c,anonymous_itanium_demangle_ForwardTemplateReference_printRight
-8393e0,3320,verified,src/llvm-libcxx/libcxxabi/src/unplaced_8.c,llvm_libcxx_libcxxabi_src_8393e0
+8393e0,4916,verified,src/llvm-libcxx/libcxxabi/src/unplaced_8.c,llvm_libcxx_libcxxabi_src_8393e0
 83a7f0,180,verified,src/llvm-libcxx/libcxxabi/src/cxa_demangle_impl.c,anonymous_itanium_demangle_AbstractManglingParser_make_83a7f0
 83a8b0,172,verified,src/llvm-libcxx/libcxxabi/src/cxa_demangle_impl.c,anonymous_itanium_demangle_AbstractManglingParser_make_83a8b0
 83a960,184,verified,src/llvm-libcxx/libcxxabi/src/cxa_demangle_impl.c,anonymous_itanium_demangle_AbstractManglingParser_make_83a960
