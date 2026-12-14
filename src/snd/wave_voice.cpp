@@ -260,11 +260,11 @@ void WaveVoice::stopHandle(const Fade& fade) {
 }
 
 void WaveVoice::updatePlaying() {
-  if (dead_ || invalid_) {
+  if (dead_ || (reinterpret_cast<const uint8_t&>(invalid_) & 1) != 0) {
     active_ = false;
     return;
   }
-  if (buffer_->length < 0.0f || isEnvelopeReleased() || isEnvelopeFading()
+  if (!(buffer_->length >= 0.0f) || isEnvelopeReleased() || isEnvelopeFading()
     || isEnvelopeEnded())
   {
     if (static_cast<unsigned>(state_ - 1) < 5
@@ -277,7 +277,7 @@ void WaveVoice::updatePlaying() {
     }
   }
   else {
-    active_ = !stopping_;
+    active_ = (reinterpret_cast<const uint8_t&>(stopping_) & 1) == 0;
   }
 }
 

@@ -39094,7 +39094,7 @@ cefae0,76,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"st
 cefb30,24,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::zview::Character::Character()::$_0, void (game::zview::Character*)>::__clone(__base*)"
 cefb50,4,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::zview::Character::Character()::$_0, void (game::zview::Character*)>::destroy()"
 cefb60,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::zview::Character::Character()::$_0, void (game::zview::Character*)>::destroy_deallocate()"
-cefb70,440,disputed,src/game/zview/character.c,game_zview_Character_Character_lambda0_Invoke
+cefb70,444,verified,src/game/zview/character.c,game_zview_Character_Character_lambda0_Invoke
 cefb80,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::zview::Character::Character()::$_0, void (game::zview::Character*)>::target(std::type_info const&)"
 cefba0,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::zview::Character::Character()::$_0, void (game::zview::Character*)>::target_type()"
 cefbb0,320,verified,src/game/unnamed/b011_0.c,GameHr_cefbb0
@@ -40637,7 +40637,7 @@ d56fc0,44,verified,src/memory/new_delete.cpp,deleting destructor at 0xd56fc0
 d57000,472,verified,src/game/zview/unplaced_4.c,game_zview_d57000
 d571e0,432,verified,src/game/zview/unplaced.c,game_zview_d571e0
 d57390,400,verified,src/game/unnamed/b011_1.c,GameHr_d57390
-d57520,416,disputed,src/game/zview/unplaced.c,game_zview_d57520
+d57520,440,verified,src/game/zview/unplaced.c,game_zview_d57520
 d576f0,524,verified,src/game/zview/unplaced.c,game_zview_d576f0
 d57900,364,verified,src/game/zview/camera_state_focus_character.c,CameraStateFocusCharacter_Destructor
 d57a90,80,verified,src/memory/new_delete.cpp,deleting destructor at 0xd57a90
@@ -47832,7 +47832,7 @@ f9d200,16,verified,src/game/game_trivial_forwarders.cpp,_Z15GameStub_f9d200v
 f9d220,1492,verified,src/game/cmdbtl/anonymous/proc_cmd_btl_seq_support_attack.c,game_cmdbtl_anonymous_ProcCmdBtlSeqSupportAttack_CharaSetupPos
 f9d810,568,verified,src/game/cmdbtl/anonymous/proc_cmd_btl_seq_support_attack.c,ProcCmdBtlSeqSupportAttack_f9d810
 f9da60,480,verified,src/game/cmdbtl/anonymous/proc_cmd_btl_seq_support_attack.c,ProcCmdBtlSeqSupportAttack_f9da60
-f9dc40,420,disputed,src/game/cmdbtl/anonymous/proc_cmd_btl_seq_support_attack.c,ProcCmdBtlSeqSupportAttack_f9dc40
+f9dc40,420,verified,src/game/cmdbtl/anonymous/proc_cmd_btl_seq_support_attack.c,ProcCmdBtlSeqSupportAttack_f9dc40
 f9ddf0,388,verified,src/game/cmdbtl/anonymous/proc_cmd_btl_seq_support_attack.c,ProcCmdBtlSeqSupportAttack_f9ddf0
 f9df80,204,verified,src/game/cmdbtl/anonymous/proc_cmd_btl_seq_support_attack.c,ProcCmdBtlSeqSupportAttack_f9df80
 f9e050,8,verified,src/game/game_trivial_thunks2.cpp,_Z15GameStub_f9e050m
@@ -61967,7 +61967,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 13df660,24,verified,src/game/facility/anonymous/proc_theater_scene_act.c,ProcTheaterSceneAct_13df660
 13df680,872,verified,src/game/facility/anonymous/proc_theater_scene_act.c,ProcTheaterSceneAct_13df680
 13df9f0,1528,verified,src/game/facility/anonymous/proc_theater_scene_act.c,ProcTheaterSceneAct_13df9f0
-13e0100,464,disputed,src/game/facility/anonymous/proc_theater_scene_act.c,ProcTheaterSceneAct_13e0100
+13e0100,484,verified,src/game/facility/anonymous/proc_theater_scene_act.c,ProcTheaterSceneAct_13e0100
 13e02f0,256,verified,src/game/facility/anonymous/proc_theater_scene_act.c,ProcTheaterSceneAct_13e02f0
 13e03f0,256,verified,src/game/facility/anonymous/proc_theater_scene_act.c,ProcTheaterSceneAct_13e03f0
 13e04f0,312,verified,src/game/facility/anonymous/proc_theater_scene_act.c,ProcTheaterSceneAct_13e04f0

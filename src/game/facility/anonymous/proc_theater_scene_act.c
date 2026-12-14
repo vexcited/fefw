@@ -3829,7 +3829,6 @@ void ProcTheaterSceneAct_13e0100(__int64 a1, unsigned __int8* a2)
   struct {
     __int64 v23[2];
     __int64 v24;
-    char gap24_[32];
   } v23_;
 
   ProcTheaterSceneAct_13e04f0((void*)(v23_.v23), a1);

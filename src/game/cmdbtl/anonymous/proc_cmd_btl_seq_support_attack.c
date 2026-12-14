@@ -20,7 +20,7 @@ extern __int64 (*game_cmdbtl_anonymous_ProcCmdBtlSeqSupportAttack_vtable[])();
 extern __int64 GameData_2203490;
 extern __int64 fw_memory_g_heap_manager_ptr;
 extern __int64* GameData_212ea58;
-__n128 ProcCmdBtlSeqSupportAttack_f9dc40(__int64 a1, __n128 result);
+void ProcCmdBtlSeqSupportAttack_f9dc40(__int64 a1);
 __n128 ProcCmdBtlSeqSupportAttack_f9ddf0_alt1(
     __int64 a1, __n128 result) __asm__("ProcCmdBtlSeqSupportAttack_f9ddf0");
 __n128 ProcCmdBtlSeqSupportAttack_f9e060_alt1(char a1, __n128 result) __asm__(
@@ -753,7 +753,7 @@ void ProcCmdBtlSeqSupportAttack_f9da60()
   }
 }
 
-__n128 ProcCmdBtlSeqSupportAttack_f9dc40(__int64 a1, __n128 result)
+void ProcCmdBtlSeqSupportAttack_f9dc40(__int64 a1)
 {
   __int64* v2;
   __int64 v3;
@@ -788,10 +788,10 @@ __n128 ProcCmdBtlSeqSupportAttack_f9dc40(__int64 a1, __n128 result)
     atomic_fetch_add_explicit((atomic_ullong* volatile)(v3 + 16), 1u,
                               memory_order_relaxed);
     v7 = std___1___shared_weak_count_lock(v6);
-    result = std___1___shared_weak_count___release_weak(v3);
+    std___1___shared_weak_count___release_weak_alt1(v3);
     if (v7 == 0 || v4 == nullptr) {
       if (v7 == 0) {
-        return result;
+        return;
       }
     }
     else {
@@ -829,17 +829,15 @@ __n128 ProcCmdBtlSeqSupportAttack_f9dc40(__int64 a1, __n128 result)
       v14_.v21 = 0x3E99999A00000000uLL;
       GameHr_e80e80(v12, &v14_.v14);
       if (v14_.v15 != 0) {
-        result = std___1___shared_weak_count___release_weak(v14_.v15);
+        std___1___shared_weak_count___release_weak_alt1(v14_.v15);
       }
     }
     if (atomic_fetch_add((atomic_ullong* volatile)(v7 + 8),
                          0xFFFFFFFFFFFFFFFFLL) == 0) {
-      (*(void (**)(__int64, long double))(*(_QWORD*)v7 + 16LL))(
-          v7, *(long double*)&result);
-      return std___1___shared_weak_count___release_weak(v7);
+      (*(void (**)(__int64))(*(_QWORD*)v7 + 16LL))(v7);
+      std___1___shared_weak_count___release_weak_alt1(v7);
     }
   }
-  return result;
 }
 
 __int64 ProcCmdBtlSeqSupportAttack_f9ddf0(__int64 result)

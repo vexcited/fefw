@@ -11266,11 +11266,7 @@ __int64 game_zview_d57520(__int64 result, __int64 a2, char a3, float32x4_t* a4)
   long double v21;
   __int64 v22;
   int v23;
-  struct {
-    __int128 v24;
-    char gap16_[8];
-    __int64 v25;
-  } v24_;
+  __int128 v24;
   __int64 v28;
 
   v6 = vmulq_f32(*a4, *a4);
@@ -11329,17 +11325,17 @@ __int64 game_zview_d57520(__int64 result, __int64 a2, char a3, float32x4_t* a4)
                     v20 = "Btl_Hit_Slash_L";
                   }
                   v21 = *(long double*)&GameData_1a83610;
-                  v24_.v24 = GameData_1a83610;
+                  v24 = GameData_1a83610;
                   v21 = COERCE_LONG_DOUBLE(
                       (unsigned __int128)(unsigned int)(COERCE_UNSIGNED_INT(
                           (float)(0x1.0000000000000p+0f))));
                   result =
                       X8CALL_X0(__int64, game_108dd30((void*)x8_handle_, result,
                                                       (__int64)v20, v11, v12,
-                                                      (__int64)&v24_.v24, v21));
-                  v22 = v24_.v25;
-                  if (v24_.v25 != 0 &&
-                      atomic_fetch_add((atomic_ullong* volatile)(v24_.v25 + 8),
+                                                      (__int64)&v24, v21));
+                  v22 = x8_handle_[1];
+                  if (v22 != 0 &&
+                      atomic_fetch_add((atomic_ullong* volatile)(v22 + 8),
                                        0xFFFFFFFFFFFFFFFFLL) == 0) {
                     (*(void (**)(__int64))(*(_QWORD*)v22 + 16LL))(v22);
                     return std___1___shared_weak_count___release_weak(v22);

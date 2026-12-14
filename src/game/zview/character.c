@@ -1405,8 +1405,8 @@ __int64 game_zview_Character_Character_lambda0_Invoke(__int64 a1)
                   v19 = v18;
                 }
                 v20 = v19 / 0x1.69fbe80000000p+0f;
-                if (vabds_f32(v16, v19 / 0x1.69fbe80000000p+0f) <=
-                    (float)(v16 * 0x1.0000000000000p-1f)) {
+                if (!(vabds_f32(v16, v19 / 0x1.69fbe80000000p+0f) >
+                      (float)(v16 * 0x1.0000000000000p-1f))) {
                   v25 = *(float*)(result + 32);
                 }
                 else {
