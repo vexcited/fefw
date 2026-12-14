@@ -1719,7 +1719,7 @@ a7f40,164,verified,src/nn/util/utf.cpp,_ZN2nn4util43GetLengthOfConvertedStringUt
 a8000,220,verified,src/nn/util/utf.cpp,_ZN2nn4util43GetLengthOfConvertedStringUtf16NativeToUtf8EPiPKt
 a8120,220,verified,src/nn/util/utf.cpp,_ZN2nn4util43GetLengthOfConvertedStringUtf16NativeToUtf8EPiPKDs
 a8240,56,verified,src/nn/util/utf.cpp,_ZN2nn4util24ConvertStringUtf8ToUtf32EPjiPKci
-a8280,400,disputed,src/nn/util/utf.cpp,_ZN2nn4util12_GLOBAL__N_118ConvertUtf8ToUtf32EPmS2_PjiPKci
+a8280,440,verified,src/nn/util/utf.cpp,_ZN2nn4util12_GLOBAL__N_118ConvertUtf8ToUtf32EPmS2_PjiPKci
 a84a0,56,verified,src/nn/util/utf.cpp,_ZN2nn4util24ConvertStringUtf8ToUtf32EPDiiPKci
 a84e0,128,verified,src/nn/util/utf.cpp,_ZN2nn4util24ConvertStringUtf8ToUtf32EPjiPKc
 a8560,128,verified,src/nn/util/utf.cpp,_ZN2nn4util24ConvertStringUtf8ToUtf32EPDiiPKc
@@ -9035,7 +9035,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 1f2660,2816,verified,src/nn/audio/unplaced.c,nn_audio_detail_InitializeFftWorkBufferCommon
 1f31e0,1200,verified,src/nn/audio/unplaced.c,nn_audio_detail_FftInPlaceProcessComplexDoubleCommon
 1f36e0,772,verified,src/nn/audio/unplaced.c,nn_audio_1f36e0
-1f3a00,432,disputed,src/nn/audio/unplaced.c,nn_audio_detail_FftInPlaceProcessRealDoubleCommon
+1f3a00,596,verified,src/nn/audio/unplaced.c,nn_audio_detail_FftInPlaceProcessRealDoubleCommon
 1f3c60,16,verified,src/nn/audio/vector_fill.cpp,_ZN2nn5audio4util10RoundInt32El
 1f3c70,16,verified,src/nn/audio/vector_fill.cpp,_ZN2nn5audio4util13MulInt32Int32Eii
 1f3c80,12,verified,src/nn/audio/vector_fill.cpp,_ZN2nn5audio4util10RoundInt16Ei
@@ -14334,8 +14334,8 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 41ceb0,564,verified,src/nn/fontll/itype/unplaced.c,fs__realloc
 41d140,1336,verified,src/nn/fontll/itype/unplaced.c,trim_bitmap
 41d6e0,148,verified,src/nn/fontll/itype/fs_cache_lookup.c,get_bitmap
-41d780,424,disputed,src/nn/fontll/itype/fs_cache_lookup_impl.c,find_in_cache
-41da90,444,verified,src/nn/fontll/itype/fs_cache_lookup_impl.c,save_to_cache
+41d780,424,verified,src/nn/fontll/itype/fs_cache_lookup_impl.c,find_in_cache
+41da90,456,verified,src/nn/fontll/itype/fs_cache_lookup_impl.c,save_to_cache
 41dc60,264,verified,src/nn/fontll/itype/fs_cache_lookup_impl.c,delete_fs_cache
 41dd80,128,verified,src/nn/fontll/itype/fs_cache_lookup.c,find_advance_in_cache
 41de00,128,verified,src/nn/fontll/itype/fs_cache_lookup.c,save_advance_to_cache
@@ -15128,7 +15128,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 468820,496,verified,src/nn/gpu/gpu_sdk_mapping.cpp,_ZN2nn3gpu3sdk24NormalModifyMemoryKind4KEPhPKNS1_19GpuAddressSpaceTypeEmmhhNS1_20AddressSpaceSyncFlagE
 468a80,152,verified,src/nn/gpu/gpu_sdk_mapping.cpp,_ZN2nn3gpu3sdk18CreateSparseRegionEPKNS1_19GpuAddressSpaceTypeEmmmNS1_18PageTableAllocModeENS1_20AddressSpaceSyncFlagE
 468d00,256,verified,src/nn/gpu/gpu_sdk_mapping.cpp,_ZN2nn3gpu3sdk19DestroySparseRegionEPKNS1_19GpuAddressSpaceTypeEmmNS1_20AddressSpaceSyncFlagE
-468f40,432,disputed,src/nn/unnamed/t000_0.c,SdkHr_468f40
+468f40,504,verified,src/nn/unnamed/t000_0.c,SdkHr_468f40
 469140,288,verified,src/nn/gpu/unplaced_5.c,nn_gpu_469140
 4692b0,156,verified,src/nn/gpu/gpu_sdk_memory.cpp,_ZN2nn3gpu3sdk26SetGpuSegmentSdkDebugLabelEPKNS1_19GpuAddressSpaceTypeEmmRKNS1_13SdkDebugLabelE
 469390,160,verified,src/nn/gpu/gpu_sdk_memory.cpp,_ZN2nn3gpu3sdk27SetGpuSegmentUserDebugLabelEPKNS1_19GpuAddressSpaceTypeEmmRKNS1_14UserDebugLabelE
@@ -26555,7 +26555,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 6638a0,1744,verified,src/nn/unplaced_3.c,nn_6638a0
 663fa0,500,verified,src/nn/unplaced_8.c,nn_663fa0
 6641b0,256,verified,src/nn/unnamed/s003_3.c,SdkHr_6641b0
-6642b0,460,disputed,src/nn/unnamed/a001_0.c,SdkHr_6642b0
+6642b0,460,verified,src/nn/unnamed/a001_0.c,SdkHr_6642b0
 664480,492,verified,src/nn/unnamed/s003_3.c,SdkHr_664480
 664670,64,verified,src/nn/unnamed/s003_3.c,SdkHr_664670
 6646b0,480,verified,src/nn/unplaced_3.c,nn_6646b0

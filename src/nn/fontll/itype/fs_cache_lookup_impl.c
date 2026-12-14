@@ -53,12 +53,12 @@ LABEL_3:
     v7 = 0;
   }
   else {
-    v7 = ((*(_DWORD*)(*(_QWORD*)(*(_QWORD*)(a1 + 32) +
-                                 24LL * *(unsigned __int16*)(a1 + 40)) +
-                      44LL) +
-           *(_DWORD*)(a1 + 100)) *
-              *(unsigned __int16*)(a1 + 112) +
-          0x8000) >>
+    v7 = (int)((*(_DWORD*)(*(_QWORD*)(*(_QWORD*)(a1 + 32) +
+                                      24LL * *(unsigned __int16*)(a1 + 40)) +
+                           44LL) +
+                *(_DWORD*)(a1 + 100)) *
+                   *(unsigned __int16*)(a1 + 112) +
+               0x8000) >>
          16;
   }
   v9 = a3 * a2 * (unsigned int)v5 % 0x3FD;

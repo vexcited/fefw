@@ -39,9 +39,7 @@ __int64 nn_audio_OpenAudioRenderer_plt(_QWORD, _QWORD, _QWORD, _QWORD);
 __int64 nn_audio_capture_StartSystemAudioCaptureServer_plt(_QWORD);
 __int64 nn_audio_detail_AcquireResourceExclusionChecker_plt(void);
 __int64 nn_audio_detail_FftInPlaceProcessComplexDoubleCommon_plt(_QWORD, _QWORD,
-                                                                 _QWORD, _QWORD,
-                                                                 long double,
-                                                                 long double);
+                                                                 _QWORD, int);
 __int64 nn_audio_dpm_detail_CreateProcess_plt(_QWORD, _QWORD, _QWORD, _QWORD,
                                               _QWORD);
 __int64 nn_audio_dpm_detail_TerminateProcess_plt(_QWORD);
@@ -155,8 +153,7 @@ __int64 nn_audio_detail_FftInPlaceProcessComplexDoubleCommon(__int64 result,
 __int64 nn_audio_1f36e0(__int64 result, double* a2, unsigned __int64 a3,
                         unsigned __int64 a4, int a5);
 __int64 nn_audio_detail_FftInPlaceProcessRealDoubleCommon(
-    __int64 a1, double* a2, unsigned int* a3, int a4, long double a5,
-    long double a6);
+    __int64 a1, double* a2, unsigned int* a3, int a4);
 __int64 nn_audio_GetAudioRendererWorkBufferSize(unsigned int* a1);
 __int64 nn_audio_OpenAudioRenderer_22f880(__int64* a1, int* a2, __int64 a3,
                                           __int64 a4);
@@ -5798,8 +5795,7 @@ __int64 nn_audio_1f36e0(__int64 result, double* a2, unsigned __int64 a3,
 }
 
 __int64 nn_audio_detail_FftInPlaceProcessRealDoubleCommon(
-    __int64 a1, double* a2, unsigned int* a3, int a4, long double a5,
-    long double a6)
+    __int64 a1, double* a2, unsigned int* a3, int a4)
 {
   __int64 v6;
   unsigned __int64 v7;
@@ -5857,7 +5853,7 @@ __int64 nn_audio_detail_FftInPlaceProcessRealDoubleCommon(
     v13 = *(_QWORD*)a3 + v9;
     a3[8] = v10 / 2;
     result = nn_audio_detail_FftInPlaceProcessComplexDoubleCommon_plt(
-        v13, a2, a3, a4, a5, a6);
+        v13, a2, a3, a4);
     a3[8] *= 2;
     v15 = a1 + 8LL * (int)v7;
     *(double*)a1 = *v11 + v11[1];
@@ -5886,8 +5882,8 @@ __int64 nn_audio_detail_FftInPlaceProcessRealDoubleCommon(
         v30 = *(v21 - 1);
         v31 = *v21;
         v21 += 2;
-        v32 = v28 * v30 - v31 * v29;
-        v33 = v29 * v30 + v28 * v31;
+        v32 = __builtin_fma(v28, v30, -(v31 * v29));
+        v33 = __builtin_fma(v28, v31, v29 * v30);
         *(v17 - 1) = (v26 + v32) * 0.5;
         *v17 = (v27 + v33) * 0.5;
         v17 += 2;
@@ -5898,13 +5894,9 @@ __int64 nn_audio_detail_FftInPlaceProcessRealDoubleCommon(
     }
   }
   else {
-    a5 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(0.5));
     *v11 = (*a2 + a2[(int)v7]) * 0.5;
-    a6 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)COERCE_AS(
-        unsigned long long, (double)((*a2 - a2[(int)v7]) * 0.5)));
-    v11[1] = *(double*)&a6;
+    v11[1] = (*a2 - a2[(int)v7]) * 0.5;
     if ((int)v7 >= 4) {
-      a6 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned long long)(-0.5));
       v34 = &a2[(int)v7 - 1];
       v35 = (__int64)(int)(v7 + ((unsigned int)v7 >> 31)) >> 1;
       v36 = (unsigned int)v7 >> 2;
@@ -5928,8 +5920,8 @@ __int64 nn_audio_detail_FftInPlaceProcessRealDoubleCommon(
         v50 = *(v41 - 1);
         v51 = *v41;
         v41 += 2;
-        v52 = v48 * v50 - v51 * v49;
-        v53 = v49 * v50 + v48 * v51;
+        v52 = __builtin_fma(v48, v50, -(v51 * v49));
+        v53 = __builtin_fma(v48, v51, v49 * v50);
         *(v39 - 1) = (v46 + v52) * 0.5;
         *v39 = (v47 + v53) * 0.5;
         v39 += 2;
@@ -5940,7 +5932,7 @@ __int64 nn_audio_detail_FftInPlaceProcessRealDoubleCommon(
     }
     a3[8] = (int)a3[8] / 2;
     result = nn_audio_detail_FftInPlaceProcessComplexDoubleCommon_plt(
-        a1, v11, a3, a4, a5, a6);
+        a1, v11, a3, a4);
     a3[8] *= 2;
   }
   return result;

@@ -199,7 +199,7 @@ void SdkHr_6642b0(__int64 a1, int a2, unsigned __int64 a3, __int64 a4)
         *(_QWORD*)(a4 + 11280) != (_QWORD)v33) {
       v35 = *v33;
       *(_BYTE*)(a4 + 11448) = 1;
-      *(_QWORD*)a4 += 8 * HIDWORD(v35);
+      *(_QWORD*)a4 += 8ULL * HIDWORD(v35);
       v36 = SdkHr_66eaa0(a4 + 40, SHIDWORD(v35), (__int64)(v33 + 1));
       nvidia_64b2a0(a4 + 11240, a4 + 9648, 512);
       *(_QWORD*)(a4 + 11320) = *(_QWORD*)(a4 + 11280);

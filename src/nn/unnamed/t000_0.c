@@ -174,7 +174,7 @@ __int64 SdkHr_468f40(_QWORD* a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5,
       &SdkData_f38d34, &v27, v26, &v24_.v25, a4 + 8, v24_.v24, &v23, v29, &v30);
   do {
     v18 = nn_os_TimedWaitSystemEvent_plt(
-        (char*)&SdkData_f38d28 + 48 * v30 + 416, 1000000000);
+        (char*)&SdkData_f38d28 + 48ULL * v30 + 416, 1000000000);
   } while ((v18 & 1) == 0);
   if (v17 != 0) {
     v19 = v30;

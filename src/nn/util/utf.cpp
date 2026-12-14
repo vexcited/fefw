@@ -52,7 +52,7 @@ CharacterEncodingResult ConvertUtf8ToUtf16(size_t* pDstCount,
   ptrdiff_t srcRemaining = srcLength;
   uint8_t c = *input;
   int length = Utf8SequenceLength(c);
-  if (srcRemaining < length) {
+  if (static_cast<size_t>(srcRemaining) < static_cast<size_t>(length)) {
     *pDstCount = dstLength - dstRemaining;
     *pSrcCount = srcLength - srcRemaining;
     return CharacterEncodingResult_InvalidFormat;
@@ -124,7 +124,7 @@ CharacterEncodingResult ConvertUtf8ToUtf16(size_t* pDstCount,
     input += length;
     c = *input;
     length = Utf8SequenceLength(c);
-    if (srcRemaining < length) {
+    if (static_cast<size_t>(srcRemaining) < static_cast<size_t>(length)) {
       *pDstCount = dstLength - dstRemaining;
       *pSrcCount = srcLength - srcRemaining;
       return CharacterEncodingResult_InvalidFormat;
@@ -150,7 +150,7 @@ CharacterEncodingResult ConvertUtf8ToUtf32(size_t* pDstCount,
   ptrdiff_t srcRemaining = srcLength;
   uint8_t c = *input;
   int length = Utf8SequenceLength(c);
-  if (srcRemaining < length) {
+  if (static_cast<size_t>(srcRemaining) < static_cast<size_t>(length)) {
     *pDstCount = dstLength - dstRemaining;
     *pSrcCount = srcLength - srcRemaining;
     return CharacterEncodingResult_InvalidFormat;
@@ -210,7 +210,7 @@ CharacterEncodingResult ConvertUtf8ToUtf32(size_t* pDstCount,
     input += length;
     c = *input;
     length = Utf8SequenceLength(c);
-    if (srcRemaining < length) {
+    if (static_cast<size_t>(srcRemaining) < static_cast<size_t>(length)) {
       *pDstCount = dstLength - dstRemaining;
       *pSrcCount = srcLength - srcRemaining;
       return CharacterEncodingResult_InvalidFormat;
