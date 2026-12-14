@@ -700,6 +700,7 @@ fff0,88,verified,src/movie/detail/movie_video_decoder_event_manager.cpp,_ZN5movi
 2ffe0,2440,verified,src/opus/celt/unplaced_4.c,opus_celt_2ffe0
 30a20,952,verified,src/opus/celt/celt_encoder.c,compute_mdcts
 30f00,1448,disputed,src/opus/celt/unplaced_9.c,opus_celt_30f00
+314e0,7184,verified,src/opus/celt/celt_encoder_impl.c,celt_encoder_2dac20
 333a0,3152,verified,src/opus/celt/celt_encoder_impl2.c,tf_analysis
 34060,3040,verified,src/opus/celt/celt_encoder.c,alloc_trim_analysis
 34f60,480,verified,src/opus/celt/celt_encoder.c,opus_custom_encoder_ctl
@@ -818,6 +819,7 @@ fff0,88,verified,src/movie/detail/movie_video_decoder_event_manager.cpp,_ZN5movi
 561d0,104,verified,src/opus/silk/lin2log.c,silk_lin2log
 56240,100,verified,src/opus/silk/log2lin.c,silk_log2lin
 562c0,612,verified,src/opus/silk/process_NLSFs.c,silk_process_NLSFs
+56540,1612,verified,src/opus/silk/quant_LTP_gains.c,silk_quant_LTP_gains
 56bc0,788,verified,src/opus/silk/resampler_impl2.c,silk_resampler_init
 56f70,344,verified,src/opus/silk/resampler.c,silk_resampler
 570e0,424,verified,src/opus/silk/unplaced_2.c,opus_silk_570e0
@@ -875,6 +877,7 @@ fff0,88,verified,src/movie/detail/movie_video_decoder_event_manager.cpp,_ZN5movi
 66870,432,verified,src/opus/src/opus_decoder.c,opus_decoder_init
 66a20,336,verified,src/opus/src/opus_decoder.c,opus_decoder_create
 66b80,788,verified,src/opus/src/opus_decoder.c,opus_decode_native
+66f00,2624,verified,src/opus/src/unplaced_5.c,opus_src_30f260
 67c50,72,verified,src/opus/src/opus_decoder.c,opus_packet_get_bandwidth
 67ca0,20,verified,src/opus/src/opus_decoder.c,opus_packet_get_nb_channels
 67cc0,60,verified,src/opus/src/unplaced_11.c,opus_67cc0
