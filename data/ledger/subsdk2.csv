@@ -703,7 +703,7 @@ fff0,88,verified,src/movie/detail/movie_video_decoder_event_manager.cpp,_ZN5movi
 333a0,3152,verified,src/opus/celt/celt_encoder_impl2.c,tf_analysis
 34060,3040,verified,src/opus/celt/celt_encoder.c,alloc_trim_analysis
 34f60,480,verified,src/opus/celt/celt_encoder.c,opus_custom_encoder_ctl
-35700,840,disputed,src/opus/celt/unplaced_8.c,opus_celt_35700
+35700,1412,verified,src/opus/celt/unplaced_8.c,opus_celt_35700
 35cc0,852,verified,src/opus/celt/celt_lpc_impl.c,celt_fir_c
 360c0,460,verified,src/opus/celt/celt_lpc.c,xcorr_kernel_c
 36a60,1620,verified,src/opus/celt/celt_lpc_impl.c,_celt_autocorr

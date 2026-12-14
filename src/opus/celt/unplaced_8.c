@@ -83,13 +83,13 @@ __int64 opus_celt_35700(__int64 a1, signed int* a2, int a3)
     int* v75;
     __int64 v76;
     __int64 v77;
+    _QWORD v78[10];
   } f_;
-  _QWORD v78[10];
 
   v3 = *a2;
   f_.v75 = a2;
   f_.v76 = 0;
-  memset(v78, 0, sizeof(v78));
+  memset(f_.v78, 0, sizeof(f_.v78));
   f_.v77 = 0;
   result = memset_plt((__int64)&f_.v76, 0, 4LL * a3);
   if (v3 != 0) {
@@ -275,7 +275,7 @@ LABEL_31:
       goto LABEL_38;
     }
     v62 = 0;
-    v63 = v78;
+    v63 = (_DWORD*)f_.v78;
     v64 = (_WORD*)(a1 + 8);
     do {
       v62 -= 8;

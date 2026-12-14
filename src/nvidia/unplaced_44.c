@@ -1244,13 +1244,13 @@ unsigned __int8* nvidia_c0ac0(_QWORD** a1, _QWORD* a2, unsigned __int8* a3,
   _QWORD** v54;
   unsigned __int8* v55;
   char* v56;
-  char v58;
+  char v58[100];
 
   v10 = a3;
   v13 = (a4 - a3) >> 3;
   v14 = 0xAAAAAAAAAAAAAAABLL * v13;
   if (0xAAAAAAAAAAAAAAABLL * v13 < 0x65) {
-    v56 = &v58;
+    v56 = v58;
     v52 = a6;
     v53 = 0;
     if (a3 != a4) {
