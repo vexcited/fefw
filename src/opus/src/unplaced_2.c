@@ -14,7 +14,7 @@ _DWORD* opus_70140(_DWORD* a1, __int64 a2, __int64 a3, int a4, int a5,
                    int* a11, __int64 a12);
 unsigned __int64
 opus_73380(void (*a1)(__int64, char*, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD),
-           __int64 a2, int* a3, _DWORD* a4, int a5, unsigned int a6,
+           __int64 a2, int* a3, int* a4, int a5, unsigned int a6,
            unsigned int a7, int a8, unsigned int a9, int a10);
 __int64 opus_738c0(__int64 result, __int64 a2, __int64 a3);
 
@@ -298,9 +298,11 @@ _DWORD* opus_70140(_DWORD* a1, __int64 a2, __int64 a3, int a4, int a5,
         v82 = v79[9];
         v83 = v80[5];
         v84 = a1 + 1906;
-        v85 = 0x1.99999a0000000p-4f;
-        if (v82 >= 0x1.99999a0000000p-4f) {
-          v85 = v79[9];
+        if (v82 < 0x1.99999a0000000p-4f) {
+          v85 = 0x1.99999a0000000p-4f;
+        }
+        else {
+          v85 = v82;
         }
         if (v76 == 100) {
           v86 = 0;
@@ -327,19 +329,16 @@ _DWORD* opus_70140(_DWORD* a1, __int64 a2, __int64 a3, int a4, int a5,
               break;
             }
             v90 = *(float*)&a1[16 * (__int64)v78 + 1910];
-            if ((float)((float)(v87 + (float)((float)(v82 - v90) *
-                                              -0x1.4000000000000p+3f)) /
-                        v85) < v88) {
-              v88 = (float)(v87 + (float)((float)(v82 - v90) *
-                                          -0x1.4000000000000p+3f)) /
-                    v85;
-            }
-            if ((float)((float)(v87 + (float)((float)(v82 - v90) *
-                                              0x1.4000000000000p+3f)) /
-                        v85) > v89) {
-              v89 = (float)(v87 + (float)((float)(v82 - v90) *
-                                          0x1.4000000000000p+3f)) /
-                    v85;
+            {
+              float d_ = v82 - v90;
+              float lo_ = __builtin_fmaf(d_, -0x1.4000000000000p+3f, v87) / v85;
+              float hi_ = __builtin_fmaf(d_, 0x1.4000000000000p+3f, v87) / v85;
+              if (lo_ < v88) {
+                v88 = lo_;
+              }
+              if (hi_ > v89) {
+                v89 = hi_;
+              }
             }
             if (v90 < 0x1.99999a0000000p-4f) {
               v90 = 0x1.99999a0000000p-4f;
@@ -357,18 +356,8 @@ _DWORD* opus_70140(_DWORD* a1, __int64 a2, __int64 a3, int a4, int a5,
         }
         v92 = v87 / v85;
         *(float*)(v117 + 20) = v92;
-        if (v92 >= v88) {
-          v93 = v88;
-        }
-        else {
-          v93 = v92;
-        }
-        if (v92 <= v89) {
-          v94 = v89;
-        }
-        else {
-          v94 = v92;
-        }
+        v93 = (v92 < v88) ? v92 : v88;
+        v94 = (v92 > v89) ? v92 : v89;
         v95 = fmaxf(v93, 0x0.0p+0f);
         v96 = fminf(v94, 0x1.0000000000000p+0f);
         if (v14 <= 9) {
@@ -393,48 +382,32 @@ _DWORD* opus_70140(_DWORD* a1, __int64 a2, __int64 a3, int a4, int a5,
                   v104 = 99;
                 }
                 v105 = *(float*)&v84[16 * (__int64)v104];
-                if (v98 >= v105) {
-                  v98 = *(float*)&v84[16 * (__int64)v104];
-                }
-                if (v99 <= v105) {
-                  v99 = *(float*)&v84[16 * (__int64)v104];
-                }
+                v98 = (v98 < v105) ? v98 : v105;
+                v99 = (v99 > v105) ? v99 : v105;
                 v56 = __OFSUB__(v104, 1);
                 v106 = v104 - 1;
                 if (v106 < 0 != v56) {
                   v106 = 99;
                 }
                 v107 = *(float*)&v84[16 * (__int64)v106];
-                if (v98 >= v107) {
-                  v98 = *(float*)&v84[16 * (__int64)v106];
-                }
-                if (v99 <= v107) {
-                  v99 = *(float*)&v84[16 * (__int64)v106];
-                }
+                v98 = (v98 < v107) ? v98 : v107;
+                v99 = (v99 > v107) ? v99 : v107;
                 v56 = __OFSUB__(v106, 1);
                 v108 = v106 - 1;
                 if (v108 < 0 != v56) {
                   v108 = 99;
                 }
                 v109 = *(float*)&v84[16 * (__int64)v108];
-                if (v98 >= v109) {
-                  v98 = *(float*)&v84[16 * (__int64)v108];
-                }
-                if (v99 <= v109) {
-                  v99 = *(float*)&v84[16 * (__int64)v108];
-                }
+                v98 = (v98 < v109) ? v98 : v109;
+                v99 = (v99 > v109) ? v99 : v109;
                 v56 = __OFSUB__(v108, 1);
                 v24 = v108 - 1;
                 if (v24 < 0 != v56) {
                   v24 = 99;
                 }
                 v110 = *(float*)&v84[16 * (__int64)v24];
-                if (v98 >= v110) {
-                  v98 = *(float*)&v84[16 * (__int64)v24];
-                }
-                if (v99 <= v110) {
-                  v99 = *(float*)&v84[16 * (__int64)v24];
-                }
+                v98 = (v98 < v110) ? v98 : v110;
+                v99 = (v99 > v110) ? v99 : v110;
                 v103 -= 4;
               } while (v103 != 0);
             }
@@ -448,25 +421,21 @@ _DWORD* opus_70140(_DWORD* a1, __int64 a2, __int64 a3, int a4, int a5,
                 v24 = 99;
               }
               v111 = *(float*)&v84[16 * (__int64)v24];
-              if (v98 >= v111) {
-                v98 = *(float*)&v84[16 * (__int64)v24];
-              }
-              if (v99 <= v111) {
-                v99 = *(float*)&v84[16 * (__int64)v24];
-              }
+              v98 = (v98 < v111) ? v98 : v111;
+              v99 = (v99 > v111) ? v99 : v111;
             }
           }
-          v112 = v98 + (float)(v82 * -0x1.99999a0000000p-4f);
+          v112 = __builtin_fmaf(v82, -0x1.99999a0000000p-4f, v98);
           if (v112 < 0x0.0p+0f) {
             v112 = 0x0.0p+0f;
           }
           v113 = v112 - v95;
-          v114 = v99 + (float)(v82 * 0x1.99999a0000000p-4f);
+          v114 = __builtin_fmaf(v82, 0x1.99999a0000000p-4f, v99);
           if (v114 > 0x1.0000000000000p+0f) {
             v114 = 0x1.0000000000000p+0f;
           }
-          v115 = (float)((float)v14 * -0x1.99999a0000000p-4f) +
-                 0x1.0000000000000p+0f;
+          v115 = __builtin_fmaf((float)v14, -0x1.99999a0000000p-4f,
+                                0x1.0000000000000p+0f);
           v95 = v95 + (float)(v115 * v113);
           v96 = v96 + (float)(v115 * (float)(v114 - v96));
         }
@@ -656,7 +625,7 @@ _DWORD* opus_70140(_DWORD* a1, __int64 a2, __int64 a3, int a4, int a5,
 unsigned __int64
 
 opus_73380(void (*a1)(__int64, char*, _QWORD, _QWORD, _QWORD, _QWORD, _QWORD),
-           __int64 a2, int* a3, _DWORD* a4, int a5, unsigned int a6,
+           __int64 a2, int* a3, int* a4, int a5, unsigned int a6,
            unsigned int a7, int a8, unsigned int a9, int a10)
 {
   unsigned int v12;
@@ -812,16 +781,16 @@ LABEL_22:
         v34 = *(v32 - 1);
         v35 = a4[1];
         --v31;
-        v36 = (unsigned __int64)(19904LL * (v34 - *a4)) >> 15;
+        v36 = (unsigned __int64)(19904LL * (int)(v34 - *a4)) >> 15;
         v37 = *a4 + v36;
         v38 = *v32;
         v32 += 2;
-        v39 = (unsigned __int64)(4936LL * (v38 - v35)) >> 15;
+        v39 = (unsigned __int64)(4936LL * (int)(v38 - v35)) >> 15;
         *a4 = v34 + v36;
         a4[1] = v38 + v39;
         v40 = a4[2];
         v41 = v37 + v35 + v39;
-        v42 = (unsigned __int64)(4936LL * -(v38 + v40)) >> 15;
+        v42 = (unsigned __int64)(4936LL * (int)-(v38 + v40)) >> 15;
         v33 += (v37 + v40 + (int)v42) * (__int64)(v37 + v40 + (int)v42);
         a4[2] = v42 - v38;
         *a3++ = v41 >> 1;
@@ -917,22 +886,24 @@ LABEL_22:
       v69 = a4[1];
       v66 -= 2;
       v70 = v69 + *a4;
-      v71 = (unsigned __int64)(19904LL * (v67 - *a4)) >> 15;
-      v72 = (unsigned __int64)(4936LL * (v68 - v69)) >> 15;
+      v71 = (unsigned __int64)(19904LL * (int)(v67 - *a4)) >> 15;
+      v72 = (unsigned __int64)(4936LL * (int)(v68 - v69)) >> 15;
       *a4 = v67 + v71;
       a4[1] = v68 + v72;
-      a4[2] = ((unsigned __int64)(4936LL * -(v68 + a4[2])) >> 15) - v68;
+      a4[2] =
+          ((unsigned __int64)(4936LL * (int)-(v68 + a4[2])) >> 15) - v68;
       *(v65 - 1) = (v70 + (int)v71 + (int)v72) >> 1;
       v73 = *v64;
       v74 = v64[1];
       v64 += 4;
       LODWORD(v72) = a4[1];
       v75 = v72 + *a4;
-      v76 = (unsigned __int64)(19904LL * (v73 - *a4)) >> 15;
-      v77 = (unsigned __int64)(4936LL * (v74 - (int)v72)) >> 15;
+      v76 = (unsigned __int64)(19904LL * (int)(v73 - *a4)) >> 15;
+      v77 = (unsigned __int64)(4936LL * (int)(v74 - (int)v72)) >> 15;
       *a4 = v73 + v76;
       a4[1] = v74 + v77;
-      a4[2] = ((unsigned __int64)(4936LL * -(v74 + a4[2])) >> 15) - v74;
+      a4[2] =
+          ((unsigned __int64)(4936LL * (int)-(v74 + a4[2])) >> 15) - v74;
       *v65 = (v75 + (int)v76 + (int)v77) >> 1;
       v65 += 2;
     } while (-(__int64)((v43 >> 1) & 0x7FFFFFFE) != v66);
@@ -944,13 +915,14 @@ LABEL_22:
     v79 = a4[1];
     v80 = *(_DWORD*)v78;
     LODWORD(v78) = *((_DWORD*)v78 + 1);
-    v81 = (unsigned __int64)(19904LL * (v80 - *a4)) >> 15;
+    v81 = (unsigned __int64)(19904LL * (int)(v80 - *a4)) >> 15;
     v82 = v79 + *a4 + v81;
-    v83 = (unsigned __int64)(4936LL * ((int)v78 - v79)) >> 15;
+    v83 = (unsigned __int64)(4936LL * (int)((int)v78 - v79)) >> 15;
     *a4 = v80 + v81;
     a4[1] = (_DWORD)v78 + v83;
     a4[2] =
-        ((unsigned __int64)(4936LL * (-a4[2] - (int)v78)) >> 15) - (_DWORD)v78;
+        ((unsigned __int64)(4936LL * (int)(-a4[2] - (int)v78)) >> 15) -
+        (_DWORD)v78;
     a3[v63] = (v82 + (int)v83) >> 1;
   }
   return result;
