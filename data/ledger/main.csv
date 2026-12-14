@@ -85335,10 +85335,10 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1905ba0,648,verified,src/game/unnamed/b026_0.c,GameHr_1905ba0
 1905e40,1084,verified,src/game/unnamed/b026_0.c,GameHr_1905e40
 1906290,260,verified,src/ui/text/text_selector.c,TextSelector_Unknown2
-19063a0,2320,verified,src/ui/text/text_selector.c,TextSelector_19063a0
+19063a0,3684,verified,src/ui/text/text_selector.c,TextSelector_19063a0
 1907320,56,verified,src/ui/text/text_selector.c,TextSelector_Destructor
 1907360,112,verified,src/ui/text/text_selector.c,TextSelector_Unknown4
-19073e0,1868,verified,src/ui/text/text_selector.c,TextSelector_19073e0
+19073e0,2180,verified,src/ui/text/text_selector.c,TextSelector_19073e0
 1907d20,508,verified,src/ui/text/text_selector.c,TextSelector_1907d20
 1907f20,744,verified,src/ui/text/text_selector.c,TextSelector_1907f20
 1908340,140,verified,src/ui/text/text_selector.c,TextSelector_Unknown3
