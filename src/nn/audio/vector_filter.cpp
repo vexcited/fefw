@@ -46,10 +46,12 @@ float32x4x2_t Multiply(const float* first, const float* second) {
   const float32x4x2_t b = vld2q_f32(second);
   float32x4x2_t result;
 
-  result.val[0] = vmlsq_f32(vmulq_f32(a.val[0], b.val[0]), b.val[1],
-    a.val[1]);
-  result.val[1] = vmlaq_f32(vmulq_f32(a.val[1], b.val[0]), b.val[1],
-    a.val[0]);
+  float32x4_t re = vmulq_f32(a.val[0], b.val[0]);
+  float32x4_t im = vmulq_f32(a.val[1], b.val[0]);
+  __asm__("fmls %0.4s, %1.4s, %2.4s" : "+w"(re) : "w"(b.val[1]), "w"(a.val[1]));
+  __asm__("fmla %0.4s, %1.4s, %2.4s" : "+w"(im) : "w"(b.val[1]), "w"(a.val[0]));
+  result.val[0] = re;
+  result.val[1] = im;
 
   return result;
 }

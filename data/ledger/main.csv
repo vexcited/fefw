@@ -18449,7 +18449,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 665010,56,verified,src/game/unnamed/b004_1.c,GameHr_665010
 665060,388,verified,src/game/unnamed/b004_1.c,GameHr_665060
 665250,144,verified,src/game/unnamed/b004_2.c,GameHr_665250
-6652e0,496,disputed,src/game/unnamed/b004_1.c,GameHr_6652e0
+6652e0,496,verified,src/game/unnamed/b004_1.c,GameHr_6652e0
 665510,180,verified,src/game/unplaced_23.c,game_665510
 6655d0,80,verified,src/game/unnamed/b004_1.c,GameHr_6655d0
 665620,72,verified,src/game/unnamed/b004_1.c,GameHr_665620
@@ -28842,7 +28842,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 9a1400,1092,verified,src/game/unnamed/b008_0.c,GameHr_9a1400
 9a18e0,924,verified,src/game/unnamed/b008_0.c,GameHr_9a18e0
 9a1d00,2200,verified,src/game/game_record.c,GameRecord_9a1d00
-9a2630,532,disputed,src/game/unnamed/r002_1.c,GameHr_9a2630
+9a2630,532,verified,src/game/unnamed/r002_1.c,GameHr_9a2630
 9a2850,80,verified,src/game/unnamed/b008_0.c,GameHr_9a2850
 9a28a0,64,verified,src/game/unnamed/b008_0.c,GameHr_9a28a0
 9a28e0,2200,verified,src/game/unplaced_2.c,game_9a28e0

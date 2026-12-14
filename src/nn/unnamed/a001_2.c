@@ -669,7 +669,7 @@ LABEL_47:
   return result;
 }
 
-long double SdkHr_6890f0(__int64* a1)
+void SdkHr_6890f0(__int64* a1)
 {
   __int64 v1;
   int v2;
@@ -691,7 +691,6 @@ long double SdkHr_6890f0(__int64* a1)
   int v18;
   __int64 v19;
   int v20;
-  long double result;
   unsigned __int64 v22;
   int v23;
   __int64 v24;
@@ -816,8 +815,6 @@ long double SdkHr_6890f0(__int64* a1)
   *(_DWORD*)(v25 - 8) = HIDWORD(v24);
   *(_DWORD*)(v25 - 4) = v24;
   *(_QWORD*)(*a1 + 11240) = v25 + 88;
-  *(_OWORD*)&result = 0u;
-  return result;
 }
 
 __int64 SdkHr_694e60(__int64 result, int a2, __int64 a3)

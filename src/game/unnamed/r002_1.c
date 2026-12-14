@@ -386,7 +386,7 @@ float GameHr_9a2630(float* a1, float* a2, char a3, char a4)
     a1[2] = v14 + a1[2];
     goto LABEL_34;
   }
-  if (v5 >= 1.0) {
+  if (!(v5 < 1.0)) {
     v14 = v5 + -1.0;
     goto LABEL_33;
   }

@@ -10808,7 +10808,9 @@ void GameHr_6652e0(__int64 a1)
   game_874800_alt1((__int64*)&v18_.v18, 1, v5);
   v6 = v18_.v19;
   v26_.v26[0] = 4;
-  LOWORD(v26_.v27) = 0;
+  v26_.v27 = 0;
+  v26_.v28 = 0;
+  v26_.v29 = 0;
   if ((unsigned __int64)v18_.v19 >= v18_.v20) {
     v18_.v19 =
         (_BYTE*)GameRoutine_87a4e0_alt1((__int64*)&v18_.v18, (__int64)v26_.v26);

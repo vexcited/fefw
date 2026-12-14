@@ -11073,7 +11073,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 2a2560,1788,verified,src/nn/audio/vector_ramp.cpp,_ZN2nn5audio4util8internal25VecMacRampedFloatingPointIfTnPNSt3__19enable_ifIXsr3std17is_floating_pointIT_EE5valueEvE4typeELPv0EEES6_PS6_PKS6_S6_S6_ib
 2a2d20,3360,verified,src/nn/audio/vector_mix.cpp,_ZN2nn5audio4util14VecWideningMixIisEEvPT_PrKPKT0_S7_iib
 2a3bc0,4816,verified,src/nn/audio/vector_mix.cpp,_ZN2nn5audio4util6VecMixIisLi12EEEvPT0_PrKPKS3_S6_iiPT_
-2a4f80,552,disputed,src/nn/audio/vector_filter.cpp,_ZN2nn5audio4util18VecComplexMultiplyIfEEvPT_PKS3_S6_i
+2a4f80,552,verified,src/nn/audio/vector_filter.cpp,_ZN2nn5audio4util18VecComplexMultiplyIfEEvPT_PKS3_S6_i
 2a52c0,1608,verified,src/nn/audio/vector_filter.cpp,_ZN2nn5audio4util6VecSosIfEEvPT_PKS3_S6_S4_i
 2a5920,388,verified,src/nn/audio/vector_fill.cpp,_ZN2nn5audio4util9VecIsZeroIsEEbPKT_i
 2a5ac0,396,verified,src/nn/audio/vector_fill.cpp,_ZN2nn5audio4util9VecIsZeroIiEEbPKT_i
@@ -18691,7 +18691,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 53b430,20,verified,src/nandroid/libstagefright/mpeg2ts/ATSParser.cpp,_ZNK8nandroid6VectorIiE15do_move_forwardEPvPKvm
 53b450,20,verified,src/nandroid/libstagefright/mpeg2ts/ATSParser.cpp,_ZNK8nandroid6VectorIiE16do_move_backwardEPvPKvm
 53b480,348,verified,src/nandroid/libstagefright/mpeg2ts/ATSParser_impl.c,ATSParser_53b480
-53b5e0,580,disputed,src/nandroid/libstagefright/mpeg2ts/ATSParser_impl.c,ATSParser_53b5e0
+53b5e0,728,verified,src/nandroid/libstagefright/mpeg2ts/ATSParser_impl.c,ATSParser_53b5e0
 53b960,1124,verified,src/nandroid/libstagefright/mpeg2ts/ATSParser_impl.c,ATSParser_53b960
 53bec0,576,verified,src/nandroid/libstagefright/mpeg2ts/ATSParser_impl.c,std___1___tree___assign_multi
 53c140,252,verified,src/nandroid/libstagefright/mpeg2ts/ATSParser_impl.c,ATSParser_53c140
@@ -27176,7 +27176,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 688dc0,124,verified,src/nn/unnamed/s004_1.c,SdkHr_688dc0
 688e40,220,verified,src/nn/unnamed/s004_1.c,SdkHr_688e40
 688f20,456,verified,src/nn/unnamed/s004_1.c,SdkHr_688f20
-6890f0,508,disputed,src/nn/unnamed/a001_2.c,SdkHr_6890f0
+6890f0,508,verified,src/nn/unnamed/a001_2.c,SdkHr_6890f0
 6892f0,268,verified,src/nn/unnamed/s004_1.c,SdkHr_6892f0
 689400,348,verified,src/nn/unnamed/s004_1.c,SdkHr_689400
 689560,424,verified,src/nn/unnamed/s004_1.c,SdkHr_689560

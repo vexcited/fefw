@@ -1561,8 +1561,8 @@ __int64* ATSParser_53b5e0(__int64* result, __int64 a2, __int64 a3,
           v26 = a2 + v24;
           v27 = v6 + v24;
           v28 = *(_QWORD*)(a2 + v24);
-          *(_DWORD*)(v27 + 8) = *(_DWORD*)(a2 + v24 + 8);
-          *(_QWORD*)v27 = v28;
+          *(volatile _DWORD*)(v27 + 8) = *(_DWORD*)(a2 + v24 + 8);
+          *(volatile _QWORD*)v27 = v28;
           if (v6 != a2) {
             std_tree_assign_multi_plt(v27 + 16, *(_QWORD*)(v26 + 16), v26 + 24);
             result = (__int64*)(v27 + 48);
@@ -1589,8 +1589,8 @@ __int64* ATSParser_53b5e0(__int64* result, __int64 a2, __int64 a3,
           }
           v25 = *(_DWORD*)(v26 + 72);
           v24 += 80;
-          *(_DWORD*)(v27 + 75) = *(_DWORD*)(v26 + 75);
-          *(_DWORD*)(v27 + 72) = v25;
+          *(volatile _DWORD*)(v27 + 75) = *(_DWORD*)(v26 + 75);
+          *(volatile _DWORD*)(v27 + 72) = v25;
         } while (v26 + 80 != a3);
         v14 = v9[1];
         v6 += v24;
@@ -1614,8 +1614,8 @@ __int64* ATSParser_53b5e0(__int64* result, __int64 a2, __int64 a3,
           v18 = a2 + v16;
           v19 = v6 + v16;
           v20 = *(_QWORD*)(a2 + v16);
-          *(_DWORD*)(v19 + 8) = *(_DWORD*)(a2 + v16 + 8);
-          *(_QWORD*)v19 = v20;
+          *(volatile _DWORD*)(v19 + 8) = *(_DWORD*)(a2 + v16 + 8);
+          *(volatile _QWORD*)v19 = v20;
           if (v6 != a2) {
             std_tree_assign_multi_plt(v19 + 16, *(_QWORD*)(v18 + 16), v18 + 24);
             v21 = (_QWORD*)(v19 + 48);
@@ -1642,8 +1642,8 @@ __int64* ATSParser_53b5e0(__int64* result, __int64 a2, __int64 a3,
           }
           v17 = *(_DWORD*)(v18 + 72);
           v16 += 80;
-          *(_DWORD*)(v19 + 75) = *(_DWORD*)(v18 + 75);
-          *(_DWORD*)(v19 + 72) = v17;
+          *(volatile _DWORD*)(v19 + 75) = *(_DWORD*)(v18 + 75);
+          *(volatile _DWORD*)(v19 + 72) = v17;
         } while (v18 + 80 != v15);
         v14 = v9[1];
       }
