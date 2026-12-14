@@ -1868,7 +1868,7 @@ fcc0,1900,verified,src/nvidia/unnamed/c000_0.c,CudaDriverHr_fcc0
 6f3d0,760,disputed,src/nvidia/cuda_driver_unplaced_3.c,cuda_driver_6f3d0
 6f720,344,verified,src/nvidia/unplaced_27.c,nvidia_6f720
 6f880,796,verified,src/nvidia/unnamed/c000_2.c,CudaDriverHr_6f880
-6fbb0,324,disputed,src/nvidia/unplaced_24.c,nvidia_6fbb0
+6fbb0,324,verified,src/nvidia/unplaced_24.c,nvidia_6fbb0
 6fd00,152,verified,src/nvidia/unnamed/c000_2.c,CudaDriverHr_6fd00
 6fda0,8,verified,src/nvidia/cuda_driver_stubs.cpp,_Z20CudaDriverStub_6fda0v
 6fdb0,196,verified,src/nvidia/unnamed/c000_2.c,CudaDriverHr_6fdb0

@@ -79,7 +79,7 @@ _QWORD* nn_movie_4c5920(_QWORD* result, unsigned __int64* a2, __int64 a3,
         goto LABEL_13;
       }
     LABEL_20:
-      v18 = (_QWORD*)nn_movie_detail_AllocateMemory(40, (_QWORD**)result[2]);
+      v18 = (_QWORD*)nn_movie_detail_AllocateMemory(40, (_QWORD**)v9[2]);
       v19 = *v8;
       *v18 = 0;
       v18[1] = 0;

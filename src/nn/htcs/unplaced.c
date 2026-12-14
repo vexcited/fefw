@@ -162,7 +162,8 @@ nn_htcs_CreateHtcsManagerByHipc_490cb0(PSEUDO_X8 x8_, __int64 a1, __int64 a2)
     *(_DWORD*)(v10 + 40) = 1;
     *(_BYTE*)(v10 + 8) = 1;
     *(_QWORD*)v10 = nn_sf_hipc_client_AddDomainProxyReference_ptr;
-    *(_QWORD*)(v10 + 32) = &nn_sf_hipc_client_GetDomainProxyOwner_ptr;
+    *(_QWORD*)(v10 + 32) =
+        (char*)nn_sf_hipc_client_AddDomainProxyReference_ptr + 0xd0;
   }
   *a3 = v10;
   nn_os_SdkMutexType_Lock_plt(a2 + 24);

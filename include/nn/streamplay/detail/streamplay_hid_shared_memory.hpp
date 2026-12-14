@@ -42,12 +42,14 @@ enum ControllerColorStatus : uint32_t {
 
 struct ControllerColorState {
   ControllerColorStatus status;
+  uint32_t padding;
   hid::NpadControllerColor color;
   int64_t samplingNumber;
 };
 
 struct DualControllerColorState {
   ControllerColorStatus status;
+  uint32_t padding;
   hid::NpadControllerColor left;
   hid::NpadControllerColor right;
   int64_t samplingNumber;

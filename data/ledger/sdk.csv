@@ -15507,8 +15507,8 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 490a50,24,verified,src/nn/gs/gs_sdk_state.cpp,_ZN2nn3gsv14GetUserSessionEv
 490a70,140,verified,src/nn/gs/unplaced_7.c,nn_gs_490a70
 490bb0,24,verified,src/nn/unnamed/s001_1.c,SdkHr_490bb0
-490bd0,212,disputed,src/nn/htcs/unplaced.c,nn_htcs_CreateHtcsManagerByHipc_490bd0
-490cb0,328,disputed,src/nn/htcs/unplaced.c,nn_htcs_CreateHtcsManagerByHipc_490cb0
+490bd0,212,verified,src/nn/htcs/unplaced.c,nn_htcs_CreateHtcsManagerByHipc_490bd0
+490cb0,328,verified,src/nn/htcs/unplaced.c,nn_htcs_CreateHtcsManagerByHipc_490cb0
 490e00,144,verified,src/nn/unnamed/s001_1.c,SdkHr_490e00
 490e90,12,verified,src/nn/tma/tma_proxy.cpp,_ZN2nn2sf4cmif6client6detail13CmifProxyImplINS_3tma7ISocketENS0_4hipc6client18Hipc2ProxyKindBaseILNS7_6detail11MessageTypeE6EEENS0_25StatelessAllocationPolicyINS0_22ExpHeapStaticAllocatorILm16384ENS_4htcs25CreateTmaManagerByHipcTagEEEEES6_NS3_19ProcessModifierImplINS2_21DefaultProxyFilterTagEEEE5CloseENS0_3OutIivEESO_
 490ea0,16,verified,src/nn/sdk_trivial_thunks2.cpp,_Z14SdkStub_490ea0mmmj
@@ -16909,7 +16909,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 4c5830,64,verified,src/nn/movie/detail/movie_thread_manager.cpp,_ZN2nn5movie6detail13ThreadManager27_IsStackAllocatorConfiguredEv
 4c5870,92,verified,src/nn/movie/detail/movie_thread_manager.cpp,_ZN2nn5movie6detail13ThreadManager14_StackAllocateEmm
 4c58d0,64,verified,src/nn/movie/detail/movie_thread_manager.cpp,_ZN2nn5movie6detail13ThreadManager10_StackFreeEPv
-4c5920,320,disputed,src/nn/movie/unplaced.c,nn_movie_4c5920
+4c5920,320,verified,src/nn/movie/unplaced.c,nn_movie_4c5920
 4c5aa0,80,verified,src/nn/movie/unplaced.c,nn_movie_4c5aa0
 4c5af0,120,verified,src/nn/movie/unplaced.c,nn_movie_4c5af0
 4c5b70,48,verified,src/nn/movie/movie_media_lifetime.cpp,_ZN2nn5movie17HlsMediaExtractorC2Ev
@@ -27083,7 +27083,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 681930,108,verified,src/nn/unnamed/s004_0.c,SdkHr_681930
 6819a0,348,verified,src/nn/unnamed/a001_2.c,SdkHr_6819a0
 681b00,68,verified,src/nn/unnamed/s004_1.c,SdkHr_681b00
-681b60,264,disputed,src/nn/unnamed/t002_0.c,SdkHr_681b60
+681b60,264,verified,src/nn/unnamed/t002_0.c,SdkHr_681b60
 681c70,48,verified,src/nn/unnamed/s004_1.c,SdkHr_681c70
 681ca0,520,verified,src/nn/unplaced_4.c,nn_681ca0
 681ec0,148,verified,src/nn/unnamed/s004_1.c,SdkHr_681ec0
@@ -31227,8 +31227,8 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 769d40,844,verified,src/nn/streamplay/detail/streamplay_hid_shared_memory_accessor.cpp,_ZNK2nn10streamplay6detail23HidSharedMemoryAccessor25GetGuestTouchScreenStatesILm16EEEiPNS0_21GuestTouchScreenStateIXT_EEEiNS0_7GuestIdE
 769de0,8,verified,src/nn/streamplay/detail/streamplay_hid_shared_memory_accessor.cpp,_ZN2nn10streamplay6detail23HidSharedMemoryAccessorC2EPKNS1_21HidSharedMemoryFormatE
 769df0,92,verified,src/nn/streamplay/detail/streamplay_hid_shared_memory_accessor.cpp,_ZNK2nn10streamplay6detail23HidSharedMemoryAccessor19GetGuestPadStyleSetERKNS0_10GuestPadIdE
-769e60,320,disputed,src/nn/streamplay/detail/streamplay_hid_shared_memory_accessor.cpp,_ZNK2nn10streamplay6detail23HidSharedMemoryAccessor26GetGuestPadControllerColorEPNS_3hid19NpadControllerColorERKNS0_10GuestPadIdE
-76a000,308,disputed,src/nn/streamplay/detail/streamplay_hid_shared_memory_accessor.cpp,_ZNK2nn10streamplay6detail23HidSharedMemoryAccessor26GetGuestPadControllerColorEPNS_3hid19NpadControllerColorES5_RKNS0_10GuestPadIdE
+769e60,344,verified,src/nn/streamplay/detail/streamplay_hid_shared_memory_accessor.cpp,_ZNK2nn10streamplay6detail23HidSharedMemoryAccessor26GetGuestPadControllerColorEPNS_3hid19NpadControllerColorERKNS0_10GuestPadIdE
+76a000,336,verified,src/nn/streamplay/detail/streamplay_hid_shared_memory_accessor.cpp,_ZNK2nn10streamplay6detail23HidSharedMemoryAccessor26GetGuestPadControllerColorEPNS_3hid19NpadControllerColorES5_RKNS0_10GuestPadIdE
 76a1a0,364,verified,src/nn/streamplay/detail/streamplay_hid_shared_memory_accessor.cpp,_ZNK2nn10streamplay6detail23HidSharedMemoryAccessor17GetGuestPadStatesEPNS0_13GuestPadStateINS_3hid16NpadFullKeyStateEEEiRKNS0_10GuestPadIdE
 76a340,364,verified,src/nn/streamplay/detail/streamplay_hid_shared_memory_accessor.cpp,_ZNK2nn10streamplay6detail23HidSharedMemoryAccessor17GetGuestPadStatesEPNS0_13GuestPadStateINS_3hid17NpadHandheldStateEEEiRKNS0_10GuestPadIdE
 76a4e0,364,verified,src/nn/streamplay/detail/streamplay_hid_shared_memory_accessor.cpp,_ZNK2nn10streamplay6detail23HidSharedMemoryAccessor17GetGuestPadStatesEPNS0_13GuestPadStateINS_3hid16NpadJoyDualStateEEEiRKNS0_10GuestPadIdE
@@ -31741,8 +31741,8 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 78ff50,116,verified,src/musl/src/complex/cpow.c,cpow
 78ffd0,116,verified,src/musl/src/complex/cpowf.c,cpowf
 790050,212,verified,src/musl/src/complex/cpowl.c,cpowl
-790130,36,disputed,src/musl/src/complex/cproj.c,cproj
-790180,36,disputed,src/musl/src/complex/cprojf.c,cprojf
+790130,76,verified,src/musl/src/complex/cproj.c,cproj
+790180,76,verified,src/musl/src/complex/cprojf.c,cprojf
 7901d0,104,verified,src/musl/src/complex/cprojl.c,cprojl
 790240,4,verified,src/musl/src/complex/creal.c,creal
 790250,4,verified,src/musl/src/complex/crealf.c,crealf
