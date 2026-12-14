@@ -1176,7 +1176,7 @@ fcc0,1900,verified,src/nvidia/unnamed/c000_0.c,CudaDriverHr_fcc0
 4a840,196,verified,src/nvidia/cuda_driver_object_impl.cpp,_Z19cuTexRefCreate_implm
 4a910,148,verified,src/nvidia/cuda_driver_device_impl.cpp,_Z20cuTexRefDestroy_implm
 4a9b0,76,verified,src/nvidia/cuda_driver_misc_impl.cpp,_Z23cuTexRefSetAddress_implPjmjj
-4aa00,260,disputed,src/nvidia/unnamed/c000_1.c,CudaDriverHr_4aa00
+4aa00,260,verified,src/nvidia/unnamed/c000_1.c,CudaDriverHr_4aa00
 4ab10,68,verified,src/nvidia/cuda_driver_context_impl.cpp,_Z26cuTexRefSetAddress_v2_implPmmmm
 4ab60,88,verified,src/nvidia/cuda_driver_context_impl.cpp,_Z25cuTexRefSetAddress2D_implmPK19CudaArrayDescriptorIjEjj
 4abc0,388,verified,src/nvidia/cuda_driver_context_impl2.c,cuda_driver_context_4abc0

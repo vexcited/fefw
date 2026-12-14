@@ -20,6 +20,7 @@ __int64 nerd_gillette_internal_742180(__int64 a1, int* a2, int a3)
     __int64 v12[2];
     char gap24_[4];
     int v13;
+    char pad_[296];
   } v12_;
   __int64 v14;
 

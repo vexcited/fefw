@@ -4812,7 +4812,7 @@ __int64 CudaDriverHr_4aa00(_QWORD* a1, __int64 a2, __int64 a3,
       v15 = CudaDriverRoutine_87a10(*(unsigned int*)(a2 + 96));
       v12 = a4 / v15;
       if (v12 <=
-          (*(__int64 (**)(__int64))(*(_QWORD*)(v13 + 64) + 19768LL))(v15)) {
+          (*(__int64 (**)(void))(*(_QWORD*)(v13 + 64) + 19768LL))()) {
         CudaDriverRoutine_108520(v13 + 24, 0, 0, 0);
         CudaDriverRoutine_11eb60(a2, a3, a4);
         CudaDriverRoutine_1085d0(v13 + 24);
