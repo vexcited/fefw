@@ -31538,6 +31538,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 776f90,8,verified,src/musl/src/locale/catclose.c,catclose
 776fa0,8,verified,src/musl/src/locale/catgets.c,catgets
 776fb0,36,verified,src/musl/src/locale/catopen.c,catopen
+7771e0,1032,verified,src/musl/src/locale/dcngettext.c,dcngettext
 777600,16,verified,src/musl/src/locale/dcngettext.c,dcgettext
 777610,8,verified,src/musl/src/locale/dcngettext.c,dngettext
 777620,16,verified,src/musl/src/locale/dcngettext.c,dgettext

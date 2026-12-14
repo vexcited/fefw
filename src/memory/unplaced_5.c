@@ -1244,6 +1244,7 @@ __int64 memory_a19f00(__int64 result, __int64 a2)
     __int64 v201;
     unsigned __int64 v202;
     char* v203;
+    char pad_18[752];
   } v201_;
   struct {
     __int64 v204;

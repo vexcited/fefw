@@ -120,9 +120,11 @@ void ProcBanquetSceneExec_144dc90(__int64 a1)
   __int64 v55;
   unsigned __int8* v56[3];
   __int64 v57[3];
-  __int64* v58;
-  __int64 v59;
-  __int64 v60;
+  struct {
+    __int64* v58;
+    __int64 v59;
+    __int64 v60;
+  } v58_;
   unsigned int v61[25];
 
   v3 = *(_QWORD*)(*(_QWORD*)GameData_212c7a0[0] + 16LL) + 16LL;
@@ -164,24 +166,24 @@ void ProcBanquetSceneExec_144dc90(__int64 a1)
 LABEL_9:
   v12 = 0;
 LABEL_10:
-  v59 = 0;
-  v60 = 0;
-  v58 = nullptr;
-  BanquetManager_96a680_alt1(v4, v12, (__int64*)&v58);
-  v13 = (__int64)v58;
+  v58_.v59 = 0;
+  v58_.v60 = 0;
+  v58_.v58 = nullptr;
+  BanquetManager_96a680_alt1(v4, v12, (__int64*)&v58_.v58);
+  v13 = (__int64)v58_.v58;
   v14 = (__int64*)fw_memory_g_heap_manager_ptr;
-  if (v58 != (__int64*)v59) {
+  if (v58_.v58 != (__int64*)v58_.v59) {
     game_gmap_BanquetManager_GetFood_alt1((void*)(v57), v4);
     game_gmap_BanquetManager_GetTaste_alt1((void*)((__int64*)v56), v4);
     v15 = (_QWORD*)fw_memory_HeapManager_Allocate_alt1(*v14, 1072, 16, 0);
     GameRoutine_1753970_alt1((__int64)v15, 3);
     *v15 = game_telop_RestListResultMenu_vtable;
-    v15[22] = game_menu_MenuInput_InputUnknown00_ptr;
+    v15[22] = game_telop_RestListResultMenu_vtable + 142;
     ProcInst_657850_alt1((__int64)v15, (__int64)GameData_212c730,
                          (__int64)"RestListResultMenu", 1, a1);
-    v16 = v58;
-    v17 = (__int64*)v59;
-    if (v58 != (__int64*)v59) {
+    v16 = v58_.v58;
+    v17 = (__int64*)v58_.v59;
+    if (v58_.v58 != (__int64*)v58_.v59) {
       v18 = GameData_2131d10[0] + 16;
       do {
         v19 = *v16;
@@ -433,11 +435,11 @@ LABEL_10:
       }
       nn_mem_StandardAllocator_Free_alt2(v52 + v53, v57[0]);
     }
-    v13 = (__int64)v58;
+    v13 = (__int64)v58_.v58;
   }
   if (v13 != 0) {
     v54 = *v14;
-    v59 = v13;
+    v58_.v59 = v13;
     v55 = 128;
     if (*(_QWORD*)(v54 + 200) == 0) {
       v55 = 56;
