@@ -36628,7 +36628,7 @@ be6340,304,verified,src/wld/material_anim_module.c,MaterialAnimModule_be6340
 be6480,1020,verified,src/wld/material_anim_module.c,MaterialAnimModule_be6480
 be68a0,1912,verified,src/wld/unplaced_10.c,wld_be68a0
 be7090,152,verified,src/wld/material_anim_module.c,MaterialAnimModule_be7090
-be7140,4108,verified,src/game/unnamed/b028_0.c,GameHr_be7140
+be7140,6796,verified,src/game/unnamed/b028_0.c,GameHr_be7140
 be9640,1920,verified,src/wld/unplaced_10.c,wld_be9640
 be9e20,236,verified,src/wld/material_anim_module.c,MaterialAnimModule_be9e20
 be9f20,356,verified,src/wld/material_anim_module.c,MaterialAnimModule_be9f20
@@ -44901,7 +44901,7 @@ ea5e20,652,verified,src/game/cmdbtl/unplaced.c,game_cmdbtl_ea5e20
 ea60e0,1044,verified,src/game/unnamed/b013_0.c,GameHr_ea60e0
 ea6540,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
 ea6560,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
-ea6580,5416,verified,src/game/unnamed/b028_0.c,GameHr_ea6580
+ea6580,7664,verified,src/game/unnamed/b028_0.c,GameHr_ea6580
 ea86a0,256,verified,src/game/cmdbtl/unplaced_3.c,game_cmdbtl_ea86a0
 ea87c0,1372,verified,src/game/cmdbtl/unplaced_3.c,game_cmdbtl_ea87c0
 ea8da0,840,verified,src/game/unnamed/b013_0.c,GameHr_ea8da0
@@ -45547,7 +45547,7 @@ ee6c60,528,verified,src/game/unnamed/b013_0.c,GameHr_ee6c60
 ee6e80,2484,verified,src/game/unnamed/r005_0.c,GameHr_ee6e80
 ee7f60,420,verified,src/game/unnamed/b013_0.c,GameHr_ee7f60
 ee8120,988,verified,src/game/unnamed/b013_0.c,GameHr_ee8120
-ee85a0,3948,verified,src/game/unnamed/b028_0.c,GameHr_ee85a0
+ee85a0,5924,verified,src/game/unnamed/b028_0.c,GameHr_ee85a0
 eea210,1008,verified,src/game/unnamed/b013_0.c,GameHr_eea210
 eea6e0,628,verified,src/game/unnamed/b013_0.c,GameHr_eea6e0
 eea9f0,848,verified,src/game/unnamed/b013_0.c,GameHr_eea9f0
@@ -58072,7 +58072,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 12a3ba0,40,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::AIThink::ActionArtsAttack(int, game::AIValue const&, game::AIValue const&)::$_1, void (game::UnitSkill const&)>::__clone(__base*)"
 12a3bd0,4,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::AIThink::ActionArtsAttack(int, game::AIValue const&, game::AIValue const&)::$_1, void (game::UnitSkill const&)>::destroy()"
 12a3be0,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::AIThink::ActionArtsAttack(int, game::AIValue const&, game::AIValue const&)::$_1, void (game::UnitSkill const&)>::destroy_deallocate()"
-12a3c00,272,verified,src/game/ai_think.c,game_AIThink_ActionArtsAttack_lambda1_Invoke
+12a3c00,2412,verified,src/game/ai_think.c,game_AIThink_ActionArtsAttack_lambda1_Invoke
 12a4790,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::AIThink::ActionArtsAttack(int, game::AIValue const&, game::AIValue const&)::$_1, void (game::UnitSkill const&)>::target(std::type_info const&)"
 12a47b0,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::AIThink::ActionArtsAttack(int, game::AIValue const&, game::AIValue const&)::$_1, void (game::UnitSkill const&)>::target_type()"
 12a47c0,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<bool (*)(game::UnitSkill const&), bool (game::UnitSkill const&)>::deleting destructor"
