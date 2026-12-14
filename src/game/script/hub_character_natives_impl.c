@@ -2784,9 +2784,8 @@ void HubCharacterNatives_cd1120(__int64 a1, __int64 a2, int a3, float a4)
     __int64 v36;
     __int64 v37;
     unsigned __int64 v38;
-    char gap32_[12];
-    int v39;
   } v36_;
+  int v39;
 
   v8 = *as_g_script_manager_ptr;
   v9 = *(
@@ -2818,7 +2817,7 @@ void HubCharacterNatives_cd1120(__int64 a1, __int64 a2, int a3, float a4)
     v14 = (_QWORD*)(util_g_handle_slots_ptr[0][*(unsigned int*)(a1 + 20)] +
                     16 * v13);
     if (v14[1] != 0 && *v14 == *(_QWORD*)(a1 + 8)) {
-      v36_.v39 = a3;
+      v39 = a3;
       if ((unsigned int)CScriptArray_GetSize_alt1(a2) != 0) {
         v16 = 0;
         v17 = 0;
@@ -2899,7 +2898,7 @@ void HubCharacterNatives_cd1120(__int64 a1, __int64 a2, int a3, float a4)
                                      unsigned int*)(a1 + 20)] +
                                  16LL * *(unsigned int*)(a1 + 16) + 8) +
                       88LL),
-          (__int64)&v36_.v36, v36_.v39 & 1, v15);
+          (__int64)&v36_.v36, v39 & 1, v15);
       if (v36_.v36 != 0) {
         v36_.v37 = v36_.v36;
         v35 = 128;

@@ -38792,7 +38792,7 @@ cd0c30,428,verified,src/game/script/hub_character_natives.cpp,_ZN4game6script3hu
 cd0de0,260,verified,src/game/script/hub_character_natives.cpp,_ZN4game6script3hub9character8WaitWarpENS_3hub15CharacterHandleE
 cd0f00,244,verified,src/game/script/hub_character_natives.cpp,_ZN4game6script3hub9character18ClearBehaviorStackENS_3hub15CharacterHandleE
 cd1000,284,verified,src/game/script/hub_character_natives.cpp,_ZN4game6script3hub9character16PushBehaviorMoveENS_3hub15CharacterHandleERKN4math4Vec3Ef
-cd1120,692,disputed,src/game/script/hub_character_natives_impl.c,HubCharacterNatives_cd1120
+cd1120,692,verified,src/game/script/hub_character_natives_impl.c,HubCharacterNatives_cd1120
 cd13f0,264,verified,src/game/script/hub_character_natives.cpp,_ZN4game6script3hub9character24SetBehaviorEnableRunningENS_3hub15CharacterHandleEb
 cd1500,244,verified,src/game/script/hub_character_natives.cpp,_ZN4game6script3hub9character18SetBehaviorRestartENS_3hub15CharacterHandleE
 cd1600,316,verified,src/game/script/hub_character_natives.cpp,_ZN4game6script3hub9character19IsBehaviorExceptionENS_3hub15CharacterHandleE
@@ -79030,7 +79030,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 17d7080,28,verified,src/task/callback.cpp,fw::task::FunctionCallback::Target
 17d70a0,12,verified,src/task/callback.cpp,fw::task::FunctionCallback::Type
 17d70b0,716,verified,src/game/unnamed/b024_0.c,GameHr_17d70b0
-17d73a0,332,disputed,src/task/unplaced_8.c,task_17d73a0
+17d73a0,332,verified,src/task/unplaced_8.c,task_17d73a0
 17d75e0,372,verified,src/task/unplaced_8.c,task_17d75e0
 17d7840,792,disputed,src/task/unplaced_8.c,task_17d7840
 17d7bc0,2028,verified,src/task/unplaced_7.c,task_17d7bc0

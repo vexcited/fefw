@@ -1244,6 +1244,7 @@ void math_734e60(void* this_)
     _BYTE v267[512];
     double v268;
     double v269;
+    char gap2072_[504];
   } f_;
 
   {

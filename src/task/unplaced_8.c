@@ -1802,7 +1802,7 @@ __attribute__((swiftcall)) void task_17d73a0(PSEUDO_X8 x8_, int a1)
   __int64 v26;
   struct {
     char v27[3];
-    _BYTE v28[5];
+    _BYTE v28[29];
   } v27_;
 
   v3 = 0;
