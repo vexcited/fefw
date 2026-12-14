@@ -2834,7 +2834,7 @@ da8f0,168,verified,src/nn/fs/unplaced.c,nn_fs_da8f0
 da9a0,676,verified,src/nn/fs/unplaced.c,nn_fs_da9a0
 dad00,492,verified,src/nn/fs/unplaced.c,nn_fs_dad00
 daf00,412,verified,src/nn/fs/unplaced.c,nn_fs_daf00
-db130,492,disputed,src/nn/fs/unplaced.c,nn_fs_db130
+db130,640,verified,src/nn/fs/unplaced.c,nn_fs_db130
 db3c0,280,verified,src/nn/fs/unplaced.c,nn_fs_db3c0
 db4e0,240,verified,src/nn/fs/unplaced.c,nn_fs_db4e0
 db5d0,56,verified,src/nn/fs/unplaced.c,nn_fs_db5d0
@@ -11391,14 +11391,14 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 2b6b50,284,verified,src/nn/audio/mastering.cpp,_ZN2nn5audio28MasteringForRtcScreenSharing21ChangeFilterParameterERKNS0_21AppletFilterParameterE
 2b6c80,568,verified,src/nn/audio/mastering.cpp,_ZN2nn5audio28MasteringForRtcScreenSharing7ProcessEPsPKsi
 2b6fa0,324,verified,src/nn/audio/mastering.cpp,_ZN2nn5audio28MasteringForRtcScreenSharing22ProcessWrapperForFloatEPsPKsi
-2b71c0,568,disputed,src/nn/audio/mastering.cpp,_ZN2nn5audio28MasteringForRtcScreenSharing12ProcessFloatEPKPfPKPKfi
+2b71c0,568,verified,src/nn/audio/mastering.cpp,_ZN2nn5audio28MasteringForRtcScreenSharing12ProcessFloatEPKPfPKPKfi
 2b7410,12,verified,src/nn/audio/mastering.cpp,_ZN2nn5audio28MasteringForRtcScreenSharing31SetLoudnessNormalizationEnabledEbNS_8TimeSpanE
 2b7420,8,verified,src/nn/audio/mastering.cpp,_ZNK2nn5audio28MasteringForRtcScreenSharing30IsLoudnessNormalizationEnabledEv
 2b7430,8,verified,src/nn/audio/mastering.cpp,_ZNK2nn5audio28MasteringForRtcScreenSharing36IsLoudnessNormalizationProcessActiveEv
 2b7440,8,verified,src/nn/audio/mastering.cpp,_ZN2nn5audio28MasteringForRtcScreenSharing33SetLoudnessNormalizationParameterERKNS0_21LoudnessNormalization10ParametersE
 2b7450,8,verified,src/nn/audio/mastering.cpp,_ZNK2nn5audio28MasteringForRtcScreenSharing33GetLoudnessNormalizationParameterEPNS0_21LoudnessNormalization10ParametersE
 2b7460,8,verified,src/nn/audio/mastering.cpp,_ZN2nn5audio28MasteringForRtcScreenSharing34GetLoudnessNormalizationStatisticsEPNS0_21LoudnessNormalization10StatisticsE
-2b7470,288,disputed,src/nn/audio/mastering.cpp,_ZN2nn5audio28MasteringForRtcScreenSharing25CalcBiquadFilterParameterERKNS0_21AppletFilterParameterE
+2b7470,288,verified,src/nn/audio/mastering.cpp,_ZN2nn5audio28MasteringForRtcScreenSharing25CalcBiquadFilterParameterERKNS0_21AppletFilterParameterE
 2b7590,4,verified,src/nn/sdk_trivial.cpp,_Z14SdkStub_2b7590v
 2b75a0,8,verified,src/nn/audio/mastering.cpp,_ZNK2nn5audio28MasteringForRtcScreenSharing15GetChannelCountEv
 2b75b0,56,verified,src/nn/audio/mastering.cpp,_ZN2nn5audio28MasteringForRtcScreenSharing5ResetEv

@@ -23,9 +23,6 @@ extern __int64 (*GameData_1f8dbd8[4])();
 extern int* GameData_2136530;
 float powf(float, float);
 float32x4_t* nn_g3d_5f80f0_rt(float32x4_t* result, float32x4_t*, float);
-float32x4_t* nn_g3d_5f80f0_rt_alt1(float32x4_t*, float32x4_t*, float, double,
-                                   double, double, double,
-                                   double) __asm__("nn_g3d_5f80f0_rt");
 __int64 nn_g3d_5e2c00(__int64 result);
 _QWORD* nn_g3d_5e3ab0(__int64 a1, int a2);
 
@@ -2084,8 +2081,7 @@ void nn_g3d_5f2710(__int64* a1, __int64 a2, double a3, double a4,
       v21 = (float32x4_t*)(v8 + v13);
       v22 = v9 + 80LL * v20;
       if ((*(_BYTE*)(v8 + v13 + 2) & 0x30) != 0) {
-        v23 = nn_g3d_5f80f0_rt_alt1((float32x4_t*)v22, v21, *(float*)&a3, a4,
-                                    *(double*)&a5, a6, a7, a8),
+        v23 = nn_g3d_5f80f0_rt((float32x4_t*)v22, v21, *(float*)&a3),
         v28 = COERCE_AS(__typeof__(v28),
                         PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
         v30 = COERCE_AS(__typeof__(v30),

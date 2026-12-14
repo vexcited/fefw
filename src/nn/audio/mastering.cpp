@@ -157,13 +157,21 @@ void MasteringForRtcScreenSharing::ProcessFloat(float* const* output,
   for (int i = 0; i < channelCount; ++i) {
     outputs[i] = output[i];
   }
-  for (int remaining = count; remaining > 0; remaining -= frameCount) {
-    int sampleCount = remaining < frameCount ? remaining : frameCount;
-    m_LoudnessNormalization.CalcGain(inputs, sampleCount);
-    m_LoudnessNormalization.ApplyGain(outputs, inputs, sampleCount, 1.0f);
-    for (int i = 0; i < channelCount; ++i) {
-      inputs[i] += sampleCount;
-      outputs[i] += sampleCount;
+  if (count > 0) {
+    int remaining = count;
+    for (;;) {
+      int sampleCount = remaining < frameCount ? remaining : frameCount;
+      m_LoudnessNormalization.CalcGain(inputs, sampleCount);
+      m_LoudnessNormalization.ApplyGain(outputs, inputs, sampleCount, 1.0f);
+      for (int i = 0; i < channelCount; ++i) {
+        inputs[i] += sampleCount;
+        outputs[i] += sampleCount;
+      }
+      if (remaining <= frameCount) {
+        break;
+      }
+      remaining = static_cast<int>(static_cast<uint32_t>(remaining) -
+        static_cast<uint32_t>(frameCount));
     }
   }
 }
@@ -202,7 +210,9 @@ MasteringForRtcScreenSharing::CalcBiquadFilterParameter(
   const AppletFilterParameter& parameter) {
   int sampleRate = m_LoudnessNormalization.GetSampleRate();
   FilterCoefficients coefficients;
-  if (parameter.isBypassed) {
+  uint8_t isBypassed = 0;
+  memcpy(&isBypassed, &parameter.isBypassed, sizeof(isBypassed));
+  if (isBypassed == 1) {
     coefficients.numerator[0] = 1.0f;
     coefficients.numerator[1] = 0.0f;
     coefficients.numerator[2] = 0.0f;

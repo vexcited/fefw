@@ -3015,6 +3015,7 @@ __int64 nn_fs_db130(__int64 a1, __int64 a2)
     __int64 v25;
     __int64 v26;
     __int64 v27;
+    char pad_[480];
   } f_;
 
   v4 = (_BYTE*)nn_fs_Path_GetString_plt_alt1(a2);
