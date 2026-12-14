@@ -47570,7 +47570,7 @@ f83d40,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"st
 f83d50,56,verified,src/game/templates/vector.cpp,_ZNSt3__16vectorIPN4game11UnrecoveredILj26EEENS_9allocatorIS4_EEED2B8nn210108Ev
 f83d90,132,verified,src/game/map/trick_target_mesh_data.c,TrickTargetMeshData_ResetMatrix
 f83e20,4,verified,src/game/map/map_draw.cpp,_ZN4game3map19MapPanelTrickTarget10InitializeEv
-f83e40,2456,verified,src/game/map/map_panel_trick_target.c,game_map_MapPanelTrickTarget_UpdateTarget
+f83e40,4572,verified,src/game/map/map_panel_trick_target.c,game_map_MapPanelTrickTarget_UpdateTarget
 f85440,932,verified,src/game/map/map_panel_trick_target.c,MapPanelTrickTarget_Unknown4
 f85860,680,verified,src/game/unnamed/b014_1.c,GameHr_f85860
 f85b60,260,verified,src/game/map/mesh_data.cpp,_ZN4game3map19TrickTargetMeshDataD0Ev
@@ -50778,7 +50778,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 107e090,172,verified,src/game/character/character_builder.c,CharacterBuilder_107e090
 107e140,548,verified,src/game/character/character_builder.c,CharacterBuilder_107e140
 107e380,2080,verified,src/game/character/character_builder.c,CharacterBuilder_Unknown5
-107ec40,11280,verified,src/game/character/character_builder.c,CharacterBuilder_107ec40
+107ec40,12888,verified,src/game/character/character_builder.c,CharacterBuilder_107ec40
 10821f0,204,verified,src/game/unnamed/e006_2.c,GameHr_10821f0
 10822e0,224,verified,src/game/character/character_builder.c,game_character_CharacterBuilder_LateUpdate
 10823c0,1212,verified,src/game/character/character_builder.c,CharacterBuilder_10823c0
@@ -53669,7 +53669,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 114a9c0,332,verified,src/game/evt/demo/seq.c,Seq_114a9c0
 114ab50,956,verified,src/game/evt/demo/seq.c,Seq_114ab50
 114af10,96,verified,src/game/evt/demo/seq.c,Seq_114af10
-114af80,5856,verified,src/game/evt/demo/seq.c,Seq_114af80
+114af80,7200,verified,src/game/evt/demo/seq.c,Seq_114af80
 114cda0,696,verified,src/game/evt/demo/seq.c,Seq_114cda0
 114d0d0,540,verified,src/game/evt/demo/seq.c,Seq_114d0d0
 114d340,452,verified,src/game/evt/demo/seq.c,Seq_114d340
@@ -87397,7 +87397,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 199d2b0,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::facility::(anonymous namespace)::ProcObeliskDepositoryLegionMenu::SortAndFilter()::'lambda'(game::menu::BasicMenuItem*), bool (game::menu::BasicMenuItem*)>::target(std::type_info const&)"
 199d2d0,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::facility::(anonymous namespace)::ProcObeliskDepositoryLegionMenu::SortAndFilter()::'lambda'(game::menu::BasicMenuItem*), bool (game::menu::BasicMenuItem*)>::target_type()"
 199d2e0,444,verified,src/game/unplaced_8.c,game_199d2e0
-199d4c0,2092,verified,src/game/gmap/gmap_spot_name_manager.c,game_gmap_GmapSpotNameManager_Update
+199d4c0,2396,verified,src/game/gmap/gmap_spot_name_manager.c,game_gmap_GmapSpotNameManager_Update
 199de80,4276,verified,src/game/gmap/gmap_spot_name_manager.c,GmapSpotNameManager_199de80
 199f1d0,648,verified,src/game/gmap/gmap_spot_name_manager.c,GmapSpotNameManager_199f1d0
 199f590,640,verified,src/game/gmap/gmap_spot_name_manager.c,GmapSpotNameManager_199f590
