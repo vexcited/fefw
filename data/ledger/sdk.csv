@@ -7827,10 +7827,10 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 1c7d7c,100,verified,src/nn/am/unplaced_7.c,nn_am_1c7d7c
 1c7de0,1884,verified,src/nn/am/unplaced_7.c,nn_am_1c7de0
 1c8580,108,verified,src/nn/am/unplaced_7.c,nn_am_1c8580
-1c85ec,1140,disputed,src/nn/am/unplaced_4.c,nn_am_1c85ec
+1c85ec,1184,verified,src/nn/am/unplaced_4.c,nn_am_1c85ec
 1c8aac,948,verified,src/nn/am/am_interface_accessors_impl.c,nn_am_InitializeApplicationInterfaces
 1c8e94,48,verified,src/nn/am/am_interface_accessors_impl.c,nn_am_FinalizeApplicationInterfaces
-1c8ec4,1056,disputed,src/nn/am/unplaced_5.c,nn_am_1c8ec4
+1c8ec4,1100,verified,src/nn/am/unplaced_5.c,nn_am_1c8ec4
 1c933c,48,verified,src/nn/am/am_interface_accessors_impl.c,nn_am_FinalizeSystemApplicationInterfaces
 1c936c,12,verified,src/nn/am/am_interface_accessors.cpp,_ZN2nn2am23GetAppletResourceUserIdEv
 1c9378,324,verified,src/nn/am/unplaced.c,nn_am_InitializeSystemProcessInterfaces
@@ -11996,7 +11996,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 2f8a80,1620,verified,src/opus/silk/decode_core.c,silk_decode_core
 2f99a0,500,verified,src/opus/silk/decode_frame.c,silk_decode_frame
 2f9ba0,956,verified,src/opus/silk/decode_indices.c,silk_decode_indices
-2f9f80,768,disputed,src/opus/silk/decode_parameters.c,silk_decode_parameters
+2f9f80,768,verified,src/opus/silk/decode_parameters.c,silk_decode_parameters
 2fa2a0,612,verified,src/opus/silk/unplaced.c,opus_silk_2fa2a0
 2fa520,1120,verified,src/opus/silk/decode_pulses.c,silk_decode_pulses
 2faa30,408,verified,src/opus/silk/decoder_set_fs.c,silk_decoder_set_fs
@@ -17215,7 +17215,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 4d36a0,12,verified,src/nn/sdk_trivial_forwarders.cpp,_Z14SdkStub_4d36a0mm
 4d36b0,12,verified,src/nn/sdk_trivial_forwarders.cpp,_Z14SdkStub_4d36b0m
 4d36c0,112,verified,src/nn/unplaced_3.c,nn_4d36c0
-4d3740,756,disputed,src/nn/unnamed/s002_0.c,SdkHr_4d3740
+4d3740,864,verified,src/nn/unnamed/s002_0.c,SdkHr_4d3740
 4d3bc0,52,verified,src/nn/unnamed/s900_0.c,SdkHr_4d3bc0
 4d3c00,28,verified,src/nn/unplaced_3.c,nn_4d3c00
 4d3c20,96,verified,src/nn/unnamed/s002_0.c,SdkHr_4d3c20
@@ -30237,7 +30237,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 7050a0,1348,verified,src/math/symmetric_inverse.cpp,fw::math::CholeskyFixed27
 705650,8,verified,src/nerd/gyro_pointing/gyro_pointing_core.cpp,_ZN4nerd13gyro_pointing16GyroPointingCore21SetProcessingTimestepENS_4Unit12BaseQuantityIfNSt3__15ratioILl0ELl1EEEJS6_S6_NS5_ILl1ELl1EEES6_EEE
 705660,3072,verified,src/nerd/gyro_pointing/gyro_pointing_core_impl.c,nerd_gyro_pointing_GyroPointingCore_FeedImuSampleNoUpdate
-706280,756,disputed,src/nerd/gyro_pointing/gyro_pointing_core_impl.c,nerd_gyro_pointing_GyroPointingCore_InitializeOrientationFromAcceleration
+706280,756,verified,src/nerd/gyro_pointing/gyro_pointing_core_impl.c,nerd_gyro_pointing_GyroPointingCore_InitializeOrientationFromAcceleration
 706580,128,verified,src/nerd/gyro_pointing/gyro_pointing_core.cpp,_ZNK4nerd13gyro_pointing16GyroPointingCore14GetOrientationEv
 706600,8,verified,src/nerd/gyro_pointing/gyro_pointing_core.cpp,_ZNK4nerd13gyro_pointing16GyroPointingCore17GetIntegrityStateEv
 706610,24,verified,src/nerd/gyro_pointing/gyro_pointing_core.cpp,_ZN4nerd13gyro_pointing16GyroPointingCore21UpdateIfEnoughSamplesEv
@@ -30280,7 +30280,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 7158f0,380,verified,src/nerd/gyro_pointing/gyro_pointing_core.cpp,_ZN4nerd13gyro_pointing16GyroPointingCore15LoadKalmanStateERKNS0_9SaveStateENS_4Unit12BaseQuantityIfNSt3__15ratioILl0ELl1EEEJS9_S9_NS8_ILl1ELl1EEES9_EEEbbbbb
 715a70,56,verified,src/nerd/gyro_pointing/gyro_pointing_core.cpp,_ZN4nerd13gyro_pointing16GyroPointingCore28SetGyroscopeBiasInitialGuessERKNS_14linear_algebra7LVectorINS_4Unit12BaseQuantityIfNSt3__15ratioILl0ELl1EEEJS8_S8_NS7_ILln1ELl1EEES8_EEELl3ELb0ENS2_11LVectorType5DenseEEE
 715ab0,372,verified,src/nerd/gyro_pointing/gyro_pointing_core_impl.c,nerd_gyro_pointing_GyroPointingCore_ResetHeadingCovariance
-715c30,348,disputed,src/nerd/gyro_pointing/gyro_pointing_core_impl.c,nerd_gyro_pointing_GyroPointingCore_ResetHeading
+715c30,348,verified,src/nerd/gyro_pointing/gyro_pointing_core_impl.c,nerd_gyro_pointing_GyroPointingCore_ResetHeading
 715db0,160,verified,src/nerd/gyro_pointing/gyro_pointing_core.cpp,_ZN4nerd13gyro_pointing16GyroPointingCore35SnapStableOrientationToBestEstimateEv
 715e60,280,verified,src/nerd/gyro_pointing/gyro_pointing_core.cpp,_ZN4nerd13gyro_pointing16GyroPointingCore8ResetAllEv
 715fa0,248,verified,src/math/kalman_reset.cpp,_ZN2fw4math16LookupStateIndexEPNS0_8IndexMapEPKm

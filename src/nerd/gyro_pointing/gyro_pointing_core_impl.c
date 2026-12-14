@@ -116,7 +116,7 @@ __int64
     nerd_gyro_pointing_GyroPointingKalmanFilter_ResetVelocityAndParameters_plt(
         _QWORD);
 extern void (*SdkData_e891a8[31])();
-float math_712760(float*, float*, long double, double, double, long double);
+float math_712760(float*, float*);
 float atan2f_plt(float, float);
 float cosf_plt(float);
 // The bias comes back as three floats in s0 to s2.
@@ -1075,7 +1075,7 @@ nerd_gyro_pointing_GyroPointingCore_InitializeOrientationFromAcceleration(
     v44[2] = *(float*)&v15 + *(float*)&v18;
     *(_QWORD*)v36 = 0;
     *(_DWORD*)&v36[8] = 1065353216;
-    *(float*)(v6 + 8224) = math_712760(v44, (float*)v36, v15, v13, v14, v18),
+    *(float*)(v6 + 8224) = math_712760(v44, (float*)v36),
                    v30 = COERCE_AS(__typeof__(v30),
                                    PSEUDO_REGISTER(float, "s1", "=w")),
                    v31 = COERCE_AS(__typeof__(v31),
@@ -8936,7 +8936,7 @@ __int64 nerd_gyro_pointing_GyroPointingCore_ResetHeading(__int64 result,
   if (*(float*)&a3 != 0x0.0p+0f || *(float*)&a2 != 0x0.0p+0f) {
     v12 = result;
     *(float*)&a4 = *(float*)&a3 + 0x0.0p+0f;
-    v13 = math_712760(v21, (float*)v22 + 1, a2, a3, a4, a5),
+    v13 = math_712760(v21, (float*)v22 + 1),
     v18 = COERCE_AS(__typeof__(v18), PSEUDO_REGISTER(float, "s1", "=w")),
     v19 = COERCE_AS(__typeof__(v19), PSEUDO_REGISTER(float, "s2", "=w")),
     v20 = COERCE_AS(__typeof__(v20), PSEUDO_REGISTER(float, "s3", "=w"));

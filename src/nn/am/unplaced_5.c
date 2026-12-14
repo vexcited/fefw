@@ -33,8 +33,7 @@ extern _UNKNOWN SdkData_efd040;
 extern _UNKNOWN SdkData_efd080;
 extern _UNKNOWN SdkData_efed60;
 extern _UNKNOWN SdkData_efeea8;
-extern __int64 (*nn_sf_hipc_client_AddDomainProxyReference_ptr[])();
-extern __int64 (*nn_sf_hipc_client_GetDomainProxyOwner_ptr)();
+extern __int64 (*SdkData_e5bb58[])();
 extern __int64 SdkData_e86d80;
 extern __int64 SdkData_efd028;
 extern __int64 SdkData_efd030;
@@ -211,8 +210,8 @@ __int64 nn_am_1c8ec4(void* this_)
       *(_QWORD*)(v7 + 48) = v5;
       *(_DWORD*)(v7 + 40) = 1;
       *(_BYTE*)(v7 + 8) = 1;
-      *(_QWORD*)v7 = nn_sf_hipc_client_AddDomainProxyReference_ptr;
-      *(_QWORD*)(v7 + 32) = &nn_sf_hipc_client_GetDomainProxyOwner_ptr;
+      *(_QWORD*)v7 = SdkData_e5bb58;
+      *(_QWORD*)(v7 + 32) = SdkData_e5bb58 + 20;
     }
     v9 = SdkHr_1c9854((__int64)&SdkData_efed60, v4);
     ++SdkData_efed8c;

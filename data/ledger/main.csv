@@ -42726,7 +42726,7 @@ e1f0f0,44,verified,src/llvm-libcxx-21/libcxx/include/__memory/shared_ptr.h,"std:
 e1f120,28,verified,src/game/game_trivial_misc.cpp,_Z15GameStub_e1f120v
 e1f140,4,verified,src/memory/new_delete.cpp,complete destructor at 0xe1f140
 e1f150,44,verified,src/memory/new_delete.cpp,deleting destructor at 0xe1f150
-e1fda0,760,disputed,src/game/zview/character_action_correction.c,CharacterActionCorrection_e1fda0
+e1fda0,764,verified,src/game/zview/character_action_correction.c,CharacterActionCorrection_e1fda0
 e200b0,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
 e200d0,4,verified,src/game/game_trivial.cpp,_Z15GameStub_e200d0v
 e200e0,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::zview::CharacterActionCorrection::SerchHitbox_Target(std::__1::vector<game::zview::Hitbox const*, std::__1::allocator<game::zview::Hitbox const*>> const&, float, math::Vec3) const::$_0, bool (game::zview::Hitbox const*)>::deleting destructor"
@@ -77061,7 +77061,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1760e40,1684,verified,src/game/telop/unplaced_7.c,game_telop_1760e40
 17618b0,308,verified,src/game/unnamed/b023_1.c,GameHr_17618b0
 17619f0,312,verified,src/game/telop/telop_result.c,TelopResult_17619f0
-1761b30,764,disputed,src/game/unnamed/r009_2.c,GameHr_1761b30
+1761b30,812,verified,src/game/unnamed/r009_2.c,GameHr_1761b30
 1761ec0,1324,verified,src/game/telop/telop_result.c,TelopResult_1761ec0
 17624c0,860,verified,src/game/telop/telop_result.c,TelopResult_17624c0
 1762890,444,verified,src/game/telop/unplaced_4.c,game_telop_1762890

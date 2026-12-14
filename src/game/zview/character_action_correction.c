@@ -180,6 +180,7 @@ unsigned __int64 CharacterActionCorrection_e1fda0(__int64 a1,
                       COERCE_AS(float32x2_t, LANES128(v47).n128_u64[0]))))
                   .n64_u32[0];
           v48 = fmodf(a4 - v45, 0x1.921fb60000000p+2f);
+          __asm__ volatile("" : "+w"(v48));
           if (!(v48 < 0x0.0p+0f)) {
             v49 = v48 + 0x0.0p+0f;
           }

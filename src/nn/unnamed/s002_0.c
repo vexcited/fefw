@@ -1129,7 +1129,7 @@ char* SdkHr_4d3740(__int64* a1, char* a2, char* a3, char* a4, __int64 a5)
     if (&a3[v28] == a4) {
       v30 = (char*)a1[1];
       v31 = v30;
-      a1[1] = (__int64)v7;
+      *(volatile __int64*)(a1 + 1) = (__int64)v7;
       if (v28 < 1) {
         return a2;
       }

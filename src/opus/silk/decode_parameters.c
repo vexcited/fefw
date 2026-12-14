@@ -32,7 +32,7 @@ POSSIBILITY OF SUCH DAMAGE.
 __int64 memcpy_plt(__int64, __int64, unsigned __int64);
 __int64 memset_plt(__int64, int, unsigned __int64);
 __int64 opus_silk_2fa2a0(__int64 result, char, __int64, int, unsigned int);
-__int64 silk_NLSF2A(__int64, __int64, unsigned int);
+__int64 silk_NLSF2A(__int64, __int64, unsigned int, int);
 __int64 silk_NLSF_decode(__int64, char*, __int64);
 __int64 silk_bwexpander(__int64 result, int, int);
 __int64 silk_gains_dequant(__int64 result, char*, _BYTE*, int, int);
@@ -81,7 +81,8 @@ __int64 silk_decode_parameters(__int64 a1, __int64 a2, int a3)
                      v3);
   silk_NLSF_decode((__int64)v32_.v33, (char*)(a1 + 2768),
                    *(_QWORD*)(a1 + 2752));
-  silk_NLSF2A(a2 + 64, (__int64)v32_.v33, *(_DWORD*)(a1 + 2340));
+  silk_NLSF2A(a2 + 64, (__int64)v32_.v33, *(_DWORD*)(a1 + 2340),
+              *(_DWORD*)(a1 + 4192));
   if (*(_DWORD*)(a1 + 2376) == 1) {
     *(_BYTE*)(a1 + 2791) = 4;
   LABEL_8:
@@ -140,12 +141,11 @@ __int64 silk_decode_parameters(__int64 a1, __int64 a2, int a3)
     } while (v8 != 0);
   }
 LABEL_14:
-  silk_NLSF2A(a2 + 32, (__int64)v32_.v32, v7);
+  silk_NLSF2A(a2 + 32, (__int64)v32_.v32, v7, *(_DWORD*)(a1 + 4192));
 LABEL_15:
-  v25 = *(int*)(a1 + 2340);
-  memcpy_plt(a1 + 2344, (__int64)v32_.v33, 2 * v25);
+  memcpy_plt(a1 + 2344, (__int64)v32_.v33, 2LL * *(int*)(a1 + 2340));
   if (*(_DWORD*)(a1 + 4184) != 0) {
-    silk_bwexpander(a2 + 32, v25, 63570);
+    silk_bwexpander(a2 + 32, *(_DWORD*)(a1 + 2340), 63570);
     silk_bwexpander(a2 + 64, *(_DWORD*)(a1 + 2340), 63570);
   }
   if (*(_BYTE*)(a1 + 2789) == 2) {

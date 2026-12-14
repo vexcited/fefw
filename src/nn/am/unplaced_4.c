@@ -118,7 +118,7 @@ __int64 nn_am_1c85ec(void* this_)
       *(_DWORD*)(v7 + 40) = 1;
       *(_BYTE*)(v7 + 8) = 1;
       *(_QWORD*)v7 = nn_sf_hipc_client_AddDomainProxyReference_ptr;
-      *(_QWORD*)(v7 + 32) = &nn_sf_hipc_client_GetDomainProxyOwner_ptr;
+      *(_QWORD*)(v7 + 32) = nn_sf_hipc_client_AddDomainProxyReference_ptr + 20;
     }
     v9 = SdkHr_1c9854((__int64)&SdkData_efed60, v4);
     ++SdkData_efed8c;
