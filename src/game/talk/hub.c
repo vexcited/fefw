@@ -2168,10 +2168,12 @@ void Hub_1199e20(__int64 a1, const char* a2)
   } v9_;
 
   if (game_hub_ProcHubSeqView_instance_ != 0) {
-    v4 = GameData_21f3d10 == 0 ||
-         *(_BYTE*)(game_hub_ProcHubSeqView_instance_ + 218) == 0;
-    v5 = !v4 && (signed __int32)*(_DWORD*)(game_hub_ProcHubSeqView_instance_ +
-                                           232) <= 0;
+    unsigned __int8 v4_flag =
+        *(volatile unsigned __int8*)(game_hub_ProcHubSeqView_instance_ + 218);
+    int v4_count =
+        *(volatile int*)(game_hub_ProcHubSeqView_instance_ + 232);
+    v4 = GameData_21f3d10 == 0 || v4_flag == 0;
+    v5 = !v4 && v4_count <= 0;
     if (v5 && (*(_BYTE*)(game_hub_ProcHubSeqView_instance_ + 240) & 1) == 0) {
       *(_WORD*)(a1 + 128) = 1;
       fw_text_String_Assign_terminated_text((char*)a1, a2);

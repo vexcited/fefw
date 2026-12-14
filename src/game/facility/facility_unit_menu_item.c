@@ -136,8 +136,9 @@ __int64 FacilityUnitMenuItem_15e7f20(__int64 a1)
       v3 = (_QWORD*)__dynamic_cast(v3, GameData_212e030[0], &GameData_205e078,
                                    0);
     }
-    v4 = (__int64*)v3[148];
-    v5 = v3[149] - (_QWORD)v4;
+    v5 = *(volatile _QWORD*)(v3 + 149);
+    v4 = (__int64*)*(volatile _QWORD*)(v3 + 148);
+    v5 -= (_QWORD)v4;
     if (v5 != 0) {
       v6 = v5 >> 3;
       v7 = 1;

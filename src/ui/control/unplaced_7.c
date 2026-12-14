@@ -28,7 +28,8 @@ __int64 ui_control_18899f0(__int64 a1)
   (*(void (**)(__int64))(*(_QWORD*)a1 + 112LL))(a1),
       v2 = COERCE_AS(__typeof__(v2), PSEUDO_REGISTER(float, "s0", "=w")),
       v3 = COERCE_AS(__typeof__(v3), PSEUDO_REGISTER(float, "s1", "=w"));
-  if (*(float*)(a1 + 100) < 0x0.0p+0f || *(float*)(a1 + 104) < 0x0.0p+0f) {
+  if (!(*(float*)(a1 + 100) >= 0x0.0p+0f) ||
+      !(*(float*)(a1 + 104) >= 0x0.0p+0f)) {
     (*(void (**)(__int64))(*(_QWORD*)a1 + 112LL))(a1),
         v2 = COERCE_AS(__typeof__(v2), PSEUDO_REGISTER(float, "s0", "=w")),
         v3 = COERCE_AS(__typeof__(v3), PSEUDO_REGISTER(float, "s1", "=w"));
@@ -57,7 +58,7 @@ __int64 ui_control_18899f0(__int64 a1)
     }
     v8 = *(float*)(a1 + 100);
     v9 = *(float*)(a1 + 104);
-    if (v8 >= 0x0.0p+0f || v9 >= 0x0.0p+0f) {
+    if (!(v8 < 0x0.0p+0f) || !(v9 < 0x0.0p+0f)) {
       if (v8 >= 0x0.0p+0f) {
         LODWORD(v13) = *(_DWORD*)(a1 + 100);
         *((float*)&v13 + 1) = v3 * (float)(v8 / v2);

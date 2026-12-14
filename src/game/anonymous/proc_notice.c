@@ -283,7 +283,7 @@ __int64 ProcNotice_9d62a0(__int64 result)
 
   v1 = *(_QWORD*)(result + 152);
   v2 = *(int*)(result + 200);
-  if (v2 < (*(_QWORD*)(result + 160) - v1) >> 3) {
+  if (v2 < (unsigned __int64)((__int64)(*(_QWORD*)(result + 160) - v1) >> 3)) {
     v3 = *(_QWORD*)(v1 + 8 * v2);
     if (v3 != 0) {
       v4 = *(_QWORD*)(v3 + 24);

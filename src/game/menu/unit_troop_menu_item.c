@@ -1630,7 +1630,7 @@ __int64 game_menu_UnitTroopMenuItem_OnUpdateContent_lambda0_Invoke(
             v16 = Util_1580a10(v5[11], v7);
             v17 = v5[11];
             v18 = v16;
-            v19 = *(unsigned __int8*)(v17 + v7 + 540);
+            v19 = *(volatile unsigned __int8*)(v17 + v7 + 540);
             v20 = (unsigned __int64)(GameData_21d99b0 - GameData_21d99a8) >> 2;
             if ((int)v20 < 1) {
               LOBYTE(v21) = 0;

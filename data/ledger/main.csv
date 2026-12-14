@@ -29775,7 +29775,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 9d5eb0,148,verified,src/game/unnamed/b008_1.c,GameHr_9d5eb0
 9d5f60,308,verified,src/game/anonymous/proc_notice.c,game_anonymous_ProcNotice_TryMastery
 9d6140,332,verified,src/game/anonymous/proc_notice.c,ProcNotice_9d6140
-9d62a0,52,disputed,src/game/anonymous/proc_notice.c,ProcNotice_9d62a0
+9d62a0,52,verified,src/game/anonymous/proc_notice.c,ProcNotice_9d62a0
 9d62e0,80,verified,src/game/anonymous/proc_notice.c,ProcNotice_9d62e0
 9d6340,92,verified,src/game/anonymous/proc_notice.c,ProcNotice_9d6340
 9d63a0,24,verified,src/game/anonymous/proc_notice.c,ProcNotice_9d63a0
@@ -54538,7 +54538,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 11999a0,516,verified,src/game/talk/hub.c,game_talk_Hub_DisableLookAt
 1199bc0,320,verified,src/game/talk/hub.c,Hub_1199bc0
 1199d20,244,verified,src/game/talk/hub.c,Hub_fn_1199d20
-1199e20,220,disputed,src/game/talk/hub.c,Hub_1199e20
+1199e20,220,verified,src/game/talk/hub.c,Hub_1199e20
 1199f00,384,verified,src/game/talk/hub.c,Hub_1199f00
 119a0b0,304,verified,src/game/talk/hub.c,Hub_119a0b0
 119a200,416,verified,src/game/talk/hub.c,Hub_119a200
@@ -69399,7 +69399,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 15e7e70,4,verified,src/game/facility/facility_unit_menu_item.cpp,_ZN4game8facility20FacilityUnitMenuItem8DrawTextEv
 15e7e80,108,verified,src/game/facility/facility_unit_menu_item.cpp,_ZN4game8facility20FacilityUnitMenuItem9Unknown81Ev
 15e7ef0,36,verified,src/game/facility/facility_unit_menu_item.c,FacilityUnitMenuItem_15e7ef0
-15e7f20,188,disputed,src/game/facility/facility_unit_menu_item.c,FacilityUnitMenuItem_15e7f20
+15e7f20,188,verified,src/game/facility/facility_unit_menu_item.c,FacilityUnitMenuItem_15e7f20
 15e7fe0,220,verified,src/game/facility/facility_unit_menu_item.cpp,_ZN4game8facility20FacilityUnitMenuItem9Unknown83Ev
 15e80d0,8,verified,src/game/facility/facility_unit_menu_item.cpp,_ZN4game8facility20FacilityUnitMenuItem9Unknown82Ev
 15e80e0,40,verified,src/game/facility/facility_unit_menu_item.cpp,_ZN4game8facility20FacilityUnitMenuItem9Unknown88Ev
@@ -77836,7 +77836,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1794930,24,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::menu::UnitTroopMenuItem::OnUpdateContent()::$_0, void (game::AttrKind, int)>::__clone(__base*)"
 1794950,4,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::menu::UnitTroopMenuItem::OnUpdateContent()::$_0, void (game::AttrKind, int)>::destroy()"
 1794960,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::menu::UnitTroopMenuItem::OnUpdateContent()::$_0, void (game::AttrKind, int)>::destroy_deallocate()"
-1794980,604,disputed,src/game/menu/unit_troop_menu_item.c,game_menu_UnitTroopMenuItem_OnUpdateContent_lambda0_Invoke
+1794980,604,verified,src/game/menu/unit_troop_menu_item.c,game_menu_UnitTroopMenuItem_OnUpdateContent_lambda0_Invoke
 1794be0,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::menu::UnitTroopMenuItem::OnUpdateContent()::$_0, void (game::AttrKind, int)>::target(std::type_info const&)"
 1794c00,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::menu::UnitTroopMenuItem::OnUpdateContent()::$_0, void (game::AttrKind, int)>::target_type()"
 1794c10,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::menu::UnitTroopMenuItem::OnUpdateContent()::$_1, void (game::gameui::Const::StatusType, int)>::deleting destructor"
@@ -83448,7 +83448,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1889990,28,verified,src/ui/control/embedded_image.cpp,_ZN2ui7control13EmbeddedImage10SetVisibleEb
 18899b0,24,verified,src/ui/control/embedded_image.cpp,_ZNK2ui7control13EmbeddedImage7GetSizeEv
 18899d0,32,verified,src/ui/control/embedded_image.cpp,_ZN2ui7control13EmbeddedImage7SetSizeERKN2nn4ui2d4SizeE
-18899f0,240,disputed,src/ui/control/unplaced_7.c,ui_control_18899f0
+18899f0,240,verified,src/ui/control/unplaced_7.c,ui_control_18899f0
 1889ae0,264,verified,src/ui/control/embedded_image_impl.c,EmbeddedImage_1889ae0
 1889bf0,264,verified,src/ui/control/embedded_image_impl.c,EmbeddedImage_1889bf0
 1889d00,228,verified,src/ui/control/embedded_image_impl.c,EmbeddedImage_1889d00
