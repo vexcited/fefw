@@ -292,7 +292,6 @@ __int64 nerd_gillette_internal_otete_jaimev2_756f40(__int64* a1, __int64* a2,
   unsigned int v116;
   __int64 v117;
   _DWORD v118[128];
-  _BYTE v119[488];
 
   if (PulseSignal_GetProgress_plt(a1 + 26) == 0x1.0000000000000p+0f) {
     *a2 = a1[50];
@@ -387,7 +386,7 @@ __int64 nerd_gillette_internal_otete_jaimev2_756f40(__int64* a1, __int64* a2,
           memset_plt((__int64)((void*)v118), 0, 512);
           v32 = 100 * v21[1];
           if (v29 >= 8) {
-            v71 = v119;
+            v71 = (_BYTE*)v118 + 32;
             v72 = 0;
             v33 = 0;
             do {
@@ -502,7 +501,7 @@ __int64 nerd_gillette_internal_otete_jaimev2_756f40(__int64* a1, __int64* a2,
     v37 = *v21;
     v38 = 100 * v21[1];
     if ((unsigned int)v36 >= 8) {
-      v42 = v119;
+      v42 = (_BYTE*)v118 + 32;
       v43 = 0;
       v39 = 0;
       do {

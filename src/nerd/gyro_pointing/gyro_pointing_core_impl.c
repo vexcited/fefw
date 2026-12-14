@@ -778,24 +778,24 @@ void nerd_gyro_pointing_GyroPointingCore_FeedImuSampleNoUpdate(__int64 a1,
   v159 = f_.v175 * v150;
   v160 = v146 * v151;
   *(float*)(a1 + 15344) =
-      *(float*)(a1 + 15344) +
       (float)(v118 +
               (float)((float)(PSEUDO_UNFUSED(v81 * v154)) +
                       (float)((float)(PSEUDO_UNFUSED(f_.v176 * v153)) +
                               (float)((float)(PSEUDO_UNFUSED(f_.v182 * v152)) +
-                                      0x0.0p+0f))));
+                                      0x0.0p+0f)))) +
+      *(float*)(a1 + 15344);
   *(float*)(a1 + 15348) =
-      *(float*)(a1 + 15348) +
       (float)((float)(PSEUDO_UNFUSED(f_.v181 * v154)) +
               (float)((float)(PSEUDO_UNFUSED(v147 * v153)) +
                       (float)((float)(PSEUDO_UNFUSED(v82 * v152)) +
-                              0x0.0p+0f)));
+                              0x0.0p+0f))) +
+      *(float*)(a1 + 15348);
   *(float*)(a1 + 15352) =
-      *(float*)(a1 + 15352) +
       (float)((float)(PSEUDO_UNFUSED(v146 * v154)) +
               (float)((float)(PSEUDO_UNFUSED(f_.v175 * v153)) +
                       (float)((float)(PSEUDO_UNFUSED(f_.v180 * v152)) +
-                              0x0.0p+0f)));
+                              0x0.0p+0f))) +
+      *(float*)(a1 + 15352);
   *(float*)(a1 + 15356) =
       (float)((float)(PSEUDO_UNFUSED(v81 * v157)) +
               (float)((float)(PSEUDO_UNFUSED(f_.v176 * v156)) +

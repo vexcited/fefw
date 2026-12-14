@@ -470,7 +470,7 @@ __attribute__((swiftcall)) void nerd_gyro_pointing_720480(PSEUDO_X8 x8_,
     __int64 v111;
     __int64 v112;
   } v104_;
-  struct {
+  struct __attribute__((packed, aligned(4))) {
     __int64 v113;
     int v114;
   } v113_;
