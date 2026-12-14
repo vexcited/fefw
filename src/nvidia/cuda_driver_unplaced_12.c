@@ -1205,12 +1205,12 @@ _DWORD* cuda_driver_229660(__int64 a1, _DWORD** a2, __int64 a3)
     char gap256_[8];
     __int64 v66;
     _DWORD v67[8];
+    _QWORD v68[8];
   } f_;
-  _QWORD v68[10];
 
   v3 = *a2;
   memset(f_.v67, 0, sizeof(f_.v67));
-  memset(v68, 0, 64);
+  memset(f_.v68, 0, 64);
   v7 = *(_QWORD*)(CudaDriverRoutine_98340(a1) + 1072);
   f_.v66 = 0;
   v8 = *(_QWORD*)(v7 + 392);
@@ -1259,14 +1259,14 @@ _DWORD* cuda_driver_229660(__int64 a1, _DWORD** a2, __int64 a3)
   v24 = *(_QWORD*)(a1 + 96);
   *(_QWORD*)&f_.v55 = v23;
   v25 = CudaDriverStub_112e30(v24);
-  CudaDriverRoutine_96f20(a1, v8, v25, 0, (__int64)v68, (__int64)f_.v67);
+  CudaDriverRoutine_96f20(a1, v8, v25, 0, (__int64)f_.v68, (__int64)f_.v67);
   v26 = *(unsigned int**)(a1 + 64);
   v27 = v26[944];
   if ((_DWORD)v27 != 0) {
     v28 = 1075;
     for (i = 0; i < v27; ++i) {
       while (1) {
-        v30 = v68[i];
+        v30 = f_.v68[i];
         if (v30 != 0) {
           break;
         }

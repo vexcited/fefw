@@ -508,10 +508,12 @@ __int64 jcphuff_33ce0(__int64 a1, _QWORD* a2)
   __int64 v125;
   int v126;
   int v127;
-  __int64 v128;
-  __int64 v129;
-  __int64 v130;
-  _QWORD v131[33];
+  struct {
+    __int64 v128;
+    __int64 v129;
+    __int64 v130;
+    _QWORD v131[32];
+  } s_;
 
   v2 = *(_QWORD*)(a1 + 568);
   v3 = *(_DWORD*)(a1 + 472);
@@ -540,12 +542,12 @@ __int64 jcphuff_33ce0(__int64 a1, _QWORD* a2)
   v10 = v3 - v6 + 1;
   v11 = v10 & 3;
   v12 = SdkData_e868f0;
-  memset(v131, 0, 256);
+  memset(s_.v131, 0, 256);
   if ((unsigned int)(v3 - v6) >= 3) {
     v16 = v10 & 0xFFFFFFFC;
     v17 = 0;
     v13 = 0;
-    v18 = (unsigned int*)&v131[1] + v6;
+    v18 = (unsigned int*)&s_.v131[1] + v6;
     v19 = (int*)(SdkData_e868f0 + 4 * v6 + 8);
     do {
       v20 = *(__int16*)(v9 + 2LL * *(v19 - 2));
@@ -612,7 +614,7 @@ __int64 jcphuff_33ce0(__int64 a1, _QWORD* a2)
         v32 = -v32;
       }
       v33 = (unsigned int)v32 >> v5;
-      *((_DWORD*)v131 + v15) = v33;
+      *((_DWORD*)s_.v131 + v15) = v33;
       if (v33 == 1) {
         v13 = v15;
       }
@@ -625,13 +627,14 @@ LABEL_33:
   v7 = 0;
   v125 = v13;
   v35 = (_BYTE*)(*(_QWORD*)(v2 + 104) + *(unsigned int*)(v2 + 96));
-  v129 = v2 + 120;
-  v130 = v2 + 152;
+  s_.v129 = v2 + 120;
+  s_.v130 = v2 + 152;
+  __asm__ volatile("" : "+m"(s_));
   v126 = v3 + 1;
   do {
     while (1) {
       while (1) {
-        v36 = *((_DWORD*)v131 + v14);
+        v36 = *((_DWORD*)s_.v131 + v14);
         if (v36 != 0) {
           break;
         }
@@ -640,8 +643,9 @@ LABEL_33:
           goto LABEL_174;
         }
       }
-      v127 = *((_DWORD*)v131 + v14);
-      v128 = v14;
+      v127 = *((_DWORD*)s_.v131 + v14);
+      s_.v128 = v14;
+      __asm__ volatile("" : "+m"(s_.v128));
       if (v34 < 16) {
         break;
       }
@@ -671,13 +675,13 @@ LABEL_33:
           v43 = *(int*)(v2 + 88);
           v44 = (int)(16 * v41);
           if (*(_DWORD*)(v2 + 24) != 0) {
-            ++*(_QWORD*)(*(_QWORD*)(v130 + 8 * v43) + 8 * v44);
+            ++*(_QWORD*)(*(_QWORD*)(s_.v130 + 8 * v43) + 8 * v44);
           LABEL_55:
             v53 = *(_DWORD*)(v2 + 24);
             goto LABEL_56;
           }
           v45 = *(_DWORD*)(v2 + 56);
-          v46 = *(_QWORD*)(v129 + 8 * v43);
+          v46 = *(_QWORD*)(s_.v129 + 8 * v43);
           v47 = *(_DWORD*)(v46 + 4 * v44);
           v48 = v46 + v44;
           v49 = *(unsigned __int8*)(v48 + 1024);
@@ -839,11 +843,11 @@ LABEL_33:
         LABEL_109:
           v81 = *(int*)(v2 + 88);
           if (*(_DWORD*)(v2 + 24) != 0) {
-            ++*(_QWORD*)(*(_QWORD*)(v130 + 8 * v81) + 1920LL);
+            ++*(_QWORD*)(*(_QWORD*)(s_.v130 + 8 * v81) + 1920LL);
             goto LABEL_127;
           }
           v82 = *(_DWORD*)(v2 + 56);
-          v83 = *(_QWORD*)(v129 + 8 * v81);
+          v83 = *(_QWORD*)(s_.v129 + 8 * v81);
           v84 = *(_DWORD*)(v83 + 960);
           v85 = *(unsigned __int8*)(v83 + 1264);
           if (*(_BYTE*)(v83 + 1264) != 0 ||
@@ -1060,16 +1064,16 @@ LABEL_33:
       v106 = *(int*)(v2 + 88);
       v107 = (16 * v38) | 1LL;
       if (*(_DWORD*)(v2 + 24) != 0) {
-        ++*(_QWORD*)(*(_QWORD*)(v130 + 8 * v106) + 8 * v107);
+        ++*(_QWORD*)(*(_QWORD*)(s_.v130 + 8 * v106) + 8 * v107);
       }
       else {
         emit_bits_alt1(
-            v2, *(_DWORD*)(*(_QWORD*)(v129 + 8 * v106) + 4 * v107),
-            *(unsigned __int8*)(*(_QWORD*)(v129 + 8 * v106) + v107 + 1024));
+            v2, *(_DWORD*)(*(_QWORD*)(s_.v129 + 8 * v106) + 4 * v107),
+            *(unsigned __int8*)(*(_QWORD*)(s_.v129 + 8 * v106) + v107 + 1024));
       }
       emit_bits_alt1(v2,
                      (*(unsigned __int16*)(v9 + 2LL * *(int*)(SdkData_e868f0 +
-                                                              4 * v128)) >>
+                                                              4 * s_.v128)) >>
                       15) ^
                          1,
                      1);
@@ -1143,8 +1147,8 @@ LABEL_33:
       v35 = *(_BYTE**)(v2 + 104);
       v7 = 0;
       v34 = 0;
-      v14 = v128 + 1;
-      if (v126 == (_DWORD)v128 + 1) {
+      v14 = s_.v128 + 1;
+      if (v126 == (_DWORD)s_.v128 + 1) {
         goto LABEL_174;
       }
     }
@@ -1157,8 +1161,8 @@ LABEL_33:
     v7 = v37 + 1;
     v34 = v38;
     v35[v37] = v36 & 1;
-    v14 = v128 + 1;
-  } while (v126 != (_DWORD)v128 + 1);
+    v14 = s_.v128 + 1;
+  } while (v126 != (_DWORD)s_.v128 + 1);
 LABEL_174:
   v39 = v34 <= 0;
   v4 = v124;

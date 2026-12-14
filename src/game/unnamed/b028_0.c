@@ -6868,27 +6868,32 @@ LABEL_17:
         v286 = *(v215 - 3);
         __asm__ volatile("" ::"w"(v286));
       }
-      v287 = v286 * v260;
-      v288 = (float)(PSEUDO_UNFUSED(v285 * v260)) +
-             (float)(PSEUDO_UNFUSED(v286 * v257));
+      v287 = PSEUDO_ROUNDED(v286 * v260);
+      v288 = PSEUDO_FADDS(PSEUDO_ROUNDED(v285 * v260),
+                          PSEUDO_ROUNDED(v286 * v257));
       {
         v289 = *(v215 - 2);
         __asm__ volatile("" ::"w"(v289));
       }
       v215 += 8;
-      v200 =
-          (float)(v200 + (float)((float)(PSEUDO_UNFUSED(v289 * v267)) +
-                                 (float)((float)(PSEUDO_UNFUSED(v285 * v256)) +
-                                         v287))) +
-          v282;
-      v201 =
-          (float)(v201 + (float)((float)(PSEUDO_UNFUSED(v289 * v269)) + v288)) +
-          v283;
-      v202 = v284 +
-             (float)(v437 +
-                     (float)((float)(PSEUDO_UNFUSED(v289 * v255)) +
-                             (float)((float)(PSEUDO_UNFUSED(v285 * v267)) +
-                                     (float)(PSEUDO_UNFUSED(v286 * v269)))));
+      v200 = PSEUDO_FADDS(
+          PSEUDO_FADDS(
+              v200,
+              PSEUDO_FADDS(PSEUDO_ROUNDED(v289 * v267),
+                           PSEUDO_FADDS(PSEUDO_ROUNDED(v285 * v256), v287))),
+          v282);
+      v201 = PSEUDO_FADDS(
+          PSEUDO_FADDS(v201,
+                       PSEUDO_FADDS(PSEUDO_ROUNDED(v289 * v269), v288)),
+          v283);
+      v202 = PSEUDO_FADDS(
+          v284,
+          PSEUDO_FADDS(
+              v437,
+              PSEUDO_FADDS(
+                  PSEUDO_ROUNDED(v289 * v255),
+                  PSEUDO_FADDS(PSEUDO_ROUNDED(v285 * v267),
+                               PSEUDO_ROUNDED(v286 * v269)))));
     } while (v217 != 0);
   }
   v290 = (float)(v204 * v207) - (float)(PSEUDO_UNFUSED(v213 * v206));
@@ -6915,28 +6920,40 @@ LABEL_17:
     v293 =
         (float)((float)(v213 * v208) - (float)(PSEUDO_UNFUSED(v207 * v205))) *
         v292;
-    v438 = -(float)((float)((float)(PSEUDO_UNFUSED(v206 * (float)-v205)) +
-                            (float)(v204 * v208)) *
-                    v292);
-    v434 = -(float)((float)((float)(v212 * v208) -
-                            (float)(PSEUDO_UNFUSED(v207 * v203))) *
-                    v292);
-    v294 =
-        (float)((float)(v212 * v205) - (float)(PSEUDO_UNFUSED(v203 * v213))) *
-        v292;
+    {
+      float neg_ = -v205;
+      float t_ = PSEUDO_FMULS(v206, neg_) + (float)(v204 * v208);
+      __asm__("fnmul %s0, %s1, %s2" : "=w"(v438) : "w"(t_), "w"(v292));
+    }
+    {
+      float t_ = (float)(v212 * v208) - (float)(PSEUDO_UNFUSED(v207 * v203));
+      __asm__("fnmul %s0, %s1, %s2" : "=w"(v434) : "w"(t_), "w"(v292));
+    }
+    {
+      float np_;
+      __asm__("fnmul %s0, %s1, %s2" : "=w"(np_) : "w"(v203), "w"(v213));
+      v294 = ((float)(v212 * v205) + np_) * v292;
+    }
     v432 =
         (float)((float)(v211 * v208) - (float)(PSEUDO_UNFUSED(v203 * v206))) *
         v292;
     v430 = v290 * v292;
-    v414 = -(float)((float)((float)(v211 * v207) -
-                            (float)(PSEUDO_UNFUSED(v212 * v206))) *
-                    v292);
-    v415 = -(float)((float)((float)(v211 * v205) -
-                            (float)(PSEUDO_UNFUSED(v203 * v204))) *
-                    v292);
-    v413 = (float)((float)(PSEUDO_UNFUSED(v212 * (float)-v204)) +
-                   (float)(v211 * v213)) *
-           v292;
+    {
+      float np_;
+      __asm__("fnmul %s0, %s1, %s2" : "=w"(np_) : "w"(v212), "w"(v206));
+      float t_ = (float)(v211 * v207) + np_;
+      __asm__("fnmul %s0, %s1, %s2" : "=w"(v414) : "w"(t_), "w"(v292));
+    }
+    {
+      float np_;
+      __asm__("fnmul %s0, %s1, %s2" : "=w"(np_) : "w"(v203), "w"(v204));
+      float t_ = (float)(v211 * v205) + np_;
+      __asm__("fnmul %s0, %s1, %s2" : "=w"(v415) : "w"(t_), "w"(v292));
+    }
+    {
+      float neg_ = -v204;
+      v413 = (PSEUDO_FMULS(v212, neg_) + (float)(v211 * v213)) * v292;
+    }
   }
   v295 = v202;
   v296 = sqrtf_plt(
@@ -6968,17 +6985,14 @@ LABEL_17:
         v313 = (float*)(*(_QWORD*)(v11 + 1064) + 24LL);
         __asm__ volatile("" ::"r"(v313));
       }
-      v314 = (float)(PSEUDO_UNFUSED(v293 * v304)) +
-             (float)(PSEUDO_UNFUSED(v438 * v305));
-      v315 = (float)(PSEUDO_UNFUSED(v434 * v304)) +
-             (float)(PSEUDO_UNFUSED(v432 * v305));
-      v316 = (float)(PSEUDO_UNFUSED(v294 * v304)) +
-             (float)(PSEUDO_UNFUSED(v415 * v305));
+      v314 = PSEUDO_FADDS((float)(v293 * v304), (float)(v438 * v305));
+      v315 = PSEUDO_FADDS((float)(v434 * v304), (float)(v432 * v305));
+      v316 = PSEUDO_FADDS((float)(v294 * v304), (float)(v415 * v305));
       v317 = v414 * v306;
       v318 = v413 * v306;
-      v319 = (float)(PSEUDO_UNFUSED(v430 * v306)) + v314;
-      v320 = v317 + v315;
-      v321 = v318 + v316;
+      v319 = PSEUDO_FADDS((float)(v430 * v306), v314);
+      v320 = PSEUDO_FADDS(v317, v315);
+      v321 = PSEUDO_FADDS(v318, v316);
       do {
         {
           v322 = *(v313 - 2);
@@ -6996,11 +7010,18 @@ LABEL_17:
         --v308;
         v325 = v322 - v210;
         v326 = v323 - v209;
-        v327 = (float)(v326 * v321) -
-               (float)(PSEUDO_UNFUSED((float)(v324 - v435) * v320));
-        v328 = (float)((float)(v324 - v435) * v319) -
-               (float)(PSEUDO_UNFUSED(v325 * v321));
-        v329 = (float)(v325 * v320) - (float)(PSEUDO_UNFUSED(v326 * v319));
+        {
+          float dz_ = v324 - v435;
+          float n0_;
+          float n1_;
+          float n2_;
+          __asm__("fnmul %s0, %s1, %s2" : "=w"(n0_) : "w"(dz_), "w"(v320));
+          __asm__("fnmul %s0, %s1, %s2" : "=w"(n1_) : "w"(v325), "w"(v321));
+          __asm__("fnmul %s0, %s1, %s2" : "=w"(n2_) : "w"(v326), "w"(v319));
+          v327 = (float)(v326 * v321) + n0_;
+          v328 = (float)(dz_ * v319) + n1_;
+          v329 = (float)(v325 * v320) + n2_;
+        }
         {
           v330 = v320 + *(v307 - 3);
           __asm__ volatile("" ::"w"(v330));
@@ -7020,9 +7041,9 @@ LABEL_17:
           v332 = *v312++;
           __asm__ volatile("" ::"w"(v332));
         }
-        v301 = v301 - (float)(PSEUDO_UNFUSED(v327 * v332));
-        v300 = v300 - (float)(PSEUDO_UNFUSED(v328 * v332));
-        v302 = v302 - (float)(PSEUDO_UNFUSED(v329 * v332));
+        v301 = v301 - (float)(PSEUDO_ROUNDED(v327 * v332));
+        v300 = v300 - (float)(PSEUDO_ROUNDED(v328 * v332));
+        v302 = v302 - (float)(PSEUDO_ROUNDED(v329 * v332));
       } while (v308 != 0);
       {
         v333 = *(float*)(v11 + 1208);

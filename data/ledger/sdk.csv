@@ -503,7 +503,7 @@ ffe0,36,verified,src/nn/crypto/detail/sha3_impl.cpp,_ZNK2nn6crypto6detail8Sha3Im
 335a0,480,verified,src/libjpeg-turbo-nx/jcphuff_impl.c,jcphuff_335a0
 337a0,984,verified,src/libjpeg-turbo-nx/jcphuff_impl.c,jcphuff_337a0
 33be0,240,verified,src/libjpeg-turbo-nx/jcphuff_impl.c,jcphuff_33be0
-33ce0,1008,disputed,src/libjpeg-turbo-nx/jcphuff_impl.c,jcphuff_33ce0
+33ce0,1280,verified,src/libjpeg-turbo-nx/jcphuff_impl.c,jcphuff_33ce0
 34ae0,332,verified,src/libjpeg-turbo-nx/jcphuff.c,_ZL24finish_pass_gather_phuffP20jpeg_compress_struct
 34c40,116,verified,src/libjpeg-turbo-nx/jcphuff.c,_ZL17finish_pass_phuffP20jpeg_compress_struct
 34cc0,376,verified,src/libjpeg-turbo-nx/jcphuff.c,_ZL12emit_restartP21phuff_entropy_encoderi
