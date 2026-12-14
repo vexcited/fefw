@@ -430,9 +430,9 @@ f80,260,verified,src/nvidia/dlss/rel/source/features/dlaa/dltss_fast_kernels.c,d
 8820,16,verified,src/nvidia/dlss/rel/source/features/dlaa/dltss_fast_kernels.c,dltss_fkinterface_nhwc_refnet_sparse_aniso_5x5_512_016_016_fp16_fp16_GetBlockDim
 8830,128,verified,src/nvidia/dlss/rel/source/features/dlaa/dltss_fast_kernels.c,dltss_fkinterface_nhwc_refnet_sparse_aniso_5x5_512_016_016_fp16_fp16_Launch
 88b0,460,verified,src/nvidia/unplaced_17.c,nvidia_88b0
-8b20,41356,verified,src/nvidia/dlss/rel/source/features/dlaa/dltss_fast_kernels.c,dltss_fkinterface_FastKernels_RegisterGridCallbacks
-12ed0,41016,verified,src/nvidia/dlss/rel/source/features/dlaa/dltss_fast_kernels.c,dltss_fkinterface_FastKernels_RegisterBlockCallbacks
-1d280,41456,verified,src/nvidia/dlss/rel/source/features/dlaa/dltss_fast_kernels.c,dltss_fkinterface_FastKernels_RegisterLaunchCallbacks
+8b20,41896,verified,src/nvidia/dlss/rel/source/features/dlaa/dltss_fast_kernels.c,dltss_fkinterface_FastKernels_RegisterGridCallbacks
+12ed0,41896,verified,src/nvidia/dlss/rel/source/features/dlaa/dltss_fast_kernels.c,dltss_fkinterface_FastKernels_RegisterBlockCallbacks
+1d280,41896,verified,src/nvidia/dlss/rel/source/features/dlaa/dltss_fast_kernels.c,dltss_fkinterface_FastKernels_RegisterLaunchCallbacks
 27630,280,verified,src/nvidia/unplaced_17.c,nvidia_27630
 27750,388,verified,src/nvidia/unplaced_17.c,nvidia_27750
 278e0,280,verified,src/nvidia/unplaced_17.c,nvidia_278e0
