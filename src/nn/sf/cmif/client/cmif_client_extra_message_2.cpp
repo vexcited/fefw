@@ -19,7 +19,7 @@ using nn::sf::hipc::detail::BufferParameter;
 // Layouts recovered by emulating each message up to the request.
 
 template Result DomainKind::Process<false, Buffer<34>, OutRaw<uint16_t>,
-  InRawReference<RawData<96, 8>>, InRaw<uint32_t>>(
+  InRawReference<RawData<96, 8>>, InRaw<uint16_t>>(
   const DomainKind::ProxyKindState*, BufferParameter, uint16_t*,
   const RawData<96, 8>*, uint64_t, int);
 

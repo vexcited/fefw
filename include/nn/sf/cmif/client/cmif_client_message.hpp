@@ -78,6 +78,9 @@ namespace nn::sf::hipc::detail {
 [[gnu::noinline]] Result SetHandles(Hipc2MessageWriter* pWriter, int count,
   NativeHandle* pHandles, const uint32_t* pAttributes);
 
+[[gnu::noinline]] void GetHandles(const Hipc2MessageReader* pReader, int count,
+  int unused, NativeHandle* pHandles, const uint32_t* pAttributes);
+
 }
 
 namespace nn::sf::hipc::client {
@@ -231,6 +234,32 @@ struct OutHandle {
   static void Write(char*, Parameter) {}
 
   static void Read(Parameter, const char*) {}
+};
+
+template <bool IsMove>
+struct OutReaderHandle {
+  using Parameter = NativeHandle*;
+  static constexpr size_t Size = 0;
+  static constexpr size_t Alignment = 1;
+  static constexpr bool IsInRaw = false;
+  static constexpr bool IsOutRaw = false;
+  static constexpr uint32_t BufferAttribute = 0;
+  static constexpr int HandleKind = IsMove ? 2 : 1;
+  static constexpr bool UsesReader = true;
+
+  static void Write(char*, Parameter) {}
+
+  static void Read(Parameter, const char*) {}
+};
+
+template <typename T, typename = void>
+struct UsesHandleReaderOf {
+  static constexpr bool Value = false;
+};
+
+template <typename T>
+struct UsesHandleReaderOf<T, std::void_t<decltype(T::UsesReader)>> {
+  static constexpr bool Value = T::UsesReader;
 };
 
 template <typename T, typename = void>
@@ -617,7 +646,8 @@ struct CmifClientMessage {
   }
 
   template <size_t... Indices>
-  static void ReadHandles(const hipc::detail::Hipc2MessageReader& reader,
+  __attribute__((always_inline)) static void ReadHandles(
+    const hipc::detail::Hipc2MessageReader& reader,
     std::index_sequence<Indices...>, typename Arguments::Parameter... args) {
     (ReadHandle<Arguments, Indices>(reader, args), ...);
   }
@@ -627,13 +657,45 @@ struct CmifClientMessage {
     typename Argument::Parameter value) {
     if constexpr (HandleKindOf<Argument>::Value != 0) {
       constexpr int kind = HandleKindOf<Argument>::Value;
-      int index = 0;
-      for (size_t i = 0; i < Index; i++) {
-        index += HandleKinds[i] == kind ? 1 : 0;
+      if constexpr (UsesHandleReaderOf<Argument>::Value) {
+        NativeHandle handle;
+        const uint32_t attribute = static_cast<uint32_t>(kind);
+        hipc::detail::GetHandles(&reader, 1, 0, &handle, &attribute);
+        uint8_t newManaged = 0;
+        __builtin_memcpy(&newManaged,
+          reinterpret_cast<const char*>(&handle) + sizeof(uint32_t), 1);
+        const uint32_t newHandle = handle.GetOsHandle();
+        handle.Detach();
+        uint8_t oldManaged = 0;
+        __builtin_memcpy(&oldManaged,
+          reinterpret_cast<const char*>(value) + sizeof(uint32_t), 1);
+        const uint32_t oldHandle = value->GetOsHandle();
+        __builtin_memcpy(value, &newHandle, sizeof(uint32_t));
+        __builtin_memcpy(reinterpret_cast<char*>(value) + sizeof(uint32_t),
+          &newManaged, 1);
+        if (oldManaged == 1) {
+          os::CloseNativeHandle(oldHandle);
+        }
       }
-      NativeHandle handle(kind == 2 ? reader.GetMoveHandle(index) :
-        reader.GetCopyHandle(index), true);
-      value->Swap(handle);
+      else {
+        int index = 0;
+        for (size_t i = 0; i < Index; i++) {
+          index += HandleKinds[i] == kind ? 1 : 0;
+        }
+        const uint32_t newHandle = kind == 2 ? reader.GetMoveHandle(index) :
+          reader.GetCopyHandle(index);
+        uint8_t oldManaged = 0;
+        __builtin_memcpy(&oldManaged,
+          reinterpret_cast<const char*>(value) + sizeof(uint32_t), 1);
+        const uint32_t oldHandle = value->GetOsHandle();
+        const uint8_t one = 1;
+        __builtin_memcpy(value, &newHandle, sizeof(uint32_t));
+        __builtin_memcpy(reinterpret_cast<char*>(value) + sizeof(uint32_t),
+          &one, 1);
+        if (oldManaged == 1) {
+          os::CloseNativeHandle(oldHandle);
+        }
+      }
     }
   }
 

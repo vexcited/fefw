@@ -143,7 +143,7 @@ template Result PlainKind::Process<false, OutRaw<uint32_t>, OutRaw<uint32_t>,
 
 template Result PlainKind::Process<false, OutRaw<uint32_t>, OutRaw<uint32_t>,
   InRaw<uint32_t>, OutHandle<false>, OutHandle<false>, OutHandle<false>,
-  OutHandle<true>, OutHandle<true>, OutHandle<true>>(
+  OutHandle<false>, OutHandle<false>, OutHandle<false>>(
   const PlainKind::ProxyKindState*, uint32_t*, uint32_t*, uint64_t,
   sf::NativeHandle*, sf::NativeHandle*, sf::NativeHandle*, sf::NativeHandle*,
   sf::NativeHandle*, sf::NativeHandle*, int);
@@ -344,7 +344,7 @@ template Result DomainKind::Process<false, OutRaw<uint64_t>, InRaw<uint8_t>,
   uint64_t, uint64_t, int);
 
 template Result DomainKind::Process<false, OutRaw<uint64_t>, OutRaw<uint32_t>,
-  InRaw<uint32_t>, InRaw<uint64_t>, InRaw<uint64_t>>(
+  InRaw<uint16_t>, InRaw<uint64_t>, InRaw<uint64_t>>(
   const DomainKind::ProxyKindState*, uint64_t*, uint32_t*, uint64_t, uint64_t,
   uint64_t, int);
 

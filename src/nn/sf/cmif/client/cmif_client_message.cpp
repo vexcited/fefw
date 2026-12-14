@@ -231,8 +231,8 @@ template Result PlainKind::Process<false, OutRaw<RawData<16, 8>>,
 template Result PlainKind::Process<false, OutRaw<RawData<16, 8>>,
   InRaw<uint64_t>>(const PlainKind::ProxyKindState*, RawData<16, 8>*, uint64_t,
   int);
-template Result PlainKind::Process<false, OutRaw<RawData<32, 8>>,
-  InRaw<uint64_t>>(const PlainKind::ProxyKindState*, RawData<32, 8>*, uint64_t,
+template Result PlainKind::Process<false, OutRaw<RawData<29, 1>>,
+  InRaw<uint64_t>>(const PlainKind::ProxyKindState*, RawData<29, 1>*, uint64_t,
   int);
 template Result PlainKind::Process<false, InRaw<uint32_t>, InRaw<uint32_t>,
   InRaw<uint32_t>, InRaw<uint32_t>, InRaw<uint32_t>, InRaw<uint64_t>>(
@@ -271,9 +271,9 @@ template Result PlainKind::Process<false, InRaw<uint64_t>,
   const RawData<64, 8>*, int);
 template Result PlainKind::Process<false, InRawReference<RawData<88, 8>>>(
   const PlainKind::ProxyKindState*, const RawData<88, 8>*, int);
-template Result PlainKind::Process<false, OutRaw<RawData<40, 8>>,
+template Result PlainKind::Process<false, OutRaw<RawData<40, 2>>,
   OutRaw<uint8_t>, InRaw<uint64_t>, InRaw<uint32_t>>(
-  const PlainKind::ProxyKindState*, RawData<40, 8>*, uint8_t*, uint64_t,
+  const PlainKind::ProxyKindState*, RawData<40, 2>*, uint8_t*, uint64_t,
   uint64_t, int);
 template Result PlainKind::Process<false, OutRaw<RawData<32, 8>>,
   InRawReference<RawData<32, 8>>, InRaw<uint64_t>>(
@@ -299,9 +299,9 @@ template Result PlainKind::Process<true, InRaw<uint32_t>, InRaw<uint8_t>,
 template Result PlainKind::Process<false, OutRaw<uint64_t>, InRaw<uint32_t>,
   InRaw<uint64_t>>(const PlainKind::ProxyKindState*, uint64_t*, uint64_t,
   uint64_t, int);
-template Result PlainKind::Process<false, OutRaw<uint32_t>, OutRaw<uint32_t>,
-  InRaw<uint64_t>>(const PlainKind::ProxyKindState*, uint32_t*, uint32_t*,
-  uint64_t, int);
+template Result PlainKind::Process<false, OutHandle<false>, OutHandle<false>,
+  InRaw<uint64_t>>(const PlainKind::ProxyKindState*, sf::NativeHandle*,
+  sf::NativeHandle*, uint64_t, int);
 template Result PlainKind::Process<true, InRaw<uint32_t>, OutRaw<uint64_t>,
   InRaw<uint64_t>>(const PlainKind::ProxyKindState*, uint64_t, uint64_t*,
   uint64_t, int);
@@ -407,8 +407,9 @@ template Result DomainKind::Process<false, InRaw<uint8_t>, InRaw<uint8_t>>(
   const DomainKind::ProxyKindState*, uint64_t, uint64_t, int);
 template Result DomainKind::Process<false, InRaw<uint32_t>, InRaw<uint8_t>>(
   const DomainKind::ProxyKindState*, uint64_t, uint64_t, int);
-template Result DomainKind::Process<false, OutRaw<uint8_t>, OutRaw<uint32_t>>(
-  const DomainKind::ProxyKindState*, uint8_t*, uint32_t*, int);
+template Result DomainKind::Process<false, OutRaw<uint8_t>,
+  OutReaderHandle<false>>(const DomainKind::ProxyKindState*, uint8_t*,
+  sf::NativeHandle*, int);
 template Result DomainKind::Process<false, InRaw<uint32_t>, InRaw<uint8_t>,
   InRaw<uint32_t>>(const DomainKind::ProxyKindState*, uint64_t, uint64_t,
   uint64_t, int);
@@ -511,9 +512,9 @@ template Result DomainKind::Process<false, InRawReference<RawData<36, 4>>>(
   const DomainKind::ProxyKindState*, const RawData<36, 4>*, int);
 template Result DomainKind::Process<false, OutRaw<RawData<36, 4>>>(
   const DomainKind::ProxyKindState*, RawData<36, 4>*, int);
-template Result DomainKind::Process<false, OutRaw<RawData<16, 8>>,
-  OutRaw<uint64_t>>(const DomainKind::ProxyKindState*, RawData<16, 8>*,
-  uint64_t*, int);
+template Result DomainKind::Process<false, OutRaw<RawData<13, 1>>,
+  OutRaw<RawData<9, 1>>>(const DomainKind::ProxyKindState*, RawData<13, 1>*,
+  RawData<9, 1>*, int);
 template Result DomainKind::Process<false, OutRaw<RawData<24, 8>>>(
   const DomainKind::ProxyKindState*, RawData<24, 8>*, int);
 template Result DomainKind::Process<false, OutRaw<RawData<16, 8>>,
