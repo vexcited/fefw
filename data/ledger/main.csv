@@ -3201,11 +3201,11 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 12c7c0,616,verified,src/snd/seq_voice.cpp,_ZN3snd8SeqVoice4muteERKNS_4FadeEPNS_5ActorE
 12ca60,616,verified,src/snd/seq_voice.cpp,_ZN3snd8SeqVoice4muteERKNS_4FadeEb
 12cd00,616,verified,src/snd/seq_voice.cpp,_ZN3snd8SeqVoice10resumeMuteERKNS_4FadeEPNS_5ActorE
-12cfa0,492,verified,src/snd/seq_voice.cpp,_ZN3snd8SeqVoice10resumeMuteERKNS_4FadeE
+12cfa0,592,verified,src/snd/seq_voice.cpp,_ZN3snd8SeqVoice10resumeMuteERKNS_4FadeE
 12d200,616,verified,src/snd/seq_voice.cpp,_ZN3snd8SeqVoice6silentERKNS_4FadeEPNS_5ActorE
 12d4a0,616,verified,src/snd/seq_voice.cpp,_ZN3snd8SeqVoice6silentERKNS_4FadeEb
 12d740,632,verified,src/snd/seq_voice.cpp,_ZN3snd8SeqVoice12resumeSilentERKNS_4FadeEPNS_5ActorE
-12d9e0,292,verified,src/snd/seq_voice.cpp,_ZN3snd8SeqVoice12resumeSilentERKNS_4FadeE
+12d9e0,592,verified,src/snd/seq_voice.cpp,_ZN3snd8SeqVoice12resumeSilentERKNS_4FadeE
 12dc40,92,verified,src/snd/seq_voice.cpp,_ZN3snd8SeqVoice11isActiveForEPNS_5ActorE
 12dca0,12,verified,src/snd/seq_voice.cpp,_ZNK3snd8SeqVoice8isActiveEv
 12dcb0,12,verified,src/snd/seq_voice.cpp,_ZNK3snd8SeqVoice8isPausedEv
@@ -31978,7 +31978,7 @@ a9fe50,192,verified,src/gfx/settings/param_instance.cpp,_ZN3gfx8settings5FloatD0
 a9ff10,216,verified,src/gfx/settings/param_instance.cpp,_ZNK3gfx8settings14TParamInstanceIfE10ApplyMixedERNS0_17BaseParamInstanceERKS3_S6_fff
 a9fff0,132,verified,src/gfx/settings/param_instance.cpp,_ZNK3gfx8settings14TParamInstanceIfE5ApplyERNS0_17BaseParamInstanceERKS3_ff
 aa0080,636,verified,src/gfx/settings/param_instance.cpp,_ZNK3gfx8settings14TParamInstanceIfE12ApplyLayeredERNS0_17BaseParamInstanceERKS3_S6_ff
-aa0340,2024,verified,src/gfx/settings/param_instance.cpp,_ZNK3gfx8settings14TParamInstanceIfE12ApplyLayeredERNS0_17BaseParamInstanceERKS3_S6_S6_ff
+aa0340,2060,verified,src/gfx/settings/param_instance.cpp,_ZNK3gfx8settings14TParamInstanceIfE12ApplyLayeredERNS0_17BaseParamInstanceERKS3_S6_S6_ff
 aa0c20,16,verified,src/gfx/settings/param_instance.cpp,_ZNK3gfx8settings14TParamInstanceIfE7HasKeysEv
 aa0c30,20,verified,src/gfx/settings/param_instance.cpp,_ZN3gfx8settings14TParamInstanceIfE5ResetEv
 aa0c50,20,verified,src/gfx/settings/param_instance.cpp,_ZN3gfx8settings14TParamInstanceIfE5ClearEv
@@ -42638,7 +42638,7 @@ e17fc0,300,verified,src/game/hub/character_controller_autonomy.c,game_hub_Charac
 e18100,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::hub::CharacterControllerAutonomy::CharacterControllerAutonomy(game::hub::Character*)::$_0, game::zview::CharacterAction::RecieveDamageCallbackType (std::__1::shared_ptr<game::zview::RecieveHitbox const>)>::target(std::type_info const&)"
 e18120,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::hub::CharacterControllerAutonomy::CharacterControllerAutonomy(game::hub::Character*)::$_0, game::zview::CharacterAction::RecieveDamageCallbackType (std::__1::shared_ptr<game::zview::RecieveHitbox const>)>::target_type()"
 e18130,220,verified,src/game/unnamed/b012_0.c,GameHr_e18130
-e18220,168,verified,src/game/script/hub_init_natives.cpp,_ZN4game6script3hub4init27ClearGroupIdDisposCharacterERKNSt3__112basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEE
+e18220,560,verified,src/game/script/hub_init_natives.cpp,_ZN4game6script3hub4init27ClearGroupIdDisposCharacterERKNSt3__112basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEE
 e18460,632,verified,src/game/script/hub_init_natives.cpp,_ZN4game6script3hub4init26PushGroupIdDisposCharacterERKNSt3__112basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEESB_
 e186e0,436,verified,src/game/script/hub_init_natives.cpp,_ZN4game6script3hub4init29PushGroupIdDisposCharacterAllERKNSt3__112basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEE
 e188a0,188,verified,src/game/script/hub_init_natives.cpp,_ZN4game6script3hub4init25SetCheckEnableBuildPersonEb
@@ -54071,7 +54071,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 11706a0,1640,verified,src/game/script/map_event_register.cpp,_ZN4game6script3map5event12RegisterAreaERKN2as6stringEiiiiiS6_PNS0_9ScriptAnyE
 1170d30,8,verified,src/game/script/map_natives.cpp,_ZN4game6script3map5event9EntryAreaERKN2as6stringEiiiiiS6_
 1170d40,4,verified,src/game/script/map_natives.cpp,_ZN4game6script3map5event9EntryAreaERKN2as6stringEiiiiiS6_RNS0_9ScriptAnyE
-1170d60,1144,verified,src/game/script/map_event_register.cpp,_ZN4game6script3map5event12RegisterTboxERKN2as6stringEiiPNS0_9ScriptAnyE
+1170d60,1488,verified,src/game/script/map_event_register.cpp,_ZN4game6script3map5event12RegisterTboxERKN2as6stringEiiPNS0_9ScriptAnyE
 1171410,8,verified,src/game/script/map_natives.cpp,_ZN4game6script3map5event9EntryTboxERKN2as6stringEii
 1171420,4,verified,src/game/script/map_natives.cpp,_ZN4game6script3map5event9EntryTboxERKN2as6stringEiiRNS0_9ScriptAnyE
 1171440,1064,verified,src/game/script/map_event_register.cpp,_ZN4game6script3map5event12RegisterDoorERKN2as6stringEiiiiPNS0_9ScriptAnyE
