@@ -279,12 +279,12 @@ __int64 libjpegturbonx_1ff00(__int64 result, double a2, double a3)
           else {
             v31 = 0;
           }
-          v32 = 0x8000 << v31;
+          v32 = 0x8000u << (v31 & 31);
           v33 = v25 >> 1;
           v34 = v31 + 15;
           v35 = v31 + 14;
-          v36 = v32 / v25;
-          v37 = v32 % v25;
+          v36 = v25 != 0 ? v32 / v25 : 0;
+          v37 = v25 != 0 ? v32 % v25 : v32;
           v38 = v37 > v25 >> 1;
           v39 = (v25 >> 1) | 1;
           if (v38) {
@@ -318,7 +318,7 @@ __int64 libjpegturbonx_1ff00(__int64 result, double a2, double a3)
           *v45 = v43;
           v45[64] = v44;
           v45[192] = v48;
-          v45[128] = 1 << v46;
+          v45[128] = 1u << ((unsigned int)v46 & 31);
           if ((v48 == 0 | !v47) && *(_QWORD*)(v3 + 32) == v7) {
             *(_QWORD*)(v3 + 32) = SdkHr_20700;
             v49 = *(_WORD*)(v9 + v23 + 2);
@@ -363,12 +363,12 @@ __int64 libjpegturbonx_1ff00(__int64 result, double a2, double a3)
           }
           v56 = 0;
         LABEL_64:
-          v57 = 0x8000 << v56;
+          v57 = 0x8000u << (v56 & 31);
           v58 = v50 >> 1;
           v59 = v56 + 15;
           v60 = v56 + 14;
-          v61 = v57 / v50;
-          v62 = v57 % v50;
+          v61 = v50 != 0 ? v57 / v50 : 0;
+          v62 = v50 != 0 ? v57 % v50 : v57;
           v63 = v61 >> 1;
           v38 = v62 > v50 >> 1;
           v64 = (v50 >> 1) | 1;
@@ -392,7 +392,7 @@ __int64 libjpegturbonx_1ff00(__int64 result, double a2, double a3)
           v45[1] = v66;
           v67 = (_WORD*)(result + v23);
           v67[65] = v64;
-          v67[129] = 1 << ((-(char)v60) & 63);
+          v67[129] = 1u << ((-v60) & 31);
           v67[193] = v60 - 16;
           if (v60 <= 0x10 && *(_QWORD*)(v3 + 32) == v7) {
             *(_QWORD*)(v3 + 32) = SdkHr_20700;
@@ -463,12 +463,12 @@ __int64 libjpegturbonx_1ff00(__int64 result, double a2, double a3)
                                                 1024) >>
                                  11);
       }
-      v76 = 0x8000 << v73;
+      v76 = 0x8000u << (v73 & 31);
       v77 = v72 >> 1;
       v78 = v73 + 15;
       v79 = v73 + 14;
-      v80 = v76 / v72;
-      v81 = v76 % v72;
+      v80 = v72 != 0 ? v76 / v72 : 0;
+      v81 = v72 != 0 ? v76 % v72 : v76;
       v82 = v81 > v72 >> 1;
       if (v81 <= v72 >> 1) {
         v83 = v80;
@@ -497,7 +497,7 @@ __int64 libjpegturbonx_1ff00(__int64 result, double a2, double a3)
       }
       *(v69 - 128) = v83;
       *(v69 - 64) = v86;
-      *v69 = 1 << ((-(char)v79) & 63);
+      *v69 = 1u << ((-v79) & 31);
       v69[64] = v79 - 16;
       if (v79 <= 0x10) {
         goto LABEL_104;

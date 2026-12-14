@@ -450,7 +450,7 @@ ffe0,36,verified,src/nn/crypto/detail/sha3_impl.cpp,_ZNK2nn6crypto6detail8Sha3Im
 1e560,4820,verified,src/libjpeg-turbo-nx/unplaced_2.c,libjpeg_turbo_nx_1e560
 1f9e0,868,verified,src/libjpeg-turbo-nx/unplaced_3.c,libjpegturbonx_1f9e0
 1fd60,372,verified,src/libjpeg-turbo-nx/jcdctmgr_impl.c,nndetailImageJpeg_jinit_forward_dct
-1ff00,1232,disputed,src/libjpeg-turbo-nx/unplaced_4.c,libjpegturbonx_1ff00
+1ff00,1572,verified,src/libjpeg-turbo-nx/unplaced_4.c,libjpegturbonx_1ff00
 20580,168,verified,src/libjpeg-turbo-nx/jcdctmgr.c,_ZL11forward_DCTP20jpeg_compress_structP19jpeg_component_infoPPhPA64_sjjj
 20640,168,verified,src/libjpeg-turbo-nx/jcdctmgr.c,_ZL17forward_DCT_floatP20jpeg_compress_structP19jpeg_component_infoPPhPA64_sjjj
 20700,152,verified,src/libjpeg-turbo-nx/jcdctmgr_impl.c,SdkHr_20700
