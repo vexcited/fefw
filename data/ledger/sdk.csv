@@ -1081,7 +1081,7 @@ ffe0,36,verified,src/nn/crypto/detail/sha3_impl.cpp,_ZNK2nn6crypto6detail8Sha3Im
 70230,216,verified,src/libpng/pngread.c,png_image_begin_read_from_memory
 70310,100,verified,src/libpng/pngread.c,png_image_memory_read
 70390,380,verified,src/libpng/pngread.c,png_image_finish_read
-70520,5720,verified,src/libpng/pngread_impl.c,png_image_read_colormap
+70520,6684,verified,src/libpng/pngread_impl.c,png_image_read_colormap
 71fa0,188,verified,src/libpng/pngread.c,png_image_read_colormapped
 72240,1412,verified,src/libpng/pngread_impl.c,png_image_read_direct
 727e0,1232,verified,src/libpng/pngread.c,png_create_colormap_entry
@@ -14348,7 +14348,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 41e2c0,1124,verified,src/nn/fontll/itype/fs_cff_args_impl.c,fs_cff_args_41e2c0
 41e840,320,verified,src/nn/fontll/itype/fs_cff_args_impl.c,fs_cff_args_41e840
 41e9a0,684,verified,src/nn/fontll/itype/fs_cff_args_impl.c,loadGlyph
-41efe0,5372,verified,src/nn/fontll/itype/unplaced_9.c,nn_fontll_itype_41efe0
+41efe0,5592,verified,src/nn/fontll/itype/unplaced_9.c,nn_fontll_itype_41efe0
 420a50,492,verified,src/nn/fontll/itype/fs_cff_args_impl.c,cff_GridFit
 420c40,40,verified,src/nn/fontll/itype/fs_cff_args.c,int_arg
 420c70,40,verified,src/nn/fontll/itype/fs_cff_args.c,fract_arg
@@ -24311,7 +24311,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 61b940,52,verified,src/nvidia/unplaced_3.c,nvidia_61b940
 61b980,124,verified,src/nn/unnamed/a001_0.c,SdkHr_61b980
 61ba00,344,verified,src/nvidia/unplaced_3.c,nvidia_61ba00
-61bb60,4000,verified,src/nvidia/unplaced_3.c,nvidia_61bb60
+61bb60,4296,verified,src/nvidia/unplaced_3.c,nvidia_61bb60
 61cd70,324,verified,src/nvidia/unplaced_19.c,nvidia_61cd70
 61cee0,360,verified,src/nvidia/unplaced_3.c,nvidia_61cee0
 61d060,460,verified,src/nvidia/unplaced_3.c,nvidia_61d060
@@ -24338,7 +24338,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 61ee80,1060,verified,src/nvidia/unplaced_3.c,nvidia_61ee80
 61f2b0,88,verified,src/nvidia/unplaced_3.c,nvidia_61f2b0
 61f3b0,4012,verified,src/nvidia/unplaced_3.c,nvidia_61f3b0
-620430,636,verified,src/nvidia/unplaced_3.c,nvidia_620430
+620430,872,verified,src/nvidia/unplaced_3.c,nvidia_620430
 6207a0,204,verified,src/nvidia/unplaced_3.c,nvidia_6207a0
 620870,608,verified,src/nvidia/unplaced_3.c,nvidia_620870
 620ae0,428,verified,src/nvidia/unplaced_52.c,nvidia_620ae0
@@ -24355,7 +24355,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 623ab0,28,verified,src/nvidia/unplaced_3.c,nvidia_623ab0
 623ad0,28,verified,src/nn/sdk_trivial_more.cpp,_Z14SdkStub_623ad0mm
 623af0,12,verified,src/nn/sdk_trivial.cpp,_Z14SdkStub_623af0v
-623b00,188,verified,src/nvidia/unplaced_3.c,nvidia_623b00
+623b00,320,verified,src/nvidia/unplaced_3.c,nvidia_623b00
 623c40,56,verified,src/nvidia/unplaced_3.c,nvidia_623c40
 623c80,20,verified,src/nvidia/unplaced_3.c,nvidia_623c80
 623ca0,152,verified,src/nvidia/unplaced_3.c,nvidia_623ca0
