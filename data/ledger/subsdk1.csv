@@ -218,8 +218,8 @@ ab40,944,verified,src/nvidia/unplaced_28.c,nvidia_ab40
 aef0,876,verified,src/nvidia/unplaced_37.c,nvidia_aef0
 b260,892,verified,src/nvidia/cuda_driver_unplaced.c,cuda_driver_unplaced_b260
 b5e0,124,verified,src/nvidia/unnamed/c000_0.c,CudaDriverHr_b5e0
-b660,1300,verified,src/nvidia/cuda_driver_unplaced.c,cuda_driver_unplaced_b660
-c280,1076,verified,src/nvidia/cuda_driver_unplaced.c,cuda_driver_unplaced_c280
+b660,1548,verified,src/nvidia/cuda_driver_unplaced.c,cuda_driver_unplaced_b660
+c280,1548,verified,src/nvidia/cuda_driver_unplaced.c,cuda_driver_unplaced_c280
 cea0,216,verified,src/nvidia/cuda_driver_unplaced.c,cuda_driver_cea0
 d300,796,verified,src/nvidia/cuda_driver_unplaced.c,cuda_driver_unplaced_d300
 d620,96,verified,src/nvidia/cuda_driver_unplaced.c,cuda_driver_d620
@@ -2547,7 +2547,7 @@ fcc0,1900,verified,src/nvidia/unnamed/c000_0.c,CudaDriverHr_fcc0
 9be60,112,verified,src/nvidia/cuda_driver_unplaced_4.c,cuda_driver_9be60
 9bed0,260,verified,src/nvidia/unnamed/c001_1.c,CudaDriverHr_9bed0
 9bfe0,428,verified,src/nvidia/unnamed/c001_1.c,CudaDriverHr_9bfe0
-9d4a0,1784,verified,src/nvidia/cuda_driver_unplaced_4.c,cuda_driver_9d4a0
+9d4a0,2824,verified,src/nvidia/cuda_driver_unplaced_4.c,cuda_driver_9d4a0
 9e1d0,8,verified,src/nvidia/cuda_driver_stubs.cpp,_Z20CudaDriverStub_9e1d0m
 9e1e0,100,verified,src/nvidia/cuda_driver_unplaced_4.c,cuda_driver_9e1e0
 9e250,476,verified,src/nvidia/unnamed/c001_1.c,CudaDriverHr_9e250
@@ -7608,7 +7608,7 @@ ff600,3424,verified,src/nvidia/unplaced_21.c,nvidia_ff600
 1fd030,684,verified,src/nvidia/unnamed/c004_0.c,CudaDriverHr_1fd030
 1fd2e0,32,verified,src/nvidia/unnamed/c004_0.c,CudaDriverHr_1fd2e0
 1fd6c0,200,verified,src/nvidia/cuda_driver_unplaced_10.c,cuda_driver_1fd6c0
-1fd7a0,2260,verified,src/nvidia/unplaced_16.c,nvidia_1fd7a0
+1fd7a0,3072,verified,src/nvidia/unplaced_16.c,nvidia_1fd7a0
 1fe530,32,verified,src/nvidia/unnamed/c004_0.c,CudaDriverHr_1fe530
 1fe550,728,verified,src/nvidia/unnamed/c004_0.c,CudaDriverHr_1fe550
 1fe840,476,verified,src/nvidia/unnamed/c004_0.c,CudaDriverHr_1fe840
