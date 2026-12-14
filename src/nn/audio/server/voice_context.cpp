@@ -212,12 +212,25 @@ bool VoiceInfo::UpdateParametersForCommandGeneration(VoiceState** states) {
 
   switch (m_PlayState) {
     case ServerPlayState_Started:
-      for (int i = 0; i < WaveBufferCountMax; i++) {
-        if (!m_WaveBuffers[i].m_IsSentToServer) {
-          for (int channel = 0; channel < channelCount; channel++) {
-            states[channel]->isWaveBufferValid[i] = true;
+      if (channelCount <= 0) {
+        if (*reinterpret_cast<const uint8_t*>(
+              &m_WaveBuffers[0].m_IsSentToServer) == 0) {
+          m_WaveBuffers[0].m_IsSentToServer = true;
+        }
+        for (int i = 1; i < WaveBufferCountMax; i++) {
+          if (!m_WaveBuffers[i].m_IsSentToServer) {
+            m_WaveBuffers[i].m_IsSentToServer = true;
           }
-          m_WaveBuffers[i].m_IsSentToServer = true;
+        }
+      }
+      else {
+        for (int i = 0; i < WaveBufferCountMax; i++) {
+          if (!m_WaveBuffers[i].m_IsSentToServer) {
+            for (int channel = 0; channel < channelCount; channel++) {
+              states[channel]->isWaveBufferValid[i] = true;
+            }
+            m_WaveBuffers[i].m_IsSentToServer = true;
+          }
         }
       }
       SetFlag(Flag_WasPlaying, false);

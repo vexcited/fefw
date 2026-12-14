@@ -3578,20 +3578,22 @@ __attribute__((swiftcall)) void linear_algebra_720ce0(PSEUDO_X8 x8_, __int64 a1,
   float v59;
   __int64 v60;
   __int64 v63;
-  __int64 v64;
-  _BYTE v65[4];
-  int v66;
+  struct {
+    __int64 v64;
+    _BYTE v65[4];
+    int v66[89];
+  } out_;
 
   v63 = a2[4];
-  v64 = *(_QWORD*)(v63 + 240);
-  v6 = v64;
-  memset_plt((void*)v65, nullptr, 360);
-  if (v64 != 0) {
+  out_.v64 = *(_QWORD*)(v63 + 240);
+  v6 = out_.v64;
+  memset_plt((void*)out_.v65, nullptr, 360);
+  if (out_.v64 != 0) {
     v8 = a2[2];
     v7 = (_QWORD*)a2[3];
     v9 = *a2;
     v10 = a2[1];
-    v11 = (float*)&v66;
+    v11 = (float*)out_.v66;
     v12 = 0;
     v13 = *v7 * v8;
     v14 = v7[1] * v8;
@@ -3602,7 +3604,7 @@ __attribute__((swiftcall)) void linear_algebra_720ce0(PSEUDO_X8 x8_, __int64 a1,
     v19 = v7[6] * v8;
     v20 = v7[7] * v8;
     v21 = v7[8] * v8;
-    v22 = -(__int64)(v64 & 0xFFFFFFFFFFFFFFFELL);
+    v22 = -(__int64)(out_.v64 & 0xFFFFFFFFFFFFFFFELL);
     v23 = v7[9] * v8;
     v24 = v7[10] * v8;
     v25 = v7[11] * v8;
@@ -3725,7 +3727,7 @@ __attribute__((swiftcall)) void linear_algebra_720ce0(PSEUDO_X8 x8_, __int64 a1,
         }
       }
       v60 = v9 + 4 * *(_QWORD*)(v63 + 8 * v51) * v10;
-      *(float*)&v65[120 * v12 + 4 * v51] =
+      *(float*)&out_.v65[120 * v12 + 4 * v51] =
           (float)((float)((float)((float)((float)((float)((float)((float)((float)((
                                                                                       float)((float)((float)((float)((float)((float)((float)((float)((float)(v34 * *(float*)(v60 + 4 * v13)) + 0x0.0p+0f) + (float)(v33 * *(float*)(v60 + 4 * v14))) + (float)(v36 * *(float*)(v60 + 4 * v15))) + (float)(v35 * *(float*)(v60 + 4 * v16))) + (float)(v38 * *(float*)(v60 + 4 * v17))) + (float)(v37 *
                                                                                                                                                                                                                                                                                                                                                                                                 *(float*)(v60 +
@@ -3763,7 +3765,7 @@ __attribute__((swiftcall)) void linear_algebra_720ce0(PSEUDO_X8 x8_, __int64 a1,
     } while (v12 != 3);
   }
   {
-    memcpy_plt(a4, &v64, 368);
+    memcpy_plt(a4, &out_.v64, 368);
     return;
   }
 }
@@ -4769,20 +4771,22 @@ __attribute__((swiftcall)) void linear_algebra_724c60(PSEUDO_X8 x8_, __int64 a1,
   float* v67;
   __int64 v68;
   __int64 v69;
-  unsigned __int64 v71;
-  _BYTE v72[4];
-  int v73;
+  struct {
+    unsigned __int64 v71;
+    _BYTE v72[4];
+    int v73[161];
+  } out_;
 
   v4 = a2[4];
-  v71 = *(_QWORD*)(v4 + 216);
-  v8 = v71;
-  memset_plt((void*)v72, nullptr, 648);
-  if (v71 != 0) {
+  out_.v71 = *(_QWORD*)(v4 + 216);
+  v8 = out_.v71;
+  memset_plt((void*)out_.v72, nullptr, 648);
+  if (out_.v71 != 0) {
     v10 = a2[2];
     v9 = (_QWORD*)a2[3];
     v11 = *a2;
     v12 = a2[1];
-    v13 = (float*)&v73;
+    v13 = (float*)out_.v73;
     v14 = 0;
     v15 = 0;
     v16 = v9[8];
@@ -4795,8 +4799,8 @@ __attribute__((swiftcall)) void linear_algebra_724c60(PSEUDO_X8 x8_, __int64 a1,
     v23 = v9[6] * v10;
     v24 = v9[7] * v10;
     v25 = v16 * v10;
-    v26 = v71 & 3;
-    v27 = -(__int64)(v71 & 0xFFFFFFFFFFFFFFFCLL);
+    v26 = out_.v71 & 3;
+    v27 = -(__int64)(out_.v71 & 0xFFFFFFFFFFFFFFFCLL);
     while (1) {
       v28 = (float*)(a1 + 36 * v15);
       v29 = *v28;
@@ -4820,7 +4824,7 @@ __attribute__((swiftcall)) void linear_algebra_724c60(PSEUDO_X8 x8_, __int64 a1,
       v13 += 27;
       v14 += 27;
       if (v15 == 6) {
-        memcpy_plt(a4, &v71, 656);
+        memcpy_plt(a4, &out_.v71, 656);
         return;
       }
     }
@@ -4917,7 +4921,7 @@ __attribute__((swiftcall)) void linear_algebra_724c60(PSEUDO_X8 x8_, __int64 a1,
     v64 = v38 + v14;
     v65 = (__int64*)(v4 + 8 * v38);
     v66 = v8 & 3;
-    v67 = (float*)&v72[4 * v64];
+    v67 = (float*)&out_.v72[4 * v64];
     do {
       v68 = *v65++;
       --v66;
@@ -4946,7 +4950,7 @@ __attribute__((swiftcall)) void linear_algebra_724c60(PSEUDO_X8 x8_, __int64 a1,
     goto LABEL_3;
   }
   {
-    memcpy_plt(a4, &v71, 656);
+    memcpy_plt(a4, &out_.v71, 656);
     return;
   }
 }
