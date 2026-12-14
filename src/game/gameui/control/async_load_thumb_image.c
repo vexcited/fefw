@@ -702,16 +702,14 @@ __int64 AsyncLoadThumbImage_1899d60(__int64 a1, __int64 a2)
     const char* v19;
     __int64 v20;
     __int64 v21;
-  } v19_;
-  __int64* v22;
-  __int64 v23[2];
-  struct {
+    __int64* v22;
+    __int64 v23[2];
     __int64 v24[4];
     int v25;
     char gap92_[4];
     __int64 v26;
     __int64 v27;
-  } v24_;
+  } v19_;
   _QWORD v28[2];
 
   if (a2 == 0) {
@@ -752,18 +750,18 @@ __int64 AsyncLoadThumbImage_1899d60(__int64 a1, __int64 a2)
         v10 = 0;
       }
       v16 = v4[29];
-      v23[0] = 0;
-      v23[1] = 0;
+      v19_.v23[0] = 0;
+      v19_.v23[1] = 0;
       v19_.v19 = nullptr;
       v19_.v20 = 0;
-      memset(v24_.v24, 0, sizeof(v24_.v24));
-      v24_.v26 = 0;
-      v24_.v27 = 0;
+      memset(v19_.v24, 0, sizeof(v19_.v24));
+      v19_.v26 = 0;
+      v19_.v27 = 0;
       v28[0] = v9;
       v28[1] = v10;
       v19_.v21 = 0;
-      v22 = v23;
-      v24_.v25 = 1065353216;
+      v19_.v22 = v19_.v23;
+      v19_.v25 = 1065353216;
       if (v10 == 0) {
         ui_LayoutAccessor_Setup_155dea0_alt1(&v19_.v19, v28, v16);
         goto LABEL_35;
@@ -790,15 +788,15 @@ __int64 AsyncLoadThumbImage_1899d60(__int64 a1, __int64 a2)
     LABEL_35:
       GameRoutine_157ecd0_alt1((__int64*)&v19_.v19, a2, 0);
       LayoutAccessor_155e140((__int64*)&v19_.v19);
-      v18 = v24_.v27;
-      if (v24_.v27 != 0 &&
-          atomic_fetch_add((atomic_ullong* volatile)(v24_.v27 + 8),
+      v18 = v19_.v27;
+      if (v19_.v27 != 0 &&
+          atomic_fetch_add((atomic_ullong* volatile)(v19_.v27 + 8),
                            0xFFFFFFFFFFFFFFFFLL) == 0) {
         (*(void (**)(__int64))(*(_QWORD*)v18 + 16LL))(v18);
         std___1___shared_weak_count___release_weak_alt1(v18);
       }
-      std_hash_table_dtor_alt1(v24_.v24);
-      std_tree_destroy_alt1((__int64)&v22, v23[0]);
+      std_hash_table_dtor_alt1(v19_.v24);
+      std_tree_destroy_alt1((__int64)&v19_.v22, v19_.v23[0]);
       if (v19_.v20 != 0) {
         std___1___shared_weak_count___release_weak_alt1(v19_.v20);
       }
@@ -858,16 +856,14 @@ __int64 AsyncLoadThumbImage_189a040(__int64 a1, _BYTE* a2)
     const char* v21;
     __int64 v22;
     __int64 v23;
-  } v21_;
-  __int64* v24;
-  __int64 v25[2];
-  struct {
+    __int64* v24;
+    __int64 v25[2];
     __int64 v26[4];
     int v27;
     char gap92_[4];
     __int64 v28;
     __int64 v29;
-  } v26_;
+  } v21_;
   _QWORD v30[2];
 
   if (*a2 == 0) {
@@ -908,18 +904,18 @@ __int64 AsyncLoadThumbImage_189a040(__int64 a1, _BYTE* a2)
         v10 = 0;
       }
       v18 = v4[29];
-      v25[0] = 0;
-      v25[1] = 0;
+      v21_.v25[0] = 0;
+      v21_.v25[1] = 0;
       v21_.v21 = nullptr;
       v21_.v22 = 0;
-      memset(v26_.v26, 0, sizeof(v26_.v26));
-      v26_.v28 = 0;
-      v26_.v29 = 0;
+      memset(v21_.v26, 0, sizeof(v21_.v26));
+      v21_.v28 = 0;
+      v21_.v29 = 0;
       v30[0] = v9;
       v30[1] = v10;
       v21_.v23 = 0;
-      v24 = v25;
-      v26_.v27 = 1065353216;
+      v21_.v24 = v21_.v25;
+      v21_.v27 = 1065353216;
       if (v10 == 0) {
         ui_LayoutAccessor_Setup_155dea0_alt1(&v21_.v21, v30, v18);
         goto LABEL_37;
@@ -948,15 +944,15 @@ __int64 AsyncLoadThumbImage_189a040(__int64 a1, _BYTE* a2)
                                *(_QWORD*)(*(_QWORD*)(*GameData_212c8a0 + 64) +
                                           8LL * (unsigned __int8)*a2));
       LayoutAccessor_155e140((__int64*)&v21_.v21);
-      v20 = v26_.v29;
-      if (v26_.v29 != 0 &&
-          atomic_fetch_add((atomic_ullong* volatile)(v26_.v29 + 8),
+      v20 = v21_.v29;
+      if (v21_.v29 != 0 &&
+          atomic_fetch_add((atomic_ullong* volatile)(v21_.v29 + 8),
                            0xFFFFFFFFFFFFFFFFLL) == 0) {
         (*(void (**)(__int64))(*(_QWORD*)v20 + 16LL))(v20);
         std___1___shared_weak_count___release_weak_alt1(v20);
       }
-      std_hash_table_dtor_alt1(v26_.v26);
-      std_tree_destroy_alt1((__int64)&v24, v25[0]);
+      std_hash_table_dtor_alt1(v21_.v26);
+      std_tree_destroy_alt1((__int64)&v21_.v24, v21_.v25[0]);
       if (v21_.v22 != 0) {
         std___1___shared_weak_count___release_weak_alt1(v21_.v22);
       }

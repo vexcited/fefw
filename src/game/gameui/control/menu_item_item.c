@@ -341,16 +341,14 @@ __int64 MenuItemItem_189f2c0(__int64 a1, unsigned __int16* a2)
     const char* v27;
     __int64 v28;
     __int64 v29;
-  } v27_;
-  __int64* v30;
-  __int64 v31[2];
-  struct {
+    __int64* v30;
+    __int64 v31[2];
     __int64 v32[4];
     int v33;
     char gap92_[4];
     __int64 v34;
     __int64 v35;
-  } v32_;
+  } v27_;
   _QWORD v36[2];
 
   if (*a2 != 0) {
@@ -388,18 +386,18 @@ __int64 MenuItemItem_189f2c0(__int64 a1, unsigned __int16* a2)
           v10 = 0;
         }
         v23 = v4[29];
-        v31[0] = 0;
-        v31[1] = 0;
+        v27_.v31[0] = 0;
+        v27_.v31[1] = 0;
         v27_.v27 = nullptr;
         v27_.v28 = 0;
-        memset(v32_.v32, 0, sizeof(v32_.v32));
-        v32_.v34 = 0;
-        v32_.v35 = 0;
+        memset(v27_.v32, 0, sizeof(v27_.v32));
+        v27_.v34 = 0;
+        v27_.v35 = 0;
         v36[0] = v9;
         v36[1] = v10;
         v27_.v29 = 0;
-        v30 = v31;
-        v32_.v33 = 1065353216;
+        v27_.v30 = v27_.v31;
+        v27_.v33 = 1065353216;
         if (v10 == 0) {
           ui_LayoutAccessor_Setup_155dea0_alt1(&v27_.v27, v36, v23);
           goto LABEL_43;
@@ -429,15 +427,15 @@ __int64 MenuItemItem_189f2c0(__int64 a1, unsigned __int16* a2)
             *(_QWORD*)(*(_QWORD*)(*GameData_212c878[0] + 64) + 8LL * *a2),
             (*((_BYTE*)a2 + 3) & 8) != 0);
         LayoutAccessor_155e140_alt1((__int64*)&v27_.v27);
-        v25 = v32_.v35;
-        if (v32_.v35 != 0 &&
-            atomic_fetch_add((atomic_ullong* volatile)(v32_.v35 + 8),
+        v25 = v27_.v35;
+        if (v27_.v35 != 0 &&
+            atomic_fetch_add((atomic_ullong* volatile)(v27_.v35 + 8),
                              0xFFFFFFFFFFFFFFFFLL) == 0) {
           (*(void (**)(__int64))(*(_QWORD*)v25 + 16LL))(v25);
           std___1___shared_weak_count___release_weak_alt1(v25);
         }
-        std_hash_table_dtor_alt1(v32_.v32);
-        std_tree_destroy_alt1((__int64)&v30, v31[0]);
+        std_hash_table_dtor_alt1(v27_.v32);
+        std_tree_destroy_alt1((__int64)&v27_.v30, v27_.v31[0]);
         if (v27_.v28 != 0) {
           std___1___shared_weak_count___release_weak_alt1(v27_.v28);
         }
