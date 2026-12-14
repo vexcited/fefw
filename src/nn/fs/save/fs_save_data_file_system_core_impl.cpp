@@ -771,13 +771,16 @@ Result SaveDataFileSystemCoreImpl::DoCreateFile(const Path& path,
 
   dbm::AllocationTableStorage storage;
   uint32_t index = 0;
-  NN_FS_RESULT_DO(file.SeekTo(&index, 0));
+  const Result seekResult = file.SeekTo(&index, 0);
+  if (IsFailure(seekResult)) [[likely]] {
+    return seekResult;
+  }
   NN_FS_RESULT_DO(storage.Initialize(&m_AllocationTable, index, m_BlockSize,
     SubStorage(m_DataStorage, m_DataOffset, m_BlockSize * m_BlockCount)));
-  const Result fillResult = storage.OperateRange(OperationId_FillZero, 0,
-    size);
-  storage.Finalize();
-  NN_FS_RESULT_DO(fillResult);
+  NN_UTIL_SCOPE_EXIT {
+    storage.Finalize();
+  };
+  NN_FS_RESULT_DO(storage.OperateRange(OperationId_FillZero, 0, size));
   return ResultSuccess();
 }
 

@@ -33,23 +33,20 @@ __int64 nn_6913c0(__int64 a1, unsigned int* a2, unsigned int a3, char a4)
   _DWORD* i;
   struct {
     int8x16_t v23;
-    unsigned int v26;
-    unsigned int v27;
-    char gap24_[12];
-  } v23_;
-  struct {
     __int128 v24;
     __int64 v25;
-  } v24_;
+    unsigned int v26;
+    unsigned int v27;
+  } f_;
 
   v4 = *a2;
   v5 = a2[1];
   v7 = a2[2];
   v6 = a2[3];
-  v24_.v25 = 0;
-  v23_.v23 = (__typeof__(v23_.v23)){0};
-  *(_QWORD*)&v24_.v24 = __PAIR64__(v5, v4);
-  *((_QWORD*)&v24_.v24 + 1) = __PAIR64__(v6, v7);
+  f_.v25 = 0;
+  f_.v23 = (__typeof__(f_.v23)){0};
+  *(_QWORD*)&f_.v24 = __PAIR64__(v5, v4);
+  *((_QWORD*)&f_.v24 + 1) = __PAIR64__(v6, v7);
   v10 = (char*)SdkData_e89ba0 + 48LL * (int)a3;
   if (v4 == 0 &&
       (v10[11] != 0 ? (v11 = v5 == 0) : (v11 = true),
@@ -74,54 +71,54 @@ __int64 nn_6913c0(__int64 a1, unsigned int* a2, unsigned int a3, char a4)
   if (v13) {
   LABEL_17:
     v14 = 1;
-    v23_.v23 = (__typeof__(v23_.v23)){0};
-    LODWORD(v24_.v25) = 1;
+    f_.v23 = (__typeof__(f_.v23)){0};
+    LODWORD(f_.v25) = 1;
     goto LABEL_26;
   }
   if (v10[20] == 1) {
-    DWORDn(v24_.v24, sizeof(v24_.v24) / 4 - 1) = 0;
+    DWORDn(f_.v24, sizeof(f_.v24) / 4 - 1) = 0;
   }
   if (a3 - 13 < 0xC) {
     goto LABEL_23;
   }
   if (a3 - 1 <= 0xB) {
-    DWORD1(v24_.v24) = v4;
+    DWORD1(f_.v24) = v4;
     v5 = v4;
   LABEL_23:
-    *((_QWORD*)&v24_.v24 + 1) = __PAIR64__(v5, v4);
+    *((_QWORD*)&f_.v24 + 1) = __PAIR64__(v5, v4);
   }
-  if ((unsigned __int8)SdkHr_691990(a3, (__int64)&v23_.v23) == 0) {
+  if ((unsigned __int8)SdkHr_691990(a3, (__int64)&f_.v23) == 0) {
     return 0xFFFFFFFFLL;
   }
-  nn_691a40(&v23_.v23);
-  v14 = v24_.v25;
+  nn_691a40(&f_.v23);
+  v14 = f_.v25;
 LABEL_26:
-  v17 = SdkHr_65f080(a1 + 2520, (__int128*)&v23_.v23, &v24_.v24, v14);
+  v17 = SdkHr_65f080(a1 + 2520, (__int128*)&f_.v23, &f_.v24, v14);
   result = (unsigned int)v17 - 1;
   if ((a4 & 1) == 0 || !v17) {
     return result;
   }
-  if ((SdkHr_65f150(a1 + 2520, &v23_.v27, &v23_.v26) & 1) == 0) {
+  if ((SdkHr_65f150(a1 + 2520, &f_.v27, &f_.v26) & 1) == 0) {
     return 0xFFFFFFFFLL;
   }
-  v19 = v23_.v27;
-  if (v23_.v26 >= 0x1F) {
+  v19 = f_.v27;
+  if (f_.v26 >= 0x1F) {
     v20 = 31;
   }
   else {
-    v20 = v23_.v26;
+    v20 = f_.v26;
   }
-  if (v23_.v27 >= v20) {
+  if (f_.v27 >= v20) {
   LABEL_40:
-    if (v23_.v27 < v23_.v26) {
-      for (i = (_DWORD*)(a1 + 36LL * v23_.v27 + 7844);; i += 9) {
+    if (f_.v27 < f_.v26) {
+      for (i = (_DWORD*)(a1 + 36LL * f_.v27 + 7844);; i += 9) {
         if (*(_DWORD*)i == 0) {
           if (SdkHr_65f240(a1 + 2520, v19, (_OWORD*)i - 2, (_OWORD*)i - 1, i)) {
-            if (*(i - 8) == LANES128(v23_.v23).n128_u32[0] &&
+            if (*(i - 8) == LANES128(f_.v23).n128_u32[0] &&
                 *(_QWORD*)(i - 7) ==
-                    *(unsigned __int64*)((char*)LANES128(v23_.v23).n128_u64 +
+                    *(unsigned __int64*)((char*)LANES128(f_.v23).n128_u64 +
                                          4) &&
-                *(i - 5) == LANES128(v23_.v23).n128_u32[3]) {
+                *(i - 5) == LANES128(f_.v23).n128_u32[3]) {
               return (unsigned int)v19;
             }
           }
@@ -129,20 +126,20 @@ LABEL_26:
             *(_DWORD*)i = 0;
           }
         }
-        if (++v19 >= (unsigned __int64)v23_.v26) {
+        if (++v19 >= (unsigned __int64)f_.v26) {
           return 0xFFFFFFFFLL;
         }
       }
     }
     return 0xFFFFFFFFLL;
   }
-  result = v23_.v27;
-  v21 = a1 + 36LL * v23_.v27 + 7812;
+  result = f_.v27;
+  v21 = a1 + 36LL * f_.v27 + 7812;
   while (*(_DWORD*)(v21 + 32) == 0 ||
-         *(_DWORD*)v21 != LANES128(v23_.v23).n128_u32[0] ||
+         *(_DWORD*)v21 != LANES128(f_.v23).n128_u32[0] ||
          *(_QWORD*)(v21 + 4) !=
-             *(unsigned __int64*)((char*)LANES128(v23_.v23).n128_u64 + 4) ||
-         *(_DWORD*)(v21 + 12) != LANES128(v23_.v23).n128_u32[3]) {
+             *(unsigned __int64*)((char*)LANES128(f_.v23).n128_u64 + 4) ||
+         *(_DWORD*)(v21 + 12) != LANES128(f_.v23).n128_u32[3]) {
     result = (unsigned int)(result + 1);
     v21 += 36;
     if (v20 == (_DWORD)result) {

@@ -6663,11 +6663,12 @@ LABEL_17:
   do {
     if (v25 != v26) {
       while (1) {
-        v27 = (_QWORD*)(v25 + 8);
-        __atomic_exchange_n((unsigned int*)(v25 + 8), (unsigned int)v24, 5);
-        __atomic_exchange_n((unsigned int*)v25, v25 + 8, 5);
-        *v24 = v25 + 8;
-        *(_QWORD*)(v25 + 16) = v24;
+        v24 = (unsigned __int64*)atomic_exchange_explicit(
+            (atomic_ullong* volatile)(v25 + 8), 0, memory_order_relaxed);
+        v27 = (_QWORD*)atomic_exchange_explicit(
+            (atomic_ullong* volatile)v25, 0, memory_order_relaxed);
+        *v24 = (unsigned __int64)v27;
+        v27[1] = (unsigned __int64)v24;
         v31 = atomic_load_explicit((atomic_ullong* volatile)(v25 + 24),
                                    memory_order_acquire);
         v32 = v31 & 0xFFFFFFFFFFFFFFFELL;
@@ -6675,12 +6676,12 @@ LABEL_17:
           break;
         }
       LABEL_26:
-        v24 = *(unsigned __int64**)(v25 + 16);
+        v24 = (unsigned __int64*)v27[1];
         *v24 = v25;
-        *(_QWORD*)(v25 + 16) = v25;
-        *(_QWORD*)(v25 + 8) = v24;
-        *(_QWORD*)v25 = v27;
-        v25 += 8LL;
+        v27[1] = v25;
+        *(_QWORD*)(v25 + 8) = (unsigned __int64)v24;
+        *(_QWORD*)v25 = (unsigned __int64)v27;
+        v25 = (unsigned __int64)v27;
         if ((_QWORD*)v26 == v27) {
           goto LABEL_20;
         }
@@ -7379,11 +7380,12 @@ LABEL_17:
   do {
     if (v25 != v26) {
       while (1) {
-        v27 = (_QWORD*)(v25 + 8);
-        __atomic_exchange_n((unsigned int*)(v25 + 8), (unsigned int)v24, 5);
-        __atomic_exchange_n((unsigned int*)v25, v25 + 8, 5);
-        *v24 = v25 + 8;
-        *(_QWORD*)(v25 + 16) = v24;
+        v24 = (unsigned __int64*)atomic_exchange_explicit(
+            (atomic_ullong* volatile)(v25 + 8), 0, memory_order_relaxed);
+        v27 = (_QWORD*)atomic_exchange_explicit(
+            (atomic_ullong* volatile)v25, 0, memory_order_relaxed);
+        *v24 = (unsigned __int64)v27;
+        v27[1] = (unsigned __int64)v24;
         v31 = atomic_load_explicit((atomic_ullong* volatile)(v25 + 24),
                                    memory_order_acquire);
         v32 = v31 & 0xFFFFFFFFFFFFFFFELL;
@@ -7391,12 +7393,12 @@ LABEL_17:
           break;
         }
       LABEL_26:
-        v24 = *(unsigned __int64**)(v25 + 16);
+        v24 = (unsigned __int64*)v27[1];
         *v24 = v25;
-        *(_QWORD*)(v25 + 16) = v25;
-        *(_QWORD*)(v25 + 8) = v24;
-        *(_QWORD*)v25 = v27;
-        v25 += 8LL;
+        v27[1] = v25;
+        *(_QWORD*)(v25 + 8) = (unsigned __int64)v24;
+        *(_QWORD*)v25 = (unsigned __int64)v27;
+        v25 = (unsigned __int64)v27;
         if ((_QWORD*)v26 == v27) {
           goto LABEL_20;
         }
@@ -7689,11 +7691,12 @@ LABEL_17:
   do {
     if (v25 != v26) {
       while (1) {
-        v27 = (_QWORD*)(v25 + 8);
-        __atomic_exchange_n((unsigned int*)(v25 + 8), (unsigned int)v24, 5);
-        __atomic_exchange_n((unsigned int*)v25, v25 + 8, 5);
-        *v24 = v25 + 8;
-        *(_QWORD*)(v25 + 16) = v24;
+        v24 = (unsigned __int64*)atomic_exchange_explicit(
+            (atomic_ullong* volatile)(v25 + 8), 0, memory_order_relaxed);
+        v27 = (_QWORD*)atomic_exchange_explicit(
+            (atomic_ullong* volatile)v25, 0, memory_order_relaxed);
+        *v24 = (unsigned __int64)v27;
+        v27[1] = (unsigned __int64)v24;
         v31 = atomic_load_explicit((atomic_ullong* volatile)(v25 + 24),
                                    memory_order_acquire);
         v32 = v31 & 0xFFFFFFFFFFFFFFFELL;
@@ -7701,12 +7704,12 @@ LABEL_17:
           break;
         }
       LABEL_26:
-        v24 = *(unsigned __int64**)(v25 + 16);
+        v24 = (unsigned __int64*)v27[1];
         *v24 = v25;
-        *(_QWORD*)(v25 + 16) = v25;
-        *(_QWORD*)(v25 + 8) = v24;
-        *(_QWORD*)v25 = v27;
-        v25 += 8LL;
+        v27[1] = v25;
+        *(_QWORD*)(v25 + 8) = (unsigned __int64)v24;
+        *(_QWORD*)v25 = (unsigned __int64)v27;
+        v25 = (unsigned __int64)v27;
         if ((_QWORD*)v26 == v27) {
           goto LABEL_20;
         }
@@ -7999,11 +8002,12 @@ LABEL_17:
   do {
     if (v25 != v26) {
       while (1) {
-        v27 = (_QWORD*)(v25 + 8);
-        __atomic_exchange_n((unsigned int*)(v25 + 8), (unsigned int)v24, 5);
-        __atomic_exchange_n((unsigned int*)v25, v25 + 8, 5);
-        *v24 = v25 + 8;
-        *(_QWORD*)(v25 + 16) = v24;
+        v24 = (unsigned __int64*)atomic_exchange_explicit(
+            (atomic_ullong* volatile)(v25 + 8), 0, memory_order_relaxed);
+        v27 = (_QWORD*)atomic_exchange_explicit(
+            (atomic_ullong* volatile)v25, 0, memory_order_relaxed);
+        *v24 = (unsigned __int64)v27;
+        v27[1] = (unsigned __int64)v24;
         v31 = atomic_load_explicit((atomic_ullong* volatile)(v25 + 24),
                                    memory_order_acquire);
         v32 = v31 & 0xFFFFFFFFFFFFFFFELL;
@@ -8011,12 +8015,12 @@ LABEL_17:
           break;
         }
       LABEL_26:
-        v24 = *(unsigned __int64**)(v25 + 16);
+        v24 = (unsigned __int64*)v27[1];
         *v24 = v25;
-        *(_QWORD*)(v25 + 16) = v25;
-        *(_QWORD*)(v25 + 8) = v24;
-        *(_QWORD*)v25 = v27;
-        v25 += 8LL;
+        v27[1] = v25;
+        *(_QWORD*)(v25 + 8) = (unsigned __int64)v24;
+        *(_QWORD*)v25 = (unsigned __int64)v27;
+        v25 = (unsigned __int64)v27;
         if ((_QWORD*)v26 == v27) {
           goto LABEL_20;
         }
@@ -8308,11 +8312,12 @@ LABEL_17:
   do {
     if (v25 != v26) {
       while (1) {
-        v27 = (_QWORD*)(v25 + 8);
-        __atomic_exchange_n((unsigned int*)(v25 + 8), (unsigned int)v24, 5);
-        __atomic_exchange_n((unsigned int*)v25, v25 + 8, 5);
-        *v24 = v25 + 8;
-        *(_QWORD*)(v25 + 16) = v24;
+        v24 = (unsigned __int64*)atomic_exchange_explicit(
+            (atomic_ullong* volatile)(v25 + 8), 0, memory_order_relaxed);
+        v27 = (_QWORD*)atomic_exchange_explicit(
+            (atomic_ullong* volatile)v25, 0, memory_order_relaxed);
+        *v24 = (unsigned __int64)v27;
+        v27[1] = (unsigned __int64)v24;
         v31 = atomic_load_explicit((atomic_ullong* volatile)(v25 + 24),
                                    memory_order_acquire);
         v32 = v31 & 0xFFFFFFFFFFFFFFFELL;
@@ -8320,12 +8325,12 @@ LABEL_17:
           break;
         }
       LABEL_26:
-        v24 = *(unsigned __int64**)(v25 + 16);
+        v24 = (unsigned __int64*)v27[1];
         *v24 = v25;
-        *(_QWORD*)(v25 + 16) = v25;
-        *(_QWORD*)(v25 + 8) = v24;
-        *(_QWORD*)v25 = v27;
-        v25 += 8LL;
+        v27[1] = v25;
+        *(_QWORD*)(v25 + 8) = (unsigned __int64)v24;
+        *(_QWORD*)v25 = (unsigned __int64)v27;
+        v25 = (unsigned __int64)v27;
         if ((_QWORD*)v26 == v27) {
           goto LABEL_20;
         }
@@ -8608,11 +8613,12 @@ LABEL_17:
   do {
     if (v25 != v26) {
       while (1) {
-        v27 = (_QWORD*)(v25 + 8);
-        __atomic_exchange_n((unsigned int*)(v25 + 8), (unsigned int)v24, 5);
-        __atomic_exchange_n((unsigned int*)v25, v25 + 8, 5);
-        *v24 = v25 + 8;
-        *(_QWORD*)(v25 + 16) = v24;
+        v24 = (unsigned __int64*)atomic_exchange_explicit(
+            (atomic_ullong* volatile)(v25 + 8), 0, memory_order_relaxed);
+        v27 = (_QWORD*)atomic_exchange_explicit(
+            (atomic_ullong* volatile)v25, 0, memory_order_relaxed);
+        *v24 = (unsigned __int64)v27;
+        v27[1] = (unsigned __int64)v24;
         v31 = atomic_load_explicit((atomic_ullong* volatile)(v25 + 24),
                                    memory_order_acquire);
         v32 = v31 & 0xFFFFFFFFFFFFFFFELL;
@@ -8620,12 +8626,12 @@ LABEL_17:
           break;
         }
       LABEL_26:
-        v24 = *(unsigned __int64**)(v25 + 16);
+        v24 = (unsigned __int64*)v27[1];
         *v24 = v25;
-        *(_QWORD*)(v25 + 16) = v25;
-        *(_QWORD*)(v25 + 8) = v24;
-        *(_QWORD*)v25 = v27;
-        v25 += 8LL;
+        v27[1] = v25;
+        *(_QWORD*)(v25 + 8) = (unsigned __int64)v24;
+        *(_QWORD*)v25 = (unsigned __int64)v27;
+        v25 = (unsigned __int64)v27;
         if ((_QWORD*)v26 == v27) {
           goto LABEL_20;
         }

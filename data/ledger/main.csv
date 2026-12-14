@@ -30646,14 +30646,14 @@ a2c9c0,232,verified,src/snd/game_manager.c,GameManager_a2c9c0
 a2cab0,312,verified,src/snd/game_manager.c,GameManager_a2cab0
 a2cc00,844,verified,src/snd/game_manager.c,GameManager_a2cc00
 a2cf60,232,verified,src/snd/game_manager.c,GameManager_a2cf60
-a2d080,320,disputed,src/game/unnamed/e003_1.c,GameHr_a2d080
+a2d080,320,verified,src/game/unnamed/e003_1.c,GameHr_a2d080
 a2d1c0,240,verified,src/snd/game_manager.c,GameManager_a2d1c0
 a2d2b0,1516,verified,src/snd/unplaced.c,snd_a2d2b0
 a2d8b0,160,verified,src/snd/game_manager.c,GameManager_a2d8b0
 a2dc20,976,verified,src/snd/game_manager.c,GameManager_a2dc20
 a2dff0,200,verified,src/game/unnamed/e003_1.c,GameHr_a2dff0
 a2e0c0,976,verified,src/snd/game_manager.c,GameManager_a2e0c0
-a2e490,592,disputed,src/game/unnamed/e003_1.c,GameHr_a2e490
+a2e490,592,verified,src/game/unnamed/e003_1.c,GameHr_a2e490
 a2e6f0,200,verified,src/game/unnamed/r003_0.c,GameHr_a2e6f0
 a2e7c0,1528,verified,src/snd/unplaced.c,snd_a2e7c0
 a2ede0,928,verified,src/snd/game_manager.c,GameManager_a2ede0
@@ -30661,7 +30661,7 @@ a2f180,272,verified,src/snd/game_manager.c,GameManager_a2f180
 a2f2a0,476,verified,src/snd/game_manager.c,GameManager_a2f2a0
 a2f490,264,verified,src/snd/game_manager.c,GameManager_a2f490
 a2f5a0,180,verified,src/game/unnamed/e003_1.c,GameHr_a2f5a0
-a2f660,508,disputed,src/game/unnamed/e003_1.c,GameHr_a2f660
+a2f660,508,verified,src/game/unnamed/e003_1.c,GameHr_a2f660
 a2f880,192,verified,src/game/unnamed/e003_2.c,GameHr_a2f880
 a2f940,356,verified,src/game/unnamed/e003_3.c,GameHr_a2f940
 a2fab0,376,verified,src/snd/game_manager.c,GameManager_a2fab0
@@ -38688,7 +38688,7 @@ cc49b0,184,verified,src/game/script/hub_natives.cpp,_ZN4game6script3hub14ExitPla
 cc4a70,552,verified,src/game/unnamed/e003_1.c,GameHr_cc4a70
 cc4ce0,684,verified,src/game/script/hub_natives_impl.c,HubNatives_cc4ce0
 cc4ec0,508,verified,src/game/script/hub_natives_impl.c,HubNatives_cc4ec0
-cc50c0,108,disputed,src/game/unnamed/e003_1.c,GameHr_cc50c0
+cc50c0,252,verified,src/game/unnamed/e003_1.c,GameHr_cc50c0
 cc51f0,508,verified,src/game/script/hub_natives_impl.c,HubNatives_cc51f0
 cc53f0,252,verified,src/game/script/hub_natives_impl.c,HubNatives_cc53f0
 cc5520,192,verified,src/game/script/hub_natives.cpp,_ZN4game6script3hub21SetContinueEncountBgmEb
