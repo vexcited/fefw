@@ -7260,12 +7260,11 @@ __int64 cuda_driver_119300(__int64 result, _OWORD* a2, _DWORD* a3, double a4,
   unsigned int v18;
   int v19;
 
-  LODWORD(a5) = a3[6];
   v5 = *(_QWORD*)(result + 64);
   v6 = a3[8];
   v7 = *(_DWORD*)(v5 + 3732);
   v8 = *(_DWORD*)(v5 + 3736);
-  v9 = (unsigned int)((double)*(unsigned __int64*)&a5 / 0x1.9000000000000p+6 *
+  v9 = (unsigned int)((double)(unsigned int)a3[6] / 0x1.9000000000000p+6 *
                       (double)v7);
   if (a3[7] > v9) {
     v9 = a3[7];

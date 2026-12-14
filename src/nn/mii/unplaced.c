@@ -269,7 +269,7 @@ __int64 nn_mii_detail_IsValidNickname(int a1, __int64 a2, int a3)
     return 1;
   }
   v3 = 0;
-  v4 = &nn_mii_detail_g_CharacterRangeTables[4 * a1];
+  v4 = &nn_mii_detail_g_CharacterRangeTables[4LL * (unsigned int)a1];
   result = 1;
 LABEL_3:
   v6 = *(unsigned __int16*)(a2 + 2 * v3);

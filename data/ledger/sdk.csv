@@ -16341,7 +16341,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 4adb10,44,verified,src/nn/mii/mii_region_util.cpp,_ZN2nn3mii6detail13GetRegionCodeEv
 4adb40,80,verified,src/nn/mii/mii_region_util.cpp,_ZN2nn3mii6detail19GetMergedRegionCodeEv
 4adba0,136,verified,src/nn/mii/mii_region_util.cpp,_ZN2nn3mii6detail23IsIncludedCharacterCodeENS0_10FontRegionEt
-4adc40,180,disputed,src/nn/mii/unplaced.c,nn_mii_detail_IsValidNickname
+4adc40,180,verified,src/nn/mii/unplaced.c,nn_mii_detail_IsValidNickname
 4add00,136,verified,src/nn/mii/unplaced.c,nn_mii_4add00
 4adda0,1700,verified,src/nn/mii/unplaced.c,nn_mii_detail_CreateRandomMii
 4ae450,192,verified,src/nn/mii/store_data.cpp,_ZNK2nn3mii6detail12StoreDataRaw8ValidateEv
@@ -23378,7 +23378,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 5e76e0,8,verified,src/nn/sdk_trivial.cpp,_Z14SdkStub_5e76e0m
 5e76f0,220,verified,src/nn/vi2/vi2_frontend_impl2.c,vi2_frontend_5e76f0
 5e77d0,40,verified,src/nn/vi2/vi2_frontend_impl2.c,vi2_frontend_5e77d0
-5e7800,88,disputed,src/nn/vi2/vi2_frontend_impl2.c,vi2_frontend_5e7800
+5e7800,88,verified,src/nn/vi2/vi2_frontend_impl2.c,vi2_frontend_5e7800
 5e7860,36,verified,src/nn/vi2/vi2_frontend_impl2.c,vi2_frontend_5e7860
 5e7890,48,verified,src/nn/vi2/vi2_frontend_impl2.c,vi2_frontend_5e7890
 5e78c0,44,verified,src/nn/vi2/vi2_frontend_impl2.c,vi2_frontend_5e78c0
@@ -23411,7 +23411,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 5e9020,20,verified,src/nn/vi2/vi2_frontend_impl.cpp,_ZZN2nn3vi26detail13SetUpFrontendEPNS1_8FrontendEEN3$_88__invokeEPvPKNS0_9LayerTypeEj
 5e9040,140,verified,src/nn/vi2/vi2_frontend_impl.cpp,_ZZN2nn3vi26detail13SetUpFrontendEPNS1_8FrontendEEN3$_98__invokeEPvPNS0_9LayerTypeEjPKNS0_14BufferPoolTypeEm
 5e90d0,44,verified,src/nn/vi2/vi2_frontend_impl.cpp,_ZZN2nn3vi26detail13SetUpFrontendEPNS1_8FrontendEEN3$_38__invokeEPvPNS0_9LayerTypeEjj
-5e9100,248,disputed,src/nn/vi2/vi2_frontend_impl2.c,vi2_frontend_5e9100
+5e9100,248,verified,src/nn/vi2/vi2_frontend_impl2.c,vi2_frontend_5e9100
 5e9200,16,verified,src/nn/vi2/vi2_frontend_impl.cpp,_ZZN2nn3vi26detail13SetUpFrontendEPNS1_8FrontendEEN3$_48__invokeEPvPNS0_9LayerTypeEjRKNS_2gs16NativeSyncHandleE
 5e9210,60,verified,src/nn/vi2/vi2_frontend_impl.cpp,_ZZN2nn3vi26detail13SetUpFrontendEPNS1_8FrontendEEN4$_108__invokeEPvPNS0_9LayerTypeEjPKNS0_14BufferPoolTypeEj
 5e9250,52,verified,src/nn/vi2/vi2_frontend_impl.cpp,_ZZN2nn3vi26detail13SetUpFrontendEPNS1_8FrontendEEN4$_118__invokeEPvPNS0_9LayerTypeEi
@@ -27333,7 +27333,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 69e910,96,verified,src/nn/unnamed/s004_1.c,SdkHr_69e910
 69e970,460,verified,src/nn/unplaced_19.c,nn_69e970
 69eb40,536,verified,src/nn/unnamed/s004_1.c,SdkHr_69eb40
-69ed80,180,disputed,src/nn/unnamed/s004_1.c,SdkHr_69ed80
+69ed80,208,verified,src/nn/unnamed/s004_1.c,SdkHr_69ed80
 69ee50,180,verified,src/nn/unplaced_21.c,nn_69ee50
 69ef10,188,verified,src/nn/unplaced_21.c,nn_69ef10
 69efd0,12,verified,src/nn/unnamed/u000_2.c,SdkHr_69efd0

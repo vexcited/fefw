@@ -3771,7 +3771,7 @@ ff600,3424,verified,src/nvidia/unplaced_21.c,nvidia_ff600
 119150,220,verified,src/nvidia/unnamed/c002_1.c,CudaDriverHr_119150
 119230,132,verified,src/nvidia/unnamed/c002_1.c,CudaDriverHr_119230
 1192c0,52,verified,src/nvidia/unnamed/c002_1.c,CudaDriverHr_1192c0
-119300,208,disputed,src/nvidia/cuda_driver_unplaced_7.c,cuda_driver_119300
+119300,208,verified,src/nvidia/cuda_driver_unplaced_7.c,cuda_driver_119300
 1193e0,320,verified,src/nvidia/unnamed/c002_1.c,CudaDriverHr_1193e0
 119530,16,verified,src/nvidia/unnamed/w000_0.c,CudaDriverHr_119530
 119540,120,verified,src/nvidia/unnamed/c002_1.c,CudaDriverHr_119540

@@ -356,7 +356,7 @@ __int64 vi2_frontend_5e7800(__int64 result, unsigned __int16 a2, int a3,
     v6 = *(_QWORD*)(v5 + 56);
     if (a4 != 0 && (_WORD)a5 != 0) {
       v7 = v6 | 2;
-      v8 = a2 | ((unsigned __int16)a3 << 16) |
+      v8 = a2 | ((unsigned int)(unsigned __int16)a3 << 16) |
            ((unsigned __int64)(unsigned __int16)(a2 + a4 - 1) << 32) |
            ((unsigned __int64)(unsigned int)(a3 + a5 - 1) << 48);
     }
@@ -1579,8 +1579,9 @@ __int64 vi2_frontend_5e9100(__int64 a1, _DWORD* a2, _QWORD* a3, __int64 a4)
       *(_BYTE*)(v10 + 216) = 2;
       *(_QWORD*)(v10 + 224) = v13_.v14;
       *a2 = v9;
-      *a3 = nn_syncpt_sdk_MakeNativeSyncHandleFromSyncPointHandle_plt(v13_.v13);
-      a3[1] = v12;
+      *(unsigned __int128*)a3 =
+          nn_syncpt_sdk_MakeNativeSyncHandleFromSyncPointHandle_plt_pair(
+              v13_.v13);
       return 0;
     }
   }

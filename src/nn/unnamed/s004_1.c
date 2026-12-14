@@ -8455,8 +8455,9 @@ __int64 SdkHr_69ed80(__int64 a1, unsigned int* a2)
   v8 = *(_DWORD*)(a1 + 356);
   if (*(_QWORD*)result + 4 * (unsigned __int64)(3 * *a2) >
       *(_QWORD*)(result + 8)) {
-    result = nvidia_64b750(result, *(_QWORD*)result,
-                           4LL * (unsigned int)*(int*)(result + 104));
+    result = nvidia_64b750(
+        result, *(_QWORD*)result,
+        4LL * (unsigned int)(*(_DWORD*)(result + 104) + 3 * *a2));
     v6 = *v7;
     v5 = *a2;
   }
