@@ -31768,7 +31768,7 @@ a87260,676,verified,src/game/unnamed/b009_0.c,GameHr_a87260
 a87520,812,verified,src/wld/object.c,Object_a87520
 a878a0,512,verified,src/game/unnamed/b009_0.c,GameHr_a878a0
 a87c20,1816,verified,src/game/unnamed/b009_0.c,GameHr_a87c20
-a88540,460,verified,src/game/unnamed/b009_0.c,GameHr_a88540
+a88540,1280,verified,src/game/unnamed/b009_0.c,GameHr_a88540
 a88b20,612,verified,src/game/unnamed/b009_1.c,GameHr_a88b20
 a88e60,44,verified,src/world/components.cpp,fw::world::GroupCallable::Delete
 a88e90,76,verified,src/world/components.cpp,fw::world::GroupCallable::Clone
@@ -37530,7 +37530,7 @@ c5dc90,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"st
 c5dca0,3844,verified,src/game/unnamed/e003_4.c,GameHr_c5dca0
 c5ef70,136,verified,src/wld/light_anim_module.c,LightAnimModule_Destructor
 c5f000,176,verified,src/wld/light_anim_module.c,LightAnimModule_DeletingDestructor
-c5f0c0,988,verified,src/wld/light_anim_module.c,LightAnimModule_c5f0c0
+c5f0c0,1772,verified,src/wld/light_anim_module.c,LightAnimModule_c5f0c0
 c5f890,364,verified,src/wld/light_anim_module.c,LightAnimModule_c5f890
 c5fa00,576,verified,src/wld/light_anim_module.c,LightAnimModule_Unknown5
 c5fca0,708,verified,src/wld/light_anim_module.c,LightAnimModule_c5fca0
@@ -45446,7 +45446,7 @@ edb620,56,verified,src/game/cmdbtl/mind_btl_info.c,MindBtlInfo_Unknown5
 edb660,220,verified,src/game/cmdbtl/mind_btl_info.c,MindBtlInfo_edb660
 edb740,672,verified,src/game/cmdbtl/mind_btl_info.c,MindBtlInfo_edb740
 edbb00,1640,verified,src/game/cmdbtl/mind_btl_info.c,game_cmdbtl_MindBtlInfo_CalcCmdBtlInfo
-edc200,488,verified,src/game/cmdbtl/mind_btl_info.c,MindBtlInfo_edc200
+edc200,1448,verified,src/game/cmdbtl/mind_btl_info.c,MindBtlInfo_edc200
 edc800,1212,verified,src/game/cmdbtl/unplaced_12.c,game_cmdbtl_MindBtlInfo_Unknown6
 edd530,300,verified,src/game/templates/vector.cpp,_ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj7EEEEENS_9allocatorIS5_EEE9push_backB8nn210108EOS5_
 edd670,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::cmdbtl::MindBtlInfo::CalcCmdBtlInfo(game::cmdbtl::CmdBtlInfo&, game::map::BattleInfo::Flag)::$_0::operator()(game::map::BattleSide&, game::cmdbtl::CmdBtlParty*) const::'lambda'(std::__1::shared_ptr<game::cmdbtl::CmdBtlUnit>), void (std::__1::shared_ptr<game::cmdbtl::CmdBtlUnit>)>::deleting destructor"
@@ -67699,7 +67699,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 15a02c0,8,verified,src/game/game_trivial.cpp,_Z16GameStub_15a02c0m
 15a02d0,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::gameui::(anonymous namespace)::_setJobEfficacyIcon(ui::LayoutAccessor&, game::JobData const*, game::Unit const*)::$_0, void (game::UnitSkill const&)>::target(std::type_info const&)"
 15a02f0,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::gameui::(anonymous namespace)::_setJobEfficacyIcon(ui::LayoutAccessor&, game::JobData const*, game::Unit const*)::$_0, void (game::UnitSkill const&)>::target_type()"
-15a0300,2708,verified,src/game/gameui/unplaced.c,game_gameui_15a0300
+15a0300,3492,verified,src/game/gameui/unplaced.c,game_gameui_15a0300
 15a1190,556,verified,src/game/unnamed/b020_1.c,GameHr_15a1190
 15a13c0,380,verified,src/game/unnamed/b020_2.c,GameHr_15a13c0
 15a1540,484,verified,src/game/unnamed/b020_2.c,GameHr_15a1540
@@ -76180,7 +76180,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 172d8b0,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::gmap::(anonymous namespace)::CorpsUserMenu::AddItemList()::'lambda'(auto), void (game::Unit*)>::target(std::type_info const&)"
 172d8d0,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::gmap::(anonymous namespace)::CorpsUserMenu::AddItemList()::'lambda'(auto), void (game::Unit*)>::target_type()"
 172d8e0,152,verified,src/game/gmap/corps_menu_item.cpp,_ZN4game4gmap12_GLOBAL__N_113CorpsMenuItemD0Ev
-172d980,936,verified,src/game/gmap/anonymous/corps_menu_item.c,CorpsMenuItem_172d980
+172d980,1680,verified,src/game/gmap/anonymous/corps_menu_item.c,CorpsMenuItem_172d980
 172e120,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::gmap::(anonymous namespace)::CorpsMenuItem::ACall()::'lambda'(auto), int (game::menu::SubMenuItem*)>::deleting destructor"
 172e150,76,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::gmap::(anonymous namespace)::CorpsMenuItem::ACall()::'lambda'(auto), int (game::menu::SubMenuItem*)>::__clone()"
 172e1a0,24,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::gmap::(anonymous namespace)::CorpsMenuItem::ACall()::'lambda'(auto), int (game::menu::SubMenuItem*)>::__clone(__base*)"
