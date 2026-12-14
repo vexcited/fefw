@@ -25372,7 +25372,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 889a80,172,verified,src/game/templates/hash_table.cpp,_ZNSt3__113unordered_mapImPN4game11UnrecoveredILj8EEENS_4hashImEENS_8equal_toImEENS_9allocatorINS_4pairIKmS4_EEEEED2B8nn210108Ev
 889b40,140,verified,src/game/unnamed/b007_0.c,GameHr_889b40
 889be0,296,verified,src/game/unnamed/b007_0.c,GameHr_889be0
-889d20,7856,verified,src/game/anonymous/runtime_buffer.c,game_anonymous_RuntimeBuffer_Build
+889d20,10876,verified,src/game/anonymous/runtime_buffer.c,game_anonymous_RuntimeBuffer_Build
 88cc60,284,verified,src/game/data/data_file.cpp,_ZN4game7DataRefINS_12GmapSpotDataEE12LookupSharedEv
 88cda0,284,verified,src/game/data/data_file.cpp,_ZN4game7DataRefINS_15BattleFieldDataEE12LookupSharedEv
 88cee0,332,verified,src/game/unnamed/b007_0.c,GameHr_88cee0
@@ -52235,7 +52235,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 10e3390,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::character::CharacterIK::Startup()::$_1, void (game::character::CharacterAnimator::OnAnimChangedParams const&)>::target_type()"
 10e33a0,288,verified,src/game/unnamed/b015_2.c,GameHr_10e33a0
 10e34d0,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
-10e3500,2272,verified,src/game/character/ik_foot.c,game_character_IKFoot_IKFoot
+10e3500,3212,verified,src/game/character/ik_foot.c,game_character_IKFoot_IKFoot
 10e4480,208,verified,src/game/character/ik_foot.c,IKFoot_10e4480
 10e4580,344,verified,src/game/character/ik_foot.c,IKFoot_Destructor
 10e46e0,8,verified,src/game/game_trivial.cpp,_Z16GameStub_10e46e0m
@@ -57875,7 +57875,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 129bb00,8,verified,src/game/game_trivial.cpp,_Z16GameStub_129bb00v
 129bb10,52,verified,src/game/ai_think/special_assist_calculator_for_enemy.c,SpecialAssistCalculatorForEnemy_DeletingDestructor
 129bb50,48,verified,src/game/ai_think/special_assist_calculator_for_entrust.c,SpecialAssistCalculatorForEntrust_Destructor
-129bb80,3224,verified,src/game/ai_think/special_assist_calculator_for_entrust.c,game_ai_think_129bb80
+129bb80,4344,verified,src/game/ai_think/special_assist_calculator_for_entrust.c,game_ai_think_129bb80
 129cde0,632,verified,src/game/templates/hash_table.cpp,_ZNSt3__112__hash_tableINS_17__hash_value_typeImPN4game11UnrecoveredILj44EEEEENS_22__unordered_map_hasherImNS_4pairIKmS5_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImSA_SE_SC_Lb1EEENS_9allocatorISA_EEE11__do_rehashILb1EEEvm
 129d080,704,verified,src/game/ai_think.c,AIThink_129d080
 129d360,724,verified,src/game/ai_think.c,AIThink_129d360
@@ -81022,7 +81022,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1824b20,536,verified,src/game/map/map_terrain_info.c,MapTerrainInfo_Destructor
 1824d60,80,verified,src/memory/new_delete.cpp,deleting destructor at 0x1824d60
 1824db0,372,verified,src/game/map/map_terrain_info.c,MapTerrainInfo_1824db0
-1824f40,9440,verified,src/game/map/map_terrain_info.c,MapTerrainInfo_1824f40
+1824f40,10880,verified,src/game/map/map_terrain_info.c,MapTerrainInfo_1824f40
 1827b90,876,verified,src/game/map/unplaced_4.c,game_map_1827b90
 1827f00,404,verified,src/game/map/map_terrain_info.c,MapTerrainInfo_1827f00
 18280a0,68,verified,src/game/map/map_terrain_info.c,MapTerrainInfo_18280a0
