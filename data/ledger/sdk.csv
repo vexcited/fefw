@@ -10416,8 +10416,8 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 249bc0,932,verified,src/nn/audio/server/mix_context.cpp,_ZNSt3__113__stable_sortINS_17_ClassicAlgPolicyERZN2nn5audio6server10MixContext18SortForNonSplitterEvE3$_0NS4_12SpanIteratorIPNS4_7MixInfoEEEEEvT1_SC_T0_NS_15iterator_traitsISC_E15difference_typeEPNSF_10value_typeEl
 249fe0,1292,verified,src/nn/audio/server/mix_context.cpp,_ZNSt3__118__stable_sort_moveINS_17_ClassicAlgPolicyERZN2nn5audio6server10MixContext18SortForNonSplitterEvE3$_0NS4_12SpanIteratorIPNS4_7MixInfoEEEEEvT1_SC_T0_NS_15iterator_traitsISC_E15difference_typeEPNSF_10value_typeE
 24a680,1472,verified,src/nn/audio/server/mix_context.cpp,_ZNSt3__115__inplace_mergeINS_17_ClassicAlgPolicyERZN2nn5audio6server10MixContext18SortForNonSplitterEvE3$_0NS4_12SpanIteratorIPNS4_7MixInfoEEEEEvT1_SC_SC_OT0_NS_15iterator_traitsISC_E15difference_typeESH_PNSG_10value_typeEl
-24ae00,560,verified,src/nn/audio/server/mix_context.cpp,_ZNSt3__18__rotateB8nn210108INS_17_ClassicAlgPolicyEN2nn5audio6server12SpanIteratorIPNS4_7MixInfoEEES8_EENS_4pairIT0_SA_EESA_SA_T1_
-24b200,452,verified,src/nn/audio/server/mix_context.cpp,_ZNSt3__112__rotate_gcdB8nn210108INS_17_ClassicAlgPolicyEN2nn5audio6server12SpanIteratorIPNS4_7MixInfoEEEEET0_S9_S9_S9_
+24ae00,672,verified,src/nn/audio/server/mix_context.cpp,_ZNSt3__18__rotateB8nn210108INS_17_ClassicAlgPolicyEN2nn5audio6server12SpanIteratorIPNS4_7MixInfoEEES8_EENS_4pairIT0_SA_EESA_SA_T1_
+24b200,512,verified,src/nn/audio/server/mix_context.cpp,_ZNSt3__112__rotate_gcdB8nn210108INS_17_ClassicAlgPolicyEN2nn5audio6server12SpanIteratorIPNS4_7MixInfoEEEEET0_S9_S9_S9_
 24b620,36,verified,src/nn/audio/server/sink_info.cpp,_ZN2nn5audio6server12SinkInfoBaseC2Ev
 24b650,20,verified,src/nn/audio/server/sink_info.cpp,_ZN2nn5audio6server12SinkInfoBase6UpdateEPNS0_6common17BehaviorParameter9ErrorInfoEPNS0_8renderer3ipc4Sink10StatusDataILi0EEEPKNS9_10UpdateDataILi0EEERNS1_10PoolMapperE
 24b670,4,verified,src/nn/audio/server/sink_info.cpp,_ZN2nn5audio6server12SinkInfoBase26UpdateForCommandGenerationEv
@@ -12662,8 +12662,8 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 33c3b0,44,verified,src/fdk-aac/libAACdec/src/aacdec_drc.cpp,_ZN2nn5codec18aacDecoder_drcInitEPNS0_8CDrcInfoE
 33c3e0,36,verified,src/fdk-aac/libAACdec/src/aacdec_drc.cpp,_ZN2nn5codec29aacDecoder_drcInitChannelDataEPNS0_15CDrcChannelDataE
 33c410,404,verified,src/fdk-aac/libAACdec/src/aacdec_drc.cpp,_ZN2nn5codec22aacDecoder_drcSetParamEPNS0_8CDrcInfoENS0_16AACDEC_DRC_PARAMEi
-33c5c0,1880,verified,src/fdk-aac/libAACdec/src/aacdec_drc_impl.c,nn_codec_aacDecoder_drcMarkPayload
-33d340,1524,verified,src/fdk-aac/libAACdec/src/aacdec_drc_impl.c,nn_codec_aacDecoder_drcApply
+33c5c0,2088,verified,src/fdk-aac/libAACdec/src/aacdec_drc_impl.c,nn_codec_aacDecoder_drcMarkPayload
+33d340,2436,verified,src/fdk-aac/libAACdec/src/aacdec_drc_impl.c,nn_codec_aacDecoder_drcApply
 33fe40,32,verified,src/fdk-aac/libAACdec/src/aacdec_drc.cpp,_ZN2nn5codec20aacDecoder_drcEpilogEPNS0_8CDrcInfoEPNS0_13FDK_BITSTREAMEPPNS0_28CAacDecoderStaticChannelInfoEhPhi
 33fe60,48,verified,src/fdk-aac/libAACdec/src/aacdec_drc.cpp,_ZN2nn5codec21aacDecoder_drcGetInfoEPNS0_8CDrcInfoEPaS3_
 33fe90,152,verified,src/fdk-aac/libAACdec/src/aacdec_drc.cpp,_ZN2nn5codec10FDKpushForEPNS0_13FDK_BITSTREAMEj
@@ -27200,7 +27200,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 691660,244,verified,src/nn/unnamed/s004_1.c,SdkHr_691660
 691760,528,verified,src/nn/unnamed/s004_1.c,SdkHr_691760
 691990,176,verified,src/nn/unnamed/s004_1.c,SdkHr_691990
-691a40,5236,verified,src/nn/unplaced_13.c,nn_691a40
+691a40,5860,verified,src/nn/unplaced_13.c,nn_691a40
 693340,1096,verified,src/nn/unnamed/s004_1.c,SdkHr_693340
 693790,200,verified,src/nn/unnamed/s004_1.c,SdkHr_693790
 694c60,496,verified,src/nn/unnamed/s004_1.c,SdkHr_694c60
@@ -31764,7 +31764,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 791110,88,verified,src/musl/src/complex/ctanl.c,ctanl
 791170,12,verified,src/musl/src/crypt/crypt.c,crypt
 791180,292,verified,src/musl/src/crypt/unplaced_2.c,musl_src_crypt_791180
-791330,148,verified,src/musl/src/crypt/crypt_blowfish.c,BF_crypt
+791330,1288,verified,src/musl/src/crypt/crypt_blowfish_impl.c,BF_crypt
 791840,336,verified,src/musl/src/crypt/crypt_blowfish.c,BF_set_key
 791990,352,verified,src/musl/src/crypt/crypt_blowfish.c,BF_decode
 791e20,912,verified,src/musl/src/crypt/crypt_blowfish.c,BF_encrypt

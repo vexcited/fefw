@@ -8493,7 +8493,7 @@ ff600,3424,verified,src/nvidia/unplaced_21.c,nvidia_ff600
 224490,20,verified,src/nvidia/unnamed/w000_1.c,CudaDriverHr_224490
 2244b0,164,verified,src/nvidia/unnamed/c005_0.c,CudaDriverHr_2244b0
 224560,68,verified,src/nvidia/unnamed/c005_0.c,CudaDriverHr_224560
-2245c0,1456,verified,src/nvidia/cuda/devtools/common/tools_shared/tools_shared_readelf.c,toolsEvaluateBlock
+2245c0,2328,verified,src/nvidia/cuda/devtools/common/tools_shared/tools_shared_readelf.c,toolsEvaluateBlock
 224fd0,240,verified,src/nvidia/cuda/devtools/common/tools_shared/tools_shared_readelf.c,toolsSetFrameCFA
 2250c0,148,verified,src/nvidia/cuda/devtools/common/tools_shared/tools_shared_readelf.c,tools_shared_readelf_2250c0
 225160,228,verified,src/nvidia/cuda/devtools/common/tools_shared/tools_shared_readelf.c,tools_shared_readelf_225160
