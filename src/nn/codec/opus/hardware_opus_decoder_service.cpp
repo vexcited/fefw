@@ -273,6 +273,7 @@ OpusResult InitializeHardwareOpusMultiStreamDecoder(
   int channelCount, int totalStreamCount, int stereoStreamCount,
   const uint8_t* channelMapping, void* workBuffer, size_t workBufferSize,
   int option) {
+  Result result;
   sf::SharedPointer<detail::IHardwareOpusDecoderManager> manager =
     opus::hw::server::GetHardwareOpusDecoderManagerByHipc();
   detail::HardwareOpusMultiStreamDecoderParameterInternal parameter = {};
@@ -287,11 +288,13 @@ OpusResult InitializeHardwareOpusMultiStreamDecoder(
 
   os::FlushDataCache(workBuffer, workBufferSize);
   os::TransferMemoryType transferMemory = {};
-  AbortUnlessSuccess(os::CreateTransferMemory(&transferMemory, workBuffer,
-    workBufferSize, os::MemoryPermission_None));
+  result = os::CreateTransferMemory(&transferMemory, workBuffer,
+    workBufferSize, os::MemoryPermission_None);
+  if (result.IsFailure()) {
+    nn::diag::detail::AbortImpl(&result);
+  }
 
   sf::SharedPointer<detail::IHardwareOpusDecoder> service;
-  Result result;
   {
     sf::NativeHandle handle(os::DetachTransferMemory(&transferMemory), true);
     result = manager->OpenHardwareOpusDecoderForMultiStreamEx(
@@ -303,7 +306,7 @@ OpusResult InitializeHardwareOpusMultiStreamDecoder(
   OpusResult opusResult = OpusResult_Success;
   if (result.IsFailure()) {
     if (!IsOutOfResource(result)) {
-      AbortUnlessSuccess(result);
+      nn::diag::detail::AbortImpl(&result);
     }
     service.Reset();
     opusResult = OpusResult_DecoderInitializationFailure;

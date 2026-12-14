@@ -178,7 +178,8 @@ inline auto MakeInitializeMovieWriterImpl(void* pWorkMemory,
       g_IsMovieWriterInitialized = true;
       g_IsMovieWriterRunning = false;
       NN_RESULT_DO(ConvertMovieWriterResult(Result{0}));
-      g_MovieWriterService = service;
+      g_MovieWriterService.Swap(service);
+      service.Reset();
       return Result{0};
     }
   };

@@ -791,7 +791,7 @@ fff0,88,verified,src/movie/detail/movie_video_decoder_event_manager.cpp,_ZN5movi
 4e7c0,680,verified,src/opus/silk/code_signs.c,silk_encode_signs
 4ea80,936,verified,src/opus/silk/code_signs.c,silk_decode_signs
 4ee30,168,verified,src/opus/silk/unplaced_2.c,opus_silk_4ee30
-4eef0,400,disputed,src/opus/silk/unplaced_2.c,opus_silk_4eef0
+4eef0,400,verified,src/opus/silk/unplaced_2.c,opus_silk_4eef0
 4f080,1540,verified,src/movie/unnamed/p000_0.c,MovieHr_4f080
 4f690,380,verified,src/opus/silk/unplaced_2.c,opus_silk_4f690
 4f810,16,verified,src/opus/silk/dec_API.c,silk_Get_Decoder_Size

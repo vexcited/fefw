@@ -402,10 +402,11 @@ Result Path::Combine(const Path& parent, const Path& child) {
 
 Result Path::RemoveChild() {
   if (m_WriteBuffer == nullptr) {
-    const size_t length = strlen(m_Str);
+    const char* str = m_Str;
+    const size_t length = strlen(str);
     if (length > 0) {
       NN_FS_RESULT_DO(Preallocate(length));
-      util::Strlcpy(m_WriteBuffer.get(), m_Str, static_cast<int>(length + 1));
+      util::Strlcpy(m_WriteBuffer.get(), str, static_cast<int>(length + 1));
     }
   }
 
