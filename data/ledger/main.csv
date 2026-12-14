@@ -30934,6 +30934,7 @@ a3ab60,4,verified,src/game/game_trivial.cpp,_Z15GameStub_a3ab60v
 a3ab70,8,verified,src/game/game_trivial.cpp,_Z15GameStub_a3ab70mf
 a3ab80,8,verified,src/game/game_trivial.cpp,_Z15GameStub_a3ab80mf
 a3ab90,8,verified,src/game/game_trivial.cpp,_Z15GameStub_a3ab90mf
+a3aba0,576,verified,src/game/unplaced_44.c,game_a3aba0
 a3b5f0,16,verified,src/game/script/voice_handle_natives_impl.c,VoiceHandle_Construct
 a3b600,28,verified,src/game/script/voice_handle_natives_impl.c,VoiceHandle_ConstructFrom
 a3b620,44,verified,src/snd/debug_commands_3.cpp,_ZN3snd5debug14constructSoundERKN2as6stringEPv

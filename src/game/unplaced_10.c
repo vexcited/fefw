@@ -3668,10 +3668,10 @@ __attribute__((swiftcall)) void game_a3aba0(PSEUDO_X8 x8_, __int64 unused_int0,
   struct {
     _QWORD v139[10];
     unsigned __int8 v140;
-    char gap353_[103];
-    float v141;
-    float v142;
+    char gap51_[15];
   } v139_;
+  float v141;
+  float v142;
 
   *(_QWORD*)(a3 + 8) = 0;
   v4 = -1024;
@@ -3888,17 +3888,17 @@ __attribute__((swiftcall)) void game_a3aba0(PSEUDO_X8 x8_, __int64 unused_int0,
     v128 = *((float*)GameData_212c190 + 1);
     v130 = *(float*)GameData_212c190;
     v126 = *(float*)((char*)((_UNKNOWN**)0x8LL) + (_QWORD)GameData_212c190);
-    v139_.v141 =
+    v141 =
         *(float*)((char*)((_UNKNOWN**)0x8LL) + (_QWORD)GameData_212c190 + 4);
-    v42 = v139_.v141;
+    v42 = v141;
     LANES128(v43).n128_u64[1] = LANES128(v43).n128_u64[0];
     v45 = *(float*)GameData_212c188;
     v47 = *(float*)((char*)((_UNKNOWN**)0x8LL) + (_QWORD)GameData_212c188);
     v46 = *(float*)((char*)((_UNKNOWN**)0x8LL) + (_QWORD)GameData_212c188 + 4);
     v48 = *(float*)((char*)((__int128*)0x10LL) + (_QWORD)GameData_212c188);
     v49 = vrsqrteq_f32(v43);
-    v139_.v142 = *((float*)GameData_212c188 + 1);
-    v44 = v139_.v142;
+    v142 = *((float*)GameData_212c188 + 1);
+    v44 = v142;
     v124 = v45;
     v122 = v47;
     v123 = v41;
@@ -4197,8 +4197,8 @@ __attribute__((swiftcall)) void game_a3aba0(PSEUDO_X8 x8_, __int64 unused_int0,
     v135 = v72;
     collision_670c60((void*)((__int64)v139_.v139), &v136, &v135,
                      0x1000100000001LL);
-    v80 = v139_.v141;
-    v81 = v139_.v142;
+    v80 = v141;
+    v81 = v142;
     *(_BYTE*)(a3 + 17) = 0;
     v82 = v139_.v140 == 0;
     *(_BYTE*)(a3 + 16) = v139_.v140;

@@ -761,7 +761,7 @@ LABEL_69:
         v63 = v58 - 1;
       }
       if (v58 != 0) {
-        v78 = (float32x2_t*)(&v108 + 4 * v63);
+        v78 = (float32x2_t*)&v112_.v112[4 * v63 - 3];
         do {
           if (LANES64(v78[6]).n64_u8[0] == 1) {
             LODWORD(v79) = HIDWORD(LANES64(v62[2]).n64_u64[0]);
