@@ -19224,7 +19224,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 6e09a0,404,verified,src/game/unit.c,Unit_6e09a0
 6e0bc0,488,verified,src/game/unit.c,game_Unit_LevelUp
 6e0db0,328,verified,src/game/unit/unit_job.cpp,_ZN4game4Unit11RollPercentEi
-6e0f00,1584,verified,src/game/unnamed/b005_0.c,GameHr_6e0f00
+6e0f00,3704,verified,src/game/unnamed/b005_0.c,GameHr_6e0f00
 6e1e20,3068,verified,src/game/unit.c,Unit_6e1e20
 6e2a20,304,verified,src/game/unit/unit_item.cpp,_ZN4game6Stream13ReadShortDataINS_7JobDataEEEPKT_v
 6e2b60,364,verified,src/game/unit/unit_item.cpp,_ZN4game6Stream8ReadDataINS_7JobDataEEEPKT_v
@@ -52544,7 +52544,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 10f3440,3000,verified,src/game/unnamed/b015_1.c,GameHr_10f3440
 10f4010,60,verified,src/game/unnamed/b015_1.c,GameHr_10f4010
 10f4050,28,verified,src/game/unnamed/b015_1.c,GameHr_10f4050
-10f4080,964,verified,src/game/unnamed/e006_0.c,GameHr_10f4080
+10f4080,2416,verified,src/game/unnamed/e006_0.c,GameHr_10f4080
 10f4cc0,1724,verified,src/game/character/character_aura.c,CharacterAura_10f4cc0
 10f5420,1408,verified,src/game/unnamed/e006_0.c,GameHr_10f5420
 10f59e0,388,verified,src/game/character/character_aura.c,CharacterAura_10f59e0
@@ -87180,7 +87180,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 198c1e0,2380,verified,src/wld/map/map_effect_placer.c,MapEffectPlacer_198c1e0
 198cc80,764,verified,src/wld/map/map_effect_placer.c,wld_map_MapEffectPlacer_PlaceTagged
 198cf90,376,verified,src/wld/map/object_effect_loader.c,wld_map_ObjectEffectLoader_LoadAsync
-198d120,1136,verified,src/game/unnamed/b026_2.c,GameHr_198d120
+198d120,3020,verified,src/game/unnamed/b026_2.c,GameHr_198d120
 198de60,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
 198de80,408,verified,src/wld/map/map_effect_loader.c,wld_map_MapEffectLoader_198de80
 198e090,244,verified,src/wld/map/map_effect_loader.c,wld_map_MapEffectLoader_198e090
