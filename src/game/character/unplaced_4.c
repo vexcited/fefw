@@ -901,7 +901,7 @@ game_character_1116460(PSEUDO_X8 x8_, __int128* a1, __int64 a2, float* a3,
       _QWORD*,
       (*(__attribute__((swiftcall)) void (**)(PSEUDO_X8, __int64, __int128*))(
           *(_QWORD*)v9 + 48LL))((void*)v384_.v434, v9, a1));
-  if (*((float*)v384_.v434 + 1) <= -0x1.9000000000000p+6f) {
+  if (!(*((float*)v384_.v434 + 1) > -0x1.9000000000000p+6f)) {
     if (a3 != nullptr) {
       *a3 = 0x0.0p+0f;
     }
@@ -2247,10 +2247,10 @@ LABEL_228:
   LANES64(v306).n64_u32[1] = 0;
   v307 = (float)((float)(a8 * 0x1.99999a0000000p-5f) + 0x1.eb851e0000000p-4f) +
          v215;
-  if (v307 >= v305) {
+  if (!(v307 < v305)) {
     v307 = v305;
   }
-  if (v215 >= v307) {
+  if (!(v215 < v307)) {
     v307 = v215;
   }
   if (v357 == 1) {

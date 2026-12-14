@@ -63,7 +63,8 @@ nvidia_61e5f0(PSEUDO_X8 x8_, __int64 a1, __int64 a2, __int64 a3, __int64 a4,
   }
 }
 
-__int64 nvidia_62e340(__int64 a1, __int64 a2, __int64 a3, unsigned __int64* a4)
+__attribute__((no_builtin("memset"))) __int64
+nvidia_62e340(__int64 a1, __int64 a2, __int64 a3, unsigned __int64* a4)
 {
   unsigned __int64 v5;
   __int64 v9;
@@ -129,14 +130,18 @@ __int64 nvidia_62e340(__int64 a1, __int64 a2, __int64 a3, unsigned __int64* a4)
   unsigned __int64* v74;
   __int64 v75;
   __int64 v76[2];
-  _DWORD v77[2];
-  __int64 v78;
-  _BYTE v79[1016];
+  struct {
+    _DWORD v77[2];
+    __int64 v78;
+    _BYTE v79[1016];
+  } v77_;
   struct {
     _BYTE v80[46];
     __int16 v81;
+    _BYTE gap48_[112];
+    __int64 v82;
+    _BYTE pad[10072];
   } v80_;
-  __int64 v82;
   struct {
     _BYTE* v83;
     __int64 v84;
@@ -147,7 +152,7 @@ __int64 nvidia_62e340(__int64 a1, __int64 a2, __int64 a3, unsigned __int64* a4)
     __asm__ volatile("" ::"r"(v5));
   }
   v9 = SdkStub_62d0e0(*(_QWORD*)(a1 + 8));
-  memset_plt((__int64)v77, 0, 0x400u);
+  memset_plt((__int64)v77_.v77, 0, 0x400u);
   if (*(_DWORD*)(v9 + 312) < 0xDu |
       (*(_QWORD*)(v9 + 360) & 0x800000000LL) == 0) {
     result = 2;
@@ -172,7 +177,7 @@ __int64 nvidia_62e340(__int64 a1, __int64 a2, __int64 a3, unsigned __int64* a4)
     v13 = v5 & 7;
     if (v5 >= 8) {
       v15 = 0;
-      v16 = &v82;
+      v16 = &v80_.v82;
       do {
         *(v16 - 18) = 0;
         *(v16 - 17) = 0;
@@ -240,7 +245,7 @@ __int64 nvidia_62e340(__int64 a1, __int64 a2, __int64 a3, unsigned __int64* a4)
     v18 = v5 & 7;
     if (v5 >= 8) {
       v20 = 0;
-      v21 = v79;
+      v21 = (_QWORD*)v77_.v79;
       do {
         *(v21 - 2) = 0;
         *(v21 - 1) = 0;
@@ -256,7 +261,7 @@ __int64 nvidia_62e340(__int64 a1, __int64 a2, __int64 a3, unsigned __int64* a4)
     }
     if ((v5 & 7) != 0) {
       {
-        v22 = &v77[v19];
+        v22 = &v77_.v77[v19];
         __asm__ volatile("" ::"r"(v22));
       }
       do {
@@ -269,7 +274,7 @@ __int64 nvidia_62e340(__int64 a1, __int64 a2, __int64 a3, unsigned __int64* a4)
       v25 = (_DWORD*)(a3 + 80);
       v26 = 0;
       result = 0;
-      v27 = &v78;
+      v27 = &v77_.v78;
       do {
         {
           v28 = *(v25 - 20);
@@ -335,7 +340,7 @@ __int64 nvidia_62e340(__int64 a1, __int64 a2, __int64 a3, unsigned __int64* a4)
     }
     if ((v5 & 3) != 0) {
       {
-        v31 = &v77[v24];
+        v31 = &v77_.v77[v24];
         __asm__ volatile("" ::"r"(v31));
       }
       v32 = (int*)(a3 + 40 * v24);
@@ -366,7 +371,7 @@ __int64 nvidia_62e340(__int64 a1, __int64 a2, __int64 a3, unsigned __int64* a4)
     if ((_DWORD)result != 0) {
       goto LABEL_130;
     }
-    v35 = v77;
+    v35 = (int*)v77_.v77;
     v36 = 0;
     for (i = v5; i != 0; --i) {
       {
@@ -575,7 +580,7 @@ LABEL_130:
     goto LABEL_136;
   }
   v71 = 0;
-  v72 = v79;
+  v72 = (_QWORD*)v77_.v79;
   do {
     *(v72 - 2) = 0;
     *(v72 - 1) = 0;
@@ -588,7 +593,7 @@ LABEL_130:
   if ((v5 & 7) != 0) {
   LABEL_136:
     {
-      v73 = &v77[v70];
+      v73 = &v77_.v77[v70];
       __asm__ volatile("" ::"r"(v73));
     }
     do {

@@ -24630,6 +24630,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 62e060,104,verified,src/nvidia/unplaced_5.c,nvidia_62e060
 62e0d0,112,verified,src/nvidia/unplaced_5.c,nvidia_62e0d0
 62e140,504,verified,src/nvidia/unplaced_5.c,nvidia_62e140
+62e340,1268,verified,src/nvidia/unplaced_23.c,nvidia_62e340
 62e9b0,88,verified,src/nvidia/unplaced_5.c,nvidia_62e9b0
 62ea10,320,verified,src/nvidia/unplaced_25.c,nvidia_62ea10
 62eb50,264,verified,src/nvidia/unplaced_5.c,nvidia_62eb50

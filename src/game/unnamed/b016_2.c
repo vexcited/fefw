@@ -4424,9 +4424,11 @@ void GameHr_11e7860(unsigned __int64 result, __int64 a2)
     unsigned __int8* v100;
     unsigned __int64 v101;
   } v100_;
-  int v102;
   _QWORD v103[16];
-  char* v104;
+  struct {
+    char* v104;
+    int v102;
+  } v104_;
 
   v2 = result;
   if (*(_QWORD*)(a2 + 8) == 0) {
@@ -5137,12 +5139,12 @@ void GameHr_11e7860(unsigned __int64 result, __int64 a2)
     }
     v103[0] = v100_.v100 + 3;
     v103[1] = v100_.v101 - 3;
-    result = game_1225500(v103, &v104, &v102);
+    result = game_1225500(v103, &v104_.v104, &v104_.v102);
     if ((result & 1) == 0) {
       goto LABEL_134;
     }
-    v61 = v102;
-    *(_BYTE*)(v2 + 2) = (_BYTE)v104;
+    v61 = v104_.v102;
+    *(_BYTE*)(v2 + 2) = (_BYTE)v104_.v104;
     *(_BYTE*)(v2 + 3) = v61;
     *(_BYTE*)v2 = 1;
     return;
@@ -5160,8 +5162,9 @@ void GameHr_11e7860(unsigned __int64 result, __int64 a2)
       } while (v3 != 0);
       *v44 = 0;
     }
-    result = strtol_plt(v103, &v104, 10);
-    if (v103 == (_QWORD*)v104 || v104 - (char*)v103 != v100_.v101) {
+    result = strtol_plt(v103, &v104_.v104, 10);
+    if (v103 == (_QWORD*)v104_.v104 ||
+        v104_.v104 - (char*)v103 != v100_.v101) {
       result = 0xFFFF;
     }
     *(_BYTE*)v2 = 0;

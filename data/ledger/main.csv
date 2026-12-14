@@ -53106,6 +53106,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1116400,44,verified,src/memory/new_delete.cpp,deleting destructor at 0x1116400
 1116430,8,verified,src/game/game_trivial.cpp,_Z16GameStub_1116430v
 1116440,12,verified,src/game/game_trivial.cpp,_Z16GameStub_1116440v
+1116460,4580,verified,src/game/character/unplaced_4.c,game_character_1116460
 1117fb0,692,verified,src/game/character/unplaced_4.c,game_character_1117fb0
 11182e0,1048,verified,src/game/character/unplaced_5.c,game_character_11182e0
 1118720,392,verified,src/game/unnamed/b016_1.c,GameHr_1118720
@@ -55280,7 +55281,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 11e6ec0,532,verified,src/game/data/data_file.cpp,_ZNSt3__113__stable_sortINS_17_ClassicAlgPolicyERN4game12_GLOBAL__N_19CompareIdENS3_13LocalIteratorINS_11__wrap_iterIPPNS2_14AISequenceDataEEEEEEEvT1_SD_T0_NS_15iterator_traitsISD_E15difference_typeEPNSG_10value_typeEl
 11e70e0,508,verified,src/game/data/data_file.cpp,_ZNSt3__118__stable_sort_moveINS_17_ClassicAlgPolicyERN4game12_GLOBAL__N_19CompareIdENS3_13LocalIteratorINS_11__wrap_iterIPPNS2_14AISequenceDataEEEEEEEvT1_SD_T0_NS_15iterator_traitsISD_E15difference_typeEPNSG_10value_typeE
 11e7320,1240,verified,src/game/data/data_file.cpp,_ZNSt3__115__inplace_mergeINS_17_ClassicAlgPolicyERN4game12_GLOBAL__N_19CompareIdENS3_13LocalIteratorINS_11__wrap_iterIPPNS2_14AISequenceDataEEEEEEEvT1_SD_SD_OT0_NS_15iterator_traitsISD_E15difference_typeESI_PNSH_10value_typeEl
-11e7860,72,disputed,src/game/unnamed/b016_2.c,GameHr_11e7860
+11e7860,328,verified,src/game/unnamed/b016_2.c,GameHr_11e7860
 11e83a0,624,verified,src/game/stream.c,Stream_11e83a0
 11e86b0,296,verified,src/game/unnamed/b016_2.c,GameHr_11e86b0
 11e87e0,328,verified,src/game/unnamed/b016_2.c,GameHr_11e87e0
