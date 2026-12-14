@@ -56066,7 +56066,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1219100,348,verified,src/game/unnamed/b017_0.c,GameHr_1219100
 1219280,984,verified,src/game/ai_think.c,AIThink_1219280
 12196d0,388,verified,src/game/ai_think.c,game_AIThink_ActionMindTreasure
-12198a0,1612,verified,src/game/ai_think.c,AIThink_12198a0
+12198a0,1572,verified,src/game/ai_think.c,AIThink_12198a0
 121a1c0,132,verified,src/game/ai_think.c,AIThink_121a1c0
 121a250,212,verified,src/game/ai_think.c,AIThink_121a250
 121a340,2036,verified,src/game/ai_think.c,AIThink_121a340
@@ -57842,7 +57842,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1290b80,156,verified,src/game/unnamed/r007_0.c,GameHr_1290b80
 1290c20,264,verified,src/game/unnamed/b017_1.c,GameHr_1290c20
 1290d40,1356,verified,src/game/unplaced_7.c,game_1290d40
-1291360,1488,verified,src/game/ai_think.c,game_AIThink_GetSpecialEnhancementScore
+1291360,3160,verified,src/game/ai_think.c,game_AIThink_GetSpecialEnhancementScore
 1292300,1400,verified,src/game/unnamed/b017_3.c,GameHr_1292300
 1292980,3036,verified,src/game/unnamed/r007_0.c,GameHr_1292980
 1294280,1408,verified,src/game/unnamed/b017_3.c,GameHr_1294280
@@ -70132,7 +70132,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 160bc10,8,verified,src/game/menu/proc_unit_info_full.cpp,_ZThn1056_N4game4menu12_GLOBAL__N_116ProcUnitInfoFull13ImplUnknown10Ev
 160bc20,312,verified,src/ui/game/control_lookup.cpp,_ZN2ui14LayoutAccessor10GetControlINS_7control8MenuItemEEENSt3__18weak_ptrIT_EERKNS4_17basic_string_viewIcNS4_11char_traitsIcEEEE
 160bd60,192,verified,src/ui/unplaced_2.c,ui_160bd60
-160be20,17164,verified,src/game/menu/anonymous/proc_unit_info_full.c,ProcUnitInfoFull_160be20
+160be20,19036,verified,src/game/menu/anonymous/proc_unit_info_full.c,ProcUnitInfoFull_160be20
 1611100,300,verified,src/ui/game/control_lookup.cpp,_ZN2ui6Layout10GetControlINS_7control8MenuItemEEENSt3__18weak_ptrIT_EEPN2nn4ui2d4PaneE
 1611230,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<bool (*)(game::Unit const*), bool (game::Unit*)>::deleting destructor"
 1611260,76,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<bool (*)(game::Unit const*), bool (game::Unit*)>::__clone()"
