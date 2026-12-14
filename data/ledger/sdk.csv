@@ -31925,7 +31925,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 79c040,268,verified,src/nnmusl/stdio/getopt_msg.c,__getopt_msg
 79c160,672,verified,src/nnmusl/misc/getopt.c,getopt
 79c400,8,verified,src/musl/src/misc/getopt_long.c,getopt_long
-79c420,272,disputed,src/musl/src/misc/getopt_long.c,__getopt_long
+79c420,1204,verified,src/nnmusl/misc/getopt_long.c,__getopt_long
 79c9c0,8,verified,src/musl/src/misc/getopt_long.c,getopt_long_only
 79c9e0,224,verified,src/musl/src/misc/getsubopt.c,getsubopt
 79cad0,164,verified,src/musl/src/multibyte/c16rtomb.c,c16rtomb
