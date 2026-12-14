@@ -88746,7 +88746,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 19fc500,136,verified,src/game/map/map_chip.cpp,_ZN4game3map7MapChipD0Ev
 19fc590,4,verified,src/game/map/map_chip.cpp,_ZN4game3map7MapChip5SetupERKNSt3__18weak_ptrIN2ui14LayoutAccessorEEEi
 19fc5a0,20,verified,src/game/unnamed/b027_0.c,GameHr_19fc5a0
-19fc5c0,5484,verified,src/game/unnamed/b027_1.c,GameHr_19fc5c0
+19fc5c0,7952,verified,src/game/unnamed/b027_1.c,GameHr_19fc5c0
 1a006e0,1004,verified,src/game/unnamed/b027_1.c,GameHr_1a006e0
 1a00ae0,904,verified,src/game/unnamed/b027_1.c,GameHr_1a00ae0
 1a00e90,568,verified,src/game/map/unplaced_4.c,game_map_1a00e90
@@ -88801,7 +88801,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1a050e0,336,verified,src/game/menu/delivery_dialog.cpp,_ZN4game4menu14DeliveryDialogD0Ev
 1a05230,8,verified,src/game/menu/delivery_dialog.c,DeliveryDialog_Unknown32
 1a05240,12,verified,src/game/menu/delivery_dialog.cpp,_ZN4game4menu14DeliveryDialog9Unknown33Ev
-1a05260,2588,verified,src/game/unnamed/b027_1.c,GameHr_1a05260
+1a05260,2696,verified,src/game/unnamed/b027_1.c,GameHr_1a05260
 1a05f00,312,verified,src/game/menu/show_item_list.c,ShowItemList_1a05f00
 1a06060,548,verified,src/game/unnamed/b027_0.c,GameHr_1a06060
 1a062a0,304,verified,src/game/unnamed/b027_0.c,GameHr_1a062a0
