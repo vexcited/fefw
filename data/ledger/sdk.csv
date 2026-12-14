@@ -13173,7 +13173,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 39d740,368,verified,src/fdk-aac/libMpegTPDec/src/tpdec_asc.cpp,_ZN2nn5codec28CProgramConfig_LookupElementEPNS0_14CProgramConfigEjjjPhP18AUDIO_CHANNEL_TYPES3_S3_P14MP4_ELEMENT_IDS6_
 39f000,368,disputed,src/fdk-aac/libMpegTPDec/src/tpdec_asc.cpp,_ZN2nn5codec30CProgramConfig_GetElementTableEPKNS0_14CProgramConfigEP14MP4_ELEMENT_IDiPh
 39f280,84,verified,src/fdk-aac/libMpegTPDec/src/tpdec_asc.cpp,_ZN2nn5codec24AudioSpecificConfig_InitEPNS0_21CSAudioSpecificConfigE
-39f2e0,4588,verified,src/fdk-aac/libMpegTPDec/src/tpdec_asc_impl.c,nn_codec_AudioSpecificConfig_Parse
+39f2e0,5116,verified,src/fdk-aac/libMpegTPDec/src/tpdec_asc_impl.c,nn_codec_AudioSpecificConfig_Parse
 3a0840,332,verified,src/fdk-aac/libMpegTPDec/src/unplaced_3.c,fdk_aac_libMpegTPDec_src_3a0840
 3a0990,444,verified,src/fdk-aac/libMpegTPDec/src/tpdec_asc_impl.c,nn_codec_getSampleRate
 3a0b60,1568,verified,src/fdk-aac/libMpegTPDec/src/tpdec_asc_impl.c,nn_codec_DrmRawSdcAudioConfig_Parse
@@ -14352,7 +14352,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 420a50,492,verified,src/nn/fontll/itype/fs_cff_args_impl.c,cff_GridFit
 420c40,40,verified,src/nn/fontll/itype/fs_cff_args.c,int_arg
 420c70,40,verified,src/nn/fontll/itype/fs_cff_args.c,fract_arg
-420ca0,464,verified,src/nn/fontll/itype/unplaced.c,load_cff
+420ca0,868,verified,src/nn/fontll/itype/unplaced.c,load_cff
 4210f0,268,verified,src/nn/fontll/itype/unplaced.c,nn_fontll_itype_4210f0
 421200,192,verified,src/nn/fontll/itype/unplaced.c,nn_fontll_itype_421200
 4212e0,104,verified,src/nn/fontll/itype/fs_font.c,unload_cff
@@ -14369,11 +14369,11 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 423c00,1396,verified,src/nn/fontll/itype/unplaced_12.c,nn_fontll_itype_423c00
 4241c0,1524,verified,src/nn/fontll/itype/unplaced.c,engrave_graymap
 424820,1484,verified,src/nn/fontll/itype/unplaced.c,emboss_graymap
-424e80,7468,verified,src/nn/fontll/itype/unplaced.c,outline_graymap
+424e80,7568,verified,src/nn/fontll/itype/unplaced.c,outline_graymap
 427000,1120,verified,src/nn/fontll/itype/unplaced.c,soft_outline_graymap
 427480,7428,verified,src/nn/fontll/itype/unplaced.c,Soften
-429280,3652,verified,src/nn/fontll/itype/unplaced.c,pixelbold_graymap2
-42a3e0,3356,verified,src/nn/fontll/itype/unplaced.c,pixelbold_graymap4
+429280,3552,verified,src/nn/fontll/itype/unplaced.c,pixelbold_graymap2
+42a3e0,3724,verified,src/nn/fontll/itype/unplaced.c,pixelbold_graymap4
 42b3e0,2300,verified,src/nn/fontll/itype/unplaced.c,pixelbold_graymap8
 42bde0,1000,verified,src/nn/fontll/itype/unplaced.c,pixelbold_embedded_graymap
 42c1e0,76,verified,src/nn/fontll/itype/fs_file.c,FS_open
@@ -30264,7 +30264,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 712000,1792,verified,src/math/kalman_reset.cpp,_ZN4nerd6kalman20ExtendedKalmanFilterIfNS_13gyro_pointing24GyroPointingKalmanFilterELln33ELb0EE16TransitionUpdateILl0ELl3ENS_14linear_algebra11LMatrixType5DenseILb1EEEEEvRKNS6_7LMatrixIfXT0_EXT_ET1_EERKNS6_7LVectorImXT_ELb0ENS6_11LVectorType5DenseEEERKNSF_ImXT0_ELb0ESH_EERKNSA_IfXT0_EXT0_ES9_EE
 712760,452,verified,src/math/unplaced_10.c,math_712760
 712930,280,verified,src/nerd/gyro_pointing/gyro_pointing_core.cpp,_ZN4nerd13gyro_pointing16GyroPointingCoreC2ERKNS0_10SensorInfoE
-712a60,356,verified,src/nerd/gyro_pointing/gyro_pointing_core_impl.c,nerd_gyro_pointing_GyroPointingCore_GetFusedGyroBiasEstimate
+712a60,728,verified,src/nerd/gyro_pointing/gyro_pointing_core_impl.c,nerd_gyro_pointing_GyroPointingCore_GetFusedGyroBiasEstimate
 712d40,148,verified,src/nerd/gyro_pointing/gyro_pointing_core.cpp,_ZNK4nerd13gyro_pointing16GyroPointingCore23GetHeuristicOrientationEv
 712de0,128,verified,src/nerd/gyro_pointing/gyro_pointing_core.cpp,_ZNK4nerd13gyro_pointing16GyroPointingCore20GetStableOrientationEv
 712e60,136,verified,src/nerd/gyro_pointing/gyro_pointing_core.cpp,_ZNK4nerd13gyro_pointing16GyroPointingCore8GetStateEv
@@ -31885,7 +31885,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 7990b0,60,verified,src/musl/src/locale/freelocale.c,freelocale
 7990f0,200,verified,src/musl/src/locale/iconv.c,iconv_open
 7991c0,292,verified,src/musl/src/locale/iconv.c,find_charmap
-799320,4584,verified,src/musl/src/locale/unplaced_3.c,musl_src_locale_799320
+799320,5288,verified,src/musl/src/locale/unplaced_3.c,musl_src_locale_799320
 79a820,140,verified,src/musl/src/locale/iconv.c,uni_to_jis
 79a8b0,36,verified,src/musl/src/locale/iconv_close.c,iconv_close
 79a8e0,204,verified,src/musl/src/locale/langinfo_impl.c,__nl_langinfo_l
@@ -32321,12 +32321,12 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 7b3c80,160,verified,src/musl/src/math/acosh.c,acosh
 7b3d20,160,verified,src/nnmusl/math/acoshf.c,acoshf
 7b3dc0,32,verified,src/nnmusl/nnmusl_math_ld.c,acoshl
-7b3de0,348,verified,src/musl/src/math/acosl.c,acosl
+7b3de0,628,verified,src/musl/src/math/acosl.c,acosl
 7b4060,400,verified,src/musl/src/math/asinf.c,asinf
 7b41f0,216,verified,src/musl/src/math/asinh.c,asinh
 7b42d0,228,verified,src/musl/src/math/asinhf.c,asinhf
 7b43c0,32,verified,src/nnmusl/nnmusl_math_ld.c,asinhl
-7b43e0,284,verified,src/musl/src/math/asinl.c,asinl
+7b43e0,708,verified,src/musl/src/math/asinl.c,asinl
 7b46b0,528,verified,src/musl/src/math/atan.c,atan
 7b48c0,416,verified,src/musl/src/math/atan2.c,atan2
 7b4aa0,452,verified,src/musl/src/math/atan2f.c,atan2f
@@ -32335,7 +32335,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 7b5140,140,verified,src/musl/src/math/atanh.c,atanh
 7b51d0,148,verified,src/musl/src/math/atanhf.c,atanhf
 7b5270,236,verified,src/musl/src/math/atanhl.c,atanhl
-7b53c0,1028,verified,src/musl/src/math/atanl.c,atanl
+7b53c0,1236,verified,src/musl/src/math/atanl.c,atanl
 7b58a0,260,verified,src/musl/src/math/cbrt.c,cbrt
 7b59b0,188,verified,src/musl/src/math/cbrtf.c,cbrtf
 7b5a70,596,verified,src/musl/src/math/cbrtl.c,cbrtl
