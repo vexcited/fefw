@@ -39,7 +39,7 @@ f60,148,verified,src/timeline/value_impl.c,Value_f60
 2a70,96,verified,src/timeline/value_impl.c,Value_2a70
 2ad0,484,verified,src/timeline/value_impl.c,Value_2ad0
 2cc0,276,verified,src/timeline/value_impl.c,Value_2cc0
-2de0,1396,verified,src/timeline/unplaced_2.c,timeline_2de0
+2de0,1412,verified,src/timeline/unplaced_2.c,timeline_2de0
 3370,92,verified,src/timeline/value.cpp,_ZN8timeline16WriterStateStack4BackEv
 33e0,292,verified,src/game/unnamed/b000_0.c,GameHr_33e0
 3510,856,verified,src/game/unnamed/e000_0.c,GameHr_3510
@@ -46947,7 +46947,7 @@ f4e520,188,verified,src/game/script/cmdbtl_demo_natives.cpp,_ZN4game6script6cmdb
 f4e5e0,760,verified,src/game/script/cmdbtl/demo/unplaced.c,game_script_cmdbtl_demo_f4e5e0
 f4e920,560,verified,src/game/cmdbtl/effect.c,Effect_Destructor_f4e920
 f4ebf0,80,verified,src/memory/new_delete.cpp,deleting destructor at 0xf4ebf0
-f4ec40,656,verified,src/game/unplaced_23.c,game_f4ec40
+f4ec40,684,verified,src/game/unplaced_23.c,game_f4ec40
 f4ef30,4,verified,src/game/singleton/singletons.cpp,_ZN4game9SingletonINS_6cmdbtl6EffectELb0EE10InitializeEv
 f4ef40,4,verified,src/game/singleton/singletons.cpp,_ZN4game9SingletonINS_6cmdbtl6EffectELb0EE8FinalizeEv
 f4ef50,52,verified,src/game/singleton/singletons.cpp,_ZN4game9SingletonINS_6cmdbtl6EffectELb0EED2Ev
@@ -49184,7 +49184,7 @@ ffc530,92,verified,src/llvm-libcxx-21/libcxx/include/__memory/shared_ptr.h,"std:
 ffc590,12,verified,src/llvm-libcxx-21/libcxx/include/__memory/shared_ptr.h,"std::__1::__shared_ptr_emplace<game::hub::HubScript, std::__1::allocator<game::hub::HubScript>>::__on_zero_shared()"
 ffc5a0,44,verified,src/llvm-libcxx-21/libcxx/include/__memory/shared_ptr.h,"std::__1::__shared_ptr_emplace<game::hub::HubScript, std::__1::allocator<game::hub::HubScript>>::__on_zero_shared_weak()"
 ffc5d0,124,verified,src/game/unnamed/b014_1.c,GameHr_ffc5d0
-ffc660,1604,verified,src/game/unplaced_23.c,game_ffc660
+ffc660,1612,verified,src/game/unplaced_23.c,game_ffc660
 ffccc0,696,verified,src/game/unnamed/b014_2.c,GameHr_ffccc0
 ffcfa0,468,verified,src/game/unnamed/e005_4.c,GameHr_ffcfa0
 ffd180,840,verified,src/game/unnamed/e005_3.c,GameHr_ffd180
@@ -49442,7 +49442,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 100ed70,96,verified,src/game/map/cursor_locator_module.c,CursorLocatorModule_Destructor
 100edd0,140,verified,src/game/map/cursor_locator_module.c,CursorLocatorModule_DeletingDestructor
 100ee60,140,verified,src/game/map/cursor_locator_module.c,CursorLocatorModule_Unknown6
-100ef00,1628,verified,src/game/unplaced_23.c,game_100ef00
+100ef00,1652,verified,src/game/unplaced_23.c,game_100ef00
 100f680,1272,verified,src/game/unplaced_5.c,game_100f680
 100fbb0,16,verified,src/game/templates/shared_ptr.cpp,_ZNSt3__120__shared_ptr_emplaceIN4game3map20InfoCursorBottomImplENS_9allocatorIS3_EEED2Ev
 100fbc0,92,verified,src/game/templates/shared_ptr.cpp,_ZNSt3__120__shared_ptr_emplaceIN4game3map20InfoCursorBottomImplENS_9allocatorIS3_EEED0Ev
@@ -51529,7 +51529,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 10bbb30,100,verified,src/game/character/tumble_human.c,TumbleHuman_DeletingDestructor
 10bbba0,12,verified,src/game/game_trivial_calls.cpp,_Z16GameStub_10bbba0m
 10bbbb0,96,verified,src/game/character/tumble_human.c,TumbleHuman_10bbbb0
-10bbc10,1264,verified,src/game/character/tumble_human.c,TumbleHuman_Unknown4
+10bbc10,1292,verified,src/game/character/tumble_human.c,TumbleHuman_Unknown4
 10bc150,52,verified,src/game/character/tumble_human.c,TumbleHuman_Unknown5
 10bc1a0,360,verified,src/game/unnamed/b015_1.c,GameHr_10bc1a0
 10bc310,4,verified,src/game/character/tumble_human.c,Body_Unknown1
@@ -53446,7 +53446,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 11359a0,856,verified,src/game/unnamed/b016_0.c,GameHr_11359a0
 1135d20,344,verified,src/game/talk/seq.c,Seq_1135d20
 1135e80,76,verified,src/game/unnamed/e006_0.c,GameHr_1135e80
-1135ee0,3816,verified,src/game/talk/unplaced_6.c,game_talk_1135ee0
+1135ee0,3892,verified,src/game/talk/unplaced_6.c,game_talk_1135ee0
 1136e90,4,verified,src/game/talk/seq.c,Seq_1136e90
 1136ea0,336,verified,src/game/talk/seq.c,Seq_1136ea0
 1136ff0,112,verified,src/game/talk/seq.c,Seq_1136ff0
@@ -55922,7 +55922,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1213180,384,verified,src/game/unit_util.c,UnitUtil_1213180
 1213320,724,verified,src/game/unit_util.c,game_UnitUtil_EachFlagUnit
 1213640,3432,verified,src/game/unplaced_6.c,game_1213640
-1214620,488,verified,src/game/unplaced_23.c,game_1214620
+1214620,676,verified,src/game/unplaced_23.c,game_1214620
 12148e0,1040,verified,src/game/unnamed/b017_0.c,GameHr_12148e0
 1214d40,1048,verified,src/game/unnamed/b017_0.c,GameHr_1214d40
 12151a0,1036,verified,src/game/unnamed/b017_0.c,GameHr_12151a0

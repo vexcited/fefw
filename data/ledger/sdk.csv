@@ -31665,7 +31665,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 787ec0,84,verified,src/musl/src/regex/tre-mem.c,__tre_mem_destroy
 787f20,312,verified,src/musl/src/regex/tre-mem.c,__tre_mem_alloc_impl
 788060,368,verified,src/nnmusl/stdio/vfprintf.c,vfprintf
-7881e0,1824,verified,src/nnmusl/stdio/vfprintf.c,printf_core
+7881e0,2072,verified,src/nnmusl/stdio/vfprintf.c,printf_core
 789110,648,verified,src/nnmusl/stdio/vfprintf.c,pop_arg
 7893a0,164,verified,src/musl/src/stdio/vfprintf.c,pad
 78bf20,244,verified,src/nnmusl/stdio/vfwprintf.c,vfwprintf
@@ -32435,7 +32435,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 7bab10,48,verified,src/musl/src/math/significandf.c,significandf
 7bab40,264,verified,src/musl/src/math/sin.c,sin
 7bac50,324,verified,src/musl/src/math/sincos.c,sincos
-7bada0,412,verified,src/musl/src/math/sincosl.c,sincosl
+7bada0,416,verified,src/musl/src/math/sincosl.c,sincosl
 7baf70,208,verified,src/nnmusl/nnmusl_sinh.c,sinh
 7bb040,204,verified,src/musl/src/math/sinhf.c,sinhf
 7bb110,32,verified,src/nnmusl/nnmusl_math_ld.c,sinhl
