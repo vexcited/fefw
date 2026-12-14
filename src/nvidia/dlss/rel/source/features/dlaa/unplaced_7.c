@@ -17,6 +17,7 @@ __int64 nvidia_dlss_rel_source_features_dlaa_81ec0(_QWORD* a1, __int64* a2,
 void nvidia_dlss_rel_source_features_dlaa_92ea0(_QWORD* a1, __int64* a2,
                                                 _QWORD* a3, __int64* a4);
 
+__attribute__((no_builtin("memset")))
 __int64 nvidia_dlss_rel_source_features_dlaa_81ec0(_QWORD* a1, __int64* a2,
                                                    _QWORD* a3, __int64* a4)
 {
@@ -186,6 +187,7 @@ __int64 nvidia_dlss_rel_source_features_dlaa_81ec0(_QWORD* a1, __int64* a2,
   return result;
 }
 
+__attribute__((no_builtin("memset")))
 void nvidia_dlss_rel_source_features_dlaa_92ea0(_QWORD* a1, __int64* a2,
                                                 _QWORD* a3, __int64* a4)
 {

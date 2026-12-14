@@ -598,6 +598,7 @@ LABEL_11:
   return result;
 }
 
+__attribute__((no_builtin("memset")))
 char* nvidia_dlss_rel_source_features_dlaa_7e4c0(_QWORD* a1, _QWORD* a2,
                                                  _QWORD* a3, __int64* a4)
 {
@@ -1765,6 +1766,7 @@ __int64 nvidia_dlss_rel_source_features_dlaa_7ff10(_QWORD* a1, _WORD** a2,
   return result;
 }
 
+__attribute__((no_builtin("memset")))
 char* nvidia_dlss_rel_source_features_dlaa_80bc0(_QWORD* a1, _QWORD* a2,
                                                  _QWORD* a3, __int64* a4)
 {
@@ -2835,6 +2837,7 @@ __int64 nvidia_dlss_rel_source_features_dlaa_82720(_QWORD* a1, _WORD** a2,
   return result;
 }
 
+__attribute__((no_builtin("memset")))
 char* nvidia_dlss_rel_source_features_dlaa_833e0(__int64 a1, _QWORD* a2,
                                                  _QWORD* a3, __int64* a4)
 {
@@ -4099,6 +4102,7 @@ LABEL_11:
   return result;
 }
 
+__attribute__((no_builtin("memset")))
 char* nvidia_dlss_rel_source_features_dlaa_856e0(__int64 a1, _QWORD* a2,
                                                  _QWORD* a3, __int64* a4)
 {
@@ -5024,6 +5028,7 @@ __int64 nvidia_dlss_rel_source_features_dlaa_871c0(_QWORD* a1, _WORD** a2,
   return result;
 }
 
+__attribute__((no_builtin("memset")))
 char* nvidia_dlss_rel_source_features_dlaa_88060(__int64 a1, _QWORD* a2,
                                                  _QWORD* a3, __int64* a4)
 {
@@ -6491,6 +6496,7 @@ LABEL_11:
   return result;
 }
 
+__attribute__((no_builtin("memset")))
 char* nvidia_dlss_rel_source_features_dlaa_8a5c0(__int64 a1, _QWORD* a2,
                                                  _QWORD* a3, __int64* a4)
 {
@@ -6921,6 +6927,7 @@ LABEL_60:
   return result;
 }
 
+__attribute__((no_builtin("memset")))
 __int16* nvidia_dlss_rel_source_features_dlaa_8b860(__int64* a1, __int64* a2,
                                                     __int64* a3, __int64* a4)
 {
@@ -7694,6 +7701,7 @@ LABEL_11:
   return result;
 }
 
+__attribute__((no_builtin("memset")))
 char* nvidia_dlss_rel_source_features_dlaa_8cb00(__int64 a1, _QWORD* a2,
                                                  _QWORD* a3, __int64* a4)
 {
@@ -8269,6 +8277,7 @@ __int64 nvidia_dlss_rel_source_features_dlaa_8d7e0(_QWORD* a1, __int64* a2,
   return result;
 }
 
+__attribute__((no_builtin("memset")))
 __int64 nvidia_dlss_rel_source_features_dlaa_8dd20(__int64* a1, __int64* a2,
                                                    __int64* a3, __int64* a4)
 {
@@ -8649,6 +8658,7 @@ __int64 nvidia_dlss_rel_source_features_dlaa_8dd20(__int64* a1, __int64* a2,
   return result;
 }
 
+__attribute__((no_builtin("memset")))
 char* nvidia_dlss_rel_source_features_dlaa_8f020(__int64 a1, _QWORD* a2,
                                                  _QWORD* a3, __int64* a4)
 {
@@ -9797,6 +9807,7 @@ LABEL_11:
   return result;
 }
 
+__attribute__((no_builtin("memset")))
 char* nvidia_dlss_rel_source_features_dlaa_91300(__int64 a1, _QWORD* a2,
                                                  _QWORD* a3, __int64* a4)
 {
@@ -10227,6 +10238,7 @@ LABEL_60:
   return result;
 }
 
+__attribute__((no_builtin("memset")))
 char* nvidia_dlss_rel_source_features_dlaa_93500(__int64 a1, _QWORD* a2,
                                                  _QWORD* a3, __int64* a4)
 {
@@ -10657,6 +10669,7 @@ LABEL_60:
   return result;
 }
 
+__attribute__((no_builtin("memset")))
 char* nvidia_dlss_rel_source_features_dlaa_955a0(_QWORD* a1, _QWORD* a2,
                                                  _QWORD* a3, __int64* a4)
 {

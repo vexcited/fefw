@@ -13,6 +13,7 @@ void __attribute__((noreturn)) nvidia_dlss_rel_source_common_33410();
 void nvidia_dlss_rel_source_features_dlaa_82d80(_QWORD* a1, __int64* a2,
                                                 _QWORD* a3, __int64* a4);
 
+__attribute__((no_builtin("memset")))
 void nvidia_dlss_rel_source_features_dlaa_82d80(_QWORD* a1, __int64* a2,
                                                 _QWORD* a3, __int64* a4)
 {
