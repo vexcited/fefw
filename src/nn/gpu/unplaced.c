@@ -1022,10 +1022,10 @@ unsigned __int64 nn_gpu_sdk_DumpGpuSegmentList(void* this_)
   unsigned __int64 v17;
   __int64 v18;
   unsigned int v19;
-  unsigned __int64 v20;
-  _QWORD v21[16];
-  unsigned __int64 v22;
   struct {
+    unsigned __int64 v20;
+    _QWORD v21[16];
+    unsigned __int64 v22;
     _QWORD v23[2];
     __int64 v24;
     __int64 v25;
@@ -1062,20 +1062,22 @@ unsigned __int64 nn_gpu_sdk_DumpGpuSegmentList(void* this_)
     char gap472_[1936];
     __int64 v56;
     __int64 v57;
+    char pad_tail_[48];
   } v23_;
 
-  memset(v21, 0, sizeof(v21));
-  v20 = nn_gpu_sdk_GetGpuAddressSpaceCountMax_plt(this_);
-  result = nn_gpu_sdk_QueryGpuAddressSpaceHandleList_plt(&v20, v21, 32);
+  memset(v23_.v21, 0, sizeof(v23_.v21));
+  v23_.v20 = nn_gpu_sdk_GetGpuAddressSpaceCountMax_plt(this_);
+  result =
+      nn_gpu_sdk_QueryGpuAddressSpaceHandleList_plt(&v23_.v20, v23_.v21, 32);
   v23_.v54[0] = result;
   if ((_DWORD)result != 0) {
     nn_diag_detail_AbortImpl_plt_858db0(v23_.v54);
   }
-  if (v20 != 0) {
+  if (v23_.v20 != 0) {
     v3 = 0;
     do {
       v18 = v3;
-      v4 = *((_DWORD*)v21 + v3);
+      v4 = *((_DWORD*)v23_.v21 + v3);
       memset_plt_alt1((void*)v23_.v54, nullptr, 2048);
       v5 = nn_gpu_sdk_GetQueryableGpuAddressMin_plt(v4);
       v19 = v4;
@@ -1118,15 +1120,15 @@ unsigned __int64 nn_gpu_sdk_DumpGpuSegmentList(void* this_)
       v23_.v23[0] = 0;
       v23_.v23[1] = 0;
       while (1) {
-        v22 = 0;
+        v23_.v22 = 0;
         v8 = v7;
-        result =
-            nn_gpu_sdk_QueryGpuSegmentInfo_plt(&v22, v19, v6, v7, v23_.v54, 32);
-        if ((_DWORD)result != 0 || v22 == 0) {
+        result = nn_gpu_sdk_QueryGpuSegmentInfo_plt(&v23_.v22, v19, v6, v7,
+                                                    v23_.v54, 32);
+        if ((_DWORD)result != 0 || v23_.v22 == 0) {
           break;
         }
         v9 = &v23_.v55;
-        for (i = 0; i < v22; ++i) {
+        for (i = 0; i < v23_.v22; ++i) {
           v11 = *(v9 - 5);
           v12 = *(v9 - 4);
           v23_.v52 = 0;
@@ -1223,7 +1225,8 @@ unsigned __int64 nn_gpu_sdk_DumpGpuSegmentList(void* this_)
         LABEL_10:
           v9 += 8;
         }
-        if (v22 >= 0x20 && v23_.v57 != 0 && !__CFADD__(v23_.v57, v23_.v56)) {
+        if (v23_.v22 >= 0x20 && v23_.v57 != 0 &&
+            !__CFADD__(v23_.v57, v23_.v56)) {
           v6 = v23_.v56 + v23_.v57;
           v7 = v8;
           if (v23_.v56 + v23_.v57 <= v8) {
@@ -1234,7 +1237,7 @@ unsigned __int64 nn_gpu_sdk_DumpGpuSegmentList(void* this_)
       }
     LABEL_4:
       v3 = v18 + 1;
-    } while (v18 + 1 < v20);
+    } while (v18 + 1 < v23_.v20);
   }
   return result;
 }
@@ -1362,7 +1365,7 @@ unsigned __int64 nn_gpu_sdk_DumpGpuMemoryMap(__int64 a1, __int64 a2,
     char gap2312_[48];
     unsigned __int64 v118;
     _QWORD v119[16];
-    _QWORD v120[2];
+    _QWORD v120[1];
   } v83_;
 
   v4 = memset_plt((void*)v83_.v114, nullptr, 2048, a4);

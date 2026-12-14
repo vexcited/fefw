@@ -862,16 +862,22 @@ __int64 nandroid_LiveSession_onChangeConfiguration3(__int64 a1, _QWORD* a2)
   unsigned int v79;
   _QWORD* v80;
   int v81;
-  _QWORD* v82;
-  _QWORD* v83;
-  __int64 v84;
-  _QWORD* v85;
-  _QWORD* v86;
-  _QWORD* v87;
-  _QWORD* v88;
-  _QWORD* v89;
-  __int64 v90;
-  __int64 v91;
+  struct {
+    _QWORD* v82;
+    _QWORD* v83;
+    __int64 v84;
+  } s82_;
+  struct {
+    _QWORD* v85;
+    _QWORD* v86;
+    _QWORD* v87;
+    _QWORD* v88;
+  } s85_;
+  struct {
+    _QWORD* v89;
+    __int64 v90;
+    __int64 v91;
+  } s89_;
   __int64 v92;
   _QWORD v93[3];
   int v94;
@@ -919,14 +925,14 @@ __int64 nandroid_LiveSession_onChangeConfiguration3(__int64 a1, _QWORD* a2)
     if ((v96[1] & 1) != 0) {
       v69 = *(_QWORD*)(a1 + 96);
       v70 = *a2;
-      v86 = nullptr;
-      v87 = nullptr;
-      v85 = nullptr;
-      nandroid_AString_AString_plt_86da90(&v85, v69);
-      nandroid_AString_append_plt_86db20(&v85, "URI");
-      v71 = nandroid_AString_c_str_plt(&v85);
+      s85_.v86 = nullptr;
+      s85_.v87 = nullptr;
+      s85_.v85 = nullptr;
+      nandroid_AString_AString_plt_86da90(&s85_.v85, v69);
+      nandroid_AString_append_plt_86db20(&s85_.v85, "URI");
+      v71 = nandroid_AString_c_str_plt(&s85_.v85);
       nandroid_AMessage_findString_plt(v70, v71, a1 + 128);
-      nandroid_AString_Destroy_AString_plt(&v85);
+      nandroid_AString_Destroy_AString_plt(&s85_.v85);
       v11 = v96[1];
       if ((v96[1] & 2) == 0) {
       LABEL_11:
@@ -941,14 +947,14 @@ __int64 nandroid_LiveSession_onChangeConfiguration3(__int64 a1, _QWORD* a2)
     }
     v72 = *(_QWORD*)(a1 + 184);
     v73 = *a2;
-    v86 = nullptr;
-    v87 = nullptr;
-    v85 = nullptr;
-    nandroid_AString_AString_plt_86da90(&v85, v72);
-    nandroid_AString_append_plt_86db20(&v85, "URI");
-    v74 = nandroid_AString_c_str_plt(&v85);
+    s85_.v86 = nullptr;
+    s85_.v87 = nullptr;
+    s85_.v85 = nullptr;
+    nandroid_AString_AString_plt_86da90(&s85_.v85, v72);
+    nandroid_AString_append_plt_86db20(&s85_.v85, "URI");
+    v74 = nandroid_AString_c_str_plt(&s85_.v85);
     nandroid_AMessage_findString_plt(v73, v74, a1 + 216);
-    nandroid_AString_Destroy_AString_plt(&v85);
+    nandroid_AString_Destroy_AString_plt(&s85_.v85);
     if ((v96[1] & 4) == 0) {
     LABEL_13:
       v79 = 1;
@@ -961,14 +967,14 @@ __int64 nandroid_LiveSession_onChangeConfiguration3(__int64 a1, _QWORD* a2)
   LABEL_12:
     v12 = *(_QWORD*)(a1 + 272);
     v13 = *a2;
-    v86 = nullptr;
-    v87 = nullptr;
-    v85 = nullptr;
-    nandroid_AString_AString_plt_86da90(&v85, v12);
-    nandroid_AString_append_plt_86db20(&v85, "URI");
-    v14 = nandroid_AString_c_str_plt(&v85);
+    s85_.v86 = nullptr;
+    s85_.v87 = nullptr;
+    s85_.v85 = nullptr;
+    nandroid_AString_AString_plt_86da90(&s85_.v85, v12);
+    nandroid_AString_append_plt_86db20(&s85_.v85, "URI");
+    v14 = nandroid_AString_c_str_plt(&s85_.v85);
     nandroid_AMessage_findString_plt(v13, v14, a1 + 304);
-    nandroid_AString_Destroy_AString_plt(&v85);
+    nandroid_AString_Destroy_AString_plt(&s85_.v85);
     goto LABEL_13;
   }
 LABEL_16:
@@ -980,14 +986,14 @@ LABEL_16:
   LABEL_22:
     v21 = *(_QWORD*)(a1 + 184);
     v22 = *a2;
-    v86 = nullptr;
-    v87 = nullptr;
-    v85 = nullptr;
-    nandroid_AString_AString_plt_86da90(&v85, v21);
-    nandroid_AString_append_plt_86db20(&v85, "URI");
-    v23 = nandroid_AString_c_str_plt(&v85);
+    s85_.v86 = nullptr;
+    s85_.v87 = nullptr;
+    s85_.v85 = nullptr;
+    nandroid_AString_AString_plt_86da90(&s85_.v85, v21);
+    nandroid_AString_append_plt_86db20(&s85_.v85, "URI");
+    v23 = nandroid_AString_c_str_plt(&s85_.v85);
     nandroid_AMessage_findString_plt(v22, v23, a1 + 192);
-    nandroid_AString_Destroy_AString_plt(&v85);
+    nandroid_AString_Destroy_AString_plt(&s85_.v85);
     if ((v96[1] & 4) == 0) {
     LABEL_19:
       v79 = 0;
@@ -1001,14 +1007,14 @@ LABEL_16:
   }
   v18 = *(_QWORD*)(a1 + 96);
   v19 = *a2;
-  v86 = nullptr;
-  v87 = nullptr;
-  v85 = nullptr;
-  nandroid_AString_AString_plt_86da90(&v85, v18);
-  nandroid_AString_append_plt_86db20(&v85, "URI");
-  v20 = nandroid_AString_c_str_plt(&v85);
+  s85_.v86 = nullptr;
+  s85_.v87 = nullptr;
+  s85_.v85 = nullptr;
+  nandroid_AString_AString_plt_86da90(&s85_.v85, v18);
+  nandroid_AString_append_plt_86db20(&s85_.v85, "URI");
+  v20 = nandroid_AString_c_str_plt(&s85_.v85);
   nandroid_AMessage_findString_plt(v19, v20, a1 + 104);
-  nandroid_AString_Destroy_AString_plt(&v85);
+  nandroid_AString_Destroy_AString_plt(&s85_.v85);
   v17 = v96[1];
   if ((v96[1] & 2) != 0) {
     goto LABEL_22;
@@ -1020,14 +1026,14 @@ LABEL_18:
 LABEL_23:
   v24 = *(_QWORD*)(a1 + 272);
   v25 = *a2;
-  v86 = nullptr;
-  v87 = nullptr;
-  v85 = nullptr;
-  nandroid_AString_AString_plt_86da90(&v85, v24);
-  nandroid_AString_append_plt_86db20(&v85, "URI");
-  v26 = nandroid_AString_c_str_plt(&v85);
+  s85_.v86 = nullptr;
+  s85_.v87 = nullptr;
+  s85_.v85 = nullptr;
+  nandroid_AString_AString_plt_86da90(&s85_.v85, v24);
+  nandroid_AString_append_plt_86db20(&s85_.v85, "URI");
+  v26 = nandroid_AString_c_str_plt(&s85_.v85);
   nandroid_AMessage_findString_plt(v25, v26, a1 + 280);
-  nandroid_AString_Destroy_AString_plt(&v85);
+  nandroid_AString_Destroy_AString_plt(&s85_.v85);
   v79 = 0;
   nn_os_LockMutex_plt(a1 + 728);
   if (*(_QWORD*)(a1 + 608) == 0) {
@@ -1070,18 +1076,18 @@ LABEL_28:
     v34 = *(unsigned __int8*)(a1 + 762);
     nn_os_UnlockMutex_plt(a1 + 768);
     nandroid_LiveSession_addFetcher_plt((void*)&v92, a1, v33, v34);
-    v90 = 0;
-    v91 = 0;
-    v89 = nullptr;
-    v85 = nullptr;
-    nandroid_HLSTime_HLSTime_plt(&v89, &v85);
-    if (v85 != nullptr) {
-      nandroid_RefBase_decStrong_plt(v85, &v85);
+    s89_.v90 = 0;
+    s89_.v91 = 0;
+    s89_.v89 = nullptr;
+    s85_.v85 = nullptr;
+    nandroid_HLSTime_HLSTime_plt(&s89_.v89, &s85_.v85);
+    if (s85_.v85 != nullptr) {
+      nandroid_RefBase_decStrong_plt(s85_.v85, &s85_.v85);
     }
-    v87 = nullptr;
-    v88 = nullptr;
-    v85 = nullptr;
-    v86 = nullptr;
+    s85_.v87 = nullptr;
+    s85_.v88 = nullptr;
+    s85_.v85 = nullptr;
+    s85_.v86 = nullptr;
     if (v31 == 2) {
       goto LABEL_41;
     }
@@ -1093,17 +1099,17 @@ LABEL_28:
     LABEL_41:
       v36 = X8CALL_X0(_QWORD*,
                       nandroid_LiveSession_latestMediaSegmentStartTime_plt(
-                          (void*)&v82, a1));
-      v89 = v82;
-      v90 = (__int64)v83;
-      v37 = v91;
-      if (v91 != 0) {
-        v36 = (_QWORD*)nandroid_RefBase_decStrong_plt(v91, &v91);
+                          (void*)&s82_.v82, a1));
+      s89_.v89 = s82_.v82;
+      s89_.v90 = (__int64)s82_.v83;
+      v37 = s89_.v91;
+      if (s89_.v91 != 0) {
+        v36 = (_QWORD*)nandroid_RefBase_decStrong_plt(s89_.v91, &s89_.v91);
       }
-      if (v37 != v91) {
+      if (v37 != s89_.v91) {
         nandroid_sp_report_race_plt(v36);
       }
-      v91 = v84;
+      s89_.v91 = s82_.v84;
     }
     v78 = 0;
     v76 = v30;
@@ -1114,33 +1120,33 @@ LABEL_28:
           (nandroid_AString_op_eq_plt(v93, v10 + v32) & 1) == 0) {
         goto LABEL_49;
       }
-      LODWORD(v82) = 1 << v38;
-      v83 = nullptr;
-      v39 = nandroid_SortedVectorImpl_indexOf_plt(a1 + 648, &v82);
+      LODWORD(s82_.v82) = 1 << v38;
+      s82_.v83 = nullptr;
+      v39 = nandroid_SortedVectorImpl_indexOf_plt(a1 + 648, &s82_.v82);
       v40 = v39;
-      if (v83 != nullptr) {
+      if (s82_.v83 != nullptr) {
         v39 = nandroid_RefBase_decStrong_plt(
-            (char*)v83 + *(_QWORD*)(*v83 - 24LL), &v83);
+            (char*)s82_.v83 + *(_QWORD*)(*s82_.v83 - 24LL), &s82_.v83);
       }
-      v41 = *(_QWORD**)((char*)&v85 + v30);
+      v41 = *(_QWORD**)((char*)&s85_.v85 + v30);
       v42 = *(_QWORD**)(*(_QWORD*)(a1 + 656) + 16 * v40 + 8);
       if (v42 != nullptr) {
         v39 = nandroid_RefBase_incStrong_plt(
-            (char*)v42 + *(_QWORD*)(*v42 - 24LL), (char*)&v85 + v30);
+            (char*)v42 + *(_QWORD*)(*v42 - 24LL), (char*)&s85_.v85 + v30);
       }
       if (v41 != nullptr) {
         v39 = nandroid_RefBase_decStrong_plt(
-            (char*)v41 + *(_QWORD*)(*v41 - 24LL), (char*)&v85 + v30);
+            (char*)v41 + *(_QWORD*)(*v41 - 24LL), (char*)&s85_.v85 + v30);
       }
-      if (v41 != *(_QWORD**)((char*)&v85 + v30)) {
+      if (v41 != *(_QWORD**)((char*)&s85_.v85 + v30)) {
         nandroid_sp_report_race_plt(v39);
       }
       v43 = v95;
-      *(_QWORD**)((char*)&v85 + v30) = v42;
+      *(_QWORD**)((char*)&s85_.v85 + v30) = v42;
       if (v43 < 0) {
         break;
       }
-      v90 = v43;
+      s89_.v90 = v43;
     LABEL_48:
       v96[1] &= ~(1 << v38);
     LABEL_49:
@@ -1156,7 +1162,7 @@ LABEL_28:
     if ((v79 & 1) != 0) {
       v44 = X8CALL_X0(_QWORD*,
                       nandroid_AnotherPacketSource_getLatestEnqueuedMeta_plt(
-                          (void*)&v82, v42));
+                          (void*)&s82_.v82, v42));
       v45 = v80;
       if (v80 != nullptr) {
         v44 = (_QWORD*)nandroid_RefBase_decStrong_plt(v80, &v80);
@@ -1164,14 +1170,14 @@ LABEL_28:
       if (v45 != v80) {
         nandroid_sp_report_race_plt(v44);
       }
-      v80 = v82;
+      v80 = s82_.v82;
       nn_os_LockMutex_plt(a1 + 768);
       v46 = *(unsigned __int8*)(a1 + 762);
       nn_os_UnlockMutex_plt(a1 + 768);
       if (v46 == 1) {
         v47 = X8CALL_X0(_QWORD*,
                         nandroid_AnotherPacketSource_getLatestDequeuedMeta_plt(
-                            (void*)&v82, *(_QWORD**)((char*)&v85 + v30)));
+                            (void*)&s82_.v82, *(_QWORD**)((char*)&s85_.v85 + v30)));
         v48 = v80;
         if (v80 != nullptr) {
           v47 = (_QWORD*)nandroid_RefBase_decStrong_plt(v80, &v80);
@@ -1179,34 +1185,34 @@ LABEL_28:
         if (v48 != v80) {
           nandroid_sp_report_race_plt(v47);
         }
-        v49 = v82;
-        v80 = v82;
-        if (v82 == nullptr) {
+        v49 = s82_.v82;
+        v80 = s82_.v82;
+        if (s82_.v82 == nullptr) {
         LABEL_87:
           if (v30 == 16) {
           LABEL_101:
-            LODWORD(v82) = 1 << v38;
-            v83 = nullptr;
-            v59 = nandroid_SortedVectorImpl_indexOf_plt(a1 + 688, &v82);
+            LODWORD(s82_.v82) = 1 << v38;
+            s82_.v83 = nullptr;
+            v59 = nandroid_SortedVectorImpl_indexOf_plt(a1 + 688, &s82_.v82);
             v60 = v59;
-            if (v83 != nullptr) {
+            if (s82_.v83 != nullptr) {
               v59 = nandroid_RefBase_decStrong_plt(
-                  (char*)v83 + *(_QWORD*)(*v83 - 24LL), &v83);
+                  (char*)s82_.v83 + *(_QWORD*)(*s82_.v83 - 24LL), &s82_.v83);
             }
-            v61 = *(_QWORD**)((char*)&v85 + v30);
+            v61 = *(_QWORD**)((char*)&s85_.v85 + v30);
             v62 = *(_QWORD**)(*(_QWORD*)(a1 + 696) + 16 * v60 + 8);
             if (v62 != nullptr) {
               v59 = nandroid_RefBase_incStrong_plt(
-                  (char*)v62 + *(_QWORD*)(*v62 - 24LL), (char*)&v85 + v30);
+                  (char*)v62 + *(_QWORD*)(*v62 - 24LL), (char*)&s85_.v85 + v30);
             }
             if (v61 != nullptr) {
               v59 = nandroid_RefBase_decStrong_plt(
-                  (char*)v61 + *(_QWORD*)(*v61 - 24LL), (char*)&v85 + v30);
+                  (char*)v61 + *(_QWORD*)(*v61 - 24LL), (char*)&s85_.v85 + v30);
             }
-            if (v61 != *(_QWORD**)((char*)&v85 + v30)) {
+            if (v61 != *(_QWORD**)((char*)&s85_.v85 + v30)) {
               nandroid_sp_report_race_plt(v59);
             }
-            *(_QWORD**)((char*)&v85 + v30) = v62;
+            *(_QWORD**)((char*)&s85_.v85 + v30) = v62;
             nandroid_AnotherPacketSource_clear_plt(v62);
             v63 = v78;
             v52 = 1;
@@ -1224,41 +1230,41 @@ LABEL_28:
           if (v49 != nullptr &&
               (nandroid_AMessage_findInt32_plt(v49, "discontinuity", &v81) &
                1) == 0) {
-            v83 = nullptr;
-            v84 = 0;
-            v82 = nullptr;
-            nandroid_HLSTime_HLSTime_plt(&v82, &v80);
-            v56 = nandroid_op_lt_plt(&v89, &v82);
-            v57 = v84;
+            s82_.v83 = nullptr;
+            s82_.v84 = 0;
+            s82_.v82 = nullptr;
+            nandroid_HLSTime_HLSTime_plt(&s82_.v82, &v80);
+            v56 = nandroid_op_lt_plt(&s89_.v89, &s82_.v82);
+            v57 = s82_.v84;
             if ((v56 & 1) != 0) {
-              v89 = v82;
-              v90 = (__int64)v83;
-              v58 = v91;
-              if (v84 != 0) {
-                v56 = nandroid_RefBase_incStrong_plt(v84, &v91);
+              s89_.v89 = s82_.v82;
+              s89_.v90 = (__int64)s82_.v83;
+              v58 = s89_.v91;
+              if (s82_.v84 != 0) {
+                v56 = nandroid_RefBase_incStrong_plt(s82_.v84, &s89_.v91);
               }
               if (v58 != 0) {
-                v56 = nandroid_RefBase_decStrong_plt(v58, &v91);
+                v56 = nandroid_RefBase_decStrong_plt(v58, &s89_.v91);
               }
-              if (v58 != v91) {
+              if (v58 != s89_.v91) {
                 nandroid_sp_report_race_plt(v56);
               }
-              v91 = v57;
-              v57 = v84;
+              s89_.v91 = v57;
+              v57 = s82_.v84;
             }
             if (v57 != 0) {
-              nandroid_RefBase_decStrong_plt(v57, &v84);
+              nandroid_RefBase_decStrong_plt(v57, &s82_.v84);
             }
           }
           if ((v79 & 1) == 0) {
             nandroid_AnotherPacketSource_clear_plt(
-                *(_QWORD**)((char*)&v85 + v30));
-            v64 = *(__int64*)((char*)&v85 + v30);
-            v82 = nullptr;
-            nandroid_AnotherPacketSource_queueDiscontinuity_plt(v64, 6, &v82,
+                *(_QWORD**)((char*)&s85_.v85 + v30));
+            v64 = *(__int64*)((char*)&s85_.v85 + v30);
+            s82_.v82 = nullptr;
+            nandroid_AnotherPacketSource_queueDiscontinuity_plt(v64, 6, &s82_.v82,
                                                                 1);
-            if (v82 != nullptr) {
-              nandroid_RefBase_decStrong_plt(v82, &v82);
+            if (s82_.v82 != nullptr) {
+              nandroid_RefBase_decStrong_plt(s82_.v82, &s82_.v82);
             }
             v52 = 1;
             v53 = v80;
@@ -1279,7 +1285,7 @@ LABEL_28:
       if (*(_QWORD*)(a1 + 504) > *(_QWORD*)(a1 + 512)) {
         v54 = X8CALL_X0(
             _QWORD*, nandroid_AnotherPacketSource_getMetaAfterLastDequeued_plt(
-                         (void*)&v82, *(_QWORD**)((char*)&v85 + v30),
+                         (void*)&s82_.v82, *(_QWORD**)((char*)&s85_.v85 + v30),
                          *(_QWORD*)(a1 + 872)));
         v55 = v80;
         if (v80 != nullptr) {
@@ -1288,14 +1294,14 @@ LABEL_28:
         if (v55 != v80) {
           nandroid_sp_report_race_plt(v54);
         }
-        v49 = v82;
-        v80 = v82;
+        v49 = s82_.v82;
+        v80 = s82_.v82;
       }
       goto LABEL_87;
     }
     v50 = X8CALL_X0(_QWORD*,
                     nandroid_AnotherPacketSource_getLatestDequeuedMeta_plt(
-                        (void*)&v82, v42));
+                        (void*)&s82_.v82, v42));
     v51 = v80;
     if (v80 != nullptr) {
       v50 = (_QWORD*)nandroid_RefBase_decStrong_plt(v80, &v80);
@@ -1303,12 +1309,12 @@ LABEL_28:
     if (v51 != v80) {
       nandroid_sp_report_race_plt(v50);
     }
-    v49 = v82;
-    v80 = v82;
+    v49 = s82_.v82;
+    v80 = s82_.v82;
     if (v30 != 16) {
       goto LABEL_88;
     }
-    nandroid_AnotherPacketSource_clear_plt(v87);
+    nandroid_AnotherPacketSource_clear_plt(s85_.v87);
     v52 = 0;
     v53 = v80;
     if (v80 != nullptr) {
@@ -1321,46 +1327,46 @@ LABEL_28:
     }
   LABEL_119:
     v65 = v92;
-    if (v86 != nullptr || (*(_DWORD*)(a1 + 636) & 2) == 0 && v85 != nullptr) {
-      nandroid_LiveSession_getPacketSourceForStreamIndex_plt((void*)&v82, a1, 3,
+    if (s85_.v86 != nullptr || (*(_DWORD*)(a1 + 636) & 2) == 0 && s85_.v85 != nullptr) {
+      nandroid_LiveSession_getPacketSourceForStreamIndex_plt((void*)&s82_.v82, a1, 3,
                                                              v79);
     }
     else {
-      v82 = nullptr;
+      s82_.v82 = nullptr;
     }
     v30 = v76;
     v10 = v77;
-    if (v90 >= 0) {
-      v66 = v90;
+    if (s89_.v90 >= 0) {
+      v66 = s89_.v90;
     }
     else {
       v66 = *(_QWORD*)(a1 + 912);
     }
-    v67 = nandroid_HLSTime_getSegmentTimeUs_plt(&v89);
-    nandroid_PlaylistFetcher_startAsync_plt(v65, &v85, &v86, &v87, &v82, v66,
-                                            v67, (unsigned int)v89, v78);
-    if (v82 != nullptr) {
-      nandroid_RefBase_decStrong_plt((char*)v82 + *(_QWORD*)(*v82 - 24LL),
-                                     &v82);
+    v67 = nandroid_HLSTime_getSegmentTimeUs_plt(&s89_.v89);
+    nandroid_PlaylistFetcher_startAsync_plt(v65, &s85_.v85, &s85_.v86, &s85_.v87, &s82_.v82, v66,
+                                            v67, (unsigned int)s89_.v89, v78);
+    if (s82_.v82 != nullptr) {
+      nandroid_RefBase_decStrong_plt((char*)s82_.v82 + *(_QWORD*)(*s82_.v82 - 24LL),
+                                     &s82_.v82);
     }
-    if (v88 != nullptr) {
-      nandroid_RefBase_decStrong_plt((char*)v88 + *(_QWORD*)(*v88 - 24LL),
-                                     &v88);
+    if (s85_.v88 != nullptr) {
+      nandroid_RefBase_decStrong_plt((char*)s85_.v88 + *(_QWORD*)(*s85_.v88 - 24LL),
+                                     &s85_.v88);
     }
-    if (v87 != nullptr) {
-      nandroid_RefBase_decStrong_plt((char*)v87 + *(_QWORD*)(*v87 - 24LL),
-                                     &v87);
+    if (s85_.v87 != nullptr) {
+      nandroid_RefBase_decStrong_plt((char*)s85_.v87 + *(_QWORD*)(*s85_.v87 - 24LL),
+                                     &s85_.v87);
     }
-    if (v86 != nullptr) {
-      nandroid_RefBase_decStrong_plt((char*)v86 + *(_QWORD*)(*v86 - 24LL),
-                                     &v86);
+    if (s85_.v86 != nullptr) {
+      nandroid_RefBase_decStrong_plt((char*)s85_.v86 + *(_QWORD*)(*s85_.v86 - 24LL),
+                                     &s85_.v86);
     }
-    if (v85 != nullptr) {
-      nandroid_RefBase_decStrong_plt((char*)v85 + *(_QWORD*)(*v85 - 24LL),
-                                     &v85);
+    if (s85_.v85 != nullptr) {
+      nandroid_RefBase_decStrong_plt((char*)s85_.v85 + *(_QWORD*)(*s85_.v85 - 24LL),
+                                     &s85_.v85);
     }
-    if (v91 != 0) {
-      nandroid_RefBase_decStrong_plt(v91, &v91);
+    if (s89_.v91 != 0) {
+      nandroid_RefBase_decStrong_plt(s89_.v91, &s89_.v91);
     }
     if (v92 != 0) {
       nandroid_RefBase_decStrong_plt(v92, &v92);

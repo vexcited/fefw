@@ -2700,7 +2700,7 @@ __int64 GameHr_1988120(__int64 a1, _QWORD* a2)
         }
       }
       v48 = *(_QWORD*)(v3 + 352) +
-            112LL * ((int)v41 + *(_DWORD*)(v3 + 200) * (int)v80);
+            112LL * ((int)v41 + *(int*)(v3 + 200) * (int)v80);
       if ((*(_BYTE*)(v48 + 8) & 1) != 0) {
         v49 = *(_QWORD*)(v48 + 32) + 72LL * *(int*)(v3 + 344);
       }

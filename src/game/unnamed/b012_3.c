@@ -3018,7 +3018,8 @@ LABEL_50:
       v76 = _ZNSt3__119__shared_weak_count4lockEv_plt(v74);
       v84_.v85 = v76;
       if (v76 == 0) {
-        goto LABEL_125;
+        _ZNSt3__119__shared_weak_count14__release_weakEv_plt(v74);
+        goto LABEL_126;
       }
       v77 = v76;
       v84_.v84 = v75;

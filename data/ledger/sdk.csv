@@ -12073,7 +12073,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 30ebd0,136,verified,src/opus/src/opus_decoder.c,opus_decoder_init
 30ed80,336,verified,src/opus/src/opus_decoder.c,opus_decoder_create
 30eee0,868,verified,src/opus/src/opus_decoder.c,opus_decode_native
-30f260,1956,disputed,src/opus/src/unplaced_5.c,opus_src_30f260
+30f260,2808,verified,src/opus/src/unplaced_5.c,opus_src_30f260
 30ffb0,72,verified,src/opus/src/opus_decoder.c,opus_packet_get_bandwidth
 310000,20,verified,src/opus/src/opus_decoder.c,opus_packet_get_nb_channels
 310020,60,verified,src/opus/src/opus_decoder.c,opus_decode
@@ -15183,8 +15183,8 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 46ce20,516,verified,src/nn/gpu/gpu_sdk_dbg.cpp,_ZN2nn3gpu3sdk24UnmapComptagBackingStoreENS1_21GpuAddressSpaceHandleEm
 46d070,152,verified,src/nn/gpu/unplaced_5.c,nn_gpu_46d070
 46d200,1236,verified,src/nn/gpu/unplaced.c,nn_gpu_sdk_DumpSdkLibraryList
-46db60,400,disputed,src/nn/gpu/unplaced.c,nn_gpu_sdk_DumpGpuSegmentList
-46de80,1508,disputed,src/nn/gpu/unplaced.c,nn_gpu_sdk_DumpGpuMemoryMap
+46db60,752,verified,src/nn/gpu/unplaced.c,nn_gpu_sdk_DumpGpuSegmentList
+46de80,1840,verified,src/nn/gpu/unplaced.c,nn_gpu_sdk_DumpGpuMemoryMap
 46e6d0,196,verified,src/nn/gpu/gpu_sdk_util_machine.cpp,_ZN2nn3gpu3sdk4util24InitializeVirtualMachineEPNS2_18VirtualMachineTypeEPKNS1_18GraphicsDeviceTypeEPKNS1_19GpuAddressSpaceTypeEPNS2_14JobManagerTypeEPFPvmmSD_EPFvSD_SD_ESD_
 46e7a0,4,verified,src/nn/gpu/gpu_sdk_util_machine.cpp,_ZN2nn3gpu3sdk4util22FinalizeVirtualMachineEPNS2_18VirtualMachineTypeE
 46e7b0,124,verified,src/nn/gpu/gpu_sdk_util_machine.cpp,_ZN2nn3gpu3sdk4util6detail15FinalizeMachineEPNS2_18VirtualMachineTypeE
@@ -18369,7 +18369,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 522a60,1104,verified,src/nandroid/libstagefright/httplive/LiveSession_impl.c,nandroid_LiveSession_onMasterPlaylistFetched
 522f40,112,verified,src/nandroid/libstagefright/httplive/LiveSession.cpp,_ZN8nandroid11LiveSession21onChangeConfigurationERKNS_2spINS_8AMessageEEE
 522fc0,1608,verified,src/nandroid/libstagefright/httplive/LiveSession.cpp,_ZN8nandroid11LiveSession22onChangeConfiguration2ERKNS_2spINS_8AMessageEEE
-523620,1444,disputed,src/nandroid/libstagefright/httplive/LiveSession_impl.c,nandroid_LiveSession_onChangeConfiguration3
+523620,2652,verified,src/nandroid/libstagefright/httplive/LiveSession_impl.c,nandroid_LiveSession_onChangeConfiguration3
 5240d0,396,verified,src/nandroid/libstagefright/httplive/LiveSession.cpp,_ZN8nandroid11LiveSession15onPollBufferingEv
 524260,76,verified,src/nandroid/libstagefright/httplive/LiveSession.cpp,_ZN8nandroid11LiveSession16isBandwidthValidERKNS0_13BandwidthItemE
 5242b0,24,verified,src/nandroid/libstagefright/httplive/LiveSession.cpp,_ZN8nandroid11LiveSession15SortByBandwidthEPKNS0_13BandwidthItemES3_
