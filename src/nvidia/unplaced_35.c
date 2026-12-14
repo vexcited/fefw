@@ -2724,22 +2724,21 @@ __int64 nvidia_847c0(__int64 result)
   _DWORD* v18;
   unsigned int v19;
   struct {
+    char pad0_[8];
     __int64 v20;
     char gap16_[4];
     int v21;
-  } v20_;
-  struct {
-    char gap16_[8];
     _BYTE v22[24];
     __int128 v23;
-  } v22_;
+    char pad_tail_[96];
+  } f_;
 
   if (result != 0) {
     v1 = result;
     v2 = result + 536;
-    v20_.v21 = -1;
-    v20_.v20 = result + 536;
-    v3 = CudaDriverRoutine_12e060((__int64)&v20_.v20, 1u, &v20_.v21, 1, 0);
+    f_.v21 = -1;
+    f_.v20 = result + 536;
+    v3 = CudaDriverRoutine_12e060((__int64)&f_.v20, 1u, &f_.v21, 1, 0);
     if (v3 < 0) {
       return 28;
     }
@@ -2766,11 +2765,11 @@ __int64 nvidia_847c0(__int64 result)
             v10 = 0;
             while (1) {
               result = (*((__int64 (**)(__int64, __int64, __int64))v8 +
-                          2921919))((__int64)v8, v10, (__int64)v22_.v22);
+                          2921919))((__int64)v8, v10, (__int64)f_.v22);
               if ((_DWORD)result != 0) {
                 break;
               }
-              if (v22_.v23 != 0) {
+              if (f_.v23 != 0) {
                 goto LABEL_10;
               }
               if (++v10 >= *(_DWORD*)v9) {
@@ -2794,10 +2793,9 @@ __int64 nvidia_847c0(__int64 result)
                   *(_DWORD*)(*(_QWORD*)(v1 + 8) + 23372880LL)) {
             return 0;
           }
-          v20_.v21 = -1;
-          v20_.v20 = v2;
-          v14 =
-              CudaDriverRoutine_12e060((__int64)&v20_.v20, 1u, &v20_.v21, 1, 0);
+          f_.v21 = -1;
+          f_.v20 = v2;
+          v14 = CudaDriverRoutine_12e060((__int64)&f_.v20, 1u, &f_.v21, 1, 0);
           if (v14 < 0) {
             return 28;
           }
@@ -2821,11 +2819,11 @@ __int64 nvidia_847c0(__int64 result)
                 v19 = 0;
                 while (1) {
                   result = (*((__int64 (**)(__int64, __int64, __int64))v17 +
-                              2921919))((__int64)v17, v19, (__int64)v22_.v22);
+                              2921919))((__int64)v17, v19, (__int64)f_.v22);
                   if ((_DWORD)result != 0) {
                     goto LABEL_40;
                   }
-                  if (v22_.v23 != 0) {
+                  if (f_.v23 != 0) {
                     break;
                   }
                   if (++v19 >= *(_DWORD*)v18) {
@@ -5194,7 +5192,8 @@ LABEL_139:
   return v18;
 }
 
-__int64 nvidia_1092a0(__int64** a1, __int64 a2, __int64 a3, unsigned int a4)
+__attribute__((no_builtin("memset", "memcpy", "memmove"))) __int64
+nvidia_1092a0(__int64** a1, __int64 a2, __int64 a3, unsigned int a4)
 {
 
 #pragma clang fp contract(off)
@@ -5324,7 +5323,9 @@ __int64 nvidia_1092a0(__int64** a1, __int64 a2, __int64 a3, unsigned int a4)
         v8[15] = v39;
         v11 = *(_QWORD*)(a2 + 80);
         *(_OWORD*)v38 = CudaDriverData_1116080;
-        memset(&v38[2], 0, 368);
+        for (int zi = 2; zi < 48; ++zi) {
+          v38[zi] = 0;
+        }
         v10 = cuda_driver_1da1b0(v11, v38, 0x10000, &v40);
         if (v10 == 0) {
           v10 = CudaDriverStub_2033a0(v39, v40);
@@ -5355,7 +5356,9 @@ __int64 nvidia_1092a0(__int64** a1, __int64 a2, __int64 a3, unsigned int a4)
             }
             v23 = v33_.v37;
             v38[0] = 0x91D001A49LL;
-            memset(&v38[1], 0, 376);
+            for (int zi = 1; zi < 48; ++zi) {
+              v38[zi] = 0;
+            }
             v38[27] = v33_.v36;
             v8[7] = v33_.v36;
             v10 = cuda_driver_1da1b0(*(_QWORD*)(a2 + 80), v38, v23, &v42);
@@ -6998,12 +7001,14 @@ __int64 nvidia_21f010(__int64 a1, unsigned int* a2)
   __int64 (**v5)(__int64);
   int v7;
   unsigned __int64 v9;
-  _DWORD v10[3];
-  __int64 v11;
-  int v12;
+  struct __attribute__((packed)) {
+    _DWORD v10[3];
+    __int64 v11;
+    int v12;
+  } f_;
 
-  v12 = 0;
-  v11 = 0;
+  f_.v12 = 0;
+  f_.v11 = 0;
   if (a1 == 0) {
     return 1;
   }
@@ -7015,7 +7020,7 @@ __int64 nvidia_21f010(__int64 a1, unsigned int* a2)
     return 1;
   }
   v4 = *(_QWORD*)(a1 + 848);
-  v10[1] = (v4 & 0x1000000000000000LL) != 0;
+  f_.v10[1] = (v4 & 0x1000000000000000LL) != 0;
   v5 = *(__int64 (***)(__int64))(a1 + 1056);
   if (v5 != nullptr) {
     v7 = (*v5)(a1);
@@ -7025,16 +7030,16 @@ __int64 nvidia_21f010(__int64 a1, unsigned int* a2)
   else {
     v7 = 0;
   }
-  v10[2] = v7;
-  DWORDn(v11, sizeof(v11) / 4 - 1) = (v4 & 0x400000000000000LL) != 0;
+  f_.v10[2] = v7;
+  DWORDn(f_.v11, sizeof(f_.v11) / 4 - 1) = (v4 & 0x400000000000000LL) != 0;
   if (v3 >= 0x18) {
     v9 = 24;
   }
   else {
     v9 = v3;
   }
-  v10[0] = v9;
-  memcpy_plt((__int64)a2, (__int64)v10, v9);
+  f_.v10[0] = v9;
+  memcpy_plt((__int64)a2, (__int64)f_.v10, v9);
   return 0;
 }
 

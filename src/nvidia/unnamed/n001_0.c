@@ -3067,14 +3067,16 @@ _QWORD* NgxHr_d1760(__int64 a1, _QWORD* a2, __int64 a3, __int64 a4, __int64 a5,
   unsigned int* v9;
   __int64 v10;
   _DWORD* v11;
-  unsigned int* v13;
-  _BYTE v14[400];
+  struct {
+    unsigned int* v13;
+    _BYTE v14[400];
+  } f_;
 
-  v13 = (unsigned int*)(v14 + 400);
-  NgxRoutine_d1820(a1 + 16, v14, &v13, a5, a6, a7);
-  v8 = v13;
-  if (v14 != (_BYTE*)v13) {
-    v9 = (unsigned int*)v14;
+  f_.v13 = (unsigned int*)(f_.v14 + 400);
+  NgxRoutine_d1820(a1 + 16, f_.v14, &f_.v13, a5, a6, a7);
+  v8 = f_.v13;
+  if (f_.v14 != (_BYTE*)f_.v13) {
+    v9 = (unsigned int*)f_.v14;
     do {
       if (a2 != nullptr) {
         v10 = *v9;

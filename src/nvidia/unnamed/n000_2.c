@@ -1327,10 +1327,14 @@ __int64 NgxHr_bc120(__int64 a1, unsigned int a2)
   unsigned int v7;
   unsigned int v8;
   __int64 v9;
-  char* v11;
-  _BYTE* v12;
-  char v13;
-  _BYTE v15[8];
+  struct {
+    char* v11;
+    _BYTE* v12;
+    char pad0_[4];
+    char v13;
+    char pad1_[3];
+    _BYTE v15[8];
+  } f_;
 
   if (a2 == -1) {
     return 0;
@@ -1338,23 +1342,23 @@ __int64 NgxHr_bc120(__int64 a1, unsigned int a2)
   else {
     v2 = *(unsigned __int8*)(a1 + 88);
     v3 = a2;
-    v13 = a2;
+    f_.v13 = a2;
     if (v2 == 1) {
       v5 = *(_QWORD*)(a1 + 64);
-      v15[0] = a2;
-      if (plt_fwrite(v15, 1, 1, v5) != 1) {
+      f_.v15[0] = a2;
+      if (plt_fwrite(f_.v15, 1, 1, v5) != 1) {
         return (unsigned int)-1;
       }
     }
     else {
-      v6 = &v13;
-      v12 = v15;
+      v6 = &f_.v13;
+      f_.v12 = f_.v15;
       while (1) {
         v7 = (*(__int64 (**)(_QWORD, _QWORD, char*, _BYTE*, char**, _BYTE*,
                              __int64*, _BYTE**))(**(_QWORD**)(a1 + 72) + 24LL))(
-            *(_QWORD*)(a1 + 72), *(_QWORD*)(a1 + 80), v6, &v13 + 1, &v11, v15,
-            (__int64*)(v15 + 8), &v12);
-        if (v11 == v6) {
+            *(_QWORD*)(a1 + 72), *(_QWORD*)(a1 + 80), v6, &f_.v13 + 1, &f_.v11,
+            f_.v15, (__int64*)(f_.v15 + 8), &f_.v12);
+        if (f_.v11 == v6) {
           break;
         }
         v8 = v7;
@@ -1367,11 +1371,11 @@ __int64 NgxHr_bc120(__int64 a1, unsigned int a2)
         if (v7 > 1) {
           return (unsigned int)-1;
         }
-        v9 = v12 - v15;
-        if (plt_fwrite(v15, 1, v12 - v15, *(_QWORD*)(a1 + 64)) != v9) {
+        v9 = f_.v12 - f_.v15;
+        if (plt_fwrite(f_.v15, 1, f_.v12 - f_.v15, *(_QWORD*)(a1 + 64)) != v9) {
           return (unsigned int)-1;
         }
-        v6 = v11;
+        v6 = f_.v11;
         if (v8 != 1) {
           return v3;
         }
@@ -1421,10 +1425,12 @@ __int64 NgxHr_bc480(__int64 a1, char a2)
   unsigned int v12;
   __int64 v13;
   __int64 v14;
-  __int64 v15;
-  _BYTE v16[12];
-  unsigned int v17;
-  _BYTE v18[8];
+  struct {
+    __int64 v15;
+    _BYTE v16[12];
+    unsigned int v17;
+    _BYTE v18[8];
+  } f_;
 
   if (*(_BYTE*)(a1 + 96) == 1) {
     result = *(unsigned int*)(a1 + 92);
@@ -1465,16 +1471,16 @@ __int64 NgxHr_bc480(__int64 a1, char a2)
       if ((_DWORD)result == -1) {
         break;
       }
-      v18[v6++] = result;
+      f_.v18[v6++] = result;
       if (v7 == v6) {
         while (1) {
           v8 = *(__int64**)(a1 + 80);
           v9 = *v8;
           v10 = (*(__int64 (**)(_QWORD, __int64*, _BYTE*, _BYTE*, _BYTE*,
                                 unsigned int*, _BYTE*, __int64*))(
-              **(_QWORD**)(a1 + 72) + 32LL))(*(_QWORD*)(a1 + 72), v8, v18,
-                                             &v18[v7], v16, &v17,
-                                             (_BYTE*)(&v17 + 1), &v15);
+              **(_QWORD**)(a1 + 72) + 32LL))(*(_QWORD*)(a1 + 72), v8, f_.v18,
+                                             &f_.v18[v7], f_.v16, &f_.v17,
+                                             (_BYTE*)(&f_.v17 + 1), &f_.v15);
           if (v10 != 1) {
             break;
           }
@@ -1486,17 +1492,17 @@ __int64 NgxHr_bc480(__int64 a1, char a2)
           if ((_DWORD)result == -1) {
             return result;
           }
-          v18[v7++] = result;
+          f_.v18[v7++] = result;
         }
         if (v10 == 2) {
           return 0xFFFFFFFFLL;
         }
         if (v10 == 3) {
-          v17 = v18[0];
+          f_.v17 = f_.v18[0];
         }
         if ((a2 & 1) != 0) {
-          result = v17;
-          *(_DWORD*)(a1 + 92) = v17;
+          result = f_.v17;
+          *(_DWORD*)(a1 + 92) = f_.v17;
         }
         else {
           v13 = (unsigned int)v7;
@@ -1505,14 +1511,14 @@ __int64 NgxHr_bc480(__int64 a1, char a2)
             if (v13 < 1) {
               break;
             }
-            result =
-                plt_ungetc((unsigned __int8)v18[v13 - 1], *(_QWORD*)(a1 + 64));
+            result = plt_ungetc((unsigned __int8)f_.v18[v13 - 1],
+                                *(_QWORD*)(a1 + 64));
             v13 = v14;
             if ((_DWORD)result == -1) {
               return result;
             }
           }
-          return v17;
+          return f_.v17;
         }
         return result;
       }
