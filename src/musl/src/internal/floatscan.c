@@ -6,8 +6,36 @@
 #include <errno.h>
 #include <ctype.h>
 
-#include "shgetc.h"
+#include <shgetc.h>
 #include "floatscan.h"
+
+extern long double __addtf3(long double, long double);
+extern long double __subtf3(long double, long double);
+extern long double __multf3(long double, long double);
+extern long double __divtf3(long double, long double);
+extern long double __extenddftf2(double);
+extern long double __extendsftf2(float);
+extern long double __floatsitf(int);
+extern long double __floatunsitf(unsigned int);
+extern double __trunctfdf2(long double);
+extern int __getf2(long double, long double);
+extern int __netf2(long double, long double);
+
+__attribute__((used, noinline, visibility("hidden"))) long double
+__floatscan_softfp_anchor(long double a, long double b, double d, float f,
+                          int i, unsigned int u)
+{
+  long double r = __addtf3(a, b);
+  r = __subtf3(r, __multf3(a, b));
+  r = __divtf3(r, __extenddftf2(d));
+  r = __addtf3(r, __extendsftf2(f));
+  r = __addtf3(r, __floatsitf(i));
+  r = __addtf3(r, __floatunsitf(u));
+  if (__getf2(r, a) >= 0 && __netf2(r, b) != 0) {
+    r = __extenddftf2(__trunctfdf2(r));
+  }
+  return r;
+}
 
 #if LDBL_MANT_DIG == 53 && LDBL_MAX_EXP == 1024
 
@@ -25,7 +53,7 @@
 
 #define LD_B1B_DIG 4
 #define LD_B1B_MAX 10384593, 717069655, 257060992, 658440191
-#define KMAX 2048
+#define KMAX 1024
 
 #else
 #error Unsupported long double representation
@@ -36,34 +64,10 @@
 #define CONCAT2(x,y) x ## y
 #define CONCAT(x,y) CONCAT2(x,y)
 
-static long long scanexp(FILE *f, int pok)
-{
-	int c;
-	int x;
-	long long y;
-	int neg = 0;
-	
-	c = shgetc(f);
-	if (c=='+' || c=='-') {
-		neg = (c=='-');
-		c = shgetc(f);
-		if (c-'0'>=10U && pok) shunget(f);
-	}
-	if (c-'0'>=10U) {
-		shunget(f);
-		return LLONG_MIN;
-	}
-	for (x=0; c-'0'<10U && x<INT_MAX/10; c = shgetc(f))
-		x = 10*x + c-'0';
-	for (y=x; c-'0'<10U && y<LLONG_MAX/100; c = shgetc(f))
-		y = 10*y + c-'0';
-	for (; c-'0'<10U; c = shgetc(f));
-	shunget(f);
-	return neg ? -y : y;
-}
+extern long long scanexp(FILE *f, int pok);
 
-
-static long double decfloat(FILE *f, int c, int bits, int emin, int sign, int pok)
+static long double decfloat(FILE *f, int c, int bits, int emin, double sign,
+                            int pok)
 {
 	uint32_t x[KMAX];
 	static const uint32_t th[] = { LD_B1B_MAX };
@@ -274,8 +278,8 @@ static long double decfloat(FILE *f, int c, int bits, int emin, int sign, int po
 
 	/* Calculate bias term to force rounding, move out lower bits */
 	if (bits < LDBL_MANT_DIG) {
-		bias = copysignl(scalbn(1, 2*LDBL_MANT_DIG-bits-1), y);
-		frac = fmodl(y, scalbn(1, LDBL_MANT_DIG-bits));
+		bias = copysignl(scalbnl(1.0L, 2*LDBL_MANT_DIG-bits-1), y);
+		frac = fmodl(y, scalbnl(1.0L, LDBL_MANT_DIG-bits));
 		y -= frac;
 		y += bias;
 	}
@@ -301,7 +305,7 @@ static long double decfloat(FILE *f, int c, int bits, int emin, int sign, int po
 	y -= bias;
 
 	if ((e2+LDBL_MANT_DIG & INT_MAX) > emax-5) {
-		if (fabs(y) >= CONCAT(0x1p, LDBL_MANT_DIG)) {
+		if (fabsl(y) >= CONCAT(0x1p, LDBL_MANT_DIG)) {
 			if (denormal && bits==LDBL_MANT_DIG+e2-emin)
 				denormal = 0;
 			y *= 0.5;
@@ -314,7 +318,8 @@ static long double decfloat(FILE *f, int c, int bits, int emin, int sign, int po
 	return scalbnl(y, e2);
 }
 
-static long double hexfloat(FILE *f, int bits, int emin, int sign, int pok)
+__attribute__((noinline, visibility("hidden"))) long double
+hexfloat(FILE *f, int bits, int emin, long double sign, int pok)
 {
 	uint32_t x = 0;
 	long double y = 0;
@@ -428,7 +433,7 @@ static long double hexfloat(FILE *f, int bits, int emin, int sign, int pok)
 
 long double __floatscan(FILE *f, int prec, int pok)
 {
-	int sign = 1;
+	double sign = 1.0;
 	size_t i;
 	int bits;
 	int emin;

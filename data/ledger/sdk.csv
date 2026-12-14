@@ -31631,6 +31631,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 77b860,4,verified,src/nnmusl/nnmusl_libc_forwarders2.cpp,getpid
 77b870,64,verified,src/musl/src/fenv/__flt_rounds.c,__flt_rounds
 77b8b0,20,verified,src/nnmusl/nnmusl_libc_forwarders2.cpp,fesetround
+77b8e0,4068,verified,src/musl/src/internal/floatscan.c,__floatscan
 77d340,3712,verified,src/musl/src/internal/floatscan_impl.c,__floatscan
 77e440,436,verified,src/musl/src/internal/floatscan_impl.c,scanexp
 77e6b0,160,verified,src/nnmusl/nnmusl_libc_misc4.cpp,posix_memalign
@@ -32447,6 +32448,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 7bb040,204,verified,src/musl/src/math/sinhf.c,sinhf
 7bb110,32,verified,src/nnmusl/nnmusl_math_ld.c,sinhl
 7bb130,368,verified,src/musl/src/math/sinl.c,sinl
+7bb2c0,880,verified,src/musl/src/math/sqrtl.c,sqrtl
 7bb630,152,verified,src/musl/src/math/tan.c,tan
 7bb6d0,368,verified,src/musl/src/math/tanf.c,tanf
 7bb840,224,verified,src/musl/src/math/tanh.c,tanh

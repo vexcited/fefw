@@ -2176,7 +2176,7 @@ void game_gameui_19ae1e0(__int64 a1)
       v11 = game_util_Format("ScrollItem_%02d", v10),
       v14 = COERCE_AS(__typeof__(v14), PSEUDO_REGISTER(float, "s1", "=w"));
       LayoutAccessor_1560520((__int64*)(a1 + 16), (__int64)"L_ScrollPane",
-                             "ack", (__int64)v11),
+                             "N_ScrollRoot", (__int64)v11),
           v14 = COERCE_AS(__typeof__(v14), PSEUDO_REGISTER(float, "s1", "=w"));
       ++v10;
     } while ((_DWORD)v9 != v10);
@@ -2458,7 +2458,8 @@ void game_gameui_19ae1e0(__int64 a1)
               *(float*)(a1 + 240) = v49;
               *((float*)&v67_.v67 + 1) = v49;
               ui_LayoutAccessor_SetPaneTranslate(
-                  (__int64*)(a1 + 16), (__int64)"ack", (__int64)&v67_.v67),
+                  (__int64*)(a1 + 16), (__int64)"N_ScrollRoot",
+                  (__int64)&v67_.v67),
                   v14 = COERCE_AS(__typeof__(v14),
                                   PSEUDO_REGISTER(float, "s1", "=w"));
               return;
