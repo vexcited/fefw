@@ -8872,7 +8872,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 2977e0,8,verified,src/game/game_trivial.cpp,_Z15GameStub_2977e0m
 2977f0,56,verified,src/nn/atk/detail/driver/stream_sound_player.c,StreamSoundPlayer_DeletingDestructor_2977f0
 297830,60,verified,src/nn/atk/detail/driver/stream_sound_player.c,StreamSoundPlayer_DeletingDestructor_297830
-297880,1848,disputed,src/nn/atk/detail/driver/stream_sound_player.c,StreamSoundPlayer_Unknown2
+297880,1848,verified,src/nn/atk/detail/driver/stream_sound_player.c,StreamSoundPlayer_Unknown2
 297fc0,508,verified,src/nn/atk/detail/driver/stream_sound_player.c,StreamSoundPlayer_Unknown3_297fc0
 2981e0,116,verified,src/nn/atk/detail/driver/stream_sound_player.c,StreamSoundPlayer_2981e0
 298260,324,verified,src/nn/atk/detail/driver/stream_sound_player.c,StreamSoundPlayer_298260
@@ -84625,7 +84625,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 18d2410,132,verified,src/omovie/movie_player.c,omovie_MoviePlayer_PrepareMovie_lambda0_Unknown0
 18d24a0,168,verified,src/omovie/movie_player.c,omovie_MoviePlayer_PrepareMovie_lambda0_Unknown1
 18d2550,52,verified,src/omovie/movie_player.c,omovie_MoviePlayer_PrepareMovie_lambda0_Unknown2
-18d25a0,1308,disputed,src/game/unnamed/r010_1.c,GameHr_18d25a0
+18d25a0,1308,verified,src/game/unnamed/r010_1.c,GameHr_18d25a0
 18d2c80,24,verified,src/omovie/movie_player.c,MoviePlayer_18d2c80
 18d2ca0,148,verified,src/omovie/movie_player.c,MoviePlayer_18d2ca0
 18d2d60,240,verified,src/omovie/movie_player.c,MoviePlayer_18d2d60

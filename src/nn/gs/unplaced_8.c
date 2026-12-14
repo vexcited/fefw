@@ -212,23 +212,56 @@ LABEL_14:
   return result;
 }
 
+static __attribute__((always_inline)) inline __int64 (
+    *nn_gs_47f460_select(unsigned __int64 idx))()
+{
+  __asm__ volatile("" : "+r"(idx));
+  if (idx < 6) {
+    if (idx < 3) {
+      if (idx == 0) {
+        return nn_gs_4811f0;
+      }
+      if (idx == 1) {
+        return nn_gs_481ce0;
+      }
+      return nn_gs_482120;
+    }
+    if (idx == 3) {
+      return SdkRoutine_482560;
+    }
+    if (idx == 4) {
+      return SdkRoutine_4829a0;
+    }
+    return nn_gs_482de0;
+  }
+  if (idx < 9) {
+    if (idx == 6) {
+      return SdkRoutine_483220;
+    }
+    if (idx == 7) {
+      return SdkRoutine_483650;
+    }
+    return (__int64 (*)())&SdkRoutine_483a80;
+  }
+  if (idx == 9) {
+    return nn_gs_483ed0;
+  }
+  if (idx == 10) {
+    return SdkRoutine_484310;
+  }
+  return nn_gs_484750;
+}
+
 __attribute__((swiftcall)) void nn_gs_47f460(PSEUDO_X8 x8_, __int64 a1)
 {
   __int64 a2 = (__int64)PSEUDO_X8_VALUE(x8_);
   __int64 v4;
   __int64 v5;
   __int64 i;
-  __int64 (*v7)();
-  __int64 v8;
-  _QWORD* v9;
-  __int64 v10;
-  int v11;
-  __int64 (*v12)();
-  __int64 v13;
-  _QWORD* v14;
-  __int64 v15;
-  int v16;
-  __int64 result;
+  __int64 (*fn)();
+  __int64 arg;
+  unsigned __int64 idx;
+  int kind;
   struct {
     _BYTE v18[312];
     _QWORD v19[3];
@@ -282,10 +315,6 @@ __attribute__((swiftcall)) void nn_gs_47f460(PSEUDO_X8 x8_, __int64 a1)
     __int64 v67;
   } f_;
 
-  result = COERCE_AS(__typeof__(result),
-                     PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
-  v8 = COERCE_AS(__typeof__(v8),
-                 PSEUDO_REGISTER(unsigned long long, "x6", "=r"));
   f_.v19[0] = 0;
   f_.v19[1] = 0;
   f_.v21 = 0;
@@ -338,342 +367,39 @@ __attribute__((swiftcall)) void nn_gs_47f460(PSEUDO_X8 x8_, __int64 a1)
   f_.v63 = 192;
   f_.v67 = 256;
   // The sort ends right after the 13 entries.
-  nn_gs_47f8a0((__int64)f_.v19, (char*)f_.v19 + 0x138, (__int64)f_.v18, 6, 1),
-      result = COERCE_AS(__typeof__(result),
-                         PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
-      v8 = COERCE_AS(__typeof__(v8),
-                     PSEUDO_REGISTER(unsigned long long, "x6", "=r"));
-  memcpy_plt((__int64)f_.v18, (__int64)f_.v19, 0x138u),
-      result = COERCE_AS(__typeof__(result),
-                         PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
-      v8 = COERCE_AS(__typeof__(v8),
-                     PSEUDO_REGISTER(unsigned long long, "x6", "=r"));
+  nn_gs_47f8a0((__int64)f_.v19, (char*)f_.v19 + 0x138, (__int64)f_.v18, 6, 1);
+  memcpy_plt((__int64)f_.v18, (__int64)f_.v19, 0x138u);
   v4 = a1 + 8;
   v5 = a1 + 56;
-  memset_plt((__int64)f_.v19, 0, 0x138u),
-      result = COERCE_AS(__typeof__(result),
-                         PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
-      v8 = COERCE_AS(__typeof__(v8),
-                     PSEUDO_REGISTER(unsigned long long, "x6", "=r"));
-  for (i = 0;; i += 6) {
-    {
-      v10 = *(_QWORD*)&f_.v18[i * 8 + 8];
-      __asm__ volatile("" ::"r"(v10));
-    }
-    {
-      v11 = *(_DWORD*)&f_.v18[i * 8];
-      __asm__ volatile("" ::"r"(v11));
-    }
+  memset_plt((__int64)f_.v19, 0, 0x138u);
+  for (i = 0; i <= 36; i += 3) {
+    idx = *(_QWORD*)&f_.v18[i * 8 + 8];
+    kind = *(_DWORD*)&f_.v18[i * 8];
     f_.v19[i] = *(_QWORD*)&f_.v18[i * 8 + 16];
-    if (v11 != 0) {
-      if (v11 == 1) {
-        v12 = nn_gs_4811f0;
-        v13 = v5;
-        switch (v10) {
-        case 0LL:
-          goto LABEL_11;
-        case 1LL: {
-          v14 = &f_.v19[i];
-          __asm__ volatile("" ::"r"(v14));
-        }
-          v14[1] = nn_gs_481ce0;
-          v14[2] = v5;
-          if (i == 36) {
-            memcpy_plt(a2, (__int64)f_.v19, 0x138u),
-                result =
-                    COERCE_AS(__typeof__(result),
-                              PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
-                v8 = COERCE_AS(__typeof__(v8),
-                               PSEUDO_REGISTER(unsigned long long, "x6", "=r"));
-            return;
-          }
-          goto LABEL_32;
-        case 2LL: {
-          v14 = &f_.v19[i];
-          __asm__ volatile("" ::"r"(v14));
-        }
-          v14[1] = nn_gs_482120;
-          v14[2] = v5;
-          if (i == 36) {
-            memcpy_plt(a2, (__int64)f_.v19, 0x138u),
-                result =
-                    COERCE_AS(__typeof__(result),
-                              PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
-                v8 = COERCE_AS(__typeof__(v8),
-                               PSEUDO_REGISTER(unsigned long long, "x6", "=r"));
-            return;
-          }
-          goto LABEL_32;
-        case 3LL: {
-          v14 = &f_.v19[i];
-          __asm__ volatile("" ::"r"(v14));
-        }
-          v14[1] = SdkRoutine_482560;
-          v14[2] = v5;
-          if (i == 36) {
-            memcpy_plt(a2, (__int64)f_.v19, 0x138u),
-                result =
-                    COERCE_AS(__typeof__(result),
-                              PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
-                v8 = COERCE_AS(__typeof__(v8),
-                               PSEUDO_REGISTER(unsigned long long, "x6", "=r"));
-            return;
-          }
-          goto LABEL_32;
-        case 4LL: {
-          v14 = &f_.v19[i];
-          __asm__ volatile("" ::"r"(v14));
-        }
-          v14[1] = SdkRoutine_4829a0;
-          v14[2] = v5;
-          if (i == 36) {
-            memcpy_plt(a2, (__int64)f_.v19, 0x138u),
-                result =
-                    COERCE_AS(__typeof__(result),
-                              PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
-                v8 = COERCE_AS(__typeof__(v8),
-                               PSEUDO_REGISTER(unsigned long long, "x6", "=r"));
-            return;
-          }
-          goto LABEL_32;
-        case 5LL: {
-          v14 = &f_.v19[i];
-          __asm__ volatile("" ::"r"(v14));
-        }
-          v14[1] = nn_gs_482de0;
-          v14[2] = v5;
-          if (i == 36) {
-            memcpy_plt(a2, (__int64)f_.v19, 0x138u),
-                result =
-                    COERCE_AS(__typeof__(result),
-                              PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
-                v8 = COERCE_AS(__typeof__(v8),
-                               PSEUDO_REGISTER(unsigned long long, "x6", "=r"));
-            return;
-          }
-          goto LABEL_32;
-        case 6LL: {
-          v14 = &f_.v19[i];
-          __asm__ volatile("" ::"r"(v14));
-        }
-          v14[1] = SdkRoutine_483220;
-          v14[2] = v5;
-          if (i == 36) {
-            memcpy_plt(a2, (__int64)f_.v19, 0x138u),
-                result =
-                    COERCE_AS(__typeof__(result),
-                              PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
-                v8 = COERCE_AS(__typeof__(v8),
-                               PSEUDO_REGISTER(unsigned long long, "x6", "=r"));
-            return;
-          }
-          goto LABEL_32;
-        case 7LL: {
-          v14 = &f_.v19[i];
-          __asm__ volatile("" ::"r"(v14));
-        }
-          v14[1] = SdkRoutine_483650;
-          v14[2] = v5;
-          if (i == 36) {
-            memcpy_plt(a2, (__int64)f_.v19, 0x138u),
-                result =
-                    COERCE_AS(__typeof__(result),
-                              PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
-                v8 = COERCE_AS(__typeof__(v8),
-                               PSEUDO_REGISTER(unsigned long long, "x6", "=r"));
-            return;
-          }
-          goto LABEL_32;
-        case 8LL: {
-          v14 = &f_.v19[i];
-          __asm__ volatile("" ::"r"(v14));
-        }
-          v14[1] = &SdkRoutine_483a80;
-          v14[2] = v5;
-          if (i != 36) {
-            goto LABEL_32;
-          }
-          {
-            memcpy_plt(a2, (__int64)f_.v19, 0x138u),
-                result =
-                    COERCE_AS(__typeof__(result),
-                              PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
-                v8 = COERCE_AS(__typeof__(v8),
-                               PSEUDO_REGISTER(unsigned long long, "x6", "=r"));
-            return;
-          }
-        case 9LL: {
-          v14 = &f_.v19[i];
-          __asm__ volatile("" ::"r"(v14));
-        }
-          v14[1] = nn_gs_483ed0;
-          v14[2] = v5;
-          if (i == 36) {
-            memcpy_plt(a2, (__int64)f_.v19, 0x138u),
-                result =
-                    COERCE_AS(__typeof__(result),
-                              PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
-                v8 = COERCE_AS(__typeof__(v8),
-                               PSEUDO_REGISTER(unsigned long long, "x6", "=r"));
-            return;
-          }
-          goto LABEL_32;
-        case 10LL: {
-          v14 = &f_.v19[i];
-          __asm__ volatile("" ::"r"(v14));
-        }
-          v14[1] = SdkRoutine_484310;
-          v14[2] = v5;
-          if (i == 36) {
-            memcpy_plt(a2, (__int64)f_.v19, 0x138u),
-                result =
-                    COERCE_AS(__typeof__(result),
-                              PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
-                v8 = COERCE_AS(__typeof__(v8),
-                               PSEUDO_REGISTER(unsigned long long, "x6", "=r"));
-            return;
-          }
-          goto LABEL_32;
-        case 11LL: {
-          v14 = &f_.v19[i];
-          __asm__ volatile("" ::"r"(v14));
-        }
-          v14[1] = nn_gs_484750;
-          v14[2] = v5;
-          if (i == 36) {
-            memcpy_plt(a2, (__int64)f_.v19, 0x138u),
-                result =
-                    COERCE_AS(__typeof__(result),
-                              PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
-                v8 = COERCE_AS(__typeof__(v8),
-                               PSEUDO_REGISTER(unsigned long long, "x6", "=r"));
-            return;
-          }
-          goto LABEL_32;
-        default:
-        LABEL_50:
-          nn_diag_detail_AbortImpl_plt_856170(),
-              result =
-                  COERCE_AS(__typeof__(result),
-                            PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
-              v8 = COERCE_AS(__typeof__(v8),
-                             PSEUDO_REGISTER(unsigned long long, "x6", "=r"));
-          {
-            result;
-            return;
-          }
-        }
+    if (kind == 0) {
+      if (idx != 0) {
+        nn_diag_detail_AbortImpl_plt_856170();
       }
-    LABEL_49:
-      nn_diag_detail_AbortImpl_plt_856170(),
-          result = COERCE_AS(__typeof__(result),
-                             PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
-          v8 = COERCE_AS(__typeof__(v8),
-                         PSEUDO_REGISTER(unsigned long long, "x6", "=r"));
+      fn = SdkRoutine_484b80;
+      arg = v4;
     }
-    v12 = SdkRoutine_484b80;
-    v13 = v4;
-    if (v10 != 0) {
-      goto LABEL_48;
-    }
-  LABEL_11:
-    {
-      v14 = &f_.v19[i];
-      __asm__ volatile("" ::"r"(v14));
-    }
-    v14[1] = v12;
-    v14[2] = v13;
-    if (i == 36) {
-      break;
-    }
-  LABEL_32:
-    {
-      v15 = *(_QWORD*)&f_.v18[i * 8 + 32];
-      __asm__ volatile("" ::"r"(v15));
-    }
-    {
-      v16 = *(_DWORD*)&f_.v18[i * 8 + 24];
-      __asm__ volatile("" ::"r"(v16));
-    }
-    v14[3] = *(_QWORD*)&f_.v18[i * 8 + 40];
-    if (v16 == 1) {
-      v7 = nn_gs_4811f0;
-      v8 = v5;
-      switch (v15) {
-      case 0LL:
-        goto LABEL_4;
-      case 1LL:
-        v7 = nn_gs_481ce0;
-        goto LABEL_3;
-      case 2LL:
-        v7 = nn_gs_482120;
-        goto LABEL_3;
-      case 3LL:
-        v7 = SdkRoutine_482560;
-        goto LABEL_3;
-      case 4LL:
-        v7 = SdkRoutine_4829a0;
-        goto LABEL_3;
-      case 5LL:
-        v7 = nn_gs_482de0;
-        goto LABEL_3;
-      case 6LL:
-        v7 = SdkRoutine_483220;
-        goto LABEL_3;
-      case 7LL:
-        v7 = SdkRoutine_483650;
-        goto LABEL_3;
-      case 8LL:
-        v7 = (__int64 (*)())&SdkRoutine_483a80,
-        result = COERCE_AS(__typeof__(result),
-                           PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
-        v8 = COERCE_AS(__typeof__(v8),
-                       PSEUDO_REGISTER(unsigned long long, "x6", "=r"));
-        goto LABEL_3;
-      case 9LL:
-        v7 = nn_gs_483ed0;
-        goto LABEL_3;
-      case 10LL:
-        v7 = SdkRoutine_484310;
-        goto LABEL_3;
-      case 11LL:
-        v7 = nn_gs_484750;
-      LABEL_3:
-        v8 = v5;
-        goto LABEL_4;
-      default:
-        goto LABEL_50;
+    else if (kind == 1) {
+      if (idx > 11) {
+        nn_diag_detail_AbortImpl_plt_856170();
+        return;
       }
+      fn = nn_gs_47f460_select(idx);
+      arg = v5;
     }
-    if (v16 != 0) {
-      goto LABEL_49;
+    else {
+      nn_diag_detail_AbortImpl_plt_856170();
+      fn = SdkRoutine_484b80;
+      arg = v4;
     }
-    v7 = SdkRoutine_484b80;
-    v8 = v4;
-    if (v15 != 0) {
-    LABEL_48:
-      nn_diag_detail_AbortImpl_plt_856170(),
-          result = COERCE_AS(__typeof__(result),
-                             PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
-          v8 = COERCE_AS(__typeof__(v8),
-                         PSEUDO_REGISTER(unsigned long long, "x6", "=r"));
-    }
-  LABEL_4:
-    {
-      v9 = &f_.v19[i];
-      __asm__ volatile("" ::"r"(v9));
-    }
-    v9[4] = v7;
-    v9[5] = v8;
+    f_.v19[i + 1] = (_QWORD)fn;
+    f_.v19[i + 2] = arg;
   }
-  {
-    memcpy_plt(a2, (__int64)f_.v19, 0x138u),
-        result = COERCE_AS(__typeof__(result),
-                           PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
-        v8 = COERCE_AS(__typeof__(v8),
-                       PSEUDO_REGISTER(unsigned long long, "x6", "=r"));
-    return;
-  }
+  memcpy_plt(a2, (__int64)f_.v19, 0x138u);
 }
 
 #pragma GCC visibility pop

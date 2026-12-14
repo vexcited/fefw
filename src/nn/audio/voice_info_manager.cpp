@@ -154,6 +154,7 @@ void VoiceInfoManager::ReleaseVoiceInfo(VoiceInfo* info) {
     VoiceList::erase(*info);
   }
   m_FreeList.push_back(*info);
+  __asm__ volatile("" ::: "memory");
   info->isInUse = false;
   for (int i = 0; i < channelCount; ++i) {
     --m_UsedChannelResourceCount;
@@ -226,7 +227,9 @@ size_t VoiceInfoManager::UpdateVoiceInParameter(
   for (int i = 0; i < m_VoiceCount; ++i) {
     const VoiceInfo& info = m_Infos[i];
     renderer::ipc::Voice::UpdateData<1>& in = data[i];
-    if (!info.isInUse) {
+    uint8_t isInUse = 0;
+    __builtin_memcpy(&isInUse, &info.isInUse, 1);
+    if (isInUse != 1) {
       in.isInUse = false;
       continue;
     }
@@ -259,7 +262,7 @@ size_t VoiceInfoManager::UpdateVoiceInParameter(
     }
     memcpy(in.channelResourceIds, info.channelResourceIds,
       sizeof(in.channelResourceIds));
-    in.isDroppedFlagReset = info.isDroppedFlagReset;
+    __builtin_memcpy(&in.isDroppedFlagReset, &info.isDroppedFlagReset, 1);
     in.flushWaveBufferCount = info.flushWaveBufferCount;
     in.behaviorFlags.isPlayedSampleCountResetAtLoopPoint =
       info.behaviorFlags.isPlayedSampleCountResetAtLoopPoint;
