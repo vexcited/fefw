@@ -16198,7 +16198,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 5940c0,128,verified,src/game/unnamed/b003_1.c,GameHr_5940c0
 594140,72,verified,src/game/unnamed/b003_0.c,GameHr_594140
 594190,64,verified,src/game/unnamed/b003_0.c,GameHr_594190
-5941d0,1000,disputed,src/nn/ui2d/unplaced_8.c,nn_ui2d_5941d0
+5941d0,1000,verified,src/nn/ui2d/unplaced_8.c,nn_ui2d_5941d0
 5945c0,80,verified,src/game/unnamed/b003_2.c,GameHr_5945c0
 594610,116,verified,src/game/unnamed/b003_2.c,GameHr_594610
 594690,4,verified,src/game/game_trivial.cpp,_Z15GameStub_594690v
@@ -16496,7 +16496,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 5a80e0,128,verified,src/nn/ui2d/detail/vector_graphics_layer.c,VectorGraphicsLayer_5a80e0
 5a8160,104,verified,src/nn/ui2d/detail/vector_graphics_layer.c,VectorGraphicsLayer_5a8160
 5a81e0,200,verified,src/nn/ui2d/detail/vector_graphics_layer.c,VectorGraphicsLayer_Unknown6
-5a8380,824,disputed,src/nn/ui2d/detail/unplaced.c,nn_ui2d_detail_5a8380
+5a8380,824,verified,src/nn/ui2d/detail/unplaced.c,nn_ui2d_detail_5a8380
 5a86e0,432,verified,src/nn/ui2d/detail/unplaced.c,nn_ui2d_detail_5a86e0
 5a88a0,1812,verified,src/game/unnamed/b003_1.c,GameHr_5a88a0
 5a9050,244,verified,src/game/unnamed/b003_1.c,GameHr_5a9050
@@ -42483,7 +42483,7 @@ e0c560,408,verified,src/game/script/hub_object_natives.cpp,_ZN4game6script3hub6o
 e0c700,240,verified,src/game/script/hub_object_natives.cpp,_ZN4game6script3hub6object10EnableDoneENS_3hub12ObjectHandleE
 e0c7f0,260,verified,src/game/script/hub_object_natives.cpp,_ZN4game6script3hub6object8PlayDoneENS_3hub12ObjectHandleE
 e0c900,260,verified,src/game/script/hub_object_natives.cpp,_ZN4game6script3hub6object12PlayDoneIdleENS_3hub12ObjectHandleE
-e0ca10,260,verified,src/game/script/hub_object_natives.cpp,_ZN4game6script3hub6object13IsPlayingDoneENS_3hub12ObjectHandleE
+e0ca10,268,verified,src/game/script/hub_object_natives.cpp,_ZN4game6script3hub6object13IsPlayingDoneENS_3hub12ObjectHandleE
 e0cb20,260,verified,src/game/script/hub_object_natives.cpp,_ZN4game6script3hub6object15IsCompletedDoneENS_3hub12ObjectHandleE
 e0cc40,484,verified,src/game/script/hub_object_natives.cpp,_ZN4game6script3hub6object17WaitCompletedDoneENS_3hub12ObjectHandleE
 e0ce30,260,verified,src/game/script/hub_object_natives.cpp,_ZN4game6script3hub6object10SetAlphaInENS_3hub12ObjectHandleEf
@@ -42493,7 +42493,7 @@ e0d8a0,432,verified,src/game/script/hub_object_natives.cpp,_ZN4game6script3hub6o
 e0da50,176,verified,src/game/script/hub_object_natives.cpp,_ZN4game6script3hub6object14BindDngBanquetENS_3hub12ObjectHandleE
 e0db00,468,verified,src/game/script/hub_object_natives.cpp,_ZN4game6script3hub6object18SetRunAccessScriptENS_3hub12ObjectHandleERKNSt3__112basic_stringIcNS5_11char_traitsIcEENS5_9allocatorIcEEEE
 e0dce0,892,verified,src/game/script/hub_object_natives_impl.c,HubObjectNatives_e0dce0
-e0e060,904,disputed,src/game/script/hub_object_natives.cpp,_ZN4game6script3hub6object18SetRunAccessScriptENS_3hub12ObjectHandleERKNSt3__112basic_stringIcNS5_11char_traitsIcEENS5_9allocatorIcEEEESD_SD_
+e0e060,1176,verified,src/game/script/hub_object_natives.cpp,_ZN4game6script3hub6object18SetRunAccessScriptENS_3hub12ObjectHandleERKNSt3__112basic_stringIcNS5_11char_traitsIcEENS5_9allocatorIcEEEESD_SD_
 e0e500,44,verified,src/memory/new_delete.cpp,deleting destructor at 0xe0e500
 e0e530,44,verified,src/memory/new_delete.cpp,deleting destructor at 0xe0e530
 e0e560,1732,verified,src/game/script/unplaced.c,game_script_e0e560

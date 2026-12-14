@@ -330,10 +330,9 @@ float32x4_t nn_ui2d_detail_5a8380(long double a1, __int64 a2, float32x4_t* a3,
     v12 = *v11;
     v13 = &v11[14 * v8];
     do {
-      v14 = v5 < v12;
+      v14 = v5 >= v12;
       v12 = v11[14];
-      v14 = !v14 && v5 < v12;
-      if (v14) {
+      if (v14 && v5 < v12) {
         v13 = v11;
         goto LABEL_12;
       }
@@ -397,9 +396,9 @@ LABEL_17:
     v31 = *v30;
     v32 = &v30[14 * v26];
     do {
-      v14 = v5 < v31;
+      v14 = v5 >= v31;
       v31 = v30[14];
-      if (!v14 && v5 < v31) {
+      if (v14 && v5 < v31) {
         v32 = v30;
         goto LABEL_28;
       }

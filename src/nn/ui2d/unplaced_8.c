@@ -130,8 +130,8 @@ __int64 nn_ui2d_5941d0(_QWORD* a1, _QWORD* a2, __int64 a3, unsigned int a4,
   v21 = *(_QWORD*)(v15 + 48);
   v58 = *v20;
   v22 = VectorGraphicsTexture_5987a0(v15);
-  GameHr_5fe0a0(a3, *(_DWORD*)(v21 + 4LL * v22 * (unsigned __int8)v19), 4,
-                (unsigned int*)(v16 + 8), (unsigned int*)&v58);
+  GameHr_5fe0a0(a3, *(_DWORD*)(v21 + 4LL * (int)(v22 * (unsigned __int8)v19)),
+                4, (unsigned int*)(v16 + 8), (unsigned int*)&v58);
   v23 = (__int64*)(*(_QWORD*)(a2[25] + 16LL) + 16LL * *(int*)(a2[25] + 48LL));
   v25 = *v23;
   v24 = v23[1];
@@ -176,8 +176,8 @@ __int64 nn_ui2d_5941d0(_QWORD* a1, _QWORD* a2, __int64 a3, unsigned int a4,
   GameHr_5a0010((__int64)a2, a3, v15, v36);
   v37 = *(_QWORD*)(v15 + 48);
   v38 = VectorGraphicsTexture_5987a0(v15);
-  GameHr_5fe0a0(a3, *(_DWORD*)(v37 + 4LL * v38 * (unsigned __int8)v36), 4,
-                (unsigned int*)(a1[15] + 8LL), (unsigned int*)&v58);
+  GameHr_5fe0a0(a3, *(_DWORD*)(v37 + 4LL * (int)(v38 * (unsigned __int8)v36)),
+                4, (unsigned int*)(a1[15] + 8LL), (unsigned int*)&v58);
   if ((*(_BYTE*)(a1[11] + 8LL) & 8) != 0) {
     v39 = a1[1];
     v40 = *(_QWORD*)(v15 + 48);

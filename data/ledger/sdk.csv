@@ -11968,7 +11968,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 2ef0a0,1392,verified,src/opus/silk/NLSF_encode.c,silk_NLSF_encode
 2ef640,1668,verified,src/opus/silk/NLSF_stabilize.c,silk_NLSF_stabilize
 2efd20,160,verified,src/opus/silk/NLSF_unpack.c,silk_NLSF_unpack
-2efdc0,804,disputed,src/opus/silk/unplaced_8.c,opus_silk_2efdc0
+2efdc0,3672,verified,src/opus/silk/unplaced_8.c,opus_silk_2efdc0
 2f0ec0,1216,verified,src/opus/silk/unplaced_4.c,opus_silk_2f0ec0
 2f2920,2056,disputed,src/opus/silk/NSQ_del_dec.c,silk_noise_shape_quantizer_del_dec
 2f4190,40,verified,src/opus/silk/PLC.c,silk_PLC_Reset
@@ -31588,7 +31588,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 7796a0,4,verified,src/nnmusl/nnmusl_libc_forwarders2.cpp,putchar
 7797b0,288,verified,src/nnmusl/stdio/swprintf.c,swprintf
 7798e0,308,verified,src/nnmusl/stdio/unplaced.c,nnmusl_stdio_7798e0
-779a20,2536,disputed,src/nnmusl/stdio/vfscanf.c,vfscanf
+779a20,3144,verified,src/nnmusl/stdio/vfscanf.c,vfscanf
 77a8c0,200,verified,src/musl/src/temp/__randname.c,__randname
 77a990,4,verified,src/libc/quick_exit.cpp,LockQuickExitState
 77a9a0,4,verified,src/libc/quick_exit.cpp,UnlockQuickExitState
@@ -32591,7 +32591,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 7d1da0,516,verified,src/llvm-libcxx/libcxx/src/unplaced.c,llvmlibcxx_libcxx_7d1da0
 7d2040,512,verified,src/llvm-libcxx/libcxx/src/unplaced.c,llvmlibcxx_libcxx_7d2040
 7d2270,792,verified,src/llvm-libcxx/libcxx/src/unplaced_3.c,llvm_libcxx_libcxx_src_7d2270
-7d2620,844,disputed,src/llvm-libcxx/libcxx/src/unplaced.c,llvmlibcxx_libcxx_7d2620
+7d2620,844,verified,src/llvm-libcxx/libcxx/src/unplaced.c,llvmlibcxx_libcxx_7d2620
 7d3120,88,verified,src/llvm-libcxx/libcxx/src/chrono.cpp,_ZNSt3__16chrono12system_clock3nowEv
 7d3190,36,verified,src/llvm-libcxx/libcxx/src/chrono_impl.c,std___1_chrono_system_clock_to_time_t
 7d31c0,16,verified,src/llvm-libcxx/libcxx/src/chrono_impl.c,std___1_chrono_system_clock_from_time_t

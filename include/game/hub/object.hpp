@@ -42,7 +42,7 @@ class Object : public HandlePtr {
 public:
   void SetRunAccessScript(std::string script);
 
-  void SetRunAccessScript(std::string script,
+  void SetRunAccessScript(const std::string& script,
     const std::vector<std::string>& args) {
     run_access_script_ = script;
     run_access_args_ = args;

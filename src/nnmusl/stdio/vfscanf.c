@@ -42,15 +42,14 @@ static void store_int(void *dest, int size, unsigned long long i)
 	}
 }
 
-static void *arg_n(va_list ap, unsigned int n)
+static void *arg_n(va_list *ap, va_list *ap2, unsigned int n)
 {
 	void *p;
 	unsigned int i;
-	va_list ap2;
-	va_copy(ap2, ap);
-	for (i=n; i>1; i--) va_arg(ap2, void *);
-	p = va_arg(ap2, void *);
-	va_end(ap2);
+	va_copy(*ap2, *ap);
+	for (i=n; i>1; i--) va_arg(*ap2, void *);
+	p = va_arg(*ap2, void *);
+	va_end(*ap2);
 	return p;
 }
 
@@ -65,15 +64,19 @@ int vfscanf(FILE *restrict f, const char *restrict fmt, va_list ap)
 	int c, t;
 	char *s;
 	wchar_t *wcs;
-	mbstate_t st;
 	void *dest=NULL;
 	int invert;
 	int matches=0;
 	unsigned long long x;
 	off_t pos = 0;
-	unsigned char scanset[257];
 	size_t i, k;
-	wchar_t wc;
+	struct {
+		wchar_t wc;
+		unsigned char scanset[257];
+		unsigned char pad_[3];
+		mbstate_t st;
+		va_list ap2;
+	} __attribute__((aligned(8))) f_;
 
 	FLOCK(f);
 
@@ -113,7 +116,7 @@ int vfscanf(FILE *restrict f, const char *restrict fmt, va_list ap)
 		if (*p=='*') {
 			dest = 0; p++;
 		} else if (isdigit(*p) && p[1]=='$') {
-			dest = arg_n(ap, *p-'0'); p+=2;
+			dest = arg_n(&ap, &f_.ap2, *p-'0'); p+=2;
 		} else {
 			dest = va_arg(ap, void *);
 		}
@@ -196,29 +199,29 @@ int vfscanf(FILE *restrict f, const char *restrict fmt, va_list ap)
 		case 'c':
 		case '[':
 			if (t == 'c' || t == 's') {
-				memset(scanset, -1, sizeof scanset);
-				scanset[0] = 0;
+				memset(f_.scanset, -1, sizeof f_.scanset);
+				f_.scanset[0] = 0;
 				if (t == 's') {
-					scanset[1+'\t'] = 0;
-					scanset[1+'\n'] = 0;
-					scanset[1+'\v'] = 0;
-					scanset[1+'\f'] = 0;
-					scanset[1+'\r'] = 0;
-					scanset[1+' '] = 0;
+					f_.scanset[1+'\t'] = 0;
+					f_.scanset[1+'\n'] = 0;
+					f_.scanset[1+'\v'] = 0;
+					f_.scanset[1+'\f'] = 0;
+					f_.scanset[1+'\r'] = 0;
+					f_.scanset[1+' '] = 0;
 				}
 			} else {
 				if (*++p == '^') p++, invert = 1;
 				else invert = 0;
-				memset(scanset, invert, sizeof scanset);
-				scanset[0] = 0;
-				if (*p == '-') p++, scanset[1+'-'] = 1-invert;
-				else if (*p == ']') p++, scanset[1+']'] = 1-invert;
+				memset(f_.scanset, invert, sizeof f_.scanset);
+				f_.scanset[0] = 0;
+				if (*p == '-') p++, f_.scanset[1+'-'] = 1-invert;
+				else if (*p == ']') p++, f_.scanset[1+']'] = 1-invert;
 				for (; *p != ']'; p++) {
 					if (!*p) goto fmt_fail;
 					if (*p=='-' && p[1] && p[1] != ']')
 						for (c=p++[-1]; c<*p; c++)
-							scanset[1+c] = 1-invert;
-					scanset[1+*p] = 1-invert;
+							f_.scanset[1+c] = 1-invert;
+					f_.scanset[1+*p] = 1-invert;
 				}
 			}
 			wcs = 0;
@@ -232,15 +235,15 @@ int vfscanf(FILE *restrict f, const char *restrict fmt, va_list ap)
 				} else {
 					wcs = dest;
 				}
-				st = (mbstate_t){0};
-				while (scanset[(c=shgetc(f))+1]) {
-					switch (mbrtowc(&wc, &(char){c}, 1, &st)) {
+				f_.st = (mbstate_t){0};
+				while (f_.scanset[(c=shgetc(f))+1]) {
+					switch (mbrtowc(&f_.wc, &(char){c}, 1, &f_.st)) {
 					case -1:
 						goto input_fail;
 					case -2:
 						continue;
 					}
-					if (wcs) wcs[i++] = wc;
+					if (wcs) wcs[i++] = f_.wc;
 					if (alloc && i==k) {
 						k+=k+1;
 						wchar_t *tmp = realloc(wcs, k*sizeof(wchar_t));
@@ -248,11 +251,11 @@ int vfscanf(FILE *restrict f, const char *restrict fmt, va_list ap)
 						wcs = tmp;
 					}
 				}
-				if (!mbsinit(&st)) goto input_fail;
+				if (!mbsinit(&f_.st)) goto input_fail;
 			} else if (alloc) {
 				s = malloc(k);
 				if (!s) goto alloc_fail;
-				while (scanset[(c=shgetc(f))+1]) {
+				while (f_.scanset[(c=shgetc(f))+1]) {
 					s[i++] = c;
 					if (i==k) {
 						k+=k+1;
@@ -262,10 +265,10 @@ int vfscanf(FILE *restrict f, const char *restrict fmt, va_list ap)
 					}
 				}
 			} else if ((s = dest)) {
-				while (scanset[(c=shgetc(f))+1])
+				while (f_.scanset[(c=shgetc(f))+1])
 					s[i++] = c;
 			} else {
-				while (scanset[(c=shgetc(f))+1]);
+				while (f_.scanset[(c=shgetc(f))+1]);
 			}
 			shunget(f);
 			if (!shcnt(f)) goto match_fail;

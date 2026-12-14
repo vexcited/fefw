@@ -346,9 +346,6 @@ __int64 opus_silk_2efdc0(int* a1, int* a2, __int64 a3, __int64 a4, _BYTE* a5,
     v207_.v241 = v22 - 80;
     v207_.v242 = (a14 >> 1) - 512;
     v207_.v226 = (int*)v29;
-    v207_.v211 = v29 + 16;
-    v207_.v209 = v25 + 16;
-    v207_.v208 = v27 + 8;
     v37 = v207_.v228;
     v207_.v220 = v27;
     v207_.v217 = v19;
@@ -453,7 +450,7 @@ __int64 opus_silk_2efdc0(int* a1, int* a2, __int64 a3, __int64 a4, _BYTE* a5,
         }
         v74 = (__int16*)(a4 + 8);
         v75 = 0;
-        v76 = v207_.v211;
+        v76 = (char*)v207_.v226 + 16;
         v77 = -(__int64)(v69 & 0x7FFFFFF8);
         do {
           v78 = *(v74 - 2);
@@ -497,16 +494,18 @@ __int64 opus_silk_2efdc0(int* a1, int* a2, __int64 a3, __int64 a4, _BYTE* a5,
           }
           v89 = v87;
           v90 = ((_BYTE)v59 + 2) & 7;
+          char* p27 = v27;
+          __asm__("" : "+r"(p27));
           for (i = v89; v90 != 0; ++i) {
             --v90;
-            *(_DWORD*)&v33[4 * i] = (unsigned __int64)(*(__int16*)&v27[2 * i] *
+            *(_DWORD*)&v33[4 * i] = (unsigned __int64)(*(__int16*)&p27[2 * i] *
                                                        (__int64)(int)v88) >>
                                     16;
           }
           if ((unsigned __int64)(v89 - v21) <= 0xFFFFFFFFFFFFFFF8LL) {
             v92 = v21 - i;
-            v93 = &v207_.v209[4 * i];
-            v94 = (__int16*)&v207_.v208[2 * i];
+            v93 = &v33[4 * i + 16];
+            v94 = (__int16*)&p27[2 * i + 8];
             do {
               v95 = *(v94 - 2);
               v92 -= 8;
@@ -612,7 +611,7 @@ __int64 opus_silk_2efdc0(int* a1, int* a2, __int64 a3, __int64 a4, _BYTE* a5,
             }
           LABEL_72:
             v126 = v122 - v123;
-            v127 = &v207_.v209[4 * v123];
+            v127 = &v33[4 * v123 + 16];
             do {
               v126 -= 8;
               v128 =
@@ -988,9 +987,9 @@ __int64 opus_silk_2efdc0(int* a1, int* a2, __int64 a3, __int64 a4, _BYTE* a5,
     } while (v32 < v30);
   }
   a2[1082] = *(_DWORD*)(v16 + 4 * v30 - 4);
-  memmove_plt((__int64)a2, (__int64)a2 + 2 * v19[1146], 2LL * v19[1148]);
-  return memmove_plt((__int64)(a2 + 320), (__int64)&a2[v19[1146] + 320],
-                     4LL * v19[1148]);
+  memmove_plt((__int64)a2, (__int64)a2 + 2LL * v19[1146], 2LL * v19[1148]);
+  return memmove_plt((__int64)(a2 + 320),
+                     (__int64)(a2 + 320) + 4LL * v19[1146], 4LL * v19[1148]);
 }
 
 #pragma GCC visibility pop
