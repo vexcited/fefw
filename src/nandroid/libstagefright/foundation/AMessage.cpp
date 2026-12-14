@@ -551,11 +551,6 @@ AString AMessage::debugString(int32_t indent) const {
         tmp = AStringPrintf("0x%08x", mWhat);
     }
     s.append(tmp);
-
-    if (mTarget != 0) {
-        tmp = AStringPrintf(", target = %d", mTarget);
-        s.append(tmp);
-    }
     s.append(") = {\n");
 
     for (size_t i = 0; i < mNumItems; ++i) {

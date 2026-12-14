@@ -248,7 +248,11 @@ LABEL_25:
   }
 
 LABEL_36:
-  v32 = vaddq_f32(v23, vmulq_n_f32(vsubq_f32(v39, v23), v26));
+  {
+    float32x4_t scaled = vmulq_n_f32(vsubq_f32(v39, v23), v26);
+    __asm__ volatile("" : "+w"(scaled));
+    v32 = vaddq_f32(v23, scaled);
+  }
   LANES128(v24[3]).n128_u64[0] = LANES128(v32).n128_u64[0];
   v33 = v24[3];
   LANES128(v33).n128_u64[1] = LANES128(v32).n128_u32[2];
@@ -274,7 +278,11 @@ LABEL_36:
   v24[3] = v37;
   *(_QWORD*)(v9 + 156) = 0x3F8000003F800000LL;
   *(_DWORD*)(v9 + 164) = 1065353216;
-  v41 = vaddq_f32(v40, vmulq_f32(v37, v33));
+  {
+    float32x4_t scaled = vmulq_f32(v37, v33);
+    __asm__ volatile("" : "+w"(scaled));
+    v41 = vaddq_f32(v40, scaled);
+  }
   *(_QWORD*)(v9 + 128) = LANES128(v41).n128_u64[0];
   v38 = *(_OWORD*)(v9 + 128);
   *((_QWORD*)&v38 + 1) = LANES128(v41).n128_u32[2];

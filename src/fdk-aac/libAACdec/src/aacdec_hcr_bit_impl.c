@@ -100,6 +100,7 @@ __int64 nn_codec_HcrGetABitFromBitstream(unsigned int* a1, unsigned __int16* a2,
               goto LABEL_38;
             }
             v12 = (unsigned int)(2 * v12);
+            v25 = 0;
             goto LABEL_33;
           }
         }
@@ -128,7 +129,7 @@ __int64 nn_codec_HcrGetABitFromBitstream(unsigned int* a1, unsigned __int16* a2,
           goto LABEL_37;
         }
       LABEL_33:
-        nn_codec_FDK_put_plt(a1 + 2, v12, 0);
+        nn_codec_FDK_put_plt(a1 + 2, v12, v25);
         goto LABEL_34;
       }
     }
