@@ -361,7 +361,7 @@ extern __int64 (*game_InterpolatorFloat_vtable[])();
 extern __int64 (*game_UnitActor_vtable[])();
 extern __int64 (*game_Unit_vtable[])();
 extern int game_Unit_count_;
-void GameRoutine_823020_alt1(long double) __asm__("GameHr_823020");
+void GameRoutine_823020_alt1(void) __asm__("GameHr_823020");
 void UnitMastery_7fe910(__int64*, unsigned __int64);
 void game_f8eb50(float32x4_t*);
 __int64 GameHr_63b800(__int64 a1, __int64 a2, unsigned __int8* a3, int a4,
@@ -370,7 +370,7 @@ __int64 GameHr_63b800(__int64 a1, __int64 a2, unsigned __int8* a3, int a4,
 __int64 GameHr_6405a0(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
                       unsigned __int64 a5, __int64 a6, __int64 a7,
                       unsigned __int64 a8);
-void GameHr_669da0(long double a1);
+void GameHr_669da0(void);
 __int64 GameHr_6c2b50(__int64 a1);
 __int64 GameHr_6c3470(__int64 a1, __int64 a2);
 __int64 GameRoutine_83d720_alt1(__int64, __int64) __asm__("GameHr_83d720");
@@ -1904,8 +1904,7 @@ __int64* GameHr_668cc0(__int64* result)
   return result;
 }
 
-void GameHr_669da0(long double a1)
-{
+void GameHr_669da0(void) {
 
 #pragma clang fp contract(off)
   __int64 v1;
@@ -2023,7 +2022,7 @@ LABEL_21:
   } while (v2 != v3);
 LABEL_37:
   if (GameData_21c96a8 != 0) {
-    GameRoutine_823020_alt1(a1);
+    GameRoutine_823020_alt1();
   }
   if ((*(_BYTE*)(GameData_21c6978 + 48) & 1) == 0) {
     *(_BYTE*)(GameData_21c6978 + 48) = 1;

@@ -260,6 +260,7 @@ __int64 celt_encoder_2dac20(__int64 a1, __int64 a2, int a3, unsigned __int64 a4,
   __int64 v36;
   unsigned int v37;
   void* v38;
+  void* v38_a;
   unsigned __int64 v39;
   __int64 v40;
   __int64 v41;
@@ -784,6 +785,9 @@ __int64 celt_encoder_2dac20(__int64 a1, __int64 a2, int a3, unsigned __int64 a4,
     _WORD* v552;
     void* v553;
   } v518_;
+  char frame_pad_[16];
+
+  __asm__ volatile("" : "+m"(frame_pad_));
 
   v29 = COERCE_AS(__typeof__(v29),
                   PSEUDO_REGISTER(unsigned long long, "x3", "=r")),
@@ -795,11 +799,11 @@ __int64 celt_encoder_2dac20(__int64 a1, __int64 a2, int a3, unsigned __int64 a4,
   v518_.v529 = a4;
   v518_.v540 = a2;
   v518_.v531 = a1;
-  v25 = 2LL * a6 * a3;
+  v25 = 2LL * (int)(a6 * a3);
   v518_.v532 = a6;
+  v27 = (void*)((char*)__builtin_alloca((v25 + 15) & 0xFFFFFFFFFFFFFFF0LL));
   v26 = (void*)((char*)__builtin_alloca((v25 + 15) & 0xFFFFFFFFFFFFFFF0LL));
-  v27 = v26;
-  memset_plt(v26, nullptr, 2 * a6 * a3),
+  memset_plt(v26, nullptr, v25),
       v29 = COERCE_AS(__typeof__(v29),
                       PSEUDO_REGISTER(unsigned long long, "x3", "=r")),
       v30 = COERCE_AS(__typeof__(v30),
@@ -956,8 +960,8 @@ __int64 celt_encoder_2dac20(__int64 a1, __int64 a2, int a3, unsigned __int64 a4,
 LABEL_5:
   v518_.v528 = a16;
   v518_.v530 = a14;
-  v38 = (void*)((char*)__builtin_alloca((v31 + 15) & 0xFFFFFFFFFFFFFFF0LL));
-  memset_plt(v38, nullptr, 2 * v28),
+  v38_a = (void*)((char*)__builtin_alloca((v31 + 15) & 0xFFFFFFFFFFFFFFF0LL));
+  memset_plt(v38_a, nullptr, 2 * v28),
       v29 = COERCE_AS(__typeof__(v29),
                       PSEUDO_REGISTER(unsigned long long, "x3", "=r")),
       v30 = COERCE_AS(__typeof__(v30),
@@ -965,6 +969,7 @@ LABEL_5:
       v39 = COERCE_AS(__typeof__(v39),
                       PSEUDO_REGISTER(unsigned long long, "x3", "=r"));
   v518_.v538 = 2 * v28;
+  v38 = (void*)((char*)__builtin_alloca((v31 + 15) & 0xFFFFFFFFFFFFFFF0LL));
   memset_plt(v38, nullptr, 2 * v28),
       v29 = COERCE_AS(__typeof__(v29),
                       PSEUDO_REGISTER(unsigned long long, "x3", "=r")),
@@ -976,7 +981,7 @@ LABEL_5:
     v40 = v518_.v531;
     v41 = v23 & 7;
     if ((unsigned int)v23 >= 8) {
-      v85 = (_WORD*)((char*)v38 + 8);
+      v85 = (_WORD*)((char*)v38_a + 8);
       v86 = (__int16*)((char*)v26 + 8);
       v87 = (__int16*)(v518_.v531 + 8);
       v88 = 0;
@@ -1017,7 +1022,7 @@ LABEL_5:
         v108 = v23 & 3;
         if ((unsigned int)v23 >= 4) {
           v110 = (__int16*)((char*)v26 + 4);
-          v111 = (__int16*)((char*)v38 + 4);
+          v111 = (__int16*)((char*)v38_a + 4);
           v112 = 0;
           v113 = (__int16*)(v40 + 2 * v28 + 4);
           do {
@@ -1057,8 +1062,8 @@ LABEL_5:
           v109 = -v112;
           if ((v23 & 3) == 0) {
           LABEL_73:
-            v518_.v553 = v38;
-            memcpy_plt(v38, v38, 2LL * (unsigned int)v23),
+            v518_.v553 = v38_a;
+            memcpy_plt(v38, v38_a, 2LL * (unsigned int)v23),
                 v29 =
                     COERCE_AS(__typeof__(v29),
                               PSEUDO_REGISTER(unsigned long long, "x3", "=r")),
@@ -1263,8 +1268,7 @@ LABEL_5:
                 *(v181 - 1) = 0x20u >> -(v189 >> 10);
                 *v181 =
                     0x20u >>
-                    -((unsigned int)(__int16)((v188 & (v188 >> 31)) + 512) >>
-                      10);
+                    -(((int)(__int16)((v188 & (v188 >> 31)) + 512)) >> 10);
                 v181 += 2;
               } while (-(v23 & 0x7FFFFFFE) != v178);
               v178 = -v178;
@@ -1279,7 +1283,7 @@ LABEL_5:
               }
               *(_DWORD*)(a21 + 4 * v178) =
                   0x20u >>
-                  -((unsigned int)(__int16)((v190 & (v190 >> 31)) + 512) >> 10);
+                  -(((int)(__int16)((v190 & (v190 >> 31)) + 512)) >> 10);
             }
             v45 = v518_.v540;
             v46 = a20;
@@ -1298,7 +1302,7 @@ LABEL_5:
         }
         v126 = 2 * v109;
         v127 = (__int16*)((char*)v26 + 2 * v109);
-        v128 = (__int16*)((char*)v38 + 2 * v109);
+        v128 = (__int16*)((char*)v38_a + 2 * v109);
         v129 = (__int16*)(v40 + v126 + 2 * v28);
         do {
           v131 = *v129++;
@@ -1321,7 +1325,7 @@ LABEL_5:
         goto LABEL_54;
       }
     }
-    v102 = (_WORD*)((char*)v38 + 2 * v42);
+    v102 = (_WORD*)((char*)v38_a + 2 * v42);
     v103 = (__int16*)((char*)v26 + 2 * v42);
     v104 = (__int16*)(v40 + 2 * v42);
     do {
@@ -1353,7 +1357,7 @@ LABEL_147:
     v518_.v521 = a13;
     v518_.v524 = a12;
     v518_.v525 = a11;
-    memset_plt(v26, nullptr, v25),
+    memset_plt(v27, nullptr, v25),
         v29 = COERCE_AS(__typeof__(v29),
                         PSEUDO_REGISTER(unsigned long long, "x3", "=r")),
         v30 = COERCE_AS(__typeof__(v30),
@@ -1365,12 +1369,12 @@ LABEL_147:
     v193 = v518_.v536;
     v194 = v23 & 7;
     v195 = (__int16*)(v45 + 16);
-    v196 = (__int16*)((char*)v26 + 8);
+    v196 = (__int16*)((char*)v27 + 8);
     v197 = 0;
     v518_.v542 = v23 - 2;
     v198 = 0;
     v199 = v45;
-    v200 = (void*)((char*)__builtin_alloca((v25 + 15) & 0xFFFFFFFFFFFFFFF0LL));
+    v200 = v27;
     v518_.v545 = v43;
     v518_.v541 = v194;
     v518_.v534 = v23;
@@ -1383,7 +1387,7 @@ LABEL_147:
       v201 = (unsigned int)v518_.v532;
     }
     v518_.v548 = v45 + 2 * v518_.v539;
-    v202 = (_WORD*)((char*)v26 + 16);
+    v202 = (_WORD*)((char*)v27 + 16);
     v518_.v543 = (unsigned int)v43;
     v518_.v544 = v201;
     v203 = ((unsigned int)v23 - 1LL) & 0xFFFFFFFFFFFFFFF8LL;
@@ -1393,7 +1397,7 @@ LABEL_147:
     v205 = -(v23 & 0x7FFFFFF8);
     v518_.v537 = (__int16*)((char*)v26 + 8);
     while (1) {
-      v206 = (__int16*)((char*)v26 + 2 * v197 * v28);
+      v206 = (__int16*)((char*)v27 + 2 * v197 * v28);
       v518_.v552 = v202;
       v518_.v553 = (void*)(v197 * v28);
       v207 = *(unsigned __int16*)(v45 + 2 * v197 * v28);
@@ -1404,7 +1408,7 @@ LABEL_147:
       if (v193 == 0) {
         goto LABEL_204;
       }
-      v208 = *(_WORD*)((char*)v26 + v191 * v197);
+      v208 = *(_WORD*)((char*)v27 + v191 * v197);
       if (v518_.v542 < 7) {
         break;
       }

@@ -13,7 +13,7 @@ __int64 silk_stereo_find_predictor(int*, __int64, __int64, int*, unsigned int,
                                    int);
 extern _UNKNOWN* MovieData_c0ab0;
 extern _UNKNOWN** MovieData_c0aa8;
-unsigned __int64 MovieRoutine_45380(__int64, __int64, int);
+unsigned __int64 MovieRoutine_45380(__int64, __int64, int, int);
 __int64 opus_silk_51b60(__int64 a1, __int64 a2, int a3);
 __int64 opus_silk_592e0(unsigned __int16* a1, __int16* a2, __int64 a3, char* a4,
                         _BYTE* a5, unsigned int* a6, int a7, int a8, int a9,
@@ -48,16 +48,20 @@ __int64 opus_silk_51b60(__int64 a1, __int64 a2, int a3)
   char* v29;
   __int64 v30;
   int v31;
-  _QWORD v32[4];
-  _QWORD v33[4];
+  struct {
+    _QWORD v32[4];
+    _QWORD v33[4];
+  } v32_;
 
   v3 = *(_DWORD*)(a1 + 2324);
-  memset(v33, 0, sizeof(v33));
-  memset(v32, 0, sizeof(v32));
+  memset(v32_.v33, 0, sizeof(v32_.v33));
+  memset(v32_.v32, 0, sizeof(v32_.v32));
   silk_gains_dequant(a2 + 16, (char*)(a1 + 2760), (_BYTE*)(a1 + 2312), a3 == 2,
                      v3);
-  silk_NLSF_decode((__int16*)v33, (char*)(a1 + 2768), *(_QWORD*)(a1 + 2752));
-  MovieRoutine_45380(a2 + 64, (__int64)v33, *(_DWORD*)(a1 + 2340));
+  silk_NLSF_decode((__int16*)v32_.v33, (char*)(a1 + 2768),
+                   *(_QWORD*)(a1 + 2752));
+  MovieRoutine_45380(a2 + 64, (__int64)v32_.v33, *(_DWORD*)(a1 + 2340),
+                     *(_DWORD*)(a1 + 4192));
   if (*(_DWORD*)(a1 + 2376) == 1) {
     *(_BYTE*)(a1 + 2791) = 4;
   LABEL_8:
@@ -74,8 +78,8 @@ __int64 opus_silk_51b60(__int64 a1, __int64 a2, int a3)
     if ((unsigned int)v7 >= 4) {
       v10 = (__int16*)(a1 + 2350);
       v11 = 0;
-      v12 = (_WORD*)v32 + 2;
-      v13 = (__int16*)v33 + 2;
+      v12 = (_WORD*)v32_.v32 + 2;
+      v13 = (__int16*)v32_.v33 + 2;
       do {
         v11 -= 4;
         v14 =
@@ -104,8 +108,8 @@ __int64 opus_silk_51b60(__int64 a1, __int64 a2, int a3)
         goto LABEL_14;
       }
     }
-    v19 = (_WORD*)v32 + v9;
-    v20 = (__int16*)v33 + v9;
+    v19 = (_WORD*)v32_.v32 + v9;
+    v20 = (__int16*)v32_.v33 + v9;
     v21 = (__int16*)(a1 + 2 * v9 + 2344);
     do {
       v23 = *v21++;
@@ -116,12 +120,11 @@ __int64 opus_silk_51b60(__int64 a1, __int64 a2, int a3)
     } while (v8 != 0);
   }
 LABEL_14:
-  MovieRoutine_45380(a2 + 32, (__int64)v32, v7);
+  MovieRoutine_45380(a2 + 32, (__int64)v32_.v32, v7, *(_DWORD*)(a1 + 4192));
 LABEL_15:
-  v25 = *(int*)(a1 + 2340);
-  memcpy_plt(a1 + 2344, (__int64)v33, 2 * v25);
+  memcpy_plt(a1 + 2344, (__int64)v32_.v33, 2LL * *(int*)(a1 + 2340));
   if (*(_DWORD*)(a1 + 4184) != 0) {
-    opus_silk_4e380(a2 + 32, v25, 63570);
+    opus_silk_4e380(a2 + 32, *(_DWORD*)(a1 + 2340), 63570);
     opus_silk_4e380(a2 + 64, *(_DWORD*)(a1 + 2340), 63570);
   }
   if (*(_BYTE*)(a1 + 2789) == 2) {
@@ -341,9 +344,9 @@ __int64 opus_silk_592e0(unsigned __int16* a1, __int16* a2, __int64 a3, char* a4,
     __int16* v193;
     _DWORD* v194;
     unsigned int* v195;
+    __int64 v196;
+    __int64 v197;
   } v187_;
-  __int64 v196;
-  __int64 v197;
 
   v12 = a2 - 2;
   v187_.v188 = a8;
@@ -431,9 +434,9 @@ LABEL_18:
   v187_.v193 = a2;
   v187_.v187 = v36;
   if ((int)a11 < 1) {
-    v46 = (char*)__builtin_alloca(v40);
+    v46 = (char*)__builtin_alloca((v35 + 15) & 0xFFFFFFFFFFFFFFF0LL);
     memset_plt((__int64)v46, 0, 2LL * (int)a11);
-    v47 = (char*)__builtin_alloca(v40);
+    v47 = (char*)__builtin_alloca((v35 + 15) & 0xFFFFFFFFFFFFFFF0LL);
     memset_plt((__int64)v47, 0, 2LL * (int)a11);
     goto LABEL_36;
   }
@@ -504,7 +507,7 @@ LABEL_28:
     }
     goto LABEL_34;
   }
-  v68 = v46 + 4;
+  v68 = v47 + 4;
   v69 = v46 + 4;
   v70 = 0;
   v71 = (__int16*)v187_.v194 + 3;
@@ -543,33 +546,28 @@ LABEL_28:
       LOWORD(v37) = *(v81++ - 1);
       v84 = ((v83 >> 1) + (__int16)v37 + 1) >> 1;
       *(_WORD*)&v46[v82] = v84;
-      *(_WORD*)&v46[v82] = v37 - v84;
+      *(_WORD*)&v47[v82] = v37 - v84;
     } while (v66 != 0);
   }
 LABEL_36:
-  v196 = 0;
-  v197 = 0;
+  v187_.v196 = 0;
+  v187_.v197 = 0;
   v85 = 655;
-  if (a11 == 10 * a10) {
+  if (a11 == 10 * *(volatile int*)&a10) {
     v85 = 328;
   }
   v86 = (v85 * (unsigned __int64)(unsigned int)((__int16)v187_.v188 *
                                                 (__int16)v187_.v188)) >>
         16;
-  if (a11 == 10 * a10) {
-    v87 = -1200;
-  }
-  else {
-    v87 = -600;
-  }
-  v88 = silk_stereo_find_predictor((int*)&v196 + 1, (__int64)v41, (__int64)v46,
-                                   (int*)a1 + 3, a11, v86);
+  v88 = silk_stereo_find_predictor((int*)&v187_.v196 + 1, (__int64)v41,
+                                   (__int64)v46, (int*)a1 + 3, a11, v86);
   v89 = v88;
-  LODWORD(v197) = v88;
-  v90 = silk_stereo_find_predictor((int*)&v196, (__int64)v42, (__int64)v47,
-                                   (int*)a1 + 5, a11, v86);
-  HIDWORD(v197) = v90;
-  v91 = 3 * SWORD2(v196) + v196;
+  LODWORD(v187_.v197) = v88;
+  v90 = silk_stereo_find_predictor((int*)&v187_.v196, (__int64)v42,
+                                   (__int64)v47, (int*)a1 + 5, a11, v86);
+  HIDWORD(v187_.v197) = v90;
+  v87 = (a11 == 10 * *(volatile int*)&a10) ? -1200 : -600;
+  v91 = 3 * SWORD2(v187_.v196) + v187_.v196;
   if (v91 >= 0x10000) {
     v91 = 0x10000;
   }
@@ -695,9 +693,9 @@ LABEL_36:
   v134 = v187_.v192;
   a1[14] += (unsigned int)(v131 * (v130 - (__int16)a1[14])) >> 16;
   *v135 = 0;
-  if (a9 != 0) {
-    v197 = 0;
-    result = (__int64)silk_stereo_quant_pred(&v197, v187_.v190);
+  if (*(volatile int*)&a9 != 0) {
+    v187_.v197 = 0;
+    result = (__int64)silk_stereo_quant_pred(&v187_.v197, v187_.v190);
     v137 = 0;
     v138 = v187_.v195;
     if (*v135 == 1) {
@@ -716,11 +714,11 @@ LABEL_36:
     if (v140 < 11 * v95 ||
         (int)((unsigned __int64)((__int16)a1[14] * (__int64)v91) >> 16) <=
             327) {
-      LODWORD(v197) = (v89 * v139) >> 14;
-      HIDWORD(v197) = ((__int16)v90 * v139) >> 14;
-      result = (__int64)silk_stereo_quant_pred(&v197, v187_.v190);
+      LODWORD(v187_.v197) = (v89 * v139) >> 14;
+      HIDWORD(v187_.v197) = ((__int16)v90 * v139) >> 14;
+      result = (__int64)silk_stereo_quant_pred(&v187_.v197, v187_.v190);
       v137 = 0;
-      v197 = 0;
+      v187_.v197 = 0;
       v138 = v187_.v195;
       if (*v135 == 1) {
         goto LABEL_96;
@@ -731,21 +729,21 @@ LABEL_36:
   else if (v140 < 13 * v95 ||
            (int)((unsigned __int64)((__int16)a1[14] * (__int64)v91) >> 16) <=
                818) {
-    LODWORD(v197) = (v89 * v139) >> 14;
-    HIDWORD(v197) = ((__int16)v90 * v139) >> 14;
-    result = (__int64)silk_stereo_quant_pred(&v197, v187_.v190);
+    LODWORD(v187_.v197) = (v89 * v139) >> 14;
+    HIDWORD(v187_.v197) = ((__int16)v90 * v139) >> 14;
+    result = (__int64)silk_stereo_quant_pred(&v187_.v197, v187_.v190);
     v138 = v187_.v195;
     v137 = 0;
-    v197 = 0;
+    v187_.v197 = 0;
     *v187_.v195 = v94;
     v138[1] = 0;
     *v135 = 1;
     goto LABEL_96;
   }
   if (v139 < 15566) {
-    LODWORD(v197) = (v89 * v139) >> 14;
-    HIDWORD(v197) = ((__int16)v90 * v139) >> 14;
-    result = (__int64)silk_stereo_quant_pred(&v197, v187_.v190);
+    LODWORD(v187_.v197) = (v89 * v139) >> 14;
+    HIDWORD(v187_.v197) = ((__int16)v90 * v139) >> 14;
+    result = (__int64)silk_stereo_quant_pred(&v187_.v197, v187_.v190);
     v137 = (__int16)a1[14];
     v138 = v187_.v195;
     if (*v135 != 1) {
@@ -753,7 +751,7 @@ LABEL_36:
     }
   }
   else {
-    result = (__int64)silk_stereo_quant_pred(&v197, v187_.v190);
+    result = (__int64)silk_stereo_quant_pred(&v187_.v197, v187_.v190);
     v137 = 0x4000;
     v138 = v187_.v195;
     if (*v135 != 1) {
@@ -761,8 +759,9 @@ LABEL_36:
     }
   }
 LABEL_96:
-  v141 = 5 * a10 <= (__int16)(a1[16] + a11 - 8 * a10);
-  a1[16] += a11 - 8 * a10;
+  v141 = 5 * *(volatile int*)&a10 <=
+         (__int16)(a1[16] + a11 - 8 * *(volatile int*)&a10);
+  a1[16] += a11 - 8 * *(volatile int*)&a10;
   if (!v141) {
     *v135 = 0;
     if ((int)v138[1] > 0) {
@@ -785,16 +784,16 @@ LABEL_96:
     v138[1] = 1;
   }
 LABEL_102:
-  v143 = v197;
-  v144 = WORD2(v197);
-  v145 = 8 * a10;
-  if (a10 >= 1) {
+  v143 = v187_.v197;
+  v144 = WORD2(v187_.v197);
+  v145 = 8 * *(volatile int*)&a10;
+  if (*(volatile int*)&a10 >= 1) {
     v146 = *a1;
     v147 = a1[1];
     v148 = v132;
     v149 = (_WORD*)(v134 - 2);
-    v150 = v197 - v146;
-    v151 = WORD2(v197) - v147;
+    v150 = v187_.v197 - v146;
+    v151 = WORD2(v187_.v197) - v147;
     v152 = -v146;
     v153 = -v147;
     v154 = (__int16)(0x10000 / v145);

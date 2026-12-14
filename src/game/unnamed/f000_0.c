@@ -731,39 +731,41 @@ void GameHr_335480(__int64 a2, __int64 a3, _QWORD* a4)
               v51 = *(v48 - 1);
               v47 += 4;
               v52 = (float*)(v12 + 24LL * v49);
-              v53 = v43 + (float)(v50 * *v52);
-              v54 = v13 + (float)(v50 * v52[1]);
-              v55 = v14 + (float)(v50 * v52[2]);
+              v53 = v43 + PSEUDO_ROUNDED(v50 * *v52);
+              v54 = v13 + PSEUDO_ROUNDED(v50 * v52[1]);
+              v55 = v14 + PSEUDO_ROUNDED(v50 * v52[2]);
               v56 = v52[4];
               v57 = v52[5];
-              v58 = v15 + (float)(v50 * v52[3]);
+              v58 = v15 + PSEUDO_ROUNDED(v50 * v52[3]);
               v59 = (float*)(v12 + 24LL * (v49 + 1));
-              v60 = v16 + (float)(v50 * v56);
-              v61 = v17 + (float)(v50 * v57);
-              v62 = v53 + (float)(v51 * *v59);
-              v63 = v54 + (float)(v51 * v59[1]);
-              v64 = v51 * v59[3];
-              v65 = v55 + (float)(v51 * v59[2]);
+              v60 = v16 + PSEUDO_ROUNDED(v50 * v56);
+              v61 = v17 + PSEUDO_ROUNDED(v50 * v57);
+              v62 = v53 + PSEUDO_ROUNDED(v51 * *v59);
+              v63 = v54 + PSEUDO_ROUNDED(v51 * v59[1]);
+              v64 = PSEUDO_ROUNDED(v51 * v59[3]);
+              v65 = v55 + PSEUDO_ROUNDED(v51 * v59[2]);
               v66 = v59[4];
               v67 = v59[5];
               v68 = (float*)(v12 + 24LL * (v49 + 2));
               v69 = (float*)(v12 + 24LL * (v49 + 3));
-              v70 = v60 + (float)(v51 * v66);
-              v71 = v61 + (float)(v51 * v67);
+              v70 = v60 + PSEUDO_ROUNDED(v51 * v66);
+              v71 = v61 + PSEUDO_ROUNDED(v51 * v67);
               v72 = *v48;
               v73 = v48[1];
               v48 += 4;
-              v43 = (float)(v62 + (float)(v72 * *v68)) + (float)(v73 * *v69);
-              v13 =
-                  (float)(v63 + (float)(v72 * v68[1])) + (float)(v73 * v69[1]);
-              v14 =
-                  (float)(v65 + (float)(v72 * v68[2])) + (float)(v73 * v69[2]);
-              v15 = (float)((float)(v58 + v64) + (float)(v72 * v68[3])) +
-                    (float)(v73 * v69[3]);
-              v16 =
-                  (float)(v70 + (float)(v72 * v68[4])) + (float)(v73 * v69[4]);
-              v17 =
-                  (float)(v71 + (float)(v72 * v68[5])) + (float)(v73 * v69[5]);
+              v43 = (float)(v62 + PSEUDO_ROUNDED(v72 * *v68)) +
+                    PSEUDO_ROUNDED(v73 * *v69);
+              v13 = (float)(v63 + PSEUDO_ROUNDED(v72 * v68[1])) +
+                    PSEUDO_ROUNDED(v73 * v69[1]);
+              v14 = (float)(v65 + PSEUDO_ROUNDED(v72 * v68[2])) +
+                    PSEUDO_ROUNDED(v73 * v69[2]);
+              v15 = (float)((float)(v58 + v64) +
+                            PSEUDO_ROUNDED(v72 * v68[3])) +
+                    PSEUDO_ROUNDED(v73 * v69[3]);
+              v16 = (float)(v70 + PSEUDO_ROUNDED(v72 * v68[4])) +
+                    PSEUDO_ROUNDED(v73 * v69[4]);
+              v17 = (float)(v71 + PSEUDO_ROUNDED(v72 * v68[5])) +
+                    PSEUDO_ROUNDED(v73 * v69[5]);
             } while ((v45 & 0xFC) != v47);
           }
           else {
@@ -779,12 +781,12 @@ void GameHr_335480(__int64 a2, __int64 a3, _QWORD* a4)
               v79 = *v77++;
               ++v76;
               --v74;
-              v43 = v43 + (float)(v79 * *v78);
-              v13 = v13 + (float)(v79 * v78[1]);
-              v14 = v14 + (float)(v79 * v78[2]);
-              v15 = v15 + (float)(v79 * v78[3]);
-              v16 = v16 + (float)(v79 * v78[4]);
-              v17 = v17 + (float)(v79 * v78[5]);
+              v43 = v43 + PSEUDO_ROUNDED(v79 * *v78);
+              v13 = v13 + PSEUDO_ROUNDED(v79 * v78[1]);
+              v14 = v14 + PSEUDO_ROUNDED(v79 * v78[2]);
+              v15 = v15 + PSEUDO_ROUNDED(v79 * v78[3]);
+              v16 = v16 + PSEUDO_ROUNDED(v79 * v78[4]);
+              v17 = v17 + PSEUDO_ROUNDED(v79 * v78[5]);
             } while (v74 != 0);
           }
         }
@@ -800,7 +802,7 @@ void GameHr_335480(__int64 a2, __int64 a3, _QWORD* a4)
       v19 = *v18;
       v20 = v18[1];
       v21 = v18[2];
-      v22 = (float*)&v4[4 * *(unsigned int*)(v8 + 40 * v11 + 32)];
+      v22 = (float*)&v4[4LL * *(unsigned int*)(v8 + 40 * v11 + 32)];
       v24 = v22[1];
       v23 = v22[2];
       v25 = *v22;

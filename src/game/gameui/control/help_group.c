@@ -104,24 +104,19 @@ __int64 game_gameui_control_HelpGroup_CalcCenterPosition(__int64 a1,
   struct {
     __int64 v59;
     __int64 v60;
-  } v59_;
-  struct {
     __int64 (**v61)();
     __int64 v62;
-  } v61_;
-  struct {
     __int64 (**v63)();
     __int128* v64;
-  } v63_;
-  struct {
     __int64 (**v65)();
     __int128* v66;
     int* v67;
-    char gap72_[8];
+    char gap48_[8];
     __int64 (***v68)();
-  } v65_;
-  int v69;
-  __int128 v70;
+    char gap58_[20];
+    int v69;
+    __int128 v70;
+  } f_;
 
   v21 = COERCE_AS(__typeof__(v21), PSEUDO_REGISTER(float, "s0", "=w")),
   v23 = COERCE_AS(__typeof__(v23), PSEUDO_REGISTER(float, "s1", "=w")),
@@ -130,8 +125,8 @@ __int64 game_gameui_control_HelpGroup_CalcCenterPosition(__int64 a1,
   v29 = COERCE_AS(__typeof__(v29), PSEUDO_REGISTER(float, "s1", "=w")),
   v30 = COERCE_AS(__typeof__(v30), PSEUDO_REGISTER(float, "s2", "=w"));
   v3 = *(unsigned __int64**)a1;
-  v63_.v63 = a2;
-  v63_.v64 = a3;
+  f_.v63 = a2;
+  f_.v64 = a3;
   result = v3[1];
   if (result != 0) {
     result = std___1___shared_weak_count_lock(result),
@@ -148,7 +143,7 @@ __int64 game_gameui_control_HelpGroup_CalcCenterPosition(__int64 a1,
         result = X8CALL_X0(
             __int64,
             _ZN2ui6Layout10GetControlINS_7control7ElementEEENSt3__18weak_ptrIT_EERKNS4_17basic_string_viewIcNS4_11char_traitsIcEEEE(
-                (void*)((__int64*)&v61_.v61), v6, (__int64)&v63_.v63)),
+                (void*)((__int64*)&f_.v61), v6, (__int64)&f_.v63)),
         v21 = COERCE_AS(__typeof__(v21), PSEUDO_REGISTER(float, "s0", "=w")),
         v23 = COERCE_AS(__typeof__(v23), PSEUDO_REGISTER(float, "s1", "=w")),
         v25 = COERCE_AS(__typeof__(v25), PSEUDO_REGISTER(float, "s2", "=w")),
@@ -187,24 +182,24 @@ __int64 game_gameui_control_HelpGroup_CalcCenterPosition(__int64 a1,
           return result;
         }
       }
-      result = v61_.v62;
-      if (v61_.v62 != 0) {
-        if (*(_QWORD*)(v61_.v62 + 8) == -1) {
+      result = f_.v62;
+      if (f_.v62 != 0) {
+        if (*(_QWORD*)(f_.v62 + 8) == -1) {
           return std___1___shared_weak_count___release_weak_alt1(result);
         }
-        v65_.v65 = nullptr;
-        v8 = std___1___shared_weak_count_lock(v61_.v62),
+        f_.v65 = nullptr;
+        v8 = std___1___shared_weak_count_lock(f_.v62),
         v21 = COERCE_AS(__typeof__(v21), PSEUDO_REGISTER(float, "s0", "=w")),
         v23 = COERCE_AS(__typeof__(v23), PSEUDO_REGISTER(float, "s1", "=w")),
         v25 = COERCE_AS(__typeof__(v25), PSEUDO_REGISTER(float, "s2", "=w")),
         v28 = COERCE_AS(__typeof__(v28), PSEUDO_REGISTER(float, "s0", "=w")),
         v29 = COERCE_AS(__typeof__(v29), PSEUDO_REGISTER(float, "s1", "=w")),
         v30 = COERCE_AS(__typeof__(v30), PSEUDO_REGISTER(float, "s2", "=w"));
-        v65_.v66 = (__int128*)v8;
+        f_.v66 = (__int128*)v8;
         if (v8 != 0) {
           v9 = v8;
-          v65_.v65 = v61_.v61;
-          v10 = FloatingHelp_18ade60(&v65_.v65),
+          f_.v65 = f_.v61;
+          v10 = FloatingHelp_18ade60(&f_.v65),
           v21 = COERCE_AS(__typeof__(v21), PSEUDO_REGISTER(float, "s0", "=w")),
           v23 = COERCE_AS(__typeof__(v23), PSEUDO_REGISTER(float, "s1", "=w")),
           v25 = COERCE_AS(__typeof__(v25), PSEUDO_REGISTER(float, "s2", "=w")),
@@ -240,7 +235,7 @@ __int64 game_gameui_control_HelpGroup_CalcCenterPosition(__int64 a1,
                 v30 = COERCE_AS(__typeof__(v30),
                                 PSEUDO_REGISTER(float, "s2", "=w"));
           }
-          result = v61_.v62;
+          result = f_.v62;
           if ((v10 & 1) == 0) {
           LABEL_67:
             if (result == 0) {
@@ -250,38 +245,38 @@ __int64 game_gameui_control_HelpGroup_CalcCenterPosition(__int64 a1,
           }
         }
         else {
-          v11 = FloatingHelp_18ade60(&v65_.v65),
+          v11 = FloatingHelp_18ade60(&f_.v65),
           v21 = COERCE_AS(__typeof__(v21), PSEUDO_REGISTER(float, "s0", "=w")),
           v23 = COERCE_AS(__typeof__(v23), PSEUDO_REGISTER(float, "s1", "=w")),
           v25 = COERCE_AS(__typeof__(v25), PSEUDO_REGISTER(float, "s2", "=w")),
           v28 = COERCE_AS(__typeof__(v28), PSEUDO_REGISTER(float, "s0", "=w")),
           v29 = COERCE_AS(__typeof__(v29), PSEUDO_REGISTER(float, "s1", "=w")),
           v30 = COERCE_AS(__typeof__(v30), PSEUDO_REGISTER(float, "s2", "=w"));
-          result = v61_.v62;
+          result = f_.v62;
           if ((v11 & 1) == 0) {
             goto LABEL_67;
           }
         }
-        v65_.v65 = nullptr;
-        v65_.v66 = nullptr;
+        f_.v65 = nullptr;
+        f_.v66 = nullptr;
         if (result != 0 &&
             (v12 = std___1___shared_weak_count_lock(result),
-             v65_.v66 = (__int128*)v12, v12 != 0) &&
-            (v65_.v65 = v61_.v61, v61_.v61 != nullptr) &&
-            (v13 = v12, (v14 = __dynamic_cast(v61_.v61, GameData_21319a0,
+             f_.v66 = (__int128*)v12, v12 != 0) &&
+            (f_.v65 = f_.v61, f_.v61 != nullptr) &&
+            (v13 = v12, (v14 = __dynamic_cast(f_.v61, GameData_21319a0,
                                               GameData_2131a70[0], 0)) != 0)) {
-          v15 = (__int64*)&v65_.v65;
-          v59_.v59 = v14;
-          v59_.v60 = v13;
+          v15 = (__int64*)&f_.v65;
+          f_.v59 = v14;
+          f_.v60 = v13;
         }
         else {
-          v15 = &v59_.v59;
+          v15 = &f_.v59;
         }
         *v15 = 0;
         v15[1] = 0;
-        v16 = (__int64)v65_.v66;
-        if (v65_.v66 != nullptr &&
-            atomic_fetch_add((atomic_ullong* volatile)((char*)v65_.v66 + 8),
+        v16 = (__int64)f_.v66;
+        if (f_.v66 != nullptr &&
+            atomic_fetch_add((atomic_ullong* volatile)((char*)f_.v66 + 8),
                              0xFFFFFFFFFFFFFFFFLL) == 0) {
           (*(void (**)(__int64))(*(_QWORD*)v16 + 16LL))(v16),
               v21 = COERCE_AS(__typeof__(v21),
@@ -310,10 +305,10 @@ __int64 game_gameui_control_HelpGroup_CalcCenterPosition(__int64 a1,
               v30 = COERCE_AS(__typeof__(v30),
                               PSEUDO_REGISTER(float, "s2", "=w"));
         }
-        v17 = v59_.v59;
-        if (v59_.v59 == 0) {
-          if (v61_.v62 != 0) {
-            v19 = std___1___shared_weak_count_lock(v61_.v62),
+        v17 = f_.v59;
+        if (f_.v59 == 0) {
+          if (f_.v62 != 0) {
+            v19 = std___1___shared_weak_count_lock(f_.v62),
             v21 =
                 COERCE_AS(__typeof__(v21), PSEUDO_REGISTER(float, "s0", "=w")),
             v23 =
@@ -328,7 +323,7 @@ __int64 game_gameui_control_HelpGroup_CalcCenterPosition(__int64 a1,
                 COERCE_AS(__typeof__(v30), PSEUDO_REGISTER(float, "s2", "=w"));
             if (v19 != 0) {
               v20 = v19;
-              ui_control_1886790(v61_.v61),
+              ui_control_1886790(f_.v61),
                   v21 = COERCE_AS(__typeof__(v21),
                                   PSEUDO_REGISTER(float, "s0", "=w")),
                   v23 = COERCE_AS(__typeof__(v23),
@@ -379,13 +374,13 @@ __int64 game_gameui_control_HelpGroup_CalcCenterPosition(__int64 a1,
           v27 = nullptr;
           goto LABEL_40;
         }
-        v70 = (__typeof__(v70)){0};
-        v69 = 0;
-        v65_.v65 = GameData_2105728;
-        v65_.v66 = &v70;
-        v65_.v68 = &v65_.v65;
-        v65_.v67 = &v69;
-        Element_1885f00(v59_.v59, (__int64)&v65_.v65),
+        f_.v70 = (__typeof__(f_.v70)){0};
+        f_.v69 = 0;
+        f_.v65 = GameData_2105728;
+        f_.v66 = &f_.v70;
+        f_.v68 = &f_.v65;
+        f_.v67 = &f_.v69;
+        Element_1885f00(f_.v59, (__int64)&f_.v65),
             v21 =
                 COERCE_AS(__typeof__(v21), PSEUDO_REGISTER(float, "s0", "=w")),
             v23 =
@@ -398,16 +393,16 @@ __int64 game_gameui_control_HelpGroup_CalcCenterPosition(__int64 a1,
                 COERCE_AS(__typeof__(v29), PSEUDO_REGISTER(float, "s1", "=w")),
             v30 =
                 COERCE_AS(__typeof__(v30), PSEUDO_REGISTER(float, "s2", "=w"));
-        if (v65_.v68 == &v65_.v65) {
+        if (f_.v68 == &f_.v65) {
           v18 = 4;
         }
         else {
-          if (v65_.v68 == nullptr) {
+          if (f_.v68 == nullptr) {
           LABEL_36:
-            if (v69 != 0) {
-              v22 = *(float*)&v70 / (float)v69;
-              v24 = *((float*)&v70 + 1) / (float)v69;
-              v26 = *((float*)&v70 + 2) / (float)v69;
+            if (f_.v69 != 0) {
+              v22 = *(float*)&f_.v70 / (float)f_.v69;
+              v24 = *((float*)&f_.v70 + 1) / (float)f_.v69;
+              v26 = *((float*)&f_.v70 + 2) / (float)f_.v69;
               goto LABEL_41;
             }
             v27 = (_QWORD*)v17;
@@ -429,9 +424,9 @@ __int64 game_gameui_control_HelpGroup_CalcCenterPosition(__int64 a1,
             v24 = v29;
             v26 = v30;
           LABEL_41:
-            v31 = v59_.v60;
-            if (v59_.v60 != 0 &&
-                atomic_fetch_add((atomic_ullong* volatile)(v59_.v60 + 8),
+            v31 = f_.v60;
+            if (f_.v60 != 0 &&
+                atomic_fetch_add((atomic_ullong* volatile)(f_.v60 + 8),
                                  0xFFFFFFFFFFFFFFFFLL) == 0) {
               (*(void (**)(__int64))(*(_QWORD*)v31 + 16LL))(v31),
                   v21 = COERCE_AS(__typeof__(v21),
@@ -460,20 +455,20 @@ __int64 game_gameui_control_HelpGroup_CalcCenterPosition(__int64 a1,
                   v30 = COERCE_AS(__typeof__(v30),
                                   PSEUDO_REGISTER(float, "s2", "=w"));
             }
-            v33 = v61_.v61;
-            v32 = v61_.v62;
-            v65_.v65 = v63_.v63;
-            v65_.v66 = v63_.v64;
-            if (v61_.v62 != 0) {
-              atomic_fetch_add_explicit(
-                  (atomic_ullong* volatile)(v61_.v62 + 16), 1u,
-                  memory_order_relaxed);
+            v33 = f_.v61;
+            v32 = f_.v62;
+            f_.v65 = f_.v63;
+            f_.v66 = f_.v64;
+            if (f_.v62 != 0) {
+              atomic_fetch_add_explicit((atomic_ullong* volatile)(f_.v62 + 16),
+                                        1u, memory_order_relaxed);
             }
             v34 = *(_QWORD*)(a1 + 24);
             v35 = *(_QWORD*)(a1 + 32);
             if (v34 >= v35) {
               v39 = *(_QWORD*)(a1 + 16);
               v40 = v34 - v39;
+              __asm__("" : "+r"(v40));
               v41 = 1 - 0x5555555555555555LL * ((__int64)(v34 - v39) >> 4);
               if (v41 > 0x555555555555555LL) {
                 std_vector_throw_length_error(),
@@ -529,13 +524,13 @@ __int64 game_gameui_control_HelpGroup_CalcCenterPosition(__int64 a1,
               v30 = COERCE_AS(__typeof__(v30),
                               PSEUDO_REGISTER(float, "s2", "=w"));
               v46 = v45 + v40;
-              v47 = v65_.v65;
-              v48 = v65_.v66;
+              v47 = f_.v65;
+              v48 = f_.v66;
               v49 = v45 + 16 * v43;
               *(_QWORD*)(v46 + 16) = v33;
               *(_QWORD*)(v46 + 24) = v32;
-              v50 = *(_QWORD*)(a1 + 16);
-              v51 = *(_QWORD*)(a1 + 24);
+              v50 = *(volatile __int64*)(a1 + 16);
+              v51 = *(volatile __int64*)(a1 + 24);
               v38 = v46 + 48;
               *(float*)(v46 + 32) = v22;
               *(float*)(v46 + 36) = v24;
@@ -606,8 +601,8 @@ __int64 game_gameui_control_HelpGroup_CalcCenterPosition(__int64 a1,
               }
             }
             else {
-              v36 = v63_.v63;
-              v37 = v63_.v64;
+              v36 = f_.v63;
+              v37 = f_.v64;
               *(_QWORD*)(v34 + 16) = v33;
               *(_QWORD*)(v34 + 24) = v32;
               v38 = v34 + 48;
@@ -617,13 +612,13 @@ __int64 game_gameui_control_HelpGroup_CalcCenterPosition(__int64 a1,
               *(_QWORD*)v34 = v36;
               *(_QWORD*)(v34 + 8) = v37;
             }
-            result = v61_.v62;
+            result = f_.v62;
             *(_QWORD*)(a1 + 24) = v38;
             goto LABEL_67;
           }
           v18 = 5;
         }
-        ((__int64 (*)(__int64))(*v65_.v68)[v18])((__int64)v65_.v68),
+        ((__int64 (*)(__int64))(*f_.v68)[v18])((__int64)f_.v68),
             v21 =
                 COERCE_AS(__typeof__(v21), PSEUDO_REGISTER(float, "s0", "=w")),
             v23 =

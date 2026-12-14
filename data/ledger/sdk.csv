@@ -11894,7 +11894,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 2d9080,1528,verified,src/opus/celt/celt_encoder.c,run_prefilter
 2d9720,2444,verified,src/opus/celt/celt_encoder.c,transient_analysis
 2da160,944,verified,src/opus/celt/celt_encoder.c,compute_mdcts
-2dac20,688,disputed,src/opus/celt/celt_encoder_impl.c,celt_encoder_2dac20
+2dac20,6124,verified,src/opus/celt/celt_encoder_impl.c,celt_encoder_2dac20
 2dcae0,3152,verified,src/opus/celt/celt_encoder.c,tf_analysis
 2dd7a0,1404,verified,src/opus/celt/celt_encoder.c,alloc_trim_analysis
 2ddda0,144,disputed,src/opus/celt/celt_encoder.c,opus_custom_encoder_ctl

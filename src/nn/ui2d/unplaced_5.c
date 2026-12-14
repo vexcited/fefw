@@ -11,6 +11,44 @@ float nn_ui2d_58b2b0(__int64 a1, __int64 a2, __int64 a3, unsigned __int16 a4,
 __int64 memset_plt(__int64, int, unsigned __int64);
 __int64 nn_ui2d_58b5a0(__int64 result, float*);
 
+static __attribute__((always_inline)) float nn_fneg_s(float a) {
+  float r;
+  __asm__("fneg %s0, %s1" : "=w"(r) : "w"(a));
+  return r;
+}
+
+static __attribute__((always_inline)) float nn_fmul_s(float a, float b) {
+  float r;
+  __asm__("fmul %s0, %s1, %s2" : "=w"(r) : "w"(a), "w"(b));
+  return r;
+}
+
+static __attribute__((always_inline)) float nn_fnmul_s(float a, float b) {
+  float r;
+  __asm__("fnmul %s0, %s1, %s2" : "=w"(r) : "w"(a), "w"(b));
+  return r;
+}
+
+static __attribute__((always_inline)) float nn_fmadd_s(float a, float b,
+                                                       float acc) {
+  float r;
+  __asm__("fmadd %s0, %s1, %s2, %s3" : "=w"(r) : "w"(a), "w"(b), "w"(acc));
+  return r;
+}
+
+static __attribute__((always_inline)) float nn_fmls_s(float acc, float a,
+                                                      float b) {
+  __asm__("fmsub %s0, %s1, %s2, %s0" : "+w"(acc) : "w"(a), "w"(b));
+  return acc;
+}
+
+static __attribute__((always_inline)) float32x4_t nn_fadd_4s(float32x4_t a,
+                                                             float32x4_t b) {
+  float32x4_t r;
+  __asm__("fadd %0.4s, %1.4s, %2.4s" : "=w"(r) : "w"(a), "w"(b));
+  return r;
+}
+
 float nn_ui2d_58b2b0(__int64 a1, __int64 a2, __int64 a3, unsigned __int16 a4,
                      float* a5, float* a6)
 {
@@ -117,92 +155,68 @@ float nn_ui2d_58b2b0(__int64 a1, __int64 a2, __int64 a3, unsigned __int16 a4,
   LODWORD(v25) = HIDWORD(*(_QWORD*)(a2 + 96));
   LODWORD(v26) = *(_QWORD*)(a2 + 120);
   LODWORD(v27) = *(_QWORD*)(a2 + 104);
-  {
-    v28 = (float)-v24 * LANES128(v21).n128_f32[0];
-    __asm__ volatile("" ::"w"(v28));
-  }
+  v28 = nn_fmul_s(nn_fneg_s(v24), LANES128(v21).n128_f32[0]);
   LODWORD(v29) = HIDWORD(*(_QWORD*)(a2 + 112));
   LODWORD(v30) = *(_QWORD*)(a2 + 88);
-  {
-    v31 = (float)-v29 * LANES128(v20).n128_f32[0];
-    __asm__ volatile("" ::"w"(v31));
-  }
-  {
-    v32 = (float)-v25 * *(float*)&v22;
-    __asm__ volatile("" ::"w"(v32));
-  }
-  v33 = (float)((float)((float)((float)((float)(PSEUDO_UNFUSED(
-                                            vmuls_lane_f32(v24, v21, 2) *
-                                            *(float*)&v22)) +
-                                        (float)(vmuls_lane_f32(
-                                                    LANES128(v20).n128_f32[0],
-                                                    COERCE_AS(float32x2_t,
-                                                              LANES128(v21)
-                                                                  .n128_u64[0]),
-                                                    1) *
-                                                *((float*)&v22 + 2))) +
-                                (float)(vmuls_lane_f32(
-                                            LANES128(v21).n128_f32[0], v20, 2) *
-                                        *((float*)&v22 + 1))) +
-                        (float)(v32 * LANES128(v20).n128_f32[2])) +
-                (float)(v28 * *((float*)&v22 + 2))) +
-        (float)(v31 * LANES128(v21).n128_f32[2]);
+  v31 = nn_fmul_s(nn_fneg_s(v29), LANES128(v20).n128_f32[0]);
+  v32 = nn_fmul_s(nn_fneg_s(v25), *(float*)&v22);
+  v33 = nn_fmadd_s(
+      v31, LANES128(v21).n128_f32[2],
+      nn_fmadd_s(
+          v28, *((float*)&v22 + 2),
+          nn_fmadd_s(
+              v32, LANES128(v20).n128_f32[2],
+              nn_fmadd_s(
+                  vmuls_lane_f32(LANES128(v21).n128_f32[0], v20, 2),
+                  *((float*)&v22 + 1),
+                  nn_fmadd_s(
+                      vmuls_lane_f32(
+                          LANES128(v20).n128_f32[0],
+                          COERCE_AS(float32x2_t, LANES128(v21).n128_u64[0]), 1),
+                      *((float*)&v22 + 2),
+                      nn_fmul_s(vmuls_lane_f32(v24, v21, 2),
+                                *(float*)&v22))))));
   if (v33 != 0x0.0p+0f) {
     v23 = 0x1.0000000000000p+0f / v33;
   }
-  {
-    v34 = -(float)(v26 * LANES128(v21).n128_f32[0]);
-    __asm__ volatile("" ::"w"(v34));
-  }
-  v35 = (float)(v25 * v26) - (float)(PSEUDO_UNFUSED(v27 * v29));
-  v36 = (float)(v29 * v30) - (float)(PSEUDO_UNFUSED(v26 * v24));
-  v37 = (float)(v24 * v27) - (float)(PSEUDO_UNFUSED(v30 * v25));
-  v38 = (float)(LANES128(v20).n128_f32[0] * v26) -
-        (float)(PSEUDO_UNFUSED(v30 * *(float*)&v22));
-  {
-    v39 = v34 + (float)(*(float*)&v22 * v27);
-    __asm__ volatile("" ::"w"(v39));
-  }
-  {
-    v40 = v28 + (float)(LANES128(v20).n128_f32[0] * v25);
-    __asm__ volatile("" ::"w"(v40));
-  }
+  v34 = nn_fnmul_s(v26, LANES128(v21).n128_f32[0]);
+  v35 = nn_fmadd_s(v25, v26, nn_fnmul_s(v27, v29));
+  v36 = nn_fmadd_s(v29, v30, nn_fnmul_s(v26, v24));
+  v37 = nn_fmadd_s(v24, v27, nn_fnmul_s(v30, v25));
+  v38 = nn_fmadd_s(LANES128(v20).n128_f32[0], v26,
+                   nn_fnmul_s(v30, *(float*)&v22));
+  v39 = nn_fmadd_s(*(float*)&v22, v27, v34);
+  v40 = nn_fmadd_s(LANES128(v20).n128_f32[0], v25, v28);
   {
     v41 = *(float32x4_t*)(a2 + 160);
     __asm__ volatile("" ::"w"(v41));
   }
-  v42 = (float)(LANES128(v21).n128_f32[0] * v30) -
-        (float)(PSEUDO_UNFUSED(v27 * LANES128(v20).n128_f32[0]));
-  {
-    v43 = v32 + (float)(LANES128(v21).n128_f32[0] * v29);
-    __asm__ volatile("" ::"w"(v43));
-  }
-  v44 = v36 * v23;
-  v45 = v38 * v23;
-  {
-    v46 = (float)(v31 + (float)(*(float*)&v22 * v24)) * v23;
-    __asm__ volatile("" ::"w"(v46));
-  }
-  v47 = v35 * v23;
-  v48 = v39 * v23;
-  v49 = v40 * v23;
-  v50 = v37 * v23;
-  v51 = v43 * v23;
-  v52 = v42 * v23;
+  v42 = nn_fmadd_s(LANES128(v21).n128_f32[0], v30,
+                   nn_fnmul_s(v27, LANES128(v20).n128_f32[0]));
+  v43 = nn_fmadd_s(LANES128(v21).n128_f32[0], v29, v32);
+  v44 = nn_fmul_s(v36, v23);
+  v45 = nn_fmul_s(v38, v23);
+  v46 = nn_fmul_s(nn_fmadd_s(*(float*)&v22, v24, v31), v23);
+  v47 = nn_fmul_s(v35, v23);
+  v48 = nn_fmul_s(v39, v23);
+  v49 = nn_fmul_s(v40, v23);
+  v50 = nn_fmul_s(v37, v23);
+  v51 = nn_fmul_s(v43, v23);
+  v52 = nn_fmul_s(v42, v23);
   LANES128(v53).n128_u64[0] = 0;
   LANES128(v53).n128_u32[2] = 0;
-  LANES128(v21).n128_f32[0] =
-      (float)((float)-(float)(PSEUDO_UNFUSED(LANES128(v21).n128_f32[3] * v44)) -
-              (float)(v47 * LANES128(v20).n128_f32[3])) -
-      (float)(v50 * *((float*)&v22 + 3));
-  v54 =
-      (float)((float)-(float)(PSEUDO_UNFUSED(LANES128(v21).n128_f32[3] * v45)) -
-              (float)(v48 * LANES128(v20).n128_f32[3])) -
-      (float)(v52 * *((float*)&v22 + 3));
-  v55 =
-      (float)((float)-(float)(PSEUDO_UNFUSED(LANES128(v21).n128_f32[3] * v46)) -
-              (float)(v51 * LANES128(v20).n128_f32[3])) -
-      (float)(v49 * *((float*)&v22 + 3));
+  LANES128(v21).n128_f32[0] = nn_fmls_s(
+      nn_fmls_s(nn_fnmul_s(LANES128(v21).n128_f32[3], v44), v47,
+                LANES128(v20).n128_f32[3]),
+      v50, *((float*)&v22 + 3));
+  v54 = nn_fmls_s(
+      nn_fmls_s(nn_fnmul_s(LANES128(v21).n128_f32[3], v45), v48,
+                LANES128(v20).n128_f32[3]),
+      v52, *((float*)&v22 + 3));
+  v55 = nn_fmls_s(
+      nn_fmls_s(nn_fnmul_s(LANES128(v21).n128_f32[3], v46), v51,
+                LANES128(v20).n128_f32[3]),
+      v49, *((float*)&v22 + 3));
   {
     v56 = *(float32x4_t*)(a2 + 128);
     __asm__ volatile("" ::"w"(v56));
@@ -219,15 +233,15 @@ float nn_ui2d_58b2b0(__int64 a1, __int64 a2, __int64 a3, unsigned __int16 a4,
   *(float32x4_t*)(v12 + 128) = v56;
   *(float32x4_t*)(v12 + 144) = v57;
   LANES128(v59).n128_f32[3] = v55;
-  v60 = vaddq_f32(v53, vfmaq_n_f32(vfmaq_n_f32(v58, v57, v44), v41, v50));
+  v60 = nn_fadd_4s(v53, vfmaq_n_f32(vfmaq_n_f32(v58, v57, v44), v41, v50));
   v61 = vfmaq_n_f32(vmulq_n_f32(v56, v48), v57, v45);
   LANES128(v62).n128_u64[0] = 0;
   LANES128(v62).n128_u32[2] = 0;
   *(float32x4_t*)(v12 + 160) = v41;
   *(float32x4_t*)(v12 + 176) = v60;
   LANES128(v62).n128_f32[3] = v54;
-  *(float32x4_t*)(v12 + 192) = vaddq_f32(v62, vfmaq_n_f32(v61, v41, v52));
-  *(float32x4_t*)(v12 + 208) = vaddq_f32(
+  *(float32x4_t*)(v12 + 192) = nn_fadd_4s(v62, vfmaq_n_f32(v61, v41, v52));
+  *(float32x4_t*)(v12 + 208) = nn_fadd_4s(
       v59, vfmaq_n_f32(vfmaq_n_f32(vmulq_n_f32(v56, v51), v57, v46), v41, v49));
   v63 = *(_OWORD*)(a2 + 80);
   v64 = *(_OWORD*)(a2 + 96);
@@ -259,11 +273,8 @@ float nn_ui2d_58b2b0(__int64 a1, __int64 a2, __int64 a3, unsigned __int16 a4,
           (void*)(var4), v68),
           result =
               COERCE_AS(__typeof__(result), PSEUDO_REGISTER(float, "s0", "=w"));
-      LOWORD(v70) = var4[0];
-      v71 = (float)v70;
-      *(float*)(v12 + 496) = v71;
-      LOWORD(v71) = WORD1(var4[0]);
-      result = (float)LODWORD(v71);
+      *(float*)(v12 + 496) = (float)*(unsigned __int16*)var4;
+      result = (float)*((unsigned __int16*)var4 + 1);
       *(float*)(v12 + 500) = result;
       {
         v67 = *(_DWORD*)(a1 + 20);
@@ -285,11 +296,8 @@ float nn_ui2d_58b2b0(__int64 a1, __int64 a2, __int64 a3, unsigned __int16 a4,
             v73 + 32))((void*)(var4), v72),
             result = COERCE_AS(__typeof__(result),
                                PSEUDO_REGISTER(float, "s0", "=w"));
-        LOWORD(v74) = var4[0];
-        v75 = (float)v74;
-        *(float*)(v12 + 512) = v75;
-        LOWORD(v75) = WORD1(var4[0]);
-        result = (float)LODWORD(v75);
+        *(float*)(v12 + 512) = (float)*(unsigned __int16*)var4;
+        result = (float)*((unsigned __int16*)var4 + 1);
         *(float*)(v12 + 516) = result;
         {
           v67 = *(_DWORD*)(a1 + 20);
@@ -311,11 +319,8 @@ float nn_ui2d_58b2b0(__int64 a1, __int64 a2, __int64 a3, unsigned __int16 a4,
               v77 + 32))((void*)(var4), v76),
               result = COERCE_AS(__typeof__(result),
                                  PSEUDO_REGISTER(float, "s0", "=w"));
-          LOWORD(v78) = var4[0];
-          v79 = (float)v78;
-          *(float*)(v12 + 528) = v79;
-          LOWORD(v79) = WORD1(var4[0]);
-          result = (float)LODWORD(v79);
+          *(float*)(v12 + 528) = (float)*(unsigned __int16*)var4;
+          result = (float)*((unsigned __int16*)var4 + 1);
           *(float*)(v12 + 532) = result;
         }
       }

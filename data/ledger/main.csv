@@ -11587,7 +11587,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 335060,232,verified,src/physx/source/lowleveldynamics/src/DyFeatherstoneArticulation.cpp,_ZN5physx7PxArrayINS_2Dy25ArticulationInternalLimitENS_21PxReflectionAllocatorIS2_EEE8recreateEj
 335160,360,verified,src/physx/source/lowleveldynamics/src/DyFeatherstoneArticulation.cpp,_ZN5physx7PxArrayINS_2Dy36ArticulationInternalTendonConstraintENS_21PxReflectionAllocatorIS2_EEE8recreateEj
 3352e0,384,verified,src/physx/source/lowleveldynamics/src/DyFeatherstoneArticulation.cpp,_ZN5physx7PxArrayINS_22PxSolverConstraintDescENS_21PxReflectionAllocatorIS1_EEE15growAndPushBackERKS1_
-335480,760,disputed,src/game/unnamed/f000_0.c,GameHr_335480
+335480,760,verified,src/game/unnamed/f000_0.c,GameHr_335480
 335780,640,verified,src/game/unnamed/b002_1.c,GameHr_335780
 335a20,420,verified,src/physx/source/lowleveldynamics/src/DyFeatherstoneInverseDynamic.cpp,_ZN5physx2Dy24FeatherstoneArticulation17computeZAForceInvERNS0_16ArticulationDataERNS0_11ScratchDataE
 335be0,428,verified,src/physx/source/lowleveldynamics/src/DyFeatherstoneInverseDynamic.cpp,_ZN5physx2Dy24FeatherstoneArticulation27initCompositeSpatialInertiaERNS0_16ArticulationDataEPNS0_13SpatialMatrixE
@@ -16075,7 +16075,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 58a8a0,460,verified,src/nn/ui2d/material.c,Material_58a8a0
 58aa70,504,verified,src/game/unnamed/b003_0.c,GameHr_58aa70
 58ac80,1564,verified,src/game/unnamed/b003_0.c,GameHr_58ac80
-58b2b0,744,disputed,src/nn/ui2d/unplaced_5.c,nn_ui2d_58b2b0
+58b2b0,744,verified,src/nn/ui2d/unplaced_5.c,nn_ui2d_58b2b0
 58b5a0,408,verified,src/nn/ui2d/unplaced_6.c,nn_ui2d_58b5a0
 58b740,1624,verified,src/nn/ui2d/unplaced_4.c,nn_ui2d_58b740
 58bda0,1004,verified,src/game/unnamed/b003_0.c,GameHr_58bda0
@@ -18576,7 +18576,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 668c50,88,verified,src/game/templates/smart_pointer.cpp,_ZNSt3__110shared_ptrIN4game11UnrecoveredILj0EEEED2B8nn210108Ev
 668cc0,168,verified,src/game/unnamed/b004_2.c,GameHr_668cc0
 668d80,4104,verified,src/game/templates/unplaced_6.c,game_templates_668d80
-669da0,748,disputed,src/game/unnamed/b004_2.c,GameHr_669da0
+669da0,816,verified,src/game/unnamed/b004_2.c,GameHr_669da0
 66a180,2296,verified,src/scene/scenes/d_game.c,D_Game_66a180
 66aae0,328,verified,src/game/templates/unplaced_5.c,game_templates_66aae0
 66ac50,184,verified,src/game/unnamed/b004_3.c,GameHr_66ac50
@@ -19998,7 +19998,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 726460,448,verified,src/game/unnamed/b005_0.c,GameHr_726460
 726630,48,verified,src/game/unnamed/b005_0.c,GameHr_726630
 726660,52,verified,src/game/unnamed/b005_0.c,GameHr_726660
-7266a0,228,disputed,src/game/unnamed/f000_0.c,GameHr_7266a0
+7266a0,228,verified,src/game/unnamed/f000_0.c,GameHr_7266a0
 726790,100,verified,src/game/unnamed/b005_0.c,GameHr_726790
 726800,80,verified,src/game/unnamed/b005_0.c,GameHr_726800
 726850,264,verified,src/game/map/unplaced.c,game_map_726850
@@ -70072,7 +70072,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1606250,2532,verified,src/game/gameui/unit_info_menu_item.c,UnitInfoMenuItem_1606250
 1606c80,128,verified,src/game/gameui/unit_info_menu_item.c,UnitInfoMenuItem_1606c80
 1606d00,552,verified,src/game/gameui/unit_info_menu_item.c,UnitInfoMenuItem_Unknown2
-1606f40,740,disputed,src/game/gameui/control/help_group.c,game_gameui_control_HelpGroup_CalcCenterPosition
+1606f40,1128,verified,src/game/gameui/control/help_group.c,game_gameui_control_HelpGroup_CalcCenterPosition
 16073d0,148,verified,src/game/unplaced_7.c,game_16073d0
 1607480,360,verified,src/game/menu/anonymous/proc_unit_info_full.c,ProcUnitInfoFull_1607480
 1607600,632,verified,src/game/menu/anonymous/proc_unit_info_full.c,ProcUnitInfoFull_1607600
@@ -71774,7 +71774,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 166c210,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::menu::ItemDiscardDialog::CreateBind(game::ProcInst*, game::Unit const*, int, std::__1::function<int ()> const&)::$_2, void ()>::target_type()"
 166c220,444,verified,src/game/menu/unplaced_14.c,game_menu_166c220
 166c3e0,424,verified,src/game/unnamed/b021_2.c,GameHr_166c3e0
-166c590,688,disputed,src/game/menu/compare_info.c,game_menu_CompareInfo_Build
+166c590,732,verified,src/game/menu/compare_info.c,game_menu_CompareInfo_Build
 166c870,424,verified,src/game/unnamed/b021_2.c,GameHr_166c870
 166ca20,204,verified,src/game/menu/compare_info_create.c,CompareInfoCreate_Unknown28
 166caf0,124,verified,src/game/menu/compare_info.c,CompareInfo_DeletingDestructor
