@@ -1570,7 +1570,8 @@ struct HubFastTravelDataArray : DataArray<HubFastTravelData> {
 
       std::sprintf(text, "拠点_%s_%s_%s", key.text, row->name_20,
         row->name_30);
-      *row->state = std::string(text);
+      const std::string value(text);
+      *row->state = value;
     }
   }
 };
@@ -4200,7 +4201,9 @@ class ConditionMap;
 struct AssetTableCondition {
   AssetTableCondition() = default;
   [[gnu::noinline]] AssetTableCondition(const AssetTableCondition&) = default;
+  AssetTableCondition(AssetTableCondition&&) noexcept = default;
   AssetTableCondition& operator=(const AssetTableCondition&) = default;
+  AssetTableCondition& operator=(AssetTableCondition&&) noexcept = default;
   [[gnu::noinline]] ~AssetTableCondition() = default;
 
   using Match = bool (AssetTableCondition::*)(const ConditionMap&) const;

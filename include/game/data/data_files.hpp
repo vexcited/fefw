@@ -1498,22 +1498,35 @@ inline void AssetTableData::Build() {
       continue;
     }
 
-    AssetTableCondition condition;
+    union LocalCondition {
+      AssetTableCondition value;
+
+      [[gnu::always_inline]] LocalCondition() : value() {}
+
+      [[gnu::always_inline]] ~LocalCondition() {
+        value.excluded_keys.~unordered_map();
+        value.required_keys.~unordered_map();
+        value.excluded.~vector();
+        value.required.~vector();
+      }
+    };
+
+    LocalCondition condition;
 
     for (const char* name : std::span(names.names, names.count)) {
       if (name[0] == '!') {
         const HashedString key(name + 1);
-        condition.excluded.push_back(key);
-        condition.excluded_keys.emplace(key, key);
+        condition.value.excluded.push_back(key);
+        condition.value.excluded_keys.emplace(key, key);
       }
       else {
         const HashedString key(name);
-        condition.required.push_back(key);
-        condition.required_keys.emplace(key, key);
+        condition.value.required.push_back(key);
+        condition.value.required_keys.emplace(key, key);
       }
     }
 
-    state->conditions.push_back(condition);
+    state->conditions.push_back(condition.value);
   }
 
   const size_t count = state->conditions.size();
