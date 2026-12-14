@@ -676,9 +676,9 @@ fff0,88,verified,src/movie/detail/movie_video_decoder_event_manager.cpp,_ZN5movi
 20480,1768,disputed,src/opus/celt/bands_impl2.c,quant_all_bands
 21840,4264,verified,src/opus/celt/bands_impl2.c,bands_21840
 22960,2228,verified,src/opus/celt/bands.c,quant_band_stereo
-23220,156,disputed,src/opus/celt/unplaced_9.c,opus_celt_23220
+23220,692,verified,src/opus/celt/bands.c,deinterleave_hadamard
 23500,1732,verified,src/opus/celt/bands.c,quant_partition
-23ce0,564,disputed,src/movie/unnamed/p000_0.c,MovieHr_23ce0
+23ce0,692,verified,src/opus/celt/bands.c,interleave_hadamard
 23fc0,2592,verified,src/opus/celt/bands.c,compute_theta
 24d60,120,verified,src/opus/celt/celt.c,resampling_factor
 24de0,1192,verified,src/opus/celt/celt_impl2.c,comb_filter
@@ -807,7 +807,7 @@ fff0,88,verified,src/movie/detail/movie_video_decoder_event_manager.cpp,_ZN5movi
 52610,420,verified,src/opus/silk/unplaced_2.c,opus_silk_52610
 527c0,16,verified,src/opus/silk/enc_API.c,silk_Get_Encoder_Size
 527d0,268,verified,src/opus/silk/enc_API.c,silk_InitEncoder
-528e0,420,disputed,src/opus/silk/unplaced_5.c,opus_silk_528e0
+528e0,5320,verified,src/opus/silk/enc_API.c,silk_Encode
 54020,992,verified,src/opus/silk/encode_indices.c,silk_encode_indices
 55b60,408,verified,src/opus/silk/gain_quant.c,silk_gains_quant
 55d00,228,verified,src/opus/silk/gain_quant.c,silk_gains_dequant
@@ -847,7 +847,7 @@ fff0,88,verified,src/movie/detail/movie_video_decoder_event_manager.cpp,_ZN5movi
 5aff0,104,verified,src/opus/silk/fixed/LTP_scale_ctrl_FIX.c,silk_LTP_scale_ctrl_FIX
 5b060,252,verified,src/opus/silk/fixed/unplaced_2.c,opus_silk_fixed_5b060
 5b160,76,verified,src/opus/silk/fixed/autocorr_FIX.c,silk_autocorr
-5b1c0,5980,disputed,src/opus/silk/fixed/unplaced_2.c,opus_silk_fixed_5b1c0
+5b1c0,6956,verified,src/opus/silk/fixed/burg_modified_FIX.c,silk_burg_modified_c
 5cf80,512,verified,src/opus/silk/fixed/unplaced_2.c,opus_silk_fixed_5cf80
 5d1c0,2996,verified,src/movie/unnamed/p000_0.c,MovieHr_5d1c0
 5dde0,180,verified,src/opus/silk/fixed/encode_frame_FIX.c,silk_encode_do_VAD_FIX
@@ -858,7 +858,7 @@ fff0,88,verified,src/movie/detail/movie_video_decoder_event_manager.cpp,_ZN5movi
 5fa60,1112,verified,src/opus/silk/fixed/unplaced_2.c,opus_silk_fixed_5fa60
 5ff80,452,verified,src/opus/silk/fixed/unplaced_5.c,opus_silk_fixed_5ff80
 60180,592,verified,src/opus/silk/fixed/unplaced_2.c,opus_silk_fixed_60180
-61860,2000,verified,src/opus/silk/fixed/pitch_analysis_core_FIX_impl2.c,silk_pitch_analysis_core
+61860,4380,verified,src/opus/silk/fixed/pitch_analysis_core_FIX.c,silk_pitch_analysis_core
 63520,980,disputed,src/opus/silk/fixed/pitch_analysis_core_FIX_impl2.c,silk_P_Ana_calc_corr_st3
 63aa0,1236,disputed,src/opus/silk/fixed/pitch_analysis_core_FIX.c,silk_P_Ana_calc_energy_st3
 64260,796,verified,src/opus/silk/fixed/process_gains_FIX.c,silk_process_gains_FIX
@@ -898,7 +898,7 @@ fff0,88,verified,src/movie/detail/movie_video_decoder_event_manager.cpp,_ZN5movi
 694e0,10204,verified,src/opus/src/unplaced_6.c,opus_src_694e0
 6c310,112,verified,src/opus/src/opus_encoder.c,user_bitrate_to_bitrate
 6c380,120,verified,src/opus/src/opus_encoder.c,gen_toc
-6c400,800,disputed,src/opus/src/unplaced_3.c,opus_src_6c400
+6c400,800,verified,src/opus/src/opus_encoder.c,encode_multiframe_packet
 6c740,136,verified,src/opus/src/opus_encoder.c,compute_redundancy_bytes
 6c7d0,192,verified,src/opus/src/opus_encoder.c,hp_cutoff
 6c8a0,572,verified,src/opus/src/opus_encoder_impl2.c,opus_encoder_6c8a0
