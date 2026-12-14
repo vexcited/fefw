@@ -20239,7 +20239,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 731180,812,verified,src/game/map/cursor.c,Cursor_731180
 7317c0,472,verified,src/game/map/cursor.c,Cursor_7317c0
 7319a0,456,verified,src/game/map/cursor.c,Cursor_7319a0
-731b80,6464,verified,src/game/map/cursor.c,game_map_Cursor_Impl_Tick
+731b80,7576,verified,src/game/map/cursor.c,game_map_Cursor_Impl_Tick
 7339d0,124,verified,src/game/map/cursor.c,Cursor_7339d0
 733a50,4,verified,src/game/map/cursor.cpp,_ZN4game3map6Cursor6OnBindEv
 733a60,4,verified,src/game/map/cursor.cpp,_ZThn32_N4game3map6Cursor6OnBindEv
@@ -31207,7 +31207,7 @@ a4d510,508,verified,src/task/registration_impl.c,Registration_a4d510
 a4d720,764,verified,src/task/registration_impl.c,Registration_a4d720
 a4da40,220,verified,src/task/registration_impl.c,Registration_a4da40
 a4db40,132,verified,src/task/registration_impl.c,Registration_a4db40
-a4dbe0,4868,verified,src/task/unplaced_8.c,task_a4dbe0
+a4dbe0,6740,verified,src/task/unplaced_8.c,task_a4dbe0
 a4f6c0,264,verified,src/task/registration_impl.c,Registration_a4f6c0
 a4f800,568,verified,src/task/registration_impl.c,Registration_a4f800
 a4fa80,248,verified,src/task/registration_impl.c,Registration_a4fa80
@@ -46341,7 +46341,7 @@ f25050,712,verified,src/game/map/deploy_data.c,DeployData_f25050
 f25320,900,verified,src/game/map/deploy_data.c,game_map_DeployData_TargetEnumerateSubTarget
 f256b0,176,verified,src/game/map/deploy_data.c,DeployData_f256b0
 f25920,312,verified,src/game/map/deploy_data.c,DeployData_f25920
-f25a60,9696,verified,src/game/map/deploy_data.c,DeployData_f25a60
+f25a60,11416,verified,src/game/map/deploy_data.c,DeployData_f25a60
 f28c20,300,verified,src/game/templates/vector.cpp,_ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj8EEEEENS_9allocatorIS5_EEE9push_backB8nn210108EOS5_
 f28d60,16,verified,src/game/templates/shared_ptr.cpp,_ZNSt3__120__shared_ptr_emplaceIN4game3map10TargetListENS_9allocatorIS3_EEED2Ev
 f28d70,92,verified,src/game/templates/shared_ptr.cpp,_ZNSt3__120__shared_ptr_emplaceIN4game3map10TargetListENS_9allocatorIS3_EEED0Ev
@@ -81106,7 +81106,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 182c180,16,verified,src/game/map/map_unit_info_detail.cpp,_ZN4game3map17MapUnitInfoDetail9Unknown51Ev
 182c190,84,verified,src/game/map/map_unit_info_detail.cpp,_ZN4game3map17MapUnitInfoDetail9Unknown57ERNSt3__16vectorIlNS2_9allocatorIlEEEE
 182c200,2784,verified,src/game/map/map_unit_info_detail.c,MapUnitInfoDetail_Unknown85
-182cf20,3700,verified,src/game/map/map_unit_info_detail.c,MapUnitInfoDetail_182cf20
+182cf20,4372,verified,src/game/map/map_unit_info_detail.c,MapUnitInfoDetail_182cf20
 182e420,336,verified,src/game/map/map_unit_info_detail.c,MapUnitInfoDetail_Unknown92
 182e580,1276,verified,src/game/map/map_unit_info_detail.c,MapUnitInfoDetail_182e580
 182ebe0,860,verified,src/game/map/map_unit_info_detail.c,MapUnitInfoDetail_182ebe0
@@ -85468,7 +85468,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 190e4c0,320,verified,src/game/templates/deque.cpp,_ZNSt3__114__split_bufferIPPN4game11UnrecoveredILj56EEENS_9allocatorIS5_EEE12emplace_backIJRS5_EEEvDpOT_
 190e620,372,verified,src/cspine/spine_model.c,SpineModel_190e620
 190e7b0,196,verified,src/game/unnamed/b026_0.c,GameHr_190e7b0
-190e8c0,9992,verified,src/cspine/unplaced_4.c,cspine_190e8c0
+190e8c0,10900,verified,src/cspine/unplaced_4.c,cspine_190e8c0
 1911530,948,verified,src/cspine/unplaced_2.c,cspine_1911530
 19119d0,304,verified,src/cspine/spine_model.c,SpineModel_19119d0
 1911b00,1936,verified,src/cspine/spine_model.c,SpineModel_1911b00
@@ -87652,7 +87652,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 19b1170,144,verified,src/game/unplaced_19.c,game_19b1170
 19b1230,220,verified,src/game/unnamed/b026_2.c,GameHr_19b1230
 19b1330,6456,verified,src/game/unplaced_15.c,game_19b1330
-19b2e40,4752,verified,src/game/unplaced_15.c,game_19b2e40
+19b2e40,5804,verified,src/game/unplaced_15.c,game_19b2e40
 19b4720,80,verified,src/game/unnamed/b026_2.c,GameHr_19b4720
 19b4770,16,verified,src/game/templates/shared_ptr.cpp,_ZNSt3__120__shared_ptr_emplaceIN4game12_GLOBAL__N_116ProcWarRecordSeq10RecordDataENS_9allocatorIS4_EEED2Ev
 19b4780,92,verified,src/game/templates/shared_ptr.cpp,_ZNSt3__120__shared_ptr_emplaceIN4game12_GLOBAL__N_116ProcWarRecordSeq10RecordDataENS_9allocatorIS4_EEED0Ev
