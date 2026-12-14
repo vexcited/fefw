@@ -33,7 +33,7 @@ enum CurveType : uint32_t {
   kCurveCosine,
 };
 
-constexpr float kPi = 3.14159f;
+constexpr float kPi = 3.141592f;
 constexpr float kFrameMs = 16.667f;
 
 uint32_t calcCrc32(const char* str, uint32_t length);

@@ -182,11 +182,17 @@ float calcCurve(CurveType type, float from, float to, float frame,
         / (frames * frames);
     }
 
-    case kCurveBounceFast:
-    case kCurveBounceFast2: {
+    case kCurveBounceFast: {
       float angle = frame * frame / frames * kPi * 4.0f
         / (frames * 15.0f / 100.0f);
       return to - diff * nn::util::CosEst(angle) * rest * rest
+        / (frames * frames);
+    }
+
+    case kCurveBounceFast2: {
+      float angle = frame * frame / frames * kPi * 4.0f
+        / (frames * 15.0f / 100.0f);
+      return to - diff * nn::util::CosEst(angle) * frame * frame
         / (frames * frames);
     }
 
@@ -229,7 +235,7 @@ float calcCurve(CurveType type, float from, float to, float frame,
     }
 
     case kCurveCosine: {
-      float angle = frame * 180.0f / frames * kPi / 180.0f;
+      float angle = frame * 180.0f / frames * nn::util::FloatPi / 180.0f;
       return from + diff * 0.5f + diff * 0.5f * -nn::util::CosEst(angle);
     }
 
