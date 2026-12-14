@@ -43,7 +43,7 @@ __int64 CudaDriverRoutine_1a2910(__int64);
 __int64 CudaDriverRoutine_1a2c70(__int64);
 __int64 CudaDriverRoutine_1a40e0(__int64 result);
 __int64 CudaDriverRoutine_1d87a0(__int64*);
-__int64 CudaDriverRoutine_1db1b0(__int64);
+unsigned __int128 CudaDriverRoutine_1db1b0(__int64);
 __int64 CudaDriverRoutine_1dbb80(__int64 result, __int64);
 __int64 CudaDriverRoutine_1dc000(__int64);
 __int64 CudaDriverRoutine_1e9390(__int64 result);
@@ -3101,7 +3101,8 @@ __int64 nvidia_10ef20(__int64 result, __int64 a2)
       do {
         v7 = *(_DWORD*)((char*)((_UNKNOWN*)0x112CLL) + (_QWORD)v5);
         v11 = 0;
-        if (v7 != 1 || ((result = CudaDriverRoutine_1db1b0(v2)) &
+        if (v7 != 1 || ((result = (unsigned __int64)CudaDriverRoutine_1db1b0(
+                             v2)) &
                         0x700000000LL) != 0x100000000LL) {
           result = ((__int64 (*)(__int64))CudaDriverRoutine_1dc850_1dc850)(v2),
           v10 = COERCE_AS(__typeof__(v10),
@@ -3130,8 +3131,9 @@ __int64 nvidia_10ef20(__int64 result, __int64 a2)
                   v9 = v11;
                   if (!cuda_driver_predicates_9ac80(*v4) ||
                       *((_BYTE*)&CudaDriverRoutine_4710 + (_QWORD)v5) != 0 ||
-                      v9 != 0 && (CudaDriverRoutine_1db1b0(v9),
-                                  (v10 & 0x40000) != 0) ||
+                      (v9 != 0 &&
+                       ((unsigned __int64)(CudaDriverRoutine_1db1b0(v9) >> 64) &
+                        0x40000) != 0) ||
                       *(_DWORD*)(v8 + 21864) != 0) {
                     result = CudaDriverStub_1db190(&v11),
                     v10 = COERCE_AS(
@@ -3156,8 +3158,8 @@ __int64 nvidia_10ef20(__int64 result, __int64 a2)
       v6 = CudaDriverData_1422118;
       do {
         if (*(_DWORD*)((char*)((_UNKNOWN*)0x112CLL) + (_QWORD)v6) != 1 ||
-            ((result = CudaDriverRoutine_1db1b0(v2)) & 0x700000000LL) !=
-                0x100000000LL) {
+            ((result = (unsigned __int64)CudaDriverRoutine_1db1b0(v2)) &
+             0x700000000LL) != 0x100000000LL) {
           result = ((__int64 (*)(__int64))CudaDriverRoutine_1dc850_1dc850)(v2),
           v10 = COERCE_AS(__typeof__(v10),
                           PSEUDO_REGISTER(unsigned long long, "x1", "=r"));

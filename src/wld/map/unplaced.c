@@ -2046,7 +2046,7 @@ __int64 wld_map_c23d20(__int64 a1, __int64 a2, unsigned __int64 a3)
     else {
       v21 = 0;
     }
-    v22 = v21 + 8 * v20;
+    volatile __int64 v22_s = v21 + 8 * v20;
     v23 = (unsigned __int64)v13 - v15;
     v24 = (__int64)&v16[v21 + -8 * v17];
     *(_QWORD*)&v16[v21] = v6;
@@ -2054,7 +2054,7 @@ __int64 wld_map_c23d20(__int64 a1, __int64 a2, unsigned __int64 a3)
     memcpy_alt1(v24, v15, v23);
     *(_QWORD*)(a1 + 88) = v24;
     *(_QWORD*)(a1 + 96) = v14;
-    *(_QWORD*)(a1 + 104) = v22;
+    *(_QWORD*)(a1 + 104) = v22_s;
     if (v15 != 0) {
       v25 = 128;
       if (*(_QWORD*)(*(_QWORD*)fw_memory_g_heap_manager_ptr + 200LL) == 0) {

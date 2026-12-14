@@ -632,7 +632,7 @@ ffe0,36,verified,src/nn/crypto/detail/sha3_impl.cpp,_ZNK2nn6crypto6detail8Sha3Im
 4b1e0,320,verified,src/libjpeg-turbo-nx/jdmerge.c,_ZL24h2v1_merged_upsample_565P22jpeg_decompress_structPPPhjS2_
 4b320,204,verified,src/libjpeg-turbo-nx/jdphuff.c,jinit_phuff_decoder
 4b400,1000,verified,src/libjpeg-turbo-nx/jdphuff_impl.c,start_pass_phuff_decoder
-4b820,648,disputed,src/libjpeg-turbo-nx/unplaced.c,libjpegturbonx_4b820
+4b820,672,verified,src/libjpeg-turbo-nx/unplaced.c,libjpegturbonx_4b820
 4bae0,728,verified,src/libjpeg-turbo-nx/unplaced.c,libjpegturbonx_4bae0
 4bde0,408,verified,src/libjpeg-turbo-nx/unplaced.c,libjpegturbonx_4bde0
 4bfa0,1300,verified,src/libjpeg-turbo-nx/unplaced.c,libjpegturbonx_4bfa0

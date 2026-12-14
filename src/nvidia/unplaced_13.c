@@ -1760,7 +1760,9 @@ LABEL_15:
       goto LABEL_18;
     }
     v24 = a1[10];
-    memset(&f_.v32[2], 0, 336);
+    for (int zi = 2; zi < 44; ++zi) {
+      f_.v32[zi] = 0;
+    }
     v25 = (((unsigned __int64)(unsigned int)(v19 - 1) + 20) / v19 * v19) << 12;
     DWORDn(f_.v32[43], sizeof(f_.v32[43]) / 4 - 1) = -1;
     if ((CudaDriverData_1436502 & 1) != 0) {
@@ -1771,16 +1773,20 @@ LABEL_15:
     }
     f_.v32[0] = v26;
     f_.v32[1] = 0x400040000LL;
-    memset(&f_.v32[44], 0, 32);
+    for (int zi = 44; zi < 48; ++zi) {
+      f_.v32[zi] = 0;
+    }
     v14 = cuda_driver_1da1b0(v24, f_.v32, v25, (_QWORD*)(v7 + 32));
     if (v14 == 0) {
       v27 = CudaDriverStub_1dbab0(*(_QWORD*)(v7 + 32));
       memset_plt_alt2(v27, 0, v25);
-      v28 = a2[2];
-      v29 = a2[3];
       f_.v38 = 0;
       f_.v36 = 0;
-      memset(f_.v39, 0, sizeof(f_.v39));
+      for (int zi = 0; zi < 11; ++zi) {
+        f_.v39[zi] = 0;
+      }
+      v28 = a2[2];
+      v29 = a2[3];
       f_.v43 = (__typeof__(f_.v43)){0};
       f_.v44 = (__typeof__(f_.v44)){0};
       f_.v34 = 0x10000;

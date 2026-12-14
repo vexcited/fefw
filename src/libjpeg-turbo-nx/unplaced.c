@@ -13,7 +13,7 @@ __int64 libjpegturbonx_53f20(__int64 a1);
 
 __int64 libjpegturbonx_4b820(__int64 a1, __int64 a2)
 {
-  int v2;
+  unsigned int v2;
   __int64 v3;
   __int64* v5;
   __int64 v6;
@@ -37,22 +37,23 @@ __int64 libjpegturbonx_4b820(__int64 a1, __int64 a2)
   __int64 v24;
   __int64 v25;
   __int64 v26;
-  char v27;
-  __int64 v29;
-  __int64 v30;
-  int v31;
+  unsigned int v27;
   struct {
+    __int64 v29;
+    __int64 v30;
+    int v31;
+    int pad14_;
     __int64 v32;
     __int64 v33;
     unsigned __int64 v34;
     __int64 v35;
     __int64 v36;
-  } v32_;
+  } f_;
 
   v2 = *(_DWORD*)(a1 + 552);
   v3 = *(_QWORD*)(a1 + 624);
-  v32_.v34 = 0;
-  v32_.v35 = 0;
+  f_.v34 = 0;
+  f_.v35 = 0;
   v27 = v2;
   if (*(_DWORD*)(a1 + 380) != 0 && *(_DWORD*)(v3 + 60) == 0) {
     *(_DWORD*)(*(_QWORD*)(a1 + 616) + 36LL) +=
@@ -76,18 +77,18 @@ __int64 libjpegturbonx_4b820(__int64 a1, __int64 a2)
   }
   if (*(_DWORD*)(v3 + 16) == 0) {
     v5 = *(__int64**)(a1 + 48);
-    v32_.v36 = a1;
+    f_.v36 = a1;
     v6 = *v5;
     v7 = v5[1];
-    v32_.v32 = *v5;
-    v32_.v33 = v7;
+    f_.v32 = *v5;
+    f_.v33 = v7;
     v8 = *(_QWORD*)(v3 + 48);
     v9 = v3 + 40;
     v10 = *(_QWORD*)(v3 + 24);
     v11 = *(_DWORD*)(v3 + 32);
-    v29 = *(_QWORD*)(v3 + 40);
-    v30 = v8;
-    v31 = *(_DWORD*)(v3 + 56);
+    f_.v29 = *(_QWORD*)(v3 + 40);
+    f_.v30 = v8;
+    f_.v31 = *(_DWORD*)(v3 + 56);
     if (*(int*)(a1 + 496) >= 1) {
       v12 = 0;
       while (1) {
@@ -96,44 +97,42 @@ __int64 libjpegturbonx_4b820(__int64 a1, __int64 a2)
         v19 = *(_QWORD*)(v3 + 64 +
                          8LL * *(int*)(*(_QWORD*)(a1 + 456 + 8 * v17) + 20LL));
         if (v11 < 8) {
-          result = nndetailImageJpeg_jpeg_fill_bit_buffer_plt(&v32_.v32, v10);
+          result = nndetailImageJpeg_jpeg_fill_bit_buffer_plt(&f_.v32, v10);
           if ((_DWORD)result == 0) {
             return result;
           }
-          v10 = v32_.v34;
-          v11 = v32_.v35;
-          if ((int)v32_.v35 < 8) {
+          v10 = f_.v34;
+          v11 = f_.v35;
+          if ((int)f_.v35 < 8) {
             goto LABEL_17;
           }
         }
         v21 = *(_DWORD*)(v19 +
-                         4LL * (unsigned __int8)(v10 >>
-                                                 ((unsigned __int8)v11 - 8)) +
+                         4LL * (unsigned __int8)(v10 >> ((v11 - 8) & 63)) +
                          296);
         if (v21 >> 8 > 8) {
         LABEL_17:
-          v23 = nndetailImageJpeg_jpeg_huff_decode_plt(&v32_.v32, v10);
+          v23 = nndetailImageJpeg_jpeg_huff_decode_plt(&f_.v32, v10);
           if (v23 < 0) {
             return 0;
           }
-          v10 = v32_.v34;
-          v11 = v32_.v35;
+          v10 = f_.v34;
+          v11 = f_.v35;
           v22 = v23;
           if (v23 != 0) {
           LABEL_19:
             if (v11 < v22) {
-              result =
-                  nndetailImageJpeg_jpeg_fill_bit_buffer_plt(&v32_.v32, v10);
+              result = nndetailImageJpeg_jpeg_fill_bit_buffer_plt(&f_.v32, v10);
               if ((_DWORD)result == 0) {
                 return result;
               }
-              v10 = v32_.v34;
-              v11 = v32_.v35;
+              v10 = f_.v34;
+              v11 = f_.v35;
             }
             v11 -= v22;
-            v13 = (v10 >> v11) & ~(-1 << v22);
-            if (v13 < 1 << (v22 - 1)) {
-              v14 = (-1 << v22) + 1;
+            v13 = (v10 >> (v11 & 63)) & ~(-1u << (v22 & 31));
+            if ((unsigned int)v13 < (1u << ((v22 - 1) & 31))) {
+              v14 = (-1u << (v22 & 31)) + 1;
             }
             else {
               v14 = 0;
@@ -152,11 +151,11 @@ __int64 libjpegturbonx_4b820(__int64 a1, __int64 a2)
         v15 = 0;
       LABEL_10:
         ++v12;
-        v16 = (unsigned int)(*((_DWORD*)&v29 + v17 + 1) + v15);
-        *((_DWORD*)&v29 + v17 + 1) = v16;
-        *v18 = v16 << v27;
+        v16 = (unsigned int)(*((_DWORD*)&f_.v29 + v17 + 1) + v15);
+        *((_DWORD*)&f_.v29 + v17 + 1) = v16;
+        *v18 = v16 << (v27 & 63);
         if (v12 >= *(int*)(a1 + 496)) {
-          v6 = v32_.v32;
+          v6 = f_.v32;
           v5 = *(__int64**)(a1 + 48);
           v9 = v3 + 40;
           break;
@@ -164,14 +163,14 @@ __int64 libjpegturbonx_4b820(__int64 a1, __int64 a2)
       }
     }
     *v5 = v6;
-    *(_QWORD*)(*(_QWORD*)(a1 + 48) + 8LL) = v32_.v33;
-    v25 = v29;
-    v26 = v30;
+    *(_QWORD*)(*(_QWORD*)(a1 + 48) + 8LL) = f_.v33;
+    v25 = f_.v29;
+    v26 = f_.v30;
     *(_QWORD*)(v3 + 24) = v10;
     *(_DWORD*)(v3 + 32) = v11;
     *(_QWORD*)v9 = v25;
     *(_QWORD*)(v9 + 8) = v26;
-    *(_DWORD*)(v9 + 16) = v31;
+    *(_DWORD*)(v9 + 16) = f_.v31;
   }
   result = 1;
   --*(_DWORD*)(v3 + 60);

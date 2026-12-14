@@ -1108,8 +1108,6 @@ __int64 RelianceSelectMenu_Unknown112(__int64 a1)
 {
 
 #pragma clang fp contract(on)
-  // The result handle the callee writes through x8.
-  __int64 x8_handle_[2];
 
   int v2;
   __int64 result;
@@ -1121,7 +1119,7 @@ __int64 RelianceSelectMenu_Unknown112(__int64 a1)
   unsigned int v9;
   __int64 v10;
   __int64 v11;
-  __int64* v14;
+  volatile __int64* v14;
   __int64* v15;
   __int64 v16;
   __int64 v17;
@@ -1136,18 +1134,18 @@ __int64 RelianceSelectMenu_Unknown112(__int64 a1)
   __int64 v26;
   // The record holds a snd::Fade, which is 0xc8 bytes.
   struct {
-    char gap0_[8];
+    volatile __int64 a1_s;
     __int64* v27;
     __int64* v28;
     __int64 v29;
     __int64 v30[2];
     char v31;
-    char gap49_[7];
+    volatile unsigned char v9_s;
+    char gap49_[6];
     __int64 v32[2];
     _QWORD v33[2];
-    char gap88_[184];
+    _QWORD v34[23];
   } f_;
-  _QWORD v34[23];
 
   v2 = *(_DWORD*)(a1 + 1064);
   result = 0;
@@ -1158,13 +1156,14 @@ __int64 RelianceSelectMenu_Unknown112(__int64 a1)
             game_menu_anonymous_RelianceMenuItem_vtable &&
         (unsigned int)RelianceSelectMenu_184d1f0(*(_QWORD*)(v4 + 392),
                                                  *(_QWORD*)(v5 + 104)) == 1) {
-      v6 = *(_QWORD*)(a1 + 1072);
+      f_.a1_s = a1;
+      v6 = *(_QWORD*)(f_.a1_s + 1072);
       v7 = *(_QWORD*)(v5 + 104);
       f_.v31 = 0;
       v8 = *(__int64**)(v6 + 392);
       f_.v30[0] = (__int64)v8;
       f_.v30[1] = v7;
-      v9 = 0;
+      f_.v9_s = 0;
       if ((unsigned int)RelianceSelectMenu_184d1f0((__int64)v8, v7) == 1) {
         f_.v27 = v8;
         f_.v32[0] = v7;
@@ -1176,34 +1175,34 @@ __int64 RelianceSelectMenu_Unknown112(__int64 a1)
                  v11) == 0 ||
              (unsigned int)game_anonymous_RuntimeTalk_GetCondition_alt2(v11) ==
                  256)) {
-          v9 = *(unsigned __int8*)(v11 + 64);
+          f_.v9_s = *(unsigned __int8*)(v11 + 64);
           f_.v31 = *(_BYTE*)(v11 + 64);
         }
         else {
-          v9 = 0;
+          f_.v9_s = 0;
         }
       }
       f_.v28 = nullptr;
       f_.v29 = 0;
       f_.v27 = nullptr;
       game_menu_184d360(f_.v30, (__int64*)&f_.v27);
-      if (v9 != 0 && v8 != nullptr && v7 != 0) {
-        v14 = v34;
-        v34[0] = GameRoutine_8c9820_alt2((__int64)v8, v7, 0);
-        v34[1] = GameRoutine_8c9820_alt2((__int64)v8, v7, 1u);
-        v34[2] = GameRoutine_8c9820_alt2((__int64)v8, v7, 2u);
-        v34[3] = GameRoutine_8c9820_alt2((__int64)v8, v7, 3u);
+      if (f_.v9_s != 0 && v8 != nullptr && v7 != 0) {
+        f_.v34[0] = GameRoutine_8c9820_alt2((__int64)v8, v7, 0);
+        f_.v34[1] = GameRoutine_8c9820_alt2((__int64)v8, v7, 1u);
+        f_.v34[2] = GameRoutine_8c9820_alt2((__int64)v8, v7, 2u);
+        f_.v34[3] = GameRoutine_8c9820_alt2((__int64)v8, v7, 3u);
         v15 = GameRoutine_8c9820_alt2((__int64)v8, v7, 4u);
-        v16 = v9 + 1LL;
-        v34[4] = v15;
+        v16 = f_.v9_s + 1LL;
+        f_.v34[4] = v15;
+        v14 = (volatile __int64*)f_.v34;
         do {
-          v18 = *v14++;
-          v17 = v18;
+          v18 = *v14;
           if (v18 != 0) {
-            game_VariableManager_SetFlag_alt2(*(_QWORD*)(v17 + 24) + 40LL, 1);
+            game_VariableManager_SetFlag_alt2(*(_QWORD*)(v18 + 24) + 40LL, 1);
+            v17 = *v14;
             v19 = *(_QWORD*)(v17 + 128);
             if (v19 != 0) {
-              f_.v32[1] = *(_QWORD*)(v17 + 128);
+              f_.v32[1] = v19;
               f_.v32[0] = game_HashString_alt2(v19);
               if (game_GameModeData_instance_ != 0) {
                 GameVariable_828700_alt2(game_GameModeData_instance_ + 40,
@@ -1211,9 +1210,11 @@ __int64 RelianceSelectMenu_Unknown112(__int64 a1)
               }
             }
           }
+          ++v14;
           --v16;
         } while (v16 != 0);
       }
+      a1 = f_.a1_s;
       v20 = f_.v27;
       if (f_.v27 != f_.v28) {
         GameRoutine_9d5920_alt2(a1, &f_.v27);
@@ -1245,7 +1246,7 @@ __int64 RelianceSelectMenu_Unknown112(__int64 a1)
       RelianceSelectMenu_Unknown88(a1);
       snd_Fade_Fade_10c830_alt2((__int64)f_.v33, 0x0.0p+0f);
       snd_play_ff2d0_alt2(
-          (void*)x8_handle_, (__int64)"SE_SYS_RelianceTalk_MarkRead",
+          (void*)f_.v32, (__int64)"SE_SYS_RelianceTalk_MarkRead",
           (__int64)"SE_SYS_RelianceTalk_MarkRead", (__int64)f_.v33, 0, 0x10001u,
           0, 0x0.0p+0f, 0x1.0000000000000p+0f);
       snd_Fade_Destroy_Fade_alt2(f_.v33);

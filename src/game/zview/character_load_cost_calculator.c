@@ -88,13 +88,15 @@ float game_zview_CharacterLoadCostCalculator_collectCharaPolygon(__int64 a1,
   float32x4_t v51;
   __int64 v52;
   float32x4_t v53;
-  int v54;
   struct {
+    int pad0_;
+    int v54;
     _QWORD v55[2];
     __int64 v56;
     char gap72_[8];
     _QWORD* v57;
-  } v55_;
+    _QWORD pad58_;
+  } f_;
 
   result = 0x0.0p+0f;
   if (a2 == 0 || (*(_BYTE*)(a2 + 342) & 1) == 0) {
@@ -115,21 +117,22 @@ float game_zview_CharacterLoadCostCalculator_collectCharaPolygon(__int64 a1,
   if ((atomic_load_explicit((atomic_uchar* volatile)GameData_212df10,
                             memory_order_acquire) &
        1) == 0) {
-    v45 = a2;
-    v52 = a1;
+    volatile __int64 v45_s = a2;
+    volatile __int64 v52_s = a1;
     v46 = __cxa_guard_acquire_alt1((__int64)GameData_212df10);
     result = 0x0.0p+0f;
-    a2 = v45;
+    a2 = v45_s;
     v4 = (atomic_uchar*)GameData_212df10;
-    a1 = v52;
+    a1 = v52_s;
     if (v46 != 0) {
       *v5 = wld_Crc32_alt1(0, "ModelModule", 0xBu);
       __cxa_guard_release_alt1((__int64)GameData_212df10);
       result = 0x0.0p+0f;
-      a2 = v45;
+      a2 = v45_s;
       v4 = (atomic_uchar*)GameData_212df10;
-      a1 = v52;
+      a1 = v52_s;
     }
+    v3 = *(_QWORD*)(a2 + 408);
   }
   v6 = *(_QWORD*)(v3 + 512);
   v7 = v6;
@@ -153,25 +156,25 @@ float game_zview_CharacterLoadCostCalculator_collectCharaPolygon(__int64 a1,
   if (v15 != 0) {
   LABEL_12:
     if ((atomic_load_explicit(v4, memory_order_acquire) & 1) == 0) {
-      v47 = a1;
-      v48 = a2;
+      volatile __int64 v47_s = a1;
+      volatile __int64 v48_s = a2;
       v51 = v11;
       v53 = v10;
       v49 = __cxa_guard_acquire_alt1((__int64)GameData_212df10);
       v11 = v51;
       v10 = v53;
       result = 0x0.0p+0f;
-      a2 = v48;
+      a2 = v48_s;
       v50 = v49;
-      a1 = v47;
+      a1 = v47_s;
       if (v50 != 0) {
         *v5 = wld_Crc32_alt1(0, "ModelModule", 0xBu);
         __cxa_guard_release_alt1((__int64)GameData_212df10);
         v11 = v51;
         v10 = v53;
         result = 0x0.0p+0f;
-        a1 = v47;
-        a2 = v48;
+        a1 = v47_s;
+        a2 = v48_s;
       }
     }
     v16 = *(_QWORD*)(v15 + 512);
@@ -270,23 +273,25 @@ LABEL_16:
                 v34 = 0x100000004LL;
               }
             LABEL_47:
-              v54 = 0;
-              v55_.v56 = v34;
-              v55_.v55[0] = GameData_20ab5c0;
-              v55_.v55[1] = &v54;
-              v55_.v57 = v55_.v55;
-              CharacterBuilder_1083e90_alt1((_QWORD*)a2, (__int64)v55_.v55);
-              if (v55_.v57 == v55_.v55) {
+              f_.pad58_ = 0;
+              f_.v54 = 0;
+              f_.v56 = v34;
+              f_.v55[0] = GameData_20ab5c0;
+              f_.v55[1] = (__int64)&f_.v54;
+              f_.v57 = f_.v55;
+              CharacterBuilder_1083e90_alt1((_QWORD*)a2, (__int64)f_.v55);
+              __asm__ volatile("" ::: "memory");
+              if (f_.v57 == f_.v55) {
                 v41 = 32;
               }
               else {
-                if (v55_.v57 == nullptr) {
-                  return (float)v54;
+                if (f_.v57 == nullptr) {
+                  return (float)f_.v54;
                 }
                 v41 = 40;
               }
-              (*(void (**)(__int64))(*v55_.v57 + v41))((__int64)v55_.v57);
-              return (float)v54;
+              (*(void (**)(__int64))(*f_.v57 + v41))((__int64)f_.v57);
+              return (float)f_.v54;
             }
             v37 = (_QWORD*)a2;
             v38 = 3;
@@ -294,45 +299,52 @@ LABEL_16:
         }
       }
       v39 = v28 - v27;
-      v54 = 0;
-      v55_.v55[0] = GameData_20ab5c0;
-      v55_.v55[1] = &v54;
-      v55_.v57 = v55_.v55;
-      v55_.v56 = v38 | 0x100000000LL;
-      CharacterBuilder_1083e90_alt1(v37, (__int64)v55_.v55);
-      if (v55_.v57 == v55_.v55) {
-        v40 = 32;
-      }
-      else {
-        if (v55_.v57 == nullptr) {
-          goto LABEL_52;
+      {
+        volatile __int64 v37_s = (__int64)v37;
+        volatile unsigned int v38_s = v38;
+        f_.pad58_ = 0;
+        f_.v54 = 0;
+        f_.v55[0] = GameData_20ab5c0;
+        f_.v55[1] = (__int64)&f_.v54;
+        f_.v57 = f_.v55;
+        f_.v56 = v38_s | 0x100000000LL;
+        CharacterBuilder_1083e90_alt1((_QWORD*)v37_s, (__int64)f_.v55);
+        __asm__ volatile("" ::: "memory");
+        if (f_.v57 == f_.v55) {
+          v40 = 32;
         }
-        v40 = 40;
+        else {
+          if (f_.v57 == nullptr) {
+            goto LABEL_52;
+          }
+          v40 = 40;
+        }
+        (*(void (**)(__int64))(*f_.v57 + v40))((__int64)f_.v57);
+      LABEL_52:
+        v42 = f_.v54;
+        f_.v54 = 0;
+        v43 = v39 / 0x1.3333340000000p+1f;
+        f_.v55[0] = GameData_20ab5c0;
+        f_.v55[1] = (__int64)&f_.v54;
+        f_.v57 = f_.v55;
+        f_.v56 = (v38_s + 1) | 0x100000000LL;
+        CharacterBuilder_1083e90_alt1((_QWORD*)v37_s, (__int64)f_.v55);
       }
-      (*(void (**)(__int64))(*v55_.v57 + v40))((__int64)v55_.v57);
-    LABEL_52:
-      v42 = v54;
-      v54 = 0;
-      v43 = v39 / 0x1.3333340000000p+1f;
-      v55_.v55[0] = GameData_20ab5c0;
-      v55_.v55[1] = &v54;
-      v55_.v57 = v55_.v55;
-      v55_.v56 = (v38 + 1) | 0x100000000LL;
-      CharacterBuilder_1083e90_alt1(v37, (__int64)v55_.v55);
-      if (v55_.v57 == v55_.v55) {
+      __asm__ volatile("" ::: "memory");
+      if (f_.v57 == f_.v55) {
         v44 = 32;
       }
       else {
-        if (v55_.v57 == nullptr) {
+        if (f_.v57 == nullptr) {
           return (float)(PSEUDO_ROUNDED((float)(0x1.0000000000000p+0f - v43) *
-                                        (float)v54)) +
+                                        (float)f_.v54)) +
                  (float)((float)v42 * v43);
         }
         v44 = 40;
       }
-      (*(void (**)(__int64))(*v55_.v57 + v44))((__int64)v55_.v57);
+      (*(void (**)(__int64))(*f_.v57 + v44))((__int64)f_.v57);
       return (float)(PSEUDO_ROUNDED((float)(0x1.0000000000000p+0f - v43) *
-                                    (float)v54)) +
+                                    (float)f_.v54)) +
              (float)((float)v42 * v43);
     }
   }
