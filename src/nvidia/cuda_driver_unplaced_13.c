@@ -3559,8 +3559,7 @@ __int64 cuda_driver_2461c0(__int64 a1, _BYTE* a2)
   __int64 v20;
   char* v21;
   char v22;
-  _DWORD v23[4];
-  __int64 v24;
+  _DWORD v23[256];
   _DWORD v25[256];
 
   memset_plt(v25, 0, 1024);
@@ -3576,7 +3575,7 @@ __int64 cuda_driver_2461c0(__int64 a1, _BYTE* a2)
     v6 = *(_QWORD*)(a1 + 16104);
     if ((unsigned int)v4 >= 8 && (unsigned __int64)&v23[-6] - v6 >= 0x20) {
       v7 = (unsigned int)v4 & 0xFFFFFFF8;
-      v14 = (int32x4_t*)&v24;
+      v14 = (int32x4_t*)(v23 + 4);
       v15 = (int32x4_t*)(v6 + 40);
       v16 = vdupq_n_s32(0x50450Cu);
       v17 = v7;

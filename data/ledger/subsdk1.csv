@@ -9211,9 +9211,9 @@ ff600,3424,verified,src/nvidia/unplaced_21.c,nvidia_ff600
 259c00,72,verified,src/nvidia/unnamed/c005_1.c,CudaDriverHr_259c00
 259c50,72,verified,src/nvidia/unnamed/c005_1.c,CudaDriverHr_259c50
 259ca0,652,verified,src/nvidia/unnamed/c005_1.c,CudaDriverHr_259ca0
-259f40,1148,verified,src/nvidia/cuda_driver_unplaced_13.c,cuda_driver_259f40
+259f40,1304,verified,src/nvidia/cuda_driver_unplaced_13.c,cuda_driver_259f40
 25a540,1396,verified,src/nvidia/cuda_driver_unplaced_13.c,cuda_driver_25a540
-25aba0,1464,verified,src/nvidia/cuda_driver_unplaced_13.c,cuda_driver_unplaced_13_25aba0
+25aba0,1688,verified,src/nvidia/cuda_driver_unplaced_13.c,cuda_driver_unplaced_13_25aba0
 25b940,280,verified,src/nvidia/cuda_driver_unplaced_13.c,cuda_driver_25b940
 25b980,104,verified,src/nvidia/unnamed/c005_1.c,CudaDriverHr_25b980
 25b9f0,172,verified,src/nvidia/unnamed/c005_1.c,CudaDriverHr_25b9f0
