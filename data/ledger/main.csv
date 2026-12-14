@@ -16453,7 +16453,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 5a4bd0,4,verified,src/game/game_trivial.cpp,_Z15GameStub_5a4bd0v
 5a4be0,136,verified,src/nn/ui2d/detail/vector_graphics_shape_path_ellipse.c,VectorGraphicsShapePathEllipse_Unknown5
 5a4c70,108,verified,src/nn/ui2d/detail/vector_graphics_shape_path_ellipse.c,VectorGraphicsShapePathEllipse_Unknown8
-5a4ce0,924,disputed,src/nn/ui2d/detail/vector_graphics_shape_path_ellipse.c,VectorGraphicsShapePathEllipse_Unknown13
+5a4ce0,924,verified,src/nn/ui2d/detail/vector_graphics_shape_path_ellipse.c,VectorGraphicsShapePathEllipse_Unknown13
 5a5080,16,verified,src/nn/ui2d/detail/vector_graphics_shape_path_ellipse.c,VectorGraphicsShapePathEllipse_Unknown14
 5a5090,92,verified,src/game/unnamed/b003_1.c,GameHr_5a5090
 5a50f0,4,verified,src/game/game_trivial.cpp,_Z15GameStub_5a50f0v
@@ -16507,7 +16507,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 5a9860,4,verified,src/game/game_trivial.cpp,_Z15GameStub_5a9860v
 5a9880,304,verified,src/nn/ui2d/detail/vector_graphics_shape_layer.c,VectorGraphicsShapeLayer_Unknown8
 5a9d80,872,verified,src/nn/ui2d/detail/vector_graphics_shape_layer.c,VectorGraphicsShapeLayer_5a9d80
-5aa110,1164,disputed,src/nn/ui2d/detail/vector_graphics_shape_layer.c,VectorGraphicsShapeLayer_5aa110
+5aa110,1164,verified,src/nn/ui2d/detail/vector_graphics_shape_layer.c,VectorGraphicsShapeLayer_5aa110
 5aa5a0,584,verified,src/nn/ui2d/detail/vector_graphics_shape_layer.c,VectorGraphicsShapeLayer_5aa5a0
 5aa800,720,verified,src/nn/ui2d/detail/unplaced_2.c,nn_ui2d_detail_5aa800
 5aaae0,2360,verified,src/nn/ui2d/detail/vector_graphics_shape_layer.c,VectorGraphicsShapeLayer_5aaae0
@@ -16895,7 +16895,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 5d3790,232,verified,src/game/unnamed/b003_2.c,GameHr_5d3790
 5d3880,52,verified,src/game/unnamed/b003_2.c,GameHr_5d3880
 5d38c0,184,verified,src/game/unnamed/b003_2.c,GameHr_5d38c0
-5d39a0,1016,disputed,src/nn/vfx/unplaced_2.c,nn_vfx_5d39a0
+5d39a0,1064,verified,src/nn/vfx/unplaced_2.c,nn_vfx_5d39a0
 5d3e00,216,verified,src/game/unnamed/b003_2.c,GameHr_5d3e00
 5d3ee0,36,verified,src/game/unnamed/g000_0.c,GameHr_5d3ee0
 5d3ef0,12,verified,src/game/game_trivial_thunks2.cpp,_Z15GameStub_5d3ef0mmm

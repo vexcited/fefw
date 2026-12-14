@@ -190,31 +190,41 @@ __int64 VectorGraphicsShapePathEllipse_Unknown13(__int64* a1, float32x2_t** a2,
     v31 = v37 - v33;
   }
   if ((*(_WORD*)(a1[4] + 4) & 1) != 0 && v31 >= 1) {
+    _DWORD* volatile* idx_out = (_DWORD* volatile*)a4;
     v34 = 0;
     if (v31 != 1) {
       do {
-        *(*a4)++ = v30;
+        **idx_out = v30;
+        *idx_out = *idx_out + 1;
         ++*a5;
         v35 = v30 + v34;
         v34 += 2;
-        *(*a4)++ = v35;
+        **idx_out = v35;
+        *idx_out = *idx_out + 1;
         ++*a5;
-        *(*a4)++ = v35 + 1;
+        **idx_out = v35 + 1;
+        *idx_out = *idx_out + 1;
         ++*a5;
-        *(*a4)++ = v30;
+        **idx_out = v30;
+        *idx_out = *idx_out + 1;
         ++*a5;
-        *(*a4)++ = v35 + 1;
+        **idx_out = v35 + 1;
+        *idx_out = *idx_out + 1;
         ++*a5;
-        *(*a4)++ = v35 + 2;
+        **idx_out = v35 + 2;
+        *idx_out = *idx_out + 1;
         ++*a5;
       } while ((v31 & 0x7FFFFFFE) != v34);
     }
     if ((v31 & 1) != 0) {
-      *(*a4)++ = v30;
+      **idx_out = v30;
+      *idx_out = *idx_out + 1;
       ++*a5;
-      *(*a4)++ = v34 + v30;
+      **idx_out = v34 + v30;
+      *idx_out = *idx_out + 1;
       ++*a5;
-      *(*a4)++ = v30 + 1 + v34;
+      **idx_out = v30 + 1 + v34;
+      *idx_out = *idx_out + 1;
       ++*a5;
     }
   }

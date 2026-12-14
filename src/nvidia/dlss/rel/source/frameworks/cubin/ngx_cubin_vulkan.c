@@ -320,7 +320,8 @@ LABEL_11:
   return 0xFFFFFFFFLL;
 }
 
-__int64 ngx_cubin_vulkan_b7160(__int64 a1, _QWORD* a2)
+__attribute__((no_builtin("memset"))) __int64
+ngx_cubin_vulkan_b7160(__int64 a1, _QWORD* a2)
 {
   __int64 v5;
   unsigned __int64 v6;
@@ -630,7 +631,10 @@ LABEL_58:
   vkCreateSampler_plt(v36, &v72_.v72, 0, a1 + 976);
   vkGetPhysicalDeviceMemoryProperties_plt(*(_QWORD*)(a1 + 848), a1 + 1104);
   v37 = *(_QWORD*)(a1 + 840);
-  memset(&v71[2], 0, 32);
+  v71[2] = 0;
+  v71[3] = 0;
+  v71[4] = 0;
+  v71[5] = 0;
   v71[0] = 0x300000000LL;
   v71[1] = 0x2000000001LL;
   v70[0] = 32;

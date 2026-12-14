@@ -793,12 +793,12 @@ void VectorGraphicsShapeLayer_5aa110(__int64 a1, _QWORD** a2, _DWORD** a3,
     LANES64(v41).n64_u64[0] = LANES64(a5[5]).n64_u64[0];
     LANES64(v19).n64_u64[0] =
         LANES64_OF(vmul_f32(vmul_f32(vsub_f32(v40, v38), v10), v9)).n64_u64[0];
-    LANES64(v39).n64_u64[0] =
-        LANES64_OF(
-            vadd_f32(v38, vmul_n_f32(
-                              v8, LANES64_OF(vdiv_f32(vpadd_f32(v19, v19), v12))
-                                      .n64_f32[0])))
-            .n64_u64[0];
+    {
+      float32x2_t step = vmul_n_f32(
+          v8, LANES64_OF(vdiv_f32(vpadd_f32(v19, v19), v12)).n64_f32[0]);
+      __asm__("" : "+w"(step));
+      LANES64(v39).n64_u64[0] = LANES64_OF(vadd_f32(v38, step)).n64_u64[0];
+    }
     LANES64(v20).n64_u64[0] =
         LANES64_OF(
             vsub_f32(v39, COERCE_AS(float32x2_t, LANES64(*(a5)).n64_u64[0])))
@@ -858,10 +858,12 @@ void VectorGraphicsShapeLayer_5aa110(__int64 a1, _QWORD** a2, _DWORD** a3,
       ++*(_DWORD*)(a1 + 236);
       *(*a2)++ = LANES64(v41).n64_u64[0];
       ++*(_DWORD*)(a1 + 232);
-      *(float32x2_t*)(*a2)++ = vadd_f32(
-          v43,
-          vmul_n_f32(
-              v8, LANES64_OF(vdiv_f32(vpadd_f32(v24, v24), v37)).n64_f32[0]));
+      {
+        float32x2_t step = vmul_n_f32(
+            v8, LANES64_OF(vdiv_f32(vpadd_f32(v24, v24), v37)).n64_f32[0]);
+        __asm__("" : "+w"(step));
+        *(float32x2_t*)(*a2)++ = vadd_f32(v43, step);
+      }
       v33 = *(_DWORD*)(a1 + 232) + 1;
       *(_DWORD*)(a1 + 232) = v33;
       *(*a3)++ = v33;
