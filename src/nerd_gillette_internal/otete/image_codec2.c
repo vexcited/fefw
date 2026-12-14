@@ -1178,9 +1178,11 @@ __int64 nerd_gillette_internal_otete_ImageCodec2_EncodeInPlace(__int64* a1,
   unsigned __int64 v115;
   unsigned __int64 v116;
   __int64 v117;
-  __int64 v118;
-  __int64 v119;
-  int v120;
+  struct {
+    __int64 v118;
+    __int64 v119;
+    int v120;
+  } f_;
 
   v3 = *((unsigned int*)a2 + 3);
   if ((_DWORD)v3 == 0 || (v7 = *((_DWORD*)a2 + 2)) == 0) {
@@ -1333,8 +1335,8 @@ LABEL_33:
   a1[1] = v22 + 8;
 LABEL_47:
   nerd_gillette_internal_otete_ImageCodec2_Encode_plt(a2, a3);
-  v118 = 0x500000001LL;
-  LODWORD(v119) = 25;
+  f_.v118 = 0x500000001LL;
+  LODWORD(f_.v119) = 25;
   v54 = *((unsigned int*)a2 + 3);
   if ((_DWORD)v54 != 0) {
     v55 = *((unsigned int*)a2 + 2);
@@ -1349,8 +1351,8 @@ LABEL_47:
         do {
           if (*(_BYTE*)(*(_QWORD*)a3 + v57 * *(unsigned int*)(a3 + 16) + v60) ==
               5) {
-            v62 =
-                v58 + *((_DWORD*)&v118 + v59) * *(unsigned __int8*)(v61 + v60);
+            v62 = v58 +
+                  *((_DWORD*)&f_.v118 + v59) * *(unsigned __int8*)(v61 + v60);
             v63 = v59 == 2;
             v64 = v59 != 2;
             if (v59 == 2) {
@@ -1451,9 +1453,9 @@ LABEL_47:
       }
     }
   }
-  v118 = 0x300000001LL;
-  v119 = 0x1B00000009LL;
-  v120 = 81;
+  f_.v118 = 0x300000001LL;
+  f_.v119 = 0x1B00000009LL;
+  f_.v120 = 81;
   v86 = *((unsigned int*)a2 + 3);
   if ((_DWORD)v86 == 0) {
     return 1;
@@ -1472,7 +1474,8 @@ LABEL_47:
     do {
       if (*(_BYTE*)(*(_QWORD*)a3 + v89 * *(unsigned int*)(a3 + 16) + v92) ==
           3) {
-        v94 = v90 + *((_DWORD*)&v118 + v91) * *(unsigned __int8*)(v93 + v92);
+        v94 =
+            v90 + *((_DWORD*)&f_.v118 + v91) * *(unsigned __int8*)(v93 + v92);
         v95 = v91 == 4;
         v96 = v91 != 4;
         if (v91 == 4) {

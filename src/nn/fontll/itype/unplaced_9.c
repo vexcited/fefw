@@ -430,7 +430,7 @@ __int64 nn_fontll_itype_41efe0(__int64 a1, __int64 a2, unsigned __int8* a3,
   int v372;
   int v373;
   __int64 v375;
-  _QWORD v376[2];
+  _QWORD v376[64];
   _QWORD v377[22];
   struct {
     unsigned __int64 v378;

@@ -14,7 +14,7 @@ extern __int128 GameData_1a83090;
 extern __int128 GameData_1a83610;
 float atan2f(float, float);
 float fabsf(float);
-float sqrtf(_QWORD);
+float sqrtf(float);
 long double cosf(float);
 struct PseudoSret
     physx_Dy_FeatherstoneArticulation_computePropagateSpatialInertia_ZA_ZIc_NonSeparated(
@@ -39,7 +39,7 @@ int8x16_t
 physx_Dy_FeatherstoneArticulation_computeArticulatedSpatialInertiaAndZ_NonSeparated_alt4(
     __int64 a1, int32x2_t* a2, _QWORD* a3);
 __int64 sinf_plt(float);
-float sqrtf_plt(_QWORD);
+float sqrtf_plt(float);
 float atan2f_plt(float, float);
 float fabsf_plt(float);
 long double cosf_plt(float);
@@ -1554,7 +1554,11 @@ void physx_Dy_FeatherstoneArticulation_propagateLinksDown(
                     (float)(v42 * v46)) +
             (float)(v40 * v45);
       ++v16;
-      v63 = 0x1.0000000000000p+0f / sqrtf_plt(a1),
+      v63 = 0x1.0000000000000p+0f /
+            sqrtf_plt((float)((float)((float)(PSEUDO_UNFUSED(v60 * v60)) +
+                                      (float)(v59 * v59)) +
+                              (float)(v61 * v61)) +
+                      (float)(v62 * v62)),
       v137 = COERCE_AS(__typeof__(v137), PSEUDO_REGISTER(float, "s0", "=w")),
       v139 = COERCE_AS(__typeof__(v139),
                        PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
@@ -1629,13 +1633,15 @@ void physx_Dy_FeatherstoneArticulation_propagateLinksDown(
           v99 = v214 * v98[1];
           v100 = v214 * *v98;
           v101 = v214 * v98[2];
-          if ((float)((float)((float)(PSEUDO_UNFUSED(v99 * v99)) +
-                              (float)(v100 * v100)) +
-                      (float)(v101 * v101)) >= 0x1.357c2a0000000p-80f) {
+          float v_sq_99 =
+              (float)((float)(PSEUDO_UNFUSED(v99 * v99)) +
+                      (float)(v100 * v100)) +
+              (float)(v101 * v101);
+          if (v_sq_99 >= 0x1.357c2a0000000p-80f) {
             v240 = v94;
             v206 = v95;
             v156 = v97;
-            v204 = sqrtf_plt(a1),
+            v204 = sqrtf_plt(v_sq_99),
             v137 =
                 COERCE_AS(__typeof__(v137), PSEUDO_REGISTER(float, "s0", "=w")),
             v139 = COERCE_AS(__typeof__(v139),
@@ -1648,7 +1654,7 @@ void physx_Dy_FeatherstoneArticulation_propagateLinksDown(
                 COERCE_AS(__typeof__(v27), PSEUDO_REGISTER(float, "s0", "=w")),
             v29 = COERCE_AS(__typeof__(v29),
                             PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
-            v158 = 0x1.0000000000000p+0f / sqrtf_plt(v157),
+            v158 = 0x1.0000000000000p+0f / sqrtf_plt(v_sq_99),
             v137 =
                 COERCE_AS(__typeof__(v137), PSEUDO_REGISTER(float, "s0", "=w")),
             v139 = COERCE_AS(__typeof__(v139),
@@ -1747,7 +1753,11 @@ void physx_Dy_FeatherstoneArticulation_propagateLinksDown(
                                  (float)(v166 * v43)) +
                          (float)(v163 * v42)) +
                  (float)(v165 * v40);
-          v171 = v106 / sqrtf_plt(a1),
+          v171 = v106 /
+                 sqrtf_plt((float)((float)((float)(PSEUDO_UNFUSED(v168 * v168)) +
+                                           (float)(v167 * v167)) +
+                                   (float)(v169 * v169)) +
+                           (float)(v170 * v170)),
           v137 =
               COERCE_AS(__typeof__(v137), PSEUDO_REGISTER(float, "s0", "=w")),
           v139 = COERCE_AS(__typeof__(v139),
@@ -1807,7 +1817,7 @@ void physx_Dy_FeatherstoneArticulation_propagateLinksDown(
             v184 = v47;
             v185 = v173;
             v186 = v174;
-            v187 = 0x1.0000000000000p+0f / sqrtf_plt(a1),
+            v187 = 0x1.0000000000000p+0f / sqrtf_plt(v178),
             v137 =
                 COERCE_AS(__typeof__(v137), PSEUDO_REGISTER(float, "s0", "=w")),
             v139 = COERCE_AS(__typeof__(v139),
@@ -2087,7 +2097,10 @@ void physx_Dy_FeatherstoneArticulation_propagateLinksDown(
                             (float)(PSEUDO_UNFUSED(v32 * v85))) -
                     (float)(v33 * v84)) -
             (float)(v34 * v22);
-      v39 = sqrtf_plt(v29),
+      v39 = sqrtf_plt((float)((float)((float)(PSEUDO_UNFUSED(v36 * v36)) +
+                                      (float)(v35 * v35)) +
+                              (float)(v37 * v37)) +
+                      (float)(v38 * v38)),
       v137 = COERCE_AS(__typeof__(v137), PSEUDO_REGISTER(float, "s0", "=w")),
       v139 = COERCE_AS(__typeof__(v139),
                        PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
@@ -2222,7 +2235,10 @@ void physx_Dy_FeatherstoneArticulation_propagateLinksDown(
                                (float)(PSEUDO_UNFUSED(v142 * v85))) -
                        (float)(v143 * v84)) -
                (float)(v144 * v123);
-        v149 = sqrtf_plt(v139),
+        v149 = sqrtf_plt((float)((float)((float)(PSEUDO_UNFUSED(v146 * v146)) +
+                                         (float)(v145 * v145)) +
+                                 (float)(v147 * v147)) +
+                         (float)(v148 * v148)),
         v137 = COERCE_AS(__typeof__(v137), PSEUDO_REGISTER(float, "s0", "=w")),
         v139 = COERCE_AS(__typeof__(v139),
                          PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
