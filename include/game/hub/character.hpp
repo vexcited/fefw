@@ -252,8 +252,9 @@ class StateMachine {
 public:
   void Change();
 
-  int GetState() const {
-    return state_.value_or(0);
+  // Returned whole, so a caller only tests the low bit of the flag.
+  std::optional<int> GetState() const {
+    return state_;
   }
 
   // Only a change of state is requested.
@@ -738,7 +739,7 @@ public:
 
   // Following waits while the target does.
   bool IsWaiting() const {
-    switch (state_machine_.GetState()) {
+    switch (state_machine_.GetState().value_or(0)) {
       case kStateWait:
         return true;
       case kStateFollow:

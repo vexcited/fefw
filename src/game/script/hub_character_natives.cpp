@@ -587,9 +587,10 @@ CharacterHandle GetHandlePlayer() {
 
 namespace {
 
+// The weak copy the lookup returns dies before the handle is built.
 [[gnu::always_inline]] inline CharacterHandle FindHandle(
-  std::weak_ptr<Character> weak) {
-  if (std::shared_ptr<Character> character = weak.lock()) {
+  const std::shared_ptr<Character>& character) {
+  if (character) {
     return CharacterHandle(character.get());
   }
   return CharacterHandle();
@@ -599,26 +600,30 @@ namespace {
 
 CharacterHandle GetHandleGlobalHash(uint64_t hash) {
   OpenBlock();
-  return FindHandle(
-    game::hub::CharacterManager::GetInstance()->FindGlobalHash(hash));
+  const std::shared_ptr<Character> character =
+    game::hub::CharacterManager::GetInstance()->FindGlobalHash(hash).lock();
+  return FindHandle(character);
 }
 
 CharacterHandle TryGetHandleGlobalHash(uint64_t hash) {
   OpenBlock();
-  return FindHandle(
-    game::hub::CharacterManager::GetInstance()->FindGlobalHash(hash));
+  const std::shared_ptr<Character> character =
+    game::hub::CharacterManager::GetInstance()->FindGlobalHash(hash).lock();
+  return FindHandle(character);
 }
 
 CharacterHandle GetHandleLabel(const std::string& label) {
   OpenBlock();
-  return FindHandle(
-    game::hub::CharacterManager::GetInstance()->FindLabel(label));
+  const std::shared_ptr<Character> character =
+    game::hub::CharacterManager::GetInstance()->FindLabel(label).lock();
+  return FindHandle(character);
 }
 
 CharacterHandle TryGetHandleLabel(const std::string& label) {
   OpenBlock();
-  return FindHandle(
-    game::hub::CharacterManager::GetInstance()->FindLabel(label));
+  const std::shared_ptr<Character> character =
+    game::hub::CharacterManager::GetInstance()->FindLabel(label).lock();
+  return FindHandle(character);
 }
 
 void AutonomyCommand(CharacterHandle handle, float stickX, float stickY,
