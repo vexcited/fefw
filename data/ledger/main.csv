@@ -37481,9 +37481,9 @@ c5a7d0,412,verified,src/graphics/keyframes.cpp,fw::graphics::AssignFloatKeyframe
 c5a970,412,verified,src/graphics/keyframes.cpp,fw::graphics::AssignColorKeyframes
 c5ab10,344,verified,src/graphics/unplaced_3.c,graphics_c5ab10
 c5ac70,344,verified,src/graphics/unplaced_3.c,graphics_c5ac70
-c5ade0,1644,verified,src/gfxa/local_light_buffers.c,LocalLightBuffers_c5ade0
+c5ade0,2712,verified,src/gfxa/local_light_buffers.c,LocalLightBuffers_c5ade0
 c5b9e0,1132,verified,src/game/unnamed/b010_1.c,GameHr_c5b9e0
-c5be60,3892,verified,src/gfxa/local_light_buffers.c,gfxa_LocalLightBuffers_updateLightBuffer
+c5be60,5772,verified,src/gfxa/local_light_buffers.c,gfxa_LocalLightBuffers_updateLightBuffer
 c5d5e0,424,verified,src/game/unnamed/b010_1.c,GameHr_c5d5e0
 c5d7c0,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
 c5d7e0,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
@@ -46108,7 +46108,7 @@ f10ef0,584,verified,src/game/map/danger_mesh_fill_data.c,DangerMeshFillData_Rese
 f11140,276,verified,src/game/map/danger_cursor_mesh_data.c,DangerCursorMeshData_Unknown4
 f11260,1668,verified,src/game/map/unplaced_10.c,game_map_DangerCursorMeshData_Unknown5
 f11900,4,verified,src/game/map/map_draw.cpp,_ZN4game3map14MapPanelDanger10InitializeEv
-f11920,6528,verified,src/game/map/map_panel_danger.c,game_map_MapPanelDanger_UpdateMeshDanger
+f11920,7820,verified,src/game/map/map_panel_danger.c,game_map_MapPanelDanger_UpdateMeshDanger
 f13d40,2220,verified,src/game/map/map_panel_danger.c,MapPanelDanger_Unknown4
 f14660,824,verified,src/game/map/map_panel_danger.c,MapPanelDanger_f14660
 f149c0,244,verified,src/game/map/mesh_data.cpp,_ZN4game3map8MeshDataD2Ev
@@ -78967,7 +78967,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 17d3510,2024,verified,src/game/unplaced_19.c,game_17d3510
 17d3e70,164,verified,src/game/unnamed/b024_0.c,GameHr_17d3e70
 17d3f20,108,verified,src/game/unnamed/b024_0.c,GameHr_17d3f20
-17d3fa0,1400,verified,src/game/unplaced_19.c,game_17d3fa0
+17d3fa0,2752,verified,src/game/unplaced_19.c,game_17d3fa0
 17d4ba0,92,verified,src/game/unnamed/b024_0.c,GameHr_17d4ba0
 17d4c00,32,verified,src/game/unplaced_18.c,game_17d4c00
 17d4c60,328,verified,src/task/registration_impl.c,Registration_17d4c60
