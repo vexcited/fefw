@@ -14352,7 +14352,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 420a50,492,verified,src/nn/fontll/itype/fs_cff_args_impl.c,cff_GridFit
 420c40,40,verified,src/nn/fontll/itype/fs_cff_args.c,int_arg
 420c70,40,verified,src/nn/fontll/itype/fs_cff_args.c,fract_arg
-420ca0,868,verified,src/nn/fontll/itype/unplaced.c,load_cff
+420ca0,984,verified,src/nn/fontll/itype/unplaced.c,load_cff
 4210f0,268,verified,src/nn/fontll/itype/unplaced.c,nn_fontll_itype_4210f0
 421200,192,verified,src/nn/fontll/itype/unplaced.c,nn_fontll_itype_421200
 4212e0,104,verified,src/nn/fontll/itype/fs_font.c,unload_cff
@@ -14369,11 +14369,11 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 423c00,1396,verified,src/nn/fontll/itype/unplaced_12.c,nn_fontll_itype_423c00
 4241c0,1524,verified,src/nn/fontll/itype/unplaced.c,engrave_graymap
 424820,1484,verified,src/nn/fontll/itype/unplaced.c,emboss_graymap
-424e80,7568,verified,src/nn/fontll/itype/unplaced.c,outline_graymap
+424e80,8336,verified,src/nn/fontll/itype/unplaced.c,outline_graymap
 427000,1120,verified,src/nn/fontll/itype/unplaced.c,soft_outline_graymap
 427480,7428,verified,src/nn/fontll/itype/unplaced.c,Soften
-429280,3552,verified,src/nn/fontll/itype/unplaced.c,pixelbold_graymap2
-42a3e0,3724,verified,src/nn/fontll/itype/unplaced.c,pixelbold_graymap4
+429280,3812,verified,src/nn/fontll/itype/unplaced.c,pixelbold_graymap2
+42a3e0,3756,verified,src/nn/fontll/itype/unplaced.c,pixelbold_graymap4
 42b3e0,2300,verified,src/nn/fontll/itype/unplaced.c,pixelbold_graymap8
 42bde0,1000,verified,src/nn/fontll/itype/unplaced.c,pixelbold_embedded_graymap
 42c1e0,76,verified,src/nn/fontll/itype/fs_file.c,FS_open
@@ -14425,7 +14425,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 42de60,1028,verified,src/nn/fontll/itype/unplaced.c,fnt_IUP
 42e2c0,408,verified,src/nn/fontll/itype/unplaced.c,nn_fontll_itype_42e2c0
 42e480,2052,verified,src/nn/fontll/itype/unplaced.c,nn_fontll_itype_42e480
-42ed00,1244,verified,src/nn/fontll/itype/unplaced.c,nn_fontll_itype_42ed00
+42ed00,1532,verified,src/nn/fontll/itype/unplaced.c,nn_fontll_itype_42ed00
 42f340,472,verified,src/nn/fontll/itype/unplaced.c,nn_fontll_itype_42f340
 42f540,684,verified,src/nn/fontll/itype/unplaced.c,nn_fontll_itype_42f540
 42f7f0,292,verified,src/nn/fontll/itype/unplaced.c,nn_fontll_itype_42f7f0
@@ -14609,9 +14609,9 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 445090,332,verified,src/nn/fontll/itype/unplaced_3.c,make_outline_ttf
 4451e0,13760,verified,src/nn/fontll/itype/unplaced_6.c,nn_fontll_itype_4451e0
 449700,940,verified,src/nn/fontll/itype/unplaced_3.c,nn_fontll_itype_449700
-449b00,1900,verified,src/nn/fontll/itype/unplaced_3.c,nn_fontll_itype_449b00
+449b00,3108,verified,src/nn/fontll/itype/unplaced_3.c,nn_fontll_itype_449b00
 44a800,1144,verified,src/nn/fontll/itype/unplaced_3.c,nn_fontll_itype_44a800
-44ad60,1980,verified,src/nn/fontll/itype/unplaced_3.c,nn_fontll_itype_44ad60
+44ad60,2668,verified,src/nn/fontll/itype/unplaced_3.c,nn_fontll_itype_44ad60
 44b8a0,1212,verified,src/nn/fontll/itype/unplaced_3.c,nn_fontll_itype_44b8a0
 44bd80,4388,verified,src/nn/fontll/itype/unplaced_3.c,nn_fontll_itype_44bd80
 44cf60,1424,verified,src/nn/fontll/itype/unplaced_3.c,nn_fontll_itype_44cf60
@@ -14625,7 +14625,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 44eb20,300,verified,src/nn/unnamed/h000_0.c,SdkHr_44eb20
 44ec60,52,verified,src/nn/unnamed/h000_0.c,SdkHr_44ec60
 44eca0,540,verified,src/nn/fontll/itype/unplaced_3.c,get_EBLC_partial
-44eee0,2284,verified,src/nn/fontll/itype/unplaced_3.c,nn_fontll_itype_44eee0
+44eee0,2732,verified,src/nn/fontll/itype/unplaced_3.c,nn_fontll_itype_44eee0
 44fa00,864,verified,src/nn/fontll/itype/unplaced_3.c,nn_fontll_itype_44fa00
 44fda0,620,verified,src/nn/fontll/itype/unplaced_3.c,nn_fontll_itype_44fda0
 450020,1108,verified,src/nn/unnamed/s001_1.c,SdkHr_450020

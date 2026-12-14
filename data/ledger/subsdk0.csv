@@ -1451,7 +1451,7 @@ cdaf0,60,verified,src/nvidia/unnamed/n001_0.c,NgxHr_cdaf0
 cdb60,980,verified,src/nvidia/unplaced_14.c,nvidia_cdb60
 cdf54,44,verified,src/nvidia/unnamed/n001_0.c,NgxHr_cdf54
 cdfa0,1472,verified,src/nvidia/unplaced_14.c,nvidia_cdfa0
-ce5ac,228,verified,src/nvidia/unplaced_14.c,nvidia_ce5ac
+ce5ac,968,verified,src/nvidia/unplaced_14.c,nvidia_ce5ac
 ceaf0,24,verified,src/nvidia/unnamed/n001_0.c,NgxHr_ceaf0
 ceb10,8,verified,src/nvidia/ngx_trivial.cpp,_Z13NgxStub_ceb10v
 ceb20,64,verified,src/nvidia/unplaced_14.c,nvidia_ceb20
@@ -1494,7 +1494,7 @@ d1d00,4184,verified,src/nvidia/unnamed/m000_0.c,NgxHr_d1d00
 d3290,4,verified,src/nvidia/unnamed/x000_0.c,NgxHr_d3290
 d3294,4,verified,src/nvidia/unnamed/x000_0.c,NgxHr_d3294
 d3298,188,verified,src/nvidia/unnamed/n001_0.c,NgxHr_d3298
-d33c0,668,verified,src/nvidia/unplaced_14.c,nvidia_d33c0
+d33c0,808,verified,src/nvidia/unplaced_14.c,nvidia_d33c0
 d3800,576,verified,src/nvidia/unnamed/n001_0.c,NgxHr_d3800
 d3a44,40,verified,src/nvidia/unnamed/n001_0.c,NgxHr_d3a44
 d3cc0,636,verified,src/nvidia/unplaced_14.c,unplaced_14_d3cc0
@@ -1513,7 +1513,7 @@ d6ee0,732,verified,src/nvidia/unplaced_14.c,nvidia_d6ee0
 d72d0,980,verified,src/nvidia/unplaced_14.c,nvidia_d72d0
 d7a40,1192,verified,src/nvidia/unnamed/n001_0.c,NgxHr_d7a40
 d7f40,488,verified,src/nvidia/unnamed/n001_0.c,NgxHr_d7f40
-d8138,200,verified,src/nvidia/unplaced_14.c,nvidia_d8138
+d8138,656,verified,src/nvidia/unplaced_14.c,nvidia_d8138
 d8570,8,verified,src/nvidia/ngx_trivial.cpp,_Z13NgxStub_d8570v
 d8580,40,verified,src/nvidia/unplaced_15.c,nvidia_d8580
 d85b0,40,verified,src/nvidia/unplaced_15.c,nvidia_d85b0
