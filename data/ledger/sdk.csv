@@ -2177,7 +2177,7 @@ b5e60,56,verified,src/nnmusl/thread/tls_dtors.c,__nnmusl_run_thread_dtors
 b5f40,64,verified,src/nnmusl/thread/tls_dtors.c,__nnmusl_call_tls_dtors_for_module
 b6060,224,verified,src/nnmusl/thread/tls_dtors.c,__nnmusl_get_number_uncalled_tls_dtors
 b6140,4,verified,src/nnmusl/nnmusl_libc_forwarders.cpp,__nnmusl_get_tls_dtors_status
-b6160,1644,verified,src/nnmusl/unplaced_2.c,nnmusl_b6160
+b6160,2144,verified,src/nnmusl/unplaced_2.c,nnmusl_b6160
 b6a20,140,verified,src/nnmusl/unplaced_2.c,nnmusl_b6a20
 b6ac0,136,verified,src/nn/unnamed/s000_0.c,SdkHr_b6ac0
 b6e00,768,verified,src/nnmusl/unplaced_2.c,nnmusl_b6e00
@@ -2187,7 +2187,7 @@ b72e0,672,verified,src/nnmusl/unplaced_2.c,nnmusl_b72e0
 b75a0,144,verified,src/nnmusl/unplaced_2.c,nnmusl_b75a0
 b7630,52,verified,src/nnmusl/unplaced_5.c,nnmusl_b7630
 b7760,1008,verified,src/nn/unnamed/s000_0.c,SdkHr_b7760
-b7b80,820,verified,src/nnmusl/unplaced_2.c,nnmusl_b7b80
+b7b80,848,verified,src/nnmusl/unplaced_2.c,nnmusl_b7b80
 b7f20,284,verified,src/nnmusl/unplaced_5.c,nnmusl_b7f20
 b8060,156,verified,src/nnmusl/unplaced_6.c,nnmusl_b8060
 b8170,348,verified,src/nnmusl/unplaced_3.c,nnmusl_b8170
@@ -8933,7 +8933,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 1efc30,184,verified,src/nn/audio/aux_effects.cpp,_ZN2nn5audio24SetAuxLimiterInputOutputEPNS0_14AuxLimiterTypeEPKaS4_i
 1efd00,276,verified,src/nn/audio/aux_effects.cpp,_ZN2nn5audio24GetAuxLimiterInputOutputEPaS1_PiPKNS0_14AuxLimiterTypeEi
 1efe30,116,verified,src/nn/audio/aux_effects.cpp,_ZN2nn5audio34GetRequiredBufferSizeForAuxLimiterENS_8TimeSpanEii
-1efec0,904,verified,src/nn/audio/aux_effects.cpp,_ZN2nn5audio23SetAuxLimiterParametersEPNS0_14AuxLimiterTypeEPKNS0_19LimiterParameterSetE
+1efec0,1168,verified,src/nn/audio/aux_effects.cpp,_ZN2nn5audio23SetAuxLimiterParametersEPNS0_14AuxLimiterTypeEPKNS0_19LimiterParameterSetE
 1f0380,28,verified,src/nn/audio/aux_effects.cpp,_ZN2nn5audio23GetAuxLimiterParametersEPKNS0_14AuxLimiterTypeE
 1f03a0,12,verified,src/nn/audio/aux_effects.cpp,_ZN2nn5audio26GetAuxLimiterAttackTimeMaxEPKNS0_14AuxLimiterTypeE
 1f03b0,12,verified,src/nn/audio/aux_effects.cpp,_ZN2nn5audio27GetAuxLimiterReleaseTimeMaxEPKNS0_14AuxLimiterTypeE
@@ -9286,7 +9286,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 21fe30,1160,verified,src/nn/audio/ne10/modules/dsp/NE10_fft_int32.neonintrinsic.c,nnaudiodetail_ne10_fft_c2c_1d_int32_neon
 220420,852,verified,src/ne10/modules/dsp/NE10_fft_int32.neonintrinsic.c,ne10_fft_r2c_1d_int32_neon
 2207a0,844,verified,src/ne10/modules/dsp/NE10_fft_int32.neonintrinsic.c,ne10_fft_c2r_1d_int32_neon
-220b00,3588,verified,src/nn/audio/ne10/modules/dsp/NE10_rfft_float32.neonintrinsic.c,nnaudiodetail_ne10_fft_r2c_1d_float32_neon
+220b00,3928,verified,src/nn/audio/ne10/modules/dsp/NE10_rfft_float32.neonintrinsic.c,nnaudiodetail_ne10_fft_r2c_1d_float32_neon
 221aa0,3524,verified,src/nn/audio/ne10/modules/dsp/NE10_rfft_float32.neonintrinsic.c,nnaudiodetail_ne10_fft_c2r_1d_float32_neon
 222880,36,verified,src/nn/audio/output_recorder.cpp,_ZN2nn5audio43IsVirtualCaptureDeviceStreamFormatSupportedERKNS0_15AudioDeviceNameERKNS0_12StreamFormatE
 2228b0,124,verified,src/nn/audio/output_recorder.cpp,_ZN2nn5audio18OpenOutputRecorderEPNS0_18OutputRecorderTypeEPvmRKNS0_15AudioDeviceNameERKNS0_12StreamFormatEi
@@ -9846,11 +9846,11 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 2323c0,60,verified,src/nn/audio/splitter_info_manager.cpp,_ZN2nn5audio12SplitterInfo10InitializeEi
 232410,64,verified,src/nn/audio/splitter_info_manager.cpp,_ZN2nn5audio23SplitterDestinationData10InitializeEv
 232450,56,verified,src/nn/audio/splitter_info_manager.cpp,_ZN2nn5audio19SplitterInfoManager8AllocateEv
-2324a0,376,verified,src/nn/audio/splitter_info_manager.cpp,_ZN2nn5audio19SplitterInfoManager19AcquireSplitterInfoEiii
+2324a0,608,verified,src/nn/audio/splitter_info_manager.cpp,_ZN2nn5audio19SplitterInfoManager19AcquireSplitterInfoEiii
 232720,16,verified,src/nn/audio/splitter_info_manager.cpp,_ZN2nn5audio12SplitterInfo9SetInUsedEb
 232730,16,verified,src/nn/audio/splitter_info_manager.cpp,_ZN2nn5audio12SplitterInfo15SetChannelCountEi
 232740,16,verified,src/nn/audio/splitter_info_manager.cpp,_ZN2nn5audio12SplitterInfo13SetSampleRateEi
-232760,264,verified,src/nn/audio/splitter_info_manager.cpp,_ZN2nn5audio19SplitterInfoManager19ReleaseSplitterInfoEPNS0_12SplitterInfoE
+232760,500,verified,src/nn/audio/splitter_info_manager.cpp,_ZN2nn5audio19SplitterInfoManager19ReleaseSplitterInfoEPNS0_12SplitterInfoE
 232970,64,verified,src/nn/audio/splitter_info_manager.cpp,_ZN2nn5audio23SplitterDestinationData8FinalizeEv
 2329c0,572,verified,src/nn/audio/splitter_info_manager.cpp,_ZN2nn5audio19SplitterInfoManager17UpdateInParameterEPv
 232c20,188,verified,src/nn/audio/splitter_info_manager.cpp,_ZN2nn5audio12SplitterInfo14StoreParameterEPNS0_8renderer3ipc8Splitter10UpdateDataILi0EEE
@@ -13055,7 +13055,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 3728b0,12,verified,src/fdk-aac/libSYS/src/genericStds.cpp,_ZN2nn5codec18FDKprintDisclaimerEv
 3728c0,3588,verified,src/nn/codec/short_blocks.cpp,_ZN2nn5codec24FDKaacEnc_groupShortDataEPiPNS0_13SFB_THRESHOLDEPNS0_10SFB_ENERGYES5_S5_iiPKiS7_S1_S1_S1_iS7_i
 373c40,6760,verified,src/nn/codec/intensity.cpp,_ZN2nn5codec35FDKaacEnc_IntensityStereoProcessingEPiS1_S1_S1_S1_S1_S1_S1_S1_S1_S1_S1_S1_iiiPKiiS1_S1_PPNS0_8PNS_DATAE
-3757e0,1548,verified,src/fdk-aac/libAACdec/src/ldfiltbank_impl.c,nn_codec_InvMdctTransformLowDelay_fdk
+3757e0,1876,verified,src/fdk-aac/libAACdec/src/ldfiltbank_impl.c,nn_codec_InvMdctTransformLowDelay_fdk
 375f60,800,verified,src/fdk-aac/libAACdec/src/ldfiltbank.cpp,_ZN2nn5codec21scaleValuesWithFactorEPiiii
 3762a0,500,verified,src/fdk-aac/libPCMutils/src/limiter.cpp,_ZN2nn5codec13createLimiterEjjsjj
 3764a0,76,verified,src/fdk-aac/libPCMutils/src/limiter.cpp,_ZN2nn5codec14destroyLimiterEPNS0_9TDLimiterE
@@ -13074,7 +13074,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 377450,100,verified,src/fdk-aac/libFDK/src/mdct.cpp,_ZN2nn5codec11imdct_drainEPNS0_6mdct_tEPii
 3774c0,272,verified,src/fdk-aac/libFDK/src/mdct.cpp,_ZN2nn5codec20imdct_copy_ov_and_nrEPNS0_6mdct_tEPii
 3775f0,136,verified,src/fdk-aac/libFDK/src/mdct.cpp,_ZN2nn5codec22imdct_adapt_parametersEPNS0_6mdct_tEPiS3_iPKNS0_8FIXP_DPKEi
-377680,2964,verified,src/fdk-aac/libFDK/src/mdct_impl.c,nn_codec_imdct_block
+377680,3212,verified,src/fdk-aac/libFDK/src/mdct_impl.c,nn_codec_imdct_block
 378380,96,verified,src/fdk-aac/libAACenc/src/metadata_compressor.cpp,_ZN2nn5codec22FDK_DRC_Generator_OpenEPPNS0_8DRC_COMPE
 3783e0,64,verified,src/fdk-aac/libAACenc/src/metadata_compressor.cpp,_ZN2nn5codec23FDK_DRC_Generator_CloseEPPNS0_8DRC_COMPE
 378420,704,verified,src/fdk-aac/libAACenc/src/metadata_compressor.cpp,_ZN2nn5codec28FDK_DRC_Generator_InitializeEPNS0_8DRC_COMPENS0_11DRC_PROFILEES3_ij12CHANNEL_MODENS0_13CHANNEL_ORDEREh
@@ -13307,7 +13307,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 3c5720,732,verified,src/fdk-aac/libSBRdec/src/sbrdecoder.cpp,_ZN2nn5codec25sbrDecoder_drcFeedChannelEPNS0_20SBR_DECODER_INSTANCEEijPiishPt
 3c5a40,264,verified,src/fdk-aac/libSBRdec/src/sbrdecoder.cpp,_ZN2nn5codec21sbrDecoder_drcDisableEPNS0_20SBR_DECODER_INSTANCEEi
 3c5b80,1268,disputed,src/fdk-aac/libSBRdec/src/sbrdecoder.cpp,_ZN2nn5codec16sbrDecoder_ParseEPNS0_20SBR_DECODER_INSTANCEEPNS0_13FDK_BITSTREAMEPiii14MP4_ELEMENT_IDii
-3c68a0,1672,verified,src/fdk-aac/libSBRdec/src/sbrdecoder_impl.c,nn_codec_sbrDecoder_Apply
+3c68a0,1920,verified,src/fdk-aac/libSBRdec/src/sbrdecoder_impl.c,nn_codec_sbrDecoder_Apply
 3c7080,936,verified,src/fdk-aac/libSBRdec/src/sbrdecoder.cpp,_ZN2nn5codec16sbrDecoder_CloseEPPNS0_20SBR_DECODER_INSTANCEE
 3c7430,636,verified,src/fdk-aac/libSBRdec/src/sbrdecoder_impl.c,nn_codec_sbrDecoder_GetLibInfo
 3c76b0,136,verified,src/fdk-aac/libSBRdec/src/sbrdecoder.cpp,_ZN2nn5codec19sbrDecoder_GetDelayEPNS0_20SBR_DECODER_INSTANCEE
@@ -14654,7 +14654,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 451b00,188,verified,src/nn/fontll/itype/fs_ttf.c,get_os2_table
 451bc0,64,verified,src/nn/fontll/itype/fs_ttf.c,get_ttf_table
 451c10,660,verified,src/nn/fontll/itype/fs_ttf_impl.c,get_os2
-451eb0,2240,verified,src/nn/fontll/itype/fs_ttf_impl.c,load_ttf
+451eb0,2456,verified,src/nn/fontll/itype/fs_ttf_impl.c,load_ttf
 4529a0,444,verified,src/nn/fontll/itype/fs_ttf_impl.c,unload_ttf
 452b60,560,verified,src/nn/fontll/itype/fs_ttf_impl.c,fs_ttf_452b60
 452da0,188,verified,src/nn/fontll/itype/fs_ttf.c,swap_ttc_header
@@ -14674,7 +14674,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 454960,212,verified,src/nn/fontll/itype/unplaced_3.c,delete_lfnt
 454a40,16,verified,src/nn/fontll/itype/fs_mem.c,FSS_free
 454a60,512,verified,src/nn/fontll/itype/fs_mem_impl.c,kill_fntset
-454ca0,628,verified,src/nn/fontll/itype/fs_mem_impl.c,get_some_back
+454ca0,1060,verified,src/nn/fontll/itype/fs_mem_impl.c,get_some_back
 455100,408,verified,src/nn/fontll/itype/fs_mem_impl.c,fs_mem_455100
 4552c0,116,verified,src/nn/fontll/itype/fs_mem.c,FSS_malloc
 455340,124,verified,src/nn/fontll/itype/fs_mem.c,FSS_calloc
@@ -30249,7 +30249,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 70b0c0,2632,verified,src/math/unplaced_6.c,math_70b0c0
 70bba0,1904,verified,src/math/kalman_transition.cpp,_ZN4nerd6kalman20ExtendedKalmanFilterIfNS_13gyro_pointing24GyroPointingKalmanFilterELln33ELb0EE16TransitionUpdateILl18ELl3ENS_14linear_algebra11LMatrixType5DenseILb1EEEEEvRKNS6_7LMatrixIfXT0_EXT_ET1_EERKNS6_7LVectorImXT_ELb0ENS6_11LVectorType5DenseEEERKNSF_ImXT0_ELb0ESH_EERKNSA_IfXT0_EXT0_ES9_EE
 70c380,2152,verified,src/math/kalman_transition.cpp,_ZN4nerd6kalman20ExtendedKalmanFilterIfNS_13gyro_pointing24GyroPointingKalmanFilterELln33ELb0EE16TransitionUpdateILl3ELl3ENS_14linear_algebra11LMatrixType5DenseILb1EEEEEvRKNS6_7LMatrixIfXT0_EXT_ET1_EERKNS6_7LVectorImXT_ELb0ENS6_11LVectorType5DenseEEERKNSF_ImXT0_ELb0ESH_EERKNSA_IfXT0_EXT0_ES9_EE
-70cc40,4420,verified,src/math/kalman_transition_impl.c,nerd_kalman_ExtendedKalmanFilter_ObservationUpdate_70cc40
+70cc40,4844,verified,src/math/kalman_transition_impl.c,nerd_kalman_ExtendedKalmanFilter_ObservationUpdate_70cc40
 70e160,1108,verified,src/math/kalman_transition_impl.c,kalman_transition_70e160
 70e5c0,1908,verified,src/math/kalman_transition.cpp,_ZN4nerd6kalman20ExtendedKalmanFilterIfNS_13gyro_pointing24GyroPointingKalmanFilterELln33ELb0EE16TransitionUpdateILl9ELl3ENS_14linear_algebra11LMatrixType5DenseILb1EEEEEvRKNS6_7LMatrixIfXT0_EXT_ET1_EERKNS6_7LVectorImXT_ELb0ENS6_11LVectorType5DenseEEERKNSF_ImXT0_ELb0ESH_EERKNSA_IfXT0_EXT0_ES9_EE
 70ed80,764,verified,src/math/kalman_transition_impl.c,kalman_transition_70ed80
