@@ -102,7 +102,7 @@ __int64 gfx_render_a73e50(__int64 result, __int64 a2)
       v5 = (_QWORD*)*game_g_frame_clock_ptr[0];
       nn_os_WaitLightEvent(*game_g_frame_clock_ptr[0] + 13952);
       v6 = (int*)v5[1755];
-      v7 = &v6[6 * v6[24]];
+      v7 = &v6[6LL * v6[24]];
       v8 = v6[22];
       v6[22] = v8 + 1;
       v10 = v7 + 10;
@@ -122,7 +122,7 @@ __int64 gfx_render_a73e50(__int64 result, __int64 a2)
           v15 = (_QWORD*)*v4;
           nn_os_WaitLightEvent(*v4 + 14576);
           v16 = (int*)v15[1833];
-          v17 = &v16[6 * v16[24]];
+          v17 = &v16[6LL * v16[24]];
           v18 = v16[22];
           v16[22] = v18 + 1;
           v20 = v17 + 10;
@@ -142,7 +142,7 @@ __int64 gfx_render_a73e50(__int64 result, __int64 a2)
               v25 = (_QWORD*)*v4;
               nn_os_WaitLightEvent(*v4 + 15200);
               v26 = (int*)v25[1911];
-              v27 = &v26[6 * v26[24]];
+              v27 = &v26[6LL * v26[24]];
               v28 = v26[22];
               v26[22] = v28 + 1;
               v30 = v27 + 10;
@@ -162,7 +162,7 @@ __int64 gfx_render_a73e50(__int64 result, __int64 a2)
                   v35 = (_QWORD*)*v4;
                   nn_os_WaitLightEvent(*v4 + 15824);
                   v36 = (int*)v35[1989];
-                  v37 = &v36[6 * v36[24]];
+                  v37 = &v36[6LL * v36[24]];
                   v38 = v36[22];
                   v36[22] = v38 + 1;
                   v40 = v37 + 10;

@@ -2064,13 +2064,14 @@ __int64 Env_e0de0(__int64 a1, __int64 a2, __int64 a3, float* a4, float a5)
   int v78;
   __int64 v79;
   _BYTE* v80;
-  _DWORD* v81;
+  float* v81;
   char* v82;
-  _DWORD* v83;
-  _DWORD* v84;
-  _DWORD* v85;
-  int v86;
-  int v87;
+  float* v83;
+  float* v84;
+  float* v85;
+  float v86;
+  float v87;
+  unsigned char v87b;
   char v88;
   float v89;
   unsigned __int64 v90;
@@ -2306,8 +2307,8 @@ __int64 Env_e0de0(__int64 a1, __int64 a2, __int64 a3, float* a4, float a5)
       goto LABEL_65;
     }
     if (LODWORD(v15) == 3) {
-      v14 = ((__int64 (*)(__int64, float*, float*, float*))Env_e2b90)(
-          a1, v13, a4, (float*)&v118_.v118);
+      v14 = Env_e2b90(PSEUDO_REGISTER(__int64, "x0", "=r"), v13, a4,
+                      (float*)&v118_.v118);
       v16 = snd_fnd_calcDistanceTo((float*)&v118_.v118, a4);
       if (v16 >= a5) {
         goto LABEL_5;
@@ -2407,8 +2408,8 @@ __int64 Env_e0de0(__int64 a1, __int64 a2, __int64 a3, float* a4, float a5)
     if (LODWORD(v15) != 5) {
       goto LABEL_65;
     }
-    v14 = ((__int64 (*)(__int64, float*, float*, float*))Env_e2d10)(
-        a1, v13, a4, (float*)&v118_.v118);
+    v14 = Env_e2d10(PSEUDO_REGISTER(__int64, "x0", "=r"), v13, a4,
+                    (float*)&v118_.v118);
     v16 = snd_fnd_calcDistanceTo((float*)&v118_.v118, a4);
     if (v16 >= a5) {
       goto LABEL_5;
@@ -2600,9 +2601,9 @@ __int64 Env_e0de0(__int64 a1, __int64 a2, __int64 a3, float* a4, float a5)
       v79 = v52 & 7;
       if (v79 != 0) {
         v80 = (char*)&v121_.v121 + v53;
-        v81 = (_DWORD*)&v121_.v123 + v53;
+        v81 = (float*)&v121_.v123 + v53;
         v82 = (char*)&v121_.v121 + v53;
-        v83 = &v121_.v140[3 * v53];
+        v83 = (float*)&v121_.v139 + 6 * v53;
         v84 = v81;
         v85 = v83;
         do {
@@ -2610,12 +2611,12 @@ __int64 Env_e0de0(__int64 a1, __int64 a2, __int64 a3, float* a4, float a5)
           v85 -= 6;
           --v79;
           *((_QWORD*)v83 - 1) = *((_QWORD*)v83 - 4);
-          *(_DWORD*)v83 = v86;
+          *v83 = v86;
           v87 = *--v84;
           v83 = v85;
-          *(_DWORD*)v81 = v87;
-          LOBYTE(v87) = *--v82;
-          *v80 = v87;
+          *v81 = v87;
+          v87b = *--v82;
+          *v80 = v87b;
           v80 = v82;
           v81 = v84;
         } while (v79 != 0);
@@ -3138,7 +3139,6 @@ __int64 Env_e25a0(__int64 a1, __int64 a2)
 {
 
 #pragma clang fp contract(off)
-  _QWORD handle[2];
   __int64 v4;
   __int64 result;
   __int64 v6;
@@ -3201,8 +3201,8 @@ __int64 Env_e25a0(__int64 a1, __int64 a2)
         v12 = *(__int64**)(*(_QWORD*)v8 + 32LL);
         v11 = *(__int64**)(*(_QWORD*)v8 + 40LL);
         while (v12 != v11) {
-          (*(__attribute__((swiftcall)) void (**)(PSEUDO_X8))(
-              *(_QWORD*)*v12 + 32LL))((void*)(v31_.v31));
+          (*(__attribute__((swiftcall)) void (**)(PSEUDO_X8, __int64))(
+              *(_QWORD*)*v12 + 32LL))((void*)(v31_.v31), *v12);
           v13 = strlen(a2);
           v14 = v31_.v31[0];
           v15 = LOBYTE(v31_.v31[0]) >> 1;
@@ -3246,7 +3246,7 @@ __int64 Env_e25a0(__int64 a1, __int64 a2)
             if (***(_DWORD***)(*v12 + 56) == 1) {
               v19 = (*(__int64 (**)(__int64))(*(_QWORD*)*v12 + 24LL))(*v12);
               snd_Fade_Fade_10c830((__int64)v31_.v31, 0x0.0p+0f);
-              snd_play_ff2d0((void*)(handle), (__int64)"Env", v19,
+              snd_play_ff2d0((void*)(v29_.v29), (__int64)"Env", v19,
                              (__int64)v31_.v31, 0, 0x10001u, 0, 0x0.0p+0f,
                              0x1.0000000000000p+0f);
               _ZN3snd3fnd10WeakHandleaSERKS1_(*v12 + 40, (__int64)v29_.v29);
@@ -3273,7 +3273,7 @@ __int64 Env_e25a0(__int64 a1, __int64 a2)
               Env_e0b20(v27, *v12, (__int64)v29_.v29, (__int64)v33);
               v23 = (*(__int64 (**)(__int64))(*(_QWORD*)*v12 + 24LL))(*v12);
               snd_Fade_Fade_10c830((__int64)v31_.v31, 0x0.0p+0f);
-              snd_playAt_ff5f0((void*)(handle), (__int64)"Env", v23,
+              snd_playAt_ff5f0((void*)(v28), (__int64)"Env", v23,
                                (__int64)v29_.v29, (__int64)v31_.v31, 0,
                                0x10001u, 0, 0x1.9000000000000p+6f,
                                0x1.0000000000000p+0f);
