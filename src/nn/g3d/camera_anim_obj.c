@@ -12,8 +12,8 @@ float CameraAnimObj_Unknown3(__int64 a1);
 extern _UNKNOWN* GameData_2135448;
 extern _UNKNOWN GameData_1b328fc;
 extern __int64 (**ModelAnimObj_Destructor_ptr_ptr)();
-float CameraAnimObj_5e52c0_hr(__int64, __int64, long double);
-float32x4_t CameraAnimObj_5e5500_hr(__int64, __int64, long double);
+float CameraAnimObj_5e52c0_hr(__int64, __int64, float);
+float32x4_t CameraAnimObj_5e5500_hr(__int64, __int64, float);
 int8x16_t CameraAnimObj_5e57f0_rt(int8x16_t*, int, float32x4_t, long double,
                                   float);
 float CameraAnimObj_5e4270(__int64 a1, __int64 a2, float a3);
@@ -25,8 +25,8 @@ float CameraAnimObj_5e5dc0(__int64 a1);
 __int64 CameraAnimObj_5e5e50(__int64 result);
 __int64 CameraAnimObj_5e6430(__int64 a1, __int64 a2);
 __int64 CameraAnimObj_5e9560(__int64 result, __int64 a2, __int64 a3);
-void CameraAnimObj_5e9680(__int64 a1, __int64 a2, long double a3);
-void CameraAnimObj_5e9780(__int64 a1, __int64 a2, __int64 a3, long double a4);
+void CameraAnimObj_5e9680(__int64 a1, __int64 a2, float a3);
+void CameraAnimObj_5e9780(__int64 a1, __int64 a2, __int64 a3, float a4);
 extern _UNKNOWN* GameData_212c188;
 extern _UNKNOWN* GameData_212c190;
 extern _UNKNOWN* GameData_212c2f0;
@@ -1061,14 +1061,13 @@ LABEL_13:
   return result;
 }
 
-void CameraAnimObj_5e9680(__int64 a1, __int64 a2, long double a3)
+void CameraAnimObj_5e9680(__int64 a1, __int64 a2, float a3)
 {
 
 #pragma clang fp contract(off)
   _DWORD vc[3];
   __int64 v3;
   __int64 v5;
-  int v6;
   unsigned int v8;
   __int64 v9;
   __int64 v10;
@@ -1079,15 +1078,13 @@ void CameraAnimObj_5e9680(__int64 a1, __int64 a2, long double a3)
   v3 = *(unsigned __int8*)(a1 + 46);
   if (*(_BYTE*)(a1 + 46) != 0) {
     v5 = *(_QWORD*)(a1 + 8);
-    v6 = LODWORD(a3);
     if ((*(_WORD*)(v5 + 16) & 0x80) != 0) {
       v9 = *(unsigned int*)(v5 + 20);
       vc[0] = 0x7F800000;
       vc[1] = 0;
       vc[2] = 0;
-      *(float32x4_t*)&a3 = CameraAnimObj_5e5500_hr(v5, (__int64)vc, a3);
+      *(float32x4_t*)(a2 + v9) = CameraAnimObj_5e5500_hr(v5, (__int64)vc, a3);
       v8 = 1;
-      *(long double*)(a2 + v9) = a3;
       if ((unsigned int)v3 <= 1) {
         return;
       }
@@ -1101,7 +1098,6 @@ void CameraAnimObj_5e9680(__int64 a1, __int64 a2, long double a3)
     v10 = v3 - v8;
     v11 = (16LL * v8) | (32LL * v8);
     do {
-      a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v6));
       v12 = *(_QWORD*)(a1 + 8) + v11;
       v13 = *(unsigned int*)(v12 + 20);
       v11 += 48;
@@ -1114,13 +1110,12 @@ void CameraAnimObj_5e9680(__int64 a1, __int64 a2, long double a3)
   }
 }
 
-void CameraAnimObj_5e9780(__int64 a1, __int64 a2, __int64 a3, long double a4)
+void CameraAnimObj_5e9780(__int64 a1, __int64 a2, __int64 a3, float a4)
 {
 
 #pragma clang fp contract(off)
   __int64 v4;
   __int64 v6;
-  int v7;
   unsigned int v9;
   __int64 v10;
   __int64 v11;
@@ -1133,14 +1128,12 @@ void CameraAnimObj_5e9780(__int64 a1, __int64 a2, __int64 a3, long double a4)
   v4 = *(unsigned __int8*)(a1 + 46);
   if (*(_BYTE*)(a1 + 46) != 0) {
     v6 = *(_QWORD*)(a1 + 8);
-    v7 = LODWORD(a4);
     if ((*(_WORD*)(v6 + 16) & 0x80) != 0) {
       v10 = *(unsigned int*)(v6 + 20);
       v11 = a3;
-      *(float32x4_t*)&a4 = CameraAnimObj_5e5500_hr(v6, a3, a4);
+      *(float32x4_t*)(a2 + v10) = CameraAnimObj_5e5500_hr(v6, a3, a4);
       v9 = 1;
       a3 = v11;
-      *(long double*)(a2 + v10) = a4;
       if ((unsigned int)v4 <= 1) {
         return;
       }
@@ -1155,7 +1148,6 @@ void CameraAnimObj_5e9780(__int64 a1, __int64 a2, __int64 a3, long double a4)
     v13 = a3 + 12LL * v9;
     v14 = (16LL * v9) | (32LL * v9);
     do {
-      a4 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v7));
       v15 = *(_QWORD*)(a1 + 8) + v14;
       v16 = *(unsigned int*)(v15 + 20);
       v14 += 48;

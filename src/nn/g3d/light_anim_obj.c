@@ -3,15 +3,14 @@
 #pragma GCC visibility push(hidden)
 
 float LightAnimObj_Unknown3(__int64 a1);
-__int64 GameHr_5e53f0(__int64, __int64, long double);
-float CameraAnimObj_5e52c0(__int64, __int64, long double);
-void LightAnimObj_5e81c0(__int64 a1, _DWORD* a2, long double a3);
-void LightAnimObj_5e82a0(__int64 a1, _DWORD* a2, __int64 a3, long double a4);
+__int64 GameHr_5e53f0(__int64, __int64, float);
+float CameraAnimObj_5e52c0(__int64, __int64, float);
+void LightAnimObj_5e81c0(__int64 a1, _DWORD* a2, float a3);
+void LightAnimObj_5e82a0(__int64 a1, _DWORD* a2, __int64 a3, float a4);
 
-void LightAnimObj_5e81c0(__int64 a1, _DWORD* a2, long double a3)
+void LightAnimObj_5e81c0(__int64 a1, _DWORD* a2, float a3)
 {
   _DWORD vc[3];
-  int v3;
   unsigned int v6;
   __int64 v7;
   int v8;
@@ -20,7 +19,6 @@ void LightAnimObj_5e81c0(__int64 a1, _DWORD* a2, long double a3)
   __int64 v11;
   __int64 v12;
 
-  v3 = LODWORD(a3);
   if ((*(_WORD*)(a1 + 4) & 0x100) != 0) {
     vc[0] = 0x7F800000;
     vc[1] = 0;
@@ -43,7 +41,6 @@ void LightAnimObj_5e81c0(__int64 a1, _DWORD* a2, long double a3)
   v9 = v7 - v6;
   v10 = (16LL * v6) | (32LL * v6);
   do {
-    a3 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v3));
     v11 = *(_QWORD*)(a1 + 16) + v10;
     v12 = *(unsigned int*)(v11 + 20);
     v10 += 48;
@@ -55,11 +52,10 @@ void LightAnimObj_5e81c0(__int64 a1, _DWORD* a2, long double a3)
   } while (v9 != 0);
 }
 
-void LightAnimObj_5e82a0(__int64 a1, _DWORD* a2, __int64 a3, long double a4)
+void LightAnimObj_5e82a0(__int64 a1, _DWORD* a2, __int64 a3, float a4)
 {
 
 #pragma clang fp contract(off)
-  int v4;
   unsigned int v8;
   __int64 v9;
   int v10;
@@ -69,7 +65,6 @@ void LightAnimObj_5e82a0(__int64 a1, _DWORD* a2, __int64 a3, long double a4)
   __int64 v14;
   __int64 v15;
 
-  v4 = LODWORD(a4);
   if ((*(_WORD*)(a1 + 4) & 0x100) != 0) {
     v10 = GameHr_5e53f0(*(_QWORD*)(a1 + 16), a3, a4);
     v8 = 1;
@@ -90,7 +85,6 @@ void LightAnimObj_5e82a0(__int64 a1, _DWORD* a2, __int64 a3, long double a4)
   v12 = a3 + 12LL * v8;
   v13 = (16LL * v8) | (32LL * v8);
   do {
-    a4 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v4));
     v14 = *(_QWORD*)(a1 + 16) + v13;
     v15 = *(unsigned int*)(v14 + 20);
     v13 += 48;
@@ -102,13 +96,12 @@ void LightAnimObj_5e82a0(__int64 a1, _DWORD* a2, __int64 a3, long double a4)
 
 float LightAnimObj_Unknown3(__int64 a1)
 {
-  long double a2;
+  float a2;
   int v2;
   _DWORD* v5;
 
-  a2 = COERCE_LONG_DOUBLE(
-      (unsigned __int128)(unsigned int)(**(_DWORD**)(a1 + 8)));
-  if (*(float*)(a1 + 64) != *(float*)&a2) {
+  a2 = **(float**)(a1 + 8);
+  if (*(float*)(a1 + 64) != a2) {
     v2 = *(_DWORD*)(a1 + 60);
     if (v2 >= 1 && v2 <= *(int*)(a1 + 56)) {
       LightAnimObj_5e82a0(*(_QWORD*)(a1 + 96), *(_DWORD**)(a1 + 72),
@@ -118,10 +111,10 @@ float LightAnimObj_Unknown3(__int64 a1)
       LightAnimObj_5e81c0(*(_QWORD*)(a1 + 96), *(_DWORD**)(a1 + 72), a2);
     }
     v5 = *(_DWORD**)(a1 + 8);
-    a2 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(*v5));
+    a2 = *(float*)v5;
     *(_DWORD*)(a1 + 64) = *v5;
   }
-  return *(float*)&a2;
+  return a2;
 }
 
 #pragma GCC visibility pop

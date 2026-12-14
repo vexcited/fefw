@@ -954,20 +954,19 @@ __int64 nn_irsensor_detail_GetTeraPluginProcessorStates(__int64 a1, int* a2,
   struct {
     _QWORD v20[4];
     _QWORD* v21;
-    char gap40_[8];
-    __int64 v22;
-    int v23;
-    int v24;
   } f_;
+  __int64 v22;
+  int v23;
+  int v24;
   __int64 v25;
 
   v25 = a4;
-  f_.v23 = a6;
-  f_.v24 = a5;
+  v23 = a6;
+  v24 = a5;
   v11 = nn_irsensor_detail_GetSessionManager_plt_alt2();
-  f_.v22 = nn_irsensor_detail_GetAppletResourceUserId_plt();
+  v22 = nn_irsensor_detail_GetAppletResourceUserId_plt();
   v12 = nn_irsensor_detail_SessionManager_GetSession_plt_alt1(v11,
-                                                              (__int64)&f_.v22);
+                                                              (__int64)&v22);
   if (v12 == 0) {
     return 104653;
   }
@@ -981,44 +980,42 @@ __int64 nn_irsensor_detail_GetTeraPluginProcessorStates(__int64 a1, int* a2,
     return 82125;
   }
   v14 = nn_irsensor_detail_CheckInternalStatus_plt_alt1(a7);
-  if (v14 == 0) {
-    v15 = nn_irsensor_detail_IrSensorSession_GetTeraPluginLifo_plt(v13, a7);
-    v14 = 82125;
-    if (v15 != 0) {
-      if (a3 >= 5) {
-        v16 = 5;
-      }
-      else {
-        v16 = a3;
-      }
-      f_.v20[0] = nn_os_detail_RemoveNativeWaitHolder_ptr_e7c7c0;
-      f_.v20[1] = &v25;
-      f_.v21 = f_.v20;
-      f_.v20[2] = &f_.v24;
-      f_.v20[3] = &f_.v23;
-      v17 = irsensor_ir_camera_api_73e140(v15, a1, v16, (__int64)f_.v20, 0);
-      *a2 = v17;
-      if (f_.v21 == f_.v20) {
-        v18 = 32;
-      }
-      else {
-        if (f_.v21 == nullptr) {
-          goto LABEL_13;
-        }
-        v18 = 40;
-      }
-      (*(void (**)(__int64))(*f_.v21 + v18))((__int64)f_.v21);
-      v17 = *a2;
-    LABEL_13:
-      if (v17 != 0) {
-        return 0;
-      }
-      else {
-        return (unsigned int)nn_irsensor_detail_CheckStatus_plt(82125, a7);
-      }
-    }
+  if (v14 != 0) {
+    return v14;
   }
-  return v14;
+  v15 = nn_irsensor_detail_IrSensorSession_GetTeraPluginLifo_plt(v13, a7);
+  if (v15 == 0) {
+    return 82125;
+  }
+  if (a3 >= 5) {
+    v16 = 5;
+  }
+  else {
+    v16 = a3;
+  }
+  f_.v20[0] = nn_os_detail_RemoveNativeWaitHolder_ptr_e7c7c0;
+  f_.v20[1] = &v25;
+  f_.v21 = f_.v20;
+  f_.v20[2] = &v24;
+  f_.v20[3] = &v23;
+  v17 = irsensor_ir_camera_api_73e140(v15, a1, v16, (__int64)f_.v20, 0);
+  *a2 = v17;
+  if (f_.v21 == f_.v20) {
+    v18 = 32;
+  }
+  else {
+    if (f_.v21 == nullptr) {
+      goto LABEL_13;
+    }
+    v18 = 40;
+  }
+  (*(void (**)(__int64))(*f_.v21 + v18))((__int64)f_.v21);
+  v17 = *a2;
+LABEL_13:
+  if (v17 != 0) {
+    return 0;
+  }
+  return (unsigned int)nn_irsensor_detail_CheckStatus_plt(82125, a7);
 }
 
 __int64 irsensor_ir_camera_api_73e140(__int64 a1, __int64 a2, int a3,

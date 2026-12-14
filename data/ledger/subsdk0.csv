@@ -144,7 +144,7 @@ f80,260,verified,src/nvidia/dlss/rel/source/features/dlaa/dltss_fast_kernels.c,d
 3bf0,228,verified,src/nvidia/dlss/rel/source/features/dlaa/dltss_fast_kernels.c,dltss_fkinterface_nchw8_conv_3x3_pool_064_064_008_fp16_fp16_Launch
 3ce0,64,verified,src/nvidia/dlss/rel/source/features/dlaa/dltss_fast_kernels.c,dltss_fkinterface_nchw8_conv_3x3_pool_128_064_008_e5m3_fp16_GetGridDim
 3d20,16,verified,src/nvidia/dlss/rel/source/features/dlaa/dltss_fast_kernels.c,dltss_fkinterface_nchw8_conv_3x3_pool_128_064_008_e5m3_fp16_GetBlockDim
-3d30,232,disputed,src/nvidia/dlss/rel/source/features/dlaa/dltss_fast_kernels.c,dltss_fkinterface_nchw8_conv_3x3_pool_128_064_008_e5m3_fp16_Launch
+3d30,232,verified,src/nvidia/dlss/rel/source/features/dlaa/dltss_fast_kernels.c,dltss_fkinterface_nchw8_conv_3x3_pool_128_064_008_e5m3_fp16_Launch
 3e20,64,verified,src/nvidia/dlss/rel/source/features/dlaa/dltss_fast_kernels.c,dltss_fkinterface_nchw8_conv_3x3_pool_128_064_008_fp16_fp16_GetGridDim
 3e60,16,verified,src/nvidia/dlss/rel/source/features/dlaa/dltss_fast_kernels.c,dltss_fkinterface_nchw8_conv_3x3_pool_128_064_008_fp16_fp16_GetBlockDim
 3e70,228,verified,src/nvidia/dlss/rel/source/features/dlaa/dltss_fast_kernels.c,dltss_fkinterface_nchw8_conv_3x3_pool_128_064_008_fp16_fp16_Launch
@@ -156,7 +156,7 @@ f80,260,verified,src/nvidia/dlss/rel/source/features/dlaa/dltss_fast_kernels.c,d
 40f0,228,verified,src/nvidia/dlss/rel/source/features/dlaa/dltss_fast_kernels.c,dltss_fkinterface_nchw8_conv_3x3_pool_512_032_008_fp16_fp16_Launch
 41e0,52,verified,src/nvidia/dlss/rel/source/features/dlaa/dltss_fast_kernels.c,dltss_fkinterface_nchw8_conv_3x3_pool_conv_1x1_pool_512_032_008_fp16_e5m3_GetGridDim
 4220,16,verified,src/nvidia/dlss/rel/source/features/dlaa/dltss_fast_kernels.c,dltss_fkinterface_nchw8_conv_3x3_pool_conv_1x1_pool_512_032_008_fp16_e5m3_GetBlockDim
-4230,168,disputed,src/nvidia/dlss/rel/source/features/dlaa/dltss_fast_kernels.c,dltss_fkinterface_nchw8_conv_3x3_pool_conv_1x1_pool_512_032_008_fp16_e5m3_Launch
+4230,168,verified,src/nvidia/dlss/rel/source/features/dlaa/dltss_fast_kernels.c,dltss_fkinterface_nchw8_conv_3x3_pool_conv_1x1_pool_512_032_008_fp16_e5m3_Launch
 42e0,52,verified,src/nvidia/dlss/rel/source/features/dlaa/dltss_fast_kernels.c,dltss_fkinterface_nchw8_conv_3x3_pool_conv_1x1_pool_512_032_008_fp16_fp16_GetGridDim
 4320,16,verified,src/nvidia/dlss/rel/source/features/dlaa/dltss_fast_kernels.c,dltss_fkinterface_nchw8_conv_3x3_pool_conv_1x1_pool_512_032_008_fp16_fp16_GetBlockDim
 43e0,64,verified,src/nvidia/dlss/rel/source/features/dlaa/dltss_fast_kernels.c,dltss_fkinterface_nhwc_conv_1x1_pool_256_064_032_e5m3_e5m3_GetGridDim

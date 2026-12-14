@@ -287,7 +287,7 @@ _QWORD* GameHr_116c400(_QWORD* result, __int64* a2)
   __int64 v7;
   __int64 v8;
   _QWORD* v9;
-  int v10;
+  unsigned int v10;
   __int64 (*v11)();
   __int64 v12;
   __int64 v13;
@@ -325,7 +325,7 @@ _QWORD* GameHr_116c400(_QWORD* result, __int64* a2)
       *(_BYTE*)v9 = 0;
       *((_DWORD*)v9 + 6) = -1;
       v10 = *(_DWORD*)(v6 + 24);
-      if (v10 != -1) {
+      if (v10 != 0xFFFFFFFFu) {
         v11 = GameData_2013a98[v10];
         v15 = v9;
         result = (_QWORD*)((__int64 (*)(_QWORD**, __int64))v11)(&v15, v6);

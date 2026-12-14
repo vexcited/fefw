@@ -17096,8 +17096,8 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 5e7fc0,148,verified,src/nn/g3d/camera_anim_obj.c,CameraAnimObj_5e7fc0
 5e8060,136,verified,src/nn/g3d/camera_anim_obj.c,CameraAnimObj_5e8060
 5e80f0,192,verified,src/game/unnamed/b003_3.c,GameHr_5e80f0
-5e81c0,216,disputed,src/nn/g3d/light_anim_obj.c,LightAnimObj_5e81c0
-5e82a0,200,disputed,src/nn/g3d/light_anim_obj.c,LightAnimObj_5e82a0
+5e81c0,216,verified,src/nn/g3d/light_anim_obj.c,LightAnimObj_5e81c0
+5e82a0,200,verified,src/nn/g3d/light_anim_obj.c,LightAnimObj_5e82a0
 5e8370,24,verified,src/game/unnamed/b003_3.c,GameHr_5e8370
 5e83a0,148,verified,src/nn/g3d/fog_anim_obj.c,FogAnimObj_5e83a0
 5e8440,136,verified,src/nn/g3d/fog_anim_obj.c,FogAnimObj_5e8440
@@ -17118,8 +17118,8 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 5e9320,176,verified,src/nn/g3d/shape_anim_obj.c,ShapeAnimObj_5e9320
 5e93e0,352,verified,src/nn/g3d/camera_anim_obj.c,CameraAnimObj_5e93e0
 5e9560,276,verified,src/nn/g3d/camera_anim_obj.c,CameraAnimObj_5e9560
-5e9680,216,disputed,src/nn/g3d/camera_anim_obj.c,CameraAnimObj_5e9680
-5e9780,204,disputed,src/nn/g3d/camera_anim_obj.c,CameraAnimObj_5e9780
+5e9680,232,verified,src/nn/g3d/camera_anim_obj.c,CameraAnimObj_5e9680
+5e9780,204,verified,src/nn/g3d/camera_anim_obj.c,CameraAnimObj_5e9780
 5e9860,224,verified,src/nn/g3d/camera_anim_obj.c,CameraAnimObj_5e9860
 5e9950,12,verified,src/game/unnamed/v000_1.c,GameHr_5e9950
 5e9960,96,verified,src/game/unnamed/b003_3.c,GameHr_5e9960
@@ -54033,7 +54033,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 116b820,172,verified,src/game/script/map_natives.cpp,_ZN4game6script3map5event19EntryBattleCompleteERKN2as6stringES6_
 116b8d0,176,verified,src/game/script/map_natives.cpp,_ZN4game6script3map5event19EntryBattleCompleteERKN2as6stringES6_RNS0_9ScriptAnyE
 116b980,2648,verified,src/game/script/map_event_register.cpp,_ZN4game6script3map5event14RegisterPickupERKN2as6stringES6_S6_PNS0_9ScriptAnyEb
-116c400,324,disputed,src/game/unnamed/r006_1.c,GameHr_116c400
+116c400,324,verified,src/game/unnamed/r006_1.c,GameHr_116c400
 116c550,12,verified,src/game/script/map_natives.cpp,_ZN4game6script3map5event11EntryPickupERKN2as6stringES6_S6_
 116c560,8,verified,src/game/script/map_natives.cpp,_ZN4game6script3map5event11EntryPickupERKN2as6stringES6_S6_RNS0_9ScriptAnyE
 116c570,12,verified,src/game/script/map_natives.cpp,_ZN4game6script3map5event17EntryPickupSilentERKN2as6stringES6_S6_
