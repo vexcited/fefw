@@ -36628,7 +36628,7 @@ be6340,304,verified,src/wld/material_anim_module.c,MaterialAnimModule_be6340
 be6480,1020,verified,src/wld/material_anim_module.c,MaterialAnimModule_be6480
 be68a0,1912,verified,src/wld/unplaced_10.c,wld_be68a0
 be7090,152,verified,src/wld/material_anim_module.c,MaterialAnimModule_be7090
-be7140,6796,verified,src/game/unnamed/b028_0.c,GameHr_be7140
+be7140,7976,verified,src/game/unnamed/b028_0.c,GameHr_be7140
 be9640,1920,verified,src/wld/unplaced_10.c,wld_be9640
 be9e20,236,verified,src/wld/material_anim_module.c,MaterialAnimModule_be9e20
 be9f20,356,verified,src/wld/material_anim_module.c,MaterialAnimModule_be9f20
@@ -38116,8 +38116,8 @@ c98260,344,verified,src/game/hub_dispos_file_reader.c,HubDisposFileReader_Destru
 c983c0,1116,verified,src/game/hub_dispos_file_reader.c,HubDisposFileReader_c983c0
 c98830,80,verified,src/memory/new_delete.cpp,deleting destructor at 0xc98830
 c98880,480,verified,src/game/hub_dispos_file_reader.c,HubDisposFileReader_c98880
-c98a80,7668,verified,src/game/hub_dispos_file_reader.c,game_HubDisposFileReader_CalcGroupNames
-c9b1a0,2464,verified,src/game/hub_dispos_file_reader.c,HubDisposFileReader_c9b1a0
+c98a80,9272,verified,src/game/hub_dispos_file_reader.c,game_HubDisposFileReader_CalcGroupNames
+c9b1a0,2564,verified,src/game/hub_dispos_file_reader.c,HubDisposFileReader_c9b1a0
 c9be50,264,verified,src/game/hub_dispos_file_reader.c,HubDisposFileReader_c9be50
 c9bf60,512,verified,src/game/hub_dispos_file_reader.c,HubDisposFileReader_c9bf60
 c9c1d0,204,verified,src/game/unnamed/b010_2.c,GameHr_c9c1d0
@@ -58579,7 +58579,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 12db260,80,verified,src/memory/new_delete.cpp,deleting destructor at 0x12db260
 12db2b0,84,verified,src/game/game_trivial_deleting.cpp,_Z16GameStub_12db2b0m
 12db310,548,verified,src/game/game_calendar.c,GameCalendar_12db310
-12db540,5160,verified,src/game/unplaced_26.c,game_12db540
+12db540,5864,verified,src/game/unplaced_26.c,game_12db540
 12dd100,324,verified,src/game/unnamed/b017_2.c,GameHr_12dd100
 12dd260,252,verified,src/game/unnamed/b017_2.c,GameHr_12dd260
 12dd380,332,verified,src/game/unnamed/b017_2.c,GameHr_12dd380
@@ -66964,7 +66964,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1546b40,1028,verified,src/game/unnamed/b020_0.c,GameHr_1546b40
 1546f80,1120,verified,src/game/unnamed/b020_0.c,GameHr_1546f80
 1547480,512,verified,src/game/gmap/proc_gmap_move.c,ProcGmapMove_1547480
-15476a0,5632,verified,src/game/gmap/proc_gmap_move.c,game_gmap_ProcGmapMove_CheckContinueMove
+15476a0,6512,verified,src/game/gmap/proc_gmap_move.c,game_gmap_ProcGmapMove_CheckContinueMove
 1549420,128,verified,src/game/gmap/proc_gmap_move.c,ProcGmapMove_1549420
 15494a0,364,verified,src/game/proc/proc_singleton.cpp,_ZN4game21ProcJumpableSingletonINS_4gmap12ProcGmapMoveENS1_12_GLOBAL__N_15LabelEE9ApplyJumpEv
 1549620,448,verified,src/game/gmap/proc_gmap_move.c,ProcGmapMove_1549620
