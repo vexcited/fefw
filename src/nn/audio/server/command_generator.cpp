@@ -1048,7 +1048,11 @@ void CommandGenerator::GenerateMixCommandsWithSplitter(int input, int output,
   auto* data = static_cast<SplitterDestinationDataVer2*>(destination);
   const auto* filters = static_cast<const TBiquadFilterParameter<float>*>(
     data->SplitterDestinationDataVer2::GetBiquadFilterParameter());
-  if (filters[0].enable && filters[1].enable) {
+  uint8_t enable0 = 0;
+  uint8_t enable1 = 0;
+  memcpy(&enable0, &filters[0].enable, sizeof(enable0));
+  memcpy(&enable1, &filters[1].enable, sizeof(enable1));
+  if (enable0 == 1 && enable1 == 1) {
     const bool needInitialization[] = {
       !data->IsBiquadFilterEnabledPrev(0),
       !data->IsBiquadFilterEnabledPrev(1),
@@ -1066,19 +1070,35 @@ void CommandGenerator::GenerateMixCommandsWithSplitter(int input, int output,
     return;
   }
 
-  for (int i = 0; i < SplitterDestinationDataVer2::BiquadFilterCount; i++) {
-    if (filters[i].enable) {
-      const bool needInitialization = !data->IsBiquadFilterEnabledPrev(i);
-      uint8_t* state =
-        data->m_BiquadFilterState + sizeof(BiquadFilterState) * i;
-      DetailAspect({this, PerformanceEntryType_SubMix,
-        PerformanceDetailType_BiquadFilterAndMix, nodeId})
-        ->m_CommandBuffer->Generate<BiquadFilterAndMixCommand>(nodeId,
-        input, output, filters[i], state, 0, 0.0f, volume,
-        needInitialization, false, isFirst);
-      isFirst = false;
-    }
-    data->m_IsBiquadFilterEnabledPrev[i] = filters[i].enable;
+  if (enable0 == 1) {
+    const bool needInitialization = !data->IsBiquadFilterEnabledPrev(0);
+    uint8_t* state = data->m_BiquadFilterState;
+    DetailAspect({this, PerformanceEntryType_SubMix,
+      PerformanceDetailType_BiquadFilterAndMix, nodeId})
+      ->m_CommandBuffer->Generate<BiquadFilterAndMixCommand>(nodeId,
+      static_cast<int8_t>(input), static_cast<int8_t>(output), filters[0],
+      state, 0, 0.0f, volume, needInitialization, false, isFirst);
+    isFirst = false;
+    data->m_IsBiquadFilterEnabledPrev[0] = filters[0].enable;
+  }
+  else {
+    data->m_IsBiquadFilterEnabledPrev[0] = false;
+  }
+
+  memcpy(&enable1, &filters[1].enable, sizeof(enable1));
+  if ((enable1 & 1) != 0) {
+    const bool needInitialization = !data->IsBiquadFilterEnabledPrev(1);
+    uint8_t* state = data->m_BiquadFilterState + sizeof(BiquadFilterState);
+    DetailAspect({this, PerformanceEntryType_SubMix,
+      PerformanceDetailType_BiquadFilterAndMix, nodeId})
+      ->m_CommandBuffer->Generate<BiquadFilterAndMixCommand>(nodeId,
+      static_cast<int8_t>(input), static_cast<int8_t>(output), filters[1],
+      state, 0, 0.0f, volume, needInitialization, false, isFirst);
+    isFirst = false;
+    data->m_IsBiquadFilterEnabledPrev[1] = filters[1].enable;
+  }
+  else {
+    data->m_IsBiquadFilterEnabledPrev[1] = false;
   }
 }
 

@@ -491,37 +491,39 @@ bool BigNum::ModInv(Digit* a, const Digit* b, int bDigits, const Digit* c,
 // Extended Euclid on the remainders, tracking only the coefficient of b and
 // its sign.
 void BigNum::ModInv(Digit* a, const Digit* b, const Digit* c, int digits) {
-  Digit q[MaxDigits];
-  Digit t1[MaxDigits];
-  Digit t3[MaxDigits];
-  Digit w[2 * MaxDigits];
-  Digit u1[MaxDigits];
-  Digit u3[MaxDigits];
-  Digit v1[MaxDigits];
-  Digit v3[MaxDigits];
+  struct {
+    Digit w[2 * MaxDigits];
+    Digit v3[MaxDigits];
+    Digit v1[MaxDigits];
+    Digit u3[MaxDigits];
+    Digit u1[MaxDigits];
+    Digit t3[MaxDigits];
+    Digit t1[MaxDigits];
+    Digit q[MaxDigits];
+  } work = {};
 
-  AssignDigit(u1, 1, digits);
-  SetZero(v1, digits);
-  Copy(u3, b, digits);
-  Copy(v3, c, digits);
+  AssignDigit(work.u1, 1, digits);
+  SetZero(work.v1, digits);
+  Copy(work.u3, b, digits);
+  Copy(work.v3, c, digits);
 
   int u1Sign = 1;
-  while (!IsZero(v3, digits)) {
-    Div(q, t3, u3, digits, v3, digits);
-    Mult(w, q, v1, digits);
-    Add(t1, u1, w, digits);
-    Copy(u1, v1, digits);
-    Copy(v1, t1, digits);
-    Copy(u3, v3, digits);
-    Copy(v3, t3, digits);
+  while (!IsZero(work.v3, digits)) {
+    Div(work.q, work.t3, work.u3, digits, work.v3, digits);
+    Mult(work.w, work.q, work.v1, digits);
+    Add(work.t1, work.u1, work.w, digits);
+    Copy(work.u1, work.v1, digits);
+    Copy(work.v1, work.t1, digits);
+    Copy(work.u3, work.v3, digits);
+    Copy(work.v3, work.t3, digits);
     u1Sign = -u1Sign;
   }
 
   if (u1Sign < 0) {
-    Sub(a, c, u1, digits);
+    Sub(a, c, work.u1, digits);
   }
   else {
-    Copy(a, u1, digits);
+    Copy(a, work.u1, digits);
   }
 }
 
