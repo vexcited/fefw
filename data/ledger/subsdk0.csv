@@ -1407,12 +1407,12 @@ c0580,228,verified,src/nvidia/unnamed/n001_0.c,NgxHr_c0580
 c0680,76,verified,src/nvidia/unnamed/n001_0.c,NgxHr_c0680
 c06d0,184,verified,src/nvidia/unplaced_17.c,nvidia_c06d0
 c07a0,52,verified,src/nvidia/unnamed/n001_0.c,NgxHr_c07a0
-c07e0,260,verified,src/nvidia/unplaced_18.c,nvidia_c07e0
+c07e0,504,verified,src/nvidia/unplaced_18.c,nvidia_c07e0
 c0ac0,960,disputed,src/nvidia/unplaced_44.c,nvidia_c0ac0
 c0f38,36,verified,src/nvidia/unnamed/n001_1.c,NgxHr_c0f38
-c0f70,1344,verified,src/nvidia/unplaced_18.c,nvidia_c0f70
-c1620,1328,verified,src/nvidia/unplaced_18.c,nvidia_c1620
-c1ce0,1184,verified,src/nvidia/unplaced_18.c,nvidia_c1ce0
+c0f70,1396,verified,src/nvidia/unplaced_18.c,nvidia_c0f70
+c1620,1376,verified,src/nvidia/unplaced_18.c,nvidia_c1620
+c1ce0,1236,verified,src/nvidia/unplaced_18.c,nvidia_c1ce0
 c23a0,1316,verified,src/nvidia/unplaced_14.c,nvidia_c23a0
 c2a60,1460,verified,src/nvidia/unplaced_14.c,nvidia_c2a60
 c3120,1460,verified,src/nvidia/unplaced_14.c,nvidia_c3120
