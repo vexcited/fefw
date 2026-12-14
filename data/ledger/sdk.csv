@@ -1665,7 +1665,7 @@ a38b0,112,verified,src/nn/util/tiny_mt.cpp,_ZN2nn4util6TinyMt17GenerateRandomU32
 a3920,456,verified,src/nn/util/tiny_mt.cpp,_ZN2nn4util6TinyMt19GenerateRandomBytesEPvm
 a3af0,40,verified,src/nn/util/uri_parser.cpp,_ZN2nn4util9UriParserC2Ev
 a3b20,196,verified,src/nn/util/uri_parser.cpp,_ZN2nn4util9UriParser5ParseEPKcNS1_6OptionE
-a3c00,436,verified,src/nn/util/uri_parser.cpp,_ZN2nn4util9UriParser5ParseEPKcmNS1_6OptionE
+a3c00,864,verified,src/nn/util/uri_parser.cpp,_ZN2nn4util9UriParser5ParseEPKcmNS1_6OptionE
 a3f80,144,verified,src/nn/util/uri_parser.cpp,_ZN2nn4util9UriParser11ParseSchemeEPKcS3_
 a4020,468,verified,src/nn/util/uri_parser.cpp,_ZN2nn4util9UriParser14ParseAuthorityEPKcS3_b
 a4220,448,verified,src/nn/util/uri_parser.cpp,_ZN2nn4util9UriParser9ParsePathEPKcS3_b
@@ -9032,7 +9032,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 1f2580,100,verified,src/nn/audio/audio_fft_api.cpp,_ZN2nn5audio6detail31FftProcessInternalImplInt16RealEPsiPKsiRKNS1_13FftWorkBufferENS1_12FftDirectionEj
 1f25f0,72,verified,src/nn/audio/audio_fft_work_buffer.cpp,_ZN2nn5audio6detail26GetFftWorkBufferSizeCommonEmNS0_14FftProcessTypeEi
 1f2640,8,verified,src/nn/audio/audio_fft_api.cpp,_ZN2nn5audio6detail31GetFftWorkBufferAlignmentCommonEv
-1f2660,2648,verified,src/nn/audio/unplaced.c,nn_audio_detail_InitializeFftWorkBufferCommon
+1f2660,2816,verified,src/nn/audio/unplaced.c,nn_audio_detail_InitializeFftWorkBufferCommon
 1f31e0,1200,verified,src/nn/audio/unplaced.c,nn_audio_detail_FftInPlaceProcessComplexDoubleCommon
 1f36e0,772,verified,src/nn/audio/unplaced.c,nn_audio_1f36e0
 1f3a00,432,disputed,src/nn/audio/unplaced.c,nn_audio_detail_FftInPlaceProcessRealDoubleCommon
@@ -12671,7 +12671,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 340120,8,verified,src/fdk-aac/libAACdec/src/aacdec_hcr.cpp,_ZN2nn5codec10getHcrTypeEPNS0_10CErHcrInfoE
 340130,84,verified,src/fdk-aac/libAACdec/src/aacdec_hcr.cpp,_ZN2nn5codec10HcrInitRomEPNS0_10CErHcrInfoE
 3401a0,1196,verified,src/fdk-aac/libAACdec/src/aacdec_hcr.cpp,_ZN2nn5codec7HcrInitEPNS0_10CErHcrInfoEPNS0_22CAacDecoderChannelInfoEPKNS0_16SamplingRateInfoEPNS0_13FDK_BITSTREAME
-3407e0,6596,verified,src/fdk-aac/libAACdec/src/aacdec_hcr_impl.c,nn_codec_HcrDecoder
+3407e0,7316,verified,src/fdk-aac/libAACdec/src/aacdec_hcr_impl.c,nn_codec_HcrDecoder
 3425a0,32,verified,src/fdk-aac/libAACdec/src/aacdec_hcr.cpp,_ZN2nn5codec21CarryBitToBranchValueEhjPjS1_
 3425c0,252,verified,src/fdk-aac/libAACdec/src/aacdec_hcr.cpp,_ZN2nn5codec21HcrMuteErroneousLinesEPNS0_10CErHcrInfoE
 3426e0,16,verified,src/fdk-aac/libAACdec/src/aacdec_hcr.cpp,_ZN2nn5codec10setHcrTypeEPNS0_10CErHcrInfoE14MP4_ELEMENT_ID
@@ -13093,7 +13093,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 37b550,124,verified,src/fdk-aac/libPCMutils/src/pcmutils_lib.cpp,_ZN2nn5codec12pcmDmx_ResetEPNS0_16PCM_DMX_INSTANCEEj
 37b5d0,368,verified,src/fdk-aac/libPCMutils/src/pcmutils_lib.cpp,_ZN2nn5codec15pcmDmx_SetParamEPNS0_16PCM_DMX_INSTANCEENS0_12PCMDMX_PARAMEi
 37b740,128,verified,src/fdk-aac/libPCMutils/src/pcmutils_lib.cpp,_ZN2nn5codec15pcmDmx_GetParamEPNS0_16PCM_DMX_INSTANCEENS0_12PCMDMX_PARAMEPi
-37b7c0,2960,verified,src/fdk-aac/libPCMutils/src/pcmutils_lib_impl.c,nn_codec_pcmDmx_Parse
+37b7c0,3272,verified,src/fdk-aac/libPCMutils/src/pcmutils_lib_impl.c,nn_codec_pcmDmx_Parse
 37c4d0,136,verified,src/fdk-aac/libPCMutils/src/pcmutils_lib_impl.c,nn_codec_FDKreadBit
 37c560,144,verified,src/fdk-aac/libPCMutils/src/pcmutils_lib.cpp,_ZN2nn5codec21pcmDmx_ReadDvbAncDataEPNS0_16PCM_DMX_INSTANCEEPhji
 37c5f0,64,verified,src/fdk-aac/libPCMutils/src/pcmutils_lib.cpp,_ZN2nn5codec30pcmDmx_SetMatrixMixdownFromPceEPNS0_16PCM_DMX_INSTANCEEiii
@@ -13162,18 +13162,18 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 39a7f0,24,verified,src/fdk-aac/libMpegTPDec/src/tpdec_adts.cpp,_ZN2nn5codec20adtsRead_CrcStartRegEPNS0_11STRUCT_ADTSEPNS0_13FDK_BITSTREAMEi
 39a810,20,verified,src/fdk-aac/libMpegTPDec/src/tpdec_adts.cpp,_ZN2nn5codec18adtsRead_CrcEndRegEPNS0_11STRUCT_ADTSEPNS0_13FDK_BITSTREAMEi
 39a830,72,verified,src/fdk-aac/libMpegTPDec/src/tpdec_adts.cpp,_ZN2nn5codec17adtsRead_CrcCheckEPNS0_11STRUCT_ADTSE
-39a880,3524,verified,src/fdk-aac/libMpegTPDec/src/tpdec_adts_impl.c,nn_codec_adtsRead_DecodeHeader
+39a880,3540,verified,src/fdk-aac/libMpegTPDec/src/tpdec_adts_impl.c,nn_codec_adtsRead_DecodeHeader
 39b7e0,108,verified,src/fdk-aac/libMpegTPDec/src/tpdec_adts.cpp,_ZN2nn5codec30adtsRead_GetRawDataBlockLengthEPNS0_11STRUCT_ADTSEi
 39b850,8,verified,src/fdk-aac/libMpegTPDec/src/tpdec_asc.cpp,_ZN2nn5codec20CProgramConfig_ResetEPNS0_14CProgramConfigE
 39b860,48,verified,src/fdk-aac/libMpegTPDec/src/tpdec_asc.cpp,_ZN2nn5codec19CProgramConfig_InitEPNS0_14CProgramConfigE
 39b890,16,verified,src/fdk-aac/libMpegTPDec/src/tpdec_asc.cpp,_ZN2nn5codec22CProgramConfig_IsValidEPKNS0_14CProgramConfigE
-39b8a0,5504,verified,src/fdk-aac/libMpegTPDec/src/tpdec_asc_impl.c,nn_codec_CProgramConfig_Read
+39b8a0,5732,verified,src/fdk-aac/libMpegTPDec/src/tpdec_asc_impl.c,nn_codec_CProgramConfig_Read
 39cf40,564,verified,src/fdk-aac/libMpegTPDec/src/tpdec_asc.cpp,_ZN2nn5codec22CProgramConfig_CompareEPKNS0_14CProgramConfigES3_
 39d1a0,1268,verified,src/fdk-aac/libMpegTPDec/src/tpdec_asc.cpp,_ZN2nn5codec25CProgramConfig_GetDefaultEPNS0_14CProgramConfigEj
 39d740,368,verified,src/fdk-aac/libMpegTPDec/src/tpdec_asc.cpp,_ZN2nn5codec28CProgramConfig_LookupElementEPNS0_14CProgramConfigEjjjPhP18AUDIO_CHANNEL_TYPES3_S3_P14MP4_ELEMENT_IDS6_
 39f000,368,disputed,src/fdk-aac/libMpegTPDec/src/tpdec_asc.cpp,_ZN2nn5codec30CProgramConfig_GetElementTableEPKNS0_14CProgramConfigEP14MP4_ELEMENT_IDiPh
 39f280,84,verified,src/fdk-aac/libMpegTPDec/src/tpdec_asc.cpp,_ZN2nn5codec24AudioSpecificConfig_InitEPNS0_21CSAudioSpecificConfigE
-39f2e0,5116,verified,src/fdk-aac/libMpegTPDec/src/tpdec_asc_impl.c,nn_codec_AudioSpecificConfig_Parse
+39f2e0,5364,verified,src/fdk-aac/libMpegTPDec/src/tpdec_asc_impl.c,nn_codec_AudioSpecificConfig_Parse
 3a0840,332,verified,src/fdk-aac/libMpegTPDec/src/unplaced_3.c,fdk_aac_libMpegTPDec_src_3a0840
 3a0990,444,verified,src/fdk-aac/libMpegTPDec/src/tpdec_asc_impl.c,nn_codec_getSampleRate
 3a0b60,1568,verified,src/fdk-aac/libMpegTPDec/src/tpdec_asc_impl.c,nn_codec_DrmRawSdcAudioConfig_Parse
@@ -14563,7 +14563,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 43d540,76,verified,src/nn/fontll/itype/fsglue.c,delete_key
 43d590,116,verified,src/nn/fontll/itype/fsglue.c,get_dropout_control
 43d610,368,verified,src/nn/fontll/itype/unplaced_2.c,fsg_ReduceMatrix
-43d780,3452,verified,src/nn/fontll/itype/unplaced_3.c,make_graymap
+43d780,3704,verified,src/nn/fontll/itype/unplaced_3.c,make_graymap
 43e6c0,2612,verified,src/nn/fontll/itype/unplaced_3.c,nn_fontll_itype_43e6c0
 43f120,2500,verified,src/nn/fontll/itype/unplaced_3.c,trim_convert
 43fb70,80,verified,src/nn/fontll/itype/fs_font.c,copy_graymap
@@ -18110,7 +18110,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 50b800,8,verified,src/nandroid/libstagefright/MPEG4Writer.cpp,_ZNK8nandroid11MPEG4Writer19isRealTimeRecordingEv
 50b810,152,verified,src/nandroid/libstagefright/MPEG4Writer.cpp,_ZN8nandroid11MPEG4Writer5Track13ThreadWrapperEPv
 50b8b0,16,verified,src/nandroid/libstagefright/MPEG4Writer.cpp,_ZN8nandroid11MPEG4Writer5Track5pauseEv
-50b8c0,4488,verified,src/nandroid/libstagefright/MPEG4Writer_impl.c,nandroid_MPEG4Writer_Track_threadEntry
+50b8c0,5160,verified,src/nandroid/libstagefright/MPEG4Writer_impl.c,nandroid_MPEG4Writer_Track_threadEntry
 50cd20,396,verified,src/nandroid/libstagefright/MPEG4Writer.cpp,_ZN8nandroid11MPEG4Writer5Track13parseParamSetEPKhmiPm
 50ceb0,120,verified,src/nandroid/libstagefright/MPEG4Writer.cpp,_ZN8nandroid11MPEG4Writer5Track24copyAVCCodecSpecificDataEPKhm
 50cf40,424,verified,src/nandroid/libstagefright/MPEG4Writer.cpp,_ZN8nandroid11MPEG4Writer5Track25parseAVCCodecSpecificDataEPKhm
@@ -30260,7 +30260,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 7104e0,3508,verified,src/math/kalman_transition_impl.c,nerd_kalman_ExtendedKalmanFilter_ObservationUpdate_7104e0
 711380,408,verified,src/math/unplaced_10.c,math_711380
 7116a0,744,verified,src/nerd/gyro_pointing/gyro_pointing_core_impl.c,nerd_gyro_pointing_GyroPointingCore_Recover
-711990,1312,verified,src/nerd/gyro_pointing/gyro_pointing_core_impl.c,nerd_gyro_pointing_GyroPointingCore_GetHeuristicOrientationWithoutAccumulated
+711990,1396,verified,src/nerd/gyro_pointing/gyro_pointing_core_impl.c,nerd_gyro_pointing_GyroPointingCore_GetHeuristicOrientationWithoutAccumulated
 712000,1792,verified,src/math/kalman_reset.cpp,_ZN4nerd6kalman20ExtendedKalmanFilterIfNS_13gyro_pointing24GyroPointingKalmanFilterELln33ELb0EE16TransitionUpdateILl0ELl3ENS_14linear_algebra11LMatrixType5DenseILb1EEEEEvRKNS6_7LMatrixIfXT0_EXT_ET1_EERKNS6_7LVectorImXT_ELb0ENS6_11LVectorType5DenseEEERKNSF_ImXT0_ELb0ESH_EERKNSA_IfXT0_EXT0_ES9_EE
 712760,452,verified,src/math/unplaced_10.c,math_712760
 712930,280,verified,src/nerd/gyro_pointing/gyro_pointing_core.cpp,_ZN4nerd13gyro_pointing16GyroPointingCoreC2ERKNS0_10SensorInfoE
@@ -30268,7 +30268,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 712d40,148,verified,src/nerd/gyro_pointing/gyro_pointing_core.cpp,_ZNK4nerd13gyro_pointing16GyroPointingCore23GetHeuristicOrientationEv
 712de0,128,verified,src/nerd/gyro_pointing/gyro_pointing_core.cpp,_ZNK4nerd13gyro_pointing16GyroPointingCore20GetStableOrientationEv
 712e60,136,verified,src/nerd/gyro_pointing/gyro_pointing_core.cpp,_ZNK4nerd13gyro_pointing16GyroPointingCore8GetStateEv
-712ef0,2296,verified,src/nerd/gyro_pointing/gyro_pointing_core_impl.c,nerd_gyro_pointing_GyroPointingCore_GetStateStd
+712ef0,2640,verified,src/nerd/gyro_pointing/gyro_pointing_core_impl.c,nerd_gyro_pointing_GyroPointingCore_GetStateStd
 713940,276,verified,src/nerd/gyro_pointing/gyro_pointing_core_impl.c,nerd_gyro_pointing_GyroPointingCore_GetStateUniqueStd
 713a60,8,verified,src/nerd/gyro_pointing/gyro_pointing_core.cpp,_ZNK4nerd13gyro_pointing16GyroPointingCore20GetKalmanFilterStateEv
 713a70,28,verified,src/nerd/gyro_pointing/gyro_pointing_core.cpp,_ZNK4nerd13gyro_pointing16GyroPointingCore11GetSettingsEv
@@ -30936,7 +30936,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 75c480,252,verified,src/nn/kpr/kpr_utf8_code_util.cpp,_ZN2nn3kpr6detail14ProcessAltCodeEPNS1_23Utf8CodeComposerStorageE
 75c580,1696,verified,src/nn/kpr/kpr_utf8_code_util.cpp,_ZN2nn3kpr6detail14ProcessDeadKeyEPNS1_23Utf8CodeComposerStorageE
 75d160,676,verified,src/nn/kpr/kpr_utf8_code_util.cpp,_ZN2nn3kpr6detail22ProcessDeadKeyForciblyEPNS1_23Utf8CodeComposerStorageE
-75d580,3012,verified,src/nn/kpr/kpr_utf8_code_util_impl.c,nn_kpr_detail_ProcessRomaji
+75d580,3192,verified,src/nn/kpr/kpr_utf8_code_util_impl.c,nn_kpr_detail_ProcessRomaji
 75e2e0,400,verified,src/nn/kpr/kpr_utf8_code_util.cpp,_ZN2nn3kpr6detail21ProcessRomajiForciblyEPNS1_23Utf8CodeComposerStorageE
 75e470,24,verified,src/nn/ldn/ldn_types.cpp,_ZN2nn3ldn19ActionFrameSettingsC2Ev
 75e490,8,verified,src/nn/ldn/ldn_types.cpp,_ZN2nn3ldn19ActionFrameSettings23SetLocalCommunicationIdEm
