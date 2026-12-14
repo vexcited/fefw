@@ -5,7 +5,7 @@
 __int64 MovieRoutine_35700(__int64, signed int*, int);
 __int64 _celt_autocorr(__int64, signed int*, __int64, int, int, int,
                        unsigned int);
-__int64 celt_rsqrt_norm(__int16);
+__int16 celt_rsqrt_norm(int);
 __int64 frac_div32(int, unsigned int);
 __int64 memset_plt(__int64, int, unsigned __int64);
 extern _DWORD MovieData_a5bb4[16];
@@ -777,7 +777,7 @@ __int64 opus_celt_3c380(__int64 a1, int a2, unsigned int a3, int a4, _DWORD* a5,
   int v91;
   unsigned int v92;
   int v93;
-  __int16 v94;
+  int v94;
   int v95;
   __int16 v96;
   unsigned __int64 v97;
@@ -855,7 +855,7 @@ __int64 opus_celt_3c380(__int64 a1, int a2, unsigned int a3, int a4, _DWORD* a5,
   int v170;
   unsigned int v171;
   int v172;
-  __int16 v173;
+  int v173;
   int v174;
   __int16 v175;
   unsigned __int64 v176;
@@ -967,110 +967,11 @@ __int64 opus_celt_3c380(__int64 a1, int a2, unsigned int a3, int a4, _DWORD* a5,
   v229_.v247 = v17;
   v229_.v253 = a4;
   if (a4 >= 2) {
-    v22 = v15 & 7;
-    if ((unsigned int)(v15 - 1) < 7) {
-      v23 = 0;
-      v21 = 0;
-      v20 = 0;
-      if ((v15 & 7) == 0) {
-        goto LABEL_13;
-      }
-      goto LABEL_11;
-    }
-    v24 = 0;
-    v21 = 0;
-    v20 = 0;
-    v25 = (__int16*)(a1 + 2 * v14 + 14);
-    do {
-      {
-        v26 = &v25[-(int)v17];
-        __asm__ volatile("" ::"r"(v26));
-      }
-      {
-        v27 = *(v25 - 7);
-        __asm__ volatile("" ::"r"(v27));
-      }
-      v24 -= 8;
-      {
-        v28 = *(v25 - 6);
-        __asm__ volatile("" ::"r"(v28));
-      }
-      v29 = v20 + v27 * v27 + v28 * v28;
-      {
-        v30 = v21 + *(v26 - 7) * v27 + *(v26 - 6) * v28;
-        __asm__ volatile("" ::"r"(v30));
-      }
-      {
-        v31 = *(v25 - 5);
-        __asm__ volatile("" ::"r"(v31));
-      }
-      v32 = v29 + v31 * v31;
-      {
-        v33 = v30 + *(v26 - 5) * v31;
-        __asm__ volatile("" ::"r"(v33));
-      }
-      {
-        v34 = *(v25 - 4);
-        __asm__ volatile("" ::"r"(v34));
-      }
-      v35 = v32 + v34 * v34;
-      {
-        v36 = v33 + *(v26 - 4) * v34;
-        __asm__ volatile("" ::"r"(v36));
-      }
-      {
-        v37 = *(v25 - 3);
-        __asm__ volatile("" ::"r"(v37));
-      }
-      v38 = v35 + v37 * v37;
-      {
-        v39 = v36 + *(v26 - 3) * v37;
-        __asm__ volatile("" ::"r"(v39));
-      }
-      {
-        v40 = *(v25 - 2);
-        __asm__ volatile("" ::"r"(v40));
-      }
-      v41 = v38 + v40 * v40;
-      {
-        v42 = v39 + *(v26 - 2) * v40;
-        __asm__ volatile("" ::"r"(v42));
-      }
-      {
-        v43 = *(v25 - 1);
-        __asm__ volatile("" ::"r"(v43));
-      }
-      v44 = v41 + v43 * v43;
-      {
-        v45 = v42 + *(v26 - 1) * v43;
-        __asm__ volatile("" ::"r"(v45));
-      }
-      {
-        v46 = *v25;
-        __asm__ volatile("" ::"r"(v46));
-      }
-      v25 += 8;
-      v20 = v44 + v46 * v46;
-      v21 = v45 + *v26 * v46;
-    } while (-(__int64)(v15 & 0x3FFFFFF8) != v24);
-    v23 = -v24;
-    if ((v15 & 7) != 0) {
-    LABEL_11:
-      v47 = (__int16*)(a1 + 2 * v23 + 2 * v14);
-      do {
-        {
-          v48 = *v47;
-          __asm__ volatile("" ::"r"(v48));
-        }
-        {
-          v49 = v47[-v19];
-          __asm__ volatile("" ::"r"(v49));
-        }
-        ++v47;
-        --v22;
-        v20 += v48 * v48;
-        v21 += v49 * v48;
-      } while (v22 != 0);
+    const __int16* p = (const __int16*)(a1 + 2 * v14);
+    for (int i = 0; i < v15; ++i) {
+      int x = p[i];
+      v20 += x * x;
+      v21 += p[i - v19] * x;
     }
   }
 LABEL_13:
@@ -1085,78 +986,14 @@ LABEL_13:
   v52 = v229_.v244;
   *v229_.v243 = v20;
   if (a2 >= 2) {
-    v53 = v52 & 3;
-    v54 = (int)v229_.v232;
-    if ((unsigned int)(v52 - 1) >= 3) {
-      v57 = v52 & 0x3FFFFFFC;
-      v58 = a1 + 2 * v52;
-      v59 = v51 + 4;
-      v60 = v58 + 2LL * (int)v229_.v232;
-      v61 = (__int16*)(v58 - 4);
-      v55 = 1;
-      v62 = (__int16*)(v60 - 8);
-      v56 = v20;
-      do {
-        v55 += 4;
-        v57 -= 4;
-        {
-          v63 = v56 + v61[1] * v61[1] - v62[3] * v62[3];
-          __asm__ volatile("" ::"r"(v63));
-        }
-        v64 = v63 & ~(v63 >> 31);
-        {
-          v65 = v63 + *v61 * *v61 - v62[2] * v62[2];
-          __asm__ volatile("" ::"r"(v65));
-        }
-        *(v59 - 3) = v64;
-        *(v59 - 2) = v65 & ~(v65 >> 31);
-        {
-          v66 = *(v61 - 1);
-          __asm__ volatile("" ::"r"(v66));
-        }
-        {
-          v67 = *(v61 - 2);
-          __asm__ volatile("" ::"r"(v67));
-        }
-        v61 -= 4;
-        {
-          v68 = v65 + v66 * v66 - v62[1] * v62[1];
-          __asm__ volatile("" ::"r"(v68));
-        }
-        v69 = v68 & ~(v68 >> 31);
-        v70 = v68 + v67 * v67;
-        {
-          v71 = *v62;
-          __asm__ volatile("" ::"r"(v71));
-        }
-        v62 -= 4;
-        v56 = v70 - v71 * v71;
-        *(v59 - 1) = v69;
-        *v59 = v56 & ~(v56 >> 31);
-        v59 += 4;
-      } while (v57 != 0);
-    }
-    else {
-      v55 = 1;
-      v56 = v20;
-    }
-    if ((v52 & 3) != 0) {
-      {
-        v72 = &v51[v55];
-        __asm__ volatile("" ::"r"(v72));
-      }
-      v73 = (__int16*)(a1 - 2 * v55 + 2 * v52);
-      do {
-        --v53;
-        v74 = v56 + *v73 * *v73;
-        {
-          v75 = v73[v54];
-          __asm__ volatile("" ::"r"(v75));
-        }
-        --v73;
-        v56 = v74 - v75 * v75;
-        *v72++ = v56 & ~(v56 >> 31);
-      } while (v53 != 0);
+    int n_len = (int)v229_.v232;
+    const __int16* p = (const __int16*)(a1 + 2 * v52);
+    int acc = v20;
+    for (int i = 1; i <= (int)v52; ++i) {
+      int a = p[-i];
+      int b = p[n_len - i];
+      acc = acc + a * a - b * b;
+      v51[i] = acc & ~(acc >> 31);
     }
   }
   {
@@ -1198,7 +1035,7 @@ LABEL_13:
       v93 = v86 + 1;
     }
     else {
-      LOWORD(v92) = 2 * v91;
+      v92 = 2 * v91;
       v93 = v86 - 1;
     }
     if ((v86 & 1) != 0) {
@@ -1290,144 +1127,18 @@ LABEL_13:
         goto LABEL_54;
       }
     }
-    if (v229_.v242 >= 7) {
-      v120 = v229_.v233;
-      v121 = 0;
+    {
+      const __int16* p = (const __int16*)v229_.v235;
+      __int64 lag1 = -(__int64)(v115 / v104);
       v118 = 0;
       v119 = 0;
-      do {
-        {
-          v122 = *(v120 - 7);
-          __asm__ volatile("" ::"r"(v122));
-        }
-        v121 -= 8;
-        {
-          v123 = v119 + v120[-(v115 / v104) - 7] * v122;
-          __asm__ volatile("" ::"r"(v123));
-        }
-        {
-          v124 = &v120[-v114];
-          __asm__ volatile("" ::"r"(v124));
-        }
-        {
-          v125 = v118 + *(v124 - 7) * v122;
-          __asm__ volatile("" ::"r"(v125));
-        }
-        {
-          v126 = *(v120 - 6);
-          __asm__ volatile("" ::"r"(v126));
-        }
-        {
-          v127 = v123 + v120[-(v115 / v104) - 6] * v126;
-          __asm__ volatile("" ::"r"(v127));
-        }
-        {
-          v128 = v125 + *(v124 - 6) * v126;
-          __asm__ volatile("" ::"r"(v128));
-        }
-        {
-          v129 = *(v120 - 5);
-          __asm__ volatile("" ::"r"(v129));
-        }
-        {
-          v130 = v127 + v120[-(v115 / v104) - 5] * v129;
-          __asm__ volatile("" ::"r"(v130));
-        }
-        {
-          v131 = v128 + *(v124 - 5) * v129;
-          __asm__ volatile("" ::"r"(v131));
-        }
-        {
-          v132 = *(v120 - 4);
-          __asm__ volatile("" ::"r"(v132));
-        }
-        {
-          v133 = v130 + v120[-(v115 / v104) - 4] * v132;
-          __asm__ volatile("" ::"r"(v133));
-        }
-        {
-          v134 = v131 + *(v124 - 4) * v132;
-          __asm__ volatile("" ::"r"(v134));
-        }
-        {
-          v135 = *(v120 - 3);
-          __asm__ volatile("" ::"r"(v135));
-        }
-        {
-          v136 = v133 + v120[-(v115 / v104) - 3] * v135;
-          __asm__ volatile("" ::"r"(v136));
-        }
-        {
-          v137 = v134 + *(v124 - 3) * v135;
-          __asm__ volatile("" ::"r"(v137));
-        }
-        {
-          v138 = *(v120 - 2);
-          __asm__ volatile("" ::"r"(v138));
-        }
-        {
-          v139 = v136 + v120[-(v115 / v104) - 2] * v138;
-          __asm__ volatile("" ::"r"(v139));
-        }
-        {
-          v140 = v137 + *(v124 - 2) * v138;
-          __asm__ volatile("" ::"r"(v140));
-        }
-        {
-          v141 = *(v120 - 1);
-          __asm__ volatile("" ::"r"(v141));
-        }
-        {
-          v142 = v139 + v120[-(v115 / v104) - 1] * v141;
-          __asm__ volatile("" ::"r"(v142));
-        }
-        {
-          v143 = v140 + *(v124 - 1) * v141;
-          __asm__ volatile("" ::"r"(v143));
-        }
-        {
-          v144 = *v120;
-          __asm__ volatile("" ::"r"(v144));
-        }
-        {
-          v145 = v120[-(v115 / v104)];
-          __asm__ volatile("" ::"r"(v145));
-        }
-        v120 += 8;
-        v119 = v142 + v145 * v144;
-        v118 = v143 + *v124 * v144;
-      } while (v109 != v121);
-      v117 = -v121;
-      if (v229_.v246 == 0) {
-        goto LABEL_64;
+      for (int i = 0; i < (int)v229_.v232; ++i) {
+        int x = p[i];
+        v119 += p[i + lag1] * x;
+        v118 += p[i - v114] * x;
       }
-    LABEL_62:
-      v146 = (__int16*)(v229_.v235 + 2 * v117);
-      v147 = v229_.v246;
-      do {
-        {
-          v148 = *v146;
-          __asm__ volatile("" ::"r"(v148));
-        }
-        --v147;
-        v119 += v146[-(v115 / v104)] * v148;
-        {
-          v149 = v146[-v114];
-          __asm__ volatile("" ::"r"(v149));
-        }
-        ++v146;
-        v118 += v149 * v148;
-      } while (v147 != 0);
-      goto LABEL_64;
+      v116 = v118 + v119;
     }
-    v117 = 0;
-    v118 = 0;
-    v119 = 0;
-    if (v229_.v246 != 0) {
-      goto LABEL_62;
-    }
-  LABEL_64:
-    v116 = v118 + v119;
   LABEL_65:
     v150 = v116 >> 1;
     v151 = 0;
@@ -1466,7 +1177,7 @@ LABEL_13:
         v172 = v168 + 1;
       }
       else {
-        LOWORD(v171) = 2 * v170;
+        v171 = 2 * v170;
         v172 = v168 - 1;
       }
       if ((v168 & 1) != 0) {
@@ -1569,159 +1280,22 @@ LABEL_13:
     v191 = 0;
     goto LABEL_132;
   }
-  v186 = v229_.v232 & 7;
-  v187 = (int)v229_.v240 - 1;
-  if (v229_.v242 >= 7) {
-    v193 = 0;
+  {
+    const __int16* p = (const __int16*)(v229_.v229 + 2 * v52);
+    __int64 lag = (int)v229_.v240;
+    int n_len = (int)v229_.v232;
     v189 = 0;
-    v194 = (__int16*)(v229_.v229 + 2 * v52 + 14);
-    do {
-      v193 -= 8;
-      {
-        v195 = v194[-v187];
-        __asm__ volatile("" ::"r"(v195));
-      }
-      v192 = -1 * v187;
-      v196 = v189 + v194[v192 - 7] * *(v194 - 7) +
-             v194[v192 - 6] * *(v194 - 6) + v194[v192 - 5] * *(v194 - 5) +
-             v194[v192 - 4] * *(v194 - 4) + v194[v192 - 3] * *(v194 - 3) +
-             v194[v192 - 2] * *(v194 - 2) + v194[v192 - 1] * *(v194 - 1);
-      {
-        v197 = *v194;
-        __asm__ volatile("" ::"r"(v197));
-      }
-      v194 += 8;
-      v189 = v196 + v195 * v197;
-    } while (-(v229_.v232 & 0x3FFFFFF8) != v193);
-    v188 = -v193;
-    if ((v229_.v232 & 7) != 0) {
-      goto LABEL_114;
+    for (int i = 0; i < n_len; ++i) {
+      v189 += p[i - (lag - 1)] * p[i];
     }
-  }
-  else {
-    v188 = 0;
-    v189 = 0;
-    if ((v229_.v232 & 7) == 0) {
-      goto LABEL_116;
-    }
-  LABEL_114:
-    v198 = -1 * v187;
-    v199 = (__int16*)(v229_.v229 + 2 * v188 + 2 * v52);
-    do {
-      {
-        v200 = *v199;
-        __asm__ volatile("" ::"r"(v200));
-      }
-      {
-        v201 = v199[v198];
-        __asm__ volatile("" ::"r"(v201));
-      }
-      ++v199;
-      --v186;
-      v189 += v201 * v200;
-    } while (v186 != 0);
-  }
-LABEL_116:
-  v202 = v229_.v232 & 7;
-  if (v229_.v242 >= 7) {
-    v205 = 0;
     v190 = 0;
-    v206 = (__int16*)(v229_.v229 + 2 * v52 + 14);
-    do {
-      v205 -= 8;
-      {
-        v207 = v206[-(int)v229_.v240];
-        __asm__ volatile("" ::"r"(v207));
-      }
-      v204 = 0x7FFFFFFFFFFFFFFFLL * (int)v229_.v240;
-      v208 = v190 + v206[v204 - 7] * *(v206 - 7) +
-             v206[v204 - 6] * *(v206 - 6) + v206[v204 - 5] * *(v206 - 5) +
-             v206[v204 - 4] * *(v206 - 4) + v206[v204 - 3] * *(v206 - 3) +
-             v206[v204 - 2] * *(v206 - 2) + v206[v204 - 1] * *(v206 - 1);
-      {
-        v209 = *v206;
-        __asm__ volatile("" ::"r"(v209));
-      }
-      v206 += 8;
-      v190 = v208 + v207 * v209;
-    } while (-(v229_.v232 & 0x3FFFFFF8) != v205);
-    v203 = -v205;
-    if ((v229_.v232 & 7) != 0) {
-      goto LABEL_122;
+    for (int i = 0; i < n_len; ++i) {
+      v190 += p[i - lag] * p[i];
     }
-  }
-  else {
-    v203 = 0;
-    v190 = 0;
-    if ((v229_.v232 & 7) == 0) {
-      goto LABEL_124;
-    }
-  LABEL_122:
-    v210 = v229_.v232 & 7;
-    v211 = (__int16*)(v229_.v229 + 2 * v203 + 2 * v52);
-    do {
-      {
-        v212 = *v211;
-        __asm__ volatile("" ::"r"(v212));
-      }
-      {
-        v213 = v211[-(int)v229_.v240];
-        __asm__ volatile("" ::"r"(v213));
-      }
-      ++v211;
-      --v210;
-      v190 += v213 * v212;
-    } while (v210 != 0);
-  }
-LABEL_124:
-  v214 = (int)v229_.v240 + 1;
-  if (v229_.v242 >= 7) {
-    v217 = 0;
     v191 = 0;
-    v218 = (__int16*)(v229_.v229 + 2 * v52 + 14);
-    do {
-      v217 -= 8;
-      {
-        v219 = v218[-v214];
-        __asm__ volatile("" ::"r"(v219));
-      }
-      v216 = -1 * v214;
-      v220 = v191 + v218[v216 - 7] * *(v218 - 7) +
-             v218[v216 - 6] * *(v218 - 6) + v218[v216 - 5] * *(v218 - 5) +
-             v218[v216 - 4] * *(v218 - 4) + v218[v216 - 3] * *(v218 - 3) +
-             v218[v216 - 2] * *(v218 - 2) + v218[v216 - 1] * *(v218 - 1);
-      {
-        v221 = *v218;
-        __asm__ volatile("" ::"r"(v221));
-      }
-      v218 += 8;
-      v191 = v220 + v219 * v221;
-    } while (-(v229_.v232 & 0x3FFFFFF8) != v217);
-    v215 = -v217;
-    if ((v229_.v232 & 7) == 0) {
-      goto LABEL_132;
+    for (int i = 0; i < n_len; ++i) {
+      v191 += p[i - (lag + 1)] * p[i];
     }
-    goto LABEL_130;
-  }
-  v215 = 0;
-  v191 = 0;
-  if ((v229_.v232 & 7) != 0) {
-  LABEL_130:
-    v222 = -1 * v214;
-    v223 = (__int16*)(v229_.v229 + 2 * v215 + 2 * v52);
-    do {
-      {
-        v224 = *v223;
-        __asm__ volatile("" ::"r"(v224));
-      }
-      {
-        v225 = v223[v222];
-        __asm__ volatile("" ::"r"(v225));
-      }
-      ++v223;
-      --v202;
-      v191 += v225 * v224;
-    } while (v202 != 0);
   }
 LABEL_132:
   if (v191 - v189 <= (int)((unsigned __int64)(22938LL * (v190 - v189)) >> 15)) {

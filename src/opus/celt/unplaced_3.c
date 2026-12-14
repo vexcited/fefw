@@ -399,13 +399,18 @@ __int64 opus_celt_254a0(__int64 a1, unsigned __int8* a2, unsigned int a3,
   } v314_;
   int v355;
   __int64 v356;
-  _QWORD v357[2];
-  _QWORD v358[2];
-  _QWORD v359[7];
+  union {
+    struct {
+      _QWORD out_syn[2];
+      _QWORD out_mem[2];
+      _QWORD dec[7];
+    };
+    _QWORD slots[11];
+  } stack_state;
 
   v7 = *(_QWORD*)a1;
   v8 = *(_DWORD*)(a1 + 12);
-  memset(v359, 0, sizeof(v359));
+  memset(stack_state.dec, 0, sizeof(stack_state.dec));
   v9 = *(_DWORD*)(v7 + 32);
   v356 = 0;
   if (v9 < 0) {
@@ -445,10 +450,10 @@ __int64 opus_celt_254a0(__int64 a1, unsigned __int8* a2, unsigned int a3,
   if (a3 <= 0x4FB && a4 != nullptr) {
     v29 = v11 + 2048;
     v30 = 0;
-    v358[0] = 0;
-    v358[1] = 0;
-    v357[0] = 0;
-    v357[1] = 0;
+    stack_state.out_mem[0] = 0;
+    stack_state.out_mem[1] = 0;
+    stack_state.out_syn[0] = 0;
+    stack_state.out_syn[1] = 0;
     if (v8 <= 1) {
       v31 = 1;
     }
@@ -464,9 +469,9 @@ __int64 opus_celt_254a0(__int64 a1, unsigned __int8* a2, unsigned int a3,
     if (v8 >= 8) {
       v34 = 0;
       v35 = v16;
-      v36 = &v359[2];
+      v36 = (__int64*)&stack_state.slots[6];
       v37 = 8284 - 4 * v314_.v336;
-      v38 = v359;
+      v38 = &stack_state.slots[4];
       v39 = -(__int64)((unsigned int)v314_.v335 & 0xFFFFFFF8);
       do {
         v40 = v35 + 92;
@@ -506,8 +511,8 @@ __int64 opus_celt_254a0(__int64 a1, unsigned __int8* a2, unsigned int a3,
     }
     if (v32 != 0) {
       v52 = v314_.v336;
-      v53 = &v357[v30];
-      v54 = &v358[v30];
+      v53 = (__int64*)&stack_state.slots[v30];
+      v54 = &stack_state.slots[2 + v30];
       v55 = v16 + 4 * v30 * v29;
       do {
         --v32;
@@ -524,8 +529,9 @@ __int64 opus_celt_254a0(__int64 a1, unsigned __int8* a2, unsigned int a3,
     }
     if (a2 == nullptr || a3 <= 1) {
       celt_decode_lost(v16, v23, v18);
-      opus_celt_29540((__int64)v357, a4, v23, v8, *(_DWORD*)(v16 + 20),
-                      (__int16*)v314_.v347 + 8, (_DWORD*)(v16 + 84), a7);
+      opus_celt_29540((__int64)stack_state.out_syn, a4, v23, v8,
+                      *(_DWORD*)(v16 + 20), (__int16*)v314_.v347 + 8,
+                      (_DWORD*)(v16 + 84), a7);
       return (unsigned int)((int)v23 / (signed __int32)*(_DWORD*)(v16 + 20));
     }
     v314_.v344 = v22;
@@ -536,9 +542,9 @@ __int64 opus_celt_254a0(__int64 a1, unsigned __int8* a2, unsigned int a3,
     v314_.v323 = 2 * (int)v12;
     v314_.v327 = 24 * v8;
     if (a6 == nullptr) {
-      ec_dec_init((__int64)v359, a2, a3);
+      ec_dec_init((__int64)stack_state.dec, a2, a3);
       v22 = v314_.v344;
-      a6 = v359;
+      a6 = stack_state.dec;
       v25 = v314_.v327;
     }
     if (v22 == 1 && (int)v12 >= 1) {
@@ -841,10 +847,10 @@ __int64 opus_celt_254a0(__int64 a1, unsigned __int8* a2, unsigned int a3,
         v135 = v129;
         while (1) {
           v136 = v131 + 1;
-          v137 = ((*(__int16*)(v133 + 2 * (v131 + 1)) -
-                   *(__int16*)(v133 + 2 * v131)) *
-                  v314_.v344)
-                 << v18;
+          /* Keep eBands loads before the branch to match subsdk2.elf. */
+          __int16 band_lo = *(const volatile __int16*)(v133 + 2 * v131);
+          __int16 band_hi = *(const volatile __int16*)(v133 + 2 * v136);
+          v137 = ((band_hi - band_lo) * v314_.v344) << v18;
           v138 = 8 * v137;
           if (v137 <= 48) {
             v137 = 48;
@@ -985,7 +991,7 @@ __int64 opus_celt_254a0(__int64 a1, unsigned __int8* a2, unsigned int a3,
         v166 = v314_.v336;
         v168 = 0;
         v169 = -(__int64)((unsigned int)v314_.v335 & 0xFFFFFFF8);
-        v170 = &v359[2];
+        v170 = (__int64*)&stack_state.slots[6];
         do {
           memmove_plt(*(v170 - 4), *(v170 - 4) + 4 * v166, v164);
           memmove_plt(*(v170 - 3), *(v170 - 3) + 4 * v166, v164);
@@ -1007,7 +1013,7 @@ __int64 opus_celt_254a0(__int64 a1, unsigned __int8* a2, unsigned int a3,
       }
       v171 = v314_.v332;
       if (v165 != 0) {
-        v172 = &v358[v167];
+        v172 = (__int64*)&stack_state.slots[2 + v167];
         do {
           v173 = *v172++;
           memmove_plt(v173, v173 + 4 * v166, v164);
@@ -1074,13 +1080,13 @@ __int64 opus_celt_254a0(__int64 a1, unsigned __int8* a2, unsigned int a3,
           v192 = v314_.v334;
           v193 = v314_.v325;
         LABEL_181:
-          celt_synthesis(v190, (__int64)v179, v357, v314_.v345, v314_.v349,
-                         v314_.v319, v314_.v344, v192, v314_.v340, v18,
-                         *(_DWORD*)(v16 + 20), v191, *(_DWORD*)(v16 + 40));
+          celt_synthesis(v190, (__int64)v179, stack_state.out_syn, v314_.v345,
+                         v314_.v349, v314_.v319, v314_.v344, v192, v314_.v340,
+                         v18, *(_DWORD*)(v16 + 20), v191, *(_DWORD*)(v16 + 40));
           v200 = 0;
           v201 = 8 * v314_.v335;
           do {
-            v202 = v357[v200 / 8];
+            v202 = stack_state.slots[v200 / 8];
             v203 = *(_WORD*)(v16 + 72);
             v204 = *(_WORD*)(v16 + 74);
             if (*(int*)(v16 + 64) <= 15) {
@@ -1537,7 +1543,7 @@ __int64 opus_celt_254a0(__int64 a1, unsigned __int8* a2, unsigned int a3,
           v310 = v314_.v334;
           v311 = v314_.v320;
           *(_DWORD*)(v16 + 44) = v308;
-          opus_celt_29540((__int64)v357, v217, v23, v310, v309,
+          opus_celt_29540((__int64)stack_state.out_syn, v217, v23, v310, v309,
                           (__int16*)v190 + 8, (_DWORD*)(v16 + 84), v311);
           v312 = *((_DWORD*)v307 + 6);
           *(_DWORD*)(v16 + 56) = 0;
