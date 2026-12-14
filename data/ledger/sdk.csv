@@ -6391,9 +6391,9 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 18d5c0,552,verified,src/nn/socket/detail/socket_api_client.cpp,_ZN2nn6socket6detail4ReadEiPvm
 18d800,116,verified,src/nn/socket/detail/socket_api_client.cpp,_ZN2nn6socket6detail10SockAtMarkEi
 18d880,696,verified,src/nn/socket/detail/socket_api_client.cpp,_ZN2nn6socket6detail5IoctlEijPvm
-18db60,1628,verified,src/nn/socket/detail/socket_api_client.cpp,_ZN2nn6socket6detail6SelectEiPNS0_5FdSetES3_S3_PNS0_7TimeValE
+18db60,2300,verified,src/nn/socket/detail/socket_api_client.cpp,_ZN2nn6socket6detail6SelectEiPNS0_5FdSetES3_S3_PNS0_7TimeValE
 18e4a0,256,verified,src/nn/socket/detail/socket_api_client.cpp,_ZN2nn6socket6detail20ConvertToNativeFdSetEPNS1_15NativeSocketMapEPKNS0_5FdSetEPS4_
-18e5a0,1628,verified,src/nn/socket/detail/socket_api_client.cpp,_ZN2nn6socket6detail6SelectEiP6fd_setS3_S3_P7timeval
+18e5a0,2300,verified,src/nn/socket/detail/socket_api_client.cpp,_ZN2nn6socket6detail6SelectEiP6fd_setS3_S3_P7timeval
 18eed0,696,verified,src/nn/socket/detail/socket_api_client_impl.c,nn_socket_detail_Ioctl
 18f1a0,572,verified,src/nn/socket/detail/socket_api_client.cpp,_ZN2nn6socket6detail12_GLOBAL__N_115GetIoctlBuffersEjPvmPS3_Pm
 18f3e0,564,verified,src/nn/socket/detail/socket_api_client.cpp,_ZN2nn6socket6detail12_GLOBAL__N_119RestoreIoctlBuffersEjPPvPmi
@@ -30936,7 +30936,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 75c480,252,verified,src/nn/kpr/kpr_utf8_code_util.cpp,_ZN2nn3kpr6detail14ProcessAltCodeEPNS1_23Utf8CodeComposerStorageE
 75c580,1696,verified,src/nn/kpr/kpr_utf8_code_util.cpp,_ZN2nn3kpr6detail14ProcessDeadKeyEPNS1_23Utf8CodeComposerStorageE
 75d160,676,verified,src/nn/kpr/kpr_utf8_code_util.cpp,_ZN2nn3kpr6detail22ProcessDeadKeyForciblyEPNS1_23Utf8CodeComposerStorageE
-75d580,2988,verified,src/nn/kpr/kpr_utf8_code_util_impl.c,nn_kpr_detail_ProcessRomaji
+75d580,3012,verified,src/nn/kpr/kpr_utf8_code_util_impl.c,nn_kpr_detail_ProcessRomaji
 75e2e0,400,verified,src/nn/kpr/kpr_utf8_code_util.cpp,_ZN2nn3kpr6detail21ProcessRomajiForciblyEPNS1_23Utf8CodeComposerStorageE
 75e470,24,verified,src/nn/ldn/ldn_types.cpp,_ZN2nn3ldn19ActionFrameSettingsC2Ev
 75e490,8,verified,src/nn/ldn/ldn_types.cpp,_ZN2nn3ldn19ActionFrameSettings23SetLocalCommunicationIdEm
