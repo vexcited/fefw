@@ -48748,7 +48748,7 @@ fd56c0,48,verified,src/game/unnamed/b014_0.c,GameHr_fd56c0
 fd5700,396,verified,src/game/telop/telop_facility_open_impl.c,TelopFacilityOpen_fd5700
 fd58a0,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
 fd58c0,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
-fd58e0,2464,verified,src/game/unplaced_4.c,game_fd58e0
+fd58e0,3876,verified,src/game/unplaced_4.c,game_fd58e0
 fd6b40,620,verified,src/game/unnamed/b014_0.c,GameHr_fd6b40
 fd6db0,436,verified,src/game/unnamed/b014_0.c,GameHr_fd6db0
 fd6f70,564,verified,src/game/unnamed/b014_0.c,GameHr_fd6f70
