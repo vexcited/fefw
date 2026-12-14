@@ -26486,7 +26486,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 8e05a0,544,verified,src/game/game_reliance.c,GameReliance_8e05a0
 8e07c0,68,verified,src/game/game_reliance.c,GameReliance_Destructor
 8e0810,112,verified,src/game/game_reliance.c,GameReliance_DeletingDestructor
-8e0880,1428,verified,src/game/game_reliance.c,GameReliance_8e0880
+8e0880,3040,verified,src/game/game_reliance.c,GameReliance_8e0880
 8e15e0,308,verified,src/game/game_reliance.c,GameReliance_8e15e0
 8e1730,100,verified,src/game/game_reliance.c,GameReliance_8e1730
 8e17a0,260,verified,src/game/game_reliance.c,GameReliance_8e17a0
