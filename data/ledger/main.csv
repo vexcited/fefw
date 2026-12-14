@@ -60178,7 +60178,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 13461e0,344,verified,src/game/gmap/troop_mgr.c,TroopMgr_13461e0
 1346380,112,verified,src/game/gmap/troop_mgr.c,TroopMgr_1346380
 13463f0,196,verified,src/game/gmap/troop_mgr.c,TroopMgr_13463f0
-13464c0,2100,verified,src/game/gmap/troop_mgr.c,TroopMgr_13464c0
+13464c0,2932,verified,src/game/gmap/troop_mgr.c,TroopMgr_13464c0
 1347360,924,verified,src/game/gmap/troop_mgr.c,TroopMgr_1347360
 1347760,232,verified,src/game/gmap/troop_mgr.c,TroopMgr_1347760
 1347860,248,verified,src/game/gmap/troop_mgr.c,TroopMgr_1347860
@@ -60230,7 +60230,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 134e920,616,verified,src/game/gmap/troop_mgr.c,TroopMgr_134e920
 134ebe0,628,verified,src/game/gmap/troop_mgr.c,TroopMgr_134ebe0
 134eea0,272,verified,src/game/gmap/troop_mgr.c,game_gmap_TroopMgr_OnUpdateChapter
-134efc0,1300,verified,src/game/gmap/troop_mgr.c,TroopMgr_134efc0
+134efc0,2580,verified,src/game/gmap/troop_mgr.c,TroopMgr_134efc0
 134fb00,1988,verified,src/game/gmap/troop_mgr.c,TroopMgr_134fb00
 13504e0,176,verified,src/game/unnamed/b018_0.c,GameHr_13504e0
 13505a0,80,verified,src/game/singleton/singletons.cpp,_ZN4game4gmap8TroopMgrD0Ev
@@ -78964,7 +78964,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 17d3100,540,verified,src/game/talk/proc_talk_log_menu.c,ProcTalkLogMenu_17d3100
 17d3320,392,verified,src/game/talk/proc_talk_log_menu.c,ProcTalkLogMenu_17d3320
 17d34b0,84,verified,src/game/unplaced_20.c,game_17d34b0
-17d3510,416,verified,src/game/unplaced_19.c,game_17d3510
+17d3510,2024,verified,src/game/unplaced_19.c,game_17d3510
 17d3e70,164,verified,src/game/unnamed/b024_0.c,GameHr_17d3e70
 17d3f20,108,verified,src/game/unnamed/b024_0.c,GameHr_17d3f20
 17d3fa0,1400,verified,src/game/unplaced_19.c,game_17d3fa0
@@ -85619,7 +85619,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 191d4e0,12,verified,src/llvm-libcxx-21/libcxx/include/__memory/shared_ptr.h,"std::__1::__shared_ptr_emplace<game::SpineBuildCallback, std::__1::allocator<game::SpineBuildCallback>>::__on_zero_shared()"
 191d4f0,44,verified,src/llvm-libcxx-21/libcxx/include/__memory/shared_ptr.h,"std::__1::__shared_ptr_emplace<game::SpineBuildCallback, std::__1::allocator<game::SpineBuildCallback>>::__on_zero_shared_weak()"
 191d520,336,verified,src/game/unplaced_19.c,game_191d520
-191d680,1564,verified,src/game/unplaced_14.c,game_191d680
+191d680,3140,verified,src/game/unplaced_14.c,game_191d680
 191e360,872,verified,src/game/spine_capture_processor.c,SpineCaptureProcessor_191e360
 191e700,816,verified,src/game/unnamed/b026_0.c,GameHr_191e700
 191ea50,304,verified,src/game/unnamed/b026_1.c,GameHr_191ea50
