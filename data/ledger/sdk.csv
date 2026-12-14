@@ -12045,6 +12045,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 303580,76,verified,src/opus/silk/fixed/autocorr_FIX.c,silk_autocorr
 3035e0,6164,verified,src/opus/silk/fixed/burg_modified_FIX.c,silk_burg_modified_c
 3053a0,512,verified,src/opus/silk/fixed/corrMatrix_FIX.c,silk_corrVector_FIX
+3055e0,2996,verified,src/movie/unnamed/p000_0.c,MovieHr_5d1c0
 306200,180,verified,src/opus/silk/fixed/encode_frame_FIX.c,silk_encode_do_VAD_FIX
 3062c0,3516,verified,src/opus/silk/fixed/encode_frame_FIX.c,silk_encode_frame_FIX
 307360,624,verified,src/opus/silk/fixed/find_LPC_FIX.c,silk_find_LPC_FIX
@@ -12092,7 +12093,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 311120,868,verified,src/opus/src/opus_encoder_impl.c,opus_encoder_311120
 3114c0,184,verified,src/opus/src/opus_encoder.c,frame_size_select
 3115c0,616,verified,src/opus/src/opus_encoder.c,compute_stereo_width
-311840,1212,verified,src/opus/src/opus_encoder.c,opus_encode_native
+311840,10132,verified,src/opus/src/unplaced_6.c,opus_src_694e0
 314670,112,verified,src/opus/src/opus_encoder.c,user_bitrate_to_bitrate
 3146e0,120,verified,src/opus/src/opus_encoder.c,gen_toc
 314760,796,verified,src/opus/src/opus_encoder.c,encode_multiframe_packet

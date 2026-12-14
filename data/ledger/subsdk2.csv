@@ -951,6 +951,7 @@ fff0,88,verified,src/movie/detail/movie_video_decoder_event_manager.cpp,_ZN5movi
 77f00,784,verified,src/opus/src/opus_multistream_encoder_impl2.c,opus_multistream_surround_encoder_init
 78220,312,verified,src/opus/src/opus_multistream_encoder_impl2.c,opus_multistream_encoder_create
 78360,252,verified,src/opus/src/opus_multistream_encoder.c,opus_multistream_surround_encoder_create
+78460,3672,verified,src/opus/src/opus_multistream_encoder.c,opus_multistream_encode_native
 793a0,348,verified,src/opus/src/opus_multistream_encoder.c,ms_get_preemph_mem
 79520,340,verified,src/opus/src/opus_multistream_encoder_impl2.c,opus_multistream_encoder_79520
 79680,72,verified,src/opus/src/opus_multistream_encoder_impl2.c,opus_multistream_encode
