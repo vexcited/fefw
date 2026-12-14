@@ -8889,6 +8889,7 @@ long double nvidia_621720(float a1)
 float nvidia_621a20(__int64 a1, __int64 a2, float a3, float a4, float a5,
                     float a6)
 {
+#pragma clang fp contract(off)
   __int64 v6;
   __int64 v7;
   __int64 v12;
@@ -9337,244 +9338,179 @@ float nvidia_621a20(__int64 a1, __int64 a2, float a3, float a4, float a5,
   v145 = *(float*)(a1 + 28);
   v146 = *(float*)(a1 + 32);
   v147 =
-      (float)((float)(v145 * 0.5) + (float)(v146 * 0.5)) + (float)(v261 * 0.0);
-  v259 = (float)(v146 - v145) + (float)(v261 * 0.0);
+      (float)((float)(v145 * 0.5f) + (float)(v146 * 0.5f)) + (float)(v261 * 0.0f);
+  v259 = (float)(v146 - v145) + (float)(v261 * 0.0f);
   v148 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v144));
   v149 = log10f_plt(COERCE_AS(float, v148));
   v150 = COERCE_LONG_DOUBLE(
       (unsigned __int128)(unsigned int)(*(_DWORD*)(a1 + 80)));
-  v151 = 1.0 / (float)(v149 - log10f_plt(COERCE_AS(float, v150)));
+  v151 = 1.0f / (float)(v149 - log10f_plt(COERCE_AS(float, v150)));
   v152 = COERCE_LONG_DOUBLE(
       (unsigned __int128)(unsigned int)(*(_DWORD*)(a1 + 96)));
   v153 = log10f_plt(COERCE_AS(float, v152));
   v154 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)(v144));
   v155 = v153 - log10f_plt(COERCE_AS(float, v154));
   v156 = v264;
-  v157 = (float)(v259 * v151) / (float)(1.0 / v155);
-  v158 =
-      (float)((float)((float)((float)(v157 +
-                                      (float)((float)((float)((float)(v260 *
-                                                                      0.5) -
-                                                              v103) +
-                                                      (float)(v108 * 0.5)) *
-                                              2.0)) +
-                              (float)((float)((float)((float)(v103 - v260) +
-                                                      (float)(v108 * 0.0)) +
-                                              (float)((float)((float)((float)(v260 *
-                                                                              0.5) -
-                                                                      v103) +
-                                                              (float)(v108 *
-                                                                      0.5)) *
-                                                      2.0)) *
-                                      7.0)) *
-                      0.125) -
-              v157) *
-      0.5;
-  v159 = v147 + (float)((float)(v157 * 0.5) + (float)(v158 * 0.0));
-  v160 = v147 + (float)((float)(v158 * 0.0) - (float)(v157 * 0.5));
-  v161 = v147 + (float)((float)(v157 * 1.5) + (float)(v158 + v158));
-  v162 = v161 * 0.5;
-  v163 = (float)(v159 * 0.5) - v161;
+  v157 = (float)(v259 * v151) / (float)(1.0f / v155);
+  v158 = (__builtin_fmaf(
+              __builtin_fmaf(((v260 * 0.5f) - v103) + (v108 * 0.5f), 2.0f,
+                             (v103 - v260) + (v108 * 0.0f)),
+              7.0f,
+              __builtin_fmaf(((v260 * 0.5f) - v103) + (v108 * 0.5f), 2.0f,
+                             v157)) *
+              0.125f -
+          v157) *
+         0.5f;
+  v159 = v147 + (float)((float)(v157 * 0.5f) + (float)(v158 * 0.0f));
+  v160 = v147 + (float)((float)(v158 * 0.0f) - (float)(v157 * 0.5f));
+  v161 = v147 + (float)((float)(v157 * 1.5f) + (float)(v158 + v158));
+  v162 = v161 * 0.5f;
+  v163 = (float)(v159 * 0.5f) - v161;
   v164 = v161 - v159;
-  v165 = (float)(v159 * 0.5) + v162;
+  v165 = (float)(v159 * 0.5f) + v162;
   v166 = *(float*)(a1 + 52);
   v167 = *(float*)(a1 + 56);
-  v168 = v166 * 0.5;
-  v169 = v166 * 0.0;
+  v168 = v166 * 0.5f;
+  v169 = v166 * 0.0f;
   v170 = v163 + v168;
   v171 = v164 + v169;
   v172 = v165 + v169;
-  v173 =
-      (float)((float)((float)((float)((float)(v171 + (float)(v170 * 2.0)) +
-                                      (float)(v171 + (float)(v170 * 2.0))) +
-                              (float)((float)((float)((float)(v108 - v103) +
-                                                      (float)(v262 * 0.0)) +
-                                              (float)((float)((float)((float)(v103 *
-                                                                              0.5) -
-                                                                      v108) +
-                                                              (float)(v262 *
-                                                                      0.5)) *
-                                                      2.0)) *
-                                      6.0)) *
-                      0.125) -
-              v171) *
-      0.5;
-  v174 = v173 * 0.0;
-  v175 = (float)(v171 * 1.5) + (float)(v173 + v173);
-  v176 = v174 - (float)(v171 * 0.5);
-  v177 = (float)(v171 * 0.5) + v174;
+  v173 = (__builtin_fmaf(
+              __builtin_fmaf(((v103 * 0.5f) - v108) + (v262 * 0.5f), 2.0f,
+                             (v108 - v103) + (v262 * 0.0f)),
+              6.0f,
+              __builtin_fmaf(v170, 2.0f, v171) +
+                  __builtin_fmaf(v170, 2.0f, v171)) *
+              0.125f -
+          v171) *
+         0.5f;
+  v174 = v173 * 0.0f;
+  v175 = (float)(v171 * 1.5f) + (float)(v173 + v173);
+  v176 = v174 - (float)(v171 * 0.5f);
+  v177 = (float)(v171 * 0.5f) + v174;
   v178 = v172 + v176;
   v179 = v172 + v177;
   v180 = v172 + v175;
   *(float*)(a1 + 40) = v160;
   *(float*)(a1 + 44) = v178;
-  v181 = (float)(v179 * 0.5) - v180;
-  v182 = (float)(v179 * 0.5) + (float)(v180 * 0.5);
-  v183 = v167 * 0.5;
-  v184 = v167 * 0.0;
+  v181 = (float)(v179 * 0.5f) - v180;
+  v182 = (float)(v179 * 0.5f) + (float)(v180 * 0.5f);
+  v183 = v167 * 0.5f;
+  v184 = v167 * 0.0f;
   v185 = v180 - v179;
-  v186 = (float)(v185 + v184) * 0.5;
-  v187 =
-      (float)((float)((float)((float)((float)((float)(v185 + v184) +
-                                              (float)((float)(v181 + v183) *
-                                                      2.0)) *
-                                      3.0) +
-                              (float)((float)((float)((float)(v262 - v108) +
-                                                      (float)(v263 * 0.0)) +
-                                              (float)((float)((float)((float)(v108 *
-                                                                              0.5) -
-                                                                      v262) +
-                                                              (float)(v263 *
-                                                                      0.5)) *
-                                                      2.0)) *
-                                      5.0)) *
-                      0.125) -
-              (float)(v185 + v184)) *
-      0.5;
+  v186 = (float)(v185 + v184) * 0.5f;
+  v187 = (__builtin_fmaf(
+              __builtin_fmaf(((v108 * 0.5f) - v262) + (v263 * 0.5f), 2.0f,
+                             (v262 - v108) + (v263 * 0.0f)),
+              5.0f, __builtin_fmaf(v181 + v183, 2.0f, v185 + v184) * 3.0f) *
+              0.125f -
+          (v185 + v184)) *
+         0.5f;
   v188 = (float)(v182 + v184) +
-         (float)((float)((float)(v185 + v184) * 1.5) + (float)(v187 + v187));
-  v189 = (float)(v182 + v184) + (float)(v186 + (float)(v187 * 0.0));
-  v190 = (float)(v182 + v184) + (float)((float)(v187 * 0.0) - v186);
-  v191 = v188 * 0.5;
-  v192 = (float)(v189 * 0.5) - v188;
+         (float)((float)((float)(v185 + v184) * 1.5f) + (float)(v187 + v187));
+  v189 = (float)(v182 + v184) + (float)(v186 + (float)(v187 * 0.0f));
+  v190 = (float)(v182 + v184) + (float)((float)(v187 * 0.0f) - v186);
+  v191 = v188 * 0.5f;
+  v192 = (float)(v189 * 0.5f) - v188;
   v193 = v188 - v189;
-  v194 = (float)(v189 * 0.5) + v191;
+  v194 = (float)(v189 * 0.5f) + v191;
   v195 = *(float*)(a1 + 60);
   v196 = *(float*)(a1 + 64);
-  v197 = v195 * 0.5;
-  v198 = v195 * 0.0;
+  v197 = v195 * 0.5f;
+  v198 = v195 * 0.0f;
   v199 = v193 + v198;
   v200 = v194 + v198;
-  v201 = (float)((float)(v199 + (float)((float)(v192 + v197) * 2.0)) * 4.0) +
-         (float)((float)((float)((float)(v263 - v262) + (float)(v156 * 0.0)) +
-                         (float)((float)((float)((float)(v262 * 0.5) - v263) +
-                                         (float)(v156 * 0.5)) *
-                                 2.0)) *
-                 4.0);
-  v202 = v199 * 0.5;
-  v203 = (float)((float)(v201 * 0.125) - v199) * 0.5;
-  v204 = (float)(v199 * 0.5) + (float)(v203 * 0.0);
-  v205 = v200 + (float)((float)(v199 * 1.5) + (float)(v203 + v203));
-  v206 = v200 + (float)((float)(v203 * 0.0) - v202);
+  v201 = __builtin_fmaf(
+      __builtin_fmaf(((v262 * 0.5f) - v263) + (v156 * 0.5f), 2.0f,
+                     (v263 - v262) + (v156 * 0.0f)),
+      4.0f, __builtin_fmaf(v192 + v197, 2.0f, v199) * 4.0f);
+  v202 = v199 * 0.5f;
+  v203 = (float)((float)(v201 * 0.125f) - v199) * 0.5f;
+  v204 = (float)(v199 * 0.5f) + (float)(v203 * 0.0f);
+  v205 = v200 + (float)((float)(v199 * 1.5f) + (float)(v203 + v203));
+  v206 = v200 + (float)((float)(v203 * 0.0f) - v202);
   v207 = v200 + v204;
   v209 = v265;
   v208 = v266;
   *(float*)(a1 + 48) = v190;
   *(float*)(a1 + 52) = v206;
-  v210 = (float)(v207 * 0.5) + (float)(v205 * 0.5);
-  v211 = v196 * 0.5;
-  v212 = v196 * 0.0;
-  v213 = (float)((float)(v207 * 0.5) - v205) + v211;
+  v210 = (float)(v207 * 0.5f) + (float)(v205 * 0.5f);
+  v211 = v196 * 0.5f;
+  v212 = v196 * 0.0f;
+  v213 = (float)((float)(v207 * 0.5f) - v205) + v211;
   v214 = (float)(v205 - v207) + v212;
   v215 = v210 + v212;
-  v216 = (float)(v214 + (float)(v213 * 2.0)) * 5.0;
-  v217 = v214 * 0.5;
-  v218 =
-      (float)((float)((float)(v216 +
-                              (float)((float)((float)((float)(v264 - v263) +
-                                                      (float)(v209 * 0.0)) +
-                                              (float)((float)((float)((float)(v263 *
-                                                                              0.5) -
-                                                                      v264) +
-                                                              (float)(v209 *
-                                                                      0.5)) *
-                                                      2.0)) *
-                                      3.0)) *
-                      0.125) -
-              v214) *
-      0.5;
-  v219 = (float)(v214 * 1.5) + (float)(v218 + v218);
-  v220 = v217 + (float)(v218 * 0.0);
-  v221 = v215 + (float)((float)(v218 * 0.0) - v217);
+  v216 = __builtin_fmaf(v213, 2.0f, v214) * 5.0f;
+  v217 = v214 * 0.5f;
+  v218 = (__builtin_fmaf(
+              __builtin_fmaf(((v263 * 0.5f) - v264) + (v209 * 0.5f), 2.0f,
+                             (v264 - v263) + (v209 * 0.0f)),
+              3.0f, v216) *
+              0.125f -
+          v214) *
+         0.5f;
+  v219 = (float)(v214 * 1.5f) + (float)(v218 + v218);
+  v220 = v217 + (float)(v218 * 0.0f);
+  v221 = v215 + (float)((float)(v218 * 0.0f) - v217);
   v222 = v215 + v220;
   v223 = v215 + v219;
-  v224 = v222 * 0.5;
+  v224 = v222 * 0.5f;
   v225 = v223 - v222;
   v226 = v224 - v223;
-  v227 = v224 + (float)(v223 * 0.5);
+  v227 = v224 + (float)(v223 * 0.5f);
   v228 = *(float*)(a1 + 68);
   v229 = *(float*)(a1 + 72);
-  v230 = v228 * 0.5;
-  v231 = v228 * 0.0;
+  v230 = v228 * 0.5f;
+  v231 = v228 * 0.0f;
   v232 = v225 + v231;
   v233 = v227 + v231;
-  v234 =
-      (float)((float)((float)((float)((float)(v232 +
-                                              (float)((float)(v226 + v230) *
-                                                      2.0)) *
-                                      6.0) +
-                              (float)((float)((float)((float)(v209 - v156) +
-                                                      (float)(v208 * 0.0)) +
-                                              (float)((float)((float)((float)(v156 *
-                                                                              0.5) -
-                                                                      v209) +
-                                                              (float)(v208 *
-                                                                      0.5)) *
-                                                      2.0)) *
-                                      2.0)) *
-                      0.125) -
-              v232) *
-      0.5;
-  v235 = (float)(v234 * 0.0) - (float)(v232 * 0.5);
-  v236 = (float)(v232 * 0.5) + (float)(v234 * 0.0);
-  v237 = v233 + (float)((float)(v232 * 1.5) + (float)(v234 + v234));
+  v234 = (__builtin_fmaf(
+              __builtin_fmaf(((v156 * 0.5f) - v209) + (v208 * 0.5f), 2.0f,
+                             (v209 - v156) + (v208 * 0.0f)),
+              2.0f, __builtin_fmaf(v226 + v230, 2.0f, v232) * 6.0f) *
+              0.125f -
+          v232) *
+         0.5f;
+  v235 = (float)(v234 * 0.0f) - (float)(v232 * 0.5f);
+  v236 = (float)(v232 * 0.5f) + (float)(v234 * 0.0f);
+  v237 = v233 + (float)((float)(v232 * 1.5f) + (float)(v234 + v234));
   v238 = v233 + v236;
   *(float*)(a1 + 56) = v221;
   *(float*)(a1 + 60) = v233 + v235;
-  v239 = v237 * 0.5;
-  v240 = (float)(v238 * 0.5) - v237;
-  v241 = (float)(v237 - v238) + (float)(v229 * 0.0);
-  v242 = (float)((float)(v238 * 0.5) + v239) + (float)(v229 * 0.0);
-  v243 = (float)((float)((float)((float)((float)((float)(v208 - v209) +
-                                                 (float)(v267 * 0.0)) +
-                                         (float)((float)((float)((float)(v209 *
-                                                                         0.5) -
-                                                                 v208) +
-                                                         (float)(v267 * 0.5)) *
-                                                 2.0)) +
-                                 (float)((float)(v241 +
-                                                 (float)((float)(v240 +
-                                                                 (float)(v229 *
-                                                                         0.5)) *
-                                                         2.0)) *
-                                         7.0)) *
-                         0.125) -
-                 v241) *
-         0.5;
-  v244 = (float)(v243 * 0.0) - (float)(v241 * 0.5);
-  v245 = (float)(v241 * 0.5) + (float)(v243 * 0.0);
-  v246 = v242 + (float)((float)(v241 * 1.5) + (float)(v243 + v243));
+  v239 = v237 * 0.5f;
+  v240 = (float)(v238 * 0.5f) - v237;
+  v241 = (float)(v237 - v238) + (float)(v229 * 0.0f);
+  v242 = (float)((float)(v238 * 0.5f) + v239) + (float)(v229 * 0.0f);
+  v243 = ((__builtin_fmaf(((v209 * 0.5f) - v208) + (v267 * 0.5f), 2.0f,
+                          (v208 - v209) + (v267 * 0.0f)) +
+           __builtin_fmaf(v240 + (v229 * 0.5f), 2.0f, v241) * 7.0f) *
+              0.125f -
+          v241) *
+         0.5f;
+  v244 = (float)(v243 * 0.0f) - (float)(v241 * 0.5f);
+  v245 = (float)(v241 * 0.5f) + (float)(v243 * 0.0f);
+  v246 = v242 + (float)((float)(v241 * 1.5f) + (float)(v243 + v243));
   v247 = v242 + v244;
   v248 = v242 + v245;
   v249 = *(float*)(a1 + 76);
-  v250 = v246 * 0.5;
-  v251 = (float)(v248 * 0.5) - v246;
-  v252 = v249 * 0.5;
-  v253 = v249 * 0.0;
+  v250 = v246 * 0.5f;
+  v251 = (float)(v248 * 0.5f) - v246;
+  v252 = v249 * 0.5f;
+  v253 = v249 * 0.0f;
   v254 = (float)(v246 - v248) + v253;
-  v255 = (float)((float)(v248 * 0.5) + v250) + v253;
-  v256 =
-      (float)((float)((float)((float)((float)(v254 +
-                                              (float)((float)(v251 + v252) *
-                                                      2.0)) *
-                                      8.0) +
-                              (float)((float)((float)((float)(v267 - v266) +
-                                                      (float)(v268 * 0.0)) +
-                                              (float)((float)((float)((float)(v266 *
-                                                                              0.5) -
-                                                                      v267) +
-                                                              (float)(v268 *
-                                                                      0.5)) *
-                                                      2.0)) *
-                                      0.0)) *
-                      0.125) -
-              v254) *
-      0.5;
-  v257 = v256 * 0.0;
-  result = v255 + (float)((float)(v254 * 1.5) + (float)(v256 + v256));
+  v255 = (float)((float)(v248 * 0.5f) + v250) + v253;
+  v256 = (__builtin_fmaf(
+              __builtin_fmaf(((v266 * 0.5f) - v267) + (v268 * 0.5f), 2.0f,
+                             (v267 - v266) + (v268 * 0.0f)),
+              0.0f, __builtin_fmaf(v251 + v252, 2.0f, v254) * 8.0f) *
+              0.125f -
+          v254) *
+         0.5f;
+  v257 = v256 * 0.0f;
+  result = v255 + (float)((float)(v254 * 1.5f) + (float)(v256 + v256));
   *(float*)(a1 + 64) = v247;
-  *(float*)(a1 + 68) = v255 + (float)(v257 - (float)(v254 * 0.5));
-  *(float*)(a1 + 72) = v255 + (float)((float)(v254 * 0.5) + v257);
+  *(float*)(a1 + 68) = v255 + (float)(v257 - (float)(v254 * 0.5f));
+  *(float*)(a1 + 72) = v255 + (float)((float)(v254 * 0.5f) + v257);
   *(float*)(a1 + 76) = result;
   return result;
 }

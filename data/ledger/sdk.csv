@@ -24346,7 +24346,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 620d60,260,verified,src/nvidia/unplaced_3.c,nvidia_620d60
 620e80,136,verified,src/nvidia/unplaced_3.c,nvidia_620e80
 621720,696,verified,src/nvidia/unplaced_3.c,nvidia_621720
-621a20,2348,disputed,src/nvidia/unplaced_3.c,nvidia_621a20
+621a20,2348,verified,src/nvidia/unplaced_3.c,nvidia_621a20
 622350,604,verified,src/nvidia/unplaced_3.c,nvidia_622350
 6225f0,3672,verified,src/nvidia/unplaced_25.c,nvidia_6225f0
 623710,824,verified,src/nvidia/unplaced_3.c,nvidia_623710
@@ -25183,7 +25183,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 649b10,40,verified,src/nvidia/unplaced_9.c,nvidia_649b10
 649b40,176,verified,src/nvidia/unplaced_9.c,nvidia_649b40
 649bf0,380,verified,src/nvidia/unplaced_9.c,nvidia_649bf0
-649d70,864,disputed,src/nvidia/unplaced_9.c,nvidia_649d70
+649d70,864,verified,src/nvidia/unplaced_9.c,nvidia_649d70
 64a0d0,12,verified,src/nn/sdk_trivial.cpp,_Z14SdkStub_64a0d0v
 64a0e0,172,verified,src/nvidia/unplaced_9.c,nvidia_64a0e0
 64a190,12,verified,src/nvidia/unplaced_9.c,nvidia_64a190
@@ -30821,7 +30821,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 74c170,64,verified,src/nerd_gillette_internal/otete/image_codec2.c,nerd_gillette_internal_otete_ImageCodec2_Dequantization
 74c1b0,856,verified,src/nerd_gillette_internal/otete/image_codec2.c,nerd_gillette_internal_otete_ImageCodec2_OldDequantization
 74c520,1204,verified,src/nerd_gillette_internal/otete/image_codec2.c,nerd_gillette_internal_otete_ImageCodec2_Encode
-74cb80,784,disputed,src/nerd_gillette_internal/otete/unplaced_4.c,nerd_gillette_internal_otete_74cb80
+74cb80,4160,verified,src/nerd_gillette_internal/otete/unplaced_4.c,nerd_gillette_internal_otete_74cb80
 74dc00,44,verified,src/nerd_gillette_internal/otete/image_codec2.c,nerd_gillette_internal_otete_ImageCodec2_DecodeInPlace_74dc00
 74dc40,3644,verified,src/nerd_gillette_internal/otete/unplaced_3.c,nerd_gillette_internal_otete_74dc40
 74ead0,44,verified,src/nerd_gillette_internal/otete/image_codec2.c,nerd_gillette_internal_otete_ImageCodec2_DecodeInPlace_74ead0

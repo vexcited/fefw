@@ -228,9 +228,11 @@ __int64 nerd_gillette_internal_otete_74cb80(__int64* a1, _DWORD* a2)
   unsigned __int64 v215;
   unsigned __int64 v216;
   __int64 v217;
-  __int64 v218;
-  __int64 v219;
-  int v220;
+  struct {
+    __int64 v218;
+    __int64 v219;
+    int v220;
+  } f_;
 
   {
     v2 = (unsigned int)a2[3];
@@ -764,11 +766,11 @@ LABEL_47:
       else {
         v118 = 5;
       }
-      LODWORD(v218) =
+      LODWORD(f_.v218) =
           *(unsigned __int8*)(*(_QWORD*)a2 + i * (unsigned int)a2[4]);
       v119 = nerd_gillette_internal_otete_ImageCodec2_Quantization_plt(
-          (__int64)&v218, v117, v118);
-      v52[v112] = v218;
+          (__int64)&f_.v218, v117, v118);
+      v52[v112] = f_.v218;
       v52 += v113;
       {
         v120 = i * (unsigned int)a2[4];
@@ -810,10 +812,10 @@ LABEL_47:
     else {
       v108 = 5;
     }
-    LODWORD(v218) = *(unsigned __int8*)(*(_QWORD*)a2 + v104 + 2);
+    LODWORD(f_.v218) = *(unsigned __int8*)(*(_QWORD*)a2 + v104 + 2);
     v109 = nerd_gillette_internal_otete_ImageCodec2_Quantization_plt(
-        (__int64)&v218, v107, v108);
-    v52[v104 + 2] = v218;
+        (__int64)&f_.v218, v107, v108);
+    v52[v104 + 2] = f_.v218;
     *(_BYTE*)(*(_QWORD*)a2 + v104 + 2) = v109;
     v110 = v104 + 3;
     ++v104;
@@ -1007,8 +1009,8 @@ LABEL_140:
   }
 LABEL_198:
   *(_QWORD*)(*(_QWORD*)SdkData_e89220[0] + 8LL) = v52;
-  v218 = 0x500000001LL;
-  LODWORD(v219) = 25;
+  f_.v218 = 0x500000001LL;
+  LODWORD(f_.v219) = 25;
   {
     v151 = (unsigned int)a2[2];
     __asm__ volatile("" ::"r"(v151));
@@ -1033,7 +1035,7 @@ LABEL_198:
       do {
         if ((v161 & 1) == 0) {
           {
-            v162 = v157 + *((_DWORD*)&v218 + v158) * *v160;
+            v162 = v157 + *((_DWORD*)&f_.v218 + v158) * *v160;
             __asm__ volatile("" ::"r"(v162));
           }
           v163 = v158 == 2;
@@ -1181,9 +1183,9 @@ LABEL_198:
   }
 LABEL_224:
   result = 1;
-  v218 = 0x300000001LL;
-  v219 = 0x1B00000009LL;
-  v220 = 81;
+  f_.v218 = 0x300000001LL;
+  f_.v219 = 0x1B00000009LL;
+  f_.v220 = 81;
   {
     v185 = (unsigned int)a2[3];
     __asm__ volatile("" ::"r"(v185));
@@ -1209,7 +1211,7 @@ LABEL_224:
         do {
           if ((v194 & 1) != 0) {
             {
-              v195 = v190 + *((_DWORD*)&v218 + v191) * *v193;
+              v195 = v190 + *((_DWORD*)&f_.v218 + v191) * *v193;
               __asm__ volatile("" ::"r"(v195));
             }
             v196 = v191 == 4;
