@@ -44886,7 +44886,7 @@ ea20f0,44,verified,src/llvm-libcxx-21/libcxx/include/__memory/shared_ptr.h,"std:
 ea2120,292,verified,src/game/combat/jostle_manager.c,JostleManager_ea2120
 ea2250,468,verified,src/game/combat/jostle_manager.c,JostleManager_ea2250
 ea2430,472,verified,src/game/combat/jostle_manager.c,JostleManager_ea2430
-ea2a20,1880,verified,src/game/combat/jostle_manager.c,JostleManager_ea2a20
+ea2a20,3032,verified,src/game/combat/jostle_manager.c,JostleManager_ea2a20
 ea3620,252,verified,src/game/unplaced_3.c,game_ea3620
 ea3720,88,verified,src/game/templates/smart_pointer.cpp,_ZNSt3__110shared_ptrIN4game11UnrecoveredILj51EEEED2B8nn210108Ev
 ea3780,284,verified,src/game/cmdbtl/cmd_btl_mind_enumeration.c,CmdBtlMindEnumeration_Destructor
@@ -53131,7 +53131,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 111b0a0,464,verified,src/game/unnamed/b016_0.c,GameHr_111b0a0
 111b280,632,verified,src/game/unnamed/b016_0.c,GameHr_111b280
 111b520,312,verified,src/game/unnamed/b016_0.c,GameHr_111b520
-111b660,592,verified,src/game/unnamed/b016_1.c,GameHr_111b660
+111b660,1656,verified,src/game/unnamed/b016_1.c,GameHr_111b660
 111bd80,268,verified,src/game/unnamed/b016_1.c,GameHr_111bd80
 111be90,316,verified,src/game/unnamed/b016_1.c,GameHr_111be90
 111bfe0,796,verified,src/game/unnamed/b016_0.c,GameHr_111bfe0
@@ -85811,7 +85811,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1929de0,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::facility::(anonymous namespace)::ProcTheaterCastingUnitMenu::PlusCall()::'lambda'(game::facility::(anonymous namespace)::CastingUnitMenuItem*), bool (game::facility::(anonymous namespace)::CastingUnitMenuItem*)>::target(std::type_info const&)"
 1929e00,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::facility::(anonymous namespace)::ProcTheaterCastingUnitMenu::PlusCall()::'lambda'(game::facility::(anonymous namespace)::CastingUnitMenuItem*), bool (game::facility::(anonymous namespace)::CastingUnitMenuItem*)>::target_type()"
 1929e10,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
-1929e40,2892,verified,src/game/facility/anonymous/proc_theater_casting_unit_menu.c,ProcTheaterCastingUnitMenu_1929e40
+1929e40,3772,verified,src/game/facility/anonymous/proc_theater_casting_unit_menu.c,ProcTheaterCastingUnitMenu_1929e40
 192ae90,628,verified,src/game/facility/anonymous/proc_theater_casting_unit_menu.c,ProcTheaterCastingUnitMenu_192ae90
 192b110,432,verified,src/game/facility/anonymous/proc_theater_casting_unit_menu.c,ProcTheaterCastingUnitMenu_192b110
 192b2c0,564,verified,src/game/facility/anonymous/proc_theater_casting_unit_menu.c,ProcTheaterCastingUnitMenu_192b2c0
