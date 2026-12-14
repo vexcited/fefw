@@ -82,7 +82,7 @@ void CudaDriverRoutine_4e50();
 void CudaDriverRoutine_7418();
 void CudaDriverRoutine_74d8();
 void CudaDriverRoutine_74dc();
-void XXH32(int32x4_t*, unsigned __int64, unsigned int);
+unsigned int XXH32(int32x4_t*, unsigned __int64, unsigned int);
 __int64 nvidia_51dd0(_QWORD* a1, __int64 a2);
 __int64 nvidia_73870(unsigned int a1, unsigned int a2, unsigned int a3,
                      __int64 a4, __int64 a5, unsigned int a6);
@@ -114,7 +114,8 @@ __int64 nvidia_51dd0(_QWORD* a1, __int64 a2)
     v5 = (__int64*)a1[1];
     if (v5 != nullptr) {
       v6 = a2;
-      CudaDriverRoutine_56280(a1[1], (__int64)&v5[30 * (unsigned int)(v3 - 1)]);
+      CudaDriverRoutine_56280(a1[1],
+                              (__int64)&v5[30ULL * (unsigned int)(v3 - 1)]);
       result = CudaDriverRoutine_56340((__int64)a1, v5, v4);
       if ((_DWORD)result != 0) {
         return result;
@@ -982,7 +983,7 @@ __int64 nvidia_25c7e0(__int64 a1, __int64 a2, unsigned __int64 a3)
         }
         if ((v8 & 0xF) == 0) {
           v11 = a1;
-          XXH32((int32x4_t*)(a2 + 4), v5 - 5, 0);
+          v13 = (unsigned __int8)(XXH32((int32x4_t*)(a2 + 4), v5 - 5, 0) >> 8);
           if (*(unsigned __int8*)(a2 + v5 - 1) != v13) {
             return -17;
           }

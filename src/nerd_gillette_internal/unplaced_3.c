@@ -20,10 +20,12 @@ __int64 nerd_gillette_internal_742020(__int64 a1, int* a2, int a3)
     __int64 v12[2];
     char gap16_[4];
     int v13;
+    char tail_[296];
   } v12_;
   __int64 v14;
 
-  v5 = (__int64*)(a1 + 5496 * a3 - 320 * a3);
+  v5 = (__int64*)(a1 + (int)(5496U * (unsigned int)a3) -
+                  (int)(320U * (unsigned int)a3));
   result = nn_irsensor_GetTeraPluginProcessorStates_plt(v5);
   if ((_DWORD)result == 0) {
     v7 = *a2;
@@ -34,7 +36,7 @@ __int64 nerd_gillette_internal_742020(__int64 a1, int* a2, int a3)
     if (v7 == 1) {
       v8 = 0;
     LABEL_6:
-      memcpy_plt((__int64)v12_.v12, (__int64)&v5[40 * v8], 0x140u);
+      memcpy_plt((__int64)v12_.v12, (__int64)&v5[40ULL * v8], 0x140u);
       v14 = 0;
       result = nn_irsensor_7424e0(a1 + 5496LL * v8, a1 + 5496LL * v8 + 4960,
                                   v12_.v12, (__int64)&v14, (__int64)&v12_.v13);

@@ -172,12 +172,10 @@ __int64 nvidia_21c480(unsigned int* a1, __int64 a2)
   struct {
     __int128 v15;
     __int128 v16;
-  } v15_;
-  struct {
     _QWORD v17[4];
     __int128 v18;
     __int64 v19;
-  } v17_;
+  } f_;
 
   if (a1 == nullptr) {
     return 1;
@@ -190,18 +188,18 @@ __int64 nvidia_21c480(unsigned int* a1, __int64 a2)
     v3 = *(__int64**)(a2 + 96);
     __asm__ volatile("" ::"r"(v3));
   }
-  v17_.v19 = 0;
-  v15_.v16 = (__typeof__(v15_.v16)){0};
-  memset(v17_.v17, 0, sizeof(v17_.v17));
-  v17_.v18 = (__typeof__(v17_.v18)){0};
+  f_.v19 = 0;
+  f_.v16 = (__typeof__(f_.v16)){0};
+  memset(f_.v17, 0, sizeof(f_.v17));
+  f_.v18 = (__typeof__(f_.v18)){0};
   if (v2 >= 0x58) {
     v4 = 88;
   }
   else {
     v4 = v2;
   }
-  v15_.v15 = (__typeof__(v15_.v15)){0};
-  LODWORD(v15_.v15) = v4;
+  f_.v15 = (__typeof__(f_.v15)){0};
+  LODWORD(f_.v15) = v4;
   if (v3 != nullptr) {
     {
       v5 = *v3;
@@ -213,18 +211,18 @@ __int64 nvidia_21c480(unsigned int* a1, __int64 a2)
       CudaDriverRoutine_f1f00_f1f00(v3, v14);
       CudaDriverStub_108070(v3[11]);
       a1 = v6;
-      *((_QWORD*)&v15_.v15 + 1) = *(_QWORD*)(v5 + 64);
-      LODWORD(v15_.v16) = 1;
+      *((_QWORD*)&f_.v15 + 1) = *(_QWORD*)(v5 + 64);
+      LODWORD(f_.v16) = 1;
       {
         v7 = *(_QWORD*)(v5 + 80);
         __asm__ volatile("" ::"r"(v7));
       }
-      *(_OWORD*)v17_.v17 = v14[0];
-      *((_QWORD*)&v15_.v16 + 1) = v7;
-      v17_.v19 = v3[9];
-      LOBYTE(v17_.v18) = *((_BYTE*)v3 + 125);
+      *(_OWORD*)f_.v17 = v14[0];
+      *((_QWORD*)&f_.v16 + 1) = v7;
+      f_.v19 = v3[9];
+      LOBYTE(f_.v18) = *((_BYTE*)v3 + 125);
     LABEL_11:
-      memcpy_plt((__int64)a1, (__int64)&v15_.v15, v4);
+      memcpy_plt((__int64)a1, (__int64)&f_.v15, v4);
       return 0;
     }
   }
@@ -239,9 +237,9 @@ __int64 nvidia_21c480(unsigned int* a1, __int64 a2)
         __asm__ volatile("" ::"r"(v10));
       }
       v11 = *(_OWORD*)(v9 + 72);
-      *((_QWORD*)&v15_.v15 + 1) = *(_QWORD*)(v9 + 128);
+      *((_QWORD*)&f_.v15 + 1) = *(_QWORD*)(v9 + 128);
       LODWORD(v10) = *(_DWORD*)v10;
-      LODWORD(v15_.v16) = 2;
+      LODWORD(f_.v16) = 2;
       {
         v12 = *(unsigned int*)(v9 + 144);
         __asm__ volatile("" ::"r"(v12));
@@ -250,10 +248,10 @@ __int64 nvidia_21c480(unsigned int* a1, __int64 a2)
         v13 = *(_QWORD*)(v9 + 88);
         __asm__ volatile("" ::"r"(v13));
       }
-      *(_OWORD*)&v17_.v17[1] = v11;
-      DWORD2(v15_.v16) = (_DWORD)v10;
-      v17_.v17[0] = v12;
-      v17_.v17[3] = v13;
+      *(_OWORD*)&f_.v17[1] = v11;
+      DWORD2(f_.v16) = (_DWORD)v10;
+      f_.v17[0] = v12;
+      f_.v17[3] = v13;
       goto LABEL_11;
     }
   }

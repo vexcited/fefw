@@ -23102,7 +23102,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 808b50,24,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::map::MapDrawer::DrawMap()::$_0, void (game::Unit const*, float)>::__clone(__base*)"
 808b70,4,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::map::MapDrawer::DrawMap()::$_0, void (game::Unit const*, float)>::destroy()"
 808b80,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::map::MapDrawer::DrawMap()::$_0, void (game::Unit const*, float)>::destroy_deallocate()"
-808ba0,428,disputed,src/game/map/map_drawer.c,game_map_MapDrawer_DrawMap_lambda0_Invoke
+808ba0,704,verified,src/game/map/map_drawer.c,game_map_MapDrawer_DrawMap_lambda0_Invoke
 809250,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::map::MapDrawer::DrawMap()::$_0, void (game::Unit const*, float)>::target(std::type_info const&)"
 809270,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::map::MapDrawer::DrawMap()::$_0, void (game::Unit const*, float)>::target_type()"
 809280,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::map::MapDrawer::DrawMap()::$_1, void (game::Unit const*, float)>::deleting destructor"
@@ -43002,7 +43002,7 @@ e367f0,16,verified,src/game/combat/legion_stack_walk_and_see.c,LegionStackWalkAn
 e36800,20,verified,src/game/game_trivial_wrappers.cpp,_Z15GameStub_e36800m
 e36820,168,verified,src/game/combat/legion_stack_motion.c,LegionStackMotion_Unknown3
 e368d0,60,verified,src/game/combat/legion_stack_motion.c,LegionStackMotion_Unknown5
-e36910,268,disputed,src/game/combat/unplaced_8.c,game_combat_e36910
+e36910,776,verified,src/game/combat/unplaced_8.c,game_combat_e36910
 e36ca0,60,verified,src/game/combat/legion_stack_immidiate_dir.c,LegionStackImmidiateDir_Unknown2
 e36ce0,96,verified,src/game/combat/legion_stack_wait_anim_complate.c,LegionStackWaitAnimComplate_Unknown3
 e36d40,48,verified,src/game/combat/legion_stack_wait_anim_complate.c,LegionStackWaitAnimComplate_Unknown5
@@ -44033,7 +44033,7 @@ e73020,80,verified,src/memory/new_delete.cpp,deleting destructor at 0xe73020
 e73070,776,verified,src/game/script/cmdbtl_party_natives_impl.c,CmdbtlPartyNatives_e73070
 e73380,328,verified,src/game/cmdbtl/cmd_btl_party.c,CmdBtlParty_e73380
 e734e0,952,verified,src/game/cmdbtl/cmd_btl_party.c,CmdBtlParty_e734e0
-e738c0,324,disputed,src/game/script/cmdbtl_party_natives_impl.c,CmdbtlPartyNatives_e738c0
+e738c0,836,verified,src/game/script/cmdbtl_party_natives_impl.c,CmdbtlPartyNatives_e738c0
 e73d00,256,verified,src/game/script/cmdbtl_party_natives_impl.c,CmdbtlPartyNatives_e73d00
 e73e20,460,verified,src/game/script/unplaced_7.c,game_script_e73e20
 e74040,932,verified,src/game/script/unplaced_9.c,game_script_e74040
@@ -45044,7 +45044,7 @@ eb3080,284,verified,src/game/script/cmdbtl_party_natives.cpp,_ZL21ClearHeadLookT
 eb3200,308,verified,src/game/script/cmdbtl_party_natives_impl.c,cmdbtl_party_IsIdle
 eb33b0,280,verified,src/game/script/cmdbtl_party_natives_impl.c,cmdbtl_party_WaitIdle
 eb35a0,376,verified,src/game/script/cmdbtl_party_natives_impl.c,cmdbtl_party_GetPosition
-eb3790,284,disputed,src/game/script/cmdbtl_party_natives_impl.c,cmdbtl_party_SetPosition
+eb3790,296,verified,src/game/script/cmdbtl_party_natives_impl.c,cmdbtl_party_SetPosition
 eb39e0,296,verified,src/game/script/cmdbtl_party_natives.cpp,_ZL8GetAnglei
 eb3b70,296,verified,src/game/script/cmdbtl_party_natives_impl.c,cmdbtl_party_SetAngle
 eb3d20,304,verified,src/game/script/cmdbtl_party_natives_impl.c,cmdbtl_party_PlayVoice

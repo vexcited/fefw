@@ -446,11 +446,12 @@ unsigned __int8 nvidia_1199d0(__int64 a1)
         *(_WORD*)(a1 + 78) = 257 * (unsigned __int8)result;
       }
       v7 = CudaDriverData_1422118;
-      if (*((_BYTE*)&CudaDriverRoutine_74dc + (_QWORD)CudaDriverData_1422118) !=
-          0) {
+      if (*((_BYTE*)&CudaDriverRoutine_74dc + (_QWORD)CudaDriverData_1422118 +
+            1) != 0) {
         *(_BYTE*)(a1 + 74) =
-            *((_BYTE*)&CudaDriverRoutine_74d0 + (_QWORD)CudaDriverData_1422118);
-        *(_BYTE*)(a1 + 76) = *((_BYTE*)&CudaDriverRoutine_74d4 + (_QWORD)v7);
+            *((_BYTE*)&CudaDriverRoutine_74d0 + (_QWORD)v7 + 1);
+        *(_BYTE*)(a1 + 76) =
+            *((_BYTE*)&CudaDriverRoutine_74d4 + (_QWORD)v7 + 1);
         *(_BYTE*)(a1 + 78) =
             *((_BYTE*)&CudaDriverRoutine_74d0 + (_QWORD)v7 + 3);
       }

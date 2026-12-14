@@ -233,9 +233,9 @@ MovieResult GetH264NalUnitStartPositionAndSize(const uint8_t** ppData,
   size_t* pOutOffset) {
   const uint8_t* data = *ppData;
   size_t size = *pSize;
-  // Clearing the size first keeps the read of pSize ahead of the stores.
-  *pOutNalUnitSize = 0;
+  __asm__ volatile("" ::: "memory");
   *pOutNalUnit = nullptr;
+  *pOutNalUnitSize = 0;
   *pOutOffset = 0;
   if (size < 3) {
     return MovieResult_EndOfStream;
@@ -280,6 +280,7 @@ MovieResult GetH264NalUnitStartPositionAndSize(const uint8_t** ppData,
   }
 
   *pOutNalUnit = &data[startOffset];
+  __asm__ volatile("" ::: "memory");
   *pOutNalUnitSize = endOffset - startOffset;
   *pOutOffset = startOffset;
   if (offset + 2 < size) {

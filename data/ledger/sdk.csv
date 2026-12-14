@@ -30747,7 +30747,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 741f00,48,verified,src/nn/irsensor/irsensor_api_extra.cpp,_ZN2nn8irsensor6system30UnregisterAppletResourceUserIdERKNS_6applet20AppletResourceUserIdE
 741f30,48,verified,src/nn/irsensor/irsensor_api_extra.cpp,_ZN2nn8irsensor6system22EnableAppletToGetInputERKNS_6applet20AppletResourceUserIdEb
 741f60,184,verified,src/nerd_gillette_internal/unplaced.c,nerd_gillette_internal_OnAssertionFailed
-742020,252,disputed,src/nerd_gillette_internal/unplaced_3.c,nerd_gillette_internal_742020
+742020,348,verified,src/nerd_gillette_internal/unplaced_3.c,nerd_gillette_internal_742020
 742180,248,disputed,src/nerd_gillette_internal/unplaced_2.c,nerd_gillette_internal_742180
 7422e0,488,verified,src/nn/irsensor/detail/unplaced.c,nn_irsensor_GetHandAnalysisImageState
 7424e0,1992,verified,src/nn/irsensor/unplaced.c,nn_irsensor_7424e0
