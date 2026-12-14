@@ -1515,7 +1515,7 @@ fcc0,1900,verified,src/nvidia/unnamed/c000_0.c,CudaDriverHr_fcc0
 5e9b0,60,verified,src/nvidia/cuda_driver_misc_helpers.cpp,_Z23CudaDriverRoutine_5e9b0m
 5e9f0,36,verified,src/nvidia/cuda_driver_helpers.cpp,_Z23CudaDriverRoutine_5e9f0m
 5ea20,384,verified,src/nvidia/unnamed/c000_2.c,CudaDriverHr_5ea20
-5eba0,860,disputed,src/nvidia/unnamed/c000_2.c,CudaDriverHr_5eba0
+5eba0,872,verified,src/nvidia/unnamed/c000_2.c,CudaDriverHr_5eba0
 5ef60,240,verified,src/nvidia/unnamed/c000_2.c,CudaDriverHr_5ef60
 5f050,120,verified,src/nvidia/unnamed/c000_3.c,CudaDriverHr_5f050
 5f0d0,32,verified,src/nvidia/unnamed/c000_2.c,CudaDriverHr_5f0d0

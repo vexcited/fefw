@@ -4048,12 +4048,14 @@ __int64 CudaDriverHr_5eba0(__int64 a1, unsigned int a2)
   __int64 v44;
   __int64 v45;
   unsigned int v46;
-  __int64 v47;
-  __int64 v48;
-  unsigned __int64 v49;
-  unsigned __int64 v50;
-  _QWORD v51[2];
-  __int64 v52;
+  struct {
+    __int64 v47;
+    __int64 v48;
+    unsigned __int64 v49;
+    unsigned __int64 v50;
+    _QWORD v51[2];
+    __int64 v52;
+  } f_;
 
   if (a2 != 0) {
     v2 = 0;
@@ -4066,14 +4068,14 @@ __int64 CudaDriverHr_5eba0(__int64 a1, unsigned int a2)
     while (1) {
       v43 = v4;
       v44 = v5;
-      v51[1] = 0;
-      v52 = 0;
+      f_.v51[1] = 0;
+      f_.v52 = 0;
       v9 = *(_QWORD*)(a1 + 8 * v2);
-      v50 = 0;
-      v51[0] = 0;
-      v48 = 0;
-      v49 = 0;
-      v47 = 0;
+      f_.v50 = 0;
+      f_.v51[0] = 0;
+      f_.v48 = 0;
+      f_.v49 = 0;
+      f_.v47 = 0;
       v42 = v2;
       if (*(_DWORD*)(v9 + 24) != 0) {
         v10 = 0;
@@ -4125,15 +4127,15 @@ __int64 CudaDriverHr_5eba0(__int64 a1, unsigned int a2)
             }
           LABEL_33:
             v26 = 0;
-            v27 = v49;
-            if (v22 > v49) {
+            v27 = f_.v49;
+            if (v22 > f_.v49) {
               v27 = v22;
             }
-            v49 = v27;
+            f_.v49 = v27;
             if (v25 != 0) {
             LABEL_41:
               ++v46;
-              ++*((_DWORD*)&v52 + v26);
+              ++*((_DWORD*)&f_.v52 + v26);
             }
           }
           else {
@@ -4143,11 +4145,11 @@ __int64 CudaDriverHr_5eba0(__int64 a1, unsigned int a2)
             }
           LABEL_38:
             v26 = *(unsigned int*)(v20 + v16 + 40);
-            v28 = *(&v49 + v26);
+            v28 = *(&f_.v49 + v26);
             if (v22 > v28) {
               v28 = v22;
             }
-            *(&v49 + v26) = v28;
+            *(&f_.v49 + v26) = v28;
             if (v25 != 0) {
               goto LABEL_41;
             }
@@ -4162,9 +4164,9 @@ __int64 CudaDriverHr_5eba0(__int64 a1, unsigned int a2)
             v45 = v31;
             if (v25 != 0) {
             LABEL_45:
-              if (*(&v47 + v26) == 0 || v22 < v51[v26]) {
-                *(&v47 + v26) = v21;
-                v51[v26] = v22;
+              if (*(&f_.v47 + v26) == 0 || v22 < f_.v51[v26]) {
+                *(&f_.v47 + v26) = v21;
+                f_.v51[v26] = v22;
               }
             }
           }
@@ -4182,28 +4184,28 @@ __int64 CudaDriverHr_5eba0(__int64 a1, unsigned int a2)
       v46 = 0;
     LABEL_53:
       if (*(_BYTE*)(v9 + 259) == 0 || (CudaDriverData_143602c & 0x100) != 0) {
-        v34 = v47;
+        v34 = f_.v47;
         v4 = v43;
         v5 = v44;
         v35 = v42;
         v32 = v45;
         v33 = v46;
-        if (v47 != 0) {
+        if (f_.v47 != 0) {
           goto LABEL_59;
         }
       }
       else {
         v32 = v45;
         v33 = v46;
-        if ((unsigned int)v52 <= HIDWORD(v52)) {
+        if ((unsigned int)f_.v52 <= HIDWORD(f_.v52)) {
           v4 = v43;
           v5 = v44;
           v35 = v42;
-          if (HIDWORD(v52) <= (unsigned int)v52) {
-            v34 = v47;
-            if (v47 != 0 && v48 != 0) {
-              if (v49 >= v50) {
-                v34 = v48;
+          if (HIDWORD(f_.v52) <= (unsigned int)f_.v52) {
+            v34 = f_.v47;
+            if (f_.v47 != 0 && f_.v48 != 0) {
+              if (f_.v49 >= f_.v50) {
+                v34 = f_.v48;
               }
               v36 = v46 > v41;
               if (v46 == v41) {
@@ -4223,8 +4225,8 @@ __int64 CudaDriverHr_5eba0(__int64 a1, unsigned int a2)
             }
           }
           else {
-            v34 = v48;
-            if (v48 != 0) {
+            v34 = f_.v48;
+            if (f_.v48 != 0) {
             LABEL_59:
               v36 = v33 > v41;
               if (v33 == v41) {
@@ -4235,11 +4237,11 @@ __int64 CudaDriverHr_5eba0(__int64 a1, unsigned int a2)
           }
         }
         else {
-          v34 = v47;
+          v34 = f_.v47;
           v4 = v43;
           v5 = v44;
           v35 = v42;
-          if (v47 != 0) {
+          if (f_.v47 != 0) {
             goto LABEL_59;
           }
         }

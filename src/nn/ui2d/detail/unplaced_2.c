@@ -210,11 +210,11 @@ __int64 nn_ui2d_detail_5a4560(float* a1, float32x2_t** a2, int* a3, _DWORD** a4,
             LANES64(v49).n64_u64[0] = LANES64_OF(vsub_f32(v30, v31)).n64_u64[0];
             LANES64(v50).n64_u64[0] = LANES64_OF(vmul_f32(v49, v49)).n64_u64[0];
             v51 = LANES64_OF(vpadd_f32(v50, v50)).n64_f32[0];
-            if (LANES64(v45).n64_f32[0] >= v51) {
-              v52 = LANES64(v45).n64_f32[0];
+            if (LANES64(v45).n64_f32[0] < v51) {
+              v52 = v51;
             }
             else {
-              v52 = v51;
+              v52 = LANES64(v45).n64_f32[0];
             }
           }
           else {

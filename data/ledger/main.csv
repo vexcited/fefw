@@ -16444,7 +16444,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 5a42a0,12,verified,src/game/game_trivial.cpp,_Z15GameStub_5a42a0m
 5a42b0,516,verified,src/game/unplaced_26.c,game_5a42b0
 5a44c0,132,verified,src/nn/ui2d/detail/vector_graphics_shape_path_data.c,VectorGraphicsShapePathData_Unknown9
-5a4560,1232,disputed,src/nn/ui2d/detail/unplaced_2.c,nn_ui2d_detail_5a4560
+5a4560,1236,verified,src/nn/ui2d/detail/unplaced_2.c,nn_ui2d_detail_5a4560
 5a4b20,16,verified,src/nn/ui2d/detail/vector_graphics_shape_path_data.c,VectorGraphicsShapePathData_Unknown14
 5a4b30,76,verified,src/game/unnamed/b003_1.c,GameHr_5a4b30
 5a4b80,4,verified,src/game/game_trivial.cpp,_Z15GameStub_5a4b80v
@@ -17186,7 +17186,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 5ef6e0,268,verified,src/nn/g3d/model_anim_obj.c,ModelAnimObj_Unknown17
 5ef800,736,verified,src/nn/g3d/unplaced_2.c,nn_g3d_5ef800
 5efae0,1340,verified,src/nn/g3d/model_anim_obj.c,ModelAnimObj_Unknown21
-5f0040,2440,disputed,src/nn/g3d/unplaced_2.c,nn_g3d_5f0040
+5f0040,2440,verified,src/nn/g3d/unplaced_2.c,nn_g3d_5f0040
 5f09e0,452,verified,src/nn/g3d/unplaced_8.c,nn_g3d_5f09e0
 5f0bc0,664,verified,src/nn/g3d/unplaced_6.c,nn_g3d_5f0bc0
 5f0e60,1024,verified,src/nn/g3d/unplaced_9.c,nn_g3d_5f0e60
@@ -17223,7 +17223,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 5f3f20,892,verified,src/nn/g3d/unplaced_2.c,nn_g3d_5f3f20
 5f42a0,156,verified,src/nn/g3d/unplaced_2.c,nn_g3d_5f42a0
 5f4340,708,verified,src/nn/g3d/unplaced_6.c,nn_g3d_5f4340
-5f4620,660,disputed,src/nn/g3d/unplaced_2.c,nn_g3d_5f4620
+5f4620,660,verified,src/nn/g3d/unplaced_2.c,nn_g3d_5f4620
 5f48c0,480,verified,src/nn/g3d/unplaced.c,nn_g3d_5f48c0
 5f4aa0,428,verified,src/nn/g3d/unplaced_2.c,nn_g3d_5f4aa0
 5f4c60,956,verified,src/nn/g3d/unplaced_12.c,nn_g3d_5f4c60
@@ -70410,7 +70410,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 161e550,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::cmdbtl::CmdBtlCommandMenu::OpenImpl(std::__1::vector<game::gameui::TransAnimHandle, std::__1::allocator<game::gameui::TransAnimHandle>>&)::$_0, bool (game::cmdbtl::(anonymous namespace)::CommandMenuItem*)>::target_type()"
 161e560,160,verified,src/game/unnamed/b021_1.c,GameHr_161e560
 161e600,688,verified,src/game/unplaced_14.c,game_161e600
-161e8e0,968,disputed,src/game/unnamed/b021_1.c,GameHr_161e8e0
+161e8e0,1016,verified,src/game/unnamed/b021_1.c,GameHr_161e8e0
 161ed40,244,verified,src/game/map/command_attack_menu_base.c,game_map_CommandAttackMenu_Base_CreateBindAssistMenu
 161ee80,20,verified,src/game/map/map_unit_command_attack_menu.cpp,_ZN4game3map22CommandAttackMenu_Base10Unknown139Ev
 161eea0,20,verified,src/game/map/map_unit_command_attack_menu_impl.c,MapUnitCommandAttackMenu_161eea0
