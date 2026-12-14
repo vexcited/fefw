@@ -4651,7 +4651,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 13edc0,48,verified,src/nn/nlibsdk/nlib_string.cpp,nnmem_nlib_basename
 13ee00,140,verified,src/nn/nlibsdk/nlib_string.cpp,nnmem_nlib_dirname
 13eea0,544,verified,src/nn/nlibsdk/nlib_mkostemps.cpp,nnmem_nlib_mkostemps
-13f0e0,1624,disputed,src/nn/nlibsdk/nlib_mq.cpp,nnmem_nlib_mq_open
+13f0e0,2096,verified,src/nn/nlibsdk/nlib_mq.cpp,nnmem_nlib_mq_open
 13f950,264,verified,src/nn/nlibsdk/nlib_mq.cpp,nnmem_nlib_mq_getattr
 13fa80,356,verified,src/nn/nlibsdk/nlib_mq.cpp,_ZN12_GLOBAL__N_111HandleMaker15GetHandleAccessEjPNS_12HandleAccessE
 13fc10,308,verified,src/nn/nlibsdk/nlib_mq.cpp,nnmem_nlib_mq_close

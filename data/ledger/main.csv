@@ -11523,7 +11523,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 322780,1752,verified,src/physx/source/lowleveldynamics/src/DyFeatherstoneArticulation.cpp,_ZN5physx2Dy18PxcFsFlushVelocityERNS0_24FeatherstoneArticulationEPNS_2Cm14SpatialVectorFE
 322ea0,1140,verified,src/physx/source/lowleveldynamics/src/DyFeatherstoneArticulation.cpp,_ZN5physx2Dy24FeatherstoneArticulation21applyTgsSubstepForcesERKNS0_22ArticulationSolverDescEfPNS_2Cm14SpatialVectorFE
 323320,1212,verified,src/physx/source/lowleveldynamics/src/DyFeatherstoneArticulation.cpp,_ZN5physx2Dy24FeatherstoneArticulation17recordDeltaMotionERKNS0_22ArticulationSolverDescEfPNS_2Cm14SpatialVectorFEf
-323800,1160,disputed,src/physx/source/lowleveldynamics/src/unplaced_6.c,physx_source_lowleveldynamics_src_323800
+323800,2108,verified,src/physx/source/lowleveldynamics/src/unplaced_6.c,physx_source_lowleveldynamics_src_323800
 324080,1232,verified,src/physx/source/lowleveldynamics/src/DyFeatherstoneArticulation.cpp,_ZNK5physx2Dy24FeatherstoneArticulation16pxcFsGetVelocityEjPf
 324b20,3436,verified,src/physx/source/lowleveldynamics/src/DyFeatherstoneArticulation.cpp,_ZNK5physx2Dy24FeatherstoneArticulation18pxcFsGetVelocitiesEjjRNS_2Cm14SpatialVectorVES4_
 325960,1160,verified,src/physx/source/lowleveldynamics/src/DyFeatherstoneArticulation.cpp,_ZN5physx2Dy24FeatherstoneArticulation17pxcFsApplyImpulseEj13__Float32x4_tS2_PKf
@@ -75821,7 +75821,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 171ccc0,8,verified,src/game/game_trivial.cpp,_Z16GameStub_171ccc0v
 171ccd0,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::facility::(anonymous namespace)::ReleaseRideMenuItem::ACall()::'lambda0'(auto), int (game::menu::DialogMenuItem*)>::target(std::type_info const&)"
 171ccf0,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::facility::(anonymous namespace)::ReleaseRideMenuItem::ACall()::'lambda0'(auto), int (game::menu::DialogMenuItem*)>::target_type()"
-171cd00,1348,disputed,src/game/unnamed/b023_0.c,GameHr_171cd00
+171cd00,1348,verified,src/game/unnamed/b023_0.c,GameHr_171cd00
 171d310,120,verified,src/game/unnamed/b023_0.c,game_menu_anonymous_ProcDeliveryAnimalMenu_Unknown0
 171d390,156,verified,src/game/menu/deploy_pool_menu.cpp,_ZN4game4menu12_GLOBAL__N_122ProcDeliveryAnimalMenuD0Ev
 171d430,756,verified,src/game/menu/anonymous/proc_delivery_animal_menu.c,ProcDeliveryAnimalMenu_Unknown57

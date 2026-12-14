@@ -6406,7 +6406,7 @@ ff600,3424,verified,src/nvidia/unplaced_21.c,nvidia_ff600
 1bc4b0,224,verified,src/nvidia/unnamed/i000_0.c,CudaDriverHr_1bc4b0
 1bc4e0,12,verified,src/nvidia/cuda_driver_stubs_forwarders.cpp,_Z21CudaDriverStub_1bc4e0v
 1bc4f0,364,verified,src/nvidia/cuda_driver_unplaced_9.c,cuda_driver_1bc4f0
-1bc660,1000,disputed,src/nvidia/cuda_driver_unplaced_9.c,cuda_driver_1bc660
+1bc660,1000,verified,src/nvidia/cuda_driver_unplaced_9.c,cuda_driver_1bc660
 1bca60,156,verified,src/nvidia/unnamed/c003_1.c,CudaDriverHr_1bca60
 1bcb30,48,verified,src/nvidia/unnamed/c003_1.c,CudaDriverHr_1bcb30
 1bcb60,128,verified,src/nvidia/unnamed/c003_1.c,CudaDriverHr_1bcb60

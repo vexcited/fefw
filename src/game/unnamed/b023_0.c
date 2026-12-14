@@ -733,9 +733,10 @@ __int64 GameHr_171cd00(__int64 a1, __int64 a2)
   struct {
     __int64* v61;
     __int64 v62;
+    unsigned __int64 v63;
+    int pad_;
+    int v64;
   } v61_;
-  unsigned __int64 v63;
-  int v64;
 
   v4 = fw_memory_HeapManager_Allocate_651b90(*(_QWORD*)GameData_212bf68, 1120,
                                              16, 0);
@@ -760,15 +761,15 @@ __int64 GameHr_171cd00(__int64 a1, __int64 a2)
   *(_BYTE*)(v4 + 1078) = 1;
   BasicMenuCursor_16de1f0(v4, 8, 0);
   *(_DWORD*)(v4 + 664) = 0;
-  v64 = 0;
+  v61_.v64 = 0;
   *(_QWORD*)(v4 + 656) = 5;
   *(_QWORD*)(v4 + 792) = *(_QWORD*)(v4 + 784);
   *(_QWORD*)(v4 + 816) = *(_QWORD*)(v4 + 808);
   _ZNSt3__16vectorIN4game16UnrecoveredValueILj1ELm4ELm4EEENS_9allocatorIS3_EEE8__appendEmRKS3_(
-      v4 + 784, 6, &v64);
+      v4 + 784, 6, &v61_.v64);
   v8 = *(_QWORD*)(v4 + 816);
   v9 = *(_QWORD*)(v4 + 808);
-  v64 = 0;
+  v61_.v64 = 0;
   v10 = v8 - v9;
   v60 = a1;
   v11 = (v8 - v9) >> 2;
@@ -779,7 +780,7 @@ __int64 GameHr_171cd00(__int64 a1, __int64 a2)
   }
   else {
     _ZNSt3__16vectorIN4game16UnrecoveredValueILj1ELm4ELm4EEENS_9allocatorIS3_EEE8__appendEmRKS3_(
-        v4 + 808, 6 - v11, &v64);
+        v4 + 808, 6 - v11, &v61_.v64);
   }
   *(_QWORD*)(v4 + 1080) = a2;
   *(_QWORD*)(v4 + 1088) = 0;
@@ -861,7 +862,7 @@ __int64 GameHr_171cd00(__int64 a1, __int64 a2)
     v14 += 64;
   } while (v13 != 0);
   v61_.v62 = 0;
-  v63 = 0;
+  v61_.v63 = 0;
   v33 = 0;
   v61_.v61 = &v61_.v62;
   v34 = (_QWORD*)GameData_212bf68;
@@ -930,7 +931,7 @@ __int64 GameHr_171cd00(__int64 a1, __int64 a2)
               v49 = v47;
             }
             fw_containers_BalanceAfterInsert(v61_.v62, v49);
-            v33 = ++v63;
+            v33 = ++v61_.v63;
             goto LABEL_60;
           }
         }
@@ -972,7 +973,7 @@ __int64 GameHr_171cd00(__int64 a1, __int64 a2)
       v51 = 56;
     }
     _ZN2nn3mem17StandardAllocator4FreeEPv_plt(*v34 + v51, v17);
-    v33 = v63;
+    v33 = v61_.v63;
   }
   if (v33 >= 2) {
     _ZN4game4menu7PageTab3AddEi(v4 + 656, 0);

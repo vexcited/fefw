@@ -671,6 +671,7 @@ int nnmem_nlib_mq_open(nlib_mq* pOutMq, const nlib_mq_attr* attr) {
   }
   if (table->base.load() == 0) {
     uint32_t seed = 0;
+    __asm__ volatile("" ::: "x23");
     if (nnmem_nlib_gen_random(&seed, sizeof(seed)) != 0) {
       seed = static_cast<uint32_t>(reinterpret_cast<uintptr_t>(&seed));
     }

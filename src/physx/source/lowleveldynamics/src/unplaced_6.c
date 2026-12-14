@@ -234,6 +234,10 @@ __attribute__((swiftcall)) void physx_source_lowleveldynamics_src_323800(
     float v171;
   } v169_;
 
+  float entry_s8 = PSEUDO_REGISTER(float, "s8", "=w");
+  float entry_s10 = PSEUDO_REGISTER(float, "s10", "=w");
+  float entry_s11 = PSEUDO_REGISTER(float, "s11", "=w");
+  float entry_s12 = PSEUDO_REGISTER(float, "s12", "=w");
   v18 = (float*)(*(_QWORD*)(a1 + 912) + 16LL * a2);
   v19 = *a4;
   v20 = *v18;
@@ -652,6 +656,14 @@ __attribute__((swiftcall)) void physx_source_lowleveldynamics_src_323800(
         } while (v117 != 0);
       }
       goto LABEL_46;
+    }
+    else {
+      v12 = entry_s8;
+      v13 = entry_s10;
+      v14 = entry_s11;
+      v15 = entry_s12;
+      v169_.v170 = 0x0.0p+0f;
+      v169_.v171 = 0x0.0p+0f;
     }
   }
 LABEL_48:

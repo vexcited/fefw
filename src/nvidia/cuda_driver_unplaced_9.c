@@ -2706,13 +2706,14 @@ float cuda_driver_1bc660()
   __int128 v31;
   __int128 v32;
   float result;
-  struct {
-    char gap0_[8];
-    __int64 v34;
+  struct __attribute__((aligned(16))) {
     _DWORD v35[8];
-    _QWORD v36[2];
+    _QWORD v36[8];
   } f_;
-  _BYTE v37[48];
+  struct __attribute__((aligned(16))) {
+    _QWORD pad_;
+    __int64 v34;
+  } u_;
 
   v0 = COERCE_AS(__typeof__(v0),
                  PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
@@ -2727,24 +2728,13 @@ float cuda_driver_1bc660()
   v6 = v3;
   v7 = v2;
   v8 = v0;
-  f_.v34 = 0;
-  memset(f_.v35, 0, sizeof(f_.v35));
-  *(_OWORD*)f_.v36 = (__typeof__(*(_OWORD*)f_.v36)){0};
-  *(_OWORD*)v37 = (__typeof__(*(_OWORD*)v37)){0};
+  u_.v34 = 0;
+  memset(&f_, 0, sizeof(f_));
   v2[7] = v4 & 0x3FFFFFF;
   v9 = v2[11] & 0xFFFCBFFF;
-  memset(&v37[16], 0, 32);
   v2[11] = v9;
-  CudaDriverRoutine_bbd70(v1, &f_.v34),
-      v0 = COERCE_AS(__typeof__(v0),
-                     PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
-      v1 = COERCE_AS(__typeof__(v1),
-                     PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
-      v2 = COERCE_AS(__typeof__(v2),
-                     PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
-      v3 = COERCE_AS(__typeof__(v3),
-                     PSEUDO_REGISTER(unsigned long long, "x3", "=r"));
-  v7[8] = f_.v34;
+  CudaDriverRoutine_bbd70(v1, &u_.v34);
+  v7[8] = u_.v34;
   v7[11] |= 0x44000000u;
   v7[45] = v7[45] & 0x7FFFFFF | 0x8000000;
   v10 = *(_BYTE*)(v5 + 392);
@@ -2760,24 +2750,8 @@ float cuda_driver_1bc660()
   v7[17] = v7[17] & 0xFFFC0000 |
            (((unsigned __int64)(unsigned int)(v11 - 1) + 8448) / v11 * v11) &
                0x3FFFF;
-  v12 = CudaDriverStub_112e30(*(_QWORD*)(v8 + 96)),
-  v0 = COERCE_AS(__typeof__(v0),
-                 PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
-  v1 = COERCE_AS(__typeof__(v1),
-                 PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
-  v2 = COERCE_AS(__typeof__(v2),
-                 PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
-  v3 = COERCE_AS(__typeof__(v3),
-                 PSEUDO_REGISTER(unsigned long long, "x3", "=r"));
-  CudaDriverRoutine_96f20(v8, v5, v12, 0, (__int64)f_.v36, (__int64)f_.v35),
-      v0 = COERCE_AS(__typeof__(v0),
-                     PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
-      v1 = COERCE_AS(__typeof__(v1),
-                     PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
-      v2 = COERCE_AS(__typeof__(v2),
-                     PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
-      v3 = COERCE_AS(__typeof__(v3),
-                     PSEUDO_REGISTER(unsigned long long, "x3", "=r"));
+  v12 = CudaDriverStub_112e30(*(_QWORD*)(v8 + 96));
+  CudaDriverRoutine_96f20(v8, v5, v12, 0, (__int64)f_.v36, (__int64)f_.v35);
   v13 = *(unsigned int**)(v8 + 64);
   if (v13[944] != 0) {
     v14 = 975;
@@ -2788,7 +2762,7 @@ float cuda_driver_1bc660()
         if (v16 != 0) {
           break;
         }
-        v7[(unsigned int)(v15 + 640) >> 5] &= ~(1 << v15);
+        v7[(unsigned int)(v15 + 640) >> 5] &= ~(1u << (v15 & 31));
         v13 = *(unsigned int**)(v8 + 64);
         ++v15;
         v14 += 64;
@@ -2797,7 +2771,7 @@ float cuda_driver_1bc660()
         }
       }
       v17 = (f_.v35[v15] + v13[946] - 1) / v13[946] * v13[946];
-      v7[(unsigned int)(v15 + 640) >> 5] |= 1 << v15;
+      v7[(unsigned int)(v15 + 640) >> 5] |= 1u << (v15 & 31);
       v7[v14 >> 5] = v7[v14 >> 5] & 0x7FFF | (v17 << 15);
       LOBYTE(v7[(v14 - 15) >> 5]) = BYTE4(v16);
       v7[(v14 - 47) >> 5] = v16;
@@ -2807,8 +2781,8 @@ float cuda_driver_1bc660()
     } while (v15 < v13[944]);
   }
 LABEL_6:
-  v18 = f_.v34;
-  v7[(v13[2927] + 640) >> 5] |= 1 << v13[2927];
+  v18 = u_.v34;
+  v7[(v13[2927] + 640) >> 5] |= 1u << (v13[2927] & 31);
   v19 =
       (unsigned int)((*(_DWORD*)(*(_QWORD*)(v8 + 64) + 11708LL) << 6) + 975) >>
       5;
@@ -2844,15 +2818,7 @@ LABEL_6:
   *((int8x8_t*)v7 + 3) =
       vorr_s8(vand_s8(v27, COERCE_AS(int8x8_t, 0xFE000000FFFFF2C0LL)),
               COERCE_AS(int8x8_t, 0x10000000000100LL));
-  v28 = CudaDriverRoutine_1bf730(v5),
-  v0 = COERCE_AS(__typeof__(v0),
-                 PSEUDO_REGISTER(unsigned long long, "x0", "=r")),
-  v1 = COERCE_AS(__typeof__(v1),
-                 PSEUDO_REGISTER(unsigned long long, "x1", "=r")),
-  v2 = COERCE_AS(__typeof__(v2),
-                 PSEUDO_REGISTER(unsigned long long, "x2", "=r")),
-  v3 = COERCE_AS(__typeof__(v3),
-                 PSEUDO_REGISTER(unsigned long long, "x3", "=r"));
+  v28 = CudaDriverRoutine_1bf730(v5);
   *(_QWORD*)&v29 = 0x100000001LL;
   *((_QWORD*)&v29 + 1) = 0x100000001LL;
   v30 = *(_DWORD*)(v8 + 1284);
@@ -2880,8 +2846,8 @@ LABEL_6:
   *((_QWORD*)v7 + 281) = v31;
   *((_QWORD*)v7 + 286) = *((_QWORD*)&v31 + 1);
   *((_OWORD*)v7 + 128) = CudaDriverData_1115700;
-  *((_OWORD*)v7 + 141) = *(_OWORD*)&v37[8];
-  v32 = *(_OWORD*)&v37[24];
+  *((_OWORD*)v7 + 141) = *(_OWORD*)&f_.v36[3];
+  v32 = *(_OWORD*)&f_.v36[5];
   *(_OWORD*)(v7 + 582) = (__typeof__(*(_OWORD*)(v7 + 582))){0};
   *(_OWORD*)(v7 + 586) = (__typeof__(*(_OWORD*)(v7 + 586))){0};
   *(_OWORD*)(v7 + 2067) = (__typeof__(*(_OWORD*)(v7 + 2067))){0};
