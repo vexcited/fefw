@@ -58,7 +58,7 @@ __int64 opus_silk_4e4e0(__int64 result, int a2, int a3);
 __int64 opus_silk_4ee30(_DWORD* a1, int a2);
 __int64 opus_silk_4eef0(__int64 a1, _DWORD* a2);
 __int64 opus_silk_4f690(unsigned int* a1, int a2);
-__int64 opus_silk_50640(__int64 a1, __int64 a2, __int64 a3, __int64 a4, int a5);
+void opus_silk_50640(__int64 a1, __int64 a2, __int64 a3, __int64 a4, int a5);
 __int64 opus_silk_51e80(__int64 result, char a2, __int64 a3, int a4,
                         unsigned int a5);
 __int64 opus_silk_52100(__int64 a1, __int64 a2, __int64 a3, unsigned int a4,
@@ -1874,8 +1874,7 @@ __int64 opus_silk_4f690(unsigned int* a1, int a2)
   return result;
 }
 
-__attribute__((no_builtin("memset", "memcpy", "memmove"))) __int64
-
+__attribute__((no_builtin("memset", "memcpy", "memmove"))) void
 opus_silk_50640(__int64 a1, __int64 a2, __int64 a3, __int64 a4, int a5)
 {
 
@@ -2100,7 +2099,9 @@ opus_silk_50640(__int64 a1, __int64 a2, __int64 a3, __int64 a4, int a5)
     __int64 v217;
     __int64 v218;
   } v215_;
+  char pad_frame_[16];
 
+  __asm__ volatile("" ::"r"(pad_frame_));
   v5 = *(int*)(a1 + 2336);
   v194_.v196 = a3;
   v194_.v197 = a5;
@@ -2405,8 +2406,8 @@ opus_silk_50640(__int64 a1, __int64 a2, __int64 a3, __int64 a4, int a5)
         v102 = v194_.v213;
         v194_.v207 = result;
         silk_LPC_analysis_filter(
-            (__int64)&v8[2 * (v93 - v101) - 4],
-            v98 + 2LL * (v93 - v101 - 2 + v96 * (int)v194_.v213), v194_.v212,
+            (__int64)&v8[2LL * (int)(v93 - v101 - 2)],
+            v98 + 2LL * (int)(v93 - v101 - 2 + v96 * (int)v194_.v213), v194_.v212,
             v99 - (v93 - v101 - 2), v100);
         if (v102 != 0) {
           v13 = v194_.v208;
@@ -2626,115 +2627,101 @@ opus_silk_50640(__int64 a1, __int64 a2, __int64 a3, __int64 a4, int a5)
           v92 = v13;
           v31 = v120;
         LABEL_98:
-          v152 = (__int16)v215_.v215;
-          v153 = SWORD1(v215_.v215);
-          v154 = SWORD2(v215_.v215);
           v155 = v46 >> 6;
-          v156 = SHIWORD(v215_.v215);
-          v157 = (__int16)v215_.v216;
-          v158 = SWORD1(v215_.v216);
-          v159 = SWORD2(v215_.v216);
-          v160 = SHIWORD(v215_.v216);
-          v161 = (__int16)v215_.v217;
-          v162 = SWORD1(v215_.v217);
-          result = SWORD2(v215_.v217);
-          v163 = SHIWORD(v215_.v217);
-          v164 = (__int16)v215_.v218;
-          v165 = SWORD1(v215_.v218);
-          v166 = SWORD2(v215_.v218);
-          v167 = SHIWORD(v215_.v218);
-          if (v32 == -1) {
-            v178 = v14[15];
-            v179 = v194_.v203;
-            v180 = 0;
-            v181 = v194_.v203;
-            do {
-              v186 = *(_DWORD*)(a1 + 2340);
-              v187 = v181[1];
-              ++v181;
-              v188 = ((unsigned __int64)(v152 * (__int64)v178) >> 16) +
-                     (v186 >> 1) +
-                     ((unsigned __int64)(v153 * (__int64)v179[6]) >> 16) +
-                     ((unsigned __int64)(v154 * (__int64)v179[5]) >> 16) +
-                     ((unsigned __int64)(v156 * (__int64)v179[4]) >> 16) +
-                     ((unsigned __int64)(v157 * (__int64)v179[3]) >> 16) +
-                     ((unsigned __int64)(v158 * (__int64)v179[2]) >> 16) +
-                     ((unsigned __int64)(v159 * (__int64)v187) >> 16) +
-                     ((unsigned __int64)(v160 * (__int64)*v179) >> 16) +
-                     ((unsigned __int64)(v161 * (__int64)*(v179 - 1)) >> 16) +
-                     ((unsigned __int64)(v162 * (__int64)*(v179 - 2)) >> 16);
-              if (v186 == 16) {
-                v188 +=
-                    ((unsigned __int64)((int)result * (__int64)*(v179 - 3)) >>
-                     16) +
-                    ((unsigned __int64)(v163 * (__int64)*(v179 - 4)) >> 16) +
-                    ((unsigned __int64)(v164 * (__int64)*(v179 - 5)) >> 16) +
-                    ((unsigned __int64)(v165 * (__int64)*(v179 - 6)) >> 16) +
-                    ((unsigned __int64)(v166 * (__int64)*(v179 - 7)) >> 16) +
-                    ((unsigned __int64)(v167 * (__int64)*(v179 - 8)) >> 16);
-              }
-              v182 = *(_DWORD*)&v92[4 * v180];
-              if (v188 <= -134217728) {
-                v183 = -134217728;
-              }
-              else {
-                v183 = v188;
-              }
-              if (v183 >= 0x7FFFFFF) {
-                v183 = 0x7FFFFFF;
-              }
-              v184 = 16 * v183;
-              v178 = v182 + 16 * v183;
-              if (v178 < 0) {
-                if ((v184 | v182) > -1) {
-                  v178 = 0x7FFFFFFF;
+          {
+            const __int16* a_q12 = (const __int16*)&v215_;
+            if (v32 == -1) {
+              v178 = v14[15];
+              v179 = v194_.v203;
+              v180 = 0;
+              v181 = v194_.v203;
+              do {
+                v186 = *(_DWORD*)(a1 + 2340);
+                v187 = v181[1];
+                ++v181;
+                v188 = ((unsigned __int64)(a_q12[0] * (__int64)v178) >> 16) +
+                       (v186 >> 1) +
+                       ((unsigned __int64)(a_q12[1] * (__int64)v179[6]) >> 16) +
+                       ((unsigned __int64)(a_q12[2] * (__int64)v179[5]) >> 16) +
+                       ((unsigned __int64)(a_q12[3] * (__int64)v179[4]) >> 16) +
+                       ((unsigned __int64)(a_q12[4] * (__int64)v179[3]) >> 16) +
+                       ((unsigned __int64)(a_q12[5] * (__int64)v179[2]) >> 16) +
+                       ((unsigned __int64)(a_q12[6] * (__int64)v187) >> 16) +
+                       ((unsigned __int64)(a_q12[7] * (__int64)*v179) >> 16) +
+                       ((unsigned __int64)(a_q12[8] * (__int64)*(v179 - 1)) >> 16) +
+                       ((unsigned __int64)(a_q12[9] * (__int64)*(v179 - 2)) >> 16);
+                if (v186 == 16) {
+                  v188 +=
+                      ((unsigned __int64)(a_q12[10] * (__int64)*(v179 - 3)) >>
+                       16) +
+                      ((unsigned __int64)(a_q12[11] * (__int64)*(v179 - 4)) >> 16) +
+                      ((unsigned __int64)(a_q12[12] * (__int64)*(v179 - 5)) >> 16) +
+                      ((unsigned __int64)(a_q12[13] * (__int64)*(v179 - 6)) >> 16) +
+                      ((unsigned __int64)(a_q12[14] * (__int64)*(v179 - 7)) >> 16) +
+                      ((unsigned __int64)(a_q12[15] * (__int64)*(v179 - 8)) >> 16);
                 }
-              }
-              else if ((v184 & v182) < 0 != __OFADD__(v182, 16 * v183)) {
-                v178 = 0x80000000;
-              }
-              v179[8] = v178;
-              v179 = v181;
-              v185 = (((int)((unsigned __int64)(v155 * (__int64)v178) >> 16) >>
-                       7) +
-                      1) >>
-                     1;
-              if (v185 <= -32768) {
-                v185 = -32768;
-              }
-              if (v185 >= 0x7FFF) {
-                LOWORD(v185) = 0x7FFF;
-              }
-              *(_WORD*)(2 * v180++ - 1) = v185;
-              v129 = *(int*)(a1 + 2332);
-            } while (v180 < v129);
-          }
-          else {
-            v168 = v194_.v203;
-            v169 = 0;
-            do {
-              v177 = *(_DWORD*)(a1 + 2340);
-              v171 = ((unsigned __int64)(v152 * (__int64)v168[7]) >> 16) +
-                     (v177 >> 1) +
-                     ((unsigned __int64)(v153 * (__int64)v168[6]) >> 16) +
-                     ((unsigned __int64)(v154 * (__int64)v168[5]) >> 16) +
-                     ((unsigned __int64)(v156 * (__int64)v168[4]) >> 16) +
-                     ((unsigned __int64)(v157 * (__int64)v168[3]) >> 16) +
-                     ((unsigned __int64)(v158 * (__int64)v168[2]) >> 16) +
-                     ((unsigned __int64)(v159 * (__int64)v168[1]) >> 16) +
-                     ((unsigned __int64)(v160 * (__int64)*v168) >> 16) +
-                     ((unsigned __int64)(v161 * (__int64)*(v168 - 1)) >> 16) +
-                     ((unsigned __int64)(v162 * (__int64)*(v168 - 2)) >> 16);
-              if (v177 == 16) {
-                v171 +=
-                    ((unsigned __int64)((int)result * (__int64)*(v168 - 3)) >>
-                     16) +
-                    ((unsigned __int64)(v163 * (__int64)*(v168 - 4)) >> 16) +
-                    ((unsigned __int64)(v164 * (__int64)*(v168 - 5)) >> 16) +
-                    ((unsigned __int64)(v165 * (__int64)*(v168 - 6)) >> 16) +
-                    ((unsigned __int64)(v166 * (__int64)*(v168 - 7)) >> 16) +
-                    ((unsigned __int64)(v167 * (__int64)*(v168 - 8)) >> 16);
-              }
+                v182 = *(_DWORD*)&v92[4 * v180];
+                if (v188 <= -134217728) {
+                  v183 = -134217728;
+                }
+                else {
+                  v183 = v188;
+                }
+                if (v183 >= 0x7FFFFFF) {
+                  v183 = 0x7FFFFFF;
+                }
+                v184 = 16 * v183;
+                v178 = (int)((unsigned int)v182 + (unsigned int)v184);
+                if (v178 < 0) {
+                  if ((v184 | v182) >= 0) {
+                    v178 = 0x7FFFFFFF;
+                  }
+                }
+                else if ((v184 & v182) < 0) {
+                  v178 = (int)0x80000000;
+                }
+                v179[8] = v178;
+                v179 = v181;
+                v185 = (((int)((unsigned __int64)(v155 * (__int64)v178) >> 16) >>
+                         7) +
+                        1) >>
+                       1;
+                if (v185 <= -32768) {
+                  v185 = -32768;
+                }
+                if (v185 >= 0x7FFF) {
+                  LOWORD(v185) = 0x7FFF;
+                }
+                *(_WORD*)(2 * v180++ - 1) = v185;
+                v129 = *(int*)(a1 + 2332);
+              } while (v180 < v129);
+            }
+            else {
+              v168 = v194_.v203;
+              v169 = 0;
+              do {
+                v177 = *(_DWORD*)(a1 + 2340);
+                v171 = ((unsigned __int64)(a_q12[0] * (__int64)v168[7]) >> 16) +
+                       (v177 >> 1) +
+                       ((unsigned __int64)(a_q12[1] * (__int64)v168[6]) >> 16) +
+                       ((unsigned __int64)(a_q12[2] * (__int64)v168[5]) >> 16) +
+                       ((unsigned __int64)(a_q12[3] * (__int64)v168[4]) >> 16) +
+                       ((unsigned __int64)(a_q12[4] * (__int64)v168[3]) >> 16) +
+                       ((unsigned __int64)(a_q12[5] * (__int64)v168[2]) >> 16) +
+                       ((unsigned __int64)(a_q12[6] * (__int64)v168[1]) >> 16) +
+                       ((unsigned __int64)(a_q12[7] * (__int64)*v168) >> 16) +
+                       ((unsigned __int64)(a_q12[8] * (__int64)*(v168 - 1)) >> 16) +
+                       ((unsigned __int64)(a_q12[9] * (__int64)*(v168 - 2)) >> 16);
+                if (v177 == 16) {
+                  v171 +=
+                      ((unsigned __int64)(a_q12[10] * (__int64)*(v168 - 3)) >>
+                       16) +
+                      ((unsigned __int64)(a_q12[11] * (__int64)*(v168 - 4)) >> 16) +
+                      ((unsigned __int64)(a_q12[12] * (__int64)*(v168 - 5)) >> 16) +
+                      ((unsigned __int64)(a_q12[13] * (__int64)*(v168 - 6)) >> 16) +
+                      ((unsigned __int64)(a_q12[14] * (__int64)*(v168 - 7)) >> 16) +
+                      ((unsigned __int64)(a_q12[15] * (__int64)*(v168 - 8)) >> 16);
+                }
               v170 = *(_DWORD*)&v92[4 * v169];
               if (v171 <= -134217728) {
                 v171 = -134217728;
@@ -2743,18 +2730,12 @@ opus_silk_50640(__int64 a1, __int64 a2, __int64 a3, __int64 a4, int a5)
                 v171 = 0x7FFFFFF;
               }
               v172 = 16 * v171;
-              v173 = __OFADD__(v170, 16 * v171);
-              v174 = v170 + 16 * v171;
+              v174 = (int)((unsigned int)v170 + (unsigned int)v172);
               if (v174 < 0) {
-                if ((v172 | v170) <= -1) {
-                  v175 = v174;
-                }
-                else {
-                  v175 = 0x7FFFFFFF;
-                }
+                v175 = ((v172 | v170) >= 0) ? 0x7FFFFFFF : v174;
               }
-              else if ((v172 & v170) < 0 != v173) {
-                v175 = 0x80000000;
+              else if ((v172 & v170) < 0) {
+                v175 = (int)0x80000000;
               }
               else {
                 v175 = v174;
@@ -2774,6 +2755,7 @@ opus_silk_50640(__int64 a1, __int64 a2, __int64 a3, __int64 a4, int a5)
               *(_WORD*)(v32 + 2 * v169++) = v176;
               v129 = *(int*)(a1 + 2332);
             } while (v169 < v129);
+          }
           }
           v14 = (int*)v194_.v204;
           v8 = v194_.v205;
@@ -2842,7 +2824,6 @@ LABEL_138:
   v193 = *((_QWORD*)v14 + 3);
   v190[2] = *((_QWORD*)v14 + 2);
   v190[3] = v193;
-  return result;
 }
 
 __int64 opus_silk_51e80(__int64 result, char a2, __int64 a3, int a4,

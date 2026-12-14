@@ -275,7 +275,7 @@ unsigned __int8 CudaDriverRoutine_98110(_BOOL8 result);
 unsigned __int8 CudaDriverRoutine_985b0(int);
 unsigned __int8 CudaDriverRoutine_9aa20(__int64);
 unsigned __int8 CudaDriverRoutine_9aa40(__int64);
-unsigned __int8 CudaDriverRoutine_9aaa0_9aaa0(__int64);
+unsigned int CudaDriverRoutine_9aaa0_9aaa0(__int64);
 unsigned __int8 CudaDriverRoutine_9acc0_9acc0(__int64);
 unsigned __int8 CudaDriverRoutine_9ad90_9ad90(__int64);
 unsigned __int8 CudaDriverRoutine_b9310_b9310(__int64);
@@ -5326,8 +5326,7 @@ __int64 cuda_driver_9a090(__int64 a1, int a2, _DWORD* a3)
   case 116:
     v7 = *(unsigned __int8*)(a1 + 16988);
     result = 0;
-    v8 = (*((_BYTE*)&CudaDriverRoutine_51a8 + (_QWORD)CudaDriverData_1422118) !=
-          0) &
+    v8 = (*((_BYTE*)CudaDriverData_1422118 + 0x51a8) != 0) &
          (v7 >> 5);
     goto LABEL_200;
   case 117:
@@ -5386,8 +5385,7 @@ __int64 cuda_driver_9a090(__int64 a1, int a2, _DWORD* a3)
       goto LABEL_198;
     }
   LABEL_80:
-    v24 = *((unsigned __int8*)&CudaDriverRoutine_51a8 +
-            (_QWORD)CudaDriverData_1422118);
+    v24 = *((unsigned __int8*)CudaDriverData_1422118 + 0x51a8);
   LABEL_57:
     v8 = v24 != 0;
   LABEL_199:

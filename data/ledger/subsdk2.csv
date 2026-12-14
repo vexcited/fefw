@@ -695,12 +695,12 @@ fff0,88,verified,src/movie/detail/movie_video_decoder_event_manager.cpp,_ZN5movi
 2b090,72,verified,src/opus/celt/celt_encoder.c,celt_encoder_get_size
 2b0e0,248,verified,src/opus/celt/celt_encoder.c,celt_encoder_init
 2b1e0,820,verified,src/opus/celt/celt_encoder_impl2.c,celt_encoder_2b1e0
-2b560,296,verified,src/opus/celt/celt_encoder_impl2.c,celt_encode_with_ec
-2f940,1420,disputed,src/opus/celt/celt_encoder_impl2.c,run_prefilter
+2b560,296,disputed,src/opus/celt/celt_encoder_impl2.c,celt_encode_with_ec
+2f940,1512,verified,src/opus/celt/celt_encoder_impl2.c,run_prefilter
 2ffe0,2440,verified,src/opus/celt/unplaced_4.c,opus_celt_2ffe0
 30a20,952,verified,src/opus/celt/celt_encoder.c,compute_mdcts
 30f00,1448,disputed,src/opus/celt/unplaced_9.c,opus_celt_30f00
-333a0,2752,disputed,src/opus/celt/celt_encoder_impl2.c,tf_analysis
+333a0,3152,verified,src/opus/celt/celt_encoder_impl2.c,tf_analysis
 34060,3040,verified,src/opus/celt/celt_encoder.c,alloc_trim_analysis
 34f60,480,verified,src/opus/celt/celt_encoder.c,opus_custom_encoder_ctl
 35700,840,disputed,src/opus/celt/unplaced_8.c,opus_celt_35700
@@ -772,7 +772,7 @@ fff0,88,verified,src/movie/detail/movie_video_decoder_event_manager.cpp,_ZN5movi
 47020,1668,verified,src/opus/silk/unplaced_2.c,opus_silk_47020
 47700,160,verified,src/opus/silk/NLSF_unpack.c,silk_NLSF_unpack
 477a0,3764,verified,src/opus/silk/unplaced_13.c,opus_silk_477a0
-488e0,2212,disputed,src/opus/silk/unplaced_7.c,opus_silk_488e0
+488e0,4336,disputed,src/opus/silk/unplaced_7.c,opus_silk_488e0
 4a340,3728,verified,src/movie/unnamed/p000_0.c,MovieHr_4a340
 4bb60,40,verified,src/opus/silk/PLC.c,silk_PLC_Reset
 4bba0,596,verified,src/opus/silk/PLC_impl.c,silk_PLC
@@ -797,8 +797,8 @@ fff0,88,verified,src/movie/detail/movie_video_decoder_event_manager.cpp,_ZN5movi
 4f810,16,verified,src/opus/silk/dec_API.c,silk_Get_Decoder_Size
 4f820,60,verified,src/opus/silk/dec_API_impl.c,silk_InitDecoder
 4f860,628,disputed,src/opus/silk/dec_API_impl.c,silk_Decode
-50640,2952,disputed,src/opus/silk/unplaced_2.c,opus_silk_50640
-51580,500,disputed,src/opus/silk/unplaced_7.c,opus_silk_51580
+50640,3456,verified,src/opus/silk/unplaced_2.c,opus_silk_50640
+51580,500,verified,src/opus/silk/unplaced_7.c,opus_silk_51580
 51780,672,verified,src/opus/silk/decode_indices.c,silk_decode_indices
 51b60,768,disputed,src/opus/silk/unplaced_3.c,opus_silk_51b60
 51e80,612,verified,src/opus/silk/unplaced_2.c,opus_silk_51e80
@@ -823,7 +823,7 @@ fff0,88,verified,src/movie/detail/movie_video_decoder_event_manager.cpp,_ZN5movi
 570e0,424,verified,src/opus/silk/unplaced_2.c,opus_silk_570e0
 572a0,460,verified,src/opus/silk/unplaced_2.c,opus_silk_572a0
 574a0,240,verified,src/opus/silk/unplaced_2.c,opus_silk_574a0
-575a0,468,disputed,src/opus/silk/unplaced_2.c,opus_silk_575a0
+575a0,468,verified,src/opus/silk/unplaced_2.c,opus_silk_575a0
 57e00,304,verified,src/opus/silk/resampler_private_up2_HQ.c,silk_resampler_private_up2_HQ
 57f40,4,verified,src/opus/silk/resampler_private_up2_HQ.c,silk_resampler_private_up2_HQ_wrapper
 57f50,764,verified,src/opus/silk/shell_coder.c,silk_shell_encoder
