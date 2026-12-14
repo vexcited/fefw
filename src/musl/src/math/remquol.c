@@ -6,6 +6,14 @@ long double remquol(long double x, long double y, int *quo)
 	return remquo(x, y, quo);
 }
 #elif (LDBL_MANT_DIG == 64 || LDBL_MANT_DIG == 113) && LDBL_MAX_EXP == 16384
+extern long double __addtf3(long double, long double);
+extern long double __subtf3(long double, long double);
+extern long double __multf3(long double, long double);
+extern long double __divtf3(long double, long double);
+extern int __eqtf2(long double, long double);
+extern int __netf2(long double, long double);
+extern int __gttf2(long double, long double);
+
 long double remquol(long double x, long double y, int *quo)
 {
 	union ldshape ux = {x}, uy = {y};
@@ -16,20 +24,22 @@ long double remquol(long double x, long double y, int *quo)
 	uint32_t q;
 
 	*quo = 0;
-	if (y == 0 || isnan(y) || ex == 0x7fff)
-		return (x*y)/(x*y);
-	if (x == 0)
+	if (__eqtf2(y, 0.0L) == 0 || isnan(y) || ex == 0x7fff) {
+		long double xy = __multf3(x, y);
+		return __divtf3(xy, xy);
+	}
+	if (__netf2(x, 0.0L) == 0)
 		return x;
 
 	/* normalize x and y */
 	if (!ex) {
 		ux.i.se = ex;
-		ux.f *= 0x1p120f;
+		ux.f = __multf3(ux.f, 0x1p120L);
 		ex = ux.i.se - 120;
 	}
 	if (!ey) {
 		uy.i.se = ey;
-		uy.f *= 0x1p120f;
+		uy.f = __multf3(uy.f, 0x1p120L);
 		ey = uy.i.se - 120;
 	}
 
@@ -107,15 +117,21 @@ long double remquol(long double x, long double y, int *quo)
 	/* scale result and decide between |x| and |x|-|y| */
 	if (ex <= 0) {
 		ux.i.se = ex + 120;
-		ux.f *= 0x1p-120f;
+		ux.f = __multf3(ux.f, 0x1p-120L);
 	} else
 		ux.i.se = ex;
 	x = ux.f;
 	if (sy)
 		y = -y;
-	if (ex == ey || (ex+1 == ey && (2*x > y || (2*x == y && q%2)))) {
-		x -= y;
+	if (ex == ey) {
+		x = __subtf3(x, y);
 		q++;
+	} else if (ex + 1 == ey) {
+		long double x2 = __addtf3(x, x);
+		if (__gttf2(x2, y) > 0 || (__eqtf2(x2, y) == 0 && (q % 2))) {
+			x = __subtf3(x, y);
+			q++;
+		}
 	}
 	q &= 0x7fffffff;
 	*quo = sx^sy ? -(int)q : (int)q;

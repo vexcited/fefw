@@ -74013,7 +74013,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 16cd870,552,verified,src/game/menu/equip_unit_select_menu.c,EquipUnitSelectMenu_16cd870
 16cdaa0,1080,verified,src/game/menu/equip_unit_select_menu_impl.c,EquipUnitSelectMenu_16cdaa0
 16cdee0,1144,verified,src/game/menu/equip_unit_select_menu_impl.c,EquipUnitSelectMenu_16cdee0
-16ce360,5484,verified,src/game/menu/equip_unit_select_menu.c,game_menu_EquipUnitSelectMenu_UpdateEquipList
+16ce360,5372,verified,src/game/menu/equip_unit_select_menu.c,game_menu_EquipUnitSelectMenu_UpdateEquipList
 16d07c0,116,verified,src/game/menu/equip_unit_select_menu.cpp,_ZN4game4menu19EquipUnitSelectMenu9Unknown96Ev
 16d0840,4,verified,src/game/menu/equip_unit_select_menu.cpp,_ZN4game4menu19EquipUnitSelectMenu10Unknown129Ev
 16d0850,44,verified,src/game/menu/equip_unit_select_menu.cpp,_ZN4game4menu19EquipUnitSelectMenu10Unknown106Eb

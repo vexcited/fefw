@@ -15184,6 +15184,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 46ce20,516,verified,src/nn/gpu/gpu_sdk_dbg.cpp,_ZN2nn3gpu3sdk24UnmapComptagBackingStoreENS1_21GpuAddressSpaceHandleEm
 46d070,152,verified,src/nn/gpu/unplaced_5.c,nn_gpu_46d070
 46d200,1236,verified,src/nn/gpu/unplaced.c,nn_gpu_sdk_DumpSdkLibraryList
+46d6e0,1124,verified,src/nn/gpu/unplaced_2.c,nn_gpu_46d6e0
 46db60,752,verified,src/nn/gpu/unplaced.c,nn_gpu_sdk_DumpGpuSegmentList
 46de80,1840,verified,src/nn/gpu/unplaced.c,nn_gpu_sdk_DumpGpuMemoryMap
 46e6d0,196,verified,src/nn/gpu/gpu_sdk_util_machine.cpp,_ZN2nn3gpu3sdk4util24InitializeVirtualMachineEPNS2_18VirtualMachineTypeEPKNS1_18GraphicsDeviceTypeEPKNS1_19GpuAddressSpaceTypeEPNS2_14JobManagerTypeEPFPvmmSD_EPFvSD_SD_ESD_
@@ -30294,6 +30295,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 716e80,956,verified,src/math/unplaced_16.c,math_716e80
 717280,1052,verified,src/math/detail.c,nerd_linear_algebra_Detail_LEigenDecompositionSymmetricTridiagonal_float
 717720,256,verified,src/math/kalman_reset.cpp,_ZN2fw4math16MapStateIndices9EPNS0_8IndexMapEPNS0_12StateIndicesILm9EEE
+717820,3320,verified,src/math/unplaced_10.c,math_717820
 718680,1868,verified,src/math/dynamic_matrix_product.cpp,_ZN4nerd14linear_algebramlIffLl3ELln30ELl3ENS0_11LMatrixType5DenseILb1EEES4_EEDaRKNS0_7LMatrixIT_XT1_EXT2_ET4_EERKNS5_IT0_XT2_EXT3_ET5_EE
 718e20,1496,verified,src/math/symmetric_inverse.cpp,fw::math::InverseSymmetric30
 7194e0,1836,verified,src/math/cholesky.cpp,_ZN4nerd14linear_algebra34LLowerCholeskyDecompositionInPlaceIfLln30ENS0_11LMatrixType5DenseILb1EEEEEDaRNS0_7LMatrixIT_XT0_EXT0_ET1_EE
@@ -32425,6 +32427,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 7b9a50,36,verified,src/musl/src/math/remainderl.c,remainderl
 7b9a80,632,verified,src/musl/src/math/remquo.c,remquo
 7b9d20,600,verified,src/musl/src/math/remquof.c,remquof
+7b9fa0,1064,verified,src/musl/src/math/remquol.c,remquol
 7ba3e0,172,verified,src/musl/src/math/rintl.c,rintl
 7ba490,332,verified,src/musl/src/math/roundl.c,roundl
 7ba5e0,192,verified,src/musl/src/math/scalb.c,scalb

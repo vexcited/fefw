@@ -10,7 +10,7 @@ __int64 nn_gpu_sdk_QueryGpuMemoryInfo_plt(__int64, unsigned int, unsigned int,
 __int64 nn_util_SNPrintf_plt(_QWORD, _QWORD, const char*, ...);
 __int64 nn_gpu_46d6e0(void* this_);
 
-__int64 nn_gpu_46d6e0(void* this_)
+__attribute__((no_builtin("memset"))) __int64 nn_gpu_46d6e0(void* this_)
 {
   __int64 v1;
   unsigned int v2;
@@ -60,37 +60,6 @@ __int64 nn_gpu_46d6e0(void* this_)
   } v10_;
 
   v1 = memset_plt((__int64)v10_.v41, 0, 0x800u);
-  memset(v10_.v41, 0, 40);
-  memset(&v10_.v41[8], 0, 40);
-  memset(&v10_.v41[16], 0, 40);
-  memset(&v10_.v41[24], 0, 40);
-  memset(&v10_.v41[32], 0, 40);
-  memset(&v10_.v41[40], 0, 40);
-  memset(&v10_.v41[48], 0, 40);
-  memset(&v10_.v41[56], 0, 40);
-  memset(&v10_.v41[64], 0, 40);
-  memset(&v10_.v41[72], 0, 40);
-  memset(&v10_.v41[80], 0, 40);
-  memset(&v10_.v41[88], 0, 40);
-  memset(&v10_.v41[96], 0, 40);
-  memset(&v10_.v41[104], 0, 40);
-  memset(&v10_.v41[112], 0, 40);
-  memset(&v10_.v41[120], 0, 40);
-  memset(&v10_.v41[128], 0, 40);
-  memset(&v10_.v41[136], 0, 40);
-  memset(&v10_.v41[144], 0, 40);
-  memset(&v10_.v41[152], 0, 40);
-  memset(&v10_.v41[160], 0, 40);
-  memset(&v10_.v41[168], 0, 40);
-  memset(&v10_.v41[176], 0, 40);
-  memset(&v10_.v41[184], 0, 40);
-  memset(&v10_.v41[192], 0, 40);
-  memset(&v10_.v41[200], 0, 40);
-  memset(&v10_.v41[208], 0, 40);
-  memset(&v10_.v41[216], 0, 40);
-  memset(&v10_.v41[224], 0, 40);
-  memset(&v10_.v41[232], 0, 40);
-  memset(&v10_.v41[240], 0, 40);
   v10_.v44 = 0;
   v10_.v43 = 0;
   v10_.v42 = 0;
