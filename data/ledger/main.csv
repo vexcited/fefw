@@ -13948,7 +13948,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 466200,1540,verified,src/game/unnamed/b002_1.c,GameHr_466200
 466850,8,verified,src/physx/source/geomutils/src/contact/GuContactConvexCoreMesh.cpp,_ZZN5physx2Gu28contactConvexCoreHeightfieldERKNS_10PxGeometryES3_RKNS_17PxTransformPaddedES6_RKNS0_17NarrowPhaseParamsERNS0_5CacheERNS_15PxContactBufferEPNS_14PxRenderOutputEEN8CallbackD0Ev
 466860,4352,verified,src/physx/source/geomutils/src/contact/GuContactConvexCoreMesh.cpp,_ZZN5physx2Gu28contactConvexCoreHeightfieldERKNS_10PxGeometryES3_RKNS_17PxTransformPaddedES6_RKNS0_17NarrowPhaseParamsERNS0_5CacheERNS_15PxContactBufferEPNS_14PxRenderOutputEEN8Callback17reportTouchedTrisEjPKj
-467a20,616,verified,src/physx/source/geomutils/src/contact/GuContactConvexCoreMesh_impl.c,physx_Gu_contactConvexCoreHeightfield
+467a20,1860,verified,src/physx/source/geomutils/src/contact/GuContactConvexCoreMesh_impl.c,physx_Gu_contactConvexCoreHeightfield
 4689f0,376,verified,src/physx/source/geomutils/src/GuBounds.cpp,_ZNK5physx2Gu11ConvexShape7supportERKNS_7PxVec3TIfEE
 468b70,12,verified,src/physx/source/geomutils/src/GuBounds.cpp,_ZN5physx2Gu10ConvexCoreL12localSupportILNS1_4Type4EnumE0EEENS_7PxVec3TIfEERKS6_PKv
 468b80,40,verified,src/physx/source/geomutils/src/GuBounds.cpp,_ZN5physx2Gu10ConvexCoreL12localSupportILNS1_4Type4EnumE1EEENS_7PxVec3TIfEERKS6_PKv
@@ -24382,7 +24382,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 8527c0,444,verified,src/game/unnamed/b006_2.c,GameHr_8527c0
 852990,764,verified,src/game/unnamed/b006_3.c,GameHr_852990
 852ca0,924,verified,src/game/unnamed/b006_3.c,GameHr_852ca0
-853060,6468,verified,src/game/unplaced.c,game_853060
+853060,7848,verified,src/game/unplaced.c,game_853060
 855190,1180,verified,src/game/unplaced.c,game_855190
 855640,2148,verified,src/game/unnamed/b006_2.c,GameHr_855640
 855ec0,2028,verified,src/game/unplaced.c,game_855ec0
@@ -45544,7 +45544,7 @@ ee5e20,1092,verified,src/game/unnamed/b013_0.c,GameHr_ee5e20
 ee6270,1444,verified,src/game/unnamed/b013_0.c,GameHr_ee6270
 ee6820,1064,verified,src/game/unnamed/b013_0.c,GameHr_ee6820
 ee6c60,528,verified,src/game/unnamed/b013_0.c,GameHr_ee6c60
-ee6e80,2484,verified,src/game/unnamed/r005_0.c,GameHr_ee6e80
+ee6e80,3208,verified,src/game/unnamed/r005_0.c,GameHr_ee6e80
 ee7f60,420,verified,src/game/unnamed/b013_0.c,GameHr_ee7f60
 ee8120,988,verified,src/game/unnamed/b013_0.c,GameHr_ee8120
 ee85a0,5924,verified,src/game/unnamed/b028_0.c,GameHr_ee85a0
@@ -70895,7 +70895,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1640aa0,2592,verified,src/game/gmap/gmap_banquet_menu.c,GmapBanquetMenu_Unknown39
 16414d0,188,verified,src/game/gmap/gmap_banquet_menu.c,GmapBanquetMenu_Unknown41
 16415a0,304,verified,src/game/gmap/gmap_banquet_menu.c,GmapBanquetMenu_16415a0
-16416e0,940,verified,src/game/gmap/gmap_banquet_menu.c,GmapBanquetMenu_16416e0
+16416e0,2400,verified,src/game/gmap/gmap_banquet_menu.c,GmapBanquetMenu_16416e0
 16420e0,1244,verified,src/game/gmap/gmap_banquet_menu.c,GmapBanquetMenu_16420e0
 16425d0,476,verified,src/game/gmap/gmap_banquet_menu.c,GmapBanquetMenu_16425d0
 16427c0,328,verified,src/game/gmap/gmap_banquet_menu.c,game_gmap_GmapBanquetMenu_Cancel
