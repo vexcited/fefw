@@ -687,7 +687,8 @@ _QWORD* GameHr_2aa3e0(_QWORD* a1, int a2, unsigned int a3, __int64 a4,
   do {
     v16 = v15;
     v15 = (_QWORD*)*v15;
-  } while (v16 != (_QWORD*)a1[2] && *((_DWORD*)v15 - 35) > *((_DWORD*)v5 - 35));
+  } while (v16 != (_QWORD*)a1[2] &&
+           *((int*)v15 - 35) > *((int*)v5 - 35));
   v17 = *v5;
   *v5 = v15;
   *(_QWORD*)(v17 + 8) = v16;

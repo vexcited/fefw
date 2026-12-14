@@ -4108,7 +4108,7 @@ bool GameHr_15a1740(__int64* a1, __int64* a2, _QWORD** a3)
   int v25;
   int v26;
 
-  v6 = a2 - a1;
+  v6 = ((__int64)((unsigned __int64)a2 - (unsigned __int64)a1)) >> 3;
   if (v6 <= 2) {
     if ((unsigned __int64)v6 >= 2) {
       if (v6 == 2) {
@@ -4405,7 +4405,7 @@ bool GameHr_15a42e0(__int64* a1, __int64* a2, _QWORD** a3)
   int v25;
   int v26;
 
-  v6 = a2 - a1;
+  v6 = ((__int64)((unsigned __int64)a2 - (unsigned __int64)a1)) >> 3;
   if (v6 <= 2) {
     if ((unsigned __int64)v6 >= 2) {
       if (v6 == 2) {

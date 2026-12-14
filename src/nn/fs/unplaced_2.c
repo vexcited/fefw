@@ -3679,7 +3679,7 @@ LABEL_6:
   if (v20 == 0) {
   LABEL_8:
     v17 = 0;
-    *a1 = *(_QWORD*)(v14 + 168);
+    *a1 = v33;
     return v17;
   }
 LABEL_22:
@@ -3711,11 +3711,10 @@ LABEL_30:
   if ((v22 & 0x1FF) != 2 || ((v22 >> 9) & 0x1FFE) - 30 > 0xF) {
     goto LABEL_36;
   }
-  *(_QWORD*)(v14 + 176) = 0;
+  *(_QWORD*)v34 = 0;
   v17 = nn_fs_QuerySaveDataTotalSize_plt(v34, a6, a7);
   if (v17 == 0) {
-    *(_QWORD*)(v14 + 168) =
-        ((*(_QWORD*)(v14 + 176) + 0x3FFFLL) & 0xFFFFFFFFFFFFC000LL) + 0x4000;
+    v33 = ((*(_QWORD*)v34 + 0x3FFFLL) & 0xFFFFFFFFFFFFC000LL) + 0x4000;
   }
 LABEL_15:
   while ((nn_fs_detail_IsAbortNeeded_plt(v17) & 1) != 0) {

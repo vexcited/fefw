@@ -262,7 +262,7 @@ LABEL_47:
   *(_QWORD*)&v42 = 0xC3000000C3000000LL;
   v43 = COERCE_LONG_DOUBLE(
       (unsigned __int128)(unsigned long long)(0x4300000043000000LL));
-  if (v39 >= -0x1.0000000000000p+7f) {
+  if (!(v39 < -0x1.0000000000000p+7f)) {
     *(float*)&v42 = v39;
   }
   if (v39 > 0x1.0000000000000p+7f) {

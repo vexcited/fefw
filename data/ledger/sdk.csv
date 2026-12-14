@@ -15039,7 +15039,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 463250,844,verified,src/nn/fs/unplaced_2.c,nn_fs_ExtendApplicationSaveData
 4635e0,256,verified,src/nn/fs/unplaced_2.c,nn_fs_4635e0
 463770,760,verified,src/nn/fs/unplaced_2.c,nn_fs_GetApplicationSaveDataSize
-463a70,656,disputed,src/nn/fs/unplaced_2.c,TryCreateCacheStorage
+463a70,656,verified,src/nn/fs/unplaced_2.c,TryCreateCacheStorage
 463e10,124,verified,src/nn/fs/unplaced_2.c,nn_fs_463e10
 463ee0,152,verified,src/nn/fs/unplaced_2.c,nn_fs_463ee0
 463fc0,180,verified,src/nn/fs/unplaced_2.c,nn_fs_463fc0

@@ -6255,7 +6255,7 @@ __int64 GameHr_6fd090(__int64 a1, __int16 a2)
         result = *(unsigned int*)(a1 + 100);
         break;
       case 1014:
-        result = (unsigned int)(*(_DWORD*)(a1 + 100) / 2);
+        result = (unsigned int)(*(int*)(a1 + 100) / 2);
         break;
       case 1015:
         result = *(unsigned __int8*)(result + 498);

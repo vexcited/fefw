@@ -9242,7 +9242,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 2aa190,68,verified,src/game/unnamed/b002_0.c,GameHr_2aa190
 2aa1e0,284,verified,src/game/unnamed/b002_0.c,GameHr_2aa1e0
 2aa300,168,verified,src/game/unnamed/b002_1.c,GameHr_2aa300
-2aa3e0,636,disputed,src/game/unnamed/q000_0.c,GameHr_2aa3e0
+2aa3e0,636,verified,src/game/unnamed/q000_0.c,GameHr_2aa3e0
 2aa660,80,verified,src/game/unnamed/b002_0.c,GameHr_2aa660
 2aa6c0,68,verified,src/game/unnamed/b002_0.c,GameHr_2aa6c0
 2aa720,80,verified,src/game/unnamed/b002_0.c,GameHr_2aa720
@@ -9643,7 +9643,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 2b6740,156,verified,src/game/unnamed/b002_1.c,GameHr_2b6740
 2b67e0,1372,verified,src/game/unnamed/b002_2.c,GameHr_2b67e0
 2b6da0,148,verified,src/game/unnamed/g000_0.c,GameHr_2b6da0
-2b6e40,656,disputed,src/nn/atk/sub_mix.c,SubMix_2b6e40
+2b6e40,824,verified,src/nn/atk/sub_mix.c,SubMix_2b6e40
 2b71e0,220,verified,src/nn/atk/sub_mix.c,SubMix_2b71e0
 2b72e0,468,verified,src/game/unnamed/b002_1.c,GameHr_2b72e0
 2b74c0,172,verified,src/nn/atk/sub_mix.c,SubMix_2b74c0
@@ -19614,7 +19614,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 6fcce0,240,verified,src/game/unnamed/b005_0.c,GameHr_6fcce0
 6fcdd0,388,verified,src/game/unnamed/b005_0.c,GameHr_6fcdd0
 6fcf60,304,verified,src/game/unnamed/b005_0.c,GameHr_6fcf60
-6fd090,692,disputed,src/game/unnamed/b005_0.c,GameHr_6fd090
+6fd090,692,verified,src/game/unnamed/b005_0.c,GameHr_6fd090
 6fd360,21024,verified,src/game/skill_file.c,game_SkillFile_OnBuild
 703310,48,verified,src/game/unnamed/e001_1.c,GameHr_703310
 703340,8,verified,src/game/game_trivial.cpp,_Z15GameStub_703340m
@@ -67703,7 +67703,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 15a1190,556,verified,src/game/unnamed/b020_1.c,GameHr_15a1190
 15a13c0,380,verified,src/game/unnamed/b020_2.c,GameHr_15a13c0
 15a1540,484,verified,src/game/unnamed/b020_2.c,GameHr_15a1540
-15a1740,644,disputed,src/game/unnamed/b020_2.c,GameHr_15a1740
+15a1740,644,verified,src/game/unnamed/b020_2.c,GameHr_15a1740
 15a19e0,3444,verified,src/game/gameui/unplaced_15.c,game_gameui_15a19e0
 15a2880,440,verified,src/game/unnamed/b020_1.c,GameHr_15a2880
 15a2a40,1076,verified,src/game/gameui/unplaced_6.c,game_gameui_15a2a40
