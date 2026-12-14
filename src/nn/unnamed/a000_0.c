@@ -1729,6 +1729,7 @@ void SdkHr_430ca0(__int64 result)
   v4 = (int)PSEUDO_REGISTER(__int64, "x23", "=r");
   v1 = (unsigned int)PSEUDO_REGISTER(__int64, "x20", "=r");
   v2 = (unsigned int)PSEUDO_REGISTER(__int64, "x21", "=r");
+  v3 = (int)PSEUDO_REGISTER(__int64, "x22", "=r");
   v5 = (unsigned int)PSEUDO_REGISTER(__int64, "x24", "=r");
   v6 = (unsigned int)PSEUDO_REGISTER(__int64, "x26", "=r");
   v7 = *(_QWORD*)(result + 40);

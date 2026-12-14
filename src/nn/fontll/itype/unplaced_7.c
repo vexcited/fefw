@@ -287,16 +287,14 @@ __int64 nn_fontll_itype_439ee0(__int64 result, _DWORD* a2, int a3, char a4,
         else {
           v44 = v36;
         }
-        if ((*(_BYTE*)(*(_QWORD*)(v35 + 48) + 36LL) & 0x40) != 0) {
+        unsigned __int8 v35_flag_ = *(_BYTE*)(*(_QWORD*)(v35 + 48) + 36LL);
+        __asm__ volatile("" ::"r"(v35_flag_));
+        if ((v35_flag_ & 0x40) != 0) {
           v15 = (v26 + 32) & 0xFFFFFFC0;
-        }
-        else {
-          v15 = v43;
-        }
-        if ((*(_BYTE*)(*(_QWORD*)(v35 + 48) + 36LL) & 0x40) != 0) {
           v16 = (v36 + 32) & 0xFFFFFFC0;
         }
         else {
+          v15 = v43;
           v16 = v44;
         }
         {
@@ -535,8 +533,10 @@ __int64 nn_fontll_itype_44dba0(int a1, int a2, int a3, __int64 a4)
   _QWORD v115[32];
   _QWORD v116[16];
   _QWORD v117[8];
-  _QWORD v118[2];
-  _QWORD v119[31];
+  struct {
+    _QWORD v118[2];
+    _QWORD v119[31];
+  } b_;
 
   memset(v116, 0, sizeof(v116));
   if (a3 < 1) {
@@ -616,16 +616,16 @@ __int64 nn_fontll_itype_44dba0(int a1, int a2, int a3, __int64 a4)
       v26 = v25[6];
       __asm__ volatile("" ::"r"(v26));
     }
-    memset(v119, 0, 240);
-    v118[1] = 0;
-    v118[0] = 0;
+    memset(b_.v119, 0, 240);
+    b_.v118[1] = 0;
+    b_.v118[0] = 0;
     memset(v117, 0, sizeof(v117));
     if (v26 == v23) {
       goto LABEL_128;
     }
     if ((unsigned int)a3 >= 8) {
       v28 = v109;
-      v29 = v119;
+      v29 = b_.v119;
       v30 = 0;
       do {
         {
@@ -673,7 +673,7 @@ __int64 nn_fontll_itype_44dba0(int a1, int a2, int a3, __int64 a4)
     v27 = 0;
     if (v114 != 0) {
     LABEL_30:
-      v37 = (_DWORD*)v118 + v27;
+      v37 = (_DWORD*)b_.v118 + v27;
       v38 = (int*)(v111 + 48 * v27);
       v39 = v7 & 7;
       do {
@@ -761,7 +761,7 @@ __int64 nn_fontll_itype_44dba0(int a1, int a2, int a3, __int64 a4)
     }
   LABEL_35:
     {
-      v47 = *((_DWORD*)v118 + v24) + 64;
+      v47 = *((_DWORD*)b_.v118 + v24) + 64;
       __asm__ volatile("" ::"r"(v47));
     }
     v25[7] = v47;
@@ -772,7 +772,7 @@ __int64 nn_fontll_itype_44dba0(int a1, int a2, int a3, __int64 a4)
     }
     if ((unsigned int)v48 > 0x60 ||
         v47 > (signed __int32)*(_DWORD*)(v22 - 20)) {
-      v25[7] = *((_DWORD*)v118 + v24);
+      v25[7] = *((_DWORD*)b_.v118 + v24);
       goto LABEL_128;
     }
     v49 = v113;
@@ -931,7 +931,7 @@ __int64 nn_fontll_itype_44dba0(int a1, int a2, int a3, __int64 a4)
       v97 = (_DWORD*)(a4 + 48LL * (unsigned int)v24 + 28);
       do {
         {
-          v98 = *((_DWORD*)v118 + v95++);
+          v98 = *((_DWORD*)b_.v118 + v95++);
           __asm__ volatile("" ::"r"(v98));
         }
         --v96;
@@ -943,7 +943,7 @@ __int64 nn_fontll_itype_44dba0(int a1, int a2, int a3, __int64 a4)
       v99 = v7 - v95;
       v100 = a4 + 48 * v95;
       {
-        v101 = (_DWORD*)&v118[2] + v95;
+        v101 = (_DWORD*)&b_.v118[2] + v95;
         __asm__ volatile("" ::"r"(v101));
       }
       v102 = (_DWORD*)(v100 + 220);

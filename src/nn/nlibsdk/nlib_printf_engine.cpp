@@ -625,12 +625,15 @@ int FormatFallback(wchar_t* buffer, size_t size, const wchar_t* format,
 
 int VsnPrintfFallback(char16_t* buffer, size_t size, const char16_t* format,
   va_list arguments) {
-  return Format(buffer, size, format, arguments);
+  va_list copy;
+  va_copy(copy, arguments);
+  int result = Format(buffer, size, format, copy);
+  va_end(copy);
+  return result;
 }
 
 int VsnPrintfFallback(char32_t* buffer, size_t size, const char32_t* format,
   va_list arguments) {
-  // Only this one leaves the list of the caller untouched.
   va_list copy;
   va_copy(copy, arguments);
   int result = Format(buffer, size, format, copy);

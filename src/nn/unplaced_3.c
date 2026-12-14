@@ -4576,203 +4576,219 @@ nn_65fce0(__int64 a1, int a2, __int64 a3, unsigned __int64 a4)
   __int64 v94;
   int v97;
   struct {
-    uint16x4_t v98[195];
-    _QWORD v99[10];
-  } v98_;
-  struct {
-    __int64 v100[6];
-    int v101;
-    char gap1764_[4];
-    __int64 v102;
-    __int16 v103;
-    char gap1778_[2];
-    int v104;
-    char gap1784_[56];
-    __int64 v105;
-  } v100_;
-  struct {
-    _QWORD v106[6];
-    int v107;
-    char gap1908_[4];
-    __int64 v108;
-    __int16 v109;
-    char gap1922_[2];
-    int v110;
-    char gap1928_[56];
-    __int64 v111;
-  } v106_;
-  struct {
-    _QWORD v112[6];
-    int v113;
-    char gap2052_[4];
-    __int64 v114;
-    __int16 v115;
-    char gap2066_[2];
-    int v116;
-    char gap2072_[56];
-    __int64 v117;
-  } v112_;
-  struct {
-    _QWORD v118[6];
-    int v119;
-    char gap2196_[4];
-    __int64 v120;
-    __int16 v121;
-    char gap2210_[2];
-    int v122;
-    char gap2216_[56];
-    __int64 v123;
-  } v118_;
-  struct {
-    _QWORD v124[6];
-    int v125;
-    char gap2340_[4];
-    __int64 v126;
-    __int16 v127;
-    char gap2354_[2];
-    int v128;
-    char gap2360_[56];
-    __int64 v129;
-  } v124_;
-  struct {
-    _QWORD v130[6];
-    int v131;
-    char gap2484_[4];
-    __int64 v132;
-    __int16 v133;
-    char gap2498_[2];
-    int v134;
-    char gap2504_[56];
-    __int64 v135;
-  } v130_;
-  struct {
-    _QWORD v136[6];
-    int v137;
-    char gap2628_[4];
-    __int64 v138;
-    __int16 v139;
-    char gap2642_[2];
-    int v140;
-    char gap2648_[56];
-    __int64 v141;
-  } v136_;
-  struct {
-    _QWORD v142[6];
-    int v143;
-    char gap2772_[4];
-    __int64 v144;
-    __int16 v145;
-    char gap2786_[2];
-    int v146;
-    char gap2792_[56];
-    __int64 v147;
-  } v142_;
-  struct {
-    _QWORD v148[6];
-    int v149;
-    char gap2916_[4];
-    __int64 v150;
-    __int16 v151;
-    char gap2930_[2];
-    int v152;
-    char gap2936_[56];
-    __int64 v153;
-  } v148_;
-  _QWORD v154[2016];
-  _DWORD v155[2];
-  int v156;
-  struct {
-    _QWORD v157[4];
-    _QWORD v158[43];
-  } v157_;
+    struct {
+      uint16x4_t v98[195];
+      _QWORD v99[10];
+    } v98_;
+    char pad_v98_[4];
+    struct {
+      struct {
+        __int64 v100[6];
+        int v101;
+        char gap1764_[4];
+        __int64 v102;
+        __int16 v103;
+        char gap1778_[2];
+        int v104;
+        char gap1784_[56];
+        __int64 v105;
+        char pad105_[8];
+      } v100_;
+      struct {
+        _QWORD v106[6];
+        int v107;
+        char gap1908_[4];
+        __int64 v108;
+        __int16 v109;
+        char gap1922_[2];
+        int v110;
+        char gap1928_[56];
+        __int64 v111;
+        char pad111_[8];
+      } v106_;
+      struct {
+        _QWORD v112[6];
+        int v113;
+        char gap2052_[4];
+        __int64 v114;
+        __int16 v115;
+        char gap2066_[2];
+        int v116;
+        char gap2072_[56];
+        __int64 v117;
+        char pad117_[8];
+      } v112_;
+      struct {
+        _QWORD v118[6];
+        int v119;
+        char gap2196_[4];
+        __int64 v120;
+        __int16 v121;
+        char gap2210_[2];
+        int v122;
+        char gap2216_[56];
+        __int64 v123;
+        char pad123_[8];
+      } v118_;
+      struct {
+        _QWORD v124[6];
+        int v125;
+        char gap2340_[4];
+        __int64 v126;
+        __int16 v127;
+        char gap2354_[2];
+        int v128;
+        char gap2360_[56];
+        __int64 v129;
+        char pad129_[8];
+      } v124_;
+      struct {
+        _QWORD v130[6];
+        int v131;
+        char gap2484_[4];
+        __int64 v132;
+        __int16 v133;
+        char gap2498_[2];
+        int v134;
+        char gap2504_[56];
+        __int64 v135;
+        char pad135_[8];
+      } v130_;
+      struct {
+        _QWORD v136[6];
+        int v137;
+        char gap2628_[4];
+        __int64 v138;
+        __int16 v139;
+        char gap2642_[2];
+        int v140;
+        char gap2648_[56];
+        __int64 v141;
+        char pad141_[8];
+      } v136_;
+      struct {
+        _QWORD v142[6];
+        int v143;
+        char gap2772_[4];
+        __int64 v144;
+        __int16 v145;
+        char gap2786_[2];
+        int v146;
+        char gap2792_[56];
+        __int64 v147;
+        char pad147_[8];
+      } v142_;
+      struct {
+        _QWORD v148[6];
+        int v149;
+        char gap2916_[4];
+        __int64 v150;
+        __int16 v151;
+        char gap2930_[2];
+        int v152;
+        char gap2936_[56];
+        __int64 v153;
+        char pad153_[8];
+      } v148_;
+    } s_;
+    _QWORD v154[2016];
+    char pad_v154_[4];
+    _DWORD v155[2];
+    int v156;
+    _DWORD v155_tail_[6];
+    struct {
+      _QWORD v157[4];
+      _QWORD v158[42];
+    } v157_;
+  } f_;
 
   v10 = COERCE_AS(__typeof__(v10),
                   PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
   v21 = COERCE_AS(__typeof__(v21),
                   PSEUDO_REGISTER(unsigned long long, "x3", "=r"));
-  v100_.v103 = 0;
-  v100_.v101 = 0;
-  v157_.v158[0] = 0;
-  memset(v98_.v99, 0, 72);
-  memset(&v112_.v112[3], 0, 24);
-  v157_.v158[5] = 0;
-  v157_.v158[10] = 0;
-  v157_.v158[15] = 0;
-  v157_.v158[20] = 0;
-  v157_.v158[25] = 0;
-  v157_.v158[30] = 0;
-  v157_.v158[35] = 0;
-  v157_.v158[40] = 0;
-  v100_.v102 = 0;
-  v100_.v105 = 0;
-  v100_.v100[0] = 0;
-  memset(&v100_.v100[3], 0, 24);
-  v106_.v108 = 0;
-  v106_.v109 = 0;
-  v106_.v111 = 0;
-  v106_.v106[0] = 0;
-  memset(&v106_.v106[3], 0, 24);
-  v100_.v104 = 0;
-  v106_.v107 = 0;
-  v112_.v114 = 0;
-  v112_.v115 = 0;
-  v112_.v116 = 0;
-  v112_.v117 = 0;
-  v112_.v112[0] = 0;
-  v106_.v110 = 0;
-  v112_.v113 = 0;
-  v118_.v120 = 0;
-  v118_.v121 = 0;
-  v118_.v122 = 0;
-  v118_.v123 = 0;
-  v118_.v118[0] = 0;
-  v118_.v119 = 0;
-  v124_.v126 = 0;
-  v124_.v127 = 0;
-  v124_.v128 = 0;
-  v124_.v129 = 0;
-  v124_.v124[0] = 0;
-  memset(&v118_.v118[3], 0, 24);
-  v124_.v125 = 0;
-  v130_.v132 = 0;
-  v130_.v133 = 0;
-  v130_.v134 = 0;
-  v130_.v135 = 0;
-  v130_.v130[0] = 0;
-  v130_.v131 = 0;
-  v136_.v138 = 0;
-  memset(&v124_.v124[3], 0, 24);
-  *(_OWORD*)&v100_.v100[1] = SdkData_bb4570;
-  *(_OWORD*)&v106_.v106[1] = SdkData_bb4570;
-  *(_OWORD*)&v112_.v112[1] = SdkData_bb4570;
-  *(_OWORD*)&v118_.v118[1] = SdkData_bb4570;
-  *(_OWORD*)&v124_.v124[1] = SdkData_bb4570;
-  *(_OWORD*)&v130_.v130[1] = SdkData_bb4570;
-  *(_OWORD*)&v136_.v136[1] = SdkData_bb4570;
-  v136_.v139 = 0;
-  v136_.v140 = 0;
-  v136_.v141 = 0;
-  memset(&v130_.v130[3], 0, 24);
-  v136_.v136[0] = 0;
-  v136_.v137 = 0;
-  *(_OWORD*)&v142_.v142[1] = SdkData_bb4570;
-  v142_.v144 = 0;
-  v142_.v145 = 0;
-  v142_.v146 = 0;
-  v142_.v147 = 0;
-  v142_.v142[0] = 0;
-  v142_.v143 = 0;
-  memset(&v136_.v136[3], 0, 24);
-  *(_OWORD*)&v148_.v148[1] = SdkData_bb4570;
-  v148_.v150 = 0;
-  v148_.v151 = 0;
-  v148_.v152 = 0;
-  v148_.v153 = 0;
-  v148_.v148[0] = 0;
-  v148_.v149 = 0;
-  memset(&v142_.v142[3], 0, 24);
-  memset(&v148_.v148[3], 0, 24);
-  memset_plt((void*)v98_.v98, nullptr, 1564),
+  f_.s_.v100_.v103 = 0;
+  f_.s_.v100_.v101 = 0;
+  f_.v157_.v158[0] = 0;
+  for (int zi_ = 0; zi_ < 9; ++zi_) f_.v98_.v99[zi_] = 0;
+  f_.s_.v112_.v112[3] = 0; f_.s_.v112_.v112[4] = 0; f_.s_.v112_.v112[5] = 0;
+  f_.v157_.v158[5] = 0;
+  f_.v157_.v158[10] = 0;
+  f_.v157_.v158[15] = 0;
+  f_.v157_.v158[20] = 0;
+  f_.v157_.v158[25] = 0;
+  f_.v157_.v158[30] = 0;
+  f_.v157_.v158[35] = 0;
+  f_.v157_.v158[40] = 0;
+  f_.s_.v100_.v102 = 0;
+  f_.s_.v100_.v105 = 0;
+  f_.s_.v100_.v100[0] = 0;
+  f_.s_.v100_.v100[3] = 0; f_.s_.v100_.v100[4] = 0; f_.s_.v100_.v100[5] = 0;
+  f_.s_.v106_.v108 = 0;
+  f_.s_.v106_.v109 = 0;
+  f_.s_.v106_.v111 = 0;
+  f_.s_.v106_.v106[0] = 0;
+  f_.s_.v106_.v106[3] = 0; f_.s_.v106_.v106[4] = 0; f_.s_.v106_.v106[5] = 0;
+  f_.s_.v100_.v104 = 0;
+  f_.s_.v106_.v107 = 0;
+  f_.s_.v112_.v114 = 0;
+  f_.s_.v112_.v115 = 0;
+  f_.s_.v112_.v116 = 0;
+  f_.s_.v112_.v117 = 0;
+  f_.s_.v112_.v112[0] = 0;
+  f_.s_.v106_.v110 = 0;
+  f_.s_.v112_.v113 = 0;
+  f_.s_.v118_.v120 = 0;
+  f_.s_.v118_.v121 = 0;
+  f_.s_.v118_.v122 = 0;
+  f_.s_.v118_.v123 = 0;
+  f_.s_.v118_.v118[0] = 0;
+  f_.s_.v118_.v119 = 0;
+  f_.s_.v124_.v126 = 0;
+  f_.s_.v124_.v127 = 0;
+  f_.s_.v124_.v128 = 0;
+  f_.s_.v124_.v129 = 0;
+  f_.s_.v124_.v124[0] = 0;
+  f_.s_.v118_.v118[3] = 0; f_.s_.v118_.v118[4] = 0; f_.s_.v118_.v118[5] = 0;
+  f_.s_.v124_.v125 = 0;
+  f_.s_.v130_.v132 = 0;
+  f_.s_.v130_.v133 = 0;
+  f_.s_.v130_.v134 = 0;
+  f_.s_.v130_.v135 = 0;
+  f_.s_.v130_.v130[0] = 0;
+  f_.s_.v130_.v131 = 0;
+  f_.s_.v136_.v138 = 0;
+  f_.s_.v124_.v124[3] = 0; f_.s_.v124_.v124[4] = 0; f_.s_.v124_.v124[5] = 0;
+  *(_OWORD*)&f_.s_.v100_.v100[1] = SdkData_bb4570;
+  *(_OWORD*)&f_.s_.v106_.v106[1] = SdkData_bb4570;
+  *(_OWORD*)&f_.s_.v112_.v112[1] = SdkData_bb4570;
+  *(_OWORD*)&f_.s_.v118_.v118[1] = SdkData_bb4570;
+  *(_OWORD*)&f_.s_.v124_.v124[1] = SdkData_bb4570;
+  *(_OWORD*)&f_.s_.v130_.v130[1] = SdkData_bb4570;
+  *(_OWORD*)&f_.s_.v136_.v136[1] = SdkData_bb4570;
+  f_.s_.v136_.v139 = 0;
+  f_.s_.v136_.v140 = 0;
+  f_.s_.v136_.v141 = 0;
+  f_.s_.v130_.v130[3] = 0; f_.s_.v130_.v130[4] = 0; f_.s_.v130_.v130[5] = 0;
+  f_.s_.v136_.v136[0] = 0;
+  f_.s_.v136_.v137 = 0;
+  *(_OWORD*)&f_.s_.v142_.v142[1] = SdkData_bb4570;
+  f_.s_.v142_.v144 = 0;
+  f_.s_.v142_.v145 = 0;
+  f_.s_.v142_.v146 = 0;
+  f_.s_.v142_.v147 = 0;
+  f_.s_.v142_.v142[0] = 0;
+  f_.s_.v142_.v143 = 0;
+  f_.s_.v136_.v136[3] = 0; f_.s_.v136_.v136[4] = 0; f_.s_.v136_.v136[5] = 0;
+  *(_OWORD*)&f_.s_.v148_.v148[1] = SdkData_bb4570;
+  f_.s_.v148_.v150 = 0;
+  f_.s_.v148_.v151 = 0;
+  f_.s_.v148_.v152 = 0;
+  f_.s_.v148_.v153 = 0;
+  f_.s_.v148_.v148[0] = 0;
+  f_.s_.v148_.v149 = 0;
+  f_.s_.v142_.v142[3] = 0; f_.s_.v142_.v142[4] = 0; f_.s_.v142_.v142[5] = 0;
+  f_.s_.v148_.v148[3] = 0; f_.s_.v148_.v148[4] = 0; f_.s_.v148_.v148[5] = 0;
+  memset_plt((void*)f_.v98_.v98, nullptr, 1564),
       v10 = COERCE_AS(__typeof__(v10),
                       PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
       v21 = COERCE_AS(__typeof__(v21),
@@ -4812,12 +4828,12 @@ nn_65fce0(__int64 a1, int a2, __int64 a3, unsigned __int64 a4)
     v93 = (unsigned int)a2;
     v94 = v6;
     v13 = (__int64*)a4;
-    v14 = v155;
+    v14 = f_.v155;
     v15 = (__int64*)(a3 + 8);
     while (1) {
       v17 = *v15;
       v15 += 2;
-      v18 = SdkHr_662a90((__int64)v157_.v157, v17),
+      v18 = SdkHr_662a90((__int64)f_.v157_.v157, v17),
       v10 = COERCE_AS(__typeof__(v10),
                       PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
       v21 = COERCE_AS(__typeof__(v21),
@@ -4840,13 +4856,13 @@ nn_65fce0(__int64 a1, int a2, __int64 a3, unsigned __int64 a4)
       else {
         v23 = 0;
       }
-      v24 = &v154[224 * v20];
+      v24 = &f_.v154[224 * v20];
       memset_plt((void*)v24, nullptr, 1792),
           v10 = COERCE_AS(__typeof__(v10),
                           PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
           v21 = COERCE_AS(__typeof__(v21),
                           PSEUDO_REGISTER(unsigned long long, "x3", "=r"));
-      SdkHr_65fae0((__int64)&v154[224 * v22], v19),
+      SdkHr_65fae0((__int64)&f_.v154[224 * v22], v19),
           v10 = COERCE_AS(__typeof__(v10),
                           PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
           v21 = COERCE_AS(__typeof__(v21),
@@ -4888,7 +4904,7 @@ nn_65fce0(__int64 a1, int a2, __int64 a3, unsigned __int64 a4)
         v28 = 0;
         v34 = 0;
         while (1) {
-          v35 = (int)v155[v33];
+          v35 = (int)f_.v155[v33];
           if ((_DWORD)v35 == 8) {
             goto LABEL_26;
           }
@@ -4899,7 +4915,7 @@ nn_65fce0(__int64 a1, int a2, __int64 a3, unsigned __int64 a4)
           if (*v36 != 0) {
             ++v28;
           }
-          v38 = v157_.v157[5 * (int)v35 + 4];
+          v38 = f_.v157_.v157[5 * (int)v35 + 4];
           v39 = (*(__int64 (**)(__int64))(*(_QWORD*)v38 + 16LL))(v38),
           v10 = COERCE_AS(__typeof__(v10),
                           PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
@@ -4981,7 +4997,7 @@ nn_65fce0(__int64 a1, int a2, __int64 a3, unsigned __int64 a4)
           else {
             v46 = v94;
           }
-          v98_.v99[v35] = v45;
+          f_.v98_.v99[v35] = v45;
           if ((*(unsigned int (**)(__int64))(*(_QWORD*)v38 + 1072LL))(v38) !=
               0) {
             ++v34;
@@ -4990,7 +5006,7 @@ nn_65fce0(__int64 a1, int a2, __int64 a3, unsigned __int64 a4)
                 ((0x40000 << v35) | (unsigned int)*(_QWORD*)(a1 + 128)) &
                     0x7FC0000;
           }
-          v54 = &v154[224 * (int)v35];
+          v54 = &f_.v154[224 * (int)v35];
           if (*(_DWORD*)(v46 + 84) == *((unsigned __int16*)v54 + 6) &&
               *(_DWORD*)(v46 + 88) == *((unsigned __int16*)v54 + 7)) {
             LODWORD(v12) = v12 + 1;
@@ -5016,7 +5032,7 @@ nn_65fce0(__int64 a1, int a2, __int64 a3, unsigned __int64 a4)
       v29 = 0;
       v30 = 0;
       v31 = 0;
-      v32 = v157_.v158;
+      v32 = f_.v157_.v158;
       do {
         if (((1 << v29) & (*(_DWORD*)(a1 + 128) >> 18) & 0x1FF) != 0) {
           v30 += (*(unsigned int (**)(_QWORD))(*(_QWORD*)*v32 + 1072LL))(*v32),
@@ -5040,7 +5056,7 @@ nn_65fce0(__int64 a1, int a2, __int64 a3, unsigned __int64 a4)
           v57 = 0;
           v58 = 0;
           *(_QWORD*)(*(_QWORD*)(a1 + 120) + 8LL) = v55;
-          v59 = v157_.v158;
+          v59 = f_.v157_.v158;
           do {
             if (((1 << v57) & (*(_DWORD*)(a1 + 128) >> 18) & 0x1FF) != 0) {
               v60 = (_QWORD*)*v59;
@@ -5093,34 +5109,34 @@ LABEL_82:
   if (v65 >= 1) {
     v68 = (unsigned int)v65;
     v69 = v65 & 3;
-    v70 = &v154[224 * v66];
+    v70 = &f_.v154[224 * v66];
     if ((unsigned int)v65 >= 4) {
       v72 = 0;
-      v73 = &v156;
+      v73 = &f_.v156;
       do {
         if (*(v73 - 2) == v66) {
-          memcpy_plt(v98_.v98, v70 + 2, 1564),
+          memcpy_plt(f_.v98_.v98, v70 + 2, 1564),
               v10 = COERCE_AS(__typeof__(v10),
                               PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
               v21 = COERCE_AS(__typeof__(v21),
                               PSEUDO_REGISTER(unsigned long long, "x3", "=r"));
         }
         if (*(v73 - 1) == v66) {
-          memcpy_plt(v98_.v98, v70 + 2, 1564),
+          memcpy_plt(f_.v98_.v98, v70 + 2, 1564),
               v10 = COERCE_AS(__typeof__(v10),
                               PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
               v21 = COERCE_AS(__typeof__(v21),
                               PSEUDO_REGISTER(unsigned long long, "x3", "=r"));
         }
         if (*v73 == v66) {
-          memcpy_plt(v98_.v98, v70 + 2, 1564),
+          memcpy_plt(f_.v98_.v98, v70 + 2, 1564),
               v10 = COERCE_AS(__typeof__(v10),
                               PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
               v21 = COERCE_AS(__typeof__(v21),
                               PSEUDO_REGISTER(unsigned long long, "x3", "=r"));
         }
         if (v73[1] == v66) {
-          memcpy_plt(v98_.v98, v70 + 2, 1564),
+          memcpy_plt(f_.v98_.v98, v70 + 2, 1564),
               v10 = COERCE_AS(__typeof__(v10),
                               PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
               v21 = COERCE_AS(__typeof__(v21),
@@ -5138,10 +5154,10 @@ LABEL_82:
           v76 = 0;
           *(_QWORD*)(a1 + 128) = v64 | 0x8000000;
           do {
-            v78 = (int)v155[v76];
+            v78 = (int)f_.v155[v76];
             v79 = *(_QWORD*)(a3 + 16 * v76);
-            v80 = v98_.v99[v78];
-            v81 = &v154[224 * (int)v78];
+            v80 = f_.v98_.v99[v78];
+            v81 = &f_.v154[224 * (int)v78];
             if (v80 != 0) {
               v82 = *((unsigned int*)v81 + 404);
               v83 = v81[215];
@@ -5170,7 +5186,7 @@ LABEL_82:
                 *(_OWORD*)(v85 - 24) = SdkData_bb3610;
               }
             }
-            v77 = &v100_.v100[18 * (int)v78];
+            v77 = &f_.s_.v100_.v100[18 * (int)v78];
             SdkHr_660940((__int64)v77, v79, v80, 0, v10, (_DWORD*)v81 + 404),
                 v10 =
                     COERCE_AS(__typeof__(v10),
@@ -5205,11 +5221,11 @@ LABEL_82:
         goto LABEL_110;
       }
     }
-    v74 = &v155[v71];
+    v74 = &f_.v155[v71];
     do {
       v75 = *v74++;
       if (v75 == v66) {
-        memcpy_plt(v98_.v98, v70 + 2, 1564),
+        memcpy_plt(f_.v98_.v98, v70 + 2, 1564),
             v10 = COERCE_AS(__typeof__(v10),
                             PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
             v21 = COERCE_AS(__typeof__(v21),
@@ -5223,7 +5239,7 @@ LABEL_82:
   if (v97 == v65 && v28 == v65) {
     *(_QWORD*)(a1 + 128) = v64 | 0x8000000;
   LABEL_94:
-    SdkRoutine_693860(a1, v100_.v100, v98_.v98),
+    SdkRoutine_693860(a1, f_.s_.v100_.v100, f_.v98_.v98),
         v10 = COERCE_AS(__typeof__(v10),
                         PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
         v21 = COERCE_AS(__typeof__(v21),
@@ -5231,47 +5247,47 @@ LABEL_82:
     v26 = 1;
   }
 LABEL_127:
-  SdkHr_662d30(v148_.v148),
+  SdkHr_662d30(f_.s_.v148_.v148),
       v10 = COERCE_AS(__typeof__(v10),
                       PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
       v21 = COERCE_AS(__typeof__(v21),
                       PSEUDO_REGISTER(unsigned long long, "x3", "=r"));
-  SdkHr_662d30(v142_.v142),
+  SdkHr_662d30(f_.s_.v142_.v142),
       v10 = COERCE_AS(__typeof__(v10),
                       PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
       v21 = COERCE_AS(__typeof__(v21),
                       PSEUDO_REGISTER(unsigned long long, "x3", "=r"));
-  SdkHr_662d30(v136_.v136),
+  SdkHr_662d30(f_.s_.v136_.v136),
       v10 = COERCE_AS(__typeof__(v10),
                       PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
       v21 = COERCE_AS(__typeof__(v21),
                       PSEUDO_REGISTER(unsigned long long, "x3", "=r"));
-  SdkHr_662d30(v130_.v130),
+  SdkHr_662d30(f_.s_.v130_.v130),
       v10 = COERCE_AS(__typeof__(v10),
                       PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
       v21 = COERCE_AS(__typeof__(v21),
                       PSEUDO_REGISTER(unsigned long long, "x3", "=r"));
-  SdkHr_662d30(v124_.v124),
+  SdkHr_662d30(f_.s_.v124_.v124),
       v10 = COERCE_AS(__typeof__(v10),
                       PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
       v21 = COERCE_AS(__typeof__(v21),
                       PSEUDO_REGISTER(unsigned long long, "x3", "=r"));
-  SdkHr_662d30(v118_.v118),
+  SdkHr_662d30(f_.s_.v118_.v118),
       v10 = COERCE_AS(__typeof__(v10),
                       PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
       v21 = COERCE_AS(__typeof__(v21),
                       PSEUDO_REGISTER(unsigned long long, "x3", "=r"));
-  SdkHr_662d30(v112_.v112),
+  SdkHr_662d30(f_.s_.v112_.v112),
       v10 = COERCE_AS(__typeof__(v10),
                       PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
       v21 = COERCE_AS(__typeof__(v21),
                       PSEUDO_REGISTER(unsigned long long, "x3", "=r"));
-  SdkHr_662d30(v106_.v106),
+  SdkHr_662d30(f_.s_.v106_.v106),
       v10 = COERCE_AS(__typeof__(v10),
                       PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
       v21 = COERCE_AS(__typeof__(v21),
                       PSEUDO_REGISTER(unsigned long long, "x3", "=r"));
-  SdkHr_662d30(v100_.v100),
+  SdkHr_662d30(f_.s_.v100_.v100),
       v10 = COERCE_AS(__typeof__(v10),
                       PSEUDO_REGISTER(unsigned long long, "x4", "=r")),
       v21 = COERCE_AS(__typeof__(v21),

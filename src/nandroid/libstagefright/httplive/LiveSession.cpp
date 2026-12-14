@@ -892,6 +892,12 @@ void LiveSession::onMessageReceived(const sp<AMessage> &msg) {
                         switchUp ?
                             (kUnderflowMarkMs * 1000LL + 1000000LL)
                             : 0;
+                    int32_t preferredBandwidthSwitch = 0;
+                    msg->findInt32("preferredBandwidthSwitch",
+                            &preferredBandwidthSwitch);
+                    if (preferredBandwidthSwitch == 1) {
+                        delayUs = 0;
+                    }
                     bool needResumeUntil = false;
                     sp<AMessage> stopParams = msg;
                     if (checkSwitchProgress(stopParams, delayUs, &needResumeUntil)) {

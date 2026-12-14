@@ -499,7 +499,7 @@ float cosf(float);
 
 float sinf(float);
 
-float sqrtf(float);
+float sqrtf_plt(float);
 
 void nn_detail_UnexpectedDefaultImpl();
 
@@ -4788,6 +4788,13 @@ void GameHr_32c380(__int64 a1, __int64 a2, double a3, double a4, double a5,
   float v212;
   float v213;
 
+  v9 = PSEUDO_REGISTER(float, "s8", "=w");
+  v10 = PSEUDO_REGISTER(float, "s9", "=w");
+  v11 = PSEUDO_REGISTER(float, "s11", "=w");
+  v12 = PSEUDO_REGISTER(float, "s15", "=w");
+  v203 = 0.0f;
+  v206 = a9;
+  v208 = 0.0f;
   v13 = *(unsigned int*)(a1 + 936);
   if ((unsigned int)v13 >= 2) {
     v14 = *(_QWORD*)(a1 + 928);
@@ -4947,7 +4954,7 @@ void GameHr_32c380(__int64 a1, __int64 a2, double a3, double a4, double a5,
                               (float)(PSEUDO_UNFUSED(v28 * v72))) -
                       (float)(v29 * v21)) -
               (float)(v30 * v20);
-        v35 = sqrtf((float)((float)((float)(PSEUDO_UNFUSED(v32 * v32)) +
+        v35 = sqrtf_plt((float)((float)((float)(PSEUDO_UNFUSED(v32 * v32)) +
                                     (float)(v31 * v31)) +
                             (float)(v33 * v33)) +
                     (float)(v34 * v34));
@@ -5100,7 +5107,7 @@ void GameHr_32c380(__int64 a1, __int64 a2, double a3, double a4, double a5,
           v91 = 0x0.0p+0f;
           v90 = 0x0.0p+0f;
         }
-        v164 = sqrtf(
+        v164 = sqrtf_plt(
             (float)((float)(PSEUDO_UNFUSED(v91 * v91)) + (float)(v93 * v93)) +
             (float)(v90 * v90));
         if (v164 > 0x0.0p+0f) {
@@ -5154,7 +5161,7 @@ void GameHr_32c380(__int64 a1, __int64 a2, double a3, double a4, double a5,
                        (float)(v170 * v166)) -
                (float)(v171 * v165);
         v178 = 0x1.0000000000000p+0f /
-               sqrtf((float)((float)((float)(PSEUDO_UNFUSED(v175 * v175)) +
+               sqrtf_plt((float)((float)((float)(PSEUDO_UNFUSED(v175 * v175)) +
                                      (float)(v174 * v174)) +
                              (float)(v176 * v176)) +
                      (float)(v177 * v177));
@@ -5203,7 +5210,6 @@ void GameHr_32c380(__int64 a1, __int64 a2, double a3, double a4, double a5,
         v40 = v203;
         v41 = v12;
         v50 = -v12;
-        v206 = a9;
         v49 = -v208;
         v45 = -v203;
       }
@@ -5226,7 +5232,7 @@ void GameHr_32c380(__int64 a1, __int64 a2, double a3, double a4, double a5,
                             (float)(v37 * v11)) +
                     (float)(v210 * v41)) +
             (float)(v36 * v40);
-      v56 = sqrtf((float)((float)((float)(PSEUDO_UNFUSED(v53 * v53)) +
+      v56 = sqrtf_plt((float)((float)((float)(PSEUDO_UNFUSED(v53 * v53)) +
                                   (float)(v52 * v52)) +
                           (float)(v54 * v54)) +
                   (float)(v55 * v55));
