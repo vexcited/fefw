@@ -1684,8 +1684,8 @@ __int64 cuda_driver_126320(unsigned __int64 a1, __int64 a2, int a3, _DWORD* a4,
     }
     if (a5 != 0) {
       if (a5 >= 8) {
-        *(_QWORD*)&v25 = 0x100000001LL;
-        *((_QWORD*)&v25 + 1) = 0x100000001LL;
+        *(_QWORD*)&v25 = 0xFFFFFFFEFFFFFFFELL;
+        *((_QWORD*)&v25 + 1) = 0xFFFFFFFEFFFFFFFELL;
         v24 = a5 & 0xFFFFFFFFFFFFFFF8LL;
         v26 = a4 + 4;
         v27 = a5 & 0xFFFFFFFFFFFFFFF8LL;
@@ -4769,6 +4769,7 @@ long double cuda_driver_1a51a0(__int64 a1, __int64 a2, int* a3, __int64 a4)
   } f_;
 
   v4 = a3[18];
+  __asm__ volatile("" ::: "x28");
   f_.v61 = 0;
   *(_OWORD*)f_.v63 = (__typeof__(*(_OWORD*)f_.v63)){0};
   f_.v64 = (__typeof__(f_.v64)){0};
@@ -5014,12 +5015,12 @@ cuda_driver_1a5840(__int64 a1, __int64* a2, __int64 a3)
     _DWORD v55[23];
     __int64 v56;
     _DWORD v57[8];
+    _QWORD v58[8];
   } f_;
-  _QWORD v58[10];
 
   v3 = *a2;
   __builtin_memset(f_.v57, 0, sizeof(f_.v57));
-  __builtin_memset(v58, 0, 64);
+  __builtin_memset(f_.v58, 0, sizeof(f_.v58));
   v7 = CudaDriverRoutine_98340(a1);
   v8 = *(_QWORD*)(a3 + 136);
   v9 = *(_QWORD*)(v7 + 1072);
@@ -5071,7 +5072,7 @@ cuda_driver_1a5840(__int64 a1, __int64* a2, __int64 a3)
   v17 = *(_QWORD*)(a1 + 96);
   DWORD2(f_.v41) = v16;
   v18 = CudaDriverStub_112e30(v17);
-  CudaDriverRoutine_96f20(a1, v11, v18, 0, (__int64)v58, (__int64)f_.v57);
+  CudaDriverRoutine_96f20(a1, v11, v18, 0, (__int64)f_.v58, (__int64)f_.v57);
   v19 = *(unsigned int**)(a1 + 64);
   if (v19[944] != 0) {
     v20 = 1587;
@@ -5079,7 +5080,7 @@ cuda_driver_1a5840(__int64 a1, __int64* a2, __int64 a3)
     v22 = 0;
     do {
       while (1) {
-        v23 = v58[v22];
+        v23 = f_.v58[v22];
         if (v23 != 0) {
           break;
         }
