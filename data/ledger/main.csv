@@ -19062,7 +19062,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 6c46e0,200,verified,src/game/unit/unit_job.cpp,_ZNK4game4Unit13Unknown6c46e0ERKh
 6c47b0,1428,verified,src/game/unnamed/b004_3.c,GameHr_6c47b0
 6c4d60,1096,verified,src/game/unplaced.c,game_6c4d60
-6c51e0,3632,verified,src/game/unplaced.c,game_6c51e0
+6c51e0,5900,verified,src/game/unplaced.c,game_6c51e0
 6c6da0,268,verified,src/game/unnamed/b004_2.c,GameHr_6c6da0
 6c6ec0,3440,verified,src/game/unplaced.c,game_6c6ec0
 6c7cb0,592,verified,src/game/unnamed/e001_1.c,GameHr_6c7cb0
@@ -36852,7 +36852,7 @@ c00c50,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"st
 c00c60,88,verified,src/game/templates/smart_pointer.cpp,_ZNSt3__110shared_ptrIN4game11UnrecoveredILj5EEEED2B8nn210108Ev
 c00cc0,288,verified,src/wld/grass_loader.c,wld_GrassLoader_GrassLoader
 c00de0,340,verified,src/game/unnamed/b010_0.c,GameHr_c00de0
-c00fc0,6208,verified,src/wld/unplaced_8.c,wld_c00fc0
+c00fc0,7220,verified,src/wld/unplaced_8.c,wld_c00fc0
 c032b0,300,verified,src/game/templates/vector.cpp,_ZNSt3__16vectorINS_10shared_ptrIN4game11UnrecoveredILj0EEEEENS_9allocatorIS5_EEE9push_backB8nn210108EOS5_
 c03400,3964,verified,src/wld/unplaced_4.c,wld_c03400
 c04760,1120,verified,src/wld/grass_module.c,GrassModule_Destructor
@@ -47451,9 +47451,9 @@ f72a00,1208,verified,src/game/hub/destination.c,Destination_Destructor
 f72f00,80,verified,src/memory/new_delete.cpp,deleting destructor at 0xf72f00
 f72f60,13748,verified,src/memory/unplaced_19.c,memory_f72f60
 f77560,2380,verified,src/game/hub/unplaced_2.c,game_hub_f77560
-f77fc0,4788,verified,src/game/hub/unplaced_2.c,game_hub_f77fc0
+f77fc0,5316,verified,src/game/hub/unplaced_2.c,game_hub_f77fc0
 f79e00,2164,verified,src/game/hub/unplaced_2.c,game_hub_f79e00
-f7a7a0,3004,verified,src/game/hub/unplaced_2.c,game_hub_f7a7a0
+f7a7a0,3364,verified,src/game/hub/unplaced_2.c,game_hub_f7a7a0
 f7bb20,204,verified,src/game/unnamed/b013_2.c,GameHr_f7bb20
 f7bbf0,72,verified,src/game/unnamed/b013_2.c,GameHr_f7bbf0
 f7bc40,432,verified,src/game/unnamed/e005_3.c,GameHr_f7bc40
@@ -85479,7 +85479,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1912e70,260,verified,src/cspine/spine_model.c,SpineModel_1912e70
 1912fc0,532,verified,src/cspine/spine_model.c,SpineModel_1912fc0
 19131f0,204,verified,src/game/unnamed/b026_0.c,GameHr_19131f0
-19132c0,8240,verified,src/game/unplaced_17.c,game_19132c0
+19132c0,10932,verified,src/game/unplaced_17.c,game_19132c0
 19160e0,596,verified,src/cspine/spine_model.c,SpineModel_19160e0
 1916360,336,verified,src/game/unnamed/b026_0.c,GameHr_1916360
 19164c0,336,verified,src/game/unnamed/b026_0.c,GameHr_19164c0
