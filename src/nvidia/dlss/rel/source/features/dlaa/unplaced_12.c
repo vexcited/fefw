@@ -90,7 +90,6 @@ __int64 nvidia_dlss_rel_source_features_dlaa_606b0(__int64 a1, __int64 a2,
   int v82;
   float v83;
   __int64 v85;
-  _BOOL4 v126;
   struct __attribute__((packed)) {
     __int64 v86;
     _QWORD v87[2];
@@ -132,7 +131,7 @@ __int64 nvidia_dlss_rel_source_features_dlaa_606b0(__int64 a1, __int64 a2,
     unsigned __int64 v123;
     int v124;
     int v125;
-    char gap200_[4];
+    _BOOL4 v126;
     int v127;
     int v128;
     int v129;
@@ -363,7 +362,7 @@ __int64 nvidia_dlss_rel_source_features_dlaa_606b0(__int64 a1, __int64 a2,
     g_.v116 = (float)v65 / v46;
     v71 = *(_DWORD*)(a4 + 660);
     v72 = *(_DWORD*)(a4 + 664);
-    v126 = (v70 & 0x80) != 0;
+    g_.v126 = (v70 & 0x80) != 0;
     g_.v129 = *(_DWORD*)(a4 + 592);
     g_.v130 = 0;
     v73 = *(_DWORD*)(a6 + 124);

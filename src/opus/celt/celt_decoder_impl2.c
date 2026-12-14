@@ -29,6 +29,7 @@ __int64 celt_synthesis(__int16** a1, __int64 a2, int** a3, __int64 a4, int a5,
                        int a11, int a12, unsigned int a13);
 __int64 opus_celt_3aa60(__int64, _WORD*, int, int, unsigned int);
 
+__attribute__((no_builtin("memset")))
 __int64 celt_decode_lost(__int64* a1, int a2, int a3)
 {
   __int64 v3;
@@ -551,6 +552,10 @@ __int64 celt_decode_lost(__int64* a1, int a2, int a3)
     __int64 v515;
     __int64 v516;
     __int64 v517;
+  } v419_;
+  struct {
+    /* Match subsdk2.elf 0xae0-byte fixed frame before dynamic allocas. */
+    char frame_pad[16];
     _QWORD v518[2];
     _QWORD v519[2];
     __int64 v520;
@@ -570,12 +575,12 @@ __int64 celt_decode_lost(__int64* a1, int a2, int a3)
     __int64 v533;
     char gap1496_[1324];
     int v534[3];
-  } v419_;
+  } buf_;
   __int64* buf_top;
 
   v3 = *a1;
-  v419_.v519[1] = 0;
-  v419_.v519[0] = 0;
+  buf_.v519[1] = 0;
+  buf_.v519[0] = 0;
   v4 = *((_DWORD*)a1 + 3);
   v5 = (unsigned int)a2;
   v6 = (__int64)a1;
@@ -585,8 +590,8 @@ __int64 celt_decode_lost(__int64* a1, int a2, int a3)
   v419_.v510 = (_DWORD*)v3;
   v10 = *(_QWORD*)(v3 + 24);
   LODWORD(v419_.v515) = a3;
-  v419_.v518[1] = 0;
-  v419_.v518[0] = 0;
+  buf_.v518[1] = 0;
+  buf_.v518[0] = 0;
   LODWORD(v419_.v512) = v4;
   v419_.v516 = (__int64)a1;
   if (v4 <= 1) {
@@ -606,8 +611,8 @@ __int64 celt_decode_lost(__int64* a1, int a2, int a3)
   if (v4 >= 8) {
     v15 = (__int64)a1;
     v16 = 0;
-    v17 = &v419_.v522;
-    v18 = &v419_.v520;
+    v17 = &buf_.v522;
+    v18 = &buf_.v520;
     v19 = 8284 - 4 * v419_.v485;
     v20 = 28 * v13 - 4 * v419_.v485 + 8284;
     v21 = 24 * v13 - 4 * v419_.v485 + 8284;
@@ -645,8 +650,8 @@ __int64 celt_decode_lost(__int64* a1, int a2, int a3)
     v7 = -v16;
   }
   if (v12 != 0) {
-    v29 = &v419_.v518[v7];
-    v30 = &v419_.v519[v7];
+    v29 = &buf_.v518[v7];
+    v30 = &buf_.v519[v7];
     v31 = v6 + 4 * v7 * v13;
     v32 = 8284 - 4 * v419_.v485;
     do {
@@ -670,16 +675,16 @@ __int64 celt_decode_lost(__int64* a1, int a2, int a3)
       v108 = 26214;
     }
     else {
-      v419_.v534[0] = 0;
-      memset_plt(&v419_.v520, 0, 2048);
-      opus_celt_3aa60((__int64)v419_.v519, &v419_.v520, 2048, v419_.v512,
+      buf_.v534[0] = 0;
+      memset_plt(&buf_.v520, 0, 2048);
+      opus_celt_3aa60((__int64)buf_.v519, &buf_.v520, 2048, v419_.v512,
                       *((_DWORD*)a1 + 10));
       v6 = v419_.v516;
-      MovieRoutine_3b720((__int64)&v419_.v533, (__int64)&v419_.v520, 1328, 620,
-                         v419_.v534);
-      v107 = 720 - v419_.v534[0];
+      MovieRoutine_3b720((__int64)&buf_.v533, (__int64)&buf_.v520, 1328, 620,
+                         buf_.v534);
+      v107 = 720 - buf_.v534[0];
       v108 = 0x7FFF;
-      *(_DWORD*)(v419_.v516 + 52) = 720 - v419_.v534[0];
+      *(_DWORD*)(v419_.v516 + 52) = 720 - buf_.v534[0];
     }
     v109 = v419_.v485;
     v110 = v419_.v437;
@@ -718,31 +723,7 @@ __int64 celt_decode_lost(__int64* a1, int a2, int a3)
     v419_.v479 = 2048 - (int)v419_.v489;
     v419_.v480 = v117;
     v419_.v433 = 1024 - v419_.v487 - v419_.v489 + 1024;
-    v419_.v470 = 2047 - v419_.v489;
     v419_.v431 = (char*)buf_top + 2 * v419_.v427 - 2048;
-    v419_.v469 = 2046 - v419_.v489;
-    v419_.v468 = 2045 - v419_.v489;
-    v419_.v467 = 2044 - v419_.v489;
-    v419_.v466 = 2043 - v419_.v489;
-    v419_.v465 = 2042 - v419_.v489;
-    v419_.v464 = 2041 - v419_.v489;
-    v419_.v463 = 2040 - v419_.v489;
-    v419_.v462 = 2039 - v419_.v489;
-    v419_.v461 = 2038 - v419_.v489;
-    v419_.v460 = 2037 - v419_.v489;
-    v419_.v459 = 2036 - v419_.v489;
-    v419_.v458 = 2035 - v419_.v489;
-    v419_.v457 = 2034 - v419_.v489;
-    v419_.v456 = 2033 - v419_.v489;
-    v419_.v455 = 2032 - v419_.v489;
-    v419_.v454 = 2031 - v419_.v489;
-    v419_.v453 = 2030 - v419_.v489;
-    v419_.v452 = 2029 - v419_.v489;
-    v419_.v451 = 2028 - v419_.v489;
-    v419_.v450 = 2027 - v419_.v489;
-    v419_.v449 = 2026 - v419_.v489;
-    v419_.v448 = 2025 - v419_.v489;
-    v419_.v447 = 2024 - v419_.v489;
     v419_.v444 = (unsigned int)((int)v113 >> 1);
     v419_.v445 = -(__int64)((unsigned int)v113 & 0xFFFFFFF8);
     v419_.v426 = 1024 - v419_.v444;
@@ -764,29 +745,6 @@ __int64 celt_decode_lost(__int64* a1, int a2, int a3)
     v123 = 0;
     v419_.v420 = v122;
     v419_.v423 = &v115[v122];
-    v419_.v515 = v419_.v436 + 2;
-    v419_.v514 = v419_.v436 + 4;
-    v419_.v513 = v419_.v436 + 6;
-    v419_.v512 = v419_.v436 + 8;
-    v419_.v511 = v419_.v436 + 10;
-    v419_.v510 = (_DWORD*)(v419_.v436 + 12);
-    v419_.v509 = v419_.v436 + 14;
-    v419_.v508 = v419_.v436 + 16;
-    v419_.v507 = v419_.v436 + 18;
-    v419_.v506 = v419_.v436 + 20;
-    v419_.v505 = v419_.v436 + 22;
-    v419_.v504 = v419_.v436 + 24;
-    v419_.v503 = v419_.v436 + 26;
-    v419_.v502 = v419_.v436 + 28;
-    v419_.v501 = v419_.v436 + 30;
-    v419_.v500 = v419_.v436 + 32;
-    v419_.v499 = v419_.v436 + 34;
-    v419_.v498 = v419_.v436 + 36;
-    v419_.v497 = v419_.v436 + 38;
-    v419_.v495 = v419_.v436 + 42;
-    v419_.v496 = v419_.v436 + 40;
-    v419_.v493 = v419_.v436 + 46;
-    v419_.v494 = v419_.v436 + 44;
     v419_.v486 = v113 & 6;
     v419_.v477 = v419_.v444 & 7;
     v419_.v422 = v419_.v488 & 7;
@@ -796,7 +754,7 @@ __int64 celt_decode_lost(__int64* a1, int a2, int a3)
     v419_.v425 = (__int16*)(v117 + 8);
     while (1) {
       v124 = v419_.v446;
-      v125 = v419_.v519[v123];
+      v125 = buf_.v519[v123];
       v126 = -4192;
       do {
         v127 = (_DWORD*)(v125 + v126);
@@ -816,195 +774,88 @@ __int64 celt_decode_lost(__int64* a1, int a2, int a3)
         v128 = 24 * v123;
       }
       else {
-        v419_.v532 = 0;
-        v419_.v531 = 0;
-        v419_.v530 = 0;
-        v419_.v529 = 0;
-        v419_.v528 = 0;
-        v419_.v527 = 0;
-        v419_.v526 = 0;
-        v419_.v525 = 0;
-        v419_.v524 = 0;
-        v419_.v523 = 0;
-        v419_.v522 = 0;
-        v419_.v521 = 0;
-        v419_.v520 = 0;
-        _celt_autocorr((__int16*)buf_top - 1024, (signed int*)&v419_.v520, v117,
+        buf_.v532 = 0;
+        buf_.v531 = 0;
+        buf_.v530 = 0;
+        buf_.v529 = 0;
+        buf_.v528 = 0;
+        buf_.v527 = 0;
+        buf_.v526 = 0;
+        buf_.v525 = 0;
+        buf_.v524 = 0;
+        buf_.v523 = 0;
+        buf_.v522 = 0;
+        buf_.v521 = 0;
+        buf_.v520 = 0;
+        _celt_autocorr((__int16*)buf_top - 1024, (signed int*)&buf_.v520, v117,
                        v419_.v488, 24, 1024, *((_DWORD*)a1 + 10));
-        LODWORD(v419_.v520) = v419_.v520 + ((int)v419_.v520 >> 13);
-        HIDWORD(v419_.v520) -= SHIDWORD(v419_.v520) >> 14;
-        LODWORD(v419_.v521) = v419_.v521 - ((int)v419_.v521 >> 12);
-        LODWORD(v419_.v523) =
-            v419_.v523 - ((unsigned __int64)(9LL * (int)v419_.v523) >> 12);
-        HIDWORD(v419_.v521) -=
-            (unsigned __int64)(9LL * SHIDWORD(v419_.v521)) >> 14;
-        HIDWORD(v419_.v522) -=
-            (unsigned __int64)(50LL * SHIDWORD(v419_.v522)) >> 15;
-        HIDWORD(v419_.v523) -=
-            (unsigned __int64)(98LL * SHIDWORD(v419_.v523)) >> 15;
-        LODWORD(v419_.v522) = v419_.v522 - ((int)v419_.v522 >> 10);
-        LODWORD(v419_.v526) =
-            v419_.v526 - ((unsigned __int64)(9LL * (int)v419_.v526) >> 10);
-        HIDWORD(v419_.v525) -=
-            (unsigned __int64)(242LL * SHIDWORD(v419_.v525)) >> 15;
-        HIDWORD(v419_.v526) -=
-            (unsigned __int64)(338LL * SHIDWORD(v419_.v526)) >> 15;
-        HIDWORD(v419_.v524) -=
-            (unsigned __int64)(162LL * SHIDWORD(v419_.v524)) >> 15;
-        LODWORD(v419_.v527) =
-            v419_.v527 - ((unsigned __int64)(392LL * (int)v419_.v527) >> 15);
-        LODWORD(v419_.v524) = v419_.v524 - ((int)v419_.v524 >> 8);
-        LODWORD(v419_.v525) =
-            v419_.v525 - ((unsigned __int64)(200LL * (int)v419_.v525) >> 15);
-        HIDWORD(v419_.v528) -=
-            (unsigned __int64)(578LL * SHIDWORD(v419_.v528)) >> 15;
-        LODWORD(v419_.v528) = v419_.v528 - ((int)v419_.v528 >> 6);
-        HIDWORD(v419_.v527) -=
-            (unsigned __int64)(450LL * SHIDWORD(v419_.v527)) >> 15;
-        LODWORD(v419_.v529) =
-            v419_.v529 - ((unsigned __int64)(648LL * (int)v419_.v529) >> 15);
-        HIDWORD(v419_.v529) -=
-            (unsigned __int64)(722LL * SHIDWORD(v419_.v529)) >> 15;
-        LODWORD(v419_.v530) =
-            v419_.v530 - ((unsigned __int64)(800LL * (int)v419_.v530) >> 15);
-        HIDWORD(v419_.v530) -=
-            (unsigned __int64)(882LL * SHIDWORD(v419_.v530)) >> 15;
+        LODWORD(buf_.v520) = buf_.v520 + ((int)buf_.v520 >> 13);
+        HIDWORD(buf_.v520) -= SHIDWORD(buf_.v520) >> 14;
+        LODWORD(buf_.v521) = buf_.v521 - ((int)buf_.v521 >> 12);
+        LODWORD(buf_.v523) =
+            buf_.v523 - ((unsigned __int64)(9LL * (int)buf_.v523) >> 12);
+        HIDWORD(buf_.v521) -=
+            (unsigned __int64)(9LL * SHIDWORD(buf_.v521)) >> 14;
+        HIDWORD(buf_.v522) -=
+            (unsigned __int64)(50LL * SHIDWORD(buf_.v522)) >> 15;
+        HIDWORD(buf_.v523) -=
+            (unsigned __int64)(98LL * SHIDWORD(buf_.v523)) >> 15;
+        LODWORD(buf_.v522) = buf_.v522 - ((int)buf_.v522 >> 10);
+        LODWORD(buf_.v526) =
+            buf_.v526 - ((unsigned __int64)(9LL * (int)buf_.v526) >> 10);
+        HIDWORD(buf_.v525) -=
+            (unsigned __int64)(242LL * SHIDWORD(buf_.v525)) >> 15;
+        HIDWORD(buf_.v526) -=
+            (unsigned __int64)(338LL * SHIDWORD(buf_.v526)) >> 15;
+        HIDWORD(buf_.v524) -=
+            (unsigned __int64)(162LL * SHIDWORD(buf_.v524)) >> 15;
+        LODWORD(buf_.v527) =
+            buf_.v527 - ((unsigned __int64)(392LL * (int)buf_.v527) >> 15);
+        LODWORD(buf_.v524) = buf_.v524 - ((int)buf_.v524 >> 8);
+        LODWORD(buf_.v525) =
+            buf_.v525 - ((unsigned __int64)(200LL * (int)buf_.v525) >> 15);
+        HIDWORD(buf_.v528) -=
+            (unsigned __int64)(578LL * SHIDWORD(buf_.v528)) >> 15;
+        LODWORD(buf_.v528) = buf_.v528 - ((int)buf_.v528 >> 6);
+        HIDWORD(buf_.v527) -=
+            (unsigned __int64)(450LL * SHIDWORD(buf_.v527)) >> 15;
+        LODWORD(buf_.v529) =
+            buf_.v529 - ((unsigned __int64)(648LL * (int)buf_.v529) >> 15);
+        HIDWORD(buf_.v529) -=
+            (unsigned __int64)(722LL * SHIDWORD(buf_.v529)) >> 15;
+        LODWORD(buf_.v530) =
+            buf_.v530 - ((unsigned __int64)(800LL * (int)buf_.v530) >> 15);
+        HIDWORD(buf_.v530) -=
+            (unsigned __int64)(882LL * SHIDWORD(buf_.v530)) >> 15;
         v129 = 3 * v123;
         v130 = (_WORD*)(v121 + 48 * v123);
-        v419_.v532 -= (unsigned __int64)(9LL * v419_.v532) >> 8;
+        buf_.v532 -= (unsigned __int64)(9LL * buf_.v532) >> 8;
         v153 = 48 * v123;
-        HIDWORD(v419_.v531) -=
-            (unsigned __int64)(1058LL * SHIDWORD(v419_.v531)) >> 15;
-        LODWORD(v419_.v531) =
-            v419_.v531 - ((unsigned __int64)(968LL * (int)v419_.v531) >> 15);
+        HIDWORD(buf_.v531) -=
+            (unsigned __int64)(1058LL * SHIDWORD(buf_.v531)) >> 15;
+        LODWORD(buf_.v531) =
+            buf_.v531 - ((unsigned __int64)(968LL * (int)buf_.v531) >> 15);
         v419_.v517 = 8 * v129;
-        MovieRoutine_35700((__int64)v130, (int*)&v419_.v520, 24);
-        v419_.v492 = v130;
-        LOWORD(v131) = *v130;
-        LOWORD(v132) = *(_WORD*)(v419_.v497 + v153);
-        LOWORD(v133) = *(_WORD*)(v419_.v515 + v153);
-        LOWORD(v134) = *(_WORD*)(v419_.v511 + v153);
-        LOWORD(v135) = *(_WORD*)((char*)v419_.v510 + v153);
-        LOWORD(v136) = *(_WORD*)(v419_.v509 + v153);
-        LOWORD(v137) = *(_WORD*)(v419_.v508 + v153);
-        LOWORD(v138) = *(_WORD*)(v419_.v507 + v153);
-        LOWORD(v139) = *(_WORD*)(v419_.v506 + v153);
-        LOWORD(v140) = *(_WORD*)(v419_.v505 + v153);
-        LOWORD(v141) = *(_WORD*)(v419_.v504 + v153);
-        LOWORD(v142) = *(_WORD*)(v419_.v503 + v153);
-        LOWORD(v143) = *(_WORD*)(v419_.v502 + v153);
-        LOWORD(v144) = *(_WORD*)(v419_.v501 + v153);
-        LOWORD(v145) = *(_WORD*)(v419_.v500 + v153);
-        LOWORD(v146) = *(_WORD*)(v419_.v499 + v153);
-        LOWORD(v147) = *(_WORD*)(v419_.v498 + v153);
-        LOWORD(v121) = *(_WORD*)(v419_.v496 + v153);
-        LOWORD(v148) = *(_WORD*)(v419_.v514 + v153);
-        LOWORD(v149) = *(_WORD*)(v419_.v495 + v153);
-        LOWORD(v150) = *(_WORD*)(v419_.v513 + v153);
-        LOWORD(v151) = *(_WORD*)(v419_.v494 + v153);
-        LOWORD(v152) = *(_WORD*)(v419_.v512 + v153);
-        LOWORD(v153) = *(_WORD*)(v419_.v493 + v153);
-        while (1) {
-          if ((v131 & 0x8000u) == 0) {
-            LOWORD(v154) = v131;
+        MovieRoutine_35700((__int64)v130, (int*)&buf_.v520, 24);
+        {
+          static const int kBwExp[24] = {
+              32439, 32114, 31792, 31473, 31157, 30845, 30536, 30230,
+              29927, 29627, 29330, 29036, 28745, 28457, 28172, 27890,
+              27610, 27333, 27059, 26788, 26519, 26253, 25990, 25729};
+          __int16* lpc = (__int16*)v130;
+          while (1) {
+            unsigned int l1_sum = 4096;
+            for (int k = 0; k < 24; ++k) {
+              int c = lpc[k];
+              l1_sum += (unsigned int)(c < 0 ? -c : c);
+            }
+            if (l1_sum < 0xFFFF) {
+              break;
+            }
+            for (int k = 0; k < 24; ++k) {
+              lpc[k] = (unsigned int)(kBwExp[k] * lpc[k]) >> 15;
+            }
           }
-          else {
-            v154 = -(__int16)v131;
-          }
-          v155 = v154 + 4096;
-          v156 = (v133 & 0x8000u) == 0 ? (__int16)v133 : -(__int16)v133;
-          v157 = v156 + v155;
-          v158 = (v148 & 0x8000u) == 0 ? (__int16)v148 : -(__int16)v148;
-          v159 = (v150 & 0x8000u) == 0 ? (__int16)v150 : -(__int16)v150;
-          v160 = v158 + v159;
-          v161 = (v152 & 0x8000u) == 0 ? (__int16)v152 : -(__int16)v152;
-          v162 = v160 + v161;
-          v163 = (v134 & 0x8000u) == 0 ? (__int16)v134 : -(__int16)v134;
-          v164 = v157 + v162 + v163;
-          v165 = (v135 & 0x8000u) == 0 ? (__int16)v135 : -(__int16)v135;
-          v166 = (v136 & 0x8000u) == 0 ? (__int16)v136 : -(__int16)v136;
-          v167 = v165 + v166;
-          v168 = (v137 & 0x8000u) == 0 ? (__int16)v137 : -(__int16)v137;
-          v169 = v167 + v168;
-          v170 = (v138 & 0x8000u) == 0 ? (__int16)v138 : -(__int16)v138;
-          v171 = v169 + v170;
-          v172 = (v139 & 0x8000u) == 0 ? (__int16)v139 : -(__int16)v139;
-          v173 = v164 + v171 + v172;
-          v174 = (v140 & 0x8000u) == 0 ? (__int16)v140 : -(__int16)v140;
-          v175 = (v141 & 0x8000u) == 0 ? (__int16)v141 : -(__int16)v141;
-          v176 = v174 + v175;
-          v177 = (v142 & 0x8000u) == 0 ? (__int16)v142 : -(__int16)v142;
-          v178 = v176 + v177;
-          v179 = (v143 & 0x8000u) == 0 ? (__int16)v143 : -(__int16)v143;
-          v180 = v178 + v179;
-          v181 = (v144 & 0x8000u) == 0 ? (__int16)v144 : -(__int16)v144;
-          v182 = v180 + v181;
-          v183 = (v145 & 0x8000u) == 0 ? (__int16)v145 : -(__int16)v145;
-          v184 = v173 + v182 + v183;
-          v185 = (v146 & 0x8000u) == 0 ? (__int16)v146 : -(__int16)v146;
-          v186 = (v147 & 0x8000u) == 0 ? (__int16)v147 : -(__int16)v147;
-          v187 = v185 + v186;
-          v188 = (v132 & 0x8000u) == 0 ? (__int16)v132 : -(__int16)v132;
-          v189 = v187 + v188;
-          v190 = (v121 & 0x8000u) == 0LL ? (__int16)v121 : -(__int16)v121;
-          v191 = v189 + v190;
-          v192 = (v149 & 0x8000u) == 0 ? (__int16)v149 : -(__int16)v149;
-          v193 = v191 + v192;
-          v194 = (v151 & 0x8000u) == 0 ? (__int16)v151 : -(__int16)v151;
-          v195 = v193 + v194;
-          v196 = (v153 & 0x8000u) == 0LL ? (__int16)v153 : -(__int16)v153;
-          if ((unsigned int)(v184 + v195 + v196) < 0xFFFF) {
-            break;
-          }
-          v133 = (unsigned int)(32114 * (__int16)v133) >> 15;
-          v148 = (unsigned int)(31792 * (__int16)v148) >> 15;
-          v150 = (unsigned int)(31473 * (__int16)v150) >> 15;
-          v197 = 2 * v419_.v517;
-          v152 = (unsigned int)(31157 * (__int16)v152) >> 15;
-          *(_WORD*)(v419_.v515 + v197) = v133;
-          *(_WORD*)(v419_.v514 + v197) = v148;
-          *(_WORD*)(v419_.v513 + v197) = v150;
-          *(_WORD*)(v419_.v512 + v197) = v152;
-          v134 = (unsigned int)(30845 * (__int16)v134) >> 15;
-          *(_WORD*)(v419_.v511 + v197) = v134;
-          v135 = (unsigned int)(30536 * (__int16)v135) >> 15;
-          *(_WORD*)((char*)v419_.v510 + v197) = v135;
-          v136 = (unsigned int)(30230 * (__int16)v136) >> 15;
-          *(_WORD*)(v419_.v509 + v197) = v136;
-          v137 = (unsigned int)(29927 * (__int16)v137) >> 15;
-          *(_WORD*)(v419_.v508 + v197) = v137;
-          v138 = (unsigned int)(29627 * (__int16)v138) >> 15;
-          *(_WORD*)(v419_.v507 + v197) = v138;
-          v139 = (unsigned int)(29330 * (__int16)v139) >> 15;
-          *(_WORD*)(v419_.v506 + v197) = v139;
-          v140 = (unsigned int)(29036 * (__int16)v140) >> 15;
-          *(_WORD*)(v419_.v505 + v197) = v140;
-          v141 = (unsigned int)(28745 * (__int16)v141) >> 15;
-          *(_WORD*)(v419_.v504 + v197) = v141;
-          v142 = (unsigned int)(28457 * (__int16)v142) >> 15;
-          *(_WORD*)(v419_.v503 + v197) = v142;
-          v143 = (unsigned int)(28172 * (__int16)v143) >> 15;
-          *(_WORD*)(v419_.v502 + v197) = v143;
-          v144 = (unsigned int)(27890 * (__int16)v144) >> 15;
-          *(_WORD*)(v419_.v501 + v197) = v144;
-          v145 = (unsigned int)(27610 * (__int16)v145) >> 15;
-          *(_WORD*)(v419_.v500 + v197) = v145;
-          v146 = (unsigned int)(27333 * (__int16)v146) >> 15;
-          *(_WORD*)(v419_.v499 + v197) = v146;
-          v147 = (unsigned int)(27059 * (__int16)v147) >> 15;
-          *(_WORD*)(v419_.v498 + v197) = v147;
-          v132 = (unsigned int)(26788 * (__int16)v132) >> 15;
-          *(_WORD*)(v419_.v497 + v197) = v132;
-          LODWORD(v121) = (unsigned int)(26519 * (__int16)v121) >> 15;
-          *(_WORD*)(v419_.v496 + v197) = v121;
-          v149 = (unsigned int)(26253 * (__int16)v149) >> 15;
-          *(_WORD*)(v419_.v495 + v197) = v149;
-          v151 = (unsigned int)(25990 * (__int16)v151) >> 15;
-          *(_WORD*)(v419_.v494 + v197) = v151;
-          LODWORD(v153) = (unsigned int)(25729 * (__int16)v153) >> 15;
-          *(_WORD*)(v419_.v493 + v197) = v153;
-          v131 = (unsigned int)(32439 * (__int16)v131) >> 15;
-          *v419_.v492 = v131;
         }
         v6 = v419_.v516;
         v121 = v419_.v436;
@@ -1176,68 +1027,17 @@ __int64 celt_decode_lost(__int64* a1, int a2, int a3)
         goto LABEL_278;
       }
     LABEL_271:
-      if ((unsigned int)v222 >= 8) {
-        v228 = 1;
-        v227 = 1;
-        v247 = 0;
-        do {
-          v248 = v223 + v247;
-          v249 = v223 + v247 + 1025;
-          v250 = *((__int16*)v116 + v223 + (int)v247 + 1024);
-          v251 = *((__int16*)v116 + v223 + (int)v247 + 1026);
-          v252 = (unsigned int)(v250 * v250) >> (v225 & 31);
-          v253 = v226 + v247;
-          v247 += 8;
-          v254 = v252 + v227;
-          v255 = *((__int16*)v116 + v249);
-          v256 = *((__int16*)v116 + v253 + 1025);
-          v257 = *((__int16*)v116 + v253 + 1024);
-          v258 = ((unsigned int)(v251 * v251) >> (v225 & 31)) +
-                 ((unsigned int)(v255 * v255) >> (v225 & 31));
-          v259 = *((__int16*)v116 + v253 + 1026);
-          v260 = v258 + v254;
-          v261 = *((__int16*)v116 + v253 + 1027);
-          v262 = *((__int16*)v116 + v248 + 1028);
-          v263 = ((unsigned int)(v259 * v259) >> (v225 & 31)) +
-                 ((unsigned int)(v256 * v256) >> (v225 & 31));
-          v264 = *((__int16*)v116 + v248 + 1027);
-          v265 = v263 + ((unsigned int)(v257 * v257) >> (v225 & 31)) + v228;
-          v266 = ((unsigned int)(v262 * v262) >> (v225 & 31)) +
-                 ((unsigned int)(v264 * v264) >> (v225 & 31));
-          v267 = *((__int16*)v116 + v253 + 1028);
-          v268 = *((__int16*)v116 + v248 + 1029);
-          v269 = ((unsigned int)(v268 * v268) >> (v225 & 31)) + v266;
-          v270 = *((__int16*)v116 + v253 + 1029);
-          v271 = v269 + v260;
-          v272 = *((__int16*)v116 + v248 + 1030);
-          v273 = *((__int16*)v116 + v248 + 1031);
-          v274 = ((unsigned int)(v270 * v270) >> (v225 & 31)) +
-                 ((unsigned int)(v267 * v267) >> (v225 & 31)) +
-                 ((unsigned int)(v261 * v261) >> (v225 & 31));
-          v275 = *((__int16*)v116 + v253 + 1030);
-          v276 = *((__int16*)v116 + v253 + 1031);
-          v227 = ((unsigned int)(v273 * v273) >> (v225 & 31)) +
-                 ((unsigned int)(v272 * v272) >> (v225 & 31)) + v271;
-          v228 = ((unsigned int)(v276 * v276) >> (v225 & 31)) +
-                 ((unsigned int)(v275 * v275) >> (v225 & 31)) + v274 + v265;
-        } while (v224 != v247);
-      }
-      else {
-        LODWORD(v247) = 0;
-        v228 = 1;
-        v227 = 1;
-      }
-      if (v419_.v477 != 0) {
-        v277 = v419_.v427 + v247;
-        v278 = v419_.v426 + v247;
-        v279 = v419_.v477;
-        do {
-          v280 = *((__int16*)v116 + v278++);
-          --v279;
-          v227 += (unsigned int)(v280 * v280) >> (v225 & 31);
-          v281 = *((__int16*)v116 + v277++);
-          v228 += (unsigned int)(v281 * v281) >> (v225 & 31);
-        } while (v279 != 0);
+      v227 = 1;
+      v228 = 1;
+      {
+        unsigned int n = (unsigned int)v222 & 0x7FFFFFFFu;
+        int sh = v225 & 31;
+        for (unsigned int idx = 0; idx < n; ++idx) {
+          int a = *((__int16*)v116 + (int)(v419_.v426 + idx));
+          int b = *((__int16*)v116 + (int)(v419_.v427 + idx));
+          v227 += (unsigned int)(a * a) >> sh;
+          v228 += (unsigned int)(b * b) >> sh;
+        }
       }
     LABEL_278:
       if (v227 >= v228) {
@@ -1257,162 +1057,39 @@ __int64 celt_decode_lost(__int64* a1, int a2, int a3)
         v285 = v419_.v434;
         v286 = v284;
         v287 = v419_.v487;
-        v288 = 0;
         v289 = 0;
         v290 = 0;
         v291 = v419_.v433;
         v292 = (unsigned int)(v286 * v419_.v435) >> 15;
-        if ((unsigned int)v202 >= 4) {
-          v293 = v419_.v424;
-          v294 = (unsigned int*)(v125 + 4 * v419_.v479 + 12);
-          do {
-            v288 -= 4;
-            if (v289 < v287) {
-              v295 = 0;
-            }
-            else {
-              LOWORD(v292) = (unsigned int)(v286 * (__int16)v292) >> 15;
-              v295 = v287;
-            }
-            v296 = v289 - v295;
-            *(v294 - 3) =
-                ((*((__int16*)v116 + v296 + v285) * (__int16)v292) >> 3) &
-                0xFFFFF000;
-            v297 = v291 + v296;
-            v298 = v296 + 1;
-            v299 = *(_DWORD*)(v125 + 4LL * v297);
-            if (v298 < v287) {
-              v300 = 0;
-            }
-            else {
-              LOWORD(v292) = (unsigned int)(v286 * (__int16)v292) >> 15;
-              v300 = v287;
-            }
-            v301 = v298 - v300;
-            v302 = v290 + ((unsigned int)(((16 * v299 + 0x8000) >> 16) *
-                                          ((16 * v299 + 0x8000) >> 16)) >>
-                           10);
-            *(v294 - 2) =
-                ((*((__int16*)v116 + v301 + v285) * (__int16)v292) >> 3) &
-                0xFFFFF000;
-            v303 = v291 + v301;
-            v304 = v301 + 1;
-            v305 = *(_DWORD*)(v125 + 4LL * v303);
-            if (v304 < v287) {
-              v306 = 0;
-            }
-            else {
-              LOWORD(v292) = (unsigned int)(v286 * (__int16)v292) >> 15;
-              v306 = v287;
-            }
-            v307 = v304 - v306;
-            v308 = v302 + ((unsigned int)(((16 * v305 + 0x8000) >> 16) *
-                                          ((16 * v305 + 0x8000) >> 16)) >>
-                           10);
-            v309 = *((__int16*)v116 + v307 + v285) * (__int16)v292;
-            v310 = v307 + 1;
-            v311 = v291 + v307;
-            v312 = v309 >> 3;
-            if (v310 < v287) {
-              v313 = 0;
-            }
-            else {
-              LOWORD(v292) = (unsigned int)(v286 * (__int16)v292) >> 15;
-              v313 = v287;
-            }
-            v314 = v310 - v313;
-            *(v294 - 1) = v312 & 0xFFFFF000;
-            v315 = (16 * *(_DWORD*)(v125 + 4LL * v311) + 0x8000) >> 16;
-            v316 = v308 + ((unsigned int)(v315 * v315) >> 10);
-            *v294 = ((*((__int16*)v116 + v314 + v285) * (__int16)v292) >> 3) &
-                    0xFFFFF000;
-            v294 += 4;
-            v317 = (16 * *(_DWORD*)(v125 + 4LL * (v291 + v314)) + 0x8000) >> 16;
-            v290 = v316 + ((unsigned int)(v317 * v317) >> 10);
-            v289 = v314 + 1;
-          } while (v293 != v288);
-          v288 = -v288;
-        }
         v318 = (__int16*)v200;
-        if (v419_.v478 != 0) {
-          v319 = (unsigned int*)(v125 + v419_.v484 + 4 * v288);
-          v320 = v419_.v478;
-          do {
-            if (v289 < v287) {
-              v321 = 0;
-            }
-            else {
+        {
+          unsigned int* dst = (unsigned int*)(v125 + v419_.v484);
+          unsigned int n = (unsigned int)v202 & 0x7FFFFFFFu;
+          for (unsigned int idx = 0; idx < n; ++idx) {
+            if (v289 >= v287) {
               LOWORD(v292) = (unsigned int)(v286 * (__int16)v292) >> 15;
-              v321 = v287;
+              v289 -= v287;
             }
-            --v320;
-            v322 = v289 - v321;
-            *v319++ = ((*((__int16*)v116 + v322 + v285) * (__int16)v292) >> 3) &
-                      0xFFFFF000;
-            v323 = v291 + v322;
-            v289 = v322 + 1;
-            v324 = (16 * *(_DWORD*)(v125 + 4LL * v323) + 0x8000) >> 16;
-            v290 += (unsigned int)(v324 * v324) >> 10;
-          } while (v320 != 0);
+            dst[idx] =
+                ((*((__int16*)v116 + v289 + v285) * (__int16)v292) >> 3) &
+                0xFFFFF000;
+            int s = (16 * *(_DWORD*)(v125 + 4LL * (v291 + v289)) + 0x8000) >>
+                    16;
+            v290 += (unsigned int)(s * s) >> 10;
+            ++v289;
+          }
         }
       }
-      v419_.v525 = 0;
-      v419_.v524 = 0;
-      v419_.v523 = 0;
-      v419_.v522 = 0;
-      v419_.v521 = 0;
-      v419_.v520 = 0;
-      LOWORD(v419_.v520) =
-          (unsigned int)(*(_DWORD*)(v125 + 4LL * v419_.v470) + 2048) >> 12;
-      WORD1(v419_.v520) =
-          (unsigned int)(*(_DWORD*)(v125 + 4LL * v419_.v469) + 2048) >> 12;
-      WORD2(v419_.v520) =
-          (unsigned int)(*(_DWORD*)(v125 + 4LL * v419_.v468) + 2048) >> 12;
-      HIWORD(v419_.v520) =
-          (unsigned int)(*(_DWORD*)(v125 + 4LL * v419_.v467) + 2048) >> 12;
-      LOWORD(v419_.v521) =
-          (unsigned int)(*(_DWORD*)(v125 + 4LL * v419_.v466) + 2048) >> 12;
-      WORD1(v419_.v521) =
-          (unsigned int)(*(_DWORD*)(v125 + 4LL * v419_.v465) + 2048) >> 12;
-      WORD2(v419_.v521) =
-          (unsigned int)(*(_DWORD*)(v125 + 4LL * v419_.v464) + 2048) >> 12;
-      HIWORD(v419_.v521) =
-          (unsigned int)(*(_DWORD*)(v125 + 4LL * v419_.v463) + 2048) >> 12;
-      LOWORD(v419_.v522) =
-          (unsigned int)(*(_DWORD*)(v125 + 4LL * v419_.v462) + 2048) >> 12;
-      WORD1(v419_.v522) =
-          (unsigned int)(*(_DWORD*)(v125 + 4LL * v419_.v461) + 2048) >> 12;
-      WORD2(v419_.v522) =
-          (unsigned int)(*(_DWORD*)(v125 + 4LL * v419_.v460) + 2048) >> 12;
-      HIWORD(v419_.v522) =
-          (unsigned int)(*(_DWORD*)(v125 + 4LL * v419_.v459) + 2048) >> 12;
-      LOWORD(v419_.v523) =
-          (unsigned int)(*(_DWORD*)(v125 + 4LL * v419_.v458) + 2048) >> 12;
-      WORD1(v419_.v523) =
-          (unsigned int)(*(_DWORD*)(v125 + 4LL * v419_.v457) + 2048) >> 12;
-      WORD2(v419_.v523) =
-          (unsigned int)(*(_DWORD*)(v125 + 4LL * v419_.v456) + 2048) >> 12;
-      HIWORD(v419_.v523) =
-          (unsigned int)(*(_DWORD*)(v125 + 4LL * v419_.v455) + 2048) >> 12;
-      LOWORD(v419_.v524) =
-          (unsigned int)(*(_DWORD*)(v125 + 4LL * v419_.v454) + 2048) >> 12;
-      WORD1(v419_.v524) =
-          (unsigned int)(*(_DWORD*)(v125 + 4LL * v419_.v453) + 2048) >> 12;
-      WORD2(v419_.v524) =
-          (unsigned int)(*(_DWORD*)(v125 + 4LL * v419_.v452) + 2048) >> 12;
-      HIWORD(v419_.v524) =
-          (unsigned int)(*(_DWORD*)(v125 + 4LL * v419_.v451) + 2048) >> 12;
-      LOWORD(v419_.v525) =
-          (unsigned int)(*(_DWORD*)(v125 + 4LL * v419_.v450) + 2048) >> 12;
-      WORD1(v419_.v525) =
-          (unsigned int)(*(_DWORD*)(v125 + 4LL * v419_.v449) + 2048) >> 12;
-      WORD2(v419_.v525) =
-          (unsigned int)(*(_DWORD*)(v125 + 4LL * v419_.v448) + 2048) >> 12;
-      HIWORD(v419_.v525) =
-          (unsigned int)(*(_DWORD*)(v125 + 4LL * v419_.v447) + 2048) >> 12;
+      {
+        __int16* lpc_mem = (__int16*)&buf_.v520;
+        for (int k = 0; k < 24; ++k) {
+          int idx = 2047 - k - (int)v419_.v489;
+          lpc_mem[k] = (unsigned int)(*(_DWORD*)(v125 + 4LL * idx) + 2048) >> 12;
+        }
+      }
       MovieRoutine_362a0(v125 + 0x2000 + 4 * v419_.v476, v318,
                          v125 + 0x2000 + 4 * v419_.v476, v202, 24,
-                         (__int64)&v419_.v520);
+                         (__int64)&buf_.v520);
       if ((unsigned int)v202 < 1) {
         if (v290 == 0) {
           goto LABEL_384;
@@ -1423,101 +1100,17 @@ __int64 celt_decode_lost(__int64* a1, int a2, int a3)
           v358 = frac_div32((v290 >> 1) + 1, v327 + 1);
           v359 = celt_sqrt(v358);
           v360 = v419_.v480;
-          v361 = v419_.v421;
-          if ((unsigned int)v419_.v488 < 1) {
-            goto LABEL_381;
-          }
-          v362 = v359 ^ 0x7FFF;
-          if ((unsigned int)v119 >= 8) {
-            v369 = v419_.v425;
-            v370 = 0;
-            v371 = (int*)(v125 + v419_.v419);
-            do {
-              v372 = *(v371 - 6);
-              v370 -= 8;
-              *(v371 - 7) =
-                  (unsigned __int64)((__int16)(((unsigned int)(v362 *
-                                                               *(v369 - 4)) >>
-                                                15) ^
-                                               0x7FFF) *
-                                     (__int64)*(v371 - 7)) >>
-                  15;
-              v373 = (__int16)(((unsigned int)(v362 * *(v369 - 3)) >> 15) ^
-                               0x7FFF) *
-                     (__int64)v372;
-              v374 = *(v371 - 5);
-              v375 = *(v371 - 4);
-              *(v371 - 6) = v373 >> 15;
-              *(v371 - 5) =
-                  (unsigned __int64)((__int16)(((unsigned int)(v362 *
-                                                               *(v369 - 2)) >>
-                                                15) ^
-                                               0x7FFF) *
-                                     (__int64)v374) >>
-                  15;
-              v376 =
-                  (unsigned __int64)((__int16)(((unsigned int)(v362 *
-                                                               *(v369 - 1)) >>
-                                                15) ^
-                                               0x7FFF) *
-                                     (__int64)v375) >>
-                  15;
-              v377 = *(v371 - 3);
-              v378 = *(v371 - 2);
-              *(v371 - 4) = v376;
-              v379 = (__int16)(((unsigned int)(v362 * *v369) >> 15) ^ 0x7FFF) *
-                     (__int64)v377;
-              v380 = *(v371 - 1);
-              *(v371 - 3) = v379 >> 15;
-              *(v371 - 2) =
-                  (unsigned __int64)((__int16)(((unsigned int)(v362 *
-                                                               v369[1]) >>
-                                                15) ^
-                                               0x7FFF) *
-                                     (__int64)v378) >>
-                  15;
-              v381 =
-                  (__int16)(((unsigned int)(v362 * v369[2]) >> 15) ^ 0x7FFF) *
-                  (__int64)v380;
-              v382 = *v371;
-              *(v371 - 1) = v381 >> 15;
-              LODWORD(v381) = v369[3];
-              v369 += 8;
-              *v371 =
-                  (unsigned __int64)((__int16)(((unsigned int)(v362 * v381) >>
-                                                15) ^
-                                               0x7FFF) *
-                                     (__int64)v382) >>
-                  15;
-              v371 += 8;
-            } while (v361 != v370);
-            v363 = -v370;
-            if (v419_.v422 != 0) {
-              goto LABEL_379;
+          if ((unsigned int)v419_.v488 >= 1) {
+            v362 = v359 ^ 0x7FFF;
+            int* dst = (int*)(v125 + v419_.v484);
+            __int16* win = (__int16*)v360;
+            unsigned int nw = (unsigned int)v419_.v488 & 0x7FFFFFFFu;
+            for (unsigned int idx = 0; idx < nw; ++idx) {
+              __int16 g =
+                  (__int16)(((unsigned int)(v362 * win[idx]) >> 15) ^ 0x7FFF);
+              dst[idx] = (unsigned __int64)(g * (__int64)dst[idx]) >> 15;
             }
           }
-          else {
-            v363 = 0;
-            if (v419_.v422 == 0) {
-              goto LABEL_381;
-            }
-          LABEL_379:
-            v383 = v419_.v422;
-            v384 = (int*)(v125 + v419_.v484 + 4 * v363);
-            v385 = (__int16*)(v360 + 2 * v363);
-            do {
-              v386 = *v385++;
-              --v383;
-              *v384 =
-                  (unsigned __int64)((__int16)(((unsigned int)(v362 * v386) >>
-                                                15) ^
-                                               0x7FFF) *
-                                     (__int64)*v384) >>
-                  15;
-              ++v384;
-            } while (v383 != 0);
-          }
-        LABEL_381:
           if ((unsigned int)v419_.v489 >= 1) {
             v387 = v119;
             v388 = v125 + 4 * v419_.v479;
@@ -1529,180 +1122,33 @@ __int64 celt_decode_lost(__int64* a1, int a2, int a3)
               ++v387;
             } while (v387 < v202);
           }
-          goto LABEL_384;
         }
         goto LABEL_384;
       }
-      v325 = 0;
-      if ((unsigned int)v202 < 8) {
-        v326 = v419_.v432;
-        if (v419_.v491 == 0) {
-          goto LABEL_353;
-        }
-      LABEL_347:
-        v337 = (int*)(v125 + v419_.v484 + 4 * v325);
-        for (j = v419_.v491; j != 0; --j) {
-          v339 = *v337;
-          if (*v337 <= -300000000) {
-            v339 = -300000000;
+      {
+        int* dst = (int*)(v125 + v419_.v484);
+        unsigned int n = (unsigned int)v202 & 0x7FFFFFFFu;
+        for (unsigned int idx = 0; idx < n; ++idx) {
+          int val = dst[idx];
+          if (val <= -300000000) {
+            val = -300000000;
           }
-          if (v339 >= 300000000) {
-            v339 = 300000000;
+          if (val >= 300000000) {
+            val = 300000000;
           }
-          *v337++ = v339;
+          dst[idx] = val;
         }
-        goto LABEL_353;
-      }
-      v326 = v419_.v432;
-      v328 = (int*)(v125 + 4 * v419_.v479 + 28);
-      do {
-        v329 = *(v328 - 7);
-        v330 = *(v328 - 6);
-        v325 -= 8;
-        if (v329 <= -300000000) {
-          v329 = -300000000;
-        }
-        if (v329 >= 300000000) {
-          v329 = 300000000;
-        }
-        if (v330 <= -300000000) {
-          v330 = -300000000;
-        }
-        if (v330 >= 300000000) {
-          v330 = 300000000;
-        }
-        *(v328 - 7) = v329;
-        *(v328 - 6) = v330;
-        v331 = *(v328 - 5);
-        v332 = *(v328 - 4);
-        if (v331 <= -300000000) {
-          v331 = -300000000;
-        }
-        if (v331 >= 300000000) {
-          v331 = 300000000;
-        }
-        if (v332 <= -300000000) {
-          v332 = -300000000;
-        }
-        if (v332 >= 300000000) {
-          v332 = 300000000;
-        }
-        *(v328 - 5) = v331;
-        *(v328 - 4) = v332;
-        v333 = *(v328 - 3);
-        v334 = *(v328 - 2);
-        if (v333 <= -300000000) {
-          v333 = -300000000;
-        }
-        if (v333 >= 300000000) {
-          v333 = 300000000;
-        }
-        if (v334 <= -300000000) {
-          v334 = -300000000;
-        }
-        if (v334 >= 300000000) {
-          v334 = 300000000;
-        }
-        *(v328 - 3) = v333;
-        *(v328 - 2) = v334;
-        v335 = *(v328 - 1);
-        v336 = *v328;
-        if (v335 <= -300000000) {
-          v335 = -300000000;
-        }
-        if (v335 >= 300000000) {
-          v335 = 300000000;
-        }
-        if (v336 <= -300000000) {
-          v336 = -300000000;
-        }
-        if (v336 >= 300000000) {
-          v336 = 300000000;
-        }
-        *(v328 - 1) = v335;
-        *v328 = v336;
-        v328 += 8;
-      } while (v326 != v325);
-      v325 = -v325;
-      if (v419_.v491 != 0) {
-        goto LABEL_347;
-      }
-    LABEL_353:
-      if ((unsigned int)v202 < 8) {
-        v340 = 0;
         v327 = 0;
-        if (v419_.v491 == 0) {
-          goto LABEL_361;
+        for (unsigned int idx = 0; idx < n; ++idx) {
+          int s = (16 * dst[idx] + 0x8000) >> 16;
+          v327 += (unsigned int)(s * s) >> 10;
         }
-      LABEL_359:
-        v355 = (int*)(v125 + v419_.v484 + 4 * v340);
-        for (k = v419_.v491; k != 0; --k) {
-          v357 = *v355++;
-          v327 += (unsigned int)(((16 * v357 + 0x8000) >> 16) *
-                                 ((16 * v357 + 0x8000) >> 16)) >>
-                  10;
+        if (v290 > v327 >> 2) {
+          goto LABEL_362;
         }
-        goto LABEL_361;
-      }
-      v341 = 0;
-      v327 = 0;
-      v342 = (int*)(v125 + 4 * v419_.v479 + 28);
-      do {
-        v341 -= 8;
-        v343 = (16 * *(v342 - 7) + 0x8000) >> 16;
-        v344 = v327 + ((unsigned int)(v343 * v343) >> 10);
-        v345 = (16 * *(v342 - 6) + 0x8000) >> 16;
-        v346 = v344 + ((unsigned int)(v345 * v345) >> 10);
-        v347 = (16 * *(v342 - 5) + 0x8000) >> 16;
-        v348 = v346 + ((unsigned int)(v347 * v347) >> 10);
-        v349 = (16 * *(v342 - 4) + 0x8000) >> 16;
-        v350 = v348 + ((unsigned int)(v349 * v349) >> 10);
-        v351 = (16 * *(v342 - 3) + 0x8000) >> 16;
-        v352 = v350 + ((unsigned int)(v351 * v351) >> 10) +
-               ((unsigned int)(((16 * *(v342 - 2) + 0x8000) >> 16) *
-                               ((16 * *(v342 - 2) + 0x8000) >> 16)) >>
-                10);
-        v353 = (16 * *(v342 - 1) + 0x8000) >> 16;
-        v354 = *v342;
-        v342 += 8;
-        v327 = v352 + ((unsigned int)(v353 * v353) >> 10) +
-               ((unsigned int)(((16 * v354 + 0x8000) >> 16) *
-                               ((16 * v354 + 0x8000) >> 16)) >>
-                10);
-      } while (v326 != v341);
-      v340 = -v341;
-      if (v419_.v491 != 0) {
-        goto LABEL_359;
-      }
-    LABEL_361:
-      if (v290 > v327 >> 2) {
-        goto LABEL_362;
-      }
-      if ((unsigned int)v202 < 8) {
-        v364 = 0;
-        if (v419_.v491 == 0) {
-          goto LABEL_384;
+        for (unsigned int idx = 0; idx < n; ++idx) {
+          dst[idx] = 0;
         }
-      LABEL_373:
-        v367 = (_DWORD*)(v125 + v419_.v484 + 4 * v364);
-        for (m = v419_.v491; m != 0; --m) {
-          *v367++ = 0;
-        }
-        goto LABEL_384;
-      }
-      v365 = 0;
-      v366 = v125 + 4 * v419_.v479 + 28;
-      do {
-        *(_QWORD*)(v366 - 28) = 0;
-        *(_QWORD*)(v366 - 20) = 0;
-        v365 -= 8;
-        *(_QWORD*)(v366 - 12) = 0;
-        *(_QWORD*)(v366 - 4) = 0;
-        v366 += 32;
-      } while (v326 != v365);
-      v364 = -v365;
-      if (v419_.v491 != 0) {
-        goto LABEL_373;
       }
     LABEL_384:
       v389 = *(_DWORD*)(v6 + 64);
@@ -1960,7 +1406,7 @@ __int64 celt_decode_lost(__int64* a1, int a2, int a3)
     v13 = (unsigned int)v13;
   }
   v419_.v509 = v13;
-  v41 = 2LL * (int)v419_.v512 * (int)v5;
+  v41 = 2LL * (int)((int)v419_.v512 * (int)v5);
   v419_.v517 = (__int64)__builtin_alloca((v41 + 15) & 0xFFFFFFFFFFFFFFF0LL);
   memset_plt(v419_.v517, 0, v41);
   v419_.v511 = v36;
@@ -1972,9 +1418,9 @@ __int64 celt_decode_lost(__int64* a1, int a2, int a3)
   }
   if ((int)v36 < (int)v37) {
     v43 = 0;
-    v44 = 4LL * v34;
+    v44 = 4LL * (int)v34;
     v45 = ((_BYTE)v37 - (_BYTE)v419_.v511) & 7;
-    v46 = 12LL * (_DWORD)v419_.v513;
+    v46 = 6LL * (int)(2 * (int)v419_.v513);
     v47 = v44 + 2 * v419_.v511 + 2LL * (int)v39 + v6 + 92;
     v48 = v37 - (v419_.v511 + v45);
     v49 = v419_.v511 - v37;
@@ -1987,7 +1433,7 @@ __int64 celt_decode_lost(__int64* a1, int a2, int a3)
         v54 = v45;
         v55 = (__int16*)v47;
         do {
-          v56 = v55[(unsigned __int64)v46 / 2];
+          v56 = *(__int16*)((char*)v55 + v46);
           if (v42 + *v55 > v56) {
             LOWORD(v56) = v42 + *v55;
           }
@@ -2111,7 +1557,7 @@ __int64 celt_decode_lost(__int64* a1, int a2, int a3)
     v99 = v419_.v485;
     v101 = 0;
     v102 = -(__int64)((unsigned int)v419_.v482 & 0xFFFFFFF8);
-    v103 = &v419_.v522;
+    v103 = &buf_.v522;
     do {
       memmove_plt(*(v103 - 4), *(v103 - 4) + 4 * v99, v97);
       memmove_plt(*(v103 - 3), *(v103 - 3) + 4 * v99, v97);
@@ -2134,7 +1580,7 @@ __int64 celt_decode_lost(__int64* a1, int a2, int a3)
   v100 = 0;
   if ((v419_.v482 & 7) != 0) {
   LABEL_70:
-    v104 = &v419_.v519[v100];
+    v104 = &buf_.v519[v100];
     do {
       v105 = *v104++;
       memmove_plt(v105, v105 + 4 * v99, v97);
@@ -2143,7 +1589,7 @@ __int64 celt_decode_lost(__int64* a1, int a2, int a3)
   }
 LABEL_72:
   result =
-      celt_synthesis_alt1(v419_.v510, v419_.v517, v419_.v518, v95, v419_.v511,
+      celt_synthesis_alt1(v419_.v510, v419_.v517, buf_.v518, v95, v419_.v511,
                           v419_.v509, v419_.v512, v419_.v512, 0, v419_.v515,
                           *(_DWORD*)(v6 + 20), 0, *(_DWORD*)(v6 + 40));
 LABEL_73:
@@ -2302,7 +1748,8 @@ __int64 celt_synthesis(__int16** a1, __int64 a2, int** a3, __int64 a4, int a5,
   v20 = *((_DWORD*)a1 + 10);
   v21 = 4LL * (int)(v20 << a10);
   v22 = (int)(v20 << a10);
-  v23 = (int*)__builtin_alloca((v21 + 15) & 0xFFFFFFFFFFFFFFF0LL);
+  /* Match subsdk2.elf 0x80-byte fixed frame before dynamic alloca. */
+  v23 = (int*)__builtin_alloca(((v21 + 15) & 0xFFFFFFFFFFFFFFF0LL) + 16);
   v25 = v21;
   v26 = *((_DWORD*)a1 + 8);
   if (a9 != 0) {

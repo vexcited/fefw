@@ -340,25 +340,19 @@ void SuperStripeSystem_5d0320(float a1, __int64 a2, __int64 a3, __int64 a4,
   int8x16_t v108;
   float v109;
   int v110;
+  __int64 v111;
+  float32x4_t v112;
   struct {
-    char gap0_[8];
-    __int64 v111;
-    float32x4_t v112;
     float32x4_t v113;
     float32x4_t v114;
-    __int64 v115;
-    float v116;
-    float v117;
-    float v118;
-    float v119;
-    char gap88_[16];
-    int v120;
-    int v121;
-  } f_;
+    float uv_table[2][3];
+  } locals;
+  int v120;
+  int v121;
 
   v6 = *(_DWORD*)(a4 + 112);
   v7 = v6 - 2;
-  f_.v121 = v6;
+  v121 = v6;
   if (v6 <= 2) {
     *(_DWORD*)(a4 + 120) = 0;
     return;
@@ -366,10 +360,10 @@ void SuperStripeSystem_5d0320(float a1, __int64 a2, __int64 a3, __int64 a4,
   v8 = 0x0.0p+0f;
   v11 = *(_QWORD*)(*(_QWORD*)(a4 + 88) + 88LL);
   if (*(_DWORD*)(a6 + 88) == 1) {
-    v12 = (f_.v121 - 1) & 3;
+    v12 = (v121 - 1) & 3;
     if (v7 >= 3) {
       v13 = 0x0.0p+0f;
-      v15 = (f_.v121 - 1) & 0xFFFFFFFC;
+      v15 = (v121 - 1) & 0xFFFFFFFC;
       v14 = *(_QWORD*)(*(_QWORD*)(a4 + 88) + 88LL);
       do {
         v16 = *(float32x4_t**)(v14 + 88);
@@ -476,7 +470,7 @@ void SuperStripeSystem_5d0320(float a1, __int64 a2, __int64 a3, __int64 a4,
   if (v40 == 0) {
     v37 = 0x1.0000000000000p+0f;
   }
-  v42 = (unsigned int)(f_.v121 + v38 * (f_.v121 - 1));
+  v42 = (unsigned int)(v121 + v38 * (v121 - 1));
   if (v41 != 0) {
     v43 = v37 * *(float*)(a5 + 112);
   }
@@ -496,10 +490,10 @@ void SuperStripeSystem_5d0320(float a1, __int64 a2, __int64 a3, __int64 a4,
       v48 = v47;
     }
     v50 = a1 + v46;
-    f_.v114 = (__typeof__(f_.v114)){0};
-    f_.v113 = (__typeof__(f_.v113)){0};
+    locals.v114 = (__typeof__(locals.v114)){0};
+    locals.v113 = (__typeof__(locals.v113)){0};
     v51 = (float)(unsigned int)(v42 - 1);
-    SuperStripeSystem_5d0cd0_alt2(&f_.v114, &f_.v113, v11, v47, f_.v121,
+    SuperStripeSystem_5d0cd0_alt2(&locals.v114, &locals.v113, v11, v47, v121,
                                   (float)(PSEUDO_UNFUSED(v44 * 0x0.0p+0f)) -
                                       (float)v47);
     v52 = *(_DWORD*)(a6 + 88);
@@ -514,40 +508,39 @@ void SuperStripeSystem_5d0320(float a1, __int64 a2, __int64 a3, __int64 a4,
       v56 = *(float*)(v45 + 140);
       v57 = *(_DWORD*)(a6 + 12);
       v58 = *(_DWORD*)(a6 + 16);
-      f_.v115 = 0;
-      f_.v116 = 0x0.0p+0f;
-      v53 = f_.v114;
-      v59 = 12LL * v57;
-      v60 = (char*)&f_.v115 + 12LL * v58 + 4;
-      f_.v117 = v56 * 0x1.99999a0000000p-4f;
-      f_.v118 = v56 * 0x1.99999a0000000p-4f;
-      f_.v119 = v56 * 0x1.99999a0000000p-4f;
+      locals.uv_table[0][0] = 0x0.0p+0f;
+      locals.uv_table[0][1] = 0x0.0p+0f;
+      locals.uv_table[0][2] = 0x0.0p+0f;
+      v53 = locals.v114;
+      locals.uv_table[1][0] = v56 * 0x1.99999a0000000p-4f;
+      locals.uv_table[1][1] = v56 * 0x1.99999a0000000p-4f;
+      locals.uv_table[1][2] = v56 * 0x1.99999a0000000p-4f;
     }
     else {
       a4 = v45;
-      v59 = 12LL * *(int*)(a6 + 12);
+      v57 = *(_DWORD*)(a6 + 12);
+      v58 = *(_DWORD*)(a6 + 16);
       v61 = (float)(v50 + 0x0.0p+0f) /
             (float)((int)*(float*)(a6 + 24) - 1 +
                     ((int)*(float*)(a6 + 24) - 1) * v38);
-      v60 = (char*)&f_.v115 + 12LL * *(int*)(a6 + 16) + 4;
-      *(float*)&f_.v115 = 0x0.0p+0f / v51;
-      *((float*)&f_.v115 + 1) = 0x0.0p+0f / v51;
+      locals.uv_table[0][0] = 0x0.0p+0f / v51;
+      locals.uv_table[0][1] = 0x0.0p+0f / v51;
       if (v61 > 0x1.0000000000000p+0f) {
         v61 = 0x1.0000000000000p+0f;
       }
-      f_.v116 = 0x0.0p+0f / v51;
-      f_.v117 = v61;
-      f_.v118 = v61;
-      f_.v119 = v61;
+      locals.uv_table[0][2] = 0x0.0p+0f / v51;
+      locals.uv_table[1][0] = v61;
+      locals.uv_table[1][1] = v61;
+      locals.uv_table[1][2] = v61;
     }
-    LODWORD(v54) = *(_DWORD*)((char*)&f_.v115 + v59);
-    HIDWORD(v54) = *(_DWORD*)v60;
-    v55 = *((_DWORD*)&f_.v115 + 3LL * *(int*)(a6 + 20) + 2);
+    LODWORD(v54) = *(_DWORD*)&locals.uv_table[v57][0];
+    HIDWORD(v54) = *(_DWORD*)&locals.uv_table[v58][1];
+    v55 = *(_DWORD*)&locals.uv_table[*(int*)(a6 + 20)][2];
   LABEL_28:
-    v63 = f_.v113;
-    v62 = f_.v114;
+    v63 = locals.v113;
+    v62 = locals.v114;
     v64 = *(float*)(v11 + 80);
-    *(_QWORD*)a3 = LANES128(f_.v114).n128_u64[0];
+    *(_QWORD*)a3 = LANES128(locals.v114).n128_u64[0];
     *(_DWORD*)(a3 + 8) = LANES128(v62).n128_u32[2];
     *(_QWORD*)(a3 + 80) = LANES128(v62).n128_u64[0];
     *(_QWORD*)(a3 + 16) = LANES128(v63).n128_u64[0];
@@ -571,13 +564,9 @@ void SuperStripeSystem_5d0320(float a1, __int64 a2, __int64 a3, __int64 a4,
     *(_DWORD*)(a3 + 136) = v55;
     v49 = 2;
     if ((_DWORD)v42 != 1) {
-      v67 = v38 + 1;
-      v68 = (_DWORD*)(a3 + 296);
+      char* out = (char*)a3 + 160;
       v69 = 1;
-      f_.v112 = v53;
-      f_.v111 = a4;
-      f_.v120 = v67;
-      v70 = 2;
+      v112 = v53;
       do {
         v88 = (float)(unsigned int)v69;
         v89 = v44 * (float)(unsigned int)v69;
@@ -586,21 +575,14 @@ void SuperStripeSystem_5d0320(float a1, __int64 a2, __int64 a3, __int64 a4,
           v11 = *(_QWORD*)(v11 + 88);
           v48 = v90;
         }
-        f_.v114 = (__typeof__(f_.v114)){0};
-        f_.v113 = (__typeof__(f_.v113)){0};
-        SuperStripeSystem_5d0cd0_alt2(&f_.v114, &f_.v113, v11, v90, f_.v121,
-                                      v89 - (float)v90);
+        locals.v114 = (__typeof__(locals.v114)){0};
+        locals.v113 = (__typeof__(locals.v113)){0};
+        SuperStripeSystem_5d0cd0_alt2(&locals.v114, &locals.v113, v11, v90,
+                                      *(_DWORD*)(a4 + 112), v89 - (float)v90);
         v91 = *(_DWORD*)(a6 + 88);
         if (v91 == 1) {
-          if (v70 <= 2) {
-            v71 = 2;
-          }
-          else {
-            v71 = v70;
-          }
-          v72 = a3 + 80LL * v71;
-          v73 = vsubq_f32(f_.v114, f_.v112);
-          f_.v112 = f_.v114;
+          v73 = vsubq_f32(locals.v114, v112);
+          v112 = locals.v114;
           v74 = vmulq_f32(v73, v73);
           LANES128(v74).n128_u64[0] =
               LANES64_OF(
@@ -609,87 +591,81 @@ void SuperStripeSystem_5d0320(float a1, __int64 a2, __int64 a3, __int64 a4,
                                LANES128_OF(vextq_s8(v74, v74, 8u)).n128_u64[0]),
                            COERCE_AS(float32x2_t, LANES128(v74).n128_u64[0])))
                   .n64_u64[0];
-          v75 = *(float*)(v72 - 112);
-          v76 = *(float*)(v72 - 108);
+          v75 = *(float*)(out - 112);
+          v76 = *(float*)(out - 108);
           LANES128(v74).n128_f32[0] =
               LANES64_OF(
                   vsqrt_f32(vpadd_f32(
                       COERCE_AS(float32x2_t, LANES128(v74).n128_u64[0]),
                       COERCE_AS(float32x2_t, LANES128(v74).n128_u64[0]))))
                   .n64_f32[0];
-          *(float*)&f_.v115 = v75 + (float)(LANES128(v74).n128_f32[0] * v8);
-          *((float*)&f_.v115 + 1) =
-              v76 + (float)(LANES128(v74).n128_f32[0] * v8);
-          v77 = *(float*)(v72 - 104);
-          v78 = 12LL * *(int*)(a6 + 12);
-          v79 = (char*)&f_.v115 + 12LL * *(int*)(a6 + 16);
-          f_.v116 = v77 + (float)(LANES128(v74).n128_f32[0] * v8);
-          f_.v117 =
+          locals.uv_table[0][0] = v75 + (float)(LANES128(v74).n128_f32[0] * v8);
+          locals.uv_table[0][1] = v76 + (float)(LANES128(v74).n128_f32[0] * v8);
+          v77 = *(float*)(out - 104);
+          locals.uv_table[0][2] = v77 + (float)(LANES128(v74).n128_f32[0] * v8);
+          locals.uv_table[1][0] =
               v75 - (float)(0x1.99999a0000000p-4f * LANES128(v74).n128_f32[0]);
-          f_.v118 =
+          locals.uv_table[1][1] =
               v76 - (float)(0x1.99999a0000000p-4f * LANES128(v74).n128_f32[0]);
-          f_.v119 =
+          locals.uv_table[1][2] =
               v77 - (float)(0x1.99999a0000000p-4f * LANES128(v74).n128_f32[0]);
-          LODWORD(v80) = *(_DWORD*)((char*)&f_.v115 + v78);
-          HIDWORD(v80) = *((_DWORD*)v79 + 1);
-          v81 = *((_DWORD*)&f_.v115 + 3LL * *(int*)(a6 + 20) + 2);
+          LODWORD(v80) = *(_DWORD*)&locals.uv_table[*(int*)(a6 + 12)][0];
+          HIDWORD(v80) = *(_DWORD*)&locals.uv_table[*(int*)(a6 + 16)][1];
+          v81 = *(_DWORD*)&locals.uv_table[*(int*)(a6 + 20)][2];
         }
         else if (v91 != 0) {
           v81 = 0;
           v80 = 0;
         }
         else {
-          v92 = (float)(((int)*(float*)(a6 + 24) - 1) * f_.v120);
+          v92 = (float)(((int)*(float*)(a6 + 24) - 1) *
+                        (int)(*(_DWORD*)(a6 + 40) + 1));
           v93 = *(_DWORD*)(a6 + 12);
           v94 = *(_DWORD*)(a6 + 16);
-          *(float*)&f_.v115 = v88 / v51;
-          *((float*)&f_.v115 + 1) = v88 / v51;
+          locals.uv_table[0][0] = v88 / v51;
+          locals.uv_table[0][1] = v88 / v51;
           v95 = (float)(v50 + v88) / v92;
-          v96 = 12LL * v93;
-          v97 = (_DWORD*)&f_.v115 + 3LL * v94 + 1;
           if (v95 > 0x1.0000000000000p+0f) {
             v95 = 0x1.0000000000000p+0f;
           }
-          f_.v116 = v88 / v51;
-          f_.v117 = v95;
-          f_.v118 = v95;
-          f_.v119 = v95;
-          LODWORD(v80) = *(_DWORD*)((char*)&f_.v115 + v96);
-          HIDWORD(v80) = *v97;
-          v81 = *((_DWORD*)&f_.v115 + 3LL * *(int*)(a6 + 20) + 2);
+          locals.uv_table[0][2] = v88 / v51;
+          locals.uv_table[1][0] = v95;
+          locals.uv_table[1][1] = v95;
+          locals.uv_table[1][2] = v95;
+          LODWORD(v80) = *(_DWORD*)&locals.uv_table[v93][0];
+          HIDWORD(v80) = *(_DWORD*)&locals.uv_table[v94][1];
+          v81 = *(_DWORD*)&locals.uv_table[*(int*)(a6 + 20)][2];
         }
-        v83 = f_.v113;
-        v82 = f_.v114;
+        v83 = locals.v113;
+        v82 = locals.v114;
         v84 = *(float*)(v11 + 80);
         ++v69;
-        v70 += 2;
-        *((_QWORD*)v68 - 17) = LANES128(f_.v114).n128_u64[0];
-        *(v68 - 32) = LANES128(v82).n128_u32[2];
-        *((_QWORD*)v68 - 7) = LANES128(v82).n128_u64[0];
-        *((_QWORD*)v68 - 15) = LANES128(v83).n128_u64[0];
-        *((_QWORD*)v68 - 5) = LANES128(v83).n128_u64[0];
-        *(v68 - 12) = LANES128(v82).n128_u32[2];
-        *(v68 - 28) = LANES128(v83).n128_u32[2];
-        *(v68 - 8) = LANES128(v83).n128_u32[2];
-        *((float*)v68 - 31) = v43 * v84;
-        *((float*)v68 - 11) = -(float)(v43 * v84);
+        *(_QWORD*)(out + 0) = LANES128(locals.v114).n128_u64[0];
+        *(_DWORD*)(out + 8) = LANES128(v82).n128_u32[2];
+        *(_QWORD*)(out + 80) = LANES128(v82).n128_u64[0];
+        *(_QWORD*)(out + 16) = LANES128(v83).n128_u64[0];
+        *(_QWORD*)(out + 96) = LANES128(v83).n128_u64[0];
+        *(_DWORD*)(out + 88) = LANES128(v82).n128_u32[2];
+        *(_DWORD*)(out + 24) = LANES128(v83).n128_u32[2];
+        *(_DWORD*)(out + 104) = LANES128(v83).n128_u32[2];
+        *(float*)(out + 12) = v43 * v84;
+        *(float*)(out + 92) = -(float)(v43 * v84);
         v85 = *(_OWORD*)(v11 + 48);
-        *((_QWORD*)v68 - 13) = v85;
-        *(v68 - 24) = DWORD2(v85);
+        *(_QWORD*)(out + 32) = v85;
+        *(_DWORD*)(out + 40) = DWORD2(v85);
         v86 = *(_OWORD*)(v11 + 48);
-        *((_QWORD*)v68 - 11) = v80;
-        *((_QWORD*)v68 - 1) = v80;
-        *v68 = v81;
-        *((float*)v68 - 27) = v88;
-        *((float*)v68 - 7) = v88;
-        *((_QWORD*)v68 - 3) = v86;
-        *(v68 - 4) = DWORD2(v86);
-        v87 = v68 - 20;
-        v68 += 40;
-        *v87 = v81;
+        *(_QWORD*)(out + 48) = v80;
+        *(_QWORD*)(out + 128) = v80;
+        *(_DWORD*)(out + 136) = v81;
+        *(float*)(out + 28) = v88;
+        *(float*)(out + 108) = v88;
+        *(_QWORD*)(out + 112) = v86;
+        *(_DWORD*)(out + 120) = DWORD2(v86);
+        *(_DWORD*)(out + 56) = v81;
+        out += 160;
       } while (v42 != v69);
-      a4 = f_.v111;
       v49 = 2 * v42;
+      a3 = (__int64)(out - 160LL * (unsigned int)v42);
     }
     goto LABEL_44;
   }
@@ -832,11 +808,13 @@ void SuperStripeSystem_5d0a40(__int64 a1, __int64 a2)
         }
         v12 = v9 + 80LL * (int)((unsigned int)v17 * (unsigned int)v16);
         v7 = COERCE_LONG_DOUBLE((unsigned __int128)(unsigned int)COERCE_AS(
-            unsigned int, (float)((float)(*(_DWORD*)(v15 + 116) - v18))));
+            unsigned int, (float)(int)(*(_DWORD*)(v15 + 116) - v18)));
         v13 = *(_DWORD*)(v5 + 40);
         if (v13 != 0) {
           SuperStripeSystem_5d0320(*(float*)&v7 * (float)(v13 + 1), v6, v12,
                                    v15, a2, v5);
+          v6 = COERCE_AS(__typeof__(v6),
+                         PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
           v10 = v15;
           v8 = v30;
           if (v3 == 0) {
@@ -845,6 +823,8 @@ void SuperStripeSystem_5d0a40(__int64 a1, __int64 a2)
         }
         else {
           v7 = SuperStripeSystem_5cfd20(v7, v6, v12, v15, a2, v5);
+          v6 = COERCE_AS(__typeof__(v6),
+                         PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
           v10 = v15;
           v8 = v30;
           if (v3 == 0) {
@@ -865,6 +845,8 @@ void SuperStripeSystem_5d0a40(__int64 a1, __int64 a2)
       *(_QWORD*)(a2 + 2096) -=
           (112LL * (unsigned int)v29 + 255) & 0xFFFFFFFF00LL;
       *(__n128*)&v7 = GameHr_5c02d0(v27, 1);
+      v6 = COERCE_AS(__typeof__(v6),
+                     PSEUDO_REGISTER(unsigned long long, "x0", "=r"));
       *(_QWORD*)(v15 + 80) = 0;
       *(_BYTE*)(v15 + 144) = 0;
       --*(_DWORD*)(v28 + 44);
