@@ -48601,7 +48601,7 @@ fc42a0,312,verified,src/game/unnamed/b014_3.c,GameHr_fc42a0
 fc43e0,220,verified,src/game/unnamed/b014_2.c,GameHr_fc43e0
 fc44c0,20,verified,src/game/game_trivial_wrappers.cpp,_Z15GameStub_fc44c0m
 fc44e0,176,verified,src/game/unnamed/r005_0.c,GameHr_fc44e0
-fc45a0,1232,verified,src/game/unplaced_4.c,game_fc45a0
+fc45a0,1756,verified,src/game/unplaced_4.c,game_fc45a0
 fc5000,8,verified,src/game/game_trivial.cpp,_Z15GameStub_fc5000m
 fc5020,332,verified,src/game/unnamed/b014_0.c,GameHr_fc5020
 fc5180,1032,verified,src/game/character/ik_skirt.c,IKSkirt_fc5180
@@ -49114,7 +49114,7 @@ ff3080,460,verified,src/game/hub/global_hash_util.c,game_hub_GlobalHashUtil_Find
 ff3260,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::hub::GlobalHashUtil::FindFacilityList()::$_0, void (std::__1::shared_ptr<game::hub::AreaEvent> const&)>::target(std::type_info const&)"
 ff3280,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::hub::GlobalHashUtil::FindFacilityList()::$_0, void (std::__1::shared_ptr<game::hub::AreaEvent> const&)>::target_type()"
 ff32a0,276,verified,src/game/unnamed/b014_1.c,GameHr_ff32a0
-ff33e0,5756,verified,src/game/unplaced_4.c,game_ff33e0
+ff33e0,7340,verified,src/game/unplaced_4.c,game_ff33e0
 ff5600,400,verified,src/game/unnamed/e005_5.c,GameHr_ff5600
 ff57a0,916,verified,src/game/unplaced_49.c,game_ff57a0
 ff5c20,220,verified,src/game/unplaced_4.c,game_ff5c20
@@ -66729,7 +66729,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 152c590,4,verified,src/game/game_trivial.cpp,_Z16GameStub_152c590v
 152c5a0,1268,verified,src/game/gmap/unplaced_2.c,game_gmap_152c5a0
 152cb00,232,verified,src/game/gmap/unplaced_2.c,game_gmap_152cb00
-152cc00,748,verified,src/game/gmap/unplaced_2.c,game_gmap_152cc00
+152cc00,1924,verified,src/game/gmap/unplaced_2.c,game_gmap_152cc00
 152d420,124,verified,src/game/unnamed/b020_0.c,GameHr_152d420
 152d4a0,624,verified,src/game/unnamed/b020_0.c,GameHr_152d4a0
 152d740,364,verified,src/game/proc/unread_proc_singletons.cpp,_ZN4game21ProcJumpableSingletonINS_4gmap12_GLOBAL__N_119ProcGmapDisposTroopENS2_5LabelEE9ApplyJumpEv
@@ -66948,7 +66948,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1544020,4,verified,src/game/game_trivial.cpp,_Z16GameStub_1544020v
 1544040,456,verified,src/game/gmap/gmap_arg_manager.c,GmapArgManager_Destructor
 1544220,80,verified,src/memory/new_delete.cpp,deleting destructor at 0x1544220
-1544280,428,verified,src/game/gmap/unplaced_2.c,game_gmap_1544280
+1544280,1024,verified,src/game/gmap/unplaced_2.c,game_gmap_1544280
 15446c0,768,verified,src/game/unnamed/b020_0.c,GameHr_15446c0
 1544c00,820,verified,src/game/unnamed/b020_0.c,GameHr_1544c00
 1545000,260,verified,src/game/unnamed/b020_0.c,GameHr_1545000
