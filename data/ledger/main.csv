@@ -8979,6 +8979,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 29f1d0,96,verified,src/game/unnamed/b001_3.c,GameHr_29f1d0
 29f230,60,verified,src/game/unnamed/b001_3.c,GameHr_29f230
 29f280,136,verified,src/nn/atk/detail/unplaced.c,nn_atk_detail_29f280
+29f320,204,verified,src/nn/atk/detail/unplaced.c,nn_atk_detail_29f320
 29f420,276,verified,src/game/unnamed/b001_4.c,GameHr_29f420
 29f560,168,verified,src/game/unnamed/b001_4.c,GameHr_29f560
 29f610,76,verified,src/game/unnamed/b001_3.c,GameHr_29f610
@@ -9366,6 +9367,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 2ae3d0,4,verified,src/game/game_trivial.cpp,_Z15GameStub_2ae3d0v
 2ae3e0,480,verified,src/game/unnamed/b002_0.c,GameHr_2ae3e0
 2ae5e0,428,verified,src/game/unnamed/b002_0.c,GameHr_2ae5e0
+2ae7a0,168,verified,src/nn/atk/unplaced.c,nn_atk_2ae7a0
 2ae880,252,verified,src/game/unnamed/b002_0.c,GameHr_2ae880
 2ae9a0,152,verified,src/game/unnamed/b002_0.c,GameHr_2ae9a0
 2aea40,48,verified,src/game/unnamed/b002_0.c,GameHr_2aea40
@@ -16753,8 +16755,10 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 5c6100,756,verified,src/nn/vfx/resource.c,Resource_5c6100
 5c6410,48,verified,src/memory/new_delete.cpp,deleting destructor at 0x5c6410
 5c6440,392,verified,src/game/unnamed/b003_2.c,GameHr_5c6440
+5c65e0,1056,verified,src/nn/vfx/resource.c,Resource_5c65e0
 5c6a40,588,verified,src/game/unnamed/b003_2.c,GameHr_5c6a40
 5c6cc0,52,verified,src/game/unnamed/b003_2.c,GameHr_5c6cc0
+5c6e20,380,verified,src/nn/vfx/detail/calculate_allocated_size_heap.c,CalculateAllocatedSizeHeap_5c6e20
 5c6fb0,76,verified,src/nn/vfx/detail/calculate_allocated_size_heap.c,CalculateAllocatedSizeHeap_Unknown2
 5c7000,28,verified,src/nn/vfx/detail/calculate_allocated_size_heap.c,CalculateAllocatedSizeHeap_Unknown3
 5c7020,368,verified,src/nn/vfx/detail/calculate_allocated_size_heap.c,CalculateAllocatedSizeHeap_5c7020
@@ -36481,6 +36485,7 @@ bcb880,44,verified,src/memory/new_delete.cpp,deleting destructor at 0xbcb880
 bcb8b0,8,verified,src/game/game_trivial.cpp,_Z15GameStub_bcb8b0v
 bcb8c0,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
 bcb8e0,244,verified,src/nn/vfx/config.c,Config_fn_bcb8e0
+bcb9e0,320,verified,src/eft/unplaced_2.c,eft_bcb9e0
 bcbb60,644,verified,src/eft/stack.c,eft_Stack_calcEmitter
 bcc040,284,verified,src/eft/stack.c,Stack_bcc040
 bcc1a0,384,verified,src/eft/stack.c,Stack_bcc1a0
