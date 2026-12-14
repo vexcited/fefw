@@ -14344,7 +14344,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 41deb0,40,verified,src/nn/fontll/itype/fs_cff_args.c,fix_arg
 41dee0,344,verified,src/nn/fontll/itype/fs_cff_args_impl.c,getFDindex
 41e040,224,verified,src/nn/fontll/itype/fs_cff_args_impl.c,resetCIDdicts
-41e120,248,disputed,src/nn/fontll/itype/fs_cff_args_impl.c,fs_cff_args_41e120
+41e120,376,verified,src/nn/fontll/itype/fs_cff_args_impl.c,fs_cff_args_41e120
 41e2c0,1124,verified,src/nn/fontll/itype/fs_cff_args_impl.c,fs_cff_args_41e2c0
 41e840,320,verified,src/nn/fontll/itype/fs_cff_args_impl.c,fs_cff_args_41e840
 41e9a0,684,verified,src/nn/fontll/itype/fs_cff_args_impl.c,loadGlyph
@@ -14569,7 +14569,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 43fb70,80,verified,src/nn/fontll/itype/fs_font.c,copy_graymap
 43fbc0,724,verified,src/nn/fontll/itype/unplaced_3.c,get_graymap
 43fec0,1156,verified,src/nn/fontll/itype/unplaced_3.c,get_phased_graymap
-440360,164,disputed,src/nn/fontll/itype/unplaced_3.c,nn_fontll_itype_440360
+440360,164,verified,src/nn/fontll/itype/unplaced_3.c,nn_fontll_itype_440360
 440420,348,verified,src/nn/fontll/itype/fs_kern.c,load_kerning
 4405a0,64,verified,src/nn/fontll/itype/fs_kern.c,delete_kern
 4405e0,540,verified,src/nn/fontll/itype/fs_kern.c,FSS_get_kerning
@@ -14621,7 +14621,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 44d880,688,verified,src/nn/fontll/itype/unplaced_3.c,nn_fontll_itype_44d880
 44dba0,1748,verified,src/nn/fontll/itype/unplaced_7.c,nn_fontll_itype_44dba0
 44e2c0,1732,verified,src/nn/fontll/itype/unplaced_3.c,nn_fontll_itype_44e2c0
-44e9e0,292,disputed,src/nn/fontll/itype/unplaced_3.c,nn_fontll_itype_44e9e0
+44e9e0,292,verified,src/nn/fontll/itype/unplaced_3.c,nn_fontll_itype_44e9e0
 44eb20,300,verified,src/nn/unnamed/h000_0.c,SdkHr_44eb20
 44ec60,52,verified,src/nn/unnamed/h000_0.c,SdkHr_44ec60
 44eca0,540,verified,src/nn/fontll/itype/unplaced_3.c,get_EBLC_partial
@@ -27579,7 +27579,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 6ab9e0,200,verified,src/nn/unnamed/t002_0.c,SdkHr_6ab9e0
 6abac0,228,verified,src/nn/unnamed/t002_0.c,SdkHr_6abac0
 6abbc0,376,verified,src/nn/unnamed/t002_0.c,SdkHr_6abbc0
-6abd60,248,disputed,src/nn/unnamed/t002_0.c,SdkHr_6abd60
+6abd60,1132,verified,src/nn/unnamed/t002_0.c,SdkHr_6abd60
 6ac200,572,verified,src/nn/unplaced_5.c,nn_6ac200
 6ac450,8,verified,src/nn/sdk_trivial.cpp,_Z14SdkStub_6ac450v
 6ac460,276,verified,src/nn/unnamed/t002_0.c,SdkHr_6ac460
@@ -30228,7 +30228,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 701a30,108,verified,src/nerd/gyro_pointing/gyro_pointing.cpp,_ZN4nerd13gyro_pointing12GyroPointing8ResetAllEv
 701aa0,1008,verified,src/nerd/gyro_pointing/unplaced.c,nerd_gyro_pointing_CompareBitwise
 701e90,476,verified,src/math/unplaced_4.c,linear_algebra_701e90
-702080,512,disputed,src/math/unplaced_6.c,math_702080
+702080,512,verified,src/math/unplaced_6.c,math_702080
 7022a0,2188,verified,src/math/unplaced_11.c,math_7022a0
 702b40,1592,verified,src/math/matrix.cpp,_ZN4nerd14linear_algebra17NormalizeDiagonalIfLl27EEENS0_7LMatrixIT_XT0_EXT0_ENS0_11LMatrixType5DenseILb1EEEEES7_
 7035b0,2532,verified,src/math/unplaced_14.c,math_7035b0

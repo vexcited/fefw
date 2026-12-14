@@ -2305,8 +2305,7 @@ __int64 SdkHr_6abd60(__int64 a1)
   __int64 v42;
   char v44;
   unsigned int v45;
-  _BYTE v46[97];
-  _BYTE v47[7];
+  _BYTE v46[2976];
   __int64 v48;
   _DWORD v49[3];
 
@@ -2438,7 +2437,7 @@ __int64 SdkHr_6abd60(__int64 a1)
               break;
             }
             if ((unsigned int)v5 >= 8) {
-              v27 = v47;
+              v27 = &v46[97];
               v26 = 0;
               do {
                 v28 = v9 + (unsigned int)v26;

@@ -12723,7 +12723,7 @@ __int64 nn_fontll_itype_44e9e0(int a1, __int64 a2)
   v3 = *(_QWORD*)(a2 + 56);
   v4 = *(_QWORD*)(a2 + 64);
   v5 = *(unsigned __int16*)(a2 + 80);
-  v6 = *(_DWORD*)(v2 + 4LL * a1);
+  v6 = *(const volatile int*)(v2 + 4LL * a1);
   if (*(_WORD*)(a2 + 80) == 0) {
     return 0;
   }

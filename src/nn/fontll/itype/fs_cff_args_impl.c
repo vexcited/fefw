@@ -137,11 +137,10 @@ __int64 fs_cff_args_41e120(__int64 a1, __int64 a2, __int64 a3, signed int a4,
   int v15;
   int v16;
   __int64 v17;
-  __int16* v18;
+  char* v18;
   unsigned __int8* v19;
   int v20;
   __int64 v21;
-  __int16 v23;
   __int64 v24;
 
   *a5 = 0;
@@ -169,15 +168,11 @@ __int64 fs_cff_args_41e120(__int64 a1, __int64 a2, __int64 a3, signed int a4,
     }
     goto LABEL_11;
   }
-  v17 = 0;
-  v18 = &v23;
-  do {
-    v17 -= 4;
-    v18 += 2;
-  } while (-(__int64)((unsigned __int8)v10 & 0xFC) != v17);
-  v14 = -v17;
-  v16 = bswap32(*(_DWORD*)(v18 - 1));
-  v15 = bswap32(*(_DWORD*)((char*)v18 + v10 - 2));
+  v17 = (unsigned __int8)v10 & 0xFC;
+  v14 = v17;
+  v18 = (char*)&v24 + v17 - 4;
+  v16 = bswap32(*(_DWORD*)v18);
+  v15 = bswap32(*(_DWORD*)(v18 + v10));
   if ((v10 & 3) != 0) {
   LABEL_11:
     v19 = (unsigned __int8*)&v24 + v14;

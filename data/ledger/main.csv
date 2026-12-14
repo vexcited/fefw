@@ -17118,7 +17118,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 5e9320,176,verified,src/nn/g3d/shape_anim_obj.c,ShapeAnimObj_5e9320
 5e93e0,352,verified,src/nn/g3d/camera_anim_obj.c,CameraAnimObj_5e93e0
 5e9560,276,verified,src/nn/g3d/camera_anim_obj.c,CameraAnimObj_5e9560
-5e9680,232,verified,src/nn/g3d/camera_anim_obj.c,CameraAnimObj_5e9680
+5e9680,216,verified,src/nn/g3d/camera_anim_obj.c,CameraAnimObj_5e9680
 5e9780,204,verified,src/nn/g3d/camera_anim_obj.c,CameraAnimObj_5e9780
 5e9860,224,verified,src/nn/g3d/camera_anim_obj.c,CameraAnimObj_5e9860
 5e9950,12,verified,src/game/unnamed/v000_1.c,GameHr_5e9950
