@@ -308,7 +308,8 @@ MovieResult MediaDecoderImpl::GetTrackCount(int* pOutCount) {
   return result;
 }
 
-inline MovieResult MediaDecoderImpl::SelectAudioTrack(int index) {
+[[gnu::always_inline]] inline MovieResult MediaDecoderImpl::SelectAudioTrack(
+  int index) {
   if (!m_TrackProperty.GetSize(&m_AudioMaxInputSize, "max-input-size")) {
     if (m_AudioMaxInputSize < m_AudioMinInputSize) {
       m_AudioMaxInputSize = m_AudioMinInputSize;
@@ -397,7 +398,8 @@ inline MovieResult MediaDecoderImpl::SelectAudioTrack(int index) {
   return MovieResult_Success;
 }
 
-inline MovieResult MediaDecoderImpl::SelectVideoTrack(int index) {
+[[gnu::always_inline]] inline MovieResult MediaDecoderImpl::SelectVideoTrack(
+  int index) {
   if (!m_TrackProperty.GetInt32(&m_Width, "width") ||
       !m_TrackProperty.GetInt32(&m_Height, "height")) {
     return ResultUnsupportedTrack;
