@@ -6654,7 +6654,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 19ec40,76,verified,src/nn/socket/detail/socket_platform.cpp,_ZN2nn6socket6detail18FreeCopiedAddrInfoEPNS0_8AddrInfoE
 19ec90,72,verified,src/nn/socket/detail/socket_platform.cpp,_ZN2nn6socket6detail14CopyToPlatformEP6fd_setPKNS0_5FdSetE
 19ece0,72,verified,src/nn/socket/detail/socket_platform.cpp,_ZN2nn6socket6detail16CopyFromPlatformEPNS0_5FdSetEPK6fd_set
-19ed40,1240,verified,src/nn/socket/detail/socket_ifaddrs.cpp,_ZN2nn6socket6detail10GetIfAddrsEPPNS0_7IfAddrsE
+19ed40,1912,verified,src/nn/socket/detail/socket_ifaddrs.cpp,_ZN2nn6socket6detail10GetIfAddrsEPPNS0_7IfAddrsE
 19f4e0,4,verified,src/nn/socket/detail/socket_api_client.cpp,_ZN2nn6socket6detail11FreeIfAddrsEPNS0_7IfAddrsE
 19f500,1172,verified,src/nn/socket/detail/socket_ifaddrs.cpp,_ZN2nn6socket6detail11GetIfMAddrsEPPNS0_8IfMAddrsE
 19f9a0,4,verified,src/nn/socket/detail/socket_api_client.cpp,_ZN2nn6socket6detail12FreeIfMAddrsEPNS0_8IfMAddrsE
@@ -18885,7 +18885,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 549020,156,disputed,src/libwebm/mkvparser/mkvparser.cc,_ZN9mkvparser8Chapters5ParseEv
 549120,156,disputed,src/libwebm/mkvparser/mkvparser.cc,_ZN9mkvparser4Tags5ParseEv
 549220,72,verified,src/libwebm/mkvparser/mkvparser.cc,_ZN9mkvparser7Segment11LoadClusterERxRl
-549280,1204,verified,src/libwebm/mkvparser/mkvparser_impl.c,mkvparser_Segment_DoLoadCluster
+549280,1716,verified,src/libwebm/mkvparser/mkvparser_impl.c,mkvparser_Segment_DoLoadCluster
 549960,124,verified,src/libwebm/mkvparser/mkvparser_impl.c,mkvparser_Segment_DoLoadClusterUnknownSize
 5499e0,432,verified,src/libwebm/mkvparser/mkvparser.cc,_ZN9mkvparser7Cluster15HasBlockEntriesEPKNS_7SegmentExRxRl
 549fb0,16,verified,src/libwebm/mkvparser/mkvparser.cc,_ZNK9mkvparser7Cluster11GetPositionEv
@@ -18935,7 +18935,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 54e3c0,48,verified,src/libwebm/mkvparser/mkvparser_impl.c,mkvparser_Segment_GetFirst
 54e3f0,40,verified,src/libwebm/mkvparser/mkvparser_impl.c,mkvparser_Segment_GetLast
 54e420,8,verified,src/nn/sdk_trivial.cpp,_Z14SdkStub_54e420m
-54e430,552,verified,src/libwebm/mkvparser/mkvparser_impl.c,mkvparser_Segment_GetNext
+54e430,2096,verified,src/libwebm/mkvparser/mkvparser_impl.c,mkvparser_Segment_GetNext
 54ecc0,704,verified,src/libwebm/mkvparser/mkvparser_impl.c,mkvparser_Segment_ParseNext
 54f000,228,verified,src/libwebm/mkvparser/mkvparser.cc,_ZN9mkvparser7Segment11DoParseNextERPKNS_7ClusterERxRl
 54f900,292,verified,src/libwebm/mkvparser/mkvparser_impl.c,mkvparser_Segment_FindCluster
@@ -19114,7 +19114,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 55c250,300,verified,src/libwebm/mkvparser/mkvparser_impl.c,mkvparser_Cluster_GetFirstTime
 55c380,332,verified,src/libwebm/mkvparser/mkvparser_impl.c,mkvparser_Cluster_GetLastTime
 55c4e0,168,verified,src/libwebm/mkvparser/mkvparser.cc,_ZNK9mkvparser7Cluster7GetLastERPKNS_10BlockEntryE
-55c5a0,752,verified,src/libwebm/mkvparser/mkvparser_impl.c,mkvparser_Cluster_CreateBlockGroup
+55c5a0,1832,verified,src/libwebm/mkvparser/mkvparser_impl.c,mkvparser_Cluster_CreateBlockGroup
 55cd00,196,verified,src/libwebm/mkvparser/mkvparser_impl.c,mkvparser_Cluster_CreateSimpleBlock
 55cdd0,92,verified,src/libwebm/mkvparser/mkvparser.cc,_ZN9mkvparser10BlockGroup5ParseEv
 55ce30,12,verified,src/libwebm/mkvparser/mkvparser.cc,_ZN9mkvparser11SimpleBlock5ParseEv
