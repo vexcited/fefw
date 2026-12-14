@@ -8428,8 +8428,8 @@ unsigned int* CudaDriverHr_247000(__int64 a1, __int64 a2)
       else if (v13 >= v12) {
         goto LABEL_12;
       }
-      v17 = (_DWORD*)(a1 + (unsigned int)v2 +
-                      v16 * *(unsigned __int16*)(a1 + 46));
+      v17 = (_DWORD*)(a1 + (unsigned int)((unsigned int)v2 +
+                                          v16 * *(unsigned __int16*)(a1 + 46)));
       if (v17[1] == 3) {
         v18 = *i;
         if ((unsigned int)v18 < v17[5] &&
@@ -8448,8 +8448,8 @@ unsigned int* CudaDriverHr_247000(__int64 a1, __int64 a2)
   if (v7 == 0xFFFF) {
     v8 = v6[6];
     if (v8 < v3) {
-      v9 =
-          (_DWORD*)(a1 + (unsigned int)v2 + v8 * *(unsigned __int16*)(a1 + 46));
+      v9 = (_DWORD*)(a1 + (unsigned int)((unsigned int)v2 +
+                                         v8 * *(unsigned __int16*)(a1 + 46)));
       if (v9[1] == 3) {
         v10 = v9[5];
         while (1) {
@@ -8472,7 +8472,8 @@ unsigned int* CudaDriverHr_247000(__int64 a1, __int64 a2)
   if (v7 >= v3) {
     return nullptr;
   }
-  v19 = (_DWORD*)(a1 + (unsigned int)v2 + *(unsigned __int16*)(a1 + 46) * v7);
+  v19 = (_DWORD*)(a1 + (unsigned int)((unsigned int)v2 +
+                                      *(unsigned __int16*)(a1 + 46) * v7));
   if (v19[1] != 3) {
     return nullptr;
   }
@@ -8525,7 +8526,8 @@ __int64 CudaDriverHr_2471e0(__int64 a1, unsigned int* a2)
     return 0;
   }
 LABEL_9:
-  v5 = (_DWORD*)(a1 + *(_DWORD*)(a1 + 32) + v3 * *(unsigned __int16*)(a1 + 46));
+  v5 = (_DWORD*)(a1 + (unsigned int)(*(_DWORD*)(a1 + 32) +
+                                     v3 * *(unsigned __int16*)(a1 + 46)));
   if (v5[1] == 3) {
     v6 = *a2;
     if ((unsigned int)v6 < v5[5]) {

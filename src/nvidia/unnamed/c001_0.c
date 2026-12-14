@@ -2500,31 +2500,23 @@ __int64 CudaDriverHr_76490(unsigned int a1, __int64 a2, _QWORD* a3)
   return result;
 }
 
-long double CudaDriverHr_764e0(unsigned int a1, unsigned int a2,
-                               unsigned int a3, __int64 a4)
+void CudaDriverHr_764e0(unsigned int a1, unsigned int a2, unsigned int a3,
+                        __int64 a4)
 {
-  long double result;
-
   if ((unsigned int)CudaDriverRoutine_750a0(a1, a2, a3, a4) == 0) {
     *(_QWORD*)(a4 + 824) = 0;
     *(_OWORD*)(a4 + 808) = 0u;
-    *(_OWORD*)&result = 0u;
   }
-  return result;
 }
 
-long double CudaDriverHr_76560(unsigned int a1, unsigned int a2,
-                               unsigned int a3, __int64 a4)
+void CudaDriverHr_76560(unsigned int a1, unsigned int a2, unsigned int a3,
+                        __int64 a4)
 {
-  long double result;
-
   if ((unsigned int)CudaDriverRoutine_750a0(a1, a2, a3, a4) == 0) {
     *(_QWORD*)(a4 + 824) = 0;
     *(_DWORD*)(a4 + 848) = 0;
     *(_OWORD*)(a4 + 808) = 0u;
-    *(_OWORD*)&result = 0u;
   }
-  return result;
 }
 
 __int64 CudaDriverHr_765e0(__int64 a1, __int64 a2)
@@ -6049,11 +6041,10 @@ __int64 CudaDriverHr_86d10(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
   return v8;
 }
 
-long double CudaDriverHr_86da0(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
-                               __int64 a5)
+void CudaDriverHr_86da0(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
+                        __int64 a5)
 {
   __int64 v8;
-  long double result;
 
   *(_QWORD*)(a2 + 48) = a1;
   *(_QWORD*)(a2 + 64) = a4;
@@ -6068,9 +6059,7 @@ long double CudaDriverHr_86da0(__int64 a1, __int64 a2, __int64 a3, __int64 a4,
     *(_OWORD*)(a2 + 48) = 0u;
     *(_OWORD*)(a2 + 64) = 0u;
     *(_OWORD*)a2 = 0u;
-    *(_OWORD*)&result = 0u;
   }
-  return result;
 }
 
 __int64 CudaDriverHr_86eb0(int* a1)

@@ -1442,13 +1442,15 @@ __int64 CudaDriverHr_125680(__int64 result)
 {
   __int64 v1;
   _QWORD* v2;
+  __int64 v3;
 
   if (*(_BYTE*)(result + 377) != 0) {
     v1 = result;
     v2 = (_QWORD*)CudaDriverData_1423360;
-    CudaDriverStub_107f90(*(_QWORD*)CudaDriverData_1423360);
-    if (--*(_DWORD*)(*(_QWORD*)(*(_QWORD*)(v1 + 24) + 64LL) + 17076LL) == 0) {
-      (*(void (**)(__int64))(*v2 + 144LL))((__int64)v2);
+    CudaDriverStub_107f90_107f90(*(_QWORD*)CudaDriverData_1423360, 0, 0);
+    v3 = *(_QWORD*)(*(_QWORD*)(v1 + 24) + 64LL);
+    if (--*(_DWORD*)(v3 + 17076LL) == 0) {
+      (*(void (**)(__int64))(*v2 + 144LL))(v3);
     }
     return CudaDriverStub_108070(*v2);
   }
@@ -3504,6 +3506,7 @@ __int64 CudaDriverHr_12ae20(_QWORD* a1, unsigned int a2, __int64 a3, __int64 a4)
   if (a2 != 1) {
     v9 = *(_QWORD*)(*(_QWORD*)CudaDriverData_1423370 + 168LL);
     *a1 = 0;
+    __asm__ volatile("" ::: "memory");
     v13 = *(_QWORD*)v8 + 16LL * a2;
     v10 = *(_DWORD*)(v13 + 16);
     v11 = *(_DWORD*)(v13 + 20);
@@ -3526,6 +3529,7 @@ __int64 CudaDriverHr_12ae20(_QWORD* a1, unsigned int a2, __int64 a3, __int64 a4)
   }
   v9 = (unsigned int)CudaDriverStub_12e320();
   *a1 = 0;
+  __asm__ volatile("" ::: "memory");
   v10 = *(_DWORD*)(*(_QWORD*)v8 + 32LL);
   v11 = *(_DWORD*)(*(_QWORD*)v8 + 36LL);
   v12 = *(_QWORD*)v8 + 32LL;

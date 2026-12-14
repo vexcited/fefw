@@ -137,39 +137,37 @@ __int64 silk_Decode(_DWORD* a1, int* a2, unsigned int a3, int a4, __int64* a5,
   int v111;
   _DWORD* v112;
   __int64 v113;
+  __int64 v114;
+  _DWORD* v115;
+  char* v116;
+  __int64 v117;
+  __int64 v118;
+  _BOOL4 v119;
+  char* v120;
+  unsigned int v121;
+  __int64 v122;
+  _DWORD* v123;
+  unsigned int v124;
   struct {
-    __int64 v114;
-    _DWORD* v115;
-    char* v116;
-    __int64 v117;
-    __int64 v118;
-    char gap40_[4];
-    _BOOL4 v119;
-    char* v120;
-    char gap56_[4];
-    unsigned int v121;
-    __int64 v122;
-    _DWORD* v123;
-    char gap80_[4];
-    unsigned int v124;
-  } v114_;
-  _BYTE v125[640];
-  struct {
+    _BYTE v125[640];
     __int64 v126;
     _DWORD* v127;
     __int64 v128;
-  } v126_;
-  _QWORD v129[2];
+    _QWORD v129[1];
+  } sf_;
+  _QWORD pad_lo_[2];
   char* v130;
 
   LODWORD(v8) = a2[1];
-  v114_.v121 = a8;
-  v114_.v120 = a6;
+  v121 = a8;
+  v120 = a6;
   v13 = (__int64)a1;
-  v126_.v128 = 0;
-  v129[0] = 0;
-  v126_.v126 = 0;
-  v126_.v127 = nullptr;
+  pad_lo_[0] = 0;
+  __asm__ volatile("" : : "r"(pad_lo_));
+  sf_.v128 = 0;
+  sf_.v129[0] = 0;
+  sf_.v126 = 0;
+  sf_.v127 = nullptr;
   if (a4 != 0 && (int)v8 >= 1) {
     v14 = a1 + 600;
     v15 = 0;
@@ -195,18 +193,18 @@ __int64 silk_Decode(_DWORD* a1, int* a2, unsigned int a3, int a4, __int64* a5,
     }
   }
   if (*(_DWORD*)(v13 + 8592) == 2) {
-    v114_.v119 = a2[3] == 1000 * *(_DWORD*)(v13 + 2316);
+    v119 = a2[3] == 1000 * *(_DWORD*)(v13 + 2316);
     v18 = *(_DWORD*)(v13 + 2400);
-    v114_.v124 = a3;
+    v124 = a3;
     if (v18 != 0) {
       goto LABEL_34;
     }
     goto LABEL_13;
   }
 LABEL_12:
-  v114_.v119 = false;
+  v119 = false;
   v19 = *(_DWORD*)(v13 + 2400);
-  v114_.v124 = a3;
+  v124 = a3;
   if (v19 != 0) {
     goto LABEL_34;
   }
@@ -214,7 +212,6 @@ LABEL_13:
   if ((int)v8 >= 1) {
     v20 = v13;
     v21 = 0;
-    v114_.v122 = v13;
     do {
       v22 = a2[4];
       result = 4294967093LL;
@@ -255,8 +252,7 @@ LABEL_13:
       ++v21;
       v20 += 4288;
     } while (v21 < v8);
-    v13 = v114_.v122;
-    a3 = v114_.v124;
+    a3 = v124;
   }
 LABEL_34:
   v30 = *a2;
@@ -278,14 +274,13 @@ LABEL_34:
   if ((unsigned int)(a2[2] - 48001) < 0xFFFF63BF) {
     return 4294967096LL;
   }
-  v114_.v118 = v13 + 6600;
+  v118 = v13 + 6600;
   if (a3 != 1 && *(_DWORD*)(v13 + 2400) == 0) {
     if ((int)v31 >= 1) {
-      v114_.v122 = v13;
       v32 = v13 + 2416;
       v33 = 0;
       do {
-        v34 = v114_.v122 + 4288 * v33;
+        v34 = v13 + 4288 * v33;
         if (*(int*)(v34 + 2404) >= 1) {
           v35 = 0;
           do {
@@ -297,13 +292,12 @@ LABEL_34:
         v32 += 4288;
         v31 = a2[1];
       } while (v33 < v31);
-      v13 = v114_.v122;
       if ((int)v31 >= 1) {
-        v36 = (int*)(v114_.v122 + 2460);
-        v37 = v114_.v122 + 2432;
+        v36 = (int*)(v13 + 2460);
+        v37 = v13 + 2432;
         v38 = 0;
         do {
-          v39 = v114_.v122 + 4288 * v38;
+          v39 = v13 + 4288 * v38;
           v40 = *(_DWORD*)(v39 + 2428);
           *(_DWORD*)(v39 + 2440) = 0;
           *(_QWORD*)(v39 + 2432) = 0;
@@ -350,142 +344,101 @@ LABEL_34:
           v36 += 1072;
           v37 += 4288;
         } while (v38 < a2[1]);
-        v13 = v114_.v122;
         LODWORD(v31) = a2[1];
       }
     }
-    v50 = v114_.v124;
-    if (v114_.v124 == 0 && *(int*)(v13 + 2404) >= 1) {
+    v50 = v124;
+    if (v124 == 0 && *(int*)(v13 + 2404) >= 1) {
       if ((int)v31 < 1) {
         goto LABEL_76;
       }
-      v114_.v122 = v13;
-      v114_.v123 = nullptr;
       v106 = 0;
-      v114_.v115 = (_DWORD*)(v13 + 6720);
-      v114_.v116 = (char*)(v13 + 4288);
-      v114_.v117 = v13 + 2432;
       do {
+        __asm__ volatile("" : "+r"(v13));
         if ((int)v31 >= 1) {
-          if (v106 != 0) {
-            if (*(_DWORD*)(v114_.v117 + 4 * v106) != 0) {
-              memset_plt(v125, 0, 640);
-              if ((_DWORD)v31 == 2) {
-                silk_stereo_decode_pred(a5, &v126_.v126);
-                if (v114_.v115[v106] == 0) {
-                  silk_stereo_decode_mid_only(a5, (_DWORD*)v129 + 1);
-                }
+          if (*(_DWORD*)(v13 + 2432 + 4 * v106) != 0) {
+            memset_plt(sf_.v125, 0, 640);
+            if ((_DWORD)v31 == 2) {
+              silk_stereo_decode_pred(a5, &sf_.v126);
+              if (*(_DWORD*)(v13 + 6720 + 4 * v106) == 0) {
+                silk_stereo_decode_mid_only(a5, (_DWORD*)sf_.v129 + 1);
               }
-              if (*(_DWORD*)(v114_.v117 + 4 * (v106 - 1)) != 0) {
-                v108 = 2;
-              }
-              else {
-                v108 = 0;
-              }
-              silk_decode_indices(v13, a5, v106, 1, v108);
-              opus_silk_52100(a5, (__int64)v125,
-                              (unsigned int)*(char*)(v13 + 2789),
-                              *(char*)(v13 + 2790), *(_DWORD*)(v13 + 2328));
-              LODWORD(v31) = a2[1];
             }
-            if ((int)v31 >= 2) {
-              v109 = v114_.v116;
-              v110 = 1;
-              do {
-                if (*(_DWORD*)((char*)v114_.v123 + (_QWORD)v109 + 2432) != 0) {
-                  memset_plt(v125, 0, 640);
-                  if (*(_DWORD*)((char*)v114_.v123 + (_QWORD)v109 + 2428) !=
-                      0) {
-                    v111 = 2;
-                  }
-                  else {
-                    v111 = 0;
-                  }
-                  silk_decode_indices((__int64)v109, a5, v106, 1, v111);
-                  opus_silk_52100(a5, (__int64)v125,
-                                  (unsigned int)*((char*)v109 + 2789),
-                                  *((char*)v109 + 2790), v109[582]);
-                  LODWORD(v31) = a2[1];
-                }
-                ++v110;
-                v109 += 1072;
-              } while (v110 < (int)v31);
+            if (v106 != 0 && *(_DWORD*)(v13 + 2432 + 4 * (v106 - 1)) != 0) {
+              v108 = 2;
             }
+            else {
+              v108 = 0;
+            }
+            silk_decode_indices(v13, a5, v106, 1, v108);
+            opus_silk_52100(a5, (__int64)sf_.v125,
+                            (unsigned int)*(char*)(v13 + 2789),
+                            *(char*)(v13 + 2790), *(_DWORD*)(v13 + 2328));
+            LODWORD(v31) = a2[1];
           }
-          else {
-            if (*(_DWORD*)(v13 + 2432) != 0) {
-              memset_plt(v125, 0, 640);
-              if ((_DWORD)v31 == 2) {
-                silk_stereo_decode_pred(a5, &v126_.v126);
-                if (*v114_.v115 == 0) {
-                  silk_stereo_decode_mid_only(a5, (_DWORD*)v129 + 1);
+          if ((int)v31 >= 2) {
+            v109 = (_DWORD*)(v13 + 4288);
+            v110 = 1;
+            do {
+              if (*(_DWORD*)(4 * v106 + (_QWORD)v109 + 2432) != 0) {
+                memset_plt(sf_.v125, 0, 640);
+                if (v106 != 0 &&
+                    *(_DWORD*)(4 * v106 + (_QWORD)v109 + 2428) != 0) {
+                  v111 = 2;
                 }
+                else {
+                  v111 = 0;
+                }
+                silk_decode_indices((__int64)v109, a5, v106, 1, v111);
+                opus_silk_52100(a5, (__int64)sf_.v125,
+                                (unsigned int)*((char*)v109 + 2789),
+                                *((char*)v109 + 2790), v109[582]);
+                LODWORD(v31) = a2[1];
               }
-              silk_decode_indices(v13, a5, 0, 1, 0);
-              opus_silk_52100(a5, (__int64)v125,
-                              (unsigned int)*(char*)(v13 + 2789),
-                              *(char*)(v13 + 2790), *(_DWORD*)(v13 + 2328));
-              LODWORD(v31) = a2[1];
-            }
-            if ((int)v31 >= 2) {
-              v112 = v114_.v116;
-              v113 = 1;
-              do {
-                if (v112[608] != 0) {
-                  memset_plt(v125, 0, 640);
-                  silk_decode_indices((__int64)v112, a5, 0, 1, 0);
-                  opus_silk_52100(a5, (__int64)v125,
-                                  (unsigned int)*((char*)v112 + 2789),
-                                  *((char*)v112 + 2790), v112[582]);
-                  LODWORD(v31) = a2[1];
-                }
-                ++v113;
-                v112 += 1072;
-              } while (v113 < (int)v31);
-            }
+              ++v110;
+              v109 += 1072;
+            } while (v110 < (int)v31);
           }
         }
-        v13 = v114_.v122;
         ++v106;
-        v107 = *(int*)(v114_.v122 + 2404);
-        ++v114_.v123;
+        v107 = *(int*)(v13 + 2404);
       } while (v106 < v107);
     }
   }
-  v50 = v114_.v124;
+  v50 = v124;
   if ((_DWORD)v31 != 2) {
     goto LABEL_76;
   }
-  if (v114_.v124 != 0) {
-    if (v114_.v124 != 2 ||
+  if (v124 != 0) {
+    if (v124 != 2 ||
         *(_DWORD*)(v13 + 4LL * *(int*)(v13 + 2400) + 2432) != 1) {
-      v51 = *(__int16*)(v114_.v118 + 1978);
-      LODWORD(v126_.v126) = *(__int16*)(v114_.v118 + 1976);
-      HIDWORD(v126_.v126) = v51;
+      v51 = *(__int16*)(v118 + 1978);
+      LODWORD(sf_.v126) = *(__int16*)(v118 + 1976);
+      HIDWORD(sf_.v126) = v51;
       goto LABEL_76;
     }
-    silk_stereo_decode_pred(a5, &v126_.v126);
+    silk_stereo_decode_pred(a5, &sf_.v126);
     if (*(_DWORD*)(v13 + 4LL * *(int*)(v13 + 2400) + 6720) == 0) {
     LABEL_72:
-      silk_stereo_decode_mid_only(a5, (_DWORD*)v129 + 1);
+      silk_stereo_decode_mid_only(a5, (_DWORD*)sf_.v129 + 1);
       goto LABEL_76;
     }
   }
   else {
-    silk_stereo_decode_pred(a5, &v126_.v126);
+    silk_stereo_decode_pred(a5, &sf_.v126);
     if (*(_DWORD*)(v13 + 4LL * *(int*)(v13 + 2400) + 6704) == 0) {
       goto LABEL_72;
     }
   }
-  HIDWORD(v129[0]) = 0;
+  HIDWORD(sf_.v129[0]) = 0;
 LABEL_76:
   v52 = a2[1];
-  v53 = v52 == 2 && HIDWORD(v129[0]) == 0;
-  LODWORD(v114_.v123) = HIDWORD(v129[0]) == 0;
+  v53 = v52 == 2 && HIDWORD(sf_.v129[0]) == 0;
+  LODWORD(v123) = HIDWORD(sf_.v129[0]) == 0;
   if (v53) {
     if (*(_DWORD*)(v13 + 8596) == 1) {
       memset_plt(v13 + 5572, 0, 1024);
-      v54 = (_BYTE*)v114_.v118;
+      v54 = (_BYTE*)v118;
       *(_DWORD*)(v13 + 8476) = 0;
       *(_DWORD*)(v13 + 6596) = 100;
       *v54 = 10;
@@ -499,38 +452,38 @@ LABEL_76:
   v55 = a2[2];
   v56 = *(int*)(v13 + 2328);
   v57 = *a2;
-  v58 = v114_.v120;
-  LODWORD(v114_.v118) = v52 * a2[3];
-  LODWORD(v114_.v117) = v57 * v55;
-  if ((int)v114_.v118 >= v57 * v55) {
+  v58 = v120;
+  LODWORD(v118) = v52 * a2[3];
+  LODWORD(v117) = v57 * v55;
+  if ((int)v118 >= v57 * v55) {
     v59 = 2LL * (int)((unsigned int)(v56 + 2) * (unsigned int)v52);
     v130 = (char*)__builtin_alloca((v59 + 15) & 0xFFFFFFFFFFFFFFF0LL);
     v58 = v130;
     memset_plt(v58, 0, v59);
   }
   v60 = &v58[2 * v56 + 4];
-  v126_.v127 = v58;
-  v126_.v128 = (__int64)v60;
+  sf_.v127 = v58;
+  sf_.v128 = (__int64)v60;
   if (v50 != 0) {
     if (*(_DWORD*)(v13 + 8596) != 0) {
-      LODWORD(v114_.v123) = 0;
+      LODWORD(v123) = 0;
       if (v50 == 2 && v52 == 2) {
-        LODWORD(v114_.v123) =
+        LODWORD(v123) =
             *(_DWORD*)(v13 + 4LL * *(int*)(v13 + 6688) + 6720) == 1;
         goto LABEL_93;
       }
     }
     else {
-      LODWORD(v114_.v123) = 1;
+      LODWORD(v123) = 1;
     }
   }
   if (v52 < 1) {
   LABEL_121:
-    v73 = v126_.v127;
-    *v126_.v127 = *(_DWORD*)(v13 + 8580);
-    v114_.v123 = v73;
-    v74 = v129[0];
-    *(_DWORD*)(v13 + 8580) = *(_DWORD*)((char*)v73 + 2 * SLODWORD(v129[0]));
+    v73 = sf_.v127;
+    *sf_.v127 = *(_DWORD*)(v13 + 8580);
+    v123 = v73;
+    v74 = sf_.v129[0];
+    *(_DWORD*)(v13 + 8580) = *(_DWORD*)((char*)v73 + 2 * SLODWORD(sf_.v129[0]));
     goto LABEL_122;
   }
 LABEL_93:
@@ -552,23 +505,23 @@ LABEL_93:
     }
   }
   v17 += MovieRoutine_51580(v13, (__int64)a5, (__int16*)v58 + 2,
-                            (unsigned int*)v129, v50, v64, v114_.v121);
+                            (unsigned int*)sf_.v129, v50, v64, v121);
   ++*(_DWORD*)(v13 + 2400);
   if (a2[1] < 2) {
     goto LABEL_121;
   }
-  v114_.v116 = v60;
+  v116 = v60;
   v65 = v13;
   v66 = -2;
   v67 = v13 + 6720;
   v68 = 1;
   do {
-    if ((_DWORD)v114_.v123 != 0) {
+    if ((_DWORD)v123 != 0) {
       v70 = *(_DWORD*)(v65 + 2400);
       if (v66 + v70 + 1 < 1) {
         v71 = 0;
       }
-      else if (v114_.v124 == 2) {
+      else if (v124 == 2) {
         if (*(_DWORD*)(v67 + 4LL * (unsigned int)(v70 + v66)) != 0) {
           v71 = 2;
         }
@@ -583,11 +536,11 @@ LABEL_93:
         v71 = 2;
       }
       v17 += MovieRoutine_51580(
-          v67 - 2432, (__int64)a5, (__int16*)(&v126_.v127)[v68] + 2,
-          (unsigned int*)v129, v114_.v124, v71, v114_.v121);
+          v67 - 2432, (__int64)a5, (__int16*)(&sf_.v127)[v68] + 2,
+          (unsigned int*)sf_.v129, v124, v71, v121);
     }
     else {
-      memset_plt((&v126_.v127)[v68] + 1, 0, 2LL * SLODWORD(v129[0]));
+      memset_plt((&sf_.v127)[v68] + 1, 0, 2LL * SLODWORD(sf_.v129[0]));
     }
     ++v68;
     --v66;
@@ -596,17 +549,17 @@ LABEL_93:
     v69 = a2[1];
   } while (v68 < v69);
   if ((_DWORD)v69 != 2 || *a2 != 2) {
-    v50 = v114_.v124;
+    v50 = v124;
     v13 = v65;
     goto LABEL_121;
   }
   v102 = *(_DWORD*)(v65 + 2316);
   v13 = v65;
-  v114_.v123 = v126_.v127;
-  opus_silk_59ee0((unsigned __int16*)(v65 + 8576), v126_.v127, v114_.v116,
-                  (int*)&v126_.v126, v102, v129[0]);
-  v74 = v129[0];
-  v50 = v114_.v124;
+  v123 = sf_.v127;
+  opus_silk_59ee0((unsigned __int16*)(v65 + 8576), sf_.v127, v116,
+                  (int*)&sf_.v126, v102, sf_.v129[0]);
+  v74 = sf_.v129[0];
+  v50 = v124;
 LABEL_122:
   v75 = a2[2] * v74 / (1000 * *(__int16*)(v13 + 2316));
   *a7 = v75;
@@ -623,19 +576,19 @@ LABEL_122:
     v79 = v130;
   }
   else {
-    v79 = v114_.v120;
+    v79 = v120;
   }
   memset_plt(v130, 0, v78);
   v80 = a2[1];
-  if ((int)v114_.v118 < (int)v114_.v117) {
+  if ((int)v118 < (int)v117) {
     v81 = *(int*)(v13 + 2328);
     v82 = 2LL * (int)((unsigned int)(v81 + 2) * (unsigned int)v80);
     v83 = (_DWORD*)__builtin_alloca((v82 + 15) & 0xFFFFFFFFFFFFFFF0LL);
-    memcpy_plt(v83, v114_.v120, v82);
-    v114_.v123 = v83;
-    v126_.v127 = v83;
-    v126_.v128 = (__int64)v83 + 2 * v81 + 4;
-    v50 = v114_.v124;
+    memcpy_plt(v83, v120, v82);
+    v123 = v83;
+    sf_.v127 = v83;
+    sf_.v128 = (__int64)v83 + 2 * v81 + 4;
+    v50 = v124;
   }
   if (v77 >= v80) {
     v84 = v80;
@@ -645,11 +598,11 @@ LABEL_122:
   }
   if (v84 >= 1) {
     v85 = v13;
-    v86 = v114_.v120;
+    v86 = v120;
     v87 = 0;
     do {
       v89 = silk_resampler((_DWORD*)(v85 + 4288 * v87 + 2448), (__int64)v79,
-                           (__int64)(&v126_.v127)[v87] + 2, v129[0]);
+                           (__int64)(&sf_.v127)[v87] + 2, sf_.v129[0]);
       v77 = *a2;
       if (*a2 == 2) {
         if (*a7 < 1) {
@@ -678,7 +631,7 @@ LABEL_122:
       }
     } while (v87 < v88);
     v13 = v85;
-    v50 = v114_.v124;
+    v50 = v124;
   }
   if (v77 != 2 || v80 != 1) {
   LABEL_161:
@@ -693,13 +646,13 @@ LABEL_122:
       goto LABEL_163;
     }
   LABEL_157:
-    *(_DWORD*)(v13 + 8596) = HIDWORD(v129[0]);
+    *(_DWORD*)(v13 + 8596) = HIDWORD(sf_.v129[0]);
     return result;
   }
-  if (!v114_.v119) {
+  if (!v119) {
     if (*a7 >= 1) {
       v97 = 0;
-      v98 = v114_.v120 + 2;
+      v98 = v120 + 2;
       do {
         ++v97;
         *v98 = *(v98 - 1);
@@ -709,11 +662,11 @@ LABEL_122:
     goto LABEL_161;
   }
   result = (unsigned int)silk_resampler((_DWORD*)(v13 + 6736), (__int64)v79,
-                                        (__int64)v114_.v123 + 2, v129[0]) +
+                                        (__int64)v123 + 2, sf_.v129[0]) +
            v17;
   if (*a7 >= 1) {
     v94 = 0;
-    v95 = v114_.v120 + 2;
+    v95 = v120 + 2;
     do {
       v96 = *(_WORD*)&v79[2 * v94++];
       *v95 = v96;
