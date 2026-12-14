@@ -20649,7 +20649,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 757590,308,verified,src/game/map/map_util.c,MapUtil_757590
 7576e0,1932,verified,src/game/map/map_util.c,MapUtil_7576e0
 757ed0,128,verified,src/game/unnamed/e001_1.c,GameHr_757ed0
-757f60,1124,disputed,src/game/unnamed/r001_1.c,GameHr_757f60
+757f60,1172,verified,src/game/unnamed/r001_1.c,GameHr_757f60
 758410,764,verified,src/game/map/unplaced.c,game_map_758410
 758760,1024,verified,src/game/map/unplaced.c,game_map_758760
 758bc0,352,verified,src/game/unnamed/b005_1.c,GameHr_758bc0
@@ -51074,7 +51074,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 10908e0,532,verified,src/game/unnamed/e006_2.c,GameHr_10908e0
 1090b20,180,verified,src/game/unnamed/b015_0.c,GameHr_1090b20
 1090be0,428,verified,src/game/unnamed/b015_1.c,GameHr_1090be0
-1090da0,1956,disputed,src/game/unnamed/g000_0.c,GameHr_1090da0
+1090da0,1956,verified,src/game/unnamed/g000_0.c,GameHr_1090da0
 1091720,184,verified,src/game/unnamed/b015_0.c,GameHr_1091720
 10917e0,280,verified,src/game/combat/combat_character_sound.c,game_combat_CombatCharacterSound_CombatCharacterSound
 1091900,316,verified,src/game/combat/combat_character_sound.c,CombatCharacterSound_1091900
@@ -76989,7 +76989,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 175b180,168,verified,src/game/unnamed/b023_1.c,GameHr_175b180
 175b230,1052,verified,src/llvm-libcxx-21/libcxx/include/__functional/unplaced_8.c,llvm_libcxx_21_libcxx_include___functional_175b230
 175b880,1112,verified,src/game/unnamed/b023_1.c,GameHr_175b880
-175bde0,1444,verified,src/game/telop/unplaced_3.c,game_telop_175bde0
+175bde0,1628,verified,src/game/telop/unplaced_3.c,game_telop_175bde0
 175c870,456,verified,src/game/telop/unplaced_5.c,game_telop_175c870
 175ca40,568,verified,src/game/telop/unplaced_3.c,game_telop_175ca40
 175cd90,284,verified,src/game/telop/unplaced.c,game_telop_175cd90
@@ -87696,7 +87696,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 19b6940,144,verified,src/game/anonymous/unplaced_5.c,game_anonymous_19b6940
 19b6a00,220,verified,src/game/unnamed/b026_2.c,GameHr_19b6a00
 19b6b00,4,verified,src/game/game_trivial.cpp,_Z16GameStub_19b6b00v
-19b6b20,1720,disputed,src/game/unnamed/r011_1.c,GameHr_19b6b20
+19b6b20,4900,verified,src/game/unnamed/r011_1.c,GameHr_19b6b20
 19b8080,484,verified,src/game/unnamed/b026_2.c,GameHr_19b8080
 19b8280,812,verified,src/game/unnamed/b026_2.c,GameHr_19b8280
 19b85b0,108,verified,src/game/unnamed/b026_2.c,GameHr_19b85b0

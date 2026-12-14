@@ -204,6 +204,7 @@ __int64 std___1___shared_weak_count___release_weak(_QWORD);
 __int64 wld_Crc32(int, unsigned __int8*, unsigned __int64);
 bool GameRoutine_108e940_alt1(_BYTE*) __asm__("GameHr_108e940");
 extern __int64* game_vstring_kEmpty_ptr[2];
+void GameHr_10ba6d0(__int64, __int64);
 void GameHr_1090da0(__int64 a1);
 _QWORD* GameStub_560fa0_alt1(_QWORD* result) __asm__("_Z15GameStub_560fa0m");
 __int64* snd_a292c0(__int64, unsigned int, char);
@@ -4070,45 +4071,7 @@ LABEL_145:
     *(_DWORD*)(a1 + 116) |= 0x200u;
   }
 LABEL_156:
-  v80 = a1 + 120;
-  v81 = a1;
-  v82 = *(_DWORD*)(a1 + 112);
-  if ((v82 & 0x8268) == 0) {
-    v83 = a1 + 120;
-    if ((*(_BYTE*)(v80 + 77) & 1) == 0) {
-      if ((v82 & 0x400) != 0 || (*(_BYTE*)(v80 + 76) & 1) != 0) {
-        game_111df40((void*)(&v89_), v80, v81);
-      }
-      else {
-        GameRoutine_111d920_alt1((void*)(&v89_), v80, v81);
-      }
-      v84 = HIDWORD(v89_.v89);
-      v86 = *((float*)&v89_.v90 + 1);
-      v85 = *(float*)&v89_.v90;
-      if ((float)((float)(PSEUDO_UNFUSED((float)(*((float*)&v89_.v90 + 1) -
-                                                 *((float*)&v89_.v89 + 1)) *
-                                         (float)(*((float*)&v89_.v90 + 1) -
-                                                 *((float*)&v89_.v89 + 1)))) +
-                  (float)((float)(*(float*)&v89_.v90 - *(float*)&v89_.v89) *
-                          (float)(*(float*)&v89_.v90 - *(float*)&v89_.v89))) <
-          0x1.0000000000000p+0f) {
-        v86 = *((float*)&v89_.v90 + 1) + *(float*)(v83 + 60);
-        v85 = *(float*)&v89_.v90 + *(float*)(v83 + 56);
-        if ((float)((float)(PSEUDO_UNFUSED(
-                        (float)(v86 - *((float*)&v89_.v89 + 1)) *
-                        (float)(v86 - *((float*)&v89_.v89 + 1)))) +
-                    (float)((float)(v85 - *(float*)&v89_.v89) *
-                            (float)(v85 - *(float*)&v89_.v89))) <
-            0x1.0000000000000p+0f) {
-          v86 = v86 + 0x1.4000000000000p+2f;
-        }
-      }
-      *(_DWORD*)(v83 + 32) = v89_.v89;
-      *(_DWORD*)(v83 + 36) = v84;
-      *(float*)(v83 + 40) = v85;
-      *(float*)(v83 + 44) = v86;
-    }
-  }
+  GameHr_10ba6d0(a1 + 120, a1);
 }
 
 __int64 GameHr_10d49d0()

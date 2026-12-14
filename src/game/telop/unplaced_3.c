@@ -340,29 +340,31 @@ __int64* game_telop_175bde0(__int64** a1)
   int v106;
   int v107;
   struct {
-    __int64 v108;
-    __int64 v109;
-  } v108_;
-  struct {
-    __int64 v110;
-    __int64 v111;
-  } v110_;
-  struct {
-    __int64 v112;
-    __int64 v113;
-  } v112_;
-  struct {
-    __int64 v114;
-    __int64 v115;
-  } v114_;
-  struct {
-    __int64 v116;
-    __int64 v117;
-  } v116_;
-  struct {
-    __int64 v118;
-    __int64 v119;
-  } v118_;
+    struct {
+      __int64 v108;
+      __int64 v109;
+    } v108_;
+    struct {
+      __int64 v110;
+      __int64 v111;
+    } v110_;
+    struct {
+      __int64 v112;
+      __int64 v113;
+    } v112_;
+    struct {
+      __int64 v114;
+      __int64 v115;
+    } v114_;
+    struct {
+      __int64 v116;
+      __int64 v117;
+    } v116_;
+    struct {
+      __int64 v118;
+      __int64 v119;
+    } v118_;
+  } slots_;
   unsigned __int64 v120[2];
 
   v26 = COERCE_AS(__typeof__(v26), PSEUDO_REGISTER(float, "s0", "=w")),
@@ -414,18 +416,18 @@ __int64* game_telop_175bde0(__int64** a1)
   if (*a1 == nullptr) {
     goto LABEL_129;
   }
-  v118_.v118 = 0;
-  v118_.v119 = 0;
-  v116_.v116 = 0;
-  v116_.v117 = 0;
-  v114_.v114 = 0;
-  v114_.v115 = 0;
-  v112_.v112 = 0;
-  v112_.v113 = 0;
-  v110_.v110 = 0;
-  v110_.v111 = 0;
-  v108_.v108 = 0;
-  v108_.v109 = 0;
+  slots_.v118_.v118 = 0;
+  slots_.v118_.v119 = 0;
+  slots_.v116_.v116 = 0;
+  slots_.v116_.v117 = 0;
+  slots_.v114_.v114 = 0;
+  slots_.v114_.v115 = 0;
+  slots_.v112_.v112 = 0;
+  slots_.v112_.v113 = 0;
+  slots_.v110_.v110 = 0;
+  slots_.v110_.v111 = 0;
+  slots_.v108_.v108 = 0;
+  slots_.v108_.v109 = 0;
   v120[1] = (unsigned __int64)&GameData_1ade186;
   v120[0] = game_HashString((__int64)&GameData_1ade186),
   v26 = COERCE_AS(__typeof__(v26), PSEUDO_REGISTER(float, "s0", "=w")),
@@ -484,13 +486,13 @@ __int64* game_telop_175bde0(__int64** a1)
       }
     }
     if (*v14 != 0) {
-      v108_.v108 = *v14;
+      slots_.v108_.v108 = *v14;
       v19 = 1;
-      LOBYTE(v108_.v109) = (v14[68] & 0x10) != 0;
+      LOBYTE(slots_.v108_.v109) = (v14[68] & 0x10) != 0;
     }
     else {
       v19 = 0;
-      LOBYTE(v108_.v109) = 0;
+      LOBYTE(slots_.v108_.v109) = 0;
     }
     goto LABEL_32;
   }
@@ -507,25 +509,25 @@ __int64* game_telop_175bde0(__int64** a1)
     v16 = *v7;
     if (*(_QWORD*)(*v7 + 96) == 0 && *(_QWORD*)(v16 + 552) == 0) {
       v17 = *(_QWORD*)v16;
-      if (v108_.v108 == *(_QWORD*)v16) {
-        v18 = &v108_.v108;
+      if (slots_.v108_.v108 == *(_QWORD*)v16) {
+        v18 = &slots_.v108_.v108;
       }
       else {
-        v18 = &v110_.v110;
-        if (v110_.v110 != v17) {
-          v18 = &v112_.v112;
-          if (v112_.v112 != v17) {
-            v18 = &v114_.v114;
-            if (v114_.v114 != v17) {
-              v18 = &v116_.v116;
-              if (v116_.v116 != v17) {
-                v18 = &v118_.v118;
-                if (v118_.v118 != v17) {
+        v18 = &slots_.v110_.v110;
+        if (slots_.v110_.v110 != v17) {
+          v18 = &slots_.v112_.v112;
+          if (slots_.v112_.v112 != v17) {
+            v18 = &slots_.v114_.v114;
+            if (slots_.v114_.v114 != v17) {
+              v18 = &slots_.v116_.v116;
+              if (slots_.v116_.v116 != v17) {
+                v18 = &slots_.v118_.v118;
+                if (slots_.v118_.v118 != v17) {
                   if (v9 > 5) {
                     goto LABEL_15;
                   }
                   LOBYTE(v16) = *(_BYTE*)(v16 + 544);
-                  v18 = &v108_.v108 + 2 * v9++;
+                  v18 = &slots_.v108_.v108 + 2 * v9++;
                   *v18 = v17;
                   goto LABEL_29;
                 }
@@ -611,7 +613,7 @@ LABEL_32:
                      : (*(_BYTE*)(v22 + 88) & 0xFE) + 1;
       *(_BYTE*)(v22 + 88) = v24;
       if (v19 >= 1) {
-        game_telop_175ca40((__int64)a1, (float32x4_t*)(v108_.v108 + 32)),
+        game_telop_175ca40((__int64)a1, (float32x4_t*)(slots_.v108_.v108 + 32)),
             v26 =
                 COERCE_AS(__typeof__(v26), PSEUDO_REGISTER(float, "s0", "=w")),
             v27 =
@@ -691,7 +693,7 @@ LABEL_32:
                 COERCE_AS(__typeof__(v87), PSEUDO_REGISTER(float, "s1", "=w")),
             v88 =
                 COERCE_AS(__typeof__(v88), PSEUDO_REGISTER(float, "s2", "=w"));
-        if ((v108_.v109 & 1) != 0) {
+        if ((slots_.v108_.v109 & 1) != 0) {
           v29 = (int*)((char*)GameData_212da30 + 232);
         }
         else if ((atomic_load_explicit(
@@ -853,7 +855,7 @@ LABEL_32:
                      : (*(_BYTE*)(v34 + 88) & 0xFE) + 1;
       *(_BYTE*)(v34 + 88) = v36;
       if (v19 >= 2) {
-        game_telop_175ca40((__int64)a1, (float32x4_t*)(v110_.v110 + 32)),
+        game_telop_175ca40((__int64)a1, (float32x4_t*)(slots_.v110_.v110 + 32)),
             v26 =
                 COERCE_AS(__typeof__(v26), PSEUDO_REGISTER(float, "s0", "=w")),
             v27 =
@@ -933,7 +935,7 @@ LABEL_32:
                 COERCE_AS(__typeof__(v87), PSEUDO_REGISTER(float, "s1", "=w")),
             v88 =
                 COERCE_AS(__typeof__(v88), PSEUDO_REGISTER(float, "s2", "=w"));
-        if ((v110_.v111 & 1) != 0) {
+        if ((slots_.v110_.v111 & 1) != 0) {
           v41 = (int*)((char*)GameData_212da30 + 232);
         }
         else if ((atomic_load_explicit(
@@ -1095,7 +1097,7 @@ LABEL_32:
                      : (*(_BYTE*)(v46 + 88) & 0xFE) + 1;
       *(_BYTE*)(v46 + 88) = v48;
       if (v19 >= 3) {
-        game_telop_175ca40((__int64)a1, (float32x4_t*)(v112_.v112 + 32)),
+        game_telop_175ca40((__int64)a1, (float32x4_t*)(slots_.v112_.v112 + 32)),
             v26 =
                 COERCE_AS(__typeof__(v26), PSEUDO_REGISTER(float, "s0", "=w")),
             v27 =
@@ -1175,7 +1177,7 @@ LABEL_32:
                 COERCE_AS(__typeof__(v87), PSEUDO_REGISTER(float, "s1", "=w")),
             v88 =
                 COERCE_AS(__typeof__(v88), PSEUDO_REGISTER(float, "s2", "=w"));
-        if ((v112_.v113 & 1) != 0) {
+        if ((slots_.v112_.v113 & 1) != 0) {
           v53 = (int*)((char*)GameData_212da30 + 232);
         }
         else if ((atomic_load_explicit(
@@ -1337,7 +1339,7 @@ LABEL_32:
                      : (*(_BYTE*)(v58 + 88) & 0xFE) + 1;
       *(_BYTE*)(v58 + 88) = v60;
       if (v19 >= 4) {
-        game_telop_175ca40((__int64)a1, (float32x4_t*)(v114_.v114 + 32)),
+        game_telop_175ca40((__int64)a1, (float32x4_t*)(slots_.v114_.v114 + 32)),
             v26 =
                 COERCE_AS(__typeof__(v26), PSEUDO_REGISTER(float, "s0", "=w")),
             v27 =
@@ -1417,7 +1419,7 @@ LABEL_32:
                 COERCE_AS(__typeof__(v87), PSEUDO_REGISTER(float, "s1", "=w")),
             v88 =
                 COERCE_AS(__typeof__(v88), PSEUDO_REGISTER(float, "s2", "=w"));
-        if ((v114_.v115 & 1) != 0) {
+        if ((slots_.v114_.v115 & 1) != 0) {
           v65 = (int*)((char*)GameData_212da30 + 232);
         }
         else if ((atomic_load_explicit(
@@ -1579,7 +1581,7 @@ LABEL_32:
                      : (*(_BYTE*)(v70 + 88) & 0xFE) + 1;
       *(_BYTE*)(v70 + 88) = v72;
       if (v19 >= 5) {
-        game_telop_175ca40((__int64)a1, (float32x4_t*)(v116_.v116 + 32)),
+        game_telop_175ca40((__int64)a1, (float32x4_t*)(slots_.v116_.v116 + 32)),
             v26 =
                 COERCE_AS(__typeof__(v26), PSEUDO_REGISTER(float, "s0", "=w")),
             v27 =
@@ -1659,7 +1661,7 @@ LABEL_32:
                 COERCE_AS(__typeof__(v87), PSEUDO_REGISTER(float, "s1", "=w")),
             v88 =
                 COERCE_AS(__typeof__(v88), PSEUDO_REGISTER(float, "s2", "=w"));
-        if ((v116_.v117 & 1) != 0) {
+        if ((slots_.v116_.v117 & 1) != 0) {
           v77 = (int*)((char*)GameData_212da30 + 232);
         }
         else if ((atomic_load_explicit(
@@ -1823,7 +1825,7 @@ LABEL_32:
       }
       *(_BYTE*)(v82 + 88) = v84;
       if (v19 >= 6) {
-        game_telop_175ca40((__int64)a1, (float32x4_t*)(v118_.v118 + 32)),
+        game_telop_175ca40((__int64)a1, (float32x4_t*)(slots_.v118_.v118 + 32)),
             v26 =
                 COERCE_AS(__typeof__(v26), PSEUDO_REGISTER(float, "s0", "=w")),
             v27 =
@@ -1903,7 +1905,7 @@ LABEL_32:
                 COERCE_AS(__typeof__(v87), PSEUDO_REGISTER(float, "s1", "=w")),
             v88 =
                 COERCE_AS(__typeof__(v88), PSEUDO_REGISTER(float, "s2", "=w"));
-        if ((v118_.v119 & 1) != 0) {
+        if ((slots_.v118_.v119 & 1) != 0) {
           v89 = (int*)((char*)GameData_212da30 + 232);
         }
         else if ((atomic_load_explicit(

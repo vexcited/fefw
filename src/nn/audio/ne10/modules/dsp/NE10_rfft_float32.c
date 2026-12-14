@@ -904,7 +904,8 @@ void ne10_fft_c2r_1d_float32_c (ne10_float32_t *fout,
                                 ne10_fft_cpx_float32_t *fin,
                                 ne10_fft_r2c_cfg_float32_t cfg)
 {
-    ne10_fft_cpx_float32_t * tmpbuf = cfg->buffer;
+    ne10_fft_cpx_float32_t * tmpbuf =
+        *(ne10_fft_cpx_float32_t * volatile *)&cfg->buffer;
 
     fin[0].i = fin[0].r;
     fin[0].r = 0.0f;

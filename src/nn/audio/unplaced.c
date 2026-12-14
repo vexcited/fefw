@@ -1,3 +1,4 @@
+#include "decomp/pseudo_float.h"
 #include "decomp/pseudo_helpers.h"
 
 #pragma GCC visibility push(hidden)
@@ -5505,6 +5506,7 @@ LABEL_40:
 __int64 nn_audio_1f36e0(__int64 result, double* a2, unsigned __int64 a3,
                         unsigned __int64 a4, int a5)
 {
+#pragma clang fp contract(on)
   unsigned __int64 v5;
   double v6;
   unsigned __int64 v7;
@@ -5643,14 +5645,14 @@ __int64 nn_audio_1f36e0(__int64 result, double* a2, unsigned __int64 a3,
         v24 = v13[v8 + 1];
         v25 = v13[v9];
         v26 = v13[v9 + 1];
-        v27 = *v18 * *a2 - v19 * v22;
-        v28 = v23 * *a2 - v19 * v24;
-        v29 = v25 * *a2 - v19 * v26;
-        v30 = *a2 * v22 + *v18 * v19;
+        v27 = *v18 * *a2 + PSEUDO_UNFUSED(-(v19 * v22));
+        v28 = v23 * *a2 + PSEUDO_UNFUSED(-(v19 * v24));
+        v29 = v25 * *a2 + PSEUDO_UNFUSED(-(v19 * v26));
+        v30 = PSEUDO_UNFUSED(*a2 * v22) + *v18 * v19;
         v31 = *v13;
         v32 = v13[1];
-        v33 = *a2 * v24 + v23 * v19;
-        v34 = *a2 * v26 + v25 * v19;
+        v33 = PSEUDO_UNFUSED(*a2 * v24) + v23 * v19;
+        v34 = PSEUDO_UNFUSED(*a2 * v26) + v25 * v19;
         v35 = v27 + *v13;
         v36 = v30 + v32;
         v37 = v32 - v30;
@@ -5687,10 +5689,10 @@ __int64 nn_audio_1f36e0(__int64 result, double* a2, unsigned __int64 a3,
             v53 = *(v47 - 1);
             v54 = &v16[v11];
             v17 -= 2;
-            v55 = -(v51 * v49);
+            v55 = PSEUDO_UNFUSED(-(v51 * v49));
             v56 = *v15;
             v57 = v15[1];
-            v58 = v50 * v49;
+            v58 = PSEUDO_UNFUSED(v50 * v49);
             v59 = *(v44 - 2);
             v60 = *(v44 - 1);
             v61 = *v14;
@@ -5698,15 +5700,15 @@ __int64 nn_audio_1f36e0(__int64 result, double* a2, unsigned __int64 a3,
             v63 = &v15[v10];
             v64 = &v14[v12];
             v65 = v55 + v48 * v50;
-            v66 = -(v57 * v53);
-            v67 = v56 * v53;
+            v66 = PSEUDO_UNFUSED(-(v57 * v53));
+            v67 = PSEUDO_UNFUSED(v56 * v53);
             v68 = v66 + v52 * v56;
-            v69 = v59 * v61 - v62 * v60;
+            v69 = v59 * v61 + PSEUDO_UNFUSED(-(v62 * v60));
             v70 = v58 + v48 * v51;
             v71 = v67 + v52 * v57;
             v72 = *(v46 - 2);
             v73 = *(v46 - 1);
-            v74 = v61 * v60 + v59 * v62;
+            v74 = PSEUDO_UNFUSED(v61 * v60) + v59 * v62;
             v75 = v65 + v69;
             v76 = v65 - v69;
             v77 = v68 + v72;
@@ -5739,14 +5741,14 @@ __int64 nn_audio_1f36e0(__int64 result, double* a2, unsigned __int64 a3,
             v93 = v64[1];
             v15 = &v63[v10];
             v14 = &v64[v12];
-            v94 = -(v87 * v85);
-            v95 = v86 * v85;
+            v94 = PSEUDO_UNFUSED(-(v87 * v85));
+            v95 = PSEUDO_UNFUSED(v86 * v85);
             v96 = v94 + *v45 * v86;
-            v97 = -(v90 * v88);
-            v98 = v89 * v88;
+            v97 = PSEUDO_UNFUSED(-(v90 * v88));
+            v98 = PSEUDO_UNFUSED(v89 * v88);
             v99 = v97 + *v47 * v89;
-            v100 = -(v93 * v91);
-            v101 = v92 * v91;
+            v100 = PSEUDO_UNFUSED(-(v93 * v91));
+            v101 = PSEUDO_UNFUSED(v92 * v91);
             v102 = v100 + *v44 * v92;
             v103 = v95 + *v45 * v87;
             v104 = v98 + *v47 * v90;
