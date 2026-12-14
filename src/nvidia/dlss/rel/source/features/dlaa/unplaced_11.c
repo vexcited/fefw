@@ -14,10 +14,9 @@ unsigned __int8 nvidia_dlss_rel_source_features_dlaa_85e00(_QWORD* a1,
                                                            _QWORD* a3,
                                                            __int64* a4);
 
-unsigned __int8 nvidia_dlss_rel_source_features_dlaa_85e00(_QWORD* a1,
-                                                           __int64* a2,
-                                                           _QWORD* a3,
-                                                           __int64* a4)
+__attribute__((no_builtin("memset", "memcpy", "memmove"))) unsigned __int8
+nvidia_dlss_rel_source_features_dlaa_85e00(_QWORD* a1, __int64* a2, _QWORD* a3,
+                                           __int64* a4)
 {
   __int64 v5;
   unsigned __int64 v8;
