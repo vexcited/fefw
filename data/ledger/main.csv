@@ -38507,7 +38507,7 @@ cb6f60,720,verified,src/game/hub/character_manager.c,CharacterManager_Destructor
 cb72c0,80,verified,src/memory/new_delete.cpp,deleting destructor at 0xcb72c0
 cb7320,264,verified,src/game/hub/unplaced_4.c,game_hub_cb7320
 cb7460,520,verified,src/game/hub/unplaced.c,game_hub_cb7460
-cb76a0,912,verified,src/game/hub/unplaced.c,game_hub_cb76a0
+cb76a0,2396,verified,src/game/hub/unplaced.c,game_hub_cb76a0
 cb8030,232,verified,src/game/hub/unplaced.c,game_hub_cb8030
 cb8120,576,verified,src/game/hub/unplaced.c,game_hub_cb8120
 cb83a0,616,verified,src/game/unnamed/b010_3.c,GameHr_cb83a0
@@ -40027,7 +40027,7 @@ d20f00,400,verified,src/game/unnamed/b011_0.c,GameHr_d20f00
 d21090,4,verified,src/memory/new_delete.cpp,complete destructor at 0xd21090
 d210a0,80,verified,src/memory/new_delete.cpp,deleting destructor at 0xd210a0
 d210f0,100,verified,src/game/zview/camera_state.c,CameraState_Unknown2
-d21160,6200,verified,src/game/zview/unplaced_9.c,game_zview_CameraState_Unknown3
+d21160,7796,verified,src/game/zview/unplaced_9.c,game_zview_CameraState_Unknown3
 d23050,8,verified,src/game/unnamed/v000_1.c,GameHr_d23050
 d23060,1076,verified,src/game/zview/unplaced.c,game_zview_d23060
 d234c0,660,verified,src/game/zview/unplaced.c,game_zview_d234c0
@@ -57101,7 +57101,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 125bda0,792,verified,src/game/game_subquest_data.c,GameSubquestData_125bda0
 125c0c0,220,verified,src/game/game_subquest_data.c,GameSubquestData_125c0c0
 125c1a0,264,verified,src/game/game_subquest_data.c,GameSubquestData_125c1a0
-125c2c0,1340,verified,src/game/game_subquest_data.c,GameSubquestData_125c2c0
+125c2c0,3604,verified,src/game/game_subquest_data.c,GameSubquestData_125c2c0
 125d1c0,496,verified,src/game/game_subquest_data.c,GameSubquestData_125d1c0
 125d3e0,520,verified,src/game/game_subquest_data.c,GameSubquestData_125d3e0
 125d600,332,verified,src/game/game_subquest_data.c,GameSubquestData_125d600
