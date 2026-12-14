@@ -45514,7 +45514,7 @@ ee01e0,300,verified,src/game/hub/hub_singletons.cpp,_ZN4game3hub17FastTravelMana
 ee0320,80,verified,src/memory/new_delete.cpp,deleting destructor at 0xee0320
 ee0380,576,verified,src/game/hub/fast_travel_manager.c,FastTravelManager_ee0380
 ee05e0,692,verified,src/game/hub/fast_travel_manager.c,FastTravelManager_ee05e0
-ee0900,4080,verified,src/game/hub/fast_travel_manager.c,game_hub_FastTravelManager_RefreshTravelList
+ee0900,6032,verified,src/game/hub/fast_travel_manager.c,game_hub_FastTravelManager_RefreshTravelList
 ee23a0,244,verified,src/game/hub/fast_travel_manager.c,FastTravelManager_ee23a0
 ee24d0,304,verified,src/game/hub/fast_travel_manager.c,FastTravelManager_ee24d0
 ee2600,324,verified,src/game/unnamed/b013_0.c,GameHr_ee2600
@@ -49868,7 +49868,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1031f40,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::map::zv::CrowdCharacter::TryZviewBuild()::$_1, void (game::zview::Character*)>::target_type()"
 1031f60,228,verified,src/game/map/zv/crowd_manager.c,CrowdManager_Destructor
 1032060,244,verified,src/game/map/zv/crowd_manager.c,CrowdManager_DeletingDestructor
-1032160,1844,verified,src/game/unplaced_20.c,game_1032160
+1032160,4088,verified,src/game/unplaced_20.c,game_1032160
 10332b0,724,verified,src/game/unplaced_5.c,game_10332b0
 10335a0,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
 10335c0,16,verified,src/llvm-libcxx-21/libcxx/include/__memory/shared_ptr.h,"std::__1::__shared_ptr_emplace<game::map::zv::CrowdCharacter, std::__1::allocator<game::map::zv::CrowdCharacter>>::destructor"
@@ -57856,7 +57856,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1298cc0,648,verified,src/game/ai_think.c,game_AIThink_ActionSpecialAttack
 1299040,1852,verified,src/game/ai_think.c,AIThink_1299040
 12998a0,928,verified,src/game/ai_think.c,AIThink_12998a0
-1299cc0,672,verified,src/game/ai_think.c,AIThink_1299cc0
+1299cc0,2120,verified,src/game/ai_think.c,AIThink_1299cc0
 129a570,368,verified,src/game/ai_think.c,AIThink_129a570
 129a6e0,608,verified,src/game/ai_think.c,AIThink_129a6e0
 129aae0,1152,verified,src/game/ai_think.c,AIThink_129aae0
@@ -57883,7 +57883,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 129d650,92,verified,src/game/ai_think/special_interference_calculator_for_enemy.c,SpecialInterferenceCalculatorForEnemy_DeletingDestructor
 129d6b0,48,verified,src/game/ai_think/special_interference_calculator_for_entrust.c,SpecialInterferenceCalculatorForEntrust_Destructor
 129d6e0,140,verified,src/game/ai_think/special_interference_calculator_for_entrust.c,SpecialInterferenceCalculatorForEntrust_DeletingDestructor
-129d780,2444,verified,src/game/ai_think.c,AIThink_129d780
+129d780,4032,verified,src/game/ai_think.c,AIThink_129d780
 129e880,1860,verified,src/game/ai_think.c,AIThink_129e880
 129efd0,44,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::AIThink::BlazeOnTo()::$_0, void (game::Unit const*, int, int, game::AIThink::AttackScoreResult const&)>::deleting destructor"
 129f000,80,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::AIThink::BlazeOnTo()::$_0, void (game::Unit const*, int, int, game::AIThink::AttackScoreResult const&)>::__clone()"
@@ -84928,7 +84928,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 18e7ac0,660,verified,src/game/unplaced_14.c,game_18e7ac0
 18e7e20,884,verified,src/game/map/map_mini_map.c,MapMiniMap_Destructor
 18e8220,80,verified,src/memory/new_delete.cpp,deleting destructor at 0x18e8220
-18e8280,3564,verified,src/memory/unplaced_19.c,memory_18e8280
+18e8280,5804,verified,src/memory/unplaced_19.c,memory_18e8280
 18e99b0,20,verified,src/game/map/map_mini_map.c,MapMiniMap_Unknown4
 18e99d0,20,verified,src/game/map/map_mini_map.c,MapMiniMap_18e99d0
 18e99f0,24,verified,src/game/map/map_mini_map.c,MapMiniMap_Unknown5
