@@ -9147,8 +9147,8 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 1f7140,1396,verified,src/nn/audio/loudness_calculator.cpp,_ZN2nn5audio6detail22LoudnessCalculatorImpl4CalcEv
 1f7700,788,verified,src/nn/audio/ne10/modules/dsp/NE10_fft.c,nnaudiodetail_ne10_factor
 1f7a60,736,disputed,src/nn/audio/ne10/modules/dsp/NE10_fft.c,nnaudiodetail_ne10_fft_generate_twiddles_int32
-1f7e80,668,verified,src/nn/audio/ne10/modules/dsp/NE10_fft.c,nnaudiodetail_ne10_fft_generate_twiddles_float32
-1f8240,728,verified,src/nn/audio/ne10/modules/dsp/NE10_fft.c,nnaudiodetail_ne10_fft_generate_twiddles_transposed_float32
+1f7e80,908,verified,src/nn/audio/ne10/modules/dsp/NE10_fft.c,nnaudiodetail_ne10_fft_generate_twiddles_float32
+1f8240,932,verified,src/nn/audio/ne10/modules/dsp/NE10_fft.c,nnaudiodetail_ne10_fft_generate_twiddles_transposed_float32
 1f8620,24,verified,src/nn/audio/ne10/modules/dsp/NE10_fft.c,nnaudiodetail_ne10_fft_sizeof_c2c_float32_neon
 1f8640,60,disputed,src/nn/audio/ne10/modules/dsp/NE10_fft.c,nnaudiodetail_ne10_fft_init_c2c_float32_neon
 1f8990,24,verified,src/nn/audio/ne10/modules/dsp/NE10_fft.c,nnaudiodetail_ne10_fft_sizeof_c2c_int32_neon
@@ -11660,7 +11660,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 2c0820,16,verified,src/nn/bcat/bcat_delivery_cache_file.cpp,_ZN2nn4bcat17DeliveryCacheFileD2Ev
 2c0830,336,verified,src/nn/bcat/bcat_delivery_cache_file.cpp,_ZN2nn4bcat17DeliveryCacheFile5CloseEv
 2c0980,72,verified,src/nn/bcat/bcat_delivery_cache_file.cpp,_ZN2nn4bcat17DeliveryCacheFileaSEOS1_
-2c09e0,192,verified,src/nn/bcat/bcat_delivery_cache_file.cpp,_ZN2nn4bcat17DeliveryCacheFile4OpenEPKc
+2c09e0,692,verified,src/nn/bcat/bcat_delivery_cache_file.cpp,_ZN2nn4bcat17DeliveryCacheFile4OpenEPKc
 2c0d50,176,verified,src/nn/bcat/bcat_delivery_cache_file.cpp,_ZN2nn4bcat17DeliveryCacheFile4OpenERKNS0_13DirectoryNameERKNS0_8FileNameE
 2c0e00,296,verified,src/nn/bcat/bcat_delivery_cache_file.cpp,_ZN2nn4bcat17DeliveryCacheFile4ReadEPmlPvm
 2c0f30,80,verified,src/nn/bcat/bcat_delivery_cache_file.cpp,_ZN2nn4bcat17DeliveryCacheFile7GetSizeEv
@@ -12662,7 +12662,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 33c3b0,44,verified,src/fdk-aac/libAACdec/src/aacdec_drc.cpp,_ZN2nn5codec18aacDecoder_drcInitEPNS0_8CDrcInfoE
 33c3e0,36,verified,src/fdk-aac/libAACdec/src/aacdec_drc.cpp,_ZN2nn5codec29aacDecoder_drcInitChannelDataEPNS0_15CDrcChannelDataE
 33c410,404,verified,src/fdk-aac/libAACdec/src/aacdec_drc.cpp,_ZN2nn5codec22aacDecoder_drcSetParamEPNS0_8CDrcInfoENS0_16AACDEC_DRC_PARAMEi
-33c5c0,2088,verified,src/fdk-aac/libAACdec/src/aacdec_drc_impl.c,nn_codec_aacDecoder_drcMarkPayload
+33c5c0,3368,verified,src/fdk-aac/libAACdec/src/aacdec_drc_impl.c,nn_codec_aacDecoder_drcMarkPayload
 33d340,2436,verified,src/fdk-aac/libAACdec/src/aacdec_drc_impl.c,nn_codec_aacDecoder_drcApply
 33fe40,32,verified,src/fdk-aac/libAACdec/src/aacdec_drc.cpp,_ZN2nn5codec20aacDecoder_drcEpilogEPNS0_8CDrcInfoEPNS0_13FDK_BITSTREAMEPPNS0_28CAacDecoderStaticChannelInfoEhPhi
 33fe60,48,verified,src/fdk-aac/libAACdec/src/aacdec_drc.cpp,_ZN2nn5codec21aacDecoder_drcGetInfoEPNS0_8CDrcInfoEPaS3_
@@ -12852,7 +12852,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 35e4d0,516,verified,src/fdk-aac/libAACenc/src/block_switch.cpp,_ZN2nn5codec28FDKaacEnc_SyncBlockSwitchingEPNS0_23BLOCK_SWITCHING_CONTROLES2_ii
 35e720,596,verified,src/fdk-aac/libAACdec/src/channel.cpp,_ZN2nn5codec22CChannelElement_DecodeEPPNS0_22CAacDecoderChannelInfoEPPNS0_28CAacDecoderStaticChannelInfoEPNS0_16SamplingRateInfoEji
 35e9a0,892,verified,src/fdk-aac/libAACdec/src/channel.cpp,_ZN2nn5codec26CChannel_CodebookTableInitEPNS0_22CAacDecoderChannelInfoE
-35ed40,1380,verified,src/fdk-aac/libAACdec/src/channel_impl.c,nn_codec_CChannelElement_Read
+35ed40,1952,verified,src/fdk-aac/libAACdec/src/channel_impl.c,nn_codec_CChannelElement_Read
 35f4f0,188,disputed,src/fdk-aac/libAACdec/src/channelinfo.cpp,_ZN2nn5codec13IcsReadMaxSfbEPNS0_13FDK_BITSTREAMEPNS0_8CIcsInfoEPKNS0_16SamplingRateInfoE
 35f650,1324,verified,src/fdk-aac/libAACdec/src/unplaced_2.c,fdk_aac_libAACdec_src_35f650
 35fba0,156,verified,src/fdk-aac/libAACdec/src/channelinfo.cpp,_ZN2nn5codec19getSamplingRateInfoEPNS0_16SamplingRateInfoEjjj
@@ -13093,7 +13093,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 37b550,124,verified,src/fdk-aac/libPCMutils/src/pcmutils_lib.cpp,_ZN2nn5codec12pcmDmx_ResetEPNS0_16PCM_DMX_INSTANCEEj
 37b5d0,368,verified,src/fdk-aac/libPCMutils/src/pcmutils_lib.cpp,_ZN2nn5codec15pcmDmx_SetParamEPNS0_16PCM_DMX_INSTANCEENS0_12PCMDMX_PARAMEi
 37b740,128,verified,src/fdk-aac/libPCMutils/src/pcmutils_lib.cpp,_ZN2nn5codec15pcmDmx_GetParamEPNS0_16PCM_DMX_INSTANCEENS0_12PCMDMX_PARAMEPi
-37b7c0,2256,verified,src/fdk-aac/libPCMutils/src/pcmutils_lib_impl.c,nn_codec_pcmDmx_Parse
+37b7c0,2960,verified,src/fdk-aac/libPCMutils/src/pcmutils_lib_impl.c,nn_codec_pcmDmx_Parse
 37c4d0,136,verified,src/fdk-aac/libPCMutils/src/pcmutils_lib_impl.c,nn_codec_FDKreadBit
 37c560,144,verified,src/fdk-aac/libPCMutils/src/pcmutils_lib.cpp,_ZN2nn5codec21pcmDmx_ReadDvbAncDataEPNS0_16PCM_DMX_INSTANCEEPhji
 37c5f0,64,verified,src/fdk-aac/libPCMutils/src/pcmutils_lib.cpp,_ZN2nn5codec30pcmDmx_SetMatrixMixdownFromPceEPNS0_16PCM_DMX_INSTANCEEiii
@@ -18749,7 +18749,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 53e9b0,516,verified,src/nandroid/libstagefright/mpeg2ts/ESQueue.cpp,_ZN8nandroidL17parseAC3SyncFrameEPKhmPNS_2spINS_8MetaDataEEE
 53ebc0,472,verified,src/nandroid/libstagefright/mpeg2ts/ESQueue_impl.c,ESQueue_53ebc0
 53eda0,676,verified,src/nandroid/libstagefright/mpeg2ts/ESQueue.cpp,_ZN8nandroid21ElementaryStreamQueue19appendScrambledDataEPKvmmibNS_2spINS_7ABufferEEES5_
-53f060,284,verified,src/nandroid/libstagefright/mpeg2ts/ESQueue.cpp,_ZN8nandroid21ElementaryStreamQueue26dequeueScrambledAccessUnitEv
+53f060,620,verified,src/nandroid/libstagefright/mpeg2ts/ESQueue.cpp,_ZN8nandroid21ElementaryStreamQueue26dequeueScrambledAccessUnitEv
 53f5a0,1208,verified,src/nandroid/libstagefright/mpeg2ts/ESQueue.cpp,_ZN8nandroid21ElementaryStreamQueue14fetchTimestampEmPiS1_
 53fa70,204,verified,src/nandroid/libstagefright/mpeg2ts/ESQueue_impl.c,ESQueue_53fa70
 53fb40,1076,verified,src/nandroid/libstagefright/mpeg2ts/ESQueue.cpp,_ZN8nandroid21ElementaryStreamQueue17dequeueAccessUnitEv
@@ -18758,7 +18758,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 540c40,844,verified,src/nandroid/libstagefright/mpeg2ts/ESQueue.cpp,_ZN8nandroid21ElementaryStreamQueue21dequeueAccessUnitEAC3Ev
 540fa0,748,verified,src/nandroid/libstagefright/mpeg2ts/ESQueue.cpp,_ZN8nandroid21ElementaryStreamQueue20dequeueAccessUnitAC4Ev
 5412a0,1812,verified,src/nandroid/libstagefright/mpeg2ts/ESQueue.cpp,_ZN8nandroid21ElementaryStreamQueue26dequeueAccessUnitMPEGVideoEv
-5419e0,808,verified,src/nandroid/libstagefright/mpeg2ts/ESQueue.cpp,_ZN8nandroid21ElementaryStreamQueue27dequeueAccessUnitMPEG4VideoEv
+5419e0,1500,verified,src/nandroid/libstagefright/mpeg2ts/ESQueue.cpp,_ZN8nandroid21ElementaryStreamQueue27dequeueAccessUnitMPEG4VideoEv
 542020,972,verified,src/nandroid/libstagefright/mpeg2ts/ESQueue.cpp,_ZN8nandroid21ElementaryStreamQueue25dequeueAccessUnitPCMAudioEv
 542400,492,verified,src/nandroid/libstagefright/mpeg2ts/ESQueue.cpp,_ZN8nandroid21ElementaryStreamQueue25dequeueAccessUnitMetadataEv
 542600,900,verified,src/nandroid/libstagefright/mpeg2ts/ESQueue.cpp,_ZN8nandroid21ElementaryStreamQueue26dequeueAccessUnitMPEGAudioEv
