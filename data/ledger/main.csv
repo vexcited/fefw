@@ -8986,7 +8986,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 29f660,48,verified,src/game/unnamed/b001_3.c,GameHr_29f660
 29f6a0,104,verified,src/game/unnamed/b001_3.c,GameHr_29f6a0
 29f920,104,verified,src/game/unnamed/b001_3.c,GameHr_29f920
-29f990,584,verified,src/nn/atk/detail/stream_sound_runtime.c,StreamSoundRuntime_PrepareImpl
+29f990,2500,verified,src/nn/atk/detail/stream_sound_runtime.c,StreamSoundRuntime_PrepareImpl
 2a0360,8,verified,src/game/game_trivial_forwarders.cpp,_Z15GameStub_2a0360m
 2a0380,156,verified,src/game/unnamed/b001_4.c,GameHr_2a0380
 2a0440,352,verified,src/game/unnamed/b001_3.c,GameHr_2a0440
@@ -16763,7 +16763,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 5c7000,28,verified,src/nn/vfx/detail/calculate_allocated_size_heap.c,CalculateAllocatedSizeHeap_Unknown3
 5c7020,368,verified,src/nn/vfx/detail/calculate_allocated_size_heap.c,CalculateAllocatedSizeHeap_5c7020
 5c7360,144,verified,src/nn/vfx/detail/calculate_allocated_size_heap.c,CalculateAllocatedSizeHeap_5c7360
-5c7400,112,verified,src/nn/vfx/detail/calculate_allocated_size_heap.c,CalculateAllocatedSizeHeap_5c7400
+5c7400,1056,verified,src/nn/vfx/detail/calculate_allocated_size_heap.c,CalculateAllocatedSizeHeap_5c7400
 5c7840,120,verified,src/nn/vfx/detail/calculate_allocated_size_heap.c,CalculateAllocatedSizeHeap_5c7840
 5c78c0,312,verified,src/nn/vfx/detail/calculate_allocated_size_heap.c,CalculateAllocatedSizeHeap_5c78c0
 5c7a00,76,verified,src/nn/vfx/detail/calculate_allocated_size_heap.c,CalculateAllocatedSizeHeap_5c7a00
@@ -81220,7 +81220,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 1836ca0,876,verified,src/ui/unplaced.c,ui_1836ca0
 1837020,1212,verified,src/game/unnamed/b024_2.c,GameHr_1837020
 1837560,536,verified,src/ui/layout_accessor.c,LayoutAccessor_1837560
-1837780,4932,verified,src/ui/unplaced_5.c,ui_1837780
+1837780,5940,verified,src/ui/unplaced_5.c,ui_1837780
 1839200,536,verified,src/ui/layout_accessor.c,LayoutAccessor_1839200
 1839420,320,verified,src/game/combat/combat_hud_window.c,CombatHUDWindow_1839420
 1839560,504,verified,src/game/map/battle_info_window.c,BattleInfoWindow_1839560
@@ -86247,7 +86247,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 193d0c4,24,verified,src/mocull/unplaced_4.c,mocull_193d0c4
 193d0e0,4680,verified,src/mocull/unplaced_3.c,mocull_193d0e0
 193e500,14804,verified,src/mocull/unplaced_3.c,mocull_193e500
-19421e0,872,verified,src/mocull/unplaced.c,mocull_19421e0
+19421e0,1336,verified,src/mocull/unplaced.c,mocull_19421e0
 1942920,772,verified,src/mocull/build_worker.c,BuildWorker_1942920
 1942c80,1200,verified,src/mocull/unplaced_2.c,mocull_1942c80
 1943280,228,verified,src/game/unnamed/b026_0.c,GameHr_1943280
