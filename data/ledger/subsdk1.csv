@@ -791,7 +791,7 @@ fcc0,1900,verified,src/nvidia/unnamed/c000_0.c,CudaDriverHr_fcc0
 31630,188,verified,src/nvidia/cuda_driver_node_impl.cpp,_Z39cuGraphExecBatchMemOpNodeSetParams_implmmP24CudaBatchMemOpNodeParams
 316f0,376,verified,src/nvidia/cuda_driver_unplaced_2.c,cuda_driver_316f0
 31870,1348,verified,src/nvidia/unplaced_24.c,nvidia_31870
-31dc0,348,verified,src/nvidia/unplaced_24.c,nvidia_31dc0
+31dc0,624,verified,src/nvidia/unplaced_24.c,nvidia_31dc0
 32230,424,verified,src/nvidia/cuda_driver_unplaced_2.c,cuda_driver_32230
 32540,276,verified,src/nvidia/cuda_driver_object_impl.cpp,_Z35cuGraphConditionalHandleCreate_implmmmjj
 32660,332,verified,src/nvidia/unnamed/c000_1.c,CudaDriverHr_32660
@@ -3675,7 +3675,7 @@ ff600,3424,verified,src/nvidia/unplaced_21.c,nvidia_ff600
 111420,12,verified,src/nvidia/cuda_driver_stubs_thunks2.cpp,_Z21CudaDriverStub_111420mmmmmmm
 111430,12,verified,src/nvidia/cuda_driver_stubs_thunks2.cpp,_Z21CudaDriverStub_111430mmmmmmm
 111440,52,verified,src/nvidia/cuda_driver_predicates.cpp,_Z24CudaDriverRoutine_111440mmmmmmm
-111480,1188,verified,src/nvidia/unnamed/c002_1.c,CudaDriverHr_111480
+111480,2000,verified,src/nvidia/unnamed/c002_1.c,CudaDriverHr_111480
 111ca0,180,verified,src/nvidia/unnamed/c002_1.c,CudaDriverHr_111ca0
 111d60,276,verified,src/nvidia/unnamed/c002_1.c,CudaDriverHr_111d60
 111e80,184,verified,src/nvidia/unnamed/c002_1.c,CudaDriverHr_111e80
