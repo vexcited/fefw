@@ -22247,7 +22247,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 7ca4a0,160,verified,src/game/unnamed/b006_0.c,GameHr_7ca4a0
 7ca540,324,verified,src/game/map/trick.c,game_map_Trick_Impl_EachDanger
 7ca6c0,400,verified,src/game/unnamed/b006_0.c,GameHr_7ca6c0
-7ca860,1100,verified,src/game/map/trick.c,Trick_7ca860
+7ca860,1936,verified,src/game/map/trick.c,Trick_7ca860
 7cb0c0,452,verified,src/game/map/trick.c,Trick_7cb0c0
 7cb2a0,308,verified,src/game/map/trick.c,Trick_7cb2a0
 7cb3e0,4,verified,src/game/game_trivial.cpp,_Z15GameStub_7cb3e0v
@@ -27980,7 +27980,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 9518c0,936,verified,src/game/data/data_rows.cpp,_ZN4game8DataFileINS_11ThermaeDataES1_E7UnbuildEv
 951c80,856,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_11ThermaeDataES1_E7RebuildEv
 951fe0,4,verified,src/game/data/data_file.cpp,_ZN4game8DataFileINS_11ThermaeDataES1_E9OnRebuildEv
-952000,3376,verified,src/game/unnamed/b028_0.c,GameHr_952000
+952000,4164,verified,src/game/unnamed/b028_0.c,GameHr_952000
 953180,692,verified,src/game/unnamed/b007_3.c,GameHr_953180
 953450,484,verified,src/game/unnamed/b007_3.c,GameHr_953450
 953640,632,verified,src/game/unnamed/b007_3.c,GameHr_953640
@@ -44126,7 +44126,7 @@ e795c0,1580,verified,src/game/unnamed/b012_3.c,game_cmdbtl_CmdBtlUnit_Unknown0
 e79c10,452,verified,src/game/cmdbtl/cmd_btl_unit.c,CmdBtlUnit_e79c10
 e79df0,184,verified,src/game/cmdbtl/cmd_btl_unit.c,CmdBtlUnit_e79df0
 e79eb0,80,verified,src/memory/new_delete.cpp,deleting destructor at 0xe79eb0
-e79f00,1048,verified,src/game/cmdbtl/cmd_btl_unit.c,game_cmdbtl_CmdBtlUnit_CreateCharacter
+e79f00,2032,verified,src/game/cmdbtl/cmd_btl_unit.c,game_cmdbtl_CmdBtlUnit_CreateCharacter
 e7a740,816,verified,src/game/cmdbtl/cmd_btl_unit.c,CmdBtlUnit_e7a740
 e7aab0,720,verified,src/game/cmdbtl/cmd_btl_unit.c,CmdBtlUnit_fn_e7aab0
 e7ada0,748,verified,src/game/cmdbtl/cmd_btl_unit.c,CmdBtlUnit_e7ada0
@@ -55619,7 +55619,7 @@ fffcb0,1244,verified,src/game/unnamed/b014_1.c,GameHr_fffcb0
 11fdab0,248,verified,src/game/ai_think.c,AIThink_11fdab0
 11fdbc0,1152,verified,src/game/unplaced_13.c,game_11fdbc0
 11fe0c0,304,verified,src/game/unnamed/b016_3.c,GameHr_11fe0c0
-11fe200,1840,verified,src/game/unplaced_21.c,game_11fe200
+11fe200,2828,verified,src/game/unplaced_21.c,game_11fe200
 11fed60,524,verified,src/game/ai_support_skill_scope.c,game_AISupportSkillScope_Update
 11fef70,396,verified,src/game/ai_support_skill_scope.c,AISupportSkillScope_11fef70
 11ff100,908,verified,src/game/ai_support_skill_scope.c,AISupportSkillScope_11ff100
