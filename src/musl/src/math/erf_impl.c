@@ -102,7 +102,7 @@ double erfc2_7aa560(unsigned int a1, double a2)
                          0x1.555555555553ep-3);
         *(double*)&v6 = v17 * v18 / (0x1.0000000000000p+1 - v18);
         v19 = v14 + (*(double*)&v6 - v16);
-        *(_QWORD*)&v5 = 0x1.0000000000000p+0;
+        *(double*)&v5 = 0x1.0000000000000p+0;
         v20 = v19 + 0x1.0000000000000p+0;
         if ((_DWORD)v3 != 0) {
           v20 = scalbn_plt(v3, v20, v5, v6);

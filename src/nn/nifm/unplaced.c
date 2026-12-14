@@ -77,88 +77,96 @@ __int64 nn_nifm_ExportMigrationNetworkProfile(int* a1, __int64 a2)
   unsigned int v71;
   __int64 v72;
   __int64 v73;
-  _QWORD v74[4];
-  char v75;
-  int v76;
-  int v77;
-  __int64 v78;
-  __int64 v79;
-  __int64 v80;
-  __int64 v81;
-  char v82;
-  __int16 v83;
-  _BYTE v84[100];
-  char v85;
-  char v86;
-  char v87;
-  char v88;
-  char v89;
-  char v90;
-  char v91;
-  char v92;
-  char v93;
-  char v94;
-  char v95;
-  char v96;
-  char v97;
-  char v98;
-  char v99;
-  char v100;
-  char v101;
-  char v102;
-  char v103;
-  char v104;
-  char v105;
-  char v106;
-  char v107;
-  char v108;
-  char v109;
-  char v110;
-  char v111;
-  char v112;
-  char v113;
-  char v114;
-  char v115;
-  unsigned __int8 v116;
-  char v117;
-  char v118;
-  char v119;
-  char v120;
-  char v121;
-  char v122;
-  char v123;
-  char v124;
-  char v125;
-  char v126;
-  char v127;
-  char v128;
-  char v129;
-  char v130;
-  char v131;
-  char v132;
-  char v133;
-  char v134;
-  char v135;
-  char v136;
-  char v137;
-  char v138;
-  char v139;
-  char v140;
-  char v141;
-  char v142;
-  char v143;
-  char v144;
-  char v145;
-  char v146;
-  unsigned __int8 v147;
-  __int16 v148;
-  __int64 v149;
-  __int64 v150;
-  unsigned __int8 v151;
-  char v152;
-  __int16 v153;
-  unsigned __int8 v154;
-  _BYTE v155[102];
+  struct __attribute__((packed, aligned(4))) {
+    _QWORD v74[4];
+    char v75;
+    char pad_21_[3];
+    int v76;
+    int v77;
+    __int64 v78;
+    __int64 v79;
+    __int64 v80;
+    __int64 v81;
+    char v82;
+    char pad_4d_;
+    __int16 v83;
+    _BYTE v84[100];
+    char v85;
+    char v86;
+    char v87;
+    char v88;
+    char v89;
+    char v90;
+    char v91;
+    char v92;
+    char v93;
+    char v94;
+    char v95;
+    char v96;
+    char v97;
+    char v98;
+    char v99;
+    char v100;
+    char v101;
+    char v102;
+    char v103;
+    char v104;
+    char v105;
+    char v106;
+    char v107;
+    char v108;
+    char v109;
+    char v110;
+    char v111;
+    char v112;
+    char v113;
+    char v114;
+    char v115;
+    unsigned __int8 v116;
+    char pad_d4_;
+    char v117;
+    char v118;
+    char v119;
+    char v120;
+    char v121;
+    char v122;
+    char v123;
+    char v124;
+    char v125;
+    char v126;
+    char v127;
+    char v128;
+    char v129;
+    char v130;
+    char v131;
+    char v132;
+    char v133;
+    char v134;
+    char v135;
+    char v136;
+    char v137;
+    char v138;
+    char v139;
+    char v140;
+    char v141;
+    char v142;
+    char v143;
+    char v144;
+    char v145;
+    char v146;
+    unsigned __int8 v147;
+    char pad_f4_[2];
+    __int16 v148;
+    __int64 v149;
+    __int64 v150;
+    _BYTE pad_108_[65];
+    unsigned __int8 v151;
+    char v152;
+    __int16 v153;
+    unsigned __int8 v154;
+    _BYTE v155[102];
+  } p_;
+  _Static_assert(sizeof(p_) == 436, "p_ size");
   _BYTE v156[3744];
   int v157;
   _QWORD* v158;
@@ -169,10 +177,10 @@ __int64 nn_nifm_ExportMigrationNetworkProfile(int* a1, __int64 a2)
   if ((_DWORD)result == 0) {
     v157 = 0;
     memset_plt((void*)v156, nullptr, 3744);
-    v74[0] = v156;
-    v74[1] = 32;
+    p_.v74[0] = v156;
+    p_.v74[1] = 32;
     result = (*(__int64 (**)(_QWORD*, _QWORD*, int*, __int64))(*v158 + 72LL))(
-        v158, v74, &v157, 1);
+        v158, p_.v74, &v157, 1);
     if ((_DWORD)result == 0) {
       v7 = v157;
       if (v157 <= 0) {
@@ -194,26 +202,26 @@ __int64 nn_nifm_ExportMigrationNetworkProfile(int* a1, __int64 a2)
         v9 = a2;
         v73 = a2 + 4;
         while (1) {
-          memset_plt((void*)v74, nullptr, 436);
+          memset_plt((void*)p_.v74, nullptr, 436);
           result = (*(__int64 (**)(_QWORD*, _QWORD*, _BYTE*))(*v158 + 496LL))(
-              v158, v74, &v156[117 * v8]);
+              v158, p_.v74, &v156[117 * v8]);
           if ((_DWORD)result != 0) {
             break;
           }
           v12 = v73 + 460 * v8;
-          v13 = v150;
-          *(_QWORD*)v12 = v149;
+          v13 = p_.v150;
+          *(_QWORD*)v12 = p_.v149;
           *(_QWORD*)(v12 + 8) = v13;
           v14 = 264;
           while (1) {
-            v15 = (unsigned __int8*)v74 + v14;
+            v15 = (unsigned __int8*)p_.v74 + v14;
             v16 = v9 + v14;
-            if (*((_BYTE*)v74 + v14) == 0) {
+            if (*((_BYTE*)p_.v74 + v14) == 0) {
               v38 = (_BYTE*)(v16 - 244);
               goto LABEL_53;
             }
             v17 = v15[1];
-            *(_BYTE*)(v16 - 244) = *((_BYTE*)v74 + v14);
+            *(_BYTE*)(v16 - 244) = *((_BYTE*)p_.v74 + v14);
             if (v17 == 0) {
               v38 = (_BYTE*)(v9 + v14 - 243);
               goto LABEL_53;
@@ -343,17 +351,17 @@ __int64 nn_nifm_ExportMigrationNetworkProfile(int* a1, __int64 a2)
         LABEL_53:
           *v38 = 0;
           memset((char*)v159 + 1, 0, 33);
-          *(_DWORD*)(v12 + 80) = v151;
-          *(_BYTE*)(v12 + 84) = v152;
-          *(_WORD*)(v12 + 85) = v153;
-          if (v154 >= 0x20u) {
+          *(_DWORD*)(v12 + 80) = p_.v151;
+          *(_BYTE*)(v12 + 84) = p_.v152;
+          *(_WORD*)(v12 + 85) = p_.v153;
+          if (p_.v154 >= 0x20u) {
             v39 = 32;
           }
           else {
-            v39 = v154;
+            v39 = p_.v154;
           }
-          if (v154 != 0) {
-            memcpy_plt((char*)v159 + 1, v155, v39);
+          if (p_.v154 != 0) {
+            memcpy_plt((char*)v159 + 1, p_.v155, v39);
             v40 = v39;
           }
           else {
@@ -370,61 +378,61 @@ __int64 nn_nifm_ExportMigrationNetworkProfile(int* a1, __int64 a2)
           *(_QWORD*)(v12 + 103) = v43;
           LOWORD(v43) = v159[4];
           *(_QWORD*)(v12 + 111) = v44;
-          LOBYTE(v44) = v155[32];
+          LOBYTE(v44) = p_.v155[32];
           *(_WORD*)(v12 + 119) = v43;
-          LODWORD(v43) = v155[33];
+          LODWORD(v43) = p_.v155[33];
           *(_BYTE*)(v12 + 121) = v44;
-          LODWORD(v44) = v155[34];
+          LODWORD(v44) = p_.v155[34];
           *(_DWORD*)(v12 + 124) = v43;
           *(_DWORD*)(v12 + 128) = v44;
-          *(_BYTE*)(v12 + 132) = v155[35];
-          v45 = *(_QWORD*)&v155[76];
-          *(_QWORD*)(v12 + 165) = *(_QWORD*)&v155[68];
+          *(_BYTE*)(v12 + 132) = p_.v155[35];
+          v45 = *(_QWORD*)&p_.v155[76];
+          *(_QWORD*)(v12 + 165) = *(_QWORD*)&p_.v155[68];
           *(_QWORD*)(v12 + 173) = v45;
-          v46 = *(_QWORD*)&v155[92];
-          *(_QWORD*)(v12 + 181) = *(_QWORD*)&v155[84];
+          v46 = *(_QWORD*)&p_.v155[92];
+          *(_QWORD*)(v12 + 181) = *(_QWORD*)&p_.v155[84];
           *(_QWORD*)(v12 + 189) = v46;
-          v47 = *(_QWORD*)&v155[44];
-          *(_QWORD*)(v12 + 133) = *(_QWORD*)&v155[36];
+          v47 = *(_QWORD*)&p_.v155[44];
+          *(_QWORD*)(v12 + 133) = *(_QWORD*)&p_.v155[36];
           *(_QWORD*)(v12 + 141) = v47;
-          v48 = *(_QWORD*)&v155[60];
-          *(_QWORD*)(v12 + 149) = *(_QWORD*)&v155[52];
-          LOBYTE(v43) = v74[0];
+          v48 = *(_QWORD*)&p_.v155[60];
+          *(_QWORD*)(v12 + 149) = *(_QWORD*)&p_.v155[52];
+          LOBYTE(v43) = p_.v74[0];
           *(_QWORD*)(v12 + 157) = v48;
           *(_BYTE*)(v12 + 197) = v43;
-          *(_QWORD*)(v12 + 200) = *(_QWORD*)((char*)v74 + 4);
-          *(_DWORD*)(v12 + 208) = HIDWORD(v74[1]);
-          *(_BYTE*)(v12 + 212) = v75;
-          LODWORD(v48) = v77;
-          *(_DWORD*)(v12 + 216) = v76;
+          *(_QWORD*)(v12 + 200) = *(_QWORD*)((char*)p_.v74 + 4);
+          *(_DWORD*)(v12 + 208) = HIDWORD(p_.v74[1]);
+          *(_BYTE*)(v12 + 212) = p_.v75;
+          LODWORD(v48) = p_.v77;
+          *(_DWORD*)(v12 + 216) = p_.v76;
           *(_DWORD*)(v12 + 220) = v48;
-          v49 = v79;
-          *(_QWORD*)(v12 + 224) = v78;
+          v49 = p_.v79;
+          *(_QWORD*)(v12 + 224) = p_.v78;
           *(_QWORD*)(v12 + 232) = v49;
-          v50 = v81;
-          *(_QWORD*)(v12 + 240) = v80;
+          v50 = p_.v81;
+          *(_QWORD*)(v12 + 240) = p_.v80;
           *(_QWORD*)(v12 + 248) = v50;
-          *(_BYTE*)(v12 + 256) = v82;
-          *(_WORD*)(v12 + 258) = v83;
+          *(_BYTE*)(v12 + 256) = p_.v82;
+          *(_WORD*)(v12 + 258) = p_.v83;
           do {
-            v51 = &v84[v41];
+            v51 = &p_.v84[v41];
             v52 = v9 + v41;
-            if (v84[v41] == 0) {
+            if (p_.v84[v41] == 0) {
               *(_BYTE*)(v52 + 264) = 0;
-              *(_BYTE*)(v12 + 360) = v85;
-              v64 = v86;
-              if (v86 == 0) {
+              *(_BYTE*)(v12 + 360) = p_.v85;
+              v64 = p_.v86;
+              if (p_.v86 == 0) {
                 goto LABEL_128;
               }
               goto LABEL_93;
             }
             v53 = v51[1];
-            *(_BYTE*)(v52 + 264) = v84[v41];
+            *(_BYTE*)(v52 + 264) = p_.v84[v41];
             if (v53 == 0) {
               *(_BYTE*)(v9 + v41 + 265) = 0;
-              *(_BYTE*)(v12 + 360) = v85;
-              v64 = v86;
-              if (v86 == 0) {
+              *(_BYTE*)(v12 + 360) = p_.v85;
+              v64 = p_.v86;
+              if (p_.v86 == 0) {
                 goto LABEL_128;
               }
               goto LABEL_93;
@@ -433,9 +441,9 @@ __int64 nn_nifm_ExportMigrationNetworkProfile(int* a1, __int64 a2)
             v54 = v9 + v41;
             if (v51[2] == 0) {
               *(_BYTE*)(v54 + 266) = 0;
-              *(_BYTE*)(v12 + 360) = v85;
-              v64 = v86;
-              if (v86 == 0) {
+              *(_BYTE*)(v12 + 360) = p_.v85;
+              v64 = p_.v86;
+              if (p_.v86 == 0) {
                 goto LABEL_128;
               }
               goto LABEL_93;
@@ -444,9 +452,9 @@ __int64 nn_nifm_ExportMigrationNetworkProfile(int* a1, __int64 a2)
             *(_BYTE*)(v54 + 266) = v51[2];
             if (v55 == 0) {
               *(_BYTE*)(v9 + v41 + 267) = 0;
-              *(_BYTE*)(v12 + 360) = v85;
-              v64 = v86;
-              if (v86 == 0) {
+              *(_BYTE*)(v12 + 360) = p_.v85;
+              v64 = p_.v86;
+              if (p_.v86 == 0) {
                 goto LABEL_128;
               }
               goto LABEL_93;
@@ -455,9 +463,9 @@ __int64 nn_nifm_ExportMigrationNetworkProfile(int* a1, __int64 a2)
             v56 = v9 + v41;
             if (v51[4] == 0) {
               *(_BYTE*)(v56 + 268) = 0;
-              *(_BYTE*)(v12 + 360) = v85;
-              v64 = v86;
-              if (v86 == 0) {
+              *(_BYTE*)(v12 + 360) = p_.v85;
+              v64 = p_.v86;
+              if (p_.v86 == 0) {
                 goto LABEL_128;
               }
               goto LABEL_93;
@@ -466,9 +474,9 @@ __int64 nn_nifm_ExportMigrationNetworkProfile(int* a1, __int64 a2)
             *(_BYTE*)(v56 + 268) = v51[4];
             if (v57 == 0) {
               *(_BYTE*)(v9 + v41 + 269) = 0;
-              *(_BYTE*)(v12 + 360) = v85;
-              v64 = v86;
-              if (v86 == 0) {
+              *(_BYTE*)(v12 + 360) = p_.v85;
+              v64 = p_.v86;
+              if (p_.v86 == 0) {
                 goto LABEL_128;
               }
               goto LABEL_93;
@@ -477,9 +485,9 @@ __int64 nn_nifm_ExportMigrationNetworkProfile(int* a1, __int64 a2)
             v58 = v9 + v41;
             if (v51[6] == 0) {
               *(_BYTE*)(v58 + 270) = 0;
-              *(_BYTE*)(v12 + 360) = v85;
-              v64 = v86;
-              if (v86 == 0) {
+              *(_BYTE*)(v12 + 360) = p_.v85;
+              v64 = p_.v86;
+              if (p_.v86 == 0) {
                 goto LABEL_128;
               }
               goto LABEL_93;
@@ -488,9 +496,9 @@ __int64 nn_nifm_ExportMigrationNetworkProfile(int* a1, __int64 a2)
             *(_BYTE*)(v58 + 270) = v51[6];
             if (v59 == 0) {
               *(_BYTE*)(v9 + v41 + 271) = 0;
-              *(_BYTE*)(v12 + 360) = v85;
-              v64 = v86;
-              if (v86 == 0) {
+              *(_BYTE*)(v12 + 360) = p_.v85;
+              v64 = p_.v86;
+              if (p_.v86 == 0) {
                 goto LABEL_128;
               }
               goto LABEL_93;
@@ -499,9 +507,9 @@ __int64 nn_nifm_ExportMigrationNetworkProfile(int* a1, __int64 a2)
             v60 = v9 + v41;
             if (v51[8] == 0) {
               *(_BYTE*)(v60 + 272) = 0;
-              *(_BYTE*)(v12 + 360) = v85;
-              v64 = v86;
-              if (v86 == 0) {
+              *(_BYTE*)(v12 + 360) = p_.v85;
+              v64 = p_.v86;
+              if (p_.v86 == 0) {
                 goto LABEL_128;
               }
               goto LABEL_93;
@@ -510,9 +518,9 @@ __int64 nn_nifm_ExportMigrationNetworkProfile(int* a1, __int64 a2)
             *(_BYTE*)(v60 + 272) = v51[8];
             if (v61 == 0) {
               *(_BYTE*)(v9 + v41 + 273) = 0;
-              *(_BYTE*)(v12 + 360) = v85;
-              v64 = v86;
-              if (v86 != 0) {
+              *(_BYTE*)(v12 + 360) = p_.v85;
+              v64 = p_.v86;
+              if (p_.v86 != 0) {
                 goto LABEL_93;
               }
               goto LABEL_128;
@@ -522,9 +530,9 @@ __int64 nn_nifm_ExportMigrationNetworkProfile(int* a1, __int64 a2)
             *(_BYTE*)(v60 + 273) = v61;
             if (v62 == 0) {
               *(_BYTE*)(v63 + 274) = 0;
-              *(_BYTE*)(v12 + 360) = v85;
-              v64 = v86;
-              if (v86 != 0) {
+              *(_BYTE*)(v12 + 360) = p_.v85;
+              v64 = p_.v86;
+              if (p_.v86 != 0) {
                 goto LABEL_93;
               }
             LABEL_128:
@@ -535,86 +543,86 @@ __int64 nn_nifm_ExportMigrationNetworkProfile(int* a1, __int64 a2)
             *(_BYTE*)(v63 + 274) = v62;
           } while ((_DWORD)v41 != 99);
           *(_BYTE*)(v9 + v41 + 264) = 0;
-          *(_BYTE*)(v12 + 360) = v85;
-          v64 = v86;
-          if (v86 == 0) {
+          *(_BYTE*)(v12 + 360) = p_.v85;
+          v64 = p_.v86;
+          if (p_.v86 == 0) {
             goto LABEL_128;
           }
         LABEL_93:
           *(_BYTE*)(v12 + 361) = v64;
-          if (v87 != 0) {
-            *(_BYTE*)(v12 + 362) = v87;
-            if (v88 != 0) {
-              *(_BYTE*)(v12 + 363) = v88;
-              if (v89 != 0) {
-                *(_BYTE*)(v12 + 364) = v89;
-                if (v90 != 0) {
-                  *(_BYTE*)(v12 + 365) = v90;
-                  if (v91 != 0) {
-                    *(_BYTE*)(v12 + 366) = v91;
-                    if (v92 != 0) {
-                      *(_BYTE*)(v12 + 367) = v92;
-                      if (v93 != 0) {
-                        *(_BYTE*)(v12 + 368) = v93;
-                        if (v94 != 0) {
-                          *(_BYTE*)(v12 + 369) = v94;
-                          if (v95 != 0) {
-                            *(_BYTE*)(v12 + 370) = v95;
-                            if (v96 != 0) {
-                              *(_BYTE*)(v12 + 371) = v96;
-                              if (v97 != 0) {
-                                *(_BYTE*)(v12 + 372) = v97;
-                                if (v98 != 0) {
-                                  *(_BYTE*)(v12 + 373) = v98;
-                                  if (v99 != 0) {
-                                    *(_BYTE*)(v12 + 374) = v99;
-                                    if (v100 != 0) {
-                                      *(_BYTE*)(v12 + 375) = v100;
-                                      if (v101 != 0) {
-                                        *(_BYTE*)(v12 + 376) = v101;
-                                        if (v102 != 0) {
-                                          *(_BYTE*)(v12 + 377) = v102;
-                                          if (v103 != 0) {
-                                            *(_BYTE*)(v12 + 378) = v103;
-                                            if (v104 != 0) {
-                                              *(_BYTE*)(v12 + 379) = v104;
-                                              if (v105 != 0) {
-                                                *(_BYTE*)(v12 + 380) = v105;
-                                                if (v106 != 0) {
-                                                  *(_BYTE*)(v12 + 381) = v106;
-                                                  if (v107 != 0) {
-                                                    *(_BYTE*)(v12 + 382) = v107;
-                                                    if (v108 != 0) {
+          if (p_.v87 != 0) {
+            *(_BYTE*)(v12 + 362) = p_.v87;
+            if (p_.v88 != 0) {
+              *(_BYTE*)(v12 + 363) = p_.v88;
+              if (p_.v89 != 0) {
+                *(_BYTE*)(v12 + 364) = p_.v89;
+                if (p_.v90 != 0) {
+                  *(_BYTE*)(v12 + 365) = p_.v90;
+                  if (p_.v91 != 0) {
+                    *(_BYTE*)(v12 + 366) = p_.v91;
+                    if (p_.v92 != 0) {
+                      *(_BYTE*)(v12 + 367) = p_.v92;
+                      if (p_.v93 != 0) {
+                        *(_BYTE*)(v12 + 368) = p_.v93;
+                        if (p_.v94 != 0) {
+                          *(_BYTE*)(v12 + 369) = p_.v94;
+                          if (p_.v95 != 0) {
+                            *(_BYTE*)(v12 + 370) = p_.v95;
+                            if (p_.v96 != 0) {
+                              *(_BYTE*)(v12 + 371) = p_.v96;
+                              if (p_.v97 != 0) {
+                                *(_BYTE*)(v12 + 372) = p_.v97;
+                                if (p_.v98 != 0) {
+                                  *(_BYTE*)(v12 + 373) = p_.v98;
+                                  if (p_.v99 != 0) {
+                                    *(_BYTE*)(v12 + 374) = p_.v99;
+                                    if (p_.v100 != 0) {
+                                      *(_BYTE*)(v12 + 375) = p_.v100;
+                                      if (p_.v101 != 0) {
+                                        *(_BYTE*)(v12 + 376) = p_.v101;
+                                        if (p_.v102 != 0) {
+                                          *(_BYTE*)(v12 + 377) = p_.v102;
+                                          if (p_.v103 != 0) {
+                                            *(_BYTE*)(v12 + 378) = p_.v103;
+                                            if (p_.v104 != 0) {
+                                              *(_BYTE*)(v12 + 379) = p_.v104;
+                                              if (p_.v105 != 0) {
+                                                *(_BYTE*)(v12 + 380) = p_.v105;
+                                                if (p_.v106 != 0) {
+                                                  *(_BYTE*)(v12 + 381) = p_.v106;
+                                                  if (p_.v107 != 0) {
+                                                    *(_BYTE*)(v12 + 382) = p_.v107;
+                                                    if (p_.v108 != 0) {
                                                       *(_BYTE*)(v12 + 383) =
-                                                          v108;
-                                                      if (v109 != 0) {
+                                                          p_.v108;
+                                                      if (p_.v109 != 0) {
                                                         *(_BYTE*)(v12 + 384) =
-                                                            v109;
-                                                        if (v110 != 0) {
+                                                            p_.v109;
+                                                        if (p_.v110 != 0) {
                                                           *(_BYTE*)(v12 + 385) =
-                                                              v110;
-                                                          if (v111 != 0) {
+                                                              p_.v110;
+                                                          if (p_.v111 != 0) {
                                                             *(_BYTE*)(v12 +
                                                                       386) =
-                                                                v111;
-                                                            if (v112 != 0) {
+                                                                p_.v111;
+                                                            if (p_.v112 != 0) {
                                                               *(_BYTE*)(v12 +
                                                                         387) =
-                                                                  v112;
-                                                              if (v113 != 0) {
+                                                                  p_.v112;
+                                                              if (p_.v113 != 0) {
                                                                 *(_BYTE*)(v12 +
                                                                           388) =
-                                                                    v113;
-                                                                if (v114 != 0) {
+                                                                    p_.v113;
+                                                                if (p_.v114 != 0) {
                                                                   *(_BYTE*)(v12 +
                                                                             389) =
-                                                                      v114;
-                                                                  if (v115 !=
+                                                                      p_.v114;
+                                                                  if (p_.v115 !=
                                                                       0) {
-                                                                    v65 = v116;
+                                                                    v65 = p_.v116;
                                                                     *(_BYTE*)(v12 +
                                                                               390) =
-                                                                        v115;
+                                                                        p_.v115;
                                                                     if (v65 !=
                                                                         0) {
                                                                       v66 =
@@ -758,85 +766,85 @@ __int64 nn_nifm_ExportMigrationNetworkProfile(int* a1, __int64 a2)
           }
         LABEL_129:
           *v66 = 0;
-          if (v117 != 0) {
-            *(_BYTE*)(v12 + 393) = v117;
-            if (v118 != 0) {
-              *(_BYTE*)(v12 + 394) = v118;
-              if (v119 != 0) {
-                *(_BYTE*)(v12 + 395) = v119;
-                if (v120 != 0) {
-                  *(_BYTE*)(v12 + 396) = v120;
-                  if (v121 != 0) {
-                    *(_BYTE*)(v12 + 397) = v121;
-                    if (v122 != 0) {
-                      *(_BYTE*)(v12 + 398) = v122;
-                      if (v123 != 0) {
-                        *(_BYTE*)(v12 + 399) = v123;
-                        if (v124 != 0) {
-                          *(_BYTE*)(v12 + 400) = v124;
-                          if (v125 != 0) {
-                            *(_BYTE*)(v12 + 401) = v125;
-                            if (v126 != 0) {
-                              *(_BYTE*)(v12 + 402) = v126;
-                              if (v127 != 0) {
-                                *(_BYTE*)(v12 + 403) = v127;
-                                if (v128 != 0) {
-                                  *(_BYTE*)(v12 + 404) = v128;
-                                  if (v129 != 0) {
-                                    *(_BYTE*)(v12 + 405) = v129;
-                                    if (v130 != 0) {
-                                      *(_BYTE*)(v12 + 406) = v130;
-                                      if (v131 != 0) {
-                                        *(_BYTE*)(v12 + 407) = v131;
-                                        if (v132 != 0) {
-                                          *(_BYTE*)(v12 + 408) = v132;
-                                          if (v133 != 0) {
-                                            *(_BYTE*)(v12 + 409) = v133;
-                                            if (v134 != 0) {
-                                              *(_BYTE*)(v12 + 410) = v134;
-                                              if (v135 != 0) {
-                                                *(_BYTE*)(v12 + 411) = v135;
-                                                if (v136 != 0) {
-                                                  *(_BYTE*)(v12 + 412) = v136;
-                                                  if (v137 != 0) {
-                                                    *(_BYTE*)(v12 + 413) = v137;
-                                                    if (v138 != 0) {
+          if (p_.v117 != 0) {
+            *(_BYTE*)(v12 + 393) = p_.v117;
+            if (p_.v118 != 0) {
+              *(_BYTE*)(v12 + 394) = p_.v118;
+              if (p_.v119 != 0) {
+                *(_BYTE*)(v12 + 395) = p_.v119;
+                if (p_.v120 != 0) {
+                  *(_BYTE*)(v12 + 396) = p_.v120;
+                  if (p_.v121 != 0) {
+                    *(_BYTE*)(v12 + 397) = p_.v121;
+                    if (p_.v122 != 0) {
+                      *(_BYTE*)(v12 + 398) = p_.v122;
+                      if (p_.v123 != 0) {
+                        *(_BYTE*)(v12 + 399) = p_.v123;
+                        if (p_.v124 != 0) {
+                          *(_BYTE*)(v12 + 400) = p_.v124;
+                          if (p_.v125 != 0) {
+                            *(_BYTE*)(v12 + 401) = p_.v125;
+                            if (p_.v126 != 0) {
+                              *(_BYTE*)(v12 + 402) = p_.v126;
+                              if (p_.v127 != 0) {
+                                *(_BYTE*)(v12 + 403) = p_.v127;
+                                if (p_.v128 != 0) {
+                                  *(_BYTE*)(v12 + 404) = p_.v128;
+                                  if (p_.v129 != 0) {
+                                    *(_BYTE*)(v12 + 405) = p_.v129;
+                                    if (p_.v130 != 0) {
+                                      *(_BYTE*)(v12 + 406) = p_.v130;
+                                      if (p_.v131 != 0) {
+                                        *(_BYTE*)(v12 + 407) = p_.v131;
+                                        if (p_.v132 != 0) {
+                                          *(_BYTE*)(v12 + 408) = p_.v132;
+                                          if (p_.v133 != 0) {
+                                            *(_BYTE*)(v12 + 409) = p_.v133;
+                                            if (p_.v134 != 0) {
+                                              *(_BYTE*)(v12 + 410) = p_.v134;
+                                              if (p_.v135 != 0) {
+                                                *(_BYTE*)(v12 + 411) = p_.v135;
+                                                if (p_.v136 != 0) {
+                                                  *(_BYTE*)(v12 + 412) = p_.v136;
+                                                  if (p_.v137 != 0) {
+                                                    *(_BYTE*)(v12 + 413) = p_.v137;
+                                                    if (p_.v138 != 0) {
                                                       *(_BYTE*)(v12 + 414) =
-                                                          v138;
-                                                      if (v139 != 0) {
+                                                          p_.v138;
+                                                      if (p_.v139 != 0) {
                                                         *(_BYTE*)(v12 + 415) =
-                                                            v139;
-                                                        if (v140 != 0) {
+                                                            p_.v139;
+                                                        if (p_.v140 != 0) {
                                                           *(_BYTE*)(v12 + 416) =
-                                                              v140;
-                                                          if (v141 != 0) {
+                                                              p_.v140;
+                                                          if (p_.v141 != 0) {
                                                             *(_BYTE*)(v12 +
                                                                       417) =
-                                                                v141;
-                                                            if (v142 != 0) {
+                                                                p_.v141;
+                                                            if (p_.v142 != 0) {
                                                               *(_BYTE*)(v12 +
                                                                         418) =
-                                                                  v142;
-                                                              if (v143 != 0) {
+                                                                  p_.v142;
+                                                              if (p_.v143 != 0) {
                                                                 *(_BYTE*)(v12 +
                                                                           419) =
-                                                                    v143;
-                                                                if (v144 != 0) {
+                                                                    p_.v143;
+                                                                if (p_.v144 != 0) {
                                                                   *(_BYTE*)(v12 +
                                                                             420) =
-                                                                      v144;
-                                                                  if (v145 !=
+                                                                      p_.v144;
+                                                                  if (p_.v145 !=
                                                                       0) {
                                                                     *(_BYTE*)(v12 +
                                                                               421) =
-                                                                        v145;
-                                                                    if (v146 !=
+                                                                        p_.v145;
+                                                                    if (p_.v146 !=
                                                                         0) {
                                                                       v67 =
-                                                                          v147;
+                                                                          p_.v147;
                                                                       *(_BYTE*)(v12 +
                                                                                 422) =
-                                                                          v146;
+                                                                          p_.v146;
                                                                       if (v67 !=
                                                                           0) {
                                                                         v10 =
@@ -987,7 +995,7 @@ __int64 nn_nifm_ExportMigrationNetworkProfile(int* a1, __int64 a2)
           *v10 = 0;
           ++v8;
           v9 += 460;
-          *(_WORD*)(v12 + 426) = v148;
+          *(_WORD*)(v12 + 426) = p_.v148;
           v7 = v157;
           if (v8 >= v157) {
             a2 = v72;
@@ -1106,91 +1114,94 @@ __int64 nn_nifm_ImportMigrationNetworkProfile(_DWORD* a1, int* a2)
   int v99;
   int v100;
   _QWORD v101[2];
-  _QWORD v102[4];
-  char v103;
-  int v104;
-  int v105;
-  __int64 v106;
-  __int64 v107;
-  __int64 v108;
-  __int64 v109;
-  char v110;
-  __int16 v111;
-  _BYTE v112[100];
-  char v113;
-  char v114;
-  char v115;
-  char v116;
-  char v117;
-  char v118;
-  char v119;
-  char v120;
-  char v121;
-  char v122;
-  char v123;
-  char v124;
-  char v125;
-  char v126;
-  char v127;
-  char v128;
-  char v129;
-  char v130;
-  char v131;
-  char v132;
-  char v133;
-  char v134;
-  char v135;
-  char v136;
-  char v137;
-  char v138;
-  char v139;
-  char v140;
-  char v141;
-  char v142;
-  char v143;
-  char v144;
-  struct {
-    int v145;
-    char v146;
-    char v147;
-  } v145_;
-  char v148;
-  char v149;
-  char v150;
-  char v151;
-  char v152;
-  char v153;
-  char v154;
-  char v155;
-  char v156;
-  char v157;
-  char v158;
-  char v159;
-  char v160;
-  char v161;
-  char v162;
-  char v163;
-  char v164;
-  char v165;
-  char v166;
-  char v167;
-  char v168;
-  char v169;
-  char v170;
-  char v171;
-  char v172;
-  char v173;
-  int v174;
-  __int64 v175;
-  __int64 v176;
-  _BYTE v177[70];
-  _BYTE v178[34];
-  char v179;
-  _BYTE v180[71];
+  struct __attribute__((packed, aligned(4))) {
+    _QWORD v102[4];
+    char v103;
+    char pad_21_[3];
+    int v104;
+    int v105;
+    __int64 v106;
+    __int64 v107;
+    __int64 v108;
+    __int64 v109;
+    char v110;
+    char pad_4d_;
+    __int16 v111;
+    _BYTE v112[100];
+    char v113;
+    char v114;
+    char v115;
+    char v116;
+    char v117;
+    char v118;
+    char v119;
+    char v120;
+    char v121;
+    char v122;
+    char v123;
+    char v124;
+    char v125;
+    char v126;
+    char v127;
+    char v128;
+    char v129;
+    char v130;
+    char v131;
+    char v132;
+    char v133;
+    char v134;
+    char v135;
+    char v136;
+    char v137;
+    char v138;
+    char v139;
+    char v140;
+    char v141;
+    char v142;
+    char v143;
+    char v144;
+    struct __attribute__((packed)) {
+      int v145;
+      char v146;
+      char v147;
+    } v145_;
+    char v148;
+    char v149;
+    char v150;
+    char v151;
+    char v152;
+    char v153;
+    char v154;
+    char v155;
+    char v156;
+    char v157;
+    char v158;
+    char v159;
+    char v160;
+    char v161;
+    char v162;
+    char v163;
+    char v164;
+    char v165;
+    char v166;
+    char v167;
+    char v168;
+    char v169;
+    char v170;
+    char v171;
+    char v172;
+    char v173;
+    int v174;
+    __int64 v175;
+    __int64 v176;
+    _BYTE v177[70];
+    _BYTE v178[34];
+    char v179;
+    _BYTE v180[67];
+  } p_;
+  _Static_assert(sizeof(p_) == 436, "p_ size");
   _QWORD v181[4];
-  _BYTE v182[81];
-  _BYTE v183[3];
-  __int64 v184;
+  _BYTE v182[3744];
   int v185;
   _QWORD* v186[4];
 
@@ -1204,10 +1215,10 @@ __int64 nn_nifm_ImportMigrationNetworkProfile(_DWORD* a1, int* a2)
   if ((_DWORD)result == 0) {
     v185 = 0;
     memset_plt((void*)v182, nullptr, 3744);
-    v102[0] = v182;
-    v102[1] = 32;
+    p_.v102[0] = v182;
+    p_.v102[1] = 32;
     result = (*(__int64 (**)(_QWORD*, _QWORD*, int*, __int64))(
-        *v186[0] + 72LL))(v186[0], v102, &v185, 1);
+        *v186[0] + 72LL))(v186[0], p_.v102, &v185, 1);
     if ((_DWORD)result == 0) {
       v97 = a1;
       v9 = (unsigned int)v185;
@@ -1253,7 +1264,7 @@ __int64 nn_nifm_ImportMigrationNetworkProfile(_DWORD* a1, int* a2)
               v15 = v12[20];
               if ((unsigned int)(v15 - 1) <= 1) {
                 v16 = v9;
-                v17 = v183;
+                v17 = &v182[81];
                 if (v15 == 1) {
                   if ((unsigned int)*((unsigned __int8*)v12 + 87) - 33 >=
                           0xFFFFFFE0 &&
@@ -1262,7 +1273,7 @@ __int64 nn_nifm_ImportMigrationNetworkProfile(_DWORD* a1, int* a2)
                     v20 = v19 > 8;
                     v21 = (1 << v19) & 0x156;
                     if (!v20 && v21 != 0) {
-                      v23 = (unsigned __int8*)&v184;
+                      v23 = (unsigned __int8*)&v182[116];
                       v24 = v9;
                       while (1) {
                         if (*(v23 - 35) == 1) {
@@ -1306,7 +1317,7 @@ __int64 nn_nifm_ImportMigrationNetworkProfile(_DWORD* a1, int* a2)
           v11 = v13 - 1;
         } while (v13 != 0);
       }
-      memset_plt((void*)v102, nullptr, 436);
+      memset_plt((void*)p_.v102, nullptr, 436);
       v34 = 0;
       v35 = 0;
       v36 = v98 + 5;
@@ -1316,11 +1327,11 @@ __int64 nn_nifm_ImportMigrationNetworkProfile(_DWORD* a1, int* a2)
           v38 = 0;
           v39 = &v10[115 * v34];
           v40 = *((_QWORD*)v39 + 1);
-          v175 = *(_QWORD*)v39;
-          v176 = v40;
+          p_.v175 = *(_QWORD*)v39;
+          p_.v176 = v40;
           while (1) {
             v41 = (unsigned __int8*)v36 + v38;
-            v42 = (char*)v102 + v38;
+            v42 = (char*)p_.v102 + v38;
             if (*((_BYTE*)v36 + v38) == 0) {
               v64 = v42 + 264;
               goto LABEL_98;
@@ -1328,11 +1339,11 @@ __int64 nn_nifm_ImportMigrationNetworkProfile(_DWORD* a1, int* a2)
             v43 = v41[1];
             v42[264] = *((_BYTE*)v36 + v38);
             if (v43 == 0) {
-              v64 = &v177[v38 + 1];
+              v64 = &p_.v177[v38 + 1];
               goto LABEL_98;
             }
             v42[265] = v43;
-            v44 = (char*)v102 + v38;
+            v44 = (char*)p_.v102 + v38;
             if (v41[2] == 0) {
               v64 = v44 + 266;
               goto LABEL_98;
@@ -1340,11 +1351,11 @@ __int64 nn_nifm_ImportMigrationNetworkProfile(_DWORD* a1, int* a2)
             v45 = v41[3];
             v44[266] = v41[2];
             if (v45 == 0) {
-              v64 = &v177[v38 + 3];
+              v64 = &p_.v177[v38 + 3];
               goto LABEL_98;
             }
             v44[267] = v45;
-            v46 = (char*)v102 + v38;
+            v46 = (char*)p_.v102 + v38;
             if (v41[4] == 0) {
               v64 = v46 + 268;
               goto LABEL_98;
@@ -1352,11 +1363,11 @@ __int64 nn_nifm_ImportMigrationNetworkProfile(_DWORD* a1, int* a2)
             v47 = v41[5];
             v46[268] = v41[4];
             if (v47 == 0) {
-              v64 = &v177[v38 + 5];
+              v64 = &p_.v177[v38 + 5];
               goto LABEL_98;
             }
             v46[269] = v47;
-            v48 = (char*)v102 + v38;
+            v48 = (char*)p_.v102 + v38;
             if (v41[6] == 0) {
               v64 = v48 + 270;
               goto LABEL_98;
@@ -1364,11 +1375,11 @@ __int64 nn_nifm_ImportMigrationNetworkProfile(_DWORD* a1, int* a2)
             v49 = v41[7];
             v48[270] = v41[6];
             if (v49 == 0) {
-              v64 = &v177[v38 + 7];
+              v64 = &p_.v177[v38 + 7];
               goto LABEL_98;
             }
             v48[271] = v49;
-            v50 = (char*)v102 + v38;
+            v50 = (char*)p_.v102 + v38;
             if (v41[8] == 0) {
               v64 = v50 + 272;
               goto LABEL_98;
@@ -1376,11 +1387,11 @@ __int64 nn_nifm_ImportMigrationNetworkProfile(_DWORD* a1, int* a2)
             v51 = v41[9];
             v50[272] = v41[8];
             if (v51 == 0) {
-              v64 = &v177[v38 + 9];
+              v64 = &p_.v177[v38 + 9];
               goto LABEL_98;
             }
             v50[273] = v51;
-            v52 = (char*)v102 + v38;
+            v52 = (char*)p_.v102 + v38;
             if (v41[10] == 0) {
               v64 = v52 + 274;
               goto LABEL_98;
@@ -1388,11 +1399,11 @@ __int64 nn_nifm_ImportMigrationNetworkProfile(_DWORD* a1, int* a2)
             v53 = v41[11];
             v52[274] = v41[10];
             if (v53 == 0) {
-              v64 = &v177[v38 + 11];
+              v64 = &p_.v177[v38 + 11];
               goto LABEL_98;
             }
             v52[275] = v53;
-            v54 = (char*)v102 + v38;
+            v54 = (char*)p_.v102 + v38;
             if (v41[12] == 0) {
               v64 = v54 + 276;
               goto LABEL_98;
@@ -1400,11 +1411,11 @@ __int64 nn_nifm_ImportMigrationNetworkProfile(_DWORD* a1, int* a2)
             v55 = v41[13];
             v54[276] = v41[12];
             if (v55 == 0) {
-              v64 = &v177[v38 + 13];
+              v64 = &p_.v177[v38 + 13];
               goto LABEL_98;
             }
             v54[277] = v55;
-            v56 = (char*)v102 + v38;
+            v56 = (char*)p_.v102 + v38;
             if (v41[14] == 0) {
               v64 = v56 + 278;
               goto LABEL_98;
@@ -1412,11 +1423,11 @@ __int64 nn_nifm_ImportMigrationNetworkProfile(_DWORD* a1, int* a2)
             v57 = v41[15];
             v56[278] = v41[14];
             if (v57 == 0) {
-              v64 = &v177[v38 + 15];
+              v64 = &p_.v177[v38 + 15];
               goto LABEL_98;
             }
             v56[279] = v57;
-            v58 = (char*)v102 + v38;
+            v58 = (char*)p_.v102 + v38;
             if (v41[16] == 0) {
               v64 = v58 + 280;
               goto LABEL_98;
@@ -1424,11 +1435,11 @@ __int64 nn_nifm_ImportMigrationNetworkProfile(_DWORD* a1, int* a2)
             v59 = v41[17];
             v58[280] = v41[16];
             if (v59 == 0) {
-              v64 = &v177[v38 + 17];
+              v64 = &p_.v177[v38 + 17];
               goto LABEL_98;
             }
             v58[281] = v59;
-            v60 = (char*)v102 + v38;
+            v60 = (char*)p_.v102 + v38;
             if (v41[18] == 0) {
               v64 = v60 + 282;
               goto LABEL_98;
@@ -1436,11 +1447,11 @@ __int64 nn_nifm_ImportMigrationNetworkProfile(_DWORD* a1, int* a2)
             v61 = v41[19];
             v60[282] = v41[18];
             if (v61 == 0) {
-              v64 = &v177[v38 + 19];
+              v64 = &p_.v177[v38 + 19];
               goto LABEL_98;
             }
             v62 = v41[20];
-            v63 = (char*)v102 + v38;
+            v63 = (char*)p_.v102 + v38;
             v60[283] = v61;
             if (v62 == 0) {
               break;
@@ -1448,7 +1459,7 @@ __int64 nn_nifm_ImportMigrationNetworkProfile(_DWORD* a1, int* a2)
             v38 += 21;
             v63[284] = v62;
             if ((_DWORD)v38 == 63) {
-              v64 = &v177[v38];
+              v64 = &p_.v177[v38];
               goto LABEL_98;
             }
           }
@@ -1456,61 +1467,61 @@ __int64 nn_nifm_ImportMigrationNetworkProfile(_DWORD* a1, int* a2)
         LABEL_98:
           *v64 = 0;
           v65 = *((unsigned __int8*)v39 + 87);
-          v177[64] = 1;
-          v177[65] = v39[20];
-          v177[66] = *((_BYTE*)v39 + 84);
-          *(_WORD*)&v177[67] = *(_WORD*)((char*)v39 + 85);
-          memcpy_plt(v178, v39 + 22, v65);
+          p_.v177[64] = 1;
+          p_.v177[65] = v39[20];
+          p_.v177[66] = *((_BYTE*)v39 + 84);
+          *(_WORD*)&p_.v177[67] = *(_WORD*)((char*)v39 + 85);
+          memcpy_plt(p_.v178, v39 + 22, v65);
           v66 = *((_BYTE*)v39 + 121);
           v67 = v39[31];
           v68 = v39[32];
           v69 = 0;
-          v177[69] = v65;
-          v102[2] = 0;
-          v102[3] = 0;
-          v178[32] = v66;
+          p_.v177[69] = v65;
+          p_.v102[2] = 0;
+          p_.v102[3] = 0;
+          p_.v178[32] = v66;
           v70 = *((_BYTE*)v39 + 132);
-          v178[33] = v67;
+          p_.v178[33] = v67;
           v71 = *(_QWORD*)((char*)v39 + 165);
-          v179 = v68;
+          p_.v179 = v68;
           v72 = *(_QWORD*)((char*)v39 + 173);
-          v180[0] = v70;
+          p_.v180[0] = v70;
           v73 = *(_QWORD*)((char*)v39 + 181);
-          *(_QWORD*)&v180[33] = v71;
-          *(_QWORD*)&v180[41] = v72;
+          *(_QWORD*)&p_.v180[33] = v71;
+          *(_QWORD*)&p_.v180[41] = v72;
           v74 = *(_QWORD*)((char*)v39 + 189);
-          *(_QWORD*)&v180[49] = v73;
-          *(_QWORD*)&v180[57] = v74;
+          *(_QWORD*)&p_.v180[49] = v73;
+          *(_QWORD*)&p_.v180[57] = v74;
           v75 = *(_QWORD*)((char*)v39 + 141);
-          *(_QWORD*)&v180[1] = *(_QWORD*)((char*)v39 + 133);
-          *(_QWORD*)&v180[9] = v75;
+          *(_QWORD*)&p_.v180[1] = *(_QWORD*)((char*)v39 + 133);
+          *(_QWORD*)&p_.v180[9] = v75;
           v76 = *(_QWORD*)((char*)v39 + 157);
-          *(_QWORD*)&v180[17] = *(_QWORD*)((char*)v39 + 149);
-          *(_QWORD*)&v180[25] = v76;
-          LOBYTE(v102[0]) = *((_BYTE*)v39 + 197);
-          *(_QWORD*)((char*)v102 + 4) = *((_QWORD*)v39 + 25);
-          HIDWORD(v102[1]) = v39[52];
-          v103 = *((_BYTE*)v39 + 212);
+          *(_QWORD*)&p_.v180[17] = *(_QWORD*)((char*)v39 + 149);
+          *(_QWORD*)&p_.v180[25] = v76;
+          LOBYTE(p_.v102[0]) = *((_BYTE*)v39 + 197);
+          *(_QWORD*)((char*)p_.v102 + 4) = *((_QWORD*)v39 + 25);
+          HIDWORD(p_.v102[1]) = v39[52];
+          p_.v103 = *((_BYTE*)v39 + 212);
           LODWORD(v76) = v39[55];
-          v104 = v39[54];
-          v105 = v76;
+          p_.v104 = v39[54];
+          p_.v105 = v76;
           v77 = *((_QWORD*)v39 + 28);
-          v107 = *((_QWORD*)v39 + 29);
-          v106 = v77;
+          p_.v107 = *((_QWORD*)v39 + 29);
+          p_.v106 = v77;
           v78 = *((_QWORD*)v39 + 30);
-          v109 = *((_QWORD*)v39 + 31);
+          p_.v109 = *((_QWORD*)v39 + 31);
           LOBYTE(v73) = *((_BYTE*)v39 + 256);
-          v108 = v78;
-          v110 = v73;
-          v111 = *((_WORD*)v39 + 129);
+          p_.v108 = v78;
+          p_.v110 = v73;
+          p_.v111 = *((_WORD*)v39 + 129);
           while (1) {
             v79 = (unsigned __int8*)v37 + v69;
-            v80 = (char*)v102 + v69;
+            v80 = (char*)p_.v102 + v69;
             if (*((_BYTE*)v37 + v69) == 0) {
               v80[80] = 0;
               v92 = *((unsigned __int8*)v39 + 361);
-              v113 = *((_BYTE*)v39 + 360);
-              v93 = &v114;
+              p_.v113 = *((_BYTE*)v39 + 360);
+              v93 = &p_.v114;
               if (v92 == 0) {
                 goto LABEL_165;
               }
@@ -1519,22 +1530,22 @@ __int64 nn_nifm_ImportMigrationNetworkProfile(_DWORD* a1, int* a2)
             v81 = v79[1];
             v80[80] = *((_BYTE*)v37 + v69);
             if (v81 == 0) {
-              v112[v69 + 1] = 0;
+              p_.v112[v69 + 1] = 0;
               v92 = *((unsigned __int8*)v39 + 361);
-              v113 = *((_BYTE*)v39 + 360);
-              v93 = &v114;
+              p_.v113 = *((_BYTE*)v39 + 360);
+              v93 = &p_.v114;
               if (v92 == 0) {
                 goto LABEL_165;
               }
               goto LABEL_134;
             }
             v80[81] = v81;
-            v82 = (char*)v102 + v69;
+            v82 = (char*)p_.v102 + v69;
             if (v79[2] == 0) {
               v82[82] = 0;
               v92 = *((unsigned __int8*)v39 + 361);
-              v113 = *((_BYTE*)v39 + 360);
-              v93 = &v114;
+              p_.v113 = *((_BYTE*)v39 + 360);
+              v93 = &p_.v114;
               if (v92 == 0) {
                 goto LABEL_165;
               }
@@ -1543,22 +1554,22 @@ __int64 nn_nifm_ImportMigrationNetworkProfile(_DWORD* a1, int* a2)
             v83 = v79[3];
             v82[82] = v79[2];
             if (v83 == 0) {
-              v112[v69 + 3] = 0;
+              p_.v112[v69 + 3] = 0;
               v92 = *((unsigned __int8*)v39 + 361);
-              v113 = *((_BYTE*)v39 + 360);
-              v93 = &v114;
+              p_.v113 = *((_BYTE*)v39 + 360);
+              v93 = &p_.v114;
               if (v92 == 0) {
                 goto LABEL_165;
               }
               goto LABEL_134;
             }
             v82[83] = v83;
-            v84 = (char*)v102 + v69;
+            v84 = (char*)p_.v102 + v69;
             if (v79[4] == 0) {
               v84[84] = 0;
               v92 = *((unsigned __int8*)v39 + 361);
-              v113 = *((_BYTE*)v39 + 360);
-              v93 = &v114;
+              p_.v113 = *((_BYTE*)v39 + 360);
+              v93 = &p_.v114;
               if (v92 == 0) {
                 goto LABEL_165;
               }
@@ -1567,22 +1578,22 @@ __int64 nn_nifm_ImportMigrationNetworkProfile(_DWORD* a1, int* a2)
             v85 = v79[5];
             v84[84] = v79[4];
             if (v85 == 0) {
-              v112[v69 + 5] = 0;
+              p_.v112[v69 + 5] = 0;
               v92 = *((unsigned __int8*)v39 + 361);
-              v113 = *((_BYTE*)v39 + 360);
-              v93 = &v114;
+              p_.v113 = *((_BYTE*)v39 + 360);
+              v93 = &p_.v114;
               if (v92 == 0) {
                 goto LABEL_165;
               }
               goto LABEL_134;
             }
             v84[85] = v85;
-            v86 = (char*)v102 + v69;
+            v86 = (char*)p_.v102 + v69;
             if (v79[6] == 0) {
               v86[86] = 0;
               v92 = *((unsigned __int8*)v39 + 361);
-              v113 = *((_BYTE*)v39 + 360);
-              v93 = &v114;
+              p_.v113 = *((_BYTE*)v39 + 360);
+              v93 = &p_.v114;
               if (v92 == 0) {
                 goto LABEL_165;
               }
@@ -1591,22 +1602,22 @@ __int64 nn_nifm_ImportMigrationNetworkProfile(_DWORD* a1, int* a2)
             v87 = v79[7];
             v86[86] = v79[6];
             if (v87 == 0) {
-              v112[v69 + 7] = 0;
+              p_.v112[v69 + 7] = 0;
               v92 = *((unsigned __int8*)v39 + 361);
-              v113 = *((_BYTE*)v39 + 360);
-              v93 = &v114;
+              p_.v113 = *((_BYTE*)v39 + 360);
+              v93 = &p_.v114;
               if (v92 == 0) {
                 goto LABEL_165;
               }
               goto LABEL_134;
             }
             v86[87] = v87;
-            v88 = (char*)v102 + v69;
+            v88 = (char*)p_.v102 + v69;
             if (v79[8] == 0) {
               v88[88] = 0;
               v92 = *((unsigned __int8*)v39 + 361);
-              v113 = *((_BYTE*)v39 + 360);
-              v93 = &v114;
+              p_.v113 = *((_BYTE*)v39 + 360);
+              v93 = &p_.v114;
               if (v92 == 0) {
                 goto LABEL_165;
               }
@@ -1615,17 +1626,17 @@ __int64 nn_nifm_ImportMigrationNetworkProfile(_DWORD* a1, int* a2)
             v89 = v79[9];
             v88[88] = v79[8];
             if (v89 == 0) {
-              v112[v69 + 9] = 0;
+              p_.v112[v69 + 9] = 0;
               v92 = *((unsigned __int8*)v39 + 361);
-              v113 = *((_BYTE*)v39 + 360);
-              v93 = &v114;
+              p_.v113 = *((_BYTE*)v39 + 360);
+              v93 = &p_.v114;
               if (v92 == 0) {
                 goto LABEL_165;
               }
               goto LABEL_134;
             }
             v90 = v79[10];
-            v91 = (char*)v102 + v69;
+            v91 = (char*)p_.v102 + v69;
             v88[89] = v89;
             if (v90 == 0) {
               break;
@@ -1633,10 +1644,10 @@ __int64 nn_nifm_ImportMigrationNetworkProfile(_DWORD* a1, int* a2)
             v69 += 11;
             v91[90] = v90;
             if ((_DWORD)v69 == 99) {
-              v112[v69] = 0;
+              p_.v112[v69] = 0;
               v92 = *((unsigned __int8*)v39 + 361);
-              v113 = *((_BYTE*)v39 + 360);
-              v93 = &v114;
+              p_.v113 = *((_BYTE*)v39 + 360);
+              v93 = &p_.v114;
               if (v92 == 0) {
                 goto LABEL_165;
               }
@@ -1645,144 +1656,144 @@ __int64 nn_nifm_ImportMigrationNetworkProfile(_DWORD* a1, int* a2)
           }
           v91[90] = 0;
           v92 = *((unsigned __int8*)v39 + 361);
-          v113 = *((_BYTE*)v39 + 360);
-          v93 = &v114;
+          p_.v113 = *((_BYTE*)v39 + 360);
+          v93 = &p_.v114;
           if (v92 != 0) {
           LABEL_134:
-            v114 = v92;
-            v93 = &v115;
+            p_.v114 = v92;
+            v93 = &p_.v115;
             if (*((_BYTE*)v39 + 362) != 0) {
-              v115 = *((_BYTE*)v39 + 362);
-              v93 = &v116;
+              p_.v115 = *((_BYTE*)v39 + 362);
+              v93 = &p_.v116;
               if (*((_BYTE*)v39 + 363) != 0) {
-                v116 = *((_BYTE*)v39 + 363);
-                v93 = &v117;
+                p_.v116 = *((_BYTE*)v39 + 363);
+                v93 = &p_.v117;
                 if (*((_BYTE*)v39 + 364) != 0) {
-                  v117 = *((_BYTE*)v39 + 364);
-                  v93 = &v118;
+                  p_.v117 = *((_BYTE*)v39 + 364);
+                  v93 = &p_.v118;
                   if (*((_BYTE*)v39 + 365) != 0) {
-                    v118 = *((_BYTE*)v39 + 365);
-                    v93 = &v119;
+                    p_.v118 = *((_BYTE*)v39 + 365);
+                    v93 = &p_.v119;
                     if (*((_BYTE*)v39 + 366) != 0) {
-                      v119 = *((_BYTE*)v39 + 366);
-                      v93 = &v120;
+                      p_.v119 = *((_BYTE*)v39 + 366);
+                      v93 = &p_.v120;
                       if (*((_BYTE*)v39 + 367) != 0) {
-                        v120 = *((_BYTE*)v39 + 367);
-                        v93 = &v121;
+                        p_.v120 = *((_BYTE*)v39 + 367);
+                        v93 = &p_.v121;
                         if (*((_BYTE*)v39 + 368) != 0) {
-                          v121 = *((_BYTE*)v39 + 368);
-                          v93 = &v122;
+                          p_.v121 = *((_BYTE*)v39 + 368);
+                          v93 = &p_.v122;
                           if (*((_BYTE*)v39 + 369) != 0) {
-                            v122 = *((_BYTE*)v39 + 369);
-                            v93 = &v123;
+                            p_.v122 = *((_BYTE*)v39 + 369);
+                            v93 = &p_.v123;
                             if (*((_BYTE*)v39 + 370) != 0) {
-                              v123 = *((_BYTE*)v39 + 370);
-                              v93 = &v124;
+                              p_.v123 = *((_BYTE*)v39 + 370);
+                              v93 = &p_.v124;
                               if (*((_BYTE*)v39 + 371) != 0) {
-                                v124 = *((_BYTE*)v39 + 371);
-                                v93 = &v125;
+                                p_.v124 = *((_BYTE*)v39 + 371);
+                                v93 = &p_.v125;
                                 if (*((_BYTE*)v39 + 372) != 0) {
-                                  v125 = *((_BYTE*)v39 + 372);
-                                  v93 = &v126;
+                                  p_.v125 = *((_BYTE*)v39 + 372);
+                                  v93 = &p_.v126;
                                   if (*((_BYTE*)v39 + 373) != 0) {
-                                    v126 = *((_BYTE*)v39 + 373);
-                                    v93 = &v127;
+                                    p_.v126 = *((_BYTE*)v39 + 373);
+                                    v93 = &p_.v127;
                                     if (*((_BYTE*)v39 + 374) != 0) {
-                                      v127 = *((_BYTE*)v39 + 374);
-                                      v93 = &v128;
+                                      p_.v127 = *((_BYTE*)v39 + 374);
+                                      v93 = &p_.v128;
                                       if (*((_BYTE*)v39 + 375) != 0) {
-                                        v128 = *((_BYTE*)v39 + 375);
-                                        v93 = &v129;
+                                        p_.v128 = *((_BYTE*)v39 + 375);
+                                        v93 = &p_.v129;
                                         if (*((_BYTE*)v39 + 376) != 0) {
-                                          v129 = *((_BYTE*)v39 + 376);
-                                          v93 = &v130;
+                                          p_.v129 = *((_BYTE*)v39 + 376);
+                                          v93 = &p_.v130;
                                           if (*((_BYTE*)v39 + 377) != 0) {
-                                            v130 = *((_BYTE*)v39 + 377);
-                                            v93 = &v131;
+                                            p_.v130 = *((_BYTE*)v39 + 377);
+                                            v93 = &p_.v131;
                                             if (*((_BYTE*)v39 + 378) != 0) {
-                                              v131 = *((_BYTE*)v39 + 378);
-                                              v93 = &v132;
+                                              p_.v131 = *((_BYTE*)v39 + 378);
+                                              v93 = &p_.v132;
                                               if (*((_BYTE*)v39 + 379) != 0) {
-                                                v132 = *((_BYTE*)v39 + 379);
-                                                v93 = &v133;
+                                                p_.v132 = *((_BYTE*)v39 + 379);
+                                                v93 = &p_.v133;
                                                 if (*((_BYTE*)v39 + 380) != 0) {
-                                                  v133 = *((_BYTE*)v39 + 380);
-                                                  v93 = &v134;
+                                                  p_.v133 = *((_BYTE*)v39 + 380);
+                                                  v93 = &p_.v134;
                                                   if (*((_BYTE*)v39 + 381) !=
                                                       0) {
-                                                    v134 = *((_BYTE*)v39 + 381);
-                                                    v93 = &v135;
+                                                    p_.v134 = *((_BYTE*)v39 + 381);
+                                                    v93 = &p_.v135;
                                                     if (*((_BYTE*)v39 + 382) !=
                                                         0) {
-                                                      v135 =
+                                                      p_.v135 =
                                                           *((_BYTE*)v39 + 382);
-                                                      v93 = &v136;
+                                                      v93 = &p_.v136;
                                                       if (*((_BYTE*)v39 +
                                                             383) != 0) {
-                                                        v136 = *((_BYTE*)v39 +
+                                                        p_.v136 = *((_BYTE*)v39 +
                                                                  383);
-                                                        v93 = &v137;
+                                                        v93 = &p_.v137;
                                                         if (*((_BYTE*)v39 +
                                                               384) != 0) {
-                                                          v137 = *((_BYTE*)v39 +
+                                                          p_.v137 = *((_BYTE*)v39 +
                                                                    384);
-                                                          v93 = &v138;
+                                                          v93 = &p_.v138;
                                                           if (*((_BYTE*)v39 +
                                                                 385) != 0) {
-                                                            v138 =
+                                                            p_.v138 =
                                                                 *((_BYTE*)v39 +
                                                                   385);
-                                                            v93 = &v139;
+                                                            v93 = &p_.v139;
                                                             if (*((_BYTE*)v39 +
                                                                   386) != 0) {
-                                                              v139 = *(
+                                                              p_.v139 = *(
                                                                   (_BYTE*)v39 +
                                                                   386);
-                                                              v93 = &v140;
+                                                              v93 = &p_.v140;
                                                               if (*((_BYTE*)
                                                                         v39 +
                                                                     387) != 0) {
-                                                                v140 =
+                                                                p_.v140 =
                                                                     *((_BYTE*)
                                                                           v39 +
                                                                       387);
-                                                                v93 = &v141;
+                                                                v93 = &p_.v141;
                                                                 if (*((_BYTE*)
                                                                           v39 +
                                                                       388) !=
                                                                     0) {
-                                                                  v141 = *(
+                                                                  p_.v141 = *(
                                                                       (_BYTE*)
                                                                           v39 +
                                                                       388);
-                                                                  v93 = &v142;
+                                                                  v93 = &p_.v142;
                                                                   if (*((_BYTE*)
                                                                             v39 +
                                                                         389) !=
                                                                       0) {
-                                                                    v142 = *(
+                                                                    p_.v142 = *(
                                                                         (_BYTE*)
                                                                             v39 +
                                                                         389);
-                                                                    v93 = &v143;
+                                                                    v93 = &p_.v143;
                                                                     if (*((_BYTE*)
                                                                               v39 +
                                                                           390) !=
                                                                         0) {
-                                                                      v143 = *(
+                                                                      p_.v143 = *(
                                                                           (_BYTE*)
                                                                               v39 +
                                                                           390);
                                                                       v93 =
-                                                                          &v144;
+                                                                          &p_.v144;
                                                                       if (*((_BYTE*)
                                                                                 v39 +
                                                                             391) !=
                                                                           0) {
                                                                         v93 =
-                                                                            (char*)&v145_
+                                                                            (char*)&p_.v145_
                                                                                 .v145;
-                                                                        v144 = *(
+                                                                        p_.v144 = *(
                                                                             (_BYTE*)
                                                                                 v39 +
                                                                             391);
@@ -1819,141 +1830,141 @@ __int64 nn_nifm_ImportMigrationNetworkProfile(_DWORD* a1, int* a2)
           }
         LABEL_165:
           *v93 = 0;
-          v94 = (char*)&v145_.v145 + 1;
+          v94 = (char*)&p_.v145_.v145 + 1;
           if (*((_BYTE*)v39 + 393) != 0) {
-            BYTE1(v145_.v145) = *((_BYTE*)v39 + 393);
-            v94 = (char*)&v145_.v145 + 2;
+            BYTE1(p_.v145_.v145) = *((_BYTE*)v39 + 393);
+            v94 = (char*)&p_.v145_.v145 + 2;
             if (*((_BYTE*)v39 + 394) != 0) {
-              BYTE2(v145_.v145) = *((_BYTE*)v39 + 394);
-              v94 = (char*)&v145_.v145 + 3;
+              BYTE2(p_.v145_.v145) = *((_BYTE*)v39 + 394);
+              v94 = (char*)&p_.v145_.v145 + 3;
               if (*((_BYTE*)v39 + 395) != 0) {
-                HIBYTE(v145_.v145) = *((_BYTE*)v39 + 395);
-                v94 = &v145_.v146;
+                HIBYTE(p_.v145_.v145) = *((_BYTE*)v39 + 395);
+                v94 = &p_.v145_.v146;
                 if (*((_BYTE*)v39 + 396) != 0) {
-                  v145_.v146 = *((_BYTE*)v39 + 396);
-                  v94 = &v145_.v147;
+                  p_.v145_.v146 = *((_BYTE*)v39 + 396);
+                  v94 = &p_.v145_.v147;
                   if (*((_BYTE*)v39 + 397) != 0) {
-                    v145_.v147 = *((_BYTE*)v39 + 397);
-                    v94 = &v148;
+                    p_.v145_.v147 = *((_BYTE*)v39 + 397);
+                    v94 = &p_.v148;
                     if (*((_BYTE*)v39 + 398) != 0) {
-                      v148 = *((_BYTE*)v39 + 398);
-                      v94 = &v149;
+                      p_.v148 = *((_BYTE*)v39 + 398);
+                      v94 = &p_.v149;
                       if (*((_BYTE*)v39 + 399) != 0) {
-                        v149 = *((_BYTE*)v39 + 399);
-                        v94 = &v150;
+                        p_.v149 = *((_BYTE*)v39 + 399);
+                        v94 = &p_.v150;
                         if (*((_BYTE*)v39 + 400) != 0) {
-                          v150 = *((_BYTE*)v39 + 400);
-                          v94 = &v151;
+                          p_.v150 = *((_BYTE*)v39 + 400);
+                          v94 = &p_.v151;
                           if (*((_BYTE*)v39 + 401) != 0) {
-                            v151 = *((_BYTE*)v39 + 401);
-                            v94 = &v152;
+                            p_.v151 = *((_BYTE*)v39 + 401);
+                            v94 = &p_.v152;
                             if (*((_BYTE*)v39 + 402) != 0) {
-                              v152 = *((_BYTE*)v39 + 402);
-                              v94 = &v153;
+                              p_.v152 = *((_BYTE*)v39 + 402);
+                              v94 = &p_.v153;
                               if (*((_BYTE*)v39 + 403) != 0) {
-                                v153 = *((_BYTE*)v39 + 403);
-                                v94 = &v154;
+                                p_.v153 = *((_BYTE*)v39 + 403);
+                                v94 = &p_.v154;
                                 if (*((_BYTE*)v39 + 404) != 0) {
-                                  v154 = *((_BYTE*)v39 + 404);
-                                  v94 = &v155;
+                                  p_.v154 = *((_BYTE*)v39 + 404);
+                                  v94 = &p_.v155;
                                   if (*((_BYTE*)v39 + 405) != 0) {
-                                    v155 = *((_BYTE*)v39 + 405);
-                                    v94 = &v156;
+                                    p_.v155 = *((_BYTE*)v39 + 405);
+                                    v94 = &p_.v156;
                                     if (*((_BYTE*)v39 + 406) != 0) {
-                                      v156 = *((_BYTE*)v39 + 406);
-                                      v94 = &v157;
+                                      p_.v156 = *((_BYTE*)v39 + 406);
+                                      v94 = &p_.v157;
                                       if (*((_BYTE*)v39 + 407) != 0) {
-                                        v157 = *((_BYTE*)v39 + 407);
-                                        v94 = &v158;
+                                        p_.v157 = *((_BYTE*)v39 + 407);
+                                        v94 = &p_.v158;
                                         if (*((_BYTE*)v39 + 408) != 0) {
-                                          v158 = *((_BYTE*)v39 + 408);
-                                          v94 = &v159;
+                                          p_.v158 = *((_BYTE*)v39 + 408);
+                                          v94 = &p_.v159;
                                           if (*((_BYTE*)v39 + 409) != 0) {
-                                            v159 = *((_BYTE*)v39 + 409);
-                                            v94 = &v160;
+                                            p_.v159 = *((_BYTE*)v39 + 409);
+                                            v94 = &p_.v160;
                                             if (*((_BYTE*)v39 + 410) != 0) {
-                                              v160 = *((_BYTE*)v39 + 410);
-                                              v94 = &v161;
+                                              p_.v160 = *((_BYTE*)v39 + 410);
+                                              v94 = &p_.v161;
                                               if (*((_BYTE*)v39 + 411) != 0) {
-                                                v161 = *((_BYTE*)v39 + 411);
-                                                v94 = &v162;
+                                                p_.v161 = *((_BYTE*)v39 + 411);
+                                                v94 = &p_.v162;
                                                 if (*((_BYTE*)v39 + 412) != 0) {
-                                                  v162 = *((_BYTE*)v39 + 412);
-                                                  v94 = &v163;
+                                                  p_.v162 = *((_BYTE*)v39 + 412);
+                                                  v94 = &p_.v163;
                                                   if (*((_BYTE*)v39 + 413) !=
                                                       0) {
-                                                    v163 = *((_BYTE*)v39 + 413);
-                                                    v94 = &v164;
+                                                    p_.v163 = *((_BYTE*)v39 + 413);
+                                                    v94 = &p_.v164;
                                                     if (*((_BYTE*)v39 + 414) !=
                                                         0) {
-                                                      v164 =
+                                                      p_.v164 =
                                                           *((_BYTE*)v39 + 414);
-                                                      v94 = &v165;
+                                                      v94 = &p_.v165;
                                                       if (*((_BYTE*)v39 +
                                                             415) != 0) {
-                                                        v165 = *((_BYTE*)v39 +
+                                                        p_.v165 = *((_BYTE*)v39 +
                                                                  415);
-                                                        v94 = &v166;
+                                                        v94 = &p_.v166;
                                                         if (*((_BYTE*)v39 +
                                                               416) != 0) {
-                                                          v166 = *((_BYTE*)v39 +
+                                                          p_.v166 = *((_BYTE*)v39 +
                                                                    416);
-                                                          v94 = &v167;
+                                                          v94 = &p_.v167;
                                                           if (*((_BYTE*)v39 +
                                                                 417) != 0) {
-                                                            v167 =
+                                                            p_.v167 =
                                                                 *((_BYTE*)v39 +
                                                                   417);
-                                                            v94 = &v168;
+                                                            v94 = &p_.v168;
                                                             if (*((_BYTE*)v39 +
                                                                   418) != 0) {
-                                                              v168 = *(
+                                                              p_.v168 = *(
                                                                   (_BYTE*)v39 +
                                                                   418);
-                                                              v94 = &v169;
+                                                              v94 = &p_.v169;
                                                               if (*((_BYTE*)
                                                                         v39 +
                                                                     419) != 0) {
-                                                                v169 =
+                                                                p_.v169 =
                                                                     *((_BYTE*)
                                                                           v39 +
                                                                       419);
-                                                                v94 = &v170;
+                                                                v94 = &p_.v170;
                                                                 if (*((_BYTE*)
                                                                           v39 +
                                                                       420) !=
                                                                     0) {
-                                                                  v170 = *(
+                                                                  p_.v170 = *(
                                                                       (_BYTE*)
                                                                           v39 +
                                                                       420);
-                                                                  v94 = &v171;
+                                                                  v94 = &p_.v171;
                                                                   if (*((_BYTE*)
                                                                             v39 +
                                                                         421) !=
                                                                       0) {
-                                                                    v171 = *(
+                                                                    p_.v171 = *(
                                                                         (_BYTE*)
                                                                             v39 +
                                                                         421);
-                                                                    v94 = &v172;
+                                                                    v94 = &p_.v172;
                                                                     if (*((_BYTE*)
                                                                               v39 +
                                                                           422) !=
                                                                         0) {
-                                                                      v172 = *(
+                                                                      p_.v172 = *(
                                                                           (_BYTE*)
                                                                               v39 +
                                                                           422);
                                                                       v94 =
-                                                                          &v173;
+                                                                          &p_.v173;
                                                                       if (*((_BYTE*)
                                                                                 v39 +
                                                                             423) !=
                                                                           0) {
                                                                         v94 =
-                                                                            (char*)&v174;
-                                                                        v173 = *(
+                                                                            (char*)&p_.v174;
+                                                                        p_.v173 = *(
                                                                             (_BYTE*)
                                                                                 v39 +
                                                                             423);
@@ -1990,19 +2001,19 @@ __int64 nn_nifm_ImportMigrationNetworkProfile(_DWORD* a1, int* a2)
           }
           *v94 = 0;
           v95 = *((unsigned __int16*)v39 + 213);
-          v175 = 0;
-          v176 = 0;
-          HIWORD(v174) = v95;
-          if (v179 == 1) {
-            memset(v180, 0, 65);
+          p_.v175 = 0;
+          p_.v176 = 0;
+          HIWORD(p_.v174) = v95;
+          if (p_.v179 == 1) {
+            memset(p_.v180, 0, 65);
           }
           if (v95 <= 0x4FF) {
-            HIWORD(v174) = 1280;
+            HIWORD(p_.v174) = 1280;
           }
           v101[1] = 0;
           v101[0] = 0;
           result = (*(__int64 (**)(_QWORD*, _QWORD*, _QWORD*))(
-              *v186[0] + 504LL))(v186[0], v101, v102);
+              *v186[0] + 504LL))(v186[0], v101, p_.v102);
           if ((_DWORD)result != 0) {
             goto LABEL_202;
           }

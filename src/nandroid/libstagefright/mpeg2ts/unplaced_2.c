@@ -57,7 +57,7 @@ extern void (*SdkData_e884f0[438])();
 extern void (*SdkData_e884f8[437])();
 extern void (*SdkData_e88500[436])();
 extern void (*SdkData_e88508[435])();
-int strcmp_plt(const char*, const char*);
+__int64 strcmp_plt(const char*, const char*);
 __int64 nandroid_libstagefright_mpeg2ts_4d0060(__int64* a1, __int64 a2,
                                                char a3);
 

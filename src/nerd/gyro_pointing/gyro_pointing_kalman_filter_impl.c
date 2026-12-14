@@ -146,7 +146,7 @@ gyro_pointing_kalman_filter_728fe0(unsigned __int64* a1, unsigned __int64* a2,
     unsigned __int64 v75;
     unsigned __int64 v76;
     unsigned __int64 v77;
-    _BYTE v78[4368];
+    _BYTE v78[4360];
   } f_;
 
   v12 = COERCE_AS(__typeof__(v12),
@@ -563,7 +563,7 @@ float gyro_pointing_kalman_filter_729580(unsigned __int64* a1,
     __int64 v64[9];
     unsigned __int64 v65;
     unsigned __int64 v66;
-    _QWORD v67[546];
+    _QWORD v67[545];
   } f_;
 
   v4 = a1[547];
@@ -3200,20 +3200,24 @@ __int64 nerd_gyro_pointing_GyroPointingKalmanFilter_LoadState(
   _DWORD* v103;
   __int64 v104;
   __int64 v106;
-  _QWORD v107[2];
-  _DWORD v108[2];
-  _QWORD v109[364];
+  struct {
+    _QWORD v107[2];
+    _DWORD v108[2];
+    _QWORD v109[364];
+  } m_;
   _DWORD v110[729];
   struct {
-    __int64 v111;
-    __int64 v112;
-    __int64 v113;
-    __int64 v114;
-  } v111_;
-  struct {
-    _QWORD v115[23];
-    __int64 v116;
-  } v115_;
+    struct {
+      __int64 v111;
+      __int64 v112;
+      __int64 v113;
+      __int64 v114;
+    } v111_;
+    struct {
+      _QWORD v115[23];
+      __int64 v116;
+    } v115_;
+  } idx_;
   struct {
     _QWORD v117[2];
     __int64 v118;
@@ -3273,12 +3277,12 @@ __int64 nerd_gyro_pointing_GyroPointingKalmanFilter_LoadState(
   v117_.v119 = 0;
   v117_.v117[0] = 0;
   v117_.v117[1] = 0;
-  v115_.v116 = 0;
-  memset(v115_.v115, 0, sizeof(v115_.v115));
-  v111_.v114 = 0;
-  v111_.v113 = 0;
-  v111_.v112 = 0;
-  v111_.v111 = 0;
+  idx_.v115_.v116 = 0;
+  memset(idx_.v115_.v115, 0, sizeof(idx_.v115_.v115));
+  idx_.v111_.v114 = 0;
+  idx_.v111_.v113 = 0;
+  idx_.v111_.v112 = 0;
+  idx_.v111_.v111 = 0;
   memcpy_plt(v110, a2 + 22, 2916);
   v19 = a2[18];
   v20 = &v110[27 * v19];
@@ -3331,11 +3335,11 @@ __int64 nerd_gyro_pointing_GyroPointingKalmanFilter_LoadState(
       v117_.v117[1] = v39;
       v40 = *(_QWORD*)(a1 + 8016);
       v117_.v143 = 3;
-      v115_.v116 = 3;
+      idx_.v115_.v116 = 3;
       v117_.v118 = v40;
-      v111_.v111 = a2[16];
-      v111_.v112 = v111_.v111 + 1;
-      v111_.v113 = v111_.v111 + 2;
+      idx_.v111_.v111 = a2[16];
+      idx_.v111_.v112 = idx_.v111_.v111 + 1;
+      idx_.v111_.v113 = idx_.v111_.v111 + 2;
     }
     if ((a7 & 1) != 0) {
       v41 = *(__int64*)((char*)a2 + 12);
@@ -3348,9 +3352,9 @@ __int64 nerd_gyro_pointing_GyroPointingKalmanFilter_LoadState(
       ++v117_.v143;
       v117_.v117[v117_.v143++] = v43;
       v44 = a2[17];
-      *(&v111_.v111 + v115_.v116++) = v44;
-      *(&v111_.v111 + v115_.v116++) = v44 + 1;
-      *(&v111_.v111 + v115_.v116++) = v44 + 2;
+      *(&idx_.v111_.v111 + idx_.v115_.v116++) = v44;
+      *(&idx_.v111_.v111 + idx_.v115_.v116++) = v44 + 1;
+      *(&idx_.v111_.v111 + idx_.v115_.v116++) = v44 + 2;
     }
   }
   if ((a4 & 1) != 0) {
@@ -3364,9 +3368,9 @@ __int64 nerd_gyro_pointing_GyroPointingKalmanFilter_LoadState(
     ++v117_.v143;
     v117_.v117[v117_.v143++] = v60;
     v61 = a2[18];
-    *(&v111_.v111 + v115_.v116++) = v61;
-    *(&v111_.v111 + v115_.v116++) = v61 + 1;
-    *(&v111_.v111 + v115_.v116++) = v61 + 2;
+    *(&idx_.v111_.v111 + idx_.v115_.v116++) = v61;
+    *(&idx_.v111_.v111 + idx_.v115_.v116++) = v61 + 1;
+    *(&idx_.v111_.v111 + idx_.v115_.v116++) = v61 + 2;
     if ((a6 & 1) == 0) {
     LABEL_8:
       if ((a3 & 1) == 0) {
@@ -3383,9 +3387,9 @@ __int64 nerd_gyro_pointing_GyroPointingKalmanFilter_LoadState(
       ++v117_.v143;
       v117_.v117[v117_.v143++] = v79;
       v80 = a2[20];
-      *(&v111_.v111 + v115_.v116++) = v80;
-      *(&v111_.v111 + v115_.v116++) = v80 + 1;
-      *(&v111_.v111 + v115_.v116++) = v80 + 2;
+      *(&idx_.v111_.v111 + idx_.v115_.v116++) = v80;
+      *(&idx_.v111_.v111 + idx_.v115_.v116++) = v80 + 1;
+      *(&idx_.v111_.v111 + idx_.v115_.v116++) = v80 + 2;
       if ((a5 & 1) != 0) {
         goto LABEL_10;
       }
@@ -3425,15 +3429,15 @@ __int64 nerd_gyro_pointing_GyroPointingKalmanFilter_LoadState(
   ++v117_.v143;
   v117_.v117[v117_.v143++] = v75;
   v76 = a2[19];
-  *(&v111_.v111 + v115_.v116++) = v76;
-  *(&v111_.v111 + v115_.v116++) = v76 + 1;
-  *(&v111_.v111 + v115_.v116++) = v76 + 2;
-  *(&v111_.v111 + v115_.v116++) = v76 + 3;
-  *(&v111_.v111 + v115_.v116++) = v76 + 4;
-  *(&v111_.v111 + v115_.v116++) = v76 + 5;
-  *(&v111_.v111 + v115_.v116++) = v76 + 6;
-  *(&v111_.v111 + v115_.v116++) = v76 + 7;
-  *(&v111_.v111 + v115_.v116++) = v76 + 8;
+  *(&idx_.v111_.v111 + idx_.v115_.v116++) = v76;
+  *(&idx_.v111_.v111 + idx_.v115_.v116++) = v76 + 1;
+  *(&idx_.v111_.v111 + idx_.v115_.v116++) = v76 + 2;
+  *(&idx_.v111_.v111 + idx_.v115_.v116++) = v76 + 3;
+  *(&idx_.v111_.v111 + idx_.v115_.v116++) = v76 + 4;
+  *(&idx_.v111_.v111 + idx_.v115_.v116++) = v76 + 5;
+  *(&idx_.v111_.v111 + idx_.v115_.v116++) = v76 + 6;
+  *(&idx_.v111_.v111 + idx_.v115_.v116++) = v76 + 7;
+  *(&idx_.v111_.v111 + idx_.v115_.v116++) = v76 + 8;
   if ((a3 & 1) != 0) {
     goto LABEL_13;
   }
@@ -3464,28 +3468,28 @@ LABEL_9:
     ++v117_.v143;
     v117_.v117[v117_.v143++] = v55;
     v56 = a2[21];
-    *(&v111_.v111 + v115_.v116++) = v56;
-    *(&v111_.v111 + v115_.v116++) = v56 + 1;
-    *(&v111_.v111 + v115_.v116++) = v56 + 2;
-    *(&v111_.v111 + v115_.v116++) = v56 + 3;
-    *(&v111_.v111 + v115_.v116++) = v56 + 4;
-    *(&v111_.v111 + v115_.v116) = v56 + 5;
-    v57 = ++v115_.v116;
+    *(&idx_.v111_.v111 + idx_.v115_.v116++) = v56;
+    *(&idx_.v111_.v111 + idx_.v115_.v116++) = v56 + 1;
+    *(&idx_.v111_.v111 + idx_.v115_.v116++) = v56 + 2;
+    *(&idx_.v111_.v111 + idx_.v115_.v116++) = v56 + 3;
+    *(&idx_.v111_.v111 + idx_.v115_.v116++) = v56 + 4;
+    *(&idx_.v111_.v111 + idx_.v115_.v116) = v56 + 5;
+    v57 = ++idx_.v115_.v116;
     goto LABEL_15;
   }
 LABEL_14:
-  v57 = v115_.v116;
+  v57 = idx_.v115_.v116;
 LABEL_15:
-  v109[363] = 0;
-  v107[0] = v57;
-  v107[1] = v57;
-  memset_plt((void*)v108, nullptr, 2916);
+  m_.v109[363] = 0;
+  m_.v107[0] = v57;
+  m_.v107[1] = v57;
+  memset_plt((void*)m_.v108, nullptr, 2916);
   if (v57 != 0) {
-    v81 = v109;
+    v81 = m_.v109;
     v82 = 0;
     v83 = 0;
     while (1) {
-      v84 = &v110[27 * *(&v111_.v111 + v83)];
+      v84 = &v110[27 * *(&idx_.v111_.v111 + v83)];
       if (v57 >= 8) {
         break;
       }
@@ -3502,7 +3506,7 @@ LABEL_15:
       }
     }
     v86 = 0;
-    v87 = v115_.v115;
+    v87 = idx_.v115_.v115;
     v88 = v81;
     do {
       v86 -= 8;
@@ -3534,9 +3538,9 @@ LABEL_15:
     }
   LABEL_24:
     v100 = v85 + v82;
-    v101 = &v111_.v111 + v85;
+    v101 = &idx_.v111_.v111 + v85;
     v102 = v57 & 7;
-    v103 = &v108[v100];
+    v103 = &m_.v108[v100];
     do {
       v104 = *v101++;
       --v102;
@@ -3548,7 +3552,7 @@ LABEL_27:
   v144 = 0;
   v106 = v117_.v143;
   nerd_kalman_ExtendedKalmanFilter_TransitionUpdate_plt(a1, &v106, &v144,
-                                                        v117_.v117, v107);
+                                                        v117_.v117, m_.v107);
   return 1;
 }
 
