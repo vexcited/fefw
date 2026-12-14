@@ -31667,9 +31667,11 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 787ec0,84,verified,src/musl/src/regex/tre-mem.c,__tre_mem_destroy
 787f20,312,verified,src/musl/src/regex/tre-mem.c,__tre_mem_alloc_impl
 788060,368,verified,src/nnmusl/stdio/vfprintf.c,vfprintf
-7881e0,2072,verified,src/nnmusl/stdio/vfprintf.c,printf_core
+7881e0,1824,verified,src/nnmusl/stdio/vfprintf.c,printf_core
 789110,648,verified,src/nnmusl/stdio/vfprintf.c,pop_arg
 7893a0,164,verified,src/musl/src/stdio/vfprintf.c,pad
+789460,4792,verified,src/nnmusl/stdio/vfprintf.c,fmt_fp
+78aa80,3684,verified,src/nnmusl/stdio/vfprintf.c,fmt_fp_d
 78bf20,244,verified,src/nnmusl/stdio/vfwprintf.c,vfwprintf
 78c020,1648,verified,src/musl/src/stdio/vfwprintf.c,wprintf_core
 78ca90,676,verified,src/musl/src/stdio/vfprintf.c,pop_arg

@@ -141,7 +141,8 @@ static void out(FILE *f, const char *s, size_t l)
 	if (!(f->flags & F_ERR)) __fwritex((void *)s, l, f);
 }
 
-static void pad(FILE *f, char c, int w, int l, int fl)
+static inline __attribute__((always_inline)) void
+pad(FILE *f, char c, int w, int l, int fl)
 {
 	char pad[256];
 	if (fl & (LEFT_ADJ | ZERO_PAD) || l >= w) return;
@@ -150,6 +151,12 @@ static void pad(FILE *f, char c, int w, int l, int fl)
 	for (; l >= sizeof pad; l -= sizeof pad)
 		out(f, pad, sizeof pad);
 	out(f, pad, l);
+}
+
+__attribute__((noinline, visibility("hidden"))) void
+pad_out(FILE *f, char c, int w, int l, int fl)
+{
+	pad(f, c, w, l, fl);
 }
 
 static const char xdigits[16] = {
@@ -183,6 +190,17 @@ static char *fmt_u(uintmax_t x, char *s)
 typedef char compiler_defines_long_double_incorrectly[9-(int)sizeof(long double)];
 #endif
 
+extern long double __addtf3(long double, long double);
+extern long double __subtf3(long double, long double);
+extern long double __multf3(long double, long double);
+extern int __eqtf2(long double, long double);
+extern int __netf2(long double, long double);
+extern int __unordtf2(long double, long double);
+extern int __fixtfsi(long double);
+extern uint32_t __fixunstfsi(long double);
+extern long double __floatsitf(int);
+extern long double __floatunsitf(uint32_t);
+
 static __attribute__((noinline)) int fmt_fp(FILE *f, long double y, int w, int p, int fl, int t)
 {
 	uint32_t big[(LDBL_MANT_DIG+28)/29 + 1          // mantissa expansion
@@ -205,7 +223,7 @@ static __attribute__((noinline)) int fmt_fp(FILE *f, long double y, int w, int p
 
 	if (!isfinite(y)) {
 		char *s = (t&32)?"inf":"INF";
-		if (y!=y) s=(t&32)?"nan":"NAN";
+		if (__unordtf2(y, y)) s=(t&32)?"nan":"NAN";
 		pad(f, ' ', w, 3+pl, fl&~ZERO_PAD);
 		out(f, prefix, pl);
 		out(f, s, 3);
@@ -213,30 +231,36 @@ static __attribute__((noinline)) int fmt_fp(FILE *f, long double y, int w, int p
 		return MAX(w, 3+pl);
 	}
 
-	y = frexpl(y, &e2) * 2;
-	if (y) e2--;
+	y = frexpl(y, &e2);
+	y = __addtf3(y, y);
+	int nz = __eqtf2(y, 0.0L) != 0;
+	if (nz) e2--;
 
 	if ((t|32)=='a') {
-		long double round = 8.0;
+		long double round = 1.0;
 		int re;
 
 		if (t&32) prefix += 9;
 		pl += 2;
 
-		if (p<0 || p>=LDBL_MANT_DIG/4-1) re=0;
-		else re=LDBL_MANT_DIG/4-1-p;
+		if (p<0 || p>=LDBL_MANT_DIG/4) re=0;
+		else re=LDBL_MANT_DIG/4-p;
 
 		if (re) {
-			while (re--) round*=16;
+			while (re--) round = __multf3(round, 16.0L);
 			if (*prefix=='-') {
 				y=-y;
-				y-=round;
-				y+=round;
+				y = __subtf3(y, round);
+				y = __addtf3(round, y);
 				y=-y;
 			} else {
-				y+=round;
-				y-=round;
+				y = __addtf3(y, round);
+				y = __subtf3(y, round);
 			}
+		}
+		if (__eqtf2(y, 2.0L) == 0) {
+			y = 1.0L;
+			e2++;
 		}
 
 		estr=fmt_u(e2<0 ? -e2 : e2, ebuf);
@@ -244,13 +268,21 @@ static __attribute__((noinline)) int fmt_fp(FILE *f, long double y, int w, int p
 		*--estr = (e2<0 ? '-' : '+');
 		*--estr = t+('p'-'a');
 
-		s=buf;
-		do {
-			int x=y;
-			*s++=xdigits[x]|(t&32);
-			y=16*(y-x);
-			if (s-buf==1 && (y||p>0||(fl&ALT_FORM))) *s++='.';
-		} while (y);
+		{
+			int limit = p >= 0 ? p : (int)sizeof(buf);
+			s = buf;
+			int x = __fixtfsi(y);
+			*s++ = xdigits[x] | (t & 32);
+			y = __multf3(__subtf3(y, __floatsitf(x)), 16.0L);
+			if (__netf2(y, 0.0L) != 0 || p > 0 || (fl & ALT_FORM))
+				*s++ = '.';
+			while (__netf2(y, 0.0L) != 0 && limit--) {
+				x = __fixtfsi(y);
+				*s++ = xdigits[x] | (t & 32);
+				y = __multf3(__subtf3(y, __floatsitf(x)),
+				             16.0L);
+			}
+		}
 
 		if (p > INT_MAX-2-(ebuf-estr)-pl)
 			return -1;
@@ -270,15 +302,15 @@ static __attribute__((noinline)) int fmt_fp(FILE *f, long double y, int w, int p
 	}
 	if (p<0) p=6;
 
-	if (y) y *= 0x1p28, e2-=28;
+	if (nz) y = __multf3(y, 0x1p28L), e2 -= 28;
 
 	if (e2<0) a=r=z=big;
 	else a=r=z=big+sizeof(big)/sizeof(*big) - LDBL_MANT_DIG - 1;
 
 	do {
-		*z = y;
-		y = 1000000000*(y-*z++);
-	} while (y);
+		*z = __fixunstfsi(y);
+		y = __multf3(__subtf3(y, __floatunsitf(*z++)), 1000000000.0L);
+	} while (__netf2(y, 0.0L) != 0);
 
 	while (e2>0) {
 		uint32_t carry=0;
@@ -400,7 +432,7 @@ static __attribute__((noinline)) int fmt_fp(FILE *f, long double y, int w, int p
 			while (s>buf) *--s='0';
 			out(f, s, MIN(9,p));
 		}
-		pad(f, '0', p+9, 9, 0);
+		pad_out(f, '0', p+9, 9, 0);
 	} else {
 		if (z<=a) z=a+1;
 		for (d=a; d<z && p>=0; d++) {
@@ -414,7 +446,7 @@ static __attribute__((noinline)) int fmt_fp(FILE *f, long double y, int w, int p
 			out(f, s, MIN(buf+9-s, p));
 			p -= buf+9-s;
 		}
-		pad(f, '0', p+18, 18, 0);
+		pad_out(f, '0', p+18, 18, 0);
 		out(f, estr, ebuf-estr);
 	}
 
@@ -458,14 +490,14 @@ static __attribute__((noinline)) int fmt_fp_d(FILE *f, double y, int w, int p, i
 	if (y) e2--;
 
 	if ((t|32)=='a') {
-		double round = 8.0;
+		double round = 1.0;
 		int re;
 
 		if (t&32) prefix += 9;
 		pl += 2;
 
-		if (p<0 || p>=DBL_MANT_DIG/4-1) re=0;
-		else re=DBL_MANT_DIG/4-1-p;
+		if (p<0 || p>=DBL_MANT_DIG/4) re=0;
+		else re=DBL_MANT_DIG/4-p;
 
 		if (re) {
 			while (re--) round*=16;
@@ -479,19 +511,29 @@ static __attribute__((noinline)) int fmt_fp_d(FILE *f, double y, int w, int p, i
 				y-=round;
 			}
 		}
+		if (y == 2.0) {
+			y = 1.0;
+			e2++;
+		}
 
 		estr=fmt_u(e2<0 ? -e2 : e2, ebuf);
 		if (estr==ebuf) *--estr='0';
 		*--estr = (e2<0 ? '-' : '+');
 		*--estr = t+('p'-'a');
 
-		s=buf;
-		do {
-			int x=y;
-			*s++=xdigits[x]|(t&32);
-			y=16*(y-x);
-			if (s-buf==1 && (y||p>0||(fl&ALT_FORM))) *s++='.';
-		} while (y);
+		{
+			int limit = p >= 0 ? p : (int)sizeof(buf);
+			s = buf;
+			int x = y;
+			*s++ = xdigits[x] | (t & 32);
+			y = 16 * (y - x);
+			if (y || p > 0 || (fl & ALT_FORM)) *s++ = '.';
+			while (y && limit--) {
+				x = y;
+				*s++ = xdigits[x] | (t & 32);
+				y = 16 * (y - x);
+			}
+		}
 
 		if (p > INT_MAX-2-(ebuf-estr)-pl)
 			return -1;

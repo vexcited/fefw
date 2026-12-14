@@ -403,8 +403,8 @@ int32x4_t** physx_Dy_solveContact4_Block(int32x4_t** result, __int64 a2,
   v37 = vzip2q_s32(v29, v33);
   v38 = vzip1q_s32(v32, v36);
   v39 = vzip2q_s32(v32, v36);
-  LANES128(v36).n128_u64[0] = 0x80000000800000LL;
-  LANES128(v36).n128_u64[1] = 0x80000000800000LL;
+  LANES128(v36).n128_u64[0] = 0xFF7FFFFFFF7FFFFFULL;
+  LANES128(v36).n128_u64[1] = 0xFF7FFFFFFF7FFFFFULL;
   v40 = vzip1q_s32(v31, v35);
   v41 = vzip2q_s32(v31, v35);
   v42 = vzip2q_s32(v34, v37);
@@ -734,10 +734,11 @@ int32x4_t** physx_Dy_solveContact4_Block(int32x4_t** result, __int64 a2,
           v53 = vmlaq_f32(v53, v105, v107);
           v54 = vmlaq_f32(v54, v105, v108);
           v56 = vmlaq_f32(v56, v105, v110);
-          v106 = vmulq_f32(v293, v118);
-          v63 = vmlsq_f32(v63, v106, v109);
-          v64 = vmlsq_f32(v64, v106, v114);
-          v65 = vmlsq_f32(v65, v106, v113);
+          v106 = vnegq_f32(vmulq_f32(v293, v118));
+          __asm__ volatile("" : "+w"(v106));
+          v63 = vmlaq_f32(v63, v106, v109);
+          v64 = vmlaq_f32(v64, v106, v114);
+          v65 = vmlaq_f32(v65, v106, v113);
           v103 = vmlaq_f32(v103, v118, v266);
         } while (v89 != v99);
       }
@@ -747,17 +748,18 @@ int32x4_t** physx_Dy_solveContact4_Block(int32x4_t** result, __int64 a2,
         v98 = (__typeof__(v98)){0};
       }
       v129 = vmulq_f32(v274, v101);
-      v130 = vmulq_f32(v273, v101);
+      v130 = vnegq_f32(vmulq_f32(v273, v101));
+      __asm__ volatile("" : "+w"(v130));
       {
         v131 = *(unsigned __int8*)(v12 + 2);
         __asm__ volatile("" ::"r"(v131));
       }
       v88 = vmlaq_f32(v97, v129, v92);
-      v40 = vmlsq_f32(v40, v130, v92);
+      v40 = vmlaq_f32(v40, v130, v92);
       v87 = vmlaq_f32(v296, v129, v91);
-      v41 = vmlsq_f32(v41, v130, v91);
+      v41 = vmlaq_f32(v41, v130, v91);
       v26 = vmlaq_f32(v26, v129, v93);
-      v38 = vmlsq_f32(v38, v130, v93);
+      v38 = vmlaq_f32(v38, v130, v93);
       if (*(_BYTE*)(v12 + 2) != 0) {
         v132 = 0;
         v133 = v94 + 192LL * (unsigned int)v89;
@@ -899,37 +901,46 @@ int32x4_t** physx_Dy_solveContact4_Block(int32x4_t** result, __int64 a2,
             v191 = *(float32x4_t*)(v135 + 288);
             __asm__ volatile("" ::"w"(v191));
           }
-          v192 = vmlsq_f32(
-              vmlsq_f32(v134[-1], v188,
-                        vsubq_f32(vmulq_f32(v190, *(float32x4_t*)(v135 + 112)),
-                                  v189)),
-              v188, v180);
-          v193 = vmlsq_f32(
-              vmlsq_f32(
-                  *v134, v191,
-                  vsubq_f32(
-                      vmulq_f32(
-                          vaddq_f32(
-                              *(float32x4_t*)(v135 + 272),
-                              vsubq_f32(
-                                  vaddq_f32(
-                                      vmlaq_f32(vmlaq_f32(vmulq_f32(v272, v157),
-                                                          v164, v271),
-                                                v163, v270),
-                                      vsubq_f32(
-                                          vmlaq_f32(
-                                              vmlaq_f32(vmulq_f32(v291, v160),
-                                                        v161, v290),
-                                              v169, v289),
-                                          vmlaq_f32(
-                                              vmlaq_f32(vmulq_f32(v288, v170),
-                                                        v182, v287),
-                                              v181, v286))),
-                                  vmulq_n_f32(*(float32x4_t*)(v135 + 304),
-                                              a4))),
-                          *(float32x4_t*)(v135 + 320)),
-                      *(float32x4_t*)(v135 + 304))),
-              v191, v183);
+          {
+            float32x4_t neg188 = vnegq_f32(v188);
+            float32x4_t neg191 = vnegq_f32(v191);
+            __asm__ volatile("" : "+w"(neg188), "+w"(neg191));
+            v192 = vmlaq_f32(
+                vmlaq_f32(
+                    v134[-1], neg188,
+                    vsubq_f32(vmulq_f32(v190, *(float32x4_t*)(v135 + 112)),
+                              v189)),
+                neg188, v180);
+            v193 = vmlaq_f32(
+                vmlaq_f32(
+                    *v134, neg191,
+                    vsubq_f32(
+                        vmulq_f32(
+                            vaddq_f32(
+                                *(float32x4_t*)(v135 + 272),
+                                vsubq_f32(
+                                    vaddq_f32(
+                                        vmlaq_f32(
+                                            vmlaq_f32(vmulq_f32(v272, v157),
+                                                      v164, v271),
+                                            v163, v270),
+                                        vsubq_f32(
+                                            vmlaq_f32(
+                                                vmlaq_f32(
+                                                    vmulq_f32(v291, v160),
+                                                    v161, v290),
+                                                v169, v289),
+                                            vmlaq_f32(
+                                                vmlaq_f32(
+                                                    vmulq_f32(v288, v170),
+                                                    v182, v287),
+                                                v181, v286))),
+                                    vmulq_n_f32(*(float32x4_t*)(v135 + 304),
+                                                a4))),
+                            *(float32x4_t*)(v135 + 320)),
+                        *(float32x4_t*)(v135 + 304))),
+                neg191, v183);
+          }
           v194 = vmlaq_f32(vmulq_f32(v193, v193), v192, v192);
           v195 = vrsqrteq_f32(v194);
           v196 = vmulq_f32(v195, vrsqrtsq_f32(vmulq_f32(v195, v195), v194));
@@ -1045,7 +1056,8 @@ int32x4_t** physx_Dy_solveContact4_Block(int32x4_t** result, __int64 a2,
           v132 += 2LL;
           v135 += 416;
           v136 = vmulq_f32(v274, v208);
-          v137 = vmulq_f32(v273, v208);
+          v137 = vnegq_f32(vmulq_f32(v273, v208));
+          __asm__ volatile("" : "+w"(v137));
           v134[-1] = v205;
           *v134 = v206;
           v134 += 2;
@@ -1053,27 +1065,30 @@ int32x4_t** physx_Dy_solveContact4_Block(int32x4_t** result, __int64 a2,
           v139 = vmlaq_f32(v297, v136, v164);
           v140 = vmlaq_f32(v26, v136, v163);
           v141 = vmulq_f32(v274, v207);
-          v142 = vmlsq_f32(v284, v137, v164);
-          v143 = vmlsq_f32(v285, v137, v157);
-          v144 = vmlsq_f32(v283, v137, v163);
-          v145 = vmulq_f32(v273, v207);
+          v142 = vmlaq_f32(v284, v137, v164);
+          v143 = vmlaq_f32(v285, v137, v157);
+          v144 = vmlaq_f32(v283, v137, v163);
+          v145 = vnegq_f32(vmulq_f32(v273, v207));
+          __asm__ volatile("" : "+w"(v145));
           v26 = vmlaq_f32(v140, v141, v153);
-          v38 = vmlsq_f32(v144, v145, v153);
+          v38 = vmlaq_f32(v144, v145, v153);
           v87 = vmlaq_f32(v139, v141, v152);
-          v41 = vmlsq_f32(v142, v145, v152);
+          v41 = vmlaq_f32(v142, v145, v152);
           v88 = vmlaq_f32(v138, v141, v151);
-          v40 = vmlsq_f32(v143, v145, v151);
+          v40 = vmlaq_f32(v143, v145, v151);
           v146 = vmulq_f32(v294, v208);
           v147 = vmulq_f32(v294, v207);
           v54 = vmlaq_f32(vmlaq_f32(v276, v146, v161), v147, v177);
           v56 = vmlaq_f32(vmlaq_f32(v56, v146, v169), v147, v176);
           v53 = vmlaq_f32(vmlaq_f32(v275, v146, v160), v147, v281);
-          v148 = vmulq_f32(v293, v208);
-          v149 = vmulq_f32(v293, v207);
-          v150 = vmlsq_f32(v279, v148, v182);
-          v65 = vmlsq_f32(vmlsq_f32(v277, v148, v186), v149, v185);
-          v63 = vmlsq_f32(vmlsq_f32(v278, v148, v170), v149, v162);
-          v64 = vmlsq_f32(v150, v149, v280);
+          v148 = vnegq_f32(vmulq_f32(v293, v208));
+          __asm__ volatile("" : "+w"(v148));
+          v149 = vnegq_f32(vmulq_f32(v293, v207));
+          __asm__ volatile("" : "+w"(v149));
+          v150 = vmlaq_f32(v279, v148, v182);
+          v65 = vmlaq_f32(vmlaq_f32(v277, v148, v186), v149, v185);
+          v63 = vmlaq_f32(vmlaq_f32(v278, v148, v170), v149, v162);
+          v64 = vmlaq_f32(v150, v149, v280);
         } while (v132 < v131);
         *(int8x16_t*)(v12 + 208) = v295;
       }
