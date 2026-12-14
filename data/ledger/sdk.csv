@@ -11894,7 +11894,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 2d9080,1528,verified,src/opus/celt/celt_encoder.c,run_prefilter
 2d9720,2444,verified,src/opus/celt/celt_encoder.c,transient_analysis
 2da160,944,verified,src/opus/celt/celt_encoder.c,compute_mdcts
-2dac20,6124,verified,src/opus/celt/celt_encoder_impl.c,celt_encoder_2dac20
+2dac20,7244,verified,src/opus/celt/celt_encoder_impl.c,celt_encoder_2dac20
 2dcae0,3152,verified,src/opus/celt/celt_encoder.c,tf_analysis
 2dd7a0,1404,verified,src/opus/celt/celt_encoder.c,alloc_trim_analysis
 2ddda0,144,disputed,src/opus/celt/celt_encoder.c,opus_custom_encoder_ctl
@@ -14654,7 +14654,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 451b00,188,verified,src/nn/fontll/itype/fs_ttf.c,get_os2_table
 451bc0,64,verified,src/nn/fontll/itype/fs_ttf.c,get_ttf_table
 451c10,660,verified,src/nn/fontll/itype/fs_ttf_impl.c,get_os2
-451eb0,2456,verified,src/nn/fontll/itype/fs_ttf_impl.c,load_ttf
+451eb0,2500,verified,src/nn/fontll/itype/fs_ttf_impl.c,load_ttf
 4529a0,444,verified,src/nn/fontll/itype/fs_ttf_impl.c,unload_ttf
 452b60,560,verified,src/nn/fontll/itype/fs_ttf_impl.c,fs_ttf_452b60
 452da0,188,verified,src/nn/fontll/itype/fs_ttf.c,swap_ttc_header
@@ -17133,7 +17133,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 4ce270,8,verified,src/nn/sdk_trivial.cpp,_Z14SdkStub_4ce270m
 4ce280,380,verified,src/nn/movie/detail/base_media_extractor.c,nn_movie_detail_BaseMediaExtractor_SetUriMedia
 4ce420,236,verified,src/nn/movie/detail/base_media_extractor.c,nn_movie_detail_BaseMediaExtractor_GetCacheConfig
-4ce520,1112,verified,src/nn/movie/detail/base_media_extractor.c,nn_movie_detail_BaseMediaExtractor_DoSetMedia
+4ce520,1256,verified,src/nn/movie/detail/base_media_extractor.c,nn_movie_detail_BaseMediaExtractor_DoSetMedia
 4ceb10,8,verified,src/nn/sdk_trivial.cpp,_Z14SdkStub_4ceb10m
 4ceb20,356,verified,src/nn/movie/detail/base_media_extractor.c,nn_movie_detail_BaseMediaExtractor_SetInMemoryMedia
 4cecc0,8,verified,src/nn/sdk_trivial.cpp,_Z14SdkStub_4cecc0m
@@ -18601,7 +18601,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 534970,8,verified,src/nandroid/libstagefright/mpeg2ts/ATSParser.cpp,_ZN8nandroid9ATSParser9SyncEvent5resetEv
 534980,144,verified,src/nandroid/libstagefright/mpeg2ts/ATSParser.cpp,_ZN8nandroid9ATSParser7ProgramC2EPS0_jjl
 534a10,80,verified,src/nandroid/libstagefright/mpeg2ts/ATSParser.cpp,_ZN8nandroid9ATSParser7Program15parsePSISectionEjPNS_10ABitReaderEPi
-534a60,1816,verified,src/nandroid/libstagefright/mpeg2ts/ATSParser_impl.c,nandroid_ATSParser_Program_parseProgramMap
+534a60,1892,verified,src/nandroid/libstagefright/mpeg2ts/ATSParser_impl.c,nandroid_ATSParser_Program_parseProgramMap
 5352e0,208,verified,src/nandroid/libstagefright/mpeg2ts/ATSParser.cpp,_ZN8nandroid9ATSParser7Program8parsePIDEjjjjjPNS_10ABitReaderEPiPNS0_9SyncEventE
 5353c0,996,verified,src/nandroid/libstagefright/mpeg2ts/ATSParser.cpp,_ZN8nandroid9ATSParser6Stream5parseEjjjjPNS_10ABitReaderEPNS0_9SyncEventE
 535820,156,verified,src/nandroid/libstagefright/mpeg2ts/ATSParser.cpp,_ZN8nandroid9ATSParser7Program19signalDiscontinuityENS0_17DiscontinuityTypeERKNS_2spINS_8AMessageEEE
@@ -31588,7 +31588,7 @@ ffee0,324,verified,src/nn/fs/unplaced.c,nn_fs_GetAndClearMemoryReportInfo
 7796a0,4,verified,src/nnmusl/nnmusl_libc_forwarders2.cpp,putchar
 7797b0,288,verified,src/nnmusl/stdio/swprintf.c,swprintf
 7798e0,308,verified,src/nnmusl/stdio/unplaced.c,nnmusl_stdio_7798e0
-779a20,3144,verified,src/nnmusl/stdio/vfscanf.c,vfscanf
+779a20,3576,verified,src/nnmusl/stdio/vfscanf.c,vfscanf
 77a8c0,200,verified,src/musl/src/temp/__randname.c,__randname
 77a990,4,verified,src/libc/quick_exit.cpp,LockQuickExitState
 77a9a0,4,verified,src/libc/quick_exit.cpp,UnlockQuickExitState

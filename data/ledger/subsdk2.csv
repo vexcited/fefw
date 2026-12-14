@@ -688,7 +688,7 @@ fff0,88,verified,src/movie/detail/movie_video_decoder_event_manager.cpp,_ZN5movi
 25350,72,verified,src/opus/celt/celt_decoder.c,celt_decoder_get_size
 253a0,236,verified,src/opus/celt/celt_decoder.c,celt_decoder_init
 254a0,6140,verified,src/opus/celt/unplaced_3.c,opus_celt_254a0
-270a0,7788,verified,src/opus/celt/celt_decoder_impl2.c,celt_decode_lost
+270a0,8216,verified,src/opus/celt/celt_decoder_impl2.c,celt_decode_lost
 29540,3632,verified,src/opus/celt/unplaced_2.c,opus_celt_29540
 2a420,1848,verified,src/opus/celt/celt_decoder_impl2.c,celt_synthesis
 2aba0,1100,verified,src/opus/celt/celt_decoder.c,opus_custom_decoder_ctl
@@ -752,9 +752,9 @@ fff0,88,verified,src/movie/detail/movie_video_decoder_event_manager.cpp,_ZN5movi
 3dee0,212,verified,src/opus/celt/quant_bands.c,unquant_fine_energy
 3dfe0,416,verified,src/opus/celt/quant_bands.c,unquant_energy_finalise
 3e1a0,1212,verified,src/opus/celt/vq_impl2.c,op_pvq_search_c
-3e6a0,2844,verified,src/opus/celt/vq_impl2.c,vq_3e6a0
-40420,644,verified,src/opus/celt/vq_impl2.c,alg_quant
-40740,568,verified,src/opus/celt/vq_impl2.c,alg_unquant
+3e6a0,4720,verified,src/opus/celt/vq_impl2.c,vq_3e6a0
+40420,756,verified,src/opus/celt/vq_impl2.c,alg_quant
+40740,680,verified,src/opus/celt/vq_impl2.c,alg_unquant
 40a00,504,verified,src/opus/celt/vq.c,renormalise_vector
 40c20,1012,verified,src/opus/unplaced_2.c,opus_40c20
 41040,4300,verified,src/opus/unplaced_2.c,opus_41040
