@@ -40272,7 +40272,7 @@ d3a1e0,76,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"st
 d3a230,24,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::character::CharacterTrail::SetupSignalCallback()::$_0, void (game::character::SignalRoot*)>::__clone(__base*)"
 d3a250,4,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::character::CharacterTrail::SetupSignalCallback()::$_0, void (game::character::SignalRoot*)>::destroy()"
 d3a260,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::character::CharacterTrail::SetupSignalCallback()::$_0, void (game::character::SignalRoot*)>::destroy_deallocate()"
-d3a280,1136,verified,src/game/character/character_trail.c,game_character_CharacterTrail_SetupSignalCallback_lambda0_Invoke
+d3a280,2696,verified,src/game/character/character_trail.c,game_character_CharacterTrail_SetupSignalCallback_lambda0_Invoke
 d3ad50,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::character::CharacterTrail::SetupSignalCallback()::$_0, void (game::character::SignalRoot*)>::target(std::type_info const&)"
 d3ad70,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<game::character::CharacterTrail::SetupSignalCallback()::$_0, void (game::character::SignalRoot*)>::target_type()"
 d3ad80,24,verified,src/llvm-libcxx-21/libcxx/include/__vector/vector.h,std::vector<T>::__throw_length_error()
