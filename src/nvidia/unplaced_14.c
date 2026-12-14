@@ -1650,7 +1650,7 @@ _QWORD* nvidia_c4ff0(__int64 a1, _QWORD* a2, _QWORD* a3, __int64 a4, _DWORD* a5,
     }
     v14 = *(_QWORD*)(v12 + 16);
     v15 = *(int*)((char*)((_UNKNOWN**)0x8LL) + (_QWORD)v13) - 1LL;
-    if (v15 >= (*(_QWORD*)(v12 + 24) - v14) >> 3 ||
+    if (v15 >= ((__int64)(*(_QWORD*)(v12 + 24) - v14) >> 3) ||
         (v16 = *(_QWORD*)(v14 + 8 * v15)) == 0) {
       NgxRoutine_db120();
     }
@@ -1668,7 +1668,7 @@ _QWORD* nvidia_c4ff0(__int64 a1, _QWORD* a2, _QWORD* a3, __int64 a4, _DWORD* a5,
     }
     v19 = *(_QWORD*)(v17 + 16);
     v20 = *(int*)((char*)((_UNKNOWN**)0x8LL) + (_QWORD)v18) - 1LL;
-    if (v20 >= (*(_QWORD*)(v17 + 24) - v19) >> 3 ||
+    if (v20 >= ((__int64)(*(_QWORD*)(v17 + 24) - v19) >> 3) ||
         (v21 = *(_QWORD*)(v19 + 8 * v20)) == 0) {
       NgxRoutine_db120();
     }
@@ -1935,7 +1935,7 @@ __int64 nvidia_c97d0(__int64 a1, __int64 a2, _BYTE* a3, _BYTE* a4)
   }
   v9 = *(_QWORD*)(v7 + 16);
   v10 = *(int*)((char*)((_UNKNOWN**)0x8LL) + (_QWORD)v8) - 1LL;
-  if (v10 >= (*(_QWORD*)(v7 + 24) - v9) >> 3 ||
+  if (v10 >= ((__int64)(*(_QWORD*)(v7 + 24) - v9) >> 3) ||
       (v11 = *(_QWORD*)(v9 + 8 * v10)) == 0) {
     NgxRoutine_db120();
   }
@@ -1953,7 +1953,7 @@ __int64 nvidia_c97d0(__int64 a1, __int64 a2, _BYTE* a3, _BYTE* a4)
   }
   v14 = *(_QWORD*)(v12 + 16);
   v15 = *(int*)((char*)((_UNKNOWN**)0x8LL) + (_QWORD)v13) - 1LL;
-  if (v15 >= (*(_QWORD*)(v12 + 24) - v14) >> 3 ||
+  if (v15 >= ((__int64)(*(_QWORD*)(v12 + 24) - v14) >> 3) ||
       (v16 = *(_QWORD*)(v14 + 8 * v15)) == 0) {
     NgxRoutine_db120();
   }
@@ -1993,7 +1993,7 @@ __int64 nvidia_c9be0(__int64 a1, __int64 a2, _DWORD* a3, _DWORD* a4)
   }
   v9 = *(_QWORD*)(v7 + 16);
   v10 = *(int*)((char*)((_UNKNOWN**)0x8LL) + (_QWORD)v8) - 1LL;
-  if (v10 >= (*(_QWORD*)(v7 + 24) - v9) >> 3 ||
+  if (v10 >= ((__int64)(*(_QWORD*)(v7 + 24) - v9) >> 3) ||
       (v11 = *(_QWORD*)(v9 + 8 * v10)) == 0) {
     NgxRoutine_db120();
   }
@@ -2011,7 +2011,7 @@ __int64 nvidia_c9be0(__int64 a1, __int64 a2, _DWORD* a3, _DWORD* a4)
   }
   v14 = *(_QWORD*)(v12 + 16);
   v15 = *(int*)((char*)((_UNKNOWN**)0x8LL) + (_QWORD)v13) - 1LL;
-  if (v15 >= (*(_QWORD*)(v12 + 24) - v14) >> 3 ||
+  if (v15 >= ((__int64)(*(_QWORD*)(v12 + 24) - v14) >> 3) ||
       (v16 = *(_QWORD*)(v14 + 8 * v15)) == 0) {
     NgxRoutine_db120();
   }
@@ -2066,7 +2066,7 @@ __int64 nvidia_c9fe0(__int64 a1, _QWORD* a2, __int64 a3, __int64 a4, char a5)
   }
   v10 = *(_QWORD*)(v8 + 16);
   v11 = *(int*)((char*)((_UNKNOWN**)0x8LL) + (_QWORD)v9) - 1LL;
-  if (v11 >= (*(_QWORD*)(v8 + 24) - v10) >> 3 ||
+  if (v11 >= ((__int64)(*(_QWORD*)(v8 + 24) - v10) >> 3) ||
       (v12 = *(_QWORD**)(v10 + 8 * v11)) == nullptr) {
     NgxRoutine_db120();
   }
@@ -3071,7 +3071,7 @@ __int64 nvidia_cb860(__int64 a1, _QWORD* a2, __int64 a3, __int64 a4, char a5)
   }
   v10 = *(_QWORD*)(v8 + 16);
   v11 = *(int*)((char*)((_UNKNOWN**)0x8LL) + (_QWORD)v9) - 1LL;
-  if (v11 >= (*(_QWORD*)(v8 + 24) - v10) >> 3 ||
+  if (v11 >= ((__int64)(*(_QWORD*)(v8 + 24) - v10) >> 3) ||
       (v12 = *(_QWORD**)(v10 + 8 * v11)) == nullptr) {
     NgxRoutine_db120();
   }
@@ -4405,7 +4405,7 @@ __int64 nvidia_cd500(unsigned __int8* a1, __int64 a2, unsigned __int8* a3,
   }
   v15 = *(_QWORD*)(v7 + 16);
   v16 = *(int*)((char*)((_UNKNOWN**)0x8LL) + (_QWORD)v14) - 1LL;
-  if (v16 < (*(_QWORD*)(v7 + 24) - v15) >> 3) {
+  if (v16 < ((__int64)(*(_QWORD*)(v7 + 24) - v15) >> 3)) {
     v17 = *(_QWORD*)(v15 + 8 * v16);
     if (v17 != 0) {
       v18 = *a7;
@@ -4420,7 +4420,7 @@ __int64 nvidia_cd500(unsigned __int8* a1, __int64 a2, unsigned __int8* a3,
       }
       v20 = *(_QWORD*)(v18 + 16);
       v21 = *(int*)((char*)((_UNKNOWN**)0x8LL) + (_QWORD)v19) - 1LL;
-      if (v21 < (*(_QWORD*)(v18 + 24) - v20) >> 3) {
+      if (v21 < ((__int64)(*(_QWORD*)(v18 + 24) - v20) >> 3)) {
         v22 = *(_QWORD*)(v20 + 8 * v21);
         if (v22 != 0) {
           v67 = *(_QWORD*)(v20 + 8 * v21);
@@ -4718,7 +4718,7 @@ __int64 nvidia_cdb60(unsigned __int8* a1, unsigned __int8* a2,
   }
   v16 = *(_QWORD*)(v7 + 16);
   v17 = *(int*)((char*)((_UNKNOWN**)0x8LL) + (_QWORD)v15) - 1LL;
-  if (v17 < (*(_QWORD*)(v7 + 24) - v16) >> 3) {
+  if (v17 < ((__int64)(*(_QWORD*)(v7 + 24) - v16) >> 3)) {
     v18 = *(_QWORD*)(v16 + 8 * v17);
     if (v18 != 0) {
       v19 = *a7;
@@ -4733,7 +4733,7 @@ __int64 nvidia_cdb60(unsigned __int8* a1, unsigned __int8* a2,
       }
       v21 = *(_QWORD*)(v19 + 16);
       v22 = *(int*)((char*)((_UNKNOWN**)0x8LL) + (_QWORD)v20) - 1LL;
-      if (v22 < (*(_QWORD*)(v19 + 24) - v21) >> 3) {
+      if (v22 < ((__int64)(*(_QWORD*)(v19 + 24) - v21) >> 3)) {
         v23 = *(_QWORD*)(v21 + 8 * v22);
         if (v23 != 0) {
           (*(__attribute__((swiftcall)) void (**)(PSEUDO_X8, _QWORD))(
@@ -4971,7 +4971,7 @@ __int64 nvidia_cdfa0(unsigned __int8* a1, __int64 a2, unsigned __int8* a3,
   }
   v15 = *(_QWORD*)(v7 + 16);
   v16 = *(int*)((char*)((_UNKNOWN**)0x8LL) + (_QWORD)v14) - 1LL;
-  if (v16 < (*(_QWORD*)(v7 + 24) - v15) >> 3) {
+  if (v16 < ((__int64)(*(_QWORD*)(v7 + 24) - v15) >> 3)) {
     v17 = *(_QWORD*)(v15 + 8 * v16);
     if (v17 != 0) {
       v18 = *a7;
@@ -4986,7 +4986,7 @@ __int64 nvidia_cdfa0(unsigned __int8* a1, __int64 a2, unsigned __int8* a3,
       }
       v20 = *(_QWORD*)(v18 + 16);
       v21 = *(int*)((char*)((_UNKNOWN**)0x8LL) + (_QWORD)v19) - 1LL;
-      if (v21 < (*(_QWORD*)(v18 + 24) - v20) >> 3) {
+      if (v21 < ((__int64)(*(_QWORD*)(v18 + 24) - v20) >> 3)) {
         v22 = *(_QWORD*)(v20 + 8 * v21);
         if (v22 != 0) {
           v70 = *(_QWORD*)(v20 + 8 * v21);
@@ -5400,7 +5400,7 @@ _QWORD* nvidia_ce5ac(__int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5,
   }
   v37 = *(_QWORD*)(v35 + 16);
   v38 = *(int*)((char*)((_UNKNOWN**)0x8LL) + (_QWORD)v36) - 1LL;
-  if (v38 >= (*(_QWORD*)(v35 + 24) - v37) >> 3 ||
+  if (v38 >= ((__int64)(*(_QWORD*)(v35 + 24) - v37) >> 3) ||
       (v39 = *(_QWORD**)(v37 + 8 * v38)) == nullptr) {
     NgxRoutine_db120(),
         v20 = COERCE_AS(__typeof__(v20),
@@ -5919,7 +5919,7 @@ _QWORD* nvidia_cebf0(__int64 a1, _QWORD* a2, _QWORD* a3, __int64 a4, _DWORD* a5,
   }
   v12 = *(_QWORD*)(v10 + 16);
   v13 = *(int*)((char*)((_UNKNOWN**)0x8LL) + (_QWORD)v11) - 1LL;
-  if (v13 >= (*(_QWORD*)(v10 + 24) - v12) >> 3 ||
+  if (v13 >= ((__int64)(*(_QWORD*)(v10 + 24) - v12) >> 3) ||
       (v14 = *(_QWORD*)(v12 + 8 * v13)) == 0) {
     NgxRoutine_db120();
   }
@@ -5963,7 +5963,7 @@ _QWORD* nvidia_ced50(__int64 a1, _QWORD* a2, _QWORD* a3, __int64 a4, _DWORD* a5,
   }
   v12 = *(_QWORD*)(v10 + 16);
   v13 = *(int*)((char*)((_UNKNOWN**)0x8LL) + (_QWORD)v11) - 1LL;
-  if (v13 >= (*(_QWORD*)(v10 + 24) - v12) >> 3 ||
+  if (v13 >= ((__int64)(*(_QWORD*)(v10 + 24) - v12) >> 3) ||
       (v14 = *(_QWORD*)(v12 + 8 * v13)) == 0) {
     NgxRoutine_db120();
   }
@@ -6021,7 +6021,7 @@ __int64 nvidia_ceea0(__int64 a1, __int64 a2, _QWORD* a3, __int64 a4, _DWORD* a5,
   }
   v11 = *(_QWORD*)(v9 + 16);
   v12 = *(int*)((char*)((_UNKNOWN**)0x8LL) + (_QWORD)v10) - 1LL;
-  if (v12 >= (*(_QWORD*)(v9 + 24) - v11) >> 3 ||
+  if (v12 >= ((__int64)(*(_QWORD*)(v9 + 24) - v11) >> 3) ||
       (v13 = *(_QWORD**)(v11 + 8 * v12)) == nullptr) {
     NgxRoutine_db120();
   }
@@ -6103,7 +6103,7 @@ _QWORD* nvidia_cefc0(__int64 (***a1)(_QWORD), _QWORD* a2, _QWORD* a3,
   }
   v15 = *(_QWORD*)(v13 + 16);
   v16 = *(int*)((char*)((_UNKNOWN**)0x8LL) + (_QWORD)v14) - 1LL;
-  if (v16 >= (*(_QWORD*)(v13 + 24) - v15) >> 3 ||
+  if (v16 >= ((__int64)(*(_QWORD*)(v13 + 24) - v15) >> 3) ||
       (v17 = *(_QWORD**)(v15 + 8 * v16)) == nullptr) {
     NgxRoutine_db120();
   }
@@ -6389,7 +6389,7 @@ _QWORD* nvidia_cfd80(__int64 a1, _QWORD* a2, _QWORD* a3, __int64 a4, _DWORD* a5,
   }
   v18 = *(_QWORD*)(v16 + 16);
   v19 = *(int*)((char*)((_UNKNOWN**)0x8LL) + (_QWORD)v17) - 1LL;
-  if (v19 >= (*(_QWORD*)(v16 + 24) - v18) >> 3 ||
+  if (v19 >= ((__int64)(*(_QWORD*)(v16 + 24) - v18) >> 3) ||
       (v20 = *(_QWORD*)(v18 + 8 * v19)) == 0) {
     NgxRoutine_db120();
   }
@@ -6680,7 +6680,7 @@ _QWORD* nvidia_d0410(__int64 a1, _QWORD* a2, _QWORD* a3, __int64 a4, _DWORD* a5,
   }
   v12 = *(_QWORD*)(v10 + 16);
   v13 = *(int*)((char*)((_UNKNOWN**)0x8LL) + (_QWORD)v11) - 1LL;
-  if (v13 >= (*(_QWORD*)(v10 + 24) - v12) >> 3 ||
+  if (v13 >= ((__int64)(*(_QWORD*)(v10 + 24) - v12) >> 3) ||
       (v14 = *(_QWORD*)(v12 + 8 * v13)) == 0) {
     NgxRoutine_db120();
   }
@@ -6724,7 +6724,7 @@ _QWORD* nvidia_d0570(__int64 a1, _QWORD* a2, _QWORD* a3, __int64 a4, _DWORD* a5,
   }
   v12 = *(_QWORD*)(v10 + 16);
   v13 = *(int*)((char*)((_UNKNOWN**)0x8LL) + (_QWORD)v11) - 1LL;
-  if (v13 >= (*(_QWORD*)(v10 + 24) - v12) >> 3 ||
+  if (v13 >= ((__int64)(*(_QWORD*)(v10 + 24) - v12) >> 3) ||
       (v14 = *(_QWORD*)(v12 + 8 * v13)) == 0) {
     NgxRoutine_db120();
   }
@@ -6782,7 +6782,7 @@ __int64 nvidia_d06c0(__int64 a1, __int64 a2, _QWORD* a3, __int64 a4, _DWORD* a5,
   }
   v11 = *(_QWORD*)(v9 + 16);
   v12 = *(int*)((char*)((_UNKNOWN**)0x8LL) + (_QWORD)v10) - 1LL;
-  if (v12 >= (*(_QWORD*)(v9 + 24) - v11) >> 3 ||
+  if (v12 >= ((__int64)(*(_QWORD*)(v9 + 24) - v11) >> 3) ||
       (v13 = *(_QWORD*)(v11 + 8 * v12)) == 0) {
     NgxRoutine_db120();
   }
@@ -6870,7 +6870,7 @@ _QWORD* nvidia_d07e0(__int64 (***a1)(_QWORD), _QWORD* a2, _QWORD* a3,
   }
   v15 = *(_QWORD*)(v13 + 16);
   v16 = *(int*)((char*)((_UNKNOWN**)0x8LL) + (_QWORD)v14) - 1LL;
-  if (v16 >= (*(_QWORD*)(v13 + 24) - v15) >> 3 ||
+  if (v16 >= ((__int64)(*(_QWORD*)(v13 + 24) - v15) >> 3) ||
       (v17 = *(_QWORD*)(v15 + 8 * v16)) == 0) {
     NgxRoutine_db120();
   }
@@ -7221,7 +7221,7 @@ _QWORD* nvidia_d33c0(__int64 a1, _QWORD* a2, _QWORD* a3, char a4, __int64 a5,
   }
   v14 = *(_QWORD*)(v12 + 16);
   v15 = *(int*)((char*)((_UNKNOWN**)0x8LL) + (_QWORD)v13) - 1LL;
-  if (v15 >= (*(_QWORD*)(v12 + 24) - v14) >> 3 ||
+  if (v15 >= ((__int64)(*(_QWORD*)(v12 + 24) - v14) >> 3) ||
       (v16 = *(_QWORD*)(v14 + 8 * v15)) == 0) {
     NgxRoutine_db120();
   }
@@ -7404,7 +7404,7 @@ LABEL_59:
   v39 = v43_.v43;
   v43_.v43 = 0;
   if (v39 != 0) {
-    v43_.v44();
+    ((void (*)(unsigned __int64))v43_.v44)(v39);
   }
   return v38;
 }
@@ -7604,7 +7604,7 @@ LABEL_35:
   v32 = (__int64)v39_.v39;
   v39_.v39 = nullptr;
   if (v32 != 0) {
-    v39_.v40(),
+    ((void (*)(__int64))v39_.v40)(v32),
         v16 = COERCE_AS(__typeof__(v16), PSEUDO_REGISTER(__n128, "v0", "=w"));
   }
   return v31;
@@ -7750,7 +7750,7 @@ _QWORD* nvidia_d5660(__int64 a1, _QWORD* a2, _QWORD* a3, char a4, __int64 a5,
   }
   v14 = *(_QWORD*)(v12 + 16);
   v15 = *(int*)((char*)((_UNKNOWN**)0x8LL) + (_QWORD)v13) - 1LL;
-  if (v15 >= (*(_QWORD*)(v12 + 24) - v14) >> 3 ||
+  if (v15 >= ((__int64)(*(_QWORD*)(v12 + 24) - v14) >> 3) ||
       (v16 = *(_QWORD*)(v14 + 8 * v15)) == 0) {
     NgxRoutine_db120();
   }
@@ -7857,7 +7857,7 @@ LABEL_37:
   v33 = (__int64)v37_.v37;
   v37_.v37 = nullptr;
   if (v33 != 0) {
-    v37_.v38();
+    ((void (*)(__int64))v37_.v38)(v33);
   }
   return v32;
 }
@@ -7981,7 +7981,7 @@ __int64 nvidia_d5e80(long double a1, __int64 a2, __int64 a3, char a4,
   }
   v18 = *(_QWORD*)(v16 + 16);
   v19 = *(int*)((char*)((_UNKNOWN**)0x8LL) + (_QWORD)v17) - 1LL;
-  if (v19 >= (*(_QWORD*)(v16 + 24) - v18) >> 3 ||
+  if (v19 >= ((__int64)(*(_QWORD*)(v16 + 24) - v18) >> 3) ||
       (v20 = *(_QWORD**)(v18 + 8 * v19)) == nullptr) {
     NgxRoutine_db120();
   }
@@ -8207,7 +8207,7 @@ __int64 nvidia_d6ee0(__int64 a1, __int64 a2, char a3, __int64 a4,
   }
   v13 = *(_QWORD*)(v11 + 16);
   v14 = *(int*)((char*)((_UNKNOWN**)0x8LL) + (_QWORD)v12) - 1LL;
-  if (v14 >= (*(_QWORD*)(v11 + 24) - v13) >> 3 ||
+  if (v14 >= ((__int64)(*(_QWORD*)(v11 + 24) - v13) >> 3) ||
       (v15 = *(_QWORD**)(v13 + 8 * v14)) == nullptr) {
     NgxRoutine_db120();
   }
@@ -8506,7 +8506,7 @@ __int64 nvidia_d72d0(long double a1, __int64 a2, __int64 a3, char a4,
   }
   v18 = *(_QWORD*)(v16 + 16);
   v19 = *(int*)((char*)((_UNKNOWN**)0x8LL) + (_QWORD)v17) - 1LL;
-  if (v19 >= (*(_QWORD*)(v16 + 24) - v18) >> 3 ||
+  if (v19 >= ((__int64)(*(_QWORD*)(v16 + 24) - v18) >> 3) ||
       (v20 = *(_QWORD*)(v18 + 8 * v19)) == 0) {
     NgxRoutine_db120();
   }
@@ -8755,7 +8755,7 @@ __int64 nvidia_d8138(__int64 a1, __int64 a2, __int64 a3, __int64 a4, __int64 a5,
   }
   v27 = *(_QWORD*)(v25 + 16);
   v28 = *(int*)((char*)((_UNKNOWN**)0x8LL) + (_QWORD)v26) - 1LL;
-  if (v28 >= (*(_QWORD*)(v25 + 24) - v27) >> 3 ||
+  if (v28 >= ((__int64)(*(_QWORD*)(v25 + 24) - v27) >> 3) ||
       (v29 = *(_QWORD*)(v27 + 8 * v28)) == 0) {
     NgxRoutine_db120(),
         v15 = COERCE_AS(__typeof__(v15),
