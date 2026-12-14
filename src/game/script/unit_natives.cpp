@@ -467,7 +467,11 @@ as::string GetPossetionIID(const as::string& pid, int unitItemIndex) {
 namespace {
 
 [[gnu::always_inline]] inline bool HasItem(Unit* unit, const char* iid) {
-  const ItemData* data = ItemFile::GetInstance()->Find(iid);
+  const HashedString key(iid);
+  if (key.hash == 0) {
+    return false;
+  }
+  const ItemData* data = ItemFile::GetInstance()->Find(key);
   return data != nullptr && unit->GetItemList().Find(data) >= 0;
 }
 
@@ -489,16 +493,20 @@ namespace {
 
 }
 
+[[gnu::noinline]] bool IsPossession(Unit* unit, const char* iid) {
+  return IsValid(unit) && HasItem(unit, iid);
+}
+
 bool IsPossession(int index, const as::string& iid) {
   Unit* unit = FindUnit(index);
   const char* text = iid.c_str();
-  return IsValid(unit) && HasItem(unit, text);
+  return IsPossession(unit, text);
 }
 
 bool IsPossession(const as::string& pid, const as::string& iid) {
   Unit* unit = FindUnit(pid);
   const char* text = iid.c_str();
-  return IsValid(unit) && HasItem(unit, text);
+  return IsPossession(unit, text);
 }
 
 void SetEnduranceItem(int index, const as::string& iid, int count) {

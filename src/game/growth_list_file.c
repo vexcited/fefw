@@ -191,7 +191,7 @@ game_GrowthListFile_GetJobChanges(PSEUDO_X8 x8_, __int64* a1, unsigned int a2,
     v7 = *(__int64**)(v5 + 24);
     a4[1] = 0;
     v8 = (__int64**)(a4 + 1);
-    v9 = *v7;
+    v9 = *(volatile __int64*)v7;
     if (a2 == 0) {
       goto LABEL_34;
     }
