@@ -5410,7 +5410,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 1694e0,688,verified,src/game/unnamed/b000_2.c,GameHr_1694e0
 169840,420,verified,src/nn/atk/fx_fft.c,FxFFT_Destructor
 169a70,48,verified,src/memory/new_delete.cpp,deleting destructor at 0x169a70
-169aa0,996,verified,src/nn/atk/fx_fft.c,FxFFT_Unknown5
+169aa0,1652,verified,src/nn/atk/fx_fft.c,FxFFT_Unknown5
 16a1e0,68,verified,src/snd/fx/fx.cpp,_ZN3snd2fx4FxEQC2EPNS_7ManagerEPKcii
 16a230,4,verified,src/snd/fx/fx.cpp,_ZN3snd2fx4FxEQ7destroyEv
 16a240,48,verified,src/memory/new_delete.cpp,deleting destructor at 0x16a240
@@ -5486,7 +5486,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 16cf50,188,verified,src/snd/coef/biquad_impl.c,Biquad_16cf50
 16d040,140,verified,src/nn/atk/fx_ms.c,FxMS_Destructor
 16d0f0,48,verified,src/memory/new_delete.cpp,deleting destructor at 0x16d0f0
-16d120,544,verified,src/nn/atk/fx_ms.c,FxMS_Unknown5
+16d120,1296,verified,src/nn/atk/fx_ms.c,FxMS_Unknown5
 16d650,448,verified,src/nn/atk/fx_ms.c,FxMS_16d650
 16d860,192,verified,src/nn/atk/fx_ms/bi_quad4.c,BiQuad4_Destructor_16d860
 16d980,48,verified,src/memory/new_delete.cpp,deleting destructor at 0x16d980
@@ -5511,7 +5511,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 16dcc0,56,verified,src/game/unnamed/b000_2.c,GameHr_16dcc0
 16dd00,4,verified,src/game/game_trivial.cpp,_Z15GameStub_16dd00v
 16dd10,48,verified,src/memory/new_delete.cpp,deleting destructor at 0x16dd10
-16dd40,124,verified,src/nn/atk/fx_ms_ctrl.c,FxMSCtrl_Unknown5
+16dd40,660,verified,src/nn/atk/fx_ms_ctrl.c,FxMSCtrl_Unknown5
 16e040,4,verified,src/snd/fx/fx.cpp,_ZN3snd2fx6FxMSEQ7destroyEv
 16e050,48,verified,src/memory/new_delete.cpp,deleting destructor at 0x16e050
 16e080,4,verified,src/snd/fx/fx.cpp,_ZN3snd2fx6FxMSEQ12mainUnlockedEv
@@ -5558,7 +5558,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 16f740,116,verified,src/game/unnamed/b000_2.c,GameHr_16f740
 16f7c0,68,verified,src/nn/atk/fx_spectrum.c,FxSpectrum_Destructor_16f7c0
 16f810,48,verified,src/memory/new_delete.cpp,deleting destructor at 0x16f810
-16f840,792,verified,src/nn/atk/fx_spectrum.c,FxSpectrum_Unknown5
+16f840,1384,verified,src/nn/atk/fx_spectrum.c,FxSpectrum_Unknown5
 16fe10,68,verified,src/snd/fx/fx.cpp,_ZN3snd2fx5FxVibC2EPNS_7ManagerEPKcii
 16fe60,4,verified,src/snd/fx/fx.cpp,_ZN3snd2fx5FxVib7destroyEv
 16fe70,48,verified,src/memory/new_delete.cpp,deleting destructor at 0x16fe70
@@ -17796,7 +17796,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 622930,264,verified,src/math/quaternion.cpp,_ZNK4math4Quat6RotateERKNS_4Vec3E
 622a40,96,verified,src/math/quaternion.cpp,_ZN4math4Quat9NormalizeEv
 622aa0,28,verified,src/math/quaternion.cpp,_ZNK4math4Quat3DotERKS0_
-622ac0,2616,verified,src/math/unplaced_12.c,math_622ac0
+622ac0,3416,verified,src/math/unplaced_12.c,math_622ac0
 623860,248,verified,src/math/quaternion.cpp,_ZNK4math4Quat15ToEulerianAngleERfS1_S1_
 623960,260,verified,src/math/quaternion.cpp,_ZNK4math4Quat15ToEulerianAngleEv
 623a70,800,verified,src/math/quaternion.cpp,_ZN4math4Quat5SlerpERKS0_S2_f
@@ -27580,7 +27580,7 @@ fff90,116,verified,src/snd/api.cpp,_ZN3snd10startPitchERKNS_3fnd10WeakHandleERKN
 936920,112,verified,src/game/legion_pool/list.c,List_DeletingDestructor_936920
 9369a0,552,verified,src/game/legion_pool.c,LegionPool_9369a0
 936cf0,608,verified,src/game/legion_pool.c,LegionPool_fn_936cf0
-936f60,512,verified,src/game/legion_pool.c,LegionPool_936f60
+936f60,1152,verified,src/game/legion_pool.c,LegionPool_936f60
 9374e0,224,verified,src/game/legion_pool.c,LegionPool_9374e0
 937620,380,verified,src/game/legion_pool.c,LegionPool_937620
 9377a0,1556,verified,src/game/legion_pool.c,LegionPool_9377a0
@@ -36542,7 +36542,7 @@ bceab0,140,verified,src/fs/manager.c,fs_Manager_createFileSync_fs_GfxFile_closur
 bceb40,28,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<fs::GfxFile* fs::Manager::createFileSync<fs::GfxFile>(fs::Manager::CreateFileArgs const&)::'lambda'(char const*), fs::File* (char const*)>::target(std::type_info const&)"
 bceb60,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"std::__1::__function::__func<fs::GfxFile* fs::Manager::createFileSync<fs::GfxFile>(fs::Manager::CreateFileArgs const&)::'lambda'(char const*), fs::File* (char const*)>::target_type()"
 bceb70,28,verified,src/game/game_trivial_misc.cpp,_Z15GameStub_bceb70v
-bceb90,2460,verified,src/game/unplaced_18.c,game_bceb90
+bceb90,3912,verified,src/game/unplaced_18.c,game_bceb90
 bcfba0,1428,verified,src/game/unplaced_18.c,game_bcfba0
 bd0140,56,verified,src/game/unnamed/b010_0.c,GameHr_bd0140
 bd0180,672,verified,src/wld/effect_module.c,EffectModule_Destructor
@@ -37567,7 +37567,7 @@ c61eb0,12,verified,src/llvm-libcxx-21/libcxx/include/__functional/function.h,"st
 c61ec0,172,verified,src/gfxa/grass_influence_map_update_task.c,GrassInfluenceMapUpdateTask_c61ec0
 c61fc0,268,verified,src/game/unnamed/b010_1.c,GameHr_c61fc0
 c62110,368,verified,src/game/unnamed/b010_1.c,GameHr_c62110
-c622a0,5364,verified,src/gfxa/unplaced_5.c,gfxa_c622a0
+c622a0,6760,verified,src/gfxa/unplaced_5.c,gfxa_c622a0
 c63da0,1168,verified,src/gfxa/unplaced_5.c,gfxa_c63da0
 c64240,1860,verified,src/gfxa/unplaced_5.c,gfxa_c64240
 c649f0,3112,verified,src/gfxa/unplaced_5.c,gfxa_c649f0
@@ -45772,7 +45772,7 @@ efdf40,840,verified,src/game/unnamed/b013_0.c,GameHr_efdf40
 efe380,452,verified,src/game/watching_arena_file.c,WatchingArenaFile_Unknown4
 efe550,4,verified,src/game/game_trivial.cpp,_Z15GameStub_efe550v
 efe560,1340,verified,src/game/watching_arena_file.c,WatchingArenaFile_efe560
-efeb20,580,verified,src/game/watching_arena_file.c,WatchingArenaFile_efeb20
+efeb20,1344,verified,src/game/watching_arena_file.c,WatchingArenaFile_efeb20
 eff090,148,verified,src/game/singleton/singleton_data_file.cpp,_ZN4game17WatchingArenaFileD0Ev
 eff130,4,verified,src/game/singleton/singleton_data_file.cpp,_ZN4game9SingletonINS_17WatchingArenaFileELb0EE10InitializeEv
 eff140,4,verified,src/game/singleton/singleton_data_file.cpp,_ZN4game9SingletonINS_17WatchingArenaFileELb0EE8FinalizeEv
